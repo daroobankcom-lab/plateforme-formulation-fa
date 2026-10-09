@@ -23,6 +23,9 @@ COPY --from=build /app/public ./public
 COPY --from=build /app/data ./data-seed
 COPY --from=build /app/content ./content-seed
 COPY docker/entrypoint.sh /entrypoint.sh
-RUN chmod +x /entrypoint.sh && mkdir -p /app/data /app/content
+# Git sous Windows peut convertir le script en CRLF : Alpine attend un shebang LF.
+RUN sed -i 's/\r$//' /entrypoint.sh \
+    && chmod +x /entrypoint.sh \
+    && mkdir -p /app/data /app/content
 EXPOSE 3000
 ENTRYPOINT ["/entrypoint.sh"]
