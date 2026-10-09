@@ -11,8 +11,9 @@ import {
   DUREE_COOKIE_ADMIN,
 } from "@/lib/auth";
 import { ecrireJson, lireJson, slugifier } from "@/lib/store";
-import { lireLivre, lireLivres, slugLibreLivre, type Livre } from "@/lib/catalog";
+import { lireArticle, lireLivre, lireLivres, lireTousArticles, slugLibreLivre, type Article, type BlocArticle, type Livre } from "@/lib/catalog";
 import { enregistrerFichier } from "@/lib/files";
+import { empreinteArticle, genererVariante, lireVariantes, modifierVariante, plateforme, publierVariante } from "@/lib/distribution";
 
 /* اکشن‌های پنل مدیریت — هر تغییری ابتدا نشست مدیر را بررسی می‌کند. */
 
@@ -136,6 +137,125 @@ export async function supprimerLivreAdmin(fd: FormData): Promise<void> {
   revalidatePath("/admin/books");
   revalidatePath("/books");
   retourner("/admin/books", "ok", "کتاب از کاتالوگ حذف شد (سوابق خرید حفظ می‌شوند).");
+}
+
+/* ----------------------- مقالات و توزیع چندکاناله ----------------------- */
+
+function blocsDepuisTexte(contenu: string): BlocArticle[] {
+  return contenu.split(/\n{2,}/).map((morceau) => morceau.trim()).filter(Boolean).map((morceau) => {
+    if (morceau.startsWith("## ")) return { t: "h2" as const, c: morceau.slice(3).trim() };
+    if (morceau.startsWith("### ")) return { t: "h3" as const, c: morceau.slice(4).trim() };
+    if (morceau.startsWith("> ")) return { t: "quote" as const, c: morceau.slice(2).trim() };
+    const lignes = morceau.split("\n").map((l) => l.trim());
+    if (lignes.every((l) => /^[-•] /.test(l))) return { t: "ul" as const, items: lignes.map((l) => l.replace(/^[-•] /, "")) };
+    return { t: "p" as const, c: morceau };
+  });
+}
+
+export async function enregistrerArticleAdmin(fd: FormData): Promise<void> {
+  await exigerAdmin();
+  const slugInitial = texte(fd, "slug");
+  const titre = texte(fd, "titre");
+  const contenu = texte(fd, "contenu");
+  if (titre.length < 5 || contenu.length < 80) retourner("/admin/distribution", "ko", "عنوان یا متن مقاله خیلی کوتاه است.");
+  const existant = slugInitial ? lireArticle(slugInitial, true) : null;
+  const tous = lireTousArticles();
+  let slug = existant?.slug || slugifier(texte(fd, "slugSouhaite"));
+  if (!slug) slug = "article-" + Date.now().toString(36);
+  if (!existant && tous.some((a) => a.slug === slug)) slug += "-" + Date.now().toString(36);
+  const article: Article = {
+    slug, titre,
+    categorie: texte(fd, "categorie") || "آموزش",
+    date: texte(fd, "date") || new Date().toISOString().slice(0, 10),
+    auteur: texte(fd, "auteur") || "گروه آموزشی کاسمتیک‌پرو",
+    extrait: texte(fd, "extrait"), image: null,
+    blocs: blocsDepuisTexte(contenu), publie: texte(fd, "publie") === "on",
+  };
+  const index = tous.findIndex((a) => a.slug === slug);
+  if (index >= 0) tous[index] = article; else tous.unshift(article);
+  ecrireJson("articles.json", tous);
+  revalidatePath("/blog");
+  revalidatePath("/blog/" + slug);
+  revalidatePath("/admin/distribution");
+  retourner("/admin/distribution", "ok", article.publie ? "مقاله منتشر شد و برای توزیع آماده است." : "پیش‌نویس مقاله ذخیره شد.");
+}
+
+export async function genererDistributionAdmin(fd: FormData): Promise<void> {
+  await exigerAdmin();
+  const slug = texte(fd, "articleSlug");
+  const article = lireArticle(slug, true);
+  const cible = texte(fd, "plateforme");
+  if (!article || !article.publie) retourner("/admin/distribution", "ko", "ابتدا مقاله اصلی را منتشر کنید.");
+  try {
+    await genererVariante(article, cible);
+  } catch (e) {
+    retourner("/admin/distribution", "ko", e instanceof Error ? e.message : "تولید محتوا ناموفق بود.");
+  }
+  revalidatePath("/admin/distribution");
+  retourner("/admin/distribution", "ok", "پیش‌نویس فارسی با OmniRoute ساخته شد؛ لطفاً آن را بازبینی کنید.");
+}
+
+export async function enregistrerVarianteAdmin(fd: FormData): Promise<void> {
+  await exigerAdmin();
+  const id = texte(fd, "id");
+  const titre = texte(fd, "titre");
+  const corps = texte(fd, "corps");
+  if (!titre || !corps) retourner("/admin/distribution", "ko", "عنوان و متن الزامی هستند.");
+  modifierVariante(id, { titre, corps, etat: "brouillon", erreur: undefined });
+  revalidatePath("/admin/distribution");
+  retourner("/admin/distribution", "ok", "تغییرات ذخیره شد؛ برای انتشار دوباره تأیید کنید.");
+}
+
+export async function approuverVarianteAdmin(fd: FormData): Promise<void> {
+  await exigerAdmin();
+  const id = texte(fd, "id");
+  const v = lireVariantes().find((x) => x.id === id);
+  const article = v ? lireArticle(v.articleSlug, true) : null;
+  if (!v || !article || empreinteArticle(article) !== v.revision) {
+    retourner("/admin/distribution", "ko", "مقاله اصلی تغییر کرده است؛ نسخه تازه‌ای تولید کنید.");
+  }
+  modifierVariante(id, { etat: "approuve", approuveLe: new Date().toISOString(), erreur: undefined });
+  revalidatePath("/admin/distribution");
+  retourner("/admin/distribution", "ok", "محتوا تأیید شد و آماده انتشار است.");
+}
+
+export async function publierVarianteAdmin(fd: FormData): Promise<void> {
+  await exigerAdmin();
+  const id = texte(fd, "id");
+  const v = lireVariantes().find((x) => x.id === id);
+  if (!v) retourner("/admin/distribution", "ko", "پیش‌نویس یافت نشد.");
+  const article = lireArticle(v.articleSlug, true);
+  if (!article || empreinteArticle(article) !== v.revision) {
+    retourner("/admin/distribution", "ko", "مقاله اصلی پس از تولید این نسخه تغییر کرده است؛ نسخه تازه‌ای تولید کنید.");
+  }
+  try {
+    const recu = await publierVariante(v);
+    modifierVariante(id, { etat: "publie", publieLe: new Date().toISOString(), externalId: recu.id, externalUrl: recu.url, erreur: undefined });
+  } catch (e) {
+    const message = e instanceof Error ? e.message : "انتشار ناموفق بود.";
+    modifierVariante(id, { etat: "echec", erreur: message });
+    retourner("/admin/distribution", "ko", message);
+  }
+  revalidatePath("/admin/distribution");
+  retourner("/admin/distribution", "ok", "انتشار از طریق API رسمی انجام شد.");
+}
+
+export async function enregistrerPublicationManuelleAdmin(fd: FormData): Promise<void> {
+  await exigerAdmin();
+  const id = texte(fd, "id");
+  const v = lireVariantes().find((x) => x.id === id);
+  if (!v) retourner("/admin/distribution", "ko", "پیش‌نویس یافت نشد.");
+  const p = plateforme(v.plateforme);
+  if (!p || p.mode !== "manuel") retourner("/admin/distribution", "ko", "این کانال از API رسمی استفاده می‌کند.");
+  const article = lireArticle(v.articleSlug, true);
+  if (!article || empreinteArticle(article) !== v.revision) {
+    retourner("/admin/distribution", "ko", "مقاله اصلی تغییر کرده است؛ نسخه تازه‌ای تولید کنید.");
+  }
+  const externalUrl = texte(fd, "externalUrl");
+  if (externalUrl && !/^https:\/\//i.test(externalUrl)) retourner("/admin/distribution", "ko", "نشانی انتشار باید با https:// شروع شود.");
+  modifierVariante(id, { etat: "publie", publieLe: new Date().toISOString(), externalUrl, erreur: undefined });
+  revalidatePath("/admin/distribution");
+  retourner("/admin/distribution", "ok", "انتشار دستی ثبت شد.");
 }
 
 /* --------------------------------- پیام‌ها --------------------------------- */

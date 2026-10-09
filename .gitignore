@@ -15,6 +15,7 @@ next-env.d.ts
 data/users.json
 data/purchases.json
 data/messages.json
+data/distribution.json
 
 # Systeme
 .DS_Store

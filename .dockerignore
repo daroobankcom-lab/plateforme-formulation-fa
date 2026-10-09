@@ -7,5 +7,6 @@ node_modules
 data/users.json
 data/purchases.json
 data/messages.json
+data/distribution.json
 *.log
 .DS_Store

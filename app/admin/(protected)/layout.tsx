@@ -9,6 +9,7 @@ export const dynamic = "force-dynamic";
 const SECTIONS = [
   { href: "/admin", label: "نمای کلی" },
   { href: "/admin/books", label: "کتاب‌ها و کتابخانه" },
+  { href: "/admin/distribution", label: "مقالات و انتشار چندکاناله" },
   { href: "/admin/orders", label: "سفارش‌ها و پیام‌ها" },
 ];
 

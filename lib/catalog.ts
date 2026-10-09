@@ -96,14 +96,18 @@ export function slugLibreLivre(titre: string): string {
   return base + "-" + n;
 }
 
-export function lireArticles(): Article[] {
+export function lireTousArticles(): Article[] {
   return lireJson<Article[]>("articles.json", [])
-    .filter((a) => a && a.publie)
+    .filter((a) => a && a.slug)
     .sort((a, b) => (a.date < b.date ? 1 : -1));
 }
 
-export function lireArticle(slug: string): Article | null {
-  return lireArticles().find((a) => a.slug === slug) || null;
+export function lireArticles(): Article[] {
+  return lireTousArticles().filter((a) => a.publie);
+}
+
+export function lireArticle(slug: string, inclureBrouillon = false): Article | null {
+  return (inclureBrouillon ? lireTousArticles() : lireArticles()).find((a) => a.slug === slug) || null;
 }
 
 export function lireFaq(): Qa[] {
