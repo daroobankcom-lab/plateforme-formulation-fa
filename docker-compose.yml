@@ -1,0 +1,16 @@
+# Plateforme formulation FA — un seul service web, donnees persistantes.
+# Utilisation : copier .env.example vers .env , puis : docker compose up -d --build
+services:
+  web:
+    build: .
+    container_name: formulation-fa
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    volumes:
+      # Comptes, achats, messages, catalogue : persistes sur ton PC
+      - ./data:/app/data
+      # Fichiers des livres (PDF/ePub) : persistes sur ton PC
+      - ./content:/app/content

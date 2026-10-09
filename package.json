@@ -1,0 +1,24 @@
+{
+  "name": "plateforme-formulation-fa",
+  "private": true,
+  "version": "1.0.0",
+  "description": "پلتفرم آموزش فرمولاسیون آرایشی و بهداشتی — نسخه فارسی",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "gen:pdf": "node scripts/generate-demo-pdfs.mjs"
+  },
+  "dependencies": {
+    "@fontsource/vazirmatn": "^5.3.0",
+    "next": "16.3.6",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}

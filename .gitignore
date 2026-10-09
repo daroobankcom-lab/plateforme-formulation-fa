@@ -1,0 +1,22 @@
+# Dependances & builds
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets : ne jamais publier
+.env
+.env.*
+!.env.example
+
+# Donnees personnelles (comptes, achats, messages)
+data/users.json
+data/purchases.json
+data/messages.json
+
+# Systeme
+.DS_Store
+Thumbs.db
+*.log
