@@ -6,9 +6,9 @@ const COLS = [
   {
     titre: "آموزش",
     liens: [
-      { href: "/courses", label: "همه دوره‌ها" },
-      { href: "/courses/basics-cosmetic-formulation", label: "مبانی فرمولاسیون" },
-      { href: "/courses/emulsions-creams-lotions", label: "امولسیون‌ها و کرم‌ها" },
+      { href: "/courses", label: "۳۱ دوره ویدیویی" },
+      { href: "/in-person", label: "آموزش حضوری" },
+      { href: "/distance-learning", label: "آموزش آنلاین زنده" },
       { href: "/books", label: "کتاب‌های دیجیتال" },
     ],
   },

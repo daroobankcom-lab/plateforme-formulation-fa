@@ -5,6 +5,7 @@ export type Cours = {
   slug: string;
   titre: string;
   sousTitre: string;
+  pole: string;
   niveau: "مبتدی" | "متوسط" | "پیشرفته" | "همه سطوح";
   dureeHeures: number;
   seances: number;

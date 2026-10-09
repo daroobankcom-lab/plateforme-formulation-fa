@@ -37,8 +37,9 @@ export default async function CourseDetailPage({ params }: Props) {
             <div>
               <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 14 }}>
                 <span className="badge">{cours.niveau}</span>
+                <span className="badge badge--pine">{cours.pole}</span>
                 <span className="badge badge--line">
-                  {num(cours.seances)} جلسه · {num(cours.dureeHeures)} ساعت
+                  {num(cours.seances)} بخش ویدیویی · {num(cours.dureeHeures)} ساعت
                 </span>
               </div>
               <h1 style={{ fontSize: "2.15rem", lineHeight: 1.5 }}>{cours.titre}</h1>
@@ -46,6 +47,7 @@ export default async function CourseDetailPage({ params }: Props) {
                 {cours.sousTitre}
               </p>
               <p style={{ fontSize: "1.05rem", lineHeight: 2.1, maxWidth: 680 }}>{cours.resume}</p>
+              <div style={{ whiteSpace: "pre-line", lineHeight: 2.1, color: "var(--mut)", maxWidth: 680 }}>{cours.description}</div>
 
               <div style={{ marginTop: 34 }}>
                 <h2 style={{ fontSize: "1.35rem" }}>سرفصل‌های دوره</h2>

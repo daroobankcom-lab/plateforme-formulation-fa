@@ -8,7 +8,9 @@ import { usePathname } from "next/navigation";
 
 const LIENS = [
   { href: "/", label: "خانه" },
-  { href: "/courses", label: "دوره‌ها" },
+  { href: "/courses", label: "ویدیویی" },
+  { href: "/in-person", label: "حضوری" },
+  { href: "/distance-learning", label: "آنلاین" },
   { href: "/books", label: "کتاب‌ها" },
   { href: "/blog", label: "وبلاگ" },
   { href: "/about", label: "درباره ما" },
@@ -42,7 +44,7 @@ export default function Header() {
         borderBottom: "1px solid var(--line)",
       }}
     >
-      <div className="container" style={{ display: "flex", alignItems: "center", gap: 18, minHeight: 68, flexWrap: "wrap" }}>
+      <div className="container header-row" style={{ display: "flex", direction: "rtl", justifyContent: "flex-start", alignItems: "center", gap: 14, minHeight: 68, flexWrap: "nowrap" }}>
         <Link href="/" style={{ display: "flex", alignItems: "center", gap: 10, textDecoration: "none" }}>
           <span
             style={{
@@ -67,13 +69,13 @@ export default function Header() {
           </span>
         </Link>
 
-        <nav style={{ display: "flex", gap: 4, marginInlineStart: "auto" }} className="nav-desktop" aria-label="ناوبری اصلی">
+        <nav style={{ display: "flex", direction: "rtl", justifyContent: "flex-start", gap: 2 }} className="nav-desktop" aria-label="ناوبری اصلی">
           {LIENS.map((l) => (
             <Link
               key={l.href}
               href={l.href}
               style={{
-                padding: "9px 13px",
+                padding: "9px 9px",
                 borderRadius: 999,
                 fontWeight: estIci(l.href) ? 800 : 600,
                 fontSize: "0.93rem",
@@ -86,7 +88,7 @@ export default function Header() {
           ))}
         </nav>
 
-        <div style={{ display: "flex", gap: 8, marginInlineStart: "auto" }} className="nav-actions">
+        <div style={{ display: "flex", direction: "rtl", gap: 7 }} className="nav-actions">
           {connecte ? (
             <Link href="/account" className="btn btn--primary btn--sm">
               حساب کاربری
@@ -123,7 +125,7 @@ export default function Header() {
       </div>
 
       {ouvert && (
-        <nav className="container" style={{ paddingBottom: 14 }} aria-label="ناوبری موبایل">
+        <nav className="container" style={{ paddingBottom: 14, direction: "rtl", textAlign: "right" }} aria-label="ناوبری موبایل">
           {LIENS.map((l) => (
             <Link
               key={l.href}
@@ -144,11 +146,13 @@ export default function Header() {
       )}
 
       <style>{`
-        @media (max-width: 900px) {
+        @media (max-width: 1040px) {
           .nav-desktop { display: none !important; }
           .nav-burger { display: block !important; }
+          .header-row { justify-content: flex-start !important; flex-wrap: wrap !important; padding-top: 8px; padding-bottom: 8px; }
+          .nav-actions { margin-inline-start: 0 !important; }
         }
-        @media (min-width: 901px) {
+        @media (min-width: 1041px) {
           .nav-actions { margin-inline-start: 0 !important; }
         }
       `}</style>

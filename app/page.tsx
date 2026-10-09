@@ -39,12 +39,9 @@ export default function HomePage() {
             بهداشتی — با انضباط آزمایشگاهی، به زبان ساده.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
-            <Link href="/courses" className="btn btn--gold">
-              مشاهده دوره‌ها
-            </Link>
-            <Link href="/books" className="btn btn--ghost" style={{ color: "#fff", borderColor: "rgba(255,255,255,0.55)" }}>
-              فروشگاه کتاب
-            </Link>
+            <Link href="/courses" className="btn btn--gold">۳۱ دوره ویدیویی</Link>
+            <Link href="/in-person" className="btn btn--ghost" style={{ color: "#fff", borderColor: "rgba(255,255,255,0.55)" }}>آموزش حضوری</Link>
+            <Link href="/distance-learning" className="btn btn--ghost" style={{ color: "#fff", borderColor: "rgba(255,255,255,0.55)" }}>آموزش آنلاین زنده</Link>
           </div>
 
           <div
@@ -57,7 +54,7 @@ export default function HomePage() {
             }}
           >
             {[
-              { n: "+۶", t: "دوره تخصصی" },
+              { n: "۳۱", t: "دوره ویدیویی تخصصی" },
               { n: "+۱٬۲۰۰", t: "هنرجوی فعال" },
               { n: "+۳", t: "کتاب دیجیتال" },
               { n: "۹۸٪", t: "رضایت هنرجویان" },
