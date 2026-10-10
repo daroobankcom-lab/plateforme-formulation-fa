@@ -5,15 +5,6 @@ import Link from "next/link";
 import Icon from "@/components/Icon";
 import type { Cours } from "@/lib/catalog";
 
-const TEINTES: Record<string, string> = {
-  pin: "#E4EFE7",
-  laiton: "#F6EBD6",
-  argile: "#F8E7DD",
-  prune: "#EFE2EE",
-  sauge: "#E7F0E8",
-  encre: "#E6EAEA",
-};
-
 const NIVEAUX = ["همه", "مبتدی", "متوسط", "پیشرفته", "همه سطوح"];
 const nombre = (n: number) => new Intl.NumberFormat("fa-IR").format(n);
 const toman = (n: number) => `${nombre(n)} تومان`;
@@ -70,7 +61,7 @@ export default function CourseCatalog({ courses }: { courses: Cours[] }) {
         </div>
       </div>
 
-      <div className="course-results">
+      <div className="course-results" role="status" aria-live="polite">
         <p><strong>{nombre(visibles.length)}</strong> دوره نمایش داده می‌شود</p>
         {(pole !== "همه" || niveau !== "همه" || recherche) && (
           <button type="button" onClick={() => { setPole("همه"); setNiveau("همه"); setRecherche(""); }}>
@@ -83,9 +74,10 @@ export default function CourseCatalog({ courses }: { courses: Cours[] }) {
         <div className="grid grid--3">
           {visibles.map((course) => (
             <Link key={course.slug} href={`/courses/${course.slug}`} className="card course-card">
-              <div className="course-visual" style={{ background: TEINTES[course.couleur] || TEINTES.pin }}>
-                <Icon name="flask" size={40} style={{ color: "var(--pine-d)" }} />
-                <small>{course.pole.replace(/^قطب [۰-۹0-9]+ — /, "")}</small>
+              <div className={`course-visual course-visual--${course.couleur}`}>
+                <span className="course-visual__index">ویدیویی / {course.niveau}</span>
+                <Icon name="flask" size={44} />
+                <small className="course-visual__label">{course.pole.replace(/^قطب [۰-۹0-9]+ — /, "")}</small>
               </div>
               <div className="card-body">
                 <div className="course-badges">
@@ -97,7 +89,7 @@ export default function CourseCatalog({ courses }: { courses: Cours[] }) {
                 <p className="card-text">{course.resume}</p>
                 <div className="course-price-row">
                   <span className="price">{toman(course.prix)}</span>
-                  <span className="btn btn--ghost btn--sm">مشاهده جزئیات ←</span>
+                  <span className="card-end__arrow" aria-hidden="true">↗</span>
                 </div>
               </div>
             </Link>
@@ -110,32 +102,7 @@ export default function CourseCatalog({ courses }: { courses: Cours[] }) {
         </div>
       )}
 
-      <style jsx>{`
-        .course-filters { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 22px; margin-bottom: 24px; box-shadow: var(--shadow); }
-        .course-search span, .course-filter-block > strong { display: block; font-size: .8rem; color: var(--mut); margin-bottom: 8px; }
-        .course-search input { width: 100%; border: 1px solid var(--line); border-radius: 11px; padding: 13px 15px; font: inherit; color: var(--ink); background: var(--paper); }
-        .course-search input:focus { outline: none; border-color: var(--pine); box-shadow: 0 0 0 3px rgba(30,92,79,.14); }
-        .course-filter-block { margin-top: 18px; }
-        .course-chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
-        /* Cibles tactiles ≥ 40px + retour d'appui (better-accessibility + skill animate) */
-        .course-chips button, .course-results button { white-space: nowrap; border: 1px solid var(--line); background: var(--paper); color: var(--ink); border-radius: 999px; min-height: 40px; padding: 9px 16px; font: 700 .84rem var(--sans); cursor: pointer; transition: background .15s var(--ease-out-cubic), color .15s var(--ease-out-cubic), border-color .15s var(--ease-out-cubic), transform .12s var(--ease-out-cubic); }
-        .course-chips button:active, .course-results button:active { transform: scale(.96); }
-        .course-chips button.is-active { background: var(--pine); border-color: var(--pine); color: white; }
-        .course-levels .course-chips { flex-wrap: wrap; }
-        .course-results { display: flex; justify-content: space-between; align-items: center; margin: 0 0 18px; color: var(--mut); }
-        .course-results p { margin: 0; }
-        .course-results button { color: var(--pine); background: transparent; }
-        .course-card { text-decoration: none; color: inherit; }
-        .course-visual { height: 160px; display: grid; place-items: center; align-content: center; gap: 8px; padding: 16px; text-align: center; }
-        .course-visual span { font-size: 2.5rem; }
-        .course-visual small { color: var(--pine-d); font-weight: 800; }
-        .course-badges { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
-        .course-price-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: auto; }
-        .course-price-row .btn { pointer-events: none; }
-        .course-empty { padding: 50px 22px; border: 1px dashed var(--line); border-radius: 14px; text-align: center; background: var(--white); }
-        .course-empty p { margin: 8px 0 0; color: var(--mut); }
-        @media (max-width: 520px) { .course-price-row { align-items: stretch; flex-direction: column; } .course-price-row .btn { width: 100%; } }
-      `}</style>
+
     </>
   );
 }

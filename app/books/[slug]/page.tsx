@@ -32,7 +32,7 @@ export default async function BookDetailPage({ params }: Props) {
     .slice(0, 2);
 
   return (
-    <main>
+    <main className="detail-page">
       <section className="section section--tight">
         <div className="container">
           <p style={{ fontSize: "0.88rem", color: "var(--mut)", marginBottom: 20 }}>

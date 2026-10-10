@@ -14,7 +14,7 @@ export default function BlogPage() {
 
   return (
     <main>
-      <section className="section section--tight">
+      <section className="section section--tight page-intro">
         <div className="container">
           <p className="eyebrow">وبلاگ آموزشی</p>
           <h1 style={{ fontSize: "2.25rem" }}>مقالات و تجربه‌های آزمایشگاهی</h1>
@@ -28,17 +28,8 @@ export default function BlogPage() {
         <div className="container">
           <div className="grid grid--3">
             {articles.map((a) => (
-              <Link key={a.slug} href={"/blog/" + a.slug} className="card" style={{ textDecoration: "none", color: "inherit" }}>
-                <div
-                  style={{
-                    height: 120,
-                    background: "linear-gradient(135deg, var(--pine-l), var(--cream))",
-                    display: "grid",
-                    placeItems: "center",
-                  }}
-                >
-                  <span style={{ fontSize: "2.1rem" }}>📝</span>
-                </div>
+              <Link key={a.slug} href={"/blog/" + a.slug} className="card article-card">
+                <div className="article-card__visual"><span>دانشنامه / {a.categorie}</span><strong aria-hidden="true">✳</strong></div>
                 <div className="card-body">
                   <div style={{ display: "flex", gap: 8, marginBottom: 10, flexWrap: "wrap" }}>
                     <span className="badge badge--pine">{a.categorie}</span>

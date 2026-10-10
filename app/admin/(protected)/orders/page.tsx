@@ -39,7 +39,7 @@ export default async function AdminOrdersPage({
         <div className={"alert " + (params.etat === "ok" ? "alert--ok" : "alert--ko")}>{params.message}</div>
       )}
 
-      <div style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px", marginBottom: 22 }}>
+      <div className="admin-panel" style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px", marginBottom: 22 }}>
         <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.12rem", margin: "0 0 14px" }}>
           سفارش‌ها ({num(achats.length)})
         </h3>
@@ -85,7 +85,7 @@ export default async function AdminOrdersPage({
         )}
       </div>
 
-      <div style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px" }}>
+      <div className="admin-panel" style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px" }}>
         <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.12rem", margin: "0 0 14px" }}>
           پیام‌های تماس ({num(messages.length)})
         </h3>

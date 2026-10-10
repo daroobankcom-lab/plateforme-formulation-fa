@@ -1,19 +1,23 @@
 # 🎨 Guide — Utiliser les skills UI/UX avec l'agent Arena
 
-Ce guide explique comment **utiliser les skills installés** (UI/UX Pro Max, Emil Kowalski,
-Jakub Krehel) avec l'agent Arena pour améliorer vos sites, en persan d'abord, puis en français.
+Ce guide explique comment **utiliser les skills installés** (UI/UX Pro Max, Taste Skill,
+Design Motion Principles, Emil Kowalski et Jakub Krehel) avec l'agent Arena pour améliorer
+vos sites, en persan d'abord, puis en français.
 
 ---
 
 ## 1. Ce qui a été installé
 
-Trois packs de skills, copiés dans le dossier **`skills/`** du dépôt (licence MIT, sources GitHub) :
+Cinq packs de skills sont disponibles dans **`skills/`** du dépôt (licence MIT, sources
+GitHub ; voir [`skills/README.md`](../skills/README.md) pour les révisions amont) :
 
 | Pack | Dossier | Ce qu'il apporte |
 |---|---|---|
-| **UI/UX Pro Max** (134k ⭐) | `skills/pro-max-*` | Intelligence de design : choix de styles, palettes, polices, guidelines UX, patterns par stack (dont Next.js). Contient un **moteur de recherche** en Python. |
-| **Emil Kowalski — Animations** | `skills/emil-kowalski-animate/` | Les règles d'animation du cours « Animations on the Web » : easing, durées, patterns React/Next.js prêts à l'emploi, performance et accessibilité. |
-| **Jakub Krehel — better-*** (7,6k ⭐) | `skills/jakub-krehel/` | 14 skills d'audit et de polish : accessibilité WCAG 2.2, layout, typographie, couleurs, micro-textes, revue d'interface complète. |
+| **UI/UX Pro Max** | `skills/pro-max-*` | Intelligence de design : styles, palettes, polices, guidelines UX, patterns Next.js et **moteur de recherche** Python. Déjà installé avant cette demande. |
+| **Taste Skill** | `skills/taste-skill/` | Skill principal `design-taste-frontend` v2 (expérimental) pour cadrer la direction esthétique d'une page vitrine ou d'une refonte. |
+| **Design Motion Principles** | `skills/design-motion-principles/` | Modes *Create* et *Audit*, recettes et contrôles pour des animations utiles et accessibles. Dépôt de **Kyle Zantos**, inspiré notamment du travail de Jakub Krehel, sans affiliation officielle. |
+| **Emil Kowalski — Animations** | `skills/emil-kowalski-animate/` | Règles d'animation du cours « Animations on the Web » : easing, durées, patterns React/Next.js, performance et accessibilité. |
+| **Jakub Krehel — better-*** | `skills/jakub-krehel/` | Skills d'audit et de polish : accessibilité WCAG 2.2, layout, typographie, couleurs, micro-textes, revue d'interface complète. |
 
 ## 2. Comment ça marche avec Arena
 
@@ -80,6 +84,19 @@ Cherche dans ui-ux-pro-max les meilleures pratiques de layout pour les pages
 e-commerce de livres numériques.
 ```
 
+### 🎭 Direction esthétique (Taste Skill)
+```
+Utilise skills/taste-skill/SKILL.md pour proposer une direction visuelle de la page
+d'accueil, en conservant la palette, Vazirmatn et le contenu persan RTL existants.
+Ne modifie pas le code avant mon accord.
+```
+
+### 🎬 Animations (Design Motion Principles)
+```
+Utilise skills/design-motion-principles/SKILL.md en mode Audit pour examiner les
+transitions du catalogue ; livre un rapport sans modifier le site.
+```
+
 ### 🧪 Expérimentation
 ```
 Utilise le skill variant pour me faire 3 variantes du bouton Acheter.
@@ -116,9 +133,9 @@ python3 skills/pro-max-ui-ux-pro-max/scripts/search.py "cosmetic education premi
 - **Mettre à jour un skill** : voir la commande dans `skills/README.md`.
 - **Ajouter un skill** : créez `skills/mon-skill/SKILL.md` (frontmatter `name` +
   `description`, puis le guide en Markdown) et référencez-le dans `AGENTS.md`.
-- **Taille** : le dossier `skills/` fait ~5 Mo / 261 fichiers — négligeable pour Git.
-  Les polices canvas (5,8 Mo) de `ui-styling` ont été volontairement exclues (utiles
-  seulement pour générer des maquettes image, pas pour le code web).
+- **Taille** : le dossier `skills/` fait environ 6 Mo ; les nouveaux skills ajoutent
+  seulement du Markdown et des modèles HTML. Les polices canvas de `ui-styling` ont été
+  volontairement exclues (utiles seulement pour générer des maquettes image).
 
 ## 6. Limite connue
 

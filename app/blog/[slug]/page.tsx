@@ -23,7 +23,7 @@ export default async function ArticlePage({ params }: Props) {
     .slice(0, 2);
 
   return (
-    <main>
+    <main className="detail-page">
       <section className="section section--tight">
         <div className="container" style={{ maxWidth: 780 }}>
           <p style={{ fontSize: "0.88rem", color: "var(--mut)", marginBottom: 20 }}>
@@ -39,7 +39,7 @@ export default async function ArticlePage({ params }: Props) {
             {article.auteur} · {dateFa(article.date)}
           </p>
 
-          <article style={{ fontSize: "1.05rem", lineHeight: 2.2 }}>
+          <article className="article-content" style={{ fontSize: "1.05rem", lineHeight: 2.2 }}>
             {article.blocs.map((b, i) => {
               if (b.t === "h2") return <h2 key={i} style={{ fontSize: "1.4rem", marginTop: 34 }}>{b.c}</h2>;
               if (b.t === "h3") return <h3 key={i} style={{ fontSize: "1.15rem", marginTop: 26 }}>{b.c}</h3>;

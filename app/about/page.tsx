@@ -6,7 +6,7 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <main>
-      <section className="section section--tight">
+      <section className="section section--tight page-intro">
         <div className="container">
           <p className="eyebrow">درباره ما</p>
           <h1 style={{ fontSize: "2.25rem" }}>آموزش فرمولاسیون، جدی و کاربردی</h1>

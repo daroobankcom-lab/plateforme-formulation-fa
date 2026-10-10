@@ -16,7 +16,7 @@ export default function BooksPage() {
 
   return (
     <main>
-      <section className="section section--tight">
+      <section className="section section--tight page-intro">
         <div className="container">
           <p className="eyebrow">فروشگاه کتاب</p>
           <h1 style={{ fontSize: "2.25rem" }}>کتاب‌های دیجیتال</h1>
@@ -31,8 +31,8 @@ export default function BooksPage() {
         <div className="container">
           <div className="grid grid--3">
             {livres.map((l) => (
-              <Link key={l.slug} href={"/books/" + l.slug} className="card" style={{ textDecoration: "none", color: "inherit" }}>
-                <div style={{ background: "#2b2118", height: 210, overflow: "hidden" }}>
+              <Link key={l.slug} href={"/books/" + l.slug} className="card book-card">
+                <div className="book-card__visual">
                   <BookCover titre={l.titre} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
                 </div>
                 <div className="card-body">
