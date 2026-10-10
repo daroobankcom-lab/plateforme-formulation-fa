@@ -1,4 +1,5 @@
 import { envoyerMessage } from "./actions";
+import Icon from "@/components/Icon";
 
 export const metadata = {
   title: "تماس با ما — کاسمتیک‌پرو",
@@ -58,12 +59,12 @@ export default function ContactPage() {
 
           <div className="grid grid--3" style={{ marginTop: 36 }}>
             {[
-              { t: "ایمیل", d: "info@cosmetique-pro.example", i: "✉️" },
-              { t: "ساعات پاسخ‌گویی", d: "شنبه تا پنجشنبه، ۹ تا ۱۷", i: "🕘" },
-              { t: "پشتیبانی آموزشی", d: "پاسخ در کمتر از ۲۴ ساعت", i: "💬" },
+              { t: "ایمیل", d: "info@cosmetique-pro.example", i: "message-circle" as const },
+              { t: "ساعات پاسخ‌گویی", d: "شنبه تا پنجشنبه، ۹ تا ۱۷", i: "file-text" as const },
+              { t: "پشتیبانی آموزشی", d: "پاسخ در کمتر از ۲۴ ساعت", i: "zap" as const },
             ].map((x) => (
               <div key={x.t} className="card" style={{ padding: 22 }}>
-                <div style={{ fontSize: "1.5rem", marginBottom: 8 }}>{x.i}</div>
+                <div style={{ marginBottom: 8, color: "var(--pine)", display: "flex" }}><Icon name={x.i} size={24} /></div>
                 <strong style={{ display: "block", marginBottom: 4 }}>{x.t}</strong>
                 <span className="meta">{x.d}</span>
               </div>

@@ -63,7 +63,7 @@ export default function Header() {
           </span>
           <span style={{ display: "flex", flexDirection: "column", lineHeight: 1.3 }}>
             <strong style={{ color: "var(--ink)", fontSize: "1.06rem" }}>کاسمتیک‌پرو</strong>
-            <small style={{ color: "var(--brass-d)", fontSize: "0.68rem", letterSpacing: "0.05em", fontWeight: 700 }}>
+            <small style={{ color: "var(--brass-d)", fontSize: "0.68rem", fontWeight: 700 }}>
               آموزش فرمولاسیون آرایشی
             </small>
           </span>
@@ -74,11 +74,9 @@ export default function Header() {
             <Link
               key={l.href}
               href={l.href}
+              className="nav-link"
               style={{
-                padding: "9px 9px",
-                borderRadius: 999,
                 fontWeight: estIci(l.href) ? 800 : 600,
-                fontSize: "0.93rem",
                 color: estIci(l.href) ? "var(--pine-d)" : "var(--ink)",
                 background: estIci(l.href) ? "var(--pine-l)" : "transparent",
               }}
@@ -107,25 +105,28 @@ export default function Header() {
             type="button"
             onClick={() => setOuvert(!ouvert)}
             aria-label="منو"
+            aria-expanded={ouvert}
+            aria-controls="mobile-nav"
             className="nav-burger"
             style={{
               display: "none",
               background: "var(--cream)",
               border: "1px solid var(--line)",
               borderRadius: 9,
-              width: 42,
-              height: 42,
+              width: 44,
+              height: 44,
               cursor: "pointer",
               fontSize: "1.15rem",
+              lineHeight: 1,
             }}
           >
-            ☰
+            {ouvert ? "✕" : "☰"}
           </button>
         </div>
       </div>
 
       {ouvert && (
-        <nav className="container" style={{ paddingBottom: 14, direction: "rtl", textAlign: "right" }} aria-label="ناوبری موبایل">
+        <nav id="mobile-nav" className="container menu-entrant" style={{ paddingBottom: 14, direction: "rtl", textAlign: "right" }} aria-label="ناوبری موبایل">
           {LIENS.map((l) => (
             <Link
               key={l.href}
@@ -133,7 +134,7 @@ export default function Header() {
               onClick={() => setOuvert(false)}
               style={{
                 display: "block",
-                padding: "11px 8px",
+                padding: "13px 8px",
                 borderBottom: "1px solid var(--line)",
                 fontWeight: 700,
                 color: "var(--ink)",

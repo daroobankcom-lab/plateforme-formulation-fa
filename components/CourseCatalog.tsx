@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import Icon from "@/components/Icon";
 import type { Cours } from "@/lib/catalog";
 
 const TEINTES: Record<string, string> = {
@@ -50,7 +51,7 @@ export default function CourseCatalog({ courses }: { courses: Cours[] }) {
           <strong>حوزه تخصصی</strong>
           <div className="course-chips">
             {poles.map((item) => (
-              <button key={item} type="button" className={pole === item ? "is-active" : ""} onClick={() => setPole(item)}>
+              <button key={item} type="button" aria-pressed={pole === item} className={pole === item ? "is-active" : ""} onClick={() => setPole(item)}>
                 {item === "همه" ? `همه حوزه‌ها (${nombre(courses.length)})` : item}
               </button>
             ))}
@@ -61,7 +62,7 @@ export default function CourseCatalog({ courses }: { courses: Cours[] }) {
           <strong>سطح</strong>
           <div className="course-chips">
             {NIVEAUX.map((item) => (
-              <button key={item} type="button" className={niveau === item ? "is-active" : ""} onClick={() => setNiveau(item)}>
+              <button key={item} type="button" aria-pressed={niveau === item} className={niveau === item ? "is-active" : ""} onClick={() => setNiveau(item)}>
                 {item}
               </button>
             ))}
@@ -83,7 +84,7 @@ export default function CourseCatalog({ courses }: { courses: Cours[] }) {
           {visibles.map((course) => (
             <Link key={course.slug} href={`/courses/${course.slug}`} className="card course-card">
               <div className="course-visual" style={{ background: TEINTES[course.couleur] || TEINTES.pin }}>
-                <span aria-hidden="true">⚗️</span>
+                <Icon name="flask" size={40} style={{ color: "var(--pine-d)" }} />
                 <small>{course.pole.replace(/^قطب [۰-۹0-9]+ — /, "")}</small>
               </div>
               <div className="card-body">
@@ -111,12 +112,14 @@ export default function CourseCatalog({ courses }: { courses: Cours[] }) {
 
       <style jsx>{`
         .course-filters { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 22px; margin-bottom: 24px; box-shadow: var(--shadow); }
-        .course-search span, .course-filter-block > strong { display: block; font-size: .78rem; color: var(--mut); margin-bottom: 8px; }
+        .course-search span, .course-filter-block > strong { display: block; font-size: .8rem; color: var(--mut); margin-bottom: 8px; }
         .course-search input { width: 100%; border: 1px solid var(--line); border-radius: 11px; padding: 13px 15px; font: inherit; color: var(--ink); background: var(--paper); }
-        .course-search input:focus { outline: 3px solid rgba(30,92,79,.13); border-color: var(--pine); }
+        .course-search input:focus { outline: none; border-color: var(--pine); box-shadow: 0 0 0 3px rgba(30,92,79,.14); }
         .course-filter-block { margin-top: 18px; }
         .course-chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
-        .course-chips button, .course-results button { white-space: nowrap; border: 1px solid var(--line); background: var(--paper); color: var(--ink); border-radius: 999px; padding: 7px 13px; font: 700 .78rem var(--sans); cursor: pointer; }
+        /* Cibles tactiles ≥ 40px + retour d'appui (better-accessibility + skill animate) */
+        .course-chips button, .course-results button { white-space: nowrap; border: 1px solid var(--line); background: var(--paper); color: var(--ink); border-radius: 999px; min-height: 40px; padding: 9px 16px; font: 700 .84rem var(--sans); cursor: pointer; transition: background .15s var(--ease-out-cubic), color .15s var(--ease-out-cubic), border-color .15s var(--ease-out-cubic), transform .12s var(--ease-out-cubic); }
+        .course-chips button:active, .course-results button:active { transform: scale(.96); }
         .course-chips button.is-active { background: var(--pine); border-color: var(--pine); color: white; }
         .course-levels .course-chips { flex-wrap: wrap; }
         .course-results { display: flex; justify-content: space-between; align-items: center; margin: 0 0 18px; color: var(--mut); }

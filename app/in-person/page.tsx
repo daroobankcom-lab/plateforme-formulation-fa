@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Icon from "@/components/Icon";
 
 export const metadata = {
   title: "آموزش حضوری فرمولاسیون آرایشی در ایران — کاسمتیک‌پرو",
@@ -7,21 +8,21 @@ export const metadata = {
 
 const ATELIERS = [
   {
-    icon: "🧴",
+    icon: "droplet" as const,
     title: "کارگاه کرم و امولسیون",
     text: "ساخت یک لوسیون و یک کرم پایدار؛ انتخاب امولسیفایر، کنترل دما، همگن‌سازی و ارزیابی بافت.",
     duration: "۲ روز · ۱۲ ساعت",
     level: "مبتدی تا متوسط",
   },
   {
-    icon: "🧼",
+    icon: "droplets" as const,
     title: "کارگاه شوینده و شامپو",
     text: "طراحی سامانه سورفکتانت، کنترل کف و ملایمت، تنظیم ویسکوزیته، pH و نگهدارنده.",
     duration: "۲ روز · ۱۰ ساعت",
     level: "متوسط",
   },
   {
-    icon: "🧪",
+    icon: "flask" as const,
     title: "کارگاه عیب‌یابی و پایداری",
     text: "بررسی فرمول‌های واقعی هنرجویان، آزمون سانتریفیوژ و چرخه دمایی، تحلیل شکست و اصلاح فرمول.",
     duration: "۱ روز · ۷ ساعت",
@@ -47,7 +48,7 @@ export default function InPersonPage() {
             </div>
           </div>
           <aside className="mode-summary" aria-label="مشخصات آموزش حضوری">
-            <span className="mode-summary__icon" aria-hidden="true">🧑‍🔬</span>
+            <span className="mode-summary__icon" aria-hidden="true"><Icon name="flask" size={34} /></span>
             <h2>یادگیری واقعی پشت میز آزمایشگاه</h2>
             <ul>
               <li>گروه کوچک و بازخورد مستقیم مدرس</li>
@@ -76,7 +77,7 @@ export default function InPersonPage() {
           <div className="mode-cards">
             {ATELIERS.map((item) => (
               <article className="mode-card" key={item.title}>
-                <span className="mode-card__icon" aria-hidden="true">{item.icon}</span>
+                <span className="mode-card__icon" aria-hidden="true"><Icon name={item.icon} size={30} /></span>
                 <div className="mode-card__badges"><span>{item.level}</span><span>{item.duration}</span></div>
                 <h3>{item.title}</h3>
                 <p>{item.text}</p>
