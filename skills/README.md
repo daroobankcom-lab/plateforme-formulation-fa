@@ -38,14 +38,64 @@ l'interface des sites. Ils sont chargés automatiquement grâce aux instructions
 | `state-machine` | Affiche tous les états d'un composant sur une page jetable |
 | `variant` | Génère plusieurs variantes d'un composant pour choisir |
 
+## Skills motion & anti-slop
+
+### `design-motion-principles/` (kylezantos)
+Point d'entrée : `SKILL.md` → détecte le mode (`workflows/create.md` ou `workflows/audit.md`).
+Références : `motion-cookbook.md`, `emil-kowalski.md`, `jakub-krehel.md`, `jhey-tompkins.md`,
+`anti-checklist.md`, `audit-checklist.md`, `performance.md`, `accessibility.md`.
+
+### `taste-skill/` (Leonxlnx) — index rapide dans `taste-skill/llms.txt`
+
+Le registre de chemins, adapté à ce dépôt, est `taste-skill/skill.sh` :
+`bash skills/taste-skill/skill.sh taste-skill` affiche le chemin du `SKILL.md` à lire.
+
+| Skill | Usage |
+|---|---|
+| `taste-skill/` | ⭐ Skill principal (`design-taste-frontend`) : anti-slop, landing pages, portfolios, redesigns |
+| `redesign-skill/` | Auditer et corriger un projet existant avant de le refaire |
+| `image-to-code-skill/` | Générer une référence visuelle, l'analyser, puis implémenter le code correspondant |
+| `soft-skill/` | UI « luxe discret » : polices premium, espace, profondeur, animations douces |
+| `minimalist-skill/` | Interfaces éditoriales épurées (Notion/Linear), palette monochrome stricte |
+| `brutalist-skill/` | Interfaces brutes, typo suisse, contraste d'échelle extrême (bêta) |
+| `stitch-skill/` | Règles sémantiques compatibles Google Stitch |
+| `gpt-tasteskill/` | Génération UI premium « niveau Awwwards » + motion GSAP |
+| `output-skill/` | Empêche l'IA de livrer du code incomplet ou des placeholders |
+| `taste-skill-v1/` | Version v1 d'origine, pour les projets dépendant de son comportement exact |
+| `brandkit/`, `imagegen-frontend-web/`, `imagegen-frontend-mobile/` | Skills **génération d'images uniquement** (pas de code) — non utilisés par ce projet web |
+
 ## Licences
 
-Tous les skills sont sous licence **MIT** — voir `LICENSE-ui-ux-pro-max` et `jakub-krehel/_meta/LICENSE`.
-Le dossier `jakub-krehel/_meta/` contient le README original et la doc de l'auteur.
+Tous les skills sont sous licence **MIT** — voir `LICENSE-ui-ux-pro-max` et le dossier
+`_meta/LICENSE` de chaque pack. Les dossiers `_meta/` contiennent le README, la licence, le
+CHANGELOG et les manifestes originaux de chaque projet amont.
 
 ## Mise à jour
 
+Copier le contenu **par-dessus** le dossier existant (`tar` écrase, les fichiers
+disparus en amont restent en place — les supprimer à la main si nécessaire).
+Commandes vérifiées depuis la racine du dépôt :
+
 ```bash
-# Exemple : mettre à jour la suite Jakub Krehel
-curl -sL https://codeload.github.com/jakubkrehel/skills/tar.gz/refs/heads/main | tar xz --strip-components=1 -C skills/jakub-krehel
+# Jakub Krehel — les 13 skills better-* vont à la racine du pack
+curl -sL https://codeload.github.com/jakubkrehel/skills/tar.gz/refs/heads/main \
+  | tar xz --strip-components=2 -C skills/jakub-krehel --wildcards '*/skills'
+
+# Jakub Krehel — licence / README / AGENTS amont dans _meta/
+curl -sL https://codeload.github.com/jakubkrehel/skills/tar.gz/refs/heads/main \
+  | tar xz --strip-components=1 -C skills/jakub-krehel/_meta \
+      --wildcards '*/LICENSE' '*/README.md' '*/AGENTS.md'
+
+# design-motion-principles — SKILL.md + references/ + workflows/
+curl -sL https://codeload.github.com/kylezantos/design-motion-principles/tar.gz/refs/heads/main \
+  | tar xz --strip-components=3 -C skills/design-motion-principles \
+      'design-motion-principles-main/skills/design-motion-principles'
+
+# taste-skill — le dossier skills/ amont est copié tel quel (14 entrées)
+curl -sL https://codeload.github.com/Leonxlnx/taste-skill/tar.gz/refs/heads/main \
+  | tar xz --strip-components=2 -C skills/taste-skill 'taste-skill-main/skills'
 ```
+
+> `ui-ux-pro-max` : le moteur de recherche est identique à l'upstream (`src/ui-ux-pro-max`
+> en amont). Le dossier `templates/` amont sert au build du dépôt lui-même et n'est pas
+> nécessaire au skill.

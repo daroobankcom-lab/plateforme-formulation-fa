@@ -1,19 +1,22 @@
 # 🎨 Guide — Utiliser les skills UI/UX avec l'agent Arena
 
 Ce guide explique comment **utiliser les skills installés** (UI/UX Pro Max, Emil Kowalski,
-Jakub Krehel) avec l'agent Arena pour améliorer vos sites, en persan d'abord, puis en français.
+Jakub Krehel, design-motion-principles, taste-skill) avec l'agent Arena pour améliorer vos
+sites, en persan d'abord, puis en français.
 
 ---
 
 ## 1. Ce qui a été installé
 
-Trois packs de skills, copiés dans le dossier **`skills/`** du dépôt (licence MIT, sources GitHub) :
+Cinq packs de skills, copiés dans le dossier **`skills/`** du dépôt (licence MIT, sources GitHub) :
 
 | Pack | Dossier | Ce qu'il apporte |
 |---|---|---|
 | **UI/UX Pro Max** (134k ⭐) | `skills/pro-max-*` | Intelligence de design : choix de styles, palettes, polices, guidelines UX, patterns par stack (dont Next.js). Contient un **moteur de recherche** en Python. |
 | **Emil Kowalski — Animations** | `skills/emil-kowalski-animate/` | Les règles d'animation du cours « Animations on the Web » : easing, durées, patterns React/Next.js prêts à l'emploi, performance et accessibilité. |
 | **Jakub Krehel — better-*** (7,6k ⭐) | `skills/jakub-krehel/` | 14 skills d'audit et de polish : accessibilité WCAG 2.2, layout, typographie, couleurs, micro-textes, revue d'interface complète. |
+| **design-motion-principles** (1,2k ⭐) | `skills/design-motion-principles/` | Motion design en 2 modes : **create** (composants animés avec une intention claire) et **audit** (rapport HTML des animations « slop »). D'après Emil Kowalski, Jakub Krehel, Jhey Tompkins. |
+| **taste-skill** (94k ⭐) | `skills/taste-skill/` | 13 skills **anti-slop** : interdit le design générique « généré par IA ». Briefs, direction artistique, landing pages, portfolios, redesigns, image → code, génération d'images. |
 
 ## 2. Comment ça marche avec Arena
 
@@ -70,6 +73,26 @@ Ajoute des animations subtiles sur les cartes et boutons avec le skill animate
 d'Emil Kowalski : hover lift, press feedback, et respecte prefers-reduced-motion.
 ```
 
+### 🎞️ Motion design (design-motion-principles)
+```
+Utilise design-motion-principles en mode audit pour passer en revue toutes les animations
+du site et produis le rapport HTML.
+```
+```
+Avec design-motion-principles en mode create, construis le composant Carte de cours :
+entrée ease-out, sortie ease-in, et explique l'intention de chaque mouvement.
+```
+
+### 🛡️ Anti-slop / direction artistique (taste-skill)
+```
+Utilise taste-skill pour créer la page de vente de la formation : d'abord la direction
+artistique, puis le code. Le site est en persan, RTL, esthétique naturel/laboratoire.
+```
+```
+Passe le site existant dans redesign-skill : audit complet, puis corrige les défauts de
+design trouvés sans casser l'identité pine/brass.
+```
+
 ### 🧠 Décisions de design (UI/UX Pro Max)
 ```
 Avec ui-ux-pro-max, propose une direction visuelle pour une page de vente
@@ -116,9 +139,10 @@ python3 skills/pro-max-ui-ux-pro-max/scripts/search.py "cosmetic education premi
 - **Mettre à jour un skill** : voir la commande dans `skills/README.md`.
 - **Ajouter un skill** : créez `skills/mon-skill/SKILL.md` (frontmatter `name` +
   `description`, puis le guide en Markdown) et référencez-le dans `AGENTS.md`.
-- **Taille** : le dossier `skills/` fait ~5 Mo / 261 fichiers — négligeable pour Git.
+- **Taille** : le dossier `skills/` fait ~6 Mo / 305 fichiers — négligeable pour Git.
   Les polices canvas (5,8 Mo) de `ui-styling` ont été volontairement exclues (utiles
-  seulement pour générer des maquettes image, pas pour le code web).
+  seulement pour générer des maquettes image, pas pour le code web) ; idem pour les
+  captures et bandeaux de `taste-skill` (~6 Mo d'assets marketing sans utilité ici).
 
 ## 6. Limite connue
 

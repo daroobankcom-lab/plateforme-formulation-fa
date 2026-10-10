@@ -21,3 +21,7 @@ data/distribution.json
 .DS_Store
 Thumbs.db
 *.log
+
+# Python (moteur de recherche pro-max)
+__pycache__/
+*.pyc

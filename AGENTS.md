@@ -44,6 +44,27 @@ Trois couches : primitifs → sémantiques → composants. Le site utilise déj�
 dans `app/globals.css` — les étendre, ne pas les contourner (pas de hex bruts dans les
 composants).
 
+### 5. Motion design → `skills/design-motion-principles/SKILL.md`
+Deux modes, choisis automatiquement selon la demande : **create** (`workflows/create.md`)
+pour construire un composant animé, **audit** (`workflows/audit.md`) pour auditer les
+animations existantes. Complète `emil-kowalski-animate` : celui-là donne les valeurs
+(easing, durées), celui-là donne l'intention et la revue anti-slop.
+
+### 6. Direction artistique « anti-slop » → `skills/taste-skill/`
+Index rapide : `skills/taste-skill/llms.txt`. À utiliser quand on **crée une page de
+vente, un portfolio ou qu'on refait l'existant** — son rôle est d'éviter le design IA
+générique et d'inférer la bonne direction avant de coder.
+Points d'entrée selon la tâche :
+- `taste-skill/SKILL.md` (`design-taste-frontend`) — skill principal : briefs, 3 cadrans
+  (VARIANCE / MOTION / DENSITY), garde-fous.
+- `redesign-skill/SKILL.md` — auditer un projet existant avant de le refaire.
+- `image-to-code-skill/SKILL.md` — depuis une image/référence, produire le code.
+- `soft-skill/`, `minimalist-skill/`, `brutalist-skill/` — directions « premium discret »,
+  éditoriale, ou brute. **À appliquer avec discernement** : l'esthétique du site est
+  « naturel / laboratoire / élégant », pas minimaliste strict ni brutaliste. Si ces skills
+  suggèrent de casser l'identité pine/brass, ne pas le faire.
+- `output-skill/SKILL.md` — ne jamais livrer de code incomplet ni de placeholder.
+
 ## 🧭 Conventions du projet (à respecter)
 
 - **RTL partout** : `direction: rtl` ; utiliser les propriétés logiques (`margin-inline-start`,
@@ -67,3 +88,5 @@ composants).
 3. Animations : `transform`/`opacity` uniquement + `prefers-reduced-motion`.
 4. RTL : rendu vérifié en miroir, pas de `left/right` physiques ajoutés.
 5. Aucun hex brut dans les composants — utiliser les tokens de `globals.css`.
+6. Pour toute nouvelle page : la garde anti-slop de `taste-skill` est passée en revue
+   (hiérarchie réelle, pas de mise en page tout centrée ni de dégradé générique).
