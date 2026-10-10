@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Icon from "@/components/Icon";
 import { lireCours } from "@/lib/catalog";
 import { num } from "@/lib/store";
 import CourseCatalog from "@/components/CourseCatalog";
@@ -40,9 +41,9 @@ export default function CoursesPage() {
 
       <section className="section section--cream">
         <div className="container learning-modes">
-          <Mode icon="🎥" title="ویدیوی پیش‌ضبط‌شده" text="شروع فوری، تماشای نامحدود و یادگیری با برنامه شخصی شما." href="#catalogue" cta="انتخاب از ۳۱ دوره" />
-          <Mode icon="💻" title="کلاس آنلاین زنده" text="جلسه تعاملی از هر شهر ایران، بازخورد مدرس و تمرین هدایت‌شده." href="/distance-learning" cta="مشاهده آموزش آنلاین" />
-          <Mode icon="🧪" title="کارگاه حضوری" text="ساخت محصول در کارگاه، کار با تجهیزات و اصلاح فرمول کنار مدرس." href="/in-person" cta="مشاهده آموزش حضوری" />
+          <Mode icon="video" title="ویدیوی پیش‌ضبط‌شده" text="شروع فوری، تماشای نامحدود و یادگیری با برنامه شخصی شما." href="#catalogue" cta="انتخاب از ۳۱ دوره" />
+          <Mode icon="circle-play" title="کلاس آنلاین زنده" text="جلسه تعاملی از هر شهر ایران، بازخورد مدرس و تمرین هدایت‌شده." href="/distance-learning" cta="مشاهده آموزش آنلاین" />
+          <Mode icon="flask" title="کارگاه حضوری" text="ساخت محصول در کارگاه، کار با تجهیزات و اصلاح فرمول کنار مدرس." href="/in-person" cta="مشاهده آموزش حضوری" />
         </div>
       </section>
       <style>{`
@@ -51,6 +52,6 @@ export default function CoursesPage() {
     </main>
   );
 }
-function Mode({ icon, title, text, href, cta }: { icon:string; title:string; text:string; href:string; cta:string }) {
-  return <div className="learning-mode"><span aria-hidden="true">{icon}</span><h2>{title}</h2><p>{text}</p><Link href={href} className="btn btn--primary btn--sm">{cta}</Link></div>;
+function Mode({ icon, title, text, href, cta }: { icon: "video" | "circle-play" | "flask"; title: string; text: string; href: string; cta: string }) {
+  return <div className="learning-mode"><span aria-hidden="true"><Icon name={icon} size={30} /></span><h2>{title}</h2><p>{text}</p><Link href={href} className="btn btn--primary btn--sm">{cta}</Link></div>;
 }

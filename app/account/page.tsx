@@ -5,6 +5,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import BookCover from "@/components/BookCover";
+import Icon from "@/components/Icon";
 
 type Compte = {
   user: { name: string; email: string } | null;
@@ -165,8 +166,8 @@ export default function AccountPage() {
               <div className="grid grid--2">
                 {compte.courses.map((c) => (
                   <div key={c.ref} className="card" style={{ flexDirection: "row", alignItems: "stretch" }}>
-                    <div style={{ width: 110, flex: "none", background: TEINTES[c.couleur] || "#E4EFE7", display: "grid", placeItems: "center", fontSize: "1.9rem" }}>
-                      ⚗️
+                    <div style={{ width: 110, flex: "none", background: TEINTES[c.couleur] || "#E4EFE7", display: "grid", placeItems: "center", color: "var(--pine-d)" }}>
+                      <Icon name="flask" size={30} />
                     </div>
                     <div className="card-body" style={{ justifyContent: "center" }}>
                       <span className="badge" style={{ alignSelf: "flex-start", marginBottom: 8 }}>

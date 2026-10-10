@@ -1,5 +1,6 @@
 import Link from "next/link";
 import BookCover from "@/components/BookCover";
+import Icon from "@/components/Icon";
 import { lireCours, lireLivresPublies, lireFaq } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
 
@@ -27,7 +28,7 @@ export default function HomePage() {
             opacity: 0.42,
           }}
         />
-        <div className="container" style={{ position: "relative", padding: "96px 22px 88px", maxWidth: 1160 }}>
+        <div className="container hero" style={{ position: "relative", maxWidth: 1160 }}>
           <p className="eyebrow" style={{ color: "#e8d5a8" }}>
             آکادمی تخصصی فرمولاسیون آرایشی و بهداشتی
           </p>
@@ -73,13 +74,15 @@ export default function HomePage() {
         <div className="container">
           <div className="grid grid--4">
             {[
-              { i: "🧪", t: "آموزش کاربردی", d: "هر درس با پروتکل عملی و قابل اجرا در خانه یا آزمایشگاه." },
-              { i: "📚", t: "منابع معتبر", d: "کتاب‌ها و جزوه‌هایی که از دل تجربه واقعی نوشته شده‌اند." },
-              { i: "🎓", t: "گواهی‌نامه قابل استعلام", d: "در پایان هر دوره، گواهی دیجیتال رسمی صادر می‌شود." },
-              { i: "♾️", t: "دسترسی مادام‌العمر", d: "خریدهای شما برای همیشه در حساب کاربری‌تان می‌مانند." },
+              { i: "flask" as const, t: "آموزش کاربردی", d: "هر درس با پروتکل عملی و قابل اجرا در خانه یا آزمایشگاه." },
+              { i: "book" as const, t: "منابع معتبر", d: "کتاب‌ها و جزوه‌هایی که از دل تجربه واقعی نوشته شده‌اند." },
+              { i: "award" as const, t: "گواهی‌نامه قابل استعلام", d: "در پایان هر دوره، گواهی دیجیتال رسمی صادر می‌شود." },
+              { i: "infinity" as const, t: "دسترسی مادام‌العمر", d: "خریدهای شما برای همیشه در حساب کاربری‌تان می‌مانند." },
             ].map((f) => (
               <div key={f.t} className="card" style={{ padding: 26 }}>
-                <div style={{ fontSize: "1.8rem", marginBottom: 12 }}>{f.i}</div>
+                <span style={{ color: "var(--pine)", display: "inline-flex", marginBottom: 12 }}>
+                  <Icon name={f.i} size={30} />
+                </span>
                 <h3 style={{ fontSize: "1.05rem", marginBottom: 8 }}>{f.t}</h3>
                 <p className="muted" style={{ margin: 0, fontSize: "0.92rem", lineHeight: 1.9 }}>
                   {f.d}
@@ -102,8 +105,8 @@ export default function HomePage() {
           <div className="grid grid--3">
             {cours.map((c) => (
               <Link key={c.slug} href={"/courses/" + c.slug} className="card" style={{ textDecoration: "none", color: "inherit" }}>
-                <div style={{ height: 150, background: teinteFond(c.couleur), display: "grid", placeItems: "center" }}>
-                  <span style={{ fontSize: "2.4rem" }}>⚗️</span>
+                <div style={{ height: 150, background: teinteFond(c.couleur), display: "grid", placeItems: "center", color: "var(--pine-d)" }}>
+                  <Icon name="flask" size={42} />
                 </div>
                 <div className="card-body">
                   <span className="badge" style={{ alignSelf: "flex-start", marginBottom: 10 }}>
@@ -251,6 +254,7 @@ export default function HomePage() {
             {faq.map((f) => (
               <details
                 key={f.q}
+                className="faq-item"
                 style={{
                   background: "var(--white)",
                   border: "1px solid var(--line)",
@@ -258,7 +262,7 @@ export default function HomePage() {
                   padding: "16px 20px",
                 }}
               >
-                <summary style={{ cursor: "pointer", fontWeight: 800, fontSize: "1rem" }}>{f.q}</summary>
+                <summary>{f.q}</summary>
                 <p style={{ margin: "12px 0 0", lineHeight: 2, color: "var(--mut)", fontSize: "0.95rem" }}>{f.a}</p>
               </details>
             ))}

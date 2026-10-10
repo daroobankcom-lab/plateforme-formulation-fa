@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Icon from "@/components/Icon";
 
 export const metadata = {
   title: "آموزش آنلاین زنده فرمولاسیون آرایشی — کاسمتیک‌پرو",
@@ -6,10 +7,10 @@ export const metadata = {
 };
 
 const FEATURES = [
-  { icon: "📡", title: "کلاس زنده و تعاملی", text: "مدرس فرایند را مرحله‌به‌مرحله اجرا می‌کند و شما همان لحظه پرسش می‌پرسید." },
-  { icon: "🧾", title: "پروتکل پیش از کلاس", text: "فهرست مواد، تجهیزات، نکات ایمنی و برگه ساخت را پیش از جلسه دریافت می‌کنید." },
-  { icon: "🎬", title: "بازپخش جلسه", text: "فایل ضبط‌شده برای مرور مراحل و تکمیل تمرین در حساب شما قرار می‌گیرد." },
-  { icon: "💬", title: "بازخورد روی فرمول", text: "تمرین و نتایج خود را می‌فرستید و درباره اصلاح فرمول بازخورد تخصصی می‌گیرید." },
+  { icon: "video" as const, title: "کلاس زنده و تعاملی", text: "مدرس فرایند را مرحله‌به‌مرحله اجرا می‌کند و شما همان لحظه پرسش می‌پرسید." },
+  { icon: "file-text" as const, title: "پروتکل پیش از کلاس", text: "فهرست مواد، تجهیزات، نکات ایمنی و برگه ساخت را پیش از جلسه دریافت می‌کنید." },
+  { icon: "circle-play" as const, title: "بازپخش جلسه", text: "فایل ضبط‌شده برای مرور مراحل و تکمیل تمرین در حساب شما قرار می‌گیرد." },
+  { icon: "message-circle" as const, title: "بازخورد روی فرمول", text: "تمرین و نتایج خود را می‌فرستید و درباره اصلاح فرمول بازخورد تخصصی می‌گیرید." },
 ];
 
 const PATHS = [
@@ -37,7 +38,7 @@ export default function DistanceLearningPage() {
           </div>
           <aside className="online-screen" aria-label="نمای کلاس آنلاین">
             <div className="online-screen__top"><i /><i /><i /><span>کلاس زنده فرمولاسیون</span></div>
-            <div className="online-screen__body"><span aria-hidden="true">⚗️</span><strong>آزمایشگاه مدرس</strong><small>نمایش زنده مراحل ساخت و کنترل کیفیت</small></div>
+            <div className="online-screen__body"><span aria-hidden="true"><Icon name="flask" size={30} /></span><strong>آزمایشگاه مدرس</strong><small>نمایش زنده مراحل ساخت و کنترل کیفیت</small></div>
             <div className="online-screen__people"><span>مدرس</span><span>پرسش زنده</span><span>تمرین گروهی</span></div>
           </aside>
         </div>
@@ -59,7 +60,7 @@ export default function DistanceLearningPage() {
           <p className="lede">هر چرخه از آماده‌سازی پیش از جلسه تا بازخورد بعد از تمرین همراه شماست.</p>
           <div className="online-features">
             {FEATURES.map((feature) => (
-              <article key={feature.title}><span aria-hidden="true">{feature.icon}</span><h3>{feature.title}</h3><p>{feature.text}</p></article>
+              <article key={feature.title}><span aria-hidden="true"><Icon name={feature.icon} size={28} /></span><h3>{feature.title}</h3><p>{feature.text}</p></article>
             ))}
           </div>
         </div>

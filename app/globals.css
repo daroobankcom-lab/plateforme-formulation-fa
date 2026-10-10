@@ -24,6 +24,13 @@
   --radius-s: 9px;
   --shadow: 0 12px 30px rgba(30, 61, 47, 0.08);
   --shadow-l: 0 18px 44px rgba(30, 61, 47, 0.14);
+  /* Courbes d'easing (skill animate — Emil Kowalski) */
+  --ease-out-quint: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out-cubic: cubic-bezier(0.645, 0.045, 0.355, 1);
+  --ease-out-cubic: cubic-bezier(0.33, 1, 0.68, 1);
+  /* Anneau de focus (WCAG 2.4.7 — mieux-accessibility) */
+  --focus-ring: var(--pine);
+  --focus-ring-dark: #f2e3bd;
 }
 
 * { box-sizing: border-box; }
@@ -50,6 +57,36 @@ h1, h2, h3, h4 {
 a { color: var(--pine); text-decoration: none; }
 a:hover { color: var(--pine-d); }
 
+/* Focus visible sur tout élément interactif (WCAG 2.4.7 — better-accessibility) */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-s);
+}
+.section--pine a:focus-visible,
+footer a:focus-visible,
+footer button:focus-visible {
+  outline-color: var(--focus-ring-dark);
+}
+
+/* Respect des utilisateurs sensibles au mouvement (WCAG 2.3.3 — skill animate) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
 img { max-width: 100%; }
 
 .container {
@@ -72,7 +109,8 @@ img { max-width: 100%; }
   display: inline-block;
   font-size: 0.78rem;
   font-weight: 800;
-  letter-spacing: 0.12em;
+  /* Pas de letter-spacing : l'écriture persane est liée — l'espacement des lettres
+     casse la jonction des glyphes (better-typography, écritures arabes) */
   color: var(--brass-d);
   margin-bottom: 0.7rem;
   text-transform: none;
@@ -103,16 +141,20 @@ img { max-width: 100%; }
   font-size: 0.98rem;
   cursor: pointer;
   border: 1px solid transparent;
-  transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
+  transition: background 0.15s var(--ease-out-cubic), color 0.15s var(--ease-out-cubic),
+    transform 0.12s var(--ease-out-cubic), box-shadow 0.15s var(--ease-out-cubic);
   text-decoration: none;
 }
 .btn:disabled { opacity: 0.6; cursor: wait; }
+/* Retour tactile : léger enfoncement à l'appui (skill animate — press feedback) */
+.btn:not(:disabled):active { transform: scale(0.97); }
 .btn--primary { background: var(--pine); color: #fff; }
 .btn--primary:hover { background: var(--pine-d); color: #fff; }
 .btn--ghost { background: transparent; color: var(--pine); border-color: var(--pine); }
 .btn--ghost:hover { background: var(--pine); color: #fff; }
-.btn--gold { background: var(--brass); color: #fff; }
-.btn--gold:hover { background: var(--brass-d); color: #fff; }
+/* Contraste corrigé : blanc sur #7a5620 = 6.6:1 (avant : #a67c34 = 3.78:1 — WCAG 1.4.3) */
+.btn--gold { background: var(--brass-d); color: #fff; }
+.btn--gold:hover { background: #5f4319; color: #fff; }
 .btn--light { background: var(--cream); color: var(--ink); }
 .btn--light:hover { background: var(--sand); }
 .btn--sm { padding: 9px 18px; font-size: 0.86rem; }
@@ -132,9 +174,11 @@ img { max-width: 100%; }
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  transition: transform 0.2s var(--ease-out-quint), box-shadow 0.2s var(--ease-out-quint),
+    border-color 0.2s var(--ease-out-quint);
 }
 .card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+.card:active { transform: translateY(-1px); }
 .card-body { padding: 20px 22px 22px; display: flex; flex-direction: column; flex: 1; }
 .card-title { font-size: 1.12rem; margin: 0 0 6px; }
 .card-sub { font-size: 0.88rem; color: var(--mut); margin: 0 0 12px; line-height: 1.7; }
@@ -217,9 +261,44 @@ img { max-width: 100%; }
 
 .divider { height: 1px; background: var(--line); border: 0; margin: 2.4rem 0; }
 
+/* ------------------------------ Héros (responsive) ------------------------------ */
+/* Avant : padding inline fixe 96px/88px — trop grand sur mobile (better-layout) */
+.hero {
+  padding: clamp(56px, 9vw, 96px) 22px clamp(48px, 8vw, 88px);
+}
+
+/* ----------------- Accordéon FAQ (summary : chevron + cible tactile) ----------------- */
+details.faq-item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 1rem;
+  padding: 6px 0; /* élargit la cible tactile sans changer le look */
+  list-style: none;
+}
+details.faq-item summary::-webkit-details-marker { display: none; }
+details.faq-item summary::after {
+  content: "";
+  width: 12px;
+  height: 12px;
+  flex: none;
+  border-inline-end: 2.5px solid var(--brass-d);
+  border-bottom: 2.5px solid var(--brass-d);
+  transform: rotate(45deg); /* chevron pointant vers le bas */
+  transition: transform 0.2s var(--ease-out-cubic);
+  margin-inline-start: auto;
+}
+details[open].faq-item > summary::after {
+  transform: rotate(225deg); /* pointe vers le haut quand ouvert */
+}
+details.faq-item[open] > summary { color: var(--pine-d); }
+
 .table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
 .table th, .table td {
-  text-align: right;
+  text-align: start; /* propriété logique : suit la direction RTL */
   padding: 10px 12px;
   border-bottom: 1px solid var(--line);
   vertical-align: top;
@@ -227,7 +306,6 @@ img { max-width: 100%; }
 .table th {
   font-size: 0.76rem;
   text-transform: none;
-  letter-spacing: 0.04em;
   color: var(--mut);
   background: var(--paper);
 }
@@ -247,6 +325,27 @@ img { max-width: 100%; }
 
 .admin-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; }
 .admin-inline-form { display: flex; align-items: end; gap: 10px; flex-wrap: wrap; }
+
+/* Liens de navigation : cible tactile ≥ 44px (WCAG 2.5.8 / Apple HIG — better-accessibility) */
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 13px;
+  border-radius: 999px;
+  font-size: 0.93rem;
+  transition: background 0.15s var(--ease-out-cubic), color 0.15s var(--ease-out-cubic);
+}
+.nav-link:hover { background: var(--pine-l); }
+
+/* Animation d'entrée du menu mobile (skill animate : entrée = ease-out 200-300ms) */
+.menu-entrant {
+  animation: menuEntree 0.24s var(--ease-out-cubic);
+}
+@keyframes menuEntree {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
 
 /* ------------------------------ Responsive ------------------------------ */
 
