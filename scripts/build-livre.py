@@ -40,6 +40,9 @@ th { background: #e7f0e8; }
 blockquote { border-inline-start: 4px solid #a67c34; background: #f6ebd6; margin: 18px 0; padding: 10px 16px; }
 code { font-family: Consolas, monospace; background: #f1efe9; padding: 1px 4px; border-radius: 3px; }
 hr { border: none; border-top: 1px solid #cfc6b4; margin: 36px 0; }
+[dir=rtl] body, body[dir=rtl] { font-family: Vazirmatn, Tahoma, 'Noto Naskh Arabic', serif; }
+[dir=rtl] blockquote { border-inline-start: 4px solid #a67c34; }
+[dir=rtl] th, [dir=rtl] td { text-align: right; }
 @media print { body { padding: 0; } .toc a { color: inherit; } }
 """
 
@@ -53,6 +56,8 @@ def slug_id(texte: str, i: int) -> str:
 def main(dossier: Path) -> None:
     meta = json.loads((dossier / "meta.json").read_text(encoding="utf-8"))
     fichiers = sorted((dossier / "chapitres").glob("*.md"))
+    if not fichiers:
+        sys.exit(f"Aucun chapitre dans {dossier}/chapitres")
 
     md = markdown.Markdown(extensions=["tables", "fenced_code", "toc"])
     sections = []
@@ -70,12 +75,18 @@ def main(dossier: Path) -> None:
         sections.append(corps)
         entrees.append((ident, titre))
 
+    langue = meta.get("langue", "fr")
+    sens = "rtl" if langue in ("fa", "ar", "he") else "ltr"
+    libelles = {
+        "fa": {"toc": "فهرست مطالب", "edition": "نسخه مرور — محافظت‌نشده"},
+        "fr": {"toc": "Table des matières", "edition": "Version de relecture — non protégée"},
+    }.get(langue, {"toc": "Table des matières", "edition": "Version de relecture"})
     couverture = meta.get("couverture", "")
     img_couv = f'<img src="{html.escape(couverture)}" alt="Couverture du livre">' if couverture else ""
     toc = "\n".join(f'<li><a href="#{i}">{html.escape(t)}</a></li>' for i, t in entrees)
 
     page = f"""<!DOCTYPE html>
-<html lang="{html.escape(meta.get('langue', 'fr'))}">
+<html lang="{html.escape(langue)}" dir="{sens}">
 <head>
 <meta charset="utf-8">
 <title>{html.escape(meta['titre'])}</title>
@@ -92,10 +103,10 @@ def main(dossier: Path) -> None:
   <h1>{html.escape(meta['titre'])}</h1>
   <p class="sous">{html.escape(meta.get('sousTitre', ''))}</p>
   <p>{html.escape(meta.get('auteur', ''))}</p>
-  <p><small>{html.escape(meta.get('edition', ''))} · Version de relecture — non protégée</small></p>
+  <p><small>{html.escape(meta.get('edition', ''))} · {libelles['edition']}</small></p>
 </section>
 <section class="toc">
-  <h1>Table des matières</h1>
+  <h1>{libelles['toc']}</h1>
   <ol>{toc}</ol>
 </section>
 {''.join(sections)}
