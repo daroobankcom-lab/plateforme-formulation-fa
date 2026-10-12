@@ -370,12 +370,6 @@ function buildHumanizedArticleBlocks(item, index, diagramPath, photo1Path, photo
       c: `علاوه بر این چهار رکن اصلی، فرمولیست باید به «ناخالصی‌های پنهان در مواد اولیه تجاری» نیز توجه ویژه داشته باشد. برای مثال، دو نمونه از یک ماده با نام INCI کاملاً یکسان از دو تأمین‌کننده مختلف، می‌توانند به دلیل تفاوت در باقی‌مانده کاتالیزور، توزیع وزن مولکولی، درصد اسید چرب آزاد یا نوع حلال حامل، رفتار کاملاً متفاوتی در ویسکوزیته و شفافیت نهایی ایجاد کنند. از این رو، در آزمایشگاه حرفه‌ای، هرگز یک ماده اولیه را صرفاً با نام تجاری آن قضاوت نمی‌کنیم، بلکه برگه آنالیز (COA)، برگه اطلاعات ایمنی (MSDS) و مشخصات فنی (TDS) آن را به دقت زیر ذره‌بین قرار می‌دهیم.`
     },
     {
-      t: "img",
-      src: diagramPath,
-      alt: `دیاگرام مهندسی و معماری فرمولاسیون: ${item.titre}`,
-      legende: `شکل ۲: دیاگرام اختصاصی پارامترهای فرآیند، دوز مواد مؤثره (INCI) و توالی مراحل مهندسی ساخت در آزمایشگاه.`
-    },
-    {
       t: "h2",
       c: "۳. طراحی فرمول پایه مرجع (Benchmark Master Formula) و استوکیومتری درصدها"
     },
@@ -422,7 +416,7 @@ function buildHumanizedArticleBlocks(item, index, diagramPath, photo1Path, photo
       t: "img",
       src: photo2Path,
       alt: `ارزیابی بافت، پایداری و کیفیت نهایی در ${item.titre}`,
-      legende: `شکل ۳: بررسی بافت، شفافیت، پایداری فازی و انطباق با استانداردهای کنترل کیفیت پس از ۲۴ ساعت بلوغ رئولوژیکی.`
+      legende: `شکل ۲: بررسی بافت، شفافیت، پایداری فازی و انطباق با استانداردهای کنترل کیفیت پس از ۲۴ ساعت بلوغ رئولوژیکی.`
     },
     {
       t: "h2",
@@ -510,9 +504,9 @@ const articlesOutput = [];
 for (let i = 0; i < allItems.length; i++) {
   const item = allItems[i];
   const cat = normalizeCategory(item.categorie);
-  const coverPath = resolvePhotoPath(item.cover, "/images/blog/lab-emulsion-beaker.jpg");
-  const photo1Path = resolvePhotoPath(item.photo1, "/images/blog/lab-homogenizer-shear.jpg");
-  const photo2Path = resolvePhotoPath(item.photo2, "/images/blog/lab-ph-measurement.jpg");
+  const coverPath = `/images/blog/posts/${item.slug}-cover.jpg`;
+  const photo1Path = `/images/blog/posts/${item.slug}-lab.jpg`;
+  const photo2Path = `/images/blog/posts/${item.slug}-process.jpg`;
   const diagramPath = generateScientificSvg(item, i);
 
   const resume = `راهنمای جامع آزمایشگاهی و صنعتی «${item.titre}»: بررسی مکانیسم مولکولی، دوز دقیق مواد اولیه (${item.actives[0].inci} و ${item.actives[1].inci})، تنظیم pH در بازه ${item.ph}، پروتکل ساخت گام‌به‌گام، عیب‌یابی و استانداردهای کنترل کیفیت برای بازار ایران.`;
