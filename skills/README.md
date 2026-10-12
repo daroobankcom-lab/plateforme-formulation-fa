@@ -19,6 +19,11 @@ l'interface des sites. Ils sont chargés automatiquement grâce aux instructions
 | `pro-max-ui-styling/` | idem | Patterns shadcn/ui + Tailwind (polices canvas non incluses) |
 | `emil-kowalski-animate/` | [delphi-ai/animate-skill](https://github.com/delphi-ai/animate-skill) | Animations Next.js/React d'après le cours « Animations on the Web » d'Emil Kowalski (easing, durées, patterns, perf, a11y) |
 | `jakub-krehel/` | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | Suite `better-*` : revue croisée accessibilité / layout / texte / typo / couleurs / polish |
+| `nextjs/` | [vercel/next.js](https://github.com/vercel/next.js) (MIT) | Guide Next.js App Router pour ce dépôt : Server/Client Components, routes, rendu dynamique, config, build |
+| `prettier/` | [prettier/prettier](https://github.com/prettier/prettier) (MIT) | Formatage du code (JS/TS/JSON/CSS/Markdown) : configuration, intégration éditeur et CI |
+| `eslint/` | [eslint/eslint](https://github.com/eslint/eslint) (MIT) | Analyse statique : configuration flat `eslint.config.mjs`, règles React/hooks et sécurité |
+| `dompurify/` | [cure53/DOMPurify](https://github.com/cure53/DOMPurify) (MPL-2.0 / Apache-2.0) | Nettoyage HTML anti-XSS pour tout contenu HTML non fiable |
+| `helmet/` | [helmetjs/helmet](https://github.com/helmetjs/helmet) (MIT) | En-têtes HTTP de sécurité (CSP, HSTS, frameguard…) et leur équivalent dans `next.config.ts` |
 
 ## Skills `better-*` de Jakub Krehel
 
@@ -40,7 +45,8 @@ l'interface des sites. Ils sont chargés automatiquement grâce aux instructions
 
 ## Licences
 
-Tous les skills sont sous licence **MIT** — voir `LICENSE-ui-ux-pro-max` et `jakub-krehel/_meta/LICENSE`.
+La plupart des skills sont sous licence **MIT** — voir `LICENSE-ui-ux-pro-max` et `jakub-krehel/_meta/LICENSE`.
+DOMPurify est sous double licence **MPL-2.0 OR Apache-2.0**. Les skills `nextjs`, `prettier`, `eslint` et `helmet` sont des guides de synthèse : ils ne copient pas le code des dépôts amont.
 Le dossier `jakub-krehel/_meta/` contient le README original et la doc de l'auteur.
 
 ## Mise à jour

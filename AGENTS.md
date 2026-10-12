@@ -44,6 +44,12 @@ Trois couches : primitifs → sémantiques → composants. Le site utilise déj�
 dans `app/globals.css` — les étendre, ne pas les contourner (pas de hex bruts dans les
 composants).
 
+### 5. Code, sécurité et qualité → `skills/nextjs/`, `skills/eslint/`, `skills/prettier/`, `skills/dompurify/`, `skills/helmet/`
+- Pages, layouts, routes et Server Actions : `nextjs/SKILL.md` (Server par défaut, `await params`, `force-dynamic`).
+- Tout HTML venant d'une source non fiable : `dompurify/SKILL.md` (aucun `dangerouslySetInnerHTML` non nettoyé).
+- En-têtes HTTP / CSP : `helmet/SKILL.md` (le site n'est pas Express : appliquer via `next.config.ts` → `headers()`).
+- Lint et formatage : `eslint/SKILL.md` et `prettier/SKILL.md`.
+
 ## 🧭 Conventions du projet (à respecter)
 
 - **RTL partout** : `direction: rtl` ; utiliser les propriétés logiques (`margin-inline-start`,
