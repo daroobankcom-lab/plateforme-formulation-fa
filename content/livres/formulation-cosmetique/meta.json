@@ -23,19 +23,37 @@
     "chapitres/06-conservation.md",
     "chapitres/07-equipements.md",
     "chapitres/08-techniques-de-fabrication.md",
-    "chapitres/09-echelle-industrielle.md"
+    "chapitres/09-echelle-industrielle.md",
+    "chapitres/10-soins-visage-corps.md",
+    "chapitres/11-protection-solaire.md",
+    "chapitres/12-soins-capillaires.md",
+    "chapitres/13-hygiene-corporelle.md",
+    "chapitres/14-maquillage.md",
+    "chapitres/15-hygiene-bucco-dentaire.md",
+    "chapitres/16-naturalite-clean-beauty.md",
+    "chapitres/17-microbiome-cutane.md",
+    "chapitres/18-formules-solides-sans-eau-durables.md",
+    "chapitres/19-personnalisation-numerique.md",
+    "chapitres/20-emballages-ecoconception.md",
+    "chapitres/21-stabilite-qualite.md",
+    "chapitres/22-securite-reglementation.md",
+    "chapitres/23-etiquetage-inci.md",
+    "chapitres/24-glossaire-bibliographie-annexes.md"
   ],
   "couverture": "images/couverture/couverture.jpg",
   "avancement": {
     "redige": [
       "Avant-propos",
-      "Chapitres 1 à 9"
+      "Chapitres 1 à 23",
+      "Glossaire, bibliographie, annexes (ébauche)"
     ],
-    "a_rediger": [
-      "Chapitres 10 à 23",
-      "Glossaire",
-      "Bibliographie",
-      "Annexes"
+    "a_relire": [
+      "Toutes les références réglementaires et numériques (vérification sur sources officielles)"
+    ],
+    "a_completer": [
+      "Partie d'introduction générale aux procédés (relecture)",
+      "Mise en page et table des matières finales",
+      "Photos réelles de l'auteur et des laboratoires"
     ]
   },
   "notesImages": "Photos commerciales de fournisseurs écartées (licence non vérifiée). Illustrations : générées ou SVG."
