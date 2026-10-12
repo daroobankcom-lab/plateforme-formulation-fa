@@ -42,5 +42,12 @@
 ## Partie VII — Études de cas
 24. Six cas de formulation : diagnostic et correction *(rédigé)*
 
+## Partie VIII — Fiches, procédures et exercices
+25. Fiches pratiques (calculs, ajustements, hygiène) *(rédigé)*
+26. Procédures de laboratoire et cahier de formulation *(rédigé)*
+27. Analyse sensorielle et tests de performance *(rédigé)*
+28. Bonnes pratiques de fabrication et système qualité *(rédigé)*
+29. Exercices corrigés *(rédigé)*
+
 ## Annexes
-- Glossaire, bibliographie et annexes *(rédigé, ébauche)*
+30. Glossaire, bibliographie et annexes *(rédigé, ébauche)*

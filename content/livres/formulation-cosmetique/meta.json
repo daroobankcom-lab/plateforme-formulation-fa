@@ -39,22 +39,28 @@
     "chapitres/22-securite-reglementation.md",
     "chapitres/23-etiquetage-inci.md",
     "chapitres/24-etudes-de-cas.md",
-    "chapitres/25-glossaire-bibliographie-annexes.md"
+    "chapitres/25-fiches-pratiques.md",
+    "chapitres/26-procedures-laboratoire.md",
+    "chapitres/27-analyse-sensorielle-performance.md",
+    "chapitres/28-bonnes-pratiques-fabrication.md",
+    "chapitres/29-exercices-corriges.md",
+    "chapitres/30-glossaire-bibliographie-annexes.md"
   ],
   "couverture": "images/couverture/couverture.jpg",
   "avancement": {
     "redige": [
       "Avant-propos",
-      "Chapitres 1 à 24 (dont six études de cas)",
+      "Chapitres 1 à 29 (dont études de cas, fiches pratiques, procédures, BPF, exercices corrigés)",
       "Glossaire, bibliographie, annexes (ébauche)"
     ],
     "a_relire": [
       "Toutes les références réglementaires et numériques (vérification sur sources officielles)"
     ],
     "a_completer": [
-      "Partie d'introduction générale aux procédés (relecture)",
-      "Mise en page et table des matières finales",
-      "Photos réelles de l'auteur et des laboratoires"
+      "Chapitres d'approfondissement supplémentaires pour atteindre 80 pages (environ 25 500 mots actuellement)",
+      "Protection anti-copie : filigrane nominatif et accès protégé (non implémenté)",
+      "Vérification visuelle des SVG et photos générées",
+      "Vérification des valeurs réglementaires sur sources officielles"
     ]
   },
   "notesImages": "Photos commerciales de fournisseurs écartées (licence non vérifiée). Illustrations : générées ou SVG."
