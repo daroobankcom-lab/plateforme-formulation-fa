@@ -143,6 +143,10 @@ export async function supprimerLivreAdmin(fd: FormData): Promise<void> {
 
 function blocsDepuisTexte(contenu: string): BlocArticle[] {
   return contenu.split(/\n{2,}/).map((morceau) => morceau.trim()).filter(Boolean).map((morceau) => {
+    const imgMatch = morceau.match(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)$/);
+    if (imgMatch) {
+      return { t: "img" as const, alt: imgMatch[1].trim(), src: imgMatch[2].trim(), ...(imgMatch[3] ? { legende: imgMatch[3].trim() } : {}) };
+    }
     if (morceau.startsWith("## ")) return { t: "h2" as const, c: morceau.slice(3).trim() };
     if (morceau.startsWith("### ")) return { t: "h3" as const, c: morceau.slice(4).trim() };
     if (morceau.startsWith("> ")) return { t: "quote" as const, c: morceau.slice(2).trim() };

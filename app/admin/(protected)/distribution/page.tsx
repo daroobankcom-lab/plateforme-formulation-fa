@@ -16,6 +16,7 @@ export const dynamic = "force-dynamic";
 function contenuArticle(a?: Article | null): string {
   if (!a) return "";
   return a.blocs.map((b) => {
+    if (b.t === "img") return `![${b.alt}](${b.src}${b.legende ? ` "${b.legende}"` : ""})`;
     if (b.t === "h2") return "## " + b.c;
     if (b.t === "h3") return "### " + b.c;
     if (b.t === "quote") return "> " + b.c;

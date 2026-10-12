@@ -40,7 +40,8 @@ export type Livre = {
 export type BlocArticle =
   | { t: "h2" | "h3" | "p"; c: string }
   | { t: "ul"; items: string[] }
-  | { t: "quote"; c: string };
+  | { t: "quote"; c: string }
+  | { t: "img"; src: string; alt: string; legende?: string };
 
 export type Article = {
   slug: string;
@@ -50,6 +51,8 @@ export type Article = {
   auteur: string;
   extrait: string;
   image: string | null;
+  coursLie?: string;
+  tempsLecture?: number;
   blocs: BlocArticle[];
   publie: boolean;
 };
