@@ -38,13 +38,14 @@
     "chapitres/21-stabilite-qualite.md",
     "chapitres/22-securite-reglementation.md",
     "chapitres/23-etiquetage-inci.md",
-    "chapitres/24-glossaire-bibliographie-annexes.md"
+    "chapitres/24-etudes-de-cas.md",
+    "chapitres/25-glossaire-bibliographie-annexes.md"
   ],
   "couverture": "images/couverture/couverture.jpg",
   "avancement": {
     "redige": [
       "Avant-propos",
-      "Chapitres 1 à 23",
+      "Chapitres 1 à 24 (dont six études de cas)",
       "Glossaire, bibliographie, annexes (ébauche)"
     ],
     "a_relire": [

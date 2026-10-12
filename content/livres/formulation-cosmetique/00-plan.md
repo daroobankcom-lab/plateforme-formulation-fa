@@ -30,14 +30,17 @@
 ## Partie V — Tendances et enjeux actuels
 16. Naturalité, « clean beauty » et vérité des étiquettes
 17. Microbiome cutané : promesses et réalité
-18. Formules solides, sans eau et durables
-19. Personnalisation et outils numériques
-20. Emballages et écoconception
+18. Formules solides, sans eau et durables *(rédigé)*
+19. Personnalisation et outils numériques *(rédigé)*
+20. Emballages et écoconception *(rédigé)*
 
 ## Partie VI — Qualité, sécurité et réglementation
-21. Stabilité, contrôle qualité et tests de performance
-22. Évaluation de la sécurité et rapport d'évaluation (règlement européen 1223/2009)
-23. Étiquetage et nomenclature INCI
+21. Stabilité, contrôle qualité et tests de performance *(rédigé)*
+22. Évaluation de la sécurité et rapport d'évaluation (règlement européen 1223/2009) *(rédigé)*
+23. Étiquetage et nomenclature INCI *(rédigé)*
+
+## Partie VII — Études de cas
+24. Six cas de formulation : diagnostic et correction *(rédigé)*
 
 ## Annexes
-- Glossaire, bibliographie, fiches pratiques et exercices corrigés
+- Glossaire, bibliographie et annexes *(rédigé, ébauche)*
