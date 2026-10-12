@@ -1,0 +1,34 @@
+{
+  "slug": "formulation-cosmetique-fa",
+  "titre": "فرمول‌بندی لوازم آرایشی و بهداشتی",
+  "sousTitre": "اصول فیزیکوشیمیایی، فرایندهای ساخت، ایمنی و روندهای روز صنعت",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "پیش‌نویس",
+  "cible": "دانشجویان، فرمول‌سازان، کارشناسان آزمایشگاه، مسئولان کنترل کیفیت، کارآفرینان",
+  "objectifPages": "۸۰ تا ۱۰۰ صفحه",
+  "protection": {
+    "filigrane": true,
+    "accesProtege": true
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-cosmetique-va-behdasht.md",
+    "chapitres/02-pust-va-mu.md"
+  ],
+  "couverture": "images/couverture/couverture.jpg",
+  "avancement": {
+    "redige": [
+      "پیش‌گفتار",
+      "فصل ۱ و ۲ (ترجمه شده)"
+    ],
+    "a_completer": [
+      "ترجمه فصل‌های ۱ تا ۳۰",
+      "بازبینی اصطلاحات تخصصی با معادل‌های رایج فارسی",
+      "پیاده‌سازی حفاظت: واترمارک نام‌دار و دسترسی با ورود کاربر"
+    ]
+  },
+  "notesImages": "تصاویر از نسخه فرانسوی گرفته شده‌اند (نقاشی‌های تولیدشده و SVG). عکس‌های تجاری فروشندگان استفاده نشده‌اند."
+}
