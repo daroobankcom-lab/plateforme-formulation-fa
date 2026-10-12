@@ -1,0 +1,37 @@
+{
+  "slug": "formulation-cosmetique",
+  "titre": "Formulation cosmétique et produits d'hygiène",
+  "sousTitre": "Principes physicochimiques, procédés de fabrication, sécurité et tendances du secteur",
+  "auteur": "Dr Aria Moradkhani",
+  "auteurTitre": "Pharmacien, spécialiste en cosmétique et hygiène",
+  "langue": "fr",
+  "edition": "Première édition",
+  "statut": "brouillon",
+  "cible": "Étudiants, formulateurs, techniciens de laboratoire, responsables qualité, entrepreneurs",
+  "objectifPages": "80 à 100 pages minimum",
+  "protection": {
+    "filigrane": true,
+    "accesProtege": true
+  },
+  "chapitres": [
+    "chapitres/00-avant-propos.md",
+    "chapitres/01-cosmetique-et-hygiene.md",
+    "chapitres/03-physicochimie.md"
+  ],
+  "couverture": "images/couverture/couverture.jpg",
+  "avancement": {
+    "redige": [
+      "Avant-propos",
+      "Chapitre 1",
+      "Chapitre 3"
+    ],
+    "a_rediger": [
+      "Chapitre 2",
+      "Chapitres 4 à 23",
+      "Glossaire",
+      "Bibliographie",
+      "Annexes"
+    ]
+  },
+  "notesImages": "Photos commerciales de fournisseurs écartées (licence non vérifiée). Illustrations : générées ou SVG."
+}
