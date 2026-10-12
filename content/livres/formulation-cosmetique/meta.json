@@ -16,18 +16,23 @@
   "chapitres": [
     "chapitres/00-avant-propos.md",
     "chapitres/01-cosmetique-et-hygiene.md",
-    "chapitres/03-physicochimie.md"
+    "chapitres/02-peau-et-cheveux.md",
+    "chapitres/03-physicochimie.md",
+    "chapitres/04-matieres-premieres-base.md",
+    "chapitres/05-actifs.md",
+    "chapitres/06-conservation.md",
+    "chapitres/07-equipements.md",
+    "chapitres/08-techniques-de-fabrication.md",
+    "chapitres/09-echelle-industrielle.md"
   ],
   "couverture": "images/couverture/couverture.jpg",
   "avancement": {
     "redige": [
       "Avant-propos",
-      "Chapitre 1",
-      "Chapitre 3"
+      "Chapitres 1 à 9"
     ],
     "a_rediger": [
-      "Chapitre 2",
-      "Chapitres 4 à 23",
+      "Chapitres 10 à 23",
       "Glossaire",
       "Bibliographie",
       "Annexes"

@@ -1,0 +1,71 @@
+# Chapitre 8 — Techniques de fabrication : émulsification à froid, à chaud et par inversion de phase
+
+La méthode de fabrication n'est pas un détail : elle détermine la taille des gouttes, la stabilité de l'émulsion, la sensibilité des actifs à la chaleur et, au final, la sensorialité du produit. Ce chapitre décrit les grands procédés, leur logique et les points de contrôle.
+
+![Schéma de fabrication d'une émulsion](../images/svg/procede-emulsion.svg)
+
+## 8.1 Les principes communs
+
+Quelle que soit la méthode, une émulsion suit toujours une logique en quatre étapes :
+
+1. **préparer les phases** : phase aqueuse, phase huileuse, et éventuellement phase des actifs sensibles ;
+2. **disperser une phase dans l'autre**, sous cisaillement, en contrôlant la température ;
+3. **réduire la taille des gouttes** par homogénéisation ;
+4. **refroidir et ajouter** les ingrédients thermosensibles, puis ajuster le pH et la viscosité.
+
+L'ordre d'ajout est essentiel. Une erreur fréquente consiste à ajouter le conservateur ou un actif à une température trop élevée, ce qui peut les dégrader.
+
+## 8.2 L'émulsification à chaud
+
+C'est le procédé le plus courant pour les crèmes et les laits. Les phases aqueuse et grasse sont chauffées séparément, généralement entre 70 et 80 °C, puis la phase grasse est ajoutée à la phase aqueuse (ou l'inverse selon le type d'émulsion) sous agitation. Le mélange est ensuite homogénéisé.
+
+**Avantages :** la fusion des cires et la solubilisation des émulsionnants sont facilitées ; la taille des gouttes est généralement bien contrôlée.
+
+**Points de vigilance :**
+- la température doit être comparable dans les deux phases, afin d'éviter un choc thermique qui provoque une émulsion grossière ;
+- le refroidissement doit être progressif et contrôlé, pour que les cires cristallisent de manière homogène ;
+- les actifs thermosensibles (vitamine C, certains extraits, probiotiques) doivent être ajoutés à basse température, généralement en dessous de 40 °C.
+
+## 8.3 L'émulsification à froid
+
+L'émulsification à froid évite le chauffage, ce qui préserve les actifs sensibles et réduit la consommation d'énergie. Elle repose sur des émulsionnants et des systèmes capables de former une émulsion à température ambiante, souvent par cisaillement mécanique intense.
+
+**Avantages :** préservation des actifs thermosensibles, procédé plus simple.
+
+**Limites :** la stabilité dépend fortement de l'émulsionnant choisi ; la taille des gouttes est souvent plus grande que par émulsification à chaud. Ces produits demandent une validation plus rigoureuse de la stabilité.
+
+## 8.4 L'inversion de phase
+
+L'inversion de phase exploite le comportement de certains émulsionnants non ioniques : leur affinité pour l'eau ou l'huile varie avec la température. Au voisinage d'une **température d'inversion de phase (PIT)**, une émulsion peut passer de la forme huile-dans-eau à la forme eau-dans-huile, ou inversement. En contrôlant cette transition et en la figeant par refroidissement brusque, on obtient des gouttes très fines.
+
+Ce procédé permet d'obtenir des émulsions fines et stables avec relativement peu de tensioactifs, mais il demande une maîtrise fine de la température et de la composition. Il est fréquemment utilisé pour les émulsions de solaires, les laits et certains produits de soin.
+
+## 8.5 Les étapes de contrôle
+
+À chaque étape, des contrôles permettent de sécuriser la fabrication :
+
+| Étape | Contrôle | Objectif |
+|---|---|---|
+| Préparation des phases | pesée, température, aspect | conformité des matières premières |
+| Émulsification | température, vitesse, durée de cisaillement | taille des gouttes |
+| Refroidissement | vitesse, température de transfert | cristallisation, viscosité |
+| Ajout des actifs | température, ordre d'ajout | intégrité des actifs |
+| Ajustement | pH, viscosité, aspect | conformité au cahier des charges |
+| Fin de fabrication | aspect, odeur, densité | conformité du lot |
+
+## 8.6 Documenter le procédé
+
+La fabrication doit être décrite dans un **mode opératoire** précis : quantités, températures, vitesses, durées, ordre d'ajout, points de contrôle et critères d'acceptation. Un mode opératoire flou produit des lots différents, même avec les mêmes ingrédients. La reproductibilité est un objectif fondamental du formulateur.
+
+## Résumé
+
+- L'émulsification à chaud est la méthode la plus répandue ; elle exige un contrôle précis des températures et du refroidissement.
+- L'émulsification à froid préserve les actifs thermosensibles, mais sa stabilité dépend fortement de l'émulsionnant.
+- L'inversion de phase permet des gouttes très fines, au prix d'une maîtrise thermique rigoureuse.
+- Le mode opératoire est le document central qui garantit la reproductibilité.
+
+## Exercices
+
+1. Pourquoi ajoute-t-on la vitamine C à basse température dans une crème fabriquée à chaud ?
+2. Décrivez ce qui se passe lors d'une inversion de phase et pourquoi un refroidissement brusque est souvent recherché.
+3. Rédigez les cinq lignes essentielles d'un mode opératoire pour une crème émulsionnée à chaud.
