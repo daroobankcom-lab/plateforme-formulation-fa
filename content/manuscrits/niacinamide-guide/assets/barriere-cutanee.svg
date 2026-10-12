@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" font-family="Vazirmatn, Tahoma, sans-serif" direction="rtl">
+  <title>لایه‌های پوست و جایگاه نیاسینامید</title>
+  <rect width="800" height="460" fill="#faf7f2"/>
+  <text x="400" y="40" font-size="22" text-anchor="middle" fill="#22302b">لایه‌های پوست و جایگاه نیاسینامید</text>
+  <rect x="120" y="70" width="560" height="50" rx="8" fill="#a67c34"/>
+  <text x="400" y="101" font-size="17" text-anchor="middle" fill="#fff">اپیدرم — لایه شاخی (سد محافظتی)</text>
+  <rect x="120" y="125" width="560" height="110" rx="8" fill="#1e5c4f"/>
+  <text x="400" y="190" font-size="17" text-anchor="middle" fill="#fff">اپیدرم — لایه‌های زنده (ملانوسیت‌ها و کراتینوسیت‌ها)</text>
+  <rect x="120" y="240" width="560" height="110" rx="8" fill="#e4d9c2"/>
+  <text x="400" y="305" font-size="17" text-anchor="middle" fill="#22302b">درم — کلاژن، الاستین، عروق</text>
+  <rect x="120" y="355" width="560" height="60" rx="8" fill="#cfc6b4"/>
+  <text x="400" y="390" font-size="17" text-anchor="middle" fill="#22302b">بافت چربی زیرجلدی</text>
+  <g font-size="15" fill="#22302b">
+    <line x1="680" y1="95" x2="700" y2="95" stroke="#22302b"/>
+    <text x="695" y="92" text-anchor="end">سرامیدها، رطوبت</text>
+    <line x1="680" y1="180" x2="700" y2="180" stroke="#22302b"/>
+    <text x="695" y="177" text-anchor="end">انتقال رنگدانه</text>
+  </g>
+  <text x="400" y="440" font-size="14" text-anchor="middle" fill="#5b6b64">نمودار آموزشی و ساده‌شده — برای مقاصد آموزشی</text>
+</svg>

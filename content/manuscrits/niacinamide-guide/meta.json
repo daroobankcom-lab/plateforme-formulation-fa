@@ -1,0 +1,20 @@
+{
+  "slug": "niacinamide-guide",
+  "numero": 1,
+  "titre": "نیاسینامید در مراقبت از پوست: راهنمای کاربردی",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز و متخصص علوم آرایشی و بهداشتی",
+  "categorie": "مراقبت از پوست",
+  "description": "ویتامین B3 در مراقبت پوست: کاربرد علمی، غلظت مناسب، ترکیب با سایر مواد و نکات ایمنی.",
+  "langue": "fa",
+  "statut": "brouillon",
+  "protection": { "filigrane": true, "accesProtege": true },
+  "chapitres": [
+    "00-avant-propos.md",
+    "01-definition.md",
+    "02-preuves-scientifiques.md",
+    "03-formulation.md",
+    "04-routine-quotidienne.md",
+    "05-erreurs-et-securite.md"
+  ]
+}
