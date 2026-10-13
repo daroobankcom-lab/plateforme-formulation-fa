@@ -35,13 +35,15 @@
     "chapitres/18-formulhaye-jamed-bedoon-ab.md",
     "chapitres/19-shakhsisazi-va-abzar-dijitali.md",
     "chapitres/20-bastebandi-va-ecoconception.md",
-    "chapitres/21-paydari-va-kontrol-keyfiyat.md"
+    "chapitres/21-paydari-va-kontrol-keyfiyat.md",
+    "chapitres/22-amniyat-va-moqarrarat.md",
+    "chapitres/23-bartchasb-va-nomenclature-inci.md"
   ],
   "couverture": "images/couverture/couverture.jpg",
   "avancement": {
     "redige": [
       "پیش‌گفتار",
-      "فصل‌های ۱ تا ۲۱ (ترجمه شده)"
+      "فصل‌های ۱ تا ۲۳ (ترجمه شده)"
     ],
     "a_completer": [
       "ترجمه فصل‌های ۱ تا ۳۰",
