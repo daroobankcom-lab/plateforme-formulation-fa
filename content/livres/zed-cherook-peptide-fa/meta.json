@@ -50,10 +50,10 @@
  },
  "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
  "stats": {
-  "mots": 18364,
-  "tableaux": 105,
+  "mots": 18001,
+  "tableaux": 104,
   "svg": 0,
   "photos": 0,
-  "pagesEstimees": 86
+  "pagesEstimees": 84
  }
 }
