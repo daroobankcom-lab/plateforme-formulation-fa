@@ -6,7 +6,7 @@
  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
  "langue": "fa",
  "edition": "نسخه اول",
- "statut": "در دست نگارش — طرح و پیش‌گفتار",
+ "statut": "در دست نگارش — ۶ فصل نخست (پیش‌گفتار + فصل ۱ تا ۶)",
  "cible": "فرمولاتورها، آرایشگران و سالن‌ها، دانشجویان، مشاوران فروش و مصرف‌کنندگان آگاه",
  "objectifPages": "۱۲۰ تا ۱۴۵ صفحه (هدف: ۱۴۰)",
  "protection": {
@@ -14,15 +14,27 @@
   "accesProtege": false
  },
  "chapitres": [
-  "chapitres/00-pishgoftar.md"
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-shure-chist.md",
+  "chapitres/02-pust-sar-sebum-malassezia.md",
+  "chapitres/03-tafkik-vaziyatha.md",
+  "chapitres/04-shuyandeh-va-ph.md",
+  "chapitres/05-zpt-dars-mamnouiyat.md",
+  "chapitres/06-mavad-moaser-do.md"
  ],
  "avancement": {
   "redige": [
    "طرح ساختار (00-plan.md)",
-   "پیش‌گفتار"
+   "پیش‌گفتار",
+   "فصل ۱",
+   "فصل ۲",
+   "فصل ۳",
+   "فصل ۴",
+   "فصل ۵",
+   "فصل ۶"
   ],
   "a_completer": [
-   "فصل ۱ تا ۱۵",
+   "فصل ۷ تا ۱۵",
    "واژه‌نامه",
    "منابع",
    "پیوست‌ها",
@@ -36,10 +48,10 @@
  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیست و دوم» با زمینهٔ سبز سرو و چارچوب برنجی.",
  "couverture": "",
  "stats": {
-  "mots": 637,
-  "tableaux": 2,
+  "mots": 7264,
+  "tableaux": 40,
   "svg": 0,
   "photos": 0,
-  "pagesEstimees": 3
+  "pagesEstimees": 33
  }
 }
