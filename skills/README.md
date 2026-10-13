@@ -50,6 +50,11 @@ Ils sont chargés automatiquement grâce aux instructions du fichier `AGENTS.md`
 | `jakub-krehel/` | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | Suite `better-*` : revue croisée accessibilité / layout / texte / typo / couleurs / polish |
 | `taste-skill/` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Skill principal `design-taste-frontend` (v2 expérimental) : direction esthétique pour pages vitrines et refontes, avec garde-fous anti-générique |
 | `design-motion-principles/` | [kylezantos/design-motion-principles](https://github.com/kylezantos/design-motion-principles) | Créer ou auditer les animations ; workflows et références intégrés (Emil, Jakub, Jhey) |
+| `nextjs/` | [vercel/next.js](https://github.com/vercel/next.js) (MIT) | Guide Next.js App Router pour ce dépôt : Server/Client Components, routes, rendu dynamique, config, build |
+| `prettier/` | [prettier/prettier](https://github.com/prettier/prettier) (MIT) | Formatage du code (JS/TS/JSON/CSS/Markdown) : configuration, intégration éditeur et CI |
+| `eslint/` | [eslint/eslint](https://github.com/eslint/eslint) (MIT) | Analyse statique : configuration flat `eslint.config.mjs`, règles React/hooks et sécurité |
+| `dompurify/` | [cure53/DOMPurify](https://github.com/cure53/DOMPurify) (MPL-2.0 / Apache-2.0) | Nettoyage HTML anti-XSS pour tout contenu HTML non fiable |
+| `helmet/` | [helmetjs/helmet](https://github.com/helmetjs/helmet) (MIT) | En-têtes HTTP de sécurité (CSP, HSTS, frameguard…) et leur équivalent dans `next.config.ts` |
 
 > Le lien « Jakub Krehel Skills » vers `kylezantos/design-motion-principles` désigne un
 > skill **inspiré** de ses principes, publié par Kyle Zantos. Les skills officiels de Jakub
@@ -93,11 +98,19 @@ Le registre de chemins, adapté à ce dépôt, est `taste-skill/skill.sh` :
 | `taste-skill-v1/` | Version v1 d'origine, pour les projets dépendant de son comportement exact |
 | `brandkit/`, `imagegen-frontend-web/`, `imagegen-frontend-mobile/` | Skills **génération d'images uniquement** (pas de code) — non utilisés par ce projet web |
 
+## Skills d'écriture scientifique (dossier `skills/k-dense-scientific-writer/`)
+
+Source : K-Dense-AI/claude-scientific-writer (MIT, copie du dossier `skills/`, 26 compétences).
+Pour la rédaction de livres scientifiques, lire en priorité `skills/k-dense-scientific-writer/skills/scientific-writing/SKILL.md`, puis `literature-review`, `citation-management`, `peer-review`. Voir `skills/k-dense-scientific-writer/README.md` pour les limites (clés API).
+
 ## Licences
 
 Tous les skills sont sous licence **MIT** — voir `LICENSE-ui-ux-pro-max` et le dossier
 `_meta/LICENSE` de chaque pack. Les dossiers `_meta/` contiennent le README, la licence, le
 CHANGELOG et les manifestes originaux de chaque projet amont.
+La plupart des skills sont sous licence **MIT** — voir `LICENSE-ui-ux-pro-max` et `jakub-krehel/_meta/LICENSE`.
+DOMPurify est sous double licence **MPL-2.0 OR Apache-2.0**. Les skills `nextjs`, `prettier`, `eslint` et `helmet` sont des guides de synthèse : ils ne copient pas le code des dépôts amont.
+Le dossier `jakub-krehel/_meta/` contient le README original et la doc de l'auteur.
 
 ## Mise à jour
 

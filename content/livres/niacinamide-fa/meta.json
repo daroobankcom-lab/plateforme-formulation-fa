@@ -1,0 +1,42 @@
+{
+  "slug": "niacinamide-fa",
+  "titre": "نیاسین‌آمید در مراقبت از پوست: راهنمای کاربردی",
+  "sousTitre": "شواهد، غلظت، pH و محدودیت‌های یک ماده پرکاربرد",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "پیش‌نویس",
+  "cible": "مصرف‌کنندگان آگاه، دانشجویان، فرمولاتورها، کارشناسان کنترل کیفیت",
+  "objectifPages": "۶۰ تا ۸۰ صفحه",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-niacinamide-chist.md",
+    "chapitres/02-mekanism-amal.md",
+    "chapitres/03-shavahed-va-mahdoodiyat.md",
+    "chapitres/04-gharat-va-ph.md",
+    "chapitres/05-formulasion.md",
+    "chapitres/06-tahamol-va-ehtiat.md",
+    "chapitres/07-motale-mosavvar.md",
+    "chapitres/08-manabe-va-moqarrarat.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "پیش‌گفتار و فصل‌های ۱ تا ۸ (نسخه نخست)"
+    ],
+    "a_completer": [
+      "عکس دکتر آریا مرادخانی برای پیش‌گفتار (در مخزن موجود نیست)",
+      "جلد اختصاصی کتاب",
+      "شاهدهای بالینی تأییدشده برای ارجاع دقیق",
+      "نمودارهای SVG",
+      "بازبینی متخصص"
+    ]
+  },
+  "notesImages": "بدون تصویر تجاری فروشنده. تصاویر اختیاری از نوع SVG یا تولیدشده.",
+  "couverture": "images/couverture/couverture.jpg"
+}

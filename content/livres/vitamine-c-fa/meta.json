@@ -1,0 +1,43 @@
+{
+  "slug": "vitamine-c-fa",
+  "titre": "ویتامین C پایدار",
+  "sousTitre": "انتخاب فرم، ساخت سرم و آزمون پایداری",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "پیش‌نویس",
+  "cible": "دانشجویان، فرمولاتورها، کارشناسان کنترل کیفیت، مصرف‌کنندگان آگاه",
+  "objectifPages": "۶۰ تا ۸۰ صفحه",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-vitamin-c-chist.md",
+    "chapitres/02-nopayedari.md",
+    "chapitres/03-formhaye-ascorbat.md",
+    "chapitres/04-ph-va-nafoz.md",
+    "chapitres/05-formulasion-serum.md",
+    "chapitres/06-azmayesh-payedari.md",
+    "chapitres/07-tahamol-va-ehtiat.md",
+    "chapitres/08-shavahed-va-ettela.md",
+    "chapitres/09-manabe.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "couverture": "images/couverture/couverture.jpg",
+  "avancement": {
+    "redige": [
+      "پیش‌گفتار و فصل‌های ۱ تا ۹ (نسخه نخست، گسترش‌یافته با نمودار و بخش‌های عملی)"
+    ],
+    "a_completer": [
+      "تأیید تمام عددها و ادعاها با منابع (فهرست در NOTES.md)",
+      "عکس دکتر آریا مرادخانی برای بخش درباره نویسنده",
+      "شواهد بالینی دقیق و ارجاع‌ها",
+      "نمودارهای SVG",
+      "بازبینی متخصص"
+    ]
+  },
+  "notesImages": "بدون تصویر تجاری فروشنده."
+}
