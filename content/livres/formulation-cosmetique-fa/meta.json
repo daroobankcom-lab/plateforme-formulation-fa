@@ -21,13 +21,15 @@
     "chapitres/04-mavad-avval-paye.md",
     "chapitres/05-ejzaa-faal.md",
     "chapitres/06-negahdari.md",
-    "chapitres/07-tajhizat.md"
+    "chapitres/07-tajhizat.md",
+    "chapitres/08-roshhaye-sakht.md",
+    "chapitres/09-az-azmayeshgah-ta-sanat.md"
   ],
   "couverture": "images/couverture/couverture.jpg",
   "avancement": {
     "redige": [
       "پیش‌گفتار",
-      "فصل‌های ۱ تا ۷ (ترجمه شده)"
+      "فصل‌های ۱ تا ۹ (ترجمه شده)"
     ],
     "a_completer": [
       "ترجمه فصل‌های ۱ تا ۳۰",
