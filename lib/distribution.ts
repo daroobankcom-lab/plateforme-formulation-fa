@@ -94,7 +94,11 @@ export function configurationPlateforme(p: Plateforme): { prete: boolean; manqua
 }
 
 export function texteArticle(article: Article): string {
-  return article.blocs.map((b) => b.t === "ul" ? b.items.map((x) => "- " + x).join("\n") : b.c).join("\n\n");
+  return article.blocs
+    .filter((b) => b.t !== "img")
+    .map((b) => (b.t === "ul" ? b.items.map((x) => "- " + x).join("\n") : "c" in b ? b.c : ""))
+    .filter(Boolean)
+    .join("\n\n");
 }
 
 export function urlArticle(slug: string): string {

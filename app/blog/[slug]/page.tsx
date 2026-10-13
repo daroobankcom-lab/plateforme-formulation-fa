@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { lireArticle, lireArticles } from "@/lib/catalog";
-import { dateFa } from "@/lib/store";
+import { lireArticle, lireArticles, lireCoursParSlug } from "@/lib/catalog";
+import { dateFa, num } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
@@ -10,7 +10,10 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const a = lireArticle(slug);
-  return { title: (a ? a.titre + " — " : "") + "وبلاگ", description: a?.extrait };
+  return {
+    title: (a ? a.titre + " — " : "") + "وبلاگ تخصصی فرمولاسیون",
+    description: a?.extrait,
+  };
 }
 
 export default async function ArticlePage({ params }: Props) {
@@ -18,41 +21,137 @@ export default async function ArticlePage({ params }: Props) {
   const article = lireArticle(slug);
   if (!article) notFound();
 
-  const autres = lireArticles()
-    .filter((a) => a.slug !== slug)
-    .slice(0, 2);
+  const coursLie = article.coursLie ? lireCoursParSlug(article.coursLie) : null;
+  const autresMemeCat = lireArticles().filter(
+    (a) => a.slug !== slug && a.categorie === article.categorie
+  );
+  const autres = (autresMemeCat.length >= 3 ? autresMemeCat : lireArticles().filter((a) => a.slug !== slug)).slice(0, 3);
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: article.titre,
+    description: article.extrait,
+    datePublished: article.date,
+    inLanguage: "fa-IR",
+    author: {
+      "@type": "Organization",
+      name: article.auteur,
+    },
+    image: article.image || undefined,
+    articleSection: article.categorie,
+  };
 
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <section className="section section--tight">
-        <div className="container" style={{ maxWidth: 780 }}>
+        <div className="container" style={{ maxWidth: 840 }}>
           <p style={{ fontSize: "0.88rem", color: "var(--mut)", marginBottom: 20 }}>
-            <Link href="/blog">وبلاگ</Link>
+            <Link href="/blog">وبلاگ تخصصی</Link>
             <span aria-hidden="true"> / </span>
             <span>{article.categorie}</span>
           </p>
-          <span className="badge badge--pine" style={{ marginBottom: 12 }}>
-            {article.categorie}
-          </span>
+
+          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 14 }}>
+            <span className="badge badge--pine">{article.categorie}</span>
+            {article.tempsLecture && (
+              <span className="badge badge--line">زمان مطالعه: {num(article.tempsLecture)} دقیقه</span>
+            )}
+          </div>
+
           <h1 style={{ fontSize: "2.15rem", lineHeight: 1.55 }}>{article.titre}</h1>
-          <p className="meta" style={{ marginBottom: 30 }}>
+          <p className="meta" style={{ marginBottom: 24 }}>
             {article.auteur} · {dateFa(article.date)}
           </p>
 
-          <article style={{ fontSize: "1.05rem", lineHeight: 2.2 }}>
+          {article.image && (
+            <figure
+              style={{
+                margin: "0 0 32px",
+                borderRadius: "var(--radius)",
+                overflow: "hidden",
+                border: "1px solid var(--line)",
+                background: "var(--cream)",
+                boxShadow: "var(--shadow)",
+              }}
+            >
+              <img
+                src={article.image}
+                alt={article.titre}
+                style={{ width: "100%", maxHeight: 440, objectFit: "cover", display: "block" }}
+              />
+            </figure>
+          )}
+
+          <article style={{ fontSize: "1.06rem", lineHeight: 2.2 }}>
             {article.blocs.map((b, i) => {
-              if (b.t === "h2") return <h2 key={i} style={{ fontSize: "1.4rem", marginTop: 34 }}>{b.c}</h2>;
-              if (b.t === "h3") return <h3 key={i} style={{ fontSize: "1.15rem", marginTop: 26 }}>{b.c}</h3>;
+              if (b.t === "h2")
+                return (
+                  <h2 key={i} style={{ fontSize: "1.45rem", marginTop: 38, marginBottom: 14 }}>
+                    {b.c}
+                  </h2>
+                );
+              if (b.t === "h3")
+                return (
+                  <h3 key={i} style={{ fontSize: "1.18rem", marginTop: 28, marginBottom: 10 }}>
+                    {b.c}
+                  </h3>
+                );
+              if (b.t === "img")
+                return (
+                  <figure
+                    key={i}
+                    style={{
+                      margin: "28px 0",
+                      borderRadius: "var(--radius)",
+                      overflow: "hidden",
+                      border: "1px solid var(--line)",
+                      background: "var(--white)",
+                      boxShadow: "var(--shadow)",
+                    }}
+                  >
+                    <img
+                      src={b.src}
+                      alt={b.alt}
+                      loading="lazy"
+                      style={{
+                        width: "100%",
+                        maxHeight: 420,
+                        objectFit: b.src.endsWith(".svg") ? "contain" : "cover",
+                        display: "block",
+                        background: "var(--paper)",
+                      }}
+                    />
+                    {b.legende && (
+                      <figcaption
+                        style={{
+                          padding: "12px 18px",
+                          fontSize: "0.88rem",
+                          color: "var(--mut)",
+                          background: "var(--cream)",
+                          borderTop: "1px solid var(--line)",
+                          lineHeight: 1.7,
+                        }}
+                      >
+                        {b.legende}
+                      </figcaption>
+                    )}
+                  </figure>
+                );
               if (b.t === "quote")
                 return (
                   <blockquote
                     key={i}
                     style={{
-                      margin: "24px 0",
-                      padding: "16px 22px",
+                      margin: "26px 0",
+                      padding: "18px 24px",
                       borderInlineStart: "4px solid var(--brass)",
                       background: "var(--brass-l)",
-                      borderRadius: 10,
+                      borderRadius: "var(--radius-s)",
                       fontStyle: "italic",
                     }}
                   >
@@ -61,37 +160,70 @@ export default async function ArticlePage({ params }: Props) {
                 );
               if (b.t === "ul")
                 return (
-                  <ul key={i} style={{ paddingInlineStart: 22, margin: "16px 0" }}>
+                  <ul key={i} style={{ paddingInlineStart: 22, margin: "18px 0" }}>
                     {b.items.map((it, j) => (
-                      <li key={j} style={{ marginBottom: 8 }}>
+                      <li key={j} style={{ marginBottom: 10 }}>
                         {it}
                       </li>
                     ))}
                   </ul>
                 );
-              return <p key={i} style={{ margin: "0 0 18px" }}>{b.c}</p>;
+              return (
+                <p key={i} style={{ margin: "0 0 18px" }}>
+                  {b.c}
+                </p>
+              );
             })}
           </article>
 
           <hr className="divider" />
 
-          <div style={{ background: "var(--cream)", borderRadius: 14, padding: "26px 30px" }}>
-            <h2 style={{ fontSize: "1.25rem", marginBottom: 8 }}>این مطلب را دوست داشتید؟</h2>
+          <div
+            style={{
+              background: "var(--cream)",
+              borderRadius: "var(--radius)",
+              padding: "26px 30px",
+              border: "1px solid var(--line)",
+            }}
+          >
+            <h2 style={{ fontSize: "1.25rem", marginBottom: 8 }}>
+              {coursLie ? `دوره تخصصی مرتبط: ${coursLie.titre}` : "این مبحث آزمایشگاهی را عمیق‌تر دنبال کنید"}
+            </h2>
             <p className="muted" style={{ margin: "0 0 16px" }}>
-              در دوره‌های ما، این مفاهیم را با تمرین عملی و پشتیبانی می‌آموزید.
+              {coursLie
+                ? coursLie.resume
+                : "در دوره‌ها و کتاب‌های آزمایشگاهی ما، این مفاهیم را با فرمول‌های کامل، محاسبات دقیق و پروتکل‌های کنترل کیفیت BPL می‌آموزید."}
             </p>
-            <Link href="/courses" className="btn btn--primary">
-              مشاهده دوره‌ها ←
-            </Link>
+            <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+              {coursLie && (
+                <Link href={`/courses/${coursLie.slug}`} className="btn btn--primary">
+                  مشاهده دوره تخصصی ←
+                </Link>
+              )}
+              <Link href="/courses" className={coursLie ? "btn btn--ghost" : "btn btn--primary"}>
+                همه دوره‌های فرمولاسیون
+              </Link>
+              <Link href="/books" className="btn btn--ghost">
+                فروشگاه کتاب‌های آزمایشگاهی
+              </Link>
+            </div>
           </div>
 
           {autres.length > 0 && (
             <div style={{ marginTop: 44 }}>
-              <h2 style={{ fontSize: "1.3rem", marginBottom: 16 }}>مقالات بیشتر</h2>
-              <div className="grid grid--2">
+              <h2 style={{ fontSize: "1.3rem", marginBottom: 16 }}>مقالات مرتبط در همین حوزه</h2>
+              <div className="grid grid--3">
                 {autres.map((a) => (
-                  <Link key={a.slug} href={"/blog/" + a.slug} className="card" style={{ padding: 20, textDecoration: "none", color: "inherit" }}>
-                    <span className="badge badge--pine" style={{ alignSelf: "flex-start", marginBottom: 10 }}>
+                  <Link
+                    key={a.slug}
+                    href={"/blog/" + a.slug}
+                    className="card"
+                    style={{ padding: 20, textDecoration: "none", color: "inherit" }}
+                  >
+                    <span
+                      className="badge badge--pine"
+                      style={{ alignSelf: "flex-start", marginBottom: 10 }}
+                    >
                       {a.categorie}
                     </span>
                     <strong style={{ fontSize: "1.02rem", lineHeight: 1.7 }}>{a.titre}</strong>

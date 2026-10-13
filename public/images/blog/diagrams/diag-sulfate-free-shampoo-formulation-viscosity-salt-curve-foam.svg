@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" direction="rtl">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B1D0A" />
+      <stop offset="100%" stop-color="#451A03" />
+    </linearGradient>
+    <pattern id="labGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+  <rect width="1200" height="675" fill="url(#labGrid)" />
+
+  <!-- Decorative Laboratory Geometry -->
+  <circle cx="140" cy="120" r="180" fill="#FBBF24" fill-opacity="0.06" />
+  <circle cx="1080" cy="560" r="210" fill="#FBBF24" fill-opacity="0.05" />
+
+  <!-- Top Header Frame -->
+  <rect x="45" y="34" width="1110" height="122" rx="16" fill="#4A240D" stroke="#783C16" stroke-width="1.5" />
+  <rect x="920" y="52" width="210" height="32" rx="8" fill="#92400E" />
+  <text x="1025" y="73" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#FDE68A" text-anchor="middle">علوم مو و سورفکتانت‌ها</text>
+
+  <text x="60" y="73" font-family="monospace" font-size="13" fill="#FBBF24" text-anchor="start">LAB-SPEC #072 • QC VERIFIED</text>
+
+  <text x="1130" y="112" font-family="Vazirmatn, Tahoma, sans-serif" font-size="21" font-weight="bold" fill="#FFFFFF" text-anchor="start">فرمولاسیون شامپوهای بدون سولفات (Sulfate-Free)</text>
+  <text x="1130" y="140" font-family="Vazirmatn, Tahoma, sans-serif" font-size="14" fill="#CBD5E1" text-anchor="start">حل چالش بزرگ غلیظ‌سازی، منحنی نمک، کیفیت کف و قیمت تمام‌شده</text>
+
+  <!-- Right Column: 4 Process & Physicochemical Parameters -->
+  <g>
+    <rect x="620" y="176" width="535" height="285" rx="16" fill="#4A240D" stroke="#783C16" stroke-width="1.5" />
+    <text x="1130" y="210" font-family="Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="bold" fill="#FBBF24" text-anchor="start">پارامترهای فیزیکوشیمیایی و مهندسی فرآیند (Process Window)</text>
+    <line x1="640" y1="224" x2="1135" y2="224" stroke="#783C16" stroke-width="1" />
+
+    <!-- Param 1: pH -->
+    <rect x="640" y="238" width="495" height="48" rx="10" fill="#3B1D0A" fill-opacity="0.65" />
+    <text x="1120" y="260" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#FDE68A" text-anchor="start">پنجره pH هدف:</text>
+    <text x="1015" y="260" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#F8FAFC" text-anchor="start">۵.۰ تا ۵.۵ (توجه: گلوتامات‌ها و ایزتیونات‌ها در pH زی…</text>
+
+    <!-- Param 2: Temp -->
+    <rect x="640" y="294" width="495" height="48" rx="10" fill="#3B1D0A" fill-opacity="0.65" />
+    <text x="1120" y="316" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#FDE68A" text-anchor="start">پروفایل دما:</text>
+    <text x="1025" y="316" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#F8FAFC" text-anchor="start">۴۵ تا ۶۰ درجه برای انحلال همگن سورفکتانت‌های خمیری و غل…</text>
+
+    <!-- Param 3: Shear -->
+    <rect x="640" y="350" width="495" height="48" rx="10" fill="#3B1D0A" fill-opacity="0.65" />
+    <text x="1120" y="372" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#FDE68A" text-anchor="start">برش مکانیکی:</text>
+    <text x="1025" y="372" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#F8FAFC" text-anchor="start">هم‌زدن پره‌ای ۴۰۰ RPM در زیر سطح مایع برای جلوگیری از ح…</text>
+
+    <!-- Param 4: HLB / System -->
+    <rect x="640" y="406" width="495" height="44" rx="10" fill="#3B1D0A" fill-opacity="0.65" />
+    <text x="1120" y="428" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#FDE68A" text-anchor="start">سیستم حامل / HLB:</text>
+    <text x="995" y="428" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#F8FAFC" text-anchor="start">موزنه سه‌ضلعی: آنیونی ملایم (سارکوزینات/ایزتیونات…</text>
+  </g>
+
+  <!-- Left Column: Key INCI Actives & Dosages -->
+  <g>
+    <rect x="45" y="176" width="555" height="285" rx="16" fill="#4A240D" stroke="#783C16" stroke-width="1.5" />
+    <text x="575" y="210" font-family="Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="bold" fill="#FBBF24" text-anchor="start">معماری اجزای کلیدی فرمول (Key INCI &amp; Functional Synergy)</text>
+    <line x1="65" y1="224" x2="580" y2="224" stroke="#783C16" stroke-width="1" />
+
+    <!-- Active 0 -->
+    <rect x="65" y="238" width="515" height="48" rx="10" fill="#3B1D0A" fill-opacity="0.7" />
+    <text x="78" y="259" font-family="monospace" font-size="12" font-weight="bold" fill="#FBBF24" text-anchor="start">Sodium Lauroyl Sarcosinate &amp; Disodium…</text>
+    <text x="565" y="259" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="bold" fill="#FDE68A" text-anchor="start">دوز: ۸.۰٪ تا ۱۴.۰٪ (ماده ف…</text>
+    <text x="565" y="277" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="start">سورفکتانت‌های آنیونی اسیدآمینه‌ای با کف خامه‌ای و پاک‌کنندگی بدون ت…</text>
+
+    <!-- Active 1 -->
+    <rect x="65" y="294" width="515" height="48" rx="10" fill="#3B1D0A" fill-opacity="0.7" />
+    <text x="78" y="315" font-family="monospace" font-size="12" font-weight="bold" fill="#FBBF24" text-anchor="start">Cocamidopropyl Betaine / Coco-Betaine</text>
+    <text x="565" y="315" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="bold" fill="#FDE68A" text-anchor="start">دوز: ۴.۰٪ تا ۸.۰٪</text>
+    <text x="565" y="333" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="start">سورفکتانت آمفوتریک سازنده میسل‌های کرمی‌شکل (Worm-like Micelles) و …</text>
+
+    <!-- Active 2 -->
+    <rect x="65" y="350" width="515" height="48" rx="10" fill="#3B1D0A" fill-opacity="0.7" />
+    <text x="78" y="371" font-family="monospace" font-size="12" font-weight="bold" fill="#FBBF24" text-anchor="start">Coco-Glucoside &amp; Decyl Glucoside</text>
+    <text x="565" y="371" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="bold" fill="#FDE68A" text-anchor="start">دوز: ۳.۰٪ تا ۶.۰٪</text>
+    <text x="565" y="389" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="start">سورفکتانت غیریونی کاهش‌دهنده CMC و افزایش‌دهنده حجم حباب‌های کف</text>
+
+    <!-- Active 3 -->
+    <rect x="65" y="406" width="515" height="44" rx="10" fill="#3B1D0A" fill-opacity="0.7" />
+    <text x="78" y="425" font-family="monospace" font-size="12" font-weight="bold" fill="#FBBF24" text-anchor="start">PEG-120 Methyl Glucose Dioleate / Xan…</text>
+    <text x="565" y="425" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="bold" fill="#FDE68A" text-anchor="start">دوز: ۰.۸٪ تا ۲.۰٪</text>
+    <text x="565" y="442" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="start">غلیظ‌کننده‌های تداعی‌گر (Associative Thickeners) چون شامپوی بدون سو…</text>
+  </g>
+
+  <!-- Bottom Workflow / Mechanism Banner -->
+  <g>
+    <rect x="45" y="480" width="1110" height="160" rx="16" fill="#4A240D" stroke="#783C16" stroke-width="1.5" />
+    <text x="1130" y="512" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="bold" fill="#FBBF24" text-anchor="start">مکانیسم علمی و ترتیب مهندسی فازها در آزمایشگاه فرمولاسیون:</text>
+
+    <!-- 4 Step Workflow Boxes -->
+    <rect x="885" y="528" width="245" height="64" rx="10" fill="#3B1D0A" stroke="#FBBF24" stroke-width="1" stroke-opacity="0.5" />
+    <text x="1007" y="553" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#FDE68A" text-anchor="middle">۱. آماده‌سازی فاز آبی و کیلیت</text>
+    <text x="1007" y="575" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">آب دیونیزه + هومکتانت + بافر</text>
+
+    <rect x="615" y="528" width="245" height="64" rx="10" fill="#3B1D0A" stroke="#FBBF24" stroke-width="1" stroke-opacity="0.5" />
+    <text x="737" y="553" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#FDE68A" text-anchor="middle">۲. مهندسی فاز چرب / امولسیفایر</text>
+    <text x="737" y="575" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">تطابق HLB، برش روتور-استاتور</text>
+
+    <rect x="345" y="528" width="245" height="64" rx="10" fill="#3B1D0A" stroke="#FBBF24" stroke-width="1" stroke-opacity="0.5" />
+    <text x="467" y="553" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#FDE68A" text-anchor="middle">۳. فاز سرد و افزودن اکتیوها</text>
+    <text x="467" y="575" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">زیر ۴۰ درجه + تنظیم نهایی pH</text>
+
+    <rect x="70" y="528" width="250" height="64" rx="10" fill="#3B1D0A" stroke="#FBBF24" stroke-width="1" stroke-opacity="0.5" />
+    <text x="195" y="553" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="bold" fill="#FDE68A" text-anchor="middle">۴. کنترل کیفیت و پایداری</text>
+    <text x="195" y="575" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">سانتریفیوژ، آون ۴۵°C و چالش</text>
+
+    <text x="1130" y="620" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" fill="#E2E8F0" text-anchor="start">خلاصه مکانیسم: در شامپوهای سولفاته (SLES + CAPB)، افزودن ۱٪ تا ۲٪ نمک، دافعه الکترواستاتیک سرهای سولفات را کاهش داده و میسل‌های کروی…</text>
+  </g>
+</svg>
