@@ -1,0 +1,57 @@
+{
+ "slug": "zed-cherook-peptide-fa",
+ "titre": "ضدچروک و پپتیدها",
+ "sousTitre": "از سازوکار چین و افتادگی تا رتینوئیدها، پپتیدها و کارگاه پنج فرمول",
+ "auteur": "دکتر آریا مرادخانی",
+ "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+ "langue": "fa",
+ "edition": "نسخه اول",
+ "statut": "در دست نگارش — طرح ساختار و پیش‌گفتار",
+ "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
+ "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+ "protection": {
+  "filigrane": false,
+  "accesProtege": false
+ },
+ "chapitres": [
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-pust-javan-pir.md",
+  "chapitres/02-chahar-sazokar-chin.md",
+  "chapitres/03-piri-nouri.md",
+  "chapitres/04-retinoid-ha.md",
+  "chapitres/05-peptide-ha.md",
+  "chapitres/06-mavad-mokamel.md",
+  "chapitres/07-boostaks-mozuei.md",
+  "chapitres/08-kolagen-khoraki.md",
+  "chapitres/09-formoolasion-zedcherook.md",
+  "chapitres/10-sanjesh-chin.md",
+  "chapitres/11-barnameh-chandmahe.md",
+  "chapitres/12-imani-edaa.md",
+  "chapitres/13-kargah-panj-formool.md",
+  "chapitres/14-natije-giri.md",
+  "chapitres/15-vazhenameh.md",
+  "chapitres/16-manabe.md",
+  "chapitres/17-pivashtha.md",
+  "chapitres/99-darbareh-nevisande.md"
+ ],
+ "avancement": {
+  "redige": [
+   "طرح ساختار (00-plan.md)",
+   "پیش‌گفتار"
+  ],
+  "a_completer": [
+   "فصل ۱ تا ۱۳",
+   "نتیجه‌گیری، واژه‌نامه، منابع، پیوست‌ها، دربارهٔ نویسنده",
+   "۱۶ شکل SVG و ۶ عکس آموزشی و طرح جلد"
+  ],
+  "plan": "content/livres/zed-cherook-peptide-fa/00-plan.md"
+ },
+ "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+ "stats": {
+  "mots": 867,
+  "tableaux": 0,
+  "svg": 0,
+  "photos": 0,
+  "pagesEstimees": 3
+ }
+}
