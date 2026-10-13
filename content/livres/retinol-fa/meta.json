@@ -6,7 +6,7 @@
  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
  "langue": "fa",
  "edition": "نسخه اول",
- "statut": "در حال نگارش — پیش‌گفتار و فصل‌های ۱ تا ۲",
+ "statut": "نسخهٔ کامل ساختار — فصل‌های ۱ تا ۱۳، نتیجه‌گیری، واژه‌نامه، منابع، پیوست‌ها",
  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان، کارشناسان فروش، مصرف‌کنندگان آگاه",
  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
  "protection": {
@@ -16,11 +16,40 @@
  "chapitres": [
   "chapitres/00-pishgoftar.md",
   "chapitres/01-khanvadeh-retinoid.md",
-  "chapitres/02-safar-dar-pust.md"
+  "chapitres/02-safar-dar-pust.md",
+  "chapitres/03-shavahed-balini.md",
+  "chapitres/04-retinizasion-va-tahamol.md",
+  "chapitres/05-imani-va-mahdudiyat.md",
+  "chapitres/06-paydari-retinol.md",
+  "chapitres/07-delivery-system.md",
+  "chapitres/08-formulasion.md",
+  "chapitres/09-khandan-barchasb.md",
+  "chapitres/10-rotin-khane.md",
+  "chapitres/11-pusthaye-khas.md",
+  "chapitres/12-eybyabi.md",
+  "chapitres/13-kargah-panj-formol.md",
+  "chapitres/14-natije-giri.md",
+  "chapitres/15-vazhenameh.md",
+  "chapitres/16-manabe.md",
+  "chapitres/17-pivashtha.md",
+  "chapitres/99-darbareh-nevisande.md"
  ],
  "avancement": {
-  "redige": ["پیش‌گفتار", "فصل ۱", "فصل ۲"],
-  "a_venir": ["فصل ۳ تا ۱۳", "نتیجه‌گیری", "واژه‌نامه", "منابع", "پیوست‌ها", "دربارهٔ نویسنده", "شکل‌ها و عکس‌ها"],
+  "redige": [
+   "پیش‌گفتار",
+   "فصل ۱ تا ۱۳",
+   "نتیجه‌گیری",
+   "واژه‌نامه (۵ بخش)",
+   "منابع (۶ بخش، ۳۲ مدخل)",
+   "۷ پیوست",
+   "دربارهٔ نویسنده"
+  ],
+  "a_completer": [
+   "تولید عکس‌های آموزشی",
+   "بازبینی نهایی متن فارسی",
+   "بازبینی DOI منابع",
+   "تولید PDF نهایی"
+  ],
   "plan": "content/livres/retinol-fa/00-plan.md"
  },
  "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌های شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",

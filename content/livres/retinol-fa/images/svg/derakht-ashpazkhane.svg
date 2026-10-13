@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>درخت عیب‌یابی رتینوئید</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">درخت عیب‌یابی رتینوئید</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">از نشانه به علت و اقدام — جدا برای مصرف‌کننده و برای فرمولاتور</text>
+
+  <!-- côté consommateur -->
+  <rect x="460" y="78" width="400" height="380" rx="12" fill="#ffffff" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="104" font-size="13" fill="#2f6b45">سمت مصرف‌کننده</text>
+  <g direction="rtl" font-size="11.5" fill="#22302b">
+    <text x="844" y="132">سوزش شدید بلافاصله → درصد بالا در شروع، پوست مرطوب</text>
+    <text x="844" y="150" font-size="11" fill="#2f6b45">اقدام: توقف، مرطوب‌کنندهٔ ترمیم‌کننده، شروع با درصد پایین‌تر</text>
+
+    <text x="844" y="182">پوسته‌ریزی ریز و خشکی → سازگاری طبیعی</text>
+    <text x="844" y="200" font-size="11" fill="#2f6b45">اقدام: کاهش دفعات + روش ساندویچ</text>
+
+    <text x="844" y="232">قرمزی سرخ پایدار → تحریک شدید یا جزء دیگر</text>
+    <text x="844" y="250" font-size="11" fill="#2f6b45">اقدام: توقف تا ترمیم کامل، بازبینی روتین</text>
+
+    <text x="844" y="282">تیره‌شدن ناحیهٔ مصرف → تیره‌شدن پس از التهاب</text>
+    <text x="844" y="300" font-size="11" fill="#2f6b45">اقدام: توقف موقت، ضدآفتاب شدید، نظر پزشک</text>
+
+    <text x="844" y="332">بی‌اثری پس از شش ماه → نبود ضدآفتاب، افت محصول</text>
+    <text x="844" y="350" font-size="11" fill="#2f6b45">اقدام: بازبینی بسته و تاریخ، افزایش تدریجی دفعات</text>
+
+    <text x="844" y="382">خارش و کهیر → واکنش آلرژیک</text>
+    <text x="844" y="400" font-size="11" fill="#8f3f22">اقدام: توقف فوری و مشورت پزشک</text>
+
+    <text x="844" y="432" font-size="11" fill="#5b6b64">جوش ریز در هفته‌های نخست: پاک‌سازی گذرا — بررسی فرم سنگین</text>
+  </g>
+
+  <!-- côté formulateur -->
+  <rect x="40" y="78" width="400" height="380" rx="12" fill="#ffffff" stroke="#cdd8d1"/>
+  <text direction="rtl" x="424" y="104" font-size="13" fill="#8f3f22">سمت فرمولاتور</text>
+  <g direction="rtl" font-size="11.5" fill="#22302b">
+    <text x="424" y="132">افت محتوا در ۴۵ درجه → بسته، آنتی‌اکسیدان، فرآیند</text>
+    <text x="424" y="150" font-size="11" fill="#2f6b45">اقدام: بستهٔ حاجب، توکوفرول، افزودن در دمای پایین</text>
+
+    <text x="424" y="182">افت محتوا با ظاهر ثابت → ایزومریزاسیون</text>
+    <text x="424" y="200" font-size="11" fill="#2f6b45">اقدام: کاهش دما و زمان، بازبینی عمر قفسه</text>
+
+    <text x="424" y="232">تغییر بو → اکسایش چربی‌ها یا رتینول</text>
+    <text x="424" y="250" font-size="11" fill="#2f6b45">اقدام: پایداری فاز چرب، جایگزینی روغن حساس</text>
+
+    <text x="424" y="282">جدایش فاز → امولسیون‌کنندهٔ ناسازگار</text>
+    <text x="424" y="300" font-size="11" fill="#2f6b45">اقدام: بازبینی سامانهٔ امولسیونی و pH</text>
+
+    <text x="424" y="332">ته‌نشینی کپسول → نبود پخش‌کننده/قوام</text>
+    <text x="424" y="350" font-size="11" fill="#2f6b45">اقدام: افزایش ژل‌ساز، بازبینی چگالی و همزن</text>
+
+    <text x="424" y="382">گرفتگی پمپ → ذرات درشت یا تودهٔ جامد</text>
+    <text x="424" y="400" font-size="11" fill="#2f6b45">اقدام: صاف‌سازی پیش از پرکردن</text>
+
+    <text x="424" y="432" font-size="11" fill="#5b6b64">بی‌اثری بالینی: بازبینی زنجیرهٔ مشتق ← درصد ← نفوذ ← پایداری</text>
+  </g>
+
+  <text direction="rtl" x="450" y="494" font-size="12" text-anchor="middle" fill="#22302b">قاعدهٔ مشترک: پیش از تغییر فرمول، نخست بسته و شرایط نگهداری را بررسی کنید.</text>
+</svg>
