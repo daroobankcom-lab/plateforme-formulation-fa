@@ -1,0 +1,58 @@
+{
+ "slug": "grooming-mardane-fa",
+ "titre": "مراقبت و آراستگی مردانه",
+ "sousTitre": "از پوست مردانه، اصلاح صورت و ریش تا پوست سر، تعریق، ضدآفتاب و فرمول‌سازی محصولات روزمره",
+ "auteur": "دکتر آریا مرادخانی",
+ "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+ "langue": "fa",
+ "edition": "نسخه اول",
+ "statut": "در دست نگارش — طرح ساختار و پیش‌گفتار",
+ "cible": "فرمولاتورها، آرایشگران و سالن‌های مردانه، دانشجویان، مصرف‌کنندگان آگاه",
+ "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+ "protection": {
+  "filigrane": false,
+  "accesProtege": false
+ },
+ "chapitres": [
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-chera-joda-mardane.md",
+  "chapitres/02-pust-mardane.md",
+  "chapitres/03-islah-soorat.md",
+  "chapitres/04-rih-va-mooy-soorat.md",
+  "chapitres/05-routine-roozaneh.md",
+  "chapitres/06-taaraq-va-boo.md",
+  "chapitres/07-zed-aftab-mardane.md",
+  "chapitres/08-pust-sar-shure.md",
+  "chapitres/09-rizesh-mo-mardane.md",
+  "chapitres/10-shampoo-mooy-kootah.md",
+  "chapitres/11-mooy-badan.md",
+  "chapitres/12-mavad-faal-mardane.md",
+  "chapitres/13-kargah-panj-formool-mardane.md",
+  "chapitres/14-natije-giri.md",
+  "chapitres/15-vazhenameh.md",
+  "chapitres/16-manabe.md",
+  "chapitres/17-pivashtha.md",
+  "chapitres/99-darbareh-nevisande.md"
+ ],
+ "avancement": {
+  "redige": [
+   "طرح ساختار (00-plan.md)",
+   "پیش‌گفتار"
+  ],
+  "a_completer": [
+   "فصل ۱ تا ۱۳",
+   "نتیجه‌گیری، واژه‌نامه، منابع، پیوست‌ها، دربارهٔ نویسنده",
+   "۱۶ شکل SVG، ۶ عکس آموزشی و طرح جلد"
+  ],
+  "plan": "content/livres/grooming-mardane-fa/00-plan.md"
+ },
+ "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیستم».",
+ "couverture": "images/couverture/couverture.jpg",
+ "stats": {
+  "mots": 0,
+  "tableaux": 0,
+  "svg": 0,
+  "photos": 0,
+  "pagesEstimees": 0
+ }
+}
