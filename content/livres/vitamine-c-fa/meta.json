@@ -6,7 +6,7 @@
  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
  "langue": "fa",
  "edition": "نسخه اول",
- "statut": "در حال نگارش — فصل‌های ۱ تا ۱۰",
+ "statut": "در حال نگارش — فصل‌های ۱ تا ۱۲",
  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان، کارشناسان مقرراتی، مصرف‌کنندگان آگاه",
  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
  "protection": {
@@ -24,12 +24,14 @@
   "chapitres/07-paydarsazi.md",
   "chapitres/08-azmayesh-payedari.md",
   "chapitres/09-shavahed-balini.md",
-  "chapitres/10-tarkib-ba-mavad.md"
+  "chapitres/10-tarkib-ba-mavad.md",
+  "chapitres/11-kargah-panj-formol.md",
+  "chapitres/12-moqarrarat-va-edaa.md"
  ],
  "avancement": {
   "redige": [
    "پیش‌گفتار",
-   "فصل ۱ تا ۱۰"
+   "فصل ۱ تا ۱۲"
   ],
   "a_completer": [
    "فصل ۲ تا ۱۳",
