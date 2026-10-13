@@ -1,4 +1,5 @@
 import { envoyerMessage } from "./actions";
+import { redirect } from "next/navigation";
 import Icon from "@/components/Icon";
 
 export const metadata = {
@@ -6,10 +7,11 @@ export const metadata = {
   description: "سؤال، مشاوره یا پیشنهاد خود را با ما در میان بگذارید.",
 };
 
-export default function ContactPage() {
+export default async function ContactPage({ searchParams }: { searchParams: Promise<{ sent?: string }> }) {
+  const { sent } = await searchParams;
   return (
     <main>
-      <section className="section section--tight">
+      <section className="section section--tight page-intro">
         <div className="container" style={{ maxWidth: 720 }}>
           <p className="eyebrow">تماس با ما</p>
           <h1 style={{ fontSize: "2.25rem" }}>گفت‌وگو کنیم</h1>
@@ -18,10 +20,14 @@ export default function ContactPage() {
             در اولین فرصت پاسخ می‌دهیم.
           </p>
 
+          {sent === "1" && <div className="alert alert--ok" role="status">پیام شما ثبت شد. در اولین فرصت پاسخ می‌دهیم.</div>}
+          {sent === "0" && <div className="alert alert--ko" role="alert">پیام ارسال نشد. لطفاً اطلاعات فرم را بررسی کنید و دوباره تلاش کنید.</div>}
+
           <form
             action={async (fd: FormData) => {
               "use server";
-              await envoyerMessage(fd);
+              const result = await envoyerMessage(fd);
+              redirect(result.ok ? "/contact?sent=1" : "/contact?sent=0");
             }}
             style={{
               marginTop: 28,
@@ -31,7 +37,7 @@ export default function ContactPage() {
               padding: "30px 32px",
             }}
           >
-            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16 }}>
+            <div className="admin-grid-2">
               <label className="field">
                 <span>نام و نام خانوادگی *</span>
                 <input type="text" name="name" required placeholder="مثال: سارا محمدی" />

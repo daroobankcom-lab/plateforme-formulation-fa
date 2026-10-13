@@ -36,15 +36,6 @@ type Compte = {
   }[];
 };
 
-const TEINTES: Record<string, string> = {
-  pin: "#E4EFE7",
-  laiton: "#F6EBD6",
-  argile: "#F8E7DD",
-  prune: "#EFE2EE",
-  sauge: "#E7F0E8",
-  encre: "#E6EAEA",
-};
-
 export default function AccountPage() {
   const [compte, setCompte] = useState<Compte | null>(null);
   const [chargement, setChargement] = useState(true);
@@ -76,7 +67,7 @@ export default function AccountPage() {
     return (
       <main>
         <section className="section">
-          <div className="container center muted">در حال بارگذاری حساب کاربری…</div>
+          <div className="container center muted" role="status">در حال بارگذاری حساب کاربری…</div>
         </section>
       </main>
     );
@@ -90,6 +81,7 @@ export default function AccountPage() {
         <div className="container">
           {/* سربرگ حساب */}
           <div
+            className="account-hero"
             style={{
               background: "var(--white)",
               border: "1px solid var(--line)",
@@ -166,7 +158,7 @@ export default function AccountPage() {
               <div className="grid grid--2">
                 {compte.courses.map((c) => (
                   <div key={c.ref} className="card" style={{ flexDirection: "row", alignItems: "stretch" }}>
-                    <div style={{ width: 110, flex: "none", background: TEINTES[c.couleur] || "#E4EFE7", display: "grid", placeItems: "center", color: "var(--pine-d)" }}>
+                    <div style={{ width: 110, flex: "none", background: "var(--pine-l)", display: "grid", placeItems: "center", color: "var(--pine-d)" }}>
                       <Icon name="flask" size={30} />
                     </div>
                     <div className="card-body" style={{ justifyContent: "center" }}>

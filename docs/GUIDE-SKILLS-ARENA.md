@@ -7,6 +7,9 @@ Ce guide explique comment **utiliser les 6 packs de skills installés** dans le 
 avec l'agent Arena pour améliorer vos interfaces et **rédiger des articles de blog scientifiques,
 optimisés SEO et orientés conversion** sur votre plateforme en persan (`plateforme-formulation-fa`)
 et en français (`plateforme-formulation`).
+Ce guide explique comment **utiliser les skills installés** (UI/UX Pro Max, Taste Skill,
+Design Motion Principles, Emil Kowalski et Jakub Krehel) avec l'agent Arena pour améliorer
+vos sites, en persan d'abord, puis en français.
 
 ---
 
@@ -38,6 +41,16 @@ Six packs de skills open-source (licence MIT, sources GitHub) sont intégrés au
 | **Jakub Krehel — better-*** (7,6k ⭐) | `skills/jakub-krehel/` | `jakubkrehel/skills` | 14 skills d'audit et de polish : accessibilité WCAG 2.2, layout, typographie, couleurs, micro-textes, revue d'interface complète. |
 
 ---
+Cinq packs de skills sont disponibles dans **`skills/`** du dépôt (licence MIT, sources
+GitHub ; voir [`skills/README.md`](../skills/README.md) pour les révisions amont) :
+
+| Pack | Dossier | Ce qu'il apporte |
+|---|---|---|
+| **UI/UX Pro Max** | `skills/pro-max-*` | Intelligence de design : styles, palettes, polices, guidelines UX, patterns Next.js et **moteur de recherche** Python. Déjà installé avant cette demande. |
+| **Taste Skill** | `skills/taste-skill/` | Skill principal `design-taste-frontend` v2 (expérimental) pour cadrer la direction esthétique d'une page vitrine ou d'une refonte. |
+| **Design Motion Principles** | `skills/design-motion-principles/` | Modes *Create* et *Audit*, recettes et contrôles pour des animations utiles et accessibles. Dépôt de **Kyle Zantos**, inspiré notamment du travail de Jakub Krehel, sans affiliation officielle. |
+| **Emil Kowalski — Animations** | `skills/emil-kowalski-animate/` | Règles d'animation du cours « Animations on the Web » : easing, durées, patterns React/Next.js, performance et accessibilité. |
+| **Jakub Krehel — better-*** | `skills/jakub-krehel/` | Skills d'audit et de polish : accessibilité WCAG 2.2, layout, typographie, couleurs, micro-textes, revue d'interface complète. |
 
 ## 2. Comment ça marche avec Arena
 
@@ -150,6 +163,27 @@ e-commerce de livres numériques.
 ---
 
 ## 5. Scripts Python locaux disponibles
+### 🎭 Direction esthétique (Taste Skill)
+```
+Utilise skills/taste-skill/SKILL.md pour proposer une direction visuelle de la page
+d'accueil, en conservant la palette, Vazirmatn et le contenu persan RTL existants.
+Ne modifie pas le code avant mon accord.
+```
+
+### 🎬 Animations (Design Motion Principles)
+```
+Utilise skills/design-motion-principles/SKILL.md en mode Audit pour examiner les
+transitions du catalogue ; livre un rapport sans modifier le site.
+```
+
+### 🧪 Expérimentation
+```
+Utilise le skill variant pour me faire 3 variantes du bouton Acheter.
+```
+```
+Avec state-machine, montre-moi tous les états du composant CourseCatalog
+(chargement, vide, erreur, plein).
+```
 
 Depuis la racine du dépôt, vous (ou l'agent) pouvez exécuter les outils locaux inclus :
 
@@ -171,6 +205,9 @@ python3 skills/claude-seo/scripts/schema_generate.py --help
   Les polices canvas (5,8 Mo) de `ui-styling` ont été volontairement exclues (utiles
   seulement pour générer des maquettes image, pas pour le code web) ; idem pour les
   captures et bandeaux de `taste-skill` (~6 Mo d'assets marketing sans utilité ici).
+- **Taille** : le dossier `skills/` fait environ 6 Mo ; les nouveaux skills ajoutent
+  seulement du Markdown et des modèles HTML. Les polices canvas de `ui-styling` ont été
+  volontairement exclues (utiles seulement pour générer des maquettes image).
 
 ## 6. Limite connue
 

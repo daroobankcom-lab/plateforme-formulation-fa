@@ -24,7 +24,7 @@ export default async function CourseDetailPage({ params }: Props) {
   if (!cours) notFound();
 
   return (
-    <main>
+    <main className="detail-page">
       <section className="section section--tight">
         <div className="container">
           <p style={{ fontSize: "0.88rem", color: "var(--mut)", marginBottom: 20 }}>

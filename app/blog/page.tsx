@@ -14,7 +14,7 @@ export default function BlogPage() {
 
   return (
     <main>
-      <section className="section section--tight">
+      <section className="section section--tight page-intro">
         <div className="container">
           <p className="eyebrow">دانشنامه و وبلاگ تخصصی آزمایشگاه</p>
           <h1 style={{ fontSize: "2.25rem" }}>مقالات و تجربه‌های عمیق فرمولاسیون آرایشی</h1>

@@ -35,16 +35,16 @@ export default function RegisterPage() {
 
   return (
     <main>
-      <section className="section" style={{ paddingTop: 56, minHeight: "70vh" }}>
-        <div className="container" style={{ maxWidth: 460 }}>
-          <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 18, padding: "36px 34px", boxShadow: "var(--shadow)" }}>
+      <section className="auth-layout">
+        <div className="container">
+          <div className="auth-box">
             <p className="eyebrow">عضویت رایگان</p>
             <h1 style={{ fontSize: "1.85rem", marginBottom: 6 }}>ساخت حساب کاربری</h1>
             <p className="muted" style={{ margin: "0 0 24px", fontSize: "0.95rem" }}>
               چند ثانیه وقت بگذارید تا مسیر یادگیری‌تان آغاز شود.
             </p>
 
-            {erreur && <div className="alert alert--ko">{erreur}</div>}
+            {erreur && <div className="alert alert--ko" role="alert">{erreur}</div>}
 
             <form onSubmit={soumettre}>
               <label className="field">

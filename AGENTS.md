@@ -107,6 +107,19 @@ optimisation SEO, ou rédaction de contenu scientifique/cosmétique, consulter l
   `skills/scientific-skills/literature-review/SKILL.md`, `skills/scientific-skills/medchem/SKILL.md`
 
 ---
+### 5. Direction esthétique de pages vitrines ou refonte → `skills/taste-skill/SKILL.md`
+Skill Taste (v2 expérimental) : lire le brief, choisir une direction adaptée avant de coder,
+éviter les mises en page génériques. À consulter pour landing pages et refontes, **pas**
+pour les dashboards ou tableaux de données. Ses presets ne remplacent pas la charte
+existante : conserver le persan RTL, Vazirmatn et les tokens du projet. Aucun changement
+visuel n'est appliqué automatiquement.
+
+### 6. Créer ou auditer du mouvement → `skills/design-motion-principles/SKILL.md`
+Choisir le mode *Create* ou *Audit*, puis lire `workflows/create.md` ou
+`workflows/audit.md` et les références adaptées. Pondérer les approches Emil Kowalski,
+Jakub Krehel et Jhey Tompkins selon ce site éducatif ; rester sobre, accessible et
+respecter `prefers-reduced-motion`. Ce skill est publié par Kyle Zantos et **inspiré**
+des travaux de Jakub Krehel, pas un skill officiel de Jakub.
 
 ## 🧭 Conventions du projet (à respecter)
 
@@ -119,9 +132,10 @@ optimisation SEO, ou rédaction de contenu scientifique/cosmétique, consulter l
   de dosage dangereux ou de promesses médicales ; toujours préciser les plages de pH, températures,
   compatibilités ioniques et tests de stabilité (Challenge Test, BPL).
 - **Police** : Vazirmatn (`@fontsource/vazirmatn`), importée dans `app/layout.tsx`.
-- **Palette (tokens existants)** : `--pine #1e5c4f` (primaire), `--brass #a67c34` (accent),
-  fonds `--paper #faf7f2` / `--cream #f4ecdd`, texte `--ink #22302b`. Rayons : 14px / 9px.
-  Esthétique « naturel / laboratoire / élégant » — pas de style ludique.
+- **Palette (tokens actuels)** : `--pine #285c49` (primaire), `--brass #b88d51` (accent),
+  fonds `--paper #f7f5ef` / `--cream #eeeae0`, texte `--ink #1c3029`. Rayons : 18px / 10px.
+  Esthétique éditoriale « laboratoire botanique » — pas de style ludique. Voir
+  `docs/REFONTE-UI-UX-DOCKER.md` pour les décisions de refonte.
 - **Sécurité** : prix fixés côté serveur (`lib/purchase.ts`), fichiers de livres servis via
   route protégée, jamais dans `public/`. Ne jamais committer `data/users.json`,
   `data/purchases.json`, `.env`.

@@ -12,7 +12,7 @@ export default function FaqPage() {
 
   return (
     <main>
-      <section className="section section--tight">
+      <section className="section section--tight page-intro">
         <div className="container" style={{ maxWidth: 820 }}>
           <p className="eyebrow">راهنما</p>
           <h1 style={{ fontSize: "2.25rem" }}>پرسش‌های متداول</h1>
@@ -23,6 +23,7 @@ export default function FaqPage() {
           <div style={{ marginTop: 30, display: "grid", gap: 12 }}>
             {faq.map((f) => (
               <details
+                className="faq-item"
                 key={f.q}
                 style={{
                   background: "var(--white)",

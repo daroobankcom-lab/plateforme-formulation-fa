@@ -43,7 +43,7 @@ export default async function ArticlePage({ params }: Props) {
   };
 
   return (
-    <main>
+    <main className="detail-page">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -87,7 +87,7 @@ export default async function ArticlePage({ params }: Props) {
             </figure>
           )}
 
-          <article style={{ fontSize: "1.06rem", lineHeight: 2.2 }}>
+          <article className="article-content" style={{ fontSize: "1.06rem", lineHeight: 2.2 }}>
             {article.blocs.map((b, i) => {
               if (b.t === "h2")
                 return (

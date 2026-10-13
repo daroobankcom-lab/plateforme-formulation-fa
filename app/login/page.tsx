@@ -32,16 +32,16 @@ export default function LoginPage() {
 
   return (
     <main>
-      <section className="section" style={{ paddingTop: 56, minHeight: "70vh" }}>
-        <div className="container" style={{ maxWidth: 440 }}>
-          <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 18, padding: "36px 34px", boxShadow: "var(--shadow)" }}>
+      <section className="auth-layout">
+        <div className="container">
+          <div className="auth-box">
             <p className="eyebrow">خوش آمدید</p>
             <h1 style={{ fontSize: "1.85rem", marginBottom: 6 }}>ورود به حساب کاربری</h1>
             <p className="muted" style={{ margin: "0 0 24px", fontSize: "0.95rem" }}>
               به دوره‌ها و کتابخانه خود دسترسی پیدا کنید.
             </p>
 
-            {erreur && <div className="alert alert--ko">{erreur}</div>}
+            {erreur && <div className="alert alert--ko" role="alert">{erreur}</div>}
 
             <form onSubmit={soumettre}>
               <label className="field">

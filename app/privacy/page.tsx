@@ -5,11 +5,11 @@ export const metadata = {
 export default function PrivacyPage() {
   return (
     <main>
-      <section className="section section--tight">
+      <section className="section section--tight page-intro">
         <div className="container" style={{ maxWidth: 760 }}>
           <p className="eyebrow">حریم خصوصی</p>
           <h1 style={{ fontSize: "2.15rem" }}>سیاست حریم خصوصی</h1>
-          <div style={{ fontSize: "1.02rem", lineHeight: 2.2 }}>
+          <div className="prose-panel" style={{ fontSize: "1.02rem", lineHeight: 2.2 }}>
             <p>
               ما به حریم خصوصی شما احترام می‌گذاریم. این سیاست توضیح می‌دهد چه اطلاعاتی جمع‌آوری می‌کنیم
               و چگونه از آن‌ها محافظت می‌کنیم.

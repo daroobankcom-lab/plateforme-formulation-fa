@@ -46,6 +46,14 @@ npm run dev
 | `docker/` | اسکریپت راه‌اندازی کانتینر |
 | `docs/DISTRIBUTION.md` | راهنمای انتشار فارسی در ۲۴ مقصد با OmniRoute |
 
+## 🎨 راهنمای طراحی UI/UX
+
+مهارت‌های طراحی (UI/UX Pro Max، Taste Skill و Design Motion Principles) در پوشهٔ
+[`skills/`](skills/README.md) قرار دارند. راهنمای استفاده در
+[`docs/GUIDE-SKILLS-ARENA.md`](docs/GUIDE-SKILLS-ARENA.md) است. نصب آن‌ها به‌تنهایی
+ظاهر سایت را تغییر نمی‌دهد. برای دریافت نسخهٔ بازطراحی‌شده روی لپ‌تاپ و اجرای آن با Docker،
+[راهنمای فارسی‌سایت و Docker (فرانسوی)](docs/REFONTE-UI-UX-DOCKER.md) را ببینید.
+
 ## 🌐 انتشار چندکاناله مقاله‌ها
 
 مرکز `/admin/distribution` مقالهٔ اصلی، تولید فارسی با OmniRoute، بازبینی انسانی و انتشار API/دستی در ۲۴ مقصد را مدیریت می‌کند. راه‌اندازی کامل، متغیرهای محیطی و فرمان‌های PowerShell در [`docs/DISTRIBUTION.md`](docs/DISTRIBUTION.md) آمده است.
