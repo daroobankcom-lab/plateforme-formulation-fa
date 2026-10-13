@@ -25,13 +25,15 @@
     "chapitres/08-roshhaye-sakht.md",
     "chapitres/09-az-azmayeshgah-ta-sanat.md",
     "chapitres/10-soin-chehre-va-badan.md",
-    "chapitres/11-mohafezat-aftabi.md"
+    "chapitres/11-mohafezat-aftabi.md",
+    "chapitres/12-soin-mu.md",
+    "chapitres/13-behdashte-badan.md"
   ],
   "couverture": "images/couverture/couverture.jpg",
   "avancement": {
     "redige": [
       "پیش‌گفتار",
-      "فصل‌های ۱ تا ۱۱ (ترجمه شده)"
+      "فصل‌های ۱ تا ۱۳ (ترجمه شده)"
     ],
     "a_completer": [
       "ترجمه فصل‌های ۱ تا ۳۰",
