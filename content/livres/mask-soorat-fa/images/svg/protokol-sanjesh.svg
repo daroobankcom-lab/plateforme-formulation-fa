@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پروتکل سنجش اثر ماسک</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">پروتکل سنجش اثر ماسک</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">شاخص، ابزار، زمان و تفسیر — چهار رکن یک ادعای قابل دفاع</text>
+  <rect x="704" y="86" width="156" height="310" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="846" y="114" font-size="11" text-anchor="start" fill="#2f6b45">آبرسانی</text>
+  <rect x="716" y="123" width="132" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="840" y="140" font-size="9.5" text-anchor="start" fill="#22302b">کورنئومتری</text>
+  <rect x="716" y="153" width="132" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="840" y="170" font-size="9.5" text-anchor="start" fill="#22302b">بلافاصله، ۲ و ۶ ساعت</text>
+  <rect x="716" y="183" width="132" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="840" y="200" font-size="9.5" text-anchor="start" fill="#22302b">مقایسه با پایه</text>
+  <text direction="rtl" x="846" y="382" font-size="10" text-anchor="start" fill="#5b6b64">آب سطحی</text>
+  <rect x="538" y="86" width="156" height="310" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="680" y="114" font-size="11" text-anchor="start" fill="#8a6a2f">آبرفتگی</text>
+  <rect x="550" y="123" width="132" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="674" y="140" font-size="9.5" text-anchor="start" fill="#22302b">تواومتری (TEWL)</text>
+  <rect x="550" y="153" width="132" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="674" y="170" font-size="9.5" text-anchor="start" fill="#22302b">پیش و ۲۴ ساعت بعد</text>
+  <rect x="550" y="183" width="132" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="674" y="200" font-size="9.5" text-anchor="start" fill="#22302b">سنجهٔ سد</text>
+  <text direction="rtl" x="680" y="382" font-size="10" text-anchor="start" fill="#5b6b64">کیفیت سد</text>
+  <rect x="372" y="86" width="156" height="310" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="514" y="114" font-size="11" text-anchor="start" fill="#3d5a7a">چربی</text>
+  <rect x="384" y="123" width="132" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="508" y="140" font-size="9.5" text-anchor="start" fill="#22302b">سبومتری</text>
+  <rect x="384" y="153" width="132" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="508" y="170" font-size="9.5" text-anchor="start" fill="#22302b">پس از شست‌وشو، ۴ ساعت</text>
+  <rect x="384" y="183" width="132" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="508" y="200" font-size="9.5" text-anchor="start" fill="#22302b">کاهش براقی</text>
+  <text direction="rtl" x="514" y="382" font-size="10" text-anchor="start" fill="#5b6b64">چربی سطحی</text>
+  <rect x="206" y="86" width="156" height="310" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="348" y="114" font-size="11" text-anchor="start" fill="#a1563f">سرخی/تحمل</text>
+  <rect x="218" y="123" width="132" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="342" y="140" font-size="9.0" text-anchor="start" fill="#22302b">رنگ‌سنجی و ارزیابی چشمی</text>
+  <rect x="218" y="153" width="132" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="342" y="170" font-size="9.5" text-anchor="start" fill="#22302b">۲۴ و ۴۸ ساعت</text>
+  <rect x="218" y="183" width="132" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="342" y="200" font-size="9.5" text-anchor="start" fill="#22302b">پچ و مطالعهٔ کوتاه</text>
+  <text direction="rtl" x="348" y="382" font-size="10" text-anchor="start" fill="#5b6b64">ایمنی</text>
+  <rect x="40" y="86" width="156" height="310" rx="14" fill="#f0f2ee" stroke="#bfc9b6"/>
+  <text direction="rtl" x="182" y="114" font-size="11" text-anchor="start" fill="#4d5b46">احساس</text>
+  <rect x="52" y="123" width="132" height="25" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
+  <text direction="rtl" x="176" y="140" font-size="9.5" text-anchor="start" fill="#22302b">پرسش‌نامهٔ حسی</text>
+  <rect x="52" y="153" width="132" height="25" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
+  <text direction="rtl" x="176" y="170" font-size="9.5" text-anchor="start" fill="#22302b">همان روز</text>
+  <rect x="52" y="183" width="132" height="25" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
+  <text direction="rtl" x="176" y="200" font-size="9.5" text-anchor="start" fill="#22302b">مکمل دادهٔ دستگاه</text>
+  <text direction="rtl" x="182" y="382" font-size="10" text-anchor="start" fill="#5b6b64">تجربهٔ مصرف</text>
+  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="start" fill="#22302b">کورنئومتری، آب سطحی را می‌سنجد؛ بهبود پایدار سد، با TEWL و مطالعهٔ بالینی ارزیابی می‌شود.</text>
+  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="start" fill="#5b6b64">بدون گروه شاهد و شرایط کنترل‌شده، اثر پلاسبو به‌سادگی به مادهٔ مؤثر نسبت داده می‌شود.</text>
+  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="start" fill="#b88d51">ادعای «پاک‌سازی عمیق» و «سم‌زدایی» با هیچ‌یک از این ابزارها قابل اندازه‌گیری نیست.</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>ماتریس پوست در برابر خانوادهٔ ماسک</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">ماتریس پوست در برابر خانوادهٔ ماسک</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">سبز: مناسب — زرد: با احتیاط — سرخ: پرهیز</text>
+  <rect x="704" y="86" width="156" height="310" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="846" y="114" font-size="11" text-anchor="start" fill="#2f6b45">پوست چرب</text>
+  <rect x="716" y="123" width="132" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="840" y="140" font-size="9.5" text-anchor="start" fill="#22302b">رس ملایم: مناسب</text>
+  <rect x="716" y="153" width="132" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="840" y="170" font-size="9.5" text-anchor="start" fill="#22302b">ژل آبرسان: مناسب</text>
+  <rect x="716" y="183" width="132" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="840" y="200" font-size="9.5" text-anchor="start" fill="#22302b">کرم غنی: پرهیز</text>
+  <rect x="716" y="213" width="132" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="840" y="230" font-size="9.5" text-anchor="start" fill="#22302b">ماسک خواب سنگین: پرهیز</text>
+  <text direction="rtl" x="846" y="382" font-size="10" text-anchor="start" fill="#5b6b64">کنترل چربی</text>
+  <rect x="538" y="86" width="156" height="310" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="680" y="114" font-size="11" text-anchor="start" fill="#8a6a2f">پوست خشک</text>
+  <rect x="550" y="123" width="132" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="674" y="140" font-size="9.5" text-anchor="start" fill="#22302b">کرم آبرسان: مناسب</text>
+  <rect x="550" y="153" width="132" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="674" y="170" font-size="9.5" text-anchor="start" fill="#22302b">ماسک خواب: مناسب</text>
+  <rect x="550" y="183" width="132" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="674" y="200" font-size="9.5" text-anchor="start" fill="#22302b">رس قوی: احتیاط</text>
+  <rect x="550" y="213" width="132" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="674" y="230" font-size="9.5" text-anchor="start" fill="#22302b">پیل-آف: پرهیز</text>
+  <text direction="rtl" x="680" y="382" font-size="10" text-anchor="start" fill="#5b6b64">آبرسانی</text>
+  <rect x="372" y="86" width="156" height="310" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="514" y="114" font-size="11" text-anchor="start" fill="#3d5a7a">پوست مختلط</text>
+  <rect x="384" y="123" width="132" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="508" y="140" font-size="9.5" text-anchor="start" fill="#22302b">رس ناحیه‌ای: مناسب</text>
+  <rect x="384" y="153" width="132" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="508" y="170" font-size="9.5" text-anchor="start" fill="#22302b">ژل: مناسب</text>
+  <rect x="384" y="183" width="132" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="508" y="200" font-size="9.5" text-anchor="start" fill="#22302b">ماسک کامل رس: احتیاط</text>
+  <rect x="384" y="213" width="132" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="508" y="230" font-size="9.5" text-anchor="start" fill="#22302b">کرم سنگین: احتیاط</text>
+  <text direction="rtl" x="514" y="382" font-size="10" text-anchor="start" fill="#5b6b64">تعادل</text>
+  <rect x="206" y="86" width="156" height="310" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="348" y="114" font-size="11" text-anchor="start" fill="#a1563f">پوست حساس</text>
+  <rect x="218" y="123" width="132" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="342" y="140" font-size="9.5" text-anchor="start" fill="#22302b">ژل ساده: مناسب</text>
+  <rect x="218" y="153" width="132" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="342" y="170" font-size="9.5" text-anchor="start" fill="#22302b">رس: پرهیز</text>
+  <rect x="218" y="183" width="132" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="342" y="200" font-size="9.5" text-anchor="start" fill="#22302b">پیل-آف: پرهیز</text>
+  <rect x="218" y="213" width="132" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="342" y="230" font-size="9.5" text-anchor="start" fill="#22302b">اسید: احتیاط</text>
+  <text direction="rtl" x="348" y="382" font-size="10" text-anchor="start" fill="#5b6b64">تسکین</text>
+  <rect x="40" y="86" width="156" height="310" rx="14" fill="#f0f2ee" stroke="#bfc9b6"/>
+  <text direction="rtl" x="182" y="114" font-size="11" text-anchor="start" fill="#4d5b46">مستعد آکنه</text>
+  <rect x="52" y="123" width="132" height="25" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
+  <text direction="rtl" x="176" y="140" font-size="9.5" text-anchor="start" fill="#22302b">رس ملایم: مناسب</text>
+  <rect x="52" y="153" width="132" height="25" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
+  <text direction="rtl" x="176" y="170" font-size="9.5" text-anchor="start" fill="#22302b">ژل سبک: مناسب</text>
+  <rect x="52" y="183" width="132" height="25" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
+  <text direction="rtl" x="176" y="200" font-size="9.5" text-anchor="start" fill="#22302b">کرم غنی: پرهیز</text>
+  <rect x="52" y="213" width="132" height="25" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
+  <text direction="rtl" x="176" y="230" font-size="9.5" text-anchor="start" fill="#22302b">پیل-آف: پرهیز</text>
+  <text direction="rtl" x="182" y="382" font-size="10" text-anchor="start" fill="#5b6b64">کنترل التهاب</text>
+  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="start" fill="#22302b">نوع پوست، ستون انتخاب است؛ هدف (آبرسانی یا چربی) ستون دوم.</text>
+  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="start" fill="#5b6b64">پوست حساس و پوست آسیب‌دیده، یک «فرمول سادهٔ تسکین‌دهنده» را اولویت بدهند.</text>
+  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="start" fill="#b88d51">در پوست مستعد لک (PIH)، پیل-آف و ماسک رس طولانی، ریسک تیرگی را بالا می‌برند.</text>
+</svg>
