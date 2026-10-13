@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>انتخاب و مصرف ضدآفتاب در پوست حساس</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">ضدآفتاب پوست حساس: انتخاب و مصرف</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">ملایمی فرمول، پیش از نوع فیلتر تعیین می‌شود؛ و مقدار مصرف، تعیین‌کنندهٔ SPF واقعی است</text>
+
+  <!-- Colonne choix -->
+  <rect x="470" y="84" width="390" height="230" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="836" y="112" font-size="13.5" text-anchor="start" fill="#2f6b45">انتخاب فرمول</text>
+  <g font-size="11.5" fill="#3f5a4d">
+    <text direction="rtl" x="836" y="142" text-anchor="start">بدون عطر · بدون اسانس · بدون الکل دناتوره</text>
+    <text direction="rtl" x="836" y="168" text-anchor="start">فیلترهای نسل جدید UVA (Tinosorb S/M)</text>
+    <text direction="rtl" x="836" y="194" text-anchor="start">پرهیز از بنزوفنون‌ها (Oxybenzone)</text>
+    <text direction="rtl" x="836" y="220" text-anchor="start">بافت فلوئید/ژل‌کرم سبک، بدون سنگینی</text>
+    <text direction="rtl" x="836" y="246" text-anchor="start">حضور آرام‌کننده: Panthenol، Niacinamide</text>
+    <text direction="rtl" x="836" y="272" text-anchor="start">پوشش رنگی برای قرمزی و پوست تیره</text>
+    <text direction="rtl" x="836" y="298" text-anchor="start">بستهٔ پمپ برای کنترل مقدار و آلودگی</text>
+  </g>
+
+  <!-- Colonne consommation -->
+  <rect x="40" y="84" width="410" height="230" rx="14" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="430" y="112" font-size="13.5" text-anchor="start" fill="#8a6224">مصرف درست</text>
+  <g font-size="11.5" fill="#6b5638">
+    <text direction="rtl" x="430" y="142" text-anchor="start">مقدار: ۲ میلی‌گرم بر سانتی‌متر مربع (دو بند انگشت)</text>
+    <text direction="rtl" x="430" y="168" text-anchor="start">زمان: ۱۵ تا ۳۰ دقیقه پیش از مواجهه</text>
+    <text direction="rtl" x="430" y="194" text-anchor="start">تجدید: هر ۲ ساعت در مواجههٔ مستقیم</text>
+    <text direction="rtl" x="430" y="220" text-anchor="start">در روز ابری و پشت شیشه: لازم است</text>
+    <text direction="rtl" x="430" y="246" text-anchor="start">تکمیل: پودر فشردهٔ SPF‌دار برای تجدید</text>
+    <text direction="rtl" x="430" y="272" text-anchor="start">پاک‌سازی شب: روغن ملایم + شویندهٔ ملایم</text>
+    <text direction="rtl" x="430" y="298" text-anchor="start">برای صورت: بدون اسپری (خطر استنشاق)</text>
+  </g>
+
+  <!-- Bandeau erreurs -->
+  <rect x="40" y="332" width="820" height="140" rx="14" fill="#fffdf9" stroke="#cfc6b4"/>
+  <text direction="rtl" x="846" y="360" font-size="13" text-anchor="start" fill="#22302b">پنج خطای رایج</text>
+  <g font-size="11.5" fill="#8a5a4c">
+    <text direction="rtl" x="846" y="388" text-anchor="start">۱) حذف ضدآفتاب «چون پوست حساس است» → تشدید قرمزی، لک و افت سد</text>
+    <text direction="rtl" x="846" y="412" text-anchor="start">۲) مقدار کم و مالش زیاد → SPF واقعی افت می‌کند</text>
+    <text direction="rtl" x="846" y="436" text-anchor="start">۳) انتخاب محصول معطر یا الکلی در پناه برچسب «مناسب پوست حساس»</text>
+    <text direction="rtl" x="462" y="388" text-anchor="start">۴) پاک‌سازی خشن در شب برای «حذف کامل» ضدآفتاب</text>
+    <text direction="rtl" x="462" y="412" text-anchor="start">۵) اکتفا به پودر SPF‌دار به‌عنوان لایهٔ اصلی محافظت</text>
+  </g>
+  <text direction="rtl" x="462" y="444" font-size="11" text-anchor="start" fill="#5b6b64">ادعاها («هیپوآلرژنیک»، «بدون مواد شیمیایی») بدون روش آزمون، بازاریابی‌اند</text>
+</svg>

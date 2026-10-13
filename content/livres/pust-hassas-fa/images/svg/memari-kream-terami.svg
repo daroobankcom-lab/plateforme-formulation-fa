@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>معماری کرم ترمیم‌کنندهٔ سد: سه لایهٔ کارکردی</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">کرم ترمیم سد: سه لایهٔ کارکردی</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">آب‌رسانی · بازسازی لیپید · کاهش تبخیر — هر سه، با هم</text>
+
+  <!-- Couche 1 : humectants -->
+  <rect x="60" y="86" width="360" height="120" rx="14" fill="#e6f0f7" stroke="#9dbdd4"/>
+  <text direction="rtl" x="404" y="114" font-size="13.5" text-anchor="start" fill="#2d5a7a">لایهٔ ۱ — آب‌رسانی</text>
+  <text direction="rtl" x="404" y="140" font-size="11" text-anchor="start" fill="#3a6a8f">Glycerin ۳ تا ۸٪ · Sodium PCA ۱ تا ۳٪</text>
+  <text direction="rtl" x="404" y="162" font-size="11" text-anchor="start" fill="#3a6a8f">Panthenol ۱ تا ۵٪ · Sodium Hyaluronate ۰٫۱ تا ۰٫۵٪</text>
+  <text direction="rtl" x="404" y="186" font-size="11" text-anchor="start" fill="#2d5a7a">کارکرد: نگه‌داشتن آب در لایهٔ شاخی</text>
+
+  <!-- Couche 2 : lipides -->
+  <rect x="60" y="220" width="360" height="140" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="404" y="248" font-size="13.5" text-anchor="start" fill="#2f6b45">لایهٔ ۲ — بازسازی لیپید سد</text>
+  <text direction="rtl" x="404" y="274" font-size="11" text-anchor="start" fill="#3f5a4d">Ceramide NP ۰٫۳ تا ۰٫۵٪</text>
+  <text direction="rtl" x="404" y="296" font-size="11" text-anchor="start" fill="#3f5a4d">Cholesterol ۰٫۳ تا ۰٫۵٪</text>
+  <text direction="rtl" x="404" y="318" font-size="11" text-anchor="start" fill="#3f5a4d">اسید چرب آزاد (Stearic/Linoleic) ۱ تا ۲٪</text>
+  <text direction="rtl" x="404" y="344" font-size="11" text-anchor="start" fill="#2f6b45">کارکرد: پرکردن «ملات» و بازگرداندن نسبت فیزیولوژیک</text>
+
+  <!-- Couche 3 : occlusifs et structure -->
+  <rect x="60" y="374" width="360" height="126" rx="14" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="404" y="402" font-size="13.5" text-anchor="start" fill="#8a6224">لایهٔ ۳ — کاهش تبخیر و ساختار</text>
+  <text direction="rtl" x="404" y="428" font-size="11" text-anchor="start" fill="#6b5638">Squalane ۳ تا ۵٪ · Caprylic/Capric Triglyceride ۳ تا ۴٪</text>
+  <text direction="rtl" x="404" y="450" font-size="11" text-anchor="start" fill="#6b5638">Dimethicone ۱ تا ۲٪ · Emulsifier غیر یونی ۲ تا ۳٪</text>
+  <text direction="rtl" x="404" y="474" font-size="11" text-anchor="start" fill="#8a6224">کارکرد: نگه‌داشتن آب، حس سبک، پایداری فرمول</text>
+
+  <!-- Colonne laterale : criteres -->
+  <rect x="470" y="86" width="390" height="414" rx="14" fill="#fffdf9" stroke="#cfc6b4"/>
+  <text direction="rtl" x="836" y="114" font-size="13.5" text-anchor="start" fill="#22302b">پنج شرط کرم ترمیم مؤثر</text>
+
+  <text direction="rtl" x="836" y="148" font-size="11.5" text-anchor="start" fill="#3f5a4d">۱) سه‌گانهٔ لیپیدی، نه یک لیپید</text>
+  <text direction="rtl" x="836" y="176" font-size="11.5" text-anchor="start" fill="#3f5a4d">۲) pH ۵ تا ۵٫۵ (سازگار با pH پوست)</text>
+  <text direction="rtl" x="836" y="204" font-size="11.5" text-anchor="start" fill="#3f5a4d">۳) بدون عطر، بدون اسانس، بدون الکل دناتوره</text>
+  <text direction="rtl" x="836" y="232" font-size="11.5" text-anchor="start" fill="#3f5a4d">۴) نگهدارندهٔ آزمون‌شده (ISO 11930)</text>
+  <text direction="rtl" x="836" y="260" font-size="11.5" text-anchor="start" fill="#3f5a4d">۵) حس سبک، برای مصرف روزانه</text>
+
+  <line x1="490" y1="282" x2="840" y2="282" stroke="#e3dccd"/>
+
+  <text direction="rtl" x="836" y="310" font-size="12.5" text-anchor="start" fill="#8a5a4c">سه اشتباه رایج</text>
+  <text direction="rtl" x="836" y="338" font-size="11.5" text-anchor="start" fill="#8a5a4c">· افزودن لایهٔ چرب غلیظ بدون آب‌رسان</text>
+  <text direction="rtl" x="836" y="362" font-size="11.5" text-anchor="start" fill="#8a5a4c">· استفادهٔ هم‌زمان مادهٔ فعال در فاز ترمیم</text>
+  <text direction="rtl" x="836" y="386" font-size="11.5" text-anchor="start" fill="#8a5a4c">· عطر «برای حس خوب»</text>
+
+  <line x1="490" y1="406" x2="840" y2="406" stroke="#e3dccf"/>
+
+  <text direction="rtl" x="836" y="434" font-size="12.5" text-anchor="start" fill="#2f6b45">ارزیابی نتیجهٔ ۲۸ روزه</text>
+  <text direction="rtl" x="836" y="462" font-size="11.5" text-anchor="start" fill="#3f5a4d">TEWL پایین‌تر · رطوبت بیشتر · کاهش سوزش و کشیدگی</text>
+  <text direction="rtl" x="836" y="486" font-size="11.5" text-anchor="start" fill="#8a5a4c">بدون بهبود در ۴ هفته = بازبینی تشخیص، ارجاع پزشکی</text>
+</svg>

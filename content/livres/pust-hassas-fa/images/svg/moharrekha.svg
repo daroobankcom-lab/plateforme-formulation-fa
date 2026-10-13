@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>نقشهٔ چهار خانوادهٔ محرک پوست حساس</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">چهار خانوادهٔ محرک و بار تحریکی جمع‌شونده</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر منبع به‌تنهایی تحمل‌شدنی است؛ مجموع آن‌ها پوست را به واکنش می‌رساند</text>
+
+  <!-- Carte 1 : chimique -->
+  <rect x="620" y="84" width="240" height="180" rx="14" fill="#f7ece8" stroke="#d9a79a"/>
+  <text direction="rtl" x="846" y="112" font-size="13.5" text-anchor="start" fill="#a4432c">شیمیایی</text>
+  <text direction="rtl" x="846" y="140" font-size="11" text-anchor="start" fill="#8a5a4c">سورفکتانت قوی · عطر و اسانس</text>
+  <text direction="rtl" x="846" y="162" font-size="11" text-anchor="start" fill="#8a5a4c">الکل دناتوره · اسید و رتینوئید</text>
+  <text direction="rtl" x="846" y="184" font-size="11" text-anchor="start" fill="#8a5a4c">نگهدارنده‌های آزادکنندهٔ فرمالدهید</text>
+  <text direction="rtl" x="846" y="212" font-size="11" text-anchor="start" fill="#7d3b28">شاخص: واکنش در ناحیهٔ مصرف</text>
+  <text direction="rtl" x="846" y="240" font-size="11" text-anchor="start" fill="#7d3b28">اقدام: حذف یا ملایم‌سازی</text>
+
+  <!-- Carte 2 : physique -->
+  <rect x="356" y="84" width="232" height="180" rx="14" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="574" y="112" font-size="13.5" text-anchor="start" fill="#8a6224">فیزیکی</text>
+  <text direction="rtl" x="574" y="140" font-size="11" text-anchor="start" fill="#6b5638">اسکراب · لیف · براش</text>
+  <text direction="rtl" x="574" y="162" font-size="11" text-anchor="start" fill="#6b5638">ماسک چسبنده · وکس و اصلاح</text>
+  <text direction="rtl" x="574" y="184" font-size="11" text-anchor="start" fill="#6b5638">حرارت، سونا، بخار، آب داغ</text>
+  <text direction="rtl" x="574" y="212" font-size="11" text-anchor="start" fill="#8a6224">شاخص: الگوی مکانیکی (خطی)</text>
+  <text direction="rtl" x="574" y="240" font-size="11" text-anchor="start" fill="#8a6224">اقدام: توقف موقت کامل</text>
+
+  <!-- Carte 3 : environnement -->
+  <rect x="92" y="84" width="232" height="180" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="310" y="112" font-size="13.5" text-anchor="start" fill="#2f6b45">محیطی</text>
+  <text direction="rtl" x="310" y="140" font-size="11" text-anchor="start" fill="#3f5a4d">پرتو فرابنفش · سرما و باد</text>
+  <text direction="rtl" x="310" y="162" font-size="11" text-anchor="start" fill="#3f5a4d">آلودگی و غبار · آب سخت</text>
+  <text direction="rtl" x="310" y="184" font-size="11" text-anchor="start" fill="#3f5a4d">گرمای خشک و کولر · تغییر فصل</text>
+  <text direction="rtl" x="310" y="212" font-size="11" text-anchor="start" fill="#2f6b45">شاخص: فصلی و منطقه‌ای</text>
+  <text direction="rtl" x="310" y="240" font-size="11" text-anchor="start" fill="#2f6b45">اقدام: محافظت و سازگاری</text>
+
+  <!-- Carte 4 : interne -->
+  <rect x="40" y="288" width="284" height="180" rx="14" fill="#f0f0f4" stroke="#b6b7c4"/>
+  <text direction="rtl" x="310" y="316" font-size="13.5" text-anchor="start" fill="#4b4c60">درونی</text>
+  <text direction="rtl" x="310" y="344" font-size="11" text-anchor="start" fill="#5b5c70">استرس · کم‌خوابی · چرخهٔ هورمونی</text>
+  <text direction="rtl" x="310" y="366" font-size="11" text-anchor="start" fill="#5b5c70">رژیم تند و پرادویه · نوشیدنی الکلی</text>
+  <text direction="rtl" x="310" y="388" font-size="11" text-anchor="start" fill="#5b5c70">داروهای خشک‌کننده · بیماری زمینه‌ای</text>
+  <text direction="rtl" x="310" y="414" font-size="11" text-anchor="start" fill="#4b4c60">شاخص: نوسان بدون تغییر محصول</text>
+  <text direction="rtl" x="310" y="442" font-size="11" text-anchor="start" fill="#4b4c60">اقدام: مدیریت سبک زندگی</text>
+
+  <!-- Jauge cumulative -->
+  <rect x="352" y="288" width="508" height="180" rx="14" fill="#fffdf9" stroke="#cfc6b4"/>
+  <text direction="rtl" x="846" y="316" font-size="13" text-anchor="start" fill="#22302b">بار تحریکی: یک هفته با روتین چندمحصولی</text>
+
+  <text direction="rtl" x="846" y="348" font-size="11" text-anchor="start" fill="#3f5a4d">شویندهٔ متوسط (۲ بار/روز)</text>
+  <rect x="520" y="336" width="120" height="14" rx="4" fill="#8ab39a"/>
+  <text direction="rtl" x="846" y="376" font-size="11" text-anchor="start" fill="#3f5a4d">اسید ۳ شب + رتینوئید ۳ شب + ویتامین C</text>
+  <rect x="400" y="364" width="240" height="14" rx="4" fill="#c3a15e"/>
+  <text direction="rtl" x="846" y="404" font-size="11" text-anchor="start" fill="#3f5a4d">تونیک معطر با الکل + عطر در کرم</text>
+  <rect x="520" y="392" width="120" height="14" rx="4" fill="#b88d51"/>
+  <text direction="rtl" x="846" y="432" font-size="11" text-anchor="start" fill="#3f5a4d">آب گرم و شست‌وشوی مکرر</text>
+  <rect x="440" y="420" width="200" height="14" rx="4" fill="#a4432c"/>
+  <text direction="rtl" x="846" y="458" font-size="11.5" text-anchor="start" fill="#7d3b28">جمع: عبور از آستانهٔ تحمل پوست حساس</text>
+</svg>

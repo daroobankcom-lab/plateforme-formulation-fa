@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پوست حساس: تعریف، شیوع و دو مسیر افزایش گزارش</title>
+  <rect width="900" height="480" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">پوست حساس: چرا این موضوع بزرگ شد؟</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">دو موتور افزایش: زمینهٔ فردی و روتین چندمحصولی</text>
+
+  <!-- Deux blocs moteurs -->
+  <rect x="470" y="86" width="390" height="196" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="836" y="112" font-size="13.5" text-anchor="start" fill="#2f6b45">موتور ۱ — زمینهٔ فردی</text>
+  <text direction="rtl" x="836" y="138" font-size="11" text-anchor="start" fill="#3f5a4d">سد ضعیف‌تر (فیلاگرین، لیپید)</text>
+  <text direction="rtl" x="836" y="160" font-size="11" text-anchor="start" fill="#3f5a4d">آستانهٔ پایین‌تر عصب‌های حسی</text>
+  <text direction="rtl" x="836" y="182" font-size="11" text-anchor="start" fill="#3f5a4d">زمینهٔ عروقی (فلاش)</text>
+  <text direction="rtl" x="836" y="204" font-size="11" text-anchor="start" fill="#3f5a4d">زمینهٔ ایمنی و آلرژی</text>
+  <text direction="rtl" x="836" y="232" font-size="11" text-anchor="start" fill="#2f6b45">درصد گزارش‌شده در مطالعات: ۳۰ تا ۵۰٪</text>
+  <text direction="rtl" x="836" y="258" font-size="10.5" text-anchor="start" fill="#5b6b64">بیشتر در زنان و پوست صورت گزارش می‌شود</text>
+
+  <rect x="40" y="86" width="390" height="196" rx="14" fill="#f7ece8" stroke="#d9a79a"/>
+  <text direction="rtl" x="406" y="112" font-size="13.5" text-anchor="start" fill="#a4432c">موتور ۲ — روتین چندمحصولی</text>
+  <text direction="rtl" x="406" y="138" font-size="11" text-anchor="start" fill="#8a5a4c">شویندهٔ قوی و شست‌وشوی مکرر</text>
+  <text direction="rtl" x="406" y="160" font-size="11" text-anchor="start" fill="#8a5a4c">لایه‌برداری مکانیکی و اسیدی</text>
+  <text direction="rtl" x="406" y="182" font-size="11" text-anchor="start" fill="#8a5a4c">عطر، اسانس، الکل در چند محصول</text>
+  <text direction="rtl" x="406" y="204" font-size="11" text-anchor="start" fill="#8a5a4c">افزودن محصول جدید هر چند روز</text>
+  <text direction="rtl" x="406" y="232" font-size="11" text-anchor="start" fill="#7d3b28">بار تحریکی جمع‌شونده → «حساسیت اکتسابی»</text>
+  <text direction="rtl" x="406" y="258" font-size="10.5" text-anchor="start" fill="#8a5a4c">بخشی از این حالت با ساده‌سازی روتین برمی‌گردد</text>
+
+  <!-- Chronologie des trois definitions -->
+  <rect x="40" y="300" width="820" height="150" rx="14" fill="#fffdf9" stroke="#cfc6b4"/>
+  <text direction="rtl" x="846" y="326" font-size="13" text-anchor="start" fill="#22302b">سه گام تعریف مفهوم</text>
+  <line x1="120" y1="392" x2="800" y2="392" stroke="#8a8377" stroke-width="2"/>
+  <circle cx="200" cy="392" r="7" fill="#8a9b91"/>
+  <text direction="rtl" x="260" y="368" font-size="11" text-anchor="start" fill="#3f5a4d">مشاهدهٔ بالینی: سوزش و قرمزی</text>
+  <text direction="rtl" x="260" y="418" font-size="10.5" text-anchor="start" fill="#5b6b64">توصیف نشانه‌ها بدون معیار</text>
+  <circle cx="450" cy="392" r="7" fill="#2f6b45"/>
+  <text direction="rtl" x="520" y="368" font-size="11" text-anchor="start" fill="#3f5a4d">تعریف اپیدمیولوژیک</text>
+  <text direction="rtl" x="520" y="418" font-size="10.5" text-anchor="start" fill="#5b6b64">پرسش‌نامه و شیوع ۳۰ تا ۵۰٪</text>
+  <circle cx="700" cy="392" r="7" fill="#b88d51"/>
+  <text direction="rtl" x="846" y="368" font-size="11" text-anchor="start" fill="#8a6224">اجماع متخصصان</text>
+  <text direction="rtl" x="846" y="418" font-size="10.5" text-anchor="start" fill="#6b5638">پاسخ افراطی به محرک، بدون مکانیسم ایمنی</text>
+</svg>
