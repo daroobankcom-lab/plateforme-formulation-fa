@@ -6,7 +6,7 @@
  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
  "langue": "fa",
  "edition": "نسخه اول",
- "statut": "در دست نگارش — متن کامل (۱۹ فصل) + ۱۶ شکل SVG؛ عکس و جلد ناتمام",
+ "statut": "در دست نگارش — متن کامل (۱۹ فصل) + ۱۶ شکل SVG + ۵ عکس؛ جلد و یک عکس در گام بعد",
  "cible": "فرمولاتورها، آرایشگران و سالن‌های مردانه، دانشجویان، مصرف‌کنندگان آگاه",
  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
  "protection": {
@@ -52,7 +52,7 @@
   "plan": "content/livres/grooming-mardane-fa/00-plan.md"
  },
  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیستم».",
- "couverture": "images/couverture/couverture.jpg",
+ "couverture": "",
  "stats": {
   "mots": 22856,
   "tableaux": 172,
