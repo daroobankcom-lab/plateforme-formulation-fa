@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>طیف جذبی خانواده‌های اصلی فیلترهای UV</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">جذب شماتیک خانواده‌های اصلی فیلترهای آلی</text>
+  <text direction="rtl" x="450" y="56" font-size="13" text-anchor="middle" fill="#5b6b64">منحنی‌ها شماتیک‌اند؛ ارتفاع و پهنا در فرمول واقعی به غلظت و حلال وابسته است</text>
+
+  <!-- Bandes -->
+  <rect x="70" y="76" width="253" height="26" fill="#5b2a86" opacity="0.15"/>
+  <rect x="323" y="76" width="507" height="26" fill="#2b4fa3" opacity="0.15"/>
+  <g font-size="13" fill="#4a1d6e" text-anchor="middle" direction="rtl">
+    <text x="196" y="94">UVB ۲۸۰–۳۲۰</text>
+  </g>
+  <g font-size="13" fill="#1f3a76" text-anchor="middle" direction="rtl">
+    <text x="576" y="94">UVA ۳۲۰–۴۰۰</text>
+  </g>
+
+  <!-- Axes -->
+  <line x1="70" y1="384" x2="860" y2="384" stroke="#9fb0a8" stroke-width="1.5"/>
+  <line x1="70" y1="110" x2="70" y2="384" stroke="#9fb0a8" stroke-width="1.5"/>
+  <g font-size="12" fill="#5b6b64" text-anchor="middle">
+    <line x1="70" y1="384" x2="70" y2="392" stroke="#9fb0a8"/><text x="70" y="410">۲۸۰</text>
+    <line x1="197" y1="384" x2="197" y2="392" stroke="#9fb0a8"/><text x="197" y="410">۳۰۰</text>
+    <line x1="323" y1="384" x2="323" y2="392" stroke="#9fb0a8"/><text x="323" y="410">۳۲۰</text>
+    <line x1="577" y1="384" x2="577" y2="392" stroke="#9fb0a8"/><text x="577" y="410">۳۶۰</text>
+    <line x1="830" y1="384" x2="830" y2="392" stroke="#9fb0a8"/><text x="830" y="410">۴۰۰</text>
+  </g>
+  <text direction="rtl" x="62" y="128" font-size="12.5" fill="#5b6b64" text-anchor="end">جذب</text>
+  <text direction="rtl" x="800" y="430" font-size="12.5" fill="#5b6b64" text-anchor="end">نانومتر</text>
+
+  <!-- Courbes -->
+  <path d="M110,384 C140,380 200,200 266,120 C330,200 380,330 430,384"
+        fill="none" stroke="#7d3ba8" stroke-width="3"/>
+  <text direction="rtl" x="286" y="112" font-size="12.5" fill="#5b2a86" text-anchor="middle">فیلتر UVB (نمونه: مشتقات تریازین/EHMC)</text>
+
+  <path d="M300,384 C380,378 470,180 558,150 C640,190 740,330 830,384"
+        fill="none" stroke="#a67c34" stroke-width="3"/>
+  <text direction="rtl" x="600" y="142" font-size="12.5" fill="#7d5a12" text-anchor="middle">اونوبرزون (UVA)</text>
+
+  <path d="M160,384 C210,340 240,368 260,200 C300,250 340,230 380,150 C420,140 450,160 470,178 C520,160 560,150 600,200 C660,250 720,330 780,384"
+        fill="none" stroke="#2b8f8a" stroke-width="2.6" stroke-dasharray="8 4"/>
+  <text direction="rtl" x="470" y="130" font-size="12.5" fill="#155a72" text-anchor="middle">تریازین‌های پهن‌باند (دو قله)</text>
+
+  <path d="M150,384 C230,340 300,300 360,296 C460,290 560,320 700,360 C760,372 800,380 830,384"
+        fill="none" stroke="#c0392b" stroke-width="2.4"/>
+  <text direction="rtl" x="430" y="286" font-size="12.5" fill="#8f3f22" text-anchor="middle">بنزوتریازول ذره‌ای (پوشش گسترده، جذب متوسط)</text>
+
+  <path d="M150,384 C210,372 260,362 320,356 C400,348 470,352 540,364 C620,374 700,380 760,384"
+        fill="none" stroke="#5b8f6b" stroke-width="2.2"/>
+  <text direction="rtl" x="540" y="344" font-size="12.5" fill="#2f6b45" text-anchor="middle">سالیسیلات‌ها (جذب ضعیف، بسیار پایدار)</text>
+
+  <!-- Encadré conclusions -->
+  <rect x="70" y="440" width="790" height="48" rx="8" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="848" y="461" font-size="13" fill="#22302b">هیچ خانواده‌ای به‌تنهایی هر دو ناحیهٔ UVB و UVA را با قدرت کافی پوشش نمی‌دهد؛ ترکیب خانواده‌های</text>
+  <text direction="rtl" x="848" y="480" font-size="13" fill="#22302b">مکمل (UVB قوی + UVA نورپایدار + کمک‌فیلتر ارزان) قاعدهٔ کار است.</text>
+</svg>
