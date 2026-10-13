@@ -1,0 +1,51 @@
+{
+ "slug": "rizesh-mo-fa",
+ "titre": "ریزش مو: علل، مواد مؤثر و محدودیت‌ها",
+ "sousTitre": "از شناخت چرخهٔ مو و انواع ریزش تا مواد مؤثر شواهدمحور، مرز پزشکی و فرمول‌سازی سرم و شامپوی مراقبت",
+ "auteur": "دکتر آریا مرادخانی",
+ "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+ "langue": "fa",
+ "edition": "نسخه اول",
+ "statut": "در دست نگارش — طرح ساختار و پیش‌گفتار",
+ "cible": "فرمولاتورها، آرایشگران و سالن‌ها، دانشجویان، مشاوران فروش و مصرف‌کنندگان آگاه",
+ "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+ "protection": {
+  "filigrane": false,
+  "accesProtege": false
+ },
+ "chapitres": [
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-chera-mo-mirizad.md",
+  "chapitres/02-sakhtar-va-charkheh-mo.md",
+  "chapitres/03-olgouhaye-rizesh.md",
+  "chapitres/04-avamel-moaser.md",
+  "chapitres/05-aryabi-va-peygiri.md",
+  "chapitres/06-marz-darou-araieshi.md",
+  "chapitres/07-mavad-moaser-shavahed.md",
+  "chapitres/08-roghan-va-esanse-giyahi.md",
+  "chapitres/09-pust-sar-va-eltehab.md",
+  "chapitres/10-mokamel-va-taghziye.md",
+  "chapitres/11-dastgah-va-raveshhaye-herfei.md",
+  "chapitres/12-tarhi-mahsool-mo.md",
+  "chapitres/13-kargah-panj-formool-mo.md",
+  "chapitres/14-natije-giri.md",
+  "chapitres/15-vazhenameh.md",
+  "chapitres/16-manabe.md",
+  "chapitres/17-pivashtha.md",
+  "chapitres/99-darbareh-nevisande.md"
+ ],
+ "avancement": {
+  "redige": ["طرح ساختار (00-plan.md)", "پیش‌گفتار"],
+  "a_completer": ["فصل ۱ تا ۱۳", "نتیجه‌گیری", "واژه‌نامه", "منابع", "پیوست‌ها", "دربارهٔ نویسنده", "۱۶ شکل SVG", "۶ عکس آموزشی", "طرح جلد"],
+  "plan": "content/livres/rizesh-mo-fa/00-plan.md"
+ },
+ "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیست و یکم» با نگارهٔ فولیکول، برگ رزماری، قطره و خط پوست سر.",
+ "couverture": "images/couverture/couverture.jpg",
+ "stats": {
+  "mots": 0,
+  "tableaux": 0,
+  "svg": 0,
+  "photos": 0,
+  "pagesEstimees": 0
+ }
+}
