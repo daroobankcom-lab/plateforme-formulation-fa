@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>سفر ویتامین C در پوست و موانع نفوذ</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">سفر ویتامین C در پوست: سه مانع</text>
+
+  <!-- Couches de peau -->
+  <g>
+    <rect x="60" y="76" width="520" height="66" fill="#f4e6d8" stroke="#ddc3a5"/>
+    <rect x="60" y="142" width="520" height="86" fill="#f7efe3" stroke="#ddc3a5"/>
+    <rect x="60" y="228" width="520" height="120" fill="#f2dede" stroke="#dfbcbc"/>
+    <rect x="60" y="348" width="520" height="70" fill="#efe4ee" stroke="#d2bcd2"/>
+    <text direction="rtl" x="568" y="104" font-size="12.5" fill="#5b6b64">لایهٔ شاخی (سد آب‌گریز)</text>
+    <text direction="rtl" x="568" y="176" font-size="12.5" fill="#5b6b64">اپیدرم زنده</text>
+    <text direction="rtl" x="568" y="272" font-size="12.5" fill="#5b6b64">درم (فیبروبلاست، کلاژن)</text>
+    <text direction="rtl" x="568" y="376" font-size="12.5" fill="#5b6b64">بافت زیرپوستی</text>
+  </g>
+
+  <!-- Molecule path -->
+  <g fill="#285c49">
+    <circle cx="120" cy="106" r="6"/><circle cx="190" cy="120" r="5"/><circle cx="260" cy="140" r="5"/>
+    <circle cx="320" cy="176" r="5"/><circle cx="380" cy="212" r="4"/><circle cx="430" cy="252" r="4"/>
+  </g>
+  <path d="M120 106 C180 120 240 150 300 180 C350 205 400 230 440 262" stroke="#285c49" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+  <text direction="rtl" x="182" y="86" font-size="11.5" fill="#285c49">مسیر نفوذ، با گذر از هر لایه کم‌شدن غلظت</text>
+
+  <!-- Trois obstacles -->
+  <g direction="rtl" font-size="12" fill="#22302b">
+    <rect x="610" y="76" width="250" height="132" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="844" y="102" font-size="12.5">مانع ۱ — سد لایهٔ شاخی</text>
+    <text x="844" y="126" font-size="11.5" fill="#8f3f22">مولکول باید شکل خنثی داشته باشد:</text>
+    <text x="844" y="146" font-size="11.5" fill="#8f3f22">pH پایین (حدود ۳ تا ۳٫۵)</text>
+    <text x="844" y="170" font-size="11.5" fill="#5b6b64">راهکار: پایین نگه‌داشتن pH و پرهیز</text>
+    <text x="844" y="190" font-size="11.5" fill="#5b6b64">از موادی که pH را بالا می‌برند</text>
+
+    <rect x="610" y="220" width="250" height="132" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="844" y="246" font-size="12.5">مانع ۲ — گرادیان غلظت</text>
+    <text x="844" y="270" font-size="11.5" fill="#7d4a12">برای رسیدن به لایه‌های پایین‌تر،</text>
+    <text x="844" y="290" font-size="11.5" fill="#7d4a12">لایهٔ شاخی باید اشباع شود.</text>
+    <text x="844" y="314" font-size="11.5" fill="#5b6b64">راهکار: درصد بالاتر (۱۰ تا ۲۰٪)،</text>
+    <text x="844" y="334" font-size="11.5" fill="#5b6b64">با پذیرش ریسک تحریک</text>
+
+    <rect x="610" y="364" width="250" height="132" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="844" y="390" font-size="12.5">مانع ۳ — اکسایش در مسیر</text>
+    <text x="844" y="414" font-size="11.5" fill="#1f3a76">اکسیژن، فلز، نور و گرما، ماده را</text>
+    <text x="844" y="434" font-size="11.5" fill="#1f3a76">پیش از نفوذ تخریب می‌کنند.</text>
+    <text x="844" y="458" font-size="11.5" fill="#5b6b64">راهکار: آنتی‌اکسیدان همکار، شلات‌کننده،</text>
+    <text x="844" y="478" font-size="11.5" fill="#5b6b64">بستهٔ هوابند و مصرف سریع محصول</text>
+  </g>
+
+  <rect x="60" y="436" width="520" height="60" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="568" y="462" font-size="12" fill="#22302b">نتیجهٔ کلیدی: کارآمدی ویتامین C موضعی، حاصل مدیریت هم‌زمان سه متغیر است:</text>
+  <text direction="rtl" x="568" y="484" font-size="12" fill="#2f6b45">pH پایین · درصد کافی · محافظت در برابر اکسایش</text>
+</svg>
