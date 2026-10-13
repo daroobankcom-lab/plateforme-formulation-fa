@@ -6,7 +6,7 @@
  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
  "langue": "fa",
  "edition": "نسخه اول",
- "statut": "در حال نگارش — فصل‌های ۱ تا ۱۲",
+ "statut": "نگارش نسخهٔ کامل ساختار — در حال بازبینی و گسترش",
  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان، کارشناسان مقرراتی، مصرف‌کنندگان آگاه",
  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
  "protection": {
@@ -26,18 +26,28 @@
   "chapitres/09-shavahed-balini.md",
   "chapitres/10-tarkib-ba-mavad.md",
   "chapitres/11-kargah-panj-formol.md",
-  "chapitres/12-moqarrarat-va-edaa.md"
+  "chapitres/12-moqarrarat-va-edaa.md",
+  "chapitres/13-eybyabi-va-movared.md",
+  "chapitres/14-natije-giri.md",
+  "chapitres/15-vazhenameh.md",
+  "chapitres/16-manabe.md",
+  "chapitres/17-pivashtha.md",
+  "chapitres/99-darbareh-nevisande.md"
  ],
  "avancement": {
   "redige": [
    "پیش‌گفتار",
-   "فصل ۱ تا ۱۲"
+   "فصل ۱ تا ۱۳",
+   "نتیجه‌گیری",
+   "واژه‌نامه",
+   "منابع",
+   "پیوست‌ها",
+   "دربارهٔ نویسنده"
   ],
   "a_completer": [
-   "فصل ۲ تا ۱۳",
-   "نتیجه‌گیری، واژه‌نامه، منابع، پیوست‌ها",
-   "۱۵ شکل SVG باقی‌مانده",
-   "۷ عکس و جلد"
+   "گسترش فصل‌ها به بودجهٔ صفحه (هدف هر فصل ۸ تا ۱۲ صفحه)",
+   "۷ عکس تولیدشده",
+   "بازبینی نهایی متن فارسی"
   ],
   "plan": "content/livres/vitamine-c-fa/00-plan.md"
  },
