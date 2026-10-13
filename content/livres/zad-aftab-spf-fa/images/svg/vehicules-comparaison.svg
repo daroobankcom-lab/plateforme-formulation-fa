@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>مقایسهٔ شش معماری فرمول ضدآفتاب</title>
+  <rect width="900" height="560" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">مقایسهٔ وسیله‌های نقلیه در ضدآفتاب</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">شاخص‌های میله‌ای کیفی (۰ تا ۵) برای انتخاب سریع؛ عددها، دادهٔ اندازه‌گیری‌شده نیستند</text>
+
+  <!-- En-têtes de colonnes -->
+  <g font-size="12.5" fill="#22302b" direction="rtl" text-anchor="middle">
+    <text x="700" y="92">سبکی حس</text>
+    <text x="604" y="92">پخش‌شوندگی</text>
+    <text x="508" y="92">مقاومت آبی</text>
+    <text x="412" y="92">پذیرش پوست چرب</text>
+    <text x="316" y="92">سهولت فرآیند</text>
+    <text x="220" y="92">مناسب ساحل/ورزش</text>
+  </g>
+
+  <!-- Fonction barres -->
+  <g>
+    <!-- O/W -->
+    <text direction="rtl" x="840" y="130" font-size="13" fill="#22302b">امولسیون O/W</text>
+    <g fill="#b4552f">
+      <rect x="560" y="118" width="20" height="14" rx="3"/><rect x="584" y="118" width="20" height="14" rx="3"/><rect x="608" y="118" width="20" height="14" rx="3"/>
+      <rect x="670" y="118" width="20" height="14" rx="3"/><rect x="694" y="118" width="20" height="14" rx="3"/>
+      <rect x="400" y="118" width="20" height="14" rx="3"/><rect x="424" y="118" width="20" height="14" rx="3"/><rect x="448" y="118" width="20" height="14" rx="3"/><rect x="472" y="118" width="20" height="14" rx="3"/>
+      <rect x="290" y="118" width="20" height="14" rx="3"/><rect x="314" y="118" width="20" height="14" rx="3"/><rect x="338" y="118" width="20" height="14" rx="3"/>
+      <rect x="170" y="118" width="20" height="14" rx="3"/><rect x="194" y="118" width="20" height="14" rx="3"/>
+    </g>
+
+    <!-- W/O -->
+    <text direction="rtl" x="840" y="180" font-size="13" fill="#22302b">امولسیون W/O</text>
+    <g fill="#7d5a12">
+      <rect x="560" y="168" width="20" height="14" rx="3"/><rect x="584" y="168" width="20" height="14" rx="3"/>
+      <rect x="670" y="168" width="20" height="14" rx="3"/><rect x="694" y="168" width="20" height="14" rx="3"/>
+      <rect x="400" y="168" width="20" height="14" rx="3"/><rect x="424" y="168" width="20" height="14" rx="3"/><rect x="448" y="168" width="20" height="14" rx="3"/><rect x="472" y="168" width="20" height="14" rx="3"/><rect x="496" y="168" width="20" height="14" rx="3"/>
+      <rect x="236" y="168" width="20" height="14" rx="3"/>
+      <rect x="290" y="168" width="20" height="14" rx="3"/><rect x="314" y="168" width="20" height="14" rx="3"/><rect x="338" y="168" width="20" height="14" rx="3"/>
+      <rect x="170" y="168" width="20" height="14" rx="3"/><rect x="194" y="168" width="20" height="14" rx="3"/><rect x="218" y="168" width="20" height="14" rx="3"/>
+    </g>
+
+    <!-- W/Si -->
+    <text direction="rtl" x="840" y="230" font-size="13" fill="#22302b">امولسیون W/Si</text>
+    <g fill="#2b4fa3">
+      <rect x="560" y="218" width="20" height="14" rx="3"/><rect x="584" y="218" width="20" height="14" rx="3"/><rect x="608" y="218" width="20" height="14" rx="3"/>
+      <rect x="670" y="218" width="20" height="14" rx="3"/><rect x="694" y="218" width="20" height="14" rx="3"/>
+      <rect x="400" y="218" width="20" height="14" rx="3"/><rect x="424" y="218" width="20" height="14" rx="3"/>
+      <rect x="290" y="218" width="20" height="14" rx="3"/>
+      <rect x="194" y="218" width="20" height="14" rx="3"/><rect x="218" y="218" width="20" height="14" rx="3"/>
+    </g>
+
+    <!-- Gel -->
+    <text direction="rtl" x="840" y="280" font-size="13" fill="#22302b">ژل آبی/الکلی</text>
+    <g fill="#2b8f8a">
+      <rect x="560" y="268" width="20" height="14" rx="3"/><rect x="584" y="268" width="20" height="14" rx="3"/><rect x="608" y="268" width="20" height="14" rx="3"/><rect x="632" y="268" width="20" height="14" rx="3"/>
+      <rect x="670" y="268" width="20" height="14" rx="3"/><rect x="694" y="268" width="20" height="14" rx="3"/>
+      <rect x="412" y="268" width="20" height="14" rx="3"/><rect x="436" y="268" width="20" height="14" rx="3"/><rect x="460" y="268" width="20" height="14" rx="3"/>
+      <rect x="290" y="268" width="20" height="14" rx="3"/><rect x="314" y="268" width="20" height="14" rx="3"/><rect x="338" y="268" width="20" height="14" rx="3"/>
+      <rect x="170" y="268" width="20" height="14" rx="3"/>
+    </g>
+
+    <!-- Stick -->
+    <text direction="rtl" x="840" y="330" font-size="13" fill="#22302b">استیک و بالم</text>
+    <g fill="#7d3ba8">
+      <rect x="670" y="318" width="20" height="14" rx="3"/>
+      <rect x="400" y="318" width="20" height="14" rx="3"/><rect x="424" y="318" width="20" height="14" rx="3"/>
+      <rect x="496" y="318" width="20" height="14" rx="3"/><rect x="520" y="318" width="20" height="14" rx="3"/>
+      <rect x="314" y="318" width="20" height="14" rx="3"/><rect x="338" y="318" width="20" height="14" rx="3"/>
+      <rect x="170" y="318" width="20" height="14" rx="3"/><rect x="194" y="318" width="20" height="14" rx="3"/><rect x="218" y="318" width="20" height="14" rx="3"/><rect x="242" y="318" width="20" height="14" rx="3"/>
+    </g>
+
+    <!-- Spray -->
+    <text direction="rtl" x="840" y="380" font-size="13" fill="#22302b">اسپری</text>
+    <g fill="#c0392b">
+      <rect x="584" y="368" width="20" height="14" rx="3"/><rect x="608" y="368" width="20" height="14" rx="3"/><rect x="632" y="368" width="20" height="14" rx="3"/>
+      <rect x="670" y="368" width="20" height="14" rx="3"/><rect x="694" y="368" width="20" height="14" rx="3"/><rect x="718" y="368" width="20" height="14" rx="3"/>
+      <rect x="496" y="368" width="20" height="14" rx="3"/>
+      <rect x="400" y="368" width="20" height="14" rx="3"/><rect x="424" y="368" width="20" height="14" rx="3"/><rect x="448" y="368" width="20" height="14" rx="3"/><rect x="472" y="368" width="20" height="14" rx="3"/>
+      <rect x="338" y="368" width="20" height="14" rx="3"/>
+      <rect x="242" y="368" width="20" height="14" rx="3"/><rect x="266" y="368" width="20" height="14" rx="3"/>
+    </g>
+  </g>
+
+  <!-- Notes -->
+  <rect x="60" y="410" width="800" height="132" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="436" font-size="13" fill="#22302b">راهنمای خواندن:</text>
+  <g direction="rtl" font-size="12.5" fill="#5b6b64">
+    <text x="844" y="460">• «سبکی حس» یعنی حس کمتر چرب و پخش سریع؛ برای بازار روزمرهٔ ایران، وزن بالایی دارد.</text>
+    <text x="844" y="482">• «مقاومت آبی» در این نمودار، مقاومت ذاتی معماری است؛ ادعای نهایی تنها با آزمون ISO 16217 مجاز است.</text>
+    <text x="844" y="504">• «سهولت فرآیند» یعنی نیاز کمتر به تجهیزات ویژه؛ اسپری به پرکنندهٔ تخصصی نیاز دارد.</text>
+    <text x="844" y="526">• هیچ معماری «بهترین» نیست؛ ترکیب معماری با کاربرد و اقلیم، تصمیم درست را می‌سازد.</text>
+  </g>
+</svg>

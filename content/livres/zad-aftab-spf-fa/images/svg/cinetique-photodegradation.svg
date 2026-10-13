@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>مسیرهای افت کارایی ضدآفتاب زیر پرتو</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">چهار مسیر افت کارایی زیر پرتو</text>
+  <text direction="rtl" x="450" y="56" font-size="13" text-anchor="middle" fill="#5b6b64">هر مسیر، امضای متفاوتی در طیف جذبی لایهٔ محصول بر جای می‌گذارد</text>
+
+  <!-- Quatre cartes -->
+  <g>
+    <rect x="620" y="80" width="240" height="132" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text direction="rtl" x="844" y="106" font-size="13.5" fill="#1f3a76">۱ — ایزومری شدن</text>
+    <g direction="rtl" font-size="12" fill="#1f3a76">
+      <text x="844" y="130">تغییر شکل مولکول پس از جذب پرتو</text>
+      <text x="844" y="152">نمونه: اونوبرزون (فرم انول ← فرم کم‌جذب)</text>
+      <text x="844" y="174">امضا: افت انتخابی جذب در UVA</text>
+      <text x="844" y="196">برگشت‌پذیر در تاریکی (تا حدی)</text>
+    </g>
+
+    <rect x="360" y="80" width="240" height="132" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text direction="rtl" x="584" y="106" font-size="13.5" fill="#8f3f22">۲ — شکست پیوند و تخریب</text>
+    <g direction="rtl" font-size="12" fill="#8f3f22">
+      <text x="584" y="130">تجزیهٔ مولکول به فرآورده‌های کوچک‌تر</text>
+      <text x="584" y="152">کاهش تدریجی و برگشت‌ناپذیر جذب</text>
+      <text x="584" y="174">امضا: افت در همهٔ ناحیه‌ها + تغییر بو و رنگ</text>
+      <text x="584" y="196">قابل تأیید با توزین فیلتر (HPLC)</text>
+    </g>
+
+    <rect x="100" y="80" width="240" height="132" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text direction="rtl" x="324" y="106" font-size="13.5" fill="#7d4a12">۳ — واکنش متقابل فیلترها</text>
+    <g direction="rtl" font-size="12" fill="#7d4a12">
+      <text x="324" y="130">انتقال انرژی میان دو فیلتر</text>
+      <text x="324" y="152">نمونه: سینامات + اونوبرزون</text>
+      <text x="324" y="174">امضا: افت سریع‌تر از هر فیلتر به‌تنهایی</text>
+      <text x="324" y="196">درمان: بازچینی نسبت‌ها + پایدارکننده</text>
+    </g>
+  </g>
+
+  <!-- Carte 4 large -->
+  <rect x="100" y="228" width="760" height="102" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+  <text direction="rtl" x="844" y="254" font-size="13.5" fill="#2f6b45">۴ — تخریب غیرمستقیم (اکسایش جانبی)</text>
+  <g direction="rtl" font-size="12" fill="#2f6b45">
+    <text x="844" y="278">رادیکال‌های تولیدشده (از پرتو، از سطوح فوتوکاتالیست معدنی یا از ناخالصی فلزی) روغن‌ها و اجزای فعال را اکسید می‌کنند.</text>
+    <text x="844" y="300">امضا: زردی، تندی بو، تغییر رئولوژی — حتی وقتی خود فیلتر دست‌نخورده مانده است.</text>
+    <text x="844" y="322">درمان: پوشش سطحی مناسب ذرهٔ معدنی، آنتی‌اکسیدان، مهار فلزهای کاتالیزور.</text>
+  </g>
+
+  <!-- Graphique comparatif -->
+  <rect x="60" y="348" width="800" height="128" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="372" font-size="13" fill="#22302b">نمای شماتیک افت نسبی جذب (٪) در برابر دوز پرتو دریافتی</text>
+  <line x1="120" y1="456" x2="640" y2="456" stroke="#9fb0a8" stroke-width="1.5"/>
+  <line x1="120" y1="392" x2="120" y2="456" stroke="#9fb0a8" stroke-width="1.5"/>
+  <text direction="rtl" x="112" y="396" font-size="11.5" fill="#5b6b64" text-anchor="end">۱۰۰٪</text>
+  <text direction="rtl" x="112" y="460" font-size="11.5" fill="#5b6b64" text-anchor="end">۰</text>
+  <text direction="rtl" x="640" y="474" font-size="11.5" fill="#5b6b64" text-anchor="middle">دوز پرتو (J/cm²) →</text>
+  <path d="M120,396 C220,404 320,420 420,436 C500,448 580,454 640,456" fill="none" stroke="#3f8f5f" stroke-width="3"/>
+  <text direction="rtl" x="600" y="412" font-size="12" fill="#2f6b45" text-anchor="middle">سیستم پایدار (تریازین‌ها/DHHB)</text>
+  <path d="M120,396 C200,420 260,438 320,446 C400,454 520,456 640,456" fill="none" stroke="#c0392b" stroke-width="3"/>
+  <text direction="rtl" x="360" y="436" font-size="12" fill="#8f3f22" text-anchor="middle">سیستم ناپایدار (بدون پایدارکننده)</text>
+  <text direction="rtl" x="740" y="400" font-size="11.5" fill="#5b6b64">نمودار شماتیک</text>
+  <text direction="rtl" x="740" y="420" font-size="11.5" fill="#5b6b64">برای توضیح روند؛</text>
+  <text direction="rtl" x="740" y="440" font-size="11.5" fill="#5b6b64">عددها مثال‌اند.</text>
+</svg>
