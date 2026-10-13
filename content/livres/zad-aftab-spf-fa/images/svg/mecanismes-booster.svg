@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>سه خانوادهٔ تقویت‌کنندهٔ SPF و مکانیسم احتمالی آن‌ها</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">تقویت‌کننده‌ها: سه مکانیسم، سه ادعا</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">افزودنی‌ها بیش از آنکه «عدد SPF» را بالا ببرند، یکنواختی و پایداری لایه را بهبود می‌دهند</text>
+
+  <!-- Carte 1 -->
+  <rect x="620" y="80" width="240" height="176" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+  <text direction="rtl" x="844" y="106" font-size="13.5" fill="#1f3a76">۱ — فیلم‌سازها</text>
+  <g direction="rtl" font-size="12" fill="#1f3a76">
+    <text x="844" y="130">پلیمرهایی که لایهٔ پیوسته می‌سازند</text>
+    <text x="844" y="150">(اکریلات‌ها، VP/آلکن، پلی‌استرها)</text>
+    <text x="844" y="174">مکانیسم: کاهش ترک و پراکندگی لایه</text>
+    <text x="844" y="194">پیامد: بهرهٔ واقعی در پایداری روی پوست</text>
+    <text x="844" y="218">غلظت کاری: معمولاً ۰٫۵ تا ۳ درصد</text>
+    <text x="844" y="242">هزینه: حس کشیدگی در درصد بالا</text>
+  </g>
+
+  <!-- Carte 2 -->
+  <rect x="360" y="80" width="240" height="176" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+  <text direction="rtl" x="584" y="106" font-size="13.5" fill="#7d4a12">۲ — پرکننده‌های پراکنده‌کننده</text>
+  <g direction="rtl" font-size="12" fill="#7d4a12">
+    <text x="584" y="130">سیلیکا، کره‌های پلیمری (PMMA)،</text>
+    <text x="584" y="150">نشاستهٔ اصلاح‌شده</text>
+    <text x="584" y="174">مکانیسم: پراکندگی نور و ضخیم‌کردن مؤثر لایه</text>
+    <text x="584" y="194">پیامد: افزایش عدد در آزمون برون‌تنی</text>
+    <text x="584" y="218">غلظت کاری: ۱ تا ۵ درصد</text>
+    <text x="584" y="242">هزینه: بار جامد و حس خشکی</text>
+  </g>
+
+  <!-- Carte 3 -->
+  <rect x="100" y="80" width="240" height="176" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+  <text direction="rtl" x="324" y="106" font-size="13.5" fill="#2f6b45">۳ — پایدارکننده‌ها و آنتی‌اکسیدان‌ها</text>
+  <g direction="rtl" font-size="12" fill="#2f6b45">
+    <text x="324" y="130">تریازین‌ها، اکتوکریلن، توکوفرول‌ها</text>
+    <text x="324" y="154">مکانیسم: کاهش تخریب نوری فیلترها</text>
+    <text x="324" y="174">پیامد: حفظ طیف پس از تابش</text>
+    <text x="324" y="198">اثر بر «عدد تازه»: کم</text>
+    <text x="324" y="218">اثر بر UVA-PF پس از تابش: مهم</text>
+    <text x="324" y="242">—</text>
+  </g>
+
+  <!-- Trois messages -->
+  <rect x="60" y="276" width="800" height="112" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="302" font-size="13" fill="#22302b">سه پیام کلیدی</text>
+  <g direction="rtl" font-size="12" fill="#5b6b64">
+    <text x="844" y="326">۱) عدد «افزایش SPF» در برگهٔ فنی، حاصل آزمون همان سیستم در همان شرایط است؛</text>
+    <text x="844" y="346">   به فرمول شما تعمیم‌پذیر نیست.</text>
+    <text x="844" y="368">۲) فیلم‌سازها معمولاً بزرگ‌ترین بهرهٔ عملی دارند؛ چون ماندگاری روی پوست را بهتر می‌کنند.</text>
+  </g>
+
+  <!-- Attention -->
+  <rect x="60" y="400" width="800" height="72" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+  <text direction="rtl" x="844" y="426" font-size="12.5" fill="#8f3f22">هیچ افزودنی، «معجزهٔ عددی» نمی‌سازد: اگر عدد بالاتر می‌رود، باید در آزمون همان فرمول،</text>
+  <text direction="rtl" x="844" y="448" font-size="12.5" fill="#8f3f22">با روش معتبر و تکرارپذیر، نشان داده شود — وگرنه ادعای تجاری است، نه دادهٔ فنی.</text>
+</svg>

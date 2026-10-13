@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>اقلیم‌های ایران و پیامدهای فرمولاتی</title>
+  <rect width="900" height="560" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">اقلیم‌های ایران و تصمیم‌های فرمولاتی</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">شاخص‌های کیفی (۰ تا ۵) — برای مقایسهٔ نسبی مناطق، نه به‌عنوان دادهٔ اندازه‌گیری‌شده</text>
+
+  <!-- En-têtes -->
+  <g font-size="12.5" fill="#22302b" direction="rtl" text-anchor="middle">
+    <text x="800" y="92">شدت پرتو</text>
+    <text x="720" y="92">رطوبت</text>
+    <text x="640" y="92">دما</text>
+    <text x="560" y="92">تعریق</text>
+  </g>
+
+  <!-- Rangées -->
+  <g>
+    <!-- Golfe -->
+    <text direction="rtl" x="520" y="126" font-size="12.5" fill="#22302b">سواحل خلیج فارس و دریای عمان</text>
+    <g fill="#7d3ba8">
+      <rect x="770" y="114" width="20" height="14" rx="3"/><rect x="794" y="114" width="20" height="14" rx="3"/><rect x="818" y="114" width="20" height="14" rx="3"/><rect x="842" y="114" width="20" height="14" rx="3"/>
+      <rect x="650" y="114" width="20" height="14" rx="3"/><rect x="674" y="114" width="20" height="14" rx="3"/><rect x="698" y="114" width="20" height="14" rx="3"/>
+      <rect x="590" y="114" width="20" height="14" rx="3"/><rect x="614" y="114" width="20" height="14" rx="3"/>
+      <rect x="500" y="114" width="20" height="14" rx="3"/><rect x="524" y="114" width="20" height="14" rx="3"/><rect x="548" y="114" width="20" height="14" rx="3"/>
+    </g>
+
+    <!-- Khuzestan -->
+    <text direction="rtl" x="520" y="166" font-size="12.5" fill="#22302b">خوزستان و دشت‌های گرم</text>
+    <g fill="#c0392b">
+      <rect x="770" y="154" width="20" height="14" rx="3"/><rect x="794" y="154" width="20" height="14" rx="3"/><rect x="818" y="154" width="20" height="14" rx="3"/>
+      <rect x="650" y="154" width="20" height="14" rx="3"/><rect x="674" y="154" width="20" height="14" rx="3"/>
+      <rect x="590" y="154" width="20" height="14" rx="3"/><rect x="614" y="154" width="20" height="14" rx="3"/><rect x="638" y="154" width="20" height="14" rx="3"/>
+      <rect x="524" y="154" width="20" height="14" rx="3"/><rect x="548" y="154" width="20" height="14" rx="3"/>
+    </g>
+
+    <!-- Caspienne -->
+    <text direction="rtl" x="520" y="206" font-size="12.5" fill="#22302b">سواحل خزر</text>
+    <g fill="#2b8f8a">
+      <rect x="770" y="194" width="20" height="14" rx="3"/><rect x="794" y="194" width="20" height="14" rx="3"/>
+      <rect x="674" y="194" width="20" height="14" rx="3"/><rect x="698" y="194" width="20" height="14" rx="3"/><rect x="722" y="194" width="20" height="14" rx="3"/>
+      <rect x="590" y="194" width="20" height="14" rx="3"/><rect x="614" y="194" width="20" height="14" rx="3"/>
+      <rect x="500" y="194" width="20" height="14" rx="3"/><rect x="524" y="194" width="20" height="14" rx="3"/>
+    </g>
+
+    <!-- Plateau -->
+    <text direction="rtl" x="520" y="246" font-size="12.5" fill="#22302b">فلات مرکزی و کوهستان</text>
+    <g fill="#b4552f">
+      <rect x="770" y="234" width="20" height="14" rx="3"/><rect x="794" y="234" width="20" height="14" rx="3"/><rect x="818" y="234" width="20" height="14" rx="3"/><rect x="842" y="234" width="20" height="14" rx="3"/>
+      <rect x="650" y="234" width="20" height="14" rx="3"/>
+      <rect x="590" y="234" width="20" height="14" rx="3"/><rect x="614" y="234" width="20" height="14" rx="3"/>
+      <rect x="524" y="234" width="20" height="14" rx="3"/>
+    </g>
+
+    <!-- Desert -->
+    <text direction="rtl" x="520" y="286" font-size="12.5" fill="#22302b">کویر مرکزی</text>
+    <g fill="#c9a227">
+      <rect x="770" y="274" width="20" height="14" rx="3"/><rect x="794" y="274" width="20" height="14" rx="3"/><rect x="818" y="274" width="20" height="14" rx="3"/><rect x="842" y="274" width="20" height="14" rx="3"/>
+      <rect x="674" y="274" width="20" height="14" rx="3"/>
+      <rect x="614" y="274" width="20" height="14" rx="3"/><rect x="638" y="274" width="20" height="14" rx="3"/>
+      <rect x="548" y="274" width="20" height="14" rx="3"/>
+    </g>
+  </g>
+
+  <!-- Décisions -->
+  <rect x="60" y="316" width="800" height="230" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="342" font-size="13" fill="#22302b">چهار تصمیم طراحی که از این تنوع بیرون می‌آید</text>
+  <g direction="rtl" font-size="12.5" fill="#5b6b64">
+    <text x="844" y="368">۱) سبد چندمحصولی بهتر از یک محصول «همه‌کاره» است: ساحل، کویر و شهر، صورت مسئله‌های متفاوتی دارند.</text>
+    <text x="844" y="392">۲) در مناطق مرطوب و گرم: فیلم‌ساز قوی، مقاومت آبی مستند، سیستم نگهدارندهٔ قوی‌تر و بستهٔ محافظ.</text>
+    <text x="844" y="416">۳) در فلات و کوهستان: تمرکز بر پایداری در نوسان دما، حس غیرچرب و آموزش تکرار مصرف.</text>
+    <text x="844" y="440">۴) در کویر: سبکی، جذب سریع، پایداری در تابش شدید و طراحی بستهٔ مقاوم به گرما.</text>
+  </g>
+  <text direction="rtl" x="844" y="472" font-size="12" fill="#8f3f22">در همهٔ مناطق: آموزش مقدار مصرف و تکرار، بخشی جدانشدنی از محصول است.</text>
+  <text direction="rtl" x="844" y="500" font-size="12" fill="#5b6b64">دادهٔ کمّی شاخص فرابنفش هر شهر، پیش از تصمیم نهایی باید از منابع رسمی و به‌روز استخراج شود.</text>
+  <text direction="rtl" x="844" y="524" font-size="12" fill="#5b6b64">(این نمودار، راهنمای کیفی برای گفت‌وگوی تیم فنی است.)</text>
+</svg>
