@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>هرم شواهد در مطالعات نیاسین‌آمید</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">هرم شواهد: از کشت سلولی تا کارآزمایی بالینی</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر پله، پاسخ متفاوتی می‌دهد؛ ادعای روی بسته باید هم‌تراز پلهٔ خودش باشد</text>
+
+  <!-- Pyramide -->
+  <g>
+    <!-- Sommet -->
+    <polygon points="450,88 520,158 380,158" fill="#e6f2ea" stroke="#9dc4ab" stroke-width="2"/>
+    <text direction="rtl" x="450" y="128" font-size="11.5" fill="#2f6b45" text-anchor="middle">کارآزمایی تصادفی‌شده</text>
+    <text direction="rtl" x="450" y="146" font-size="11" fill="#2f6b45" text-anchor="middle">بالینی + گروه شاهد</text>
+
+    <polygon points="380,162 520,162 540,214 360,214" fill="#eef4ef" stroke="#b9cfbd" stroke-width="2"/>
+    <text direction="rtl" x="450" y="184" font-size="11.5" fill="#2f6b45" text-anchor="middle">مطالعهٔ بالینی با اندازه‌گیری ابزاری</text>
+    <text direction="rtl" x="450" y="202" font-size="11" fill="#2f6b45" text-anchor="middle">(TEWL، سبومتری، رنگ‌سنجی) — نمونهٔ کوچک‌تر</text>
+
+    <polygon points="360,218 540,218 560,270 340,270" fill="#f6ebd6" stroke="#e0c9a0" stroke-width="2"/>
+    <text direction="rtl" x="450" y="240" font-size="11.5" fill="#7d4a12" text-anchor="middle">پوست بازسازی‌شده، مدل بافت سه‌بعدی</text>
+    <text direction="rtl" x="450" y="258" font-size="11" fill="#7d4a12" text-anchor="middle">ساخت لیپید، التهاب، رنگدانه در ساختار پوست</text>
+
+    <polygon points="340,274 560,274 580,326 320,326" fill="#f6f2e2" stroke="#ded3ab" stroke-width="2"/>
+    <text direction="rtl" x="450" y="296" font-size="11.5" fill="#7d5a12" text-anchor="middle">کشت سلولی و هم‌کشت ملانوسیت–کراتینوسیت</text>
+    <text direction="rtl" x="450" y="314" font-size="11" fill="#7d5a12" text-anchor="middle">مکانیسم ممکن — نه اثبات اثر روی انسان</text>
+
+    <polygon points="320,330 580,330 600,382 300,382" fill="#f6e7e2" stroke="#d6a9a9" stroke-width="2"/>
+    <text direction="rtl" x="450" y="352" font-size="11.5" fill="#8f3f22" text-anchor="middle">دادهٔ حیوانی و استنتاج نظری</text>
+    <text direction="rtl" x="450" y="370" font-size="11" fill="#8f3f22" text-anchor="middle">مبنای فرضیه، نه مبنای ادعا</text>
+  </g>
+
+  <!-- Lecture -->
+  <rect x="620" y="88" width="240" height="130" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="112" font-size="12.5" fill="#22302b">چهار پرسش کلیدی هر مطالعه</text>
+  <g direction="rtl" font-size="11" fill="#5b6b64">
+    <text x="844" y="134">۱) غلظت مادهٔ مؤثر چقدر بود؟</text>
+    <text x="844" y="154">۲) مدت مصرف چند هفته بود؟</text>
+    <text x="844" y="174">۳) گروه شاهد داشت یا نه؟</text>
+    <text x="844" y="194">۴) چند نفر و با چه نوع پوستی؟</text>
+  </g>
+
+  <rect x="620" y="230" width="240" height="152" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+  <text direction="rtl" x="844" y="254" font-size="12.5" fill="#8f3f22">سه تلهٔ رایج در ادعاها</text>
+  <g direction="rtl" font-size="11" fill="#8f3f22">
+    <text x="844" y="276">• نسبت‌دادن نتیجهٔ مطالعهٔ محصول ترکیبی</text>
+    <text x="844" y="294">  فقط به نیاسین‌آمید</text>
+    <text x="844" y="316">• تعمیم نتیجهٔ مطالعهٔ خوراکی به محصول موضعی</text>
+    <text x="844" y="338">• بزرگ‌نمایی «تفاوت معنادار آماری» به</text>
+    <text x="844" y="356">  «تفاوت چشمگیر در آینه»</text>
+  </g>
+
+  <!-- Bandeau bas -->
+  <rect x="60" y="406" width="800" height="92" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="432" font-size="13" fill="#22302b">قاعدهٔ ترجمه: ادعای روی بسته، هم‌تراز پایین‌ترین پلهٔ شواهد باشد، نه بالاترین امید.</text>
+  <g direction="rtl" font-size="12" fill="#5b6b64">
+    <text x="844" y="456">اگر داده‌های شما پلهٔ سوم است، ادعای پلهٔ پنجم نکنید. این، تفاوت متن علمی و متن تبلیغاتی است.</text>
+    <text x="844" y="480">ادعاهای قابل دفاع: «به کاهش ظاهر چربی پوست کمک می‌کند»، «یکنواختی رنگ را بهتر می‌کند» — با ذکر مدت.</text>
+  </g>
+</svg>

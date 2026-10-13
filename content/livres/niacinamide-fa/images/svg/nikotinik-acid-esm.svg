@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>از نیاسین‌آمید به نیکوتینیک اسید و پیامد فلاشینگ</title>
+  <defs>
+    <marker id="k" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#8f3f22"/>
+    </marker>
+  </defs>
+  <rect width="900" height="480" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">هیدرولیز: از آمید به اسید</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">یک واکنش ساده، سه پیامد در محصول و روی پوست</text>
+
+  <!-- Réactif -->
+  <rect x="640" y="86" width="220" height="96" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+  <text direction="rtl" x="844" y="112" font-size="13.5" fill="#2f6b45">نیاسین‌آمید (-CONH₂)</text>
+  <g direction="rtl" font-size="11.5" fill="#2f6b45">
+    <text x="844" y="136">پایدار در pH ۵ تا ۷</text>
+    <text x="844" y="156">بدون فلاشینگ در غلظت آرایشی</text>
+    <text x="844" y="174">مادهٔ مؤثر محصول</text>
+  </g>
+
+  <!-- Flèche réaction -->
+  <g stroke="#8f3f22" stroke-width="2.4" marker-end="url(#k)">
+    <line x1="632" y1="134" x2="520" y2="134"/>
+  </g>
+  <text direction="rtl" x="576" y="120" font-size="11.5" fill="#8f3f22" text-anchor="middle">pH نامناسب + گرما + زمان</text>
+  <text direction="rtl" x="576" y="160" font-size="11.5" fill="#8f3f22" text-anchor="middle">+ H₂O  →  + NH₃</text>
+
+  <!-- Produit -->
+  <rect x="290" y="86" width="220" height="96" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+  <text direction="rtl" x="504" y="112" font-size="13.5" fill="#8f3f22">نیکوتینیک اسید (-COOH)</text>
+  <g direction="rtl" font-size="11.5" fill="#8f3f22">
+    <text x="504" y="136">مولکول فعال با گروه کربوکسیل</text>
+    <text x="504" y="156">در غلظت کافی: سرخی و گرما</text>
+    <text x="504" y="174">ناخالصی نامطلوب محصول</text>
+  </g>
+
+  <!-- Effets -->
+  <g>
+    <rect x="620" y="212" width="240" height="112" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+    <text direction="rtl" x="844" y="236" font-size="12.5" fill="#22302b">پیامد ۱ — پوست مصرف‌کننده</text>
+    <g direction="rtl" font-size="11.5" fill="#5b6b64">
+      <text x="844" y="258">سرخی، گرمی و سوزش پس از مصرف</text>
+      <text x="844" y="278">به‌ویژه در پوست حساس و در غلظت‌های بالا</text>
+      <text x="844" y="300">ممکن است با «واکنش به محصول» اشتباه شود</text>
+      <text x="844" y="318">شکایت مصرف‌کننده، بی‌آنکه علت یافت شود</text>
+    </g>
+
+    <rect x="360" y="212" width="240" height="112" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+    <text direction="rtl" x="584" y="236" font-size="12.5" fill="#22302b">پیامد ۲ — فرمول</text>
+    <g direction="rtl" font-size="11.5" fill="#5b6b64">
+      <text x="584" y="258">افت نیاسین‌آمید (کاهش اثر)</text>
+      <text x="584" y="278">جابه‌جایی pH و تهدید پایداری</text>
+      <text x="584" y="300">تغییر رنگ به زرد/قهوه‌ای</text>
+      <text x="584" y="318">بوی آمینی (آزاد شدن آمونیاک)</text>
+    </g>
+
+    <rect x="100" y="212" width="240" height="112" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+    <text direction="rtl" x="324" y="236" font-size="12.5" fill="#22302b">پیامد ۳ — کسب‌وکار</text>
+    <g direction="rtl" font-size="11.5" fill="#5b6b64">
+      <text x="324" y="258">ریزش مصرف‌کننده به دلیل تحریک</text>
+      <text x="324" y="278">شکایت از «کیفیت نامناسب»</text>
+      <text x="324" y="300">بازگشت محصول از بازار</text>
+      <text x="324" y="318">هزینهٔ اصلاح فرمول و آزمون دوباره</text>
+    </g>
+  </g>
+
+  <!-- Contrôle -->
+  <rect x="60" y="344" width="800" height="112" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="370" font-size="13" fill="#22302b">چگونه کنترل کنیم؟</text>
+  <g direction="rtl" font-size="12" fill="#5b6b64">
+    <text x="844" y="394">• طراحی pH در پنجرهٔ ۵ تا ۷، با بافر و پایش دوره‌ای pH در آزمون پایداری.</text>
+    <text x="844" y="416">• اجتناب از مواجههٔ طولانی با دمای بالا؛ افزودن نیاسین‌آمید در دمای پایین یا پس از خنک‌شدن.</text>
+    <text x="844" y="438">• کنترل مادهٔ اولیه (حد نیکوتینیک اسید) و سنجش هم‌زمان ماده و ناخالصی در نمونهٔ نهایی.</text>
+  </g>
+</svg>

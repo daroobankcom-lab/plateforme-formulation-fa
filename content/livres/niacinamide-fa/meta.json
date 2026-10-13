@@ -6,9 +6,9 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "پیش‌نویس",
+  "statut": "در حال نگارش — نسخه کامل (بازنویسی ساختاری)",
   "cible": "مصرف‌کنندگان آگاه، دانشجویان، فرمولاتورها، کارشناسان کنترل کیفیت",
-  "objectifPages": "۶۰ تا ۸۰ صفحه",
+  "objectifPages": "۱۳۵ تا ۱۵۰ صفحه (هدف: ۱۴۰)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -18,25 +18,40 @@
     "chapitres/01-niacinamide-chist.md",
     "chapitres/02-mekanism-amal.md",
     "chapitres/03-shavahed-va-mahdoodiyat.md",
-    "chapitres/04-gharat-va-ph.md",
-    "chapitres/05-formulasion.md",
-    "chapitres/06-tahamol-va-ehtiat.md",
-    "chapitres/07-motale-mosavvar.md",
-    "chapitres/08-manabe-va-moqarrarat.md",
+    "chapitres/04-gharat-va-pasokh-dose.md",
+    "chapitres/05-ph-paydari-nikotinik.md",
+    "chapitres/06-formulasion-serum-va-zhel.md",
+    "chapitres/07-formulasion-emulsion-va-karam.md",
+    "chapitres/08-sazegari-ba-mavad-faal.md",
+    "chapitres/09-tahamol-va-jamiat-khas.md",
+    "chapitres/10-moqarrarat-va-edaa.md",
+    "chapitres/11-kontrol-keyfiyat.md",
+    "chapitres/12-kargah-panj-formul.md",
+    "chapitres/13-eybyabi-motaleye-morede.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
   "avancement": {
     "redige": [
-      "پیش‌گفتار و فصل‌های ۱ تا ۸ (نسخه نخست)"
+      "پیش‌گفتار",
+      "فصل ۱",
+      "فصل ۲",
+      "فصل ۳",
+      "فصل ۴",
+      "فصل ۵",
+      "فصل ۶"
     ],
     "a_completer": [
-      "عکس دکتر آریا مرادخانی برای پیش‌گفتار (در مخزن موجود نیست)",
-      "جلد اختصاصی کتاب",
-      "شاهدهای بالینی تأییدشده برای ارجاع دقیق",
-      "نمودارهای SVG",
-      "بازبینی متخصص"
-    ]
+      "فصل ۷ تا ۱۳",
+      "نتیجه‌گیری، واژه‌نامه، منابع، پیوست‌ها",
+      "۱۱ شکل SVG باقی‌مانده",
+      "۸ عکس تولیدشده و جلد"
+    ],
+    "plan": "content/livres/niacinamide-fa/00-plan.md"
   },
-  "notesImages": "بدون تصویر تجاری فروشنده. تصاویر اختیاری از نوع SVG یا تولیدشده.",
+  "notesImages": "شکل‌های SVG با برچسب فارسی؛ عکس‌های تولیدشده در پایان کار. بدون تصویر تجاری فروشنده.",
   "couverture": "images/couverture/couverture.jpg"
 }
