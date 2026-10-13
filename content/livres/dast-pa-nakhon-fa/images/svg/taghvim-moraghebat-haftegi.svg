@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>تقویم مراقبت: روزانه، هفتگی، ماهانه</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">تقویم مراقبت: روزانه، هفتگی، ماهانه</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">برنامهٔ ساده، برای دست، پا و ناخن</text>
+  <rect x="749.7" y="92" width="110.3" height="30" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="804.9" y="112" font-size="10.4" text-anchor="middle" fill="#2f6b45">شنبه</text>
+  <rect x="631.4" y="92" width="110.3" height="30" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="686.6" y="112" font-size="10.4" text-anchor="middle" fill="#2f6b45">یک‌شنبه</text>
+  <rect x="513.1" y="92" width="110.3" height="30" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="568.3" y="112" font-size="10.4" text-anchor="middle" fill="#2f6b45">دوشنبه</text>
+  <rect x="394.9" y="92" width="110.3" height="30" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="450.0" y="112" font-size="10.4" text-anchor="middle" fill="#2f6b45">سه‌شنبه</text>
+  <rect x="276.6" y="92" width="110.3" height="30" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="331.7" y="112" font-size="10.4" text-anchor="middle" fill="#2f6b45">چهارشنبه</text>
+  <rect x="158.3" y="92" width="110.3" height="30" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="213.4" y="112" font-size="10.4" text-anchor="middle" fill="#2f6b45">پنج‌شنبه</text>
+  <rect x="40.0" y="92" width="110.3" height="30" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="95.1" y="112" font-size="10.4" text-anchor="middle" fill="#2f6b45">جمعه</text>
+  <rect x="598.7" y="140" width="261.3" height="250" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="848.0" y="168" font-size="12.4" text-anchor="start" fill="#2f6b45">هر روز</text>
+  <rect x="610.7" y="180.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="197.0" font-size="10.4" text-anchor="start" fill="#22302b">شست‌وشوی ملایم دست و پا</text>
+  <rect x="610.7" y="220.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="237.0" font-size="10.4" text-anchor="start" fill="#22302b">خشک‌کردن بین انگشتان</text>
+  <rect x="610.7" y="260.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="277.0" font-size="10.4" text-anchor="start" fill="#22302b">کرم پس از هر شست‌وشو</text>
+  <rect x="610.7" y="300.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="317.0" font-size="10.4" text-anchor="start" fill="#22302b">روغن-سرم کوتیکول، شب</text>
+  <rect x="610.7" y="340.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="357.0" font-size="10.4" text-anchor="start" fill="#22302b">جوراب نخی و تعویض کفش</text>
+  <rect x="319.3" y="140" width="261.3" height="250" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="568.7" y="168" font-size="12.4" text-anchor="start" fill="#8a6a2f">هر هفته</text>
+  <rect x="331.3" y="180.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="197.0" font-size="10.4" text-anchor="start" fill="#22302b">سوهان ملایم پاشنه، یک بار</text>
+  <rect x="331.3" y="220.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="237.0" font-size="10.4" text-anchor="start" fill="#22302b">بازرسی کامل پوست و ناخن</text>
+  <rect x="331.3" y="260.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="277.0" font-size="10.4" text-anchor="start" fill="#22302b">شست‌وشوی کفش و جوراب</text>
+  <rect x="331.3" y="300.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="317.0" font-size="10.4" text-anchor="start" fill="#22302b">بررسی بوی نامتعارف</text>
+  <rect x="331.3" y="340.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="357.0" font-size="10.4" text-anchor="start" fill="#22302b">بازبینی روند مراقبت</text>
+  <rect x="40.0" y="140" width="261.3" height="250" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="289.3" y="168" font-size="12.4" text-anchor="start" fill="#3d5a7a">هر ماه و هر فصل</text>
+  <rect x="52.0" y="180.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="279.3" y="197.0" font-size="10.4" text-anchor="start" fill="#22302b">بازبینی محصولات و تاریخ</text>
+  <rect x="52.0" y="220.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="279.3" y="237.0" font-size="10.4" text-anchor="start" fill="#22302b">تعویض سوهان و ابزار</text>
+  <rect x="52.0" y="260.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="279.3" y="277.0" font-size="10.4" text-anchor="start" fill="#22302b">کرم غنی‌تر در فصل سرد</text>
+  <rect x="52.0" y="300.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="279.3" y="317.0" font-size="10.4" text-anchor="start" fill="#22302b">کاهش پوشش بسته در گرما</text>
+  <rect x="52.0" y="340.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="279.3" y="357.0" font-size="10.4" text-anchor="start" fill="#22302b">تصمیم مراجعه در نبود بهبود</text>
+  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="436" font-size="12.4" text-anchor="start" fill="#22302b">مراقبت دست، پا و ناخن، بیشتر از جنس عادت روزانه است تا محصول گران.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#5b6b64">سه ردیف تقویم، سه سطح پیگیری می‌سازند: روزانه برای سد، هفتگی برای بازرسی، ماهانه برای تصمیم.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#b88d51">در دیابت و اختلال گردش خون، بازرسی روزانهٔ پا و ارجاع به‌موقع، بخش اصلی برنامه است.</text>
+</svg>

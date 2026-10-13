@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>مرز مراقبت آرایشی و درمان قارچ</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">مرز مراقبت آرایشی و درمان قارچ</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">سه ستون: مراقبت روزمره، توقف، درمان</text>
+  <rect x="598.7" y="96" width="261.3" height="290" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="848.0" y="124" font-size="12.4" text-anchor="start" fill="#2f6b45">مراقبت آرایشی روزمره</text>
+  <rect x="610.7" y="136.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="153.0" font-size="10.4" text-anchor="start" fill="#22302b">شست‌وشو و خشک‌کردن دقیق</text>
+  <rect x="610.7" y="184.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="201.0" font-size="10.4" text-anchor="start" fill="#22302b">جوراب نخی و تعویض کفش</text>
+  <rect x="610.7" y="232.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="249.0" font-size="10.4" text-anchor="start" fill="#22302b">پودر جذب‌کنندهٔ رطوبت</text>
+  <rect x="610.7" y="280.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="297.0" font-size="10.4" text-anchor="start" fill="#22302b">محصول: تازگی و کاهش بو</text>
+  <rect x="610.7" y="328.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="345.0" font-size="10.4" text-anchor="start" fill="#22302b">ادعا: بدون درمان قارچ</text>
+  <rect x="319.3" y="96" width="261.3" height="290" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="568.7" y="124" font-size="12.4" text-anchor="start" fill="#8a6a2f">نشانهٔ مشکوک — توقف</text>
+  <rect x="331.3" y="136.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="153.0" font-size="10.4" text-anchor="start" fill="#22302b">پوسته‌ریزی و خارش پایدار</text>
+  <rect x="331.3" y="184.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="201.0" font-size="10.4" text-anchor="start" fill="#22302b">ترک بین انگشتان</text>
+  <rect x="331.3" y="232.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="249.0" font-size="10.4" text-anchor="start" fill="#22302b">تغییر رنگ ناخن پا</text>
+  <rect x="331.3" y="280.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="297.0" font-size="10.4" text-anchor="start" fill="#22302b">ضخیم‌شدن صفحهٔ ناخن</text>
+  <rect x="331.3" y="328.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="345.0" font-size="10.4" text-anchor="start" fill="#22302b">خرِشدن لبهٔ ناخن</text>
+  <rect x="40.0" y="96" width="261.3" height="290" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="289.3" y="124" font-size="12.4" text-anchor="start" fill="#a1563f">درمان پزشکی</text>
+  <rect x="52.0" y="136.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="279.3" y="153.0" font-size="10.4" text-anchor="start" fill="#22302b">تشخیص با معاینه و آزمایش</text>
+  <rect x="52.0" y="184.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="279.3" y="201.0" font-size="10.4" text-anchor="start" fill="#22302b">داروی موضعی یا خوراکی</text>
+  <rect x="52.0" y="232.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="279.3" y="249.0" font-size="10.4" text-anchor="start" fill="#22302b">پیگیری تا پایان درمان</text>
+  <rect x="52.0" y="280.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="279.3" y="297.0" font-size="10.4" text-anchor="start" fill="#22302b">توقف لاک و پوشاندن</text>
+  <rect x="52.0" y="328.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="279.3" y="345.0" font-size="10.4" text-anchor="start" fill="#22302b">محصول آرایشی: جایگزین نیست</text>
+  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="436" font-size="12.4" text-anchor="start" fill="#22302b">قارچ پوست پا و ناخن، وضعیتی پزشکی است؛ محصول آرایشی هیچ‌گاه جایگزین درمان نمی‌شود.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#5b6b64">تشخیص، کار متخصص است و درمان نیمه‌کاره، وضعیت را بدتر می‌کند.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#b88d51">وظیفهٔ ما، شناختن نشانه، توقف مراقبت پوشاننده و ارجاع به‌موقع است.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>چرخهٔ رطوبت و تعرق در کفش</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">چرخهٔ رطوبت و تعرق در کفش</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">چگونه محیط بستهٔ کفش، بو را می‌سازد</text>
+  <rect x="670.0" y="96" width="190" height="250" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="848.0" y="124" font-size="12.2" text-anchor="start" fill="#2f6b45">تعرق کف پا</text>
+  <rect x="682.0" y="136.0" width="166" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">غدد تعرق فراوان کف پا</text>
+  <rect x="682.0" y="236.0" width="166" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="253.0" font-size="10.2" text-anchor="start" fill="#22302b">گرما، فعالیت و استرس</text>
+  <line x1="666.0" y1="221.0" x2="654.0" y2="221.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="654.0" y1="221.0" x2="661.7" y2="216.4" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="654.0" y1="221.0" x2="661.7" y2="225.6" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="460.0" y="96" width="190" height="250" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="638.0" y="124" font-size="12.2" text-anchor="start" fill="#8a6a2f">رطوبت سطحی</text>
+  <rect x="472.0" y="136.0" width="166" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="628.0" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">تبخیر محدودشده در کفش</text>
+  <rect x="472.0" y="236.0" width="166" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="628.0" y="253.0" font-size="8.1" text-anchor="start" fill="#22302b">جوراب مصنوعی، رطوبت را نگه می‌دارد</text>
+  <line x1="456.0" y1="221.0" x2="444.0" y2="221.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="444.0" y1="221.0" x2="451.7" y2="216.4" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="444.0" y1="221.0" x2="451.7" y2="225.6" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="250.0" y="96" width="190" height="250" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="428.0" y="124" font-size="12.2" text-anchor="start" fill="#3d5a7a">تجزیهٔ میکروبی</text>
+  <rect x="262.0" y="136.0" width="166" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="418.0" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">باکتری‌های ساکن پوست</text>
+  <rect x="262.0" y="236.0" width="166" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="418.0" y="253.0" font-size="10.2" text-anchor="start" fill="#22302b">تولید ترکیبات فرار</text>
+  <line x1="246.0" y1="221.0" x2="234.0" y2="221.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="234.0" y1="221.0" x2="241.7" y2="216.4" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="234.0" y1="221.0" x2="241.7" y2="225.6" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="40.0" y="96" width="190" height="250" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="218.0" y="124" font-size="12.2" text-anchor="start" fill="#a1563f">بوی ناخوشایند</text>
+  <rect x="52.0" y="136.0" width="166" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="208.0" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">مقاوم در محیط بسته</text>
+  <rect x="52.0" y="236.0" width="166" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="208.0" y="253.0" font-size="10.1" text-anchor="start" fill="#22302b">با پوسته‌ریزی و خارش: ارجاع</text>
+  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="436" font-size="12.4" text-anchor="start" fill="#22302b">ضدعفونی کفش، جوراب نخی و پودر جذب‌کنندهٔ رطوبت، سه ابزار کنترل این چرخه‌اند.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#5b6b64">شست‌وشوی روزانه و خشک‌کردن دقیق بین انگشتان، نقطهٔ آغاز کنترل است.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#b88d51">محصول آرایشی، ادعای درمان قارچ و عفونت ندارد؛ در نشانهٔ قارچ، ارجاع پزشکی لازم است.</text>
+</svg>
