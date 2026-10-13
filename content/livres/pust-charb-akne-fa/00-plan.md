@@ -100,9 +100,21 @@ HPLC؛ اندازه‌گیری pH ژل؛ اتاق پایداری؛ پچ تست �
 
 | گام | وضعیت |
 |---|---|
-| طرح ساختار | انجام‌شده (این پرونده) |
-| پیش‌گفتار | در دست نگارش |
-| فصل ۱ تا ۱۳ | در دست نگارش |
-| شکل‌ها و عکس‌ها | در انتهای کار |
-| واژه‌نامه، منابع، پیوست‌ها | در انتهای کار |
-| بازبینی نهایی | پس از تکمیل |
+| طرح ساختار | انجام‌شده |
+| پیش‌گفتار | انجام‌شده |
+| فصل ۱ تا ۱۳ | انجام‌شده (۲۹٬۴۱۹ کلمه، ۱۳۲ جدول) |
+| شکل‌ها و عکس‌ها | انجام‌شده: ۱۸ شکل SVG + ۷ عکس آموزشی + طرح جلد |
+| واژه‌نامه، منابع، پیوست‌ها | انجام‌شده (واژه‌نامهٔ ۶ بخش، منابع ۸ بخش، ۱۰ پیوست) |
+| صفحه‌بندی | ≈۱۳۷ صفحهٔ برآوردی (هدف ۱۳۵) |
+| بازبینی نهایی | آمادهٔ بازبینی ویراستار و تکمیل DOI |
+
+## ۸. فهرست واقعی شکل‌ها (۱۸ فایل، همه ارجاع‌داده‌شده)
+
+`anatomie-follikul` · `sebum-meghshar` · `dandaneye-sebum` · `mikrobiom` · `naghshe-faalin` ·
+`tarkib-mavad` · `shuande-molaem` · `shuyande-pH` · `memari-zhalkeram` · `tonik-va-lotion` ·
+`sunscreen-charb` · `jaye-jush` · `rotin-akhne` · `rutin-haftegi` · `jadvale-afkandi` ·
+`abohava-iran` · `derakht-ebyaabi-akhne` · `kargah-panj-akhne`
+
+**عکس‌ها (۷ فایل آموزشی):** `01-mikroskop-follikul` · `02-tarazu-salicylic` ·
+`03-gel-shuyande-lab` · `04-ph-metre-gel` · `05-hplc-niacinamide` · `06-pazhuesh-paydari` ·
+`07-patch-test` — هر یک با برچسب «تصویر شبیه‌سازی‌شدهٔ آموزشی» در شرح.

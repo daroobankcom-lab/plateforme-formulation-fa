@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>ماتریس تصمیم: افزایش، حفظ، کاهش یا توقف برنامه</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">ماتریس تصمیم برنامهٔ مادهٔ فعال</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">تصمیم پس از دو هفته ارزیابی گرفته می‌شود، نه هر شب</text>
+
+  <!-- axes -->
+  <line x1="450" y1="84" x2="450" y2="440" stroke="#cdd8d1" stroke-width="1.2"/>
+  <line x1="90" y1="262" x2="830" y2="262" stroke="#cdd8d1" stroke-width="1.2"/>
+  <text direction="rtl" x="450" y="76" font-size="11.5" text-anchor="middle" fill="#5b6b64">تحمل خوب</text>
+  <text direction="rtl" x="450" y="462" font-size="11.5" text-anchor="middle" fill="#5b6b64">نشانهٔ تحریک</text>
+  <text direction="rtl" x="846" y="266" font-size="11.5" text-anchor="start" fill="#5b6b64">پاسخ درمانی خوب</text>
+  <text direction="rtl" x="74" y="266" font-size="11.5" text-anchor="end" fill="#5b6b64">پاسخ کم</text>
+
+  <g direction="rtl" font-size="12">
+    <!-- quadrant 1: bon + bonne réponse -->
+    <rect x="470" y="94" width="350" height="158" rx="10" fill="#dfeee6" stroke="#9dc4ab"/>
+    <text x="810" y="124" font-size="13" text-anchor="start" fill="#2f6b45">افزایش تدریجی</text>
+    <text x="810" y="150" text-anchor="start" fill="#22302b">یک شب اضافه، یا افزایش درصد در صورت وجود</text>
+    <text x="810" y="170" text-anchor="start" fill="#22302b">محصول قوی‌تر (با نظر مشاور/پزشک)</text>
+    <text x="810" y="196" text-anchor="start" fill="#5b6b64" font-size="11">هدف: پیشرفت به‌سوی برنامهٔ نگه‌دارنده</text>
+    <text x="810" y="220" text-anchor="start" fill="#5b6b64" font-size="11">همراه: ضدآفتاب و مرطوب‌کننده، بدون تغییر</text>
+    <text x="810" y="242" text-anchor="start" fill="#5b6b64" font-size="11">سنجش: شمارش ضایعه، هر دو هفته</text>
+
+    <!-- quadrant 2: خوب + réponse faible -->
+    <rect x="80" y="94" width="350" height="158" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="420" y="124" font-size="13" text-anchor="start" fill="#7d4a12">حفظ و بازبینی</text>
+    <text x="420" y="150" text-anchor="start" fill="#22302b">برنامه را ثابت نگه دارید و علت کندی را بیابید:</text>
+    <text x="420" y="170" text-anchor="start" fill="#22302b">پایبندی مصرف؟ بسته و انبار؟ تشخیص درست؟</text>
+    <text x="420" y="196" text-anchor="start" fill="#5b6b64" font-size="11">در ۸ هفته با پایبندی کامل و بی‌نتیجه: ارجاع پزشکی</text>
+    <text x="420" y="220" text-anchor="start" fill="#5b6b64" font-size="11">مقدار مصرف و روش، نخستین چیزهایی است که بررسی می‌شود</text>
+    <text x="420" y="242" text-anchor="start" fill="#5b6b64" font-size="11">افزایش درصد پیش از حل مشکل پایبندی، بی‌فایده است</text>
+
+    <!-- quadrant 3: تحریک + réponse bonne -->
+    <rect x="470" y="272" width="350" height="158" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="810" y="302" font-size="13" text-anchor="start" fill="#1f3a76">کاهش دفعات</text>
+    <text x="810" y="328" text-anchor="start" fill="#22302b">یک شب کم کنید و مرطوب‌کنندهٔ ترمیمی افزون کنید</text>
+    <text x="810" y="350" text-anchor="start" fill="#22302b">روش ساندویچ (مرطوب‌کننده پیش و پس از مادهٔ فعال)</text>
+    <text x="810" y="376" text-anchor="start" fill="#5b6b64" font-size="11">پس از فروکش تحریک، یک هفته همان برنامه را حفظ کنید</text>
+    <text x="810" y="400" text-anchor="start" fill="#5b6b64" font-size="11">در گرما و تعریق، دفعات را کم کنید، نه ضدآفتاب را</text>
+    <text x="810" y="422" text-anchor="start" fill="#5b6b64" font-size="11">مواد هم‌پوشان (اسید و رتینوئید در یک شب) را جدا کنید</text>
+
+    <!-- quadrant 4: تحریک + réponse faible -->
+    <rect x="80" y="272" width="350" height="158" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="420" y="302" font-size="13" text-anchor="start" fill="#8f3f22">توقف و بازبینی کامل</text>
+    <text x="420" y="328" text-anchor="start" fill="#22302b">مادهٔ فعال را متوقف کنید تا ترمیم کامل شود</text>
+    <text x="420" y="350" text-anchor="start" fill="#22302b">تشخیص را بازبینی کنید: آلرژی؟ رزاسه؟ فولیکولیت؟</text>
+    <text x="420" y="376" text-anchor="start" fill="#5b6b64" font-size="11">بازگشت با درصد پایین‌تر و مادهٔ متفاوت، پس از ترمیم</text>
+    <text x="420" y="400" text-anchor="start" fill="#8f3f22" font-size="11">در قرمزی سرخ، ترک، تورم یا خارش: مشورت پزشک</text>
+    <text x="420" y="422" text-anchor="start" fill="#5b6b64" font-size="11">در آکنهٔ عمیق و ندولی: مسیر درمان، مطب است نه محصول</text>
+  </g>
+
+  <text direction="rtl" x="450" y="486" font-size="12" text-anchor="middle" fill="#22302b">هر تصمیم، یک دلیل ثبت‌شده و یک زمان ارزیابی بعدی داشته باشد.</text>
+</svg>

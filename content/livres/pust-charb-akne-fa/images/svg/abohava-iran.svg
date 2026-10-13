@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>عوامل اقلیمی و پاسخ فرمولاسیونی در پوست چرب</title>
+  <rect width="900" height="480" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">اقلیم، بخشی از فرمول است</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">چهار عامل اقلیمی ایران و پاسخ عملی در فرمول و روتین</text>
+
+  <g direction="rtl" font-size="11.5" fill="#22302b">
+    <!-- گرما و رطوبت -->
+    <rect x="470" y="84" width="380" height="88" rx="10" fill="#f0d9a8" stroke="#b88d51"/>
+    <text x="834" y="112" font-size="13" text-anchor="start" fill="#7d4a12">۱. گرما و رطوبت</text>
+    <text x="834" y="136" text-anchor="start">افزایش ترشح سبوم و تعریق؛ حس سنگینی بافت</text>
+    <text x="834" y="158" text-anchor="start" fill="#2f6b45">پاسخ: ژل/فلوئید سبک · مات‌کنندهٔ سیلیکا · تجدید ضدآفتاب</text>
+
+    <!-- گرد و غبار -->
+    <rect x="470" y="182" width="380" height="88" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text x="834" y="210" font-size="13" text-anchor="start" fill="#22302b">۲. گرد و غبار و آلودگی</text>
+    <text x="834" y="234" text-anchor="start">ذرات، رادیکال آزاد و التهاب؛ نقش کمکی، نه علت اصلی</text>
+    <text x="834" y="256" text-anchor="start" fill="#2f6b45">پاسخ: شست‌وشوی ملایم شب · آنتی‌اکسیدان صبح</text>
+
+    <!-- ماسک -->
+    <rect x="470" y="280" width="380" height="88" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="834" y="308" font-size="13" text-anchor="start" fill="#1f3a76">۳. ماسک صورت</text>
+    <text x="834" y="332" text-anchor="start">اصطکاک، رطوبت گرفتار، دمای موضعی بالاتر</text>
+    <text x="834" y="354" text-anchor="start" fill="#2f6b45">پاسخ: پارچهٔ نخی · تعویض روزانه · آرایش کم · برنامهٔ ساده</text>
+
+    <!-- آب سخت -->
+    <rect x="450" y="378" width="400" height="88" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="834" y="406" font-size="13" text-anchor="start" fill="#2f6b45">۴. آب سخت</text>
+    <text x="834" y="430" text-anchor="start">رسوب کلسیم و منیزیم، کاهش کارآمدی شوینده</text>
+    <text x="834" y="452" text-anchor="start" fill="#2f6b45">پاسخ: شویندهٔ ملایم + کلات‌کننده (EDTA/فیتات)</text>
+  </g>
+
+  <!-- panneau décisions -->
+  <rect x="50" y="84" width="380" height="382" rx="12" fill="#ffffff" stroke="#cdd8d1"/>
+  <text direction="rtl" x="414" y="112" font-size="13" text-anchor="start" fill="#2f6b45">تصمیم‌های فرمول برای اقلیم گرم و مرطوب</text>
+  <line x1="50" y1="126" x2="430" y2="126" stroke="#cdd8d1"/>
+  <g direction="rtl" font-size="11.5" fill="#22302b">
+    <text x="414" y="154" text-anchor="start">فاز چرب سبک: Dicaprylyl Carbonate، استرهای سبک</text>
+    <text x="414" y="178" text-anchor="start">مات‌کننده: Silica Dimethyl Silylate، نشاستهٔ اصلاح‌شده</text>
+    <text x="414" y="202" text-anchor="start">ژل‌ساز: پلیمر مقاوم به یون برای جلوگیری از افت قوام</text>
+    <text x="414" y="226" text-anchor="start">نگهدارندهٔ آزمون‌شده: گرما، آستانهٔ موفقیت را پایین می‌آورد</text>
+    <text x="414" y="250" text-anchor="start">فیلم‌ساز سبک برای ماندگاری ضدآفتاب روی پوست</text>
+    <text x="414" y="274" text-anchor="start">پرهیز از گلیسرین بالا (حس چسبندگی در رطوبت)</text>
+    <text x="414" y="298" text-anchor="start">بستهٔ پمپ یا تیوب: مقاوم به گرما و تعریق</text>
+    <text x="414" y="322" text-anchor="start">برچسب با دستور «در دمای اتاق، دور از نور و گرما»</text>
+
+    <rect x="66" y="344" width="348" height="106" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="406" y="368" text-anchor="start" fill="#2f6b45" font-size="12">سه قاعدهٔ روتین در گرما</text>
+    <text x="406" y="392" text-anchor="start" font-size="11.5">۱. دفعات مادهٔ فعال را کم کنید، ضدآفتاب را نه.</text>
+    <text x="406" y="414" text-anchor="start" font-size="11.5">۲. در روزهای پرتعریق، روتین را ساده کنید.</text>
+    <text x="406" y="436" text-anchor="start" font-size="11.5">۳. پس از هر تعریق شدید: شست‌وشوی ملایم + مرطوب‌کننده.</text>
+  </g>
+</svg>
