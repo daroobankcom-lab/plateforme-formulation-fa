@@ -1,0 +1,60 @@
+{
+ "slug": "krem-shab-fa",
+ "titre": "کرم شب: ساختار و کاربرد",
+ "sousTitre": "از زیست‌شناسی شب پوست و معماری امولسیون تا رتینوئیدها، پپتیدها و کارگاه پنج فرمول شبانه",
+ "auteur": "دکتر آریا مرادخانی",
+ "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+ "langue": "fa",
+ "edition": "نسخه اول",
+ "statut": "در دست نگارش — پیش‌گفتار و فصل ۱ و ۲",
+ "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
+ "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+ "protection": {
+  "filigrane": false,
+  "accesProtege": false
+ },
+ "chapitres": [
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-krem-shab-chist.md",
+  "chapitres/02-zist-shenasi-shab.md",
+  "chapitres/03-memari-emolasion.md",
+  "chapitres/04-tarmim-sad.md",
+  "chapitres/05-abresani-shabaneh.md",
+  "chapitres/06-ratinoid-shab.md",
+  "chapitres/07-peptide-niasinamid.md",
+  "chapitres/08-mavad-namonaseb.md",
+  "chapitres/09-formoolasion-krem-shab.md",
+  "chapitres/10-paydari-azmoon.md",
+  "chapitres/11-sanjesh-shab.md",
+  "chapitres/12-barnameh-shab.md",
+  "chapitres/13-kargah-panj-formool.md",
+  "chapitres/14-natije-giri.md",
+  "chapitres/15-vazhenameh.md",
+  "chapitres/16-manabe.md",
+  "chapitres/17-pivashtha.md",
+  "chapitres/99-darbareh-nevisande.md"
+ ],
+ "avancement": {
+  "redige": [
+   "طرح ساختار (00-plan.md)",
+   "پیش‌گفتار",
+   "فصل ۱ تا ۲"
+  ],
+  "a_completer": [
+   "پیش‌گفتار",
+   "فصل ۱ تا ۱۳",
+   "نتیجه‌گیری، واژه‌نامه، منابع، پیوست‌ها، دربارهٔ نویسنده",
+   "۱۶ شکل SVG و ۶ عکس آموزشی و طرح جلد «کتاب هفدهم»"
+  ],
+  "plan": "content/livres/krem-shab-fa/00-plan.md"
+ },
+ "notesImages": "در انتظار تولید.",
+ "stats": {
+  "mots": 2770,
+  "tableaux": 20,
+  "svg": 0,
+  "photos": 0,
+  "pagesEstimees": 14
+ },
+ "couverture": "images/couverture/couverture.jpg"
+}
