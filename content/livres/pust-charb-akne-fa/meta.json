@@ -1,0 +1,40 @@
+{
+ "slug": "pust-charb-akne-fa",
+ "titre": "پوست چرب و آکنه: مراقبت علمی بدون خشکی",
+ "sousTitre": "سبوم، منافذ، باکتری و التهاب — فرمولاسیون، روتین و کارگاه",
+ "auteur": "دکتر آریا مرادخانی",
+ "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+ "langue": "fa",
+ "edition": "نسخه اول",
+ "statut": "طرح ساختار نهایی‌شده — پیش‌گفتار و فصل ۱ نگارش شد",
+ "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان، کارشناسان فروش، مصرف‌کنندگان آگاه",
+ "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+ "protection": {
+  "filigrane": false,
+  "accesProtege": false
+ },
+ "chapitres": [
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-sebum-va-manafez.md",
+  "chapitres/02-akne-az-mikrokomedon.md",
+  "chapitres/03-bakteri-eltehab-mikrobiom.md",
+  "chapitres/04-mavad-moaser.md"
+ ],
+ "avancement": {
+  "redige": [
+   "طرح ساختار (00-plan.md)",
+   "پیش‌گفتار",
+   "فصل ۱"
+  ],
+  "a_completer": [
+   "فصل ۲ تا ۱۳",
+   "نتیجه‌گیری، واژه‌نامه، منابع، پیوست‌ها، دربارهٔ نویسنده",
+   "۱۸ شکل SVG و ۷ عکس آموزشی",
+   "طرح جلد",
+   "بازبینی نهایی و تکمیل منابع"
+  ],
+  "plan": "content/livres/pust-charb-akne-fa/00-plan.md"
+ },
+ "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+ "couverture": "images/couverture/couverture.jpg"
+}
