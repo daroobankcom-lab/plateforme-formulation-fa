@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>نشانه‌های هشدار و زمان ارجاع</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">نشانه‌های هشدار و زمان ارجاع</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">تفکیک فوریت فوری از پیگیری</text>
+  <rect x="598.7" y="96" width="261.3" height="290" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="848.0" y="124" font-size="13.2" text-anchor="start" fill="#a1563f">فوریت پزشکی — همان ساعت</text>
+  <rect x="610.7" y="136.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="838.0" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">ترشح چرکی یا دلمه</text>
+  <rect x="610.7" y="184.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="838.0" y="201.0" font-size="10.2" text-anchor="start" fill="#22302b">تب و لرز</text>
+  <rect x="610.7" y="232.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="838.0" y="249.0" font-size="10.2" text-anchor="start" fill="#22302b">درد شدید و مداوم</text>
+  <rect x="610.7" y="280.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="838.0" y="297.0" font-size="10.2" text-anchor="start" fill="#22302b">تورم پیش‌رونده یا نامتقارن</text>
+  <rect x="610.7" y="328.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="838.0" y="345.0" font-size="10.2" text-anchor="start" fill="#22302b">تاول بزرگ و اختلال بینایی</text>
+  <rect x="319.3" y="96" width="261.3" height="290" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="568.7" y="124" font-size="13.2" text-anchor="start" fill="#8a6a2f">ارجاع ۲۴ تا ۴۸ ساعت</text>
+  <rect x="331.3" y="136.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">لک تازهٔ گسترده</text>
+  <rect x="331.3" y="196.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="213.0" font-size="10.2" text-anchor="start" fill="#22302b">تشدید آکنهٔ ندولی</text>
+  <rect x="331.3" y="256.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="273.0" font-size="10.2" text-anchor="start" fill="#22302b">سرخی پایدار پس از ۷۲ ساعت</text>
+  <rect x="331.3" y="316.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="333.0" font-size="10.2" text-anchor="start" fill="#22302b">پوسته‌ریزی گسترده و ترک</text>
+  <rect x="40.0" y="96" width="261.3" height="290" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="289.3" y="124" font-size="13.2" text-anchor="start" fill="#2f6b45">پایش خانگی با روتین اصلاح‌شده</text>
+  <rect x="52.0" y="136.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="279.3" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">خشکی و حس کشش</text>
+  <rect x="52.0" y="196.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="279.3" y="213.0" font-size="10.2" text-anchor="start" fill="#22302b">زبری و پوسته‌ریزی محدود</text>
+  <rect x="52.0" y="256.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="279.3" y="273.0" font-size="10.2" text-anchor="start" fill="#22302b">سرخی خفیف در روز نخست</text>
+  <rect x="52.0" y="316.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="279.3" y="333.0" font-size="10.2" text-anchor="start" fill="#22302b">حس گرمی گذرا</text>
+  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="436" font-size="12.4" text-anchor="start" fill="#22302b">مهم‌ترین مهارت این فصل، تفکیک پاسخ طبیعی ترمیم از نشانهٔ هشدار است.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#5b6b64">نشانهٔ فوریت، صبر نمی‌پذیرد؛ تأخیر در ارجاع، هزینهٔ درمان را چند برابر می‌کند.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#b88d51">محصول آرایشی، جایگزین درمان طبی نیست؛ در هر نشانهٔ عفونت، دارو و مداخلهٔ پزشکی جایگزین‌ناپذیرند.</text>
+</svg>
