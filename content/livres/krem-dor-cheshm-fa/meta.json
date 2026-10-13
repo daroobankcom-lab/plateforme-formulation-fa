@@ -1,0 +1,58 @@
+{
+ "slug": "krem-dor-cheshm-fa",
+ "titre": "کرم دور چشم: حقیقت و افسانه",
+ "sousTitre": "از آناتومی ناحیهٔ دور چشم و حلقهٔ تیرگی تا پف، چین‌های ریز و کارگاه پنج فرمول",
+ "auteur": "دکتر آریا مرادخانی",
+ "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+ "langue": "fa",
+ "edition": "نسخه اول",
+ "statut": "در دست نگارش — فصل ۱ تا ۶",
+ "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
+ "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+ "protection": {
+  "filigrane": false,
+  "accesProtege": false
+ },
+ "chapitres": [
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-anatomi-dor-cheshm.md",
+  "chapitres/02-halke-tiregi.md",
+  "chapitres/03-pof-edem.md",
+  "chapitres/04-chin-riz.md",
+  "chapitres/05-mavad-moaser.md",
+  "chapitres/06-mavad-biposhtiban.md",
+  "chapitres/07-formoolasion-krem-dor-cheshm.md",
+  "chapitres/08-mask-khanegi.md",
+  "chapitres/09-sanjesh-asar.md",
+  "chapitres/10-barnameh-12-hafte.md",
+  "chapitres/11-marz-pezeshki.md",
+  "chapitres/12-imani-edaa.md",
+  "chapitres/13-kargah-panj-formool.md",
+  "chapitres/14-natije-giri.md",
+  "chapitres/15-vazhenameh.md",
+  "chapitres/16-manabe.md",
+  "chapitres/17-pivashtha.md",
+  "chapitres/99-darbareh-nevisande.md"
+ ],
+ "avancement": {
+  "redige": [
+   "طرح ساختار (00-plan.md)",
+   "پیشگفتار",
+   "فصل ۱ تا ۶"
+  ],
+  "a_completer": [
+   "فصل ۳ تا ۱۳",
+   "نتیجه‌گیری، واژه‌نامه، منابع، پیوست‌ها، دربارهٔ نویسنده",
+   "۱۶ شکل SVG و ۶ عکس آموزشی و طرح جلد"
+  ],
+  "plan": "content/livres/krem-dor-cheshm-fa/00-plan.md"
+ },
+ "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+ "stats": {
+  "mots": 10344,
+  "tableaux": 61,
+  "svg": 0,
+  "photos": 0,
+  "pagesEstimees": 49
+ }
+}
