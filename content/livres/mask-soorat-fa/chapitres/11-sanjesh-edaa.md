@@ -152,7 +152,7 @@
    (TEWL) measurement. *Contact Dermatitis*. 1990;22(3):164–178.
 ۳. du Plessis J, Stefaniak A, Eloff F, et al. International guidelines for the in vivo
    assessment of skin properties in non-clinical settings. *Skin Res Technol*.
-   2013;19(2):59–68.
+   2013;19(3):265–278.
 ۴. Barel AO, Paye M, Maibach HI (eds). *Handbook of Cosmetic Science and
    Technology*. 4th ed. CRC Press; 2014.
 ۵. Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y (eds). *Cosmetic Science and

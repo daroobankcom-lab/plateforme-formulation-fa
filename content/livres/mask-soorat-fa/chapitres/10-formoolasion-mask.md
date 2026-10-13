@@ -153,8 +153,8 @@
 ۴. ISO 11930:2019. *Cosmetics — Microbiology — Evaluation of the antimicrobial
    protection of a cosmetic product*. ISO; 2019.
 ۵. ISO 22716:2007. *Cosmetics — Good Manufacturing Practices (GMP)*. ISO; 2007.
-۶. Murray HH. *Applied Clay Science: Occurrences, Processing and Application of
-   Kaolins, Bentonites*. Elsevier; 2006.
+۶. Murray HH. *Applied Clay Mineralogy: Occurrences, Processing and Application of
+   Kaolins, Bentonites, Palygorskite-Sepiolite, and Common Clays*. Elsevier; 2007.
 ۷. López-Galindo A, Viseras C, Cerezo P. Compositional, technical and safety
    specifications of clays to be used as pharmaceutical and cosmetic products.
    *Appl Clay Sci*. 2007;36(1–3):51–63.
