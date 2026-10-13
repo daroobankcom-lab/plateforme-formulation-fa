@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>چرخهٔ شبانه‌روزی و فصلی ترشح سبوم</title>
+  <rect width="900" height="480" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">چرخهٔ سبوم: ساعت، فصل و گرما</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">ترشح سبوم ثابت نیست؛ برای همین «براقی عصر» طبیعی است</text>
+
+  <rect x="40" y="86" width="400" height="180" rx="14" fill="#fffdf9" stroke="#cfc6b4"/>
+  <text direction="rtl" x="424" y="114" font-size="13.5" text-anchor="start" fill="#22302b">چرخهٔ شبانه‌روزی</text>
+  <g font-size="11.5" fill="#3f5a4d">
+    <text direction="rtl" x="424" y="142" text-anchor="start">صبح: سبوم کم، حس مات</text>
+    <text direction="rtl" x="424" y="166" text-anchor="start">ظهر تا عصر: افزایش تدریجی ترشح</text>
+    <text direction="rtl" x="424" y="190" text-anchor="start">عصر: بیشینهٔ سبوم سطحی</text>
+    <text direction="rtl" x="424" y="214" text-anchor="start">شب: بازسازی سد و کاهش سبوم سطحی</text>
+    <text direction="rtl" x="424" y="242" text-anchor="start">قاعده: محصول مات‌کننده در عصر، بیشترین اثر را دارد</text>
+  </g>
+
+  <rect x="460" y="86" width="400" height="180" rx="14" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="844" y="114" font-size="13.5" text-anchor="start" fill="#8a6224">چرخهٔ فصلی و گرما</text>
+  <g font-size="11.5" fill="#6b5638">
+    <text direction="rtl" x="844" y="142" text-anchor="start">تابستان و گرما: سبوم بیشتر، نیاز مات‌کننده بیشتر</text>
+    <text direction="rtl" x="844" y="166" text-anchor="start">زمستان: سبوم کمتر، نیاز فاز چرب بیشتر</text>
+    <text direction="rtl" x="844" y="190" text-anchor="start">هر ۱ درجهٔ افزایش دما، ترشح را کمی بالا می‌برد</text>
+    <text direction="rtl" x="844" y="214" text-anchor="start">استرس و خواب کم: افزایش سبوم و التهاب</text>
+    <text direction="rtl" x="844" y="242" text-anchor="start">قاعده: تغییر روتین بر پایهٔ فصل، نه خواستهٔ لحظه‌ای</text>
+  </g>
+
+  <rect x="40" y="284" width="820" height="160" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="844" y="312" font-size="13.5" text-anchor="start" fill="#2f6b45">پیامد عملی برای پوست مختلط</text>
+  <g font-size="11.5" fill="#3f5a4d">
+    <text direction="rtl" x="844" y="340" text-anchor="start">۱. براقی صبح با براقی عصر مقایسه نشود؛ مبنای سنجش، ساعت ثابت است.</text>
+    <text direction="rtl" x="844" y="364" text-anchor="start">۲. سبوم سطحی با شست‌وشوی مکرر «خشک» نمی‌شود؛ جبران می‌کند.</text>
+    <text direction="rtl" x="844" y="388" text-anchor="start">۳. ناحیهٔ T پس از بیدارشدن، بهترین زمان ارزیابی پایه است.</text>
+    <text direction="rtl" x="844" y="412" text-anchor="start">۴. تغییر درصد مات‌کننده باید با تغییر فصل هماهنگ شود، نه با یک روز گرم.</text>
+  </g>
+  <text direction="rtl" x="450" y="470" font-size="11.5" text-anchor="middle" fill="#7a736c">جمع‌بندی: سبوم، متغیر زمان‌دار است؛ تصمیم بر میانگین، نه بر تک‌سنجش.</text>
+</svg>
