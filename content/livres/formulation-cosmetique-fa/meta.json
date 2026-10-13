@@ -23,13 +23,15 @@
     "chapitres/06-negahdari.md",
     "chapitres/07-tajhizat.md",
     "chapitres/08-roshhaye-sakht.md",
-    "chapitres/09-az-azmayeshgah-ta-sanat.md"
+    "chapitres/09-az-azmayeshgah-ta-sanat.md",
+    "chapitres/10-soin-chehre-va-badan.md",
+    "chapitres/11-mohafezat-aftabi.md"
   ],
   "couverture": "images/couverture/couverture.jpg",
   "avancement": {
     "redige": [
       "پیش‌گفتار",
-      "فصل‌های ۱ تا ۹ (ترجمه شده)"
+      "فصل‌های ۱ تا ۱۱ (ترجمه شده)"
     ],
     "a_completer": [
       "ترجمه فصل‌های ۱ تا ۳۰",
