@@ -43,6 +43,11 @@ l'interface des sites. Ils sont chargés automatiquement grâce aux instructions
 | `state-machine` | Affiche tous les états d'un composant sur une page jetable |
 | `variant` | Génère plusieurs variantes d'un composant pour choisir |
 
+## Skills d'écriture scientifique (dossier `skills/k-dense-scientific-writer/`)
+
+Source : K-Dense-AI/claude-scientific-writer (MIT, copie du dossier `skills/`, 26 compétences).
+Pour la rédaction de livres scientifiques, lire en priorité `skills/k-dense-scientific-writer/skills/scientific-writing/SKILL.md`, puis `literature-review`, `citation-management`, `peer-review`. Voir `skills/k-dense-scientific-writer/README.md` pour les limites (clés API).
+
 ## Licences
 
 La plupart des skills sont sous licence **MIT** — voir `LICENSE-ui-ux-pro-max` et `jakub-krehel/_meta/LICENSE`.
