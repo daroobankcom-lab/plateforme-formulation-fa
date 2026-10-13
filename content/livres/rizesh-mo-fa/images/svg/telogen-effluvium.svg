@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>ریزش تلوژنی و تأخیر زمانی آن</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">ریزش تلوژنی و تأخیر زمانی آن</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">چرا ریزش، ۲ تا ۳ ماه پس از رویداد اوج می‌گیرد؟</text>
+  <line x1="90" y1="218" x2="830" y2="218" stroke="#5b6b64" stroke-width="1.4"/>
+  <line x1="90" y1="218" x2="74" y2="218" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="74" y1="218" x2="81.7" y2="213.4" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="74" y1="218" x2="81.7" y2="222.6" stroke="#b88d51" stroke-width="1.6"/>
+  <polyline points="800,214 800,199.3 632,175.4 464,133.0 296,122.0 128,191.9" fill="none" stroke="#a1563f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="800" cy="218" r="6" fill="#ffffff" stroke="#a1563f"/>
+  <text direction="rtl" x="800" y="183.3" font-size="11.4" text-anchor="middle" fill="#22302b">رویداد آغازین</text>
+  <circle cx="632" cy="218" r="6" fill="#ffffff" stroke="#a1563f"/>
+  <text direction="rtl" x="632" y="159.4" font-size="11.4" text-anchor="middle" fill="#22302b">ماه یک</text>
+  <circle cx="464" cy="218" r="6" fill="#ffffff" stroke="#a1563f"/>
+  <text direction="rtl" x="464" y="117.0" font-size="11.4" text-anchor="middle" fill="#22302b">ماه دو</text>
+  <circle cx="296" cy="218" r="6" fill="#ffffff" stroke="#a1563f"/>
+  <text direction="rtl" x="296" y="106.0" font-size="11.4" text-anchor="middle" fill="#22302b">ماه سه</text>
+  <circle cx="128" cy="218" r="6" fill="#ffffff" stroke="#a1563f"/>
+  <text direction="rtl" x="128" y="175.9" font-size="11.4" text-anchor="middle" fill="#22302b">ماه شش به بعد</text>
+  <text direction="rtl" x="830" y="246" font-size="10.8" text-anchor="start" fill="#5b6b64">شدت ریزش</text>
+  <rect x="40" y="336" width="820" height="130" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="375.0" font-size="12.2" text-anchor="start" fill="#22302b">رویداد آغازین: تب، عفونت، زایمان، جراحی، رژیم سخت یا استرس شدید.</text>
+  <text direction="rtl" x="840" y="401.0" font-size="11.4" text-anchor="start" fill="#5b6b64">اوج ریزش: ماه دوم تا سوم؛ در بیشتر موارد بازگشت تدریجی تا ماه ششم.</text>
+  <text direction="rtl" x="840" y="427.0" font-size="11.4" text-anchor="start" fill="#b88d51">ادامهٔ ریزش بیش از ۶ ماه، ارزیابی پزشکی می‌خواهد.</text>
+</svg>
