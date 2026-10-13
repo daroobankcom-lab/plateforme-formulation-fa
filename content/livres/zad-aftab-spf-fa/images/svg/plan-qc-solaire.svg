@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>سیستم کنترل کیفیت محصول ضدآفتاب</title>
+  <defs>
+    <marker id="q" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#9fb0a8"/>
+    </marker>
+  </defs>
+  <rect width="900" height="540" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">جریان کنترل کیفیت یک محصول ضدآفتاب</text>
+
+  <g font-size="13" fill="#22302b" direction="rtl">
+    <rect x="180" y="60" width="640" height="46" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="804" y="88">۱ — کنترل مواد اولیه: هویت، خلوص، برگهٔ دادهٔ فنی، مطابقت مشخصات نانو</text>
+
+    <rect x="180" y="120" width="640" height="46" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="804" y="148">۲ — کنترل فرآیند: دما، سرعت، زمان، تست‌های میان‌راهی (در ادامهٔ هر گام)</text>
+
+    <rect x="180" y="180" width="640" height="46" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="804" y="208">۳ — کنترل محصول فله: pH، ویسکوزیته، ظاهر، یکنواختی، توزین فیلتر</text>
+
+    <rect x="180" y="240" width="640" height="46" rx="10" fill="#f0e6f4" stroke="#b99ccb"/>
+    <text x="804" y="268">۴ — پرکردن و کنترل بسته: وزن/حجم، عملکرد پمپ و نازل، آب‌بندی، برچسب</text>
+
+    <rect x="180" y="300" width="640" height="46" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text x="804" y="328">۵ — کنترل دوره‌ای: آزمون SPF/UVA بیرونی، آزمون چالش، پایداری در بستهٔ نهایی</text>
+
+    <rect x="180" y="360" width="640" height="46" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="804" y="388">۶ — پایش آماری و اقدام اصلاحی: نمودارهای کنترل، بررسی انحراف، به‌روزرسانی پرونده</text>
+  </g>
+
+  <g stroke="#9fb0a8" stroke-width="2" marker-end="url(#q)">
+    <line x1="500" y1="106" x2="500" y2="118"/>
+    <line x1="500" y1="166" x2="500" y2="178"/>
+    <line x1="500" y1="226" x2="500" y2="238"/>
+    <line x1="500" y1="286" x2="500" y2="298"/>
+    <line x1="500" y1="346" x2="500" y2="358"/>
+  </g>
+
+  <!-- Boucle de rétroaction -->
+  <path d="M180 383 C120 383 120 143 180 143" fill="none" stroke="#8f3f22" stroke-width="2" stroke-dasharray="6 4"/>
+  <polygon points="180,143 172,138 172,148" fill="#8f3f22"/>
+  <text direction="rtl" x="112" y="270" font-size="12" fill="#8f3f22" transform="rotate(-90 112 270)">هر انحراف، به گام مربوطه برمی‌گردد</text>
+
+  <!-- Notes -->
+  <rect x="60" y="424" width="780" height="96" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+  <text direction="rtl" x="824" y="450" font-size="12.5" fill="#22302b">نکته‌های کلیدی:</text>
+  <g direction="rtl" font-size="12" fill="#5b6b64">
+    <text x="824" y="472">• کنترل کیفیت، خط پایان نیست؛ چرخهٔ بستهٔ بازخورد است: هر یافتهٔ جدید، به گام مربوطه برمی‌گردد.</text>
+    <text x="824" y="492">• آزمون‌های بیرونی (SPF، چالش) در فواصل مشخص و پس از هر تغییر مهم تکرار می‌شوند.</text>
+    <text x="824" y="512">• همهٔ نتایج باید در پروندهٔ محصول با تاریخ، روش و شمارهٔ بچ ثبت شوند.</text>
+  </g>
+</svg>
