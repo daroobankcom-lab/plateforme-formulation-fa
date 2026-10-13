@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>برچسب و ادعا</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">برچسب و ادعا</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">چه می‌نویسیم، چه نمی‌نویسیم</text>
+  <rect x="600" y="100" width="260" height="340" rx="14" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="840" y="140" font-size="13.2" text-anchor="start" fill="#2f6b45">نمونهٔ برچسب</text>
+  <text direction="rtl" x="832" y="178" font-size="10.6" text-anchor="start" fill="#22302b">شامپوی ضدشوره — ۲۵۰ میلی‌لیتر</text>
+  <text direction="rtl" x="832" y="214" font-size="10.6" text-anchor="start" fill="#22302b">کمک به کاهش پوسته و خارش</text>
+  <text direction="rtl" x="832" y="250" font-size="10.6" text-anchor="start" fill="#22302b">حاوی ۰٫۵٪ Piroctone Olamine</text>
+  <text direction="rtl" x="832" y="286" font-size="10.6" text-anchor="start" fill="#22302b">pH ۵٫۵ — بدون اسانس</text>
+  <text direction="rtl" x="832" y="322" font-size="10.6" text-anchor="start" fill="#22302b">از تماس با چشم پرهیز کنید</text>
+  <text direction="rtl" x="832" y="358" font-size="10.6" text-anchor="start" fill="#22302b">شمارهٔ دسته و تاریخ انقضا</text>
+  <text direction="rtl" x="832" y="394" font-size="10.6" text-anchor="start" fill="#22302b">شرایط نگهداری: دمای اتاق</text>
+  <rect x="40" y="100" width="520" height="160" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="548" y="128" font-size="13.2" text-anchor="start" fill="#2f6b45">ادعاهای مجاز (با سند)</text>
+  <rect x="52" y="140.0" width="496" height="21.5" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="538" y="154.6" font-size="10.4" text-anchor="start" fill="#22302b">کمک به کاهش پوسته‌ریزی</text>
+  <rect x="52" y="167.5" width="496" height="21.5" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="538" y="182.1" font-size="10.4" text-anchor="start" fill="#22302b">کمک به کاهش خارش همراه شوره</text>
+  <rect x="52" y="195.0" width="496" height="21.5" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="538" y="209.6" font-size="10.4" text-anchor="start" fill="#22302b">درصد دقیق مادهٔ فعال روی برچسب</text>
+  <rect x="52" y="222.5" width="496" height="21.5" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="538" y="237.1" font-size="10.4" text-anchor="start" fill="#22302b">pH متعادل و بدون اسانس</text>
+  <rect x="40" y="280" width="520" height="160" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="548" y="308" font-size="13.2" text-anchor="start" fill="#a1563f">ادعاهای ممنوع</text>
+  <rect x="52" y="320.0" width="496" height="21.5" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="538" y="334.6" font-size="10.4" text-anchor="start" fill="#22302b">درمان درماتیت سبورئیک</text>
+  <rect x="52" y="347.5" width="496" height="21.5" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="538" y="362.1" font-size="10.4" text-anchor="start" fill="#22302b">حذف همیشگی شوره</text>
+  <rect x="52" y="375.0" width="496" height="21.5" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="538" y="389.6" font-size="10.4" text-anchor="start" fill="#22302b">کشتن ۱۰۰٪ قارچ‌ها</text>
+  <rect x="52" y="402.5" width="496" height="21.5" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="538" y="417.1" font-size="10.4" text-anchor="start" fill="#22302b">جایگزین دارو</text>
+  <text direction="rtl" x="840" y="424" font-size="10.4" text-anchor="start" fill="#b88d51">هر ادعا، یک سند پشتیبان لازم دارد.</text>
+</svg>
