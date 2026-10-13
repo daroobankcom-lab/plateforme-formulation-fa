@@ -6,7 +6,7 @@
  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
  "langue": "fa",
  "edition": "نسخه اول",
- "statut": "در دست نگارش — ۹ فصل نخست + پیش‌گفتار",
+ "statut": "در دست نگارش — ۱۲ فصل نخست + پیش‌گفتار",
  "cible": "فرمولاتورها، آرایشگران و سالن‌ها، دانشجویان، مشاوران فروش و مصرف‌کنندگان آگاه",
  "objectifPages": "۱۲۰ تا ۱۴۵ صفحه (هدف: ۱۴۰)",
  "protection": {
@@ -23,7 +23,10 @@
   "chapitres/06-mavad-moaser-do.md",
   "chapitres/07-darouha-va-novazhoor.md",
   "chapitres/08-moghararat-bazar-be-bazar.md",
-  "chapitres/09-memari-shampoo.md"
+  "chapitres/09-memari-shampoo.md",
+  "chapitres/10-melayemat-ph-sad.md",
+  "chapitres/11-negahdarande-va-azmoon.md",
+  "chapitres/12-edaa-va-barchasb.md"
  ],
  "avancement": {
   "redige": [
@@ -37,7 +40,10 @@
    "فصل ۶",
    "فصل ۷",
    "فصل ۸",
-   "فصل ۹"
+   "فصل ۹",
+   "فصل ۱۰",
+   "فصل ۱۱",
+   "فصل ۱۲"
   ],
   "a_completer": [
    "فصل ۷ تا ۱۵",
@@ -54,10 +60,10 @@
  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیست و دوم» با زمینهٔ سبز سرو و چارچوب برنجی.",
  "couverture": "",
  "stats": {
-  "mots": 10576,
-  "tableaux": 63,
+  "mots": 13146,
+  "tableaux": 80,
   "svg": 0,
   "photos": 0,
-  "pagesEstimees": 50
+  "pagesEstimees": 62
  }
 }
