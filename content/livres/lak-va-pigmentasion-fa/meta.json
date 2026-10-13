@@ -6,10 +6,13 @@
  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
  "langue": "fa",
  "edition": "نسخه اول",
- "statut": "در دست نگارش — طرح ساختار و پیش‌گفتار",
+ "statut": "در دست نگارش — طرح ساختار، پیش‌گفتار و فصل ۱ و ۲",
  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
- "protection": { "filigrane": false, "accesProtege": false },
+ "protection": {
+  "filigrane": false,
+  "accesProtege": false
+ },
  "chapitres": [
   "chapitres/00-pishgoftar.md",
   "chapitres/01-masir-melanin.md",
@@ -32,10 +35,24 @@
   "chapitres/99-darbareh-nevisande.md"
  ],
  "avancement": {
-  "redige": ["طرح ساختار (00-plan.md)", "پیش‌گفتار"],
-  "a_completer": ["فصل ۱ تا ۱۳", "نتیجه‌گیری، واژه‌نامه، منابع، ۱۰ پیوست، دربارهٔ نویسنده", "۱۶ شکل SVG و ۶ عکس آموزشی و طرح جلد"],
+  "redige": [
+   "طرح ساختار (00-plan.md)",
+   "پیش‌گفتار",
+   "فصل ۱ و ۲"
+  ],
+  "a_completer": [
+   "فصل ۱ تا ۱۳",
+   "نتیجه‌گیری، واژه‌نامه، منابع، ۱۰ پیوست، دربارهٔ نویسنده",
+   "۱۶ شکل SVG و ۶ عکس آموزشی و طرح جلد"
+  ],
   "plan": "content/livres/lak-va-pigmentasion-fa/00-plan.md"
  },
  "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
- "stats": { "mots": 0, "tableaux": 0, "svg": 0, "photos": 0, "pagesEstimees": 0 }
+ "stats": {
+  "mots": 4595,
+  "tableaux": 19,
+  "svg": 0,
+  "photos": 0,
+  "pagesEstimees": 20
+ }
 }
