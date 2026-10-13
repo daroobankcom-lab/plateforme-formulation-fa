@@ -6,7 +6,7 @@
  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
  "langue": "fa",
  "edition": "نسخه اول",
- "statut": "در حال نگارش — فصل‌های ۱ تا ۷",
+ "statut": "در حال نگارش — فصل‌های ۱ تا ۱۰",
  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان، کارشناسان مقرراتی، مصرف‌کنندگان آگاه",
  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
  "protection": {
@@ -21,12 +21,15 @@
   "chapitres/04-ph-va-nafoz.md",
   "chapitres/05-formulasion-serum.md",
   "chapitres/06-anhydrous-va-poudr.md",
-  "chapitres/07-paydarsazi.md"
+  "chapitres/07-paydarsazi.md",
+  "chapitres/08-azmayesh-payedari.md",
+  "chapitres/09-shavahed-balini.md",
+  "chapitres/10-tarkib-ba-mavad.md"
  ],
  "avancement": {
   "redige": [
    "پیش‌گفتار",
-   "فصل ۱ تا ۷"
+   "فصل ۱ تا ۱۰"
   ],
   "a_completer": [
    "فصل ۲ تا ۱۳",
