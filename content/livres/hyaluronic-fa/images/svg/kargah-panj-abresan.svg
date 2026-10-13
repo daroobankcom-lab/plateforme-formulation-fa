@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پنج فرمول کارگاه آب‌رسان</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">پنج فرمول کارگاه</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">از سرم روزانه تا محلول ماسک؛ همه بدون عطر و با pH هدف مشخص</text>
+
+  <!-- Cartes -->
+  <rect x="640" y="84" width="220" height="150" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="836" y="112" font-size="13" text-anchor="start" fill="#2f6b45">۱. سرم سبک روزانه</text>
+  <text direction="rtl" x="836" y="136" font-size="10.5" text-anchor="start" fill="#22302b">Glycerin ۴٪ · Betaine ۲٪ · Panthenol ۱٫۵٪</text>
+  <text direction="rtl" x="836" y="156" font-size="10.5" text-anchor="start" fill="#22302b">HA: MMW ۰٫۴٪ + LMW ۰٫۲٪ · Squalane ۱٪</text>
+  <text direction="rtl" x="836" y="180" font-size="10.5" text-anchor="start" fill="#5b6b64">pH ۵٫۲ تا ۵٫۵ · همهٔ پوست‌ها</text>
+  <text direction="rtl" x="836" y="204" font-size="10" text-anchor="start" fill="#b88d51">چالش ISO 11930 · تحمل ۲ هفته</text>
+  <text direction="rtl" x="836" y="226" font-size="10" text-anchor="start" fill="#b88d51">پچ تست پیش از مصرف</text>
+
+  <rect x="415" y="84" width="220" height="150" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="611" y="112" font-size="13" text-anchor="start" fill="#3d5a7a">۲. ژل مات پوست چرب</text>
+  <text direction="rtl" x="611" y="136" font-size="10.5" text-anchor="start" fill="#22302b">Glycerin ۳٪ · Betaine ۲٪ · HA MMW ۰٫۳٪</text>
+  <text direction="rtl" x="611" y="156" font-size="10.5" text-anchor="start" fill="#22302b">Silica ۱٪ · Dimethicone ۰٫۵٪ · Carbomer ۰٫۴٪</text>
+  <text direction="rtl" x="611" y="180" font-size="10.5" text-anchor="start" fill="#5b6b64">pH ۵٫۵ تا ۶ · بدون انسداد</text>
+  <text direction="rtl" x="611" y="204" font-size="10" text-anchor="start" fill="#b88d51">حس مات بدون سفیدی</text>
+  <text direction="rtl" x="611" y="226" font-size="10" text-anchor="start" fill="#b88d51">آزمون پنل پوست چرب</text>
+
+  <rect x="190" y="84" width="220" height="150" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="386" y="112" font-size="13" text-anchor="start" fill="#8a6a2f">۳. کرم شب با سد</text>
+  <text direction="rtl" x="386" y="136" font-size="10.5" text-anchor="start" fill="#22302b">Glycerin ۷٪ · Sodium PCA ۲٪ · Panthenol ۲٪</text>
+  <text direction="rtl" x="386" y="156" font-size="10.5" text-anchor="start" fill="#22302b">Ceramide NP ۰٫۴٪ · Cholesterol ۰٫۳٪</text>
+  <text direction="rtl" x="386" y="176" font-size="10.5" text-anchor="start" fill="#22302b">Squalane ۵٪ · Caprylic/Capric TG ۴٪</text>
+  <text direction="rtl" x="386" y="200" font-size="10" text-anchor="start" fill="#5b6b64">pH ۵٫۲ تا ۵٫۵ · چرخهٔ دمایی</text>
+  <text direction="rtl" x="386" y="222" font-size="10" text-anchor="start" fill="#b88d51">کورنئومتری در RH کنترل‌شده</text>
+
+  <rect x="40" y="254" width="370" height="140" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="386" y="282" font-size="13" text-anchor="end" fill="#a1563f">۴. فلوئید آب‌رسان ضدآفتاب</text>
+  <text direction="rtl" x="386" y="306" font-size="10.5" text-anchor="end" fill="#22302b">فیلترها: OMC ۶٪ · EHS ۴٪ · Tinosorb S ۲٫۵٪ · Avobenzone ۲٪ · Octocrylene ۱٫۵٪</text>
+  <text direction="rtl" x="386" y="328" font-size="10.5" text-anchor="end" fill="#22302b">Glycerin ۴٪ · HA MMW ۰٫۳٪ · Squalane ۲٫۵٪ · Dimethicone ۱٫۵٪ · Silica ۰٫۸٪</text>
+  <text direction="rtl" x="386" y="352" font-size="10.5" text-anchor="end" fill="#5b6b64">pH ۵٫۵ تا ۶ · SPF طبق ISO 24444 · UVA-PF طبق ISO 24443</text>
+  <text direction="rtl" x="386" y="376" font-size="10" text-anchor="end" fill="#b88d51">سقف درصد فیلترها: از مرجع رسمی بازار خود</text>
+
+  <rect x="430" y="254" width="430" height="140" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="836" y="282" font-size="13" text-anchor="start" fill="#3d5a7a">۵. محلول ماسک ورقه‌ای</text>
+  <text direction="rtl" x="836" y="306" font-size="10.5" text-anchor="start" fill="#22302b">Glycerin ۵٪ · Betaine ۲٪ · Panthenol ۲٪ · Allantoin ۰٫۲٪ · Sodium PCA ۱٪</text>
+  <text direction="rtl" x="836" y="328" font-size="10.5" text-anchor="start" fill="#22302b">HA: MMW ۰٫۳٪ + LMW ۰٫۲٪ · Hydroxyethylcellulose ۰٫۲٪</text>
+  <text direction="rtl" x="836" y="352" font-size="10.5" text-anchor="start" fill="#5b6b64">pH ۵٫۲ تا ۵٫۵ · بار میکروبی ISO 17516 · بستهٔ تک‌مصرف</text>
+  <text direction="rtl" x="836" y="376" font-size="10" text-anchor="start" fill="#b88d51">اثر فوری و کوتاه‌مدت؛ جایگزین کرم روزانه نیست</text>
+
+  <!-- bandeau -->
+  <rect x="40" y="410" width="820" height="82" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="850" y="438" font-size="12.5" text-anchor="end" fill="#22302b">قواعد مشترک کارگاه: پیش‌پخش هیالورونان در گلیسرین · همزن ملایم · pH سه‌نقطه‌ای · برگهٔ بچ</text>
+  <text direction="rtl" x="850" y="462" font-size="12" text-anchor="end" fill="#5b6b64">هر فرمول: پایداری ۱۲ هفته · چالش ISO 11930 · بار میکروبی ISO 17516 · ISO 22716 در تولید</text>
+  <text direction="rtl" x="850" y="484" font-size="11.5" text-anchor="end" fill="#b88d51">پچ تست پیش از مصرف · سقف مقرراتی را از مرجع رسمی بازار خود بگیرید</text>
+</svg>

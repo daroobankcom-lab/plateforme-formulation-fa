@@ -176,7 +176,7 @@ supérieur à ۱۰ % sera documenté dans `NOTES.md`.
 - ۳-۴ چرا ترکیب فیلترها اجباری است : plafonds réglementaires, complémentarité de spectre,
   stabilisation mutuelle (transfert d'énergie), effets antagonistes à éviter.
 - ۳-۵ محدودیت‌های به‌روز : Benzophenone-3 (۶٪ صورت/دست/لب، ۲٫۲٪ بدن selon le règlement (UE)
-  2022/1176, mention « содержит » …? → mention obligatoire sur l'étiquette), Octocrylène
+  2022/1176, mention « Contains Benzophenone-3 » obligatoire sur l'étiquette), Octocrylène
   (۹٪ dans les sprays à propulseur, ۱۰٪ autres), Homosalate (۷٫۳۴٪, produits visage crème et spray
   à pompe uniquement, règlement (UE) 2022/2195), HAA299 (۱۰٪).
 - **Étude de cas** : construire un système filtrant large spectre avec un plafond imposé (calcul de
