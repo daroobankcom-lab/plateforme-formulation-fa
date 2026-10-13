@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پروتکل آزمون مقاومت در برابر آب</title>
+  <rect width="900" height="480" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">آزمون مقاومت در برابر آب (ISO 16217 و ISO 18861)</text>
+  <text direction="rtl" x="450" y="56" font-size="13" text-anchor="middle" fill="#5b6b64">دوره‌های غوطه‌وری و استراحت، سپس اندازه‌گیری SPF و مقایسه با مقدار پیش از غوطه‌وری</text>
+
+  <!-- Chaîne d'étapes -->
+  <g>
+    <rect x="640" y="84" width="220" height="62" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text direction="rtl" x="844" y="108" font-size="13" fill="#1f3a76">۱ — کاربرد ۲ mg/cm²</text>
+    <text direction="rtl" x="844" y="130" font-size="12" fill="#1f3a76">و انتظار ۱۵ تا ۳۰ دقیقه</text>
+
+    <rect x="400" y="84" width="220" height="62" rx="10" fill="#dceaf1" stroke="#8fb8c9"/>
+    <text direction="rtl" x="604" y="108" font-size="13" fill="#155a72">۲ — دورهٔ غوطه‌وری</text>
+    <text direction="rtl" x="604" y="130" font-size="12" fill="#155a72">۲۰ دقیقه در آب ۳۰±۲ درجه</text>
+
+    <rect x="160" y="84" width="220" height="62" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text direction="rtl" x="364" y="108" font-size="13" fill="#22302b">۳ — استراحت بیرون آب</text>
+    <text direction="rtl" x="364" y="130" font-size="12" fill="#22302b">بدون خشک‌کردن با حوله</text>
+  </g>
+  <g stroke="#9fb0a8" stroke-width="2">
+    <line x1="638" y1="115" x2="626" y2="115" marker-end="url(#b)"/>
+    <line x1="398" y1="115" x2="386" y2="115" marker-end="url(#b)"/>
+  </g>
+  <defs>
+    <marker id="b" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#9fb0a8"/>
+    </marker>
+  </defs>
+
+  <!-- Boucle de répétition -->
+  <path d="M160 156 Q280 190 400 156" fill="none" stroke="#8fb8c9" stroke-width="2" stroke-dasharray="6 4"/>
+  <text direction="rtl" x="280" y="196" font-size="12.5" fill="#155a72" text-anchor="middle">تکرار دوره‌ها: ۲ دوره برای ادعای ۴۰ دقیقه؛ ۴ دوره برای ادعای ۸۰ دقیقه</text>
+
+  <!-- Comparaison SPF -->
+  <rect x="60" y="220" width="400" height="150" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+  <text direction="rtl" x="444" y="246" font-size="13.5" fill="#22302b">شرط ادعا: حفظ دست‌کم ۵۰٪ از SPF پیش از غوطه‌وری</text>
+  <g>
+    <rect x="360" y="266" width="80" height="80" fill="#3f8f5f" opacity="0.75"/>
+    <text direction="rtl" x="444" y="292" font-size="12.5" fill="#2f6b45">SPF پیش از غوطه‌وری (ثابت)</text>
+    <rect x="248" y="306" width="80" height="40" fill="#3f8f5f" opacity="0.45"/>
+    <text direction="rtl" x="230" y="332" font-size="12.5" fill="#2f6b45" text-anchor="end">حداقل SPF پس از غوطه‌وری</text>
+    <text direction="rtl" x="170" y="366" font-size="11.5" fill="#5b6b64" text-anchor="end">نمایش شماتیک؛ ارتفاع میله‌ها مثال است.</text>
+  </g>
+
+  <!-- Tableau des niveaux -->
+  <rect x="480" y="220" width="380" height="150" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+  <text direction="rtl" x="844" y="246" font-size="13.5" fill="#7d4a12">دو سطح ادعا</text>
+  <g direction="rtl" font-size="12.5" fill="#7d4a12">
+    <text x="844" y="274">• «مقاوم در برابر آب»: ۲ دوره غوطه‌وری (۴۰ دقیقه)</text>
+    <text x="844" y="298">• «بسیار مقاوم در برابر آب»: ۴ دوره غوطه‌وری (۸۰ دقیقه)</text>
+  </g>
+  <text direction="rtl" x="844" y="330" font-size="12.5" fill="#7d4a12">در هر دو سطح، رعایت شرط حفظ ۵۰٪ الزامی است.</text>
+  <text direction="rtl" x="844" y="354" font-size="12" fill="#7d4a12">اندازه‌گیری SPF پس از غوطه‌وری، با همان روال ISO 24444 انجام می‌شود.</text>
+
+  <!-- Note FDA -->
+  <rect x="60" y="390" width="800" height="70" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="416" font-size="13" fill="#22302b">تفاوت منطق مقرراتی: در چارچوب آمریکا (FDA)، عدد SPF تنها پس از غوطه‌وری اندازه‌گیری می‌شود و برچسب</text>
+  <text direction="rtl" x="844" y="438" font-size="13" fill="#22302b">«مقاوم» را با ذکر مدت (۴۰ یا ۸۰ دقیقه) اعلام می‌کند. یکسان پنداشتن این دو نظام، خطای پروندهٔ صادرات است.</text>
+</svg>
