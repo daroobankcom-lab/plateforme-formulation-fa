@@ -6,7 +6,7 @@
  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
  "langue": "fa",
  "edition": "نسخه اول",
- "statut": "در حال نگارش — فصل‌های ۱ تا ۴",
+ "statut": "در حال نگارش — فصل‌های ۱ تا ۷",
  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان، کارشناسان مقرراتی، مصرف‌کنندگان آگاه",
  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
  "protection": {
@@ -18,12 +18,15 @@
   "chapitres/01-vitamin-c-chist.md",
   "chapitres/02-nopayedari.md",
   "chapitres/03-moshtaghha.md",
-  "chapitres/04-ph-va-nafoz.md"
+  "chapitres/04-ph-va-nafoz.md",
+  "chapitres/05-formulasion-serum.md",
+  "chapitres/06-anhydrous-va-poudr.md",
+  "chapitres/07-paydarsazi.md"
  ],
  "avancement": {
   "redige": [
    "پیش‌گفتار",
-   "فصل ۱ تا ۴"
+   "فصل ۱ تا ۷"
   ],
   "a_completer": [
    "فصل ۲ تا ۱۳",
