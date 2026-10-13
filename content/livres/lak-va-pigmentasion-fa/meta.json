@@ -1,0 +1,41 @@
+{
+ "slug": "lak-va-pigmentasion-fa",
+ "titre": "لک و هیپرپیگمانتاسیون",
+ "sousTitre": "از مسیر ساخت ملانین تا روشن‌کننده‌های علمی، محافظت از نور و کارگاه پنج فرمول",
+ "auteur": "دکتر آریا مرادخانی",
+ "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+ "langue": "fa",
+ "edition": "نسخه اول",
+ "statut": "در دست نگارش — طرح ساختار و پیش‌گفتار",
+ "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
+ "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+ "protection": { "filigrane": false, "accesProtege": false },
+ "chapitres": [
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-masir-melanin.md",
+  "chapitres/02-anvae-lak.md",
+  "chapitres/03-mohafezat-nour.md",
+  "chapitres/04-roshan-konandeha.md",
+  "chapitres/05-tarikibha-sinerji.md",
+  "chapitres/06-formoolasion-roshan.md",
+  "chapitres/07-sanjesh-natije.md",
+  "chapitres/08-melasma.md",
+  "chapitres/09-pih-pust-tire.md",
+  "chapitres/10-lak-daroui-hormoni.md",
+  "chapitres/11-barnameh-chandmahe.md",
+  "chapitres/12-edaa-mogharrarat.md",
+  "chapitres/13-kargah-panj-formool.md",
+  "chapitres/14-natije-giri.md",
+  "chapitres/15-vazhenameh.md",
+  "chapitres/16-manabe.md",
+  "chapitres/17-pivashtha.md",
+  "chapitres/99-darbareh-nevisande.md"
+ ],
+ "avancement": {
+  "redige": ["طرح ساختار (00-plan.md)", "پیش‌گفتار"],
+  "a_completer": ["فصل ۱ تا ۱۳", "نتیجه‌گیری، واژه‌نامه، منابع، ۱۰ پیوست، دربارهٔ نویسنده", "۱۶ شکل SVG و ۶ عکس آموزشی و طرح جلد"],
+  "plan": "content/livres/lak-va-pigmentasion-fa/00-plan.md"
+ },
+ "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+ "stats": { "mots": 0, "tableaux": 0, "svg": 0, "photos": 0, "pagesEstimees": 0 }
+}
