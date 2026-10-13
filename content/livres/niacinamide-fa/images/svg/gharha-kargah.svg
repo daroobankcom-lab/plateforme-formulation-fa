@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پنج فرمول کارگاه در یک نگاه</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">پنج فرمول کارگاه در یک نگاه</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">درصد مادهٔ فعال، pH هدف، ردهٔ محصول و ریسک اصلی هر فرمول</text>
+
+  <!-- Tableau -->
+  <g direction="rtl" font-size="12" fill="#22302b">
+    <rect x="40" y="76" width="820" height="34" rx="6" fill="#eaeee9"/>
+    <text x="848" y="99" font-size="12.5">فرمول</text>
+    <text x="700" y="99">درصد</text>
+    <text x="600" y="99">pH هدف</text>
+    <text x="440" y="99">ردهٔ محصول</text>
+    <text x="200" y="99">ریسک اصلی</text>
+
+    <rect x="40" y="114" width="820" height="52" rx="6" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="848" y="137">تونیک آب‌پایه</text>
+    <text x="700" y="137">۲٪</text>
+    <text x="600" y="137">۵٫۴–۵٫۶</text>
+    <text x="440" y="137">آب‌پایه، روزانه</text>
+    <text x="200" y="137" font-size="11" fill="#8f3f22">افت pH با افزودن اسیدها</text>
+    <text x="200" y="156" font-size="11" fill="#5b6b64">لازم: بافر و بازبینی pH پایانی</text>
+
+    <rect x="40" y="170" width="820" height="52" rx="6" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="848" y="193">ژل‌کرم سبک</text>
+    <text x="700" y="193">۵٪</text>
+    <text x="600" y="193">۵٫۵–۶٫۰</text>
+    <text x="440" y="193">پوست چرب</text>
+    <text x="200" y="193" font-size="11" fill="#8f3f22">حباب و بی‌ثباتی پلیمر</text>
+    <text x="200" y="212" font-size="11" fill="#5b6b64">لازم: هیدراتاسیون آرام و خنثی‌سازی کنترل‌شده</text>
+
+    <rect x="40" y="226" width="820" height="52" rx="6" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="848" y="249">کرم دست و ناخن</text>
+    <text x="700" y="249">۴٪</text>
+    <text x="600" y="249">۵٫۰–۶٫۰</text>
+    <text x="440" y="249">مراقبت بدن</text>
+    <text x="200" y="249" font-size="11" fill="#8f3f22">آزادشدن آمونیاک از اوره در pH بالا</text>
+    <text x="200" y="268" font-size="11" fill="#5b6b64">لازم: کنترل pH پس از افزودن اوره</text>
+
+    <rect x="40" y="282" width="820" height="52" rx="6" fill="#f0e6f4" stroke="#b99ccb"/>
+    <text x="848" y="305">شویندهٔ ملایم</text>
+    <text x="700" y="305">۳٪</text>
+    <text x="600" y="305">۵٫۵</text>
+    <text x="440" y="305">شست‌وشویی</text>
+    <text x="200" y="305" font-size="11" fill="#8f3f22">ادعای بیش از اندازه</text>
+    <text x="200" y="324" font-size="11" fill="#5b6b64">لازم: صداقت در متن مصرف و ادعا</text>
+
+    <rect x="40" y="338" width="820" height="52" rx="6" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="848" y="361">ماسک شست‌وشویی</text>
+    <text x="700" y="361">۴٪</text>
+    <text x="600" y="361">۵٫۵–۶٫۵</text>
+    <text x="440" y="361">هفتگی</text>
+    <text x="200" y="361" font-size="11" fill="#8f3f22">جدایش فاز جامد</text>
+    <text x="200" y="380" font-size="11" fill="#5b6b64">لازم: آزمون یکنواختی از بالا و پایین ظرف</text>
+  </g>
+
+  <!-- Regles communes -->
+  <rect x="40" y="404" width="820" height="96" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="848" y="430" font-size="13" fill="#22302b">سه قاعدهٔ مشترک پنج فرمول</text>
+  <g direction="rtl" font-size="11.5" fill="#2f6b45">
+    <text x="848" y="454">۱. pH هدف همیشه در پنجرهٔ ۵ تا ۷ نگه داشته می‌شود.</text>
+    <text x="848" y="474">۲. نیاسین‌آمید در پایان فرآیند و در دمای زیر ۴۰ درجه اضافه می‌شود.</text>
+    <text x="848" y="494">۳. پایش نیکوتینیک اسید و آزمون پایداری، شرط عرضهٔ محصول است.</text>
+  </g>
+</svg>
