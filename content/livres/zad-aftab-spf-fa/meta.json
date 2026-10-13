@@ -1,0 +1,48 @@
+{
+  "slug": "zad-aftab-spf-fa",
+  "titre": "ضدآفتاب و فرمولاسیون SPF برای اقلیم ایران",
+  "sousTitre": "شیمی فیلترها، روش‌های سنجش کارایی، پایداری نوری و طراحی فرمول برای پرتو فرابنفش شدید",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "برنامه — در انتظار تأیید ساختار",
+  "cible": "فرمولاتورها، مسئولان کنترل کیفیت، کارشناسان امور regulatory، دانشجویان پیشرفته، کارآفرینان صنعت ضدآفتاب",
+  "objectifPages": "۱۳۵ تا ۱۵۰ صفحه (هدف: ۱۴۶)",
+  "protection": {
+    "filigrane": true,
+    "accesProtege": true
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-khorshid-uv-pust-iran.md",
+    "chapitres/02-shakhesha-va-roshe-sanjesh.md",
+    "chapitres/03-filterhaye-ali.md",
+    "chapitres/04-filterhaye-madani-nano.md",
+    "chapitres/05-paydari-nouri-va-taghrat.md",
+    "chapitres/06-mehmari-formul.md",
+    "chapitres/07-moghavemat-abi-va-eqlim.md",
+    "chapitres/08-kontrol-keyfiyat-va-tolid.md",
+    "chapitres/09-amniyat-edaa-va-moqarrarat.md",
+    "chapitres/10-ravandha-va-marzha.md",
+    "chapitres/11-kargah-formulha.md",
+    "chapitres/12-natije-giri.md",
+    "chapitres/13-vazhenameh.md",
+    "chapitres/14-manabe.md",
+    "chapitres/15-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [],
+    "a_completer": [
+      "تأیید ساختار پیشنهادی (فایل 00-plan.md) پیش از نگارش",
+      "بررسی فهرست رسمی فیلترهای مجاز ایران و حدود مجاز (منبع IFDA/ISIRI)",
+      "تأیید شماره و تاریخ نظرات SCCS مورد استناد",
+      "داده‌های ماهانه شاخص UV شهرهای ایران با منبع و تاریخ",
+      "عکس‌های اختصاصی آزمایشگاه یا تولید تصاویر برای کتاب",
+      "جلد اختصاصی"
+    ]
+  },
+  "couverture": "images/couverture/couverture.jpg",
+  "notesImages": "نمودارهای SVG با برچسب فارسی (فهرست در 00-plan.md) و عکس‌های تولیدشده/آزاد. بدون تصویر تجاری فروشنده."
+}
