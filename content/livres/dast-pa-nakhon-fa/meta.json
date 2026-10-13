@@ -6,7 +6,7 @@
  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
  "langue": "fa",
  "edition": "نسخه اول",
- "statut": "در دست نگارش — متن کامل (۱۹ فصل)، بدون تصویر",
+ "statut": "در دست نگارش — متن کامل + ۱۶ شکل و ۲ عکس (از ۲۲ تصویر)",
  "cible": "فرمولاتورها، کارشناسان بهداشت محیط کار، متخصصان ناخن، دانشجویان، مصرف‌کنندگان آگاه",
  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
  "protection": {
@@ -46,13 +46,20 @@
    "دربارهٔ نویسنده"
   ],
   "a_completer": [
-   "۱۶ شکل SVG",
-   "۶ عکس آموزشی",
+   "۴ عکس آموزشی باقی‌مانده",
    "طرح جلد",
-   "بخش‌های تکمیلی فصل‌ها"
+   "بازبینی نهایی و واژه‌نامهٔ فنی"
   ],
   "plan": "content/livres/dast-pa-nakhon-fa/00-plan.md"
  },
  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب نوزدهم».",
- "couverture": "images/couverture/couverture.jpg"
+ "couverture": "images/couverture/couverture.jpg",
+ "stats": {
+  "mots": 22686,
+  "tableaux": 166,
+  "svg": 16,
+  "photos": 2,
+  "pagesEstimees": 121
+ },
+ "sousTitre2": ""
 }
