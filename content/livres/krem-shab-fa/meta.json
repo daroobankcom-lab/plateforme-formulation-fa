@@ -6,7 +6,7 @@
  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
  "langue": "fa",
  "edition": "نسخه اول",
- "statut": "در دست نگارش — پیش‌گفتار و فصل ۱ تا ۵",
+ "statut": "در دست نگارش — پیش‌گفتار و فصل ۱ تا ۸",
  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
  "protection": {
@@ -38,7 +38,7 @@
   "redige": [
    "طرح ساختار (00-plan.md)",
    "پیش‌گفتار",
-   "فصل ۱ تا ۵"
+   "فصل ۱ تا ۸"
   ],
   "a_completer": [
    "پیش‌گفتار",
@@ -50,11 +50,11 @@
  },
  "notesImages": "در انتظار تولید.",
  "stats": {
-  "mots": 6231,
-  "tableaux": 50,
+  "mots": 9723,
+  "tableaux": 80,
   "svg": 0,
   "photos": 0,
-  "pagesEstimees": 33
+  "pagesEstimees": 51
  },
  "couverture": "images/couverture/couverture.jpg"
 }
