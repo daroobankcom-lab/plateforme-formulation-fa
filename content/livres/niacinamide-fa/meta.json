@@ -22,10 +22,13 @@
     "chapitres/05-formulasion.md",
     "chapitres/06-tahamol-va-ehtiat.md",
     "chapitres/07-motale-mosavvar.md",
-    "chapitres/08-manabe-va-moqarrarat.md"
+    "chapitres/08-manabe-va-moqarrarat.md",
+    "chapitres/99-darbareh-nevisande.md"
   ],
   "avancement": {
-    "redige": ["پیش‌گفتار و فصل‌های ۱ تا ۸ (نسخه نخست)"],
+    "redige": [
+      "پیش‌گفتار و فصل‌های ۱ تا ۸ (نسخه نخست)"
+    ],
     "a_completer": [
       "عکس دکتر آریا مرادخانی برای پیش‌گفتار (در مخزن موجود نیست)",
       "جلد اختصاصی کتاب",
@@ -34,5 +37,6 @@
       "بازبینی متخصص"
     ]
   },
-  "notesImages": "بدون تصویر تجاری فروشنده. تصاویر اختیاری از نوع SVG یا تولیدشده."
+  "notesImages": "بدون تصویر تجاری فروشنده. تصاویر اختیاری از نوع SVG یا تولیدشده.",
+  "couverture": "images/couverture/couverture.jpg"
 }
