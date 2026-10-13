@@ -267,6 +267,6 @@
 ۷. ISO 11930:2019. *Cosmetics — Microbiology — Evaluation of the antimicrobial
    protection of a cosmetic product*. ISO; 2019.
 ۸. ISO 22716:2007. *Cosmetics — Good Manufacturing Practices (GMP)*. ISO; 2007.
-۹. Commission Regulation (EU) 2024/996 (vitamine A : 0,3 % et 0,05 % d'équivalent
-   rétinol, avertissement sur l'étiquette) ; et guide FDA sur l'étiquetage des produits
-   contenant des AHA (limites 10 %, pH ≥ 3,5, mention de photoprotection).
+۹. Commission Regulation (EU) 2024/996 (ویتامین A: سقف ۰٫۳٪ و ۰٫۰۵٪ رتینول اکی‌والانت
+   و الزام هشدار برچسب)؛ و راهنمای FDA دربارهٔ برچسب‌گذاری محصولات حاوی AHA
+   (حد ۱۰٪، pH ≥ ۳٫۵، ذکر محافظت نوری).

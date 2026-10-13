@@ -224,8 +224,8 @@
 ۶. Baldwin HE, Nighland M, Kendall C, et al. 40 years of topical tretinoin use.
    *J Drugs Dermatol*. 2013;12(12):e184–e190.
 ۷. Commission Regulation (EU) 2024/996 amending Regulation (EC) No 1223/2009 as regards
-   the use of vitamin A (April 2024) — limites de 0,3 % et 0,05 % d'équivalent rétinol
-   et exigence d'avertissement sur l'étiquette.
+   the use of vitamin A (April 2024) — محدودیت ۰٫۳٪ و ۰٫۰۵٪ رتینول اکی‌والانت و
+   الزام هشدار برچسب.
 ۸. SCCS. *Opinion SCCS/1639/21 on Vitamin A (retinol, retinyl acetate, retinyl
    palmitate)*. Scientific Committee on Consumer Safety; 2022.
 ۹. مرجع رسمی مقررات بازار هدف، برای سقف درصد ویتامین A و شرایط برچسب‌گذاری و ادعا.

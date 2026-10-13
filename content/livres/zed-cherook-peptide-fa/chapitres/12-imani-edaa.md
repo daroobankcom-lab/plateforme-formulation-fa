@@ -182,10 +182,10 @@
 
 ۱. Draelos ZD. Cosmeceuticals: efficacy, safety and advertising claims.
    *J Cosmet Dermatol*. 2019;18(3):749–753.
-۲. Regulation (EC) No 1223/2009 on cosmetic products (consolidated text) — exigences
-   d'étiquetage, substances interdites et restreintes.
+۲. Regulation (EC) No 1223/2009 on cosmetic products (consolidated text) — الزامات
+   برچسب‌گذاری، مواد ممنوع و محدودشده.
 ۳. Commission Regulation (EU) 2024/996 amending Regulation (EC) No 1223/2009 as regards
-   the use of vitamin A (avril 2024).
+   the use of vitamin A (آوریل ۲۰۲۴).
 ۴. SCCS. *Opinion SCCS/1639/21 on Vitamin A (retinol, retinyl acetate, retinyl
    palmitate)*. Scientific Committee on Consumer Safety; 2022.
 ۵. ISO 11930:2019. *Cosmetics — Microbiology — Evaluation of the antimicrobial

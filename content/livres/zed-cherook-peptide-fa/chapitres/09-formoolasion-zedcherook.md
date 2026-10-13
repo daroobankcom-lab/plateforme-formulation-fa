@@ -229,5 +229,5 @@
    protection of a cosmetic product*. ISO; 2019.
 ۸. ISO 22716:2007. *Cosmetics — Good Manufacturing Practices (GMP)*. ISO; 2007.
 ۹. Commission Regulation (EU) 2024/996 amending Regulation (EC) No 1223/2009
-   (vitamine A : 0,3 % et 0,05 % d'équivalent rétinol et avertissement sur l'étiquette);
-   et Guide FDA sur l'étiquetage des produits contenant des AHA.
+   (ویتامین A: سقف ۰٫۳٪ و ۰٫۰۵٪ رتینول اکی‌والانت و الزام هشدار برچسب)؛ و راهنمای FDA
+   دربارهٔ برچسب‌گذاری محصولات حاوی AHA.
