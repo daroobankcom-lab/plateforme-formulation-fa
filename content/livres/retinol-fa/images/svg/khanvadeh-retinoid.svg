@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>درخت خانوادهٔ رتینوئیدها</title>
+  <rect width="900" height="540" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">خانوادهٔ رتینوئیدها</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">از پیش‌ساز ملایم تا شکل فعال: نقطهٔ اثر مشترک، اسید رتینوئیک و گیرنده‌های هسته‌ای است</text>
+
+  <!-- chaîne de conversion -->
+  <g direction="rtl" font-size="12.5" fill="#22302b">
+    <rect x="40" y="84" width="196" height="64" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="228" y="110" font-size="12.5" fill="#2f6b45">رتینیل استر</text>
+    <text x="228" y="130" font-size="11" fill="#5b6b64">Retinyl palmitate · ملایم‌ترین</text>
+
+    <rect x="252" y="84" width="196" height="64" rx="10" fill="#dfeee6" stroke="#9dc4ab"/>
+    <text x="440" y="110" font-size="12.5" fill="#2f6b45">رتینول</text>
+    <text x="440" y="130" font-size="11" fill="#5b6b64">Retinol · بدون نسخه</text>
+
+    <rect x="464" y="84" width="196" height="64" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="652" y="110" font-size="12.5" fill="#7d4a12">رتینال</text>
+    <text x="652" y="130" font-size="11" fill="#5b6b64">Retinal · یک گام تا فعال</text>
+
+    <rect x="676" y="84" width="184" height="64" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="852" y="110" font-size="12.5" fill="#8f3f22">اسید رتینوئیک</text>
+    <text x="852" y="130" font-size="11" fill="#5b6b64">شکل فعال · نسخه‌ای</text>
+  </g>
+  <!-- flèches (droite -> gauche, RTL) -->
+  <defs>
+    <marker id="ag" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#9aa8a2"/>
+    </marker>
+  </defs>
+  <g stroke="#9aa8a2" stroke-width="1.6" marker-end="url(#ag)">
+    <line x1="236" y1="116" x2="248" y2="116"/>
+    <line x1="448" y1="116" x2="460" y2="116"/>
+    <line x1="660" y1="116" x2="672" y2="116"/>
+  </g>
+  <g direction="rtl" font-size="10.5" fill="#5b6b64">
+    <text x="242" y="166" text-anchor="middle">دو گام</text>
+    <text x="454" y="166" text-anchor="middle">یک گام</text>
+    <text x="666" y="166" text-anchor="middle">بدون تبدیل</text>
+  </g>
+
+  <!-- deux familles -->
+  <g direction="rtl" font-size="12" fill="#22302b">
+    <rect x="470" y="192" width="390" height="150" rx="12" fill="#ffffff" stroke="#cdd8d1"/>
+    <text x="844" y="218" font-size="13" fill="#2f6b45">محصولات آرایشی (بدون نسخه)</text>
+    <text x="844" y="244">رتینول · رتینال · رتینیل پالمیتات</text>
+    <text x="844" y="266">هیدروکسی‌پیناکولون رتینوات</text>
+    <text x="844" y="288" font-size="11" fill="#5b6b64">درصد رایج: کمتر از ۱٪</text>
+    <text x="844" y="310" font-size="11" fill="#5b6b64">باید در پوست تبدیل شوند</text>
+    <text x="844" y="330" font-size="11" fill="#5b6b64">تحمل بهتر، اثر کندتر</text>
+
+    <rect x="40" y="192" width="410" height="150" rx="12" fill="#ffffff" stroke="#cdd8d1"/>
+    <text x="434" y="218" font-size="13" fill="#8f3f22">رتینوئیدهای دارویی (نسخه‌ای)</text>
+    <text x="434" y="244">ترتینوئین (اسید رتینوئیک)</text>
+    <text x="434" y="266">آداپالن · تازاروتن · تری‌فاروتن</text>
+    <text x="434" y="288" font-size="11" fill="#5b6b64">اثر مستقیم، بدون تبدیل</text>
+    <text x="434" y="310" font-size="11" fill="#5b6b64">شواهد بالینی قوی‌تر</text>
+    <text x="434" y="330" font-size="11" fill="#5b6b64">تحریک بیشتر · نیازمند نظر پزشک</text>
+  </g>
+
+  <rect x="40" y="360" width="820" height="70" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="386" font-size="12.5" fill="#22302b">نقطهٔ مشترک همهٔ اعضای خانواده</text>
+  <g direction="rtl" font-size="11.5" fill="#2f6b45">
+    <text x="844" y="410">گیرنده‌های هسته‌ای RAR / RXR و تغییر بیان ژن‌ها — که زمان می‌برد و تحریک موقت می‌سازد.</text>
+  </g>
+
+  <rect x="40" y="444" width="820" height="72" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+  <text direction="rtl" x="844" y="470" font-size="12.5" fill="#7d4a12">هشدار مقایسه</text>
+  <g direction="rtl" font-size="11.5" fill="#22302b">
+    <text x="844" y="494">«۰٫۱٪ رتینال» با «۰٫۱٪ رتینول» برابر نیست؛ نام INCI دقیق، تنها معیار مقایسهٔ درست است.</text>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+{
+ "slug": "retinol-fa",
+ "titre": "رتینول و رتینوئیدها: راهنمای ایمن",
+ "sousTitre": "شیمی، قدرت نسبی، فرمولاسیون، تحمل پوست و روتین خانه",
+ "auteur": "دکتر آریا مرادخانی",
+ "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+ "langue": "fa",
+ "edition": "نسخه اول",
+ "statut": "در حال نگارش — پیش‌گفتار و فصل‌های ۱ تا ۲",
+ "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان، کارشناسان فروش، مصرف‌کنندگان آگاه",
+ "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+ "protection": {
+  "filigrane": false,
+  "accesProtege": false
+ },
+ "chapitres": [
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-khanvadeh-retinoid.md",
+  "chapitres/02-safar-dar-pust.md"
+ ],
+ "avancement": {
+  "redige": ["پیش‌گفتار", "فصل ۱", "فصل ۲"],
+  "a_venir": ["فصل ۳ تا ۱۳", "نتیجه‌گیری", "واژه‌نامه", "منابع", "پیوست‌ها", "دربارهٔ نویسنده", "شکل‌ها و عکس‌ها"],
+  "plan": "content/livres/retinol-fa/00-plan.md"
+ },
+ "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌های شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+ "couverture": "images/couverture/couverture.jpg"
+}
