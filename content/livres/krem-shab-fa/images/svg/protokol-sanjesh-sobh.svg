@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پروتکل سنجش صبحگاهی اثر شبانه</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">پروتکل سنجش صبحگاهی اثر شبانه</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">از سنجش پایه تا تصمیم پس از هشت هفته</text>
+  <rect x="659.0" y="96" width="170" height="260" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="817.0" y="124" font-size="12.2" text-anchor="start" fill="#2f6b45">روز ۰</text>
+  <rect x="671.0" y="136.0" width="146" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="807.0" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">سنجش پایه صبحگاهی</text>
+  <rect x="671.0" y="206.0" width="146" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="807.0" y="223.0" font-size="10.2" text-anchor="start" fill="#22302b">TEWL، کورنئومتری</text>
+  <rect x="671.0" y="276.0" width="146" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="807.0" y="293.0" font-size="10.2" text-anchor="start" fill="#22302b">pH سطحی، تصویربرداری</text>
+  <line x1="655.0" y1="226.0" x2="637.0" y2="226.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="637.0" y1="226.0" x2="644.7" y2="221.4" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="637.0" y1="226.0" x2="644.7" y2="230.6" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="463.0" y="96" width="170" height="260" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="621.0" y="124" font-size="12.2" text-anchor="start" fill="#8a6a2f">هفتهٔ ۲</text>
+  <rect x="475.0" y="136.0" width="146" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="611.0" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">پایش میانی</text>
+  <rect x="475.0" y="206.0" width="146" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="611.0" y="223.0" font-size="10.2" text-anchor="start" fill="#22302b">ثبت حس و تحمل</text>
+  <rect x="475.0" y="276.0" width="146" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="611.0" y="293.0" font-size="10.2" text-anchor="start" fill="#22302b">بازبینی برنامه</text>
+  <line x1="459.0" y1="226.0" x2="441.0" y2="226.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="441.0" y1="226.0" x2="448.7" y2="221.4" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="441.0" y1="226.0" x2="448.7" y2="230.6" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="267.0" y="96" width="170" height="260" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="425.0" y="124" font-size="12.2" text-anchor="start" fill="#3d5a7a">هفتهٔ ۴</text>
+  <rect x="279.0" y="136.0" width="146" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="415.0" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">سنجش کامل اول</text>
+  <rect x="279.0" y="206.0" width="146" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="415.0" y="223.0" font-size="10.2" text-anchor="start" fill="#22302b">مقایسه با پایه</text>
+  <rect x="279.0" y="276.0" width="146" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="415.0" y="293.0" font-size="10.2" text-anchor="start" fill="#22302b">تصمیم: ادامه یا اصلاح</text>
+  <line x1="263.0" y1="226.0" x2="245.0" y2="226.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="245.0" y1="226.0" x2="252.7" y2="221.4" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="245.0" y1="226.0" x2="252.7" y2="230.6" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="71.0" y="96" width="170" height="260" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="229.0" y="124" font-size="12.2" text-anchor="start" fill="#a1563f">هفتهٔ ۸</text>
+  <rect x="83.0" y="136.0" width="146" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="219.0" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">سنجش کامل دوم</text>
+  <rect x="83.0" y="206.0" width="146" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="219.0" y="223.0" font-size="10.2" text-anchor="start" fill="#22302b">ارزیابی خطوط ریز</text>
+  <rect x="83.0" y="276.0" width="146" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="219.0" y="293.0" font-size="10.2" text-anchor="start" fill="#22302b">تصمیم پایانی</text>
+  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="436" font-size="12.4" text-anchor="start" fill="#22302b">بدون خط پایه، هیچ ادعایی قابل دفاع نیست؛ سنجش پیش از مصرف، نیمی از مطالعه است.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#5b6b64">شرایط سنجش در همهٔ مراحل یکسان باشد: ساعت، دمای اتاق، رطوبت و عدم مصرف آبرسان در صبح.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#b88d51">تفسیر: بهبود TEWL و کورنئومتری، مبنای ادعاهای آبرسانی و پشتیبانی سد است.</text>
+</svg>
