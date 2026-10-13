@@ -1,63 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" font-family="Arial, Helvetica, sans-serif">
-  <title>Flux de fabrication d'une émulsion avec points de contrôle</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>جریان ساخت یک امولسیون با نقاط کنترل</title>
   <defs>
     <marker id="fl" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
       <path d="M0,0 L10,5 L0,10 z" fill="#1e5c4f"/>
     </marker>
   </defs>
   <rect width="960" height="360" fill="#fbf8f1"/>
-  <text x="480" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1e5c4f">Flux de fabrication d'une émulsion</text>
-  <text x="480" y="58" text-anchor="middle" font-size="13" fill="#5b6b64">Les losanges indiquent les points de contrôle enregistrés dans le rapport de fabrication</text>
+  <text direction="rtl" x="480" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1e5c4f">جریان ساخت یک امولسیون</text>
+  <text direction="rtl" x="480" y="58" text-anchor="middle" font-size="13" fill="#5b6b64">لوزی‌ها نقاط کنترلی را نشان می‌دهند که در گزارش ساخت ثبت می‌شوند</text>
 
   <g>
     <rect x="30" y="120" width="130" height="64" rx="10" fill="#e7f0e8" stroke="#1e5c4f" stroke-width="2"/>
-    <text x="95" y="146" text-anchor="middle" font-size="14" font-weight="bold" fill="#22302b">Réception</text>
-    <text x="95" y="166" text-anchor="middle" font-size="12" fill="#22302b">matières premières</text>
+    <text direction="rtl" x="95" y="146" text-anchor="middle" font-size="14" font-weight="bold" fill="#22302b">دریافت</text>
+    <text direction="rtl" x="95" y="166" text-anchor="middle" font-size="12" fill="#22302b">مواد اولیه</text>
   </g>
   <line x1="160" y1="152" x2="200" y2="152" stroke="#1e5c4f" stroke-width="2" marker-end="url(#fl)"/>
 
   <g>
     <rect x="200" y="120" width="130" height="64" rx="10" fill="#e7f0e8" stroke="#1e5c4f" stroke-width="2"/>
-    <text x="265" y="146" text-anchor="middle" font-size="14" font-weight="bold" fill="#22302b">Pesée</text>
-    <text x="265" y="166" text-anchor="middle" font-size="12" fill="#22302b">bordereau de pesée</text>
+    <text direction="rtl" x="265" y="146" text-anchor="middle" font-size="14" font-weight="bold" fill="#22302b">توزین</text>
+    <text direction="rtl" x="265" y="166" text-anchor="middle" font-size="12" fill="#22302b">برگهٔ توزین</text>
   </g>
   <line x1="330" y1="152" x2="370" y2="152" stroke="#1e5c4f" stroke-width="2" marker-end="url(#fl)"/>
 
   <g>
     <rect x="370" y="120" width="130" height="64" rx="10" fill="#e7f0e8" stroke="#1e5c4f" stroke-width="2"/>
-    <text x="435" y="146" text-anchor="middle" font-size="14" font-weight="bold" fill="#22302b">Fusion des phases</text>
-    <text x="435" y="166" text-anchor="middle" font-size="12" fill="#22302b">A et B à 75 °C</text>
+    <text direction="rtl" x="435" y="146" text-anchor="middle" font-size="14" font-weight="bold" fill="#22302b">ذوب فازها</text>
+    <text direction="rtl" x="435" y="166" text-anchor="middle" font-size="12" fill="#22302b">فازهای A و B در ۷۵ °C</text>
   </g>
   <line x1="500" y1="152" x2="540" y2="152" stroke="#1e5c4f" stroke-width="2" marker-end="url(#fl)"/>
 
   <g>
     <rect x="540" y="120" width="130" height="64" rx="10" fill="#e7f0e8" stroke="#1e5c4f" stroke-width="2"/>
-    <text x="605" y="146" text-anchor="middle" font-size="14" font-weight="bold" fill="#22302b">Émulsification</text>
-    <text x="605" y="166" text-anchor="middle" font-size="12" fill="#22302b">cisaillement, durée</text>
+    <text direction="rtl" x="605" y="146" text-anchor="middle" font-size="14" font-weight="bold" fill="#22302b">امولسیون‌سازی</text>
+    <text direction="rtl" x="605" y="166" text-anchor="middle" font-size="12" fill="#22302b">برش، مدت</text>
   </g>
   <line x1="670" y1="152" x2="710" y2="152" stroke="#1e5c4f" stroke-width="2" marker-end="url(#fl)"/>
 
   <g>
     <rect x="710" y="120" width="130" height="64" rx="10" fill="#e7f0e8" stroke="#1e5c4f" stroke-width="2"/>
-    <text x="775" y="146" text-anchor="middle" font-size="14" font-weight="bold" fill="#22302b">Refroidissement</text>
-    <text x="775" y="166" text-anchor="middle" font-size="12" fill="#22302b">ajout des actifs</text>
+    <text direction="rtl" x="775" y="146" text-anchor="middle" font-size="14" font-weight="bold" fill="#22302b">سرد کردن</text>
+    <text direction="rtl" x="775" y="166" text-anchor="middle" font-size="12" fill="#22302b">افزودن مواد فعال</text>
   </g>
 
   <polygon points="95,240 130,205 165,240 130,275" fill="#f6ebd6" stroke="#a67c34" stroke-width="2"/>
-  <text x="130" y="236" text-anchor="middle" font-size="11" font-weight="bold" fill="#22302b">Contrôle</text>
-  <text x="130" y="250" text-anchor="middle" font-size="11" fill="#22302b">masses</text>
+  <text direction="rtl" x="130" y="236" text-anchor="middle" font-size="11" font-weight="bold" fill="#22302b">کنترل</text>
+  <text direction="rtl" x="130" y="250" text-anchor="middle" font-size="11" fill="#22302b">جرم‌ها</text>
 
   <polygon points="435,240 470,205 505,240 470,275" fill="#f6ebd6" stroke="#a67c34" stroke-width="2"/>
-  <text x="470" y="236" text-anchor="middle" font-size="11" font-weight="bold" fill="#22302b">Contrôle</text>
-  <text x="470" y="250" text-anchor="middle" font-size="11" fill="#22302b">températures</text>
+  <text direction="rtl" x="470" y="236" text-anchor="middle" font-size="11" font-weight="bold" fill="#22302b">کنترل</text>
+  <text direction="rtl" x="470" y="250" text-anchor="middle" font-size="11" fill="#22302b">دماها</text>
 
   <polygon points="605,240 640,205 675,240 640,275" fill="#f6ebd6" stroke="#a67c34" stroke-width="2"/>
-  <text x="640" y="236" text-anchor="middle" font-size="11" font-weight="bold" fill="#22302b">Contrôle</text>
-  <text x="640" y="250" text-anchor="middle" font-size="11" fill="#22302b">aspect, granulométrie</text>
+  <text direction="rtl" x="640" y="236" text-anchor="middle" font-size="11" font-weight="bold" fill="#22302b">کنترل</text>
+  <text direction="rtl" x="640" y="250" text-anchor="middle" font-size="11" fill="#22302b">ظاهر</text>
 
   <polygon points="775,240 810,205 845,240 810,275" fill="#f6ebd6" stroke="#a67c34" stroke-width="2"/>
-  <text x="810" y="236" text-anchor="middle" font-size="11" font-weight="bold" fill="#22302b">Contrôle</text>
-  <text x="810" y="250" text-anchor="middle" font-size="11" fill="#22302b">pH, viscosité</text>
+  <text direction="rtl" x="810" y="236" text-anchor="middle" font-size="11" font-weight="bold" fill="#22302b">کنترل</text>
+  <text direction="rtl" x="810" y="250" text-anchor="middle" font-size="11" fill="#22302b">pH</text>
 
   <line x1="95" y1="184" x2="130" y2="205" stroke="#a67c34" stroke-width="1.5" stroke-dasharray="4 3"/>
   <line x1="435" y1="184" x2="470" y2="205" stroke="#a67c34" stroke-width="1.5" stroke-dasharray="4 3"/>
@@ -65,5 +65,5 @@
   <line x1="775" y1="184" x2="810" y2="205" stroke="#a67c34" stroke-width="1.5" stroke-dasharray="4 3"/>
 
   <rect x="710" y="300" width="230" height="40" rx="8" fill="#1e5c4f"/>
-  <text x="825" y="325" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Libération du lot</text>
+  <text direction="rtl" x="825" y="325" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">آزادسازی دسته</text>
 </svg>
