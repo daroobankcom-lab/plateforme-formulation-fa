@@ -53,10 +53,10 @@
   "notesImages": "۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر آموزشی (شبیه‌سازی‌شده، با ذکر در شرح)؛ جلد «کتاب بیست و هفتم» با نگارهٔ تار فرفری و بسته‌بندی بدون برچسب.",
   "couverture": "images/couverture/couverture-mo-farfari-mojad-fa.jpg",
   "stats": {
-    "mots": 21480,
+    "mots": 21549,
     "tableaux": 130,
     "svg": 16,
     "photos": 6,
-    "pagesEstimees": 109
+    "pagesEstimees": 110
   }
 }
