@@ -1,0 +1,64 @@
+{
+  "slug": "roghanhaye-giahi-mo-fa",
+  "titre": "روغن‌های گیاهی مو",
+  "sousTitre": "از شیمی اسیدهای چرب و نفوذ در ساقه تا فرمول سرم روغنی، روغن پیش از شست‌وشو و روغن پوست سر",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در دست نگارش — پیش‌گفتار و فصل ۱ تا ۵، بدون تصویر",
+  "cible": "فرمولاتورها، تولیدکنندگان محصولات گیاهی، آرایشگران و سالن‌ها، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۴۰ تا ۱۵۵ صفحه (هدف: ۱۴۵)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-panj-porsesh-roghan-mo.md",
+    "chapitres/02-shimi-roghan-asid-charb.md",
+    "chapitres/03-nofuz-roghan-korteks.md",
+    "chapitres/04-roghanhaye-paye-yek.md",
+    "chapitres/05-roghanhaye-paye-do.md",
+    "chapitres/06-shavahed-roghan-mo.md",
+    "chapitres/07-roghanhaye-asasi.md",
+    "chapitres/08-roghan-pust-sar.md",
+    "chapitres/09-roghan-saghe-shoshu.md",
+    "chapitres/10-roghan-rang-hararat-parto.md",
+    "chapitres/11-sakht-roghan-mo.md",
+    "chapitres/12-kargah-panj-formool-roghan.md",
+    "chapitres/13-edaa-barchasb-moghararat.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۵"
+    ],
+    "a_completer": [
+      "فصل ۲ تا ۱۴",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ عکس آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/roghanhaye-giahi-mo-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیست و چهارم» با نگارهٔ قطرهٔ روغن، برگ و تار مو.",
+  "couverture": "",
+  "stats": {
+    "mots": 8172,
+    "tableaux": 24,
+    "svg": 0,
+    "photos": 0,
+    "pagesEstimees": 32
+  }
+}
