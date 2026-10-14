@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>charkheh-aludegi-sanavi.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">چرخهٔ آلودگی ثانویه</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">پنج مرحله و نقش بستهٔ کم‌تماس</text>
+  <rect x="40.0" y="88.0" width="520.0" height="61.0" rx="8" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="413.1" y="114.4" font-size="12.2" text-anchor="middle" fill="#a1563f">۱. انگشت مرطوب وارد قوطی می‌شود</text>
+  <text direction="rtl" x="501.3" y="138.2" font-size="10.4" text-anchor="middle" fill="#22302b">فلور دست + آب</text>
+  <rect x="40.0" y="154.0" width="520.0" height="61.0" rx="8" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="401.7" y="180.4" font-size="12.2" text-anchor="middle" fill="#a1563f">۲. میکروب و آب روی سطح کرم می‌ماند</text>
+  <text direction="rtl" x="503.2" y="204.2" font-size="10.4" text-anchor="middle" fill="#22302b">آب آزاد سطحی</text>
+  <rect x="40.0" y="220.0" width="520.0" height="61.0" rx="8" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="461.1" y="246.4" font-size="12.2" text-anchor="middle" fill="#a1563f">۳. درپوش بسته می‌شود</text>
+  <text direction="rtl" x="462.3" y="270.2" font-size="10.4" text-anchor="middle" fill="#22302b">هوای مرطوب در فضای خالی</text>
+  <rect x="40.0" y="286.0" width="520.0" height="61.0" rx="8" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="424.6" y="312.4" font-size="12.2" text-anchor="middle" fill="#a1563f">۴. ۲۴ تا ۷۲ ساعت در دمای اتاق</text>
+  <text direction="rtl" x="380.4" y="336.2" font-size="10.4" text-anchor="middle" fill="#22302b">آغاز رشد — نگه‌دارنده این مرحله را قطع می‌کند</text>
+  <rect x="40.0" y="352.0" width="520.0" height="61.0" rx="8" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="496.6" y="378.4" font-size="12.2" text-anchor="middle" fill="#a1563f">۵. مصرف بعدی</text>
+  <text direction="rtl" x="491.5" y="402.2" font-size="10.4" text-anchor="middle" fill="#22302b">میکروب روی پوست</text>
+  <rect x="580.0" y="88.0" width="280.0" height="330.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="788.7" y="116.0" font-size="12.4" text-anchor="middle" fill="#2f6b45">بستهٔ کم‌تماس</text>
+  <rect x="592.0" y="130.0" width="256.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="773.4" y="150.4" font-size="10.6" text-anchor="middle" fill="#22302b">پمپ ایرلس: بهترین</text>
+  <rect x="592.0" y="199.0" width="256.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="777.4" y="219.4" font-size="10.6" text-anchor="middle" fill="#22302b">لولهٔ فشاری: خوب</text>
+  <rect x="592.0" y="268.0" width="256.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="781.4" y="288.4" font-size="10.6" text-anchor="middle" fill="#22302b">پمپ معمولی: خوب</text>
+  <rect x="592.0" y="337.0" width="256.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="731.7" y="357.4" font-size="10.6" text-anchor="middle" fill="#22302b">قوطی دهان‌گشاد: فقط با کاردک</text>
+  <rect x="40.0" y="432.0" width="820.0" height="60.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="653.8" y="458.0" font-size="10.8" text-anchor="middle" fill="#22302b">نگه‌دارنده و بستهٔ کم‌تماس، دو بال یک پرنده‌اند.</text>
+</svg>
