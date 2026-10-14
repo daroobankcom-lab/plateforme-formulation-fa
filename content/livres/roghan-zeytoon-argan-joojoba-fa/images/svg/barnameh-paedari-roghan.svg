@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>barnameh-paedari-roghan.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">برنامهٔ پایداری محصول روغنی</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">زمان، دما و سنجهٔ ضروری</text>
+  <rect x="40.0" y="92.0" width="820.0" height="34.0" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="829.2" y="115.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">زمان</text>
+  <text direction="rtl" x="687.7" y="115.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">۴۰ درجه</text>
+  <text direction="rtl" x="529.3" y="115.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">دمای اتاق</text>
+  <text direction="rtl" x="366.7" y="115.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">چرخهٔ حرارتی</text>
+  <text direction="rtl" x="198.3" y="115.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">سنجه‌های ضروری</text>
+  <rect x="40.0" y="130.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="834.3" y="160.4" font-size="10.4" text-anchor="middle" fill="#22302b">صفر</text>
+  <text direction="rtl" x="712.1" y="160.4" font-size="10.4" text-anchor="middle" fill="#22302b">✔</text>
+  <text direction="rtl" x="562.1" y="160.4" font-size="10.4" text-anchor="middle" fill="#22302b">✔</text>
+  <text direction="rtl" x="412.1" y="160.4" font-size="10.4" text-anchor="middle" fill="#22302b">—</text>
+  <text direction="rtl" x="194.6" y="160.4" font-size="10.4" text-anchor="middle" fill="#22302b">PV، بو، رنگ، ظاهر</text>
+  <rect x="40.0" y="180.0" width="820.0" height="46.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="827.5" y="210.4" font-size="10.4" text-anchor="middle" fill="#22302b">۱ ماه</text>
+  <text direction="rtl" x="712.1" y="210.4" font-size="10.4" text-anchor="middle" fill="#22302b">✔</text>
+  <text direction="rtl" x="562.1" y="210.4" font-size="10.4" text-anchor="middle" fill="#22302b">✔</text>
+  <text direction="rtl" x="412.1" y="210.4" font-size="10.4" text-anchor="middle" fill="#22302b">✔</text>
+  <text direction="rtl" x="210.2" y="210.4" font-size="10.4" text-anchor="middle" fill="#22302b">همان سنجه‌ها</text>
+  <rect x="40.0" y="230.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="827.5" y="260.4" font-size="10.4" text-anchor="middle" fill="#22302b">۳ ماه</text>
+  <text direction="rtl" x="712.1" y="260.4" font-size="10.4" text-anchor="middle" fill="#22302b">✔</text>
+  <text direction="rtl" x="562.1" y="260.4" font-size="10.4" text-anchor="middle" fill="#22302b">✔</text>
+  <text direction="rtl" x="412.1" y="260.4" font-size="10.4" text-anchor="middle" fill="#22302b">✔</text>
+  <text direction="rtl" x="185.9" y="260.4" font-size="10.4" text-anchor="middle" fill="#22302b">همان + سازگاری بسته</text>
+  <rect x="40.0" y="280.0" width="820.0" height="46.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="827.5" y="310.4" font-size="10.4" text-anchor="middle" fill="#22302b">۶ ماه</text>
+  <text direction="rtl" x="688.7" y="310.4" font-size="10.4" text-anchor="middle" fill="#22302b">اختیاری</text>
+  <text direction="rtl" x="562.1" y="310.4" font-size="10.4" text-anchor="middle" fill="#22302b">✔</text>
+  <text direction="rtl" x="412.1" y="310.4" font-size="10.4" text-anchor="middle" fill="#22302b">—</text>
+  <text direction="rtl" x="210.2" y="310.4" font-size="10.4" text-anchor="middle" fill="#22302b">همان سنجه‌ها</text>
+  <rect x="40.0" y="330.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="823.6" y="360.4" font-size="10.4" text-anchor="middle" fill="#22302b">۱۲ ماه</text>
+  <text direction="rtl" x="712.1" y="360.4" font-size="10.4" text-anchor="middle" fill="#22302b">—</text>
+  <text direction="rtl" x="562.1" y="360.4" font-size="10.4" text-anchor="middle" fill="#22302b">✔</text>
+  <text direction="rtl" x="412.1" y="360.4" font-size="10.4" text-anchor="middle" fill="#22302b">—</text>
+  <text direction="rtl" x="203.4" y="360.4" font-size="10.4" text-anchor="middle" fill="#22302b">تأیید عمر مفید</text>
+  <rect x="40.0" y="378.0" width="820.0" height="78.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="617.4" y="404.0" font-size="10.8" text-anchor="middle" fill="#22302b">بسته، سه عامل را کنترل می‌کند: نور، اکسیژن و آلودگی ورودی.</text>
+</svg>
