@@ -1,0 +1,66 @@
+{
+  "slug": "arayesh-zedab-mandegar-fa",
+  "titre": "آرایش ضد آب و ماندگار",
+  "sousTitre": "از فیلم‌ساز و آب‌گریزی تا انتقال، پاک‌سازی ایمن و ادعاهای قابل دفاع",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در دست نگارش — طرح، پیش‌گفتار و فصل ۱",
+  "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، متخصصان آرایش و زیبایی، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-zedab-chahar-vijegi.md",
+    "chapitres/02-se-sazokar-mandegari.md",
+    "chapitres/03-filmsazha.md",
+    "chapitres/04-abgorizkonandeha-silikon.md",
+    "chapitres/05-halal-farar-memari-khoshk.md",
+    "chapitres/06-pigment-paedari-rang.md",
+    "chapitres/07-mahsoolat-cheshm-marz-imani.md",
+    "chapitres/08-entegal-forushgah-mask-balish.md",
+    "chapitres/09-taarogh-rotubat-aghalim-garm.md",
+    "chapitres/10-paksazi-imen.md",
+    "chapitres/11-tahamol-post-cheshm.md",
+    "chapitres/12-kargah-panj-formool.md",
+    "chapitres/13-edaa-barchasb-moghararat.md",
+    "chapitres/14-rahnam-masrafkonandeh.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱"
+    ],
+    "a_completer": [
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/arayesh-zedab-mandegar-fa/00-plan.md"
+  },
+  "notesImages": "در انتظار تولید: ۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح؛ طرح جلد «کتاب سی‌وسوم» بدون برچسب و متن.",
+  "couverture": "",
+  "stats": {
+    "mots": 1536,
+    "tableaux": 10,
+    "svg": 0,
+    "photos": 0,
+    "pagesEstimees": 7
+  }
+}
