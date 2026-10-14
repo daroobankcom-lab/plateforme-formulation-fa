@@ -1,0 +1,64 @@
+{
+  "slug": "golab-gol-mohammadi-fa",
+  "titre": "گلاب و عصارهٔ گل محمدی در فرمولاسیون",
+  "sousTitre": "از تقطیر و استانداردسازی تا ایمنی، میکروبیولوژی، پایداری و پنج فرمول گلی",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در دست نگارش — طرح ساختار تأییدشده، آغاز پیش‌گفتار",
+  "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، داروسازان آرایشی، فعالان صنعت گل محمدی، دانشجویان و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-gol-mohammadi-giyah-sanaat.md",
+    "chapitres/02-shimi-gol-va-golab.md",
+    "chapitres/03-taqtir-az-gol-ta-golab.md",
+    "chapitres/04-kontrol-keyfiat-golab.md",
+    "chapitres/05-standardsazi-shenasnameh.md",
+    "chapitres/06-imani-hassasiat-esans-gol.md",
+    "chapitres/07-moghararat-namgozari.md",
+    "chapitres/08-mikrobiyologi-golab.md",
+    "chapitres/09-paedari-boo-rang-ph.md",
+    "chapitres/10-karbord-golab-dar-formool.md",
+    "chapitres/11-esans-gol-mohammadi.md",
+    "chapitres/12-kargah-panj-formool-goli.md",
+    "chapitres/13-barchasb-edaa.md",
+    "chapitres/14-manabeyabi-esalat.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)"
+    ],
+    "a_completer": [
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/golab-gol-mohammadi-fa/00-plan.md"
+  },
+  "notesImages": "در انتظار تولید: ۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح؛ طرح جلد «کتاب سی‌وهفتم» با گل محمدی تازه، شیشهٔ گلاب و ظرف تقطیر، بدون متن.",
+  "couverture": "",
+  "stats": {
+    "mots": 0,
+    "tableaux": 0,
+    "svg": 0,
+    "photos": 0,
+    "pagesEstimees": 0
+  }
+}
