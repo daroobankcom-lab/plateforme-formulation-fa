@@ -1,0 +1,64 @@
+{
+  "slug": "kerm-powder-pooshesh-fa",
+  "titre": "کرم پودر و پوشش‌دهی",
+  "sousTitre": "از پیگمنت و ضریب شکست تا معماری امولسیون، کنترل چربی و انتخاب تُن بر پایهٔ نوع پوست",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در دست نگارش — طرح، پیش‌گفتار و فصل ۱ تا ۲",
+  "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، مشاوران فروش، آرایشگران، دانشجویان علوم آرایشی و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-kerm-powder-panj-porsesh.md",
+    "chapitres/02-rang-tehrang-pooshesh.md",
+    "chapitres/03-memari-formool-emulsion.md",
+    "chapitres/04-faz-rangi-pigment.md",
+    "chapitres/05-mekanizm-pooshesh.md",
+    "chapitres/06-mat-ya-derakhshan-charbi.md",
+    "chapitres/07-mandegari-film-charbi.md",
+    "chapitres/08-spf-kerm-powder.md",
+    "chapitres/09-post-khosh-charb-mokhtalat-baligh.md",
+    "chapitres/10-post-hassas-aghek.md",
+    "chapitres/11-mavad-rangi-imani-moghararat.md",
+    "chapitres/12-kargah-panj-formool-kerm-powder.md",
+    "chapitres/13-edaa-barchasb-moghararat.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۲"
+    ],
+    "a_completer": [
+      "فصل ۳ تا ۱۴",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/kerm-powder-pooshesh-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیست و نهم» با نگارهٔ شیشهٔ کرم پودر، سواچ تُن و برس.",
+  "couverture": "",
+  "stats": {
+    "mots": 2711,
+    "tableaux": 15,
+    "svg": 0,
+    "photos": 0,
+    "pagesEstimees": 12
+  }
+}
