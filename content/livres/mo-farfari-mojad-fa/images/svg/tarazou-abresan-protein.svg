@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>tarazou-abresan-protein.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">تعادل رطوبت و پروتئین</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">دو کفهٔ یک ترازو: کمبود و انباشت، دو روی یک سکه‌اند</text>
+  <rect x="52.0" y="108.0" width="360.0" height="240.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="335.9" y="140.0" font-size="13.4" text-anchor="middle" fill="#3d5a7a">کمبود پروتئین</text>
+  <text direction="rtl" x="323.1" y="176.0" font-size="10.8" text-anchor="middle" fill="#22302b">• موی شل و بی‌بازگشت</text>
+  <text direction="rtl" x="338.3" y="202.0" font-size="10.8" text-anchor="middle" fill="#22302b">• کشش بدون فنریت</text>
+  <text direction="rtl" x="330.2" y="228.0" font-size="10.8" text-anchor="middle" fill="#22302b">• مخصوص تخلخل بالا</text>
+  <text direction="rtl" x="373.9" y="262.0" font-size="11.6" text-anchor="middle" fill="#3d5a7a">راه‌حل</text>
+  <text direction="rtl" x="319.5" y="288.0" font-size="10.6" text-anchor="middle" fill="#22302b">• پروتئین سبک دوره‌ای</text>
+  <text direction="rtl" x="279.8" y="312.0" font-size="10.6" text-anchor="middle" fill="#22302b">• آزمون کشش مرطوب پیش از هر نوبت</text>
+  <rect x="488.0" y="108.0" width="360.0" height="240.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="766.9" y="140.0" font-size="13.4" text-anchor="middle" fill="#a1563f">انباشت پروتئین</text>
+  <text direction="rtl" x="759.1" y="176.0" font-size="10.8" text-anchor="middle" fill="#22302b">• سختی و کاهش انعطاف</text>
+  <text direction="rtl" x="759.1" y="202.0" font-size="10.8" text-anchor="middle" fill="#22302b">• خشکی پس از خشک‌شدن</text>
+  <text direction="rtl" x="782.4" y="228.0" font-size="10.8" text-anchor="middle" fill="#22302b">• افت تعریف فر</text>
+  <text direction="rtl" x="809.9" y="262.0" font-size="11.6" text-anchor="middle" fill="#a1563f">راه‌حل</text>
+  <text direction="rtl" x="722.8" y="288.0" font-size="10.6" text-anchor="middle" fill="#22302b">• توقف پروتئین دو تا چهار هفته</text>
+  <text direction="rtl" x="764.5" y="312.0" font-size="10.6" text-anchor="middle" fill="#22302b">• آبرسان و فیلم سبک</text>
+  <line x1="450.0" y1="104.0" x2="450.0" y2="352.0" stroke="#d9d2c6" stroke-width="2" stroke-dasharray="6 6"/>
+  <rect x="40.0" y="372.0" width="820.0" height="96.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="549.4" y="398.0" font-size="11.2" text-anchor="middle" fill="#22302b">پروتئین، چاشنی است نه غذای اصلی: مقدار کم و دوره‌ای، به تعادل کمک می‌کند.</text>
+  <text direction="rtl" x="604.6" y="454.0" font-size="10.6" text-anchor="middle" fill="#5b6b64">نشانهٔ انباشت، همیشه با آزمون کشش مرطوب و یک‌متغیری تأیید شود.</text>
+</svg>

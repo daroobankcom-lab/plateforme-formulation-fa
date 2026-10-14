@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>zaman-dama-ph.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">زمان، دما و pH</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">سه متغیر، سه محدودهٔ مطلوب</text>
+  <rect x="568.0" y="104.0" width="252.0" height="244.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="774.3" y="132.0" font-size="12.4" text-anchor="middle" fill="#2f6b45">pH فرمول</text>
+  <rect x="580.0" y="146.0" width="228.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="775.8" y="166.4" font-size="10.8" text-anchor="middle" fill="#22302b">۴ تا ۵</text>
+  <rect x="580.0" y="209.3" width="228.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="723.1" y="229.7" font-size="10.8" text-anchor="middle" fill="#22302b">برای بیشتر فرمول‌ها</text>
+  <rect x="580.0" y="272.7" width="228.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="739.3" y="293.1" font-size="10.8" text-anchor="middle" fill="#22302b">پایین‌تر: تحریک</text>
+  <rect x="292.0" y="104.0" width="252.0" height="244.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="491.3" y="132.0" font-size="12.4" text-anchor="middle" fill="#8a6a2f">دمای ساخت</text>
+  <rect x="304.0" y="146.0" width="228.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="472.4" y="166.4" font-size="10.8" text-anchor="middle" fill="#22302b">۶۵ تا ۷۵ درجه</text>
+  <rect x="304.0" y="209.3" width="228.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="452.2" y="229.7" font-size="10.8" text-anchor="middle" fill="#22302b">فاز چرب و ذوب‌کردن</text>
+  <rect x="304.0" y="272.7" width="228.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="448.1" y="293.1" font-size="10.8" text-anchor="middle" fill="#22302b">فعال‌ها زیر ۴۰ درجه</text>
+  <rect x="16.0" y="104.0" width="252.0" height="244.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="215.3" y="132.0" font-size="12.4" text-anchor="middle" fill="#3d5a7a">وقت شامپو</text>
+  <rect x="28.0" y="146.0" width="228.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="189.4" y="166.4" font-size="10.8" text-anchor="middle" fill="#22302b">۱ تا ۴ بار هفته</text>
+  <rect x="28.0" y="209.3" width="228.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="149.9" y="229.7" font-size="10.8" text-anchor="middle" fill="#22302b">بر پایهٔ پوست سر؛ نه ساقه</text>
+  <rect x="28.0" y="272.7" width="228.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="163.1" y="293.1" font-size="10.8" text-anchor="middle" fill="#22302b">کاهش شست‌وشو با Co-wash</text>
+  <rect x="40.0" y="364.0" width="820.0" height="72.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="541.1" y="390.0" font-size="11.0" text-anchor="middle" fill="#22302b">دمای ابزار، عدد ثابت ندارد؛ دستور سازندهٔ ابزار و تحمل موی خودتان معیار است.</text>
+</svg>
