@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>manhani-pooshesh-andazeh-zarreh.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">پوشش در برابر اندازهٔ ذره</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">برای هر پیگمنت، یک بازهٔ بهینه وجود دارد</text>
+  <line x1="140.0" y1="96.0" x2="140.0" y2="320.0" stroke="#5b6b64" stroke-width="1.4"/>
+  <line x1="140.0" y1="320.0" x2="860.0" y2="320.0" stroke="#5b6b64" stroke-width="1.4"/>
+  <path d="M 150 300 C 230 292 275 190 360 152 C 430 122 520 148 610 236 C 680 306 780 316 850 318" fill="none" stroke="#b88d51" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="360.0" y1="152.0" x2="360.0" y2="320.0" stroke="#5b6b64" stroke-width="1" stroke-dasharray="4 4"/>
+  <rect x="300.0" y="100.0" width="220.0" height="40.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="420.9" y="126.0" font-size="11.6" text-anchor="middle" fill="#2f6b45">بازهٔ بهینهٔ پراکندگی</text>
+  <rect x="140.0" y="200.0" width="170.0" height="62.0" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="167.0" y="228.0" font-size="6.9" text-anchor="middle" fill="#22302b">ذرهٔ کوچک: پراکندگی کم، شفافیت بیشتر، حساسیت نوری بالا</text>
+  <rect x="640.0" y="214.0" width="200.0" height="62.0" rx="8" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="719.5" y="242.0" font-size="6.9" text-anchor="middle" fill="#22302b">ذرهٔ درشت: سفیدی، رسوب، حس زبری، پوشش ناهموار</text>
+  <text direction="rtl" x="247.2" y="344.0" font-size="10.4" text-anchor="middle" fill="#5b6b64">اندازهٔ ذره (قطر، مقیاس نسبی)</text>
+  <rect x="40.0" y="372.0" width="820.0" height="112.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="513.1" y="400.0" font-size="10.8" text-anchor="middle" fill="#22302b">ذرهٔ بسیار ریز: پوشش نوری ضعیف و شفافیت بیشتر، اما ریسک تجمع و رفتار نوری حساس به محیط.</text>
+  <text direction="rtl" x="601.2" y="427.0" font-size="10.8" text-anchor="middle" fill="#22302b">ذرهٔ بسیار درشت: پوشش ناهموار، رسوب در فرمول و حس زبری روی پوست.</text>
+  <text direction="rtl" x="456.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#22302b">کنترل عملی: اندازهٔ ذرهٔ میانه (D50) را از تأمین‌کننده بگیرید و در آزمون فرمول، پوشش را کور ارزیابی کنید.</text>
+</svg>

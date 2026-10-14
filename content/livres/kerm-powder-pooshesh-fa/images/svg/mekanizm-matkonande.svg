@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>mekanizm-matkonande.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">دو مکانیزم مات‌کنندگی</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">کاهش بازتاب سطحی، یا جذب چربی؟</text>
+  <rect x="40.0" y="100.0" width="400.0" height="176.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="343.0" y="128.0" font-size="12.6" text-anchor="middle" fill="#2f6b45">۱. کاهش بازتاب نوری</text>
+  <rect x="52.0" y="142.0" width="376.0" height="24.5" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="283.3" y="158.7" font-size="10.2" text-anchor="middle" fill="#22302b">پرکننده و ذرهٔ ریز، نور را پخش می‌کند</text>
+  <rect x="52.0" y="172.5" width="376.0" height="24.5" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="299.3" y="183.8" font-size="9.4" text-anchor="middle" fill="#22302b">سطح، نور را به‌جای آینه‌ای، پراکنده</text>
+  <text direction="rtl" x="375.8" y="192.6" font-size="9.4" text-anchor="middle" fill="#22302b">بازمی‌گرداند</text>
+  <rect x="52.0" y="203.0" width="376.0" height="24.5" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="334.9" y="219.7" font-size="10.2" text-anchor="middle" fill="#22302b">نتیجه: ظاهر مخملی و مات</text>
+  <rect x="52.0" y="233.5" width="376.0" height="24.5" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="287.1" y="250.2" font-size="10.2" text-anchor="middle" fill="#22302b">محدودیت: با چربی سطحی، اثر کم می‌شود</text>
+  <rect x="460.0" y="100.0" width="400.0" height="176.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="773.7" y="128.0" font-size="12.6" text-anchor="middle" fill="#8a6a2f">۲. جذب و پخش چربی</text>
+  <rect x="472.0" y="142.0" width="376.0" height="24.5" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="719.5" y="158.7" font-size="10.2" text-anchor="middle" fill="#22302b">جاذب‌های متخلخل چربی را می‌بلعند</text>
+  <rect x="472.0" y="172.5" width="376.0" height="24.5" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="685.1" y="189.2" font-size="10.2" text-anchor="middle" fill="#22302b">سیلیکا، پرلیت، کائولین، نشاستهٔ اصلاح‌شده</text>
+  <rect x="472.0" y="203.0" width="376.0" height="24.5" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="739.6" y="219.7" font-size="10.2" text-anchor="middle" fill="#22302b">نتیجه: مات‌ماندن در طول روز</text>
+  <rect x="472.0" y="233.5" width="376.0" height="24.5" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="713.8" y="250.2" font-size="10.2" text-anchor="middle" fill="#22302b">محدودیت: بار زیاد، حس کششی می‌سازد</text>
+  <rect x="40.0" y="296.0" width="820.0" height="32.0" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="829.2" y="317.8" font-size="11.2" text-anchor="middle" fill="#3d5a7a">جاذب</text>
+  <text direction="rtl" x="453.1" y="317.8" font-size="11.2" text-anchor="middle" fill="#3d5a7a">بار پیشنهادی (٪)</text>
+  <text direction="rtl" x="287.7" y="317.8" font-size="11.2" text-anchor="middle" fill="#3d5a7a">حس غالب</text>
+  <rect x="40.0" y="332.0" width="820.0" height="32.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="793.4" y="353.1" font-size="10.2" text-anchor="middle" fill="#22302b">سیلیکا سیلیلات</text>
+  <text direction="rtl" x="495.0" y="353.1" font-size="10.2" text-anchor="middle" fill="#22302b">۱ تا ۳</text>
+  <text direction="rtl" x="283.5" y="353.1" font-size="10.2" text-anchor="middle" fill="#22302b">سبک و مات</text>
+  <rect x="40.0" y="368.0" width="820.0" height="32.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="826.9" y="389.1" font-size="10.2" text-anchor="middle" fill="#22302b">پرلیت</text>
+  <text direction="rtl" x="495.0" y="389.1" font-size="10.2" text-anchor="middle" fill="#22302b">۲ تا ۵</text>
+  <text direction="rtl" x="275.9" y="389.1" font-size="10.2" text-anchor="middle" fill="#22302b">سبک و مخملی</text>
+  <rect x="40.0" y="404.0" width="820.0" height="32.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="746.6" y="425.1" font-size="10.2" text-anchor="middle" fill="#22302b">کائولین / نشاستهٔ اصلاح‌شده</text>
+  <text direction="rtl" x="495.0" y="425.1" font-size="10.2" text-anchor="middle" fill="#22302b">۲ تا ۵</text>
+  <text direction="rtl" x="278.7" y="425.1" font-size="10.2" text-anchor="middle" fill="#22302b">مات کلاسیک</text>
+  <text direction="rtl" x="601.4" y="466.0" font-size="10.4" text-anchor="middle" fill="#5b6b64">افزایش هر واحد جاذب، یک واحد آبرسان سبک می‌خواهد تا حس کششی نیاید.</text>
+</svg>

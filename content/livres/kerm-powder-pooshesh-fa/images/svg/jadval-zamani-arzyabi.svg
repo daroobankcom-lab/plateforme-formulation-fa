@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>jadval-zamani-arzyabi.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">جدول زمانی ارزیابی: چهار نقطهٔ ثبت</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر زمان، یک پرسش متفاوت</text>
+  <rect x="40.0" y="104.0" width="820.0" height="36.0" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="829.2" y="128.5" font-size="11.2" text-anchor="middle" fill="#6a4f8a">زمان</text>
+  <text direction="rtl" x="611.9" y="128.5" font-size="11.2" text-anchor="middle" fill="#6a4f8a">چه ثبت کنیم</text>
+  <text direction="rtl" x="287.8" y="128.5" font-size="11.2" text-anchor="middle" fill="#6a4f8a">تصمیم بر پایهٔ آن</text>
+  <rect x="40.0" y="144.0" width="820.0" height="48.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="778.5" y="175.7" font-size="10.0" text-anchor="middle" fill="#22302b">۰ دقیقه — لحظهٔ پخش</text>
+  <text direction="rtl" x="539.8" y="175.7" font-size="10.0" text-anchor="middle" fill="#22302b">پخش‌شوندگی، یکنواختی مرز، حس اول</text>
+  <text direction="rtl" x="245.4" y="175.7" font-size="10.0" text-anchor="middle" fill="#22302b">شاهد و نمونه را کور مقایسه کنید</text>
+  <rect x="40.0" y="196.0" width="820.0" height="48.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="771.0" y="227.7" font-size="10.0" text-anchor="middle" fill="#22302b">۳۰ دقیقه — نشستن پوشش</text>
+  <text direction="rtl" x="553.9" y="227.7" font-size="10.0" text-anchor="middle" fill="#22302b">تغییر تُن، ترک‌خوردگی، تیرگی</text>
+  <text direction="rtl" x="222.0" y="227.7" font-size="10.0" text-anchor="middle" fill="#22302b">مرز بیماری‌آور: خاکستری یا نارنجی‌شدن</text>
+  <rect x="40.0" y="248.0" width="820.0" height="48.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="768.2" y="279.7" font-size="10.0" text-anchor="middle" fill="#22302b">۲ ساعت — آغاز روز کاری</text>
+  <text direction="rtl" x="529.5" y="279.7" font-size="10.0" text-anchor="middle" fill="#22302b">براقی، ثبات تُن، لکه‌گذاری در منافذ</text>
+  <text direction="rtl" x="212.6" y="279.7" font-size="10.0" text-anchor="middle" fill="#22302b">آزمون چربی: کاغذ جاذب یا تصویر استاندارد</text>
+  <rect x="40.0" y="300.0" width="820.0" height="48.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="782.3" y="331.7" font-size="10.0" text-anchor="middle" fill="#22302b">۸ ساعت — پایان روز</text>
+  <text direction="rtl" x="564.1" y="331.7" font-size="10.0" text-anchor="middle" fill="#22302b">ماندگاری، سایش، جابه‌جایی</text>
+  <text direction="rtl" x="237.0" y="331.7" font-size="10.0" text-anchor="middle" fill="#22302b">تصمیم دربارهٔ فیلم‌ساز و بار جاذب</text>
+  <rect x="40.0" y="396.0" width="820.0" height="72.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="456.4" y="422.0" font-size="10.5" text-anchor="middle" fill="#22302b">شرط اعتبار: مقدار وزن‌شده، نور و دمای ثابت، نمونهٔ شاهد و ارزیابی کور؛ در غیر این صورت «حس بهتر» نتیجهٔ</text>
+  <text direction="rtl" x="798.7" y="454.0" font-size="10.5" text-anchor="middle" fill="#22302b">انتظار است.</text>
+</svg>
