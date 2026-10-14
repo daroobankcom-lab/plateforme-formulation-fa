@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>ab-goriz-kardan-zarreh.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">آب‌گریزکردن سطحی ذره</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">بدون پوشش و با پوشش سطحی</text>
+  <rect x="459.0" y="94.0" width="401.0" height="262.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="759.1" y="122.0" font-size="13.0" text-anchor="middle" fill="#a1563f">ذرهٔ بدون پوشش سطحی</text>
+  <rect x="471.0" y="136.0" width="377.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="766.5" y="156.4" font-size="10.6" text-anchor="middle" fill="#22302b">جذب آب و رطوبت محیط</text>
+  <rect x="471.0" y="184.5" width="377.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="768.5" y="204.9" font-size="10.6" text-anchor="middle" fill="#22302b">کلوخه‌شدگی در بسته</text>
+  <rect x="471.0" y="233.0" width="377.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="772.4" y="253.4" font-size="10.6" text-anchor="middle" fill="#22302b">کیک‌شدگی روی پوست</text>
+  <rect x="471.0" y="281.5" width="377.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="744.6" y="301.9" font-size="10.6" text-anchor="middle" fill="#22302b">تغییر رفتار دسته‌به‌دسته</text>
+  <text direction="rtl" x="769.3" y="346.0" font-size="10.0" text-anchor="middle" fill="#5b6b64">اقلیم مرطوب: ریسک بالا</text>
+  <rect x="40.0" y="94.0" width="401.0" height="262.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="335.2" y="122.0" font-size="13.0" text-anchor="middle" fill="#2f6b45">ذرهٔ با پوشش آب‌گریز</text>
+  <rect x="52.0" y="136.0" width="377.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="343.5" y="156.4" font-size="10.6" text-anchor="middle" fill="#22302b">جذب چربی بدون جذب آب</text>
+  <rect x="52.0" y="184.5" width="377.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="327.6" y="204.9" font-size="10.6" text-anchor="middle" fill="#22302b">پراکندگی بهتر در فاز چرب</text>
+  <rect x="52.0" y="233.0" width="377.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="342.5" y="253.4" font-size="10.6" text-anchor="middle" fill="#22302b">لایهٔ یکدست در رطوبت</text>
+  <rect x="52.0" y="281.5" width="377.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="364.4" y="301.9" font-size="10.6" text-anchor="middle" fill="#22302b">ماندگاری بیشتر</text>
+  <text direction="rtl" x="332.5" y="346.0" font-size="10.0" text-anchor="middle" fill="#5b6b64">هزینه: مواد و آزمون پایداری</text>
+  <rect x="40.0" y="376.0" width="820.0" height="94.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="482.2" y="402.0" font-size="11.4" text-anchor="middle" fill="#22302b">آب‌گریزکردن سطحی، تفاوت میان پودری است که «کیک» می‌شود و پودری که لایه‌اش یکدست می‌ماند.</text>
+</svg>
