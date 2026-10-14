@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>charchoob-adaa-eqlimi.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">چارچوب ادعا و مراجع مقرراتی</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از مقررهٔ اروپا تا استانداردهای ISO</text>
+  <rect x="40.0" y="96.0" width="820.0" height="34.0" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="829.2" y="119.1" font-size="11.2" text-anchor="middle" fill="#6a4f8a">مرجع</text>
+  <text direction="rtl" x="406.9" y="119.1" font-size="11.2" text-anchor="middle" fill="#6a4f8a">موضوع مرتبط با محصول اقلیمی</text>
+  <rect x="40.0" y="134.0" width="820.0" height="52.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="790.7" y="168.3" font-size="10.4" text-anchor="middle" fill="#22302b">Reg. (EC) 1223/2009</text>
+  <text direction="rtl" x="392.2" y="168.3" font-size="10.4" text-anchor="middle" fill="#22302b">رنگ‌ها، فیلترها، سقف مواد و برچسب</text>
+  <rect x="40.0" y="190.0" width="820.0" height="52.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="793.6" y="224.3" font-size="10.4" text-anchor="middle" fill="#22302b">Reg. (EU) 655/2013</text>
+  <text direction="rtl" x="400.0" y="224.3" font-size="10.4" text-anchor="middle" fill="#22302b">توجیه ادعا: شواهد، صداقت، انصاف</text>
+  <rect x="40.0" y="246.0" width="820.0" height="52.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="816.9" y="280.3" font-size="10.4" text-anchor="middle" fill="#22302b">MoCRA 2022</text>
+  <text direction="rtl" x="426.4" y="280.3" font-size="10.4" text-anchor="middle" fill="#22302b">ثبت و برچسب بازار آمریکا</text>
+  <rect x="40.0" y="302.0" width="820.0" height="52.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="776.1" y="336.3" font-size="10.4" text-anchor="middle" fill="#22302b">ISO 24444 · ISO/TR 18811</text>
+  <text direction="rtl" x="429.3" y="336.3" font-size="10.4" text-anchor="middle" fill="#22302b">سنجش SPF و آزمون پایداری</text>
+  <rect x="40.0" y="358.0" width="820.0" height="52.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="784.8" y="392.3" font-size="10.4" text-anchor="middle" fill="#22302b">ISO 11930 · ISO 22716</text>
+  <text direction="rtl" x="391.3" y="392.3" font-size="10.4" text-anchor="middle" fill="#22302b">نگه‌دارندهٔ آزمون‌شده و تولید خوب</text>
+  <rect x="40.0" y="396.0" width="820.0" height="72.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="545.3" y="422.0" font-size="11.0" text-anchor="middle" fill="#22302b">هر ادعای اقلیمی روی برچسب، باید یک برگهٔ آزمون در پروندهٔ محصول داشته باشد.</text>
+</svg>

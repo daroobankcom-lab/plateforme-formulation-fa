@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>charkheh-kik-shodan-rotubat.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">چرخهٔ کیک‌شدگی پودر در رطوبت</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">سه مرحله و راه‌حل فرمولی</text>
+  <rect x="40.0" y="92.0" width="820.0" height="62.0" rx="8" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="812.6" y="120.0" font-size="12.2" text-anchor="middle" fill="#a1563f">جذب سطحی</text>
+  <text direction="rtl" x="736.9" y="145.2" font-size="10.4" text-anchor="middle" fill="#22302b">نشستن رطوبت و سبوم روی سطح ذره</text>
+  <rect x="40.0" y="162.0" width="820.0" height="62.0" rx="8" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="778.4" y="190.0" font-size="12.2" text-anchor="middle" fill="#a1563f">پل‌سازی (Bridging)</text>
+  <text direction="rtl" x="743.7" y="215.2" font-size="10.4" text-anchor="middle" fill="#22302b">پل مویین میان ذرات و سخت‌شدن</text>
+  <rect x="40.0" y="232.0" width="820.0" height="62.0" rx="8" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="794.3" y="260.0" font-size="12.2" text-anchor="middle" fill="#a1563f">ورق‌شدگی سطح</text>
+  <text direction="rtl" x="738.9" y="285.2" font-size="10.4" text-anchor="middle" fill="#22302b">براق و غیرقابل‌برداشت شدن پرس</text>
+  <rect x="40.0" y="302.0" width="820.0" height="62.0" rx="8" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="789.7" y="330.0" font-size="12.2" text-anchor="middle" fill="#a1563f">راه‌حل فرمولی</text>
+  <text direction="rtl" x="724.3" y="355.2" font-size="10.4" text-anchor="middle" fill="#22302b">پوشش آب‌گریز + چسب کم + بستهٔ بسته</text>
+  <rect x="40.0" y="390.0" width="820.0" height="80.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="523.6" y="416.0" font-size="11.0" text-anchor="middle" fill="#22302b">کیک‌شدگی، نتیجهٔ جذب است، نه «کیفیت بد پودر»؛ سه تصمیم فرمولی، آن را مهار می‌کند.</text>
+</svg>

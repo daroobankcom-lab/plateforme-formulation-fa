@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>moghayeseh-panj-formool-eqlim.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">مقایسهٔ پنج فرمول اقلیمی</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">نگه‌دارنده، pH و مقاومت رطوبت</text>
+  <rect x="40.0" y="96.0" width="820.0" height="34.0" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="825.0" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">فرمول</text>
+  <text direction="rtl" x="564.0" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">نگه‌دارنده</text>
+  <text direction="rtl" x="369.7" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">pH</text>
+  <text direction="rtl" x="156.7" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">مقاومت رطوبت</text>
+  <rect x="40.0" y="134.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="802.2" y="164.4" font-size="10.4" text-anchor="middle" fill="#22302b">۱. پایهٔ سبک</text>
+  <text direction="rtl" x="561.3" y="164.4" font-size="10.4" text-anchor="middle" fill="#22302b">ISO 11930 لازم</text>
+  <text direction="rtl" x="354.6" y="164.4" font-size="10.4" text-anchor="middle" fill="#22302b">۵ تا ۶</text>
+  <text direction="rtl" x="190.4" y="164.4" font-size="10.4" text-anchor="middle" fill="#22302b">بالا</text>
+  <rect x="40.0" y="184.0" width="820.0" height="46.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="798.3" y="214.4" font-size="10.4" text-anchor="middle" fill="#22302b">۲. پودر فشرده</text>
+  <text direction="rtl" x="573.9" y="214.4" font-size="10.4" text-anchor="middle" fill="#22302b">— (بی‌آب)</text>
+  <text direction="rtl" x="372.1" y="214.4" font-size="10.4" text-anchor="middle" fill="#22302b">—</text>
+  <text direction="rtl" x="190.4" y="214.4" font-size="10.4" text-anchor="middle" fill="#22302b">بالا</text>
+  <rect x="40.0" y="234.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="790.5" y="264.4" font-size="10.4" text-anchor="middle" fill="#22302b">۳. ضدآفتاب رنگی</text>
+  <text direction="rtl" x="561.3" y="264.4" font-size="10.4" text-anchor="middle" fill="#22302b">ISO 11930 لازم</text>
+  <text direction="rtl" x="339.0" y="264.4" font-size="10.4" text-anchor="middle" fill="#22302b">۵٫۵ تا ۶٫۵</text>
+  <text direction="rtl" x="190.4" y="264.4" font-size="10.4" text-anchor="middle" fill="#22302b">بالا</text>
+  <rect x="40.0" y="284.0" width="820.0" height="46.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="813.9" y="314.4" font-size="10.4" text-anchor="middle" fill="#22302b">۴. خط چشم</text>
+  <text direction="rtl" x="561.3" y="314.4" font-size="10.4" text-anchor="middle" fill="#22302b">ISO 11930 لازم</text>
+  <text direction="rtl" x="354.6" y="314.4" font-size="10.4" text-anchor="middle" fill="#22302b">۶ تا ۷</text>
+  <text direction="rtl" x="190.4" y="314.4" font-size="10.4" text-anchor="middle" fill="#22302b">بالا</text>
+  <rect x="40.0" y="334.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="806.1" y="364.4" font-size="10.4" text-anchor="middle" fill="#22302b">۵. رژلب مات</text>
+  <text direction="rtl" x="573.9" y="364.4" font-size="10.4" text-anchor="middle" fill="#22302b">— (بی‌آب)</text>
+  <text direction="rtl" x="372.1" y="364.4" font-size="10.4" text-anchor="middle" fill="#22302b">—</text>
+  <text direction="rtl" x="157.3" y="364.4" font-size="10.4" text-anchor="middle" fill="#22302b">متوسط تا بالا</text>
+  <rect x="40.0" y="384.0" width="820.0" height="46.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="798.3" y="414.4" font-size="10.4" text-anchor="middle" fill="#22302b">۶. میست تثبیت</text>
+  <text direction="rtl" x="561.3" y="414.4" font-size="10.4" text-anchor="middle" fill="#22302b">ISO 11930 لازم</text>
+  <text direction="rtl" x="354.6" y="414.4" font-size="10.4" text-anchor="middle" fill="#22302b">۵ تا ۶</text>
+  <text direction="rtl" x="186.5" y="414.4" font-size="10.4" text-anchor="middle" fill="#22302b">متوسط</text>
+  <rect x="40.0" y="404.0" width="820.0" height="76.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="464.9" y="430.0" font-size="11.0" text-anchor="middle" fill="#22302b">ناحیه، سامانه را تعیین می‌کند؛ سامانه، نیاز به نگه‌دارنده و pH را؛ اقلیم، انتخاب فیلم و پودر را.</text>
+</svg>
