@@ -19,7 +19,7 @@ PAL = {
     "plum":  ("#f2eef6", "#c3b0d6", "#6a4f8a"),
 }
 FONT = "Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif"
-OUT = "/home/user/plateforme-formulation-fa/content/livres/poodr-kansiler-mandegari-fa/images/svg"
+OUT = "/home/user/plateforme-formulation-fa/content/livres/arayesh-zedab-mandegar-fa/images/svg"
 
 CHAR_W = 0.75  # modele conservateur (em)
 
