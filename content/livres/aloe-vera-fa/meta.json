@@ -1,0 +1,64 @@
+{
+  "slug": "aloe-vera-fa",
+  "titre": "آلوئه‌ورا: کاربرد و هشدارها",
+  "sousTitre": "از شیمی ژل و تفکیک ژل از لاتکس تا فرمول، پایداری، ایمنی میکروبی، ادعا و پنج فرمول",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در دست نگارش — طرح ساختار تأییدشده، آغاز پیش‌گفتار",
+  "cible": "فرمولاتورها، تولیدکنندگان کوچک‌مقیاس، داروسازان آرایشی، مشاوران فروش، دانشجویان و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-aloe-dar-yek-nega.md",
+    "chapitres/02-shimi-zhel.md",
+    "chapitres/03-zhel-ya-latex.md",
+    "chapitres/04-shavahed-poost.md",
+    "chapitres/05-shavahed-mo.md",
+    "chapitres/06-esklhaye-tejari.md",
+    "chapitres/07-formoolasion-1.md",
+    "chapitres/08-formoolasion-2.md",
+    "chapitres/09-zhel-khaneghi-iman.md",
+    "chapitres/10-aloe-dar-samanehha.md",
+    "chapitres/11-imani-1.md",
+    "chapitres/12-imani-2-mikrobi.md",
+    "chapitres/13-kargah-panj-formool.md",
+    "chapitres/14-barchasb-edaa.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)"
+    ],
+    "a_completer": [
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/aloe-vera-fa/00-plan.md"
+  },
+  "notesImages": "در انتظار تولید: ۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح؛ طرح جلد «کتاب چهلم» با برگ آلوئه‌ورا، برش عرضی برگ روی تخته، ظرف ژل شفاف، بطری برچسب‌دار و pH‌سنج روی سطح مرمری روشن، بدون متن.",
+  "couverture": "",
+  "stats": {
+    "mots": 0,
+    "tableaux": 0,
+    "svg": 0,
+    "photos": 0,
+    "pagesEstimees": 0
+  }
+}
