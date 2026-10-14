@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>naghsheh-anbaresh-basteh.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">نقشهٔ انبارش و بسته‌بندی</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">خنک، خشک و دور از نور</text>
+  <rect x="659.0" y="104.0" width="176.0" height="288.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="800.5" y="132.0" font-size="12.0" text-anchor="middle" fill="#3d5a7a">انبار</text>
+  <rect x="671.0" y="146.0" width="152.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="773.6" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">زیر ۲۵ درجه</text>
+  <rect x="671.0" y="224.0" width="152.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="784.0" y="244.4" font-size="10.0" text-anchor="middle" fill="#22302b">رطوبت کم</text>
+  <rect x="671.0" y="302.0" width="152.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="777.4" y="322.4" font-size="10.0" text-anchor="middle" fill="#22302b">دور از نور</text>
+  <line x1="655.0" y1="248.0" x2="641.0" y2="248.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="641.0" y1="248.0" x2="649.6" y2="250.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="641.0" y1="248.0" x2="649.6" y2="245.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="461.0" y="104.0" width="176.0" height="288.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="607.0" y="132.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">قفسه</text>
+  <rect x="473.0" y="146.0" width="152.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="571.0" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">فاصلهٔ تهویه</text>
+  <rect x="473.0" y="224.0" width="152.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="578.5" y="244.4" font-size="10.0" text-anchor="middle" fill="#22302b">چیدمان FIFO</text>
+  <rect x="473.0" y="302.0" width="152.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="550.4" y="322.4" font-size="10.0" text-anchor="middle" fill="#22302b">بدون تماس با دیوار</text>
+  <line x1="457.0" y1="248.0" x2="443.0" y2="248.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="443.0" y1="248.0" x2="451.6" y2="250.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="443.0" y1="248.0" x2="451.6" y2="245.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="263.0" y="104.0" width="176.0" height="288.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="409.0" y="132.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">بسته</text>
+  <rect x="275.0" y="146.0" width="152.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="380.8" y="159.8" font-size="9.2" text-anchor="middle" fill="#22302b">پس از پایان</text>
+  <text direction="rtl" x="392.9" y="170.6" font-size="9.2" text-anchor="middle" fill="#22302b">استراحت</text>
+  <rect x="275.0" y="224.0" width="152.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="352.4" y="244.4" font-size="10.0" text-anchor="middle" fill="#22302b">کاغذ روغنی یا جعبه</text>
+  <rect x="275.0" y="302.0" width="152.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="387.9" y="322.4" font-size="10.0" text-anchor="middle" fill="#22302b">جام آبکش</text>
+  <line x1="259.0" y1="248.0" x2="245.0" y2="248.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="245.0" y1="248.0" x2="253.6" y2="250.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="245.0" y1="248.0" x2="253.6" y2="245.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="65.0" y="104.0" width="176.0" height="288.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="215.5" y="132.0" font-size="12.0" text-anchor="middle" fill="#a1563f">حمل</text>
+  <rect x="77.0" y="146.0" width="152.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="169.0" y="159.8" font-size="9.2" text-anchor="middle" fill="#22302b">پرهیز از خودروی</text>
+  <text direction="rtl" x="208.7" y="170.6" font-size="9.2" text-anchor="middle" fill="#22302b">گرم</text>
+  <rect x="77.0" y="224.0" width="152.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="178.7" y="244.4" font-size="10.0" text-anchor="middle" fill="#22302b">بستهٔ محافظ</text>
+  <rect x="77.0" y="302.0" width="152.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="182.4" y="322.4" font-size="10.0" text-anchor="middle" fill="#22302b">برچسب دسته</text>
+  <rect x="40.0" y="410.0" width="820.0" height="94.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="543.5" y="436.0" font-size="10.8" text-anchor="middle" fill="#22302b">صابون خوب، صابون خشک است: بیشتر شکایت‌های ظاهری، از انبار می‌آید نه از فرمول.</text>
+  <text direction="rtl" x="588.7" y="490.0" font-size="10.2" text-anchor="middle" fill="#5b6b64">کپک سطحی و بوی کهنه، نشانهٔ رطوبت و اکسیداسیون است؛ دسته بازبینی شود.</text>
+</svg>
