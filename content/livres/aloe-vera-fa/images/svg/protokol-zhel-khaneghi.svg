@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>protokol-zhel-khaneghi.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">پروتکل شش‌گامی ژل خانگی</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از انتخاب برگ تا یخچال</text>
+  <rect x="40.0" y="92.0" width="820.0" height="47.3" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="770.3" y="113.3" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۱. انتخاب برگ بالغ</text>
+  <text direction="rtl" x="735.9" y="132.5" font-size="10.4" text-anchor="middle" fill="#22302b">برگ بزرگ و بیرونی؛ آلوئین کمتر</text>
+  <rect x="40.0" y="145.3" width="820.0" height="47.3" rx="8" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="769.1" y="166.7" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۲. شست‌وشوی بیرونی</text>
+  <text direction="rtl" x="788.6" y="185.9" font-size="10.4" text-anchor="middle" fill="#22302b">آب و صابون ملایم</text>
+  <rect x="40.0" y="198.7" width="820.0" height="47.3" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="778.3" y="220.0" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۳. ایستادن عمودی</text>
+  <text direction="rtl" x="736.9" y="239.2" font-size="10.4" text-anchor="middle" fill="#22302b">۱۰ تا ۱۵ دقیقه برای خروج لاتکس</text>
+  <rect x="40.0" y="252.0" width="820.0" height="47.3" rx="8" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="762.3" y="273.3" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۴. برداشت ژل از مرکز</text>
+  <text direction="rtl" x="724.2" y="292.5" font-size="10.4" text-anchor="middle" fill="#22302b">قاشق استریل؛ پرهیز از لایهٔ آوندی</text>
+  <rect x="40.0" y="305.3" width="820.0" height="47.3" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="787.4" y="326.7" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۵. شست‌وشوی ژل</text>
+  <text direction="rtl" x="795.4" y="345.9" font-size="10.4" text-anchor="middle" fill="#22302b">آب جوشیدهٔ خنک</text>
+  <rect x="40.0" y="358.7" width="820.0" height="47.3" rx="8" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="730.3" y="380.0" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۶. ظرف استریل، برچسب، یخچال</text>
+  <text direction="rtl" x="803.2" y="399.2" font-size="10.4" text-anchor="middle" fill="#22302b">مصرف چند روز</text>
+  <rect x="40.0" y="428.0" width="820.0" height="64.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="555.7" y="454.0" font-size="10.8" text-anchor="middle" fill="#22302b">ژل خانگی، محصول نیست: مصرف سریع، یخچال، و ممنوعیت فروش بدون آزمون و برچسب.</text>
+</svg>

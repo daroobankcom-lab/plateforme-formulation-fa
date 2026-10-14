@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>naghsheh-khatar-mikrobi.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">نقشهٔ خطر میکروبی ژل</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">پنج منبع آلودگی و مرزهای پذیرش</text>
+  <rect x="660.0" y="104.0" width="180.0" height="288.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="788.6" y="132.0" font-size="12.0" text-anchor="middle" fill="#a1563f">مادهٔ خام</text>
+  <rect x="672.0" y="146.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="770.2" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">برگ شسته‌نشده</text>
+  <rect x="672.0" y="224.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="792.7" y="244.4" font-size="10.0" text-anchor="middle" fill="#22302b">ژل کهنه</text>
+  <rect x="672.0" y="302.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="785.2" y="322.4" font-size="10.0" text-anchor="middle" fill="#22302b">سند تأمین</text>
+  <line x1="656.0" y1="248.0" x2="644.0" y2="248.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="644.0" y1="248.0" x2="652.6" y2="250.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="644.0" y1="248.0" x2="652.6" y2="245.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="460.0" y="104.0" width="180.0" height="288.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="594.3" y="132.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">آب و ظرف</text>
+  <rect x="472.0" y="146.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="570.2" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">آب غیردیونیزه</text>
+  <rect x="472.0" y="224.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="560.9" y="244.4" font-size="10.0" text-anchor="middle" fill="#22302b">قاشق و ظرف نشسته</text>
+  <rect x="472.0" y="302.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="589.0" y="322.4" font-size="10.0" text-anchor="middle" fill="#22302b">الکل ۷۰٪</text>
+  <line x1="456.0" y1="248.0" x2="444.0" y2="248.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="444.0" y1="248.0" x2="452.6" y2="250.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="444.0" y1="248.0" x2="452.6" y2="245.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="260.0" y="104.0" width="180.0" height="288.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="385.3" y="132.0" font-size="12.0" text-anchor="middle" fill="#3d5a7a">دست و محیط</text>
+  <rect x="272.0" y="146.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="381.4" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">بدون دستکش</text>
+  <rect x="272.0" y="224.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="385.2" y="244.4" font-size="10.0" text-anchor="middle" fill="#22302b">سطح آلوده</text>
+  <rect x="272.0" y="302.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="374.9" y="322.4" font-size="10.0" text-anchor="middle" fill="#22302b">آموزش و پوشش</text>
+  <line x1="256.0" y1="248.0" x2="244.0" y2="248.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="244.0" y1="248.0" x2="252.6" y2="250.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="244.0" y1="248.0" x2="252.6" y2="245.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="60.0" y="104.0" width="180.0" height="288.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="176.3" y="132.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">بسته و انبار</text>
+  <rect x="72.0" y="146.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="166.4" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">قوطی دهان‌گشاد</text>
+  <rect x="72.0" y="224.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="177.7" y="244.4" font-size="10.0" text-anchor="middle" fill="#22302b">انبار مرطوب</text>
+  <rect x="72.0" y="302.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="177.7" y="322.4" font-size="10.0" text-anchor="middle" fill="#22302b">بستهٔ مناسب</text>
+  <rect x="40.0" y="410.0" width="820.0" height="94.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="585.4" y="436.0" font-size="10.8" text-anchor="middle" fill="#22302b">مرزهای پذیرش: TAMC ≤ ۱۰² یا ۱۰³ و TYMC ≤ ۱۰¹ یا ۱۰² (بر پایهٔ ISO 17516).</text>
+  <text direction="rtl" x="564.1" y="490.0" font-size="10.0" text-anchor="middle" fill="#5b6b64">چهار پاتوژن ممنوع در ۱ گرم/۱ میلی‌لیتر: S. aureus، P. aeruginosa، E. coli، C. albicans.</text>
+</svg>
