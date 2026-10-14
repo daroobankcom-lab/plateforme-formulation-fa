@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>safi-bedo-silikon.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">اسید + کاتیونی: صافی بدون سیلیکون</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">چرا pH اسیدی، حس مو را عوض می‌کند؟</text>
+  <rect x="40.0" y="96.0" width="500.0" height="260.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="526.0" y="132.0" font-size="11.0" text-anchor="start" fill="#22302b">بستن پولک با pH اسیدی — بیشترین اثر</text>
+  <rect x="54.0" y="138.0" width="472.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="101.2" y="138.0" width="424.8" height="10.0" rx="5" fill="#9dc4ab" stroke="#2f6b45"/>
+  <text direction="rtl" x="526.0" y="189.0" font-size="11.0" text-anchor="start" fill="#22302b">جذب کاتیونی روی سطح منفی مو</text>
+  <rect x="54.0" y="195.0" width="472.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="148.4" y="195.0" width="377.6" height="10.0" rx="5" fill="#9dc4ab" stroke="#2f6b45"/>
+  <text direction="rtl" x="526.0" y="246.0" font-size="11.0" text-anchor="start" fill="#22302b">پُرکردن ناهمواری با پروتئین هیدرولیزه</text>
+  <rect x="54.0" y="252.0" width="472.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="266.4" y="252.0" width="259.6" height="10.0" rx="5" fill="#9dc4ab" stroke="#2f6b45"/>
+  <text direction="rtl" x="526.0" y="303.0" font-size="11.0" text-anchor="start" fill="#22302b">پوشش امولینتی سبک</text>
+  <rect x="54.0" y="309.0" width="472.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="290.0" y="309.0" width="236.0" height="10.0" rx="5" fill="#9dc4ab" stroke="#2f6b45"/>
+  <rect x="560.0" y="96.0" width="300.0" height="260.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="848.0" y="124.0" font-size="13.0" text-anchor="start" fill="#3d5a7a">سه کاربرد عملی</text>
+  <rect x="572.0" y="138.0" width="276.0" height="25.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="838.0" y="155.0" font-size="10.6" text-anchor="start" fill="#22302b">اسپری اسیدی پس از شست‌وشو</text>
+  <rect x="572.0" y="186.0" width="276.0" height="25.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="838.0" y="203.0" font-size="10.6" text-anchor="start" fill="#22302b">ماسک با pH ۴٫۵</text>
+  <rect x="572.0" y="234.0" width="276.0" height="25.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="838.0" y="251.0" font-size="10.6" text-anchor="start" fill="#22302b">کرم بدون‌آبکشی با BTMS</text>
+  <rect x="572.0" y="282.0" width="276.0" height="25.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="838.0" y="299.0" font-size="10.6" text-anchor="start" fill="#22302b">شامپوی اسیدی ملایم</text>
+  <text direction="rtl" x="848.0" y="346.0" font-size="10.0" text-anchor="start" fill="#5b6b64">صافی ظاهری، بدون سنگینی سیلیکون</text>
+  <rect x="40.0" y="410.0" width="820.0" height="90.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840.0" y="440.0" font-size="12.2" text-anchor="start" fill="#22302b">ترکیب اسید و کاتیونی، سطح مو را صاف می‌کند و اصطکاک را می‌کاهد.</text>
+  <text direction="rtl" x="840.0" y="463.0" font-size="11.4" text-anchor="start" fill="#5b6b64">این اثر، ظاهری و حسی است؛ ساختار شکسته را بازنمی‌سازد.</text>
+  <text direction="rtl" x="840.0" y="486.0" font-size="11.4" text-anchor="start" fill="#b88d51">در پوست سر حساس، pH بسیار پایین می‌تواند تحریک‌کننده باشد؛ ۴ تا ۴٫۵ انتخاب متعادل است.</text>
+</svg>

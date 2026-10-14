@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>memari-mask.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">آناتومی ماسک: شش جزء سازنده</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر جزء، یک نقش مشخص دارد</text>
+  <rect x="598.7" y="90.0" width="261.3" height="190.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="848.0" y="118.0" font-size="11.8" text-anchor="start" fill="#2f6b45">۱. سورفکتانت کاتیونی</text>
+  <rect x="610.7" y="132.0" width="237.3" height="25.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="149.0" font-size="9.8" text-anchor="start" fill="#22302b">Cetrimonium Chloride</text>
+  <rect x="610.7" y="177.3" width="237.3" height="25.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="194.3" font-size="9.8" text-anchor="start" fill="#22302b">Behentrimonium Methosulfate</text>
+  <rect x="610.7" y="222.7" width="237.3" height="25.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="239.7" font-size="9.8" text-anchor="start" fill="#22302b">کاهش اصطکاک و ضدالکتریسیته</text>
+  <rect x="319.3" y="90.0" width="261.3" height="190.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="568.7" y="118.0" font-size="11.8" text-anchor="start" fill="#8a6a2f">۲. الکل چرب</text>
+  <rect x="331.3" y="132.0" width="237.3" height="25.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="149.0" font-size="9.8" text-anchor="start" fill="#22302b">Cetearyl Alcohol</text>
+  <rect x="331.3" y="177.3" width="237.3" height="25.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="194.3" font-size="9.8" text-anchor="start" fill="#22302b">قوام و امولینس</text>
+  <rect x="331.3" y="222.7" width="237.3" height="25.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="558.7" y="239.7" font-size="9.8" text-anchor="start" fill="#22302b">نه خشک‌کننده، نه مثل الکل ساده</text>
+  <rect x="40.0" y="90.0" width="261.3" height="190.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="289.3" y="118.0" font-size="11.8" text-anchor="start" fill="#3d5a7a">۳. فاز چرب</text>
+  <rect x="52.0" y="132.0" width="237.3" height="25.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="279.3" y="149.0" font-size="9.8" text-anchor="start" fill="#22302b">Caprylic/Capric Triglyceride</text>
+  <rect x="52.0" y="177.3" width="237.3" height="25.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="279.3" y="194.3" font-size="9.8" text-anchor="start" fill="#22302b">روغن‌های سبک</text>
+  <rect x="52.0" y="222.7" width="237.3" height="25.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="279.3" y="239.7" font-size="9.8" text-anchor="start" fill="#22302b">لغزش و درخشندگی</text>
+  <rect x="40.0" y="292.0" width="820.0" height="74.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="848.0" y="320.0" font-size="12.0" text-anchor="start" fill="#8a6a2f">ساختار نمونه (طرح کلی، چهار فاز)</text>
+  <rect x="52.0" y="334.0" width="796.0" height="14.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="838.0" y="343.5" font-size="10.2" text-anchor="start" fill="#22302b">A: آب، گلیسرین، پانتنول — B: الکل چرب و کاتیونی و چربی (گرم‌کردن تا ۷۰ درجه)</text>
+  <rect x="52.0" y="344.0" width="796.0" height="14.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="838.0" y="353.5" font-size="10.2" text-anchor="start" fill="#22302b">C: پروتئین هیدرولیزه (زیر ۴۰ درجه) — D: نگه‌دارنده و تنظیم pH تا ۴٫۵</text>
+  <rect x="40.0" y="410.0" width="820.0" height="90.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840.0" y="440.0" font-size="12.2" text-anchor="start" fill="#22302b">ماسک، مجموعه‌ای از شش نقش است؛ حذف هر نقش، محصولی ناقص می‌سازد.</text>
+  <text direction="rtl" x="840.0" y="463.0" font-size="11.4" text-anchor="start" fill="#5b6b64">کاتیونی و آنیونی در یک فرمول، ناسازگارند؛ در محصول دوفازی، تفکیک‌شان مشکلی ندارد.</text>
+  <text direction="rtl" x="840.0" y="486.0" font-size="11.4" text-anchor="start" fill="#b88d51">pH، تعیین‌کنندهٔ کیفیت سطح است؛ ۳٫۵ تا ۵ برای ماسک، محدودهٔ هدف است.</text>
+</svg>
