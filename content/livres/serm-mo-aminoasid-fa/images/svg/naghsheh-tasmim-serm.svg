@@ -7,9 +7,9 @@
   <rect x="570.0" y="106.0" width="250.0" height="126.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
   <text direction="rtl" x="764.2" y="134.0" font-size="11.4" text-anchor="middle" fill="#2f6b45">گام ۱ — هدف</text>
   <rect x="582.0" y="148.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="726.4" y="168.4" font-size="9.8" text-anchor="middle" fill="#22302b">صافی؟ آبرسانی؟ ضدوز؟</text>
+  <text direction="rtl" x="747.5" y="168.4" font-size="9.8" text-anchor="middle" fill="#22302b">صافی؟ آبرسانی؟</text>
   <rect x="582.0" y="184.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="727.3" y="204.4" font-size="9.8" text-anchor="middle" fill="#22302b">حفظ رنگ موی رنگ‌شده؟</text>
+  <text direction="rtl" x="748.4" y="204.4" font-size="9.8" text-anchor="middle" fill="#22302b">ضدوز؟ حفظ رنگ؟</text>
   <line x1="566.0" y1="169.0" x2="552.0" y2="169.0" stroke="#b88d51" stroke-width="1.6"/>
   <line x1="552.0" y1="169.0" x2="560.6" y2="171.7" stroke="#b88d51" stroke-width="1.6"/>
   <line x1="552.0" y1="169.0" x2="560.6" y2="166.3" stroke="#b88d51" stroke-width="1.6"/>
@@ -27,32 +27,31 @@
   <rect x="34.0" y="148.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
   <text direction="rtl" x="197.7" y="168.4" font-size="9.8" text-anchor="middle" fill="#22302b">خشک: گلیسرین کم</text>
   <rect x="34.0" y="184.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="159.1" y="204.4" font-size="9.8" text-anchor="middle" fill="#22302b">مرطوب: پرهیز از چربی سنگین</text>
-  <rect x="570.0" y="248.0" width="250.0" height="126.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
-  <text direction="rtl" x="751.4" y="276.0" font-size="11.4" text-anchor="middle" fill="#6a4f8a">گام ۴ — معماری</text>
-  <rect x="582.0" y="290.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="709.8" y="310.4" font-size="9.8" text-anchor="middle" fill="#22302b">آب → قوام‌دهنده → کاتیونی</text>
-  <rect x="582.0" y="326.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="745.7" y="346.4" font-size="9.8" text-anchor="middle" fill="#22302b">→ آبرسان → فعال</text>
-  <line x1="566.0" y1="311.0" x2="552.0" y2="311.0" stroke="#b88d51" stroke-width="1.6"/>
-  <line x1="552.0" y1="311.0" x2="560.6" y2="313.7" stroke="#b88d51" stroke-width="1.6"/>
-  <line x1="552.0" y1="311.0" x2="560.6" y2="308.3" stroke="#b88d51" stroke-width="1.6"/>
-  <rect x="296.0" y="248.0" width="250.0" height="126.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
-  <text direction="rtl" x="443.3" y="276.0" font-size="11.4" text-anchor="middle" fill="#a1563f">گام ۵ — pH و نگه‌دارنده</text>
-  <rect x="308.0" y="290.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="472.6" y="310.4" font-size="9.8" text-anchor="middle" fill="#22302b">pH ۴ تا ۵ + بافر</text>
-  <rect x="308.0" y="326.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="430.4" y="346.4" font-size="9.8" text-anchor="middle" fill="#22302b">نگه‌دارندهٔ سازگار با آن pH</text>
-  <line x1="292.0" y1="311.0" x2="278.0" y2="311.0" stroke="#b88d51" stroke-width="1.6"/>
-  <line x1="278.0" y1="311.0" x2="286.6" y2="313.7" stroke="#b88d51" stroke-width="1.6"/>
-  <line x1="278.0" y1="311.0" x2="286.6" y2="308.3" stroke="#b88d51" stroke-width="1.6"/>
-  <rect x="22.0" y="248.0" width="250.0" height="126.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="207.7" y="276.0" font-size="11.4" text-anchor="middle" fill="#2f6b45">گام ۶ — آزمون</text>
-  <rect x="34.0" y="290.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="183.9" y="310.4" font-size="9.8" text-anchor="middle" fill="#22302b">ظاهر، pH، ویسکوزیته</text>
-  <rect x="34.0" y="326.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="153.6" y="346.4" font-size="9.8" text-anchor="middle" fill="#22302b">چالشی، پایداری، ارزیابی حسی</text>
-  <rect x="40.0" y="390.0" width="820.0" height="68.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="479.3" y="416.0" font-size="11.0" text-anchor="middle" fill="#22302b">این نقشه، مسیر ساخت سرم ساده و قابل دفاع است؛ پیچیدگی اضافه، بدون هدف مشخص، فقط هزینه و ریسک</text>
-  <text direction="rtl" x="808.0" y="444.0" font-size="11.0" text-anchor="middle" fill="#22302b">می‌آورد.</text>
+  <text direction="rtl" x="197.7" y="204.4" font-size="9.8" text-anchor="middle" fill="#22302b">مرطوب: چربی سبک</text>
+  <rect x="570.0" y="246.0" width="250.0" height="126.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="751.4" y="274.0" font-size="11.4" text-anchor="middle" fill="#6a4f8a">گام ۴ — معماری</text>
+  <rect x="582.0" y="288.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="744.7" y="308.4" font-size="9.8" text-anchor="middle" fill="#22302b">آب → قوام‌دهنده</text>
+  <rect x="582.0" y="324.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="710.8" y="344.4" font-size="9.8" text-anchor="middle" fill="#22302b">→ کاتیونی → آبرسان → فعال</text>
+  <line x1="566.0" y1="309.0" x2="552.0" y2="309.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="552.0" y1="309.0" x2="560.6" y2="311.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="552.0" y1="309.0" x2="560.6" y2="306.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="296.0" y="246.0" width="250.0" height="126.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="443.3" y="274.0" font-size="11.4" text-anchor="middle" fill="#a1563f">گام ۵ — pH و نگه‌دارنده</text>
+  <rect x="308.0" y="288.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="472.6" y="308.4" font-size="9.8" text-anchor="middle" fill="#22302b">pH ۴ تا ۵ + بافر</text>
+  <rect x="308.0" y="324.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="458.8" y="344.4" font-size="9.8" text-anchor="middle" fill="#22302b">نگه‌دارندهٔ سازگار</text>
+  <line x1="292.0" y1="309.0" x2="278.0" y2="309.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="278.0" y1="309.0" x2="286.6" y2="311.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="278.0" y1="309.0" x2="286.6" y2="306.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="22.0" y="246.0" width="250.0" height="126.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="207.7" y="274.0" font-size="11.4" text-anchor="middle" fill="#2f6b45">گام ۶ — آزمون</text>
+  <rect x="34.0" y="288.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="180.2" y="308.4" font-size="9.8" text-anchor="middle" fill="#22302b">ظاهر، pH، ویسکوزیته،</text>
+  <rect x="34.0" y="324.0" width="226.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="153.6" y="344.4" font-size="9.8" text-anchor="middle" fill="#22302b">چالشی، پایداری، ارزیابی حسی</text>
+  <rect x="40.0" y="388.0" width="820.0" height="70.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="505.1" y="414.0" font-size="10.8" text-anchor="middle" fill="#22302b">این نقشه، مسیر ساخت سرم ساده و قابل دفاع است؛ پیچیدگی بی‌هدف، فقط هزینه و ریسک می‌آورد.</text>
 </svg>

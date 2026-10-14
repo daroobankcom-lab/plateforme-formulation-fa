@@ -4,50 +4,50 @@
   <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
   <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">مقایسهٔ پنج فرمول سرم</text>
   <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">یک صفحه، پنج معماری متفاوت</text>
-  <rect x="668.0" y="108.0" width="152.0" height="240.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <rect x="668.0" y="108.0" width="152.0" height="232.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
   <text direction="rtl" x="754.0" y="136.0" font-size="10.1" text-anchor="middle" fill="#2f6b45">۱. پایهٔ Leave-in</text>
   <rect x="680.0" y="150.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
   <text direction="rtl" x="779.5" y="170.4" font-size="9.4" text-anchor="middle" fill="#22302b">pH ۴٫۵</text>
-  <rect x="680.0" y="212.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="753.3" y="232.4" font-size="9.4" text-anchor="middle" fill="#22302b">Polyquaternium-10</text>
-  <rect x="680.0" y="274.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="749.5" y="294.4" font-size="9.4" text-anchor="middle" fill="#22302b">گندم هیدرولیزه</text>
-  <rect x="501.0" y="108.0" width="152.0" height="240.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <rect x="680.0" y="209.3" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="753.3" y="229.7" font-size="9.4" text-anchor="middle" fill="#22302b">Polyquaternium-10</text>
+  <rect x="680.0" y="268.7" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="749.5" y="289.1" font-size="9.4" text-anchor="middle" fill="#22302b">گندم هیدرولیزه</text>
+  <rect x="501.0" y="108.0" width="152.0" height="232.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
   <text direction="rtl" x="588.4" y="136.0" font-size="10.6" text-anchor="middle" fill="#8a6a2f">۲. موی رنگ‌شده</text>
   <rect x="513.0" y="150.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
   <text direction="rtl" x="590.5" y="170.4" font-size="9.4" text-anchor="middle" fill="#22302b">pH ۴٫۵ + بافر</text>
-  <rect x="513.0" y="212.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="591.4" y="232.4" font-size="9.4" text-anchor="middle" fill="#22302b">Guar + کراتین</text>
-  <rect x="513.0" y="274.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="607.2" y="294.4" font-size="9.4" text-anchor="middle" fill="#22302b">حفظ رنگ</text>
-  <rect x="334.0" y="108.0" width="152.0" height="240.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <rect x="513.0" y="209.3" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="591.4" y="229.7" font-size="9.4" text-anchor="middle" fill="#22302b">Guar + کراتین</text>
+  <rect x="513.0" y="268.7" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="607.2" y="289.1" font-size="9.4" text-anchor="middle" fill="#22302b">حفظ رنگ</text>
+  <rect x="334.0" y="108.0" width="152.0" height="232.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
   <text direction="rtl" x="429.3" y="136.0" font-size="10.6" text-anchor="middle" fill="#3d5a7a">۳. اقلیم خشک</text>
   <rect x="346.0" y="150.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
   <text direction="rtl" x="445.5" y="170.4" font-size="9.4" text-anchor="middle" fill="#22302b">pH ۵٫۰</text>
-  <rect x="346.0" y="212.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="437.3" y="225.8" font-size="9.5" text-anchor="middle" fill="#22302b">بتائین +</text>
-  <text direction="rtl" x="439.1" y="236.6" font-size="9.5" text-anchor="middle" fill="#22302b">امولینت</text>
-  <rect x="346.0" y="274.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="429.6" y="294.4" font-size="9.4" text-anchor="middle" fill="#22302b">گلیسرین کم</text>
-  <rect x="167.0" y="108.0" width="152.0" height="240.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <rect x="346.0" y="209.3" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="437.3" y="223.1" font-size="9.5" text-anchor="middle" fill="#22302b">بتائین +</text>
+  <text direction="rtl" x="439.1" y="233.9" font-size="9.5" text-anchor="middle" fill="#22302b">امولینت</text>
+  <rect x="346.0" y="268.7" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="429.6" y="289.1" font-size="9.4" text-anchor="middle" fill="#22302b">گلیسرین کم</text>
+  <rect x="167.0" y="108.0" width="152.0" height="232.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
   <text direction="rtl" x="255.4" y="136.0" font-size="10.6" text-anchor="middle" fill="#6a4f8a">۴. ضدوز و فریز</text>
   <rect x="179.0" y="150.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
   <text direction="rtl" x="278.5" y="170.4" font-size="9.4" text-anchor="middle" fill="#22302b">pH ۴٫۵</text>
-  <rect x="179.0" y="212.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="251.3" y="232.4" font-size="9.4" text-anchor="middle" fill="#22302b">کاتیونی + VP/VA</text>
-  <rect x="179.0" y="274.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="282.8" y="287.8" font-size="9.5" text-anchor="middle" fill="#22302b">فیلم</text>
-  <text direction="rtl" x="257.8" y="298.6" font-size="9.5" text-anchor="middle" fill="#22302b">انعطاف‌پذیر</text>
-  <rect x="0.0" y="108.0" width="152.0" height="240.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <rect x="179.0" y="209.3" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="251.3" y="229.7" font-size="9.4" text-anchor="middle" fill="#22302b">کاتیونی + VP/VA</text>
+  <rect x="179.0" y="268.7" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="282.8" y="282.5" font-size="9.5" text-anchor="middle" fill="#22302b">فیلم</text>
+  <text direction="rtl" x="257.8" y="293.3" font-size="9.5" text-anchor="middle" fill="#22302b">انعطاف‌پذیر</text>
+  <rect x="0.0" y="108.0" width="152.0" height="232.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
   <text direction="rtl" x="86.0" y="136.0" font-size="8.6" text-anchor="middle" fill="#a1563f">۵. پپتیدی (نوظهور)</text>
   <rect x="12.0" y="150.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
   <text direction="rtl" x="111.5" y="170.4" font-size="9.4" text-anchor="middle" fill="#22302b">pH ۴٫۵</text>
-  <rect x="12.0" y="212.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="83.3" y="232.4" font-size="9.4" text-anchor="middle" fill="#22302b">پپتید + کراتین</text>
-  <rect x="12.0" y="274.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="92.1" y="294.4" font-size="9.4" text-anchor="middle" fill="#22302b">ادعای محدود</text>
-  <rect x="40.0" y="360.0" width="820.0" height="96.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="459.6" y="386.0" font-size="10.8" text-anchor="middle" fill="#22302b">در همهٔ پنج فرمول، چهار الزام ثابت: پچ تست ۲۴ ساعته، سقف مقرراتی از مرجع رسمی بازار، پرهیز از ادعای</text>
-  <text direction="rtl" x="658.9" y="414.0" font-size="10.8" text-anchor="middle" fill="#22302b">ترمیم ساختاری و رویش، و توقف در پوست تحریک‌شده.</text>
-  <text direction="rtl" x="643.3" y="442.0" font-size="10.4" text-anchor="middle" fill="#5b6b64">pH هدف در همه، ۴ تا ۵ است (به‌جز فرمول اقلیم خشک: ۵٫۰).</text>
+  <rect x="12.0" y="209.3" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="83.3" y="229.7" font-size="9.4" text-anchor="middle" fill="#22302b">پپتید + کراتین</text>
+  <rect x="12.0" y="268.7" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="92.1" y="289.1" font-size="9.4" text-anchor="middle" fill="#22302b">ادعای محدود</text>
+  <rect x="40.0" y="356.0" width="820.0" height="100.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="466.6" y="382.0" font-size="10.6" text-anchor="middle" fill="#22302b">در همهٔ پنج فرمول، چهار الزام ثابت: پچ تست ۲۴ ساعته، سقف مقرراتی از مرجع رسمی بازار، پرهیز از ادعای</text>
+  <text direction="rtl" x="662.2" y="412.0" font-size="10.6" text-anchor="middle" fill="#22302b">ترمیم ساختاری و رویش، و توقف در پوست تحریک‌شده.</text>
+  <text direction="rtl" x="647.2" y="442.0" font-size="10.4" text-anchor="middle" fill="#5b6b64">pH هدف در همه ۴ تا ۵ است (به‌جز فرمول اقلیم خشک: ۵٫۰).</text>
 </svg>
