@@ -1,0 +1,64 @@
+{
+  "slug": "roghan-zeytoon-argan-joojoba-fa",
+  "titre": "روغن زیتون، آرگان و جوجوبا: مقایسهٔ عملی در فرمولاسیون",
+  "sousTitre": "از پروفایل اسید چرب و اکسیداسیون تا فرمول، پایداری، ایمنی و برچسب",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در دست نگارش — طرح ساختار تأییدشده، آغاز پیش‌گفتار",
+  "cible": "فرمولاتورها، تولیدکنندگان کوچک‌مقیاس، داروسازان آرایشی، مشاوران فروش، دانشجویان و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-chera-roghan-dar-formool.md",
+    "chapitres/02-shimi-roghan-va-esid-charb.md",
+    "chapitres/03-zeytoon.md",
+    "chapitres/04-argan.md",
+    "chapitres/05-joojoba.md",
+    "chapitres/06-moghayeseh-amali.md",
+    "chapitres/07-oksidasion-torshidi.md",
+    "chapitres/08-essarehgiri-ba-roghan.md",
+    "chapitres/09-naqsh-roghan-dar-emulsion-va-saboon.md",
+    "chapitres/10-paedari-baste-omr-mofid.md",
+    "chapitres/11-imani-hassasiat-pach.md",
+    "chapitres/12-kargah-panj-formool-roghani.md",
+    "chapitres/13-barchasb-edaa-roghan.md",
+    "chapitres/14-manabeyabi-esalat.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)"
+    ],
+    "a_completer": [
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/roghan-zeytoon-argan-joojoba-fa/00-plan.md"
+  },
+  "notesImages": "در انتظار تولید: ۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح؛ طرح جلد «کتاب سی‌وهشتم» با سه بطری روغن (زیتون، آرگان، جوجوبا)، مغز آرگان و شاخهٔ زیتون روی سطح مرمری روشن، بدون متن.",
+  "couverture": "",
+  "stats": {
+    "mots": 0,
+    "tableaux": 0,
+    "svg": 0,
+    "photos": 0,
+    "pagesEstimees": 0
+  }
+}
