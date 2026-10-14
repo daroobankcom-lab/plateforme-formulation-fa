@@ -34,6 +34,7 @@ NUM = {
     "roghan-zeytoon-argan-joojoba-fa": 38,
     "saboon-sard-sonati-fa": 39,
     "aloe-vera-fa": 40,
+    "krem-giahi-khaneghi-fa": 41,
 }
 REF_SLUGS = {"formulation-cosmetique-fa", "formulation-cosmetique"}
 FA_DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")

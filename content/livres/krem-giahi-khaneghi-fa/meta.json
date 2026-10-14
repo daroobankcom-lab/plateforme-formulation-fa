@@ -1,0 +1,64 @@
+{
+  "slug": "krem-giahi-khaneghi-fa",
+  "titre": "کرم گیاهی خانگی: خطرهای میکروبی",
+  "sousTitre": "از سامانهٔ آبی و منابع آلودگی خانه تا نگه‌دارنده، pH، پایداری، بسته‌بندی، آزمون حداقلی و پنج فرمول ایمن",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در دست نگارش — طرح ساختار تأییدشده، آغاز پیش‌گفتار",
+  "cible": "سازندهٔ خانگی، تولیدکنندهٔ کوچک‌مقیاس، مشاور فروش، داروساز آرایشی و مصرف‌کنندهٔ آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-krem-khaneghi-dar-yek-nega.md",
+    "chapitres/02-samaneh-abi.md",
+    "chapitres/03-khatarat-vaghei.md",
+    "chapitres/04-mavad-giahi.md",
+    "chapitres/05-ab-dar-formool.md",
+    "chapitres/06-manabe-aludegi.md",
+    "chapitres/07-formool-paye.md",
+    "chapitres/08-negahdarande.md",
+    "chapitres/09-ph-paedari-basteh.md",
+    "chapitres/10-protokol-bahdasht.md",
+    "chapitres/11-imani-poost.md",
+    "chapitres/12-azmayeshhaye-khaneghi.md",
+    "chapitres/13-kargah-panj-formool.md",
+    "chapitres/14-barchasb-tarikh-edaa.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)"
+    ],
+    "a_completer": [
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/krem-giahi-khaneghi-fa/00-plan.md"
+  },
+  "notesImages": "در انتظار تولید: ۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح؛ طرح جلد «کتاب چهل‌ویکم» با ظرف عصارهٔ گیاهی، ترازوی دقیق، ظرف دوفازی امولسیون، pH‌سنج روی سطح مرمری روشن و برگ‌های تازه، بدون متن.",
+  "couverture": "",
+  "stats": {
+    "mots": 0,
+    "tableaux": 0,
+    "svg": 0,
+    "photos": 0,
+    "pagesEstimees": 0
+  }
+}
