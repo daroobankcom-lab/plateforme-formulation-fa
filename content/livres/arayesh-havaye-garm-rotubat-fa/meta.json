@@ -1,0 +1,62 @@
+{
+  "slug": "arayesh-havaye-garm-rotubat-fa",
+  "titre": "آرایش در هوای گرم و مرطوب",
+  "sousTitre": "از تعریق و رطوبت تا پایداری رنگ، تجدید آرایش و پنج فرمول اقلیمی",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در دست نگارش — طرح، پیش‌گفتار و فصل ۱",
+  "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، آرایشگران، مشاوران فروش، دانشجویان علوم آرایشی و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-se-feshar-eqlim.md",
+    "chapitres/02-post-dar-garma-rotubat.md",
+    "chapitres/03-shimi-taarogh.md",
+    "chapitres/04-paedari-rang-tiregi.md",
+    "chapitres/05-moghavemat-ab-aragh-rotubat.md",
+    "chapitres/06-paye-arayesh-eqlim.md",
+    "chapitres/07-mahsoolat-poodri-rotubat.md",
+    "chapitres/08-cheshm-lab-garma.md",
+    "chapitres/09-zedaftab-arayeshi.md",
+    "chapitres/10-rotin-panj-gam.md",
+    "chapitres/11-tajdid-arayesh.md",
+    "chapitres/12-kargah-panj-formool.md",
+    "chapitres/13-edaa-barchasb.md",
+    "chapitres/14-rahnam-masrafkonandeh.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱"
+    ],
+    "a_completer": [
+      "پیش‌گفتار و فصل ۱ تا ۱۵",
+      "واژه‌نامه، منابع، پیوست‌ها و دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/arayesh-havaye-garm-rotubat-fa/00-plan.md"
+  },
+  "notesImages": "در انتظار تولید: ۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح؛ طرح جلد «کتاب سی‌وپنجم» بدون برچسب و متن.",
+  "couverture": "",
+  "stats": {
+    "mots": 1561,
+    "tableaux": 7,
+    "svg": 0,
+    "photos": 0,
+    "pagesEstimees": 7
+  }
+}
