@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>charkheh-ab-lab-tewl.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">از دست رفتن آب از لب (مفهومی)</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از ذخیرهٔ بافتی تا حس خشکی</text>
+  <rect x="636.0" y="110.0" width="150.0" height="250.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="721.0" y="138.0" font-size="8.7" text-anchor="middle" fill="#3d5a7a">آب در لایهٔ زیرین</text>
+  <rect x="648.0" y="152.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="733.8" y="165.8" font-size="9.2" text-anchor="middle" fill="#22302b">ذخیرهٔ آب</text>
+  <text direction="rtl" x="746.8" y="176.6" font-size="9.2" text-anchor="middle" fill="#22302b">بافتی</text>
+  <rect x="648.0" y="250.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="725.2" y="263.8" font-size="9.2" text-anchor="middle" fill="#22302b">جذب از بدن و</text>
+  <text direction="rtl" x="750.2" y="274.6" font-size="9.2" text-anchor="middle" fill="#22302b">محیط</text>
+  <line x1="632.0" y1="235.0" x2="616.0" y2="235.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="616.0" y1="235.0" x2="624.6" y2="237.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="616.0" y1="235.0" x2="624.6" y2="232.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="462.0" y="110.0" width="150.0" height="250.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="556.1" y="138.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">تبخیر سطحی</text>
+  <rect x="474.0" y="152.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="546.9" y="165.8" font-size="9.2" text-anchor="middle" fill="#22302b">بیشتر از پوست</text>
+  <text direction="rtl" x="576.2" y="176.6" font-size="9.2" text-anchor="middle" fill="#22302b">صورت</text>
+  <rect x="474.0" y="250.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="543.4" y="263.8" font-size="9.2" text-anchor="middle" fill="#22302b">بدون غدهٔ چربی</text>
+  <text direction="rtl" x="572.8" y="274.6" font-size="9.2" text-anchor="middle" fill="#22302b">محافظ</text>
+  <line x1="458.0" y1="235.0" x2="442.0" y2="235.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="442.0" y1="235.0" x2="450.6" y2="237.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="442.0" y1="235.0" x2="450.6" y2="232.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="288.0" y="110.0" width="150.0" height="250.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="377.6" y="138.0" font-size="12.0" text-anchor="middle" fill="#a1563f">عوامل تسریع</text>
+  <rect x="300.0" y="152.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="366.4" y="172.4" font-size="10.0" text-anchor="middle" fill="#22302b">هوای خشک و سرد</text>
+  <rect x="300.0" y="217.3" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="376.6" y="237.7" font-size="10.0" text-anchor="middle" fill="#22302b">بزاق و زبان</text>
+  <rect x="300.0" y="282.7" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="398.8" y="296.5" font-size="9.2" text-anchor="middle" fill="#22302b">فرمول</text>
+  <text direction="rtl" x="381.5" y="307.3" font-size="9.2" text-anchor="middle" fill="#22302b">کم‌امولینت</text>
+  <line x1="284.0" y1="235.0" x2="268.0" y2="235.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="268.0" y1="235.0" x2="276.6" y2="237.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="268.0" y1="235.0" x2="276.6" y2="232.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="114.0" y="110.0" width="150.0" height="250.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="199.0" y="138.0" font-size="11.5" text-anchor="middle" fill="#6a4f8a">حس خشکی و ترک</text>
+  <rect x="126.0" y="152.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="202.3" y="165.8" font-size="9.2" text-anchor="middle" fill="#22302b">کشش و پوستهٔ</text>
+  <text direction="rtl" x="231.7" y="176.6" font-size="9.2" text-anchor="middle" fill="#22302b">ریز</text>
+  <rect x="126.0" y="250.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="198.9" y="263.8" font-size="9.2" text-anchor="middle" fill="#22302b">احتمال ترک در</text>
+  <text direction="rtl" x="204.9" y="274.6" font-size="9.2" text-anchor="middle" fill="#22302b">ادامهٔ حالت</text>
+  <rect x="40.0" y="378.0" width="820.0" height="92.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="473.7" y="404.0" font-size="11.4" text-anchor="middle" fill="#22302b">کاهش سرعت از دست رفتن آب، کار اصلی امولینت و پوشاننده است؛ نه کاری که با رنگ و پوشش حل شود.</text>
+</svg>

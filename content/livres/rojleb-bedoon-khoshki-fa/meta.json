@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "در دست نگارش — طرح، پیش‌گفتار و فصل ۱ تا ۱۳",
+  "statut": "نزدیک به نسخهٔ کامل — متن (۱۹ بخش)، ۱۶ شکل SVG و ۶ تصویر آموزشی",
   "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، کارشناسان فنی برند، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
   "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
   "protection": {
@@ -28,38 +28,37 @@
     "chapitres/11-imani-bal-moghararat.md",
     "chapitres/12-kargah-panj-formool-rojleb.md",
     "chapitres/13-edaa-barchasb-moghararat.md",
-    "chapitres/14-natije-giri.md",
-    "chapitres/15-vazhenameh.md",
-    "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
+    "chapitres/14-rahnam-masrafkonandeh.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
   "avancement": {
     "redige": [
       "طرح ساختار (00-plan.md)",
       "پیش‌گفتار",
-      "فصل ۱ تا ۱۳"
-    ],
-    "a_completer": [
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۴",
+      "فصل ۱ تا ۱۵",
       "واژه‌نامه",
       "منابع",
-      "پیوست‌ها",
+      "پیوست‌ها (۱۲ پیوست)",
       "دربارهٔ نویسنده",
       "۱۶ شکل SVG",
-      "۶ تصویر آموزشی",
+      "۶ تصویر آموزشی"
+    ],
+    "a_completer": [
       "طرح جلد"
     ],
     "plan": "content/livres/rojleb-bedoon-khoshki-fa/00-plan.md"
   },
-  "notesImages": "۱۶ شکل SVG فارسی و بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب سی‌ویکم» با نگارهٔ رژلب، سواچ رنگ و کاغذ انتقال، بدون برچسب.",
+  "notesImages": "۱۶ شکل SVG فارسی و بدون CDN (چهار نیروی فرمول، ساختار لب، TEWL، موم و نقطهٔ ذوب، سه خانواده، سه خانوادهٔ رنگی، انتقال در برابر روغن، نقش فیلم، مکانیزم بدون انتقال، SPF، فهرست حذفی، چارچوب مقرراتی، مقایسهٔ پنج فرمول، زمان‌بندی ارزیابی، نقشهٔ تصمیم، حلقهٔ تنظیم خشکی)؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح.",
   "couverture": "",
   "stats": {
-    "mots": 14993,
-    "tableaux": 87,
-    "svg": 0,
-    "photos": 0,
-    "pagesEstimees": 70
+    "mots": 21073,
+    "tableaux": 119,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 105
   }
 }
