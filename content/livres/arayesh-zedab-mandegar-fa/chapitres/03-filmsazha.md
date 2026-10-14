@@ -10,7 +10,7 @@
 |---|---|---|---|
 | آکریلاتی | Acrylates Copolymer · VP/VA Copolymer | فیلم مستحکم، ماندگاری بالا | خط چشم، کرم پودر ماندگار |
 | سیلیکونی | Trimethylsiloxysilicate · Dimethicone-based | آب‌گریزی و انعطاف | رژلب مایع، خط چشم |
-| پلی‌اورتان | Polyurethane-хх | انعطاف بالا، حس سبک | محصول لب و چشم |
+| پلی‌اورتان | Polyurethane-XX | انعطاف بالا، حس سبک | محصول لب و چشم |
 | سلولزی | Nitrocellulose · Cellulose Acetate | فیلم شفاف و سخت | لاک و برخی محصول‌های چشم |
 | پروتئینی/طبیعی | Shellac · Rosin derivatives | فیلم براق و سخت | ماسکارا و محصول‌های سنتی |
 
