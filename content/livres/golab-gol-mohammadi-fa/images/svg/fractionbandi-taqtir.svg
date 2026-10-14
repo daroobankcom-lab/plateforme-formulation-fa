@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>fractionbandi-taqtir.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">فصل‌بندی تقطیر و معنای «دوآتشه»</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">بخش‌های سبک، میانی و سنگین</text>
+  <rect x="40.0" y="96.0" width="820.0" height="34.0" rx="8" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="833.4" y="119.1" font-size="11.2" text-anchor="middle" fill="#8a6a2f">بخش</text>
+  <text direction="rtl" x="615.0" y="119.1" font-size="11.2" text-anchor="middle" fill="#8a6a2f">ویژگی</text>
+  <text direction="rtl" x="349.3" y="119.1" font-size="11.2" text-anchor="middle" fill="#8a6a2f">زمان نسبی</text>
+  <text direction="rtl" x="180.8" y="119.1" font-size="11.2" text-anchor="middle" fill="#8a6a2f">کاربرد</text>
+  <rect x="40.0" y="134.0" width="820.0" height="50.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="787.6" y="167.0" font-size="10.4" text-anchor="middle" fill="#22302b">بخش آغازین (سبک)</text>
+  <text direction="rtl" x="564.9" y="167.0" font-size="10.4" text-anchor="middle" fill="#22302b">ترکیب‌های سبک و تیز</text>
+  <text direction="rtl" x="340.2" y="167.0" font-size="10.4" text-anchor="middle" fill="#22302b">آغازهٔ تقطیر</text>
+  <text direction="rtl" x="131.0" y="167.0" font-size="10.4" text-anchor="middle" fill="#22302b">کاربرد در بوهای تازه</text>
+  <rect x="40.0" y="188.0" width="820.0" height="50.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="791.5" y="221.0" font-size="10.4" text-anchor="middle" fill="#22302b">بخش میانی (قلب)</text>
+  <text direction="rtl" x="560.0" y="221.0" font-size="10.4" text-anchor="middle" fill="#22302b">تعادل الکل‌های ترپنی</text>
+  <text direction="rtl" x="340.2" y="221.0" font-size="10.4" text-anchor="middle" fill="#22302b">میانهٔ تقطیر</text>
+  <text direction="rtl" x="151.6" y="210.0" font-size="9.4" text-anchor="middle" fill="#22302b">پروفایل هدف گلاب</text>
+  <text direction="rtl" x="188.4" y="228.0" font-size="9.4" text-anchor="middle" fill="#22302b">معمول</text>
+  <rect x="40.0" y="242.0" width="820.0" height="50.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="779.8" y="275.0" font-size="10.4" text-anchor="middle" fill="#22302b">بخش پایانی (سنگین)</text>
+  <text direction="rtl" x="553.2" y="275.0" font-size="10.4" text-anchor="middle" fill="#22302b">ترکیب‌های سنگین و مومی</text>
+  <text direction="rtl" x="344.1" y="275.0" font-size="10.4" text-anchor="middle" fill="#22302b">پایان تقطیر</text>
+  <text direction="rtl" x="138.8" y="275.0" font-size="10.4" text-anchor="middle" fill="#22302b">افزایش ته‌بو و رنگ</text>
+  <rect x="40.0" y="300.0" width="820.0" height="38.0" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="794.3" y="318.4" font-size="12.2" text-anchor="middle" fill="#6a4f8a">یک‌بار تقطیر</text>
+  <text direction="rtl" x="746.7" y="335.0" font-size="10.4" text-anchor="middle" fill="#22302b">گلاب پایه با پروفایل متعادل</text>
+  <rect x="40.0" y="346.0" width="820.0" height="38.0" rx="8" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="747.4" y="364.4" font-size="12.2" text-anchor="middle" fill="#6a4f8a">تقطیر دوباره با گل تازه</text>
+  <text direction="rtl" x="666.8" y="381.0" font-size="10.4" text-anchor="middle" fill="#22302b">«دوآتشه» به معنای فنی؛ افزایش شدت و تغییر پروفایل</text>
+  <rect x="40.0" y="392.0" width="820.0" height="38.0" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="742.8" y="410.4" font-size="12.2" text-anchor="middle" fill="#6a4f8a">افزودن اسانس به گلاب سرد</text>
+  <text direction="rtl" x="664.8" y="427.0" font-size="10.4" text-anchor="middle" fill="#22302b">تقلّب؛ نسبت به تعریف فنی دوآتشه، مسیر متفاوتی است</text>
+  <rect x="40.0" y="446.0" width="820.0" height="56.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="529.2" y="472.0" font-size="10.6" text-anchor="middle" fill="#22302b">هر بخش، کاربرد خود را دارد؛ «دوآتشه» باید در پروندهٔ محصول با نسبت و روش تعریف شود.</text>
+</svg>
