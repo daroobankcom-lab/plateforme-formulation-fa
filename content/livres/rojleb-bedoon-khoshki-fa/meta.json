@@ -1,0 +1,65 @@
+{
+  "slug": "rojleb-bedoon-khoshki-fa",
+  "titre": "رژلب بدون خشکی",
+  "sousTitre": "از موم و پیگمنت تا آب‌رسانی، ماندگاری و مرزهای ادعای «بدون انتقال»",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در دست نگارش — طرح، پیش‌گفتار و فصل ۱",
+  "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، کارشناسان فنی برند، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-rojleb-panj-porsesh.md",
+    "chapitres/02-anatomi-lab-marz-imani.md",
+    "chapitres/03-moomha-sazeh-dehandeh.md",
+    "chapitres/04-se-khanevadeh-rojleb.md",
+    "chapitres/05-pigment-rang-lab.md",
+    "chapitres/06-roghan-emolient-abresani.md",
+    "chapitres/07-mavad-moraghebati-rojleb.md",
+    "chapitres/08-mandegari-entegal.md",
+    "chapitres/09-hefazat-lab-spf.md",
+    "chapitres/10-lab-khoshk-tark-hassas.md",
+    "chapitres/11-imani-bal-moghararat.md",
+    "chapitres/12-kargah-panj-formool-rojleb.md",
+    "chapitres/13-edaa-barchasb-moghararat.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱"
+    ],
+    "a_completer": [
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۴",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/rojleb-bedoon-khoshki-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG فارسی و بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب سی‌ویکم» با نگارهٔ رژلب، سواچ رنگ و کاغذ انتقال، بدون برچسب.",
+  "couverture": "",
+  "stats": {
+    "mots": 1611,
+    "tableaux": 8,
+    "svg": 0,
+    "photos": 0,
+    "pagesEstimees": 7
+  }
+}
