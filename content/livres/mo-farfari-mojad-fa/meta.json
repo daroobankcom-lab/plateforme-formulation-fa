@@ -1,0 +1,64 @@
+{
+  "slug": "mo-farfari-mojad-fa",
+  "titre": "مراقبت از موهای فرفری و مجعد",
+  "sousTitre": "از ساختار پیچش تا رطوبت، کنترل وز، تعریف فریز و فرمول‌های قابل دفاع",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در دست نگارش — طرح و پیش‌گفتار",
+  "cible": "فرمولاتورها، تولیدکنندگان محصولات مو، آرایشگران و سالن‌های تخصصی موی مجعد، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-mo-farfari-panj-porsesh.md",
+    "chapitres/02-sakhtar-pich-mo-farfari.md",
+    "chapitres/03-olgohaye-farfari.md",
+    "chapitres/04-shushteshu-basamad-ravash.md",
+    "chapitres/05-abresani-glycerin-betaine.md",
+    "chapitres/06-protein-tavazon.md",
+    "chapitres/07-narmkonandeh-slip.md",
+    "chapitres/08-controle-vaz-estatik.md",
+    "chapitres/09-tarif-farif-jel-film.md",
+    "chapitres/10-ph-rang-hararat.md",
+    "chapitres/11-kargah-panj-formool-farfari.md",
+    "chapitres/12-imani-avar-e-erja.md",
+    "chapitres/13-edaa-barchasb-moghararat.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار"
+    ],
+    "a_completer": [
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۴",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ عکس آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/mo-farfari-mojad-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیست و هفتم» با نگارهٔ موج فرفری، قطرهٔ آبرسان و شانه.",
+  "couverture": "",
+  "stats": {
+    "mots": 540,
+    "tableaux": 2,
+    "svg": 0,
+    "photos": 0,
+    "pagesEstimees": 2
+  }
+}
