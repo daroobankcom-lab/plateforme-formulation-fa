@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>jazb-sathi-shushteshu.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">جذب سطحی و سرنوشت پس از شست‌وشو</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">اثر سرم، اثر «تا شست‌وشوی بعدی» است</text>
+  <rect x="670.0" y="120.0" width="190.0" height="240.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="830.0" y="148.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">مصرف</text>
+  <rect x="682.0" y="162.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="770.4" y="175.8" font-size="9.5" text-anchor="middle" fill="#22302b">چند قطره روی موی خیس</text>
+  <text direction="rtl" x="817.5" y="186.6" font-size="9.5" text-anchor="middle" fill="#22302b">یا خشک</text>
+  <rect x="682.0" y="255.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="769.6" y="275.4" font-size="10.0" text-anchor="middle" fill="#22302b">پخش یکنواخت با شانه</text>
+  <line x1="666.0" y1="240.0" x2="654.0" y2="240.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="654.0" y1="240.0" x2="662.6" y2="242.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="654.0" y1="240.0" x2="662.6" y2="237.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="460.0" y="120.0" width="190.0" height="240.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="598.6" y="148.0" font-size="12.0" text-anchor="middle" fill="#3d5a7a">فیلم سطحی</text>
+  <rect x="472.0" y="162.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="566.1" y="182.4" font-size="10.0" text-anchor="middle" fill="#22302b">نشستن روی کوتیکول</text>
+  <rect x="472.0" y="255.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="583.5" y="268.8" font-size="9.5" text-anchor="middle" fill="#22302b">کاهش اصطکاک و</text>
+  <text direction="rtl" x="571.9" y="279.6" font-size="9.5" text-anchor="middle" fill="#22302b">الکتریسیتهٔ ساکن</text>
+  <line x1="456.0" y1="240.0" x2="444.0" y2="240.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="444.0" y1="240.0" x2="452.6" y2="242.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="444.0" y1="240.0" x2="452.6" y2="237.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="250.0" y="120.0" width="190.0" height="240.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="396.5" y="148.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">شست‌وشو</text>
+  <rect x="262.0" y="162.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="366.4" y="175.8" font-size="9.5" text-anchor="middle" fill="#22302b">برداشتن فیلم با</text>
+  <text direction="rtl" x="396.6" y="186.6" font-size="9.5" text-anchor="middle" fill="#22302b">شوینده</text>
+  <rect x="262.0" y="255.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="356.6" y="268.8" font-size="9.5" text-anchor="middle" fill="#22302b">بازگشت سطح به حالت</text>
+  <text direction="rtl" x="403.8" y="279.6" font-size="9.5" text-anchor="middle" fill="#22302b">پایه</text>
+  <line x1="246.0" y1="240.0" x2="234.0" y2="240.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="234.0" y1="240.0" x2="242.6" y2="242.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="234.0" y1="240.0" x2="242.6" y2="237.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="40.0" y="120.0" width="190.0" height="240.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="161.8" y="148.0" font-size="12.0" text-anchor="middle" fill="#a1563f">پس از شست‌وشو</text>
+  <rect x="52.0" y="162.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="139.6" y="182.4" font-size="10.0" text-anchor="middle" fill="#22302b">نیاز به مصرف دوباره</text>
+  <rect x="52.0" y="255.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="146.6" y="268.8" font-size="9.5" text-anchor="middle" fill="#22302b">بدون «اثر انباشتهٔ</text>
+  <text direction="rtl" x="156.4" y="279.6" font-size="9.5" text-anchor="middle" fill="#22302b">مفید» اثبات‌شده</text>
+  <rect x="40.0" y="392.0" width="820.0" height="82.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="495.0" y="418.0" font-size="11.4" text-anchor="middle" fill="#22302b">هیچ سرمی «اثر دائمی» ندارد؛ ادعای اثر ماندگار پس از چند شست‌وشو، پشتوانهٔ علمی ندارد.</text>
+  <text direction="rtl" x="608.2" y="460.0" font-size="10.9" text-anchor="middle" fill="#2f6b45">انتظار درست: صافی و آبرسانی موقت، کاهش اصطکاک و وز، حس سبکی.</text>
+</svg>
