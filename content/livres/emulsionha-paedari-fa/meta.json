@@ -1,0 +1,64 @@
+{
+  "slug": "emulsionha-paedari-fa",
+  "titre": "امولسیون‌ها: پایداری و جداشدگی",
+  "sousTitre": "از فیزیک سطح مشترک و HLB تا سازوکارهای ناپایداری، رئولوژی، فرایند ساخت، آزمون‌های پایداری و پنج امولسیون مرجع",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در دست نگارش — طرح ساختار تأییدشده",
+  "cible": "فرمولاتور مبتدی تا میانی، دانشجوی داروسازی و شیمی، تولیدکنندهٔ کوچک‌مقیاس، مسئول کنترل کیفیت",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-emulsion-dar-yek-nega.md",
+    "chapitres/02-fizik-sath-moshtarak.md",
+    "chapitres/03-emulsifayerha-hlb.md",
+    "chapitres/04-panj-sazokar-napaedari.md",
+    "chapitres/05-faz-roghani.md",
+    "chapitres/06-faz-abi.md",
+    "chapitres/07-reolozhi.md",
+    "chapitres/08-farayand-sakht.md",
+    "chapitres/09-emulsionhaye-vizheh.md",
+    "chapitres/10-andazeh-ghatreh.md",
+    "chapitres/11-azmoonhaye-paedari.md",
+    "chapitres/12-eybyabi.md",
+    "chapitres/13-kargah-panj-emulsion.md",
+    "chapitres/14-mostanadsazi-basteh-edaa.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)"
+    ],
+    "a_completer": [
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/emulsionha-paedari-fa/00-plan.md"
+  },
+  "notesImages": "در انتظار تولید.",
+  "couverture": "",
+  "stats": {
+    "mots": 0,
+    "tableaux": 0,
+    "svg": 0,
+    "photos": 0,
+    "pagesEstimees": 0
+  }
+}
