@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>manteq-moshtarak-nezamha.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شکل ۱-۱ — منطق مشترک نظام‌های تنظیم‌گری</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">پنج ستون در هر بازار</text>
+  <rect x="714.0" y="96.0" width="152.0" height="250.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="802.3" y="124.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">تعریف و طبقه</text>
+  <rect x="726.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="796.2" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">آرایشی؟ مرزی؟</text>
+  <rect x="726.0" y="236.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="803.5" y="249.8" font-size="9.2" text-anchor="middle" fill="#22302b">ادعا، ترکیب،</text>
+  <text direction="rtl" x="820.7" y="260.6" font-size="9.2" text-anchor="middle" fill="#22302b">محل اثر</text>
+  <line x1="710.0" y1="221.0" x2="700.0" y2="221.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="700.0" y1="221.0" x2="708.6" y2="223.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="700.0" y1="221.0" x2="708.6" y2="218.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="544.0" y="96.0" width="152.0" height="250.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="644.6" y="124.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">شخص مسئول</text>
+  <rect x="556.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="647.3" y="151.8" font-size="9.2" text-anchor="middle" fill="#22302b">RP / صاحب</text>
+  <text direction="rtl" x="653.3" y="162.6" font-size="9.2" text-anchor="middle" fill="#22302b">پروانه</text>
+  <rect x="556.0" y="236.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="641.2" y="256.4" font-size="10.0" text-anchor="middle" fill="#22302b">مسئول فنی</text>
+  <line x1="540.0" y1="221.0" x2="530.0" y2="221.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="530.0" y1="221.0" x2="538.6" y2="223.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="530.0" y1="221.0" x2="538.6" y2="218.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="374.0" y="96.0" width="152.0" height="250.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="460.0" y="124.0" font-size="11.3" text-anchor="middle" fill="#3d5a7a">پروندهٔ محصول</text>
+  <rect x="386.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="468.4" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">PIF / مدارک</text>
+  <rect x="386.0" y="236.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="460.0" y="249.8" font-size="9.2" text-anchor="middle" fill="#22302b">فرمول، ایمنی،</text>
+  <text direction="rtl" x="496.3" y="260.6" font-size="9.2" text-anchor="middle" fill="#22302b">GMP</text>
+  <line x1="370.0" y1="221.0" x2="360.0" y2="221.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="360.0" y1="221.0" x2="368.6" y2="223.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="360.0" y1="221.0" x2="368.6" y2="218.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="204.0" y="96.0" width="152.0" height="250.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="292.3" y="124.0" font-size="12.0" text-anchor="middle" fill="#a1563f">ایمنی و ادعا</text>
+  <rect x="216.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="309.9" y="151.8" font-size="9.2" text-anchor="middle" fill="#22302b">ارزیابی</text>
+  <text direction="rtl" x="309.9" y="162.6" font-size="9.2" text-anchor="middle" fill="#22302b">امضاشده</text>
+  <rect x="216.0" y="236.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="290.9" y="256.4" font-size="10.0" text-anchor="middle" fill="#22302b">ادعا با مدرک</text>
+  <line x1="200.0" y1="221.0" x2="190.0" y2="221.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="190.0" y1="221.0" x2="198.6" y2="223.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="190.0" y1="221.0" x2="198.6" y2="218.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="34.0" y="96.0" width="152.0" height="250.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="131.3" y="124.0" font-size="12.0" text-anchor="middle" fill="#6a4f8a">ثبت و پایش</text>
+  <rect x="46.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="137.3" y="151.8" font-size="9.2" text-anchor="middle" fill="#22302b">اطلاع یا</text>
+  <text direction="rtl" x="132.9" y="162.6" font-size="9.2" text-anchor="middle" fill="#22302b">پیش‌تأیید</text>
+  <rect x="46.0" y="236.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="112.4" y="256.4" font-size="10.0" text-anchor="middle" fill="#22302b">عوارض، فراخوان</text>
+  <rect x="40.0" y="380.0" width="820.0" height="67.6" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="460.6" y="406.0" font-size="10.8" text-anchor="middle" fill="#22302b">منطق مشترک همهٔ نظام‌ها (اروپا، ایران، آمریکا، GSO، چین): پنج ستون؛ تفاوت فقط در «چه کسی پیش از عرضه</text>
+  <text direction="rtl" x="786.4" y="433.6" font-size="10.8" text-anchor="middle" fill="#22302b">تأیید می‌کند».</text>
+</svg>

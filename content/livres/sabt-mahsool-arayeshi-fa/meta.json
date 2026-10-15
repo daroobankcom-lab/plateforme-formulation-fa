@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "در حال نگارش",
+  "statut": "کامل",
   "cible": "بنیان‌گذار برند کوچک، مسئول فنی، کارشناس امور تنظیم‌گری مبتدی تا میانی، فرمولاتور، واردکننده",
   "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
   "protection": {
@@ -37,21 +37,27 @@
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار (00-plan.md)"
-    ],
-    "a_completer": [
+      "طرح ساختار",
       "پیش‌گفتار",
       "فصل ۱ تا ۱۵",
       "واژه‌نامه",
       "منابع",
-      "پیوست‌ها",
+      "پیوست‌ها (۸)",
       "دربارهٔ نویسنده",
-      "تصاویر",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
       "طرح جلد"
     ],
+    "a_completer": [],
     "plan": "content/livres/sabt-mahsool-arayeshi-fa/00-plan.md"
   },
   "notesImages": "",
-  "couverture": "",
-  "stats": {}
+  "couverture": "images/couverture/couverture-sabt-mahsool-arayeshi-fa.jpg",
+  "stats": {
+    "mots": 28794,
+    "tableaux": 89,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 123
+  }
 }

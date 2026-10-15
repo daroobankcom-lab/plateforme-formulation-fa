@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>barchasb-noh-onsor-edaa.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شکل ۹-۱ — برچسب از نگاه مرجع</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">نه عنصر الزامی و قواعد ادعا</text>
+  <rect x="560.0" y="90.0" width="280.0" height="320.0" rx="16" fill="#ffffff" stroke="#d8c39a"/>
+  <rect x="575.0" y="105.0" width="250.0" height="60.0" rx="10" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="700.0" y="130.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">نام محصول و کارکرد</text>
+  <text direction="rtl" x="700.0" y="152.0" font-size="10.0" text-anchor="middle" fill="#5b6b64">۶ · ادعاهای مستند</text>
+  <rect x="575.0" y="168.0" width="250.0" height="22.0" rx="5" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="700.0" y="184.0" font-size="8.7" text-anchor="middle" fill="#22302b">۱ نام و نشانی مسئول (+ به سفارش/تولید)</text>
+  <rect x="575.0" y="196.0" width="250.0" height="22.0" rx="5" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="732.4" y="212.0" font-size="9.8" text-anchor="middle" fill="#22302b">۲ شمارهٔ پروانه / کد ثبت</text>
+  <rect x="575.0" y="224.0" width="250.0" height="22.0" rx="5" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="769.1" y="240.0" font-size="9.8" text-anchor="middle" fill="#22302b">۳ محتوای اسمی</text>
+  <rect x="575.0" y="252.0" width="250.0" height="22.0" rx="5" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="748.0" y="268.0" font-size="9.8" text-anchor="middle" fill="#22302b">۴ تاریخ انقضا یا PAO</text>
+  <rect x="575.0" y="280.0" width="250.0" height="22.0" rx="5" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="776.4" y="296.0" font-size="9.8" text-anchor="middle" fill="#22302b">۵ شمارهٔ بچ</text>
+  <rect x="575.0" y="308.0" width="250.0" height="22.0" rx="5" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="737.9" y="324.0" font-size="9.8" text-anchor="middle" fill="#22302b">۷ فهرست مواد INCI نزولی</text>
+  <rect x="575.0" y="336.0" width="250.0" height="22.0" rx="5" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="753.6" y="352.0" font-size="9.8" text-anchor="middle" fill="#22302b">۸ آلرژن‌ها و (nano)</text>
+  <rect x="575.0" y="364.0" width="250.0" height="22.0" rx="5" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="726.8" y="380.0" font-size="9.8" text-anchor="middle" fill="#22302b">۹ هشدارهای الزامی و فارسی</text>
+  <rect x="60.0" y="90.0" width="460.0" height="58.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="454.3" y="115.6" font-size="12.2" text-anchor="middle" fill="#2f6b45">واژگان ممنوع</text>
+  <text direction="rtl" x="337.4" y="138.6" font-size="10.4" text-anchor="middle" fill="#22302b">درمان، ضدریزش، اگزما، التهاب، ضدعفونی بی‌مجوز</text>
+  <rect x="60.0" y="154.0" width="460.0" height="58.0" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="446.4" y="179.6" font-size="12.2" text-anchor="middle" fill="#2f6b45">۶ معیار 655/2013</text>
+  <text direction="rtl" x="296.5" y="202.6" font-size="10.4" text-anchor="middle" fill="#22302b">انطباق قانونی، راستی، شواهد، صداقت، انصاف، تصمیم آگاهانه</text>
+  <rect x="60.0" y="218.0" width="460.0" height="58.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="476.0" y="243.6" font-size="12.2" text-anchor="middle" fill="#2f6b45">«بدون X»</text>
+  <text direction="rtl" x="364.8" y="266.6" font-size="10.4" text-anchor="middle" fill="#22302b">فقط اگر X مجاز است و ادعا گمراه نمی‌کند</text>
+  <rect x="60.0" y="282.0" width="460.0" height="58.0" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="417.7" y="307.6" font-size="12.2" text-anchor="middle" fill="#2f6b45">«طبیعی / هیپوآلرژنیک»</text>
+  <text direction="rtl" x="381.4" y="330.6" font-size="10.4" text-anchor="middle" fill="#22302b">محاسبهٔ ISO 16128 / مدرک حساسیت‌زایی</text>
+  <rect x="60.0" y="346.0" width="460.0" height="58.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="454.3" y="371.6" font-size="12.2" text-anchor="middle" fill="#2f6b45">گردش آرت‌ورک</text>
+  <text direction="rtl" x="346.3" y="394.6" font-size="10.4" text-anchor="middle" fill="#22302b">برند → مسئول فنی → ارزیاب → حقوقی → چاپ → PIF</text>
+  <rect x="40.0" y="425.0" width="820.0" height="52.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="541.5" y="451.0" font-size="10.8" text-anchor="middle" fill="#22302b">برچسب از نگاه مرجع: نه عنصر الزامی و هر ادعا با مدرک؛ نام محصول نخستین ادعاست.</text>
+</svg>

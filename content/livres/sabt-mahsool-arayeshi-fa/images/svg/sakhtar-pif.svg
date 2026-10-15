@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>sakhtar-pif.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شکل ۴-۱ — ساختار پروندهٔ اطلاعات محصول (PIF)</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">پنج بخش؛ گزارش ایمنی A و B</text>
+  <rect x="640.0" y="90.0" width="220.0" height="300.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="750.0" y="118.0" font-size="12.4" text-anchor="middle" fill="#6a4f8a">PIF — پنج بخش (مادهٔ ۱۱)</text>
+  <rect x="652.0" y="136.0" width="196.0" height="38.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="787.5" y="160.0" font-size="11.0" text-anchor="middle" fill="#22302b">a توصیف محصول</text>
+  <rect x="652.0" y="184.0" width="196.0" height="38.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="766.0" y="208.0" font-size="11.0" text-anchor="middle" fill="#22302b">b گزارش ایمنی (CPSR)</text>
+  <rect x="652.0" y="232.0" width="196.0" height="38.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="776.2" y="256.0" font-size="11.0" text-anchor="middle" fill="#22302b">c روش تولید و GMP</text>
+  <rect x="652.0" y="280.0" width="196.0" height="38.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="791.6" y="304.0" font-size="11.0" text-anchor="middle" fill="#22302b">d اثبات ادعا</text>
+  <rect x="652.0" y="328.0" width="196.0" height="38.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="779.3" y="352.0" font-size="11.0" text-anchor="middle" fill="#22302b">e آزمایش حیوانی</text>
+  <line x1="640.0" y1="190.0" x2="600.0" y2="190.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="600.0" y1="190.0" x2="608.6" y2="192.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="600.0" y1="190.0" x2="608.6" y2="187.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="60.0" y="96.0" width="530.0" height="32.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="483.7" y="117.8" font-size="11.2" text-anchor="middle" fill="#2f6b45">بخش A — داده‌ها (۱۰ قلم)</text>
+  <text direction="rtl" x="197.9" y="117.8" font-size="11.2" text-anchor="middle" fill="#2f6b45">بخش B — ارزیابی (۴ قلم)</text>
+  <rect x="60.0" y="132.0" width="530.0" height="36.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="531.0" y="155.8" font-size="10.0" text-anchor="middle" fill="#22302b">A1 ترکیب کمّی</text>
+  <text direction="rtl" x="226.1" y="155.8" font-size="10.0" text-anchor="middle" fill="#22302b">B1 نتیجهٔ ارزیابی</text>
+  <rect x="60.0" y="172.0" width="530.0" height="36.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="443.9" y="195.8" font-size="10.0" text-anchor="middle" fill="#22302b">A2 ویژگی‌های فیزیکی/شیمیایی و پایداری</text>
+  <text direction="rtl" x="200.9" y="187.8" font-size="9.0" text-anchor="middle" fill="#22302b">B2 هشدارها و دستور مصرف روی</text>
+  <text direction="rtl" x="269.1" y="200.8" font-size="9.0" text-anchor="middle" fill="#22302b">برچسب</text>
+  <rect x="60.0" y="212.0" width="530.0" height="36.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="452.4" y="235.8" font-size="10.0" text-anchor="middle" fill="#22302b">A3 کیفیت میکروبی · A4 ناخالصی و بسته</text>
+  <text direction="rtl" x="233.6" y="235.8" font-size="10.0" text-anchor="middle" fill="#22302b">B3 استدلال علمی</text>
+  <rect x="60.0" y="252.0" width="530.0" height="36.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="444.9" y="275.8" font-size="10.0" text-anchor="middle" fill="#22302b">A5 استفادهٔ معمول · A6 مواجهه با محصول</text>
+  <text direction="rtl" x="201.7" y="275.8" font-size="10.0" text-anchor="middle" fill="#22302b">B4 مشخصات و امضای ارزیاب</text>
+  <rect x="60.0" y="292.0" width="530.0" height="36.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="470.2" y="315.8" font-size="10.0" text-anchor="middle" fill="#22302b">A7 مواجهه با مواد · A8 سم‌شناسی</text>
+  <text direction="rtl" x="282.2" y="315.8" font-size="10.0" text-anchor="middle" fill="#22302b">—</text>
+  <rect x="60.0" y="332.0" width="530.0" height="36.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="485.2" y="355.8" font-size="10.0" text-anchor="middle" fill="#22302b">A9 عوارض · A10 سایر اطلاعات</text>
+  <text direction="rtl" x="282.2" y="355.8" font-size="10.0" text-anchor="middle" fill="#22302b">—</text>
+  <rect x="40.0" y="410.0" width="820.0" height="56.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="497.0" y="436.0" font-size="10.8" text-anchor="middle" fill="#22302b">PIF ستون فقرات ثبت است: آنچه در پرونده نیست، وجود ندارد؛ سند زنده با فهرست مدارک نسخه‌دار.</text>
+</svg>
