@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>matris-eybyabi-neshaneh-ellat.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شکل ۱۲-۱ — ماتریس عیب‌یابی: نشانه → سه بررسی اول</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">خلاصهٔ فصل ۱۲</text>
+  <rect x="60.0" y="86.0" width="800.0" height="32.0" rx="8" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="825.0" y="107.8" font-size="11.2" text-anchor="middle" fill="#a1563f">نشانه</text>
+  <text direction="rtl" x="639.3" y="107.8" font-size="11.2" text-anchor="middle" fill="#a1563f">اول بررسی کنید</text>
+  <text direction="rtl" x="453.4" y="107.8" font-size="11.2" text-anchor="middle" fill="#a1563f">دوم</text>
+  <text direction="rtl" x="253.4" y="107.8" font-size="11.2" text-anchor="middle" fill="#a1563f">سوم</text>
+  <rect x="60.0" y="122.0" width="800.0" height="36.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="802.9" y="145.8" font-size="10.0" text-anchor="middle" fill="#22302b">شل‌تر از بشر</text>
+  <text direction="rtl" x="628.6" y="145.8" font-size="10.0" text-anchor="middle" fill="#22302b">تبخیر / QS آب در بشر</text>
+  <text direction="rtl" x="414.4" y="145.8" font-size="10.0" text-anchor="middle" fill="#22302b">زمان هموژنایزر</text>
+  <text direction="rtl" x="218.2" y="145.8" font-size="10.0" text-anchor="middle" fill="#22302b">pH و لات پلیمر</text>
+  <rect x="60.0" y="162.0" width="800.0" height="36.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="831.0" y="185.8" font-size="10.0" text-anchor="middle" fill="#22302b">دانه</text>
+  <text direction="rtl" x="634.1" y="185.8" font-size="10.0" text-anchor="middle" fill="#22302b">اختلاف دمای فازها</text>
+  <text direction="rtl" x="395.8" y="185.8" font-size="10.0" text-anchor="middle" fill="#22302b">تیغهٔ تراش / آب ژاکت</text>
+  <text direction="rtl" x="211.6" y="185.8" font-size="10.0" text-anchor="middle" fill="#22302b">روش پراکنش پودر</text>
+  <rect x="60.0" y="202.0" width="800.0" height="36.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="819.8" y="225.8" font-size="10.0" text-anchor="middle" fill="#22302b">جداشدگی</text>
+  <text direction="rtl" x="609.8" y="225.8" font-size="10.0" text-anchor="middle" fill="#22302b">اندازهٔ قطره (میکروسکوپ)</text>
+  <text direction="rtl" x="399.4" y="225.8" font-size="10.0" text-anchor="middle" fill="#22302b">دمای امولسیون‌سازی</text>
+  <text direction="rtl" x="229.4" y="225.8" font-size="10.0" text-anchor="middle" fill="#22302b">نواحی مرده</text>
+  <rect x="60.0" y="242.0" width="800.0" height="36.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="815.1" y="265.8" font-size="10.0" text-anchor="middle" fill="#22302b">حباب / کف</text>
+  <text direction="rtl" x="643.5" y="265.8" font-size="10.0" text-anchor="middle" fill="#22302b">ورتکس / عمق پره</text>
+  <text direction="rtl" x="411.6" y="265.8" font-size="10.0" text-anchor="middle" fill="#22302b">روش افزودن پودر</text>
+  <text direction="rtl" x="227.6" y="265.8" font-size="10.0" text-anchor="middle" fill="#22302b">پمپ / شیلنگ</text>
+  <rect x="60.0" y="282.0" width="800.0" height="36.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="818.9" y="305.8" font-size="10.0" text-anchor="middle" fill="#22302b">رنگ / بو</text>
+  <text direction="rtl" x="645.4" y="305.8" font-size="10.0" text-anchor="middle" fill="#22302b">نقطهٔ داغ ژاکت</text>
+  <text direction="rtl" x="405.1" y="305.8" font-size="10.0" text-anchor="middle" fill="#22302b">زمان در دمای بالا</text>
+  <text direction="rtl" x="197.7" y="305.8" font-size="10.0" text-anchor="middle" fill="#22302b">آهن / مس (تجهیز، آب)</text>
+  <rect x="60.0" y="322.0" width="800.0" height="36.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="823.5" y="345.8" font-size="10.0" text-anchor="middle" fill="#22302b">میکروب</text>
+  <text direction="rtl" x="642.6" y="345.8" font-size="10.0" text-anchor="middle" fill="#22302b">آب و شیلنگ راکد</text>
+  <text direction="rtl" x="447.2" y="345.8" font-size="10.0" text-anchor="middle" fill="#22302b">نظافت</text>
+  <text direction="rtl" x="182.5" y="337.8" font-size="9.0" text-anchor="middle" fill="#22302b">مادهٔ اولیهٔ آبی و زمان تا</text>
+  <text direction="rtl" x="232.2" y="350.8" font-size="9.0" text-anchor="middle" fill="#22302b">نگه‌دارنده</text>
+  <rect x="60.0" y="362.0" width="800.0" height="36.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="840.4" y="385.8" font-size="10.0" text-anchor="middle" fill="#22302b">pH</text>
+  <text direction="rtl" x="627.6" y="385.8" font-size="10.0" text-anchor="middle" fill="#22302b">آب و زمان خنثی‌سازی</text>
+  <text direction="rtl" x="419.1" y="385.8" font-size="10.0" text-anchor="middle" fill="#22302b">الکترود و دما</text>
+  <text direction="rtl" x="185.9" y="377.8" font-size="9.0" text-anchor="middle" fill="#22302b">میکروب (اگر با زمان تغییر</text>
+  <text direction="rtl" x="243.2" y="390.8" font-size="9.0" text-anchor="middle" fill="#22302b">می‌کند)</text>
+  <rect x="40.0" y="430.0" width="820.0" height="52.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="525.3" y="456.0" font-size="10.8" text-anchor="middle" fill="#22302b">اول BR، بعد میکروسکوپ، بعد یک متغیر، در آخر فرمول: بیشتر مشکلات مقیاس فرایندی‌اند.</text>
+</svg>

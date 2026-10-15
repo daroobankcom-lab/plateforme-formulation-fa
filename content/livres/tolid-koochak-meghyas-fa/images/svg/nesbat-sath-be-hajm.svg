@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>nesbat-sath-be-hajm.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شکل ۱-۱ — نسبت سطح به حجم در سه مقیاس</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">چرا همان فرمول در مخزن طور دیگری رفتار می‌کند</text>
+  <rect x="690.0" y="240.0" width="60.0" height="60.0" rx="10" fill="#eef4ef" stroke="#2f6b45"/>
+  <text direction="rtl" x="720.0" y="330.0" font-size="12.5" text-anchor="middle" fill="#2f6b45">بشر ۱ L</text>
+  <text direction="rtl" x="720.0" y="352.0" font-size="11.0" text-anchor="middle" fill="#22302b">A/V ≈ 50 m²/m³</text>
+  <rect x="415.0" y="190.0" width="110.0" height="110.0" rx="10" fill="#f4f0e8" stroke="#8a6a2f"/>
+  <text direction="rtl" x="470.0" y="330.0" font-size="12.5" text-anchor="middle" fill="#8a6a2f">پایلوت ۲۰ L</text>
+  <text direction="rtl" x="470.0" y="352.0" font-size="11.0" text-anchor="middle" fill="#22302b">A/V ≈ 18 m²/m³</text>
+  <rect x="115.0" y="130.0" width="170.0" height="170.0" rx="10" fill="#eef1f5" stroke="#3d5a7a"/>
+  <text direction="rtl" x="200.0" y="330.0" font-size="12.5" text-anchor="middle" fill="#3d5a7a">مخزن ۲۰۰ L</text>
+  <text direction="rtl" x="200.0" y="352.0" font-size="11.0" text-anchor="middle" fill="#22302b">A/V ≈ 8 m²/m³</text>
+  <line x1="640.0" y1="120.0" x2="280.0" y2="120.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="280.0" y1="120.0" x2="288.6" y2="122.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="280.0" y1="120.0" x2="288.6" y2="117.3" stroke="#b88d51" stroke-width="1.6"/>
+  <text direction="rtl" x="460.0" y="108.0" font-size="11.0" text-anchor="middle" fill="#5b6b64">حجم × ۲۰۰ · سطح تبادل گرما × ۳۴ · زمان گرم/سرد شدن چند برابر</text>
+  <rect x="40.0" y="400.0" width="820.0" height="67.6" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="466.6" y="426.0" font-size="10.8" text-anchor="middle" fill="#22302b">با بزرگ‌شدن حجم، سطح نسبی کوچک می‌شود: گرما، تبخیر و سردکردن دیگر «مثل بشر» رفتار نمی‌کنند؛ فرمول</text>
+  <text direction="rtl" x="730.7" y="453.6" font-size="10.8" text-anchor="middle" fill="#22302b">آزمایشگاهی، دستور ساخت نیست.</text>
+</svg>

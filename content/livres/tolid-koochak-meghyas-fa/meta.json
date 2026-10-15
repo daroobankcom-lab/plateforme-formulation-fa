@@ -6,10 +6,13 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "در حال نگارش",
+  "statut": "کامل",
   "cible": "فرمولاتور مبتدی تا میانی، بنیان‌گذار برند کوچک، مسئول فنی کارگاه، تولیدکنندهٔ قراردادی نوپا",
   "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
-  "protection": {"filigrane": false, "accesProtege": false},
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
   "chapitres": [
     "chapitres/00-pishgoftar.md",
     "chapitres/01-az-besher-ta-makhzan.md",
@@ -32,8 +35,29 @@
     "chapitres/18-payvastha.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
-  "avancement": {"redige": ["طرح ساختار (00-plan.md)"], "a_completer": ["پیش‌گفتار", "فصل ۱ تا ۱۵", "واژه‌نامه", "منابع", "پیوست‌ها", "دربارهٔ نویسنده", "تصاویر", "طرح جلد"], "plan": "content/livres/tolid-koochak-meghyas-fa/00-plan.md"},
+  "avancement": {
+    "redige": [
+      "طرح ساختار",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها (۸)",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "a_completer": [],
+    "plan": "content/livres/tolid-koochak-meghyas-fa/00-plan.md"
+  },
   "notesImages": "",
-  "couverture": "",
-  "stats": {}
+  "couverture": "images/couverture/couverture-tolid-koochak-meghyas-fa.jpg",
+  "stats": {
+    "mots": 32111,
+    "tableaux": 113,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 140
+  }
 }
