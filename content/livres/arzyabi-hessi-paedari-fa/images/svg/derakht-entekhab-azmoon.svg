@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>derakht-entekhab-azmoon.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">درخت انتخاب آزمون حسی</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">چهار پرسش، چهار خانواده</text>
+  <rect x="665.5" y="96.0" width="194.5" height="270.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="805.4" y="124.0" font-size="13.0" text-anchor="middle" fill="#2f6b45">فرق دارد؟</text>
+  <rect x="677.5" y="138.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="794.0" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">مثلثی ISO 4120</text>
+  <rect x="677.5" y="192.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="779.0" y="212.4" font-size="10.0" text-anchor="middle" fill="#22302b">تتراد / دو-از-پنج</text>
+  <rect x="677.5" y="246.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="804.3" y="266.4" font-size="10.0" text-anchor="middle" fill="#22302b">n ۲۴ تا ۳۶</text>
+  <rect x="677.5" y="300.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="772.5" y="320.4" font-size="10.0" text-anchor="middle" fill="#22302b">مشابهت: n ۶۰ تا ۱۰۰</text>
+  <rect x="457.0" y="96.0" width="194.5" height="270.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="576.2" y="124.0" font-size="13.0" text-anchor="middle" fill="#8a6a2f">در X فرق دارد؟</text>
+  <rect x="469.0" y="138.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="570.5" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">دوبه‌دوی جهت‌دار</text>
+  <rect x="469.0" y="192.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="607.1" y="212.4" font-size="10.0" text-anchor="middle" fill="#22302b">ISO 5495</text>
+  <rect x="469.0" y="246.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="595.8" y="266.4" font-size="10.0" text-anchor="middle" fill="#22302b">n ۲۰ تا ۳۰</text>
+  <rect x="469.0" y="300.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="570.5" y="320.4" font-size="10.0" text-anchor="middle" fill="#22302b">رتبه‌بندی فریدمن</text>
+  <rect x="248.5" y="96.0" width="194.5" height="270.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="373.7" y="124.0" font-size="13.0" text-anchor="middle" fill="#3d5a7a">چقدر؟ چگونه؟</text>
+  <rect x="260.5" y="138.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="384.6" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">QDA ISO 13299</text>
+  <rect x="260.5" y="192.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="366.7" y="212.4" font-size="10.0" text-anchor="middle" fill="#22302b">پانل ۸ تا ۱۵ × ۲</text>
+  <rect x="260.5" y="246.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="375.2" y="266.4" font-size="10.0" text-anchor="middle" fill="#22302b">CATA / TDS سریع</text>
+  <rect x="260.5" y="300.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="379.9" y="320.4" font-size="10.0" text-anchor="middle" fill="#22302b">رادار + ANOVA</text>
+  <rect x="40.0" y="96.0" width="194.5" height="270.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="147.2" y="124.0" font-size="12.7" text-anchor="middle" fill="#a1563f">می‌پسندند؟ ادعا؟</text>
+  <rect x="52.0" y="138.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="149.8" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">هدونیک ۹ (ISO 11136)</text>
+  <rect x="52.0" y="192.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="155.4" y="212.4" font-size="10.0" text-anchor="middle" fill="#22302b">JAR + تحلیل جریمه</text>
+  <rect x="52.0" y="246.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="162.9" y="266.4" font-size="10.0" text-anchor="middle" fill="#22302b">HUT ۱ تا ۴ هفته</text>
+  <rect x="52.0" y="300.0" width="170.5" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="152.2" y="313.8" font-size="9.2" text-anchor="middle" fill="#22302b">n ۶۰ تا ۱۲۰؛ ادعا ≥</text>
+  <text direction="rtl" x="202.2" y="324.6" font-size="9.2" text-anchor="middle" fill="#22302b">۱۰۰</text>
+  <rect x="40.0" y="384.0" width="820.0" height="56.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="553.7" y="410.0" font-size="10.8" text-anchor="middle" fill="#22302b">درخت انتخاب آزمون: پرسش را بنویسید؛ هر پرسش، آزمون، ارزیاب و n خود را دارد.</text>
+</svg>
