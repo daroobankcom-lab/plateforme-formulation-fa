@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "در دست نگارش — طرح ساختار تأییدشده",
+  "statut": "نسخهٔ کامل — متن (۲۰ بخش)، ۱۶ شکل SVG، ۶ تصویر آموزشی و طرح جلد",
   "cible": "فرمولاتور مبتدی تا میانی، دانشجوی داروسازی و شیمی، تولیدکنندهٔ کوچک‌مقیاس، مسئول کنترل کیفیت",
   "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
   "protection": {
@@ -37,28 +37,27 @@
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار (00-plan.md)"
-    ],
-    "a_completer": [
+      "طرح ساختار (00-plan.md)",
       "پیش‌گفتار",
       "فصل ۱ تا ۱۵",
       "واژه‌نامه",
       "منابع",
-      "پیوست‌ها",
+      "پیوست‌ها (۱۴ برگهٔ کار)",
       "دربارهٔ نویسنده",
       "۱۶ شکل SVG",
       "۶ تصویر آموزشی",
       "طرح جلد"
     ],
+    "a_completer": [],
     "plan": "content/livres/emulsionha-paedari-fa/00-plan.md"
   },
-  "notesImages": "در انتظار تولید.",
-  "couverture": "",
+  "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig42.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.",
+  "couverture": "images/couverture/couverture-emulsionha-paedari-fa.jpg",
   "stats": {
-    "mots": 0,
-    "tableaux": 0,
-    "svg": 0,
-    "photos": 0,
-    "pagesEstimees": 0
+    "mots": 22182,
+    "tableaux": 139,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 114
   }
 }

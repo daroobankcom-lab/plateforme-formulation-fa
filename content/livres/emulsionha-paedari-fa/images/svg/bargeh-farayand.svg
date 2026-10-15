@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>bargeh-farayand.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">برگهٔ فرایند در شش گام</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از گرم‌کردن تا استراحت ۲۴ ساعته</text>
+  <rect x="40.0" y="88.0" width="820.0" height="51.7" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="770.3" y="110.7" font-size="12.2" text-anchor="middle" fill="#2f6b45">۱. گرم‌کردن دو فاز</text>
+  <text direction="rtl" x="670.7" y="131.1" font-size="10.4" text-anchor="middle" fill="#22302b">۷۰ تا ۷۵ درجه؛ ذوب کامل موم و الکل چرب؛ هم‌دمایی</text>
+  <rect x="40.0" y="144.7" width="820.0" height="51.7" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="813.7" y="167.3" font-size="12.2" text-anchor="middle" fill="#2f6b45">۲. ترکیب</text>
+  <text direction="rtl" x="700.0" y="187.7" font-size="10.4" text-anchor="middle" fill="#22302b">معمولاً روغن به آب؛ W/O: آب کم‌کم به روغن</text>
+  <rect x="40.0" y="201.3" width="820.0" height="51.7" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="800.0" y="224.0" font-size="12.2" text-anchor="middle" fill="#2f6b45">۳. هموژنایز</text>
+  <text direction="rtl" x="673.6" y="244.4" font-size="10.4" text-anchor="middle" fill="#22302b">۱ تا ۵ دقیقه در گرما؛ اندازهٔ قطره تعیین می‌شود</text>
+  <rect x="40.0" y="258.0" width="820.0" height="51.7" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="800.0" y="280.7" font-size="12.2" text-anchor="middle" fill="#2f6b45">۴. خنک‌سازی</text>
+  <text direction="rtl" x="687.2" y="301.1" font-size="10.4" text-anchor="middle" fill="#22302b">پدل؛ سریع برای کره، کنترل‌شده برای شبکهٔ ژل</text>
+  <rect x="40.0" y="314.7" width="820.0" height="51.7" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="769.1" y="337.3" font-size="12.2" text-anchor="middle" fill="#2f6b45">۵. افزودنی‌های سرد</text>
+  <text direction="rtl" x="667.7" y="357.7" font-size="10.4" text-anchor="middle" fill="#22302b">زیر ۴۰ درجه: فعال‌ها، نگه‌دارنده، عطر، الکترولیت</text>
+  <rect x="40.0" y="371.3" width="820.0" height="51.7" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="768.0" y="394.0" font-size="12.2" text-anchor="middle" fill="#2f6b45">۶. pH، وزن، استراحت</text>
+  <text direction="rtl" x="715.5" y="414.4" font-size="10.4" text-anchor="middle" fill="#22302b">تنظیم pH؛ جبران آب تبخیرشده؛ ۲۴ ساعت</text>
+  <rect x="40.0" y="438.0" width="820.0" height="54.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="580.0" y="464.0" font-size="10.8" text-anchor="middle" fill="#22302b">برگهٔ فرایند، بخشی از فرمول است: دما، زمان، دور و ترتیب را ثبت کنید.</text>
+</svg>

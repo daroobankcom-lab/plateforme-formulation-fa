@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>chahar-noe-emulsion.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">چهار نوع اصلی امولسیون</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">فاز خارجی، فاز پراکنده، کاربرد</text>
+  <rect x="40.0" y="96.0" width="820.0" height="34.0" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="833.4" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">نوع</text>
+  <text direction="rtl" x="609.3" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">فاز خارجی</text>
+  <text direction="rtl" x="450.9" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">فاز پراکنده</text>
+  <text direction="rtl" x="261.9" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">کاربرد و حس</text>
+  <rect x="40.0" y="134.0" width="820.0" height="52.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="798.4" y="168.3" font-size="10.6" text-anchor="middle" fill="#22302b">O/W روغن‌درآب</text>
+  <text direction="rtl" x="638.0" y="168.3" font-size="10.6" text-anchor="middle" fill="#22302b">آب</text>
+  <text direction="rtl" x="480.1" y="168.3" font-size="10.6" text-anchor="middle" fill="#22302b">روغن</text>
+  <text direction="rtl" x="203.7" y="168.3" font-size="10.6" text-anchor="middle" fill="#22302b">لوسیون و کرم روزانه؛ حس سبک</text>
+  <rect x="40.0" y="190.0" width="820.0" height="52.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="798.4" y="224.3" font-size="10.6" text-anchor="middle" fill="#22302b">W/O آب‌درروغن</text>
+  <text direction="rtl" x="630.1" y="224.3" font-size="10.6" text-anchor="middle" fill="#22302b">روغن</text>
+  <text direction="rtl" x="488.1" y="224.3" font-size="10.6" text-anchor="middle" fill="#22302b">آب</text>
+  <text direction="rtl" x="183.8" y="224.3" font-size="10.6" text-anchor="middle" fill="#22302b">کرم حفاظتی غنی؛ مقاوم به شست‌وشو</text>
+  <rect x="40.0" y="246.0" width="820.0" height="52.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="783.5" y="280.3" font-size="10.6" text-anchor="middle" fill="#22302b">W/Si آب‌درسیلیکون</text>
+  <text direction="rtl" x="618.2" y="280.3" font-size="10.6" text-anchor="middle" fill="#22302b">سیلیکون</text>
+  <text direction="rtl" x="488.1" y="280.3" font-size="10.6" text-anchor="middle" fill="#22302b">آب</text>
+  <text direction="rtl" x="197.7" y="280.3" font-size="10.6" text-anchor="middle" fill="#22302b">کرم‌پودر، پرایمر؛ حس ابریشمی</text>
+  <rect x="40.0" y="302.0" width="820.0" height="52.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="800.4" y="336.3" font-size="10.6" text-anchor="middle" fill="#22302b">W/O/W چندگانه</text>
+  <text direction="rtl" x="638.0" y="336.3" font-size="10.6" text-anchor="middle" fill="#22302b">آب</text>
+  <text direction="rtl" x="450.3" y="336.3" font-size="10.6" text-anchor="middle" fill="#22302b">روغن حاوی آب</text>
+  <text direction="rtl" x="220.6" y="336.3" font-size="10.6" text-anchor="middle" fill="#22302b">رهایش کنترل‌شده؛ تخصصی</text>
+  <rect x="40.0" y="380.0" width="820.0" height="67.6" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="485.8" y="406.0" font-size="10.8" text-anchor="middle" fill="#22302b">نوع امولسیون را فاز خارجی تعیین می‌کند؛ رسانایی الکتریکی و رقیق‌سازی در آب، ساده‌ترین آزمون</text>
+  <text direction="rtl" x="800.5" y="433.6" font-size="10.8" text-anchor="middle" fill="#22302b">تشخیص‌اند.</text>
+</svg>
