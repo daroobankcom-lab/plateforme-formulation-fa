@@ -1,0 +1,64 @@
+{
+  "slug": "ph-mahsoolat-moraghebati-fa",
+  "titre": "pH در محصولات مراقبتی",
+  "sousTitre": "از شیمی اسید و باز و بافرها تا pH پوست و مو، اندازه‌گیری درست، پایداری مواد فعال، فرمول‌های اسیدی و قلیایی، عیب‌یابی و پنج پروندهٔ مرجع",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در دست نگارش — طرح ساختار تأییدشده",
+  "cible": "فرمولاتور مبتدی تا میانی، مسئول کنترل کیفیت، داروساز آرایشی، تولیدکنندهٔ کوچک‌مقیاس، سازندهٔ پیشرفتهٔ خانگی",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۲۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-ph-chist.md",
+    "chapitres/02-ph-poost.md",
+    "chapitres/03-ph-moo.md",
+    "chapitres/04-baferha.md",
+    "chapitres/05-tanzimkonandeha.md",
+    "chapitres/06-andazegiri.md",
+    "chapitres/07-ph-va-mavad-faal.md",
+    "chapitres/08-ph-surfaktant-polimer.md",
+    "chapitres/09-ph-negahdarande-rang-boo.md",
+    "chapitres/10-formoolhaye-asidi.md",
+    "chapitres/11-formoolhaye-ghaliayi.md",
+    "chapitres/12-ranesh-ph.md",
+    "chapitres/13-kargah-panj-parvandeh.md",
+    "chapitres/14-eybyabi-imani-edaa.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)"
+    ],
+    "a_completer": [
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/ph-mahsoolat-moraghebati-fa/00-plan.md"
+  },
+  "notesImages": "در انتظار تولید.",
+  "couverture": "",
+  "stats": {
+    "mots": 0,
+    "tableaux": 0,
+    "svg": 0,
+    "photos": 0,
+    "pagesEstimees": 0
+  }
+}
