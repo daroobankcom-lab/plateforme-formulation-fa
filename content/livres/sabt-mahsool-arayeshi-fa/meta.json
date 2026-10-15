@@ -1,0 +1,57 @@
+{
+  "slug": "sabt-mahsool-arayeshi-fa",
+  "titre": "الزامات ثبت محصول آرایشی و بهداشتی",
+  "sousTitre": "از تعریف قانونی محصول و شخص مسئول تا پروندهٔ اطلاعات محصول (PIF)، ارزیابی ایمنی (CPSR)، آزمون‌های الزامی، GMP، برچسب و ادعا، مراحل ثبت نزد مرجع رسمی و بازارهای صادراتی، پایش پس از عرضه و پنج پروندهٔ کارگاهی",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در حال نگارش",
+  "cible": "بنیان‌گذار برند کوچک، مسئول فنی، کارشناس امور تنظیم‌گری مبتدی تا میانی، فرمولاتور، واردکننده",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-naghsheh-nezamhaye-tanzimgari.md",
+    "chapitres/02-tarif-mahsool-marzi.md",
+    "chapitres/03-naghshha-masooliyatha.md",
+    "chapitres/04-parvandeh-pif.md",
+    "chapitres/05-formul-mavad-dar-parvandeh.md",
+    "chapitres/06-arzyabi-imeni-cpsr.md",
+    "chapitres/07-azmoonhaye-elzami.md",
+    "chapitres/08-gmp-dar-parvandeh.md",
+    "chapitres/09-barchasb-edaa-marja.md",
+    "chapitres/10-marahel-sabt-iran.md",
+    "chapitres/11-bazarhaye-saderati.md",
+    "chapitres/12-payesh-pas-az-arzeh.md",
+    "chapitres/13-kargah-panj-parvandeh.md",
+    "chapitres/14-dalayel-rad-checklist.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)"
+    ],
+    "a_completer": [
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "تصاویر",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/sabt-mahsool-arayeshi-fa/00-plan.md"
+  },
+  "notesImages": "",
+  "couverture": "",
+  "stats": {}
+}
