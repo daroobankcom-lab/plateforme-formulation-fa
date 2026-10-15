@@ -1,0 +1,64 @@
+{
+  "slug": "arzyabi-hessi-paedari-fa",
+  "titre": "ارزیابی حسی و آزمون‌های پایداری",
+  "sousTitre": "از زبان مشترک بافت و حس تا پانل آموزش‌دیده، آزمون مصرف‌کننده، سنجش دستگاهی، طراحی برنامهٔ پایداری برای همهٔ انواع محصول، تعیین عمر مفید و پنج پروندهٔ مرجع",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در دست نگارش — طرح ساختار تأییدشده",
+  "cible": "فرمولاتور مبتدی تا میانی، مسئول کنترل و تضمین کیفیت، مدیر محصول، تولیدکنندهٔ کوچک‌مقیاس",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۲۵)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-chera-besanjim.md",
+    "chapitres/02-elm-hes.md",
+    "chapitres/03-vazhegan-hessi.md",
+    "chapitres/04-panel-amoozeshdideh.md",
+    "chapitres/05-azmoon-tamayoz-tarjih.md",
+    "chapitres/06-sanjesh-dastgahi.md",
+    "chapitres/07-hes-shoyandeh-moo-arayeshi.md",
+    "chapitres/08-paedari-chist.md",
+    "chapitres/09-tarrahi-barnameh-paedari.md",
+    "chapitres/10-azmoonhaye-vizheh.md",
+    "chapitres/11-paedari-shimiayi-tahlili.md",
+    "chapitres/12-az-dadeh-ta-omr-mofid.md",
+    "chapitres/13-kargah-panj-parvandeh.md",
+    "chapitres/14-mostanadsazi-tasmim-edaa.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)"
+    ],
+    "a_completer": [
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/arzyabi-hessi-paedari-fa/00-plan.md"
+  },
+  "notesImages": "در انتظار تولید.",
+  "couverture": "",
+  "stats": {
+    "mots": 0,
+    "tableaux": 0,
+    "svg": 0,
+    "photos": 0,
+    "pagesEstimees": 0
+  }
+}
