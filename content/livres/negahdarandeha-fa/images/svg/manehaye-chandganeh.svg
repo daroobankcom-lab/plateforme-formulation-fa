@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>manehaye-chandganeh.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">فناوری مانع‌های چندگانه</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">aw، pH، کیلیت‌کننده، بسته، نگه‌دارنده</text>
+  <rect x="690.0" y="279.0" width="120.0" height="121.0" rx="10" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="750.0" y="269.0" font-size="11.4" text-anchor="middle" fill="#8a6a2f">aw پایین</text>
+  <rect x="540.0" y="246.0" width="120.0" height="154.0" rx="10" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="600.0" y="236.0" font-size="11.4" text-anchor="middle" fill="#2f6b45">pH ≤ ۵٫۵</text>
+  <rect x="390.0" y="301.0" width="120.0" height="99.0" rx="10" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="450.0" y="291.0" font-size="11.4" text-anchor="middle" fill="#3d5a7a">کیلیت‌کننده</text>
+  <rect x="240.0" y="268.0" width="120.0" height="132.0" rx="10" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="300.0" y="258.0" font-size="11.4" text-anchor="middle" fill="#6a4f8a">بستهٔ ایرلس</text>
+  <rect x="90.0" y="213.0" width="120.0" height="187.0" rx="10" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="150.0" y="203.0" font-size="11.4" text-anchor="middle" fill="#a1563f">نگه‌دارنده</text>
+  <line x1="60.0" y1="400.0" x2="840.0" y2="400.0" stroke="#5b6b64" stroke-width="1.4"/>
+  <path d="M 850 380 Q 750 239 675 380 Q 600 206 525 380 Q 450 261 375 380 Q 300 228 225 380 Q 150 173 75 380 " fill="none" stroke="#b88d51" stroke-width="1.8" stroke-linecap="round"/>
+  <text direction="rtl" x="450.0" y="96.0" font-size="11.2" text-anchor="middle" fill="#22302b">میکروب باید از همهٔ مانع‌ها بگذرد؛ هر مانع کوچک، دوز نگه‌دارندهٔ لازم را کم می‌کند</text>
+  <rect x="40.0" y="428.0" width="820.0" height="56.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="550.7" y="454.0" font-size="10.8" text-anchor="middle" fill="#22302b">فناوری مانع‌های چندگانه (Leistner): مانع‌های کوچکِ هم‌زمان، نه یک دیوار بلند.</text>
+</svg>

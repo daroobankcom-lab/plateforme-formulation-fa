@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>khanevadehaye-pormonaghesheh.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">خانواده‌های پرمناقشه</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">وضعیت قانونی در برابر حساسیت تماسی</text>
+  <rect x="460.0" y="96.0" width="400.0" height="320.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="801.7" y="132.0" font-size="11.0" text-anchor="middle" fill="#22302b">MI (ماندگار)</text>
+  <rect x="474.0" y="138.0" width="372.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="492.6" y="138.0" width="353.4" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="775.9" y="173.1" font-size="11.0" text-anchor="middle" fill="#22302b">فرمالدهیددهنده‌ها</text>
+  <rect x="474.0" y="179.1" width="372.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="567.0" y="179.1" width="279.0" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="780.2" y="214.3" font-size="11.0" text-anchor="middle" fill="#22302b">MCI/MI شستنی ۱۵ ppm</text>
+  <rect x="474.0" y="220.3" width="372.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="622.8" y="220.3" width="223.2" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="833.7" y="255.4" font-size="11.0" text-anchor="middle" fill="#22302b">IPBC</text>
+  <rect x="474.0" y="261.4" width="372.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="697.2" y="261.4" width="148.8" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="768.7" y="296.6" font-size="11.0" text-anchor="middle" fill="#22302b">پروپیل/بوتیل‌پارابن</text>
+  <rect x="474.0" y="302.6" width="372.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="734.4" y="302.6" width="111.6" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="781.0" y="337.7" font-size="11.0" text-anchor="middle" fill="#22302b">متیل/اتیل‌پارابن</text>
+  <rect x="474.0" y="343.7" width="372.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="790.2" y="343.7" width="55.8" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="792.4" y="378.9" font-size="11.0" text-anchor="middle" fill="#22302b">فنوکسی‌اتانول</text>
+  <rect x="474.0" y="384.9" width="372.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="808.8" y="384.9" width="37.2" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="660.0" y="88.0" font-size="11.0" text-anchor="middle" fill="#a1563f">پروفایل حساسیت تماسی (نسبی، داده‌های ESSCA)</text>
+  <rect x="40.0" y="96.0" width="400.0" height="320.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="320.0" y="124.0" font-size="12.4" text-anchor="middle" fill="#3d5a7a">وضعیت قانونی (EU، آموزشی)</text>
+  <rect x="52.0" y="138.0" width="376.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="253.1" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">پارابن‌های کوتاه: ۰٫۴٪ هر یک، ۰٫۸٪ مجموع؛ ایمن</text>
+  <rect x="52.0" y="182.3" width="376.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="283.1" y="202.7" font-size="10.0" text-anchor="middle" fill="#22302b">پروپیل+بوتیل: ۰٫۱۴٪؛ نه پوشک زیر ۳ سال</text>
+  <rect x="52.0" y="226.7" width="376.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="327.2" y="247.1" font-size="10.0" text-anchor="middle" fill="#22302b">۵ پارابن بلند: ممنوع (2014)</text>
+  <rect x="52.0" y="271.0" width="376.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="292.6" y="291.4" font-size="10.0" text-anchor="middle" fill="#22302b">MI: ممنوع ماندگار (2016)؛ ۱۵ ppm شستنی</text>
+  <rect x="52.0" y="315.3" width="376.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="313.2" y="335.7" font-size="10.0" text-anchor="middle" fill="#22302b">فرمالدهید: برچسب &gt; ۱۰ ppm (2022)</text>
+  <rect x="52.0" y="359.7" width="376.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="292.6" y="380.1" font-size="10.0" text-anchor="middle" fill="#22302b">ZPT: ممنوع (2022)؛ تریکلوکاربان ممنوع</text>
+  <rect x="40.0" y="430.0" width="820.0" height="56.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="483.5" y="456.0" font-size="10.6" text-anchor="middle" fill="#22302b">پارابن‌های کوتاه: ریسک ادراکی بالا، شواهد ضعیف. MI: ریسک واقعی، تأیید بالینی. دو داستان متفاوت.</text>
+</svg>

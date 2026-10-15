@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>bargeh-pishbini-bar.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">برگهٔ پیش‌بینی بار نگه‌دارنده</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">هشت عامل، امتیاز ۰ تا ۳</text>
+  <rect x="40.0" y="90.0" width="820.0" height="30.0" rx="8" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="829.2" y="110.4" font-size="11.2" text-anchor="middle" fill="#8a6a2f">عامل</text>
+  <text direction="rtl" x="621.8" y="110.4" font-size="11.2" text-anchor="middle" fill="#8a6a2f">۰</text>
+  <text direction="rtl" x="471.8" y="110.4" font-size="11.2" text-anchor="middle" fill="#8a6a2f">۱</text>
+  <text direction="rtl" x="321.8" y="110.4" font-size="11.2" text-anchor="middle" fill="#8a6a2f">۲</text>
+  <text direction="rtl" x="171.8" y="110.4" font-size="11.2" text-anchor="middle" fill="#8a6a2f">۳</text>
+  <rect x="40.0" y="124.0" width="820.0" height="34.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="830.7" y="146.4" font-size="10.2" text-anchor="middle" fill="#22302b">روغن</text>
+  <text direction="rtl" x="612.6" y="146.4" font-size="10.2" text-anchor="middle" fill="#22302b">&lt; ۵٪</text>
+  <text direction="rtl" x="451.2" y="146.4" font-size="10.2" text-anchor="middle" fill="#22302b">۵ تا ۱۵</text>
+  <text direction="rtl" x="297.3" y="146.4" font-size="10.2" text-anchor="middle" fill="#22302b">۱۵ تا ۳۰</text>
+  <text direction="rtl" x="162.6" y="146.4" font-size="10.2" text-anchor="middle" fill="#22302b">&gt; ۳۰</text>
+  <rect x="40.0" y="162.0" width="820.0" height="34.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="781.9" y="184.4" font-size="10.2" text-anchor="middle" fill="#22302b">سورفکتانت غیریونی</text>
+  <text direction="rtl" x="614.5" y="184.4" font-size="10.2" text-anchor="middle" fill="#22302b">هیچ</text>
+  <text direction="rtl" x="462.6" y="184.4" font-size="10.2" text-anchor="middle" fill="#22302b">&lt; ۲٪</text>
+  <text direction="rtl" x="305.0" y="184.4" font-size="10.2" text-anchor="middle" fill="#22302b">۲ تا ۵</text>
+  <text direction="rtl" x="166.5" y="184.4" font-size="10.2" text-anchor="middle" fill="#22302b">&gt; ۵</text>
+  <rect x="40.0" y="200.0" width="820.0" height="34.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="783.9" y="222.4" font-size="10.2" text-anchor="middle" fill="#22302b">عصاره و مواد مغذی</text>
+  <text direction="rtl" x="614.5" y="222.4" font-size="10.2" text-anchor="middle" fill="#22302b">هیچ</text>
+  <text direction="rtl" x="462.6" y="222.4" font-size="10.2" text-anchor="middle" fill="#22302b">&lt; ۱٪</text>
+  <text direction="rtl" x="305.0" y="222.4" font-size="10.2" text-anchor="middle" fill="#22302b">۱ تا ۵</text>
+  <text direction="rtl" x="166.5" y="222.4" font-size="10.2" text-anchor="middle" fill="#22302b">&gt; ۵</text>
+  <rect x="40.0" y="238.0" width="820.0" height="34.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="812.5" y="260.4" font-size="10.2" text-anchor="middle" fill="#22302b">ذرات جامد</text>
+  <text direction="rtl" x="614.5" y="260.4" font-size="10.2" text-anchor="middle" fill="#22302b">هیچ</text>
+  <text direction="rtl" x="453.1" y="260.4" font-size="10.2" text-anchor="middle" fill="#22302b">پیگمان</text>
+  <text direction="rtl" x="302.2" y="260.4" font-size="10.2" text-anchor="middle" fill="#22302b">TiO₂/ZnO</text>
+  <text direction="rtl" x="154.0" y="260.4" font-size="10.2" text-anchor="middle" fill="#22302b">خاک رس</text>
+  <rect x="40.0" y="276.0" width="820.0" height="34.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="840.3" y="298.4" font-size="10.2" text-anchor="middle" fill="#22302b">pH</text>
+  <text direction="rtl" x="597.3" y="298.4" font-size="10.2" text-anchor="middle" fill="#22302b">۴ تا ۵٫۵</text>
+  <text direction="rtl" x="439.7" y="298.4" font-size="10.2" text-anchor="middle" fill="#22302b">۵٫۵ تا ۶٫۵</text>
+  <text direction="rtl" x="297.3" y="298.4" font-size="10.2" text-anchor="middle" fill="#22302b">۶٫۵ تا ۷</text>
+  <text direction="rtl" x="166.5" y="298.4" font-size="10.2" text-anchor="middle" fill="#22302b">&gt; ۷</text>
+  <rect x="40.0" y="314.0" width="820.0" height="34.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="840.3" y="336.4" font-size="10.2" text-anchor="middle" fill="#22302b">aw</text>
+  <text direction="rtl" x="605.0" y="336.4" font-size="10.2" text-anchor="middle" fill="#22302b">&lt; ۰٫۸۵</text>
+  <text direction="rtl" x="432.0" y="336.4" font-size="10.2" text-anchor="middle" fill="#22302b">۰٫۸۵ تا ۰٫۹۳</text>
+  <text direction="rtl" x="282.0" y="336.4" font-size="10.2" text-anchor="middle" fill="#22302b">۰٫۹۳ تا ۰٫۹۷</text>
+  <text direction="rtl" x="155.0" y="336.4" font-size="10.2" text-anchor="middle" fill="#22302b">&gt; ۰٫۹۷</text>
+  <rect x="40.0" y="352.0" width="820.0" height="34.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="830.7" y="374.4" font-size="10.2" text-anchor="middle" fill="#22302b">بسته</text>
+  <text direction="rtl" x="606.9" y="374.4" font-size="10.2" text-anchor="middle" fill="#22302b">ایرلس</text>
+  <text direction="rtl" x="460.7" y="374.4" font-size="10.2" text-anchor="middle" fill="#22302b">لوله</text>
+  <text direction="rtl" x="314.5" y="374.4" font-size="10.2" text-anchor="middle" fill="#22302b">پمپ</text>
+  <text direction="rtl" x="160.7" y="374.4" font-size="10.2" text-anchor="middle" fill="#22302b">قوطی</text>
+  <rect x="40.0" y="390.0" width="820.0" height="34.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="823.0" y="412.4" font-size="10.2" text-anchor="middle" fill="#22302b">کاربرد</text>
+  <text direction="rtl" x="606.9" y="412.4" font-size="10.2" text-anchor="middle" fill="#22302b">شستنی</text>
+  <text direction="rtl" x="449.2" y="412.4" font-size="10.2" text-anchor="middle" fill="#22302b">ماندگار</text>
+  <text direction="rtl" x="292.5" y="412.4" font-size="10.2" text-anchor="middle" fill="#22302b">مخاط/حساس</text>
+  <text direction="rtl" x="146.4" y="412.4" font-size="10.2" text-anchor="middle" fill="#22302b">چشم/کودک</text>
+  <rect x="40.0" y="436.0" width="820.0" height="56.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="477.7" y="462.0" font-size="10.4" text-anchor="middle" fill="#22302b">جمع ۰ تا ۸: سامانهٔ استاندارد · ۹ تا ۱۶: تقویت‌شده (+ کیلیت، aw) · بیش از ۱۶: بازطراحی فرمول یا بسته.</text>
+</svg>

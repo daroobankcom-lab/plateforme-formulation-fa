@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>panj-soyeh-iso11930.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">پنج سویهٔ آزمون چالش</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">ISO 11930 و دلیل حضور هر یک</text>
+  <rect x="40.0" y="96.0" width="820.0" height="34.0" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="829.2" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">سویه</text>
+  <text direction="rtl" x="566.6" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">کلکسیون</text>
+  <text direction="rtl" x="449.2" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">گروه</text>
+  <text direction="rtl" x="272.0" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">چرا در آزمون است</text>
+  <rect x="40.0" y="134.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="780.7" y="164.4" font-size="10.6" text-anchor="middle" fill="#22302b">Pseudomonas aeruginosa</text>
+  <text direction="rtl" x="569.3" y="164.4" font-size="10.6" text-anchor="middle" fill="#22302b">ATCC 9027</text>
+  <text direction="rtl" x="434.2" y="164.4" font-size="10.6" text-anchor="middle" fill="#22302b">گرم‌منفی</text>
+  <text direction="rtl" x="267.5" y="164.4" font-size="10.6" text-anchor="middle" fill="#22302b">مقاوم؛ خطر چشم؛ آب</text>
+  <rect x="40.0" y="184.0" width="820.0" height="46.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="798.5" y="214.4" font-size="10.6" text-anchor="middle" fill="#22302b">Escherichia coli</text>
+  <text direction="rtl" x="569.3" y="214.4" font-size="10.6" text-anchor="middle" fill="#22302b">ATCC 8739</text>
+  <text direction="rtl" x="434.2" y="214.4" font-size="10.6" text-anchor="middle" fill="#22302b">گرم‌منفی</text>
+  <text direction="rtl" x="266.5" y="214.4" font-size="10.6" text-anchor="middle" fill="#22302b">شاخص آلودگی مدفوعی</text>
+  <rect x="40.0" y="234.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="783.7" y="264.4" font-size="10.6" text-anchor="middle" fill="#22302b">Staphylococcus aureus</text>
+  <text direction="rtl" x="569.3" y="264.4" font-size="10.6" text-anchor="middle" fill="#22302b">ATCC 6538</text>
+  <text direction="rtl" x="434.2" y="264.4" font-size="10.6" text-anchor="middle" fill="#22302b">گرم‌مثبت</text>
+  <text direction="rtl" x="275.4" y="264.4" font-size="10.6" text-anchor="middle" fill="#22302b">پوست و دست انسان</text>
+  <rect x="40.0" y="284.0" width="820.0" height="46.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="798.5" y="314.4" font-size="10.6" text-anchor="middle" fill="#22302b">Candida albicans</text>
+  <text direction="rtl" x="566.3" y="314.4" font-size="10.6" text-anchor="middle" fill="#22302b">ATCC 10231</text>
+  <text direction="rtl" x="450.1" y="314.4" font-size="10.6" text-anchor="middle" fill="#22302b">مخمر</text>
+  <text direction="rtl" x="279.4" y="314.4" font-size="10.6" text-anchor="middle" fill="#22302b">قند و مواد مغذی</text>
+  <rect x="40.0" y="334.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="774.8" y="364.4" font-size="10.6" text-anchor="middle" fill="#22302b">Aspergillus brasiliensis</text>
+  <text direction="rtl" x="566.3" y="364.4" font-size="10.6" text-anchor="middle" fill="#22302b">ATCC 16404</text>
+  <text direction="rtl" x="454.1" y="364.4" font-size="10.6" text-anchor="middle" fill="#22302b">کپک</text>
+  <text direction="rtl" x="248.6" y="364.4" font-size="10.6" text-anchor="middle" fill="#22302b">اسپور مقاوم؛ قوطی و سطح</text>
+  <rect x="40.0" y="380.0" width="820.0" height="64.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="476.7" y="406.0" font-size="10.6" text-anchor="middle" fill="#22302b">معیار A: باکتری‌ها ۳ log در روز ۷؛ کاندیدا ۱ log؛ آسپرژیلوس بدون افزایش در روز ۱۴ و ۱ log در روز ۲۸.</text>
+</svg>
