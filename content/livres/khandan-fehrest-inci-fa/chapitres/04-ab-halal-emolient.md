@@ -103,6 +103,9 @@ Emollient، Skin Conditioning و غیره. این فصل و سه فصل بعد،
 
 ## ۴-۴ از نام به حس و ساختار: سه مثال خوانده‌شده
 
+![طیف امولینت‌ها از نام (شماتیک): از فرّارهای سبک (Isododecane) تا بسته‌کننده‌های سنگین (Petrolatum)؛ جایگاه نسبی آموزشی است.](../images/svg/teyf-emolienthaa.svg)
+
+
 | سه نام اول | تفسیر |
 |---|---|
 | *Aqua, Glycerin, Butylene Glycol, Carbomer…* | ژل آبی سبک، بدون فاز روغنی اصلی؛ سرم |
