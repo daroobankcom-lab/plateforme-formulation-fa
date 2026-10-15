@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>خواندن فهرست مواد اولیه (INCI)</title>
+<style>
+@page { size: A4; margin: 22mm 20mm; }
+body { font-family: Georgia, 'Times New Roman', serif; color: #22302b; line-height: 1.75; max-width: 780px; margin: 0 auto; padding: 24px; }
+.couverture { text-align: center; page-break-after: always; min-height: 90vh; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+.couverture img { max-width: 100%; max-height: 62vh; border-radius: 8px; box-shadow: 0 6px 24px rgba(0,0,0,.18); }
+.couverture h1 { font-size: 2.2em; margin: 28px 0 6px; color: #1e5c4f; }
+.couverture .sous { font-style: italic; color: #5b6b64; font-size: 1.1em; }
+.couverture .auteur { margin-top: 28px; font-size: 1.1em; }
+.page-titre { text-align: center; page-break-after: always; padding-top: 30vh; }
+.page-titre h1 { font-size: 2em; color: #1e5c4f; }
+.toc { page-break-after: always; }
+.toc ol { line-height: 2; }
+.toc a { color: #1e5c4f; text-decoration: none; }
+h1 { color: #1e5c4f; border-bottom: 2px solid #a67c34; padding-bottom: 6px; margin-top: 56px; page-break-before: always; }
+h2 { color: #1e5c4f; margin-top: 36px; }
+h3 { color: #22302b; }
+img { max-width: 100%; height: auto; display: block; margin: 24px auto; border-radius: 6px; }
+table { border-collapse: collapse; width: 100%; margin: 18px 0; font-size: 0.95em; }
+th, td { border: 1px solid #cfc6b4; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #e7f0e8; }
+blockquote { border-inline-start: 4px solid #a67c34; background: #f6ebd6; margin: 18px 0; padding: 10px 16px; }
+code { font-family: Consolas, monospace; background: #f1efe9; padding: 1px 4px; border-radius: 3px; }
+hr { border: none; border-top: 1px solid #cfc6b4; margin: 36px 0; }
+[dir=rtl] body, body[dir=rtl] { font-family: Vazirmatn, Tahoma, 'Noto Naskh Arabic', serif; }
+[dir=rtl] blockquote { border-inline-start: 4px solid #a67c34; }
+[dir=rtl] th, [dir=rtl] td { text-align: right; }
+@media print { body { padding: 0; } .toc a { color: inherit; } }
+</style>
+</head>
+<body>
+<section class="couverture">
+  
+  <h1>خواندن فهرست مواد اولیه (INCI)</h1>
+  <div class="sous">از دستور زبان نام‌ها و قواعد ترتیب تا شناخت خانواده‌های مواد، برآورد غلظت از جایگاه، تله‌های برچسب، ایمنی و آلرژن‌ها، نوشتن فهرست درست برای فرمولاتور و پنج برچسب مرجع</div>
+  <div class="auteur">دکتر آریا مرادخانی<br><small>داروساز، متخصص لوازم آرایشی و بهداشتی</small></div>
+</section>
+<section class="page-titre">
+  <h1>خواندن فهرست مواد اولیه (INCI)</h1>
+  <p class="sous">از دستور زبان نام‌ها و قواعد ترتیب تا شناخت خانواده‌های مواد، برآورد غلظت از جایگاه، تله‌های برچسب، ایمنی و آلرژن‌ها، نوشتن فهرست درست برای فرمولاتور و پنج برچسب مرجع</p>
+  <p>دکتر آریا مرادخانی</p>
+  <p><small>نسخه اول · نسخه مرور — محافظت‌نشده</small></p>
+</section>
+<section class="toc">
+  <h1>فهرست مطالب</h1>
+  <ol><li><a href="#c0-پیشگفتار">پیش‌گفتار</a></li>
+<li><a href="#c1-۱-inci-چیست-تاریخچه-نهاد-نامگذاری-فرق-با">۱. INCI چیست: تاریخچه، نهاد نام‌گذاری، فرق با نام تجاری، شیمیایی و CAS</a></li>
+<li><a href="#c2-۲-قواعد-برچسب-ترتیب-نزولی-قاعده-۱-رنگها-">۲. قواعد برچسب: ترتیب نزولی، قاعدهٔ ۱٪، رنگ‌ها و «+/−»، عطر و آلرژن‌ها، نانو، بازارها</a></li>
+<li><a href="#c3-۳-دستور-زبان-نامها-گیاهی-استر-اتوکسیله-س">۳. دستور زبان نام‌ها: گیاهی، استر، اتوکسیله، سیلیکون، پلیمر، نمک، مخفف‌ها</a></li></ol>
+</section>
+<h1 id="_1">پیش‌گفتار</h1>
+<p>بسته را برمی‌گردانید. زیر نام تجاری، زیر ادعاها و زیر تصویر گل و برگ، فهرستی با حروف
+ریز لاتین آمده است: <em>Aqua, Glycerin, Caprylic/Capric Triglyceride, Cetearyl Alcohol,
+Niacinamide, Phenoxyethanol, Parfum, Limonene</em>. این فهرست، تنها بخش بسته است که قانون
+آن را به زبانی واحد در سراسر جهان الزامی کرده است؛ و در عین حال، کمتر خوانده‌شده‌ترین
+بخش آن است. این کتاب برای خواندن همین چند خط نوشته شده است.</p>
+<h2 id="_2">چرا یک کتاب برای «فهرست»؟</h2>
+<p>در جلدهای پیشین این مجموعه، هر جا از ماده‌ای سخن گفتیم، نام INCI آن را در پرانتز
+آوردیم؛ اما هیچ‌گاه خودِ نظام نام‌گذاری را توضیح ندادیم: چرا آب «Aqua» است و در آمریکا
+«Water»؛ چرا روغن آرگان <em>Argania Spinosa Kernel Oil</em> نوشته می‌شود؛ چرا «PEG-40
+Hydrogenated Castor Oil» یک امولسیفایر است و عدد ۴۰ چه می‌گوید؛ چرا نگه‌دارنده تقریباً
+همیشه در دو-سوم پایانی فهرست می‌آید و این جایگاه چه چیزی دربارهٔ باقی مواد فاش می‌کند.</p>
+<p>فهرست مواد، سه خوانندهٔ متفاوت دارد و این کتاب برای هر سه نوشته شده است:</p>
+<table>
+<thead>
+<tr>
+<th>خواننده</th>
+<th>چه می‌خواهد</th>
+<th>کدام فصل‌ها</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>مصرف‌کنندهٔ آگاه</td>
+<td>بداند چه چیزی روی پوستش می‌گذارد؛ آلرژن خود را پیدا کند؛ فریب نخورد</td>
+<td>۱ تا ۳، ۹ تا ۱۱، ۱۳ (بخش خواندن)</td>
+</tr>
+<tr>
+<td>فروشنده، مشاور، داروساز</td>
+<td>محصول را از روی فهرست ارزیابی و مقایسه کند و به پرسش مشتری پاسخ دهد</td>
+<td>۴ تا ۸، ۹ تا ۱۱، ۱۴</td>
+</tr>
+<tr>
+<td>فرمولاتور و مسئول فنی</td>
+<td>فهرستی درست، کامل و قانونی از فرمول بنویسد</td>
+<td>۲، ۳، ۱۲، ۱۳ (بخش نوشتن)، ۱۴، پیوست‌ها</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_3">آنچه این کتاب نیست</h2>
+<ul>
+<li><strong>دایرة‌المعارف مواد نیست.</strong> عملکرد پوستی نیاسینامید، رتینول، هیالورونیک و گیاهان در جلدهای
+  خودشان آمده است؛ اینجا یاد می‌گیریم آن‌ها و مشتق‌هایشان را <strong>در فهرست بشناسیم</strong> و از
+  جایگاهشان چیزی بفهمیم.</li>
+<li><strong>فهرست «مواد خوب و بد» نیست.</strong> هیچ ماده‌ای به صرف نام، خوب یا بد نیست؛ غلظت، فرمول،
+  کاربرد و فرد تعیین‌کننده‌اند. امتیازدهی‌های ساده‌انگارانهٔ اپلیکیشن‌ها را نقد می‌کنیم.</li>
+<li><strong>راهنمای ثبت نیست.</strong> مراحل ثبت و پروندهٔ محصول در جلد ۴۸ می‌آید؛ اینجا فقط الزامات
+  <strong>برچسب فهرست مواد</strong> در بازارهای اصلی را می‌خوانیم.</li>
+</ul>
+<h2 id="_4">ساختار کتاب</h2>
+<p><strong>بخش یک (فصل ۱ تا ۳)</strong> نظام INCI را معرفی می‌کند: تاریخچه و نهاد، قواعد برچسب و دستور
+زبان نام‌ها. <strong>بخش دو (فصل ۴ تا ۸)</strong> خانواده‌های کاربردی مواد را از روی نام می‌شناساند:
+آب و حلال و امولینت، سورفکتانت و امولسیفایر، قوام‌دهنده و نگه‌دارنده و کیلیت، مواد فعال،
+فیلتر و رنگ و عطر. <strong>بخش سه (فصل ۹ تا ۱۲)</strong> هنر خواندن را کامل می‌کند: برآورد غلظت از
+جایگاه، تله‌ها، ادعاهای «بدون…» و «طبیعی»، ایمنی از روی فهرست، و نوشتن فهرست برای
+فرمولاتور. <strong>بخش چهار (فصل ۱۳ و ۱۴)</strong> کارگاه پنج برچسب و عیب‌یابی است و <strong>بخش پنج (فصل
+۱۵)</strong> نقشهٔ خواندن ده‌پرسشی. پیوست‌ها جدول‌های مرجع پیشوند/پسوند، نام‌های پرتکرار و
+آلرژن‌ها را می‌آورند.</p>
+<h2 id="_5">سه سطح شواهد</h2>
+<p>در پایان هر فصل، جدولی سه‌سطحی می‌آید: <strong>تثبیت‌شده</strong> (فرهنگ PCPC، CosIng، مقررات)،
+<strong>نوظهور</strong> (برچسب دیجیتال، هماهنگی بین‌المللی، ابزارهای تحلیل) و <strong>روند تجاری</strong> («بدون مواد
+شیمیایی»، غبار فرشته، امتیازهای رنگی).</p>
+<h2 id="_6">چهار خط سرخ این کتاب</h2>
+<ul>
+<li><strong>فهرست، دستور ساخت نیست</strong> — نام‌ها را می‌گوید، نه درصدها، نه فرایند، نه کیفیت مواد.</li>
+<li><strong>ترتیب، بازه می‌دهد نه عدد</strong> — جایگاه فقط حد بالا و پایین احتمالی را نشان می‌دهد.</li>
+<li><strong>نام ≠ دوز ≠ اثر</strong> — حضور یک نام، اثر آن را تضمین نمی‌کند.</li>
+<li><strong>«بدون X» یعنی «با Y»</strong> — هر حذفی، جایگزینی دارد که باید در فهرست پیدا شود.</li>
+</ul>
+<h2 id="_7">یک جملهٔ راهنما</h2>
+<p><strong>فهرست مواد، صادق‌ترین جملهٔ روی بسته است — اگر زبانش را بدانید.</strong></p><h1 id="inci-cas">۱. INCI چیست: تاریخچه، نهاد نام‌گذاری، فرق با نام تجاری، شیمیایی و CAS</h1>
+<p><strong>پرسش این فصل:</strong> این نام‌های لاتین از کجا آمده‌اند، چه کسی آن‌ها را تعیین می‌کند، و چرا
+یک ماده می‌تواند هم‌زمان چهار یا پنج نام داشته باشد؟</p>
+<h2 id="-">۱-۱ تعریف</h2>
+<p><strong>INCI</strong> (International Nomenclature of Cosmetic Ingredients؛ نام‌گذاری بین‌المللی مواد
+آرایشی) نظامی از نام‌های یکتا برای مواد اولیهٔ محصولات آرایشی و بهداشتی است که برای
+<strong>برچسب‌گذاری</strong> طراحی شده است: هر ماده یک نام، در همهٔ کشورها، مستقل از زبان و برند. این
+نام نه نام شیمیایی رسمی (IUPAC) است، نه نام تجاری، نه نام عامیانه؛ یک <strong>زبان قراردادی
+برچسب</strong> است که سه هدف دارد:</p>
+<table>
+<thead>
+<tr>
+<th>هدف</th>
+<th>معنا</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>شفافیت برای مصرف‌کننده</td>
+<td>یافتن ماده‌ای که به آن حساسیت دارد، در هر کشور</td>
+</tr>
+<tr>
+<td>قابلیت بازرسی</td>
+<td>مرجع رسمی و پزشک بتوانند ترکیب را بخوانند</td>
+</tr>
+<tr>
+<td>تجارت بین‌المللی</td>
+<td>یک فهرست برای چندین بازار</td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_1">۱-۲ تاریخچهٔ کوتاه</h2>
+<table>
+<thead>
+<tr>
+<th>سال</th>
+<th>رویداد</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>۱۹۷۳</td>
+<td>انجمن CTFA (ایالات متحده) نخستین <em>Cosmetic Ingredient Dictionary</em> را منتشر کرد؛ نام‌ها «CTFA Adopted Names» نامیده می‌شدند</td>
+</tr>
+<tr>
+<td>۱۹۷۷</td>
+<td>FDA برچسب فهرست مواد را برای محصولات خرده‌فروشی الزامی کرد (21 CFR 701.3) با ارجاع به همین فرهنگ</td>
+</tr>
+<tr>
+<td>۱۹۹۳</td>
+<td>نام‌ها «INCI» نام گرفتند؛ هماهنگی با اروپا</td>
+</tr>
+<tr>
+<td>۱۹۹۶ تا ۱۹۹۷</td>
+<td>اتحادیهٔ اروپا برچسب INCI را الزامی کرد (دستورالعمل 76/768 اصلاحی) و فهرست مرجع (Inventory) را منتشر کرد</td>
+</tr>
+<tr>
+<td>۲۰۰۶</td>
+<td>پایگاه <strong>CosIng</strong> کمیسیون اروپا راه‌اندازی شد</td>
+</tr>
+<tr>
+<td>۲۰۰۹</td>
+<td>Regulation (EC) 1223/2009، ماده ۱۹: الزام برچسب INCI، قاعدهٔ ۱٪، رنگ‌ها، نانو</td>
+</tr>
+<tr>
+<td>۲۰۰۷ تا امروز</td>
+<td>CTFA به <strong>PCPC</strong> (Personal Care Products Council) تغییر نام داد؛ فرهنگ به ویرایش‌های متوالی رسید (ویرایش ۱۶ به بعد، چاپی و برخط wINCI)</td>
+</tr>
+<tr>
+<td>۲۰۲۳</td>
+<td>Regulation (EU) 2023/1545: فهرست آلرژن‌های عطر از ۲۶ به ۸۰ گسترش یافت (اجرای تدریجی تا ۲۰۲۸)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_2">۱-۳ چه کسی نام می‌دهد؟</h2>
+<p>نام‌های INCI را <strong>کمیتهٔ نام‌گذاری INC</strong> (International Nomenclature Committee) زیر نظر
+PCPC تعیین می‌کند. فرایند:</p>
+<ol>
+<li>تأمین‌کننده یا سازنده برای مادهٔ جدید درخواست می‌دهد (با ساختار شیمیایی، روش تولید، منبع).</li>
+<li>کمیته طبق <strong>قواعد نام‌گذاری</strong> (Nomenclature Conventions) نام می‌سازد یا نام موجود را
+   اختصاص می‌دهد.</li>
+<li>نام در فرهنگ PCPC ثبت می‌شود؛ کمیسیون اروپا آن را در CosIng می‌آورد (گاهی با تأخیر یا
+   با تفاوت‌های کوچک).</li>
+</ol>
+<p>نام INCI <strong>مالکیت ندارد</strong>؛ هر کس می‌تواند ماده‌ای با آن نام تولید کند. به همین دلیل نام
+INCI چیزی دربارهٔ <strong>کیفیت، خلوص یا منبع</strong> نمی‌گوید.</p>
+<h2 id="-_3">۱-۴ چهار نام برای یک ماده</h2>
+<table>
+<thead>
+<tr>
+<th>نوع نام</th>
+<th>نمونه</th>
+<th>کاربرد</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>نام INCI</td>
+<td><em>Tocopheryl Acetate</em></td>
+<td>برچسب</td>
+</tr>
+<tr>
+<td>نام شیمیایی (IUPAC)</td>
+<td>[2,5,7,8-tetramethyl-2-(4,8,12-trimethyltridecyl)chroman-6-yl] acetate</td>
+<td>شیمی، ثبت</td>
+</tr>
+<tr>
+<td>شمارهٔ CAS</td>
+<td>7695-91-2 (dl-α) · 58-95-7 (d-α)</td>
+<td>شناسایی یکتا در پایگاه‌ها، SDS، گمرک</td>
+</tr>
+<tr>
+<td>شمارهٔ EC (EINECS)</td>
+<td>231-710-0</td>
+<td>ثبت اروپا</td>
+</tr>
+<tr>
+<td>نام تجاری</td>
+<td>نام‌های تأمین‌کننده‌های مختلف</td>
+<td>خرید</td>
+</tr>
+<tr>
+<td>نام عامیانه / بازاریابی</td>
+<td>«ویتامین E»</td>
+<td>تبلیغ (روی برچسب فهرست مجاز نیست)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>نکته:</strong> یک نام INCI می‌تواند <strong>چندین CAS</strong> داشته باشد (ایزومرها، درجه‌های مختلف) و
+برعکس، یک CAS می‌تواند در چند نام INCI ظاهر شود (مثلاً گلیسرین گیاهی و سنتزی هر دو
+<em>Glycerin</em>). INCI دربارهٔ منبع (گیاهی/سنتزی/حیوانی) سکوت می‌کند مگر در نام‌های گیاهی و
+برخی مشتق‌های حیوانی.</p>
+<h2 id="-_4">۱-۵ تفاوت‌های منطقه‌ای که باید بشناسید</h2>
+<table>
+<thead>
+<tr>
+<th>موضوع</th>
+<th>اروپا (CosIng)</th>
+<th>ایالات متحده (PCPC/FDA)</th>
+<th>ایران (مرجع رسمی)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>آب</td>
+<td><em>Aqua</em></td>
+<td><em>Water</em></td>
+<td>هر دو پذیرفته؛ طبق فهرست رسمی</td>
+</tr>
+<tr>
+<td>عطر</td>
+<td><em>Parfum</em></td>
+<td><em>Fragrance</em></td>
+<td>معمولاً <em>Parfum</em> یا <em>Fragrance</em></td>
+</tr>
+<tr>
+<td>رنگ‌ها</td>
+<td><em>CI 77891</em></td>
+<td><em>Titanium Dioxide</em> یا نام FD&amp;C/D&amp;C</td>
+<td>CI رایج</td>
+</tr>
+<tr>
+<td>نام‌های لاتین گیاهان</td>
+<td>الزامی (جنس گونه + اندام + شکل)</td>
+<td>نام رایج انگلیسی همراه با لاتین مجاز</td>
+<td>لاتین رایج</td>
+</tr>
+<tr>
+<td>۲۶/۸۰ آلرژن عطر</td>
+<td>الزامی بالای آستانه</td>
+<td>الزامی نیست (MoCRA: بحث در جریان)</td>
+<td>طبق ضوابط جاری</td>
+</tr>
+<tr>
+<td>زبان</td>
+<td>INCI لاتین/انگلیسی؛ ترجمهٔ نام‌های رایج در برخی کشورها</td>
+<td>انگلیسی</td>
+<td>برچسب فارسی + فهرست INCI لاتین</td>
+</tr>
+</tbody>
+</table>
+<p><strong>برای فرمولاتور ایرانی:</strong> فهرست رسمی مواد مجاز و نام‌گذاری را از <strong>سازمان غذا و دارو</strong>
+بگیرید؛ الگوی رایج، INCI لاتین مطابق CosIng است. نسخهٔ جاری ضوابط برچسب را پیش از هر
+چاپ بررسی کنید.</p>
+<h2 id="-_5">۱-۶ کجا نام‌ها را جست‌وجو کنیم</h2>
+<table>
+<thead>
+<tr>
+<th>منبع</th>
+<th>چه دارد</th>
+<th>محدودیت</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CosIng</strong> (ec.europa.eu/growth/tools-databases/cosing)</td>
+<td>نام INCI، CAS، EC، عملکردها، محدودیت‌های پیوست‌ها</td>
+<td>عملکرد «اعلامی» است نه ارزیابی؛ گاهی از فرهنگ PCPC عقب است</td>
+</tr>
+<tr>
+<td><strong>فرهنگ PCPC</strong> (wINCI، اشتراکی)</td>
+<td>نام رسمی، تعریف، تأمین‌کنندگان، نام‌های تجاری</td>
+<td>پولی</td>
+</tr>
+<tr>
+<td><strong>برگهٔ فنی تأمین‌کننده</strong> (TDS) و <strong>CoA</strong></td>
+<td>نام INCI محصول مرکب با درصد اجزا</td>
+<td>باید با CosIng تطبیق داده شود</td>
+</tr>
+<tr>
+<td><strong>SDS</strong></td>
+<td>CAS و ترکیب</td>
+<td>گاهی نام INCI ندارد</td>
+</tr>
+<tr>
+<td><strong>اپلیکیشن‌های تحلیل برچسب</strong></td>
+<td>راحتی</td>
+<td>امتیازهای ساده‌انگارانه (فصل ۱۰)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_6">۱-۷ یک فهرست نمونه، خط به خط</h2>
+<p><em>Aqua, Glycerin, Caprylic/Capric Triglyceride, Cetearyl Alcohol, Niacinamide, Glyceryl
+Stearate, PEG-100 Stearate, Butyrospermum Parkii Butter, Dimethicone, Phenoxyethanol,
+Carbomer, Xanthan Gum, Ethylhexylglycerin, Sodium Hydroxide, Disodium EDTA, Tocopherol,
+Parfum, Linalool, Limonene, CI 77891</em></p>
+<table>
+<thead>
+<tr>
+<th>نام</th>
+<th>خانواده (فصل)</th>
+<th>چه می‌فهمیم</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aqua</td>
+<td>حلال (۴)</td>
+<td>پایهٔ آبی؛ معمولاً ۶۰ تا ۸۰٪</td>
+</tr>
+<tr>
+<td>Glycerin</td>
+<td>رطوبت‌گیر (۴)</td>
+<td>جایگاه دوم: احتمالاً ۳ تا ۸٪</td>
+</tr>
+<tr>
+<td>Caprylic/Capric Triglyceride</td>
+<td>امولینت استری (۴)</td>
+<td>روغن اصلی؛ فاز روغنی سبک</td>
+</tr>
+<tr>
+<td>Cetearyl Alcohol</td>
+<td>الکل چرب، قوام‌دهنده/هم‌امولسیفایر (۵ و ۶)</td>
+<td>کرم، نه لوسیون روان</td>
+</tr>
+<tr>
+<td>Niacinamide</td>
+<td>مادهٔ فعال (۷)</td>
+<td>پیش از امولسیفایر: احتمالاً ۲ تا ۵٪</td>
+</tr>
+<tr>
+<td>Glyceryl Stearate + PEG-100 Stearate</td>
+<td>جفت امولسیفایر غیریونی O/W (۵)</td>
+<td>امولسیون روغن در آب</td>
+</tr>
+<tr>
+<td>Butyrospermum Parkii Butter</td>
+<td>کرهٔ گیاهی (۳ و ۴)</td>
+<td>شی؛ مقدار متوسط</td>
+</tr>
+<tr>
+<td>Dimethicone</td>
+<td>سیلیکون (۴)</td>
+<td>حس نرم و غیرچسبنده</td>
+</tr>
+<tr>
+<td>Phenoxyethanol</td>
+<td>نگه‌دارنده (۶)</td>
+<td><strong>لنگر ۱٪</strong>: هر چه پس از آن است، احتمالاً ≤ ۱٪</td>
+</tr>
+<tr>
+<td>Carbomer, Xanthan Gum</td>
+<td>قوام‌دهندهٔ پلیمری (۶)</td>
+<td>زیر ۱٪</td>
+</tr>
+<tr>
+<td>Ethylhexylglycerin</td>
+<td>تقویت‌کنندهٔ نگه‌دارنده (۶)</td>
+<td>زیر ۱٪</td>
+</tr>
+<tr>
+<td>Sodium Hydroxide</td>
+<td>تنظیم‌کنندهٔ pH (۶)</td>
+<td>برای خنثی‌کردن کاربومر؛ pH نهایی احتمالاً ۵٫۵ تا ۶٫۵</td>
+</tr>
+<tr>
+<td>Disodium EDTA</td>
+<td>کیلیت (۶)</td>
+<td>۰٫۰۵ تا ۰٫۲٪</td>
+</tr>
+<tr>
+<td>Tocopherol</td>
+<td>آنتی‌اکسیدان (۶ و ۷)</td>
+<td>محافظ روغن، نه «ویتامین E درمانی»</td>
+</tr>
+<tr>
+<td>Parfum, Linalool, Limonene</td>
+<td>عطر و دو آلرژن اعلام‌شده (۸ و ۱۱)</td>
+<td>عطردار؛ حساس به لینالول/لیمونن باید بداند</td>
+</tr>
+<tr>
+<td>CI 77891</td>
+<td>دی‌اکسید تیتانیوم به‌عنوان رنگ (۸)</td>
+<td>سفیدکنندهٔ ظاهر کرم؛ نه فیلتر UV در این جایگاه</td>
+</tr>
+</tbody>
+</table>
+<p>این جدول، کلِ کتاب در یک صفحه است. فصل‌های بعدی هر ستون را باز می‌کنند.</p>
+<h2 id="-_7">۱-۸ سه سطح شواهد در این فصل</h2>
+<table>
+<thead>
+<tr>
+<th>سطح</th>
+<th>نمونه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تثبیت‌شده</td>
+<td>فرهنگ PCPC، CosIng، 21 CFR 701.3، ماده ۱۹ (EC) 1223/2009</td>
+</tr>
+<tr>
+<td>نوظهور</td>
+<td>هماهنگی با IECIC چین و فهرست‌های آسه‌آن؛ پایگاه‌های داده با API</td>
+</tr>
+<tr>
+<td>روند تجاری</td>
+<td>«فرمول اختصاصی، فهرست محرمانه» برای محصولات خرده‌فروشی (فقط در موارد استثنایی و با مجوز)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_8">۱-۹ پیام آموزشی</h2>
+<p><strong>INCI زبان است، نه قضاوت.</strong> نام می‌گوید «چه چیزی» هست؛ نمی‌گوید چقدر، از کجا، با چه
+کیفیتی و با چه اثری. باقی کتاب یاد می‌دهد از همین «چه چیزی» و از <strong>ترتیب</strong> آن، تا کجا
+می‌توان پیش رفت.</p>
+<h2 id="_1">خلاصه</h2>
+<ul>
+<li>INCI نظام نام‌گذاری برچسب است؛ کمیتهٔ INC زیر نظر PCPC؛ در اروپا CosIng.</li>
+<li>یک ماده: نام INCI، IUPAC، CAS، EC، تجاری، عامیانه؛ فقط INCI روی فهرست.</li>
+<li>تفاوت‌های منطقه‌ای: Aqua/Water، Parfum/Fragrance، CI/نام، آلرژن‌ها.</li>
+<li>نام INCI دربارهٔ کیفیت و منبع سکوت می‌کند.</li>
+</ul>
+<h2 id="_2">منابع فصل</h2>
+<ul>
+<li>Personal Care Products Council. <em>International Cosmetic Ingredient Dictionary and
+  Handbook</em>. 16th ed. and later; Washington DC.</li>
+<li>European Commission. CosIng — Cosmetic Ingredient Database.</li>
+<li>Regulation (EC) No 1223/2009, Article 19 and Article 33 (Glossary of common ingredient
+  names).</li>
+<li>U.S. FDA. 21 CFR 701.3 — Designation of ingredients.</li>
+<li>Commission Decision (EU) 2022/677 — Glossary of common ingredient names.</li>
+<li>Regulation (EU) 2023/1545 — Fragrance allergens labelling.</li>
+<li>ضوابط برچسب‌گذاری فرآورده‌های آرایشی و بهداشتی — سازمان غذا و دارو (ایران)، نسخهٔ جاری.</li>
+</ul><h1 id="_1">۲. قواعد برچسب: ترتیب نزولی، قاعدهٔ ۱٪، رنگ‌ها و «+/−»، عطر و آلرژن‌ها، نانو، بازارها</h1>
+<p><strong>پرسش این فصل:</strong> فهرست مواد طبق چه قواعدی چیده می‌شود، و کدام قاعده‌ها به ما اجازه
+می‌دهند از ترتیب، چیزی دربارهٔ مقدار بفهمیم؟</p>
+<h2 id="-">۲-۱ قاعدهٔ اصلی: ترتیب نزولی وزن</h2>
+<p>در اروپا (ماده ۱۹ (EC) 1223/2009)، ایالات متحده (21 CFR 701.3) و اغلب بازارها از جمله
+ایران، مواد <strong>به ترتیب نزولی وزن در زمان افزودن</strong> فهرست می‌شوند. چند پیامد مهم:</p>
+<table>
+<thead>
+<tr>
+<th>پیامد</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«وزن در زمان افزودن»</td>
+<td>اگر مادهٔ مرکب تجاری افزوده شده، اجزای آن جدا و در جایگاه خود می‌نشینند (فصل ۱۲)</td>
+</tr>
+<tr>
+<td>اولین نام، بیشترین</td>
+<td>معمولاً Aqua؛ در بی‌آب‌ها یک روغن یا استر</td>
+</tr>
+<tr>
+<td>ترتیب، نه فاصله</td>
+<td>بین جایگاه ۲ و ۳ می‌تواند ۳۰٪ فاصله باشد یا ۰٫۱٪</td>
+</tr>
+<tr>
+<td>مواد هم‌وزن</td>
+<td>ترتیب دلخواه</td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_1">۲-۲ قاعدهٔ ۱٪</h2>
+<p>در اروپا و ایالات متحده، <strong>موادی با غلظت ≤ ۱٪ می‌توانند پس از آخرین مادهٔ بالای ۱٪، به هر
+ترتیبی</strong> فهرست شوند. این قاعده، هم کلید خواندن است و هم منبع ابهام:</p>
+<table>
+<thead>
+<tr>
+<th>آنچه می‌فهمیم</th>
+<th>آنچه نمی‌فهمیم</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>هر ماده‌ای که پیش از یک «لنگر ۱٪ شناخته‌شده» (مثلاً Phenoxyethanol که تقریباً همیشه ≤ ۱٪ است) آمده، <strong>احتمالاً</strong> &gt; ۱٪ است</td>
+<td>نقطهٔ دقیق شروع ناحیهٔ ≤ ۱٪ اعلام نمی‌شود</td>
+</tr>
+<tr>
+<td>مواد پس از لنگر، همه ≤ ۱٪ اند</td>
+<td>ترتیب آن‌ها معنای مقداری ندارد؛ سازنده می‌تواند عصارهٔ ۰٫۰۱٪ را پیش از کاربومر ۰٫۵٪ بنویسد</td>
+</tr>
+<tr>
+<td>عصاره‌ای در انتهای فهرست پس از نگه‌دارنده، به احتمال زیاد زیر ۰٫۵٪ است</td>
+<td>آیا ۰٫۵٪ است یا ۰٫۰۰۱٪</td>
+</tr>
+</tbody>
+</table>
+<p>فصل ۹ فهرستی از لنگرها و روش برآورد می‌دهد. <strong>خط سرخ:</strong> ترتیب، بازه می‌دهد نه عدد.</p>
+<h2 id="-_2">۲-۳ رنگ‌ها</h2>
+<table>
+<thead>
+<tr>
+<th>قاعده</th>
+<th>اروپا</th>
+<th>ایالات متحده</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>نام</td>
+<td>شمارهٔ <strong>CI</strong> (Colour Index) مثلاً <em>CI 77491</em></td>
+<td>نام فهرست FDA مثلاً <em>Iron Oxides</em> یا <em>Red 7 Lake</em></td>
+</tr>
+<tr>
+<td>جایگاه</td>
+<td>رنگ‌ها می‌توانند <strong>پس از همهٔ مواد دیگر، به هر ترتیبی</strong> بیایند (جز رنگ مو)</td>
+<td>مشابه</td>
+</tr>
+<tr>
+<td>«+/−» یا «May Contain»</td>
+<td>برای خانوادهٔ محصولات آرایشی رنگی با سایه‌های مختلف، همهٔ رنگ‌های ممکن با «[+/−]» فهرست می‌شوند</td>
+<td>«May Contain»</td>
+</tr>
+</tbody>
+</table>
+<p>پس وقتی <em>CI 77891</em> در انتهای کرم می‌بینید، نمی‌توانید نتیجه بگیرید «کمترین مقدار» است؛
+فقط «رنگ» است.</p>
+<h2 id="-_3">۲-۴ عطر و مواد معطر</h2>
+<ul>
+<li>کل ترکیب عطر با یک نام می‌آید: <em>Parfum</em> (EU) / <em>Fragrance</em> (US). اجزای آن محرمانه‌اند،
+  <strong>جز آلرژن‌های فهرست‌شده</strong> که باید جداگانه اعلام شوند اگر از آستانه بگذرند:
+  <strong>۰٫۰۰۱٪ در محصولات ماندگار (leave-on)</strong> و <strong>۰٫۰۱٪ در محصولات شسته‌شونده (rinse-off)</strong>.</li>
+<li>فهرست آلرژن‌ها: ۲۶ ماده از ۲۰۰۵؛ با Regulation (EU) 2023/1545 به <strong>۸۰ ماده/گروه</strong> رسید
+  (اجرای کامل محصولات جدید ۳۱ ژوئیهٔ ۲۰۲۶، همهٔ محصولات ۳۱ ژوئیهٔ ۲۰۲۸).</li>
+<li>آلرژن می‌تواند از <strong>اسانس طبیعی</strong> بیاید: روغن اسطوخودوس = لینالول + لینالیل استات؛ پوست
+  مرکبات = لیمونن. پس «بدون عطر مصنوعی» با <em>Linalool, Limonene</em> در فهرست تناقض نیست —
+  منبع گیاهی است، آلرژن سر جای خود است (فصل ۱۱).</li>
+<li>«Aroma» برای مواد طعم‌دهنده در محصولات لب و دهان.</li>
+</ul>
+<h2 id="-_4">۲-۵ نانومواد</h2>
+<p>در اروپا، هر مادهٔ نانو باید با پسوند <strong>«(nano)»</strong> بیاید: <em>Titanium Dioxide (nano)</em>،
+<em>Zinc Oxide (nano)</em>، <em>Carbon Black (nano)</em>. تعریف قانونی: مادهٔ نامحلول یا پایدار زیستی
+با یک یا چند بعد خارجی ۱ تا ۱۰۰ نانومتر. فقدان پسوند در محصول وارداتی غیراروپایی، به
+معنای «غیرنانو» نیست؛ فقط به معنای «الزام نداشته» است (پیوند با جلد ۳۲ و ۳۵).</p>
+<h2 id="-_5">۲-۶ سایر عناصر الزامی برچسب (برای کامل‌بودن نقشه)</h2>
+<table>
+<thead>
+<tr>
+<th>عنصر</th>
+<th>قاعده</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>عنوان فهرست</td>
+<td>«Ingredients» یا معادل؛ در ایران «ترکیبات/مواد تشکیل‌دهنده» + فهرست لاتین</td>
+</tr>
+<tr>
+<td>تاریخ دوام یا PAO</td>
+<td>≤ ۳۰ ماه: تاریخ با نماد ساعت شنی؛ &gt; ۳۰ ماه: نماد قوطی باز با ماه (جلد ۴۵)</td>
+</tr>
+<tr>
+<td>شمارهٔ بچ</td>
+<td>الزامی</td>
+</tr>
+<tr>
+<td>مسئول</td>
+<td>نام و نشانی شخص مسئول/تولیدکننده/واردکننده</td>
+</tr>
+<tr>
+<td>مقدار اسمی</td>
+<td>وزن یا حجم</td>
+</tr>
+<tr>
+<td>هشدارها</td>
+<td>پیوست III تا VI (EU)؛ ضوابط ملی</td>
+</tr>
+<tr>
+<td>کارکرد</td>
+<td>اگر از ظاهر پیدا نیست</td>
+</tr>
+<tr>
+<td>کشور مبدأ</td>
+<td>برای واردات</td>
+</tr>
+<tr>
+<td>برچسب کوچک</td>
+<td>اگر جا نیست: برگهٔ همراه، نماد «دست و کتاب»</td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_6">۲-۷ استثناها و موارد خاص</h2>
+<table>
+<thead>
+<tr>
+<th>مورد</th>
+<th>قاعده</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ناخالصی‌ها، مواد کمکی فرایند که در محصول نهایی نمی‌مانند</td>
+<td>فهرست نمی‌شوند</td>
+</tr>
+<tr>
+<td>حلال و حامل عطر</td>
+<td>بخشی از Parfum</td>
+</tr>
+<tr>
+<td><strong>نگه‌دارندهٔ مادهٔ اولیه</strong> (مثلاً سوربات در عصاره)</td>
+<td>طبق تفسیر رایج اروپایی باید فهرست شود اگر در محصول نهایی عملکرد دارد یا بالای حد ناچیز است؛ در عمل، فهرست‌کردن امن‌تر است (فصل ۱۲)</td>
+</tr>
+<tr>
+<td>مواد تشکیل‌شده در جا (نمک از اسید + باز)</td>
+<td>دو رویکرد: فهرست ورودی‌ها (<em>Stearic Acid, Triethanolamine</em>) یا محصول (<em>TEA-Stearate</em>)؛ اروپا معمولاً ورودی‌ها در زمان افزودن (فصل ۱۲)</td>
+</tr>
+<tr>
+<td>محصول نمونه و رایگان</td>
+<td>همان الزامات</td>
+</tr>
+<tr>
+<td>فروش حرفه‌ای (سالن)</td>
+<td>برخی تخفیف‌ها در بعضی بازارها؛ فهرست همچنان توصیه می‌شود</td>
+</tr>
+<tr>
+<td>رازداری تجاری</td>
+<td>فقط با مجوز رسمی و نام جایگزین؛ نادر</td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_7">۲-۸ ایالات متحده: چند تفاوت دیگر</h2>
+<ul>
+<li>«Active Ingredients» جدا و بالاتر، برای محصولاتی که دارو-آرایشی (OTC drug) محسوب
+  می‌شوند: ضدآفتاب، ضدشوره، ضدجوش، ضدتعریق. در فهرست فعال‌ها <strong>درصد ذکر می‌شود</strong>
+  (مثلاً <em>Zinc Oxide 18%</em>). باقی مواد زیر «Inactive Ingredients».</li>
+<li>نام‌های رایج انگلیسی مجاز (Water, Fragrance)؛ لاتین گیاهان همراه با نام رایج در پرانتز
+  مجاز: <em>Butyrospermum Parkii (Shea) Butter</em>.</li>
+<li>MoCRA (2022): ثبت تأسیسات و فهرست محصولات، گزارش رویداد جدی، اثبات ایمنی؛ الزامات
+  برچسب آلرژن‌های عطر در دست تدوین (منبع: FDA MoCRA page، ۲۰۲۴ تا ۲۰۲۵).</li>
+</ul>
+<h2 id="-_8">۲-۹ ایران: چارچوب کلی</h2>
+<ul>
+<li>برچسب فارسی برای اطلاعات مصرف‌کننده؛ فهرست مواد به INCI لاتین پذیرفته و رایج است؛
+  ترجمهٔ فارسی نام‌ها اگر بیاید باید با فهرست لاتین تطبیق داشته باشد (فصل ۱۴).</li>
+<li>فهرست مواد مجاز، محدود و ممنوع طبق <strong>ضوابط سازمان غذا و دارو</strong> (مبنای آن عمدتاً
+  پیوست‌های اروپایی) — همیشه نسخهٔ جاری.</li>
+<li>شمارهٔ پروانه/مجوز، تاریخ تولید و انقضا به فارسی؛ شناسهٔ ردیابی.</li>
+<li><strong>این کتاب قانون نیست؛</strong> چکیدهٔ آموزشی است. متن ضوابط جاری مرجع است.</li>
+</ul>
+<h2 id="-_9">۲-۱۰ چین و دیگر بازارها (برای صادرکننده)</h2>
+<table>
+<thead>
+<tr>
+<th>بازار</th>
+<th>نکتهٔ اصلی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>چین (CSAR، NMPA)</td>
+<td>نام چینی استاندارد طبق IECIC/«فهرست نام‌های استاندارد»؛ فهرست به چینی؛ مواد خارج از IECIC «جدید» و نیازمند ثبت</td>
+</tr>
+<tr>
+<td>ژاپن</td>
+<td>نام ژاپنی طبق JCIA؛ برخی مواد «نیمه‌دارویی» (quasi-drug)</td>
+</tr>
+<tr>
+<td>آسه‌آن</td>
+<td>ACD، مشابه اروپا؛ INCI</td>
+</tr>
+<tr>
+<td>خلیج (GSO)</td>
+<td>عربی + INCI؛ GSO 1943</td>
+</tr>
+<tr>
+<td>ترکیه، بریتانیا</td>
+<td>مطابق مقررات اروپایی با مرجع ملی</td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_10">۲-۱۱ سه سطح شواهد در این فصل</h2>
+<table>
+<thead>
+<tr>
+<th>سطح</th>
+<th>نمونه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تثبیت‌شده</td>
+<td>ماده ۱۹، قاعدهٔ ۱٪، رنگ‌ها پس از همه، ۰٫۰۰۱/۰٫۰۱٪ آلرژن، «(nano)»</td>
+</tr>
+<tr>
+<td>نوظهور</td>
+<td>۸۰ آلرژن (گذار تا ۲۰۲۸)؛ برچسب دیجیتال و QR برای فهرست (پیشنهاد کمیسیون ۲۰۲۴ تا ۲۰۲۵، در بحث)؛ MoCRA و آلرژن‌ها</td>
+</tr>
+<tr>
+<td>روند تجاری</td>
+<td>«فهرست کوتاه = بهتر»؛ نوشتن نام‌های بازاریابی به‌جای INCI («Hyaluronic Complex»)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_11">۲-۱۲ پیام آموزشی</h2>
+<p><strong>ترتیب، بازه می‌دهد نه عدد.</strong> قاعدهٔ ۱٪ و لنگرها به شما اجازه می‌دهند فهرست را به دو
+ناحیه تقسیم کنید؛ درون هر ناحیه، فقط حدس باقی می‌ماند.</p>
+<h2 id="_2">خلاصه</h2>
+<ul>
+<li>ترتیب نزولی وزن در زمان افزودن؛ ≤ ۱٪ به هر ترتیب؛ رنگ‌ها پس از همه با CI و «+/−».</li>
+<li>Parfum یک نام؛ آلرژن‌ها جداگانه بالای ۰٫۰۰۱/۰٫۰۱٪؛ ۲۶ → ۸۰ تا ۲۰۲۸.</li>
+<li>«(nano)» الزامی در اروپا.</li>
+<li>آمریکا: Active/Inactive با درصد فعال‌ها؛ ایران: فارسی + INCI لاتین، ضوابط سازمان غذا و دارو.</li>
+</ul>
+<h2 id="_3">منابع فصل</h2>
+<ul>
+<li>Regulation (EC) No 1223/2009, Article 19(1)(g) and 19(3)–(4); Annex III entries 45, 67–92.</li>
+<li>Regulation (EU) 2023/1545 of 26 July 2023 amending Annex III (fragrance allergens).</li>
+<li>Commission Regulation (EU) 2022/2195 (نانو و سایر اصلاحات پیوست‌ها، در صورت ارجاع).</li>
+<li>U.S. FDA. 21 CFR 701.3; 21 CFR 201.66 (Drug Facts for OTC).</li>
+<li>FDA. Modernization of Cosmetics Regulation Act of 2022 — implementation pages.</li>
+<li>NMPA. Inventory of Existing Cosmetic Ingredients in China (IECIC 2021).</li>
+<li>GSO 1943 — Cosmetic products — Safety requirements (GCC).</li>
+<li>ضوابط برچسب‌گذاری و فهرست مواد مجاز — سازمان غذا و دارو (ایران)، نسخهٔ جاری.</li>
+</ul><h1 id="_1">۳. دستور زبان نام‌ها: گیاهی، استر، اتوکسیله، سیلیکون، پلیمر، نمک، مخفف‌ها</h1>
+<p><strong>پرسش این فصل:</strong> نام‌های INCI چگونه ساخته می‌شوند؟ اگر قواعد ساخت را بدانیم، می‌توانیم
+نامی را که هرگز ندیده‌ایم «بخوانیم» — مثل کسی که با دانستن ریشه و وند، واژهٔ تازه‌ای را
+می‌فهمد.</p>
+<h2 id="-">۳-۱ ده قاعدهٔ عمومی</h2>
+<table>
+<thead>
+<tr>
+<th>قاعده</th>
+<th>نمونه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>۱. انگلیسی ساده‌شده با حروف بزرگ آغازین هر واژه</td>
+<td><em>Cetearyl Alcohol</em></td>
+</tr>
+<tr>
+<td>۲. نام‌های گیاهی: لاتین لینه‌ای (جنس + گونه) + اندام + شکل</td>
+<td><em>Rosa Damascena Flower Water</em></td>
+</tr>
+<tr>
+<td>۳. مشتق‌های شیمیایی: ریشهٔ مادهٔ مادر + پسوند گروه عاملی</td>
+<td><em>Tocopheryl Acetate</em> (استر توکوفرول)</td>
+</tr>
+<tr>
+<td>۴. عدد پس از PEG/PPG/Polyglyceryl = تعداد متوسط واحد</td>
+<td><em>PEG-40 Hydrogenated Castor Oil</em></td>
+</tr>
+<tr>
+<td>۵. نمک‌ها: کاتیون + آنیون</td>
+<td><em>Sodium Lauryl Sulfate</em>، <em>Potassium Sorbate</em></td>
+</tr>
+<tr>
+<td>۶. پلیمرها: «Polymer»، «Copolymer»، «Crosspolymer» با مونومرها</td>
+<td><em>Acrylates/C10-30 Alkyl Acrylate Crosspolymer</em></td>
+</tr>
+<tr>
+<td>۷. زنجیره‌های آلکیل: نام رایج (Lauryl=C12، Myristyl=C14، Cetyl=C16، Stearyl=C18) یا بازه (C12-15)</td>
+<td><em>C12-15 Alkyl Benzoate</em></td>
+</tr>
+<tr>
+<td>۸. «Hydrogenated», «Hydrolyzed», «Hydroxylated», «Sulfated» = فرایند</td>
+<td><em>Hydrolyzed Wheat Protein</em></td>
+</tr>
+<tr>
+<td>۹. ترکیب دو ماده با «/» = مخلوط یا کوپلیمر</td>
+<td><em>Caprylic/Capric Triglyceride</em></td>
+</tr>
+<tr>
+<td>۱۰. مخفف‌های رسمی: PEG, PPG, TEA, MEA, DEA, MIPA, HCl, PCA, EDTA, BHT, BHA (butylated), PVP, HDI, DMDM</td>
+<td><em>TEA-Lauryl Sulfate</em></td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_1">۳-۲ نام‌های گیاهی: ساختار چهاربخشی</h2>
+<p><strong>[جنس] [گونه] [اندام] [شکل]</strong> — با افزوده‌های اختیاری.</p>
+<table>
+<thead>
+<tr>
+<th>جزء</th>
+<th>گزینه‌ها</th>
+<th>نمونه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>جنس + گونه</td>
+<td>لاتین لینه‌ای؛ گاهی نام رایج در پرانتز (US)</td>
+<td><em>Simmondsia Chinensis</em> (جوجوبا)</td>
+</tr>
+<tr>
+<td>اندام</td>
+<td>Seed, Kernel, Fruit, Flower, Leaf, Root, Bark, Stem, Peel, Bud, Sprout, Wood, Resin, Whole Plant</td>
+<td><em>Seed</em></td>
+</tr>
+<tr>
+<td>شکل</td>
+<td>Oil, Butter, Wax, Extract, Water, Juice, Powder, Meal, Flour, Cera (wax), Protein, Ferment Filtrate</td>
+<td><em>Oil</em></td>
+</tr>
+<tr>
+<td>پیشوند فرایند</td>
+<td>Hydrogenated, Hydrolyzed, Unsaponifiables, Oil Unsaponifiables</td>
+<td><em>Hydrogenated Jojoba Oil</em></td>
+</tr>
+<tr>
+<td>پسوند فرایند</td>
+<td>Extract در حلال → حلال جدا فهرست می‌شود</td>
+<td><em>Camellia Sinensis Leaf Extract</em> + <em>Glycerin</em></td>
+</tr>
+</tbody>
+</table>
+<p><strong>سه نکتهٔ خواندن:</strong>
+۱. «Extract» دربارهٔ <strong>حلال و غلظت</strong> هیچ نمی‌گوید؛ عصارهٔ تجاری اغلب ۱ تا ۵٪ مادهٔ گیاهی در
+   گلیسرین/آب/پروپاندیول است؛ پس «<em>Aloe Barbadensis Leaf Juice</em>» در جایگاه اول می‌تواند آب
+   بازسازی‌شده از پودر ۲۰۰:۱ باشد (جلد ۴۰).
+۲. اندام مهم است: <em>Prunus Amygdalus Dulcis Oil</em> (بادام شیرین، روغن) ≠ <em>Prunus Amygdalus
+   Amara Kernel Oil</em> (بادام تلخ، با احتیاط). <em>Citrus Aurantium Dulcis Peel Oil</em> (پوست پرتقال،
+   فوتوتوکسیک‌پذیر در برخی نمونه‌ها) ≠ <em>Citrus Aurantium Dulcis Flower Water</em> (بهارنارنج).
+۳. برخی نام‌های کهنه هنوز دیده می‌شوند: <em>Butyrospermum Parkii</em> (شی؛ نام گیاه‌شناسی جدید
+   <em>Vitellaria paradoxa</em>) — INCI نام کهنه را حفظ می‌کند.</p>
+<h2 id="-_2">۳-۳ ریشه‌های آلکیل: جدول رمزگشایی</h2>
+<table>
+<thead>
+<tr>
+<th>ریشه</th>
+<th>زنجیره</th>
+<th>منبع رایج</th>
+<th>نمونه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Capryl / Caprylyl</td>
+<td>C8</td>
+<td>نارگیل</td>
+<td><em>Caprylyl Glycol</em></td>
+</tr>
+<tr>
+<td>Capric / Capryl</td>
+<td>C10</td>
+<td>نارگیل</td>
+<td><em>Caprylic/Capric Triglyceride</em></td>
+</tr>
+<tr>
+<td>Lauryl / Laur-</td>
+<td>C12</td>
+<td>نارگیل، پالم</td>
+<td><em>Sodium Lauryl Sulfate</em></td>
+</tr>
+<tr>
+<td>Myristyl</td>
+<td>C14</td>
+<td>نارگیل</td>
+<td><em>Isopropyl Myristate</em></td>
+</tr>
+<tr>
+<td>Cetyl / Palmityl</td>
+<td>C16</td>
+<td>پالم، سنتز</td>
+<td><em>Cetyl Alcohol</em></td>
+</tr>
+<tr>
+<td>Stearyl / Stear-</td>
+<td>C18</td>
+<td>پالم، تالو، سنتز</td>
+<td><em>Glyceryl Stearate</em></td>
+</tr>
+<tr>
+<td>Cetearyl</td>
+<td>C16 + C18</td>
+<td>—</td>
+<td><em>Cetearyl Alcohol</em></td>
+</tr>
+<tr>
+<td>Oleyl / Ole-</td>
+<td>C18:1</td>
+<td>زیتون، آفتابگردان</td>
+<td><em>Oleyl Alcohol</em></td>
+</tr>
+<tr>
+<td>Behenyl</td>
+<td>C22</td>
+<td>کلزا</td>
+<td><em>Behenyl Alcohol</em></td>
+</tr>
+<tr>
+<td>Isostearyl</td>
+<td>C18 شاخه‌دار</td>
+<td>سنتز</td>
+<td><em>Isostearyl Isostearate</em></td>
+</tr>
+<tr>
+<td>Coco-</td>
+<td>مخلوط C8-C18 نارگیل</td>
+<td>نارگیل</td>
+<td><em>Cocamidopropyl Betaine</em></td>
+</tr>
+<tr>
+<td>C12-15، C14-22</td>
+<td>بازهٔ زنجیره</td>
+<td>سنتز</td>
+<td><em>C12-15 Alkyl Benzoate</em></td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_3">۳-۴ پسوندهای گروه عاملی</h2>
+<table>
+<thead>
+<tr>
+<th>پسوند</th>
+<th>گروه</th>
+<th>نمونه</th>
+<th>کاربرد معمول</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>-ol</td>
+<td>الکل</td>
+<td><em>Cetyl Alcohol</em></td>
+<td>قوام‌دهنده، هم‌امولسیفایر</td>
+</tr>
+<tr>
+<td>-ate (پس از -yl)</td>
+<td>استر</td>
+<td><em>Isopropyl Palmitate</em></td>
+<td>امولینت</td>
+</tr>
+<tr>
+<td>-ate (پس از فلز)</td>
+<td>نمک</td>
+<td><em>Sodium Benzoate</em></td>
+<td>نگه‌دارنده، تنظیم pH</td>
+</tr>
+<tr>
+<td>-ic Acid</td>
+<td>اسید</td>
+<td><em>Stearic Acid</em></td>
+<td>قوام، pH</td>
+</tr>
+<tr>
+<td>-amide</td>
+<td>آمید</td>
+<td><em>Cocamide MEA</em></td>
+<td>کف‌کننده</td>
+</tr>
+<tr>
+<td>-amine</td>
+<td>آمین</td>
+<td><em>Triethanolamine</em></td>
+<td>خنثی‌ساز</td>
+</tr>
+<tr>
+<td>-eth-n</td>
+<td>اتوکسیله (الکل)</td>
+<td><em>Laureth-4</em></td>
+<td>سورفکتانت غیریونی</td>
+</tr>
+<tr>
+<td>PEG-n</td>
+<td>اتوکسیله (استر/روغن)</td>
+<td><em>PEG-7 Glyceryl Cocoate</em></td>
+<td>امولسیفایر، حل‌کننده</td>
+</tr>
+<tr>
+<td>PPG-n</td>
+<td>پروپوکسیله</td>
+<td><em>PPG-15 Stearyl Ether</em></td>
+<td>امولینت</td>
+</tr>
+<tr>
+<td>-sulfate / -sulfonate / -sulfosuccinate</td>
+<td>آنیونی</td>
+<td><em>Sodium Laureth Sulfate</em></td>
+<td>شوینده</td>
+</tr>
+<tr>
+<td>-glucoside</td>
+<td>قند + الکل چرب</td>
+<td><em>Decyl Glucoside</em></td>
+<td>غیریونی ملایم</td>
+</tr>
+<tr>
+<td>-betaine / -sultaine</td>
+<td>آمفوتری</td>
+<td><em>Cocamidopropyl Betaine</em></td>
+<td>هم‌سورفکتانت</td>
+</tr>
+<tr>
+<td>-ium Chloride / -monium</td>
+<td>کاتیونی</td>
+<td><em>Cetrimonium Chloride</em></td>
+<td>نرم‌کننده</td>
+</tr>
+<tr>
+<td>-one (siloxane) / -methicone</td>
+<td>سیلیکون</td>
+<td><em>Dimethicone</em>, <em>Cyclopentasiloxane</em></td>
+<td>حس، براقیت</td>
+</tr>
+<tr>
+<td>-crosspolymer / -copolymer</td>
+<td>پلیمر شبکه‌ای / کوپلیمر</td>
+<td><em>Carbomer</em>, <em>Acrylates Copolymer</em></td>
+<td>قوام، فیلم</td>
+</tr>
+<tr>
+<td>Hydroxy-</td>
+<td>هیدروکسیل</td>
+<td><em>Hydroxyethylcellulose</em></td>
+<td>قوام</td>
+</tr>
+<tr>
+<td>-yl Glycol / -diol</td>
+<td>دی‌ال</td>
+<td><em>Pentylene Glycol</em>, <em>1,2-Hexanediol</em></td>
+<td>رطوبت‌گیر + ضدمیکروب</td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_4">۳-۵ عددها در نام</h2>
+<table>
+<thead>
+<tr>
+<th>عدد</th>
+<th>معنا</th>
+<th>نمونه</th>
+<th>تفسیر</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PEG-n / -eth-n</td>
+<td>میانگین مول اکسید اتیلن</td>
+<td><em>Laureth-2</em> vs <em>Laureth-23</em></td>
+<td>عدد کوچک: چربی‌دوست‌تر (W/O، قوام)؛ بزرگ: آب‌دوست‌تر (حل‌کننده)</td>
+</tr>
+<tr>
+<td>Polyglyceryl-n</td>
+<td>تعداد واحد گلیسرول</td>
+<td><em>Polyglyceryl-3 Diisostearate</em> (W/O) vs <em>Polyglyceryl-10 Laurate</em> (O/W)</td>
+<td>همان منطق</td>
+</tr>
+<tr>
+<td>C-n</td>
+<td>طول زنجیره</td>
+<td><em>C13-14 Isoparaffin</em></td>
+<td>—</td>
+</tr>
+<tr>
+<td>عدد در پلیمر</td>
+<td>گاهی گرانروی/درجه</td>
+<td><em>Carbomer</em> بدون عدد در INCI (۹۴۰، ۹۸۰ نام تجاری)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Acrylates/C10-30</td>
+<td>زنجیرهٔ جانبی</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>CI 7xxxx</td>
+<td>رنگ معدنی</td>
+<td><em>CI 77891</em></td>
+<td>77xxx معدنی، 1xxxx تا 7xxxx آلی</td>
+</tr>
+<tr>
+<td>Dimethicone عدد ندارد</td>
+<td>گرانروی روی برچسب نمی‌آید</td>
+<td><em>Dimethicone</em></td>
+<td>۵ cSt و ۱۰۰۰ cSt یک نام</td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_5">۳-۶ پیشوندهای فرایند و منبع</h2>
+<table>
+<thead>
+<tr>
+<th>پیشوند</th>
+<th>معنا</th>
+<th>نمونه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hydrogenated</td>
+<td>اشباع‌شده (جامدتر، پایدارتر)</td>
+<td><em>Hydrogenated Vegetable Oil</em></td>
+</tr>
+<tr>
+<td>Hydrolyzed</td>
+<td>شکسته‌شده به قطعات کوچک‌تر</td>
+<td><em>Hydrolyzed Keratin</em></td>
+</tr>
+<tr>
+<td>Hydroxypropyl / Hydroxyethyl</td>
+<td>اتر سلولز</td>
+<td><em>Hydroxypropyl Methylcellulose</em></td>
+</tr>
+<tr>
+<td>Quaternium-n / Polyquaternium-n</td>
+<td>کاتیونی شماره‌دار</td>
+<td><em>Polyquaternium-7</em></td>
+</tr>
+<tr>
+<td>Bis- / Tri- / Tetra-</td>
+<td>تعداد گروه</td>
+<td><em>Bis-PEG-18 Methyl Ether Dimethyl Silane</em></td>
+</tr>
+<tr>
+<td>Iso-</td>
+<td>شاخه‌دار</td>
+<td><em>Isopropyl</em>, <em>Isostearyl</em></td>
+</tr>
+<tr>
+<td>Sodium / Potassium / Ammonium / Magnesium / Zinc / TEA / MEA</td>
+<td>کاتیون نمک</td>
+<td><em>Ammonium Lauryl Sulfate</em></td>
+</tr>
+<tr>
+<td>Disodium / Trisodium / Tetrasodium</td>
+<td>تعداد سدیم</td>
+<td><em>Tetrasodium EDTA</em></td>
+</tr>
+<tr>
+<td>Cera / Oleum / Aqua / Lac / Mel</td>
+<td>لاتین: موم، روغن، آب، شیر، عسل (کاربرد EU)</td>
+<td><em>Cera Alba</em> (موم زنبور)</td>
+</tr>
+<tr>
+<td>Sclerotium / Xanthomonas / Lactobacillus</td>
+<td>نام میکروب تولیدکننده</td>
+<td><em>Sclerotium Gum</em>, <em>Lactobacillus Ferment</em></td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_6">۳-۷ نام‌هایی که فریب می‌دهند</h2>
+<table>
+<thead>
+<tr>
+<th>نام</th>
+<th>به نظر می‌رسد</th>
+<th>در واقع</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Cetearyl Alcohol</em>, <em>Cetyl Alcohol</em></td>
+<td>«الکل» خشک‌کننده</td>
+<td>الکل چرب؛ نرم‌کننده و قوام‌دهنده</td>
+</tr>
+<tr>
+<td><em>Alcohol Denat.</em></td>
+<td>الکل</td>
+<td>اتانول تقلیب‌شده؛ این یکی فرّار و خشک‌کننده در غلظت بالا</td>
+</tr>
+<tr>
+<td><em>Sodium Hyaluronate</em></td>
+<td>«سدیم»</td>
+<td>نمک هیالورونیک؛ همان ماده</td>
+</tr>
+<tr>
+<td><em>Tocopherol</em></td>
+<td>ویتامین E «درمانی»</td>
+<td>غالباً آنتی‌اکسیدان روغن در ۰٫۰۵ تا ۰٫۵٪</td>
+</tr>
+<tr>
+<td><em>Parfum</em></td>
+<td>«پارافین»؟</td>
+<td>عطر</td>
+</tr>
+<tr>
+<td><em>Paraffinum Liquidum</em></td>
+<td>—</td>
+<td>روغن معدنی (mineral oil)</td>
+</tr>
+<tr>
+<td><em>Petrolatum</em></td>
+<td>—</td>
+<td>وازلین</td>
+</tr>
+<tr>
+<td><em>Butylene Glycol</em></td>
+<td>«بوتیل = خطرناک»؟</td>
+<td>حلال/رطوبت‌گیر رایج و ایمن در ارزیابی CIR</td>
+</tr>
+<tr>
+<td><em>Ethylhexylglycerin</em></td>
+<td>«گلیسیرین»؟</td>
+<td>تقویت‌کنندهٔ نگه‌دارنده</td>
+</tr>
+<tr>
+<td><em>Benzyl Alcohol</em></td>
+<td>الکل</td>
+<td>نگه‌دارنده و حلال عطر؛ آلرژن اعلام‌شونده</td>
+</tr>
+<tr>
+<td><em>Sodium Benzoate</em>, <em>Potassium Sorbate</em></td>
+<td>«نمک»</td>
+<td>نگه‌دارنده‌های اسیدی ملایم (pH &lt; ۵٫۵)</td>
+</tr>
+<tr>
+<td><em>Caprylyl Glycol</em>, <em>1,2-Hexanediol</em></td>
+<td>رطوبت‌گیر</td>
+<td>هم رطوبت‌گیر، هم ضدمیکروب (نگه‌دارندهٔ «غیررسمی»)</td>
+</tr>
+<tr>
+<td><em>Fragrance-Free</em> روی جلو + <em>Parfum</em> نیست اما <em>Linalool</em> هست</td>
+<td>بدون عطر</td>
+<td>اسانس یا مواد معطر پوشانندهٔ بو (masking) می‌تواند حاضر باشد</td>
+</tr>
+<tr>
+<td><em>Mineral Oil</em> / <em>Paraffinum Liquidum</em></td>
+<td>«نفتی = بد»</td>
+<td>درجهٔ آرایشی خالص؛ ایمنی تثبیت‌شده (CIR)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_7">۳-۸ تمرین: پنج نام ناشناخته را بخوانید</h2>
+<table>
+<thead>
+<tr>
+<th>نام</th>
+<th>تجزیه</th>
+<th>نتیجه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Polyglyceryl-4 Caprate</em></td>
+<td>پلی‌گلیسرول ۴ واحد + استر C10</td>
+<td>امولسیفایر/حل‌کنندهٔ غیریونی ملایم، O/W سبک</td>
+</tr>
+<tr>
+<td><em>Sodium Cocoyl Isethionate</em></td>
+<td>نمک سدیم + آسیل نارگیل + ایزتیونات</td>
+<td>سورفکتانت آنیونی ملایم (سیندت)</td>
+</tr>
+<tr>
+<td><em>Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine</em></td>
+<td>تریازین با دو گروه اتیل‌هگزیل</td>
+<td>فیلتر UV آلی پهن‌طیف (Tinosorb S / Bemotrizinol)</td>
+</tr>
+<tr>
+<td><em>Hydroxypropyl Starch Phosphate</em></td>
+<td>نشاستهٔ اتری‌شده و فسفاته</td>
+<td>قوام‌دهنده/حس پودری</td>
+</tr>
+<tr>
+<td><em>Cetearyl Olivate, Sorbitan Olivate</em></td>
+<td>الکل چرب + استر زیتون؛ سوربیتان + استر زیتون</td>
+<td>جفت امولسیفایر O/W بر پایهٔ زیتون (Olivem 1000 نام تجاری)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_8">۳-۹ سه سطح شواهد در این فصل</h2>
+<table>
+<thead>
+<tr>
+<th>سطح</th>
+<th>نمونه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تثبیت‌شده</td>
+<td>قواعد نام‌گذاری PCPC؛ ساختار چهاربخشی گیاهی؛ معنای PEG-n</td>
+</tr>
+<tr>
+<td>نوظهور</td>
+<td>نام‌های جدید برای مواد زیست‌فناورانه (Ferment, Exosome) و معدنی مهندسی‌شده؛ بحث بر سر نام‌گذاری «Bio-»</td>
+</tr>
+<tr>
+<td>روند تجاری</td>
+<td>نوشتن نام تجاری یا «Complex» در فهرست؛ «Vegetable Glycerin» به‌جای <em>Glycerin</em></td>
+</tr>
+</tbody>
+</table>
+<h2 id="-_9">۳-۱۰ پیام آموزشی</h2>
+<p><strong>نام INCI را تجزیه کنید، نه حفظ.</strong> ریشهٔ آلکیل + پسوند گروه عاملی + عدد + پیشوند فرایند،
+در بیشتر موارد خانوادهٔ کاربردی و حتی رفتار تقریبی ماده را لو می‌دهد.</p>
+<h2 id="_2">خلاصه</h2>
+<ul>
+<li>گیاهی: جنس گونه + اندام + شکل؛ Extract دربارهٔ حلال و غلظت سکوت می‌کند.</li>
+<li>آلکیل: Lauryl 12، Myristyl 14، Cetyl 16، Stearyl 18، Behenyl 22.</li>
+<li>پسوند: -ol الکل، -ate استر/نمک، -eth/PEG-n اتوکسیله، -glucoside، -betaine، -monium،
+  -methicone، -crosspolymer.</li>
+<li>عدد PEG/Polyglyceryl: کوچک چربی‌دوست، بزرگ آب‌دوست.</li>
+<li>نام‌های فریبنده: الکل‌های چرب، Tocopherol، Sodium Hyaluronate.</li>
+</ul>
+<h2 id="_3">منابع فصل</h2>
+<ul>
+<li>PCPC. <em>International Cosmetic Ingredient Dictionary and Handbook</em> — Nomenclature
+  Conventions (مقدمهٔ فرهنگ).</li>
+<li>European Commission. CosIng — Ingredient functions and naming.</li>
+<li>Commission Decision (EU) 2022/677 — Glossary of common ingredient names.</li>
+<li>Cosmetic Ingredient Review (CIR). Final reports: Alkyl esters; Fatty alcohols; Mineral
+  oil; Butylene glycol — cir-safety.org.</li>
+<li>Lochhead RY. The role of polymers in cosmetics. In: <em>Cosmetic Science and Technology</em>.
+  Elsevier; 2017.</li>
+</ul>
+</body>
+</html>

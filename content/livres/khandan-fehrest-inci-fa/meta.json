@@ -1,0 +1,64 @@
+{
+  "slug": "khandan-fehrest-inci-fa",
+  "titre": "خواندن فهرست مواد اولیه (INCI)",
+  "sousTitre": "از دستور زبان نام‌ها و قواعد ترتیب تا شناخت خانواده‌های مواد، برآورد غلظت از جایگاه، تله‌های برچسب، ایمنی و آلرژن‌ها، نوشتن فهرست درست برای فرمولاتور و پنج برچسب مرجع",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در دست نگارش — طرح ساختار تأییدشده",
+  "cible": "مصرف‌کنندهٔ آگاه، فروشنده و مشاور، داروساز، فرمولاتور مبتدی تا میانی، مسئول فنی و برچسب‌گذاری",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۲۵)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-inci-chist.md",
+    "chapitres/02-ghavaed-barchasb.md",
+    "chapitres/03-dastoor-zaban-namha.md",
+    "chapitres/04-ab-halal-emolient.md",
+    "chapitres/05-surfaktant-emulsifier.md",
+    "chapitres/06-ghavam-ph-kilat-negahdarande.md",
+    "chapitres/07-mavad-faal.md",
+    "chapitres/08-filter-rang-atr.md",
+    "chapitres/09-khandan-jaygah.md",
+    "chapitres/10-edaahaye-bedoon-tabiei.md",
+    "chapitres/11-imani-az-fehrest.md",
+    "chapitres/12-inci-baraye-formulator.md",
+    "chapitres/13-kargah-panj-barchasb.md",
+    "chapitres/14-eybyabi-marja-tarjomeh.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)"
+    ],
+    "a_completer": [
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/khandan-fehrest-inci-fa/00-plan.md"
+  },
+  "notesImages": "در انتظار تولید.",
+  "couverture": "",
+  "stats": {
+    "mots": 0,
+    "tableaux": 0,
+    "svg": 0,
+    "photos": 0,
+    "pagesEstimees": 0
+  }
+}
