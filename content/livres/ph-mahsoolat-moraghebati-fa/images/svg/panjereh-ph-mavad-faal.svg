@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>panjereh-ph-mavad-faal.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">پنجرهٔ pH مواد فعال</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">تقاطع پایداری، نفوذ و تحمل (آموزشی)</text>
+  <line x1="90.0" y1="92.0" x2="90.0" y2="372.0" stroke="#e6e0d6" stroke-width="1"/>
+  <text direction="rtl" x="90.0" y="388.0" font-size="10.0" text-anchor="middle" fill="#5b6b64">2</text>
+  <line x1="170.0" y1="92.0" x2="170.0" y2="372.0" stroke="#e6e0d6" stroke-width="1"/>
+  <text direction="rtl" x="170.0" y="388.0" font-size="10.0" text-anchor="middle" fill="#5b6b64">3</text>
+  <line x1="250.0" y1="92.0" x2="250.0" y2="372.0" stroke="#e6e0d6" stroke-width="1"/>
+  <text direction="rtl" x="250.0" y="388.0" font-size="10.0" text-anchor="middle" fill="#5b6b64">4</text>
+  <line x1="330.0" y1="92.0" x2="330.0" y2="372.0" stroke="#e6e0d6" stroke-width="1"/>
+  <text direction="rtl" x="330.0" y="388.0" font-size="10.0" text-anchor="middle" fill="#5b6b64">5</text>
+  <line x1="410.0" y1="92.0" x2="410.0" y2="372.0" stroke="#e6e0d6" stroke-width="1"/>
+  <text direction="rtl" x="410.0" y="388.0" font-size="10.0" text-anchor="middle" fill="#5b6b64">6</text>
+  <line x1="490.0" y1="92.0" x2="490.0" y2="372.0" stroke="#e6e0d6" stroke-width="1"/>
+  <text direction="rtl" x="490.0" y="388.0" font-size="10.0" text-anchor="middle" fill="#5b6b64">7</text>
+  <line x1="570.0" y1="92.0" x2="570.0" y2="372.0" stroke="#e6e0d6" stroke-width="1"/>
+  <text direction="rtl" x="570.0" y="388.0" font-size="10.0" text-anchor="middle" fill="#5b6b64">8</text>
+  <line x1="650.0" y1="92.0" x2="650.0" y2="372.0" stroke="#e6e0d6" stroke-width="1"/>
+  <text direction="rtl" x="650.0" y="388.0" font-size="10.0" text-anchor="middle" fill="#5b6b64">9</text>
+  <rect x="130.0" y="100.0" width="80.0" height="20.0" rx="6" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="807.4" y="115.0" font-size="10.6" text-anchor="middle" fill="#22302b">ویتامین C خالص</text>
+  <rect x="210.0" y="130.0" width="40.0" height="20.0" rx="6" fill="#d8c39a" stroke="#8a6a2f"/>
+  <text direction="rtl" x="779.6" y="145.0" font-size="10.6" text-anchor="middle" fill="#22302b">AHA (گلیکولیک، لاکتیک)</text>
+  <rect x="170.0" y="160.0" width="80.0" height="20.0" rx="6" fill="#d8c39a" stroke="#8a6a2f"/>
+  <text direction="rtl" x="806.4" y="175.0" font-size="10.6" text-anchor="middle" fill="#22302b">BHA (سالیسیلیک)</text>
+  <rect x="250.0" y="190.0" width="80.0" height="20.0" rx="6" fill="#9dc4ab" stroke="#2f6b45"/>
+  <text direction="rtl" x="832.2" y="205.0" font-size="10.6" text-anchor="middle" fill="#22302b">آزلائیک</text>
+  <rect x="330.0" y="220.0" width="160.0" height="20.0" rx="6" fill="#9dc4ab" stroke="#2f6b45"/>
+  <text direction="rtl" x="820.2" y="235.0" font-size="10.6" text-anchor="middle" fill="#22302b">نیاسینامید</text>
+  <rect x="370.0" y="250.0" width="80.0" height="20.0" rx="6" fill="#a9bcd0" stroke="#3d5a7a"/>
+  <text direction="rtl" x="836.1" y="265.0" font-size="10.6" text-anchor="middle" fill="#22302b">رتینول</text>
+  <rect x="330.0" y="280.0" width="160.0" height="20.0" rx="6" fill="#a9bcd0" stroke="#3d5a7a"/>
+  <text direction="rtl" x="832.2" y="295.0" font-size="10.6" text-anchor="middle" fill="#22302b">پپتیدها</text>
+  <rect x="410.0" y="310.0" width="40.0" height="20.0" rx="6" fill="#c3b0d6" stroke="#6a4f8a"/>
+  <text direction="rtl" x="844.1" y="325.0" font-size="10.6" text-anchor="middle" fill="#22302b">اوره</text>
+  <rect x="410.0" y="340.0" width="120.0" height="20.0" rx="6" fill="#c3b0d6" stroke="#6a4f8a"/>
+  <text direction="rtl" x="833.3" y="355.0" font-size="10.6" text-anchor="middle" fill="#22302b">SAP / MAP</text>
+  <rect x="290.0" y="88.0" width="80.0" height="288.0" rx="4" fill="#9dc4ab" opacity="0.25"/>
+  <text direction="rtl" x="330.0" y="84.0" font-size="9.8" text-anchor="middle" fill="#2f6b45">آسایش پوست ۴٫۵ تا ۵٫۵</text>
+  <rect x="40.0" y="420.0" width="820.0" height="60.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="485.5" y="446.0" font-size="10.6" text-anchor="middle" fill="#22302b">تقاطع پایداری، نفوذ و تحمل؛ ویتامین C خالص و نیاسینامید تقاطع مشترک ندارند → دو محصول یا مشتق.</text>
+</svg>

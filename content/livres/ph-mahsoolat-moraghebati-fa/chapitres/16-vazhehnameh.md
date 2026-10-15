@@ -51,6 +51,7 @@
 | سدیم هیدروکسید (سود) | *Sodium Hydroxide* | باز قوی؛ محلول ۱۰ تا ۲۰٪ | ۵ |
 | سد پوست | Skin barrier | لایهٔ شاخی و چربی‌های بین‌سلولی | ۲ |
 | سوربات پتاسیم | *Potassium Sorbate* | نگه‌دارنده تا pH ۵٫۵ | ۹ |
+| بنزوات سدیم | *Sodium Benzoate* | نگه‌دارنده تا pH ۵ (pKa ۴٫۲) | ۹ |
 | سورفکتانت آمفوتر | Amphoteric surfactant | CAPB؛ بار وابسته به pH | ۸ |
 | سینده‌ت | Syndet | شویندهٔ غیرصابونی pH ۵ تا ۷ | ۱۱ |
 | شکل غیریونیزه | Undissociated form | HA؛ نفوذپذیر و فعال | ۱ |
