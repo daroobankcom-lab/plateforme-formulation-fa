@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>memari-payam.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شکل ۷-۱ معماری پیام و واژه‌نامهٔ مجاز/ممنوع</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">منفعت، دلیل باور، شواهد، مرز</text>
+  <rect x="470.0" y="92.0" width="390.0" height="74.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="825.1" y="124.0" font-size="12.2" text-anchor="middle" fill="#2f6b45">منفعت</text>
+  <text direction="rtl" x="736.9" y="152.8" font-size="10.4" text-anchor="middle" fill="#22302b">«پوست آرام‌تر در روتین روزانه»</text>
+  <rect x="470.0" y="172.0" width="390.0" height="74.0" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="808.0" y="204.0" font-size="12.2" text-anchor="middle" fill="#2f6b45">دلیل باور</text>
+  <text direction="rtl" x="720.4" y="232.8" font-size="10.4" text-anchor="middle" fill="#22302b">فرمول بی‌عطر با pH ۵٫۵ و ۵٪ پانتنول</text>
+  <rect x="470.0" y="252.0" width="390.0" height="74.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="825.1" y="284.0" font-size="12.2" text-anchor="middle" fill="#2f6b45">شواهد</text>
+  <text direction="rtl" x="673.7" y="312.8" font-size="10.4" text-anchor="middle" fill="#22302b">HRIPT n=۵۲ بدون حساسیت؛ مطالعهٔ مصرف n=۳۰، ۴ هفته</text>
+  <rect x="470.0" y="332.0" width="390.0" height="74.0" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="834.3" y="364.0" font-size="12.2" text-anchor="middle" fill="#2f6b45">مرز</text>
+  <text direction="rtl" x="697.9" y="392.8" font-size="10.4" text-anchor="middle" fill="#22302b">محصول آرایشی است؛ درمان قرمزی/اگزما نیست</text>
+  <rect x="250.0" y="92.0" width="190.0" height="320.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="408.5" y="120.0" font-size="13.0" text-anchor="middle" fill="#3d5a7a">مجاز</text>
+  <rect x="262.0" y="134.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="377.6" y="154.4" font-size="9.8" text-anchor="middle" fill="#22302b">مرطوب‌کننده</text>
+  <rect x="262.0" y="187.2" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="361.1" y="207.6" font-size="9.8" text-anchor="middle" fill="#22302b">آرام‌بخش حس پوست</text>
+  <rect x="262.0" y="240.4" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="355.9" y="254.2" font-size="9.2" text-anchor="middle" fill="#22302b">مناسب پوست حساس (با</text>
+  <text direction="rtl" x="402.5" y="265.0" font-size="9.2" text-anchor="middle" fill="#22302b">HRIPT)</text>
+  <rect x="262.0" y="293.6" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="395.9" y="314.0" font-size="9.8" text-anchor="middle" fill="#22302b">بی‌عطر</text>
+  <rect x="262.0" y="346.8" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="390.4" y="360.6" font-size="9.2" text-anchor="middle" fill="#22302b">تست‌شدهٔ</text>
+  <text direction="rtl" x="349.0" y="371.4" font-size="9.2" text-anchor="middle" fill="#22302b">درماتولوژیک (با مدرک)</text>
+  <rect x="50.0" y="92.0" width="190.0" height="320.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="203.6" y="120.0" font-size="13.0" text-anchor="middle" fill="#a1563f">ممنوع</text>
+  <rect x="62.0" y="134.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="148.2" y="154.4" font-size="9.8" text-anchor="middle" fill="#22302b">درمان / بهبود بیماری</text>
+  <rect x="62.0" y="187.2" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="188.6" y="207.6" font-size="9.8" text-anchor="middle" fill="#22302b">ضدالتهاب</text>
+  <rect x="62.0" y="240.4" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="165.7" y="260.8" font-size="9.8" text-anchor="middle" fill="#22302b">ضدآکنه / ضدریزش</text>
+  <rect x="62.0" y="293.6" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="149.1" y="314.0" font-size="9.8" text-anchor="middle" fill="#22302b">هیپوآلرژنیک بی‌مدرک</text>
+  <rect x="62.0" y="346.8" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="174.9" y="360.6" font-size="9.2" text-anchor="middle" fill="#22302b">«پزشکان توصیه</text>
+  <text direction="rtl" x="191.3" y="371.4" font-size="9.2" text-anchor="middle" fill="#22302b">می‌کنند»</text>
+  <rect x="40.0" y="430.0" width="820.0" height="67.2" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="462.6" y="456.0" font-size="10.6" text-anchor="middle" fill="#22302b">معماری پیام: منفعت ← دلیل ← شواهد ← مرز. هر جمله‌ای که از پروندهٔ ادعا جلوتر برود، تبلیغ گمراه‌کننده</text>
+  <text direction="rtl" x="741.8" y="483.2" font-size="10.6" text-anchor="middle" fill="#22302b">است (EU 655/2013؛ ضوابط ملی).</text>
+</svg>

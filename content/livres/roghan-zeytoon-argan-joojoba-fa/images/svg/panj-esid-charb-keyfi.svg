@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>panj-esid-charb-keyfi.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">پنج اسید چرب کلیدی و اثر هر یک</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از اولئیک تا استئاریک</text>
+  <rect x="40.0" y="92.0" width="820.0" height="34.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="813.5" y="115.1" font-size="11.2" text-anchor="middle" fill="#2f6b45">اسید چرب</text>
+  <text direction="rtl" x="649.2" y="115.1" font-size="11.2" text-anchor="middle" fill="#2f6b45">نماد</text>
+  <text direction="rtl" x="497.7" y="115.1" font-size="11.2" text-anchor="middle" fill="#2f6b45">اثر در فرمول</text>
+  <text direction="rtl" x="185.1" y="115.1" font-size="11.2" text-anchor="middle" fill="#2f6b45">منبع نمونه</text>
+  <rect x="40.0" y="130.0" width="820.0" height="44.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="822.6" y="159.0" font-size="10.4" text-anchor="middle" fill="#22302b">اولئیک</text>
+  <text direction="rtl" x="651.4" y="159.0" font-size="10.4" text-anchor="middle" fill="#22302b">C18:1</text>
+  <text direction="rtl" x="478.8" y="159.0" font-size="10.4" text-anchor="middle" fill="#22302b">تعادل حس و پایداری</text>
+  <text direction="rtl" x="180.2" y="159.0" font-size="10.4" text-anchor="middle" fill="#22302b">زیتون، آرگان</text>
+  <rect x="40.0" y="178.0" width="820.0" height="44.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="814.8" y="207.0" font-size="10.4" text-anchor="middle" fill="#22302b">لینولئیک</text>
+  <text direction="rtl" x="651.4" y="207.0" font-size="10.4" text-anchor="middle" fill="#22302b">C18:2</text>
+  <text direction="rtl" x="435.9" y="207.0" font-size="10.4" text-anchor="middle" fill="#22302b">حس سبک‌تر؛ اکسیداسیون سریع‌تر</text>
+  <text direction="rtl" x="206.5" y="207.0" font-size="10.4" text-anchor="middle" fill="#22302b">آرگان</text>
+  <rect x="40.0" y="226.0" width="820.0" height="44.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="814.8" y="255.0" font-size="10.4" text-anchor="middle" fill="#22302b">لینولنیک</text>
+  <text direction="rtl" x="651.4" y="255.0" font-size="10.4" text-anchor="middle" fill="#22302b">C18:3</text>
+  <text direction="rtl" x="458.3" y="255.0" font-size="10.4" text-anchor="middle" fill="#22302b">جذب سریع؛ کم‌پایدارترین</text>
+  <text direction="rtl" x="164.6" y="255.0" font-size="10.4" text-anchor="middle" fill="#22302b">روغن‌های دانه‌ای</text>
+  <rect x="40.0" y="274.0" width="820.0" height="44.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="814.8" y="303.0" font-size="10.4" text-anchor="middle" fill="#22302b">پالمیتیک</text>
+  <text direction="rtl" x="651.4" y="303.0" font-size="10.4" text-anchor="middle" fill="#22302b">C16:0</text>
+  <text direction="rtl" x="467.1" y="303.0" font-size="10.4" text-anchor="middle" fill="#22302b">اشباع؛ بافت و پایداری</text>
+  <text direction="rtl" x="191.9" y="303.0" font-size="10.4" text-anchor="middle" fill="#22302b">زیتون، شی</text>
+  <rect x="40.0" y="322.0" width="820.0" height="44.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="814.8" y="351.0" font-size="10.4" text-anchor="middle" fill="#22302b">استئاریک</text>
+  <text direction="rtl" x="651.4" y="351.0" font-size="10.4" text-anchor="middle" fill="#22302b">C18:0</text>
+  <text direction="rtl" x="466.1" y="351.0" font-size="10.4" text-anchor="middle" fill="#22302b">جامدشدن؛ استحکام قالب</text>
+  <text direction="rtl" x="176.3" y="351.0" font-size="10.4" text-anchor="middle" fill="#22302b">کره‌های گیاهی</text>
+  <rect x="40.0" y="352.0" width="820.0" height="94.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="515.2" y="378.0" font-size="10.8" text-anchor="middle" fill="#22302b">قاعدهٔ حاکم: هرچه غیراشباع بیشتر، حس سبک‌تر و ریسک اکسیداسیون بالاتر — مصالحهٔ اصلی.</text>
+</svg>

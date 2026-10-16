@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>masir-additive-ha.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">مسیر افزودنی‌ها</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">مجاز، محدود و پرخطر</text>
+  <rect x="596.0" y="104.0" width="240.0" height="288.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="770.1" y="132.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">مجاز (با سقف)</text>
+  <rect x="608.0" y="146.0" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="767.1" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">پودر گیاه خشک</text>
+  <rect x="608.0" y="204.5" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="770.9" y="224.9" font-size="10.0" text-anchor="middle" fill="#22302b">رس و کائولین</text>
+  <rect x="608.0" y="263.0" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="788.7" y="283.4" font-size="10.0" text-anchor="middle" fill="#22302b">شیر خشک</text>
+  <rect x="608.0" y="321.5" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="768.1" y="341.9" font-size="10.0" text-anchor="middle" fill="#22302b">عسل و جو دوسر</text>
+  <line x1="592.0" y1="248.0" x2="574.0" y2="248.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="574.0" y1="248.0" x2="582.6" y2="250.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="574.0" y1="248.0" x2="582.6" y2="245.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="330.0" y="104.0" width="240.0" height="288.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="535.5" y="132.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">محدود</text>
+  <rect x="342.0" y="146.0" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="508.6" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">اسانس و عطر</text>
+  <rect x="342.0" y="204.5" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="482.4" y="224.9" font-size="10.0" text-anchor="middle" fill="#22302b">رنگ‌های مجاز صابون</text>
+  <rect x="342.0" y="263.0" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="500.2" y="283.4" font-size="10.0" text-anchor="middle" fill="#22302b">روغن ناپایدار</text>
+  <rect x="342.0" y="321.5" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="503.9" y="341.9" font-size="10.0" text-anchor="middle" fill="#22302b">کره‌های زیاد</text>
+  <line x1="326.0" y1="248.0" x2="308.0" y2="248.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="308.0" y1="248.0" x2="316.6" y2="250.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="308.0" y1="248.0" x2="316.6" y2="245.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="64.0" y="104.0" width="240.0" height="288.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="236.9" y="132.0" font-size="12.0" text-anchor="middle" fill="#a1563f">پرخطر / ممنوع</text>
+  <rect x="76.0" y="146.0" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="213.6" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">آب‌دار و پورهٔ میوه</text>
+  <rect x="76.0" y="204.5" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="221.1" y="224.9" font-size="10.0" text-anchor="middle" fill="#22302b">گیاه تازه و کنسرو</text>
+  <rect x="76.0" y="263.0" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="241.7" y="283.4" font-size="10.0" text-anchor="middle" fill="#22302b">رنگ غیرمجاز</text>
+  <rect x="76.0" y="321.5" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="237.9" y="341.9" font-size="10.0" text-anchor="middle" fill="#22302b">رنگ‌های جوهر</text>
+  <rect x="40.0" y="410.0" width="820.0" height="94.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="577.9" y="436.0" font-size="10.8" text-anchor="middle" fill="#22302b">افزودنی، متغیر تازه است: هر افزودنی، آزمون و برچسب خودش را می‌خواهد.</text>
+  <text direction="rtl" x="608.9" y="490.0" font-size="10.2" text-anchor="middle" fill="#5b6b64">درصد پیشنهادی: پودر گیاه ۲ تا ۳٪ · رس ۲٪ · عسل ۱٪ · شیر خشک تا ۳٪.</text>
+</svg>

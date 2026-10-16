@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>معماری یک شامپوی ضدشوره</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">معماری یک شامپوی ضدشوره</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">شش ستون، از آب تا نگه‌دارنده</text>
+  <rect x="40" y="110" width="122" height="250" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="150" y="146" font-size="12.2" text-anchor="start" fill="#3d5a7a">آب و حلال</text>
+  <rect x="50" y="166" width="102" height="176" rx="8" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="140" y="200" font-size="10.0" text-anchor="start" fill="#22302b">آب تصفیه‌شده</text>
+  <text direction="rtl" x="140" y="240" font-size="10.0" text-anchor="start" fill="#22302b">گلیسرین</text>
+  <text direction="rtl" x="140" y="280" font-size="10.0" text-anchor="start" fill="#22302b"></text>
+  <text direction="rtl" x="140" y="320" font-size="10.0" text-anchor="start" fill="#22302b"></text>
+  <rect x="178" y="110" width="122" height="250" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="288" y="146" font-size="12.2" text-anchor="start" fill="#2f6b45">سورفکتانت</text>
+  <rect x="188" y="166" width="102" height="176" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="278" y="200" font-size="10.0" text-anchor="start" fill="#22302b">آنیونی ملایم</text>
+  <text direction="rtl" x="278" y="240" font-size="10.0" text-anchor="start" fill="#22302b">آمفوتر</text>
+  <text direction="rtl" x="278" y="280" font-size="10.0" text-anchor="start" fill="#22302b">غیریتی</text>
+  <text direction="rtl" x="278" y="320" font-size="10.0" text-anchor="start" fill="#22302b"></text>
+  <rect x="316" y="110" width="122" height="250" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="426" y="146" font-size="12.2" text-anchor="start" fill="#a1563f">ضدشوره</text>
+  <rect x="326" y="166" width="102" height="176" rx="8" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="416" y="200" font-size="7.0" text-anchor="start" fill="#22302b">پیروکتون اولامین / کلیمبازول</text>
+  <text direction="rtl" x="416" y="240" font-size="10.0" text-anchor="start" fill="#22302b"></text>
+  <text direction="rtl" x="416" y="280" font-size="10.0" text-anchor="start" fill="#22302b"></text>
+  <text direction="rtl" x="416" y="320" font-size="10.0" text-anchor="start" fill="#22302b"></text>
+  <rect x="454" y="110" width="122" height="250" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="564" y="146" font-size="12.2" text-anchor="start" fill="#8a6a2f">قوام و پایداری</text>
+  <rect x="464" y="166" width="102" height="176" rx="8" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="554" y="200" font-size="10.0" text-anchor="start" fill="#22302b">PEG-150</text>
+  <text direction="rtl" x="554" y="240" font-size="10.0" text-anchor="start" fill="#22302b">صمغ زانتان</text>
+  <text direction="rtl" x="554" y="280" font-size="10.0" text-anchor="start" fill="#22302b">نمک</text>
+  <text direction="rtl" x="554" y="320" font-size="10.0" text-anchor="start" fill="#22302b"></text>
+  <rect x="592" y="110" width="122" height="250" rx="14" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="702" y="146" font-size="11.7" text-anchor="start" fill="#6a4f8a">کاندیشنر و تسکین</text>
+  <rect x="602" y="166" width="102" height="176" rx="8" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="692" y="200" font-size="10.0" text-anchor="start" fill="#22302b">پلی‌کواترنیوم-۱۰</text>
+  <text direction="rtl" x="692" y="240" font-size="10.0" text-anchor="start" fill="#22302b">پانتنول</text>
+  <text direction="rtl" x="692" y="280" font-size="10.0" text-anchor="start" fill="#22302b"></text>
+  <text direction="rtl" x="692" y="320" font-size="10.0" text-anchor="start" fill="#22302b"></text>
+  <rect x="730" y="110" width="122" height="250" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="840" y="146" font-size="11.0" text-anchor="start" fill="#2f6b45">نگه‌دارنده و اجزا</text>
+  <rect x="740" y="166" width="102" height="176" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="830" y="200" font-size="10.0" text-anchor="start" fill="#22302b">فنوکسی‌اتانول</text>
+  <text direction="rtl" x="830" y="240" font-size="10.0" text-anchor="start" fill="#22302b">pH نهایی</text>
+  <text direction="rtl" x="830" y="280" font-size="10.0" text-anchor="start" fill="#22302b"></text>
+  <text direction="rtl" x="830" y="320" font-size="10.0" text-anchor="start" fill="#22302b"></text>
+  <rect x="40" y="392" width="820" height="60" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="412.0" font-size="11.8" text-anchor="start" fill="#22302b">مواد مؤثر، زیر ۴۰ درجه افزوده می‌شوند.</text>
+  <text direction="rtl" x="840" y="432.0" font-size="11.0" text-anchor="start" fill="#5b6b64">pH نهایی، آخرین گام پیش از پر کردن بسته است.</text>
+</svg>

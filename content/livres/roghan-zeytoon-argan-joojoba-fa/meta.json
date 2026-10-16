@@ -1,0 +1,63 @@
+{
+  "slug": "roghan-zeytoon-argan-joojoba-fa",
+  "titre": "روغن زیتون، آرگان و جوجوبا: مقایسهٔ عملی در فرمولاسیون",
+  "sousTitre": "از پروفایل اسید چرب و اکسیداسیون تا فرمول، پایداری، ایمنی و برچسب",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل — متن (۲۰ بخش)، ۱۶ شکل SVG، ۶ تصویر آموزشی و طرح جلد",
+  "cible": "فرمولاتورها، تولیدکنندگان کوچک‌مقیاس، داروسازان آرایشی، مشاوران فروش، دانشجویان و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-chera-roghan-dar-formool.md",
+    "chapitres/02-shimi-roghan-va-esid-charb.md",
+    "chapitres/03-zeytoon.md",
+    "chapitres/04-argan.md",
+    "chapitres/05-joojoba.md",
+    "chapitres/06-moghayeseh-amali.md",
+    "chapitres/07-oksidasion-torshidi.md",
+    "chapitres/08-essarehgiri-ba-roghan.md",
+    "chapitres/09-naqsh-roghan-dar-emulsion-va-saboon.md",
+    "chapitres/10-paedari-baste-omr-mofid.md",
+    "chapitres/11-imani-hassasiat-pach.md",
+    "chapitres/12-kargah-panj-formool-roghani.md",
+    "chapitres/13-barchasb-edaa-roghan.md",
+    "chapitres/14-manabeyabi-esalat.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها (۱۲ پیوست)",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "a_completer": [],
+    "plan": "content/livres/roghan-zeytoon-argan-joojoba-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG فارسی و بدون CDN (شش نقش روغن، آناتومی تری‌گلیسرید، پنج اسید چرب کلیدی، موم مایع در برابر تری‌گلیسرید، چهار درجهٔ روغن زیتون، اجزای جزئی زیتون، زنجیرهٔ ارزش آرگان، پنج سنجهٔ اصالت، جوجوبا در برابر سبوم، پروفایل سه روغن، سه مرحلهٔ اکسیداسیون، سنجه‌های ترشیدگی، پروتکل ماسراسیون، روغن در هر سامانه، برنامهٔ پایداری، نقشهٔ تصمیم روغن)؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح (مغز دانهٔ آرگان، سه بطری روغن زیتون و آرگان و جوجوبا، ظرف ماسراسیون سرد، نمونه‌های پایداری در ۴۰ درجه، برگهٔ ثبت پچ تست، بالم بی‌آب بدن)؛ جلد «کتاب سی‌وهشتم» با نگارهٔ سه شیشهٔ روغن (زیتون طلایی، آرگان روشن و جوجوبا شفاف)، شاخهٔ زیتون، مغز آرگان در ظرف برنجی و پارچهٔ سبز، روی سطح مرمری روشن، بدون متن.",
+  "couverture": "images/couverture/couverture-roghan-zeytoon-argan-joojoba-fa.jpg",
+  "stats": {
+    "mots": 21217,
+    "tableaux": 146,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 113
+  }
+}

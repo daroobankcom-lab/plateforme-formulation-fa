@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>istgahhaye-paedari.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">ایستگاه‌های پایداری</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">۴۰ درجه، اتاق، یخچال، چرخهٔ حرارتی</text>
+  <rect x="660.0" y="104.0" width="180.0" height="270.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="797.6" y="132.0" font-size="12.0" text-anchor="middle" fill="#a1563f">۴۰ درجه</text>
+  <rect x="672.0" y="146.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="796.5" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">۴ هفته</text>
+  <rect x="672.0" y="218.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="751.5" y="238.4" font-size="10.0" text-anchor="middle" fill="#22302b">پیش‌بینی تسریع‌شده</text>
+  <rect x="672.0" y="290.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="782.4" y="310.4" font-size="10.0" text-anchor="middle" fill="#22302b">جدایش و بو</text>
+  <line x1="656.0" y1="239.0" x2="644.0" y2="239.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="644.0" y1="239.0" x2="652.6" y2="241.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="644.0" y1="239.0" x2="652.6" y2="236.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="460.0" y="104.0" width="180.0" height="270.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="588.6" y="132.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">دمای اتاق</text>
+  <rect x="472.0" y="146.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="575.9" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">۴ تا ۱۲ هفته</text>
+  <rect x="472.0" y="218.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="577.7" y="238.4" font-size="10.0" text-anchor="middle" fill="#22302b">رفتار واقعی</text>
+  <rect x="472.0" y="290.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="578.6" y="310.4" font-size="10.0" text-anchor="middle" fill="#22302b">عکس روز صفر</text>
+  <line x1="456.0" y1="239.0" x2="444.0" y2="239.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="444.0" y1="239.0" x2="452.6" y2="241.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="444.0" y1="239.0" x2="452.6" y2="236.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="260.0" y="104.0" width="180.0" height="270.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="405.5" y="132.0" font-size="12.0" text-anchor="middle" fill="#3d5a7a">یخچال</text>
+  <rect x="272.0" y="146.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="396.4" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">۴ هفته</text>
+  <rect x="272.0" y="218.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="363.6" y="238.4" font-size="10.0" text-anchor="middle" fill="#22302b">پایداری در سرما</text>
+  <rect x="272.0" y="290.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="403.0" y="310.4" font-size="10.0" text-anchor="middle" fill="#22302b">قوام</text>
+  <line x1="256.0" y1="239.0" x2="244.0" y2="239.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="244.0" y1="239.0" x2="252.6" y2="241.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="244.0" y1="239.0" x2="252.6" y2="236.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="60.0" y="104.0" width="180.0" height="270.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="175.1" y="132.0" font-size="12.0" text-anchor="middle" fill="#6a4f8a">چرخهٔ حرارتی</text>
+  <rect x="72.0" y="146.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="179.6" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">۴ ↔ ۴۰ درجه</text>
+  <rect x="72.0" y="218.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="179.6" y="238.4" font-size="10.0" text-anchor="middle" fill="#22302b">۳ تا ۵ چرخه</text>
+  <rect x="72.0" y="290.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="185.2" y="310.4" font-size="10.0" text-anchor="middle" fill="#22302b">تنش جدایش</text>
+  <rect x="40.0" y="394.0" width="820.0" height="90.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="579.0" y="420.0" font-size="10.8" text-anchor="middle" fill="#22302b">حداقل قابل‌دفاع در خانه: سه نمونهٔ ۴۰ درجه، اتاق و یخچال؛ ثبت هفتگی.</text>
+  <text direction="rtl" x="726.3" y="470.0" font-size="10.2" text-anchor="middle" fill="#5b6b64">سینرزیس = آب آزاد = خطر میکروبی.</text>
+</svg>

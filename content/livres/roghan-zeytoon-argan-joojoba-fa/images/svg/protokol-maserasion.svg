@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>protokol-maserasion.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">پروتکل شش‌گامی ماسراسیون ایمن</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از انتخاب گیاه خشک تا انبارش</text>
+  <rect x="40.0" y="92.0" width="820.0" height="48.0" rx="8" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="781.7" y="114.0" font-size="12.2" text-anchor="middle" fill="#8a6a2f">انتخاب گیاه خشک</text>
+  <text direction="rtl" x="694.0" y="133.8" font-size="10.4" text-anchor="middle" fill="#22302b">شناسنامه: نام علمی، اندام، تاریخ خشک‌کردن</text>
+  <rect x="40.0" y="147.0" width="820.0" height="48.0" rx="8" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="790.8" y="169.0" font-size="12.2" text-anchor="middle" fill="#8a6a2f">خرد کردن درشت</text>
+  <text direction="rtl" x="728.1" y="188.8" font-size="10.4" text-anchor="middle" fill="#22302b">پودر ریز، صاف‌کردن را سخت می‌کند</text>
+  <rect x="40.0" y="202.0" width="820.0" height="48.0" rx="8" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="741.7" y="224.0" font-size="12.2" text-anchor="middle" fill="#8a6a2f">وزن‌کردن با نسبت ثبت‌شده</text>
+  <text direction="rtl" x="746.7" y="243.8" font-size="10.4" text-anchor="middle" fill="#22302b">۱:۳ تا ۱:۱۰ گیاه خشک به روغن</text>
+  <rect x="40.0" y="257.0" width="820.0" height="48.0" rx="8" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="755.4" y="279.0" font-size="12.2" text-anchor="middle" fill="#8a6a2f">ماسراسیون در ظرف تیره</text>
+  <text direction="rtl" x="735.9" y="298.8" font-size="10.4" text-anchor="middle" fill="#22302b">خنک و تاریک؛ تکان ملایم روزانه</text>
+  <rect x="40.0" y="312.0" width="820.0" height="48.0" rx="8" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="763.4" y="334.0" font-size="12.2" text-anchor="middle" fill="#8a6a2f">صاف‌کردن بدون حرارت</text>
+  <text direction="rtl" x="762.3" y="353.8" font-size="10.4" text-anchor="middle" fill="#22302b">پارچهٔ توری و کاغذ صافی</text>
+  <rect x="40.0" y="367.0" width="820.0" height="48.0" rx="8" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="786.3" y="389.0" font-size="12.2" text-anchor="middle" fill="#8a6a2f">آزمون و انبارش</text>
+  <text direction="rtl" x="736.0" y="408.8" font-size="10.4" text-anchor="middle" fill="#22302b">PV، بو و ظاهر؛ ظرف تیره و پرشده</text>
+  <rect x="40.0" y="436.0" width="820.0" height="62.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="533.2" y="462.0" font-size="10.6" text-anchor="middle" fill="#22302b">خط سرخ: هر بوی تند یا لایهٔ کدر در ظرف ماسراسیون، یعنی کل دسته باید دور ریخته شود.</text>
+</svg>

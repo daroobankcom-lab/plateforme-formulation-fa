@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>سه سطح آزمون مقاومت آبی و کاربرد واقعی</title>
+  <rect width="900" height="480" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">از آزمون استاندارد تا کاربرد واقعی</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر سطح، پرسش متفاوتی را پاسخ می‌دهد؛ سطح‌ها را با هم اشتباه نگیرید</text>
+
+  <!-- Pyramide de preuves -->
+  <g>
+    <!-- niveau 1 -->
+    <rect x="500" y="86" width="340" height="104" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text direction="rtl" x="824" y="112" font-size="13.5" fill="#1f3a76">۱ — آزمون استاندارد (مبنای ادعا)</text>
+    <g direction="rtl" font-size="12" fill="#1f3a76">
+      <text x="824" y="136">ISO 16217 (غوطه‌وری) + ISO 18861 (درصد مقاومت)</text>
+      <text x="824" y="156">با آزمون SPF بر پایهٔ ISO 24444؛ روی داوطلب</text>
+      <text x="824" y="176">نتیجه: مجوز نوشتن ادعای ۴۰ یا ۸۰ دقیقه روی برچسب</text>
+    </g>
+
+    <!-- niveau 2 -->
+    <rect x="330" y="206" width="510" height="104" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text direction="rtl" x="824" y="232" font-size="13.5" fill="#2f6b45">۲ — آزمون داخلی شبیه‌سازی (ابزار انتخاب)</text>
+    <g direction="rtl" font-size="12" fill="#2f6b45">
+      <text x="824" y="256">لایه روی بستر زبر + غوطه‌وری در آب یا عرق مصنوعی</text>
+      <text x="824" y="276">مقایسهٔ پیش و پس از غوطه‌وری با طیف‌سنجی</text>
+      <text x="824" y="296">نتیجه: انتخاب نسخهٔ برتر میان چند فرمول — نه عدد برچسب</text>
+    </g>
+
+    <!-- niveau 3 -->
+    <rect x="160" y="326" width="680" height="104" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text direction="rtl" x="824" y="352" font-size="13.5" fill="#7d4a12">۳ — آزمون کاربرد واقعی (پذیرش و رفتار مصرف‌کننده)</text>
+    <g direction="rtl" font-size="12" fill="#7d4a12">
+      <text x="824" y="376">پنل کوچک در شرایط واقعی (ساحل، ورزش، روز کاری)</text>
+      <text x="824" y="396">پایش: مقدار مصرف، تکرار، حس روی پوست، مشکلات عملی</text>
+      <text x="824" y="416">نتیجه: بهبود بافت، پیام روی بسته و راهنمای مصرف</text>
+    </g>
+  </g>
+
+  <!-- Message -->
+  <rect x="60" y="446" width="780" height="26" rx="8" fill="#f6e7e2" stroke="#d6a9a9"/>
+  <text direction="rtl" x="824" y="465" font-size="12.5" fill="#8f3f22">عدد آزمون داخلی، هرگز معادل ادعای «مقاوم در برابر آب» نیست — تنها آزمون استاندارد، مبنای برچسب است.</text>
+</svg>

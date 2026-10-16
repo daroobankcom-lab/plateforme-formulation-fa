@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>چهار خانوادهٔ قالب آبرسان: ژل، سرم، امولسیون، ماسک</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">چهار خانوادهٔ قالب آبرسان</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">قالب، تصمیم فرمولی است؛ نه ظاهر بسته</text>
+
+  <!-- Gel -->
+  <rect x="660" y="86" width="200" height="240" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="836" y="114" font-size="14" text-anchor="start" fill="#2f6b45">ژل</text>
+  <text direction="rtl" x="836" y="136" font-size="11" text-anchor="start" fill="#5b6b64">فاز چرب: ۰ تا ۱٪</text>
+  <rect x="684" y="152" width="152" height="24" rx="6" fill="#ffffff" stroke="#c8ddd0"/>
+  <text direction="rtl" x="760" y="169" font-size="11" text-anchor="middle" fill="#22302b">شفاف · سبک · خنک</text>
+  <rect x="684" y="182" width="152" height="24" rx="6" fill="#ffffff" stroke="#c8ddd0"/>
+  <text direction="rtl" x="760" y="199" font-size="11" text-anchor="middle" fill="#22302b">pH ۵ تا ۶</text>
+  <rect x="684" y="212" width="152" height="24" rx="6" fill="#ffffff" stroke="#c8ddd0"/>
+  <text direction="rtl" x="760" y="229" font-size="11" text-anchor="middle" fill="#22302b">مناسب پوست چرب</text>
+  <text direction="rtl" x="836" y="258" font-size="10.5" text-anchor="start" fill="#5b6b64">خطر: براقی سریع در هوای خشک</text>
+  <text direction="rtl" x="836" y="282" font-size="10.5" text-anchor="start" fill="#b88d51">آزمون: پایداری ۱۲ هفته</text>
+  <text direction="rtl" x="836" y="306" font-size="10.5" text-anchor="start" fill="#b88d51">ISO 11930 (چالش)</text>
+
+  <!-- Sérum -->
+  <rect x="443" y="86" width="200" height="240" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="619" y="114" font-size="14" text-anchor="start" fill="#8a6a2f">سرم</text>
+  <text direction="rtl" x="619" y="136" font-size="11" text-anchor="start" fill="#5b6b64">فاز چرب: ۰ تا ۲٪</text>
+  <rect x="467" y="152" width="152" height="24" rx="6" fill="#ffffff" stroke="#e0d3b4"/>
+  <text direction="rtl" x="543" y="169" font-size="11" text-anchor="middle" fill="#22302b">آب‌رسان زیاد · بافت رقیق</text>
+  <rect x="467" y="182" width="152" height="24" rx="6" fill="#ffffff" stroke="#e0d3b4"/>
+  <text direction="rtl" x="543" y="199" font-size="11" text-anchor="middle" fill="#22302b">pH ۵ تا ۶</text>
+  <rect x="467" y="212" width="152" height="24" rx="6" fill="#ffffff" stroke="#e0d3b4"/>
+  <text direction="rtl" x="543" y="229" font-size="11" text-anchor="middle" fill="#22302b">لایه‌بندی با کرم</text>
+  <text direction="rtl" x="619" y="258" font-size="10.5" text-anchor="start" fill="#5b6b64">خطر: حس لزجی در درصد بالا</text>
+  <text direction="rtl" x="619" y="282" font-size="10.5" text-anchor="start" fill="#b88d51">آزمون: کورنئومتری ۱ تا ۸ ساعت</text>
+  <text direction="rtl" x="619" y="306" font-size="10.5" text-anchor="start" fill="#b88d51">حس: پرسش‌نامه پنل</text>
+
+  <!-- Émulsion -->
+  <rect x="226" y="86" width="200" height="240" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="402" y="114" font-size="14" text-anchor="start" fill="#3d5a7a">امولسیون (کرم/لوسیون)</text>
+  <text direction="rtl" x="402" y="136" font-size="11" text-anchor="start" fill="#5b6b64">فاز چرب: ۵ تا ۲۵٪</text>
+  <rect x="250" y="152" width="152" height="24" rx="6" fill="#ffffff" stroke="#c4d2e0"/>
+  <text direction="rtl" x="326" y="169" font-size="11" text-anchor="middle" fill="#22302b">سد + امولینت</text>
+  <rect x="250" y="182" width="152" height="24" rx="6" fill="#ffffff" stroke="#c4d2e0"/>
+  <text direction="rtl" x="326" y="199" font-size="11" text-anchor="middle" fill="#22302b">pH ۵ تا ۶</text>
+  <rect x="250" y="212" width="152" height="24" rx="6" fill="#ffffff" stroke="#c4d2e0"/>
+  <text direction="rtl" x="326" y="229" font-size="11" text-anchor="middle" fill="#22302b">مناسب پوست خشک</text>
+  <text direction="rtl" x="402" y="258" font-size="10.5" text-anchor="start" fill="#5b6b64">خطر: حس سنگین در پوست چرب</text>
+  <text direction="rtl" x="402" y="282" font-size="10.5" text-anchor="start" fill="#b88d51">آزمون: چرخهٔ دمایی ۴ تا ۴۰°</text>
+  <text direction="rtl" x="402" y="306" font-size="10.5" text-anchor="start" fill="#b88d51">ISO/TR 18811</text>
+
+  <!-- Masque -->
+  <rect x="40" y="86" width="176" height="240" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="200" y="114" font-size="14" text-anchor="start" fill="#a1563f">ماسک</text>
+  <text direction="rtl" x="200" y="136" font-size="11" text-anchor="start" fill="#5b6b64">فاز چرب: ۰ تا ۵٪</text>
+  <rect x="64" y="152" width="128" height="24" rx="6" fill="#ffffff" stroke="#e6cdc6"/>
+  <text direction="rtl" x="128" y="169" font-size="11" text-anchor="middle" fill="#22302b">انسداد موقت</text>
+  <rect x="64" y="182" width="128" height="24" rx="6" fill="#ffffff" stroke="#e6cdc6"/>
+  <text direction="rtl" x="128" y="199" font-size="11" text-anchor="middle" fill="#22302b">pH ۵ تا ۶</text>
+  <rect x="64" y="212" width="128" height="24" rx="6" fill="#ffffff" stroke="#e6cdc6"/>
+  <text direction="rtl" x="128" y="229" font-size="11" text-anchor="middle" fill="#22302b">اثر فوری</text>
+  <text direction="rtl" x="200" y="258" font-size="10.5" text-anchor="start" fill="#5b6b64">خطر: جایگزین کرم نیست</text>
+  <text direction="rtl" x="200" y="282" font-size="10.5" text-anchor="start" fill="#b88d51">آزمون: بار میکروبی ISO 17516</text>
+  <text direction="rtl" x="200" y="306" font-size="10.5" text-anchor="start" fill="#b88d51">حس: خنک، فوری</text>
+
+  <!-- Bandeau bas -->
+  <rect x="40" y="342" width="820" height="140" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="850" y="370" font-size="13" text-anchor="end" fill="#22302b">انتخاب قالب بر پایهٔ سه پرسش:</text>
+  <text direction="rtl" x="850" y="396" font-size="12" text-anchor="end" fill="#5b6b64">۱. نوع پوست چیست؟ (چرب ⇒ ژل/سرم سبک · خشک ⇒ امولسیون)</text>
+  <text direction="rtl" x="850" y="420" font-size="12" text-anchor="end" fill="#5b6b64">۲. اقلیم و فصل چگونه است؟ (خشک ⇒ حداقل فاز چرب لازم است)</text>
+  <text direction="rtl" x="850" y="444" font-size="12" text-anchor="end" fill="#5b6b64">۳. هدف مصرف چیست؟ (اثر فوری ⇒ ماسک · ماندگاری ⇒ کرم شب)</text>
+  <text direction="rtl" x="850" y="470" font-size="11.5" text-anchor="end" fill="#b88d51">پیش از مصرف: پچ تست · سقف مقرراتی از مرجع رسمی بازار خود.</text>
+</svg>

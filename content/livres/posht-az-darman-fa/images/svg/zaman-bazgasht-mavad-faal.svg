@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>جدول زمانی بازگشت مواد فعال</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">جدول زمانی بازگشت مواد فعال</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">بر پایهٔ شدت درمان: سبک، متوسط و شدید</text>
+  <text direction="rtl" x="846" y="120" font-size="11.4" text-anchor="start" fill="#5b6b64">مادهٔ فعال</text>
+  <text direction="rtl" x="560" y="120" font-size="11.4" text-anchor="start" fill="#5b6b64">درمان سبک</text>
+  <text direction="rtl" x="390" y="120" font-size="11.4" text-anchor="start" fill="#5b6b64">درمان متوسط</text>
+  <text direction="rtl" x="180" y="120" font-size="11.4" text-anchor="start" fill="#5b6b64">درمان شدید</text>
+  <rect x="40" y="132" width="820" height="30" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="846" y="152" font-size="11.0" text-anchor="start" fill="#2f6b45">گلیسرین و پانتنول</text>
+  <text direction="rtl" x="560" y="152" font-size="10.4" text-anchor="start" fill="#22302b">روز ۱</text>
+  <text direction="rtl" x="390" y="152" font-size="10.4" text-anchor="start" fill="#22302b">روز ۱</text>
+  <text direction="rtl" x="180" y="152" font-size="10.4" text-anchor="start" fill="#22302b">روز ۱</text>
+  <rect x="40" y="168" width="820" height="30" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="846" y="188" font-size="11.0" text-anchor="start" fill="#2f6b45">توکوفرول (آنتی‌اکسیدان سبک)</text>
+  <text direction="rtl" x="560" y="188" font-size="10.4" text-anchor="start" fill="#22302b">روز ۲</text>
+  <text direction="rtl" x="390" y="188" font-size="10.4" text-anchor="start" fill="#22302b">روز ۴</text>
+  <text direction="rtl" x="180" y="188" font-size="10.4" text-anchor="start" fill="#22302b">روز ۷</text>
+  <rect x="40" y="204" width="820" height="30" rx="8" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="846" y="224" font-size="11.0" text-anchor="start" fill="#8a6a2f">نیاسین‌آمید ۲٪</text>
+  <text direction="rtl" x="560" y="224" font-size="10.4" text-anchor="start" fill="#22302b">روز ۳</text>
+  <text direction="rtl" x="390" y="224" font-size="10.4" text-anchor="start" fill="#22302b">روز ۷</text>
+  <text direction="rtl" x="180" y="224" font-size="10.4" text-anchor="start" fill="#22302b">روز ۱۴</text>
+  <rect x="40" y="240" width="820" height="30" rx="8" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="846" y="260" font-size="11.0" text-anchor="start" fill="#8a6a2f">پپتید ماتریکس</text>
+  <text direction="rtl" x="560" y="260" font-size="10.4" text-anchor="start" fill="#22302b">روز ۴</text>
+  <text direction="rtl" x="390" y="260" font-size="10.4" text-anchor="start" fill="#22302b">روز ۱۰</text>
+  <text direction="rtl" x="180" y="260" font-size="10.4" text-anchor="start" fill="#22302b">روز ۱۴ تا ۲۱</text>
+  <rect x="40" y="276" width="820" height="30" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="846" y="296" font-size="11.0" text-anchor="start" fill="#3d5a7a">ویتامین C پایدارشده</text>
+  <text direction="rtl" x="560" y="296" font-size="10.4" text-anchor="start" fill="#22302b">روز ۵</text>
+  <text direction="rtl" x="390" y="296" font-size="10.4" text-anchor="start" fill="#22302b">روز ۱۴</text>
+  <text direction="rtl" x="180" y="296" font-size="10.4" text-anchor="start" fill="#22302b">هفتهٔ ۳</text>
+  <rect x="40" y="312" width="820" height="30" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="846" y="332" font-size="11.0" text-anchor="start" fill="#6a4f8a">رتینول کمینه</text>
+  <text direction="rtl" x="560" y="332" font-size="10.4" text-anchor="start" fill="#22302b">هفتهٔ ۲</text>
+  <text direction="rtl" x="390" y="332" font-size="10.4" text-anchor="start" fill="#22302b">هفتهٔ ۳</text>
+  <text direction="rtl" x="180" y="332" font-size="10.4" text-anchor="start" fill="#22302b">طبق نظر متخصص</text>
+  <rect x="40" y="348" width="820" height="30" rx="8" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="846" y="368" font-size="11.0" text-anchor="start" fill="#a1563f">AHA و BHA</text>
+  <text direction="rtl" x="560" y="368" font-size="10.4" text-anchor="start" fill="#22302b">هفتهٔ ۳</text>
+  <text direction="rtl" x="390" y="368" font-size="10.4" text-anchor="start" fill="#22302b">هفتهٔ ۴</text>
+  <text direction="rtl" x="180" y="368" font-size="10.4" text-anchor="start" fill="#22302b">با مجوز متخصص</text>
+  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="436" font-size="12.4" text-anchor="start" fill="#22302b">قاعدهٔ بازگشت: یکی‌یکی، از ملایم به قوی، و با افزایش نوبت به‌جای افزایش درصد.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#5b6b64">پیش از بازگشت، شش شرط بررسی می‌شود: سرخی، سوزش، پوسته‌ریزی، زخم، تحمل و تأیید متخصص.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#b88d51">سقف مقرراتی مواد حساس (ویتامین A و اسیدها) را از مرجع رسمی بازار خود بگیرید.</text>
+</svg>

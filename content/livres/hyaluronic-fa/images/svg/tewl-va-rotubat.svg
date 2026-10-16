@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>TEWL: تبخیر آب از پوست در دو وضعیت</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">TEWL: تبخیر آب از پوست</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">شاخص وضعیت سد؛ عدد بالاتر یعنی تبخیر بیشتر و نگه‌داری ضعیف‌تر</text>
+
+  <!-- Panneau peau saine -->
+  <rect x="470" y="86" width="390" height="250" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="836" y="114" font-size="15" text-anchor="start" fill="#2f6b45">سد سالم</text>
+  <text direction="rtl" x="836" y="134" font-size="11" text-anchor="start" fill="#5b6b64">ماتریس لیپیدی منظم · تبخیر کم</text>
+  <!-- couches -->
+  <rect x="492" y="150" width="346" height="18" rx="4" fill="#dcebe0" stroke="#a9c8b4"/>
+  <text direction="rtl" x="830" y="164" font-size="10.5" text-anchor="start" fill="#4a6b57">لایهٔ شاخی (کورنئوم)</text>
+  <rect x="492" y="172" width="346" height="14" rx="4" fill="#e6f0e9" stroke="#bcd6c5"/>
+  <rect x="492" y="190" width="346" height="14" rx="4" fill="#eef4ef" stroke="#cfe3d3"/>
+  <text direction="rtl" x="830" y="222" font-size="11" text-anchor="start" fill="#5b6b64">اپیدرم زنده</text>
+  <rect x="492" y="228" width="346" height="20" rx="4" fill="#f3e6e2" stroke="#dfbdb4"/>
+  <text direction="rtl" x="830" y="243" font-size="10.5" text-anchor="start" fill="#8a5a4a">درم (ذخیرهٔ آب)</text>
+  <!-- flèche faible -->
+  <line x1="530" y1="150" x2="530" y2="96" stroke="#2f6b45" stroke-width="3" marker-end="url(#aVert)"/>
+  <text direction="rtl" x="548" y="118" font-size="12" text-anchor="start" fill="#2f6b45">تبخیر کم: ۵ تا ۱۰ g/m²/h</text>
+
+  <!-- Panneau peau sèche -->
+  <rect x="40" y="86" width="390" height="250" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="406" y="114" font-size="15" text-anchor="end" fill="#a1563f">سد آسیب‌دیده</text>
+  <text direction="rtl" x="406" y="134" font-size="11" text-anchor="end" fill="#5b6b64">شکاف بین سلول‌ها · تبخیر زیاد</text>
+  <rect x="62" y="150" width="346" height="18" rx="4" fill="#f2ded8" stroke="#dfbdb4"/>
+  <text direction="rtl" x="400" y="164" font-size="10.5" text-anchor="end" fill="#8a5a4a">لایهٔ شاخی با لیپید ناقص</text>
+  <rect x="62" y="172" width="346" height="14" rx="4" fill="#f7e9e5" stroke="#e6cdc6"/>
+  <rect x="62" y="190" width="346" height="14" rx="4" fill="#faf1ee" stroke="#ecd9d3"/>
+  <text direction="rtl" x="400" y="222" font-size="11" text-anchor="end" fill="#5b6b64">اپیدرم زنده</text>
+  <rect x="62" y="228" width="346" height="20" rx="4" fill="#f3e6e2" stroke="#dfbdb4"/>
+  <text direction="rtl" x="400" y="243" font-size="10.5" text-anchor="end" fill="#8a5a4a">درم (ذخیرهٔ آب)</text>
+  <line x1="330" y1="150" x2="330" y2="86" stroke="#c0664f" stroke-width="3" marker-end="url(#aRouge)"/>
+  <line x1="360" y1="150" x2="360" y2="86" stroke="#c0664f" stroke-width="3" marker-end="url(#aRouge)"/>
+  <line x1="300" y1="150" x2="300" y2="86" stroke="#c0664f" stroke-width="3" marker-end="url(#aRouge)"/>
+  <text direction="rtl" x="282" y="112" font-size="12" text-anchor="end" fill="#a1563f">تبخیر زیاد: بیش از ۱۵ g/m²/h</text>
+
+  <defs>
+    <marker id="aVert" markerWidth="10" markerHeight="10" refX="5" refY="8" orient="auto"><path d="M0,8 L5,0 L10,8" fill="none" stroke="#2f6b45" stroke-width="2"/></marker>
+    <marker id="aRouge" markerWidth="10" markerHeight="10" refX="5" refY="8" orient="auto"><path d="M0,8 L5,0 L10,8" fill="none" stroke="#c0664f" stroke-width="2"/></marker>
+  </defs>
+
+  <!-- Bandeau mesures -->
+  <rect x="40" y="356" width="820" height="120" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="850" y="384" font-size="13.5" text-anchor="end" fill="#22302b">چه چیزی TEWL را بالا می‌برد؟</text>
+  <text direction="rtl" x="850" y="410" font-size="12" text-anchor="end" fill="#5b6b64">رطوبت نسبی پایین · هوای سرد · شویندهٔ قوی · اسکراب · التهاب فعال · آسیب سد</text>
+  <text direction="rtl" x="850" y="436" font-size="13.5" text-anchor="end" fill="#22302b">چه چیزی آن را پایین می‌آورد؟</text>
+  <text direction="rtl" x="850" y="462" font-size="12" text-anchor="end" fill="#5b6b64">پوشانندهٔ ملایم · سه‌گانهٔ لیپیدی · پرهیز از محرک · مرطوب‌سازی پیوسته</text>
+</svg>

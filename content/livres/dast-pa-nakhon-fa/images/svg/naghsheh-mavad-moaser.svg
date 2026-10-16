@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>نقشهٔ مواد مؤثر در محصولات دست، پا و ناخن</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">نقشهٔ مواد مؤثر در محصولات دست، پا و ناخن</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">چهار گروه، با محدودهٔ درصد رایج</text>
+  <rect x="668.5" y="96" width="191.5" height="280" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="848.0" y="124" font-size="12.0" text-anchor="start" fill="#3d5a7a">آبرسان</text>
+  <rect x="680.5" y="136.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="838.0" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">گلیسرین ۵ تا ۱۵٪</text>
+  <rect x="680.5" y="182.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="838.0" y="199.0" font-size="10.2" text-anchor="start" fill="#22302b">بتائین ۱ تا ۳٪</text>
+  <rect x="680.5" y="228.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="838.0" y="245.0" font-size="10.2" text-anchor="start" fill="#22302b">سدیم PCA ۱ تا ۲٪</text>
+  <rect x="680.5" y="274.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="838.0" y="291.0" font-size="10.2" text-anchor="start" fill="#22302b">هیالورونات ۰٫۱ تا ۱٪</text>
+  <rect x="680.5" y="320.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="838.0" y="337.0" font-size="10.2" text-anchor="start" fill="#22302b">پانتنول ۱ تا ۵٪</text>
+  <rect x="459.0" y="96" width="191.5" height="280" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="638.5" y="124" font-size="12.0" text-anchor="start" fill="#2f6b45">لیپید و پوشش</text>
+  <rect x="471.0" y="136.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="628.5" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">سرامید NP ۰٫۲ تا ۱٪</text>
+  <rect x="471.0" y="182.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="628.5" y="199.0" font-size="10.2" text-anchor="start" fill="#22302b">کلسترول ۰٫۲ تا ۰٫۵٪</text>
+  <rect x="471.0" y="228.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="628.5" y="245.0" font-size="10.2" text-anchor="start" fill="#22302b">سکوالان ۳ تا ۸٪</text>
+  <rect x="471.0" y="274.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="628.5" y="291.0" font-size="10.2" text-anchor="start" fill="#22302b">پترولاتوم ۵ تا ۱۰۰٪</text>
+  <rect x="471.0" y="320.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="628.5" y="337.0" font-size="10.2" text-anchor="start" fill="#22302b">دی‌متیکون ۱ تا ۵٪</text>
+  <rect x="249.5" y="96" width="191.5" height="280" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="429.0" y="124" font-size="12.0" text-anchor="start" fill="#8a6a2f">نرم‌کنندهٔ ملایم</text>
+  <rect x="261.5" y="136.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="419.0" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">اوره ۱۰٪</text>
+  <rect x="261.5" y="193.5" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="419.0" y="210.5" font-size="10.2" text-anchor="start" fill="#22302b">لاکتیک اسید ۲ تا ۵٪</text>
+  <rect x="261.5" y="251.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="419.0" y="268.0" font-size="10.2" text-anchor="start" fill="#22302b">سالسیلیک ۰٫۵ تا ۲٪</text>
+  <rect x="261.5" y="308.5" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="419.0" y="325.5" font-size="10.2" text-anchor="start" fill="#22302b">گلیکولیک ۵ تا ۱۰٪</text>
+  <rect x="40.0" y="96" width="191.5" height="280" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="219.5" y="124" font-size="12.0" text-anchor="start" fill="#a1563f">ناخن: روغن و فیلم</text>
+  <rect x="52.0" y="136.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="209.5" y="153.0" font-size="10.2" text-anchor="start" fill="#22302b">جوجوبا — نمونهٔ فرمول</text>
+  <rect x="52.0" y="193.5" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="209.5" y="210.5" font-size="10.2" text-anchor="start" fill="#22302b">کرچک — براقیت و ماندنی</text>
+  <rect x="52.0" y="251.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="209.5" y="268.0" font-size="10.2" text-anchor="start" fill="#22302b">موم شیل ۳٪</text>
+  <rect x="52.0" y="308.5" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="209.5" y="325.5" font-size="10.2" text-anchor="start" fill="#22302b">توکوفرول ۰٫۲٪</text>
+  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="440.0" font-size="12.4" text-anchor="start" fill="#22302b">سقف مقرراتی و فهرست مواد مجاز را از مرجع رسمی بازار خود بگیرید.</text>
+  <text direction="rtl" x="840" y="463.0" font-size="11.5" text-anchor="start" fill="#5b6b64">در دیابت و اختلال گردش خون، مصرف کراتولیتیک‌ها فقط با نظر متخصص انجام می‌شود.</text>
+  <text direction="rtl" x="840" y="486.0" font-size="11.5" text-anchor="start" fill="#b88d51">هر فرمول، پیش از عرضه، به آزمون پایداری، چالش میکروبی و پچ تست نیاز دارد.</text>
+</svg>

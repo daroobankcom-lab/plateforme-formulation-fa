@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>hasht-azmoon-sanjesh.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">هشت آزمون سنجش آسیب</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">چهار آزمون کارگاهی، چهار آزمون تخصصی</text>
+  <rect x="624.0" y="96.0" width="196.0" height="150.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="761.6" y="124.0" font-size="11.0" text-anchor="middle" fill="#2f6b45">۱. کشش مرطوب</text>
+  <rect x="636.0" y="138.0" width="172.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="752.1" y="158.4" font-size="9.8" text-anchor="middle" fill="#22302b">فنریت و تعادل</text>
+  <rect x="414.0" y="96.0" width="196.0" height="150.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="563.0" y="124.0" font-size="11.0" text-anchor="middle" fill="#2f6b45">۲. اصطکاک</text>
+  <rect x="426.0" y="138.0" width="172.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="514.5" y="158.4" font-size="9.8" text-anchor="middle" fill="#22302b">لیزخوری، مقیاس ۱ تا ۵</text>
+  <rect x="204.0" y="96.0" width="196.0" height="150.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="329.3" y="124.0" font-size="11.0" text-anchor="middle" fill="#2f6b45">۳. شمارش شکستگی</text>
+  <rect x="216.0" y="138.0" width="172.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="319.2" y="158.4" font-size="9.8" text-anchor="middle" fill="#22302b">۱۰ پاس در ۴ ناحیه</text>
+  <rect x="-6.0" y="96.0" width="196.0" height="150.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="119.3" y="124.0" font-size="11.0" text-anchor="middle" fill="#2f6b45">۴. درخشش تصویری</text>
+  <rect x="6.0" y="138.0" width="172.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="115.7" y="158.4" font-size="9.8" text-anchor="middle" fill="#22302b">عکس با نور ثابت</text>
+  <rect x="624.0" y="254.0" width="196.0" height="150.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="749.3" y="282.0" font-size="11.0" text-anchor="middle" fill="#3d5a7a">۵. استحکام کششی</text>
+  <rect x="636.0" y="296.0" width="172.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="738.3" y="316.4" font-size="9.8" text-anchor="middle" fill="#22302b">نیرو و ازدیاد طول</text>
+  <rect x="414.0" y="254.0" width="196.0" height="150.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="526.9" y="282.0" font-size="11.0" text-anchor="middle" fill="#3d5a7a">۶. پروتئین آزادشده</text>
+  <rect x="426.0" y="296.0" width="172.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="532.0" y="316.4" font-size="9.8" text-anchor="middle" fill="#22302b">روش رنگی یا طیفی</text>
+  <rect x="204.0" y="254.0" width="196.0" height="150.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="349.9" y="282.0" font-size="11.0" text-anchor="middle" fill="#3d5a7a">۷. جذب رنگ</text>
+  <rect x="216.0" y="296.0" width="172.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="342.2" y="316.4" font-size="9.8" text-anchor="middle" fill="#22302b">شاخص تخلخل</text>
+  <rect x="-6.0" y="254.0" width="196.0" height="150.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="122.3" y="282.0" font-size="11.0" text-anchor="middle" fill="#3d5a7a">۸. تصویربرداری</text>
+  <rect x="6.0" y="296.0" width="172.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="114.7" y="316.4" font-size="9.8" text-anchor="middle" fill="#22302b">پولک، ترک، حباب</text>
+  <rect x="40.0" y="416.0" width="820.0" height="80.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="548.3" y="442.0" font-size="11.0" text-anchor="middle" fill="#22302b">بدون نمونهٔ شاهد، شرایط ثابت و ارزیابی کور، هیچ نتیجه‌ای قابل استناد نیست.</text>
+  <text direction="rtl" x="593.5" y="482.0" font-size="10.4" text-anchor="middle" fill="#5b6b64">رطوبت نسبی محیط را در هر آزمون ثبت کنید؛ کشش و وز به آن وابسته‌اند.</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پنج فرمول کارگاهی برای پوست مختلط: مشخصهٔ هدف و کاربرد</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">پنج فرمول کارگاه، یک مسئله: پوست مختلط</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر فرمول: ناحیهٔ هدف، pH مشخص، پایهٔ نگهدارنده و آزمون لازم</text>
+
+  <rect x="40" y="84" width="400" height="96" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="424" y="112" font-size="13" text-anchor="start" fill="#2f6b45">۱. تونیک/اسنس آبرسان</text>
+  <g font-size="11.5" fill="#3f5a4d">
+    <text direction="rtl" x="424" y="138" text-anchor="start">pH ۵٫۲ تا ۵٫۵ · آبگون · بدون الکل</text>
+    <text direction="rtl" x="424" y="162" text-anchor="start">Glycerin ۴٪ · Betaine ۲٪ · Ectoine ۰٫۵٪</text>
+  </g>
+
+  <rect x="460" y="84" width="400" height="96" rx="12" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="844" y="112" font-size="13" text-anchor="start" fill="#8a6224">۲. سرم کنترل براقی</text>
+  <g font-size="11.5" fill="#6b5638">
+    <text direction="rtl" x="844" y="138" text-anchor="start">pH ۵٫۵ تا ۶٫۰ · ژل نیمه‌شفاف · ناحیهٔ T</text>
+    <text direction="rtl" x="844" y="162" text-anchor="start">Niacinamide ۴٪ · Zinc PCA ۱٪ · Silica ۱٪</text>
+  </g>
+
+  <rect x="40" y="192" width="400" height="96" rx="12" fill="#efe6f5" stroke="#b3a6cf"/>
+  <text direction="rtl" x="424" y="220" font-size="13" text-anchor="start" fill="#5b4a86">۳. کرم دور چشم سبک</text>
+  <g font-size="11.5" fill="#5b4a86">
+    <text direction="rtl" x="424" y="246" text-anchor="start">pH ۵٫۵ تا ۵٫۸ · امولسیون سبک · بدون عطر</text>
+    <text direction="rtl" x="424" y="270" text-anchor="start">Squalane ۳٪ · Ceramide NP ۰٫۲٪ · Caffeine ۰٫۵٪</text>
+  </g>
+
+  <rect x="460" y="192" width="400" height="96" rx="12" fill="#e8eef6" stroke="#9fb3cc"/>
+  <text direction="rtl" x="844" y="220" font-size="13" text-anchor="start" fill="#3f5876">۴. پد لایه‌بردار ملایم (PHA)</text>
+  <g font-size="11.5" fill="#435a75">
+    <text direction="rtl" x="844" y="246" text-anchor="start">pH ۳٫۸ تا ۴٫۲ · بدون الکل · ناحیهٔ T</text>
+    <text direction="rtl" x="844" y="270" text-anchor="start">Gluconolactone ۴٪ · Panthenol ۲٪ · Allantoin ۰٫۲٪</text>
+  </g>
+
+  <rect x="40" y="300" width="820" height="96" rx="12" fill="#f6e8dd" stroke="#d9b7a3"/>
+  <text direction="rtl" x="844" y="328" font-size="13" text-anchor="start" fill="#8a5a3a">۵. ژل-کرم دوکاره (روز و شب)</text>
+  <g font-size="11.5" fill="#6b5638">
+    <text direction="rtl" x="844" y="354" text-anchor="start">pH ۵٫۲ تا ۵٫۵ · ویسکوزیته ۲ ۰۰۰ تا ۶ ۰۰۰ سانتی‌پواز · صبح زیر ضدآفتاب، شب روی کل صورت</text>
+    <text direction="rtl" x="844" y="378" text-anchor="start">Glycerin ۵٪ · Niacinamide ۲٪ · Squalane ۳٪ · Cetearyl Glucoside ۲٫۵٪</text>
+  </g>
+
+  <rect x="40" y="408" width="820" height="92" rx="12" fill="#fffdf9" stroke="#cfc6b4"/>
+  <text direction="rtl" x="844" y="436" font-size="12.5" text-anchor="start" fill="#22302b">قواعد مشترک همهٔ فرمول‌ها</text>
+  <g font-size="11.5" fill="#3f5a4d">
+    <text direction="rtl" x="844" y="462" text-anchor="start">پچ تست پیش از مصرف · سقف درصد از مرجع رسمی بازار خود · پایداری ۱۲ هفته و چرخهٔ دمایی</text>
+    <text direction="rtl" x="844" y="486" text-anchor="start">چالش ISO 11930 · کنترل بار میکروبی ISO 17516 · آزمون تحمل پوستی روی ۱۵ نفر یا بیشتر</text>
+  </g>
+</svg>

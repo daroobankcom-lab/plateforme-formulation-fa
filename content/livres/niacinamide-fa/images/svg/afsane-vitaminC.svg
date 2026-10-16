@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>افسانهٔ ناسازگاری نیاسین‌آمید و ویتامین C</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">ویتامین C و نیاسین‌آمید: از افسانه به تصمیم</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">منبع باور، مطالعه‌ای در دمای بالا و pH پایین بود؛ در محصول نهایی با pH متعارف، تعارض شناخته‌شده‌ای وجود ندارد</text>
+
+  <!-- Origine -->
+  <rect x="560" y="80" width="300" height="130" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+  <text direction="rtl" x="844" y="106" font-size="13" fill="#8f3f22">منبع افسانه (دههٔ ۱۹۶۰)</text>
+  <g direction="rtl" font-size="11.5" fill="#8f3f22">
+    <text x="844" y="130">مطالعهٔ آزمایشگاهی: نیاسین‌آمید + اسید اسکوربیک</text>
+    <text x="844" y="150">شرایط: دمای بالا، pH بسیار پایین، زمان طولانی</text>
+    <text x="844" y="170">مشاهده: مقدار کم تبدیل به نیکوتینیک اسید</text>
+    <text x="844" y="192">نتیجه‌گیری نادرست: «این دو را با هم استفاده نکنید»</text>
+  </g>
+
+  <!-- Réalité -->
+  <rect x="60" y="80" width="480" height="130" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+  <text direction="rtl" x="524" y="106" font-size="13" fill="#2f6b45">واقعیت در محصول امروز</text>
+  <g direction="rtl" font-size="11.5" fill="#2f6b45">
+    <text x="524" y="130">مشتقات پایدار ویتامین C (آسکوربیل گلوکوزید، سدیم آسکوربیل فسفات، اتیل آسکوربیک اسید)</text>
+    <text x="524" y="150">در pH ۵ تا ۷ پایدارند — همان پنجرهٔ نیاسین‌آمید ← ترکیب در یک فرمول مجاز است.</text>
+    <text x="524" y="172">روی پوست، pH هر دو به محدودهٔ طبیعی پوست (حدود ۴٫۷ تا ۵٫۵) گرایش می‌یابد.</text>
+    <text x="524" y="194">شواهدی برای «خنثی‌کردن اثر یکدیگر» در محصول نهایی وجود ندارد.</text>
+  </g>
+
+  <!-- Trois options -->
+  <g>
+    <rect x="620" y="234" width="240" height="126" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text direction="rtl" x="844" y="258" font-size="12.5" fill="#1f3a76">گزینهٔ ۱ (ساده‌ترین)</text>
+    <g direction="rtl" font-size="11.5" fill="#1f3a76">
+      <text x="844" y="280">یک محصول با مشتق پایدار ویتامین C</text>
+      <text x="844" y="300">pH ۵ تا ۶؛ آزمون پایداری روی همان فرمول</text>
+      <text x="844" y="322">مناسب سرم‌های ضدلک و روشن‌کننده</text>
+      <text x="844" y="344">بازهٔ اثر: چند هفته تا ۱۲ هفته</text>
+    </g>
+
+    <rect x="360" y="234" width="240" height="126" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text direction="rtl" x="584" y="258" font-size="12.5" fill="#7d4a12">گزینهٔ ۲ (اسید اسکوربیک خالص)</text>
+    <g direction="rtl" font-size="11.5" fill="#7d4a12">
+      <text x="584" y="280">دو محصول جدا؛ یا بخش‌بندی زمانی</text>
+      <text x="584" y="300">صبح: ویتامین C اسیدی (pH زیر ۳٫۵)</text>
+      <text x="584" y="322">سپس نیاسین‌آمید یا شب آن</text>
+      <text x="584" y="344">بدون نیاز به نگرانی دربارهٔ «خنثی‌سازی»</text>
+    </g>
+
+    <rect x="100" y="234" width="240" height="126" rx="10" fill="#f0e6f4" stroke="#b99ccb"/>
+    <text direction="rtl" x="324" y="258" font-size="12.5" fill="#4a1d6e">گزینهٔ ۳ (یک محصول با اسید بالای خالص)</text>
+    <g direction="rtl" font-size="11.5" fill="#4a1d6e">
+      <text x="324" y="280">بستهٔ دو‌محفظه‌ای یا پودر جدا در لحظه</text>
+      <text x="324" y="300">یا سیستم پایدارساز تأییدشدهٔ تأمین‌کننده</text>
+      <text x="324" y="322">الزام: سنجش هم‌زمان نیاسین‌آمید و نیکوتینیک اسید</text>
+      <text x="324" y="344">در پایان عمر قفسه</text>
+    </g>
+  </g>
+
+  <!-- Message -->
+  <rect x="60" y="382" width="800" height="98" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="408" font-size="12.5" fill="#22302b">جملهٔ قابل استفاده در متن محصول</text>
+  <g direction="rtl" font-size="12" fill="#5b6b64">
+    <text x="844" y="432">«نیاسین‌آمید با مشتقات پایدار ویتامین C در یک فرمول با pH متعادل قابل ترکیب است؛ برای اسید اسکوربیک خالص،</text>
+    <text x="844" y="452">دو محصول جدا یا بستهٔ اختصاصی توصیه می‌شود.» — این جمله، هم علمی است و هم قابل دفاع در برابر پرسش مقرراتی.</text>
+  </g>
+</svg>

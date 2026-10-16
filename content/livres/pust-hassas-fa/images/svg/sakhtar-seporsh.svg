@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>ساختار سد پوستی: آجر و ملات و سه‌گانهٔ لیپیدی</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">سد پوستی: آجر و ملات</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">کراتینوسیت‌ها آجرها، لیپیدهای میان‌سلولی ملات؛ آب از ملات بیرون می‌رود، نه از آجر</text>
+
+  <!-- Colonne "peau saine" : murs de briques serrees -->
+  <rect x="470" y="84" width="390" height="300" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="836" y="114" font-size="14.5" text-anchor="start" fill="#2f6b45">سد سالم</text>
+  <text direction="rtl" x="836" y="136" font-size="11.5" text-anchor="start" fill="#5b6b64">اتصال محکم · تبخیر کم · نفوذ کنترل‌شده</text>
+
+  <g>
+    <rect x="500" y="160" width="86" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="596" y="160" width="86" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="692" y="160" width="86" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="788" y="160" width="52" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="500" y="204" width="86" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="596" y="204" width="86" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="692" y="204" width="86" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="788" y="204" width="52" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="500" y="248" width="86" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="596" y="248" width="86" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="692" y="248" width="86" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="788" y="248" width="52" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="500" y="292" width="86" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="596" y="292" width="86" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="692" y="292" width="86" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+    <rect x="788" y="292" width="52" height="30" rx="5" fill="#cfe3d3" stroke="#8ab39a"/>
+  </g>
+  <text direction="rtl" x="836" y="352" font-size="11.5" text-anchor="start" fill="#5b6b64">غشاء لیپیدی یکنواخت (ملات کامل)</text>
+  <path d="M600 372 L600 340" stroke="#2f6b45" stroke-width="2" marker-end="none"/>
+  <path d="M592 366 L600 378 L608 366" fill="none" stroke="#2f6b45" stroke-width="2"/>
+  <text direction="rtl" x="520" y="376" font-size="11" text-anchor="start" fill="#3f5a4d">TEWL پایین</text>
+
+  <!-- Colonne "peau sensible" : briques desordonnees + fuite -->
+  <rect x="40" y="84" width="390" height="300" rx="14" fill="#f7ece8" stroke="#d9a79a"/>
+  <text direction="rtl" x="406" y="114" font-size="14.5" text-anchor="start" fill="#a4432c">سد آسیب‌دیده</text>
+  <text direction="rtl" x="406" y="136" font-size="11.5" text-anchor="start" fill="#8a5a4c">فاصله بین آجرها · تبخیر زیاد · نفوذ محرک‌ها</text>
+
+  <g>
+    <rect x="70" y="162" width="86" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d" transform="rotate(-4 113 177)"/>
+    <rect x="170" y="158" width="86" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d" transform="rotate(3 213 173)"/>
+    <rect x="272" y="164" width="86" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d" transform="rotate(-2 315 179)"/>
+    <rect x="368" y="160" width="46" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d"/>
+    <rect x="76" y="208" width="86" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d" transform="rotate(2 119 223)"/>
+    <rect x="176" y="212" width="86" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d" transform="rotate(-3 219 227)"/>
+    <rect x="278" y="206" width="86" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d" transform="rotate(4 321 221)"/>
+    <rect x="372" y="210" width="42" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d"/>
+    <rect x="72" y="254" width="86" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d" transform="rotate(3 115 269)"/>
+    <rect x="174" y="250" width="86" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d" transform="rotate(-4 217 265)"/>
+    <rect x="276" y="256" width="86" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d" transform="rotate(2 319 271)"/>
+    <rect x="370" y="252" width="44" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d"/>
+    <rect x="78" y="300" width="86" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d" transform="rotate(-3 121 315)"/>
+    <rect x="178" y="304" width="86" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d" transform="rotate(3 221 319)"/>
+    <rect x="280" y="298" width="86" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d" transform="rotate(-2 323 313)"/>
+    <rect x="370" y="302" width="44" height="30" rx="5" fill="#e6c9c0" stroke="#c78e7d"/>
+  </g>
+  <!-- fuite d'eau -->
+  <g stroke="#4a86b8" stroke-width="2" fill="none">
+    <path d="M140 340 C 138 356, 146 366, 142 380"/>
+    <path d="M226 344 C 232 358, 224 368, 230 382"/>
+    <path d="M312 340 C 306 356, 316 366, 310 380"/>
+  </g>
+  <text direction="rtl" x="406" y="376" font-size="11" text-anchor="start" fill="#3a6a8f">TEWL بالا</text>
+  <text direction="rtl" x="40" y="404" font-size="11.5" text-anchor="start" fill="#8a5a4c">محرک‌ها از فاصله‌ها وارد می‌شوند و پاسخ التهابی و سوزش می‌سازند</text>
+
+  <!-- Legende des trois lipides -->
+  <rect x="40" y="424" width="820" height="76" rx="12" fill="#fffdf9" stroke="#cfc6b4"/>
+  <text direction="rtl" x="846" y="448" font-size="12.5" text-anchor="start" fill="#22302b">سه‌گانهٔ لیپیدی سد (نسبت نزدیک به فیزیولوژیک، مؤثرترین ترمیم)</text>
+  <rect x="620" y="462" width="216" height="18" rx="4" fill="#8ab39a"/>
+  <rect x="404" y="462" width="208" height="18" rx="4" fill="#c3a15e"/>
+  <rect x="196" y="462" width="200" height="18" rx="4" fill="#b5765c"/>
+  <text direction="rtl" x="836" y="476" font-size="10.5" text-anchor="start" fill="#22302b">سرامید</text>
+  <text direction="rtl" x="612" y="476" font-size="10.5" text-anchor="start" fill="#22302b">کلسترول</text>
+  <text direction="rtl" x="396" y="476" font-size="10.5" text-anchor="start" fill="#22302b">اسید چرب آزاد</text>
+  <text direction="rtl" x="186" y="476" font-size="10.5" text-anchor="start" fill="#5b6b64">افزودن تنها یک لیپید، ترمیم را کند می‌کند</text>
+</svg>

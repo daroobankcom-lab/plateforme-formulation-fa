@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>chahar-nam-yek-madeh.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">چهار نام برای یک ماده</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">فقط INCI روی برچسب می‌نشیند</text>
+  <rect x="669.0" y="96.0" width="180.0" height="230.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="797.6" y="124.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">نام تجاری</text>
+  <rect x="681.0" y="138.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="796.2" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">Olivem 1000</text>
+  <rect x="681.0" y="196.7" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="771.7" y="217.1" font-size="10.0" text-anchor="middle" fill="#22302b">نام تأمین‌کننده</text>
+  <rect x="681.0" y="255.3" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="772.6" y="275.7" font-size="10.0" text-anchor="middle" fill="#22302b">روی برچسب ممنوع</text>
+  <line x1="665.0" y1="211.0" x2="647.0" y2="211.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="647.0" y1="211.0" x2="655.6" y2="213.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="647.0" y1="211.0" x2="655.6" y2="208.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="463.0" y="96.0" width="180.0" height="230.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="600.7" y="124.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">نام INCI</text>
+  <rect x="475.0" y="138.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="573.4" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">Cetearyl Olivate,</text>
+  <rect x="475.0" y="196.7" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="576.2" y="217.1" font-size="10.0" text-anchor="middle" fill="#22302b">Sorbitan Olivate</text>
+  <rect x="475.0" y="255.3" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="584.5" y="275.7" font-size="10.0" text-anchor="middle" fill="#22302b">زبان برچسب</text>
+  <line x1="459.0" y1="211.0" x2="441.0" y2="211.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="441.0" y1="211.0" x2="449.6" y2="213.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="441.0" y1="211.0" x2="449.6" y2="208.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="257.0" y="96.0" width="180.0" height="230.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="376.6" y="124.0" font-size="12.0" text-anchor="middle" fill="#3d5a7a">نام شیمیایی</text>
+  <rect x="269.0" y="138.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="384.2" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">IUPAC / CAS</text>
+  <rect x="269.0" y="196.7" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="374.7" y="217.1" font-size="10.0" text-anchor="middle" fill="#22302b">شناسهٔ یکتا</text>
+  <rect x="269.0" y="255.3" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="386.0" y="275.7" font-size="10.0" text-anchor="middle" fill="#22302b">SDS و ثبت</text>
+  <line x1="253.0" y1="211.0" x2="235.0" y2="211.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="235.0" y1="211.0" x2="243.6" y2="213.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="235.0" y1="211.0" x2="243.6" y2="208.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="51.0" y="96.0" width="180.0" height="230.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="184.1" y="124.0" font-size="12.0" text-anchor="middle" fill="#a1563f">نام رایج</text>
+  <rect x="63.0" y="138.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="149.9" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">امولسیفایر زیتون</text>
+  <rect x="63.0" y="196.7" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="157.4" y="217.1" font-size="10.0" text-anchor="middle" fill="#22302b">زبان بازاریابی</text>
+  <rect x="63.0" y="255.3" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="143.4" y="275.7" font-size="10.0" text-anchor="middle" fill="#22302b">مترادف، نه جایگزین</text>
+  <rect x="40.0" y="360.0" width="820.0" height="68.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="464.0" y="386.0" font-size="11.0" text-anchor="middle" fill="#22302b">یک ماده، چهار نام: فقط INCI روی فهرست می‌نشیند؛ CAS آن را یکتا می‌کند؛ نام تجاری و رایج برای برچسب</text>
+  <text direction="rtl" x="812.2" y="414.0" font-size="11.0" text-anchor="middle" fill="#22302b">نیستند.</text>
+</svg>

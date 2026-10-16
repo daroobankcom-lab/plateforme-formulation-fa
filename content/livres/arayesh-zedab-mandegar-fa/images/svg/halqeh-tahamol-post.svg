@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>halqeh-tahamol-post.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">عوامل مؤثر در تحمل</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">وزن نسبی، نمودار آموزشی</text>
+  <rect x="40.0" y="96.0" width="820.0" height="300.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="762.5" y="132.0" font-size="11.0" text-anchor="middle" fill="#22302b">مالش شدید در پاک‌سازی</text>
+  <rect x="54.0" y="138.0" width="792.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="172.8" y="138.0" width="673.2" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="787.3" y="176.7" font-size="11.0" text-anchor="middle" fill="#22302b">الکل و حلال تند</text>
+  <rect x="54.0" y="182.7" width="792.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="212.4" y="182.7" width="633.6" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="765.6" y="221.3" font-size="11.0" text-anchor="middle" fill="#22302b">سورفکتانت آنیونی قوی</text>
+  <rect x="54.0" y="227.3" width="792.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="291.6" y="227.3" width="554.4" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="763.6" y="266.0" font-size="11.0" text-anchor="middle" fill="#22302b">ذرهٔ زبر یا ذرهٔ آزاد</text>
+  <rect x="54.0" y="272.0" width="792.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="370.8" y="272.0" width="475.2" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="758.4" y="310.7" font-size="11.0" text-anchor="middle" fill="#22302b">فیلم بی‌انعطاف روی پلک</text>
+  <rect x="54.0" y="316.7" width="792.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="410.4" y="316.7" width="435.6" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="746.0" y="355.3" font-size="11.0" text-anchor="middle" fill="#22302b">باقیماندهٔ محصول روی پوست</text>
+  <rect x="54.0" y="361.3" width="792.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="489.6" y="361.3" width="356.4" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <rect x="40.0" y="410.0" width="820.0" height="88.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="464.6" y="436.0" font-size="10.6" text-anchor="middle" fill="#5b6b64">نمودار آموزشی است و نه دادهٔ بالینی: وزن‌ها از منابع مرور و سازگاری شناخته‌شدهٔ مواد گرفته شده‌اند.</text>
+  <text direction="rtl" x="519.5" y="484.0" font-size="11.0" text-anchor="middle" fill="#22302b">تحمل، حاصل جمع عوامل است؛ کاهش دو عامل بزرگ، اثر بیشتری از حذف چند عامل کوچک دارد.</text>
+</svg>

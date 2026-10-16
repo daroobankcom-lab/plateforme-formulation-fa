@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>panj-sazokar.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">پنج سازوکار ناپایداری</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">برگشت‌پذیر و برگشت‌ناپذیر</text>
+  <rect x="706.0" y="100.0" width="152.0" height="270.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="792.0" y="128.0" font-size="11.8" text-anchor="middle" fill="#3d5a7a">کرمینگ / رسوب</text>
+  <rect x="718.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="795.5" y="155.8" font-size="9.2" text-anchor="middle" fill="#22302b">قطره‌ها بالا</text>
+  <text direction="rtl" x="809.3" y="166.6" font-size="9.2" text-anchor="middle" fill="#22302b">یا پایین</text>
+  <rect x="718.0" y="214.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="792.0" y="227.8" font-size="9.2" text-anchor="middle" fill="#22302b">برگشت‌پذیر با</text>
+  <text direction="rtl" x="822.2" y="238.6" font-size="9.2" text-anchor="middle" fill="#22302b">تکان</text>
+  <rect x="718.0" y="286.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="802.3" y="306.4" font-size="10.0" text-anchor="middle" fill="#22302b">استوکس: r²</text>
+  <line x1="702.0" y1="235.0" x2="696.0" y2="235.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="696.0" y1="235.0" x2="704.6" y2="237.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="696.0" y1="235.0" x2="704.6" y2="232.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="540.0" y="100.0" width="152.0" height="270.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="630.5" y="128.0" font-size="12.0" text-anchor="middle" fill="#6a4f8a">فلوکولاسیون</text>
+  <rect x="552.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="639.8" y="155.8" font-size="9.2" text-anchor="middle" fill="#22302b">خوشه بدون</text>
+  <text direction="rtl" x="652.8" y="166.6" font-size="9.2" text-anchor="middle" fill="#22302b">ادغام</text>
+  <rect x="552.0" y="214.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="629.5" y="227.8" font-size="9.2" text-anchor="middle" fill="#22302b">با رقیق‌سازی</text>
+  <text direction="rtl" x="659.6" y="238.6" font-size="9.2" text-anchor="middle" fill="#22302b">جدا</text>
+  <rect x="552.0" y="286.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="636.4" y="299.8" font-size="9.2" text-anchor="middle" fill="#22302b">نمک، مازاد</text>
+  <text direction="rtl" x="652.8" y="310.6" font-size="9.2" text-anchor="middle" fill="#22302b">پلیمر</text>
+  <line x1="536.0" y1="235.0" x2="530.0" y2="235.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="530.0" y1="235.0" x2="538.6" y2="237.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="530.0" y1="235.0" x2="538.6" y2="232.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="374.0" y="100.0" width="152.0" height="270.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="478.0" y="128.0" font-size="12.0" text-anchor="middle" fill="#a1563f">کوالسانس</text>
+  <rect x="386.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="456.2" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">ادغام قطره‌ها</text>
+  <rect x="386.0" y="214.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="459.0" y="234.4" font-size="10.0" text-anchor="middle" fill="#22302b">برگشت‌ناپذیر</text>
+  <rect x="386.0" y="286.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="471.2" y="306.4" font-size="10.0" text-anchor="middle" fill="#22302b">فیلم ضعیف</text>
+  <line x1="370.0" y1="235.0" x2="364.0" y2="235.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="364.0" y1="235.0" x2="372.6" y2="237.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="364.0" y1="235.0" x2="372.6" y2="232.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="208.0" y="100.0" width="152.0" height="270.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="316.5" y="128.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">استوالد</text>
+  <rect x="220.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="298.6" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">ریز به درشت</text>
+  <rect x="220.0" y="214.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="300.9" y="227.8" font-size="9.2" text-anchor="middle" fill="#22302b">فشار لاپلاس</text>
+  <text direction="rtl" x="327.7" y="238.6" font-size="9.2" text-anchor="middle" fill="#22302b">2γ/r</text>
+  <rect x="220.0" y="286.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="301.4" y="306.4" font-size="10.0" text-anchor="middle" fill="#22302b">روغن محلول</text>
+  <line x1="204.0" y1="235.0" x2="198.0" y2="235.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="198.0" y1="235.0" x2="206.6" y2="237.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="198.0" y1="235.0" x2="206.6" y2="232.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="42.0" y="100.0" width="152.0" height="270.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="133.6" y="128.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">وارونگی فاز</text>
+  <rect x="54.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="145.8" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">O/W → W/O</text>
+  <rect x="54.0" y="214.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="121.4" y="234.4" font-size="10.0" text-anchor="middle" fill="#22302b">دما، نمک، نسبت</text>
+  <rect x="54.0" y="286.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="131.5" y="299.8" font-size="9.2" text-anchor="middle" fill="#22302b">رسانایی سقوط</text>
+  <text direction="rtl" x="151.3" y="310.6" font-size="9.2" text-anchor="middle" fill="#22302b">می‌کند</text>
+  <rect x="40.0" y="396.0" width="820.0" height="67.6" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="475.7" y="422.0" font-size="10.8" text-anchor="middle" fill="#22302b">کرمینگ و فلوکولاسیون، برگشت‌پذیرند؛ کوالسانس و استوالد، برگشت‌ناپذیر. تشخیص: تکان، رقیق‌سازی،</text>
+  <text direction="rtl" x="800.5" y="449.6" font-size="10.8" text-anchor="middle" fill="#22302b">میکروسکوپ.</text>
+</svg>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>naghsheh-control-heyn-farayand.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شکل ۶-۳ — نقشهٔ کنترل‌های حین فرایند</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">نمونه: کرم O/W ۲۰ kg</text>
+  <rect x="60.0" y="86.0" width="800.0" height="34.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="829.2" y="109.1" font-size="11.2" text-anchor="middle" fill="#2f6b45">نقطه</text>
+  <text direction="rtl" x="649.8" y="109.1" font-size="11.2" text-anchor="middle" fill="#2f6b45">اندازه‌گیری</text>
+  <text direction="rtl" x="413.2" y="109.1" font-size="11.2" text-anchor="middle" fill="#2f6b45">معیار (نمونه: کرم O/W)</text>
+  <text direction="rtl" x="190.4" y="109.1" font-size="11.2" text-anchor="middle" fill="#2f6b45">اگر خارج از حد</text>
+  <rect x="60.0" y="124.0" width="800.0" height="40.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="806.6" y="150.4" font-size="10.0" text-anchor="middle" fill="#22302b">پیش از شروع</text>
+  <text direction="rtl" x="614.5" y="150.4" font-size="10.0" text-anchor="middle" fill="#22302b">هدایت آب، ترازو، pH‌متر</text>
+  <text direction="rtl" x="408.9" y="150.4" font-size="10.0" text-anchor="middle" fill="#22302b">≤ ۵ µS/cm؛ ± ۰٫۱٪؛ کالیبره</text>
+  <text direction="rtl" x="205.7" y="150.4" font-size="10.0" text-anchor="middle" fill="#22302b">توقف؛ اصلاح</text>
+  <rect x="60.0" y="168.0" width="800.0" height="40.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="802.9" y="194.4" font-size="10.0" text-anchor="middle" fill="#22302b">نقطهٔ توقف ۱</text>
+  <text direction="rtl" x="656.6" y="194.4" font-size="10.0" text-anchor="middle" fill="#22302b">دمای دو فاز</text>
+  <text direction="rtl" x="409.9" y="194.4" font-size="10.0" text-anchor="middle" fill="#22302b">۷۵ / ۷۸ ± ۲ °C؛ اختلاف ≤ ۵</text>
+  <text direction="rtl" x="191.6" y="194.4" font-size="10.0" text-anchor="middle" fill="#22302b">صبر؛ عدم انتقال</text>
+  <rect x="60.0" y="212.0" width="800.0" height="40.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="791.6" y="238.4" font-size="10.0" text-anchor="middle" fill="#22302b">پس از هموژنایزر</text>
+  <text direction="rtl" x="663.2" y="238.4" font-size="10.0" text-anchor="middle" fill="#22302b">دما، ظاهر</text>
+  <text direction="rtl" x="452.0" y="238.4" font-size="10.0" text-anchor="middle" fill="#22302b">≥ ۷۰ °C؛ همگن</text>
+  <text direction="rtl" x="195.4" y="238.4" font-size="10.0" text-anchor="middle" fill="#22302b">بررسی زمان/دور</text>
+  <rect x="60.0" y="256.0" width="800.0" height="40.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="819.8" y="282.4" font-size="10.0" text-anchor="middle" fill="#22302b">سردکردن</text>
+  <text direction="rtl" x="653.0" y="282.4" font-size="10.0" text-anchor="middle" fill="#22302b">دما هر ۱۰ min</text>
+  <text direction="rtl" x="466.1" y="282.4" font-size="10.0" text-anchor="middle" fill="#22302b">≈ ۱ °C/min</text>
+  <text direction="rtl" x="199.1" y="282.4" font-size="10.0" text-anchor="middle" fill="#22302b">تنظیم آب ژاکت</text>
+  <rect x="60.0" y="300.0" width="800.0" height="40.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="791.6" y="326.4" font-size="10.0" text-anchor="middle" fill="#22302b">پس از خنثی‌سازی</text>
+  <text direction="rtl" x="655.8" y="326.4" font-size="10.0" text-anchor="middle" fill="#22302b">pH در ۲ نقطه</text>
+  <text direction="rtl" x="460.4" y="326.4" font-size="10.0" text-anchor="middle" fill="#22302b">۵٫۶ تا ۶٫۲</text>
+  <text direction="rtl" x="170.9" y="317.6" font-size="9.0" text-anchor="middle" fill="#22302b">اختلاط بیشتر؛ اصلاح طبق</text>
+  <text direction="rtl" x="238.4" y="332.0" font-size="9.0" text-anchor="middle" fill="#22302b">MBR</text>
+  <rect x="60.0" y="344.0" width="800.0" height="40.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="802.9" y="370.4" font-size="10.0" text-anchor="middle" fill="#22302b">پیش از تخلیه</text>
+  <text direction="rtl" x="639.5" y="361.6" font-size="9.0" text-anchor="middle" fill="#22302b">چگالی، ویسکوزیتهٔ</text>
+  <text direction="rtl" x="656.4" y="376.0" font-size="9.0" text-anchor="middle" fill="#22302b">راهنما، شیشه</text>
+  <text direction="rtl" x="394.9" y="370.4" font-size="10.0" text-anchor="middle" fill="#22302b">≥ ۰٫۹۶؛ ۱۴ تا ۲۸ k؛ بدون دانه</text>
+  <text direction="rtl" x="179.4" y="370.4" font-size="10.0" text-anchor="middle" fill="#22302b">حباب‌زدایی؛ انحراف</text>
+  <rect x="40.0" y="430.0" width="820.0" height="56.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="484.9" y="456.0" font-size="10.8" text-anchor="middle" fill="#22302b">کنترل حین فرایند، خطا را همان‌جا می‌گیرد که رخ می‌دهد؛ هر IPC معیار پذیرش و واکنش مکتوب دارد.</text>
+</svg>

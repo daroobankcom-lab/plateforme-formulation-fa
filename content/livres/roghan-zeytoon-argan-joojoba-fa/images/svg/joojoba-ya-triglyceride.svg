@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>joojoba-ya-triglyceride.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">موم مایع یا تری‌گلیسرید؟</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">تفاوت ساختاری زیتون/آرگان با جوجوبا</text>
+  <rect x="40.0" y="92.0" width="820.0" height="34.0" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="825.0" y="115.1" font-size="11.2" text-anchor="middle" fill="#6a4f8a">ویژگی</text>
+  <text direction="rtl" x="521.1" y="115.1" font-size="11.2" text-anchor="middle" fill="#6a4f8a">تری‌گلیسرید (زیتون، آرگان)</text>
+  <text direction="rtl" x="258.9" y="115.1" font-size="11.2" text-anchor="middle" fill="#6a4f8a">موم مایع (جوجوبا)</text>
+  <rect x="40.0" y="130.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="800.2" y="160.4" font-size="10.4" text-anchor="middle" fill="#22302b">ستون مولکولی</text>
+  <text direction="rtl" x="598.7" y="160.4" font-size="10.4" text-anchor="middle" fill="#22302b">گلیسرول</text>
+  <text direction="rtl" x="280.2" y="160.4" font-size="10.4" text-anchor="middle" fill="#22302b">بدون گلیسرول</text>
+  <rect x="40.0" y="180.0" width="820.0" height="46.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="804.1" y="210.4" font-size="10.4" text-anchor="middle" fill="#22302b">واحد سازنده</text>
+  <text direction="rtl" x="549.1" y="210.4" font-size="10.4" text-anchor="middle" fill="#22302b">سه اسید چرب (غالب C18)</text>
+  <text direction="rtl" x="214.0" y="210.4" font-size="10.4" text-anchor="middle" fill="#22302b">استر اسید چرب–الکل چرب (C20/C22)</text>
+  <rect x="40.0" y="230.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="780.7" y="260.4" font-size="10.4" text-anchor="middle" fill="#22302b">پایداری اکسیداتیو</text>
+  <text direction="rtl" x="585.1" y="260.4" font-size="10.4" text-anchor="middle" fill="#22302b">متوسط تا کم</text>
+  <text direction="rtl" x="201.3" y="260.4" font-size="10.4" text-anchor="middle" fill="#22302b">خوب (یک پیوند دوگانه در هر زنجیره)</text>
+  <rect x="40.0" y="280.0" width="820.0" height="46.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="805.1" y="310.4" font-size="10.4" text-anchor="middle" fill="#22302b">حس روی پوست</text>
+  <text direction="rtl" x="577.3" y="310.4" font-size="10.4" text-anchor="middle" fill="#22302b">حس رسمی روغنی</text>
+  <text direction="rtl" x="269.5" y="310.4" font-size="10.4" text-anchor="middle" fill="#22302b">سبک و پخش‌شونده</text>
+  <rect x="40.0" y="330.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="785.6" y="360.4" font-size="10.4" text-anchor="middle" fill="#22302b">در محاسبهٔ صابون</text>
+  <text direction="rtl" x="565.6" y="360.4" font-size="10.4" text-anchor="middle" fill="#22302b">عدد صابونی معمول</text>
+  <text direction="rtl" x="204.2" y="360.4" font-size="10.4" text-anchor="middle" fill="#22302b">احتیاط؛ بخش غیرقابل‌صابونی بیشتر</text>
+  <rect x="40.0" y="366.0" width="820.0" height="86.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="575.9" y="392.0" font-size="10.8" text-anchor="middle" fill="#22302b">«شبیه سبوم» توصیفی کیفی است: رفتار و حس، نه یکسان‌بودن ترکیب شیمیایی.</text>
+</svg>

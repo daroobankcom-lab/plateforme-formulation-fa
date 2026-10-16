@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="Vazirmatn, Tahoma, 'DejaVu Sans', sans-serif">
+  <title>pH و پایداری ویتامین C</title>
+  <rect width="900" height="460" fill="#faf7f2"/>
+  <text x="450" y="40" font-size="22" text-anchor="middle" direction="rtl" fill="#22302b">رابطه تقریبی pH با پایداری و نفوذ L-AA</text>
+  <line x1="120" y1="380" x2="800" y2="380" stroke="#22302b" stroke-width="2"/>
+  <line x1="120" y1="380" x2="120" y2="90" stroke="#22302b" stroke-width="2"/>
+  <path d="M 150 120 C 260 130, 330 230, 430 300 S 650 360, 780 370" fill="none" stroke="#1e5c4f" stroke-width="4"/>
+  <path d="M 150 300 C 260 290, 360 250, 460 200 S 650 130, 780 110" fill="none" stroke="#a67c34" stroke-width="4" stroke-dasharray="10 6"/>
+  <g font-size="15" direction="rtl" text-anchor="middle" fill="#22302b">
+    <text x="450" y="415">pH (از اسیدی به خنثی)</text>
+    <text x="150" y="405">۲</text><text x="300" y="405">۴</text><text x="450" y="405">۶</text><text x="600" y="405">۸</text><text x="750" y="405">۱۰</text>
+  </g>
+  <g font-size="15" direction="rtl" fill="#1e5c4f"><text x="520" y="290">پایداری (خط پیوسته)</text></g>
+  <g font-size="15" direction="rtl" fill="#a67c34"><text x="520" y="180">نفوذ L-AA (خط خط‌چین)</text></g>
+  <text x="450" y="450" font-size="13" text-anchor="middle" direction="rtl" fill="#5b6b64">شکل تقریبی و آموزشی؛ این نمودار داده تجربی نیست و نقطه‌های دقیق باید از آزمون‌ها به دست آیند.</text>
+</svg>

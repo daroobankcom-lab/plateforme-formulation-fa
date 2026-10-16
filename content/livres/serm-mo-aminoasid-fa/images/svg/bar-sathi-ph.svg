@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>bar-sathi-ph.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">بار سطحی، pH و محدودهٔ طلایی سرم</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از pH ۳ تا pH ۸: بار سطح، تورم ساقه و پایداری مواد</text>
+  <rect x="80.0" y="220.0" width="74.0" height="40.0" rx="6" fill="#f7efec" stroke="#dfbdb4"/>
+  <rect x="154.0" y="220.0" width="74.0" height="40.0" rx="6" fill="#f4f0e8" stroke="#d8c39a"/>
+  <rect x="228.0" y="220.0" width="148.0" height="40.0" rx="6" fill="#eef4ef" stroke="#9dc4ab"/>
+  <rect x="376.0" y="220.0" width="74.0" height="40.0" rx="6" fill="#eef1f5" stroke="#a9bcd0"/>
+  <rect x="450.0" y="220.0" width="148.0" height="40.0" rx="6" fill="#f4f0e8" stroke="#d8c39a"/>
+  <rect x="598.0" y="220.0" width="222.0" height="40.0" rx="6" fill="#f7efec" stroke="#dfbdb4"/>
+  <line x1="80.0" y1="262.0" x2="80.0" y2="274.0" stroke="#5b6b64" stroke-width="1.2"/>
+  <text direction="rtl" x="80.0" y="290.0" font-size="11.0" text-anchor="middle" fill="#5b6b64">3</text>
+  <line x1="228.0" y1="262.0" x2="228.0" y2="274.0" stroke="#5b6b64" stroke-width="1.2"/>
+  <text direction="rtl" x="228.0" y="290.0" font-size="11.0" text-anchor="middle" fill="#5b6b64">4</text>
+  <line x1="376.0" y1="262.0" x2="376.0" y2="274.0" stroke="#5b6b64" stroke-width="1.2"/>
+  <text direction="rtl" x="376.0" y="290.0" font-size="11.0" text-anchor="middle" fill="#5b6b64">5</text>
+  <line x1="524.0" y1="262.0" x2="524.0" y2="274.0" stroke="#5b6b64" stroke-width="1.2"/>
+  <text direction="rtl" x="524.0" y="290.0" font-size="11.0" text-anchor="middle" fill="#5b6b64">6</text>
+  <line x1="672.0" y1="262.0" x2="672.0" y2="274.0" stroke="#5b6b64" stroke-width="1.2"/>
+  <text direction="rtl" x="672.0" y="290.0" font-size="11.0" text-anchor="middle" fill="#5b6b64">7</text>
+  <line x1="820.0" y1="262.0" x2="820.0" y2="274.0" stroke="#5b6b64" stroke-width="1.2"/>
+  <text direction="rtl" x="820.0" y="290.0" font-size="11.0" text-anchor="middle" fill="#5b6b64">8</text>
+  <text direction="rtl" x="213.2" y="200.0" font-size="11.6" text-anchor="middle" fill="#8a6a2f">IEP</text>
+  <text direction="rtl" x="302.0" y="200.0" font-size="11.6" text-anchor="middle" fill="#2f6b45">طلایی</text>
+  <text direction="rtl" x="701.6" y="200.0" font-size="11.6" text-anchor="middle" fill="#a1563f">تورم</text>
+  <text direction="rtl" x="457.8" y="330.0" font-size="10.8" text-anchor="middle" fill="#22302b">در محدودهٔ ۴ تا ۵: پولک‌ها جمع‌تر، اصطکاک کمتر، ماندگاری رنگ بیشتر و جذب پروتئین کاتیونی بهتر.</text>
+  <text direction="rtl" x="593.4" y="352.0" font-size="10.8" text-anchor="middle" fill="#22302b">در pH بالای ۶: تورم ساقه، کدری و افت پایداری برخی مواد فعال.</text>
+  <rect x="40.0" y="368.0" width="820.0" height="88.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="501.5" y="394.0" font-size="11.4" text-anchor="middle" fill="#22302b">pH را در سه زمان بسنجید: بلافاصله پس از ساخت، پس از ۲۴ ساعت، و پس از چهار هفته انبار.</text>
+  <text direction="rtl" x="512.2" y="442.0" font-size="10.8" text-anchor="middle" fill="#3d5a7a">بافر سیتریک/سیترات، از افت‌وخیز pH جلوگیری می‌کند؛ اسید را رقیق و قطره‌قطره بیفزایید.</text>
+</svg>

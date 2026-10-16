@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>انتخاب ترکیب آرام‌کننده بر پایهٔ نوع قرمزی</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">نوع قرمزی، ترکیب آرام‌کننده را تعیین می‌کند</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">چهار مسیر قرمزی، چهار ترکیب پیشنهادی</text>
+
+  <!-- Carte 1 -->
+  <rect x="620" y="84" width="240" height="180" rx="14" fill="#f7ece8" stroke="#d9a79a"/>
+  <text direction="rtl" x="846" y="112" font-size="13" text-anchor="start" fill="#a4432c">قرمزی سوزشی-حسی</text>
+  <text direction="rtl" x="846" y="140" font-size="11" text-anchor="start" fill="#8a5a4c">سوزش بدون قرمزی مشهود</text>
+  <text direction="rtl" x="846" y="166" font-size="11" text-anchor="start" fill="#7d3b28">پیشنهاد: Panthenol + Allantoin</text>
+  <text direction="rtl" x="846" y="188" font-size="11" text-anchor="start" fill="#7d3b28">+ آبرسان ملایم، pH ۵٫۲–۵٫۵</text>
+  <text direction="rtl" x="846" y="216" font-size="11" text-anchor="start" fill="#8a5a4c">پرهیز: منتول، اسانس نعنا، الکل</text>
+  <text direction="rtl" x="846" y="244" font-size="10.5" text-anchor="start" fill="#8a5a4c">معیار: کاهش نمرهٔ سوزش در ۲ هفته</text>
+
+  <!-- Carte 2 -->
+  <rect x="356" y="84" width="248" height="180" rx="14" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="604" y="112" font-size="13" text-anchor="start" fill="#8a6224">قرمزی التهابی ملایم</text>
+  <text direction="rtl" x="604" y="140" font-size="11" text-anchor="start" fill="#6b5638">گرمای پوست، قرمزی پایدار</text>
+  <text direction="rtl" x="604" y="166" font-size="11" text-anchor="start" fill="#8a6224">پیشنهاد: Niacinamide ۲ تا ۴٪</text>
+  <text direction="rtl" x="604" y="188" font-size="11" text-anchor="start" fill="#8a6224">+ Glycyrrhizate یا Madecassoside</text>
+  <text direction="rtl" x="604" y="216" font-size="11" text-anchor="start" fill="#6b5638">پرهیز: اسید + رتینوئید هم‌زمان</text>
+  <text direction="rtl" x="604" y="244" font-size="10.5" text-anchor="start" fill="#6b5638">معیار: کاهش قرمزی و افزایش تحمل</text>
+
+  <!-- Carte 3 -->
+  <rect x="92" y="84" width="248" height="180" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="340" y="112" font-size="13" text-anchor="start" fill="#2f6b45">قرمزی سدی (خشکی و کشیدگی)</text>
+  <text direction="rtl" x="340" y="140" font-size="11" text-anchor="start" fill="#3f5a4d">TEWL بالا، پوسته‌ریزی ریز</text>
+  <text direction="rtl" x="340" y="166" font-size="11" text-anchor="start" fill="#2f6b45">پیشنهاد: کرم ترمیم سد</text>
+  <text direction="rtl" x="340" y="188" font-size="11" text-anchor="start" fill="#2f6b45">+ Panthenol، بدون مادهٔ فعال</text>
+  <text direction="rtl" x="340" y="216" font-size="11" text-anchor="start" fill="#3f5a4d">پرهیز: شویندهٔ قوی، آب داغ، اسکراب</text>
+  <text direction="rtl" x="340" y="244" font-size="10.5" text-anchor="start" fill="#3f5a4d">معیار: کاهش TEWL و کشیدگی</text>
+
+  <!-- Carte 4 -->
+  <rect x="40" y="288" width="300" height="180" rx="14" fill="#f0f0f4" stroke="#b6b7c4"/>
+  <text direction="rtl" x="340" y="316" font-size="13" text-anchor="start" fill="#4b4c60">قرمزی عروقی (فلاش/رزاسه)</text>
+  <text direction="rtl" x="340" y="344" font-size="11" text-anchor="start" fill="#5b5c70">گرمای ناگهانی، رگ‌های ریز</text>
+  <text direction="rtl" x="340" y="370" font-size="11" text-anchor="start" fill="#4b4c60">پیشنهاد: مراقبت کمینه + محافظت نوری</text>
+  <text direction="rtl" x="340" y="392" font-size="11" text-anchor="start" fill="#4b4c60">+ پوشش رنگی، ارجاع پزشکی</text>
+  <text direction="rtl" x="340" y="420" font-size="11" text-anchor="start" fill="#8a5a4c">پرهیز: سونا، آب داغ، کورتیکواستروئید خودسرانه</text>
+  <text direction="rtl" x="340" y="446" font-size="10.5" text-anchor="start" fill="#5b5c70">معیار: کاهش دفعات فلاش با دفتر ثبت</text>
+
+  <!-- Bandeau -->
+  <rect x="356" y="288" width="504" height="180" rx="14" fill="#fffdf9" stroke="#cfc6b4"/>
+  <text direction="rtl" x="846" y="316" font-size="13" text-anchor="start" fill="#22302b">قاعدة تصمیم: اگر دو نوع قرمزی هم‌زمان است</text>
+  <text direction="rtl" x="846" y="346" font-size="11.5" text-anchor="start" fill="#3f5a4d">۱) ابتدا سد را ترمیم کنید؛ قرمزی سدی، پایهٔ بقیه است</text>
+  <text direction="rtl" x="846" y="372" font-size="11.5" text-anchor="start" fill="#3f5a4d">۲) سپس آرام‌کنندهٔ التهابی را در درصد پایین بیفزایید</text>
+  <text direction="rtl" x="846" y="398" font-size="11.5" text-anchor="start" fill="#3f5a4d">۳) جزء عروقی، با پزشک؛ محصول قوی، وضعیت را بدتر می‌کند</text>
+  <text direction="rtl" x="846" y="428" font-size="11.5" text-anchor="start" fill="#8a5a4c">اگر نشانهٔ آلرژیک وجود دارد (خارش، تاول، مرز مشخص): توقف + ارجاع، بدون استثنا</text>
+  <text direction="rtl" x="846" y="454" font-size="11" text-anchor="start" fill="#5b6b64">قاعدة ثابت: یک تغییر در هر هفته، و ۲۸ روز برای داوری</text>
+</svg>

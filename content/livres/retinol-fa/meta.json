@@ -1,0 +1,66 @@
+{
+ "slug": "retinol-fa",
+ "titre": "رتینول و رتینوئیدها: راهنمای ایمن",
+ "sousTitre": "شیمی، قدرت نسبی، فرمولاسیون، تحمل پوست و روتین خانه",
+ "auteur": "دکتر آریا مرادخانی",
+ "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+ "langue": "fa",
+ "edition": "نسخه اول",
+ "statut": "نسخهٔ کامل — ۱۳ فصل، نتیجه‌گیری، واژه‌نامهٔ ۷ بخش، ۸ بخش منابع، ۱۰ پیوست؛ آمادهٔ بازبینی نهایی",
+ "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان، کارشناسان فروش، مصرف‌کنندگان آگاه",
+ "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+ "protection": {
+  "filigrane": false,
+  "accesProtege": false
+ },
+ "chapitres": [
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-khanvadeh-retinoid.md",
+  "chapitres/02-safar-dar-pust.md",
+  "chapitres/03-shavahed-balini.md",
+  "chapitres/04-retinizasion-va-tahamol.md",
+  "chapitres/05-imani-va-mahdudiyat.md",
+  "chapitres/06-paydari-retinol.md",
+  "chapitres/07-delivery-system.md",
+  "chapitres/08-formulasion.md",
+  "chapitres/09-khandan-barchasb.md",
+  "chapitres/10-rotin-khane.md",
+  "chapitres/11-pusthaye-khas.md",
+  "chapitres/12-eybyabi.md",
+  "chapitres/13-kargah-panj-formol.md",
+  "chapitres/14-natije-giri.md",
+  "chapitres/15-vazhenameh.md",
+  "chapitres/16-manabe.md",
+  "chapitres/17-pivashtha.md",
+  "chapitres/99-darbareh-nevisande.md"
+ ],
+ "avancement": {
+  "redige": [
+   "پیش‌گفتار + راهنمای مسیر خواندن",
+   "فصل ۱ تا ۱۳",
+   "نتیجه‌گیری",
+   "واژه‌نامه (۷ بخش)",
+   "منابع (۸ بخش)",
+   "۱۰ پیوست",
+   "دربارهٔ نویسنده",
+   "طرح جلد"
+  ],
+  "a_completer": [
+   "بازبینی نهایی متن فارسی",
+   "تکمیل و بازبینی DOI منابع",
+   "تولید PDF نهایی",
+   "بازخوانی مستقل (ویراستار)"
+  ],
+  "plan": "00-plan.md",
+  "cible": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵) — برآورد فعلی ۱۳۲ صفحه"
+ },
+ "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌های شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+ "couverture": "images/couverture/couverture.jpg",
+ "stats": {
+  "mots": 29344,
+  "tableaux": 115,
+  "svg": 18,
+  "photos": 7,
+  "pagesEstimees": 132
+ }
+}

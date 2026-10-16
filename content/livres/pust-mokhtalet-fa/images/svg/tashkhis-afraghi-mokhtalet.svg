@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>درخت تشخیص افتراقی: مختلط، چرب-بی‌آب، واکنشی</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">درخت تشخیص: کدام وضعیت، کدام راهبرد؟</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">سه پرسش پایه: کجای صورت چرب است؟ کجا خشک است؟ آیا واکنش می‌دهد؟</text>
+
+  <rect x="330" y="84" width="240" height="58" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="446" y="120" font-size="13.5" text-anchor="middle" fill="#2f6b45">ثبت هفت‌روزهٔ چهار سنجه</text>
+
+  <g stroke="#9aa5a0" stroke-width="1.4" fill="none">
+    <path d="M450 142 L450 176"/>
+    <path d="M190 206 L710 206"/>
+    <path d="M190 206 L190 240"/>
+    <path d="M450 206 L450 240"/>
+    <path d="M710 206 L710 240"/>
+  </g>
+
+  <rect x="40" y="240" width="300" height="120" rx="12" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="324" y="268" font-size="13" text-anchor="start" fill="#8a6224">T چرب + گونه‌ها خشک</text>
+  <g font-size="11.5" fill="#6b5638">
+    <text direction="rtl" x="324" y="294" text-anchor="start">تشخیص: پوست مختلط کلاسیک</text>
+    <text direction="rtl" x="324" y="318" text-anchor="start">راهبرد: روتین دوزونال</text>
+    <text direction="rtl" x="324" y="342" text-anchor="start">ابزار: ژل سبک برای T، کرم سد برای گونه‌ها</text>
+  </g>
+
+  <rect x="360" y="240" width="300" height="120" rx="12" fill="#efdcdc" stroke="#c99a9a"/>
+  <text direction="rtl" x="644" y="268" font-size="13" text-anchor="start" fill="#8a4545">سبوم بالا + آب پایین + کشش</text>
+  <g font-size="11.5" fill="#7a4a4a">
+    <text direction="rtl" x="644" y="294" text-anchor="start">تشخیص: چرب-بی‌آب</text>
+    <text direction="rtl" x="644" y="318" text-anchor="start">راهبرد: آبرسان سبک + کنترل براقی</text>
+    <text direction="rtl" x="644" y="342" text-anchor="start">پرهیز: شویندهٔ قوی، الکل زیاد</text>
+  </g>
+
+  <rect x="680" y="240" width="180" height="120" rx="12" fill="#efe6f5" stroke="#b3a6cf"/>
+  <text direction="rtl" x="844" y="268" font-size="13" text-anchor="start" fill="#5b4a86">سوزش و قرمزی</text>
+  <g font-size="11.5" fill="#5b4a86">
+    <text direction="rtl" x="844" y="294" text-anchor="start">تشخیص: واکنشی</text>
+    <text direction="rtl" x="844" y="318" text-anchor="start">راهبرد: کمینه‌سازی</text>
+    <text direction="rtl" x="844" y="342" text-anchor="start">ارجاع در نشانه‌های هشدار</text>
+  </g>
+
+  <rect x="40" y="382" width="820" height="110" rx="14" fill="#fffdf9" stroke="#cfc6b4"/>
+  <text direction="rtl" x="844" y="410" font-size="13" text-anchor="start" fill="#22302b">پنج نشانهٔ ارجاع به پزشک</text>
+  <g font-size="11.5" fill="#8a5a4c">
+    <text direction="rtl" x="844" y="436" text-anchor="start">۱) ضایعات التهابی و دردناک · ۲) قرمزی پایدار با تلانژکتازی · ۳) پوسته‌ریزی شدید و ترک</text>
+    <text direction="rtl" x="844" y="460" text-anchor="start">۴) واکنش پس از هر محصول · ۵) تغییر ناگهانی الگوی پوست بدون تغییر روتین</text>
+  </g>
+  <text direction="rtl" x="450" y="508" font-size="11.5" text-anchor="middle" fill="#7a736c">تشخیص، فرضیه‌ای است که با دادهٔ خودِ فرد اصلاح می‌شود؛ نه برچسبی ثابت.</text>
+</svg>

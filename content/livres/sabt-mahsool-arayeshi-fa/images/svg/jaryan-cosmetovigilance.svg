@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>jaryan-cosmetovigilance.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شکل ۱۲-۱ — جریان کازمتوویژیلانس و سطوح پاسخ</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از دریافت تا فراخوان</text>
+  <rect x="714.0" y="96.0" width="152.0" height="200.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="827.0" y="124.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">دریافت</text>
+  <rect x="726.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="814.0" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">کانال‌ها</text>
+  <rect x="726.0" y="211.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="798.1" y="231.4" font-size="10.0" text-anchor="middle" fill="#22302b">ظرف ۱ روز ثبت</text>
+  <line x1="710.0" y1="196.0" x2="700.0" y2="196.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="700.0" y1="196.0" x2="708.6" y2="198.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="700.0" y1="196.0" x2="708.6" y2="193.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="544.0" y="96.0" width="152.0" height="200.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="643.5" y="124.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">طبقه‌بندی</text>
+  <rect x="556.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="651.6" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">UE / SUE</text>
+  <rect x="556.0" y="211.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="651.6" y="224.8" font-size="9.2" text-anchor="middle" fill="#22302b">شکایت /</text>
+  <text direction="rtl" x="639.5" y="235.6" font-size="9.2" text-anchor="middle" fill="#22302b">سوءاستفاده</text>
+  <line x1="540.0" y1="196.0" x2="530.0" y2="196.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="530.0" y1="196.0" x2="538.6" y2="198.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="530.0" y1="196.0" x2="538.6" y2="193.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="374.0" y="96.0" width="152.0" height="200.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="496.0" y="124.0" font-size="12.0" text-anchor="middle" fill="#3d5a7a">علیت</text>
+  <rect x="386.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="463.5" y="151.8" font-size="9.2" text-anchor="middle" fill="#22302b">نشانه، زمان،</text>
+  <text direction="rtl" x="493.6" y="162.6" font-size="9.2" text-anchor="middle" fill="#22302b">سیر</text>
+  <rect x="386.0" y="211.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="486.2" y="231.4" font-size="10.0" text-anchor="middle" fill="#22302b">۵ سطح</text>
+  <line x1="370.0" y1="196.0" x2="360.0" y2="196.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="360.0" y1="196.0" x2="368.6" y2="198.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="360.0" y1="196.0" x2="368.6" y2="193.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="204.0" y="96.0" width="152.0" height="200.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="321.5" y="124.0" font-size="12.0" text-anchor="middle" fill="#a1563f">بررسی</text>
+  <rect x="216.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="282.4" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">نمونهٔ بایگانی</text>
+  <rect x="216.0" y="211.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="306.9" y="231.4" font-size="10.0" text-anchor="middle" fill="#22302b">BR، روند</text>
+  <line x1="200.0" y1="196.0" x2="190.0" y2="196.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="190.0" y1="196.0" x2="198.6" y2="198.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="190.0" y1="196.0" x2="198.6" y2="193.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="34.0" y="96.0" width="152.0" height="200.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="126.8" y="124.0" font-size="12.0" text-anchor="middle" fill="#6a4f8a">گزارش و CAPA</text>
+  <rect x="46.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="116.7" y="151.8" font-size="9.2" text-anchor="middle" fill="#22302b">SUE: ۲۰ روز / ۱۵</text>
+  <text direction="rtl" x="137.3" y="162.6" font-size="9.2" text-anchor="middle" fill="#22302b">روز کاری</text>
+  <rect x="46.0" y="211.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="147.2" y="231.4" font-size="10.0" text-anchor="middle" fill="#22302b">PIF A9</text>
+  <rect x="120.0" y="318.0" width="660.0" height="29.3" rx="8" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="737.1" y="331.3" font-size="12.2" text-anchor="middle" fill="#a1563f">سطح ۰–۱</text>
+  <text direction="rtl" x="693.0" y="343.3" font-size="10.4" text-anchor="middle" fill="#22302b">ثبت، روند، CAPA داخلی</text>
+  <rect x="120.0" y="351.3" width="660.0" height="29.3" rx="8" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="706.3" y="364.7" font-size="12.2" text-anchor="middle" fill="#a1563f">سطح ۲ جمع‌آوری</text>
+  <text direction="rtl" x="652.0" y="376.7" font-size="10.4" text-anchor="middle" fill="#22302b">از زنجیرهٔ توزیع؛ اطلاع به مرجع</text>
+  <rect x="120.0" y="384.7" width="660.0" height="29.3" rx="8" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="710.8" y="398.0" font-size="12.2" text-anchor="middle" fill="#a1563f">سطح ۳ فراخوان</text>
+  <text direction="rtl" x="630.7" y="410.0" font-size="10.4" text-anchor="middle" fill="#22302b">از مصرف‌کننده؛ اطلاع عمومی؛ Safety Gate</text>
+  <rect x="40.0" y="430.0" width="820.0" height="50.8" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="588.0" y="456.0" font-size="10.8" text-anchor="middle" fill="#22302b">پرونده با کد ثبت تمام نمی‌شود؛ تمرین فراخوان سالانه، حتی بی‌مشکل.</text>
+</svg>

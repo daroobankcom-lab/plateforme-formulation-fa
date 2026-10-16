@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>derakht-vitamin-c.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">درخت مشتقات ویتامین C</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">پنج نام، یک ادعا</text>
+  <rect x="714.0" y="96.0" width="152.0" height="110.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="810.3" y="124.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">Ascorbic Acid</text>
+  <rect x="726.0" y="138.0" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="803.7" y="148.9" font-size="10.0" text-anchor="middle" fill="#22302b">خالص، اسیدی</text>
+  <rect x="726.0" y="156.7" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="825.3" y="167.5" font-size="10.0" text-anchor="middle" fill="#22302b">pH ≈ ۳</text>
+  <rect x="726.0" y="175.3" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="803.5" y="182.7" font-size="9.2" text-anchor="middle" fill="#22302b">ناپایدار، ۱۰</text>
+  <text direction="rtl" x="824.2" y="188.5" font-size="9.2" text-anchor="middle" fill="#22302b">تا ۲۰٪</text>
+  <line x1="710.0" y1="151.0" x2="700.0" y2="151.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="700.0" y1="151.0" x2="708.6" y2="153.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="700.0" y1="151.0" x2="708.6" y2="148.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="544.0" y="96.0" width="152.0" height="110.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="630.0" y="124.0" font-size="9.5" text-anchor="middle" fill="#8a6a2f">… Ascorbyl Phosphate</text>
+  <rect x="556.0" y="138.0" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="648.8" y="148.9" font-size="10.0" text-anchor="middle" fill="#22302b">SAP / MAP</text>
+  <rect x="556.0" y="156.7" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="646.4" y="164.0" font-size="9.2" text-anchor="middle" fill="#22302b">آب‌دوست،</text>
+  <text direction="rtl" x="653.3" y="169.8" font-size="9.2" text-anchor="middle" fill="#22302b">پایدار</text>
+  <rect x="556.0" y="175.3" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="628.4" y="182.7" font-size="9.2" text-anchor="middle" fill="#22302b">pH ۶ تا ۷، ۱ تا</text>
+  <text direction="rtl" x="667.1" y="188.5" font-size="9.2" text-anchor="middle" fill="#22302b">۳٪</text>
+  <line x1="540.0" y1="151.0" x2="530.0" y2="151.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="530.0" y1="151.0" x2="538.6" y2="153.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="530.0" y1="151.0" x2="538.6" y2="148.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="374.0" y="96.0" width="152.0" height="110.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="460.0" y="124.0" font-size="10.7" text-anchor="middle" fill="#3d5a7a">Ascorbyl Glucoside</text>
+  <rect x="386.0" y="138.0" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="456.2" y="148.9" font-size="10.0" text-anchor="middle" fill="#22302b">قندی، آب‌دوست</text>
+  <rect x="386.0" y="156.7" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="459.9" y="167.5" font-size="10.0" text-anchor="middle" fill="#22302b">تبدیل آنزیمی</text>
+  <rect x="386.0" y="175.3" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="496.5" y="186.2" font-size="10.0" text-anchor="middle" fill="#22302b">۲٪</text>
+  <line x1="370.0" y1="151.0" x2="360.0" y2="151.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="360.0" y1="151.0" x2="368.6" y2="153.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="360.0" y1="151.0" x2="368.6" y2="148.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="204.0" y="96.0" width="152.0" height="110.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="289.9" y="124.0" font-size="8.4" text-anchor="middle" fill="#a1563f">3-O-Ethyl Ascorbic Acid</text>
+  <rect x="216.0" y="138.0" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="289.9" y="148.9" font-size="10.0" text-anchor="middle" fill="#22302b">اتری، دوگانه</text>
+  <rect x="216.0" y="156.7" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="311.5" y="167.5" font-size="10.0" text-anchor="middle" fill="#22302b">پایدار</text>
+  <rect x="216.0" y="175.3" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="309.6" y="186.2" font-size="10.0" text-anchor="middle" fill="#22302b">۱ تا ۳٪</text>
+  <line x1="200.0" y1="151.0" x2="190.0" y2="151.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="190.0" y1="151.0" x2="198.6" y2="153.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="190.0" y1="151.0" x2="198.6" y2="148.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="34.0" y="96.0" width="152.0" height="110.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="115.2" y="124.0" font-size="8.4" text-anchor="middle" fill="#6a4f8a">Tetrahexyldecyl Ascorbate</text>
+  <rect x="46.0" y="138.0" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="134.9" y="148.9" font-size="10.0" text-anchor="middle" fill="#22302b">استر چرب</text>
+  <rect x="46.0" y="156.7" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="130.2" y="167.5" font-size="10.0" text-anchor="middle" fill="#22302b">روغن‌دوست</text>
+  <rect x="46.0" y="175.3" width="128.0" height="16.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="132.2" y="186.2" font-size="10.0" text-anchor="middle" fill="#22302b">۰٫۵ تا ۳٪</text>
+  <rect x="60.0" y="240.0" width="380.0" height="200.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="381.7" y="276.0" font-size="11.0" text-anchor="middle" fill="#22302b">شاهد بالینی</text>
+  <rect x="74.0" y="282.0" width="352.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="91.6" y="282.0" width="334.4" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="404.4" y="309.6" font-size="11.0" text-anchor="middle" fill="#22302b">SAP/MAP</text>
+  <rect x="74.0" y="315.6" width="352.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="232.4" y="315.6" width="193.6" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="370.6" y="343.2" font-size="11.0" text-anchor="middle" fill="#22302b">Ascorbyl Glucoside</text>
+  <rect x="74.0" y="349.2" width="352.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="267.6" y="349.2" width="158.4" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="382.9" y="376.8" font-size="11.0" text-anchor="middle" fill="#22302b">Ethyl Ascorbic</text>
+  <rect x="74.0" y="382.8" width="352.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="302.8" y="382.8" width="123.2" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="413.7" y="410.4" font-size="11.0" text-anchor="middle" fill="#22302b">THDA</text>
+  <rect x="74.0" y="416.4" width="352.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="285.2" y="416.4" width="140.8" height="10.0" rx="5" fill="#dfbdb4" stroke="#a1563f"/>
+  <text direction="rtl" x="250.0" y="258.0" font-size="10.4" text-anchor="middle" fill="#5b6b64">حجم شواهد نسبی (آموزشی)</text>
+  <rect x="460.0" y="240.0" width="400.0" height="200.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="785.9" y="268.0" font-size="13.0" text-anchor="middle" fill="#8a6a2f">قاعدهٔ خواندن</text>
+  <rect x="472.0" y="282.0" width="376.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="703.1" y="302.4" font-size="9.8" text-anchor="middle" fill="#22302b">«ویتامین C» روی جلو = یکی از پنج نام پشت</text>
+  <rect x="472.0" y="318.5" width="376.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="701.2" y="338.9" font-size="9.8" text-anchor="middle" fill="#22302b">درصد ادعایی باید با همان شکل خوانده شود</text>
+  <rect x="472.0" y="355.0" width="376.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="690.2" y="375.4" font-size="9.8" text-anchor="middle" fill="#22302b">شکل خالص نیاز به pH پایین و بستهٔ تیره دارد</text>
+  <rect x="472.0" y="391.5" width="376.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="726.0" y="411.9" font-size="9.8" text-anchor="middle" fill="#22302b">مشتق پایدار ≠ هم‌ارز خالص در اثر</text>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>panj-sanje-esalat-argan.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">پنج سنجهٔ کنترل اصالت روغن</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">سه تحلیل + دو سند</text>
+  <rect x="40.0" y="92.0" width="820.0" height="34.0" rx="8" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="829.2" y="115.1" font-size="11.2" text-anchor="middle" fill="#a1563f">سنجه</text>
+  <text direction="rtl" x="603.4" y="115.1" font-size="11.2" text-anchor="middle" fill="#a1563f">روش</text>
+  <text direction="rtl" x="287.9" y="115.1" font-size="11.2" text-anchor="middle" fill="#a1563f">چه چیزی را نشان می‌دهد</text>
+  <rect x="40.0" y="130.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="785.6" y="160.4" font-size="10.4" text-anchor="middle" fill="#22302b">پروفایل اسید چرب</text>
+  <text direction="rtl" x="550.7" y="160.4" font-size="10.4" text-anchor="middle" fill="#22302b">کروماتوگرافی گازی</text>
+  <text direction="rtl" x="271.7" y="160.4" font-size="10.4" text-anchor="middle" fill="#22302b">الگوی مشخصه و کشف روغن ارزان</text>
+  <rect x="40.0" y="180.0" width="820.0" height="46.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="788.5" y="210.4" font-size="10.4" text-anchor="middle" fill="#22302b">پروفایل استرولی</text>
+  <text direction="rtl" x="558.5" y="210.4" font-size="10.4" text-anchor="middle" fill="#22302b">تحلیل استرول‌ها</text>
+  <text direction="rtl" x="286.4" y="210.4" font-size="10.4" text-anchor="middle" fill="#22302b">نشانگر گیاهی و کشف مخلوط</text>
+  <rect x="40.0" y="230.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="788.5" y="260.4" font-size="10.4" text-anchor="middle" fill="#22302b">محتوای توکوفرول</text>
+  <text direction="rtl" x="581.9" y="260.4" font-size="10.4" text-anchor="middle" fill="#22302b">تحلیل کمی</text>
+  <text direction="rtl" x="293.2" y="260.4" font-size="10.4" text-anchor="middle" fill="#22302b">افت مشکوک به رقیق‌سازی</text>
+  <rect x="40.0" y="280.0" width="820.0" height="46.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="815.8" y="310.4" font-size="10.4" text-anchor="middle" fill="#22302b">سند منبع</text>
+  <text direction="rtl" x="552.7" y="310.4" font-size="10.4" text-anchor="middle" fill="#22302b">قرارداد و کد دسته</text>
+  <text direction="rtl" x="289.3" y="310.4" font-size="10.4" text-anchor="middle" fill="#22302b">رهگیری تا مرحلهٔ برداشت</text>
+  <rect x="40.0" y="330.0" width="820.0" height="46.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="771.0" y="360.4" font-size="10.4" text-anchor="middle" fill="#22302b">نمونهٔ مرجع و بازدید</text>
+  <text direction="rtl" x="542.9" y="360.4" font-size="10.4" text-anchor="middle" fill="#22302b">ارزیابی تأمین‌کننده</text>
+  <text direction="rtl" x="292.2" y="360.4" font-size="10.4" text-anchor="middle" fill="#22302b">تکرارپذیری بین دسته‌ها</text>
+  <rect x="40.0" y="366.0" width="820.0" height="86.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="584.0" y="392.0" font-size="10.8" text-anchor="middle" fill="#22302b">هیچ سنجه‌ای به‌تنهایی کافی نیست؛ پروندهٔ اصالت = سه تحلیل + دو سند.</text>
+</svg>

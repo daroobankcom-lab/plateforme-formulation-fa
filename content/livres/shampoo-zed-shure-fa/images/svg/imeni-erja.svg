@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>نقشهٔ ایمنی و ارجاع</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">نقشهٔ ایمنی و ارجاع</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">چه چیزی در خانه، چه چیزی با مشاور، و چه چیزی با پزشک</text>
+  <rect x="430" y="130" width="250" height="90" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="670" y="168" font-size="13.0" text-anchor="start" fill="#2f6b45">در خانه</text>
+  <text direction="rtl" x="670" y="194" font-size="10.6" text-anchor="start" fill="#22302b">شویندهٔ ملایم، ضدشوره، تسکین</text>
+  <rect x="430" y="260" width="250" height="90" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="670" y="298" font-size="13.0" text-anchor="start" fill="#8a6a2f">با مشاور</text>
+  <text direction="rtl" x="670" y="324" font-size="10.6" text-anchor="start" fill="#22302b">انتخاب ماده، برنامهٔ تکرار</text>
+  <rect x="430" y="390" width="250" height="90" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="670" y="428" font-size="13.0" text-anchor="start" fill="#a1563f">با پزشک</text>
+  <text direction="rtl" x="670" y="454" font-size="10.6" text-anchor="start" fill="#22302b">تشخیص، درمان، موارد مقاوم</text>
+  <rect x="40" y="130" width="350" height="350" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="378" y="158" font-size="13.2" text-anchor="start" fill="#3d5a7a">شش نشانهٔ ارجاع فوری</text>
+  <rect x="52" y="170.0" width="326" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="368" y="187.0" font-size="10.6" text-anchor="start" fill="#22302b">زخم، ترشح یا درد پوست سر</text>
+  <rect x="52" y="220.0" width="326" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="368" y="237.0" font-size="10.6" text-anchor="start" fill="#22302b">ریزش همراه با پوستهٔ ناحیه‌ای</text>
+  <rect x="52" y="270.0" width="326" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="368" y="287.0" font-size="10.6" text-anchor="start" fill="#22302b">پلاک ضخیم مقاوم پس از ۴ هفته</text>
+  <rect x="52" y="320.0" width="326" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="368" y="337.0" font-size="10.6" text-anchor="start" fill="#22302b">سرخی گسترده یا درگیری صورت و مژه</text>
+  <rect x="52" y="370.0" width="326" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="368" y="387.0" font-size="10.6" text-anchor="start" fill="#22302b">بزرگ‌شدن گره‌های لنفاوی (کودک)</text>
+  <rect x="52" y="420.0" width="326" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="368" y="437.0" font-size="10.6" text-anchor="start" fill="#22302b">بی‌نتیجه‌ماندن دو برنامهٔ متوالی</text>
+  <line x1="400" y1="200" x2="424" y2="175" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="424" y1="175" x2="422.0" y2="183.8" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="424" y1="175" x2="415.3" y2="177.4" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="400" y1="300" x2="424" y2="305" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="424" y1="305" x2="415.5" y2="308.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="424" y1="305" x2="417.4" y2="298.9" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="400" y1="400" x2="424" y2="435" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="424" y1="435" x2="415.8" y2="431.3" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="424" y1="435" x2="423.5" y2="426.0" stroke="#b88d51" stroke-width="1.6"/>
+</svg>

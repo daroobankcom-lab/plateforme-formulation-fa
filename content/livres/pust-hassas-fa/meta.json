@@ -1,0 +1,66 @@
+{
+ "slug": "pust-hassas-fa",
+ "titre": "پوست حساس و قرمزی: شناخت و مراقبت",
+ "sousTitre": "سد پوستی، محرک‌ها، مواد آرام‌کننده و فرمولاسیون ملایم",
+ "auteur": "دکتر آریا مرادخانی",
+ "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+ "langue": "fa",
+ "edition": "نسخه اول",
+ "statut": "نسخهٔ کامل — ۱۳ فصل، پارامتن، ۱۸ شکل SVG، ۷ عکس آموزشی و طرح جلد؛ آمادهٔ بازبینی نهایی",
+ "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران فروش، دانشجویان، مصرف‌کنندگان با پوست حساس",
+ "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+ "protection": {
+  "filigrane": false,
+  "accesProtege": false
+ },
+ "chapitres": [
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-pust-hassas-chist.md",
+  "chapitres/02-tashkhis-afraghi.md",
+  "chapitres/03-moharrekha.md",
+  "chapitres/04-paksazi-molaem.md",
+  "chapitres/05-teramim-sad.md",
+  "chapitres/06-mavad-aram.md",
+  "chapitres/07-aftab-pust-hassas.md",
+  "chapitres/08-mavad-faalin-ba-ehtiyat.md",
+  "chapitres/09-ghormezi-rosacea.md",
+  "chapitres/10-rutin-kamine.md",
+  "chapitres/11-pachtest-tahamol.md",
+  "chapitres/12-eybyabi.md",
+  "chapitres/13-kargah-panj-formol.md",
+  "chapitres/14-natije-giri.md",
+  "chapitres/15-vazhenameh.md",
+  "chapitres/16-manabe.md",
+  "chapitres/17-pivashtha.md",
+  "chapitres/99-darbareh-nevisande.md"
+ ],
+ "avancement": {
+  "redige": [
+   "طرح ساختار",
+   "پیش‌گفتار",
+   "فصل ۱ تا ۱۳",
+   "نتیجه‌گیری",
+   "واژه‌نامه (۶ بخش)",
+   "منابع (۸ بخش، ۹۰ مدخل)",
+   "۱۰ پیوست",
+   "دربارهٔ نویسنده",
+   "۱۸ شکل SVG + ۷ عکس آموزشی + طرح جلد"
+  ],
+  "a_completer": [
+   "بازبینی مستقل فارسی",
+   "تکمیل DOI منابع",
+   "تولید PDF نهایی"
+  ],
+  "plan": "00-plan.md",
+  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵) — برآورد فعلی ۱۳۹ صفحه"
+ },
+ "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+ "stats": {
+  "mots": 30383,
+  "tableaux": 133,
+  "svg": 18,
+  "photos": 7,
+  "pagesEstimees": 139
+ },
+ "couverture": "images/couverture/couverture.jpg"
+}

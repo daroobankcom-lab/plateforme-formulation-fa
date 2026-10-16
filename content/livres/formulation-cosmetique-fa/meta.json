@@ -1,0 +1,63 @@
+{
+  "slug": "formulation-cosmetique-fa",
+  "titre": "فرمولاسیون لوازم آرایشی و بهداشتی",
+  "sousTitre": "اصول فیزیکوشیمیایی، فرایندهای ساخت، ایمنی و روندهای روز صنعت",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "پیش‌نویس",
+  "cible": "دانشجویان، فرمولاتورها، کارشناسان آزمایشگاه، مسئولان کنترل کیفیت، کارآفرینان",
+  "objectifPages": "۸۰ تا ۱۰۰ صفحه",
+  "protection": {
+    "filigrane": true,
+    "accesProtege": true
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-cosmetique-va-behdasht.md",
+    "chapitres/02-pust-va-mu.md",
+    "chapitres/03-fizikoshimi-kaarbordi.md",
+    "chapitres/04-mavad-avval-paye.md",
+    "chapitres/05-ejzaa-faal.md",
+    "chapitres/06-negahdari.md",
+    "chapitres/07-tajhizat.md",
+    "chapitres/08-roshhaye-sakht.md",
+    "chapitres/09-az-azmayeshgah-ta-sanat.md",
+    "chapitres/10-soin-chehre-va-badan.md",
+    "chapitres/11-mohafezat-aftabi.md",
+    "chapitres/12-soin-mu.md",
+    "chapitres/13-behdashte-badan.md",
+    "chapitres/14-arayesh.md",
+    "chapitres/15-behdasht-dahan.md",
+    "chapitres/16-tabiat-va-clean-beauty.md",
+    "chapitres/17-microbiome-pust.md",
+    "chapitres/18-formulhaye-jamed-bedoon-ab.md",
+    "chapitres/19-shakhsisazi-va-abzar-dijitali.md",
+    "chapitres/20-bastebandi-va-ecoconception.md",
+    "chapitres/21-paydari-va-kontrol-keyfiyat.md",
+    "chapitres/22-amniyat-va-moqarrarat.md",
+    "chapitres/23-bartchasb-va-nomenclature-inci.md",
+    "chapitres/24-motale-cas.md",
+    "chapitres/25-fishhaye-amali.md",
+    "chapitres/26-roshhaye-azmayeshgah-va-daftar.md",
+    "chapitres/27-arzyabi-hesi-va-performance.md",
+    "chapitres/28-roshhaye-khoob-sakht-va-sistam-keyfiyat.md",
+    "chapitres/29-tamrinhaye-hal-shode.md",
+    "chapitres/30-vazhenameh-manabe-va-pozesthaye.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "couverture": "images/couverture/couverture.jpg",
+  "avancement": {
+    "redige": [
+      "پیش‌گفتار",
+      "فصل‌های ۱ تا ۳۰ (ترجمه شده)"
+    ],
+    "a_completer": [
+      "بازبینی فصل‌های ۲ تا ۵ و اصطلاحات تخصصی با معادل‌های رایج فارسی",
+      "ترجمه متن تصاویر SVG",
+      "پیاده‌سازی حفاظت: واترمارک نام‌دار و دسترسی با ورود کاربر"
+    ]
+  },
+  "notesImages": "تصاویر از نسخه فرانسوی گرفته شده‌اند (نقاشی‌های تولیدشده و SVG). عکس‌های تجاری فروشندگان استفاده نشده‌اند."
+}

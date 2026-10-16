@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>anoa-essareh-der.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">انواع عصاره و نسبت گیاه به عصاره (DER)</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">تنتور، مایع، نرم و خشک</text>
+  <rect x="668.5" y="104.0" width="191.5" height="250.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="809.1" y="132.0" font-size="12.2" text-anchor="middle" fill="#8a6a2f">تنتور ۱:۵</text>
+  <rect x="680.5" y="146.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="787.4" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">حلال آبی-الکلی</text>
+  <rect x="680.5" y="211.3" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="797.7" y="231.7" font-size="10.0" text-anchor="middle" fill="#22302b">کاربرد سنتی</text>
+  <rect x="680.5" y="276.7" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="805.2" y="297.1" font-size="10.0" text-anchor="middle" fill="#22302b">الکل بالا</text>
+  <rect x="459.0" y="104.0" width="191.5" height="250.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="573.4" y="132.0" font-size="12.2" text-anchor="middle" fill="#2f6b45">عصارهٔ مایع ۱:۱</text>
+  <rect x="471.0" y="146.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="585.4" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">سرم و لوسیون</text>
+  <rect x="471.0" y="211.3" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="574.2" y="225.1" font-size="9.2" text-anchor="middle" fill="#22302b">حلال باقی‌ماندهٔ</text>
+  <text direction="rtl" x="611.2" y="235.9" font-size="9.2" text-anchor="middle" fill="#22302b">متوسط</text>
+  <rect x="471.0" y="276.7" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="594.8" y="297.1" font-size="10.0" text-anchor="middle" fill="#22302b">رایج‌ترین</text>
+  <rect x="249.5" y="104.0" width="191.5" height="250.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="355.2" y="132.0" font-size="10.1" text-anchor="middle" fill="#3d5a7a">عصارهٔ نرم ۲:۱ تا ۴:۱</text>
+  <rect x="261.5" y="146.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="383.4" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">پماد و کرم</text>
+  <rect x="261.5" y="211.3" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="393.7" y="231.7" font-size="10.0" text-anchor="middle" fill="#22302b">حلال کم</text>
+  <rect x="261.5" y="276.7" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="382.4" y="297.1" font-size="10.0" text-anchor="middle" fill="#22302b">بافت سنگین</text>
+  <rect x="40.0" y="104.0" width="191.5" height="250.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="145.8" y="132.0" font-size="9.5" text-anchor="middle" fill="#6a4f8a">عصارهٔ خشک ۴:۱ به بالا</text>
+  <rect x="52.0" y="146.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="170.2" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">پودر و ساشه</text>
+  <rect x="52.0" y="211.3" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="176.7" y="231.7" font-size="10.0" text-anchor="middle" fill="#22302b">بدون الکل</text>
+  <rect x="52.0" y="276.7" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="160.8" y="297.1" font-size="10.0" text-anchor="middle" fill="#22302b">استانداردپذیر</text>
+  <rect x="40.0" y="380.0" width="820.0" height="90.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="547.4" y="406.0" font-size="11.0" text-anchor="middle" fill="#22302b">نسبت DER بدون اعلام حلال و روش، یک عدد تبلیغاتی است؛ هر سه با هم معنا دارند.</text>
+</svg>

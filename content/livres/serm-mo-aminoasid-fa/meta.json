@@ -1,0 +1,62 @@
+{
+  "slug": "serm-mo-aminoasid-fa",
+  "titre": "سرم مو و آمینواسیدها",
+  "sousTitre": "از ساختار ساقه و اندازهٔ مولکول تا فرمول سرم آبی، صافی، آبرسانی و ادعای قابل دفاع",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل — متن، ۱۶ شکل و ۶ تصویر آموزشی و طرح جلد",
+  "cible": "فرمولاتورها، تولیدکنندگان محصولات مو، آرایشگران و سالن‌ها، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۲۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-serm-mo-panj-porsesh.md",
+    "chapitres/02-sakhtar-saghe-aminoasid.md",
+    "chapitres/03-peptide-protein-hydrolyzed.md",
+    "chapitres/04-shimi-serm-abi.md",
+    "chapitres/05-mavad-safi-kationi.md",
+    "chapitres/06-abresanha-panthenol-glycerin.md",
+    "chapitres/07-mavad-faale-motakhases.md",
+    "chapitres/08-ph-bar-sathi.md",
+    "chapitres/09-paydari-negahdarande-basteh.md",
+    "chapitres/10-sakht-serm.md",
+    "chapitres/11-kargah-panj-formool-serm.md",
+    "chapitres/12-imani-avar-e-erja.md",
+    "chapitres/13-edaa-barchasb-moghararat.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۴",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "a_completer": [],
+    "plan": "content/livres/serm-mo-aminoasid-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر آموزشی (شبیه‌سازی‌شده، با ذکر در شرح)؛ جلد «کتاب بیست و پنجم» با نگارهٔ قطرهٔ سرم، پیوند پپتیدی و تار مو.",
+  "couverture": "images/couverture/couverture-serm-mo-aminoasid-fa.jpg",
+  "stats": {
+    "mots": 21587,
+    "tableaux": 113,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 106
+  }
+}

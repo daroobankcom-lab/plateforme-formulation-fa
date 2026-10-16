@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>طیف خورشیدی، صافی جو زمین و باندهای فرابنفش</title>
+  <defs>
+    <linearGradient id="full" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4a1d6e"/>
+      <stop offset="0.07" stop-color="#5b2a86"/>
+      <stop offset="0.13" stop-color="#2b4fa3"/>
+      <stop offset="0.30" stop-color="#2b8f8a"/>
+      <stop offset="0.45" stop-color="#7ab648"/>
+      <stop offset="0.60" stop-color="#e0b43a"/>
+      <stop offset="0.76" stop-color="#c0392b"/>
+      <stop offset="1" stop-color="#7d2b22"/>
+    </linearGradient>
+    <pattern id="absorb" width="9" height="9" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <rect width="9" height="9" fill="#f6e7e2"/>
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#c0392b" stroke-width="3" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="520" fill="#faf7f2"/>
+
+  <text direction="rtl" x="450" y="38" font-size="22" text-anchor="middle" fill="#22302b">طیف خورشیدی و آنچه از جو زمین می‌گذرد</text>
+  <text direction="rtl" x="450" y="62" font-size="14" text-anchor="middle" fill="#5b6b64">محور طول موج: ۲۵۰ تا ۸۰۰ نانومتر (بازهٔ فروسرخ نزدیک با فلش نشان داده شده است)</text>
+
+  <!-- Rangée 1 : rayonnement hors atmosphère -->
+  <text direction="rtl" x="838" y="105" font-size="15" text-anchor="end" fill="#22302b">پرتو وارد‌شده به جو</text>
+  <rect x="60" y="112" width="780" height="38" rx="4" fill="url(#full)"/>
+
+  <!-- Rangée 2 : absorption atmosphérique -->
+  <text direction="rtl" x="838" y="185" font-size="15" text-anchor="end" fill="#22302b">جذب و پراکندگی در جو</text>
+  <rect x="60" y="192" width="780" height="34" rx="4" fill="url(#absorb)"/>
+  <rect x="60" y="192" width="74" height="34" rx="4" fill="#2b2b2b"/>
+  <text direction="rtl" x="140" y="215" font-size="13" text-anchor="start" fill="#2b2b2b">جذب کامل اوزون زیر ۲۹۰ نانومتر</text>
+
+  <!-- Rangée 3 : rayonnement au sol -->
+  <text direction="rtl" x="838" y="265" font-size="15" text-anchor="end" fill="#22302b">پرتو رسیده به سطح زمین</text>
+  <rect x="134" y="272" width="706" height="38" rx="4" fill="url(#full)"/>
+  <text direction="rtl" x="490" y="296" font-size="14" fill="#fdfcf8">UVB ← UVA ← نور مرئی ← فروسرخ نزدیک</text>
+
+  <!-- Axe des longueurs d'onde -->
+  <line x1="60" y1="334" x2="840" y2="334" stroke="#9fb0a8" stroke-width="1.5"/>
+  <g font-size="13" fill="#5b6b64" text-anchor="middle">
+    <line x1="60" y1="334" x2="60" y2="342" stroke="#9fb0a8"/>
+    <text x="60" y="360">۲۵۰</text>
+    <line x1="134" y1="334" x2="134" y2="342" stroke="#9fb0a8"/>
+    <text x="134" y="360">۲۹۰</text>
+    <line x1="174" y1="334" x2="174" y2="342" stroke="#9fb0a8"/>
+    <text x="174" y="360">۳۲۰</text>
+    <line x1="282" y1="334" x2="282" y2="342" stroke="#9fb0a8"/>
+    <text x="282" y="360">۴۰۰</text>
+    <line x1="686" y1="334" x2="686" y2="342" stroke="#9fb0a8"/>
+    <text x="686" y="360">۷۰۰</text>
+    <line x1="840" y1="334" x2="840" y2="342" stroke="#9fb0a8"/>
+    <text x="840" y="360">۸۰۰</text>
+  </g>
+  <text direction="rtl" x="60" y="382" font-size="12" text-anchor="end" fill="#5b6b64">نانومتر</text>
+
+  <!-- Bandes -->
+  <g>
+    <rect x="134" y="400" width="40" height="26" fill="#5b2a86" opacity="0.85"/>
+    <line x1="154" y1="400" x2="154" y2="392" stroke="#5b2a86"/>
+    <text direction="rtl" x="176" y="419" font-size="14" fill="#4a1d6e" text-anchor="start">UVB ۲۹۰–۳۲۰</text>
+
+    <rect x="174" y="400" width="108" height="26" fill="#2b4fa3" opacity="0.85"/>
+    <text direction="rtl" x="300" y="419" font-size="14" fill="#1f3a76" text-anchor="start">UVA ۳۲۰–۴۰۰</text>
+
+    <rect x="282" y="400" width="404" height="26" fill="url(#full)"/>
+    <text direction="rtl" x="694" y="419" font-size="14" fill="#7d4a12" text-anchor="start">نور مرئی ۴۰۰–۷۰۰</text>
+
+    <rect x="686" y="400" width="154" height="26" fill="none" stroke="#7d2b22" stroke-width="2" stroke-dasharray="7 5"/>
+    <line x1="840" y1="413" x2="862" y2="413" stroke="#7d2b22" stroke-width="2"/>
+    <polygon points="866,413 856,408 856,418" fill="#7d2b22"/>
+    <text direction="rtl" x="856" y="438" font-size="13" fill="#7d2b22" text-anchor="end">فروسرخ نزدیک (بیش از ۷۰۰)</text>
+  </g>
+
+  <!-- Note -->
+  <rect x="60" y="452" width="780" height="48" rx="8" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="824" y="472" font-size="13" fill="#22302b">هرچه طول موج کوتاه‌تر باشد، پرتو پرانرژی‌تر است. UVB پرانرژی‌تر اما کم‌سهم‌تر است؛</text>
+  <text direction="rtl" x="824" y="491" font-size="13" fill="#22302b">UVA کم‌انرژی‌تر اما فراوان‌تر و نافذتر است و به درم می‌رسد.</text>
+</svg>

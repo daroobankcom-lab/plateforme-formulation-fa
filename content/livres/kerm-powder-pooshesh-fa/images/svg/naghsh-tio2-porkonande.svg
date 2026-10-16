@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>naghsh-tio2-porkonande.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">TiO2، اکسید روی و پرکننده: سه نقش متفاوت</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">همهٔ پودرها پوشش نمی‌سازند</text>
+  <rect x="40.0" y="100.0" width="260.0" height="158.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="210.1" y="128.0" font-size="12.4" text-anchor="middle" fill="#2f6b45">دی‌اکسید تیتانیوم</text>
+  <rect x="52.0" y="142.0" width="236.0" height="28.7" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="226.4" y="161.5" font-size="10.2" text-anchor="middle" fill="#22302b">ضریب شکست بالا</text>
+  <rect x="52.0" y="176.7" width="236.0" height="28.7" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="233.1" y="196.2" font-size="10.2" text-anchor="middle" fill="#22302b">پراکندگی قوی</text>
+  <rect x="52.0" y="211.3" width="236.0" height="28.7" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="234.0" y="230.8" font-size="10.2" text-anchor="middle" fill="#22302b">پوشش و سفیدی</text>
+  <rect x="320.0" y="100.0" width="260.0" height="158.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="527.3" y="128.0" font-size="12.4" text-anchor="middle" fill="#3d5a7a">اکسید روی</text>
+  <rect x="332.0" y="142.0" width="236.0" height="28.7" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="502.6" y="161.5" font-size="10.2" text-anchor="middle" fill="#22302b">ضریب شکست میانه</text>
+  <rect x="332.0" y="176.7" width="236.0" height="28.7" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="520.7" y="196.2" font-size="10.2" text-anchor="middle" fill="#22302b">پوشش متوسط</text>
+  <rect x="332.0" y="211.3" width="236.0" height="28.7" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="516.9" y="230.8" font-size="10.2" text-anchor="middle" fill="#22302b">فیلتر معدنی</text>
+  <rect x="600.0" y="100.0" width="260.0" height="158.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="740.0" y="128.0" font-size="11.1" text-anchor="middle" fill="#8a6a2f">پرکننده: تالک، میکا، سیلیکا</text>
+  <rect x="612.0" y="142.0" width="236.0" height="28.7" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="782.6" y="161.5" font-size="10.2" text-anchor="middle" fill="#22302b">ضریب شکست پایین</text>
+  <rect x="612.0" y="176.7" width="236.0" height="28.7" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="790.2" y="196.2" font-size="10.2" text-anchor="middle" fill="#22302b">پخش نور ملایم</text>
+  <rect x="612.0" y="211.3" width="236.0" height="28.7" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="791.2" y="230.8" font-size="10.2" text-anchor="middle" fill="#22302b">حس و جذب چربی</text>
+  <text direction="rtl" x="525.0" y="286.0" font-size="10.2" text-anchor="middle" fill="#5b6b64">ضریب شکست تقریبی: TiO2 پیگمنت‌گرید ۲٫۵ تا ۲٫۷ · اکسید روی حدود ۲٫۰ · پرکننده‌ها ۱٫۵ تا ۱٫۶</text>
+  <rect x="40.0" y="306.0" width="820.0" height="32.0" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="833.4" y="327.8" font-size="11.2" text-anchor="middle" fill="#6a4f8a">هدف</text>
+  <text direction="rtl" x="619.3" y="327.8" font-size="11.2" text-anchor="middle" fill="#6a4f8a">جزء کلیدی</text>
+  <text direction="rtl" x="356.7" y="327.8" font-size="11.2" text-anchor="middle" fill="#6a4f8a">نکتهٔ اجرایی</text>
+  <rect x="40.0" y="342.0" width="820.0" height="34.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="812.5" y="364.4" font-size="10.2" text-anchor="middle" fill="#22302b">پوشش بالا</text>
+  <text direction="rtl" x="593.9" y="364.4" font-size="10.2" text-anchor="middle" fill="#22302b">TiO2 با ذرهٔ بهینه</text>
+  <text direction="rtl" x="314.3" y="364.4" font-size="10.2" text-anchor="middle" fill="#22302b">سفیدی زمینه را کنترل کنید</text>
+  <rect x="40.0" y="380.0" width="820.0" height="34.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="798.2" y="402.4" font-size="10.2" text-anchor="middle" fill="#22302b">شفافیت و گرمی</text>
+  <text direction="rtl" x="576.7" y="402.4" font-size="10.2" text-anchor="middle" fill="#22302b">اکسید آهن + پیگمنت آلی</text>
+  <text direction="rtl" x="336.2" y="402.4" font-size="10.2" text-anchor="middle" fill="#22302b">پیش‌پخش در فاز روغن</text>
+  <rect x="40.0" y="418.0" width="820.0" height="34.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="799.2" y="440.4" font-size="10.2" text-anchor="middle" fill="#22302b">حس و جذب چربی</text>
+  <text direction="rtl" x="559.5" y="440.4" font-size="10.2" text-anchor="middle" fill="#22302b">پرکنندهٔ صفحه‌مانند و جاذب</text>
+  <text direction="rtl" x="280.8" y="440.4" font-size="10.2" text-anchor="middle" fill="#22302b">بار بالای پرکننده، فیلم را می‌شکند</text>
+</svg>

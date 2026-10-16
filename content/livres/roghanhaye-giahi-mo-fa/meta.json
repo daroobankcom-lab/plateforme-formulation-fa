@@ -1,0 +1,62 @@
+{
+  "slug": "roghanhaye-giahi-mo-fa",
+  "titre": "روغن‌های گیاهی مو",
+  "sousTitre": "از شیمی اسیدهای چرب و نفوذ در ساقه تا فرمول سرم روغنی، روغن پیش از شست‌وشو و روغن پوست سر",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل — متن، ۱۶ شکل و ۶ تصویر آموزشی و طرح جلد",
+  "cible": "فرمولاتورها، تولیدکنندگان محصولات گیاهی، آرایشگران و سالن‌ها، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۲۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-panj-porsesh-roghan-mo.md",
+    "chapitres/02-shimi-roghan-asid-charb.md",
+    "chapitres/03-nofuz-roghan-korteks.md",
+    "chapitres/04-roghanhaye-paye-yek.md",
+    "chapitres/05-roghanhaye-paye-do.md",
+    "chapitres/06-shavahed-roghan-mo.md",
+    "chapitres/07-roghanhaye-asasi.md",
+    "chapitres/08-roghan-pust-sar.md",
+    "chapitres/09-roghan-saghe-shoshu.md",
+    "chapitres/10-roghan-rang-hararat-parto.md",
+    "chapitres/11-sakht-roghan-mo.md",
+    "chapitres/12-kargah-panj-formool-roghan.md",
+    "chapitres/13-edaa-barchasb-moghararat.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۴ (کامل)",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ عکس آموزشی",
+      "طرح جلد"
+    ],
+    "a_completer": [],
+    "plan": "content/livres/roghanhaye-giahi-mo-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیست و چهارم» با نگارهٔ قطرهٔ روغن، برگ و تار مو.",
+  "couverture": "images/couverture/couverture-roghanhaye-giahi-mo-fa.jpg",
+  "stats": {
+    "mots": 24157,
+    "tableaux": 88,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 108
+  }
+}

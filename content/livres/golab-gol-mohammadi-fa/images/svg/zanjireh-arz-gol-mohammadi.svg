@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>zanjireh-arz-gol-mohammadi.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">زنجیرهٔ ارزش گل محمدی</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از گلستان تا بسته و بازار</text>
+  <rect x="722.0" y="100.0" width="152.0" height="240.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="835.0" y="128.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">گلستان</text>
+  <rect x="734.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="808.9" y="155.8" font-size="9.2" text-anchor="middle" fill="#22302b">انتخاب گونه و</text>
+  <text direction="rtl" x="821.8" y="166.6" font-size="9.2" text-anchor="middle" fill="#22302b">ثبت مزرعه</text>
+  <rect x="734.0" y="204.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="812.6" y="224.4" font-size="10.0" text-anchor="middle" fill="#22302b">هرس و تغذیه</text>
+  <rect x="734.0" y="266.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="808.0" y="286.4" font-size="10.0" text-anchor="middle" fill="#22302b">سابقهٔ کیفیت</text>
+  <line x1="718.0" y1="220.0" x2="704.0" y2="220.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="704.0" y1="220.0" x2="712.6" y2="222.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="704.0" y1="220.0" x2="712.6" y2="217.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="548.0" y="100.0" width="152.0" height="240.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="661.0" y="128.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">برداشت</text>
+  <rect x="560.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="626.5" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">سپیده‌دم، دستی</text>
+  <rect x="560.0" y="204.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="641.8" y="217.8" font-size="9.2" text-anchor="middle" fill="#22302b">حمل سریع در</text>
+  <text direction="rtl" x="644.4" y="228.6" font-size="9.2" text-anchor="middle" fill="#22302b">سبد کم‌عمق</text>
+  <rect x="560.0" y="266.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="651.3" y="279.8" font-size="9.2" text-anchor="middle" fill="#22302b">پرهیز از</text>
+  <text direction="rtl" x="657.3" y="290.6" font-size="9.2" text-anchor="middle" fill="#22302b">فشردگی</text>
+  <line x1="544.0" y1="220.0" x2="530.0" y2="220.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="530.0" y1="220.0" x2="538.6" y2="222.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="530.0" y1="220.0" x2="538.6" y2="217.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="374.0" y="100.0" width="152.0" height="240.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="491.5" y="128.0" font-size="12.0" text-anchor="middle" fill="#3d5a7a">تقطیر</text>
+  <rect x="386.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="458.1" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">نسبت گل به آب</text>
+  <rect x="386.0" y="204.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="468.4" y="224.4" font-size="10.0" text-anchor="middle" fill="#22302b">دما و زمان</text>
+  <rect x="386.0" y="266.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="466.9" y="279.8" font-size="9.2" text-anchor="middle" fill="#22302b">جداکردن فاز</text>
+  <text direction="rtl" x="486.8" y="290.6" font-size="9.2" text-anchor="middle" fill="#22302b">روغنی</text>
+  <line x1="370.0" y1="220.0" x2="356.0" y2="220.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="356.0" y1="220.0" x2="364.6" y2="222.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="356.0" y1="220.0" x2="364.6" y2="217.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="200.0" y="100.0" width="152.0" height="240.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="291.6" y="128.0" font-size="12.0" text-anchor="middle" fill="#a1563f">کنترل کیفیت</text>
+  <rect x="212.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="278.5" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">pH، بو، فنول کل</text>
+  <rect x="212.0" y="204.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="289.7" y="224.4" font-size="10.0" text-anchor="middle" fill="#22302b">بار میکروبی</text>
+  <rect x="212.0" y="266.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="292.9" y="279.8" font-size="9.2" text-anchor="middle" fill="#22302b">برگهٔ پذیرش</text>
+  <text direction="rtl" x="316.2" y="290.6" font-size="9.2" text-anchor="middle" fill="#22302b">دسته</text>
+  <line x1="196.0" y1="220.0" x2="182.0" y2="220.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="182.0" y1="220.0" x2="190.6" y2="222.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="182.0" y1="220.0" x2="190.6" y2="217.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="26.0" y="100.0" width="152.0" height="240.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="114.3" y="128.0" font-size="12.0" text-anchor="middle" fill="#6a4f8a">بسته و بازار</text>
+  <rect x="38.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="123.2" y="155.8" font-size="9.2" text-anchor="middle" fill="#22302b">ظرف تیره و</text>
+  <text direction="rtl" x="135.3" y="166.6" font-size="9.2" text-anchor="middle" fill="#22302b">بی‌اثر</text>
+  <rect x="38.0" y="204.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="122.4" y="217.8" font-size="9.2" text-anchor="middle" fill="#22302b">شناسنامه و</text>
+  <text direction="rtl" x="138.8" y="228.6" font-size="9.2" text-anchor="middle" fill="#22302b">برچسب</text>
+  <rect x="38.0" y="266.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="109.4" y="279.8" font-size="9.2" text-anchor="middle" fill="#22302b">زنجیرهٔ سرد تا</text>
+  <text direction="rtl" x="129.3" y="290.6" font-size="9.2" text-anchor="middle" fill="#22302b">حد امکان</text>
+  <rect x="40.0" y="372.0" width="820.0" height="104.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="499.9" y="398.0" font-size="11.0" text-anchor="middle" fill="#22302b">هیچ حلقهٔ زنجیره را نمی‌توان با حلقهٔ دیگر جبران کرد: تقطیر خوب، گل بد را نجات نمی‌دهد.</text>
+  <text direction="rtl" x="683.4" y="462.0" font-size="11.0" text-anchor="middle" fill="#b88d51">کیفیت نهایی = کمینهٔ کیفیت همهٔ حلقه‌ها.</text>
+</svg>

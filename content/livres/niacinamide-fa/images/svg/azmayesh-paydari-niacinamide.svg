@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>جریان کنترل کیفیت و سنجش نیاسین‌آمید</title>
+  <defs>
+    <marker id="qc" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#9fb0a8"/>
+    </marker>
+  </defs>
+  <rect width="900" height="540" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">از بچ تا پرونده: جریان کنترل کیفیت</text>
+
+  <g font-size="12.5" fill="#22302b" direction="rtl">
+    <rect x="180" y="62" width="640" height="46" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="804" y="90">۱ — کنترل مواد اولیه: هویت، خلوص، حد نیکوتینیک اسید، برگهٔ دادهٔ فنی</text>
+
+    <rect x="180" y="120" width="640" height="46" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="804" y="148">۲ — کنترل فرآیند: دما، pH، زمان اختلاط، توزین نسخه</text>
+
+    <rect x="180" y="178" width="640" height="46" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="804" y="206">۳ — کنترل محصول فله: ظاهر، pH، ویسکوزیته، یکنواختی، بو</text>
+
+    <rect x="180" y="236" width="640" height="46" rx="10" fill="#f0e6f4" stroke="#b99ccb"/>
+    <text x="804" y="264">۴ — سنجش کمی با HPLC: نیاسین‌آمید (۹۰ تا ۱۱۰٪) و نیکوتینیک اسید</text>
+
+    <rect x="180" y="294" width="640" height="46" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text x="804" y="322">۵ — آزمون میکروبی و چالش نگهدارنده (ISO 17516 / ISO 11930)</text>
+
+    <rect x="180" y="352" width="640" height="46" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="804" y="380">۶ — پایداری تسریع‌شده، ذوب/انجماد، نور و بستهٔ تجاری</text>
+
+    <rect x="180" y="410" width="640" height="46" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="804" y="438">۷ — بایگانی پرونده و پایش پس از عرضه (نمونهٔ شاهد، شکایت، مرور سالانه)</text>
+  </g>
+
+  <g stroke="#9fb0a8" stroke-width="2" marker-end="url(#qc)">
+    <line x1="500" y1="108" x2="500" y2="118"/>
+    <line x1="500" y1="166" x2="500" y2="176"/>
+    <line x1="500" y1="224" x2="500" y2="234"/>
+    <line x1="500" y1="282" x2="500" y2="292"/>
+    <line x1="500" y1="340" x2="500" y2="350"/>
+    <line x1="500" y1="398" x2="500" y2="408"/>
+  </g>
+
+  <!-- Boucle -->
+  <path d="M180 433 C120 433 120 143 180 143" fill="none" stroke="#8f3f22" stroke-width="2" stroke-dasharray="6 4"/>
+  <polygon points="180,143 172,138 172,148" fill="#8f3f22"/>
+  <text direction="rtl" x="112" y="290" font-size="11.5" fill="#8f3f22" transform="rotate(-90 112 290)">هر انحراف، به گام مربوطه برمی‌گردد</text>
+
+  <!-- Trois drapeaux rouges -->
+  <rect x="60" y="474" width="800" height="52" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+  <text direction="rtl" x="844" y="496" font-size="12" fill="#7d4a12">سه پرچم قرمز: افت بیش از ۱۰٪ محتوای ماده · افزایش نیکوتینیک اسید همراه تغییر رنگ · جابه‌جایی pH بیش از ۰٫۵ واحد</text>
+  <text direction="rtl" x="844" y="516" font-size="11.5" fill="#7d4a12">هر سه، پیش از عرضهٔ بچ، بررسی می‌شوند؛ هیچ‌یک با تذکر به تولید حل نمی‌شود.</text>
+</svg>

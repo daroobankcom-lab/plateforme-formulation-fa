@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>se-noe-entegal.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">سه نوع انتقال و ابزار سنجش</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">فشاری، اصطکاکی، حل‌شوندگی</text>
+  <rect x="606.7" y="110.0" width="253.3" height="240.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="811.5" y="138.0" font-size="13.0" text-anchor="middle" fill="#8a6a2f">۱. فشاری</text>
+  <rect x="618.7" y="152.0" width="229.3" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="751.0" y="172.4" font-size="10.2" text-anchor="middle" fill="#22302b">تماس لب یا صورت با فنجان</text>
+  <rect x="618.7" y="214.0" width="229.3" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="765.4" y="234.4" font-size="10.2" text-anchor="middle" fill="#22302b">پارامتر: فشار و زمان</text>
+  <rect x="618.7" y="276.0" width="229.3" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="748.2" y="296.4" font-size="10.2" text-anchor="middle" fill="#22302b">ارزیابی لکه در ۲ و ۴ ساعت</text>
+  <rect x="323.3" y="110.0" width="253.3" height="240.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="518.4" y="138.0" font-size="13.0" text-anchor="middle" fill="#3d5a7a">۲. اصطکاکی</text>
+  <rect x="335.3" y="152.0" width="229.3" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="496.4" y="172.4" font-size="10.2" text-anchor="middle" fill="#22302b">کشش ماسک و پارچه</text>
+  <rect x="335.3" y="214.0" width="229.3" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="485.9" y="234.4" font-size="10.2" text-anchor="middle" fill="#22302b">پارامتر: کشش و مالش</text>
+  <rect x="335.3" y="276.0" width="229.3" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="469.6" y="296.4" font-size="10.2" text-anchor="middle" fill="#22302b">ابزار: پارچهٔ استاندارد</text>
+  <rect x="40.0" y="110.0" width="253.3" height="240.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="225.3" y="138.0" font-size="13.0" text-anchor="middle" fill="#a1563f">۳. حل‌شوندگی</text>
+  <rect x="52.0" y="152.0" width="229.3" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="202.5" y="172.4" font-size="10.2" text-anchor="middle" fill="#22302b">حل شدن فیلم در چربی</text>
+  <rect x="52.0" y="214.0" width="229.3" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="205.4" y="234.4" font-size="10.2" text-anchor="middle" fill="#22302b">پارامتر: ترشح پوست</text>
+  <rect x="52.0" y="276.0" width="229.3" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="213.0" y="296.4" font-size="10.2" text-anchor="middle" fill="#22302b">ابزار: کاغذ جاذب</text>
+  <rect x="40.0" y="376.0" width="820.0" height="92.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="462.8" y="402.0" font-size="11.0" text-anchor="middle" fill="#22302b">سه نوع انتقال، سه ابزار جدا می‌خواهد؛ نتیجه‌ای که با یک ابزار گرفته شود، به سه سناریو تعمیم داده</text>
+  <text direction="rtl" x="808.0" y="454.0" font-size="11.0" text-anchor="middle" fill="#22302b">نمی‌شود.</text>
+</svg>

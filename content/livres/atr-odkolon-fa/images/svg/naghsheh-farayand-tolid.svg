@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>naghsheh-farayand-tolid.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">نقشهٔ فرآیند تولید دسته‌ای عطر</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">شش گام از کنترل مواد تا نمونهٔ مرجع</text>
+  <rect x="40.0" y="88.0" width="820.0" height="58.7" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="765.7" y="114.7" font-size="12.2" text-anchor="middle" fill="#6a4f8a">۱. کنترل مواد ورودی</text>
+  <text direction="rtl" x="755.5" y="138.7" font-size="10.4" text-anchor="middle" fill="#22302b">CoA، ضریب شکست، GC، حلالیت</text>
+  <rect x="40.0" y="154.7" width="820.0" height="58.7" rx="8" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="734.8" y="181.3" font-size="12.2" text-anchor="middle" fill="#6a4f8a">۲. وزن‌کردن و ساخت عطرمایه</text>
+  <text direction="rtl" x="749.6" y="205.3" font-size="10.4" text-anchor="middle" fill="#22302b">ترازوی دقیق، نسخهٔ ثبت‌شده</text>
+  <rect x="40.0" y="221.3" width="820.0" height="58.7" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="765.7" y="248.0" font-size="12.2" text-anchor="middle" fill="#6a4f8a">۳. حل‌کردن و اختلاط</text>
+  <text direction="rtl" x="738.9" y="272.0" font-size="10.4" text-anchor="middle" fill="#22302b">الکل، آب، کو‌حلال؛ ترتیب صحیح</text>
+  <rect x="40.0" y="288.0" width="820.0" height="58.7" rx="8" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="770.3" y="314.7" font-size="12.2" text-anchor="middle" fill="#6a4f8a">۴. بلوغ و صاف‌کردن</text>
+  <text direction="rtl" x="742.8" y="338.7" font-size="10.4" text-anchor="middle" fill="#22302b">ماستیشن و ماستوریشن؛ ثبت دما</text>
+  <rect x="40.0" y="354.7" width="820.0" height="58.7" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="761.1" y="381.3" font-size="12.2" text-anchor="middle" fill="#6a4f8a">۵. پرشدن و بسته‌بندی</text>
+  <text direction="rtl" x="761.3" y="405.3" font-size="10.4" text-anchor="middle" fill="#22302b">شیشهٔ تیره؛ شمارهٔ دسته</text>
+  <rect x="40.0" y="421.3" width="820.0" height="58.7" rx="8" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="726.9" y="448.0" font-size="12.2" text-anchor="middle" fill="#6a4f8a">۶. کنترل نهایی و نمونهٔ مرجع</text>
+  <text direction="rtl" x="741.8" y="472.0" font-size="10.4" text-anchor="middle" fill="#22302b">بویایی، پایداری، انبار نمونه</text>
+</svg>

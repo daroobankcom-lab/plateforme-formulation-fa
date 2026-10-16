@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>shish-naqsh-roghan.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شش نقش روغن در فرمول</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از نرم‌کننده تا روایت برند</text>
+  <rect x="738.3" y="104.0" width="121.7" height="238.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="812.9" y="132.0" font-size="10.4" text-anchor="middle" fill="#2f6b45">نرم‌کننده</text>
+  <rect x="750.3" y="146.0" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="814.7" y="159.8" font-size="9.2" text-anchor="middle" fill="#22302b">پر کردن</text>
+  <text direction="rtl" x="800.2" y="170.6" font-size="6.5" text-anchor="middle" fill="#22302b">فضای بین سلول‌ها</text>
+  <rect x="750.3" y="207.3" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="808.8" y="227.7" font-size="8.9" text-anchor="middle" fill="#22302b">کاهش زبری</text>
+  <rect x="750.3" y="268.7" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="814.7" y="282.5" font-size="9.2" text-anchor="middle" fill="#22302b">سنجش با</text>
+  <text direction="rtl" x="811.3" y="293.3" font-size="9.2" text-anchor="middle" fill="#22302b">پانل حسی</text>
+  <rect x="598.7" y="104.0" width="121.7" height="238.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="665.3" y="132.0" font-size="7.3" text-anchor="middle" fill="#8a6a2f">بازدارندهٔ تبخیر</text>
+  <rect x="610.7" y="146.0" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="668.2" y="159.8" font-size="9.2" text-anchor="middle" fill="#22302b">لایهٔ روی</text>
+  <text direction="rtl" x="688.0" y="170.6" font-size="9.2" text-anchor="middle" fill="#22302b">سطح</text>
+  <rect x="610.7" y="207.3" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="668.2" y="221.1" font-size="9.2" text-anchor="middle" fill="#22302b">کاهش سرعت</text>
+  <text direction="rtl" x="660.5" y="231.9" font-size="7.6" text-anchor="middle" fill="#22302b">از دست رفتن آب</text>
+  <rect x="610.7" y="268.7" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="684.5" y="282.5" font-size="9.2" text-anchor="middle" fill="#22302b">سنجش</text>
+  <text direction="rtl" x="661.3" y="293.3" font-size="9.2" text-anchor="middle" fill="#22302b">دستگاهی TEWL</text>
+  <rect x="459.0" y="104.0" width="121.7" height="238.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="529.8" y="132.0" font-size="8.1" text-anchor="middle" fill="#3d5a7a">حلال چرب‌دوست</text>
+  <rect x="471.0" y="146.0" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="534.5" y="159.8" font-size="9.2" text-anchor="middle" fill="#22302b">ویتامین</text>
+  <text direction="rtl" x="520.8" y="170.6" font-size="6.8" text-anchor="middle" fill="#22302b">چرب‌دوست، اسانس</text>
+  <rect x="471.0" y="207.3" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="538.0" y="221.1" font-size="9.2" text-anchor="middle" fill="#22302b">شفافیت</text>
+  <text direction="rtl" x="541.4" y="231.9" font-size="9.2" text-anchor="middle" fill="#22302b">محلول</text>
+  <rect x="471.0" y="268.7" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="534.5" y="282.5" font-size="9.2" text-anchor="middle" fill="#22302b">پایداری</text>
+  <text direction="rtl" x="541.4" y="293.3" font-size="9.2" text-anchor="middle" fill="#22302b">محلول</text>
+  <rect x="319.3" y="104.0" width="121.7" height="238.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="390.1" y="132.0" font-size="7.3" text-anchor="middle" fill="#a1563f">عامل حسی و لغزش</text>
+  <rect x="331.3" y="146.0" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="384.5" y="159.8" font-size="9.2" text-anchor="middle" fill="#22302b">پخش‌شوندگی</text>
+  <text direction="rtl" x="402.6" y="170.6" font-size="9.2" text-anchor="middle" fill="#22302b">و جذب</text>
+  <rect x="331.3" y="207.3" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="393.1" y="227.7" font-size="8.9" text-anchor="middle" fill="#22302b">حس محصول</text>
+  <rect x="331.3" y="268.7" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="393.1" y="289.1" font-size="8.9" text-anchor="middle" fill="#22302b">پانل حسی</text>
+  <rect x="179.7" y="104.0" width="121.7" height="238.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="238.8" y="132.0" font-size="7.3" text-anchor="middle" fill="#6a4f8a">مادهٔ اولیهٔ سامانه</text>
+  <rect x="191.7" y="146.0" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="256.1" y="159.8" font-size="9.2" text-anchor="middle" fill="#22302b">صابون و</text>
+  <text direction="rtl" x="251.7" y="170.6" font-size="9.2" text-anchor="middle" fill="#22302b">امولسیون</text>
+  <rect x="191.7" y="207.3" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="246.8" y="227.7" font-size="8.9" text-anchor="middle" fill="#22302b">عدد صابونی</text>
+  <rect x="191.7" y="268.7" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="246.8" y="289.1" font-size="8.9" text-anchor="middle" fill="#22302b">نسبت فازها</text>
+  <rect x="40.0" y="104.0" width="121.7" height="238.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="111.7" y="132.0" font-size="10.4" text-anchor="middle" fill="#2f6b45">روایت برند</text>
+  <rect x="52.0" y="146.0" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="106.9" y="159.8" font-size="9.2" text-anchor="middle" fill="#22302b">منبع و روش</text>
+  <text direction="rtl" x="115.5" y="170.6" font-size="9.2" text-anchor="middle" fill="#22302b">استخراج</text>
+  <rect x="52.0" y="207.3" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="129.3" y="221.1" font-size="9.2" text-anchor="middle" fill="#22302b">سند</text>
+  <text direction="rtl" x="101.8" y="231.9" font-size="9.2" text-anchor="middle" fill="#22302b">تأمین‌کننده</text>
+  <rect x="52.0" y="268.7" width="97.7" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="108.6" y="282.5" font-size="9.2" text-anchor="middle" fill="#22302b">شناسنامهٔ</text>
+  <text direction="rtl" x="125.9" y="293.3" font-size="9.2" text-anchor="middle" fill="#22302b">روغن</text>
+  <rect x="40.0" y="360.0" width="820.0" height="98.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="577.2" y="386.0" font-size="11.0" text-anchor="middle" fill="#22302b">یک روغن می‌تواند چند نقش داشته باشد؛ هر نقش، سنجهٔ خود را می‌خواهد.</text>
+</svg>

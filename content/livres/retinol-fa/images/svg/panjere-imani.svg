@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پنجرهٔ ایمنی رتینوئیدها به تفکیک گروه</title>
+  <rect width="900" height="560" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">پنجرهٔ ایمنی رتینوئیدها</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">سبز: مجاز با برنامهٔ استاندارد · زرد: با احتیاط و نظر پزشک · قرمز: پرهیز</text>
+
+  <g direction="rtl" font-size="12" fill="#22302b">
+    <rect x="40" y="80" width="820" height="58" rx="9" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="844" y="104" font-size="13" fill="#2f6b45">بزرگسالان با پوست معمولی</text>
+    <text x="844" y="126" font-size="11.5">شروع ملایم، ضدآفتاب روزانه، پچ تست پیش از مصرف.</text>
+
+    <rect x="40" y="146" width="820" height="58" rx="9" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="844" y="170" font-size="13" fill="#2f6b45">پوست چرب و آکنه‌ای</text>
+    <text x="844" y="192" font-size="11.5">مناسب، اما بدون ترکیب هم‌زمان با بنزوئیل پروکسید یا اسید قوی.</text>
+
+    <rect x="40" y="212" width="820" height="58" rx="9" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="844" y="236" font-size="13" fill="#7d4a12">پوست حساس، اگزما، رزاسه</text>
+    <text x="844" y="258" font-size="11.5">فقط پس از ترمیم سد پوستی، درصد پایین یا استر ملایم، با نظر پزشک.</text>
+
+    <rect x="40" y="278" width="820" height="58" rx="9" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="844" y="302" font-size="13" fill="#7d4a12">نوجوانان ۱۲ تا ۱۸ سال با آکنه</text>
+    <text x="844" y="324" font-size="11.5">با نظر پزشک، برنامهٔ ملایم و پیگیری دوره‌ای تحمل.</text>
+
+    <rect x="40" y="344" width="820" height="58" rx="9" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="844" y="368" font-size="13" fill="#8f3f22">بارداری و شیردهی</text>
+    <text x="844" y="390" font-size="11.5">پرهیز از مصرف؛ تصمیم نهایی با پزشک. رتینوئید خوراکی در بارداری ممنوع است.</text>
+
+    <rect x="40" y="410" width="820" height="58" rx="9" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="844" y="434" font-size="13" fill="#8f3f22">کودکان زیر ۱۲ سال · پوست آسیب‌دیده یا تازه‌اصلاح‌شده</text>
+    <text x="844" y="456" font-size="11.5">مصرف توصیه نمی‌شود؛ ریسک تحریک و آسیب سد پوستی بالا است.</text>
+  </g>
+
+  <text direction="rtl" x="450" y="506" font-size="12" text-anchor="middle" fill="#22302b">قاعدهٔ عملی: رتینوئید شب، ضدآفتاب صبح — و پیش از هر رویهٔ زیبایی یا وکس، وقفهٔ موقت.</text>
+  <text direction="rtl" x="450" y="532" font-size="11.5" text-anchor="middle" fill="#5b6b64">این راهنما جایگزین نظر پزشک نیست.</text>
+</svg>

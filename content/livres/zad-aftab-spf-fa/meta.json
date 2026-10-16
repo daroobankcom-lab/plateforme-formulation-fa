@@ -1,0 +1,71 @@
+{
+  "slug": "zad-aftab-spf-fa",
+  "titre": "ضدآفتاب و فرمولاسیون SPF برای اقلیم ایران",
+  "sousTitre": "شیمی فیلترها، روش‌های سنجش کارایی، پایداری نوری و طراحی فرمول برای پرتو فرابنفش شدید",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نگارش کامل — آماده بازبینی نهایی",
+  "cible": "فرمولاتورها، مسئولان کنترل کیفیت، کارشناسان امور regulatory، دانشجویان پیشرفته، کارآفرینان صنعت ضدآفتاب",
+  "objectifPages": "۱۳۵ تا ۱۵۰ صفحه (هدف: ۱۴۶)",
+  "protection": {
+    "filigrane": true,
+    "accesProtege": true
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-khorshid-uv-pust-iran.md",
+    "chapitres/02-shakhesha-va-roshe-sanjesh.md",
+    "chapitres/03-filterhaye-ali.md",
+    "chapitres/04-filterhaye-madani-nano.md",
+    "chapitres/05-paydari-nouri-va-taghrat.md",
+    "chapitres/06-mehmari-formul.md",
+    "chapitres/07-moghavemat-abi-va-eqlim.md",
+    "chapitres/08-kontrol-keyfiyat-va-tolid.md",
+    "chapitres/09-amniyat-edaa-va-moqarrarat.md",
+    "chapitres/10-ravandha-va-marzha.md",
+    "chapitres/11-kargah-formulha.md",
+    "chapitres/12-natije-giri.md",
+    "chapitres/13-vazhenameh.md",
+    "chapitres/14-manabe.md",
+    "chapitres/15-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "پیش‌گفتار (۳٫۶ صفحه)",
+      "فصل ۱ — خورشید، فرابنفش و پوست در ایران",
+      "فصل ۲ — شاخص‌ها و روش‌های سنجش کارایی",
+      "فصل ۳ — فیلترهای آلی: ساختار، طیف و انتخاب",
+      "فصل ۴ — فیلترهای معدنی و نانومواد",
+      "فصل ۵ — پایداری نوری، آنتی‌اکسیدان‌ها و تقویت SPF",
+      "فصل ۶ — معماری فرمول: از امولسیون تا اسپری، ژل و استیک",
+      "فصل ۷ — مقاومت آبی، تعریق و اقلیم‌های ایران",
+      "فصل ۸ — کنترل کیفیت، پایداری، بسته‌بندی و تولید",
+      "فصل ۹ — ایمنی، ادعاها و مقررات (ایران، اتحادیه اروپا، آمریکا، استرالیا)",
+      "فصل ۱۰ — روندها، مرزهای علم و ادعاهای تجاری",
+      "فصل ۱۱ — کارگاه: پنج فرمول گام‌به‌گام",
+      "فصل ۱۲ — نتیجه‌گیری",
+      "فصل ۱۳ — واژه‌نامهٔ فارسی–لاتین",
+      "فصل ۱۴ — منابع (۵۳ مرجع، ۷ دسته)",
+      "فصل ۱۵ — پیوست‌ها (جدول فیلترها، λmax، چک‌لیست‌ها، برگهٔ کار، روابط، فهرست شکل‌ها)",
+      "دربارهٔ نویسنده"
+    ],
+    "a_completer": [
+      "بازبینی نهایی مطابقت اعداد مقرراتی با متن رسمی (پیوست VI اتحادیه اروپا، فهرست ایران)",
+      "افزودن مدرک/تاریخ رسمی برای فهرست مجاز داخلی ایران (IFDA/ISIRI)",
+      "جدول ماهانهٔ شاخص فرابنفش شهرهای ایران با منبع رسمی (اختیاری، ویرایش بعدی)",
+      "بازبینی بصری نهایی جلد و صفحه‌آرایی HTML",
+      "پیاده‌سازی واترمارک و دسترسی محافظت‌شده در مرحلهٔ انتشار"
+    ]
+  },
+  "couverture": "images/couverture/couverture.jpg",
+  "notesImages": "نمودارهای SVG با برچسب فارسی (فهرست در 00-plan.md) و عکس‌های تولیدشده/آزاد. بدون تصویر تجاری فروشنده.",
+  "illustrations": {
+    "svg": 30,
+    "photos": 8,
+    "couverture": 1
+  },
+  "estimationPages": "≈۱۳۸ صفحه متن + جلد/عنوان/فهرست ≈ ۱۴۱ صفحه (هدف ۱۴۶)"
+}

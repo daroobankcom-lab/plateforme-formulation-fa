@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>بخاری، سرمای خشک و افت رطوبت خانه در زمستان</title>
+  <rect width="900" height="480" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">بخاری و افت رطوبت خانه</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">هوای گرم‌شده، رطوبت را از ۴۰٪ به ۱۵ تا ۳۰٪ می‌رساند؛ سد پوستی، این را حس می‌کند</text>
+
+  <rect x="40" y="86" width="400" height="170" rx="14" fill="#e8eef6" stroke="#9fb3cc"/>
+  <text direction="rtl" x="424" y="114" font-size="13.5" text-anchor="start" fill="#3f5876">بیرون، زمستان</text>
+  <g font-size="11.5" fill="#435a75">
+    <text direction="rtl" x="424" y="142" text-anchor="start">رطوبت نسبی: ۳۵ تا ۵۵٪ (هوای سرد، بخار کم)</text>
+    <text direction="rtl" x="424" y="166" text-anchor="start">باد و سرما: افزایش تبخیر از پوست</text>
+    <text direction="rtl" x="424" y="190" text-anchor="start">پوشش لباس و شال: سایش مکانیکی</text>
+    <text direction="rtl" x="424" y="214" text-anchor="start">آفتاب کم‌زاویه اما شدید: ضدآفتاب لازم</text>
+    <text direction="rtl" x="424" y="242" text-anchor="start">اقدام: لایهٔ پوشانندهٔ سبک در روز</text>
+  </g>
+
+  <rect x="460" y="86" width="400" height="170" rx="14" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="844" y="114" font-size="13.5" text-anchor="start" fill="#8a6224">داخل، اتاق گرم‌شده</text>
+  <g font-size="11.5" fill="#6b5638">
+    <text direction="rtl" x="844" y="142" text-anchor="start">رطوبت: ۱۵ تا ۳۰٪ در فلات · ۱۰ تا ۲۵٪ در ارتفاعات</text>
+    <text direction="rtl" x="844" y="166" text-anchor="start">TEWL شبانه ↑، کشش صبحگاهی ↑</text>
+    <text direction="rtl" x="844" y="190" text-anchor="start">گونه‌ها پیش از ناحیهٔ T آسیب می‌بینند</text>
+    <text direction="rtl" x="844" y="214" text-anchor="start">خواب در اتاق خشک = تشدید چرخه</text>
+    <text direction="rtl" x="844" y="242" text-anchor="start">هدف: رطوبت ۴۰ تا ۵۰٪ با مرطوب‌ساز</text>
+  </g>
+
+  <rect x="40" y="272" width="820" height="150" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="844" y="300" font-size="13.5" text-anchor="start" fill="#2f6b45">پنج تصمیم زمستانی برای پوست مختلط</text>
+  <g font-size="11.5" fill="#3f5a4d">
+    <text direction="rtl" x="844" y="328" text-anchor="start">۱) شویندهٔ ملایم‌تر و کوتاه‌تر؛ آب ولرم به‌جای داغ</text>
+    <text direction="rtl" x="844" y="352" text-anchor="start">۲) افزودن کرم سد فقط روی گونه‌ها (نه کل صورت)</text>
+    <text direction="rtl" x="844" y="376" text-anchor="start">۳) مرطوب‌ساز با هدف ۴۰ تا ۵۰٪ و تمیزکاری هفتگی</text>
+    <text direction="rtl" x="844" y="400" text-anchor="start">۴) فاصله از دهانهٔ بخاری و پرهیز از هوای مستقیم</text>
+    <text direction="rtl" x="844" y="434" text-anchor="start">۵) ضدآفتاب روزانه، حتی در روزهای ابری و پشت شیشهٔ بسته</text>
+  </g>
+  <text direction="rtl" x="450" y="462" font-size="11.5" text-anchor="middle" fill="#7a736c">مرطوب‌ساز را با رطوبت‌سنج بسنجید؛ بدون عدد، تصمیم حدسی است.</text>
+</svg>

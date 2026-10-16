@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>istgahha-noghat-paedari.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">ایستگاه‌ها و نقاط برنامهٔ تأیید</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">راهنمای ISO/TR 18811 (آموزشی)</text>
+  <rect x="40.0" y="86.0" width="820.0" height="32.0" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="816.6" y="107.8" font-size="11.2" text-anchor="middle" fill="#3d5a7a">ایستگاه</text>
+  <text direction="rtl" x="567.2" y="107.8" font-size="11.2" text-anchor="middle" fill="#3d5a7a">نقاط (ماه)</text>
+  <text direction="rtl" x="253.4" y="107.8" font-size="11.2" text-anchor="middle" fill="#3d5a7a">هدف</text>
+  <rect x="40.0" y="122.0" width="820.0" height="34.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="800.2" y="144.4" font-size="10.2" text-anchor="middle" fill="#22302b">۴ درجه (مرجع)</text>
+  <text direction="rtl" x="528.7" y="144.4" font-size="10.2" text-anchor="middle" fill="#22302b">۰ · ۳ · ۶ · ۱۲ · ۲۴ · ۳۶</text>
+  <text direction="rtl" x="215.4" y="144.4" font-size="10.2" text-anchor="middle" fill="#22302b">مرجع رنگ/بو/حس</text>
+  <rect x="40.0" y="160.0" width="820.0" height="34.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="772.5" y="182.4" font-size="10.2" text-anchor="middle" fill="#22302b">۲۵ / ۶۰٪ (زمان واقعی)</text>
+  <text direction="rtl" x="500.1" y="182.4" font-size="10.2" text-anchor="middle" fill="#22302b">۰ · ۳ · ۶ · ۹ · ۱۲ · ۱۸ · ۲۴ · ۳۶</text>
+  <text direction="rtl" x="214.4" y="182.4" font-size="10.2" text-anchor="middle" fill="#22302b">تأیید عمر مفید</text>
+  <rect x="40.0" y="198.0" width="820.0" height="34.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="818.3" y="220.4" font-size="10.2" text-anchor="middle" fill="#22302b">۳۰ / ۷۵٪</text>
+  <text direction="rtl" x="545.0" y="220.4" font-size="10.2" text-anchor="middle" fill="#22302b">۰ · ۳ · ۶ · ۱۲ · ۲۴</text>
+  <text direction="rtl" x="232.5" y="220.4" font-size="10.2" text-anchor="middle" fill="#22302b">بازار گرم</text>
+  <rect x="40.0" y="236.0" width="820.0" height="34.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="818.3" y="258.4" font-size="10.2" text-anchor="middle" fill="#22302b">۴۰ / ۷۵٪</text>
+  <text direction="rtl" x="546.9" y="258.4" font-size="10.2" text-anchor="middle" fill="#22302b">۰ · ۱ · ۲ · ۳ · (۶)</text>
+  <text direction="rtl" x="206.7" y="258.4" font-size="10.2" text-anchor="middle" fill="#22302b">غربال و پیش‌بینی</text>
+  <rect x="40.0" y="274.0" width="820.0" height="34.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="806.8" y="296.4" font-size="10.2" text-anchor="middle" fill="#22302b">چرخه ۴ ↔ ۴۰</text>
+  <text direction="rtl" x="526.7" y="296.4" font-size="10.2" text-anchor="middle" fill="#22302b">۶ تا ۱۲ چرخهٔ ۲۴ ساعته</text>
+  <text direction="rtl" x="221.1" y="296.4" font-size="10.2" text-anchor="middle" fill="#22302b">امولسیون، ژل</text>
+  <rect x="40.0" y="312.0" width="820.0" height="34.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="777.2" y="334.4" font-size="10.2" text-anchor="middle" fill="#22302b">انجماد-ذوب −۱۰ ↔ ۲۵</text>
+  <text direction="rtl" x="584.0" y="334.4" font-size="10.2" text-anchor="middle" fill="#22302b">۳ چرخه</text>
+  <text direction="rtl" x="224.9" y="334.4" font-size="10.2" text-anchor="middle" fill="#22302b">حمل زمستانی</text>
+  <rect x="40.0" y="350.0" width="820.0" height="34.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="787.8" y="372.4" font-size="10.2" text-anchor="middle" fill="#22302b">نور (ICH Q1B الگو)</text>
+  <text direction="rtl" x="501.9" y="372.4" font-size="10.2" text-anchor="middle" fill="#22302b">۱٫۲ میلیون lux·h + کنترل تاریک</text>
+  <text direction="rtl" x="224.9" y="372.4" font-size="10.2" text-anchor="middle" fill="#22302b">بستهٔ نهایی</text>
+  <rect x="40.0" y="388.0" width="820.0" height="34.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="810.7" y="410.4" font-size="10.2" text-anchor="middle" fill="#22302b">حمل / مصرف</text>
+  <text direction="rtl" x="529.7" y="410.4" font-size="10.2" text-anchor="middle" fill="#22302b">ASTM D4169 · ۴ تا ۸ هفته</text>
+  <text direction="rtl" x="221.1" y="410.4" font-size="10.2" text-anchor="middle" fill="#22302b">واقعیت کاربر</text>
+  <rect x="40.0" y="400.0" width="820.0" height="56.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="477.6" y="426.0" font-size="10.6" text-anchor="middle" fill="#22302b">T0 در ۲۴ تا ۴۸ ساعت؛ هم‌دمایی ۲۴ ساعت پیش از هر اندازه‌گیری؛ ≥ ۲ واحد در هر نقطه؛ معیار پیش از T0.</text>
+</svg>

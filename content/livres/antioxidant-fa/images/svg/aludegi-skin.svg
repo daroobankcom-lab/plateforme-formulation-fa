@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>آلودگی و گردوغبار: مسیر ورود و پیامد</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">آلودگی و گردوغبار: مسیر ورود و پیامد</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">ذرات و گازها، سبوم و سد پوستی را هدف می‌گیرند</text>
+  <rect x="670" y="86" width="190" height="310" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="844" y="116" font-size="14" text-anchor="start" fill="#2f6b45">ذرات (PM۱۰/PM۲٫۵)</text>
+  <rect x="686" y="126" width="158" height="26" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="834" y="144" font-size="11" text-anchor="start" fill="#22302b">بستهٔ سطحی و منافذ</text>
+  <rect x="686" y="158" width="158" height="26" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="834" y="176" font-size="11" text-anchor="start" fill="#22302b">حامل فلز و PAH</text>
+  <rect x="686" y="190" width="158" height="26" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="834" y="208" font-size="11" text-anchor="start" fill="#22302b">تحریک و التهاب</text>
+  <text direction="rtl" x="844" y="380" font-size="10.5" text-anchor="start" fill="#5b6b64">رشد: پاک‌سازی ملایم شب</text>
+  <rect x="460" y="86" width="190" height="310" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="634" y="116" font-size="14" text-anchor="start" fill="#8a6a2f">گازها (O₃، NOx، SO₂)</text>
+  <rect x="476" y="126" width="158" height="26" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="624" y="144" font-size="11" text-anchor="start" fill="#22302b">اکسیداسیون سبوم</text>
+  <rect x="476" y="158" width="158" height="26" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="624" y="176" font-size="11" text-anchor="start" fill="#22302b">افت توکوفرول سطحی</text>
+  <rect x="476" y="190" width="158" height="26" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="624" y="208" font-size="11" text-anchor="start" fill="#22302b">نیتراسیون و التهاب</text>
+  <text direction="rtl" x="634" y="380" font-size="10.5" text-anchor="start" fill="#5b6b64">رشد: آنتی‌اکسیدان چربی‌دوست</text>
+  <rect x="250" y="86" width="190" height="310" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="424" y="116" font-size="14" text-anchor="start" fill="#3d5a7a">فلزهای سنگین</text>
+  <rect x="266" y="126" width="158" height="26" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="414" y="144" font-size="11" text-anchor="start" fill="#22302b">کاتالیز واکنش فنتون</text>
+  <rect x="266" y="158" width="158" height="26" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="414" y="176" font-size="11" text-anchor="start" fill="#22302b">آسیب اکسیداتیو</text>
+  <rect x="266" y="190" width="158" height="26" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="414" y="208" font-size="11" text-anchor="start" fill="#22302b">تشدید التهاب</text>
+  <text direction="rtl" x="424" y="380" font-size="10.5" text-anchor="start" fill="#5b6b64">رشد: کلاتور، آب تصفیه‌شده</text>
+  <rect x="40" y="86" width="190" height="310" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="214" y="116" font-size="14" text-anchor="start" fill="#a1563f">پیامد تجمعی</text>
+  <rect x="56" y="126" width="158" height="26" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="204" y="144" font-size="11" text-anchor="start" fill="#22302b">افت سد و تبخیر</text>
+  <rect x="56" y="158" width="158" height="26" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="204" y="176" font-size="11" text-anchor="start" fill="#22302b">کدری و خستگی ظاهری</text>
+  <rect x="56" y="190" width="158" height="26" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="204" y="208" font-size="11" text-anchor="start" fill="#22302b">حساسیت به محرک</text>
+  <text direction="rtl" x="214" y="380" font-size="10.5" text-anchor="start" fill="#5b6b64">رشد: ترمیم سد</text>
+  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="438" font-size="13" text-anchor="end" fill="#22302b">راهبرد شهری: صبح آنتی‌اکسیدان + ضدآفتاب؛ شب پاک‌سازی ملایم و ترمیم.</text>
+  <text direction="rtl" x="840" y="464" font-size="12" text-anchor="end" fill="#5b6b64">در روزهای پرآلودگی، کاهش مواجهه و تجدید ضدآفتاب، مؤثرتر از افزودن محصول جدید است.</text>
+  <text direction="rtl" x="840" y="490" font-size="12" text-anchor="end" fill="#b88d51">سطح شواهد: پیامد پوستی آلودگی در مطالعات اپیدمیولوژیک و کوچک بالینی مستند است؛ اندازهٔ اثر، وابسته به غلظت و مدت مواجهه.</text>
+</svg>

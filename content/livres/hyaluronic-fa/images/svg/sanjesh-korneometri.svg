@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پروتکل سنجش آب‌رسانی: کورنئومتری و TEWL</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">پروتکل سنجش آب‌رسانی</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">چهار سنجه، یک شرط مشترک: ثبت شرایط محیطی</text>
+
+  <!-- quatre mesures -->
+  <rect x="620" y="84" width="240" height="126" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="836" y="112" font-size="13" text-anchor="start" fill="#2f6b45">کورنئومتری</text>
+  <text direction="rtl" x="836" y="136" font-size="11" text-anchor="start" fill="#22302b">میزان آب لایهٔ شاخی (au)</text>
+  <text direction="rtl" x="836" y="158" font-size="10.5" text-anchor="start" fill="#5b6b64">حساس به دما و رطوبت اتاق</text>
+  <text direction="rtl" x="836" y="182" font-size="10.5" text-anchor="start" fill="#b88d51">زمان: قبل، ۱، ۲، ۴، ۸ ساعت</text>
+
+  <rect x="443" y="84" width="170" height="126" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="599" y="112" font-size="13" text-anchor="start" fill="#3d5a7a">TEWL</text>
+  <text direction="rtl" x="599" y="136" font-size="11" text-anchor="start" fill="#22302b">تبخیر آب (g/m²/h)</text>
+  <text direction="rtl" x="599" y="158" font-size="10.5" text-anchor="start" fill="#5b6b64">وضعیت سد</text>
+  <text direction="rtl" x="599" y="182" font-size="10.5" text-anchor="start" fill="#b88d51">دو تا چهار هفته پیگیری</text>
+
+  <rect x="286" y="84" width="145" height="126" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="417" y="112" font-size="13" text-anchor="start" fill="#8a6a2f">pH سطحی</text>
+  <text direction="rtl" x="417" y="136" font-size="11" text-anchor="start" fill="#22302b">اثر شوینده و محیط</text>
+  <text direction="rtl" x="417" y="158" font-size="10.5" text-anchor="start" fill="#5b6b64">نوسان با تعریق</text>
+
+  <rect x="155" y="84" width="119" height="126" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="260" y="112" font-size="13" text-anchor="start" fill="#a1563f">کشسانی</text>
+  <text direction="rtl" x="260" y="136" font-size="11" text-anchor="start" fill="#22302b">رفتار مکانیکی</text>
+  <text direction="rtl" x="260" y="158" font-size="10.5" text-anchor="start" fill="#5b6b64">وابسته به شرایط</text>
+
+  <!-- timeline -->
+  <rect x="40" y="228" width="820" height="150" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <line x1="760" y1="300" x2="120" y2="300" stroke="#b8b2a6" stroke-width="2"/>
+  <g fill="#4f8f6a">
+    <circle cx="740" cy="300" r="8"/><circle cx="610" cy="300" r="8"/><circle cx="480" cy="300" r="8"/>
+    <circle cx="350" cy="300" r="8"/><circle cx="220" cy="300" r="8"/>
+  </g>
+  <text direction="rtl" x="740" y="284" font-size="11" text-anchor="middle" fill="#22302b">نقطهٔ پایه</text>
+  <text direction="rtl" x="740" y="324" font-size="10.5" text-anchor="middle" fill="#5b6b64">پیش از مصرف</text>
+  <text direction="rtl" x="610" y="284" font-size="11" text-anchor="middle" fill="#22302b">۱ ساعت</text>
+  <text direction="rtl" x="610" y="324" font-size="10.5" text-anchor="middle" fill="#5b6b64">اثر اولیه</text>
+  <text direction="rtl" x="480" y="284" font-size="11" text-anchor="middle" fill="#22302b">۲ ساعت</text>
+  <text direction="rtl" x="480" y="324" font-size="10.5" text-anchor="middle" fill="#5b6b64">حس مصرف‌کننده</text>
+  <text direction="rtl" x="350" y="284" font-size="11" text-anchor="middle" fill="#22302b">۴ ساعت</text>
+  <text direction="rtl" x="350" y="324" font-size="10.5" text-anchor="middle" fill="#5b6b64">ماندگاری</text>
+  <text direction="rtl" x="220" y="284" font-size="11" text-anchor="middle" fill="#22302b">۸ ساعت</text>
+  <text direction="rtl" x="220" y="324" font-size="10.5" text-anchor="middle" fill="#5b6b64">ادعای بلندمدت</text>
+  <text direction="rtl" x="850" y="252" font-size="12" text-anchor="end" fill="#22302b">خط زمان اندازه‌گیری (نمونه)</text>
+  <text direction="rtl" x="850" y="356" font-size="11" text-anchor="end" fill="#5b6b64">هر اندازه‌گیری: حداقل سه تکرار در هر نقطه · میانگین ± انحراف معیار</text>
+
+  <!-- bandeau conditions -->
+  <rect x="40" y="396" width="820" height="86" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="850" y="424" font-size="12.5" text-anchor="end" fill="#2f6b45">شرایط الزامی گزارش: دما ۲۰ تا ۲۲ درجه · رطوبت نسبی ۴۰ تا ۶۰٪ (یا اعلام‌شده)</text>
+  <text direction="rtl" x="850" y="448" font-size="12" text-anchor="end" fill="#22302b">مقدار مصرف: ۲ میلی‌گرم بر سانتی‌متر مربع · تطبیق آزمودنی: ۱۵ تا ۳۰ دقیقه</text>
+  <text direction="rtl" x="850" y="470" font-size="11.5" text-anchor="end" fill="#b88d51">نمونه: ۱۵ تا ۳۰ نفر · طرح شاهد-دار · گزارش تفاوت با فرمول پایه</text>
+</svg>

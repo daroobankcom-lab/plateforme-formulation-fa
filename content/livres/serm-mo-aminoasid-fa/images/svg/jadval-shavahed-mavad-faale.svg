@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>jadval-shavahed-mavad-faale.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">جدول شواهد مواد فعال سرم</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر ماده یک مسیر، یک سطح شواهد و یک محدودهٔ دوز دارد</text>
+  <rect x="40.0" y="104.0" width="820.0" height="34.0" rx="8" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="734.9" y="127.0" font-size="11.4" text-anchor="middle" fill="#22302b">پلیمر کاتیونی و سیلیکون سبک</text>
+  <rect x="52.0" y="108.0" width="190.0" height="26.0" rx="6" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="195.6" y="126.0" font-size="10.8" text-anchor="middle" fill="#2f6b45">تثبیت‌شده</text>
+  <rect x="40.0" y="144.0" width="820.0" height="34.0" rx="8" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="775.5" y="167.0" font-size="11.4" text-anchor="middle" fill="#22302b">پانتنول و گلیسرین</text>
+  <rect x="52.0" y="148.0" width="190.0" height="26.0" rx="6" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="174.3" y="166.0" font-size="10.8" text-anchor="middle" fill="#2f6b45">تثبیت‌شده (حسی)</text>
+  <rect x="40.0" y="184.0" width="820.0" height="34.0" rx="8" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="774.4" y="207.0" font-size="11.4" text-anchor="middle" fill="#22302b">پروتئین هیدرولیزه</text>
+  <rect x="52.0" y="188.0" width="190.0" height="26.0" rx="6" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="170.3" y="206.0" font-size="10.8" text-anchor="middle" fill="#2f6b45">تثبیت‌شده (سطحی)</text>
+  <rect x="40.0" y="224.0" width="820.0" height="34.0" rx="8" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="803.2" y="247.0" font-size="11.4" text-anchor="middle" fill="#22302b">نیاسینامید</text>
+  <rect x="52.0" y="228.0" width="190.0" height="26.0" rx="6" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="207.7" y="246.0" font-size="10.8" text-anchor="middle" fill="#8a6a2f">نوظهور</text>
+  <rect x="40.0" y="264.0" width="820.0" height="34.0" rx="8" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="820.4" y="287.0" font-size="11.4" text-anchor="middle" fill="#22302b">کافئین</text>
+  <rect x="52.0" y="268.0" width="190.0" height="26.0" rx="6" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="207.7" y="286.0" font-size="10.8" text-anchor="middle" fill="#8a6a2f">نوظهور</text>
+  <rect x="40.0" y="304.0" width="820.0" height="34.0" rx="8" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="748.8" y="327.0" font-size="11.4" text-anchor="middle" fill="#22302b">پپتید کوچک و «پیوندسازی»</text>
+  <rect x="52.0" y="308.0" width="190.0" height="26.0" rx="6" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="207.7" y="326.0" font-size="10.8" text-anchor="middle" fill="#8a6a2f">نوظهور</text>
+  <rect x="40.0" y="344.0" width="820.0" height="34.0" rx="8" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="795.8" y="367.0" font-size="11.4" text-anchor="middle" fill="#22302b">بیوتین موضعی</text>
+  <rect x="52.0" y="348.0" width="190.0" height="26.0" rx="6" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="192.5" y="366.0" font-size="10.8" text-anchor="middle" fill="#a1563f">روند تجاری</text>
+  <rect x="40.0" y="384.0" width="820.0" height="34.0" rx="8" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="766.9" y="407.0" font-size="11.4" text-anchor="middle" fill="#22302b">ادعای ترمیم ساختاری</text>
+  <rect x="52.0" y="388.0" width="190.0" height="26.0" rx="6" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="192.5" y="406.0" font-size="10.8" text-anchor="middle" fill="#a1563f">روند تجاری</text>
+  <rect x="40.0" y="428.0" width="820.0" height="67.6" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="465.7" y="454.0" font-size="10.8" text-anchor="middle" fill="#22302b">تنها سه ستون شواهد «تثبیت‌شده» سطحی و مصرفی‌اند؛ بقیه باید با برچسب «نوظهور» یا «روند تجاری» معرفی</text>
+  <text direction="rtl" x="820.8" y="481.6" font-size="10.8" text-anchor="middle" fill="#22302b">شوند.</text>
+</svg>

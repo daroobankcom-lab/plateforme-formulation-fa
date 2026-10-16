@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>سه دستهٔ وزن مولکولی هیالورونان و پیامد فرمولی</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">وزن مولکولی: تصمیم کلیدی فرمول</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">همان مولکول، سه رفتار متفاوت: حس، ویسکوزیته و پروفایل نفوذ</text>
+
+  <!-- HMW -->
+  <rect x="620" y="86" width="240" height="250" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="836" y="114" font-size="14.5" text-anchor="start" fill="#2f6b45">وزن بالا (HMW)</text>
+  <text direction="rtl" x="836" y="136" font-size="11.5" text-anchor="start" fill="#5b6b64">بیش از ۱٬۰۰۰ kDa</text>
+  <rect x="646" y="156" width="188" height="26" rx="6" fill="#cfe3d3" stroke="#8ab39a"/>
+  <text direction="rtl" x="740" y="174" font-size="11.5" text-anchor="middle" fill="#22302b">حس فیلم مخملی</text>
+  <rect x="646" y="192" width="188" height="26" rx="6" fill="#cfe3d3" stroke="#8ab39a"/>
+  <text direction="rtl" x="740" y="210" font-size="11.5" text-anchor="middle" fill="#22302b">ویسکوزیتهٔ بالا</text>
+  <rect x="646" y="228" width="188" height="26" rx="6" fill="#cfe3d3" stroke="#8ab39a"/>
+  <text direction="rtl" x="740" y="246" font-size="11.5" text-anchor="middle" fill="#22302b">ماندن روی سطح</text>
+  <text direction="rtl" x="836" y="282" font-size="11.5" text-anchor="start" fill="#5b6b64">کرم شب · ماسک · لایهٔ محافظ</text>
+  <text direction="rtl" x="836" y="310" font-size="11.5" text-anchor="start" fill="#b88d51">درصد معمول: ۰٫۱ تا ۰٫۳٪</text>
+
+  <!-- MMW -->
+  <rect x="330" y="86" width="260" height="250" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="570" y="114" font-size="14.5" text-anchor="start" fill="#8a6a2f">وزن متوسط (MMW)</text>
+  <text direction="rtl" x="570" y="136" font-size="11.5" text-anchor="start" fill="#5b6b64">۱۰۰ تا ۱٬۰۰۰ kDa</text>
+  <rect x="356" y="156" width="208" height="26" rx="6" fill="#ffffff" stroke="#e0d3b4"/>
+  <text direction="rtl" x="460" y="174" font-size="11.5" text-anchor="middle" fill="#22302b">حس سبک و متعادل</text>
+  <rect x="356" y="192" width="208" height="26" rx="6" fill="#ffffff" stroke="#e0d3b4"/>
+  <text direction="rtl" x="460" y="210" font-size="11.5" text-anchor="middle" fill="#22302b">پایهٔ سرم روزانه</text>
+  <rect x="356" y="228" width="208" height="26" rx="6" fill="#ffffff" stroke="#e0d3b4"/>
+  <text direction="rtl" x="460" y="246" font-size="11.5" text-anchor="middle" fill="#22302b">ماندگاری متعادل</text>
+  <text direction="rtl" x="570" y="282" font-size="11.5" text-anchor="start" fill="#5b6b64">سرم روزانه · لوسیون · ژل‌کرم</text>
+  <text direction="rtl" x="570" y="310" font-size="11.5" text-anchor="start" fill="#b88d51">درصد معمول: ۰٫۲ تا ۰٫۵٪</text>
+
+  <!-- LMW -->
+  <rect x="40" y="86" width="260" height="250" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="280" y="114" font-size="14.5" text-anchor="end" fill="#3d5a7a">وزن پایین (LMW)</text>
+  <text direction="rtl" x="280" y="136" font-size="11.5" text-anchor="end" fill="#5b6b64">کمتر از ۱۰۰ kDa</text>
+  <rect x="66" y="156" width="208" height="26" rx="6" fill="#ffffff" stroke="#c4d2e0"/>
+  <text direction="rtl" x="170" y="174" font-size="11.5" text-anchor="middle" fill="#22302b">حس آبگون و سریع</text>
+  <rect x="66" y="192" width="208" height="26" rx="6" fill="#ffffff" stroke="#c4d2e0"/>
+  <text direction="rtl" x="170" y="210" font-size="11.5" text-anchor="middle" fill="#22302b">نفوذ در لایهٔ شاخی</text>
+  <rect x="66" y="228" width="208" height="26" rx="6" fill="#ffffff" stroke="#c4d2e0"/>
+  <text direction="rtl" x="170" y="246" font-size="11.5" text-anchor="middle" fill="#22302b">افت سریع‌تر</text>
+  <text direction="rtl" x="280" y="282" font-size="11.5" text-anchor="end" fill="#5b6b64">سرم نافذ · اسپری · محلول ماسک</text>
+  <text direction="rtl" x="280" y="310" font-size="11.5" text-anchor="end" fill="#b88d51">درصد معمول: ۰٫۱ تا ۰٫۳٪</text>
+
+  <!-- Bandeau bas -->
+  <rect x="40" y="352" width="820" height="130" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="850" y="380" font-size="13.5" text-anchor="end" fill="#22302b">پیامدهای فرمولی وزن مولکولی</text>
+  <text direction="rtl" x="850" y="406" font-size="12" text-anchor="end" fill="#5b6b64">وزن بالاتر ⇒ ویسکوزیتهٔ بیشتر، کف‌گیری آسان‌تر، نفوذ کمتر.</text>
+  <text direction="rtl" x="850" y="432" font-size="12" text-anchor="end" fill="#5b6b64">وزن پایین‌تر ⇒ حس سبک‌تر، اثر سریع‌تر، حساسیت بیشتر به همزن و دمای بالا.</text>
+  <text direction="rtl" x="850" y="460" font-size="12" text-anchor="end" fill="#b88d51">گزارش وزن مولکولی باید با روش (GPC/ویسکومتری) و بازهٔ توزیع همراه باشد.</text>
+</svg>

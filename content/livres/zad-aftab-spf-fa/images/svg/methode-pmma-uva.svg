@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>مراحل آزمون برون‌تنی UVA روی صفحهٔ PMMA</title>
+  <rect width="900" height="470" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">آزمون UVA برون‌تنی (ISO 24443:2021)</text>
+  <text direction="rtl" x="450" y="56" font-size="13" text-anchor="middle" fill="#5b6b64">پخش لایه روی صفحهٔ زبر PMMA، اندازه‌گیری طیف، تابش کنترل‌شده و اندازه‌گیری دوباره</text>
+
+  <!-- Plaque -->
+  <g>
+    <rect x="620" y="86" width="240" height="70" rx="8" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text direction="rtl" x="844" y="112" font-size="13.5" fill="#1f3a76">۱ — کاربرد لایه روی صفحهٔ PMMA</text>
+    <text direction="rtl" x="844" y="134" font-size="12.5" fill="#1f3a76">۱٫۳ mg/cm² صفحهٔ قالب‌شده (۱٫۲ برای سنگ‌ساب‌خورده)</text>
+    <g fill="#b9c9e2" opacity="0.7">
+      <circle cx="656" cy="166" r="5"/><circle cx="676" cy="166" r="5"/><circle cx="696" cy="166" r="5"/>
+      <circle cx="716" cy="166" r="5"/><circle cx="736" cy="166" r="5"/>
+    </g>
+    <text direction="rtl" x="844" y="170" font-size="12.5" fill="#5b6b64">سطح کاربرد: دست‌کم ۱۶ سانتی‌متر مربع</text>
+  </g>
+
+  <!-- Étapes 2 à 5 en flux -->
+  <g>
+    <rect x="60" y="200" width="180" height="76" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text direction="rtl" x="228" y="226" font-size="13" fill="#22302b">۲ — خشک‌شدن</text>
+    <text direction="rtl" x="228" y="248" font-size="12" fill="#5b6b64">۳۰ تا ۶۰ دقیقه</text>
+    <text direction="rtl" x="228" y="266" font-size="12" fill="#5b6b64">در تاریکی</text>
+
+    <rect x="256" y="200" width="180" height="76" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text direction="rtl" x="424" y="226" font-size="13" fill="#22302b">۳ — طیف اول</text>
+    <text direction="rtl" x="424" y="248" font-size="12" fill="#5b6b64">جذب ۲۹۰ تا ۴۰۰ نانومتر</text>
+    <text direction="rtl" x="424" y="266" font-size="12" fill="#5b6b64">و تنظیم با ضریب C</text>
+
+    <rect x="452" y="200" width="180" height="76" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text direction="rtl" x="620" y="226" font-size="13" fill="#8f3f22">۴ — تابش</text>
+    <text direction="rtl" x="620" y="248" font-size="12" fill="#8f3f22">دوز D = ۱٫۲ × UVA-PF₀</text>
+    <text direction="rtl" x="620" y="266" font-size="12" fill="#8f3f22">بر حسب J/cm²</text>
+
+    <rect x="648" y="200" width="204" height="76" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text direction="rtl" x="840" y="226" font-size="13" fill="#22302b">۵ — طیف دوم و محاسبه</text>
+    <text direction="rtl" x="840" y="248" font-size="12" fill="#5b6b64">UVA-PF نهایی پس از تابش</text>
+    <text direction="rtl" x="840" y="266" font-size="12" fill="#5b6b64">و طول موج بحرانی</text>
+  </g>
+
+  <!-- Résultats -->
+  <rect x="60" y="302" width="380" height="140" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+  <text direction="rtl" x="424" y="328" font-size="13.5" fill="#22302b">آنچه این آزمون به دست می‌دهد</text>
+  <g direction="rtl" font-size="12.5" fill="#5b6b64">
+    <text x="424" y="352">• UVA-PF پیش و پس از تابش (سنجهٔ پایداری نوری نسبت به UVA)</text>
+    <text x="424" y="374">• طیف جذبی کامل ۲۹۰ تا ۴۰۰ نانومتر</text>
+    <text x="424" y="396">• طول موج بحرانی برای ادعای طیف پهن</text>
+    <text x="424" y="418">• نسبت UVA-PF/SPF بر پایهٔ SPF مرجع درون‌تنی</text>
+  </g>
+
+  <rect x="470" y="302" width="390" height="140" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+  <text direction="rtl" x="844" y="328" font-size="13.5" fill="#7d4a12">شرط ادعای «طیف پهن» در اتحادیه اروپا</text>
+  <g direction="rtl" font-size="13" fill="#7d4a12">
+    <text x="844" y="356">UVA-PF ÷ SPF ≥ ۱/۳</text>
+    <text x="844" y="382">طول موج بحرانی ≥ ۳۷۰ نانومتر</text>
+  </g>
+  <text direction="rtl" x="844" y="414" font-size="12.5" fill="#7d4a12">هر دو شرط باید با هم برقرار باشد.</text>
+
+  <!-- Note -->
+  <text direction="rtl" x="450" y="462" font-size="12" fill="#5b6b64" text-anchor="middle">نکته: ضریب C تنها زمانی معتبر است که SPF درون‌تنی مرجع همان نمونه در دست باشد.</text>
+</svg>

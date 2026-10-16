@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پروتکل ۷۲ ساعت نخست</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">پروتکل ۷۲ ساعت نخست</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">چهار بازهٔ زمانی و کارهای مجاز</text>
+  <rect x="668.5" y="96" width="191.5" height="280" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="848.0" y="124" font-size="13.2" text-anchor="start" fill="#a1563f">۰ تا ۶ ساعت</text>
+  <rect x="680.5" y="136.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="838.0" y="153.0" font-size="10.4" text-anchor="start" fill="#22302b">استراحت موضعی طبق پروتکل</text>
+  <rect x="680.5" y="212.7" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="838.0" y="229.7" font-size="10.4" text-anchor="start" fill="#22302b">بدون مالش و بدون فشار</text>
+  <rect x="680.5" y="289.3" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="838.0" y="306.3" font-size="10.4" text-anchor="start" fill="#22302b">بدون محصول تازه</text>
+  <rect x="459.0" y="96" width="191.5" height="280" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="638.5" y="124" font-size="13.2" text-anchor="start" fill="#8a6a2f">۶ تا ۲۴ ساعت</text>
+  <rect x="471.0" y="136.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="628.5" y="153.0" font-size="9.9" text-anchor="start" fill="#22302b">خنک‌کردن ملایم در صورت توصیه</text>
+  <rect x="471.0" y="212.7" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="628.5" y="229.7" font-size="10.4" text-anchor="start" fill="#22302b">پرهیز از آب گرم و سونا</text>
+  <rect x="471.0" y="289.3" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="628.5" y="306.3" font-size="10.4" text-anchor="start" fill="#22302b">پاک‌سازی طبق دستور</text>
+  <rect x="249.5" y="96" width="191.5" height="280" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="429.0" y="124" font-size="13.2" text-anchor="start" fill="#3d5a7a">۲۴ تا ۴۸ ساعت</text>
+  <rect x="261.5" y="136.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="419.0" y="153.0" font-size="10.4" text-anchor="start" fill="#22302b">پاک‌سازی ملایم</text>
+  <rect x="261.5" y="212.7" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="419.0" y="229.7" font-size="10.4" text-anchor="start" fill="#22302b">آبرسان سادهٔ بدون عطر</text>
+  <rect x="261.5" y="289.3" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="419.0" y="306.3" font-size="10.4" text-anchor="start" fill="#22302b">پرهیز از اسکراب و اسید</text>
+  <rect x="40.0" y="96" width="191.5" height="280" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="219.5" y="124" font-size="13.2" text-anchor="start" fill="#2f6b45">۴۸ تا ۷۲ ساعت</text>
+  <rect x="52.0" y="136.0" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="209.5" y="153.0" font-size="10.4" text-anchor="start" fill="#22302b">تثبیت محافظت نوری</text>
+  <rect x="52.0" y="212.7" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="209.5" y="229.7" font-size="10.4" text-anchor="start" fill="#22302b">لیپید سد و بالم سبک</text>
+  <rect x="52.0" y="289.3" width="167.5" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="209.5" y="306.3" font-size="10.4" text-anchor="start" fill="#22302b">پایش سرخی و سوزش</text>
+  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="436" font-size="12.4" text-anchor="start" fill="#22302b">در این بازه، فهرست مواد مجاز کوتاه است: بدون عطر، بدون الکل، بدون اسید و بدون مادهٔ فعال.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#5b6b64">خنک‌کردن ملایم، تجمع مایع را کم می‌کند؛ از یخ مستقیم و کمپرس بسیار سرد پرهیز شود.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#b88d51">ترشح، تب، درد شدید، تورم پیش‌رونده و تاری دید = ارجاع فوری پزشکی.</text>
+</svg>

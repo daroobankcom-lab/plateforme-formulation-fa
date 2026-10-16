@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>راهنمای انتخاب پنج فرمول کارگاه</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">کدام فرمول برای کدام کاربرد؟</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">راهنمای انتخاب سریع بر پایهٔ کاربرد، نوع پوست و هدف</text>
+
+  <!-- Carte 1 -->
+  <rect x="620" y="80" width="240" height="150" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+  <text direction="rtl" x="844" y="106" font-size="13.5" fill="#2f6b45">فرمول ۱ — سبک روزمره (O/W)</text>
+  <g direction="rtl" font-size="12" fill="#2f6b45">
+    <text x="844" y="130">کاربرد: مصرف روزانه، زیر آرایش</text>
+    <text x="844" y="150">پوست: همهٔ انواع، اقلیم گرم و مرطوب</text>
+    <text x="844" y="170">ویژگی: سبک، پخش‌شونده، غیربراق</text>
+    <text x="844" y="190">ادعا پس از آزمون: SPF متوسط</text>
+    <text x="844" y="210">میزان دشواری ساخت: متوسط</text>
+  </g>
+
+  <!-- Carte 2 -->
+  <rect x="360" y="80" width="240" height="150" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+  <text direction="rtl" x="584" y="106" font-size="13.5" fill="#1f3a76">فرمول ۲ — ساحلی W/O</text>
+  <g direction="rtl" font-size="12" fill="#1f3a76">
+    <text x="584" y="130">کاربرد: شنا، ورزش، تعریق شدید</text>
+    <text x="584" y="150">پوست: همهٔ انواع، مواجههٔ طولانی</text>
+    <text x="584" y="170">ویژگی: مقاومت آبی ذاتی، غنی</text>
+    <text x="584" y="190">ادعا پس از آزمون: SPF بالا + مقاومت آبی</text>
+    <text x="584" y="210">میزان دشواری ساخت: بالا</text>
+  </g>
+
+  <!-- Carte 3 -->
+  <rect x="100" y="80" width="240" height="150" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+  <text direction="rtl" x="324" y="106" font-size="13.5" fill="#7d4a12">فرمول ۳ — پوست چرب</text>
+  <g direction="rtl" font-size="12" fill="#7d4a12">
+    <text x="324" y="130">کاربرد: روزانه برای پوست چرب/مستعد جوش</text>
+    <text x="324" y="150">ویژگی: مات، سبک، کنترل سبوم</text>
+    <text x="324" y="170">ویژگی فنی: ترکیبی، pH کنترل‌شده</text>
+    <text x="324" y="190">ادعا پس از آزمون: SPF متوسط/بالا</text>
+    <text x="324" y="210">میزان دشواری ساخت: متوسط</text>
+  </g>
+
+  <!-- Carte 4 -->
+  <rect x="360" y="248" width="500" height="130" rx="10" fill="#f0e6f4" stroke="#b99ccb"/>
+  <text direction="rtl" x="844" y="274" font-size="13.5" fill="#4a1d6e">فرمول ۴ — رنگی (زیبایی چندکاره)</text>
+  <g direction="rtl" font-size="12" fill="#4a1d6e">
+    <text x="844" y="298">کاربرد: پوست مستعد لک و ملاسما؛ حفاظت نور مرئی</text>
+    <text x="844" y="318">ویژگی: پوشش طبیعی با رنگدانهٔ اکسید آهن + فیلترها</text>
+    <text x="844" y="338">چالش: یکنواختی رنگ و پایداری آن (پخش رنگدانه تعیین‌کننده است)</text>
+    <text x="844" y="358">ادعا: زیبایی/مراقبتی؛ ادعای درمانی ممنوع</text>
+  </g>
+
+  <!-- Carte 5 -->
+  <rect x="60" y="248" width="280" height="130" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+  <text direction="rtl" x="324" y="274" font-size="13.5" fill="#8f3f22">فرمول ۵ — استیک لب و اطراف چشم</text>
+  <g direction="rtl" font-size="12" fill="#8f3f22">
+    <text x="324" y="298">کاربرد: کوه، ساحل، بیماران با ضایعات پوستی</text>
+    <text x="324" y="318">ویژگی: SPF بالا، بی‌آب، قابل حمل</text>
+    <text x="324" y="338">ملاحظه: ایمنی بلع، فهرست مجاز لب</text>
+    <text x="324" y="358">چالش: تحمل گرما و پخش یکنواخت ذرات</text>
+  </g>
+
+  <!-- Bandeau bas -->
+  <rect x="60" y="398" width="800" height="104" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="424" font-size="13" fill="#22302b">سه یادآوری مشترک همهٔ فرمول‌ها</text>
+  <g direction="rtl" font-size="12" fill="#5b6b64">
+    <text x="844" y="448">• درصدها نمونه‌اند: با فهرست مجاز بازار هدف و مشخصات واقعی مواد تأمین‌شده تطبیق دهید.</text>
+    <text x="844" y="470">• هیچ فرمولی پیش از آزمون رسمی، ادعای SPF ندارد؛ آزمون‌های پایداری و میکروبی پیش‌نیاز عرضه‌اند.</text>
+    <text x="844" y="492">• فرمول را روی کاغذ، با نقاط کنترل مکتوب و دفترچهٔ آزمایشگاه طراحی کنید — نه از حافظه.</text>
+  </g>
+</svg>

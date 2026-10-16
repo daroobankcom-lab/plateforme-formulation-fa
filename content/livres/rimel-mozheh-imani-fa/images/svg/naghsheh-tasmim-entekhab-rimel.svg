@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>naghsheh-tasmim-entekhab-rimel.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">نقشهٔ تصمیم انتخاب و ساخت ریمل</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">هفت گام از نیاز تا ایمنی</text>
+  <rect x="60.0" y="100.0" width="780.0" height="36.9" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="764.0" y="117.1" font-size="12.2" text-anchor="middle" fill="#2f6b45">گام ۱ — اثر هدف</text>
+  <text direction="rtl" x="719.8" y="132.6" font-size="10.4" text-anchor="middle" fill="#22302b">حجم، بلندی، فر یا تعریف طبیعی</text>
+  <rect x="60.0" y="142.9" width="780.0" height="36.9" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="722.8" y="160.0" font-size="12.2" text-anchor="middle" fill="#2f6b45">گام ۲ — وضعیت مصرف‌کننده</text>
+  <text direction="rtl" x="708.1" y="175.4" font-size="10.4" text-anchor="middle" fill="#22302b">معمولی، حساس، چشم خشک، لنز تماسی</text>
+  <rect x="60.0" y="185.7" width="780.0" height="36.9" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="754.9" y="202.9" font-size="12.2" text-anchor="middle" fill="#2f6b45">گام ۳ — محیط مصرف</text>
+  <text direction="rtl" x="716.9" y="218.3" font-size="10.4" text-anchor="middle" fill="#22302b">روزمره، گرم و مرطوب، ورزش و آب</text>
+  <rect x="60.0" y="228.6" width="780.0" height="36.9" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="767.4" y="245.7" font-size="12.2" text-anchor="middle" fill="#2f6b45">گام ۴ — معماری</text>
+  <text direction="rtl" x="714.0" y="261.1" font-size="10.4" text-anchor="middle" fill="#22302b">امولسیونی، لوله‌شونده یا بی‌آب</text>
+  <rect x="60.0" y="271.4" width="780.0" height="36.9" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="751.4" y="288.6" font-size="12.2" text-anchor="middle" fill="#2f6b45">گام ۵ — موم و فیلم</text>
+  <text direction="rtl" x="640.0" y="304.0" font-size="10.4" text-anchor="middle" fill="#22302b">تعادل ماندگاری (موم سخت) و انعطاف (نرم‌کنندهٔ فیلم)</text>
+  <rect x="60.0" y="314.3" width="780.0" height="36.9" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="762.9" y="331.4" font-size="12.2" text-anchor="middle" fill="#2f6b45">گام ۶ — رنگ و pH</text>
+  <text direction="rtl" x="701.4" y="346.9" font-size="10.4" text-anchor="middle" fill="#22302b">اکسید آهن و کربن بلک؛ pH ۶٫۵ تا ۷٫۲</text>
+  <rect x="60.0" y="357.1" width="780.0" height="36.9" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="737.7" y="374.3" font-size="12.2" text-anchor="middle" fill="#2f6b45">گام ۷ — ایمنی و ریموو</text>
+  <text direction="rtl" x="614.6" y="389.7" font-size="10.4" text-anchor="middle" fill="#22302b">نگه‌دارندهٔ آزمون‌شده، آزمون چالشی، پاک‌کنندهٔ همراه، PAO</text>
+  <rect x="40.0" y="418.0" width="820.0" height="64.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="608.5" y="444.0" font-size="10.7" text-anchor="middle" fill="#22302b">پریدن از گام ۱ به گام ۷، رایج‌ترین خطای ساخت محصولات چشم است.</text>
+</svg>

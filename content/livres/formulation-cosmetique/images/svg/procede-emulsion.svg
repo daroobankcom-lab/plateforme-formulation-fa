@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Georgia, 'Times New Roman', serif">
+  <title>Schéma du procédé d'émulsification à chaud</title>
+  <rect width="900" height="420" fill="#faf7f2"/>
+  <text x="450" y="40" font-size="22" text-anchor="middle" fill="#22302b">Procédé d'émulsification à chaud</text>
+  <defs>
+    <marker id="fl" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#22302b"/>
+    </marker>
+  </defs>
+  <g font-size="15" fill="#22302b" text-anchor="middle">
+    <rect x="40" y="90" width="180" height="70" rx="10" fill="#e7f0e8" stroke="#1e5c4f" stroke-width="2"/>
+    <text x="130" y="122">phase aqueuse</text><text x="130" y="142" font-size="13">70–80 °C</text>
+    <rect x="40" y="200" width="180" height="70" rx="10" fill="#f6ebd6" stroke="#a67c34" stroke-width="2"/>
+    <text x="130" y="232">phase grasse</text><text x="130" y="252" font-size="13">70–80 °C</text>
+    <rect x="290" y="145" width="180" height="70" rx="10" fill="#e4d9c2" stroke="#22302b" stroke-width="2"/>
+    <text x="380" y="175">émulsification</text><text x="380" y="195" font-size="13">cisaillement</text>
+    <rect x="540" y="145" width="150" height="70" rx="10" fill="#e4d9c2" stroke="#22302b" stroke-width="2"/>
+    <text x="615" y="175">refroidissement</text><text x="615" y="195" font-size="13">contrôlé</text>
+    <rect x="730" y="145" width="140" height="70" rx="10" fill="#1e5c4f"/>
+    <text x="800" y="175" fill="#fff">ajout des actifs</text><text x="800" y="195" fill="#e8d5a8" font-size="13">&lt; 40 °C</text>
+  </g>
+  <g stroke="#22302b" stroke-width="2.5" marker-end="url(#fl)" fill="none">
+    <path d="M 220 125 L 285 165"/>
+    <path d="M 220 235 L 285 195"/>
+    <path d="M 470 180 L 535 180"/>
+    <path d="M 690 180 L 725 180"/>
+  </g>
+  <text x="450" y="330" font-size="14" text-anchor="middle" fill="#22302b">Taille des gouttes : fixée par le cisaillement · Stabilité : fixée par le refroidissement</text>
+  <text x="450" y="390" font-size="13" text-anchor="middle" fill="#5b6b64">Schéma pédagogique ; les températures indiquées sont des valeurs courantes, à adapter à chaque formule.</text>
+</svg>

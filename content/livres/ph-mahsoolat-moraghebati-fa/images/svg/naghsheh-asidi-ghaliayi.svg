@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>naghsheh-asidi-ghaliayi.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">نقشهٔ فرمول‌های اسیدی و قلیایی</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">دسته‌های محصول روی مقیاس pH</text>
+  <rect x="60.0" y="100.0" width="54.7" height="20.0" rx="3" fill="#c9583f"/>
+  <rect x="115.7" y="100.0" width="54.7" height="20.0" rx="3" fill="#d27a45"/>
+  <rect x="171.4" y="100.0" width="54.7" height="20.0" rx="3" fill="#d9a04c"/>
+  <rect x="227.1" y="100.0" width="54.7" height="20.0" rx="3" fill="#d8c058"/>
+  <rect x="282.9" y="100.0" width="54.7" height="20.0" rx="3" fill="#c3c65a"/>
+  <rect x="338.6" y="100.0" width="54.7" height="20.0" rx="3" fill="#9cc46a"/>
+  <rect x="394.3" y="100.0" width="54.7" height="20.0" rx="3" fill="#6fb86f"/>
+  <rect x="450.0" y="100.0" width="54.7" height="20.0" rx="3" fill="#4fa27a"/>
+  <rect x="505.7" y="100.0" width="54.7" height="20.0" rx="3" fill="#4c9a9a"/>
+  <rect x="561.4" y="100.0" width="54.7" height="20.0" rx="3" fill="#4c7fb0"/>
+  <rect x="617.1" y="100.0" width="54.7" height="20.0" rx="3" fill="#5a67b3"/>
+  <rect x="672.9" y="100.0" width="54.7" height="20.0" rx="3" fill="#6b56a6"/>
+  <rect x="728.6" y="100.0" width="54.7" height="20.0" rx="3" fill="#704a95"/>
+  <rect x="784.3" y="100.0" width="54.7" height="20.0" rx="3" fill="#6a3f85"/>
+  <text direction="rtl" x="60.0" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">0</text>
+  <text direction="rtl" x="115.7" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">1</text>
+  <text direction="rtl" x="171.4" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">2</text>
+  <text direction="rtl" x="227.1" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">3</text>
+  <text direction="rtl" x="282.9" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">4</text>
+  <text direction="rtl" x="338.6" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">5</text>
+  <text direction="rtl" x="394.3" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">6</text>
+  <text direction="rtl" x="450.0" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">7</text>
+  <text direction="rtl" x="505.7" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">8</text>
+  <text direction="rtl" x="561.4" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">9</text>
+  <text direction="rtl" x="617.1" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">10</text>
+  <text direction="rtl" x="672.9" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">11</text>
+  <text direction="rtl" x="728.6" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">12</text>
+  <text direction="rtl" x="784.3" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">13</text>
+  <text direction="rtl" x="840.0" y="136.0" font-size="10.5" text-anchor="middle" fill="#22302b">14</text>
+  <line x1="227.1" y1="122.0" x2="227.1" y2="160.0" stroke="#dfbdb4" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <rect x="157.1" y="160.0" width="140.0" height="90.0" rx="8" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="248.0" y="184.0" font-size="11.0" text-anchor="middle" fill="#a1563f">۲٫۵ تا ۳٫۵</text>
+  <text direction="rtl" x="256.6" y="204.0" font-size="9.6" text-anchor="middle" fill="#22302b">ویتامین C</text>
+  <text direction="rtl" x="279.1" y="220.0" font-size="9.6" text-anchor="middle" fill="#22302b">BHA</text>
+  <line x1="282.9" y1="122.0" x2="282.9" y2="270.0" stroke="#d8c39a" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <rect x="212.9" y="270.0" width="140.0" height="90.0" rx="8" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="303.7" y="294.0" font-size="11.0" text-anchor="middle" fill="#8a6a2f">۳٫۵ تا ۴٫۵</text>
+  <text direction="rtl" x="334.8" y="314.0" font-size="9.6" text-anchor="middle" fill="#22302b">AHA</text>
+  <text direction="rtl" x="297.0" y="330.0" font-size="9.6" text-anchor="middle" fill="#22302b">نرم‌کنندهٔ مو</text>
+  <text direction="rtl" x="297.0" y="346.0" font-size="9.6" text-anchor="middle" fill="#22302b">شویندهٔ زنانه</text>
+  <line x1="349.7" y1="122.0" x2="349.7" y2="160.0" stroke="#9dc4ab" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <rect x="279.7" y="160.0" width="140.0" height="90.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="378.8" y="184.0" font-size="11.0" text-anchor="middle" fill="#2f6b45">۴٫۵ تا ۶</text>
+  <text direction="rtl" x="348.6" y="204.0" font-size="6.7" text-anchor="middle" fill="#22302b">کرم، لوسیون، شامپو، نوزاد</text>
+  <line x1="461.1" y1="122.0" x2="461.1" y2="270.0" stroke="#a9bcd0" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <rect x="391.1" y="270.0" width="140.0" height="90.0" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="490.2" y="294.0" font-size="11.0" text-anchor="middle" fill="#3d5a7a">۶٫۵ تا ۸</text>
+  <text direction="rtl" x="510.3" y="314.0" font-size="9.6" text-anchor="middle" fill="#22302b">چشم</text>
+  <text direction="rtl" x="475.3" y="330.0" font-size="9.6" text-anchor="middle" fill="#22302b">ضدآفتاب معدنی</text>
+  <text direction="rtl" x="495.9" y="346.0" font-size="9.6" text-anchor="middle" fill="#22302b">سینده‌ت</text>
+  <line x1="606.0" y1="122.0" x2="606.0" y2="160.0" stroke="#c3b0d6" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <rect x="536.0" y="160.0" width="140.0" height="90.0" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="631.0" y="184.0" font-size="11.0" text-anchor="middle" fill="#6a4f8a">۹ تا ۱۰٫۵</text>
+  <text direction="rtl" x="648.0" y="204.0" font-size="9.6" text-anchor="middle" fill="#22302b">صابون</text>
+  <text direction="rtl" x="645.3" y="220.0" font-size="9.6" text-anchor="middle" fill="#22302b">رنگ مو</text>
+  <text direction="rtl" x="633.6" y="236.0" font-size="9.6" text-anchor="middle" fill="#22302b">بی‌کربنات</text>
+  <line x1="734.1" y1="122.0" x2="734.1" y2="270.0" stroke="#c3b0d6" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <rect x="664.1" y="270.0" width="140.0" height="90.0" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="746.7" y="294.0" font-size="11.0" text-anchor="middle" fill="#6a4f8a">۱۱٫۵ تا ۱۲٫۷</text>
+  <text direction="rtl" x="779.7" y="314.0" font-size="9.6" text-anchor="middle" fill="#22302b">موبر</text>
+  <text direction="rtl" x="742.9" y="330.0" font-size="9.6" text-anchor="middle" fill="#22302b">رلکسر (حرفه‌ای)</text>
+  <rect x="40.0" y="400.0" width="820.0" height="64.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="521.4" y="426.0" font-size="10.6" text-anchor="middle" fill="#22302b">&lt; ۳ و &gt; ۱۰٫۵ خارج از قلمرو خانگی؛ &gt; ۱۲٫۷ ممنوع (به‌جز موارد حرفه‌ای مشخص در پیوست III).</text>
+</svg>

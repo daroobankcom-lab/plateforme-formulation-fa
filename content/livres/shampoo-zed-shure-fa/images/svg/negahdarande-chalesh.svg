@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>نگه‌دارنده و آزمون چالش (ISO 11930)</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">نگه‌دارنده و آزمون چالش (ISO 11930)</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">نقشهٔ زمانی آزمون و سقف نگه‌دارنده‌ها</text>
+  <line x1="120" y1="180" x2="800" y2="180" stroke="#5b6b64" stroke-width="1.4"/>
+  <line x1="120" y1="180" x2="96" y2="180" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="96" y1="180" x2="103.7" y2="175.4" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="96" y1="180" x2="103.7" y2="184.6" stroke="#b88d51" stroke-width="1.6"/>
+  <circle cx="760" cy="180" r="7" fill="#ffffff" stroke="#3d5a7a"/>
+  <text direction="rtl" x="760" y="152" font-size="11.6" text-anchor="middle" fill="#22302b">روز ۰</text>
+  <text direction="rtl" x="760" y="208" font-size="10.4" text-anchor="middle" fill="#5b6b64">آلودگی سنجیده</text>
+  <circle cx="620" cy="180" r="7" fill="#ffffff" stroke="#3d5a7a"/>
+  <text direction="rtl" x="620" y="152" font-size="11.6" text-anchor="middle" fill="#22302b">روز ۷</text>
+  <text direction="rtl" x="620" y="208" font-size="10.4" text-anchor="middle" fill="#5b6b64">کاهش چشمگیر لازم</text>
+  <circle cx="480" cy="180" r="7" fill="#ffffff" stroke="#3d5a7a"/>
+  <text direction="rtl" x="480" y="152" font-size="11.6" text-anchor="middle" fill="#22302b">روز ۱۴</text>
+  <text direction="rtl" x="480" y="208" font-size="10.4" text-anchor="middle" fill="#5b6b64">کاهش تکمیلی</text>
+  <circle cx="330" cy="180" r="7" fill="#ffffff" stroke="#3d5a7a"/>
+  <text direction="rtl" x="330" y="152" font-size="11.6" text-anchor="middle" fill="#22302b">روز ۲۸</text>
+  <text direction="rtl" x="330" y="208" font-size="10.4" text-anchor="middle" fill="#5b6b64">بدون رشد میکروبی</text>
+  <rect x="480" y="260" width="380" height="200" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="848" y="288" font-size="13.2" text-anchor="start" fill="#8a6a2f">سقف نگه‌دارنده‌ها (نمونه)</text>
+  <rect x="492" y="300.0" width="356" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="838" y="317.0" font-size="10.4" text-anchor="start" fill="#22302b">Sodium Benzoate: ۰٫۵٪ در pH اسیدی</text>
+  <rect x="492" y="337.5" width="356" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="838" y="354.5" font-size="10.4" text-anchor="start" fill="#22302b">Phenoxyethanol: ۱٪</text>
+  <rect x="492" y="375.0" width="356" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="838" y="392.0" font-size="10.4" text-anchor="start" fill="#22302b">MI: فقط شوینده، ۰٫۰۰۱۵٪</text>
+  <rect x="492" y="412.5" width="356" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="838" y="429.5" font-size="10.4" text-anchor="start" fill="#22302b">بستهٔ آزمون، بستهٔ نهایی است</text>
+  <rect x="40" y="260" width="400" height="200" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="428" y="288" font-size="13.2" text-anchor="start" fill="#a1563f">نکته‌های حیاتی</text>
+  <rect x="52" y="300.0" width="376" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="418" y="317.0" font-size="10.4" text-anchor="start" fill="#22302b">pH پیش از افزودن نگه‌دارنده تنظیم شود</text>
+  <rect x="52" y="337.5" width="376" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="418" y="354.5" font-size="10.4" text-anchor="start" fill="#22302b">آزمون در ظرف آزمایشگاهی بی‌اعتبار است</text>
+  <rect x="52" y="375.0" width="376" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="418" y="392.0" font-size="10.4" text-anchor="start" fill="#22302b">کاهش pH بیش از ۰٫۵ واحد، نشانهٔ رد</text>
+  <rect x="52" y="412.5" width="376" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="418" y="429.5" font-size="10.4" text-anchor="start" fill="#22302b">پروندهٔ آزمون، بخشی از پروندهٔ محصول</text>
+</svg>

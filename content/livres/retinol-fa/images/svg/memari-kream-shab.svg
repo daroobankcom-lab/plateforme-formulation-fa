@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>معماری کرم شب رتینول و ترتیب افزودن</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">معماری کرم شب رتینول</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">پنج بخش فرمول و ترتیب افزودن — با قید «رتینول در پایان و در دمای پایین»</text>
+
+  <g direction="rtl" font-size="12" fill="#22302b">
+    <rect x="470" y="80" width="390" height="60" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="844" y="104" font-size="12.5" fill="#1f3a76">فاز آبی</text>
+    <text x="844" y="126" font-size="11.5">آب دیونیزه · گلیسرین · ادتا · تنظیم pH (۵٫۵ تا ۶٫۰)</text>
+
+    <rect x="470" y="150" width="390" height="60" rx="10" fill="#dfeee6" stroke="#9dc4ab"/>
+    <text x="844" y="174" font-size="12.5" fill="#2f6b45">ژل‌ساز / امولسیون‌کننده</text>
+    <text x="844" y="196" font-size="11.5">بسپار سازگار با فرآیند سرد · هیدراته‌سازی کامل</text>
+
+    <rect x="470" y="220" width="390" height="60" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="844" y="244" font-size="12.5" fill="#7d4a12">فاز چرب</text>
+    <text x="844" y="266" font-size="11.5">تری‌گلیسرید سبک · اسکوالان · دی‌متیکون · توکوفرول</text>
+
+    <rect x="470" y="290" width="390" height="60" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="844" y="314" font-size="12.5" fill="#8f3f22">رتینول (۰٫۳٪) + آنتی‌اکسیدان هم‌کار</text>
+    <text x="844" y="336" font-size="11.5">افزودن در دمای اتاق یا پایین‌تر، با همزن آرام</text>
+
+    <rect x="470" y="360" width="390" height="60" rx="10" fill="#eae4f2" stroke="#b99ccb"/>
+    <text x="844" y="384" font-size="12.5" fill="#4b3a63">نگهدارنده + تنظیم نهایی pH</text>
+    <text x="844" y="406" font-size="11.5">طبق توصیهٔ سازنده و تأیید با آزمون چالش</text>
+  </g>
+
+  <!-- étapes -->
+  <g direction="rtl" font-size="11.5" fill="#22302b">
+    <circle cx="230" cy="110" r="16" fill="#e6ecf7" stroke="#9db2d6"/><text x="230" y="115" text-anchor="middle" font-size="11">۱</text>
+    <circle cx="230" cy="180" r="16" fill="#dfeee6" stroke="#9dc4ab"/><text x="230" y="185" text-anchor="middle" font-size="11">۲</text>
+    <circle cx="230" cy="250" r="16" fill="#f6ebd6" stroke="#e0c9a0"/><text x="230" y="255" text-anchor="middle" font-size="11">۳</text>
+    <circle cx="230" cy="320" r="16" fill="#f6e7e2" stroke="#d6a9a9"/><text x="230" y="325" text-anchor="middle" font-size="11">۴</text>
+    <circle cx="230" cy="390" r="16" fill="#eae4f2" stroke="#b99ccb"/><text x="230" y="395" text-anchor="middle" font-size="11">۵</text>
+    <g stroke="#cdd8d1" stroke-width="1.4">
+      <line x1="230" y1="128" x2="230" y2="162"/>
+      <line x1="230" y1="198" x2="230" y2="232"/>
+      <line x1="230" y1="268" x2="230" y2="302"/>
+      <line x1="230" y1="338" x2="230" y2="372"/>
+    </g>
+  </g>
+
+  <rect x="40" y="440" width="820" height="60" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="464" font-size="12.5" fill="#22302b">نقاط کنترل روز صفر</text>
+  <text direction="rtl" x="844" y="487" font-size="11.5" fill="#2f6b45">pH · ظاهر و بو · محتوای رتینول (HPLC در حدود ۳۲۵ نانومتر) · پروفایل ایزومری</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>درخت تشخیص: مادهٔ فعال یا محیط فرمول</title>
+  <defs>
+    <marker id="dt" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#9fb0a8"/>
+    </marker>
+  </defs>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">درخت تشخیص مشکل</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">سه پرسش، دو ریشه: محیط فرمول در برابر مادهٔ فعال</text>
+
+  <!-- Racine -->
+  <g direction="rtl" font-size="12.5" fill="#22302b">
+    <rect x="330" y="76" width="240" height="52" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text x="554" y="107" font-size="12.5">نشانه در محصول دیده شد</text>
+
+    <!-- Q1 -->
+    <rect x="600" y="150" width="260" height="56" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="844" y="174" font-size="12.5">۱. pH در پنجرهٔ ۵ تا ۷ است؟</text>
+    <text x="844" y="194" font-size="11" fill="#5b6b64">اگر نه ← ریشه در محیط فرمول</text>
+
+    <!-- Q2 -->
+    <rect x="310" y="150" width="260" height="56" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="554" y="174" font-size="12.5">۲. ناخالصی نیکوتینیک اسید تغییر کرده؟</text>
+    <text x="554" y="194" font-size="11" fill="#5b6b64">اگر بله ← تنش حرارتی یا زمانی</text>
+
+    <!-- Q3 -->
+    <rect x="30" y="150" width="250" height="56" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="264" y="174" font-size="12.5">۳. نشانه در یک بچ خاص است؟</text>
+    <text x="264" y="194" font-size="11" fill="#5b6b64">اگر بله ← پروندهٔ بچ و مواد اولیه</text>
+  </g>
+
+  <g stroke="#9fb0a8" stroke-width="2" marker-end="url(#dt)">
+    <line x1="450" y1="128" x2="450" y2="148"/>
+    <line x1="330" y1="178" x2="312" y2="178"/>
+    <line x1="600" y1="178" x2="582" y2="178"/>
+  </g>
+
+  <!-- Branches solutions -->
+  <g direction="rtl" font-size="11.5" fill="#22302b">
+    <rect x="600" y="240" width="260" height="86" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="844" y="264" font-size="12" fill="#1f3a76">اقدام: بافر و pH-متر</text>
+    <text x="844" y="286" fill="#5b6b64">بافر سیترات/لاکتات · بازبینی ترتیب افزودن</text>
+    <text x="844" y="306" fill="#5b6b64">حذف اسیدهای ناسازگار از فرمول</text>
+
+    <rect x="310" y="240" width="260" height="86" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="554" y="264" font-size="12" fill="#2f6b45">اقدام: فرآیند و نگهداری</text>
+    <text x="554" y="286" fill="#5b6b64">افزودن زیر ۴۰ درجه · کوتاه‌کردن زمان اختلاط</text>
+    <text x="554" y="306" fill="#5b6b64">ظرف محافظ نور · بازبینی شرایط انبار</text>
+
+    <rect x="30" y="240" width="250" height="86" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="264" y="264" font-size="12" fill="#7d4a12">اقدام: کنترل مواد و بچ</text>
+    <text x="264" y="286" fill="#5b6b64">برگهٔ دادهٔ فنی مادهٔ اولیه · بازرسی بچ</text>
+    <text x="264" y="306" fill="#5b6b64">ثبت پروندهٔ بچ و تکرار آزمون</text>
+
+    <rect x="30" y="356" width="250" height="86" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="264" y="380" font-size="12" fill="#8f3f22">اگر هر سه پاسخ «بله» بود</text>
+    <text x="264" y="402" fill="#5b6b64">مشکل در فرمول پایه است: بازطراحی فرمول</text>
+    <text x="264" y="422" fill="#5b6b64">بازبینی امولسیون‌کننده و نگهدارنده</text>
+
+    <rect x="310" y="356" width="550" height="86" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text x="844" y="380" font-size="12">نشانه‌های پوستی: همیشه دو آزمون جداگانه</text>
+    <text x="844" y="402" fill="#5b6b64">۱. pH و ناخالصی همان بچ → ۲. آزمون تحریک روی فرمول نهایی</text>
+    <text x="844" y="422" fill="#5b6b64">نتیجهٔ آزمون روی مادهٔ خالص، به فرمول کامل تعمیم داده نمی‌شود.</text>
+  </g>
+
+  <rect x="600" y="356" width="260" height="86" rx="10" fill="#f0e6f4" stroke="#b99ccb"/>
+  <text direction="rtl" x="844" y="380" font-size="12" fill="#5b3f7a">هر پرونده، یک درس مکتوب</text>
+  <text direction="rtl" x="844" y="402" font-size="11.5" fill="#5b6b64">قالب شش‌بندی: نشانه، دادهٔ پیشین، آزمون،</text>
+  <text direction="rtl" x="844" y="422" font-size="11.5" fill="#5b6b64">ریشه، اقدام، درس برای نسخهٔ بعدی</text>
+
+  <rect x="30" y="458" width="830" height="44" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+  <text direction="rtl" x="844" y="486" font-size="12" fill="#7d4a12">قاعده: پیش از تغییر فرمول، علت را ثابت کنید؛ تغییر بدون تشخیص، مشکل را به بچ بعدی منتقل می‌کند.</text>
+</svg>

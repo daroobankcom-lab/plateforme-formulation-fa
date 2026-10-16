@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>روتین آنتی‌اکسیدانی: صبح و شب</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">روتین آنتی‌اکسیدانی: صبح و شب</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">جداسازی هدف‌ها و ترتیب لایه‌ها</text>
+  <rect x="670" y="86" width="190" height="310" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="844" y="116" font-size="14" text-anchor="start" fill="#2f6b45">صبح: حفاظت</text>
+  <rect x="686" y="126" width="158" height="26" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="834" y="144" font-size="11" text-anchor="start" fill="#22302b">شست‌وشوی ملایم</text>
+  <rect x="686" y="158" width="158" height="26" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="834" y="176" font-size="11" text-anchor="start" fill="#22302b">سرم آنتی‌اکسیدان</text>
+  <rect x="686" y="190" width="158" height="26" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="834" y="208" font-size="11" text-anchor="start" fill="#22302b">ضدآفتاب + تجدید</text>
+  <text direction="rtl" x="844" y="380" font-size="10.5" text-anchor="start" fill="#5b6b64">هدف: UV و آلودگی</text>
+  <rect x="460" y="86" width="190" height="310" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="634" y="116" font-size="14" text-anchor="start" fill="#8a6a2f">شب: ترمیم</text>
+  <rect x="476" y="126" width="158" height="26" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="624" y="144" font-size="11" text-anchor="start" fill="#22302b">پاک‌سازی ملایم</text>
+  <rect x="476" y="158" width="158" height="26" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="624" y="176" font-size="11" text-anchor="start" fill="#22302b">سرم شب آنتی‌اکسیدان</text>
+  <rect x="476" y="190" width="158" height="26" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="624" y="208" font-size="11" text-anchor="start" fill="#22302b">کرم سد یا مادهٔ فعال</text>
+  <text direction="rtl" x="634" y="380" font-size="10.5" text-anchor="start" fill="#5b6b64">هدف: بازسازی</text>
+  <rect x="250" y="86" width="190" height="310" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="424" y="116" font-size="14" text-anchor="start" fill="#3d5a7a">تعارض‌ها</text>
+  <rect x="266" y="126" width="158" height="26" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="414" y="144" font-size="11" text-anchor="start" fill="#22302b">C با AHA/BHA: جداسازی</text>
+  <rect x="266" y="158" width="158" height="26" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="414" y="176" font-size="11" text-anchor="start" fill="#22302b">C با رتینوئید: احتیاط</text>
+  <rect x="266" y="190" width="158" height="26" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="414" y="208" font-size="11" text-anchor="start" fill="#22302b">بنزوئیل پروکسید: ساعت جدا</text>
+  <text direction="rtl" x="424" y="380" font-size="10.5" text-anchor="start" fill="#5b6b64">تعارض زمانی، نه مطلق</text>
+  <rect x="40" y="86" width="190" height="310" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="214" y="116" font-size="14" text-anchor="start" fill="#a1563f">پس از مواجهه</text>
+  <rect x="56" y="126" width="158" height="26" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="204" y="144" font-size="11" text-anchor="start" fill="#22302b">خنک‌سازی</text>
+  <rect x="56" y="158" width="158" height="26" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="204" y="176" font-size="11" text-anchor="start" fill="#22302b">آرام‌کننده بدون اسید</text>
+  <rect x="56" y="190" width="158" height="26" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="204" y="208" font-size="11" text-anchor="start" fill="#22302b">پرهیز از اسکراب</text>
+  <text direction="rtl" x="214" y="380" font-size="10.5" text-anchor="start" fill="#5b6b64">ماسک اکتوئین</text>
+  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="438" font-size="13" text-anchor="end" fill="#22302b">ترتیب: نازک‌ترین اول، pH پایین‌تر پیش‌تر، ضدآفتاب آخر.</text>
+  <text direction="rtl" x="840" y="464" font-size="12" text-anchor="end" fill="#5b6b64">انتظار: حس در روزها، ظاهر در هفته‌ها (۴ تا ۸ هفته)، ساختار در ماه‌ها.</text>
+  <text direction="rtl" x="840" y="490" font-size="12" text-anchor="end" fill="#b88d51">یادآوری: ۲۸ روز فرصت، معیار منصفانهٔ قضاوت دربارهٔ یک روتین است.</text>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>zarreh-andazeh-sath.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">ذره: اندازه و سطح ویژه</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">حس، پوشش و جذب چربی</text>
+  <rect x="459.0" y="94.0" width="401.0" height="47.6" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="786.3" y="115.4" font-size="12.2" text-anchor="middle" fill="#3d5a7a">زیر ۵ میکرومتر</text>
+  <text direction="rtl" x="739.8" y="134.7" font-size="10.4" text-anchor="middle" fill="#22302b">بسیار نرم، پرهیز در پودر آزاد</text>
+  <rect x="459.0" y="147.6" width="401.0" height="47.6" rx="8" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="778.3" y="169.0" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۵ تا ۱۰ میکرومتر</text>
+  <text direction="rtl" x="769.1" y="188.3" font-size="10.4" text-anchor="middle" fill="#22302b">نرم، مناسب پودر فشرده</text>
+  <rect x="459.0" y="201.2" width="401.0" height="47.6" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="773.7" y="222.6" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۱۰ تا ۲۰ میکرومتر</text>
+  <text direction="rtl" x="766.2" y="241.9" font-size="10.4" text-anchor="middle" fill="#22302b">نرم و لغزنده، تعادل حس</text>
+  <rect x="459.0" y="254.8" width="401.0" height="47.6" rx="8" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="773.7" y="276.2" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۲۰ تا ۴۵ میکرومتر</text>
+  <text direction="rtl" x="795.4" y="295.5" font-size="10.4" text-anchor="middle" fill="#22302b">درخشش، حس صدفی</text>
+  <rect x="459.0" y="308.4" width="401.0" height="47.6" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="772.5" y="329.8" font-size="12.2" text-anchor="middle" fill="#3d5a7a">بالای ۴۵ میکرومتر</text>
+  <text direction="rtl" x="807.1" y="349.1" font-size="10.4" text-anchor="middle" fill="#22302b">محسوس و زبر</text>
+  <rect x="40.0" y="94.0" width="401.0" height="268.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="332.2" y="130.0" font-size="11.0" text-anchor="middle" fill="#22302b">سطح ویژه: سیلیکای متخلخل</text>
+  <rect x="54.0" y="136.0" width="373.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="54.0" y="136.0" width="373.0" height="10.0" rx="5" fill="#d8c39a" stroke="#8a6a2f"/>
+  <text direction="rtl" x="364.1" y="177.2" font-size="11.0" text-anchor="middle" fill="#22302b">سطح ویژه: کائولن</text>
+  <rect x="54.0" y="183.2" width="373.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="221.8" y="183.2" width="205.2" height="10.0" rx="5" fill="#d8c39a" stroke="#8a6a2f"/>
+  <text direction="rtl" x="323.9" y="224.4" font-size="11.0" text-anchor="middle" fill="#22302b">سطح ویژه: میکروکرهٔ پلیمری</text>
+  <rect x="54.0" y="230.4" width="373.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="240.5" y="230.4" width="186.5" height="10.0" rx="5" fill="#d8c39a" stroke="#8a6a2f"/>
+  <text direction="rtl" x="372.4" y="271.6" font-size="11.0" text-anchor="middle" fill="#22302b">سطح ویژه: میکا</text>
+  <rect x="54.0" y="277.6" width="373.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="322.6" y="277.6" width="104.4" height="10.0" rx="5" fill="#d8c39a" stroke="#8a6a2f"/>
+  <text direction="rtl" x="372.4" y="318.8" font-size="11.0" text-anchor="middle" fill="#22302b">سطح ویژه: تالک</text>
+  <rect x="54.0" y="324.8" width="373.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="352.4" y="324.8" width="74.6" height="10.0" rx="5" fill="#d8c39a" stroke="#8a6a2f"/>
+  <rect x="40.0" y="384.0" width="820.0" height="90.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="492.7" y="410.0" font-size="11.2" text-anchor="middle" fill="#22302b">برای جذب چربی، سطح ویژه مهم‌تر از اندازهٔ ذره است؛ برای حس نرمی، توزیع باریک و یکنواخت.</text>
+</svg>

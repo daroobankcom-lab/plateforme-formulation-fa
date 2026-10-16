@@ -1,0 +1,65 @@
+{
+ "slug": "posht-az-darman-fa",
+ "titre": "مراقبت پوستی پس از درمان‌های زیبایی",
+ "sousTitre": "از مرز آرایشی و درمانی تا پروتکل ترمیم پس از لیزر، پیلینگ، میکرونیدلینگ، تزریق و جراحی‌های کوچک",
+ "auteur": "دکتر آریا مرادخانی",
+ "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+ "langue": "fa",
+ "edition": "نسخه اول",
+ "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد",
+ "cible": "مشاوران پوست، فرمولاتورها، کارشناسان کلینیک‌های زیبایی، دانشجویان، مصرف‌کنندگان آگاه",
+ "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+ "protection": {
+  "filigrane": false,
+  "accesProtege": false
+ },
+ "chapitres": [
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-marz-arayeshi-darmani.md",
+  "chapitres/02-zist-shenasi-tarmim.md",
+  "chapitres/03-naghsheh-darmanha.md",
+  "chapitres/04-tazrigh-jarrahiha.md",
+  "chapitres/05-sad-72-saat.md",
+  "chapitres/06-eltehab-sorkhi.md",
+  "chapitres/07-mavad-faal-tarmim.md",
+  "chapitres/08-mohafezat-noori-pih.md",
+  "chapitres/09-routine-marhalei.md",
+  "chapitres/10-avariz-neshaneh.md",
+  "chapitres/11-sanjesh-natije.md",
+  "chapitres/12-formoolasion-tarmimi.md",
+  "chapitres/13-kargah-panj-formool.md",
+  "chapitres/14-natije-giri.md",
+  "chapitres/15-vazhenameh.md",
+  "chapitres/16-manabe.md",
+  "chapitres/17-pivashtha.md",
+  "chapitres/99-darbareh-nevisande.md"
+ ],
+ "avancement": {
+  "redige": [
+   "طرح ساختار (00-plan.md)",
+   "پیش‌گفتار",
+   "فصل ۱ تا ۱۳",
+   "نتیجه‌گیری",
+   "واژه‌نامه (۷ بخش)",
+   "منابع (۹ بخش، ۵۰ مدخل)",
+   "۱۰ پیوست کاربردی",
+   "دربارهٔ نویسنده و جدول ۱۸ جلد",
+   "۱۳ بخش تکمیلی در فصل‌ها",
+   "۱۶ شکل SVG",
+   "۶ عکس آموزشی",
+   "طرح جلد «کتاب هجدهم»",
+   "یادداشت‌های تولید (NOTES.md)"
+  ],
+  "a_completer": [],
+  "plan": "content/livres/posht-az-darman-fa/00-plan.md"
+ },
+ "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب هجدهم».",
+ "couverture": "images/couverture/couverture.jpg",
+ "stats": {
+  "mots": 24303,
+  "tableaux": 174,
+  "svg": 16,
+  "photos": 6,
+  "pagesEstimees": 130
+ }
+}
