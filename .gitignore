@@ -28,6 +28,7 @@ Thumbs.db
 __pycache__/
 *.pyc
 
-# Fichiers ZIP générés localement par scripts/importer-livres.mjs
-content/books/*/
+# Fichiers ZIP générés localement (trop volumineux pour GitHub)
+# Les PDF sont commités dans le dépôt
+content/books/*/*.zip
 !content/books/.gitkeep
