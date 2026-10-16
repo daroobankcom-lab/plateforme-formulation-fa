@@ -27,6 +27,19 @@ start http://localhost:3000
 - **سایت اصلی:** http://localhost:3000
 - **مدیریت:** http://localhost:3000/admin/login (در فایل `.env` تعریف شده)
 
+## 🔄 به‌روزرسانی از GitHub روی لپ‌تاپ (ویندوز)
+
+هر بار تغییرات روی GitHub انجام شد، برای آوردن آن‌ها روی رایانه و بازسازی سایت:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\mise-a-jour-windows.ps1
+```
+
+اسکریپت، تغییرات محلی را در `git stash` نگه می‌دارد، کامیت‌های نپوشیده را در یک شاخهٔ
+پشتیبان ذخیره می‌کند، آخرین نسخه را از GitHub می‌گیرد، تعداد جلدهای `content/livres`
+را کنترل می‌کند و سپس `docker compose up -d --build` را اجرا می‌کند. داده‌های شخصی
+(`./data`: کاربران، خریدها، پیام‌ها) دست‌نخورده می‌مانند.
+
 ## 💻 اجرا بدون Docker
 
 ```powershell
