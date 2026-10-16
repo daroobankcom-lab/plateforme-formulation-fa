@@ -151,6 +151,32 @@ function main() {
 
     // Construire l'entrée
     const couleur = COULEURS[i % COULEURS.length];
+    
+    // Vérifier si un PDF existe dans exports/
+    const pdfPath = path.join(LIVRES_DIR, slug, "exports", `${slug}.pdf`);
+    const pdfExiste = fs.existsSync(pdfPath);
+    if (pdfExiste) {
+      // Copier le PDF vers content/books/[slug]/
+      const destDir = path.join(CONTENT_BOOKS, slug);
+      if (!fs.existsSync(destDir)) {
+        fs.mkdirSync(destDir, { recursive: true });
+      }
+      const destPdf = path.join(destDir, `${slug}.pdf`);
+      fs.copyFileSync(pdfPath, destPdf);
+      fichier = `${slug}.pdf`;
+      console.log(`  📄 ${slug} → PDF copié`);
+    }
+    
+    // Vérifier si une couverture existe
+    const coverDir = path.join(LIVRES_DIR, slug, "images", "couverture");
+    let couverture = null;
+    if (fs.existsSync(coverDir)) {
+      const coverFiles = fs.readdirSync(coverDir).filter(f => f.match(/\.(jpg|png)$/i));
+      if (coverFiles.length > 0) {
+        couverture = `/api/covers/${slug}`;
+      }
+    }
+    
     const entree = {
       slug: meta.slug || slug,
       titre: meta.titre,
@@ -161,10 +187,10 @@ function main() {
       sommaire: genererSommaire(meta, slug),
       prix: PRIX_DEFAUT,
       pages: meta.stats?.pagesEstimees || 130,
-      format: "PDF",
+      format: pdfExiste ? "PDF" : "ZIP (HTML + images)",
       couleur,
       fichier,
-      couverture: null, // BookCover générera un visuel
+      couverture,
       publie: true,
       maj: new Date().toISOString(),
     };
