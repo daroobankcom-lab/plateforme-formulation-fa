@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "در حال نگارش",
+  "statut": "کامل",
   "cible": "فرمولاتور، مسئول فنی، بنیان‌گذار برند کودک، داروساز، ماما و پرستار کودک، والد با پیش‌زمینهٔ علمی",
   "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۲۰)",
   "protection": {
@@ -37,22 +37,27 @@
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار"
-    ],
-    "a_completer": [
+      "طرح ساختار (00-plan.md)",
       "پیش‌گفتار",
       "فصل ۱ تا ۱۵",
       "واژه‌نامه",
       "منابع",
-      "پیوست‌ها",
+      "پیوست‌ها (۷ ابزار کاری)",
       "دربارهٔ نویسنده",
       "۱۶ شکل SVG",
       "۶ تصویر آموزشی",
       "طرح جلد"
     ],
+    "a_completer": [],
     "plan": "content/livres/imeni-mahsoolat-koodakan-fa/00-plan.md"
   },
-  "notesImages": "",
-  "couverture": "",
-  "stats": {}
+  "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig50.py؛ ۶ تصویر آموزشی شبیه‌سازی‌شده با شرح و یادآوری؛ طرح جلد بدون متن.",
+  "couverture": "images/couverture/couverture-imeni-mahsoolat-koodakan-fa.jpg",
+  "stats": {
+    "mots": 30001,
+    "tableaux": 88,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 126
+  }
 }
