@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>poolak-baz-basteh-ph.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">پولک باز و بسته: نقش pH در نگه‌داری رنگ</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از pH قلیایی تا اسیدی</text>
+  <rect x="40.0" y="96.0" width="500.0" height="290.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="526.0" y="132.0" font-size="11.0" text-anchor="start" fill="#22302b">pH بالای ۷ — پولک باز، افت سریع رنگ</text>
+  <rect x="54.0" y="138.0" width="472.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="77.6" y="138.0" width="448.4" height="10.0" rx="5" fill="#a9bcd0" stroke="#3d5a7a"/>
+  <text direction="rtl" x="526.0" y="196.5" font-size="11.0" text-anchor="start" fill="#22302b">pH ۵ تا ۶ — پولک نیمه‌باز، افت تدریجی</text>
+  <rect x="54.0" y="202.5" width="472.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="219.2" y="202.5" width="306.8" height="10.0" rx="5" fill="#a9bcd0" stroke="#3d5a7a"/>
+  <text direction="rtl" x="526.0" y="261.0" font-size="11.0" text-anchor="start" fill="#22302b">pH ۴ تا ۵ — پولک بسته، افت کند</text>
+  <rect x="54.0" y="267.0" width="472.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="375.0" y="267.0" width="151.0" height="10.0" rx="5" fill="#a9bcd0" stroke="#3d5a7a"/>
+  <text direction="rtl" x="526.0" y="325.5" font-size="11.0" text-anchor="start" fill="#22302b">pH ۳ تا ۴ — پولک بسته‌تر، کمترین افت</text>
+  <rect x="54.0" y="331.5" width="472.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="441.0" y="331.5" width="85.0" height="10.0" rx="5" fill="#a9bcd0" stroke="#3d5a7a"/>
+  <rect x="560.0" y="96.0" width="300.0" height="290.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="848.0" y="124.0" font-size="13.0" text-anchor="start" fill="#2f6b45">راهکارهای فرمولی</text>
+  <rect x="572.0" y="138.0" width="276.0" height="25.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="155.0" font-size="10.6" text-anchor="start" fill="#22302b">شامپو: pH ۵ تا ۵٫۵</text>
+  <rect x="572.0" y="182.4" width="276.0" height="25.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="199.4" font-size="10.6" text-anchor="start" fill="#22302b">ماسک: pH ۴ تا ۴٫۵</text>
+  <rect x="572.0" y="226.8" width="276.0" height="25.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="243.8" font-size="10.6" text-anchor="start" fill="#22302b">اسپری اسیدی: pH ۳٫۵ تا ۴</text>
+  <rect x="572.0" y="271.2" width="276.0" height="25.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="288.2" font-size="10.6" text-anchor="start" fill="#22302b">پرهیز از شویندهٔ قلیایی</text>
+  <rect x="572.0" y="315.6" width="276.0" height="25.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="332.6" font-size="10.6" text-anchor="start" fill="#22302b">آبکشی نهایی خنک</text>
+  <text direction="rtl" x="848.0" y="376.0" font-size="10.0" text-anchor="start" fill="#5b6b64">هدف: کندکردن افت، نه بازگشت رنگ</text>
+  <rect x="40.0" y="410.0" width="820.0" height="90.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840.0" y="440.0" font-size="12.2" text-anchor="start" fill="#22302b">pH قلیایی، پولک‌ها را باز و مسیر خروج پیگمنت را باز می‌کند.</text>
+  <text direction="rtl" x="840.0" y="463.0" font-size="11.4" text-anchor="start" fill="#5b6b64">کمترین افت، در محدودهٔ ۳ تا ۵ دیده می‌شود؛ اما پوست سر حساس، تحمل محدودی دارد.</text>
+  <text direction="rtl" x="840.0" y="486.0" font-size="11.4" text-anchor="start" fill="#b88d51">هیچ محصولی، رنگ خارج‌شده را برنمی‌گرداند؛ هدف، مدیریت سرعت افت است.</text>
+</svg>

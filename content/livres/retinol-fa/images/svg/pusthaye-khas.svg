@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>چهار پروندهٔ پوستی و تصمیم‌های رتینوئیدی</title>
+  <rect width="900" height="480" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">چهار پوست، چهار تصمیم</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">مشتق، درصد آغاز، همراهی و دام اصلی در هر پرونده</text>
+
+  <g direction="rtl" font-size="11.5" fill="#22302b">
+    <rect x="460" y="80" width="400" height="150" rx="12" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="844" y="106" font-size="13" fill="#2f6b45">پوست چرب و آکنه‌ای</text>
+    <text x="844" y="130">مشتق: رتینول/رتینال در ژل‌کرم سبک</text>
+    <text x="844" y="152">درصد آغاز: ۰٫۱ تا ۰٫۳٪ (رتینول)</text>
+    <text x="844" y="174">همراهی: نیاسین‌آمید ۲ تا ۴٪</text>
+    <text x="844" y="196" fill="#8f3f22">دام: سه مادهٔ ضدآکنه هم‌زمان</text>
+    <text x="844" y="218" font-size="11" fill="#5b6b64">بنزوئیل پروکسید: شب جایگزین</text>
+
+    <rect x="40" y="80" width="400" height="150" rx="12" fill="#dfeee6" stroke="#9dc4ab"/>
+    <text x="434" y="106" font-size="13" fill="#2f6b45">پوست حساس</text>
+    <text x="434" y="130">مشتق: استرها یا رتینال در درصد کم</text>
+    <text x="434" y="152">روش: ساندویچ، هفته‌ای یک بار در آغاز</text>
+    <text x="434" y="174">همراهی: مرطوب‌کنندهٔ سرامید‌دار</text>
+    <text x="434" y="196" fill="#8f3f22">دام: نیاسین‌آمید بالا + اسید + عطر</text>
+    <text x="434" y="218" font-size="11" fill="#5b6b64">پیش‌نیاز: ترمیم سد پوستی</text>
+
+    <rect x="460" y="246" width="400" height="150" rx="12" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="844" y="272" font-size="13" fill="#7d4a12">فتوتیپ تیره (IV تا VI)</text>
+    <text x="844" y="296">درصد آغاز: پایین‌ترین موجود</text>
+    <text x="844" y="318">سرعت: کندتر، با فرصت سازگاری</text>
+    <text x="844" y="340">همراهی: ضدآفتاب قوی، روشن‌کنندهٔ ملایم</text>
+    <text x="844" y="362" fill="#8f3f22">دام: تحریک ← تیره‌شدن پس از التهاب (PIH)</text>
+    <text x="844" y="384" font-size="11" fill="#5b6b64">پرهیز از اسکراب و وکس</text>
+
+    <rect x="40" y="246" width="400" height="150" rx="12" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="434" y="272" font-size="13" fill="#8f3f22">ملاسما</text>
+    <text x="434" y="296">ستون ۱: محافظت نوری روزانه</text>
+    <text x="434" y="318">ستون ۲: روشن‌کننده (نظر پزشک)</text>
+    <text x="434" y="340">ستون ۳: رتینوئید در درصد پایین</text>
+    <text x="434" y="362" fill="#8f3f22">دام: انتظار «پاک شدن لک» با رتینوئید تنها</text>
+    <text x="434" y="384" font-size="11" fill="#5b6b64">نقش محافظت نوری، بزرگ‌تر از هر مادهٔ دیگر</text>
+  </g>
+
+  <text direction="rtl" x="450" y="434" font-size="12" text-anchor="middle" fill="#22302b">پوست بالغ: دفعات کمتر و همراهی بیشتر · پوست مردانه: شب بعد از اصلاح، فقط مرطوب‌کننده.</text>
+  <text direction="rtl" x="450" y="460" font-size="11.5" text-anchor="middle" fill="#5b6b64">در هر چهار پرونده، قاعدهٔ مشترک: تدریج، مرطوب‌کننده و ضدآفتاب.</text>
+</svg>

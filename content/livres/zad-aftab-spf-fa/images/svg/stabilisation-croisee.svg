@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>سازوکارهای پایدارسازی متقابل فیلترها</title>
+  <defs>
+    <marker id="g" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#2b8f8a"/>
+    </marker>
+  </defs>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">پایدارسازی متقابل: انتقال انرژی</text>
+  <text direction="rtl" x="450" y="56" font-size="13" text-anchor="middle" fill="#5b6b64">مولکول برانگیخته، انرژی را پیش از تخریب به مولکول پایدار می‌دهد و به حالت پایه برمی‌گردد</text>
+
+  <!-- Diagramme niveaux d'énergie -->
+  <g>
+    <!-- axes -->
+    <line x1="90" y1="390" x2="820" y2="390" stroke="#9fb0a8" stroke-width="1.5"/>
+    <text direction="rtl" x="820" y="412" font-size="12" fill="#5b6b64">مسیر واکنش</text>
+
+    <!-- Filtr unstable -->
+    <text direction="rtl" x="200" y="96" font-size="13.5" fill="#8f3f22" text-anchor="middle">فیلتر ناپایدار (اونوبرزون)</text>
+    <line x1="120" y1="200" x2="280" y2="200" stroke="#8f3f22" stroke-width="3"/>
+    <line x1="120" y1="330" x2="280" y2="330" stroke="#8f3f22" stroke-width="3"/>
+    <text direction="rtl" x="200" y="222" font-size="12" fill="#8f3f22" text-anchor="middle">حالت برانگیخته</text>
+    <text direction="rtl" x="200" y="352" font-size="12" fill="#8f3f22" text-anchor="middle">حالت پایه</text>
+    <line x1="200" y1="196" x2="200" y2="126" stroke="#c0392b" stroke-width="2.5" marker-end="url(#r)"/>
+    <defs>
+      <marker id="r" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+        <path d="M0,0 L6,3 L0,6 z" fill="#c0392b"/>
+      </marker>
+    </defs>
+    <text direction="rtl" x="216" y="130" font-size="12" fill="#c0392b">مسیر تخریب</text>
+    <path d="M120 330 L120 120" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+
+    <!-- Transfert -->
+    <path d="M300 200 C400 186 470 186 560 200" fill="none" stroke="#2b8f8a" stroke-width="2.5" marker-end="url(#g)"/>
+    <text direction="rtl" x="430" y="180" font-size="12.5" fill="#155a72" text-anchor="middle">انتقال انرژی</text>
+
+    <!-- Filtr accepteur -->
+    <text direction="rtl" x="690" y="96" font-size="13.5" fill="#2f6b45" text-anchor="middle">مولکول انرژی‌گیر (تریازین)</text>
+    <line x1="600" y1="200" x2="780" y2="200" stroke="#2f6b45" stroke-width="3"/>
+    <line x1="600" y1="330" x2="780" y2="330" stroke="#2f6b45" stroke-width="3"/>
+    <text direction="rtl" x="690" y="222" font-size="12" fill="#2f6b45" text-anchor="middle">حالت برانگیخته</text>
+    <text direction="rtl" x="690" y="352" font-size="12" fill="#2f6b45" text-anchor="middle">حالت پایه</text>
+    <path d="M690 204 L690 326" stroke="#3f8f5f" stroke-width="3" marker-end="url(#h)"/>
+    <defs>
+      <marker id="h" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+        <path d="M0,0 L6,3 L0,6 z" fill="#3f8f5f"/>
+      </marker>
+    </defs>
+    <text direction="rtl" x="706" y="270" font-size="12" fill="#2f6b45">آرام‌سازی بی‌خطر (گرما)</text>
+  </g>
+
+  <!-- Trois mécanismes -->
+  <g>
+    <rect x="620" y="428" width="240" height="58" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text direction="rtl" x="844" y="450" font-size="12.5" fill="#2f6b45">۱ — انتقال انرژی به مولکول انرژی‌گیر</text>
+    <text direction="rtl" x="844" y="472" font-size="12" fill="#2f6b45">(تریازین‌ها، اکتوکریلن)</text>
+
+    <rect x="360" y="428" width="240" height="58" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text direction="rtl" x="584" y="450" font-size="12.5" fill="#1f3a76">۲ — مهار رادیکال‌های آزاد</text>
+    <text direction="rtl" x="584" y="472" font-size="12" fill="#1f3a76">(آنتی‌اکسیدان‌ها)</text>
+
+    <rect x="100" y="428" width="240" height="58" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text direction="rtl" x="324" y="450" font-size="12.5" fill="#7d4a12">۳ — جداسازی فیزیکی</text>
+    <text direction="rtl" x="324" y="472" font-size="12" fill="#7d4a12">(ساختار لایه‌ای، ذرهٔ پوشش‌دار)</text>
+  </g>
+</svg>

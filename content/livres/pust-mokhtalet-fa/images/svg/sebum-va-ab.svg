@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>دو محور مستقل: سبوم و آب — چهار وضعیت پوستی</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">دو محور مستقل: سبوم و آب</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">چربی و آب، دو متغیر جدا هستند؛ پوست چرب می‌تواند بی‌آب باشد</text>
+
+  <line x1="150" y1="450" x2="810" y2="450" stroke="#7d7370" stroke-width="1.6"/>
+  <line x1="150" y1="450" x2="150" y2="96" stroke="#7d7370" stroke-width="1.6"/>
+  <text direction="rtl" x="480" y="478" font-size="13" text-anchor="middle" fill="#5b6b64">سبوم (چربی سطحی) →</text>
+  <text direction="rtl" x="96" y="272" font-size="13" text-anchor="middle" fill="#5b6b64" transform="rotate(-90 96 272)">آب لایهٔ شاخی →</text>
+
+  <rect x="176" y="112" width="276" height="150" rx="12" fill="#cfe0d2" stroke="#8fb69c"/>
+  <text direction="rtl" x="430" y="140" font-size="13" text-anchor="start" fill="#22503a">سبوم کم · آب زیاد</text>
+  <g font-size="11.5" fill="#3f5a4d">
+    <text direction="rtl" x="430" y="166" text-anchor="start">پوست متعادل یا خشکِ آبرسانی‌شده</text>
+    <text direction="rtl" x="430" y="188" text-anchor="start">راهبرد: نگه‌داشتن تعادل،</text>
+    <text direction="rtl" x="430" y="208" text-anchor="start">فاز چرب سبک در فصل سرد</text>
+  </g>
+
+  <rect x="484" y="112" width="300" height="150" rx="12" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="766" y="140" font-size="13" text-anchor="start" fill="#8a6224">سبوم زیاد · آب زیاد</text>
+  <g font-size="11.5" fill="#6b5638">
+    <text direction="rtl" x="766" y="166" text-anchor="start">پوست چرب متعادل</text>
+    <text direction="rtl" x="766" y="188" text-anchor="start">راهبرد: کنترل براقی ناحیه‌ای</text>
+    <text direction="rtl" x="766" y="208" text-anchor="start">بدون خشک‌کردن افراطی</text>
+  </g>
+
+  <rect x="176" y="288" width="276" height="140" rx="12" fill="#f6e8dd" stroke="#d9b7a3"/>
+  <text direction="rtl" x="430" y="316" font-size="13" text-anchor="start" fill="#8a5a3a">سبوم کم · آب کم</text>
+  <g font-size="11.5" fill="#6b5638">
+    <text direction="rtl" x="430" y="342" text-anchor="start">خشکی واقعی؛ نیاز به آب و لیپید</text>
+    <text direction="rtl" x="430" y="364" text-anchor="start">راهبرد: کرم سد + سرامید</text>
+    <text direction="rtl" x="430" y="386" text-anchor="start">اجتناب از شویندهٔ قوی</text>
+  </g>
+
+  <rect x="484" y="288" width="300" height="140" rx="12" fill="#efdcdc" stroke="#c99a9a"/>
+  <text direction="rtl" x="766" y="316" font-size="13" text-anchor="start" fill="#8a4545">سبوم زیاد · آب کم</text>
+  <g font-size="11.5" fill="#7a4a4a">
+    <text direction="rtl" x="766" y="342" text-anchor="start">چرب-بی‌آب: شایع‌ترین حالت</text>
+    <text direction="rtl" x="766" y="364" text-anchor="start">راهبرد: آبرسان سبک + ژل مات</text>
+    <text direction="rtl" x="766" y="386" text-anchor="start">پرهیز از پاک‌سازی تند</text>
+  </g>
+
+  <text direction="rtl" x="450" y="502" font-size="12" text-anchor="middle" fill="#5b6b64">تنها سنجه‌های معتبر برای تفکیک: سبومتری (سبوم) و کورنئومتری یا TEWL (آب و سد)</text>
+</svg>

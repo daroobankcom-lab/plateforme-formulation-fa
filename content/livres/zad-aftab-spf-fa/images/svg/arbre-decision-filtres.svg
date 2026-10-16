@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>مسیر تصمیم‌گیری برای ساخت سیستم فیلتر</title>
+  <defs>
+    <marker id="fl" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#9fb0a8"/>
+    </marker>
+  </defs>
+  <rect width="900" height="600" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">مسیر تصمیم‌گیری: از بازار هدف تا آزمون تأیید</text>
+
+  <g font-size="13.5" fill="#22302b" direction="rtl">
+    <rect x="170" y="60" width="560" height="48" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="714" y="90">۱ — بازار هدف: فهرست مجاز و سقف غلظت‌ها را تعیین کنید</text>
+
+    <rect x="170" y="126" width="560" height="48" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text x="714" y="156">۲ — هدف کارایی: SPF و UVA-PF، با رعایت نسبت UVA-PF/SPF ≥ ۱/۳</text>
+
+    <rect x="170" y="192" width="560" height="48" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text x="714" y="222">۳ — انتخاب فیلتر UVB قوی + فیلتر UVA نورپایدار (ترکیب مکمل)</text>
+
+    <rect x="170" y="258" width="560" height="48" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="714" y="288">۴ — آیا خطر ناپایداری نوری (مانند اونوبرزون) وجود دارد؟</text>
+
+    <rect x="740" y="322" width="160" height="48" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="884" y="342" font-size="12.5" fill="#2f6b45">آری → افزودن پایدارکننده</text>
+    <text x="884" y="360" font-size="12.5" fill="#2f6b45">(اکتوکریلن/تریازین‌ها)</text>
+
+    <rect x="170" y="322" width="550" height="48" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text x="704" y="352">۵ — بررسی حل‌شدگی و سازگاری با فازهای فرمول</text>
+
+    <rect x="170" y="388" width="550" height="48" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text x="704" y="418">۶ — توزیع سهمیه‌ها؛ جمع هر فیلتر زیر سقف مجاز بماند</text>
+
+    <rect x="170" y="454" width="550" height="48" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text x="704" y="484">۷ — غربال درونی: پخش‌شوندگی لایه، طیف جذبی، پایداری نوری</text>
+
+    <rect x="170" y="520" width="550" height="48" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="704" y="550">۸ — آزمون رسمی SPF و UVA + مستندسازی در پروندهٔ محصول</text>
+  </g>
+
+  <!-- Flèches -->
+  <g stroke="#9fb0a8" stroke-width="2" marker-end="url(#fl)">
+    <line x1="450" y1="108" x2="450" y2="124"/>
+    <line x1="450" y1="174" x2="450" y2="190"/>
+    <line x1="450" y1="240" x2="450" y2="256"/>
+    <line x1="450" y1="306" x2="450" y2="320"/>
+    <line x1="450" y1="370" x2="450" y2="386"/>
+    <line x1="450" y1="436" x2="450" y2="452"/>
+    <line x1="450" y1="502" x2="450" y2="518"/>
+    <line x1="734" y1="282" x2="820" y2="320"/>
+  </g>
+
+  <!-- Note -->
+  <text direction="rtl" x="450" y="592" font-size="12.5" fill="#5b6b64" text-anchor="middle">هر بازنگری در ترکیب فیلترها، مستلزم تکرار مرحلهٔ ۷ و ۸ است؛ تغییر فیلتر، تغییر عدد روی بسته است.</text>
+</svg>

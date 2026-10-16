@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>se-azmoon-eqlimi.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">سه آزمون اقلیمی و سنجهٔ هر یک</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">آب، عرق، رطوبت + آزمون ترکیبی</text>
+  <rect x="40.0" y="96.0" width="820.0" height="34.0" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="825.0" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">آزمون</text>
+  <text direction="rtl" x="543.6" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">فاز مواجهه و شرایط</text>
+  <text direction="rtl" x="250.9" y="119.1" font-size="11.2" text-anchor="middle" fill="#3d5a7a">سنجهٔ کلیدی</text>
+  <rect x="40.0" y="134.0" width="820.0" height="52.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="801.2" y="168.3" font-size="10.4" text-anchor="middle" fill="#22302b">مقاومت به آب</text>
+  <text direction="rtl" x="542.0" y="168.3" font-size="10.4" text-anchor="middle" fill="#22302b">مایع (پاشش/غوطه‌وری)</text>
+  <text direction="rtl" x="186.9" y="168.3" font-size="10.4" text-anchor="middle" fill="#22302b">جابه‌جایی رنگ و یکپارچگی فیلم</text>
+  <rect x="40.0" y="190.0" width="820.0" height="52.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="797.3" y="224.3" font-size="10.4" text-anchor="middle" fill="#22302b">مقاومت به عرق</text>
+  <text direction="rtl" x="523.5" y="224.3" font-size="10.4" text-anchor="middle" fill="#22302b">محلول نمکی + pH در ۳۵ درجه</text>
+  <text direction="rtl" x="221.0" y="224.3" font-size="10.4" text-anchor="middle" fill="#22302b">لکه‌داری و تغییر تُن</text>
+  <rect x="40.0" y="246.0" width="820.0" height="52.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="789.5" y="280.3" font-size="10.4" text-anchor="middle" fill="#22302b">مقاومت به رطوبت</text>
+  <text direction="rtl" x="542.0" y="280.3" font-size="10.4" text-anchor="middle" fill="#22302b">بخار آب و رطوبت بالا</text>
+  <text direction="rtl" x="220.0" y="280.3" font-size="10.4" text-anchor="middle" fill="#22302b">روان‌شدگی و کیک‌شدگی</text>
+  <rect x="40.0" y="302.0" width="820.0" height="52.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="800.2" y="336.3" font-size="10.4" text-anchor="middle" fill="#22302b">آزمون ترکیبی</text>
+  <text direction="rtl" x="529.3" y="336.3" font-size="10.4" text-anchor="middle" fill="#22302b">دما + رطوبت + فعالیت سبک</text>
+  <text direction="rtl" x="195.1" y="324.9" font-size="9.4" text-anchor="middle" fill="#22302b">هر چهار سنجه، بیشترین شباهت به</text>
+  <text direction="rtl" x="274.9" y="343.6" font-size="9.4" text-anchor="middle" fill="#22302b">واقعیت</text>
+  <rect x="40.0" y="396.0" width="820.0" height="72.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="467.0" y="422.0" font-size="11.0" text-anchor="middle" fill="#22302b">هر ادعای اقلیمی، یک آزمون مشخص می‌خواهد: «مقاوم» بدون ذکر «در برابر چه چیزی» ادعای تبلیغاتی است.</text>
+</svg>

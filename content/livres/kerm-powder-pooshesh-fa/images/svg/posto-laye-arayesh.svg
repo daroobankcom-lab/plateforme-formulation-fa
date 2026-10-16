@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>posto-laye-arayesh.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">پوست و لایهٔ آرایش: چهار لایه، چهار سرنوشت</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">محصول روی سطح می‌ماند، ولی اثرش از سطح شروع می‌شود</text>
+  <rect x="40.0" y="100.0" width="820.0" height="74.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="717.0" y="128.0" font-size="12.6" text-anchor="middle" fill="#2f6b45">لایهٔ شاخی (استراتوم کورنئوم)</text>
+  <rect x="52.0" y="142.0" width="796.0" height="16.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="718.8" y="152.9" font-size="10.6" text-anchor="middle" fill="#22302b">سلول‌های پولک‌مانند مرده روی هم</text>
+  <rect x="52.0" y="152.0" width="796.0" height="16.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="711.9" y="162.9" font-size="10.6" text-anchor="middle" fill="#22302b">تعیین‌کنندهٔ حس سطحی و بازتاب نور</text>
+  <rect x="40.0" y="182.0" width="820.0" height="74.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="758.3" y="210.0" font-size="12.6" text-anchor="middle" fill="#8a6a2f">فیلم چربی و عرق سطحی</text>
+  <rect x="52.0" y="224.0" width="796.0" height="16.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="728.8" y="234.9" font-size="10.6" text-anchor="middle" fill="#22302b">چربی، پوشش را حل و پخش می‌کند</text>
+  <rect x="52.0" y="234.0" width="796.0" height="16.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="753.6" y="244.9" font-size="10.6" text-anchor="middle" fill="#22302b">دشمن اصلی ماندگاری رنگ</text>
+  <rect x="40.0" y="264.0" width="820.0" height="74.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="797.2" y="292.0" font-size="12.6" text-anchor="middle" fill="#3d5a7a">اپیدرم زنده</text>
+  <rect x="52.0" y="306.0" width="796.0" height="16.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="766.5" y="316.9" font-size="10.6" text-anchor="middle" fill="#22302b">سد پوست و محل تحریک</text>
+  <rect x="52.0" y="316.0" width="796.0" height="16.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="731.7" y="326.9" font-size="10.6" text-anchor="middle" fill="#22302b">مرز هشدار: سوزش، قرمزی، خارش</text>
+  <rect x="40.0" y="346.0" width="820.0" height="74.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="780.7" y="374.0" font-size="12.6" text-anchor="middle" fill="#6a4f8a">درم و رنگ زمینه</text>
+  <rect x="52.0" y="388.0" width="796.0" height="16.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="718.8" y="398.9" font-size="10.6" text-anchor="middle" fill="#22302b">ملانین، هموگلوبین و ته‌رنگ پوست</text>
+  <rect x="52.0" y="398.0" width="796.0" height="16.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="729.7" y="408.9" font-size="10.6" text-anchor="middle" fill="#22302b">تعیین‌کنندهٔ تُن پایهٔ محصول</text>
+  <rect x="40.0" y="436.0" width="820.0" height="62.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="481.6" y="462.0" font-size="10.9" text-anchor="middle" fill="#22302b">پوشش در سطح می‌ماند، پس هر چیزی که سطح را تغییر دهد — چربی، عرق، مالش — پوشش را تغییر می‌دهد.</text>
+</svg>

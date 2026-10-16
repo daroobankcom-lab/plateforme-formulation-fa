@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>moghaayeseh-chahar-ravash.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">چهار روش ساخت در مقایسه</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از روش سرد تا پیوسته</text>
+  <rect x="668.5" y="100.0" width="191.5" height="300.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="816.6" y="128.0" font-size="12.4" text-anchor="middle" fill="#2f6b45">روش سرد</text>
+  <rect x="680.5" y="142.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="801.5" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">دمای پایین</text>
+  <rect x="680.5" y="224.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="801.5" y="244.4" font-size="10.0" text-anchor="middle" fill="#22302b">ردیابی سبک</text>
+  <rect x="680.5" y="306.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="787.4" y="326.4" font-size="10.0" text-anchor="middle" fill="#22302b">۶ هفته استراحت</text>
+  <rect x="459.0" y="100.0" width="191.5" height="300.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="607.1" y="128.0" font-size="12.4" text-anchor="middle" fill="#8a6a2f">روش گرم</text>
+  <rect x="471.0" y="142.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="581.6" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">پخت تا شفافیت</text>
+  <rect x="471.0" y="224.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="572.5" y="237.8" font-size="9.2" text-anchor="middle" fill="#22302b">افزودنی پس از سرد</text>
+  <text direction="rtl" x="618.1" y="248.6" font-size="9.2" text-anchor="middle" fill="#22302b">شدن</text>
+  <rect x="471.0" y="306.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="569.5" y="326.4" font-size="10.0" text-anchor="middle" fill="#22302b">استراحت کوتاه‌تر</text>
+  <rect x="249.5" y="100.0" width="191.5" height="300.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="387.1" y="128.0" font-size="12.4" text-anchor="middle" fill="#3d5a7a">ذوب‌وقالب</text>
+  <rect x="261.5" y="142.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="378.7" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">پایهٔ آماده</text>
+  <rect x="261.5" y="224.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="386.2" y="244.4" font-size="10.0" text-anchor="middle" fill="#22302b">بدون قلیا</text>
+  <rect x="261.5" y="306.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="384.4" y="326.4" font-size="10.0" text-anchor="middle" fill="#22302b">۱ تا ۷ روز</text>
+  <rect x="40.0" y="100.0" width="191.5" height="300.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="174.2" y="128.0" font-size="12.4" text-anchor="middle" fill="#a1563f">روش پیوسته</text>
+  <rect x="52.0" y="142.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="169.2" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">مقیاس صنعتی</text>
+  <rect x="52.0" y="224.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="152.3" y="244.4" font-size="10.0" text-anchor="middle" fill="#22302b">کنترل دما و فشار</text>
+  <rect x="52.0" y="306.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="165.4" y="326.4" font-size="10.0" text-anchor="middle" fill="#22302b">تجهیزات ویژه</text>
+  <rect x="40.0" y="420.0" width="820.0" height="68.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="580.0" y="446.0" font-size="10.8" text-anchor="middle" fill="#22302b">روش، پاسخ به مقیاس و ابزار است؛ چهار روش، چهار سطح کنترل دما و ریسک.</text>
+</svg>

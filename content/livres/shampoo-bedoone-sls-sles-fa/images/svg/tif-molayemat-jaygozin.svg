@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>tif-molayemat-jaygozin.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">طیف ملایمت جایگزین‌ها</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از کف زیاد و ملایمت کم، تا کف کم و ملایمت بالا</text>
+  <text direction="rtl" x="820.9" y="133.0" font-size="10.8" text-anchor="middle" fill="#a1563f">SLS</text>
+  <rect x="70.0" y="118.0" width="340.0" height="20.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="70.0" y="118.0" width="34.0" height="20.0" rx="5" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="817.9" y="166.0" font-size="10.8" text-anchor="middle" fill="#a1563f">SLES</text>
+  <rect x="70.0" y="151.0" width="340.0" height="20.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="70.0" y="151.0" width="102.0" height="20.0" rx="5" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="754.4" y="199.0" font-size="10.8" text-anchor="middle" fill="#8a6a2f">Sodium Cocoyl Isethionate</text>
+  <rect x="70.0" y="184.0" width="340.0" height="20.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="70.0" y="184.0" width="187.0" height="20.0" rx="5" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="745.3" y="232.0" font-size="10.8" text-anchor="middle" fill="#8a6a2f">Sodium Methyl Cocoyl Taurate</text>
+  <rect x="70.0" y="217.0" width="340.0" height="20.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="70.0" y="217.0" width="210.8" height="20.0" rx="5" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="751.4" y="265.0" font-size="10.8" text-anchor="middle" fill="#2f6b45">Sodium Lauroyl Sarcosinate</text>
+  <rect x="70.0" y="250.0" width="340.0" height="20.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="70.0" y="250.0" width="231.2" height="20.0" rx="5" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="763.5" y="298.0" font-size="10.8" text-anchor="middle" fill="#2f6b45">Cocamidopropyl Betaine</text>
+  <rect x="70.0" y="283.0" width="340.0" height="20.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="70.0" y="283.0" width="272.0" height="20.0" rx="5" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="757.4" y="331.0" font-size="10.8" text-anchor="middle" fill="#2f6b45">Sodium Lauroyl Glutamate</text>
+  <rect x="70.0" y="316.0" width="340.0" height="20.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="70.0" y="316.0" width="299.2" height="20.0" rx="5" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="787.7" y="364.0" font-size="10.8" text-anchor="middle" fill="#3d5a7a">Coco Glucoside</text>
+  <rect x="70.0" y="349.0" width="340.0" height="20.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="70.0" y="349.0" width="326.4" height="20.0" rx="5" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="721.8" y="106.0" font-size="10.6" text-anchor="middle" fill="#5b6b64">ملایمت نسبی (بالا = ملایم‌تر)</text>
+  <rect x="40.0" y="400.0" width="820.0" height="68.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="472.6" y="426.0" font-size="10.6" text-anchor="middle" fill="#22302b">ملایمت، نسبی است و به درصد مصرف هم وابسته؛ یک شویندهٔ ملایم در درصد دو برابر، می‌تواند قوی‌تر عمل</text>
+  <text direction="rtl" x="825.1" y="454.0" font-size="10.6" text-anchor="middle" fill="#22302b">کند.</text>
+</svg>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>jaryan-sed-mos.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شکل ۶-۱ — از مقدار مصرف تا حاشیهٔ ایمنی</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">SED و MoS (SCCS Notes of Guidance)</text>
+  <rect x="714.0" y="96.0" width="152.0" height="230.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="810.1" y="124.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">مقدار مصرف</text>
+  <rect x="726.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="815.0" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">جدول SCCS</text>
+  <rect x="726.0" y="226.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="800.9" y="239.8" font-size="9.2" text-anchor="middle" fill="#22302b">کرم صورت ۱٫۵۴</text>
+  <text direction="rtl" x="831.1" y="250.6" font-size="9.2" text-anchor="middle" fill="#22302b">g/day</text>
+  <line x1="710.0" y1="211.0" x2="700.0" y2="211.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="700.0" y1="211.0" x2="708.6" y2="213.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="700.0" y1="211.0" x2="708.6" y2="208.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="544.0" y="96.0" width="152.0" height="230.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="631.1" y="124.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">ضریب نگهداری</text>
+  <rect x="556.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="637.5" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">leave-on ۱٫۰</text>
+  <rect x="556.0" y="226.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="634.4" y="239.8" font-size="9.2" text-anchor="middle" fill="#22302b">rinse-off ۰٫۰۱</text>
+  <text direction="rtl" x="654.2" y="250.6" font-size="9.2" text-anchor="middle" fill="#22302b">تا ۰٫۱</text>
+  <line x1="540.0" y1="211.0" x2="530.0" y2="211.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="530.0" y1="211.0" x2="538.6" y2="213.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="530.0" y1="211.0" x2="538.6" y2="208.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="374.0" y="96.0" width="152.0" height="230.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="474.6" y="124.0" font-size="12.0" text-anchor="middle" fill="#3d5a7a">غلظت ماده</text>
+  <rect x="386.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="457.1" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">درصد در فرمول</text>
+  <rect x="386.0" y="226.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="465.6" y="246.4" font-size="10.0" text-anchor="middle" fill="#22302b">× جذب پوستی</text>
+  <line x1="370.0" y1="211.0" x2="360.0" y2="211.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="360.0" y1="211.0" x2="368.6" y2="213.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="360.0" y1="211.0" x2="368.6" y2="208.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="204.0" y="96.0" width="152.0" height="230.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="333.9" y="124.0" font-size="12.0" text-anchor="middle" fill="#a1563f">SED</text>
+  <rect x="216.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="300.4" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">mg/kg bw/day</text>
+  <rect x="216.0" y="226.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="312.5" y="246.4" font-size="10.0" text-anchor="middle" fill="#22302b">÷ ۶۰ kg</text>
+  <line x1="200.0" y1="211.0" x2="190.0" y2="211.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="190.0" y1="211.0" x2="198.6" y2="213.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="190.0" y1="211.0" x2="198.6" y2="208.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="34.0" y="96.0" width="152.0" height="230.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="163.9" y="124.0" font-size="12.0" text-anchor="middle" fill="#6a4f8a">MoS</text>
+  <rect x="46.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="133.2" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">NOAEL ÷ SED</text>
+  <rect x="46.0" y="226.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="117.1" y="246.4" font-size="10.0" text-anchor="middle" fill="#22302b">≥ ۱۰۰ پذیرفته</text>
+  <text direction="rtl" x="450.0" y="350.0" font-size="11.5" text-anchor="middle" fill="#5b6b64">SED = مقدار مصرف × ضریب × غلظت × جذب ÷ وزن بدن      MoS = NOAEL ÷ SED</text>
+  <rect x="40.0" y="380.0" width="820.0" height="67.6" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="465.8" y="406.0" font-size="10.8" text-anchor="middle" fill="#22302b">حاشیهٔ ایمنی برای هر مادهٔ سیستمیک محاسبه و در بخش B امضا می‌شود؛ وقتی داده نیست: read-across، TTC یا</text>
+  <text direction="rtl" x="779.3" y="433.6" font-size="10.8" text-anchor="middle" fill="#22302b">آزمون — نه سکوت.</text>
+</svg>

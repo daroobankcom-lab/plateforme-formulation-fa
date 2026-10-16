@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>نقشهٔ مواد آرام‌کننده بر پایهٔ سطح شواهد</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">مواد آرام‌کننده: نقشهٔ شواهد</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر ماده، در یک خانه: مستند، متوسط یا نوظهور</text>
+
+  <!-- Colonne 1 : etabli -->
+  <rect x="620" y="84" width="240" height="330" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="846" y="112" font-size="13.5" text-anchor="start" fill="#2f6b45">تثبیت‌شده</text>
+  <g font-size="11" fill="#3f5a4d">
+    <text direction="rtl" x="846" y="146" text-anchor="start">Niacinamide ۲ تا ۴٪</text>
+    <text direction="rtl" x="846" y="172" text-anchor="start">Panthenol ۱ تا ۵٪</text>
+    <text direction="rtl" x="846" y="198" text-anchor="start">Allantoin ۰٫۱ تا ۰٫۵٪</text>
+    <text direction="rtl" x="846" y="224" text-anchor="start">Glycerin (آب‌رسانی)</text>
+    <text direction="rtl" x="846" y="250" text-anchor="start">Petrolatum و سیلوکسانه (انسداد)</text>
+    <text direction="rtl" x="846" y="276" text-anchor="start">سه‌گانهٔ لیپیدی سد</text>
+  </g>
+  <text direction="rtl" x="846" y="312" font-size="10.5" text-anchor="start" fill="#2f6b45">اثر: کاهش TEWL، کاهش قرمزی، بهبود تحمل</text>
+  <text direction="rtl" x="846" y="340" font-size="10.5" text-anchor="start" fill="#5b6b64">کاربرد: ستون هر فرمول پوست حساس</text>
+  <text direction="rtl" x="846" y="368" font-size="10.5" text-anchor="start" fill="#5b6b64">هشدار: درصد بالا، چسبندگی یا سوزش</text>
+
+  <!-- Colonne 2 : intermediaire -->
+  <rect x="336" y="84" width="268" height="330" rx="14" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="588" y="112" font-size="13.5" text-anchor="start" fill="#8a6224">شواهد متوسط</text>
+  <g font-size="11" fill="#6b5638">
+    <text direction="rtl" x="588" y="146" text-anchor="start">Azelaic Acid ۱۰٪</text>
+    <text direction="rtl" x="588" y="172" text-anchor="start">Madecassoside / سنتلا</text>
+    <text direction="rtl" x="588" y="198" text-anchor="start">Glycyrrhetinic acid (شیرین‌بیان)</text>
+    <text direction="rtl" x="588" y="224" text-anchor="start">Bisabolol (بابونه)</text>
+    <text direction="rtl" x="588" y="250" text-anchor="start">Ectoine</text>
+    <text direction="rtl" x="588" y="276" text-anchor="start">Beta-glucan</text>
+    <text direction="rtl" x="588" y="302" text-anchor="start">آب‌های معدنی/حرارتی</text>
+  </g>
+  <text direction="rtl" x="588" y="336" font-size="10.5" text-anchor="start" fill="#8a6224">اثر: کمک به کاهش قرمزی و احساس راحتی</text>
+  <text direction="rtl" x="588" y="362" font-size="10.5" text-anchor="start" fill="#6b5638">کاربرد: جزء ترکیب آرام‌کننده، نه درمان مستقل</text>
+  <text direction="rtl" x="588" y="388" font-size="10.5" text-anchor="start" fill="#8a5a4c">هشدار: عصارهٔ خام، خطر آلرژی</text>
+
+  <!-- Colonne 3 : emergents -->
+  <rect x="40" y="84" width="280" height="330" rx="14" fill="#f0f0f4" stroke="#b6b7c4"/>
+  <text direction="rtl" x="304" y="112" font-size="13.5" text-anchor="start" fill="#4b4c60">نوظهور / ادعای تجاری</text>
+  <g font-size="11" fill="#5b5c70">
+    <text direction="rtl" x="304" y="146" text-anchor="start">مواد مؤثر بر کانال TRPV1</text>
+    <text direction="rtl" x="304" y="172" text-anchor="start">ترکیب‌های «ضدسوزش فوری»</text>
+    <text direction="rtl" x="304" y="198" text-anchor="start">پپتیدهای آرام‌کنندهٔ حسی</text>
+    <text direction="rtl" x="304" y="224" text-anchor="start">«تقویت ایمنی پوست» با آب حرارتی</text>
+    <text direction="rtl" x="304" y="250" text-anchor="start">عصاره‌های گیاهی متعدد معجزه‌آسا</text>
+    <text direction="rtl" x="304" y="276" text-anchor="start">ترکیب‌های بی‌حس‌کنندهٔ موضعی</text>
+  </g>
+  <text direction="rtl" x="304" y="312" font-size="10.5" text-anchor="start" fill="#4b4c60">وضعیت: دادهٔ آزمایشگاهی بیشتر از دادهٔ بالینی</text>
+  <text direction="rtl" x="304" y="340" font-size="10.5" text-anchor="start" fill="#8a5a4c">هشدار: پنهان کردن نشانهٔ پوست</text>
+  <text direction="rtl" x="304" y="368" font-size="10.5" text-anchor="start" fill="#5b5c70">هر ادعا باید روش آزمون و مرجع داشته باشد</text>
+
+  <!-- Bandeau -->
+  <rect x="40" y="428" width="820" height="52" rx="12" fill="#fffdf9" stroke="#cfc6b4"/>
+  <text direction="rtl" x="846" y="452" font-size="11.5" text-anchor="start" fill="#22302b">سه پرسش پیش از خرید هر «مادهٔ آرام‌کننده»: چیست؟ چند درصد؟ با چه آزمونی سنجیده شده است؟</text>
+  <text direction="rtl" x="846" y="472" font-size="11" text-anchor="start" fill="#5b6b64">اگر پاسخ این سه پرسش نباشد، ادعا برای متن علمی و برچسب قابل استفاده نیست</text>
+</svg>

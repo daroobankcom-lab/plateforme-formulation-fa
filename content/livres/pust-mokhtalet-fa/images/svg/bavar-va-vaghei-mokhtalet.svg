@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پنج باور رایج دربارهٔ پوست مختلط در برابر واقعیت</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">باور در برابر واقعیت</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">ادعای بزرگ بدون روش، نه پذیرفتنی است و نه قابل تکرار</text>
+
+  <rect x="40" y="84" width="820" height="46" rx="10" fill="#efdcdc" stroke="#c99a9a"/>
+  <text direction="rtl" x="844" y="114" font-size="12" text-anchor="start" fill="#8a4545">باور: «چون ناحیهٔ T چرب است، صورتم به آبرسان نیازی ندارد.»</text>
+  <rect x="40" y="138" width="820" height="46" rx="10" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="844" y="168" font-size="12" text-anchor="start" fill="#2f6b45">واقعیت: چربی و آب دو محور جدا هستند؛ پوست چرب می‌تواند بی‌آب باشد.</text>
+
+  <rect x="40" y="192" width="820" height="46" rx="10" fill="#efdcdc" stroke="#c99a9a"/>
+  <text direction="rtl" x="844" y="222" font-size="12" text-anchor="start" fill="#8a4545">باور: «شویندهٔ قوی‌تر، چربی را برای همیشه تمام می‌کند.»</text>
+  <rect x="40" y="246" width="820" height="46" rx="10" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="844" y="276" font-size="12" text-anchor="start" fill="#2f6b45">واقعیت: پاک‌سازی تند، لیپید را می‌برد و ترشح جبرانی می‌سازد.</text>
+
+  <rect x="40" y="300" width="820" height="46" rx="10" fill="#efdcdc" stroke="#c99a9a"/>
+  <text direction="rtl" x="844" y="330" font-size="12" text-anchor="start" fill="#8a4545">باور: «ماسک رس، منافذ را می‌بندد.»</text>
+  <rect x="40" y="354" width="820" height="46" rx="10" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="844" y="384" font-size="12" text-anchor="start" fill="#2f6b45">واقعیت: اندازهٔ منافذ ساختاری است؛ با کنترل سبوم و آبرسانی، ظاهرشان بهتر می‌شود.</text>
+
+  <rect x="40" y="408" width="820" height="66" rx="10" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="844" y="436" font-size="12" text-anchor="start" fill="#8a6224">قاعدهٔ نهایی: به دنبال «pH، فهرست کامل مواد و شواهد آزمون» باشید، نه وعدهٔ بزرگ.</text>
+  <text direction="rtl" x="844" y="460" font-size="11.5" text-anchor="start" fill="#6b5638">هر ادعای «کنترل ۲۴ ساعته» یا «حذف چربی»، باید روش اندازه‌گیری و مدت آزمون داشته باشد.</text>
+</svg>

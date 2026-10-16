@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>گام‌های پاک‌سازی دوزونال: T بیشتر، گونه‌ها کمتر</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">پاک‌سازی دوزونال در شش گام</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">ناحیهٔ T تماس بیشتری می‌گیرد، گونه‌ها کمترین تماس</text>
+
+  <rect x="40" y="84" width="480" height="300" rx="14" fill="#e8eef6" stroke="#9fb3cc"/>
+  <text direction="rtl" x="504" y="112" font-size="13.5" text-anchor="start" fill="#3f5876">ترتیب گام‌ها</text>
+  <g font-size="11.5" fill="#435a75">
+    <text direction="rtl" x="504" y="140" text-anchor="start">۱. خیس‌کردن کل صورت با آب ولرم</text>
+    <text direction="rtl" x="504" y="166" text-anchor="start">۲. مقدار یک نخود شوینده، بدون کف‌کردن زیاد</text>
+    <text direction="rtl" x="504" y="192" text-anchor="start">۳. ماساژ آرام روی گونه‌ها و اطراف دهان (۱۰ تا ۱۵ ثانیه)</text>
+    <text direction="rtl" x="504" y="218" text-anchor="start">۴. ادامه روی پیشانی، بینی و چانه (۱۵ تا ۲۰ ثانیه)</text>
+    <text direction="rtl" x="504" y="244" text-anchor="start">۵. آبکشی کامل با آب ولرم، بدون مالش</text>
+    <text direction="rtl" x="504" y="270" text-anchor="start">۶. خشک‌کردن ضربه‌ای + آبرسان در کمتر از ۳ دقیقه</text>
+    <text direction="rtl" x="504" y="302" text-anchor="start">جمع زمان کل: ۳۰ تا ۴۵ ثانیه</text>
+    <text direction="rtl" x="504" y="326" text-anchor="start">بسامد: صبح یک بار، شب یک تا دو بار</text>
+    <text direction="rtl" x="504" y="356" text-anchor="start">دما: حدود ۳۰ تا ۳۴ درجه · فشار: کم</text>
+  </g>
+
+  <rect x="540" y="84" width="320" height="300" rx="14" fill="#f6e8dd" stroke="#d9b7a3"/>
+  <text direction="rtl" x="844" y="112" font-size="13.5" text-anchor="start" fill="#8a5a3a">کجا بیشتر، کجا کمتر؟</text>
+  <g font-size="11.5" fill="#6b5638">
+    <text direction="rtl" x="844" y="142" text-anchor="start">T (پیشانی، بینی، چانه)</text>
+    <text direction="rtl" x="844" y="164" text-anchor="start">سبوم بیشتر، ضخامت بیشتر</text>
+    <text direction="rtl" x="844" y="186" text-anchor="start">تحمل تماس بیشتر</text>
+    <text direction="rtl" x="844" y="216" text-anchor="start">گونه‌ها و اطراف دهان</text>
+    <text direction="rtl" x="844" y="238" text-anchor="start">لایهٔ نازک‌تر، سد شکننده‌تر</text>
+    <text direction="rtl" x="844" y="260" text-anchor="start">کمترین تماس ممکن</text>
+    <text direction="rtl" x="844" y="292" text-anchor="start">پرهیزها:</text>
+    <text direction="rtl" x="844" y="314" text-anchor="start">آب داغ · لیف روزانه · برس سخت</text>
+    <text direction="rtl" x="844" y="336" text-anchor="start">شویندهٔ سولفاته‌ٔ قوی روی گونه‌ها</text>
+    <text direction="rtl" x="844" y="360" text-anchor="start">دست زدن چندباره در روز</text>
+  </g>
+
+  <rect x="40" y="400" width="820" height="76" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="844" y="428" font-size="12.5" text-anchor="start" fill="#2f6b45">قاعدهٔ طلایی: اگر پس از شست‌وشو حس «جیرجیر» دارید، پاک‌سازی از حد گذشته است.</text>
+  <text direction="rtl" x="844" y="452" font-size="11.5" text-anchor="start" fill="#3f5a4d">در آب سخت، شویندهٔ سنست/آمینواسیدی با کلات‌کننده، باقی‌ماندهٔ کمتری می‌گذارد.</text>
+</svg>

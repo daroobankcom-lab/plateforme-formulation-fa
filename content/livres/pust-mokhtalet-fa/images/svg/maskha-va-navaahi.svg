@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>ماسک رس و ماسک آبرسان: ناحیه، زمان و بسامد</title>
+  <rect width="900" height="480" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">ماسک ناحیه‌ای: هر ناحیه، ماسک خودش</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">ماسک سراسری در پوست مختلط، یک ناحیه را ناراضی می‌کند</text>
+
+  <rect x="40" y="84" width="400" height="200" rx="14" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="424" y="112" font-size="13.5" text-anchor="start" fill="#8a6224">ماسک رس — ناحیهٔ T</text>
+  <g font-size="11.5" fill="#6b5638">
+    <text direction="rtl" x="424" y="140" text-anchor="start">مکانیسم: جذب سطحی سبوم و آب</text>
+    <text direction="rtl" x="424" y="164" text-anchor="start">مدت: ۸ تا ۱۰ دقیقه، نیمه‌مرطوب برداشته شود</text>
+    <text direction="rtl" x="424" y="188" text-anchor="start">بسامد: ۱ تا ۲ بار در هفته</text>
+    <text direction="rtl" x="424" y="212" text-anchor="start">مواد کلیدی: Kaolin، Bentonite، Niacinamide</text>
+    <text direction="rtl" x="424" y="236" text-anchor="start">مزیت: کاهش موقت براقی و حس پاکیزگی</text>
+    <text direction="rtl" x="424" y="260" text-anchor="start">پرهیز: گونه‌ها، پوست واکنشی</text>
+  </g>
+
+  <rect x="460" y="84" width="400" height="200" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="844" y="112" font-size="13.5" text-anchor="start" fill="#2f6b45">ماسک آبرسان — گونه‌ها</text>
+  <g font-size="11.5" fill="#3f5a4d">
+    <text direction="rtl" x="844" y="140" text-anchor="start">مکانیسم: رساندن آب و نگه‌داری با انسداد موقت</text>
+    <text direction="rtl" x="844" y="164" text-anchor="start">مدت: ۱۰ تا ۱۵ دقیقه</text>
+    <text direction="rtl" x="844" y="188" text-anchor="start">بسامد: ۱ تا ۲ بار در هفته</text>
+    <text direction="rtl" x="844" y="212" text-anchor="start">مواد کلیدی: Glycerin، Panthenol، Beta-glucan</text>
+    <text direction="rtl" x="844" y="236" text-anchor="start">مزیت: حس مرطوبی فوری، آماده‌سازی پیش از رویداد</text>
+    <text direction="rtl" x="844" y="260" text-anchor="start">پرهیز: روی ناحیهٔ فعال آکنه</text>
+  </g>
+
+  <rect x="40" y="304" width="820" height="140" rx="14" fill="#fffdf9" stroke="#cfc6b4"/>
+  <text direction="rtl" x="844" y="332" font-size="13" text-anchor="start" fill="#22302b">برنامهٔ هفتگی نمونه</text>
+  <g font-size="11.5" fill="#3f5a4d">
+    <text direction="rtl" x="844" y="358" text-anchor="start">روز ۱: رس روی T (۸ دقیقه) · روز ۳: آبرسان روی گونه‌ها (۱۲ دقیقه)</text>
+    <text direction="rtl" x="844" y="382" text-anchor="start">روز ۵ (اختیاری): ماسک ژلی سبک روی کل صورت · باقی روزها: بدون ماسک</text>
+    <text direction="rtl" x="844" y="406" text-anchor="start">پس از ماسک رس: قفل‌کردن گونه‌ها با کرم سد و پرهیز از اسید در همان شب</text>
+  </g>
+  <text direction="rtl" x="450" y="468" font-size="11.5" text-anchor="middle" fill="#7a736c">«تنگ‌کردن دائمی منافذ» با ماسک، ادعایی بدون دادهٔ کافی است؛ بهبود ظاهری، ممکن است.</text>
+</svg>

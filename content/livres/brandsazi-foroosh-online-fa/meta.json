@@ -1,0 +1,54 @@
+{
+  "slug": "brandsazi-foroosh-online-fa",
+  "titre": "برندسازی و فروش آنلاین محصولات مراقبت پوست",
+  "sousTitre": "از اقتصاد برند کوچک، موقعیت‌یابی و هویت تا معماری سبد، بسته‌بندی، قیمت‌گذاری، ادعای صادقانه، کانال‌های آنلاین، صفحهٔ محصول، محتوا و جامعه، لجستیک، داده و پنج برند کارگاهی",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "کامل",
+  "cible": "بنیان‌گذار برند کوچک مراقبت پوست، فرمولاتور کارآفرین، مدیر بازاریابی دیجیتال فراورده‌های سلامت، فروشندهٔ آنلاین، مشاور کسب‌وکار زیبایی",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-eghtesad-brand-koochak.md",
+    "chapitres/02-moghiyatyabi-mokhatab.md",
+    "chapitres/03-hoviyat-brand.md",
+    "chapitres/04-memari-sabad-mahsool.md",
+    "chapitres/05-bastehbandi-resaneh.md",
+    "chapitres/06-gheymatgozari.md",
+    "chapitres/07-payam-edaa-sadeghaneh.md",
+    "chapitres/08-kanalhaye-online.md",
+    "chapitres/09-safheh-mahsool.md",
+    "chapitres/10-mohtava-jameeh.md",
+    "chapitres/11-logistic-khadamat.md",
+    "chapitres/12-dadeh-sanjesh.md",
+    "chapitres/13-kargah-panj-brand.md",
+    "chapitres/14-khatahaye-rayej-90-rooz.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)"
+    ],
+    "a_completer": [],
+    "plan": "content/livres/brandsazi-foroosh-online-fa/00-plan.md"
+  },
+  "notesImages": "",
+  "couverture": "images/couverture/couverture-brandsazi-foroosh-online-fa.jpg",
+  "stats": {
+    "mots": 24366,
+    "tableaux": 94,
+    "svg": 22,
+    "photos": 6,
+    "pagesEstimees": 112
+  }
+}

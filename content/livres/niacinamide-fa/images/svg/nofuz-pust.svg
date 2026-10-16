@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>نفوذ نیاسین‌آمید در پوست</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">نفوذ نیاسین‌آمید: سه مسیر، یک مقصد</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">مولکول آبدوست، در مسیری آب‌گریز؛ فرمول می‌تواند عبور را آسان یا سخت کند</text>
+
+  <!-- Coupe de peau -->
+  <rect x="60" y="80" width="780" height="34" rx="6" fill="#f6e7e2" stroke="#d6a9a9"/>
+  <text direction="rtl" x="828" y="102" font-size="11.5" fill="#8f3f22">لایهٔ شاخی (سد آب‌گریز)</text>
+
+  <rect x="60" y="114" width="780" height="50" rx="6" fill="#f2e3cd" stroke="#dcc7a5"/>
+  <text direction="rtl" x="828" y="144" font-size="11.5" fill="#7d5a12">اپیدرم</text>
+
+  <rect x="60" y="164" width="780" height="70" rx="6" fill="#efe0c8" stroke="#cbb894"/>
+  <text direction="rtl" x="828" y="204" font-size="11.5" fill="#7d5a12">درم (سبوم، غدد عرق، فولیکول)</text>
+
+  <!-- Molécules -->
+  <g fill="#2b8f8a">
+    <circle cx="700" cy="70" r="5"/><circle cx="660" cy="70" r="5"/><circle cx="620" cy="70" r="5"/>
+  </g>
+  <text direction="rtl" x="770" y="74" font-size="11" fill="#2b8f8a" text-anchor="end">محصول روی پوست</text>
+
+  <!-- Voie 1 : intercellulaire -->
+  <g stroke="#2b8f8a" stroke-width="2.4" fill="none">
+    <path d="M700 96 C690 120 660 140 640 160 C620 180 610 200 600 220"/>
+  </g>
+  <text direction="rtl" x="560" y="126" font-size="11.5" fill="#2b8f8a">۱ — بین‌سلولی (مسیر لیپیدی)</text>
+
+  <!-- Voie 2 : transcellulaire -->
+  <g stroke="#7d4a12" stroke-width="2.4" fill="none" stroke-dasharray="6 4">
+    <path d="M640 96 L640 160 M640 160 L640 220"/>
+  </g>
+  <text direction="rtl" x="700" y="176" font-size="11.5" fill="#7d4a12">۲ — ترانس‌سلولی</text>
+
+  <!-- Voie 3 : follicule -->
+  <g stroke="#8f3f22" stroke-width="2.4" fill="none">
+    <path d="M420 80 L420 230"/>
+  </g>
+  <ellipse cx="420" cy="240" rx="26" ry="14" fill="#e0c9a0" stroke="#8f3f22" stroke-width="2"/>
+  <text direction="rtl" x="470" y="120" font-size="11.5" fill="#8f3f22">۳ — مسیر فولیکول و غدهٔ سباسه</text>
+
+  <!-- Cible -->
+  <rect x="60" y="252" width="780" height="52" rx="8" fill="#e6ecf7" stroke="#9db2d6"/>
+  <text direction="rtl" x="828" y="276" font-size="12.5" fill="#1f3a76">مقصد: کراتینوسیت‌ها — ورود نیاسین‌آمید و تبدیل آن به NAD⁺</text>
+  <text direction="rtl" x="828" y="296" font-size="11.5" fill="#1f3a76">شاهد غیرمستقیم نفوذ: افزایش NAD⁺ سلولی پس از کاربرد موضعی</text>
+
+  <!-- Facteurs -->
+  <rect x="60" y="320" width="390" height="180" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+  <text direction="rtl" x="434" y="346" font-size="13" fill="#2f6b45">چه چیزی نفوذ را بیشتر می‌کند</text>
+  <g direction="rtl" font-size="12" fill="#2f6b45">
+    <text x="434" y="370">• آب‌رسانی لایهٔ شاخی (لایهٔ هیدراته، نافذتر است)</text>
+    <text x="434" y="392">• حل‌شدن کامل در فاز آبی و رهایش سریع</text>
+    <text x="434" y="414">• حلال‌های کمکی (اتانول، پروپیلن گلیکول) در حد متعادل</text>
+    <text x="434" y="436">• فرمول‌های امولسیونی سبک با فاز آبی پیوسته</text>
+    <text x="434" y="458">• pH مناسب که مولکول را در شکل پایدار نگه دارد</text>
+    <text x="434" y="480">• بستهٔ مناسب: جلوگیری از تبخیر و خشک‌شدگی لایه</text>
+  </g>
+
+  <rect x="470" y="320" width="370" height="180" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+  <text direction="rtl" x="824" y="346" font-size="13" fill="#8f3f22">چه چیزی نفوذ را کم می‌کند</text>
+  <g direction="rtl" font-size="12" fill="#8f3f22">
+    <text x="824" y="370">• باقی‌ماندن نیاسین‌آمید به‌صورت ذرهٔ جامد در فرمول</text>
+    <text x="824" y="392">• فرمول‌های بسیار چرب که لایهٔ روغنی ضخیم می‌سازند</text>
+    <text x="824" y="414">• بار بسیار بالا (بیش از ۱۰٪) بدون تنظیم اسمزی</text>
+    <text x="824" y="436">• pH نامناسب همراه با گرما (فصل ۵) که مولکول را تخریب می‌کند</text>
+    <text x="824" y="458">• محصولات شسته‌شونده که زمان تماس کافی ندارند</text>
+    <text x="824" y="480">• نگهداری در گرما که به تخریب و تغییر رنگ می‌انجامد</text>
+  </g>
+</svg>

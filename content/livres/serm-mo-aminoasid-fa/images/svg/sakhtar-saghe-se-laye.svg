@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>sakhtar-saghe-se-laye.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">ساختار ساقه: سه لایه</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">سرم Leave-in روی لایهٔ بیرونی کار می‌کند</text>
+  <rect x="120.0" y="118.0" width="620.0" height="84.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="687.2" y="148.0" font-size="14.0" text-anchor="middle" fill="#2f6b45">کوتیکول</text>
+  <text direction="rtl" x="567.1" y="172.0" font-size="10.8" text-anchor="middle" fill="#22302b">پولک‌های هم‌پوشان پروتئینی؛ هدف اصلی سرم</text>
+  <text direction="rtl" x="638.9" y="192.0" font-size="10.2" text-anchor="middle" fill="#5b6b64">صافی، پوشش، کاهش اصطکاک</text>
+  <rect x="120.0" y="214.0" width="620.0" height="84.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="692.5" y="244.0" font-size="14.0" text-anchor="middle" fill="#8a6a2f">کورتکس</text>
+  <text direction="rtl" x="552.0" y="268.0" font-size="10.8" text-anchor="middle" fill="#22302b">رشته‌های کراتین در ماتریکس پروتئینی؛ محل رنگ</text>
+  <text direction="rtl" x="636.2" y="288.0" font-size="10.2" text-anchor="middle" fill="#5b6b64">خارج از دسترس سرم Leave-in</text>
+  <rect x="120.0" y="310.0" width="620.0" height="84.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="697.8" y="340.0" font-size="14.0" text-anchor="middle" fill="#3d5a7a">مدولا</text>
+  <text direction="rtl" x="545.9" y="364.0" font-size="10.8" text-anchor="middle" fill="#22302b">ناحیهٔ مرکزی ساقه؛ در موی انسان نقش ساختاری کم</text>
+  <text direction="rtl" x="650.4" y="384.0" font-size="10.2" text-anchor="middle" fill="#5b6b64">نامرتبط با فرمول سرم</text>
+  <rect x="752.0" y="130.0" width="108.0" height="60.0" rx="10" fill="#ffffff" stroke="#2f6b45"/>
+  <text direction="rtl" x="821.6" y="158.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">هدف سرم</text>
+  <text direction="rtl" x="828.5" y="178.0" font-size="10.5" text-anchor="middle" fill="#5b6b64">Leave-in</text>
+  <line x1="750.0" y1="160.0" x2="730.0" y2="160.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="730.0" y1="160.0" x2="738.6" y2="162.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="730.0" y1="160.0" x2="738.6" y2="157.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="40.0" y="418.0" width="820.0" height="88.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="538.8" y="444.0" font-size="11.4" text-anchor="middle" fill="#22302b">سرم روی سطح می‌نشیند و فیلم نازک می‌سازد؛ اثر آن تا شست‌وشوی بعدی می‌ماند.</text>
+  <text direction="rtl" x="459.6" y="492.0" font-size="10.8" text-anchor="middle" fill="#2f6b45">«ترمیم کورتکس از سطح» و «تغذیهٔ فولیکول» ادعاهای اثبات‌نشده‌ای هستند که در این کتاب تکرار نمی‌شوند.</text>
+</svg>

@@ -1,0 +1,63 @@
+{
+  "slug": "mask-mo-rang-shode-fa",
+  "titre": "ماسک ترمیم‌کننده برای موهای رنگ‌شده",
+  "sousTitre": "از شیمی رنگ و شناخت آسیب ساقه تا ساخت ماسک، کرم بدون‌آبکشی و اسپری اسیدی با فرمول‌های شواهدمحور",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل — متن، ۱۶ شکل و ۶ تصویر آموزشی و طرح جلد",
+  "cible": "فرمولاتورها، آرایشگران و سالن‌ها، دانشجویان، مشاوران فروش و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-panj-porsesh-mo-rang-shode.md",
+    "chapitres/02-shimi-rang-mo.md",
+    "chapitres/03-asib-rang-chahar-layeh.md",
+    "chapitres/04-aryabi-asib-khaneh-salon.md",
+    "chapitres/05-shampoo-mo-rang-shode.md",
+    "chapitres/06-anatomi-mask-tarmimi.md",
+    "chapitres/07-mavad-tarmimkonandeh.md",
+    "chapitres/08-protein-marz-tarmim.md",
+    "chapitres/09-silikonha-va-safi.md",
+    "chapitres/10-rangbari-safi-asib-shadid.md",
+    "chapitres/11-ph-negahdari-rang-parto.md",
+    "chapitres/12-maskhaye-khaneghi.md",
+    "chapitres/13-kargah-panj-formool-mask.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۳ (کامل)",
+      "نتیجه‌گیری",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ عکس آموزشی",
+      "طرح جلد"
+    ],
+    "a_completer": [],
+    "plan": "content/livres/mask-mo-rang-shode-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیست و سوم» با نگارهٔ تار مو، قطرهٔ رنگ، قطرهٔ ماسک و برگ.",
+  "couverture": "images/couverture/couverture-mask-mo-rang-shode.jpg",
+  "stats": {
+    "mots": 21723,
+    "tableaux": 147,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 114
+  }
+}

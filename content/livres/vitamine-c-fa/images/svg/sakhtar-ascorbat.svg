@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>ساختار اسید آسکوربیک و گروه‌های حساس</title>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#b88d51"/>
+    </marker>
+  </defs>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">اسید آسکوربیک: یک مولکول کوچک با سه نقطهٔ ضعف</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">C₆H₈O₆ · جرم مولکولی ۱۷۶٫۱۲ g/mol · محلول در آب · حساس به اکسیژن، فلز، نور و گرما</text>
+
+  <!-- Cycle (schématique, non chimique au trait) -->
+  <g transform="translate(250,120)">
+    <polygon points="0,90 55,10 145,10 200,90 145,170 55,170" fill="#ffffff" stroke="#285c49" stroke-width="2.5"/>
+    <text x="100" y="84" font-size="14" text-anchor="middle" fill="#22302b">حلقهٔ پنج‌عضوی</text>
+    <text x="100" y="106" font-size="14" text-anchor="middle" fill="#22302b">لاکتون</text>
+    <!-- substituents -->
+    <text x="-10" y="0" font-size="13" fill="#285c49">HO</text>
+    <text x="205" y="0" font-size="13" fill="#285c49">OH</text>
+    <text x="205" y="200" font-size="13" fill="#285c49">OH</text>
+    <text x="-14" y="200" font-size="13" fill="#285c49">CH₂OH</text>
+    <text x="60" y="-10" font-size="12.5" fill="#8f3f22">دو گروه انولی</text>
+    <text x="60" y="196" font-size="12.5" fill="#8f3f22">زنجیرهٔ جانبی</text>
+  </g>
+
+  <!-- Trois points sensibles -->
+  <g direction="rtl" font-size="12.5" fill="#22302b">
+    <rect x="520" y="90" width="330" height="88" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="834" y="116" font-size="13">۱. اکسایش گروه انولی</text>
+    <text x="834" y="140" font-size="11.5" fill="#8f3f22">دهندهٔ الکترون ← اسید دی‌هیدروآسکوربیک</text>
+    <text x="834" y="162" font-size="11.5" fill="#8f3f22">نقطهٔ اصلی تخریب در تماس با اکسیژن</text>
+
+    <rect x="520" y="188" width="330" height="88" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="834" y="214" font-size="13">۲. باز شدن حلقه در pH بالا</text>
+    <text x="834" y="238" font-size="11.5" fill="#7d4a12">pKa حدود ۴٫۲ · بالاتر از آن، یونیزاسیون و بی‌ثباتی</text>
+    <text x="834" y="260" font-size="11.5" fill="#7d4a12">پنجرهٔ کاری سرم: pH حدود ۳ تا ۳٫۵</text>
+
+    <rect x="520" y="286" width="330" height="88" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="834" y="312" font-size="13">۳. حساسیت به فلزات و نور</text>
+    <text x="834" y="336" font-size="11.5" fill="#1f3a76">Cu²⁺ و Fe³⁺، اکسایش را کاتالیز می‌کنند</text>
+    <text x="834" y="358" font-size="11.5" fill="#1f3a76">نور و دما، سرعت تخریب را چند برابر می‌کنند</text>
+  </g>
+
+  <g stroke="#b88d51" stroke-width="2" fill="none" marker-end="url(#ar)">
+    <path d="M455 165 C490 140 500 130 515 128"/>
+    <path d="M455 205 C490 225 500 228 515 228"/>
+    <path d="M455 250 C490 285 500 320 515 325"/>
+  </g>
+
+  <!-- Bandeau conformité -->
+  <rect x="60" y="398" width="790" height="86" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="834" y="424" font-size="13" fill="#22302b">سه نتیجهٔ عملی برای فرمولاتور</text>
+  <g direction="rtl" font-size="11.5" fill="#2f6b45">
+    <text x="834" y="448">۱. اسید آسکوربیک را در فرم آبی و در pH پایین نگه دارید، و همان روز مصرف بسازید.</text>
+    <text x="834" y="468">۲. شلات‌کننده و آنتی‌اکسیدان همکار (فنول‌های گیاهی، ویتامین E) را جدی بگیرید.</text>
+  </g>
+</svg>

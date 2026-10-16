@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>panj-formool-roghan.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">پنج فرمول کارگاه</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از سرم سبک تا بالم انتها</text>
+  <rect x="706.0" y="96.0" width="152.0" height="240.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="846.0" y="124.0" font-size="12.0" text-anchor="start" fill="#2f6b45">۱ — سرم سبک</text>
+  <rect x="718.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="836.0" y="158.4" font-size="10.0" text-anchor="start" fill="#22302b">استر سبک ۳۰٪</text>
+  <rect x="718.0" y="200.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="836.0" y="220.4" font-size="10.0" text-anchor="start" fill="#22302b">جوجوبا ۴۰٪</text>
+  <rect x="718.0" y="262.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="836.0" y="282.4" font-size="10.0" text-anchor="start" fill="#22302b">موی نازک</text>
+  <line x1="702.0" y1="216.0" x2="696.0" y2="216.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="696.0" y1="216.0" x2="704.6" y2="218.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="696.0" y1="216.0" x2="704.6" y2="213.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="540.0" y="96.0" width="152.0" height="240.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="680.0" y="124.0" font-size="9.9" text-anchor="start" fill="#8a6a2f">۲ — پیش‌شست‌وشو</text>
+  <rect x="552.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="670.0" y="158.4" font-size="10.0" text-anchor="start" fill="#22302b">نارگیل ۵۰٪</text>
+  <rect x="552.0" y="200.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="670.0" y="220.4" font-size="10.0" text-anchor="start" fill="#22302b">بدون اسانس</text>
+  <rect x="552.0" y="262.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="670.0" y="282.4" font-size="10.0" text-anchor="start" fill="#22302b">رنگ‌شده</text>
+  <line x1="536.0" y1="216.0" x2="530.0" y2="216.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="530.0" y1="216.0" x2="538.6" y2="218.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="530.0" y1="216.0" x2="538.6" y2="213.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="374.0" y="96.0" width="152.0" height="240.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="514.0" y="124.0" font-size="12.0" text-anchor="start" fill="#3d5a7a">۳ — پوست سر</text>
+  <rect x="386.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="504.0" y="158.4" font-size="10.0" text-anchor="start" fill="#22302b">بادام ۶۵٪</text>
+  <rect x="386.0" y="200.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="504.0" y="220.4" font-size="10.0" text-anchor="start" fill="#22302b">رزماری ۱٪</text>
+  <rect x="386.0" y="262.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="504.0" y="282.4" font-size="10.0" text-anchor="start" fill="#22302b">هفتگی</text>
+  <line x1="370.0" y1="216.0" x2="364.0" y2="216.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="364.0" y1="216.0" x2="372.6" y2="218.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="364.0" y1="216.0" x2="372.6" y2="213.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="208.0" y="96.0" width="152.0" height="240.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="348.0" y="124.0" font-size="12.0" text-anchor="start" fill="#a1563f">۴ — فرفری</text>
+  <rect x="220.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="338.0" y="158.4" font-size="10.0" text-anchor="start" fill="#22302b">آووکادو ۲۵٪</text>
+  <rect x="220.0" y="200.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="338.0" y="220.4" font-size="10.0" text-anchor="start" fill="#22302b">کرچک ۹٫۵٪</text>
+  <rect x="220.0" y="262.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="338.0" y="282.4" font-size="10.0" text-anchor="start" fill="#22302b">تار نمناک</text>
+  <line x1="204.0" y1="216.0" x2="198.0" y2="216.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="198.0" y1="216.0" x2="206.6" y2="218.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="198.0" y1="216.0" x2="206.6" y2="213.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="42.0" y="96.0" width="152.0" height="240.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="182.0" y="124.0" font-size="10.9" text-anchor="start" fill="#6a4f8a">۵ — بالم انتها</text>
+  <rect x="54.0" y="138.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="172.0" y="158.4" font-size="10.0" text-anchor="start" fill="#22302b">کرهٔ شی ۴۰٪</text>
+  <rect x="54.0" y="200.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="172.0" y="220.4" font-size="10.0" text-anchor="start" fill="#22302b">کرچک ۱۰٪</text>
+  <rect x="54.0" y="262.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="172.0" y="282.4" font-size="10.0" text-anchor="start" fill="#22302b">انتهاها</text>
+  <rect x="40.0" y="352.0" width="820.0" height="104.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840.0" y="378.0" font-size="11.0" text-anchor="start" fill="#22302b">چهار الزام ثابت: پچ تست ۲۴ ساعته · سقف مقرراتی از مرجع رسمی بازار</text>
+  <text direction="rtl" x="840.0" y="410.0" font-size="11.0" text-anchor="start" fill="#22302b">پرهیز از ادعای ترمیم ساختاری · توقف روی پوست تحریک‌شده</text>
+  <text direction="rtl" x="840.0" y="442.0" font-size="11.0" text-anchor="start" fill="#5b6b64">همهٔ فرمول‌ها بی‌آب‌اند؛ pH قابل اندازه‌گیری نیست.</text>
+</svg>

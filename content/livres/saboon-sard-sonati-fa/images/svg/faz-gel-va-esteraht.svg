@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>faz-gel-va-esteraht.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">فاز ژل و دورهٔ استراحت</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">زمان‌بندی میله از قالب تا عرضه</text>
+  <rect x="40.0" y="92.0" width="820.0" height="53.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="746.3" y="115.2" font-size="12.2" text-anchor="middle" fill="#2f6b45">۰ تا ۱ ساعت — اوج فاز ژل</text>
+  <text direction="rtl" x="725.2" y="136.1" font-size="10.4" text-anchor="middle" fill="#22302b">افزایش دما؛ در قالب پوشیده و عایق</text>
+  <rect x="40.0" y="150.0" width="820.0" height="53.0" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="757.7" y="173.2" font-size="12.2" text-anchor="middle" fill="#2f6b45">۱۲ تا ۲۴ ساعت — تثبیت</text>
+  <text direction="rtl" x="746.7" y="194.1" font-size="10.4" text-anchor="middle" fill="#22302b">در قالب؛ پرهیز از جابه‌جایی</text>
+  <rect x="40.0" y="208.0" width="820.0" height="53.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="766.9" y="231.2" font-size="12.2" text-anchor="middle" fill="#2f6b45">۲۴ تا ۴۸ ساعت — برش</text>
+  <text direction="rtl" x="704.7" y="252.1" font-size="10.4" text-anchor="middle" fill="#22302b">میله نیمه‌سخت؛ برش یکنواخت؛ برچسب دسته</text>
+  <rect x="40.0" y="266.0" width="820.0" height="53.0" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="757.7" y="289.2" font-size="12.2" text-anchor="middle" fill="#2f6b45">۲ تا ۴ هفته — خشک‌شدن</text>
+  <text direction="rtl" x="687.2" y="310.1" font-size="10.4" text-anchor="middle" fill="#22302b">کاهش آب سطحی؛ جریان هوا؛ فاصله میان میله‌ها</text>
+  <rect x="40.0" y="324.0" width="820.0" height="53.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="761.1" y="347.2" font-size="12.2" text-anchor="middle" fill="#2f6b45">۶ هفته — آمادهٔ عرضه</text>
+  <text direction="rtl" x="698.9" y="368.1" font-size="10.4" text-anchor="middle" fill="#22302b">کف، سختی، ظاهر، بو؛ سپس آزمون قلیای آزاد</text>
+  <rect x="40.0" y="382.0" width="820.0" height="53.0" rx="8" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="757.7" y="405.2" font-size="12.2" text-anchor="middle" fill="#2f6b45">۶ تا ۸ هفته — تک‌روغن</text>
+  <text direction="rtl" x="726.2" y="426.1" font-size="10.4" text-anchor="middle" fill="#22302b">صابون کاستیلی؛ استراحت طولانی‌تر</text>
+  <rect x="40.0" y="448.0" width="820.0" height="60.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="545.5" y="474.0" font-size="10.8" text-anchor="middle" fill="#22302b">استراحت، مرحلهٔ حذف‌شدنی نیست؛ میلهٔ نارس، کف ضعیف و قلیای آزاد بالاتر دارد.</text>
+</svg>

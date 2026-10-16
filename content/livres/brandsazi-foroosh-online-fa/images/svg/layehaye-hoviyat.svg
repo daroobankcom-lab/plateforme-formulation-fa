@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>layehaye-hoviyat.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شکل ۳-۱ لایه‌های هویت برند</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از هستهٔ ثابت تا نقاط تماس انعطاف‌پذیر</text>
+  <rect x="180.0" y="92.0" width="540.0" height="49.0" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="642.9" y="114.0" font-size="12.2" text-anchor="middle" fill="#6a4f8a">هسته: چرا هستیم</text>
+  <text direction="rtl" x="633.0" y="133.8" font-size="10.4" text-anchor="middle" fill="#22302b">یک جمله؛ سال‌ها ثابت</text>
+  <rect x="180.0" y="147.0" width="540.0" height="49.0" rx="8" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="646.3" y="169.0" font-size="12.2" text-anchor="middle" fill="#6a4f8a">موقعیت و شخصیت</text>
+  <text direction="rtl" x="582.3" y="188.8" font-size="10.4" text-anchor="middle" fill="#22302b">برای چه کسی، چه تفاوتی، با چه لحنی</text>
+  <rect x="180.0" y="202.0" width="540.0" height="49.0" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="660.0" y="224.0" font-size="12.2" text-anchor="middle" fill="#6a4f8a">نام و علامت</text>
+  <text direction="rtl" x="596.9" y="243.8" font-size="10.4" text-anchor="middle" fill="#22302b">چهار آزمون نام؛ ثبت در طبقهٔ ۳</text>
+  <rect x="180.0" y="257.0" width="540.0" height="49.0" rx="8" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="668.0" y="279.0" font-size="12.2" text-anchor="middle" fill="#6a4f8a">زبان بصری</text>
+  <text direction="rtl" x="544.3" y="298.8" font-size="10.4" text-anchor="middle" fill="#22302b">رنگ، قلم، نظام تصویر، لوگو خوانا در ۳۰ پیکسل</text>
+  <rect x="180.0" y="312.0" width="540.0" height="49.0" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="615.4" y="334.0" font-size="12.2" text-anchor="middle" fill="#6a4f8a">صدای برند و واژه‌نامه</text>
+  <text direction="rtl" x="603.7" y="353.8" font-size="10.4" text-anchor="middle" fill="#22302b">واژه‌های ما / واژه‌های ممنوع</text>
+  <rect x="180.0" y="367.0" width="540.0" height="49.0" rx="8" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="668.0" y="389.0" font-size="12.2" text-anchor="middle" fill="#6a4f8a">نقاط تماس</text>
+  <text direction="rtl" x="591.1" y="408.8" font-size="10.4" text-anchor="middle" fill="#22302b">بسته، صفحه، پیام، خدمات، فاکتور</text>
+  <text direction="rtl" x="840.0" y="120.0" font-size="11.0" text-anchor="middle" fill="#5b6b64">ثابت‌تر</text>
+  <line x1="840.0" y1="135.0" x2="840.0" y2="400.0" stroke="#5b6b64" stroke-width="1.2"/>
+  <line x1="840.0" y1="400.0" x2="842.7" y2="391.4" stroke="#5b6b64" stroke-width="1.2"/>
+  <line x1="840.0" y1="400.0" x2="837.3" y2="391.4" stroke="#5b6b64" stroke-width="1.2"/>
+  <text direction="rtl" x="840.0" y="418.0" font-size="11.0" text-anchor="middle" fill="#5b6b64">انعطاف‌پذیرتر</text>
+  <rect x="40.0" y="440.0" width="820.0" height="67.2" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="471.5" y="466.0" font-size="10.6" text-anchor="middle" fill="#22302b">هویت از هسته به سطح ساخته می‌شود؛ هرچه پایین‌تر، تغییر آسان‌تر — اما همهٔ لایه‌ها باید با پروندهٔ</text>
+  <text direction="rtl" x="763.5" y="493.2" font-size="10.6" text-anchor="middle" fill="#22302b">محصول سازگار بمانند.</text>
+</svg>

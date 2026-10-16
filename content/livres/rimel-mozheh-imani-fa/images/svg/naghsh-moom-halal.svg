@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>naghsh-moom-halal.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">موم و حلال: دو ستون ساختار ریمل</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">نسبت این دو، شخصیت محصول را می‌سازد</text>
+  <rect x="40.0" y="100.0" width="400.0" height="168.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="301.4" y="128.0" font-size="12.4" text-anchor="middle" fill="#8a6a2f">۱. موم: شبکه، سختی و آب‌گریزی</text>
+  <rect x="52.0" y="142.0" width="376.0" height="22.5" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="299.5" y="157.3" font-size="10.2" text-anchor="middle" fill="#22302b">موم سخت (کارنوبا): ماندگاری و حجم</text>
+  <rect x="52.0" y="170.5" width="376.0" height="22.5" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="285.2" y="185.8" font-size="10.2" text-anchor="middle" fill="#22302b">موم نرم (زنبور عسل): انعطاف و چسبندگی</text>
+  <rect x="52.0" y="199.0" width="376.0" height="22.5" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="301.4" y="214.3" font-size="10.2" text-anchor="middle" fill="#22302b">نقش: نگه‌داشتن رنگ و ساختار فیلم</text>
+  <rect x="52.0" y="227.5" width="376.0" height="22.5" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="299.5" y="242.8" font-size="10.2" text-anchor="middle" fill="#22302b">خطر: زیادی = کلوخه و سختی برداشتن</text>
+  <rect x="460.0" y="100.0" width="400.0" height="168.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="744.6" y="128.0" font-size="12.4" text-anchor="middle" fill="#3d5a7a">۲. حلال و آب: فاز پیوسته</text>
+  <rect x="472.0" y="142.0" width="376.0" height="22.5" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="746.3" y="157.3" font-size="10.2" text-anchor="middle" fill="#22302b">آب: پایهٔ فرمول امولسیونی</text>
+  <rect x="472.0" y="170.5" width="376.0" height="22.5" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="735.7" y="185.8" font-size="10.2" text-anchor="middle" fill="#22302b">حلال فرار: پایهٔ فرمول بی‌آب</text>
+  <rect x="472.0" y="199.0" width="376.0" height="22.5" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="731.9" y="214.3" font-size="10.2" text-anchor="middle" fill="#22302b">نقش: پخش‌شدگی و اعمال یکنواخت</text>
+  <rect x="472.0" y="227.5" width="376.0" height="22.5" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="748.2" y="242.8" font-size="10.2" text-anchor="middle" fill="#22302b">خطر: زیادی = افت ماندگاری</text>
+  <rect x="40.0" y="286.0" width="820.0" height="32.0" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="782.0" y="307.8" font-size="11.2" text-anchor="middle" fill="#6a4f8a">سهم موم از فرمول</text>
+  <text direction="rtl" x="566.1" y="307.8" font-size="11.2" text-anchor="middle" fill="#6a4f8a">حس و رفتار</text>
+  <rect x="40.0" y="322.0" width="820.0" height="36.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="796.3" y="345.8" font-size="10.4" text-anchor="middle" fill="#22302b">کم (۱۰ تا ۱۵٪)</text>
+  <text direction="rtl" x="490.0" y="345.8" font-size="10.4" text-anchor="middle" fill="#22302b">فیلم نرم، حجم کم، ماندگاری کمتر</text>
+  <rect x="40.0" y="362.0" width="820.0" height="36.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="784.6" y="385.8" font-size="10.4" text-anchor="middle" fill="#22302b">متوسط (۱۵ تا ۲۵٪)</text>
+  <text direction="rtl" x="463.7" y="385.8" font-size="10.4" text-anchor="middle" fill="#22302b">تعادل حجم و ماندگاری؛ بازهٔ رایج بازار</text>
+  <rect x="40.0" y="402.0" width="820.0" height="36.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="787.6" y="425.8" font-size="10.4" text-anchor="middle" fill="#22302b">بالا (بالای ۲۵٪)</text>
+  <text direction="rtl" x="505.6" y="425.8" font-size="10.4" text-anchor="middle" fill="#22302b">حجم زیاد، ریسک کلوخه و ریزش</text>
+  <text direction="rtl" x="581.6" y="452.0" font-size="10.3" text-anchor="middle" fill="#5b6b64">نسبت را در دمای مرجع بسنجید؛ موم در دمای گرم کارگاه نرم‌تر رفتار می‌کند.</text>
+</svg>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>manabe-va-noqat-kontrol-mikrobi.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">منابع و نقاط کنترل میکروبی</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از آب فعال تا نگهداری</text>
+  <rect x="668.5" y="104.0" width="191.5" height="250.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="796.3" y="132.0" font-size="12.0" text-anchor="middle" fill="#3d5a7a">آب فعال بالا</text>
+  <rect x="680.5" y="146.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="777.4" y="166.4" font-size="9.8" text-anchor="middle" fill="#22302b">گلاب، سامانهٔ آبی</text>
+  <rect x="680.5" y="211.3" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="798.5" y="231.7" font-size="9.8" text-anchor="middle" fill="#22302b">رشد سریع‌تر</text>
+  <rect x="680.5" y="276.7" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="800.9" y="290.5" font-size="9.2" text-anchor="middle" fill="#22302b">مبنای تصمیم</text>
+  <text direction="rtl" x="803.5" y="301.3" font-size="9.2" text-anchor="middle" fill="#22302b">نگه‌دارنده</text>
+  <rect x="459.0" y="104.0" width="191.5" height="250.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="580.1" y="132.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">pH ملایم اسیدی</text>
+  <rect x="471.0" y="146.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="569.9" y="159.8" font-size="9.2" text-anchor="middle" fill="#22302b">۴٫۵ تا ۵٫۵ در گلاب</text>
+  <text direction="rtl" x="611.2" y="170.6" font-size="9.2" text-anchor="middle" fill="#22302b">طبیعی</text>
+  <rect x="471.0" y="211.3" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="564.7" y="225.1" font-size="9.2" text-anchor="middle" fill="#22302b">بازدارندگی نسبی، نه</text>
+  <text direction="rtl" x="614.7" y="235.9" font-size="9.2" text-anchor="middle" fill="#22302b">کافی</text>
+  <rect x="471.0" y="276.7" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="565.2" y="297.1" font-size="9.8" text-anchor="middle" fill="#22302b">آزمون ISO 11930 لازم</text>
+  <rect x="249.5" y="104.0" width="191.5" height="250.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="368.3" y="132.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">دستکاری و بسته</text>
+  <rect x="261.5" y="146.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="351.7" y="159.8" font-size="9.2" text-anchor="middle" fill="#22302b">انگشت، پد، قطره‌چکان</text>
+  <text direction="rtl" x="408.6" y="170.6" font-size="9.2" text-anchor="middle" fill="#22302b">باز</text>
+  <rect x="261.5" y="211.3" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="355.6" y="231.7" font-size="9.8" text-anchor="middle" fill="#22302b">آلودگی پس از تولید</text>
+  <rect x="261.5" y="276.7" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="356.9" y="290.5" font-size="9.2" text-anchor="middle" fill="#22302b">پمپ بسته و پرهیز از</text>
+  <text direction="rtl" x="371.6" y="301.3" font-size="9.2" text-anchor="middle" fill="#22302b">برگرداندن مایع</text>
+  <rect x="40.0" y="104.0" width="191.5" height="250.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="188.0" y="132.0" font-size="12.0" text-anchor="middle" fill="#a1563f">نگهداری</text>
+  <rect x="52.0" y="146.0" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="174.6" y="166.4" font-size="9.8" text-anchor="middle" fill="#22302b">گرما و نور</text>
+  <rect x="52.0" y="211.3" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="152.6" y="231.7" font-size="9.8" text-anchor="middle" fill="#22302b">افت سنجه‌های حسی</text>
+  <rect x="52.0" y="276.7" width="167.5" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="149.1" y="290.5" font-size="9.2" text-anchor="middle" fill="#22302b">یخچال برای سامانهٔ</text>
+  <text direction="rtl" x="179.3" y="301.3" font-size="9.2" text-anchor="middle" fill="#22302b">بدون الکل</text>
+  <rect x="40.0" y="372.0" width="820.0" height="96.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="486.8" y="398.0" font-size="10.8" text-anchor="middle" fill="#22302b">گلاب، نگه‌دارنده نیست و ضدعفونی‌کننده هم نیست؛ آزمون نگه‌دارنده در هر فرمول آبی الزامی است.</text>
+</svg>

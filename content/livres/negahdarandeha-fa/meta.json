@@ -1,0 +1,63 @@
+{
+  "slug": "negahdarandeha-fa",
+  "titre": "نگه‌دارنده‌ها: انتخاب، غلظت و ایمنی",
+  "sousTitre": "از میکروبیولوژی محصول و فعالیت آبی تا خانواده‌های نگه‌دارنده، pH، سامانه‌های ترکیبی، آزمون چالش ISO 11930، مقررات و پنج سامانهٔ مرجع",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل — متن (۲۰ بخش)، ۱۶ شکل SVG، ۶ تصویر آموزشی و طرح جلد",
+  "cible": "فرمولاتور مبتدی تا میانی، مسئول کنترل کیفیت، داروساز آرایشی، تولیدکنندهٔ کوچک‌مقیاس",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۲۵)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-chera-negahdarande.md",
+    "chapitres/02-mikrobiolozhi-mahsool.md",
+    "chapitres/03-avamel-dakheli-khareji.md",
+    "chapitres/04-shimi-asar-zeddemikrobi.md",
+    "chapitres/05-asidhaye-ali.md",
+    "chapitres/06-alkolha-glikolha.md",
+    "chapitres/07-khanevadehaye-pormonaghesheh.md",
+    "chapitres/08-chandkarehha.md",
+    "chapitres/09-asar-formool-bar-karayi.md",
+    "chapitres/10-tarrahi-samaneh-tarkibi.md",
+    "chapitres/11-azmoon-chalesh.md",
+    "chapitres/12-paedari-shimiayi-basteh.md",
+    "chapitres/13-kargah-panj-samaneh.md",
+    "chapitres/14-mogharrarat-imani-edaa.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها (۱۴ برگهٔ کار)",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "a_completer": [],
+    "plan": "content/livres/negahdarandeha-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig43.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.",
+  "couverture": "images/couverture/couverture-negahdarandeha-fa.jpg",
+  "stats": {
+    "mots": 26188,
+    "tableaux": 147,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 129
+  }
+}

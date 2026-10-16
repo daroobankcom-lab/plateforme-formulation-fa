@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>سبد محصول: چهار ردهٔ کاربردی نیاسین‌آمید</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">سبد محصول نیاسین‌آمید</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">چهار ردهٔ کاربردی و محدودیت فرمولاسیونی هر رده</text>
+
+  <!-- Rade 1 -->
+  <g direction="rtl" font-size="12.5" fill="#22302b">
+    <rect x="470" y="80" width="390" height="96" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="844" y="106" font-size="13.5">کنترل چربی و ظاهر منافذ</text>
+    <text x="844" y="130" font-size="11.5" fill="#2f6b45">ژل، ژل‌کرم، سرم سبک — ۲ تا ۵٪</text>
+    <text x="844" y="152" font-size="11.5" fill="#8f3f22">محدودیت: حس چربی و تِک شدن پلیمرها</text>
+
+    <rect x="470" y="188" width="390" height="96" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="844" y="214" font-size="13.5">یکنواختی رنگ و ظاهر لک</text>
+    <text x="844" y="238" font-size="11.5" fill="#7d4a12">امولسیون روزانه، سرم — ۴ تا ۵٪</text>
+    <text x="844" y="260" font-size="11.5" fill="#8f3f22">محدودیت: ادعا؛ مدت اثر باید ذکر شود</text>
+
+    <rect x="470" y="296" width="390" height="96" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="844" y="322" font-size="13.5">آبرسانی و سد پوستی</text>
+    <text x="844" y="346" font-size="11.5" fill="#1f3a76">کرم، لوسیون، ماسک — ۲ تا ۴٪</text>
+    <text x="844" y="368" font-size="11.5" fill="#8f3f22">محدودیت: انسداد ظرف و حس سنگینی</text>
+
+    <rect x="470" y="404" width="390" height="76" rx="10" fill="#f0e6f4" stroke="#b99ccb"/>
+    <text x="844" y="430" font-size="13.5">مراقبت بدن، دست و پوست سر</text>
+    <text x="844" y="454" font-size="11.5" fill="#5b3f7a">لوسیون بدن، کرم دست — ۳ تا ۵٪</text>
+  </g>
+
+  <!-- Axe / decision -->
+  <g direction="rtl" font-size="12" fill="#22302b">
+    <rect x="60" y="80" width="380" height="400" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+    <text x="424" y="106" font-size="13.5">پرسش‌های پیش از انتخاب رده</text>
+    <g font-size="11.5" fill="#5b6b64">
+      <text x="424" y="136">۱. محصول ماندنی است یا شست‌وشویی؟</text>
+      <text x="424" y="162">۲. pH هدف با چه نگهدارنده‌ای سازگار است؟</text>
+      <text x="424" y="188">۳. امکان افزودن زیر ۴۰ درجه وجود دارد؟</text>
+      <text x="424" y="214">۴. ناخالصی نیکوتینیک اسید چطور پایش می‌شود؟</text>
+      <text x="424" y="240">۵. ادعای روی بسته با کدام سند دفاع می‌شود؟</text>
+    </g>
+    <line x1="80" y1="266" x2="420" y2="266" stroke="#cdd8d1"/>
+    <text x="424" y="294" font-size="13">سه قاعدهٔ مشترک همهٔ رده‌ها</text>
+    <g font-size="11.5" fill="#2f6b45">
+      <text x="424" y="322">pH هدف ۵ تا ۷ · افزودن سرد و دیرهنگام</text>
+      <text x="424" y="348">پایش نیکوتینیک اسید در طول عمر قفسه</text>
+      <text x="424" y="374">آزمون پایداری و چالش، پیش از عرضه</text>
+    </g>
+    <rect x="80" y="404" width="340" height="56" rx="8" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="404" y="426" font-size="11.5" fill="#8f3f22">ردهٔ marketing ≠ ردهٔ اثربخشی: هر دو را جدا بنویسید.</text>
+    <text x="404" y="448" font-size="11" fill="#8f3f22">محصول شست‌وشویی، بخش زیادی از ماده را می‌شوید.</text>
+  </g>
+</svg>

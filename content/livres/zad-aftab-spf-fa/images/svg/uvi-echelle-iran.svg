@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>مقیاس شاخص پرتو فرابنفش و اقدام‌های توصیه‌شده</title>
+  <rect width="900" height="470" fill="#faf7f2"/>
+
+  <text direction="rtl" x="450" y="38" font-size="22" text-anchor="middle" fill="#22302b">شاخص پرتو فرابنفش و اقدام‌های متناظر</text>
+  <text direction="rtl" x="450" y="62" font-size="14" text-anchor="middle" fill="#5b6b64">مقیاس سازمان جهانی بهداشت؛ در ایران شاخص «بسیار زیاد» و «حدی» در ماه‌های میانی سال رایج است</text>
+
+  <!-- Barre d'échelle -->
+  <g>
+    <rect x="40" y="84" width="164" height="34" fill="#3f8f5f"/>
+    <rect x="204" y="84" width="164" height="34" fill="#d9b02c"/>
+    <rect x="368" y="84" width="164" height="34" fill="#e08a2e"/>
+    <rect x="532" y="84" width="164" height="34" fill="#c0392b"/>
+    <rect x="696" y="84" width="164" height="34" fill="#6b2d6b"/>
+    <g font-size="15" fill="#ffffff" text-anchor="middle" direction="rtl">
+      <text x="122" y="107">۰–۲ کم</text>
+      <text x="286" y="107">۳–۵ متوسط</text>
+      <text x="450" y="107">۶–۷ زیاد</text>
+      <text x="614" y="107">۸–۱۰ بسیار زیاد</text>
+      <text x="778" y="107">۱۱+ حدی</text>
+    </g>
+  </g>
+
+  <!-- Boîtes d'action -->
+  <g font-size="13" fill="#22302b" direction="rtl">
+    <rect x="40" y="130" width="164" height="96" rx="8" fill="#eef4ef" stroke="#cdd8d1"/>
+    <text x="196" y="152" text-anchor="end">محافظت پایه:</text>
+    <text x="196" y="174" text-anchor="end">کلاه، عینک</text>
+    <text x="196" y="196" text-anchor="end">ضدآفتاب روزمره</text>
+
+    <rect x="204" y="130" width="164" height="96" rx="8" fill="#f7f2df" stroke="#e0d4a8"/>
+    <text x="360" y="152" text-anchor="end">ضدآفتاب با مقدار کافی</text>
+    <text x="360" y="174" text-anchor="end">سایه در ساعات میانی</text>
+    <text x="360" y="196" text-anchor="end">پوشش نازک</text>
+
+    <rect x="368" y="130" width="164" height="96" rx="8" fill="#fbeee0" stroke="#e6c9a3"/>
+    <text x="524" y="152" text-anchor="end">پرهیز از آفتاب مستقیم</text>
+    <text x="524" y="174" text-anchor="end">تکرار مصرف</text>
+    <text x="524" y="196" text-anchor="end">پوشش سر و شانه</text>
+
+    <rect x="532" y="130" width="164" height="96" rx="8" fill="#f9e4e0" stroke="#e0a99f"/>
+    <text x="688" y="152" text-anchor="end">سایه اجباری در اوج</text>
+    <text x="688" y="174" text-anchor="end">ضدآفتاب مقاوم به آب</text>
+    <text x="688" y="196" text-anchor="end">عینک استاندارد UV</text>
+
+    <rect x="696" y="130" width="164" height="96" rx="8" fill="#f1e5f1" stroke="#c9a9c9"/>
+    <text x="852" y="152" text-anchor="end">پرهیز از خروج غیرضروری</text>
+    <text x="852" y="174" text-anchor="end">از ۱۰ تا ۱۶</text>
+    <text x="852" y="196" text-anchor="end">بازبینی ویتامین D با پزشک</text>
+  </g>
+
+  <!-- Fenêtre horaire -->
+  <rect x="40" y="246" width="820" height="52" rx="8" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="268" font-size="13" fill="#22302b">بازهٔ حساس روز در ایران: ساعتی که خورشید بالاست، پرتو UVB به سرعت بالا می‌رود؛ در همین زمان</text>
+  <text direction="rtl" x="844" y="288" font-size="13" fill="#22302b">مقدار کاربرد و تکرار مصرف، بیشترین اثر را بر محافظت واقعی دارد.</text>
+
+  <!-- Note données Iran -->
+  <rect x="40" y="314" width="820" height="76" rx="8" fill="#f6ebd6" stroke="#e0c9a0"/>
+  <text direction="rtl" x="844" y="338" font-size="14" fill="#7d4a12">در سال‌های ۲۰۲۳ و ۲۰۲۵، گزارش‌های رسمی و خبری رسیدن شاخص تهران به ۱۱ تا ۱۳ و ثبت مقادیر مشابه</text>
+  <text direction="rtl" x="844" y="360" font-size="14" fill="#7d4a12">در اصفهان، مشهد، شیراز، تبریز و اهواز را ثبت کرده‌اند. «حدی» به این معناست که پوست بدون محافظت</text>
+  <text direction="rtl" x="844" y="382" font-size="14" fill="#7d4a12">ممکن است در چند دقیقه سرخی و آسیب پیدا کند.</text>
+
+  <!-- Échelle de risque -->
+  <text direction="rtl" x="844" y="424" font-size="12" fill="#5b6b64">منبع طبقه‌بندی: راهنمای شاخص پرتو فرابنفش سازمان جهانی بهداشت (۲۰۰۲)؛ داده‌های ایران: گزارش‌های خبری ۲۰۲۳ و ۲۰۲۵ (برای عدد مشخص به مرجع هواشناسی رسمی مراجعه شود).</text>
+  <text direction="rtl" x="844" y="448" font-size="12" fill="#5b6b64">شکل ۱-۲ — مقیاس شاخص و اقدام‌های متناظر؛ ساده‌سازی توصیه‌های نهادهای بین‌المللی.</text>
+</svg>

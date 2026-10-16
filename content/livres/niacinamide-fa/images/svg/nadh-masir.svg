@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>مسیر تبدیل نیاسین‌آمید به NAD⁺ در سلول</title>
+  <defs>
+    <marker id="n" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#2b4fa3"/>
+    </marker>
+  </defs>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">از فرمول تا سلول: مسیر نیاسین‌آمید → NAD⁺</text>
+
+  <!-- Étape 1 -->
+  <rect x="620" y="76" width="240" height="86" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+  <text direction="rtl" x="844" y="102" font-size="13" fill="#2f6b45">۱ — نفوذ در لایهٔ شاخی</text>
+  <text direction="rtl" x="844" y="124" font-size="11.5" fill="#2f6b45">مسیرهای بین‌سلولی، ترانس‌سلولی و ضمائم</text>
+  <text direction="rtl" x="844" y="144" font-size="11.5" fill="#2f6b45">نیازمند فرمول با رهایش مناسب</text>
+
+  <!-- Étape 2 -->
+  <rect x="360" y="76" width="240" height="86" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+  <text direction="rtl" x="584" y="102" font-size="13" fill="#1f3a76">۲ — ورود به کراتینوسیت</text>
+  <text direction="rtl" x="584" y="124" font-size="11.5" fill="#1f3a76">مولکول آبدوست، از غشا با ناقل‌های ویژه</text>
+  <text direction="rtl" x="584" y="144" font-size="11.5" fill="#1f3a76">عبور می‌کند</text>
+
+  <!-- Étape 3 -->
+  <rect x="100" y="76" width="240" height="86" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+  <text direction="rtl" x="324" y="102" font-size="13" fill="#7d4a12">۳ — تبدیل: NAMPT و NMNAT</text>
+  <text direction="rtl" x="324" y="124" font-size="11.5" fill="#7d4a12">نیاسین‌آمید ← NMN ← NAD⁺</text>
+  <text direction="rtl" x="324" y="144" font-size="11.5" fill="#7d4a12">دو مرحله، دو آنزیم</text>
+
+  <!-- Flèches -->
+  <g stroke="#2b4fa3" stroke-width="2" marker-end="url(#n)">
+    <line x1="616" y1="119" x2="606" y2="119"/>
+    <line x1="356" y1="119" x2="346" y2="119"/>
+  </g>
+
+  <!-- Trois usages -->
+  <g>
+    <rect x="620" y="196" width="240" height="130" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+    <text direction="rtl" x="844" y="220" font-size="13" fill="#22302b">مصرف ۱ — انرژی سلولی</text>
+    <g direction="rtl" font-size="11.5" fill="#5b6b64">
+      <text x="844" y="244">NAD⁺ حامل الکترون در زنجیرهٔ تنفسی</text>
+      <text x="844" y="264">افزایش ATP و متابولیسم فعال‌تر</text>
+      <text x="844" y="292">پیامد پوستی: چرخهٔ سلولی و بازسازی</text>
+      <text x="844" y="312">لایهٔ اپیدرمی</text>
+    </g>
+
+    <rect x="360" y="196" width="240" height="130" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+    <text direction="rtl" x="584" y="220" font-size="13" fill="#22302b">مصرف ۲ — ترمیم DNA</text>
+    <g direction="rtl" font-size="11.5" fill="#5b6b64">
+      <text x="584" y="244">PARP برای ترمیم شکست‌های DNA</text>
+      <text x="584" y="264">به NAD⁺ نیاز دارد</text>
+      <text x="584" y="292">پرتو فرابنفش، NAD⁺ را کم می‌کند</text>
+      <text x="584" y="312">← تأمین پیش‌ساز، ظرفیت ترمیم را بهتر می‌کند</text>
+    </g>
+
+    <rect x="100" y="196" width="240" height="130" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+    <text direction="rtl" x="324" y="220" font-size="13" fill="#22302b">مصرف ۳ — سامانهٔ آنتی‌اکسیدانی</text>
+    <g direction="rtl" font-size="11.5" fill="#5b6b64">
+      <text x="324" y="244">NADPH در بازسازی گلوتاتیون</text>
+      <text x="324" y="264">کاهش آسیب اکسیداتیو</text>
+      <text x="324" y="292">اثر بر AGEs و سختی کلاژن</text>
+      <text x="324" y="312">(شواهد انسانی محدودتر)</text>
+    </g>
+  </g>
+
+  <!-- Message -->
+  <rect x="60" y="352" width="800" height="120" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="378" font-size="13" fill="#22302b">چرا این مسیر برای فرمولاتور مهم است؟</text>
+  <g direction="rtl" font-size="12" fill="#5b6b64">
+    <text x="844" y="402">• اثربخشی، به رسیدن مقدار کافی به سلول بسته است، نه فقط به درصد روی برچسب.</text>
+    <text x="844" y="424">• در پوستی که سد آن آسیب دیده یا خشک است، نفوذ تغییر می‌کند؛ فرمول باید این را در نظر بگیرد.</text>
+    <text x="844" y="446">• بخشی از اثر (ترمیم DNA، ایمنی) در مطالعات خوراکی به‌دست آمده و نباید به محصول موضعی نسبت داده شود.</text>
+  </g>
+</svg>

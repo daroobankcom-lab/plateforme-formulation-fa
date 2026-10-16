@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>سازوکارهای افت محافظت در آب، عرق و مالش</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">پنج مسیر افت محافظت روی پوست</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر مسیر، راهکار فرمولاتی متفاوتی می‌طلبد</text>
+
+  <!-- Coupe peau + film -->
+  <rect x="60" y="80" width="780" height="46" rx="6" fill="#f6e7e2" stroke="#d6a9a9"/>
+  <text direction="rtl" x="828" y="108" font-size="12.5" fill="#8f3f22">لایهٔ محافظ روی پوست (فیلم نازک)</text>
+  <rect x="60" y="126" width="780" height="60" rx="6" fill="#f2e3cd" stroke="#dcc7a5"/>
+  <text direction="rtl" x="828" y="150" font-size="12.5" fill="#7d5a12">لایهٔ شاخی</text>
+  <text direction="rtl" x="828" y="172" font-size="11.5" fill="#7d5a12">اپیدرم</text>
+
+  <!-- Flux 1 -->
+  <g>
+    <rect x="620" y="212" width="220" height="104" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text direction="rtl" x="824" y="236" font-size="13" fill="#1f3a76">۱ — شسته‌شدن امولسیفایر</text>
+    <text direction="rtl" x="824" y="258" font-size="12" fill="#1f3a76">آب، بخشی از امولسیفایر سطحی را می‌کَند</text>
+    <text direction="rtl" x="824" y="278" font-size="12" fill="#1f3a76">امضا: ترک‌های ریز و لکه‌های بی‌محافظت</text>
+    <text direction="rtl" x="824" y="298" font-size="12" fill="#1f3a76">درمان: فیلم‌ساز آب‌گریز</text>
+
+    <rect x="360" y="212" width="220" height="104" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text direction="rtl" x="564" y="236" font-size="13" fill="#7d4a12">۲ — خروج فیلتر آبدوست</text>
+    <text direction="rtl" x="564" y="258" font-size="12" fill="#7d4a12">عرق و آب، فیلتر محلول را رقیق می‌کنند</text>
+    <text direction="rtl" x="564" y="278" font-size="12" fill="#7d4a12">امضا: افت جذب در نقطهٔ بیشینهٔ آن فیلتر</text>
+    <text direction="rtl" x="564" y="298" font-size="12" fill="#7d4a12">درمان: حذف/کاهش فیلتر آبدوست</text>
+
+    <rect x="100" y="212" width="220" height="104" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text direction="rtl" x="304" y="236" font-size="13" fill="#2f6b45">۳ — روان‌شدن لایه</text>
+    <text direction="rtl" x="304" y="258" font-size="12" fill="#2f6b45">تعریق، فیلم را جابه‌جا می‌کند</text>
+    <text direction="rtl" x="304" y="278" font-size="12" fill="#2f6b45">امضا: ضخامت نایکنواخت، تجمع در چروک‌ها</text>
+    <text direction="rtl" x="304" y="298" font-size="12" fill="#2f6b45">درمان: موم سبک + پلیمر چسبنده</text>
+  </g>
+
+  <!-- Flux 4 et 5 -->
+  <g>
+    <rect x="470" y="336" width="370" height="96" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text direction="rtl" x="824" y="360" font-size="13" fill="#8f3f22">۴ — مالش و خشک‌کردن با حوله</text>
+    <g direction="rtl" font-size="12" fill="#8f3f22">
+      <text x="824" y="382">بزرگ‌ترین افت ناگهانی محافظت، از مالش می‌آید.</text>
+      <text x="824" y="402">درمان: آموزش تکرار مصرف — نه وعدهٔ ماندگاری کامل.</text>
+      <text x="824" y="422">درمان تکمیلی: فرمول با چسبندگی کمتر به الیاف حوله.</text>
+    </g>
+
+    <rect x="60" y="336" width="390" height="96" rx="10" fill="#f0e6f4" stroke="#b99ccb"/>
+    <text direction="rtl" x="434" y="360" font-size="13" fill="#4a1d6e">۵ — واکنش‌های محیطی</text>
+    <g direction="rtl" font-size="12" fill="#4a1d6e">
+      <text x="434" y="382">کلر آب استخر، گردوغبار و آلودگی، می‌توانند با لایه برهم‌کنش کنند.</text>
+      <text x="434" y="402">شواهد این حوزه محدود است؛ ادعای قاطع نکنید و پایش کنید.</text>
+      <text x="434" y="422">درمان: پایداری شیمیایی فیلترها + آنتی‌اکسیدان.</text>
+    </g>
+  </g>
+
+  <!-- Message clé -->
+  <rect x="60" y="452" width="780" height="52" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="828" y="474" font-size="13" fill="#22302b">پیام کلیدی: آب به‌تنهایی دشمن لایه نیست؛ ترکیب آب + مالش + ضخامت نایکنواخت، محافظت را از بین می‌برد.</text>
+  <text direction="rtl" x="828" y="494" font-size="12.5" fill="#5b6b64">پس راهبرد مقاومت آبی، هم فرمولاتی است و هم آموزشی (تکرار مصرف پس از شنا، تعریق و حوله).</text>
+</svg>

@@ -1,0 +1,64 @@
+{
+ "slug": "krem-shab-fa",
+ "titre": "کرم شب: ساختار و کاربرد",
+ "sousTitre": "از زیست‌شناسی شب پوست و معماری امولسیون تا رتینوئیدها، پپتیدها و کارگاه پنج فرمول شبانه",
+ "auteur": "دکتر آریا مرادخانی",
+ "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+ "langue": "fa",
+ "edition": "نسخه اول",
+ "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد",
+ "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
+ "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+ "protection": {
+  "filigrane": false,
+  "accesProtege": false
+ },
+ "chapitres": [
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-krem-shab-chist.md",
+  "chapitres/02-zist-shenasi-shab.md",
+  "chapitres/03-memari-emolasion.md",
+  "chapitres/04-tarmim-sad.md",
+  "chapitres/05-abresani-shabaneh.md",
+  "chapitres/06-ratinoid-shab.md",
+  "chapitres/07-peptide-niasinamid.md",
+  "chapitres/08-mavad-namonaseb.md",
+  "chapitres/09-formoolasion-krem-shab.md",
+  "chapitres/10-paydari-azmoon.md",
+  "chapitres/11-sanjesh-shab.md",
+  "chapitres/12-barnameh-shab.md",
+  "chapitres/13-kargah-panj-formool.md",
+  "chapitres/14-natije-giri.md",
+  "chapitres/15-vazhenameh.md",
+  "chapitres/16-manabe.md",
+  "chapitres/17-pivashtha.md",
+  "chapitres/99-darbareh-nevisande.md"
+ ],
+ "avancement": {
+  "redige": [
+   "طرح ساختار (00-plan.md)",
+   "پیش‌گفتار",
+   "فصل ۱ تا ۱۳",
+   "نتیجه‌گیری",
+   "واژه‌نامه (۷ بخش + اختصارات برچسب)",
+   "منابع (۹ بخش، ۵۳ مدخل + یادداشت روش‌شناختی)",
+   "۱۰ پیوست کاربردی",
+   "دربارهٔ نویسنده و جدول ۱۷ جلد مجموعه",
+   "۱۶ شکل SVG",
+   "۶ عکس آموزشی",
+   "طرح جلد «کتاب هفدهم»",
+   "یادداشت‌های تولید (NOTES.md)"
+  ],
+  "a_completer": [],
+  "plan": "content/livres/krem-shab-fa/00-plan.md"
+ },
+ "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب هفدهم».",
+ "stats": {
+  "mots": 25190,
+  "tableaux": 166,
+  "svg": 16,
+  "photos": 6,
+  "pagesEstimees": 130
+ },
+ "couverture": "images/couverture/couverture.jpg"
+}

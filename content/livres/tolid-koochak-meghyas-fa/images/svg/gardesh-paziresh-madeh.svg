@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>gardesh-paziresh-madeh.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شکل ۵-۱ — گردش پذیرش مادهٔ اولیه</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از در ورودی تا انبار</text>
+  <rect x="715.0" y="96.0" width="150.0" height="230.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="835.0" y="124.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">ورود</text>
+  <rect x="727.0" y="138.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="803.3" y="151.8" font-size="9.2" text-anchor="middle" fill="#22302b">بررسی بسته و</text>
+  <text direction="rtl" x="825.8" y="162.6" font-size="9.2" text-anchor="middle" fill="#22302b">برچسب</text>
+  <rect x="727.0" y="196.7" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="792.4" y="217.1" font-size="10.0" text-anchor="middle" fill="#22302b">تطبیق با سفارش</text>
+  <rect x="727.0" y="255.3" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="809.3" y="275.7" font-size="10.0" text-anchor="middle" fill="#22302b">CoA ضمیمه؟</text>
+  <line x1="711.0" y1="211.0" x2="699.0" y2="211.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="699.0" y1="211.0" x2="707.6" y2="213.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="699.0" y1="211.0" x2="707.6" y2="208.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="545.0" y="96.0" width="150.0" height="230.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="651.5" y="124.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">قرنطینه</text>
+  <rect x="557.0" y="138.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="640.2" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">برچسب زرد</text>
+  <rect x="557.0" y="196.7" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="625.2" y="217.1" font-size="10.0" text-anchor="middle" fill="#22302b">لات داخلی RM-…</text>
+  <rect x="557.0" y="255.3" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="633.6" y="275.7" font-size="10.0" text-anchor="middle" fill="#22302b">ثبت در دفتر</text>
+  <line x1="541.0" y1="211.0" x2="529.0" y2="211.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="529.0" y1="211.0" x2="537.6" y2="213.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="529.0" y1="211.0" x2="537.6" y2="208.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="375.0" y="96.0" width="150.0" height="230.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="464.6" y="124.0" font-size="12.0" text-anchor="middle" fill="#3d5a7a">آزمون پذیرش</text>
+  <rect x="387.0" y="138.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="472.8" y="151.8" font-size="9.2" text-anchor="middle" fill="#22302b">ظاهر، بو،</text>
+  <text direction="rtl" x="478.9" y="162.6" font-size="9.2" text-anchor="middle" fill="#22302b">شناسایی</text>
+  <rect x="387.0" y="196.7" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="456.5" y="210.5" font-size="9.2" text-anchor="middle" fill="#22302b">pH / PV / میکروب</text>
+  <text direction="rtl" x="480.6" y="221.3" font-size="9.2" text-anchor="middle" fill="#22302b">(پرخطر)</text>
+  <rect x="387.0" y="255.3" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="476.3" y="269.1" font-size="9.2" text-anchor="middle" fill="#22302b">تطبیق با</text>
+  <text direction="rtl" x="482.3" y="279.9" font-size="9.2" text-anchor="middle" fill="#22302b">مشخصات</text>
+  <line x1="371.0" y1="211.0" x2="359.0" y2="211.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="359.0" y1="211.0" x2="367.6" y2="213.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="359.0" y1="211.0" x2="367.6" y2="208.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="205.0" y="96.0" width="150.0" height="230.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="320.5" y="124.0" font-size="12.0" text-anchor="middle" fill="#a1563f">تصمیم</text>
+  <rect x="217.0" y="138.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="296.8" y="151.8" font-size="9.2" text-anchor="middle" fill="#22302b">آزاد: برچسب</text>
+  <text direction="rtl" x="322.6" y="162.6" font-size="9.2" text-anchor="middle" fill="#22302b">سبز</text>
+  <rect x="217.0" y="196.7" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="303.7" y="210.5" font-size="9.2" text-anchor="middle" fill="#22302b">رد: برچسب</text>
+  <text direction="rtl" x="302.8" y="221.3" font-size="9.2" text-anchor="middle" fill="#22302b">قرمز، جدا</text>
+  <rect x="217.0" y="255.3" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="295.9" y="269.1" font-size="9.2" text-anchor="middle" fill="#22302b">امضای مسئول</text>
+  <text direction="rtl" x="315.8" y="279.9" font-size="9.2" text-anchor="middle" fill="#22302b">کیفیت</text>
+  <line x1="201.0" y1="211.0" x2="189.0" y2="211.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="189.0" y1="211.0" x2="197.6" y2="213.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="189.0" y1="211.0" x2="197.6" y2="208.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="35.0" y="96.0" width="150.0" height="230.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="150.5" y="124.0" font-size="12.0" text-anchor="middle" fill="#6a4f8a">انبار</text>
+  <rect x="47.0" y="138.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="116.1" y="158.4" font-size="10.0" text-anchor="middle" fill="#22302b">دما/نور/رطوبت</text>
+  <rect x="47.0" y="196.7" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="151.8" y="217.1" font-size="10.0" text-anchor="middle" fill="#22302b">FEFO</text>
+  <rect x="47.0" y="255.3" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="116.1" y="275.7" font-size="10.0" text-anchor="middle" fill="#22302b">ظرف اصلی بسته</text>
+  <rect x="40.0" y="360.0" width="820.0" height="67.6" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="458.7" y="386.0" font-size="10.8" text-anchor="middle" fill="#22302b">مادهٔ بدون شناسنامه (CoA، لات، تاریخ، آزمون پذیرش) در MBR جایی ندارد؛ آب هم یک مادهٔ اولیه است و همین</text>
+  <text direction="rtl" x="782.3" y="413.6" font-size="10.8" text-anchor="middle" fill="#22302b">مسیر را می‌رود.</text>
+</svg>

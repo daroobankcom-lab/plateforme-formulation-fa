@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پنج فرمول کارگاه در یک نگاه</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">پنج فرمول کارگاه در یک نگاه</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">درصد مادهٔ فعال، pH هدف، ردهٔ محصول و ریسک اصلی</text>
+
+  <g direction="rtl" font-size="11.5" fill="#22302b">
+    <rect x="40" y="76" width="820" height="32" rx="6" fill="#eaeee9"/>
+    <text x="848" y="98" font-size="12">فرمول</text>
+    <text x="672" y="98" font-size="12">درصد</text>
+    <text x="590" y="98" font-size="12">pH هدف</text>
+    <text x="440" y="98" font-size="12">ردهٔ محصول</text>
+    <text x="180" y="98" font-size="12">ریسک اصلی</text>
+
+    <rect x="40" y="114" width="820" height="50" rx="6" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="848" y="136">سرم پرقدرت</text>
+    <text x="672" y="136">۲۰٪</text>
+    <text x="590" y="136">۲٫۵–۳٫۰</text>
+    <text x="440" y="136">سرم روزانه</text>
+    <text x="180" y="136" fill="#8f3f22">تحریک پوست؛ نیازمند هشدار برچسب</text>
+    <text x="180" y="155" font-size="10.5" fill="#5b6b64">مصرف یک‌روز‌درمیان برای شروع</text>
+
+    <rect x="40" y="170" width="820" height="50" rx="6" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="848" y="192">سرم دوفرمی</text>
+    <text x="672" y="192">۱۰٪ + ۲٪ MAP</text>
+    <text x="590" y="192">۳٫۲</text>
+    <text x="440" y="192">سرم روزانه</text>
+    <text x="180" y="192" fill="#1f3a76">پایداری MAP در محیط اسیدی</text>
+    <text x="180" y="211" font-size="10.5" fill="#5b6b64">آزمون پایداری جداگانه لازم است</text>
+
+    <rect x="40" y="226" width="820" height="50" rx="6" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="848" y="248">ژل سبک</text>
+    <text x="672" y="248">۸٪</text>
+    <text x="590" y="248">۳٫۲–۳٫۵</text>
+    <text x="440" y="248">پوست چرب، اقلیم گرم</text>
+    <text x="180" y="248" fill="#2f6b45">تودهٔ ناحل‌شدهٔ پلیمر</text>
+    <text x="180" y="267" font-size="10.5" fill="#5b6b64">هیدراتاسیون آرام و کامل</text>
+
+    <rect x="40" y="282" width="820" height="50" rx="6" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="848" y="304">امولسیون سرد</text>
+    <text x="672" y="304">۱۰٪</text>
+    <text x="590" y="304">۳٫۲–۳٫۵</text>
+    <text x="440" y="304">کرم سبک روزانه</text>
+    <text x="180" y="304" fill="#7d4a12">ناپایداری امولسیون در pH پایین</text>
+    <text x="180" y="323" font-size="10.5" fill="#5b6b64">چرخهٔ دمایی و تسریع‌شده اجباری</text>
+
+    <rect x="40" y="338" width="820" height="50" rx="6" fill="#f0e6f4" stroke="#b99ccb"/>
+    <text x="848" y="360">کیت پودری</text>
+    <text x="672" y="360">۵ تا ۱۰٪ (پس از حل)</text>
+    <text x="590" y="360">۳٫۲–۳٫۵</text>
+    <text x="440" y="360">تازه‌سازی در مصرف</text>
+    <text x="180" y="360" fill="#5b3f7a">خطای مصرف‌کننده در ترکیب</text>
+    <text x="180" y="379" font-size="10.5" fill="#5b6b64">دستور مصرف روشن روی بسته</text>
+  </g>
+
+  <rect x="40" y="404" width="820" height="88" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="430" font-size="12.5" fill="#22302b">سه قاعدهٔ مشترک پنج فرمول</text>
+  <g direction="rtl" font-size="11.5" fill="#2f6b45">
+    <text x="844" y="454">۱. همهٔ مراحل ساخت در دمای اتاق یا پایین‌تر انجام می‌شود؛ گرما، حلال نیست.</text>
+    <text x="844" y="476">۲. pH در پنجرهٔ تعیین‌شده با بافر تثبیت و در سه زمان ثبت می‌شود.</text>
+  </g>
+</svg>

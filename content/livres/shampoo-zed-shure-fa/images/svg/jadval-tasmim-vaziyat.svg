@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>جدول تصمیم وضعیت‌محور</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">جدول تصمیم وضعیت‌محور</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">از نشانهٔ غالب تا ماده و تکرار مصرف</text>
+  <rect x="40" y="96" width="820" height="42" rx="10" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="838" y="123" font-size="11.4" text-anchor="start" fill="#22302b">وضعیت / نشانه</text>
+  <text direction="rtl" x="560" y="123" font-size="11.4" text-anchor="start" fill="#5b6b64">مادهٔ پیشنهادی</text>
+  <text direction="rtl" x="150" y="123" font-size="11.4" text-anchor="start" fill="#5b6b64">تکرار</text>
+  <rect x="40" y="146" width="820" height="50" rx="10" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838" y="177" font-size="10.8" text-anchor="start" fill="#2f6b45">شورهٔ خفیف، پوست سر نرمال</text>
+  <text direction="rtl" x="560" y="177" font-size="10.4" text-anchor="start" fill="#22302b">Piroctone Olamine ۰٫۵٪</text>
+  <text direction="rtl" x="150" y="177" font-size="10.4" text-anchor="start" fill="#22302b">۲ بار در هفته</text>
+  <rect x="40" y="202" width="820" height="50" rx="10" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="838" y="233" font-size="10.8" text-anchor="start" fill="#8a6a2f">شورهٔ چرب</text>
+  <text direction="rtl" x="560" y="233" font-size="10.4" text-anchor="start" fill="#22302b">PO + Zinc PCA</text>
+  <text direction="rtl" x="150" y="233" font-size="10.4" text-anchor="start" fill="#22302b">۲ تا ۳ بار</text>
+  <rect x="40" y="258" width="820" height="50" rx="10" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838" y="289" font-size="10.8" text-anchor="start" fill="#2f6b45">پوستهٔ ضخیم و چسبنده</text>
+  <text direction="rtl" x="560" y="289" font-size="10.4" text-anchor="start" fill="#22302b">Salicylic Acid ۲٪ (pH ۴)</text>
+  <text direction="rtl" x="150" y="289" font-size="10.4" text-anchor="start" fill="#22302b">۱ تا ۲ بار</text>
+  <rect x="40" y="314" width="820" height="50" rx="10" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="838" y="345" font-size="10.8" text-anchor="start" fill="#8a6a2f">شورهٔ مقاوم</text>
+  <text direction="rtl" x="560" y="345" font-size="10.4" text-anchor="start" fill="#22302b">Climbazole ۰٫۵٪ یا PO ۱٪</text>
+  <text direction="rtl" x="150" y="345" font-size="10.4" text-anchor="start" fill="#22302b">۲ بار</text>
+  <rect x="40" y="370" width="820" height="50" rx="10" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838" y="401" font-size="10.8" text-anchor="start" fill="#2f6b45">موارد مقاوم</text>
+  <text direction="rtl" x="560" y="401" font-size="10.4" text-anchor="start" fill="#22302b">Selenium Disulfide ۱٪</text>
+  <text direction="rtl" x="150" y="401" font-size="10.4" text-anchor="start" fill="#22302b">۱ بار (هفتگی)</text>
+  <rect x="40" y="426" width="820" height="50" rx="10" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="838" y="457" font-size="10.8" text-anchor="start" fill="#8a6a2f">پوست سر خشک و حساس</text>
+  <text direction="rtl" x="560" y="457" font-size="10.4" text-anchor="start" fill="#22302b">PO در پایهٔ ملایم بدون اسانس</text>
+  <text direction="rtl" x="150" y="457" font-size="10.4" text-anchor="start" fill="#22302b">۱ بار</text>
+</svg>

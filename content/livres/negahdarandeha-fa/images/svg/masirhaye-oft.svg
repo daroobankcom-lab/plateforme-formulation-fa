@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>masirhaye-oft.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">مسیرهای افت نگه‌دارنده</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">هیدرولیز، تبخیر، اکسیداسیون، جذب، تجزیه</text>
+  <rect x="707.0" y="100.0" width="150.0" height="250.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="809.0" y="128.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">هیدرولیز</text>
+  <rect x="719.0" y="142.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="794.5" y="155.8" font-size="9.2" text-anchor="middle" fill="#22302b">پارابن‌ها در</text>
+  <text direction="rtl" x="818.7" y="166.6" font-size="9.2" text-anchor="middle" fill="#22302b">pH &gt; ۷</text>
+  <rect x="719.0" y="207.3" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="812.5" y="227.7" font-size="10.0" text-anchor="middle" fill="#22302b">استرها</text>
+  <rect x="719.0" y="272.7" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="787.6" y="286.5" font-size="9.2" text-anchor="middle" fill="#22302b">pH را پایین نگه</text>
+  <text direction="rtl" x="817.8" y="297.3" font-size="9.2" text-anchor="middle" fill="#22302b">دارید</text>
+  <line x1="703.0" y1="225.0" x2="695.0" y2="225.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="695.0" y1="225.0" x2="703.6" y2="227.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="695.0" y1="225.0" x2="703.6" y2="222.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="541.0" y="100.0" width="150.0" height="250.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="656.5" y="128.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">تبخیر</text>
+  <rect x="553.0" y="142.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="624.1" y="155.8" font-size="9.2" text-anchor="middle" fill="#22302b">فنوکسی‌اتانول</text>
+  <text direction="rtl" x="645.7" y="166.6" font-size="9.2" text-anchor="middle" fill="#22302b">در گرما</text>
+  <rect x="553.0" y="207.3" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="636.2" y="227.7" font-size="10.0" text-anchor="middle" fill="#22302b">بستهٔ باز</text>
+  <rect x="553.0" y="272.7" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="637.1" y="293.1" font-size="10.0" text-anchor="middle" fill="#22302b">درب و دما</text>
+  <line x1="537.0" y1="225.0" x2="529.0" y2="225.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="529.0" y1="225.0" x2="537.6" y2="227.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="529.0" y1="225.0" x2="537.6" y2="222.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="375.0" y="100.0" width="150.0" height="250.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="468.0" y="128.0" font-size="12.0" text-anchor="middle" fill="#3d5a7a">اکسیداسیون</text>
+  <rect x="387.0" y="142.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="456.1" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">سوربات → زردی</text>
+  <rect x="387.0" y="207.3" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="471.1" y="227.7" font-size="10.0" text-anchor="middle" fill="#22302b">نور و فلز</text>
+  <rect x="387.0" y="272.7" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="480.6" y="286.5" font-size="9.2" text-anchor="middle" fill="#22302b">کیلیت +</text>
+  <text direction="rtl" x="461.6" y="297.3" font-size="9.2" text-anchor="middle" fill="#22302b">آنتی‌اکسیدان</text>
+  <line x1="371.0" y1="225.0" x2="363.0" y2="225.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="363.0" y1="225.0" x2="371.6" y2="227.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="363.0" y1="225.0" x2="371.6" y2="222.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="209.0" y="100.0" width="150.0" height="250.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="312.1" y="128.0" font-size="12.0" text-anchor="middle" fill="#a1563f">جذب بسته</text>
+  <rect x="221.0" y="142.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="289.2" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">LDPE، الاستومر</text>
+  <rect x="221.0" y="207.3" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="296.8" y="227.7" font-size="10.0" text-anchor="middle" fill="#22302b">پارابن، IPBC</text>
+  <rect x="221.0" y="272.7" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="293.9" y="286.5" font-size="9.2" text-anchor="middle" fill="#22302b">شیشه در برابر</text>
+  <text direction="rtl" x="319.8" y="297.3" font-size="9.2" text-anchor="middle" fill="#22302b">نهایی</text>
+  <line x1="205.0" y1="225.0" x2="197.0" y2="225.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="197.0" y1="225.0" x2="205.6" y2="227.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="197.0" y1="225.0" x2="205.6" y2="222.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="43.0" y="100.0" width="150.0" height="250.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="128.1" y="128.0" font-size="12.0" text-anchor="middle" fill="#6a4f8a">تجزیهٔ زیستی</text>
+  <rect x="55.0" y="142.0" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="126.9" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">میکروب مقاوم</text>
+  <rect x="55.0" y="207.3" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="144.3" y="221.1" font-size="9.2" text-anchor="middle" fill="#22302b">اسیدها و</text>
+  <text direction="rtl" x="146.8" y="231.9" font-size="9.2" text-anchor="middle" fill="#22302b">الکل‌ها</text>
+  <rect x="55.0" y="272.7" width="126.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="138.2" y="293.1" font-size="10.0" text-anchor="middle" fill="#22302b">آزمون دوم</text>
+  <rect x="40.0" y="380.0" width="820.0" height="60.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="537.3" y="406.0" font-size="10.6" text-anchor="middle" fill="#22302b">HPLC در T0 و ۳ ماه ۴۰ درجه؛ افت بیش از ۱۵٪ یا شکست چالش دوم = اصلاح بسته، pH یا دوز.</text>
+</svg>

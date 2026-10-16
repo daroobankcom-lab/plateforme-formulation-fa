@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>سه بند نگه‌داری آب در پوست</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">سه بند نگه‌داری آب در پوست</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">آب باید هم جذب شود، هم نگه داشته شود و هم از تبخیر در امان بماند</text>
+
+  <!-- Bandeau 1 : NMF -->
+  <rect x="40" y="86" width="260" height="290" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="170" y="116" font-size="15.5" text-anchor="middle" fill="#2f6b45">۱. بند درونی: NMF</text>
+  <text direction="rtl" x="170" y="140" font-size="11.5" text-anchor="middle" fill="#5b6b64">عامل مرطوب‌کنندهٔ طبیعی لایهٔ شاخی</text>
+  <rect x="66" y="160" width="208" height="34" rx="8" fill="#ffffff" stroke="#c8ddd0"/>
+  <text direction="rtl" x="170" y="182" font-size="12.5" text-anchor="middle" fill="#22302b">فیلاگرین ← اسیدهای آمینه</text>
+  <rect x="66" y="204" width="208" height="34" rx="8" fill="#ffffff" stroke="#c8ddd0"/>
+  <text direction="rtl" x="170" y="226" font-size="12.5" text-anchor="middle" fill="#22302b">Sodium PCA · اوره · لاکتات</text>
+  <rect x="66" y="248" width="208" height="34" rx="8" fill="#ffffff" stroke="#c8ddd0"/>
+  <text direction="rtl" x="170" y="270" font-size="12.5" text-anchor="middle" fill="#22302b">کانال‌های آکوپورین</text>
+  <text direction="rtl" x="170" y="306" font-size="11.5" text-anchor="middle" fill="#5b6b64">کاهش با سن و آسیب</text>
+  <text direction="rtl" x="170" y="330" font-size="11.5" text-anchor="middle" fill="#5b6b64">اصلاح: آب‌رسان‌های بیرونی</text>
+  <text direction="rtl" x="170" y="360" font-size="11.5" text-anchor="middle" fill="#b88d51">سطح شواهد: تثبیت‌شده</text>
+
+  <!-- Bandeau 2 : lipides -->
+  <rect x="320" y="86" width="260" height="290" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="450" y="116" font-size="15.5" text-anchor="middle" fill="#8a6a2f">۲. بند میانی: لیپیدها</text>
+  <text direction="rtl" x="450" y="140" font-size="11.5" text-anchor="middle" fill="#5b6b64">ماتریس بین‌سلولی لایهٔ شاخی</text>
+  <rect x="346" y="160" width="208" height="34" rx="8" fill="#ffffff" stroke="#e0d3b4"/>
+  <text direction="rtl" x="450" y="182" font-size="12.5" text-anchor="middle" fill="#22302b">Ceramide NP</text>
+  <rect x="346" y="204" width="208" height="34" rx="8" fill="#ffffff" stroke="#e0d3b4"/>
+  <text direction="rtl" x="450" y="226" font-size="12.5" text-anchor="middle" fill="#22302b">Cholesterol</text>
+  <rect x="346" y="248" width="208" height="34" rx="8" fill="#ffffff" stroke="#e0d3b4"/>
+  <text direction="rtl" x="450" y="270" font-size="12.5" text-anchor="middle" fill="#22302b">اسیدهای چرب آزاد</text>
+  <text direction="rtl" x="450" y="306" font-size="11.5" text-anchor="middle" fill="#5b6b64">نسبت متعادل ⇒ تبخیر کم</text>
+  <text direction="rtl" x="450" y="330" font-size="11.5" text-anchor="middle" fill="#5b6b64">کمبود ⇒ TEWL بالا</text>
+  <text direction="rtl" x="450" y="360" font-size="11.5" text-anchor="middle" fill="#b88d51">سطح شواهد: تثبیت‌شده</text>
+
+  <!-- Bandeau 3 : produit -->
+  <rect x="600" y="86" width="260" height="290" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="730" y="116" font-size="15.5" text-anchor="middle" fill="#3d5a7a">۳. بند بیرونی: محصول</text>
+  <text direction="rtl" x="730" y="140" font-size="11.5" text-anchor="middle" fill="#5b6b64">لایهٔ موضعی و نقش آن</text>
+  <rect x="626" y="160" width="208" height="34" rx="8" fill="#ffffff" stroke="#c4d2e0"/>
+  <text direction="rtl" x="730" y="182" font-size="12.5" text-anchor="middle" fill="#22302b">رطوبت‌رسان (Humectant)</text>
+  <rect x="626" y="204" width="208" height="34" rx="8" fill="#ffffff" stroke="#c4d2e0"/>
+  <text direction="rtl" x="730" y="226" font-size="12.5" text-anchor="middle" fill="#22302b">امولینت (Emollient)</text>
+  <rect x="626" y="248" width="208" height="34" rx="8" fill="#ffffff" stroke="#c4d2e0"/>
+  <text direction="rtl" x="730" y="270" font-size="12.5" text-anchor="middle" fill="#22302b">پوشاننده (Occlusive)</text>
+  <text direction="rtl" x="730" y="306" font-size="11.5" text-anchor="middle" fill="#5b6b64">سه نقش، سه ماده</text>
+  <text direction="rtl" x="730" y="330" font-size="11.5" text-anchor="middle" fill="#5b6b64">نبود یکی ⇒ شکست فرمول</text>
+  <text direction="rtl" x="730" y="360" font-size="11.5" text-anchor="middle" fill="#b88d51">سطح شواهد: تثبیت‌شده</text>
+
+  <!-- Bandeau bas -->
+  <rect x="40" y="398" width="820" height="80" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="850" y="428" font-size="13.5" text-anchor="end" fill="#22302b">قاعدهٔ کلیدی: آب‌رسان، آب می‌دهد؛ لیپید، نگه می‌دارد؛ پوشاننده، تبخیر را کم می‌کند.</text>
+  <text direction="rtl" x="850" y="456" font-size="12.5" text-anchor="end" fill="#5b6b64">در اقلیم خشک (رطوبت نسبی کمتر از ۴۰٪)، بند دوم و سوم تعیین‌کننده‌اند.</text>
+</svg>

@@ -1,0 +1,65 @@
+{
+ "slug": "antioxidant-fa",
+ "titre": "آنتی‌اکسیدان‌ها در مراقبت از پوست",
+ "sousTitre": "از رادیکال آزاد تا فرمول: ویتامین C، ویتامین E، پلی‌فنول‌ها و کارگاه ساخت",
+ "auteur": "دکتر آریا مرادخانی",
+ "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+ "langue": "fa",
+ "edition": "نسخه اول",
+ "statut": "نسخهٔ کامل — ۱۳ فصل، پارامتن، ۲۰ شکل SVG، ۷ عکس آموزشی و طرح جلد؛ آمادهٔ بازبینی نهایی",
+ "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران فروش، دانشجویان، مصرف‌کنندگان",
+ "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+ "protection": {
+  "filigrane": false,
+  "accesProtege": false
+ },
+ "chapitres": [
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-estres-oksidatif.md",
+  "chapitres/02-aftab-aludegi.md",
+  "chapitres/03-vitc-formha.md",
+  "chapitres/04-vitam-ee-q10.md",
+  "chapitres/05-polifenolha.md",
+  "chapitres/06-hamkaran-shabake.md",
+  "chapitres/07-paydari-bastebandi.md",
+  "chapitres/08-sanjesh-antiox.md",
+  "chapitres/09-rotin-sobh-shab.md",
+  "chapitres/10-ofoq-iran.md",
+  "chapitres/11-bavarha-va-adaa.md",
+  "chapitres/12-imani-tahamol.md",
+  "chapitres/13-kargah-panj-formool.md",
+  "chapitres/14-natije-giri.md",
+  "chapitres/15-vazhenameh.md",
+  "chapitres/16-manabe.md",
+  "chapitres/17-pivashtha.md",
+  "chapitres/99-darbareh-nevisande.md"
+ ],
+ "avancement": {
+  "redige": [
+   "طرح ساختار (00-plan.md)",
+   "پیش‌گفتار",
+   "فصل ۱ تا ۱۳",
+   "نتیجه‌گیری",
+   "واژه‌نامه (۷ بخش)",
+   "منابع (۸ بخش، ۷۵ مدخل)",
+   "۱۰ پیوست",
+   "دربارهٔ نویسنده",
+   "۲۰ شکل SVG + ۷ عکس آموزشی + طرح جلد"
+  ],
+  "a_completer": [
+   "بازبینی مستقل فارسی",
+   "تکمیل DOI منابع",
+   "تولید PDF نهایی"
+  ],
+  "plan": "content/livres/antioxidant-fa/00-plan.md"
+ },
+ "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+ "stats": {
+  "mots": 27118,
+  "tableaux": 147,
+  "svg": 20,
+  "photos": 7,
+  "pagesEstimees": 134
+ },
+ "couverture": "images/couverture/couverture.jpg"
+}

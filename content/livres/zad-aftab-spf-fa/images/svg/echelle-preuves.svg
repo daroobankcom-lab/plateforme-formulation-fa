@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>مقیاس شواهد و ارزیابی ادعاها</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">مقیاس شواهد برای ارزیابی ادعاها</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">از شواهد قوی انسانی تا ادعای بدون داده — جای ادعاهای رایج این حوزه کجاست؟</text>
+
+  <!-- Escalier -->
+  <g>
+    <rect x="620" y="86" width="220" height="58" rx="8" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text direction="rtl" x="828" y="110" font-size="12.5" fill="#2f6b45">۱ — کارآزمایی تصادفی‌شدهٔ بالینی، چندمرکزی</text>
+    <text direction="rtl" x="828" y="130" font-size="11.5" fill="#2f6b45">بالاترین توان استنباطی برای اثر انسانی</text>
+
+    <rect x="520" y="152" width="320" height="58" rx="8" fill="#eef4ef" stroke="#b9cfbd"/>
+    <text direction="rtl" x="828" y="176" font-size="12.5" fill="#2f6b45">۲ — مطالعات بالینی کوچک، بیومتری ابزاری</text>
+    <text direction="rtl" x="828" y="196" font-size="11.5" fill="#2f6b45">شاهد اولیهٔ اثر، نیازمند تکرار</text>
+
+    <rect x="420" y="218" width="420" height="58" rx="8" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text direction="rtl" x="828" y="242" font-size="12.5" fill="#7d4a12">۳ — مطالعات برون‌تنی (سل، بستر، طیف‌سنجی)</text>
+    <text direction="rtl" x="828" y="262" font-size="11.5" fill="#7d4a12">مفید برای کارایی طیفی؛ تعمیم به پوست محدود</text>
+
+    <rect x="320" y="284" width="520" height="58" rx="8" fill="#f6f2e2" stroke="#ded3ab"/>
+    <text direction="rtl" x="828" y="308" font-size="12.5" fill="#7d5a12">۴ — مطالعات حیوانی و دادهٔ آزمایشگاهی سلولی</text>
+    <text direction="rtl" x="828" y="328" font-size="11.5" fill="#7d5a12">پشتوانهٔ مکانیسمی، نه اثبات اثر در انسان</text>
+
+    <rect x="180" y="350" width="660" height="58" rx="8" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text direction="rtl" x="828" y="374" font-size="12.5" fill="#8f3f22">۵ — ادعای تجاری، بروشور فروشنده، اظهار بدون منبع</text>
+    <text direction="rtl" x="828" y="394" font-size="11.5" fill="#8f3f22">مبنای علمی نداشته؛ در متن فقط به‌عنوان «ادعا» نقل شود</text>
+  </g>
+
+  <!-- Repères -->
+  <rect x="60" y="430" width="780" height="76" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="824" y="454" font-size="13" fill="#22302b">چهار پرسش برای هر ادعا</text>
+  <g direction="rtl" font-size="12" fill="#5b6b64">
+    <text x="824" y="476">۱) چه چیزی اندازه‌گیری شده — پوست انسان، بستر آزمایشگاهی یا مدل رایانه‌ای؟</text>
+    <text x="824" y="496">۲) در چه جمعیتی؟ ۳) اندازهٔ اثر چقدر است؟ ۴) چند بار و کجا تکرار شده است؟</text>
+  </g>
+</svg>

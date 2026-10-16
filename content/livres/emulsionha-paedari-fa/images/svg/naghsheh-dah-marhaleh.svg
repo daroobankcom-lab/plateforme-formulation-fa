@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>naghsheh-dah-marhaleh.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">نقشهٔ ده‌مرحله‌ای امولسیون پایدار</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از هدف تا مستندسازی</text>
+  <rect x="40.0" y="88.0" width="820.0" height="51.7" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="750.9" y="110.7" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۱ تا ۲. هدف و فاز روغنی</text>
+  <text direction="rtl" x="669.7" y="131.1" font-size="10.4" text-anchor="middle" fill="#22302b">نوع امولسیون؛ روغن‌ها، HLB مورد نیاز، اکسیداسیون</text>
+  <rect x="40.0" y="144.7" width="820.0" height="51.7" rx="8" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="728.0" y="167.3" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۳ تا ۴. فاز آبی و امولسیفایر</text>
+  <text direction="rtl" x="678.5" y="187.7" font-size="10.4" text-anchor="middle" fill="#22302b">الکترولیت، pH، پلیمر؛ HLB مخلوط، هم‌امولسیفایر</text>
+  <rect x="40.0" y="201.3" width="820.0" height="51.7" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="745.2" y="224.0" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۵ تا ۶. رئولوژی و فرایند</text>
+  <text direction="rtl" x="693.0" y="244.4" font-size="10.4" text-anchor="middle" fill="#22302b">تنش تسلیم؛ دما، ترتیب، هموژنایز، خنک‌سازی</text>
+  <rect x="40.0" y="258.0" width="820.0" height="51.7" rx="8" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="741.7" y="280.7" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۷ تا ۸. روز صفر و پایداری</text>
+  <text direction="rtl" x="652.1" y="301.1" font-size="10.4" text-anchor="middle" fill="#22302b">pH، گرانروی، میکروسکوپ؛ ایستگاه‌ها، چرخه، سانتریفیوژ</text>
+  <rect x="40.0" y="314.7" width="820.0" height="51.7" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="800.0" y="337.3" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۹. عیب‌یابی</text>
+  <text direction="rtl" x="723.3" y="357.7" font-size="10.4" text-anchor="middle" fill="#22302b">یک متغیر؛ میکروسکوپ؛ آزمون دوباره</text>
+  <rect x="40.0" y="371.3" width="820.0" height="51.7" rx="8" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="790.8" y="394.0" font-size="12.2" text-anchor="middle" fill="#3d5a7a">۱۰. مستندسازی</text>
+  <text direction="rtl" x="710.6" y="414.4" font-size="10.4" text-anchor="middle" fill="#22302b">شناسنامه، بسته، نگه‌دارنده، ادعا، PAO</text>
+  <rect x="40.0" y="438.0" width="820.0" height="54.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="689.2" y="464.0" font-size="10.8" text-anchor="middle" fill="#22302b">پایداری که ثبت نشده، اتفاق نیفتاده است.</text>
+</svg>

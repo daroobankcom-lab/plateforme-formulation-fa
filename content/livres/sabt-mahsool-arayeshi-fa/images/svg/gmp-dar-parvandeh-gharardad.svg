@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>gmp-dar-parvandeh-gharardad.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شکل ۸-۱ — GMP در پرونده: مدارک دوطرفه</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">برند و تولیدکنندهٔ قراردادی</text>
+  <rect x="470.0" y="96.0" width="350.0" height="270.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="687.9" y="124.0" font-size="13.5" text-anchor="middle" fill="#2f6b45">برند / صاحب پروانه می‌دهد</text>
+  <rect x="482.0" y="138.0" width="326.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="710.4" y="158.4" font-size="11.0" text-anchor="middle" fill="#22302b">فرمول قفل‌شده و مشخصات</text>
+  <rect x="482.0" y="181.2" width="326.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="733.0" y="201.6" font-size="11.0" text-anchor="middle" fill="#22302b">آرت‌ورک تأییدشده</text>
+  <rect x="482.0" y="224.4" width="326.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="698.0" y="244.8" font-size="11.0" text-anchor="middle" fill="#22302b">معیارهای پذیرش و آزادسازی</text>
+  <rect x="482.0" y="267.6" width="326.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="753.7" y="288.0" font-size="11.0" text-anchor="middle" fill="#22302b">تصمیم تغییر</text>
+  <rect x="482.0" y="310.8" width="326.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="725.9" y="331.2" font-size="11.0" text-anchor="middle" fill="#22302b">ارزیابی ایمنی و PIF</text>
+  <rect x="80.0" y="96.0" width="350.0" height="270.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="283.9" y="124.0" font-size="13.5" text-anchor="middle" fill="#3d5a7a">تولیدکنندهٔ قراردادی می‌دهد</text>
+  <rect x="92.0" y="138.0" width="326.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="320.5" y="158.4" font-size="11.0" text-anchor="middle" fill="#22302b">بیانیهٔ انطباق ISO 22716</text>
+  <rect x="92.0" y="181.2" width="326.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="300.8" y="201.6" font-size="11.0" text-anchor="middle" fill="#22302b">پروانهٔ بهره‌برداری / ممیزی</text>
+  <rect x="92.0" y="224.4" width="326.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="335.9" y="244.8" font-size="11.0" text-anchor="middle" fill="#22302b">BR هر بچ و CoA محصول</text>
+  <rect x="92.0" y="267.6" width="326.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="351.3" y="288.0" font-size="11.0" text-anchor="middle" fill="#22302b">نمونهٔ بایگانی</text>
+  <rect x="92.0" y="310.8" width="326.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="328.6" y="331.2" font-size="11.0" text-anchor="middle" fill="#22302b">اطلاع انحراف و تغییر</text>
+  <line x1="470.0" y1="230.0" x2="430.0" y2="230.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="430.0" y1="230.0" x2="438.6" y2="232.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="430.0" y1="230.0" x2="438.6" y2="227.3" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="430.0" y1="250.0" x2="470.0" y2="250.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="470.0" y1="250.0" x2="461.4" y2="247.3" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="470.0" y1="250.0" x2="461.4" y2="252.7" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="40.0" y="395.0" width="820.0" height="56.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="501.2" y="421.0" font-size="10.8" text-anchor="middle" fill="#22302b">GMP در پرونده = بیانیه + قرارداد با تقسیم مسئولیت + BR و ردیابی؛ «تولید در جایی» کافی نیست.</text>
+</svg>

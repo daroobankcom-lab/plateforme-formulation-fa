@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>moghayeseh-panj-formool.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">پنج فرمول کارگاهی در یک نگاه</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">مقایسهٔ معماری، حس و کاربرد</text>
+  <rect x="40.0" y="104.0" width="820.0" height="36.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="825.0" y="128.5" font-size="11.2" text-anchor="middle" fill="#2f6b45">فرمول</text>
+  <text direction="rtl" x="583.5" y="128.5" font-size="11.2" text-anchor="middle" fill="#2f6b45">سطح پوشش</text>
+  <text direction="rtl" x="457.7" y="128.5" font-size="11.2" text-anchor="middle" fill="#2f6b45">حس غالب</text>
+  <text direction="rtl" x="292.4" y="128.5" font-size="11.2" text-anchor="middle" fill="#2f6b45">ماندگاری</text>
+  <text direction="rtl" x="165.1" y="128.5" font-size="11.2" text-anchor="middle" fill="#2f6b45">مناسب برای</text>
+  <rect x="40.0" y="144.0" width="820.0" height="42.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="792.6" y="171.7" font-size="10.0" text-anchor="middle" fill="#22302b">فلوئید سبک (O/W)</text>
+  <text direction="rtl" x="601.0" y="171.7" font-size="10.0" text-anchor="middle" fill="#22302b">نازک</text>
+  <text direction="rtl" x="450.4" y="171.7" font-size="10.0" text-anchor="middle" fill="#22302b">آبی و روان</text>
+  <text direction="rtl" x="307.2" y="171.7" font-size="10.0" text-anchor="middle" fill="#22302b">متوسط</text>
+  <text direction="rtl" x="140.4" y="171.7" font-size="10.0" text-anchor="middle" fill="#22302b">چرب، مختلط، روزمره</text>
+  <rect x="40.0" y="190.0" width="820.0" height="42.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="774.9" y="217.7" font-size="10.0" text-anchor="middle" fill="#22302b">کرم پودر آبرسان (O/W)</text>
+  <text direction="rtl" x="597.2" y="217.7" font-size="10.0" text-anchor="middle" fill="#22302b">متوسط</text>
+  <text direction="rtl" x="446.6" y="217.7" font-size="10.0" text-anchor="middle" fill="#22302b">نرم و مخملی</text>
+  <text direction="rtl" x="307.2" y="217.7" font-size="10.0" text-anchor="middle" fill="#22302b">متوسط</text>
+  <text direction="rtl" x="165.7" y="217.7" font-size="10.0" text-anchor="middle" fill="#22302b">خشک، معمولی</text>
+  <rect x="40.0" y="236.0" width="820.0" height="42.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="786.1" y="263.7" font-size="10.0" text-anchor="middle" fill="#22302b">کرم پودر مات (O/W)</text>
+  <text direction="rtl" x="569.1" y="263.7" font-size="10.0" text-anchor="middle" fill="#22302b">متوسط تا کامل</text>
+  <text direction="rtl" x="454.1" y="263.7" font-size="10.0" text-anchor="middle" fill="#22302b">مات و سبک</text>
+  <text direction="rtl" x="311.0" y="263.7" font-size="10.0" text-anchor="middle" fill="#22302b">بالا</text>
+  <text direction="rtl" x="155.4" y="263.7" font-size="10.0" text-anchor="middle" fill="#22302b">چرب، اقلیم گرم</text>
+  <rect x="40.0" y="282.0" width="820.0" height="42.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="764.5" y="309.7" font-size="10.0" text-anchor="middle" fill="#22302b">کرم پودر پوششی (O/W غنی)</text>
+  <text direction="rtl" x="601.0" y="309.7" font-size="10.0" text-anchor="middle" fill="#22302b">کامل</text>
+  <text direction="rtl" x="438.2" y="309.7" font-size="10.0" text-anchor="middle" fill="#22302b">پوشاننده، غنی</text>
+  <text direction="rtl" x="311.0" y="309.7" font-size="10.0" text-anchor="middle" fill="#22302b">بالا</text>
+  <text direction="rtl" x="140.4" y="309.7" font-size="10.0" text-anchor="middle" fill="#22302b">خشک، بالغ، مناسبتی</text>
+  <rect x="40.0" y="328.0" width="820.0" height="42.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="777.6" y="355.7" font-size="10.0" text-anchor="middle" fill="#22302b">کرم‌به‌پودر (بی‌آب)</text>
+  <text direction="rtl" x="569.1" y="355.7" font-size="10.0" text-anchor="middle" fill="#22302b">متوسط تا کامل</text>
+  <text direction="rtl" x="435.4" y="355.7" font-size="10.0" text-anchor="middle" fill="#22302b">مخملی و خشک‌تر</text>
+  <text direction="rtl" x="289.4" y="355.7" font-size="10.0" text-anchor="middle" fill="#22302b">بسیار بالا</text>
+  <text direction="rtl" x="140.4" y="355.7" font-size="10.0" text-anchor="middle" fill="#22302b">چرب، ماندگاری بالا</text>
+  <rect x="40.0" y="400.0" width="820.0" height="68.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="458.7" y="426.0" font-size="10.6" text-anchor="middle" fill="#22302b">هر پنج فرمول، در pH ۵٫۵ تا ۶٫۰ و با پنج الزام ثابت ساخته می‌شوند؛ فرمول بی‌آب، الزام ششم (ایمنی تنفسی)</text>
+  <text direction="rtl" x="821.1" y="454.0" font-size="10.6" text-anchor="middle" fill="#22302b">دارد.</text>
+</svg>

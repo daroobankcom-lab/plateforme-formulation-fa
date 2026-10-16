@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>برنامهٔ ۲۸ روزهٔ تنظیم روتین پوست مختلط</title>
+  <rect width="900" height="480" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">برنامهٔ ۲۸ روزه: از حدس به داده</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر هفته یک تغییر، هر شب یک ثبت کوتاه</text>
+
+  <rect x="40" y="84" width="820" height="76" rx="12" fill="#e8eef6" stroke="#9fb3cc"/>
+  <text direction="rtl" x="844" y="112" font-size="13" text-anchor="start" fill="#3f5876">هفتهٔ ۱ — ثبت پایه</text>
+  <text direction="rtl" x="844" y="140" font-size="11.5" text-anchor="start" fill="#435a75">ثبت چهار سنجه هر شب · عکس استاندارد روز ۶ · بدون محصول جدید · تثبیت شویندهٔ ملایم</text>
+
+  <rect x="40" y="170" width="820" height="76" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="844" y="198" font-size="13" text-anchor="start" fill="#2f6b45">هفتهٔ ۲ — آبرسانی ناحیه‌ای</text>
+  <text direction="rtl" x="844" y="226" font-size="11.5" text-anchor="start" fill="#3f5a4d">آبرسان سبک روی کل صورت · افزودن لایهٔ سد فقط روی گونه‌ها · ثبت کشش صبحگاهی</text>
+
+  <rect x="40" y="256" width="820" height="76" rx="12" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="844" y="284" font-size="13" text-anchor="start" fill="#8a6224">هفتهٔ ۳ — کنترل براقی ناحیه‌ای</text>
+  <text direction="rtl" x="844" y="312" font-size="11.5" text-anchor="start" fill="#6b5638">نیاسین‌آمید ۲ تا ۵٪ روی T · مات‌کنندهٔ سبک در ساعت اوج براقی · بدون اسید روی گونه‌ها</text>
+
+  <rect x="40" y="342" width="820" height="76" rx="12" fill="#efe6f5" stroke="#b3a6cf"/>
+  <text direction="rtl" x="844" y="370" font-size="13" text-anchor="start" fill="#5b4a86">هفتهٔ ۴ — داوری و تثبیت</text>
+  <text direction="rtl" x="844" y="398" font-size="11.5" text-anchor="start" fill="#5b4a86">مقایسهٔ عکس‌ها و امتیازها · حذف محصول بی‌اثر · تصمیم فصلی بعدی · نوشتن نسخهٔ نهایی روتین</text>
+
+  <text direction="rtl" x="450" y="450" font-size="11.5" text-anchor="middle" fill="#7a736c">معیار موفقیت: کاهش حداقل یک نمره در یکی از چهار سنجه، بدون افزایش قرمزی یا سوزش.</text>
+</svg>

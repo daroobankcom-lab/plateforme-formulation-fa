@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>hlb-az-adad-peg.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">HLB از عدد PEG</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">منحنی گریفین (آموزشی)</text>
+  <rect x="60.0" y="86.0" width="540.0" height="300.0" rx="10" fill="#ffffff" stroke="#d9d2c6"/>
+  <line x1="100.0" y1="350.0" x2="580.0" y2="350.0" stroke="#5b6b64" stroke-width="1.2"/>
+  <line x1="100.0" y1="106.0" x2="100.0" y2="350.0" stroke="#5b6b64" stroke-width="1.2"/>
+  <text direction="rtl" x="330.0" y="374.0" font-size="10.5" text-anchor="middle" fill="#5b6b64">شمار واحد اکسید اتیلن (n) →</text>
+  <text direction="rtl" x="80.0" y="100.0" font-size="10.0" text-anchor="middle" fill="#5b6b64">HLB</text>
+  <path d="M 100.0 350.0 L 111.5 278.6 L 123.0 240.0 L 134.5 215.8 L 146.0 199.1 L 157.5 187.0 L 169.0 177.8 L 180.5 170.6 L 192.0 164.7 L 203.5 159.9 L 215.0 155.9 L 226.5 152.4 L 238.0 149.5 L 249.5 146.9 L 261.0 144.7 L 272.5 142.7 L 284.0 140.9 L 295.5 139.3 L 307.0 137.9 L 318.5 136.6 L 330.0 135.4 L 341.5 134.3 L 353.0 133.3 L 364.5 132.4 L 376.0 131.5 L 387.5 130.7 L 399.0 130.0 L 410.5 129.3 L 422.0 128.7 L 433.5 128.1 L 445.0 127.5 L 456.5 127.0 L 468.0 126.5 L 479.5 126.0 L 491.0 125.6 L 502.5 125.2 L 514.0 124.8 L 525.5 124.4 L 537.0 124.1 L 548.5 123.7 L 560.0 123.4" fill="none" stroke="#3d5a7a" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="109.2" cy="288.8" r="5.0" fill="#b88d51" stroke="#22302b"/>
+  <text direction="rtl" x="109.2" y="276.8" font-size="9.8" text-anchor="middle" fill="#22302b">Ceteth-2</text>
+  <circle cx="155.2" cy="189.2" r="5.0" fill="#b88d51" stroke="#22302b"/>
+  <text direction="rtl" x="155.2" y="177.2" font-size="9.8" text-anchor="middle" fill="#22302b">Ceteareth-12</text>
+  <circle cx="192.0" cy="165.2" r="5.0" fill="#b88d51" stroke="#22302b"/>
+  <text direction="rtl" x="192.0" y="153.2" font-size="9.8" text-anchor="middle" fill="#22302b">Ceteareth-20</text>
+  <circle cx="560.0" cy="124.4" r="5.0" fill="#b88d51" stroke="#22302b"/>
+  <text direction="rtl" x="560.0" y="112.4" font-size="9.8" text-anchor="middle" fill="#22302b">Steareth-100</text>
+  <line x1="100.0" y1="254.0" x2="560.0" y2="254.0" stroke="#d9d2c6" stroke-width="1" stroke-dasharray="4 4"/>
+  <text direction="rtl" x="160.0" y="248.0" font-size="9.8" text-anchor="middle" fill="#5b6b64">W/O ≈ ۳ تا ۸</text>
+  <text direction="rtl" x="160.0" y="176.0" font-size="9.8" text-anchor="middle" fill="#5b6b64">O/W ≈ ۸ تا ۱۸</text>
+  <rect x="620.0" y="86.0" width="240.0" height="300.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="785.9" y="114.0" font-size="13.0" text-anchor="middle" fill="#8a6a2f">قاعدهٔ خواندن</text>
+  <rect x="632.0" y="128.0" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="753.6" y="141.8" font-size="9.2" text-anchor="middle" fill="#22302b">n کوچک → چربی‌دوست → W/O یا</text>
+  <text direction="rtl" x="793.1" y="152.6" font-size="9.2" text-anchor="middle" fill="#22302b">هم‌امولسیفایر</text>
+  <rect x="632.0" y="177.2" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="760.5" y="191.0" font-size="9.2" text-anchor="middle" fill="#22302b">n بزرگ → آب‌دوست → O/W یا</text>
+  <text direction="rtl" x="810.4" y="201.8" font-size="9.2" text-anchor="middle" fill="#22302b">حل‌کننده</text>
+  <rect x="632.0" y="226.4" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="770.9" y="240.2" font-size="9.2" text-anchor="middle" fill="#22302b">جفت کم/زیاد (Ceteth-2 +</text>
+  <text direction="rtl" x="741.0" y="251.0" font-size="9.0" text-anchor="middle" fill="#22302b">Ceteareth-20) = سامانهٔ O/W کلاسیک</text>
+  <rect x="632.0" y="275.6" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="747.8" y="289.4" font-size="9.2" text-anchor="middle" fill="#22302b">Polyglyceryl-n و Glucoside: HLB از</text>
+  <text direction="rtl" x="806.1" y="300.2" font-size="9.2" text-anchor="middle" fill="#22302b">n و زنجیره</text>
+  <rect x="632.0" y="324.8" width="216.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="748.3" y="338.6" font-size="9.2" text-anchor="middle" fill="#22302b">عدد، آب‌دوستی را می‌گوید نه</text>
+  <text direction="rtl" x="814.7" y="349.4" font-size="9.2" text-anchor="middle" fill="#22302b">درصد را</text>
+  <rect x="40.0" y="404.0" width="820.0" height="56.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="470.7" y="430.0" font-size="10.6" text-anchor="middle" fill="#22302b">منحنی گریفین (آموزشی، الکل C16): HLB با n بالا می‌رود و اشباع می‌شود؛ عدد PEG یک قطب‌نمای ساختار است.</text>
+</svg>

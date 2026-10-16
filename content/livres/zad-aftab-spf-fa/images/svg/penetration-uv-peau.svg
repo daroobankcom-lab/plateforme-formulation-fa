@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>نفوذ پرتو فرابنفش در لایه‌های پوست</title>
+  <defs>
+    <marker id="flecheViolet" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#5b2a86"/>
+    </marker>
+    <marker id="flecheBleu" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#2b4fa3"/>
+    </marker>
+  </defs>
+  <rect width="900" height="500" fill="#faf7f2"/>
+
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">نفوذ پرتو فرابنفش در لایه‌های پوست</text>
+  <text direction="rtl" x="450" y="56" font-size="13" text-anchor="middle" fill="#5b6b64">UVB در اپیدرم جذب می‌شود؛ UVA تا درم نفوذ می‌کند</text>
+
+  <!-- Soleil -->
+  <g>
+    <circle cx="120" cy="86" r="22" fill="#e0b43a"/>
+    <g stroke="#e0b43a" stroke-width="3">
+      <line x1="120" y1="50" x2="120" y2="42"/>
+      <line x1="120" y1="130" x2="120" y2="138"/>
+      <line x1="84" y1="86" x2="76" y2="86"/>
+      <line x1="156" y1="86" x2="164" y2="86"/>
+      <line x1="95" y1="61" x2="89" y2="55"/>
+      <line x1="145" y1="61" x2="151" y2="55"/>
+      <line x1="95" y1="111" x2="89" y2="117"/>
+      <line x1="145" y1="111" x2="151" y2="117"/>
+    </g>
+    <text direction="rtl" x="120" y="160" font-size="13" text-anchor="middle" fill="#7d4a12">پرتو خورشید</text>
+  </g>
+
+  <!-- Bloc peau -->
+  <rect x="60" y="176" width="780" height="90" rx="6" fill="#f2e3cd" stroke="#dcc7a5"/>
+  <rect x="60" y="266" width="780" height="86" rx="6" fill="#f3ded4" stroke="#ddc0b2"/>
+  <rect x="60" y="352" width="780" height="66" rx="6" fill="#f7ecd9" stroke="#e0d0ad"/>
+
+  <!-- Structures -->
+  <g opacity="0.85">
+    <!-- mélanocytes -->
+    <circle cx="150" cy="258" r="6" fill="#6b4423"/>
+    <circle cx="250" cy="258" r="6" fill="#6b4423"/>
+    <circle cx="350" cy="258" r="6" fill="#6b4423"/>
+    <text direction="rtl" x="370" y="263" font-size="12" fill="#6b4423">ملانوسیت‌ها (لایهٔ پایه)</text>
+    <!-- fibres du derme -->
+    <g stroke="#c99b7f" stroke-width="2" fill="none" opacity="0.9">
+      <path d="M120 300 q60 -18 120 0 t120 0"/>
+      <path d="M160 322 q60 -16 120 0 t120 0"/>
+      <path d="M420 300 q60 -18 120 0 t150 0"/>
+      <path d="M470 322 q60 -16 120 0 t120 0"/>
+    </g>
+    <text direction="rtl" x="828" y="322" font-size="12" fill="#8a5a3c" text-anchor="end">کلاژن و الاستین</text>
+    <!-- cellules adipeuses -->
+    <g fill="#ead9a8" stroke="#d6c187">
+      <circle cx="140" cy="388" r="14"/>
+      <circle cx="176" cy="382" r="12"/>
+      <circle cx="206" cy="392" r="13"/>
+    </g>
+    <text direction="rtl" x="828" y="392" font-size="12" fill="#8a6a1f" text-anchor="end">بافت زیرپوستی (چربی)</text>
+  </g>
+
+  <!-- Étiquettes des couches -->
+  <g direction="rtl" font-size="14" fill="#22302b" text-anchor="end">
+    <text x="828" y="200">لایهٔ شاخی و اپیدرم</text>
+    <text x="828" y="284">درم</text>
+  </g>
+
+  <!-- Flèches UVB -->
+  <g stroke="#5b2a86" stroke-width="4" marker-end="url(#flecheViolet)">
+    <line x1="470" y1="120" x2="470" y2="222"/>
+    <line x1="520" y1="120" x2="520" y2="222"/>
+    <line x1="570" y1="120" x2="570" y2="222"/>
+  </g>
+  <text direction="rtl" x="470" y="140" font-size="15" fill="#4a1d6e" text-anchor="middle">UVB</text>
+
+  <!-- Flèches UVA -->
+  <g stroke="#2b4fa3" stroke-width="4" marker-end="url(#flecheBleu)">
+    <line x1="630" y1="120" x2="630" y2="312"/>
+    <line x1="680" y1="120" x2="680" y2="312"/>
+    <line x1="730" y1="120" x2="730" y2="312"/>
+  </g>
+  <text direction="rtl" x="700" y="140" font-size="15" fill="#1f3a76" text-anchor="middle">UVA</text>
+
+  <!-- Fonction vitamine D -->
+  <rect x="240" y="212" width="200" height="46" rx="8" fill="#ffffff" stroke="#5b8f6b" opacity="0.95"/>
+  <text direction="rtl" x="428" y="232" font-size="12.5" fill="#2f6b45">ساخت پیش‌ساز ویتامین D</text>
+  <text direction="rtl" x="428" y="250" font-size="12.5" fill="#2f6b45">در اپیدرم (وابسته به UVB)</text>
+
+  <!-- Cartes explicatives -->
+  <g>
+    <rect x="60" y="432" width="250" height="52" rx="8" fill="#f0e6f4" stroke="#b99ccb"/>
+    <text direction="rtl" x="296" y="452" font-size="13" fill="#4a1d6e">UVB → اپیدرم</text>
+    <text direction="rtl" x="296" y="472" font-size="12.5" fill="#4a1d6e">سرخی، آسیب مستقیم DNA، آفتاب‌سوختگی</text>
+
+    <rect x="325" y="432" width="250" height="52" rx="8" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text direction="rtl" x="561" y="452" font-size="13" fill="#1f3a76">UVA → درم</text>
+    <text direction="rtl" x="561" y="472" font-size="12.5" fill="#1f3a76">اکسایش، تخریب کلاژن، پیری نوری</text>
+
+    <rect x="590" y="432" width="250" height="52" rx="8" fill="#f6ecdd" stroke="#d8bd93"/>
+    <text direction="rtl" x="826" y="452" font-size="13" fill="#7d4a12">هر دو باند → رنگدانه</text>
+    <text direction="rtl" x="826" y="472" font-size="12.5" fill="#7d4a12">برنزه‌شدن، لک، ملاسما (به‌ویژه در پوست تیره)</text>
+  </g>
+</svg>

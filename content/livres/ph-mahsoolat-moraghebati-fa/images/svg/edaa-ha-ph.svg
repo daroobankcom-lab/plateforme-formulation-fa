@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>edaa-ha-ph.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">ادعاهای مرتبط با pH</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">قابل‌دفاع، مشروط، ناپذیرفتنی</text>
+  <rect x="596.0" y="92.0" width="262.0" height="290.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="802.1" y="120.0" font-size="13.0" text-anchor="middle" fill="#2f6b45">قابل‌دفاع</text>
+  <rect x="608.0" y="134.0" width="238.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="740.4" y="147.8" font-size="9.2" text-anchor="middle" fill="#22302b">«pH ۴٫۸ تا ۵٫۲ (اندازه‌گیری هر</text>
+  <text direction="rtl" x="820.5" y="158.6" font-size="9.2" text-anchor="middle" fill="#22302b">لات)»</text>
+  <rect x="608.0" y="193.0" width="238.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="747.9" y="213.4" font-size="9.8" text-anchor="middle" fill="#22302b">«در محدودهٔ pH طبیعی پوست»</text>
+  <rect x="608.0" y="252.0" width="238.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="733.2" y="272.4" font-size="9.8" text-anchor="middle" fill="#22302b">«حمایت از مانتوی اسیدی» + داده</text>
+  <rect x="608.0" y="311.0" width="238.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="747.0" y="331.4" font-size="9.8" text-anchor="middle" fill="#22302b">هشدارهای الزامی AHA و قلیا</text>
+  <rect x="318.0" y="92.0" width="262.0" height="290.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="513.2" y="120.0" font-size="13.0" text-anchor="middle" fill="#8a6a2f">مشروط / مبهم</text>
+  <rect x="330.0" y="134.0" width="238.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="464.4" y="154.4" font-size="9.8" text-anchor="middle" fill="#22302b">«pH متعادل» → عدد و روش لازم</text>
+  <rect x="330.0" y="193.0" width="238.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="456.1" y="213.4" font-size="9.8" text-anchor="middle" fill="#22302b">«هم‌pH پوست ۵٫۵» → بازه بگویید</text>
+  <rect x="330.0" y="252.0" width="238.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="458.9" y="272.4" font-size="9.8" text-anchor="middle" fill="#22302b">«بازگرداندن pH پوست» → مطالعه</text>
+  <rect x="330.0" y="311.0" width="238.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="475.4" y="331.4" font-size="9.8" text-anchor="middle" fill="#22302b">«برای پوست حساس» → آزمون</text>
+  <rect x="40.0" y="92.0" width="262.0" height="290.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="241.2" y="120.0" font-size="13.0" text-anchor="middle" fill="#a1563f">ناپذیرفتنی</text>
+  <rect x="52.0" y="134.0" width="238.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="199.2" y="154.4" font-size="9.8" text-anchor="middle" fill="#22302b">«درمان اگزما/آکنه با pH»</text>
+  <rect x="52.0" y="181.2" width="238.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="207.5" y="201.6" font-size="9.8" text-anchor="middle" fill="#22302b">«آب قلیایی برای پوست»</text>
+  <rect x="52.0" y="228.4" width="238.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="193.7" y="248.8" font-size="9.8" text-anchor="middle" fill="#22302b">«بدون سود» در ژل خنثی‌شده</text>
+  <rect x="52.0" y="275.6" width="238.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="197.4" y="296.0" font-size="9.8" text-anchor="middle" fill="#22302b">«هیپوآلرژنیک به‌دلیل pH»</text>
+  <rect x="52.0" y="322.8" width="238.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="231.4" y="343.2" font-size="9.8" text-anchor="middle" fill="#22302b">«AHA ۲۰٪ خانگی»</text>
+  <rect x="40.0" y="408.0" width="820.0" height="60.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="515.6" y="434.0" font-size="10.6" text-anchor="middle" fill="#22302b">Regulation (EU) 655/2013: شواهد، صداقت، انصاف، تصمیم آگاهانه؛ هر ادعای pH = عدد + روش + دلیل.</text>
+</svg>

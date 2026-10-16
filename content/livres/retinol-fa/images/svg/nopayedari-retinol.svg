@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>چهار مسیر تخریب رتینول</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">چهار مسیر تخریب رتینول</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">از مولکول all-trans تا محصول بی‌اثر: هر مسیر، شاخص تشخیص و راه محافظت خود را دارد</text>
+
+  <g direction="rtl" font-size="12" fill="#22302b">
+    <rect x="40" y="80" width="820" height="80" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="844" y="106" font-size="13" fill="#8f3f22">۱. اکسایش زنجیرهٔ غیراشباع</text>
+    <text x="844" y="128" font-size="11.5">فعال‌کننده: اکسیژن، فلز (Fe/Cu)، نور · نتیجه: از دست رفتن فعالیت و تغییر بو</text>
+    <text x="844" y="148" font-size="11.5" fill="#2f6b45">محافظت: توکوفرول، اسکوربیل پالمیتات، شلات‌کننده، نیتروژن، بستهٔ هوابند</text>
+
+    <rect x="40" y="170" width="820" height="80" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="844" y="196" font-size="13" fill="#7d4a12">۲. ایزومریزاسیون (trans ← cis)</text>
+    <text x="844" y="218" font-size="11.5">فعال‌کننده: گرما، نور، زمان · نتیجه: محتوای کل ثابت، فعالیت کمتر</text>
+    <text x="844" y="238" font-size="11.5" fill="#2f6b45">محافظت: دمای پایین، عمر کوتاه‌تر، ثبت پروفایل ایزومری در پرونده</text>
+
+    <rect x="40" y="260" width="820" height="80" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="844" y="286" font-size="13" fill="#1f3a76">۳. تخریب نوری</text>
+    <text x="844" y="308" font-size="11.5">فعال‌کننده: نور روز، نور فروشگاه، بستهٔ شفاف · نتیجه: افت سریع در قفسه</text>
+    <text x="844" y="328" font-size="11.5" fill="#2f6b45">محافظت: شیشهٔ کهربایی، تیوب مات، جعبهٔ بیرونی، آزمون نوری</text>
+
+    <rect x="40" y="350" width="820" height="80" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="844" y="376" font-size="13" fill="#2f6b45">۴. تخریب گرمایی</text>
+    <text x="844" y="398" font-size="11.5">فعال‌کننده: فاز داغ فرآیند، انبار گرم، حمل بدون کنترل دما</text>
+    <text x="844" y="418" font-size="11.5" fill="#2f6b45">محافظت: فرآیند سرد، افزودن رتینول در پایان، انبار خنک</text>
+  </g>
+
+  <text direction="rtl" x="450" y="462" font-size="12" text-anchor="middle" fill="#22302b">قاعدهٔ عملی: رتینول را هرگز به فاز داغ نیفزایید و در بستهٔ حاجب، با آنتی‌اکسیدان، نگه دارید.</text>
+  <text direction="rtl" x="450" y="486" font-size="11" text-anchor="middle" fill="#5b6b64">سنجش مرجع: HPLC در حدود ۳۲۵ نانومتر، با جداسازی پیک‌های ایزومر</text>
+</svg>

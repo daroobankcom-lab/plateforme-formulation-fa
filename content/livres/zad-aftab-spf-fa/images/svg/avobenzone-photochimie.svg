@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>تعادل توتومری و مسیرهای تخریب نوری اونوبرزون</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">شیمی نوری اونوبرزون (Avobenzone)</text>
+  <text direction="rtl" x="450" y="56" font-size="13" text-anchor="middle" fill="#5b6b64">ساختار شماتیک ساده‌شده؛ پیوندها و گروه‌های اصلی نشان داده شده‌اند</text>
+
+  <!-- Forme céto -->
+  <g>
+    <rect x="600" y="86" width="260" height="180" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+    <text direction="rtl" x="844" y="110" font-size="14" fill="#22302b">فرم کتو</text>
+    <!-- deux cycles schématiques -->
+    <polygon points="700,150 728,134 756,150 756,182 728,198 700,182" fill="none" stroke="#22302b" stroke-width="2"/>
+    <polygon points="770,150 798,134 826,150 826,182 798,198 770,182" fill="none" stroke="#22302b" stroke-width="2"/>
+    <line x1="756" y1="165" x2="770" y2="165" stroke="#22302b" stroke-width="2"/>
+    <text x="784" y="146" font-size="12" fill="#5b6b64" text-anchor="middle">O</text>
+    <text x="770" y="212" font-size="12" fill="#5b6b64" text-anchor="middle">CH₃</text>
+    <text direction="rtl" x="844" y="240" font-size="12" fill="#5b6b64">در حلال قطبی و بدون برهم‌کنش، سهم این فرم بیشتر می‌شود.</text>
+  </g>
+
+  <!-- Forme énol -->
+  <g>
+    <rect x="320" y="86" width="260" height="180" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+    <text direction="rtl" x="564" y="110" font-size="14" fill="#22302b">فرم انول (کیلیت درون‌مولکولی)</text>
+    <polygon points="420,150 448,134 476,150 476,182 448,198 420,182" fill="none" stroke="#22302b" stroke-width="2"/>
+    <polygon points="490,150 518,134 546,150 546,182 518,198 490,182" fill="none" stroke="#22302b" stroke-width="2"/>
+    <line x1="476" y1="165" x2="490" y2="165" stroke="#22302b" stroke-width="2"/>
+    <path d="M490 158 q-12 14 0 26" fill="none" stroke="#2b8f8a" stroke-width="2" stroke-dasharray="4 3"/>
+    <text direction="rtl" x="564" y="222" font-size="12" fill="#5b6b64">این فرم، جاذب اصلی UVA است؛ پیوند هیدروژنی، آن را پایدار می‌کند.</text>
+  </g>
+
+  <!-- Équilibre -->
+  <g>
+    <path d="M596 176 L584 176" stroke="#22302b" stroke-width="2" marker-end="url(#c)"/>
+    <path d="M322 176 L310 176" stroke="#22302b" stroke-width="2" marker-end="url(#c)"/>
+    <defs>
+      <marker id="c" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+        <path d="M0,0 L6,3 L0,6 z" fill="#22302b"/>
+      </marker>
+    </defs>
+    <text direction="rtl" x="453" y="176" font-size="12.5" fill="#22302b" text-anchor="middle">تعادل</text>
+    <text direction="rtl" x="453" y="196" font-size="12.5" fill="#22302b" text-anchor="middle">توتومری</text>
+  </g>
+
+  <!-- Dégradation -->
+  <rect x="60" y="286" width="380" height="196" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+  <text direction="rtl" x="424" y="312" font-size="14" fill="#8f3f22">مسیرهای از دست رفتن کارایی زیر نور</text>
+  <g direction="rtl" font-size="12.5" fill="#8f3f22">
+    <text x="424" y="338">• ایزومری شدن به فرم‌های کم‌جذب‌تر UVA</text>
+    <text x="424" y="362">• شکست پیوندها و تشکیل فرآورده‌های تخریب</text>
+    <text x="424" y="386">• واکنش با سایر اجزا (از جمله برخی فیلترها)</text>
+    <text x="424" y="410">• از دست رفتن تدریجی جذب و تغییر رنگ فرمول</text>
+  </g>
+  <text direction="rtl" x="424" y="442" font-size="12.5" fill="#8f3f22">نتیجه: کاهش محافظت UVA در طول مواجهه.</text>
+  <text direction="rtl" x="424" y="466" font-size="12" fill="#8f3f22">آزمون ISO 24443 با مرحلهٔ تابش، همین افت را می‌سنجد.</text>
+
+  <!-- Stabilisation -->
+  <rect x="460" y="286" width="380" height="196" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+  <text direction="rtl" x="824" y="312" font-size="14" fill="#2f6b45">راهکارهای صنعتی شناخته‌شده</text>
+  <g direction="rtl" font-size="12.5" fill="#2f6b45">
+    <text x="824" y="338">• انتقال انرژی برانگیختگی به اکتوکریلن یا تریازین‌ها</text>
+    <text x="824" y="362">• خاموش‌کردن حالت‌های برانگیخته با سایر اجزای پایدار</text>
+    <text x="824" y="386">• محدود کردن شرایط تشدیدکننده (حلال، pH، فلزات)</text>
+    <text x="824" y="410">• آنتی‌اکسیدان‌ها برای مهار رادیکال‌های جانبی</text>
+  </g>
+  <text direction="rtl" x="824" y="442" font-size="12.5" fill="#2f6b45">مکانیسم معمول: مولکول برانگیخته، انرژی را پیش از تخریب به دیگری می‌دهد</text>
+  <text direction="rtl" x="824" y="466" font-size="12.5" fill="#2f6b45">و خود، با آرامش به حالت پایه برمی‌گردد.</text>
+</svg>

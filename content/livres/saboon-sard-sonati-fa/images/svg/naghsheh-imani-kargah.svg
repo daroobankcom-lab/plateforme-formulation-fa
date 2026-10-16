@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>naghsheh-imani-kargah.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">نقشهٔ ایمنی کارگاه</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">تجهیزات، هفت قاعده و کمک‌های اولیه</text>
+  <rect x="40.0" y="100.0" width="260.0" height="300.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="225.1" y="128.0" font-size="12.2" text-anchor="middle" fill="#a1563f">تجهیزات حداقلی</text>
+  <rect x="52.0" y="142.0" width="236.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="247.2" y="162.4" font-size="9.4" text-anchor="middle" fill="#22302b">محافظ چشم</text>
+  <rect x="52.0" y="183.0" width="236.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="236.6" y="203.4" font-size="9.4" text-anchor="middle" fill="#22302b">دستکش نیتریل</text>
+  <rect x="52.0" y="224.0" width="236.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="240.1" y="244.4" font-size="9.4" text-anchor="middle" fill="#22302b">ترازوی دقیق</text>
+  <rect x="52.0" y="265.0" width="236.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="256.9" y="285.4" font-size="9.4" text-anchor="middle" fill="#22302b">دماسنج</text>
+  <rect x="52.0" y="306.0" width="236.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="247.2" y="326.4" font-size="9.4" text-anchor="middle" fill="#22302b">ماسک پودر</text>
+  <rect x="52.0" y="347.0" width="236.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="212.8" y="367.4" font-size="9.4" text-anchor="middle" fill="#22302b">جعبهٔ کمک‌های اولیه</text>
+  <rect x="320.0" y="100.0" width="260.0" height="300.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="497.1" y="128.0" font-size="12.2" text-anchor="middle" fill="#2f6b45">هفت قاعدهٔ طلایی</text>
+  <rect x="332.0" y="142.0" width="236.0" height="29.1" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="528.1" y="161.8" font-size="9.4" text-anchor="middle" fill="#22302b">سود به آب</text>
+  <rect x="332.0" y="177.1" width="236.0" height="29.1" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="491.1" y="197.0" font-size="9.4" text-anchor="middle" fill="#22302b">محافظ چشم پیش از کار</text>
+  <rect x="332.0" y="212.3" width="236.0" height="29.1" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="514.0" y="232.1" font-size="9.4" text-anchor="middle" fill="#22302b">دستکش و آستین</text>
+  <rect x="332.0" y="247.4" width="236.0" height="29.1" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="500.8" y="267.2" font-size="9.4" text-anchor="middle" fill="#22302b">تهویه یا فضای باز</text>
+  <rect x="332.0" y="282.6" width="236.0" height="29.1" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="475.2" y="302.4" font-size="9.4" text-anchor="middle" fill="#22302b">ظرف شیشه/PP، نه آلومینیوم</text>
+  <rect x="332.0" y="317.7" width="236.0" height="29.1" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="480.5" y="337.5" font-size="9.4" text-anchor="middle" fill="#22302b">دور از کودکان و حیوانات</text>
+  <rect x="332.0" y="352.9" width="236.0" height="29.1" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="493.7" y="372.7" font-size="9.4" text-anchor="middle" fill="#22302b">برچسب روی همهٔ ظروف</text>
+  <rect x="600.0" y="100.0" width="260.0" height="300.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="740.0" y="128.0" font-size="11.4" text-anchor="middle" fill="#3d5a7a">چهار سناریوی کمک‌های اولیه</text>
+  <rect x="612.0" y="142.0" width="236.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="748.2" y="162.4" font-size="9.4" text-anchor="middle" fill="#22302b">چشم: شست‌وشوی فراوان + پزشک</text>
+  <rect x="612.0" y="203.5" width="236.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="738.5" y="223.9" font-size="9.4" text-anchor="middle" fill="#22302b">پوست: برداشتن لباس + آب فراوان</text>
+  <rect x="612.0" y="265.0" width="236.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="757.0" y="278.8" font-size="9.2" text-anchor="middle" fill="#22302b">بلع: بدون القای استفراغ +</text>
+  <text direction="rtl" x="813.9" y="289.6" font-size="9.2" text-anchor="middle" fill="#22302b">اورژانس</text>
+  <rect x="612.0" y="326.5" width="236.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="743.2" y="340.3" font-size="9.2" text-anchor="middle" fill="#22302b">بخار: هوای آزاد؛ در تنگی نفس،</text>
+  <text direction="rtl" x="824.2" y="351.1" font-size="9.2" text-anchor="middle" fill="#22302b">پزشک</text>
+  <rect x="40.0" y="420.0" width="820.0" height="68.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="595.7" y="446.0" font-size="11.0" text-anchor="middle" fill="#22302b">هیچ خنثی‌سازی حدسی جایگزین آب فراوان و مراجعه به پزشک نمی‌شود.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>نقشهٔ شواهد بالینی ویتامین C موضعی</title>
+  <rect width="900" height="540" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">نقشهٔ شواهد: از قطعی تا ادعای تجاری</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">سه سطح، با نمونهٔ هر سطح و کیفیت پشتوانه</text>
+
+  <!-- Niveau 1 -->
+  <g direction="rtl" font-size="12" fill="#22302b">
+    <rect x="40" y="80" width="820" height="116" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="844" y="106" font-size="13" fill="#2f6b45">سطح ۱ — نقش زیست‌شیمیایی (قطعی)</text>
+    <text x="844" y="130" fill="#5b6b64">ویتامین C کوفاکتور آنزیم‌های پرولیل و لیزیل هیدروکسیلاز در سنتز کلاژن است.</text>
+    <text x="844" y="152" fill="#5b6b64">نقش آنتی‌اکسیدانی در فاز آبی سلول و بازتولید ویتامین E.</text>
+    <text x="844" y="176" fill="#8f3f22">اما: این یافته، دربارهٔ اثربخشی محصول موضعی چیزی نمی‌گوید.</text>
+
+    <!-- Niveau 2 -->
+    <rect x="40" y="208" width="820" height="152" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="844" y="234" font-size="13" fill="#7d4a12">سطح ۲ — شواهد موضعی انسانی (متوسط تا محدود)</text>
+    <text x="844" y="258" fill="#5b6b64">نفوذ پوستی: مطالعهٔ Pinnell ۲۰۰۱ — بازهٔ ۱۰ تا ۲۰٪ و pH ۳ تا ۳٫۵ · سطح شواهد: خوب</text>
+    <text x="844" y="282" fill="#5b6b64">محافظت نوری: محلول C+E+فرولیک — Lin ۲۰۰۵ و Murray ۲۰۰۸ · سطح شواهد: متوسط تا خوب</text>
+    <text x="844" y="306" fill="#5b6b64">ظاهر پیری: مطالعهٔ ۶ ماههٔ Humbert ۲۰۰۳ با ۵٪ اسید آسکوربیک · سطح شواهد: متوسط</text>
+    <text x="844" y="330" fill="#5b6b64">لک و روشنایی: MAP، اسید آسکوربیک ۵٪ در برابر هیدروکینون ۴٪ · سطح شواهد: محدود تا متوسط</text>
+    <text x="844" y="350" fill="#5b6b64">آکنه: مطالعه‌های کوچک با SAP · سطح شواهد: محدود</text>
+
+    <!-- Niveau 3 -->
+    <rect x="40" y="372" width="820" height="110" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="844" y="398" font-size="13" fill="#8f3f22">سطح ۳ — ادعای تجاری (بدون پشتوانهٔ کافی)</text>
+    <text x="844" y="422" fill="#8f3f22">«روشنایی در ۳ روز» · «۵ برابر کلاژن» · «جایگزین ضدآفتاب»</text>
+    <text x="844" y="444" fill="#8f3f22">«ترمیم DNA» · «۲۰٪ قوی‌تر از ۱۰٪» · «بدون هیچ عارضه»</text>
+    <text x="844" y="468" fill="#5b6b64">سرنوشت پیشنهادی: حذف یا بازنویسی با دوز، مدت و شاخص مشخص.</text>
+  </g>
+
+  <rect x="40" y="494" width="820" height="34" rx="8" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="516" font-size="11.5" fill="#22302b">قاعده: هر جمله روی بسته، باید بتواند سطح خودش را نام ببرد؛ اگر نمی‌تواند، جمله ناقص است.</text>
+</svg>

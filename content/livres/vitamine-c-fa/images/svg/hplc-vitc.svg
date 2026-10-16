@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>جریان سنجش کمی ویتامین C و شاخص‌های تخریب</title>
+  <defs>
+    <marker id="hl" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#9fb0a8"/>
+    </marker>
+  </defs>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">از نمونه تا عدد: سنجش کمی و شاخص‌های تخریب</text>
+
+  <g direction="rtl" font-size="12" fill="#22302b">
+    <rect x="560" y="80" width="300" height="62" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="844" y="104" font-size="12.5">۱. نمونه‌برداری</text>
+    <text x="844" y="126" font-size="11.5" fill="#1f3a76">میان فرمول · ظرف کهربایی · فضای سرِ کم</text>
+
+    <rect x="560" y="156" width="300" height="62" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="844" y="180" font-size="12.5">۲. پایدارسازی نمونه</text>
+    <text x="844" y="202" font-size="11.5" fill="#2f6b45">محیط اسیدی (اسید متافسفریک رقیق) · سنجش سریع</text>
+
+    <rect x="560" y="232" width="300" height="62" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="844" y="256" font-size="12.5">۳. آماده‌سازی</text>
+    <text x="844" y="278" font-size="11.5" fill="#7d4a12">رقیق‌سازی با فاز متحرک · در صورت لزوم احیای DHA (DTT/TCEP)</text>
+
+    <rect x="560" y="308" width="300" height="62" rx="10" fill="#f0e6f4" stroke="#b99ccb"/>
+    <text x="844" y="332" font-size="12.5">۴. سنجش با HPLC</text>
+    <text x="844" y="354" font-size="11.5" fill="#5b3f7a">C18 · فاز متحرک اسیدی · آشکارساز UV ۲۴۵ تا ۲۶۵ نانومتر</text>
+
+    <rect x="560" y="384" width="300" height="62" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="844" y="408" font-size="12.5">۵. گزارش</text>
+    <text x="844" y="430" font-size="11.5" fill="#8f3f22">درصد برچسب · کدام شکل سنجیده شده · حد پذیرش</text>
+  </g>
+
+  <g stroke="#9fb0a8" stroke-width="2" marker-end="url(#hl)">
+    <line x1="710" y1="142" x2="710" y2="154"/>
+    <line x1="710" y1="218" x2="710" y2="230"/>
+    <line x1="710" y1="294" x2="710" y2="306"/>
+    <line x1="710" y1="370" x2="710" y2="382"/>
+  </g>
+
+  <!-- Planche chromatogramme schématique -->
+  <rect x="60" y="80" width="440" height="200" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+  <text direction="rtl" x="484" y="106" font-size="12.5" fill="#22302b">نمای شماتیک کروماتوگرام</text>
+  <line x1="90" y1="250" x2="480" y2="250" stroke="#b9c4be"/>
+  <path d="M100 250 L150 250 L160 140 L172 250 L220 250 L232 175 L244 250 L300 250 L470 250" fill="none" stroke="#285c49" stroke-width="2"/>
+  <text direction="rtl" x="480" y="228" font-size="11" fill="#2f6b45">پیک L-AA</text>
+  <text direction="rtl" x="300" y="228" font-size="11" fill="#5b6b64">پیک‌های مزاحم/فرمول</text>
+  <text direction="rtl" x="480" y="272" font-size="11" fill="#5b6b64">زمان بازداری</text>
+
+  <!-- Indicateurs -->
+  <rect x="60" y="300" width="440" height="146" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="484" y="326" font-size="12.5" fill="#22302b">سه شاخص جانبی که با هم خوانده می‌شوند</text>
+  <g direction="rtl" font-size="11.5" fill="#5b6b64">
+    <text x="484" y="352">۱. جذب نوری ۴۲۰ نانومتر — عدد زردی و تخریب پیشرفته</text>
+    <text x="484" y="376">۲. pH — تغییر آن، علت را نشان می‌دهد</text>
+    <text x="484" y="400">۳. مقدار DHA (تفاضل مجموع و L-AA) — سهم اکسایش خفیف</text>
+    <text x="484" y="428" fill="#8f3f22">نتیجهٔ سنجش بدون این سه عدد، نصف تصویر است.</text>
+  </g>
+
+  <rect x="560" y="466" width="300" height="42" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+  <text direction="rtl" x="844" y="492" font-size="11.5" fill="#7d4a12">حد پذیرش نمونه: افت کمتر از ۱۰٪ در پایان عمر قفسه</text>
+</svg>

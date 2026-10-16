@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>مقدار و زمان‌بندی ضدآفتاب</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">مقدار و زمان‌بندی ضدآفتاب</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">سه ستون: مقدار، تجدید، ناحیه</text>
+  <rect x="598.7" y="96" width="261.3" height="280" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="848.0" y="124" font-size="12.6" text-anchor="start" fill="#2f6b45">مقدار</text>
+  <rect x="610.7" y="136.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="153.0" font-size="10.4" text-anchor="start" fill="#22302b">مقدار کم = اثر کم</text>
+  <rect x="610.7" y="182.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="199.0" font-size="10.4" text-anchor="start" fill="#22302b">معیار تقریبی: دو بند انگشت</text>
+  <rect x="610.7" y="228.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="245.0" font-size="10.4" text-anchor="start" fill="#22302b">دو لایهٔ نازک، با فاصلهٔ کوتاه</text>
+  <rect x="610.7" y="274.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="291.0" font-size="10.4" text-anchor="start" fill="#22302b">گردن و گوش فراموش نشود</text>
+  <rect x="610.7" y="320.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="838.0" y="337.0" font-size="10.4" text-anchor="start" fill="#22302b">لب‌ها با بالم SPF</text>
+  <rect x="319.3" y="96" width="261.3" height="280" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="568.7" y="124" font-size="12.6" text-anchor="start" fill="#3d5a7a">تجدید</text>
+  <rect x="331.3" y="136.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="558.7" y="153.0" font-size="10.4" text-anchor="start" fill="#22302b">کار داخلی: یک بار در صبح</text>
+  <rect x="331.3" y="182.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="558.7" y="199.0" font-size="10.4" text-anchor="start" fill="#22302b">بیرون: تجدید در میانهٔ روز</text>
+  <rect x="331.3" y="228.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="558.7" y="245.0" font-size="10.4" text-anchor="start" fill="#22302b">ورزش و تعریق: پس از هر شست‌وشو</text>
+  <rect x="331.3" y="274.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="558.7" y="291.0" font-size="10.4" text-anchor="start" fill="#22302b">شنا: طبق برچسب</text>
+  <rect x="331.3" y="320.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="558.7" y="337.0" font-size="10.4" text-anchor="start" fill="#22302b">روز ابری: تجدید باز هم</text>
+  <rect x="40.0" y="96" width="261.3" height="280" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="289.3" y="124" font-size="12.6" text-anchor="start" fill="#8a6a2f">ناحیه</text>
+  <rect x="52.0" y="136.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="279.3" y="153.0" font-size="10.4" text-anchor="start" fill="#22302b">پوست سر بی‌مو</text>
+  <rect x="52.0" y="182.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="279.3" y="199.0" font-size="10.4" text-anchor="start" fill="#22302b">گوش و پشت گردن</text>
+  <rect x="52.0" y="228.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="279.3" y="245.0" font-size="10.4" text-anchor="start" fill="#22302b">بینی و گونه</text>
+  <rect x="52.0" y="274.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="279.3" y="291.0" font-size="10.4" text-anchor="start" fill="#22302b">دست‌ها و ساعد</text>
+  <rect x="52.0" y="320.0" width="237.3" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="279.3" y="337.0" font-size="10.4" text-anchor="start" fill="#22302b">پا در کفش باز</text>
+  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="440.0" font-size="12.4" text-anchor="start" fill="#22302b">مقدار مصرف، مهم‌تر از عدد SPF روی بسته است؛ کمتر‌زدن، محافظت را نامتناسب کم می‌کند.</text>
+  <text direction="rtl" x="840" y="463.0" font-size="11.5" text-anchor="start" fill="#5b6b64">تعریق، شنا و مالش حوله، محصول را برمی‌دارند؛ تجدید، بخشی از کاربرد است.</text>
+  <text direction="rtl" x="840" y="486.0" font-size="11.5" text-anchor="start" fill="#b88d51">بافت سبک و بی‌رنگ، شرط ماندن ضدآفتاب در روتین روزمرهٔ مردانه است.</text>
+</svg>

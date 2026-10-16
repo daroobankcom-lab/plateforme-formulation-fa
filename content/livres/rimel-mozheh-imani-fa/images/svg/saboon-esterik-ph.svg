@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>saboon-esterik-ph.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">صابون اسید استئاریک و pH</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">امولسیفایر کلاسیک، pH قلیایی می‌آورد</text>
+  <line x1="140.0" y1="120.0" x2="140.0" y2="300.0" stroke="#5b6b64" stroke-width="1.4"/>
+  <line x1="140.0" y1="300.0" x2="860.0" y2="300.0" stroke="#5b6b64" stroke-width="1.4"/>
+  <line x1="200.0" y1="292.0" x2="200.0" y2="308.0" stroke="#5b6b64" stroke-width="1"/>
+  <rect x="174.0" y="220.0" width="52.0" height="22.0" rx="6" fill="#9dc4ab"/>
+  <text direction="rtl" x="200.0" y="236.0" font-size="11.0" text-anchor="middle" fill="#22302b">۴</text>
+  <line x1="330.0" y1="292.0" x2="330.0" y2="308.0" stroke="#5b6b64" stroke-width="1"/>
+  <rect x="304.0" y="190.0" width="52.0" height="22.0" rx="6" fill="#9dc4ab"/>
+  <text direction="rtl" x="330.0" y="206.0" font-size="11.0" text-anchor="middle" fill="#22302b">۵٫۵</text>
+  <line x1="470.0" y1="292.0" x2="470.0" y2="308.0" stroke="#5b6b64" stroke-width="1"/>
+  <rect x="444.0" y="220.0" width="52.0" height="22.0" rx="6" fill="#d8c39a"/>
+  <text direction="rtl" x="470.0" y="236.0" font-size="11.0" text-anchor="middle" fill="#22302b">۷</text>
+  <line x1="620.0" y1="292.0" x2="620.0" y2="308.0" stroke="#5b6b64" stroke-width="1"/>
+  <rect x="594.0" y="190.0" width="52.0" height="22.0" rx="6" fill="#dfbdb4"/>
+  <text direction="rtl" x="620.0" y="206.0" font-size="11.0" text-anchor="middle" fill="#22302b">۸٫۵</text>
+  <line x1="760.0" y1="292.0" x2="760.0" y2="308.0" stroke="#5b6b64" stroke-width="1"/>
+  <rect x="734.0" y="220.0" width="52.0" height="22.0" rx="6" fill="#dfbdb4"/>
+  <text direction="rtl" x="760.0" y="236.0" font-size="11.0" text-anchor="middle" fill="#22302b">۱۰</text>
+  <rect x="150.0" y="320.0" width="320.0" height="84.0" rx="10" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="313.6" y="350.0" font-size="11.2" text-anchor="middle" fill="#2f6b45">بازهٔ راحتی ناحیهٔ چشم: نزدیک خنثی</text>
+  <text direction="rtl" x="318.1" y="378.0" font-size="10.2" text-anchor="middle" fill="#22302b">۶٫۵ تا ۷٫۲ برای بیشتر فرمول‌های ریمل</text>
+  <rect x="500.0" y="320.0" width="340.0" height="84.0" rx="10" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="680.5" y="350.0" font-size="11.2" text-anchor="middle" fill="#a1563f">صابون استئارات: pH قلیایی (۸ تا ۹٫۵)</text>
+  <text direction="rtl" x="665.0" y="378.0" font-size="9.3" text-anchor="middle" fill="#22302b">لازمهٔ ساختار، اما نیازمند آزمون تحریک اختصاصی</text>
+  <rect x="40.0" y="420.0" width="820.0" height="62.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="488.5" y="446.0" font-size="10.6" text-anchor="middle" fill="#22302b">آمین‌های باز، سقف و آستانهٔ ناخالصی (نیتروزآمین) دارند؛ سقف را از مرجع رسمی بازار خود بگیرید.</text>
+</svg>

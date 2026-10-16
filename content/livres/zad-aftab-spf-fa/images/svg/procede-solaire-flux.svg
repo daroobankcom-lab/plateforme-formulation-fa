@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>جریان فرآیند ساخت ضدآفتاب و نقاط کنترل</title>
+  <defs>
+    <marker id="p" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#9fb0a8"/>
+    </marker>
+  </defs>
+  <rect width="900" height="560" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">جریان ساخت و نقاط کنترل (نمونهٔ امولسیون O/W)</text>
+
+  <!-- Étapes verticales -->
+  <g font-size="13" fill="#22302b" direction="rtl">
+    <rect x="470" y="64" width="390" height="52" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="844" y="86">۱ — آماده‌سازی فاز آبی: آب، مرطوب‌کننده‌ها، کیلیت‌کننده</text>
+    <text x="844" y="106" font-size="12" fill="#1f3a76">کنترل: هدایت الکتریکی آب، pH، شفافیت محلول</text>
+
+    <rect x="470" y="132" width="390" height="52" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="844" y="154">۲ — آماده‌سازی فاز روغنی: فیلترها، امولینت‌ها، امولسیفایر</text>
+    <text x="844" y="174" font-size="12" fill="#7d4a12">کنترل: انحلال کامل، گرمای ۶۰–۷۵ درجه، نبود ذرهٔ معلق</text>
+
+    <rect x="470" y="200" width="390" height="52" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="844" y="222">۳ — امولسیون‌سازی: افزودن فاز آبی به روغنی (یا برعکس)</text>
+    <text x="844" y="242" font-size="12" fill="#2f6b45">کنترل: هم‌دمایی دو فاز، سرعت، زمان، یکنواختی</text>
+
+    <rect x="470" y="268" width="390" height="52" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+    <text x="844" y="290">۴ — خنک‌کردن آرام با همزن کم‌سرعت</text>
+    <text x="844" y="310" font-size="12" fill="#5b6b64">کنترل: نبود ورود هوا و کف، روند ویسکوزیته</text>
+
+    <rect x="470" y="336" width="390" height="52" rx="10" fill="#f0e6f4" stroke="#b99ccb"/>
+    <text x="844" y="358">۵ — افزودن فاز حساس (فیلم‌ساز، پاپ، نگهدارنده، عطر)</text>
+    <text x="844" y="378" font-size="12" fill="#4a1d6e">کنترل: ۳۵–۴۰ درجه، سازگاری، یکنواختی نهایی</text>
+
+    <rect x="640" y="404" width="220" height="52" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="844" y="426">۶ — تنظیم pH و رئولوژی</text>
+    <text x="844" y="446" font-size="12" fill="#1f3a76">کنترل: pH هدف، ویسکوزیته، ظاهر</text>
+
+    <rect x="400" y="404" width="220" height="52" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="604" y="426">۷ — نمونه‌گیری کنترل کیفیت</text>
+    <text x="604" y="446" font-size="12" fill="#8f3f22">پخش‌شوندگی، طیف، پایداری تسریع‌شده</text>
+  </g>
+
+  <!-- Flèches -->
+  <g stroke="#9fb0a8" stroke-width="2" marker-end="url(#p)">
+    <line x1="665" y1="116" x2="665" y2="130"/>
+    <line x1="665" y1="184" x2="665" y2="198"/>
+    <line x1="665" y1="252" x2="665" y2="266"/>
+    <line x1="665" y1="320" x2="665" y2="334"/>
+    <line x1="665" y1="388" x2="700" y2="402"/>
+    <line x1="750" y1="430" x2="622" y2="430"/>
+  </g>
+
+  <!-- Panneau gauche : ordres d'addition -->
+  <rect x="60" y="64" width="380" height="240" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+  <text direction="rtl" x="424" y="90" font-size="13.5" fill="#22302b">قاعده‌های ترتیب افزودن</text>
+  <g direction="rtl" font-size="12.5" fill="#5b6b64">
+    <text x="424" y="116">• فیلترهای جامد: پیش از امولسیون‌سازی و پخش کامل.</text>
+    <text x="424" y="140">• فیلترهای سخت‌حل: گرم و با حلال کمکی سازگار.</text>
+    <text x="424" y="164">• ژل‌کننده و ضخیم‌کننده: پیش از امولسیون در فاز مناسب.</text>
+    <text x="424" y="188">• نگهدارنده و فیلم‌ساز: پس از خنک‌شدن (زیر ۴۰ درجه).</text>
+    <text x="424" y="212">• عطر: آخرین گام، با سازگاری آزموده‌شده.</text>
+    <text x="424" y="236">• تنظیم pH: پیش از افزودن اجزای حساس به pH.</text>
+  </g>
+  <text direction="rtl" x="424" y="272" font-size="12.5" fill="#8f3f22">هر تغییر در ترتیب افزودن، آزمون پایداری را باطل می‌کند.</text>
+  <text direction="rtl" x="424" y="292" font-size="12.5" fill="#8f3f22">پس از هر تغییر، پایداری و طیف را از نو بسنجید.</text>
+
+  <!-- Panneau gauche bas : sécurité -->
+  <rect x="60" y="320" width="380" height="200" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+  <text direction="rtl" x="424" y="346" font-size="13.5" fill="#7d4a12">ایمنی آزمایشگاه در ساخت ضدآفتاب</text>
+  <g direction="rtl" font-size="12.5" fill="#7d4a12">
+    <text x="424" y="372">• پودرهای نانومتری: ماسک تنفسی مناسب، هود، دستکش.</text>
+    <text x="424" y="396">• الکل و حلال‌های فرّار: تهویه، دور از جرقه، ظرف بسته.</text>
+    <text x="424" y="420">• گرم‌کردن فاز روغنی: کنترل دما (نه شعلهٔ باز) و ثبت دما.</text>
+    <text x="424" y="444">• آزمون روی داوطلب: تنها با پروتکل مصوب و رضایت آگاهانه.</text>
+    <text x="424" y="468">• نمونه‌های آزمون: برچسب کامل با شمارهٔ بچ و تاریخ.</text>
+  </g>
+  <text direction="rtl" x="424" y="500" font-size="12" fill="#7d4a12">مستندسازی، بخشی از کیفیت است؛ نه کار اداری اضافه.</text>
+</svg>

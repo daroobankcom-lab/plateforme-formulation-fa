@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پروتکل ۲۸ روزهٔ بازسازی سد پوستی</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">پروتکل ۲۸ روزهٔ بازسازی سد</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">چهار هفته · چهار هدف · یک تصمیم در پایان</text>
+
+  <!-- Ligne du temps -->
+  <line x1="80" y1="120" x2="840" y2="120" stroke="#8a8377" stroke-width="3"/>
+  <circle cx="180" cy="120" r="10" fill="#c78e7d"/>
+  <circle cx="390" cy="120" r="10" fill="#d7bb8a"/>
+  <circle cx="600" cy="120" r="10" fill="#8ab39a"/>
+  <circle cx="810" cy="120" r="10" fill="#2f6b45"/>
+  <text x="150" y="104" font-size="11" fill="#7d3b28">هفتهٔ ۱</text>
+  <text x="360" y="104" font-size="11" fill="#8a6224">هفتهٔ ۲</text>
+  <text x="570" y="104" font-size="11" fill="#4e6136">هفتهٔ ۳</text>
+  <text x="782" y="104" font-size="11" fill="#244f36">هفتهٔ ۴</text>
+
+  <!-- Cartes des semaines -->
+  <rect x="640" y="146" width="220" height="200" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="846" y="172" font-size="12.5" text-anchor="start" fill="#2f6b45">هفتهٔ ۱ — توقف محرک‌ها</text>
+  <text direction="rtl" x="846" y="198" font-size="10.5" text-anchor="start" fill="#3f5a4d">حذف اسکراب، اسانس، الکل، اسید، سونا</text>
+  <text direction="rtl" x="846" y="220" font-size="10.5" text-anchor="start" fill="#3f5a4d">شویندهٔ ملایم، دو بار در روز</text>
+  <text direction="rtl" x="846" y="242" font-size="10.5" text-anchor="start" fill="#3f5a4d">کرم ترمیم، دو بار در روز</text>
+  <text direction="rtl" x="846" y="272" font-size="10.5" text-anchor="start" fill="#2f6b45">معیار: کاهش سوزش و کشیدگی</text>
+  <text direction="rtl" x="846" y="300" font-size="10.5" text-anchor="start" fill="#5b6b64">ثبت: نمرهٔ روزانهٔ ۰ تا ۴</text>
+
+  <rect x="428" y="146" width="200" height="200" rx="14" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="616" y="172" font-size="12.5" text-anchor="start" fill="#8a6224">هفتهٔ ۲ — تثبیت</text>
+  <text direction="rtl" x="616" y="198" font-size="10.5" text-anchor="start" fill="#6b5638">ثابت‌کردن سه گام صبح و شب</text>
+  <text direction="rtl" x="616" y="220" font-size="10.5" text-anchor="start" fill="#6b5638">افزودن ضدآفتاب ملایم</text>
+  <text direction="rtl" x="616" y="242" font-size="10.5" text-anchor="start" fill="#6b5638">بدون محصول جدید</text>
+  <text direction="rtl" x="616" y="272" font-size="10.5" text-anchor="start" fill="#8a6224">معیار: تحمل آفتاب</text>
+  <text direction="rtl" x="616" y="300" font-size="10.5" text-anchor="start" fill="#5b6b64">ثبت: عکس هفتگی با نور ثابت</text>
+
+  <rect x="220" y="146" width="196" height="200" rx="14" fill="#eef4f7" stroke="#9dbdd4"/>
+  <text direction="rtl" x="404" y="172" font-size="12.5" text-anchor="start" fill="#2d5a7a">هفتهٔ ۳ — آبرسانی</text>
+  <text direction="rtl" x="404" y="198" font-size="10.5" text-anchor="start" fill="#3a6a8f">مرطوب‌کنندهٔ سبک مکرر</text>
+  <text direction="rtl" x="404" y="220" font-size="10.5" text-anchor="start" fill="#3a6a8f">نظم خواب و آب‌رسانی</text>
+  <text direction="rtl" x="404" y="242" font-size="10.5" text-anchor="start" fill="#3a6a8f">رطوبت‌ساز محیط در هوای خشک</text>
+  <text direction="rtl" x="404" y="272" font-size="10.5" text-anchor="start" fill="#2d5a7a">معیار: کاهش پوسته‌ریزی</text>
+  <text direction="rtl" x="404" y="300" font-size="10.5" text-anchor="start" fill="#5b6b64">بدون افزودن محصول جدید</text>
+
+  <rect x="40" y="146" width="162" height="200" rx="14" fill="#f0f0f4" stroke="#b6b7c4"/>
+  <text direction="rtl" x="190" y="172" font-size="12.5" text-anchor="start" fill="#4b4c60">هفتهٔ ۴ — بازبینی</text>
+  <text direction="rtl" x="190" y="198" font-size="10.5" text-anchor="start" fill="#5b5c70">پرسش‌نامهٔ ثابت</text>
+  <text direction="rtl" x="190" y="220" font-size="10.5" text-anchor="start" fill="#5b5c70">مقایسه با عکس پایه</text>
+  <text direction="rtl" x="190" y="242" font-size="10.5" text-anchor="start" fill="#5b5c70">تصمیم دربارهٔ مادهٔ فعال</text>
+  <text direction="rtl" x="190" y="272" font-size="10.5" text-anchor="start" fill="#4b4c60">معیار: یک نمره بهتر</text>
+  <text direction="rtl" x="190" y="300" font-size="10.5" text-anchor="start" fill="#5b6b64">یا ارجاع پزشکی</text>
+
+  <!-- Trois issues -->
+  <rect x="40" y="366" width="820" height="112" rx="14" fill="#fffdf9" stroke="#cfc6b4"/>
+  <text direction="rtl" x="846" y="392" font-size="12.5" text-anchor="start" fill="#22302b">سه نتیجهٔ ممکن در پایان هفتهٔ چهارم</text>
+  <rect x="620" y="406" width="216" height="56" rx="10" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="828" y="428" font-size="11" text-anchor="start" fill="#2f6b45">بهتر: ورود یک مادهٔ فعال</text>
+  <text direction="rtl" x="828" y="450" font-size="10.5" text-anchor="start" fill="#3f5a4d">با قاعدهٔ یک افزودن در هر دو هفته</text>
+  <rect x="392" y="406" width="216" height="56" rx="10" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="600" y="428" font-size="11" text-anchor="start" fill="#8a6224">بدون تغییر: بازبینی محرک پنهان</text>
+  <text direction="rtl" x="600" y="450" font-size="10.5" text-anchor="start" fill="#6b5638">در تداوم، ارجاع پزشکی</text>
+  <rect x="164" y="406" width="216" height="56" rx="10" fill="#f7ece8" stroke="#d9a79a"/>
+  <text direction="rtl" x="372" y="428" font-size="11" text-anchor="start" fill="#a4432c">بدتر: ساده‌سازی و ارجاع</text>
+  <text direction="rtl" x="372" y="450" font-size="10.5" text-anchor="start" fill="#8a5a4c">آب ولرم + کرم ترمیم + پزشک</text>
+</svg>

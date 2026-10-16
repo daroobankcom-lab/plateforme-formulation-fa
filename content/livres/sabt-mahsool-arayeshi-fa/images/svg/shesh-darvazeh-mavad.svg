@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>shesh-darvazeh-mavad.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شکل ۵-۱ — شش دروازهٔ بررسی مواد</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">پیوست‌های II تا VI و فهرست ایران</text>
+  <rect x="605.0" y="92.0" width="255.0" height="120.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <circle cx="828.0" cy="122.0" r="20.0" fill="#a1563f"/>
+  <text direction="rtl" x="828.0" y="127.0" font-size="12.0" text-anchor="middle" fill="#ffffff">II</text>
+  <text direction="rtl" x="773.6" y="128.0" font-size="13.0" text-anchor="middle" fill="#a1563f">ممنوع</text>
+  <text direction="rtl" x="766.6" y="162.0" font-size="10.6" text-anchor="middle" fill="#22302b">۱۶۰۰+ ماده؛ هیچ غلظتی</text>
+  <text direction="rtl" x="741.5" y="190.0" font-size="9.8" text-anchor="middle" fill="#5b6b64">بررسی: INCI + CAS + درصد + کاربرد</text>
+  <rect x="330.0" y="92.0" width="255.0" height="120.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <circle cx="553.0" cy="122.0" r="20.0" fill="#8a6a2f"/>
+  <text direction="rtl" x="553.0" y="127.0" font-size="12.0" text-anchor="middle" fill="#ffffff">III</text>
+  <text direction="rtl" x="498.6" y="128.0" font-size="13.0" text-anchor="middle" fill="#8a6a2f">محدود</text>
+  <text direction="rtl" x="501.5" y="162.0" font-size="10.6" text-anchor="middle" fill="#22302b">سقف، کاربرد، هشدار</text>
+  <text direction="rtl" x="466.5" y="190.0" font-size="9.8" text-anchor="middle" fill="#5b6b64">بررسی: INCI + CAS + درصد + کاربرد</text>
+  <rect x="55.0" y="92.0" width="255.0" height="120.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <circle cx="278.0" cy="122.0" r="20.0" fill="#6a4f8a"/>
+  <text direction="rtl" x="278.0" y="127.0" font-size="12.0" text-anchor="middle" fill="#ffffff">IV</text>
+  <text direction="rtl" x="218.8" y="128.0" font-size="13.0" text-anchor="middle" fill="#6a4f8a">رنگ‌ها</text>
+  <text direction="rtl" x="196.7" y="162.0" font-size="10.6" text-anchor="middle" fill="#22302b">فهرست مثبت؛ محدودیت چشم/لب</text>
+  <text direction="rtl" x="191.5" y="190.0" font-size="9.8" text-anchor="middle" fill="#5b6b64">بررسی: INCI + CAS + درصد + کاربرد</text>
+  <rect x="605.0" y="232.0" width="255.0" height="120.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <circle cx="828.0" cy="262.0" r="20.0" fill="#2f6b45"/>
+  <text direction="rtl" x="828.0" y="267.0" font-size="12.0" text-anchor="middle" fill="#ffffff">V</text>
+  <text direction="rtl" x="734.6" y="268.0" font-size="13.0" text-anchor="middle" fill="#2f6b45">نگه‌دارنده‌ها</text>
+  <text direction="rtl" x="781.4" y="302.0" font-size="10.6" text-anchor="middle" fill="#22302b">فهرست مثبت با سقف</text>
+  <text direction="rtl" x="741.5" y="330.0" font-size="9.8" text-anchor="middle" fill="#5b6b64">بررسی: INCI + CAS + درصد + کاربرد</text>
+  <rect x="330.0" y="232.0" width="255.0" height="120.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <circle cx="553.0" cy="262.0" r="20.0" fill="#3d5a7a"/>
+  <text direction="rtl" x="553.0" y="267.0" font-size="12.0" text-anchor="middle" fill="#ffffff">VI</text>
+  <text direction="rtl" x="473.1" y="268.0" font-size="13.0" text-anchor="middle" fill="#3d5a7a">فیلترهای UV</text>
+  <text direction="rtl" x="506.4" y="302.0" font-size="10.6" text-anchor="middle" fill="#22302b">فهرست مثبت با سقف</text>
+  <text direction="rtl" x="466.5" y="330.0" font-size="9.8" text-anchor="middle" fill="#5b6b64">بررسی: INCI + CAS + درصد + کاربرد</text>
+  <rect x="55.0" y="232.0" width="255.0" height="120.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <circle cx="278.0" cy="262.0" r="20.0" fill="#8a6a2f"/>
+  <text direction="rtl" x="278.0" y="267.0" font-size="12.0" text-anchor="middle" fill="#ffffff">—</text>
+  <text direction="rtl" x="195.6" y="268.0" font-size="13.0" text-anchor="middle" fill="#8a6a2f">فهرست ایران</text>
+  <text direction="rtl" x="193.7" y="302.0" font-size="10.6" text-anchor="middle" fill="#22302b">ممنوع/محدود + استاندارد ملی</text>
+  <text direction="rtl" x="191.5" y="330.0" font-size="9.8" text-anchor="middle" fill="#5b6b64">بررسی: INCI + CAS + درصد + کاربرد</text>
+  <rect x="40.0" y="390.0" width="820.0" height="67.6" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="461.7" y="416.0" font-size="10.8" text-anchor="middle" fill="#22302b">هر ماده پیش از ورود به فرمولِ پرونده از شش دروازه می‌گذرد؛ پیوست‌ها سالانه (Omnibus) تغییر می‌کنند —</text>
+  <text direction="rtl" x="763.1" y="443.6" font-size="10.8" text-anchor="middle" fill="#22302b">نسخهٔ جاری ملاک است.</text>
+</svg>

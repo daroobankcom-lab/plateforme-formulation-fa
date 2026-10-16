@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>se-khanevadeh-kansiler.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">سه خانوادهٔ کانسیلر</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">مایع، کرمی و جامد</text>
+  <rect x="598.7" y="98.0" width="261.3" height="250.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="828.5" y="126.0" font-size="13.0" text-anchor="middle" fill="#3d5a7a">مایع</text>
+  <rect x="610.7" y="140.0" width="237.3" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="747.6" y="153.8" font-size="9.8" text-anchor="middle" fill="#22302b">فاز پیوسته: آب یا امولسیون</text>
+  <text direction="rtl" x="827.0" y="164.6" font-size="9.8" text-anchor="middle" fill="#22302b">سبک</text>
+  <rect x="610.7" y="189.0" width="237.3" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="774.5" y="209.4" font-size="10.6" text-anchor="middle" fill="#22302b">پوشش: کم تا متوسط</text>
+  <rect x="610.7" y="238.0" width="237.3" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="788.3" y="258.4" font-size="10.6" text-anchor="middle" fill="#22302b">مناسب زیر چشم</text>
+  <rect x="610.7" y="287.0" width="237.3" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="768.5" y="307.4" font-size="10.6" text-anchor="middle" fill="#22302b">نگه‌دارنده: الزامی</text>
+  <rect x="319.3" y="98.0" width="261.3" height="250.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="549.2" y="126.0" font-size="13.0" text-anchor="middle" fill="#8a6a2f">کرمی</text>
+  <rect x="331.3" y="140.0" width="237.3" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="455.4" y="160.4" font-size="10.6" text-anchor="middle" fill="#22302b">امولسیون روغنی یا بی‌آب نرم</text>
+  <rect x="331.3" y="189.0" width="237.3" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="487.2" y="209.4" font-size="10.6" text-anchor="middle" fill="#22302b">پوشش: متوسط تا بالا</text>
+  <rect x="331.3" y="238.0" width="237.3" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="515.9" y="258.4" font-size="10.6" text-anchor="middle" fill="#22302b">مناسب موضعی</text>
+  <rect x="331.3" y="287.0" width="237.3" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="505.0" y="307.4" font-size="10.6" text-anchor="middle" fill="#22302b">ریسک خط افتادن</text>
+  <rect x="40.0" y="98.0" width="261.3" height="250.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="241.8" y="126.0" font-size="13.0" text-anchor="middle" fill="#a1563f">جامد/استیک</text>
+  <rect x="52.0" y="140.0" width="237.3" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="240.6" y="160.4" font-size="10.6" text-anchor="middle" fill="#22302b">بی‌آب مومی</text>
+  <rect x="52.0" y="189.0" width="237.3" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="241.6" y="209.4" font-size="10.6" text-anchor="middle" fill="#22302b">پوشش: بالا</text>
+  <rect x="52.0" y="238.0" width="237.3" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="224.7" y="258.4" font-size="10.6" text-anchor="middle" fill="#22302b">ماندگاری بیشتر</text>
+  <rect x="52.0" y="287.0" width="237.3" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="215.8" y="307.4" font-size="10.6" text-anchor="middle" fill="#22302b">مناسب زیر چشم: نه</text>
+  <rect x="40.0" y="368.0" width="820.0" height="98.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="460.8" y="394.0" font-size="11.4" text-anchor="middle" fill="#22302b">هر قدم به سمت پوشش بیشتر، خط افتادن را نزدیک‌تر می‌کند؛ ناحیهٔ مصرف، خانواده را تعیین می‌کند.</text>
+</svg>

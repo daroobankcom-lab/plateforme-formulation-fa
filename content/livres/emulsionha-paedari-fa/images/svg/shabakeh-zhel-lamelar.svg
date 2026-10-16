@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>shabakeh-zhel-lamelar.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شبکهٔ ژل لاملار</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">الکل چرب، امولسیفایر و آب بین‌لایه‌ای</text>
+  <rect x="500.0" y="110.0" width="340.0" height="10.0" rx="5" fill="#d8c39a"/>
+  <text direction="rtl" x="670.0" y="142.0" font-size="10.2" text-anchor="middle" fill="#5b6b64">لایهٔ آب بین‌لایه‌ای</text>
+  <rect x="500.0" y="156.0" width="340.0" height="10.0" rx="5" fill="#d8c39a"/>
+  <text direction="rtl" x="670.0" y="188.0" font-size="10.2" text-anchor="middle" fill="#5b6b64">دولایهٔ الکل چرب + امولسیفایر</text>
+  <rect x="500.0" y="202.0" width="340.0" height="10.0" rx="5" fill="#d8c39a"/>
+  <text direction="rtl" x="670.0" y="234.0" font-size="10.2" text-anchor="middle" fill="#5b6b64">لایهٔ آب بین‌لایه‌ای</text>
+  <rect x="500.0" y="248.0" width="340.0" height="10.0" rx="5" fill="#d8c39a"/>
+  <text direction="rtl" x="670.0" y="280.0" font-size="10.2" text-anchor="middle" fill="#5b6b64">دولایهٔ الکل چرب + امولسیفایر</text>
+  <rect x="500.0" y="294.0" width="340.0" height="10.0" rx="5" fill="#d8c39a"/>
+  <text direction="rtl" x="670.0" y="326.0" font-size="10.2" text-anchor="middle" fill="#5b6b64">لایهٔ آب بین‌لایه‌ای</text>
+  <text direction="rtl" x="670.0" y="360.0" font-size="11.0" text-anchor="middle" fill="#8a6a2f">ساختار لاملار (شماتیک)</text>
+  <rect x="40.0" y="96.0" width="420.0" height="270.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="379.5" y="124.0" font-size="12.6" text-anchor="middle" fill="#8a6a2f">شبکهٔ ژل لاملار</text>
+  <rect x="52.0" y="138.0" width="396.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="316.3" y="158.4" font-size="10.4" text-anchor="middle" fill="#22302b">الکل چرب : امولسیفایر ≈ ۲ تا ۴ : ۱</text>
+  <rect x="52.0" y="181.2" width="396.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="334.7" y="201.6" font-size="10.4" text-anchor="middle" fill="#22302b">آب را میان لایه‌ها «می‌بندد»</text>
+  <rect x="52.0" y="224.4" width="396.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="328.9" y="244.8" font-size="10.4" text-anchor="middle" fill="#22302b">قوام، تنش تسلیم، آب‌بندی پوست</text>
+  <rect x="52.0" y="267.6" width="396.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="337.6" y="288.0" font-size="10.4" text-anchor="middle" fill="#22302b">در ۴۰ درجه می‌تواند ذوب شود</text>
+  <rect x="52.0" y="310.8" width="396.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="332.8" y="331.2" font-size="10.4" text-anchor="middle" fill="#22302b">۲۴ ساعت تا ۷ روز برای «رسیدن»</text>
+  <rect x="40.0" y="396.0" width="820.0" height="67.6" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="487.9" y="422.0" font-size="10.8" text-anchor="middle" fill="#22302b">الکل چرب، امولسیفایر نیست؛ معمار شبکهٔ ژل است. ستئاریل و بهنیل الکل، شبکهٔ مقاوم‌تر به گرما</text>
+  <text direction="rtl" x="804.6" y="449.6" font-size="10.8" text-anchor="middle" fill="#22302b">می‌سازند.</text>
+</svg>

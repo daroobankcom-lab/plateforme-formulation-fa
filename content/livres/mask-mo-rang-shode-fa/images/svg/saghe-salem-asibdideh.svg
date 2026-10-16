@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>saghe-salem-asibdideh.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">ساقهٔ سالم و ساقهٔ آسیب‌دیدهٔ رنگ‌شده</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">پولک‌ها، لیپید سطحی و کورتکس</text>
+  <rect x="470.0" y="130.0" width="390.0" height="220.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="848.0" y="158.0" font-size="13.5" text-anchor="start" fill="#2f6b45">ساقهٔ سالم</text>
+  <text direction="rtl" x="848.0" y="172.0" font-size="11.6" text-anchor="start" fill="#2f6b45">پولک‌های کوتیکول</text>
+  <text direction="rtl" x="848.0" y="190.0" font-size="10.6" text-anchor="start" fill="#22302b">چسبیده، یکنواخت و آب‌گریز</text>
+  <text direction="rtl" x="848.0" y="206.0" font-size="11.6" text-anchor="start" fill="#2f6b45">لیپید سطحی (18-MEA)</text>
+  <text direction="rtl" x="848.0" y="224.0" font-size="10.6" text-anchor="start" fill="#22302b">لایهٔ چربی محافظ، دست‌نخورده</text>
+  <text direction="rtl" x="848.0" y="240.0" font-size="11.6" text-anchor="start" fill="#2f6b45">کورتکس</text>
+  <text direction="rtl" x="848.0" y="258.0" font-size="10.6" text-anchor="start" fill="#22302b">پیوندها و رطوبت متعادل</text>
+  <text direction="rtl" x="848.0" y="274.0" font-size="11.6" text-anchor="start" fill="#2f6b45">ظاهر</text>
+  <text direction="rtl" x="848.0" y="292.0" font-size="10.6" text-anchor="start" fill="#22302b">درخشندگی طبیعی و لمس نرم</text>
+  <text direction="rtl" x="848.0" y="308.0" font-size="11.6" text-anchor="start" fill="#2f6b45">رفتار</text>
+  <text direction="rtl" x="848.0" y="326.0" font-size="10.6" text-anchor="start" fill="#22302b">شانه‌پذیری روان، کم‌گره</text>
+  <rect x="40.0" y="130.0" width="390.0" height="220.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="418.0" y="158.0" font-size="13.5" text-anchor="start" fill="#a1563f">ساقهٔ آسیب‌دیده</text>
+  <text direction="rtl" x="418.0" y="172.0" font-size="11.6" text-anchor="start" fill="#a1563f">پولک‌های بلندشده</text>
+  <text direction="rtl" x="418.0" y="190.0" font-size="10.6" text-anchor="start" fill="#22302b">اصطکاک، زبری و صدای خشک</text>
+  <text direction="rtl" x="418.0" y="206.0" font-size="11.6" text-anchor="start" fill="#a1563f">حذف لیپید سطحی</text>
+  <text direction="rtl" x="418.0" y="224.0" font-size="10.6" text-anchor="start" fill="#22302b">سطح آب‌دوست و مستعد خشکی</text>
+  <text direction="rtl" x="418.0" y="240.0" font-size="11.6" text-anchor="start" fill="#a1563f">پیوندهای شکسته</text>
+  <text direction="rtl" x="418.0" y="258.0" font-size="10.6" text-anchor="start" fill="#22302b">کاهش کشسانی و استحکام</text>
+  <text direction="rtl" x="418.0" y="274.0" font-size="11.6" text-anchor="start" fill="#a1563f">ظاهر</text>
+  <text direction="rtl" x="418.0" y="292.0" font-size="10.6" text-anchor="start" fill="#22302b">مات، ناهموار و کم‌درخشش</text>
+  <text direction="rtl" x="418.0" y="308.0" font-size="11.6" text-anchor="start" fill="#a1563f">رفتار</text>
+  <text direction="rtl" x="418.0" y="326.0" font-size="10.6" text-anchor="start" fill="#22302b">گره‌خوردن، الکتریسیتهٔ ساکن و شکستن</text>
+  <rect x="40.0" y="410.0" width="820.0" height="90.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840.0" y="440.0" font-size="12.2" text-anchor="start" fill="#22302b">آسیب رنگ در چهار سطح رخ می‌دهد: کوتیکول، کورتکس، پیوندها و پیگمنت.</text>
+  <text direction="rtl" x="840.0" y="463.0" font-size="11.4" text-anchor="start" fill="#5b6b64">بخشی از این تغییرها با ماسک بهبود می‌یابد و بخشی، بازگشت‌ناپذیر است.</text>
+  <text direction="rtl" x="840.0" y="486.0" font-size="11.4" text-anchor="start" fill="#b88d51">هر نشانه، یک لایه دارد؛ انتخاب ماسک باید از نشانه به لایه برسد.</text>
+</svg>

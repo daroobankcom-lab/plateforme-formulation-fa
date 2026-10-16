@@ -1,0 +1,61 @@
+{
+ "slug": "shampoo-zed-shure-fa",
+ "titre": "شامپوی ضدشوره با فرمولاسیون ایمن",
+ "sousTitre": "از شناخت شوره و درماتیت سبورئیک تا انتخاب مواد ضدشورهٔ مجاز، معماری شامپو، pH و ساخت پنج فرمول ایمن",
+ "auteur": "دکتر آریا مرادخانی",
+ "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+ "langue": "fa",
+ "edition": "نسخه اول",
+ "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد",
+ "cible": "فرمولاتورها، آرایشگران و سالن‌ها، دانشجویان، مشاوران فروش و مصرف‌کنندگان آگاه",
+ "objectifPages": "۱۲۰ تا ۱۴۵ صفحه (هدف: ۱۴۰)",
+ "protection": {
+  "filigrane": false,
+  "accesProtege": false
+ },
+ "chapitres": [
+  "chapitres/00-pishgoftar.md",
+  "chapitres/01-shure-chist.md",
+  "chapitres/02-pust-sar-sebum-malassezia.md",
+  "chapitres/03-tafkik-vaziyatha.md",
+  "chapitres/04-shuyandeh-va-ph.md",
+  "chapitres/05-zpt-dars-mamnouiyat.md",
+  "chapitres/06-mavad-moaser-do.md",
+  "chapitres/07-darouha-va-novazhoor.md",
+  "chapitres/08-moghararat-bazar-be-bazar.md",
+  "chapitres/09-memari-shampoo.md",
+  "chapitres/10-melayemat-ph-sad.md",
+  "chapitres/11-negahdarande-va-azmoon.md",
+  "chapitres/12-edaa-va-barchasb.md"
+ ],
+ "avancement": {
+  "redige": [
+   "طرح ساختار (00-plan.md)",
+   "پیش‌گفتار",
+   "فصل ۱",
+   "فصل ۲",
+   "فصل ۳",
+   "فصل ۴",
+   "فصل ۵",
+   "فصل ۶",
+   "فصل ۷",
+   "فصل ۸",
+   "فصل ۹",
+   "فصل ۱۰",
+   "فصل ۱۱",
+   "فصل ۱۲",
+   "۱۶ شکل SVG + ۶ عکس آموزشی + طرح جلد"
+  ],
+  "a_completer": [],
+  "plan": "content/livres/shampoo-zed-shure-fa/00-plan.md"
+ },
+ "notesImages": "۱۶ شکل SVG بدون CDN؛ ۶ عکس شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیست و دوم» با نگارهٔ بطری شامپو، قطره، برگ و سپر محافظ.",
+ "couverture": "images/couverture/couverture.jpg",
+ "stats": {
+  "mots": 21451,
+  "tableaux": 122,
+  "svg": 16,
+  "photos": 6,
+  "pagesEstimees": 107
+ }
+}

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>kodam-ab.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">کدام آب برای کرم؟</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از آب لوله تا دیونیزهٔ فیلترشده</text>
+  <rect x="660.0" y="104.0" width="180.0" height="280.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="797.6" y="132.0" font-size="12.0" text-anchor="middle" fill="#a1563f">آب لوله</text>
+  <rect x="672.0" y="146.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="789.0" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">یون بالا</text>
+  <rect x="672.0" y="202.5" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="806.8" y="222.9" font-size="10.0" text-anchor="middle" fill="#22302b">کلر</text>
+  <rect x="672.0" y="259.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="774.0" y="279.4" font-size="10.0" text-anchor="middle" fill="#22302b">میکروب متغیر</text>
+  <rect x="672.0" y="315.5" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="781.5" y="335.9" font-size="10.0" text-anchor="middle" fill="#22302b">مناسب نیست</text>
+  <line x1="656.0" y1="244.0" x2="644.0" y2="244.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="644.0" y1="244.0" x2="652.6" y2="246.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="644.0" y1="244.0" x2="652.6" y2="241.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="460.0" y="104.0" width="180.0" height="280.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="588.6" y="132.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">آب جوشیده</text>
+  <rect x="472.0" y="146.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="570.2" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">اسپور می‌ماند</text>
+  <rect x="472.0" y="202.5" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="585.2" y="222.9" font-size="10.0" text-anchor="middle" fill="#22302b">یون تغلیظ</text>
+  <rect x="472.0" y="259.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="577.7" y="279.4" font-size="10.0" text-anchor="middle" fill="#22302b">آلودگی مجدد</text>
+  <rect x="472.0" y="315.5" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="581.5" y="335.9" font-size="10.0" text-anchor="middle" fill="#22302b">مناسب نیست</text>
+  <line x1="456.0" y1="244.0" x2="444.0" y2="244.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="444.0" y1="244.0" x2="452.6" y2="246.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="444.0" y1="244.0" x2="452.6" y2="241.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="260.0" y="104.0" width="180.0" height="280.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="397.6" y="132.0" font-size="12.0" text-anchor="middle" fill="#3d5a7a">آب مقطر</text>
+  <rect x="272.0" y="146.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="374.9" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">یون بسیار کم</text>
+  <rect x="272.0" y="221.3" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="371.1" y="241.7" font-size="10.0" text-anchor="middle" fill="#22302b">اگر تازه باشد</text>
+  <rect x="272.0" y="296.7" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="366.4" y="317.1" font-size="10.0" text-anchor="middle" fill="#22302b">حداقل پذیرفتنی</text>
+  <line x1="256.0" y1="244.0" x2="244.0" y2="244.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="244.0" y1="244.0" x2="252.6" y2="246.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="244.0" y1="244.0" x2="252.6" y2="241.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="60.0" y="104.0" width="180.0" height="280.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="163.9" y="132.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">دیونیزه + فیلتر</text>
+  <rect x="72.0" y="146.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="192.7" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">یون صفر</text>
+  <rect x="72.0" y="221.3" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="159.9" y="241.7" font-size="10.0" text-anchor="middle" fill="#22302b">فیلتر ۰٫۲ میکرون</text>
+  <rect x="72.0" y="296.7" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="163.6" y="317.1" font-size="10.0" text-anchor="middle" fill="#22302b">بهترین در دسترس</text>
+  <rect x="40.0" y="404.0" width="820.0" height="68.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="524.3" y="430.0" font-size="10.8" text-anchor="middle" fill="#22302b">کرم شما به‌اندازهٔ آبش سالم است؛ آب دیونیزهٔ تازه، ارزان‌ترین سرمایه‌گذاری ایمنی.</text>
+</svg>

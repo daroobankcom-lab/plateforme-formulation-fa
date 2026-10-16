@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>سه‌گانهٔ لیپیدی و نگه‌داری آب</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">سه‌گانهٔ لیپیدی: نگه‌داشتن آبی که داده‌ایم</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">ترکیب سرامید، کلسترول و اسید چرب: نسبت متعادل، بیشترین اثر</text>
+
+  <!-- triangle -->
+  <polygon points="450,110 250,330 650,330" fill="#f7f2ea" stroke="#d8c39a" stroke-width="2"/>
+  <circle cx="450" cy="110" r="30" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="450" y="115" font-size="11.5" text-anchor="middle" fill="#2f6b45">سرامید</text>
+  <circle cx="250" cy="330" r="30" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="250" y="335" font-size="11.5" text-anchor="middle" fill="#3d5a7a">کلسترول</text>
+  <circle cx="650" cy="330" r="30" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="650" y="335" font-size="11.5" text-anchor="middle" fill="#a1563f">اسید چرب</text>
+  <text direction="rtl" x="450" y="250" font-size="12" text-anchor="middle" fill="#8a6a2f">نسبت متعادل ≈ ۱ : ۱ : ۱</text>
+
+  <!-- panneau effet -->
+  <rect x="700" y="96" width="160" height="250" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="836" y="124" font-size="13" text-anchor="start" fill="#2f6b45">با سه‌گانهٔ کامل</text>
+  <text direction="rtl" x="836" y="152" font-size="11" text-anchor="start" fill="#22302b">TEWL ↓ · رطوبت ↑</text>
+  <text direction="rtl" x="836" y="176" font-size="11" text-anchor="start" fill="#22302b">بازگشت سد سریع‌تر</text>
+  <text direction="rtl" x="836" y="200" font-size="11" text-anchor="start" fill="#22302b">حس نرمی پایدار</text>
+  <text direction="rtl" x="836" y="230" font-size="11" text-anchor="start" fill="#5b6b64">درصد نمونه:</text>
+  <text direction="rtl" x="836" y="252" font-size="11" text-anchor="start" fill="#5b6b64">سرامید ۰٫۳–۰٫۵٪</text>
+  <text direction="rtl" x="836" y="274" font-size="11" text-anchor="start" fill="#5b6b64">کلسترول ۰٫۳٪</text>
+  <text direction="rtl" x="836" y="296" font-size="11" text-anchor="start" fill="#5b6b64">اسید چرب ۰٫۵–۱٪</text>
+  <text direction="rtl" x="836" y="324" font-size="11" text-anchor="start" fill="#b88d51">سطح شواهد: تثبیت‌شده</text>
+
+  <!-- panneau incomplet -->
+  <rect x="40" y="96" width="180" height="250" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="196" y="124" font-size="13" text-anchor="end" fill="#a1563f">ترکیب ناقص</text>
+  <text direction="rtl" x="196" y="152" font-size="11" text-anchor="end" fill="#22302b">سرامید تنها: اثر نسبی</text>
+  <text direction="rtl" x="196" y="176" font-size="11" text-anchor="end" fill="#22302b">کلسترول تنها: اثر کم</text>
+  <text direction="rtl" x="196" y="200" font-size="11" text-anchor="end" fill="#22302b">اسید چرب زیاد: تحریک</text>
+  <text direction="rtl" x="196" y="234" font-size="11" text-anchor="end" fill="#5b6b64">نتیجه: TEWL بالا می‌ماند</text>
+  <text direction="rtl" x="196" y="258" font-size="11" text-anchor="end" fill="#5b6b64">و خشکی سریع برمی‌گردد</text>
+  <text direction="rtl" x="196" y="292" font-size="11" text-anchor="end" fill="#b88d51">ریسک: تشدید قرمزی</text>
+
+  <!-- Bandeau bas -->
+  <rect x="40" y="366" width="820" height="116" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="850" y="394" font-size="13" text-anchor="end" fill="#22302b">لیپید مکمل، نه جانشین آب‌رسان:</text>
+  <text direction="rtl" x="850" y="420" font-size="12" text-anchor="end" fill="#5b6b64">امولینت (Squalane، Caprylic/Capric Triglyceride): ۳ تا ۵ درصد در اقلیم خشک</text>
+  <text direction="rtl" x="850" y="446" font-size="12" text-anchor="end" fill="#5b6b64">پوشانندهٔ ملایم (Dimethicone): ۱ تا ۲ درصد؛ Petrolatum فقط شب و ناحیه‌ای</text>
+  <text direction="rtl" x="850" y="470" font-size="11.5" text-anchor="end" fill="#b88d51">پایداری: ۱۲ هفته در ۲۵ و ۴۰ درجه + چرخهٔ دمایی ۴ تا ۴۰ درجه</text>
+</svg>

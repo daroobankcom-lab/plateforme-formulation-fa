@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>رویکرد آب‌رسانی در پوست خشک، چرب و مختلط</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">آب‌رسانی بر پایهٔ نوع پوست</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">یک فرمول برای همهٔ پوست‌ها وجود ندارد</text>
+
+  <!-- Sèche -->
+  <rect x="620" y="80" width="240" height="270" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="836" y="108" font-size="14" text-anchor="start" fill="#8a6a2f">پوست خشک</text>
+  <text direction="rtl" x="836" y="130" font-size="11" text-anchor="start" fill="#5b6b64">مشکل: افت لیپید و آب</text>
+  <rect x="646" y="146" width="188" height="26" rx="6" fill="#ffffff" stroke="#e0d3b4"/>
+  <text direction="rtl" x="740" y="164" font-size="11" text-anchor="middle" fill="#22302b">امولسیون با سد کامل</text>
+  <rect x="646" y="178" width="188" height="26" rx="6" fill="#ffffff" stroke="#e0d3b4"/>
+  <text direction="rtl" x="740" y="196" font-size="11" text-anchor="middle" fill="#22302b">Glycerin ۶ تا ۸٪</text>
+  <rect x="646" y="210" width="188" height="26" rx="6" fill="#ffffff" stroke="#e0d3b4"/>
+  <text direction="rtl" x="740" y="228" font-size="11" text-anchor="middle" fill="#22302b">Ceramide NP ۰٫۴٪</text>
+  <rect x="646" y="242" width="188" height="26" rx="6" fill="#ffffff" stroke="#e0d3b4"/>
+  <text direction="rtl" x="740" y="260" font-size="11" text-anchor="middle" fill="#22302b">Squalane ۴ تا ۵٪</text>
+  <text direction="rtl" x="836" y="288" font-size="10.5" text-anchor="start" fill="#5b6b64">شب: لایهٔ نازک پوشاننده در</text>
+  <text direction="rtl" x="836" y="306" font-size="10.5" text-anchor="start" fill="#5b6b64">نقاط خشک</text>
+  <text direction="rtl" x="836" y="330" font-size="10.5" text-anchor="start" fill="#b88d51">تکرار: دو بار در روز</text>
+
+  <!-- Grasse -->
+  <rect x="330" y="80" width="260" height="270" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="570" y="108" font-size="14" text-anchor="start" fill="#2f6b45">پوست چرب</text>
+  <text direction="rtl" x="570" y="130" font-size="11" text-anchor="start" fill="#5b6b64">مشکل: سبوم زیاد، براقی سریع</text>
+  <rect x="356" y="146" width="208" height="26" rx="6" fill="#ffffff" stroke="#c8ddd0"/>
+  <text direction="rtl" x="460" y="164" font-size="11" text-anchor="middle" fill="#22302b">ژل آبی سبک</text>
+  <rect x="356" y="178" width="208" height="26" rx="6" fill="#ffffff" stroke="#c8ddd0"/>
+  <text direction="rtl" x="460" y="196" font-size="11" text-anchor="middle" fill="#22302b">Glycerin ۳٪ · Betaine ۲٪</text>
+  <rect x="356" y="210" width="208" height="26" rx="6" fill="#ffffff" stroke="#c8ddd0"/>
+  <text direction="rtl" x="460" y="228" font-size="11" text-anchor="middle" fill="#22302b">Sodium Hyaluronate (MMW) ۰٫۳٪</text>
+  <rect x="356" y="242" width="208" height="26" rx="6" fill="#ffffff" stroke="#c8ddd0"/>
+  <text direction="rtl" x="460" y="260" font-size="11" text-anchor="middle" fill="#22302b">Silica ۱٪ (مات‌کننده)</text>
+  <text direction="rtl" x="570" y="288" font-size="10.5" text-anchor="start" fill="#5b6b64">فاز چرب: صفر تا ۱٪</text>
+  <text direction="rtl" x="570" y="306" font-size="10.5" text-anchor="start" fill="#5b6b64">بدون انسداد</text>
+  <text direction="rtl" x="570" y="330" font-size="10.5" text-anchor="start" fill="#b88d51">تکرار: یک بار، تابستان دو بار</text>
+
+  <!-- Mixte -->
+  <rect x="40" y="80" width="260" height="270" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="280" y="108" font-size="14" text-anchor="end" fill="#3d5a7a">پوست مختلط</text>
+  <text direction="rtl" x="280" y="130" font-size="11" text-anchor="end" fill="#5b6b64">مشکل: دو ناحیهٔ متفاوت</text>
+  <rect x="66" y="146" width="208" height="26" rx="6" fill="#ffffff" stroke="#c4d2e0"/>
+  <text direction="rtl" x="170" y="164" font-size="11" text-anchor="middle" fill="#22302b">سرم سبک سراسری</text>
+  <rect x="66" y="178" width="208" height="26" rx="6" fill="#ffffff" stroke="#c4d2e0"/>
+  <text direction="rtl" x="170" y="196" font-size="11" text-anchor="middle" fill="#22302b">کرم فقط روی گونه‌ها</text>
+  <rect x="66" y="210" width="208" height="26" rx="6" fill="#ffffff" stroke="#c4d2e0"/>
+  <text direction="rtl" x="170" y="228" font-size="11" text-anchor="middle" fill="#22302b">پرهیز از کرم غنی روی پیشانی</text>
+  <rect x="66" y="242" width="208" height="26" rx="6" fill="#ffffff" stroke="#c4d2e0"/>
+  <text direction="rtl" x="170" y="260" font-size="11" text-anchor="middle" fill="#22302b">لایهٔ شب فقط روی گونه</text>
+  <text direction="rtl" x="280" y="288" font-size="10.5" text-anchor="end" fill="#5b6b64">راهبرد منطقه‌ای</text>
+  <text direction="rtl" x="280" y="306" font-size="10.5" text-anchor="end" fill="#5b6b64">محصول کمتر، رضایت بیشتر</text>
+  <text direction="rtl" x="280" y="330" font-size="10.5" text-anchor="end" fill="#b88d51">تکرار: یک تا دو بار</text>
+
+  <!-- Peau sensible -->
+  <rect x="40" y="366" width="820" height="116" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="850" y="394" font-size="13" text-anchor="end" fill="#a1563f">پوست حساس: کمینه‌سازی</text>
+  <text direction="rtl" x="850" y="420" font-size="12" text-anchor="end" fill="#22302b">کمترین تعداد مواد · بدون عطر و اسانس · نگهدارندهٔ کارآمد و ملایم</text>
+  <text direction="rtl" x="850" y="444" font-size="12" text-anchor="end" fill="#5b6b64">آب‌رسان‌های سبک: Glycerin ۴٪ · Panthenol ۲٪ · Sodium PCA ۱٪ · HA (MMW) ۰٫۳٪</text>
+  <text direction="rtl" x="850" y="468" font-size="11.5" text-anchor="end" fill="#b88d51">شروع تدریجی + پچ تست؛ در صورت سوزش، توقف و ارزیابی</text>
+</svg>

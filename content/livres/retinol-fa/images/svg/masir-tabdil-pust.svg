@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>تبدیل‌های پوستی رتینول و گیرنده‌های هسته‌ای</title>
+  <rect width="900" height="560" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">سفر رتینول در پوست</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">از سطح تا هستهٔ کراتینوسیت: نفوذ، تبدیل آنزیمی، اتصال به گیرنده و تغییر رونویسی</text>
+
+  <!-- couches de peau -->
+  <g direction="rtl" font-size="12" fill="#22302b">
+    <rect x="40" y="80" width="560" height="46" rx="8" fill="#f0e6d4" stroke="#dcc9a5"/>
+    <text x="588" y="108" font-size="12.5" fill="#7d4a12">لایهٔ شاخی (کورنئوم) — رتینول چرب‌دوست از میان‌سلولی عبور می‌کند</text>
+
+    <rect x="40" y="130" width="560" height="46" rx="8" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="588" y="158" font-size="12.5" fill="#2f6b45">اپیدرم زنده — تبدیل آنزیمی در کراتینوسیت‌ها</text>
+
+    <rect x="40" y="180" width="560" height="46" rx="8" fill="#e6ecf7" stroke="#9db2d6"/>
+    <text x="588" y="208" font-size="12.5" fill="#1f3a76">درم — اثر بر فیبروبلاست‌ها و ساخت ماتریکس (دراز‌مدت)</text>
+  </g>
+
+  <!-- conversions -->
+  <g direction="rtl" font-size="12" fill="#22302b">
+    <rect x="642" y="96" width="218" height="40" rx="8" fill="#faf7f2" stroke="#cdd8d1"/>
+    <text x="846" y="121" font-size="12">۱. نفوذ: رتینول در فاز چربی</text>
+
+    <rect x="642" y="146" width="218" height="40" rx="8" fill="#faf7f2" stroke="#cdd8d1"/>
+    <text x="846" y="171" font-size="12">۲. رتینول → رتینال (ADH)</text>
+
+    <rect x="642" y="196" width="218" height="40" rx="8" fill="#faf7f2" stroke="#cdd8d1"/>
+    <text x="846" y="221" font-size="12">۳. رتینال → اسید رتینوئیک (RALDH)</text>
+
+    <rect x="642" y="246" width="218" height="40" rx="8" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="846" y="271" font-size="12" fill="#8f3f22">۴. اتصال به گیرنده RAR / RXR</text>
+  </g>
+
+  <!-- noyau + gènes -->
+  <rect x="40" y="248" width="560" height="150" rx="12" fill="#ffffff" stroke="#cdd8d1"/>
+  <circle cx="140" cy="322" r="46" fill="#eae4f2" stroke="#b99ccb"/>
+  <text direction="rtl" x="140" y="326" font-size="12.5" text-anchor="middle" fill="#4b3a63">هسته</text>
+  <text direction="rtl" x="140" y="346" font-size="10.5" text-anchor="middle" fill="#5b6b64">RAR / RXR</text>
+
+  <g direction="rtl" font-size="11.5" fill="#22302b">
+    <text x="580" y="282" font-size="12.5" fill="#22302b">پنج تغییر رونویسی با پیامد قابل مشاهده</text>
+    <text x="580" y="308">↑ بازآرایی کورنئوم و کاهش زبری سطح</text>
+    <text x="580" y="330">↑ ساخت کلاژن و پروتئین‌های ماتریکس</text>
+    <text x="580" y="352">↓ انتقال و توزیع ملانین</text>
+    <text x="580" y="374">↓ انسداد منافذ و بروز جوش‌های ریز</text>
+  </g>
+
+  <!-- délais -->
+  <rect x="40" y="410" width="820" height="130" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="436" font-size="12.5" fill="#22302b">زمان تقریبی شروع اثر (میانگین تجربی، نه وعده)</text>
+  <g direction="rtl" font-size="11.5" fill="#22302b">
+    <text x="844" y="460">۲ تا ۴ هفته — نرم‌تر شدن سطح و کاهش زبری</text>
+    <text x="844" y="482">۴ تا ۸ هفته — بهبود بافت و ظاهر منافذ</text>
+    <text x="844" y="504">۸ تا ۱۲ هفته — روشن‌تر شدن تدریجی نقاط تیره</text>
+    <text x="844" y="526">۱۲ هفته و بیشتر — تفاوت قابل مشاهده در چین‌وچروک ظریف</text>
+  </g>
+</svg>

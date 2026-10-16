@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>charkheh-aloodegi-pao.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">چرخهٔ آلودگی ریمل و عمر مصرف</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">بستهٔ برس‌دار، ناقل دوطرفهٔ میکروب است</text>
+  <rect x="667.0" y="104.0" width="190.0" height="210.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="814.6" y="132.0" font-size="12.0" text-anchor="middle" fill="#3d5a7a">باز شدن</text>
+  <rect x="679.0" y="146.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="795.6" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">تماس با هوا</text>
+  <rect x="679.0" y="224.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="806.0" y="244.4" font-size="10.0" text-anchor="middle" fill="#22302b">خروج برس</text>
+  <line x1="663.0" y1="209.0" x2="653.0" y2="209.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="653.0" y1="209.0" x2="661.6" y2="211.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="653.0" y1="209.0" x2="661.6" y2="206.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="459.0" y="104.0" width="190.0" height="210.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="580.8" y="132.0" font-size="12.0" text-anchor="middle" fill="#a1563f">اعمال روی مژه</text>
+  <rect x="471.0" y="146.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="564.9" y="159.8" font-size="9.2" text-anchor="middle" fill="#22302b">تماس با پوست و لبهٔ</text>
+  <text direction="rtl" x="616.6" y="170.6" font-size="9.2" text-anchor="middle" fill="#22302b">پلک</text>
+  <rect x="471.0" y="224.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="564.1" y="237.8" font-size="9.2" text-anchor="middle" fill="#22302b">ورود فلورای پوست به</text>
+  <text direction="rtl" x="613.2" y="248.6" font-size="9.2" text-anchor="middle" fill="#22302b">بسته</text>
+  <line x1="455.0" y1="209.0" x2="445.0" y2="209.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="445.0" y1="209.0" x2="453.6" y2="211.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="445.0" y1="209.0" x2="453.6" y2="206.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="251.0" y="104.0" width="190.0" height="210.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="389.6" y="132.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">بستن ناقص</text>
+  <rect x="263.0" y="146.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="365.5" y="159.8" font-size="9.2" text-anchor="middle" fill="#22302b">نگه‌داری در محیط</text>
+  <text direction="rtl" x="401.8" y="170.6" font-size="9.2" text-anchor="middle" fill="#22302b">مرطوب</text>
+  <rect x="263.0" y="224.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="378.7" y="244.4" font-size="10.0" text-anchor="middle" fill="#22302b">رشد میکروبی</text>
+  <line x1="247.0" y1="209.0" x2="237.0" y2="209.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="237.0" y1="209.0" x2="245.6" y2="211.7" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="237.0" y1="209.0" x2="245.6" y2="206.3" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="43.0" y="104.0" width="190.0" height="210.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
+  <text direction="rtl" x="172.6" y="132.0" font-size="12.0" text-anchor="middle" fill="#6a4f8a">مصرف دوباره</text>
+  <rect x="55.0" y="146.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="149.1" y="166.4" font-size="10.0" text-anchor="middle" fill="#22302b">تلقیح دوبارهٔ چشم</text>
+  <rect x="55.0" y="224.0" width="166.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
+  <text direction="rtl" x="174.4" y="244.4" font-size="10.0" text-anchor="middle" fill="#22302b">تشدید چرخه</text>
+  <rect x="40.0" y="330.0" width="820.0" height="32.0" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="800.9" y="351.8" font-size="11.2" text-anchor="middle" fill="#2f6b45">قاعدهٔ مصرف</text>
+  <text direction="rtl" x="453.4" y="351.8" font-size="11.2" text-anchor="middle" fill="#2f6b45">اثر</text>
+  <rect x="40.0" y="366.0" width="820.0" height="34.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="762.1" y="388.4" font-size="10.3" text-anchor="middle" fill="#22302b">PAO سه ماه پس از باز شدن</text>
+  <text direction="rtl" x="384.0" y="388.4" font-size="10.3" text-anchor="middle" fill="#22302b">کاهش بار میکروبی تجمعی</text>
+  <rect x="40.0" y="404.0" width="820.0" height="34.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2"/>
+  <text direction="rtl" x="764.9" y="426.4" font-size="10.3" text-anchor="middle" fill="#22302b">بدون افزودن آب یا بزاق</text>
+  <text direction="rtl" x="383.0" y="426.4" font-size="10.3" text-anchor="middle" fill="#22302b">حفظ کارآمدی نگه‌دارنده</text>
+  <rect x="40.0" y="442.0" width="820.0" height="34.0" rx="6" fill="#ffffff" stroke="#e2dcd2"/>
+  <text direction="rtl" x="708.0" y="464.4" font-size="10.3" text-anchor="middle" fill="#22302b">بدون اشتراک‌گذاری و بدون شست‌وشوی برس</text>
+  <text direction="rtl" x="387.8" y="464.4" font-size="10.3" text-anchor="middle" fill="#22302b">پرهیز از انتقال فلورا</text>
+</svg>

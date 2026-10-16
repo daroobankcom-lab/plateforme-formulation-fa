@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>نقشهٔ روتین مرحله‌ای پس از درمان</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">نقشهٔ روتین مرحله‌ای پس از درمان</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">چهار مرحله و گام‌های هر مرحله</text>
+  <rect x="40" y="96.0" width="500" height="69.0" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="528" y="127.5" font-size="12.4" text-anchor="start" fill="#3d5a7a">مرحلهٔ ۱ — حداقلی (روز ۰ تا ۳)</text>
+  <text direction="rtl" x="528" y="153.0" font-size="10.6" text-anchor="start" fill="#22302b">پاک‌سازی ملایم + ترمیمی ساده + ضدآفتاب</text>
+  <rect x="40" y="171.0" width="500" height="69.0" rx="8" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="528" y="202.5" font-size="12.4" text-anchor="start" fill="#3d5a7a">مرحلهٔ ۲ — آبرسانی (روز ۴ تا ۱۴)</text>
+  <text direction="rtl" x="528" y="228.0" font-size="10.6" text-anchor="start" fill="#22302b">افزودن سرم آبرسان و بالم سبک شبانه</text>
+  <rect x="40" y="246.0" width="500" height="69.0" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="528" y="277.5" font-size="12.4" text-anchor="start" fill="#3d5a7a">مرحلهٔ ۳ — بازگشت ملایم (روز ۱۵ تا ۲۸)</text>
+  <text direction="rtl" x="528" y="303.0" font-size="10.6" text-anchor="start" fill="#22302b">نیاسین‌آمید ۲٪، سپس پپتید</text>
+  <rect x="40" y="321.0" width="500" height="69.0" rx="8" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="528" y="352.5" font-size="12.4" text-anchor="start" fill="#3d5a7a">مرحلهٔ ۴ — بازگشت کامل (هفتهٔ ۴ به بعد)</text>
+  <text direction="rtl" x="528" y="378.0" font-size="10.6" text-anchor="start" fill="#22302b">ویتامین C، رتینول و اسید با نوبت کم</text>
+  <rect x="560" y="96" width="300" height="300" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="848" y="124" font-size="13.2" text-anchor="start" fill="#8a6a2f">قاعدهٔ افزودن گام</text>
+  <rect x="572" y="136.0" width="276" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="838" y="153.0" font-size="10.8" text-anchor="start" fill="#22302b">هر سه روز: یک گام تازه</text>
+  <rect x="572" y="177.7" width="276" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="838" y="194.7" font-size="10.8" text-anchor="start" fill="#22302b">بدون عطر و بدون الکل</text>
+  <rect x="572" y="219.3" width="276" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="838" y="236.3" font-size="10.8" text-anchor="start" fill="#22302b">ثبت روزانهٔ نشانه‌ها</text>
+  <rect x="572" y="261.0" width="276" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="838" y="278.0" font-size="10.8" text-anchor="start" fill="#22302b">در واکنش: بازگشت یک مرحله</text>
+  <rect x="572" y="302.7" width="276" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="838" y="319.7" font-size="10.8" text-anchor="start" fill="#22302b">بدون افزایش درصد</text>
+  <rect x="572" y="344.3" width="276" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="838" y="361.3" font-size="10.8" text-anchor="start" fill="#22302b">بازگشت اسید: آخرین گام</text>
+  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="436" font-size="12.4" text-anchor="start" fill="#22302b">روتین پس از درمان، چهار مرحله دارد و در هر مرحله، تعداد محصولات افزایش می‌یابد.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#5b6b64">پاک‌سازی ملایم، یک تا دو بار در روز؛ اسکراب، ماسک گرم و تونیک الکلی حذف می‌شوند.</text>
+  <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#b88d51">شعار عملی این فصل: شب، ترمیم؛ روز، محافظت.</text>
+</svg>

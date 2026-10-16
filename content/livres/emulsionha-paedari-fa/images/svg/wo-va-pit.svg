@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>wo-va-pit.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">W/O پایدار و روش PIT</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">الکترولیت، HLB پایین، دمای وارونگی</text>
+  <rect x="470.0" y="96.0" width="390.0" height="260.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="805.5" y="124.0" font-size="12.6" text-anchor="middle" fill="#8a6a2f">W/O پایدار</text>
+  <rect x="482.0" y="138.0" width="366.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="720.2" y="158.4" font-size="10.4" text-anchor="middle" fill="#22302b">HLB ۳ تا ۶ (PGPR، سوربیتان اولئات)</text>
+  <rect x="482.0" y="189.5" width="366.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="726.9" y="209.9" font-size="10.4" text-anchor="middle" fill="#22302b">الکترولیت ۰٫۵ تا ۲٪ در فاز آبی</text>
+  <rect x="482.0" y="241.0" width="366.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="747.4" y="261.4" font-size="10.4" text-anchor="middle" fill="#22302b">موم یا قوام‌دهندهٔ روغنی</text>
+  <rect x="482.0" y="292.5" width="366.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="722.0" y="312.9" font-size="10.4" text-anchor="middle" fill="#22302b">آب کم‌کم به روغن؛ رسانایی پایین</text>
+  <rect x="40.0" y="96.0" width="390.0" height="260.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="389.7" y="124.0" font-size="12.6" text-anchor="middle" fill="#3d5a7a">روش PIT</text>
+  <rect x="52.0" y="138.0" width="366.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="299.9" y="158.4" font-size="10.4" text-anchor="middle" fill="#22302b">امولسیفایر اتوکسیله (Ceteareth)</text>
+  <rect x="52.0" y="189.5" width="366.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="314.5" y="209.9" font-size="10.4" text-anchor="middle" fill="#22302b">گرم تا بالای دمای وارونگی</text>
+  <rect x="52.0" y="241.0" width="366.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="333.0" y="261.4" font-size="10.4" text-anchor="middle" fill="#22302b">خنک‌سازی سریع → نانو</text>
+  <rect x="52.0" y="292.5" width="366.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="256.1" y="312.9" font-size="10.4" text-anchor="middle" fill="#22302b">دمای انبار باید ۲۰ تا ۳۰ درجه زیر PIT باشد</text>
+  <rect x="40.0" y="386.0" width="820.0" height="60.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="544.6" y="412.0" font-size="10.8" text-anchor="middle" fill="#22302b">رسانایی الکتریکی در برابر دما، ساده‌ترین ابزار یافتن PIT و تشخیص وارونگی است.</text>
+</svg>

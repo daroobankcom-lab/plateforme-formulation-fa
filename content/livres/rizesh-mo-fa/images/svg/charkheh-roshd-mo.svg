@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>چرخهٔ رشد مو</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">چرخهٔ رشد مو</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">سه فاز اصلی و سهم هر فاز در فولیکول سالم</text>
+  <rect x="655.0" y="120" width="175" height="220" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="818.0" y="148" font-size="12.2" text-anchor="start" fill="#2f6b45">آناژن — فاز رشد</text>
+  <rect x="667.0" y="160.0" width="151" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="808.0" y="177.0" font-size="9.1" text-anchor="start" fill="#22302b">تقسیم فعال سلول‌های ماتریکس</text>
+  <rect x="667.0" y="216.7" width="151" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="808.0" y="233.7" font-size="10.2" text-anchor="start" fill="#22302b">۲ تا ۶ سال ادامه دارد</text>
+  <rect x="667.0" y="273.3" width="151" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="808.0" y="290.3" font-size="10.2" text-anchor="start" fill="#22302b">۸۵ تا ۹۰٪ موها</text>
+  <line x1="651.0" y1="230.0" x2="639.0" y2="230.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="639.0" y1="230.0" x2="646.7" y2="225.4" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="639.0" y1="230.0" x2="646.7" y2="234.6" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="460.0" y="120" width="175" height="220" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="623.0" y="148" font-size="12.2" text-anchor="start" fill="#8a6a2f">کاتاژن — فاز گذار</text>
+  <rect x="472.0" y="160.0" width="151" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="613.0" y="177.0" font-size="10.2" text-anchor="start" fill="#22302b">توقف رشد و جمع‌شدن پیاز</text>
+  <rect x="472.0" y="216.7" width="151" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="613.0" y="233.7" font-size="10.2" text-anchor="start" fill="#22302b">۲ تا ۳ هفته</text>
+  <rect x="472.0" y="273.3" width="151" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="613.0" y="290.3" font-size="10.2" text-anchor="start" fill="#22302b">۱ تا ۲٪ موها</text>
+  <line x1="456.0" y1="230.0" x2="444.0" y2="230.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="444.0" y1="230.0" x2="451.7" y2="225.4" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="444.0" y1="230.0" x2="451.7" y2="234.6" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="265.0" y="120" width="175" height="220" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="428.0" y="148" font-size="12.2" text-anchor="start" fill="#3d5a7a">تلوژن — فاز استراحت</text>
+  <rect x="277.0" y="160.0" width="151" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="418.0" y="177.0" font-size="9.9" text-anchor="start" fill="#22302b">آماده‌شدن تار برای افتادن</text>
+  <rect x="277.0" y="216.7" width="151" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="418.0" y="233.7" font-size="10.2" text-anchor="start" fill="#22302b">۲ تا ۳ ماه</text>
+  <rect x="277.0" y="273.3" width="151" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="418.0" y="290.3" font-size="10.2" text-anchor="start" fill="#22302b">۱۰ تا ۱۵٪ موها</text>
+  <line x1="261.0" y1="230.0" x2="249.0" y2="230.0" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="249.0" y1="230.0" x2="256.7" y2="225.4" stroke="#b88d51" stroke-width="1.6"/>
+  <line x1="249.0" y1="230.0" x2="256.7" y2="234.6" stroke="#b88d51" stroke-width="1.6"/>
+  <rect x="70.0" y="120" width="175" height="220" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="233.0" y="148" font-size="12.2" text-anchor="start" fill="#a1563f">بازگشت به آناژن</text>
+  <rect x="82.0" y="160.0" width="151" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="223.0" y="177.0" font-size="9.4" text-anchor="start" fill="#22302b">افتادن تار و آغاز چرخهٔ نو</text>
+  <rect x="82.0" y="216.7" width="151" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="223.0" y="233.7" font-size="7.9" text-anchor="start" fill="#22302b">چرخه، ۲۰ تا ۳۰ بار تکرار می‌شود</text>
+  <rect x="82.0" y="273.3" width="151" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="223.0" y="290.3" font-size="8.2" text-anchor="start" fill="#22302b">کوتاه‌شدن آناژن = کوچک‌شدن تار</text>
+  <rect x="40" y="380" width="820" height="110" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840" y="409.0" font-size="12.6" text-anchor="start" fill="#22302b">ریزش ۵۰ تا ۱۰۰ تار در روز، بخشی از همین چرخه است.</text>
+  <text direction="rtl" x="840" y="435.0" font-size="11.6" text-anchor="start" fill="#5b6b64">هر رویداد شدید، ۲ تا ۳ ماه بعد در شمارش تارها دیده می‌شود.</text>
+  <text direction="rtl" x="840" y="461.0" font-size="11.6" text-anchor="start" fill="#b88d51">کوچک‌شدن تدریجی فولیکول، امضای ریزش الگویی است.</text>
+</svg>

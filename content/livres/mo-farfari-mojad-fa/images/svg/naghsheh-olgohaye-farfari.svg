@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>naghsheh-olgohaye-farfari.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">نقشهٔ الگوهای فرفری</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از موج باز تا زیگزاگ: طیفی، نه دسته‌های جدا</text>
+  <rect x="60.0" y="108.0" width="190.0" height="240.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="203.9" y="140.0" font-size="13.0" text-anchor="middle" fill="#2f6b45">موج‌دار</text>
+  <path d="M 228 230 q -14 -19.599999999999998 -28 0 q -14 19.599999999999998 -28 0 q -14 -19.599999999999998 -28 0 q -14 19.599999999999998 -28 0" fill="none" stroke="#2f6b45" stroke-width="2.4" stroke-linecap="round"/>
+  <text direction="rtl" x="183.5" y="300.0" font-size="10.2" text-anchor="middle" fill="#22302b">موج باز و کشیده</text>
+  <rect x="257.0" y="108.0" width="190.0" height="240.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="410.6" y="140.0" font-size="13.0" text-anchor="middle" fill="#8a6a2f">فرفری</text>
+  <path d="M 425 230 q -21 -29.4 -42 0 q -21 29.4 -42 0 q -21 -29.4 -42 0 q -21 29.4 -42 0" fill="none" stroke="#8a6a2f" stroke-width="2.4" stroke-linecap="round"/>
+  <text direction="rtl" x="386.2" y="300.0" font-size="10.2" text-anchor="middle" fill="#22302b">حلقه‌های مشخص</text>
+  <rect x="454.0" y="108.0" width="190.0" height="240.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="589.4" y="140.0" font-size="13.0" text-anchor="middle" fill="#3d5a7a">فرفری تنگ</text>
+  <path d="M 622 230 q -28 -39.199999999999996 -56 0 q -28 39.199999999999996 -56 0 q -28 -39.199999999999996 -56 0 q -28 39.199999999999996 -56 0" fill="none" stroke="#3d5a7a" stroke-width="2.4" stroke-linecap="round"/>
+  <text direction="rtl" x="569.9" y="300.0" font-size="10.2" text-anchor="middle" fill="#22302b">حلقهٔ تنگ و کشسان</text>
+  <rect x="651.0" y="108.0" width="190.0" height="240.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="799.8" y="140.0" font-size="13.0" text-anchor="middle" fill="#a1563f">زیگزاگ</text>
+  <path d="M 819 230 q -35 -49.0 -70 0 q -35 49.0 -70 0 q -35 -49.0 -70 0 q -35 49.0 -70 0" fill="none" stroke="#a1563f" stroke-width="2.4" stroke-linecap="round"/>
+  <text direction="rtl" x="766.9" y="300.0" font-size="10.2" text-anchor="middle" fill="#22302b">پیچش تند و شکننده</text>
+  <rect x="40.0" y="368.0" width="820.0" height="72.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="468.7" y="394.0" font-size="10.8" text-anchor="middle" fill="#22302b">دسته‌بندی عددی بازار (۲a تا ۴c) ابزار گفت‌وگوی آموزشی است، نه طبقه‌بندی علمی؛ در این کتاب از چهار</text>
+  <text direction="rtl" x="718.6" y="426.0" font-size="10.8" text-anchor="middle" fill="#22302b">خانوادهٔ توصیفی استفاده می‌شود.</text>
+</svg>

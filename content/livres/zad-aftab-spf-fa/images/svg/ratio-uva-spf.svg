@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>دو شرط ادعای طیف پهن: نسبت UVA به SPF و طول موج بحرانی</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">دو شرط «طیف پهن»، در یک نگاه</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر دو شرط باید هم‌زمان برآورده شوند؛ یکی کافی نیست</text>
+
+  <!-- Barres ratio -->
+  <rect x="500" y="80" width="360" height="170" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="106" font-size="13.5" fill="#22302b">شرط ۱ — نسبت UVA-PF به SPF ≥ ۱/۳</text>
+  <!-- barre conforme -->
+  <rect x="620" y="126" width="200" height="26" rx="6" fill="#e6ecf7" stroke="#9db2d6"/>
+  <rect x="760" y="126" width="60" height="26" rx="6" fill="#2f6b45" opacity="0.85"/>
+  <text direction="rtl" x="844" y="144" font-size="11.5" fill="#2f6b45">۳۰٪ ← سازگار</text>
+  <!-- barre non conforme -->
+  <rect x="620" y="166" width="200" height="26" rx="6" fill="#e6ecf7" stroke="#9db2d6"/>
+  <rect x="620" y="166" width="34" height="26" rx="6" fill="#c0392b" opacity="0.85"/>
+  <text direction="rtl" x="844" y="184" font-size="11.5" fill="#8f3f22">۱۰٪ ← نامناسب</text>
+  <!-- axe -->
+  <line x1="620" y1="212" x2="820" y2="212" stroke="#9fb0a8" stroke-width="1.5"/>
+  <line x1="776" y1="204" x2="776" y2="220" stroke="#2b4fa3" stroke-width="2" stroke-dasharray="4 3"/>
+  <text direction="rtl" x="770" y="236" font-size="11.5" fill="#1f3a76" text-anchor="end">مرز ۱/۳</text>
+  <text direction="rtl" x="844" y="242" font-size="11.5" fill="#5b6b64">نسبت پایین: محافظت نامتوازن در ناحیهٔ UVA</text>
+
+  <!-- Courbe lambda c -->
+  <rect x="60" y="80" width="410" height="170" rx="10" fill="#ffffff" stroke="#cdd8d1"/>
+  <text direction="rtl" x="454" y="106" font-size="13.5" fill="#22302b">شرط ۲ — طول موج بحرانی ≥ ۳۷۰ نانومتر</text>
+  <line x1="100" y1="216" x2="440" y2="216" stroke="#9fb0a8" stroke-width="1.5"/>
+  <line x1="100" y1="124" x2="100" y2="216" stroke="#9fb0a8" stroke-width="1.5"/>
+  <path d="M100,130 C160,140 210,162 250,186 C300,206 360,213 440,215" fill="none" stroke="#2b4fa3" stroke-width="3"/>
+  <line x1="330" y1="216" x2="330" y2="120" stroke="#a67c34" stroke-width="2" stroke-dasharray="5 4"/>
+  <text direction="rtl" x="340" y="118" font-size="11.5" fill="#7d5a12" text-anchor="end">λc = ۳۷۰ nm</text>
+  <text direction="rtl" x="454" y="240" font-size="11.5" fill="#5b6b64">در محصول کم‌پوشش در UVA، λc به ۳۵۰</text>
+  <text direction="rtl" x="454" y="256" font-size="11.5" fill="#5b6b64">نانومتر سقوط می‌کند و شرط رد می‌شود.</text>
+
+  <!-- Exemples de systèmes -->
+  <rect x="60" y="270" width="800" height="120" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
+  <text direction="rtl" x="844" y="296" font-size="13" fill="#22302b">سه نمونهٔ نوعی از سیستم‌های فیلتری</text>
+  <g direction="rtl" font-size="12.5" fill="#5b6b64">
+    <text x="844" y="320">• تکیه بر UVB (اکتینوکسات + سالیسیلات): SPF خوب، UVA ضعیف ← طیف پهن نمی‌شود.</text>
+    <text x="844" y="344">• ترکیب متوازن (تریازین + اکتوکریلن + اونوبرزون پایدارشده): نسبت ≥ ۱/۳ و λc ≥ ۳۷۰.</text>
+    <text x="844" y="368">• معدنی پخش‌شدهٔ نامناسب: پراکندگی نایکنواخت، افت در UVA و افت محافظت واقعی.</text>
+  </g>
+
+  <!-- Message -->
+  <rect x="60" y="408" width="800" height="72" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
+  <text direction="rtl" x="844" y="434" font-size="12.5" fill="#7d4a12">نکتهٔ اندازه‌گیری: در روش برون‌تنی، نسبت UVA به SPF پس از تابش محاسبه می‌شود؛</text>
+  <text direction="rtl" x="844" y="456" font-size="12.5" fill="#7d4a12">پس فرمولی که در حالت تازه شرط را دارد، ممکن است زیر نور از دستش بدهد (فصل ۵).</text>
+</svg>
