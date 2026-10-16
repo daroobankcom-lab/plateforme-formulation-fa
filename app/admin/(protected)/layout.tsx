@@ -11,6 +11,7 @@ const sections = [
   { href: "/admin/books", label: "کتاب‌ها و کتابخانه" },
   { href: "/admin/distribution", label: "مقالات و انتشار" },
   { href: "/admin/orders", label: "سفارش‌ها و پیام‌ها" },
+  { href: "/admin/users", label: "کاربران" },
 ];
 
 export default async function LayoutAdmin({ children }: { children: React.ReactNode }) {
