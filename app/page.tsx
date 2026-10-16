@@ -1,106 +1,349 @@
 import Link from "next/link";
 import BookCover from "@/components/BookCover";
-import Icon from "@/components/Icon";
+import JsonLd from "@/components/JsonLd";
 import { lireCours, lireLivresPublies, lireFaq } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
+import { alternates } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
-const benefits = [
-  { icon: "flask" as const, title: "یادگیری با عمل", text: "از نوشتن فرمول تا ساخت و آزمون پایداری؛ هر درس یک قدم واقعی است." },
-  { icon: "book" as const, title: "منابع کنار دست شما", text: "کتاب‌ها و پروتکل‌هایی که هر وقت لازم باشد به آن‌ها برمی‌گردید." },
-  { icon: "award" as const, title: "مسیر روشن رشد", text: "از مبانی شروع کنید و با تمرین، بازخورد و گواهی پیش بروید." },
-  { icon: "infinity" as const, title: "دسترسی ماندگار", text: "دوره‌ها و کتاب‌های خریداری‌شده در حساب شما باقی می‌مانند." },
-];
-
-const steps = [
-  { number: "۰۱", title: "مفهوم را بفهمید", text: "بدانید هر ماده چرا در فرمول حضور دارد." },
-  { number: "۰۲", title: "با راهنما بسازید", text: "فرمول را مرحله‌به‌مرحله اجرا کنید." },
-  { number: "۰۳", title: "بسنجید و اصلاح کنید", text: "نتایج را ثبت کنید و از خطاها یاد بگیرید." },
-  { number: "۰۴", title: "به محصول برسید", text: "فرمولی مستند و قابل تکرار داشته باشید." },
-];
+export const metadata = {
+  ...alternates("/"),
+};
 
 export default function HomePage() {
-  const courses = lireCours().slice(0, 3);
-  const books = lireLivresPublies().slice(0, 3);
+  const cours = lireCours().slice(0, 3);
+  const livres = lireLivresPublies().slice(0, 3);
   const faq = lireFaq().slice(0, 4);
+
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
   return (
     <main>
-      <section className="home-hero">
-        <div className="container home-hero__grid">
-          <div className="home-hero__copy">
-            <p className="eyebrow"><span className="eyebrow__line" /> آکادمی تخصصی فرمولاسیون آرایشی</p>
-            <h1>از کنجکاوی تا <span>خلق یک محصول واقعی.</span></h1>
-            <p className="home-hero__lead">فرمولاسیون فقط یک دستور نیست؛ ترکیبی از علم، دقت و تجربه است. با دوره‌های کاربردی و منابع آزمایشگاهی ما، مسیر ساختن را از همان قدم اول آغاز کنید.</p>
-            <div className="home-hero__actions">
-              <Link href="/courses" className="btn btn--primary">دوره مناسبم را پیدا کنم ←</Link>
-              <Link href="/about" className="text-link">با روش ما آشنا شوید <span aria-hidden="true">↗</span></Link>
-            </div>
-            <div className="home-hero__trust" aria-label="ویژگی‌های آموزش">
-              <span>آموزش به زبان فارسی</span><span>تمرین عملی</span><span>دسترسی دائمی</span>
-            </div>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": `${siteUrl}/#organization`,
+              name: "کاسمتیک‌پرو",
+              url: siteUrl,
+              logo: `${siteUrl}/icon.svg`,
+              description:
+                "آکادمی تخصصی آموزش فرمولاسیون آرایشی و بهداشتی؛ دوره‌های عملی، کتاب‌های دیجیتال و پشتیبانی آزمایشگاهی.",
+            },
+            {
+              "@type": "WebSite",
+              "@id": `${siteUrl}/#website`,
+              url: siteUrl,
+              name: "کاسمتیک‌پرو",
+              inLanguage: "fa",
+              publisher: { "@id": `${siteUrl}/#organization` },
+            },
+          ],
+        }}
+      />
+      {/* ------------------------------- هدر ------------------------------- */}
+      <section style={{ position: "relative", overflow: "hidden", background: "#143024" }}>
+        <img
+          src="/images/hero-lab.jpg"
+          alt=""
+          aria-hidden="true"
+          style={{
+            position: "absolute",
+            inset: 0,
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            opacity: 0.42,
+          }}
+        />
+        <div className="container" style={{ position: "relative", padding: "96px 22px 88px", maxWidth: 1160 }}>
+          <p className="eyebrow" style={{ color: "#e8d5a8" }}>
+            آکادمی تخصصی فرمولاسیون آرایشی و بهداشتی
+          </p>
+          <h1 style={{ color: "#fff", fontSize: "clamp(2rem, 4.6vw, 3.2rem)", maxWidth: 720, lineHeight: 1.45 }}>
+            فرمولاسیون را حرفه‌ای بیاموزید؛ از ایده تا محصولی که می‌ماند
+          </h1>
+          <p style={{ color: "#d6e2dd", fontSize: "1.12rem", maxWidth: 620, lineHeight: 2, margin: "18px 0 32px" }}>
+            دوره‌های کاربردی، کتاب‌های دیجیتال و آموزش گام‌به‌گام برای ساخت محصولات آرایشی و
+            بهداشتی — با انضباط آزمایشگاهی، به زبان ساده.
+          </p>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+            <Link href="/courses" className="btn btn--gold">۳۱ دوره ویدیویی</Link>
+            <Link href="/in-person" className="btn btn--ghost" style={{ color: "#fff", borderColor: "rgba(255,255,255,0.55)" }}>آموزش حضوری</Link>
+            <Link href="/distance-learning" className="btn btn--ghost" style={{ color: "#fff", borderColor: "rgba(255,255,255,0.55)" }}>آموزش آنلاین زنده</Link>
           </div>
-          <div className="home-hero__visual">
-            <img src="/images/hero-lab.jpg" alt="میز فرمولاسیون با مواد اولیه گیاهی، شیشه‌آلات و ترازوی آزمایشگاهی" fetchPriority="high" />
-            <div className="home-hero__image-label"><span>دفترچهٔ فرمولیست / ۰۱</span><strong>یادگیری از دل آزمایشگاه</strong></div>
-            <span className="home-hero__seal" aria-hidden="true">علم<br />+<br />ساخت</span>
+
+          <div
+            style={{
+              display: "flex",
+              flexWrap: "wrap",
+              gap: 36,
+              marginTop: 52,
+              color: "#e8d5a8",
+            }}
+          >
+            {[
+              { n: "۳۱", t: "دوره ویدیویی تخصصی" },
+              { n: "+۱٬۲۰۰", t: "هنرجوی فعال" },
+              { n: "+۳", t: "کتاب دیجیتال" },
+              { n: "۹۸٪", t: "رضایت هنرجویان" },
+            ].map((s) => (
+              <div key={s.t}>
+                <div style={{ fontSize: "1.75rem", fontWeight: 800, lineHeight: 1.2 }}>{s.n}</div>
+                <div style={{ color: "#9db0a8", fontSize: "0.88rem" }}>{s.t}</div>
+              </div>
+            ))}
           </div>
         </div>
-        <div className="container home-hero__bottom"><span>بیایید از همین‌جا شروع کنیم</span><a href="#learning" aria-label="رفتن به مسیرهای یادگیری">↓</a><span lang="en" dir="ltr">COSMETIQUE PRO / ACADEMY</span></div>
       </section>
 
-      <section className="home-benefits" aria-label="چرا کاسمتیک‌پرو">
-        <div className="container home-benefits__grid">
-          {benefits.map((benefit) => <div key={benefit.title} className="home-benefit">
-            <span className="home-benefit__icon"><Icon name={benefit.icon} size={24} /></span>
-            <div><h2>{benefit.title}</h2><p>{benefit.text}</p></div>
-          </div>)}
-        </div>
-      </section>
-
-      <section id="learning" className="section section--cream">
-        <div className="container">
-          <div className="section-heading"><div><p className="eyebrow">راه‌های یادگیری</p><h2>مسیر شما، با زمان و هدف شما.</h2></div><p>می‌خواهید در خانه تمرین کنید، با مدرس در کلاس باشید یا پشت میز آزمایشگاه بسازید؟ از اینجا شروع کنید.</p></div>
-          <div className="learning-paths">
-            <Link href="/courses" className="learning-path learning-path--featured"><span className="learning-path__number">۰۱ / ویدیویی</span><Icon name="circle-play" size={36} /><div><h3>با سرعت خودتان یاد بگیرید</h3><p>دوره‌های ویدیویی از مبانی تا موضوعات پیشرفته، هر زمان و هر جا.</p></div><span className="learning-path__link">مشاهده دوره‌ها ←</span></Link>
-            <Link href="/in-person" className="learning-path"><span className="learning-path__number">۰۲ / حضوری</span><Icon name="flask" size={36} /><div><h3>پشت میز کارگاه بسازید</h3><p>تجربه ساخت عملی در گروه کوچک و کنار مدرس.</p></div><span className="learning-path__link">آشنایی با کارگاه‌ها ←</span></Link>
-            <Link href="/distance-learning" className="learning-path"><span className="learning-path__number">۰۳ / آنلاین زنده</span><Icon name="video" size={36} /><div><h3>از هر شهر همراه شوید</h3><p>کلاس تعاملی، پرسش زنده و بازخورد برای تمرین شما.</p></div><span className="learning-path__link">مشاهده کلاس‌ها ←</span></Link>
-          </div>
-        </div>
-      </section>
-
+      {/* ---------------------------- ویژگی‌ها ---------------------------- */}
       <section className="section">
         <div className="container">
-          <div className="section-heading"><div><p className="eyebrow">منتخب آکادمی</p><h2>از یک دوره خوب شروع کنید.</h2></div><Link href="/courses" className="text-link">همه دوره‌ها را ببینید ←</Link></div>
-          <div className="grid grid--3">
-            {courses.map((course, index) => <Link key={course.slug} href={`/courses/${course.slug}`} className="card course-card">
-              <div className={`course-visual course-visual--${course.couleur}`}><span className="course-visual__index">دوره / {num(index + 1)}</span><Icon name="flask" size={48} /><span className="course-visual__label">{course.pole.replace(/^قطب [۰-۹0-9]+ — /, "")}</span></div>
-              <div className="card-body"><div className="course-badges"><span className="badge">{course.niveau}</span><span className="badge badge--line">{num(course.dureeHeures)} ساعت آموزش</span></div><h3 className="card-title">{course.titre}</h3><p className="card-sub">{course.sousTitre}</p><div className="card-end"><span className="price">{toman(course.prix)}</span><span className="card-end__arrow" aria-hidden="true">↗</span></div></div>
-            </Link>)}
+          <div className="grid grid--4">
+            {[
+              { i: "🧪", t: "آموزش کاربردی", d: "هر درس با پروتکل عملی و قابل اجرا در خانه یا آزمایشگاه." },
+              { i: "📚", t: "منابع معتبر", d: "کتاب‌ها و جزوه‌هایی که از دل تجربه واقعی نوشته شده‌اند." },
+              { i: "🎓", t: "گواهی‌نامه قابل استعلام", d: "در پایان هر دوره، گواهی دیجیتال رسمی صادر می‌شود." },
+              { i: "♾️", t: "دسترسی مادام‌العمر", d: "خریدهای شما برای همیشه در حساب کاربری‌تان می‌مانند." },
+            ].map((f) => (
+              <div key={f.t} className="card" style={{ padding: 26 }}>
+                <div style={{ fontSize: "1.8rem", marginBottom: 12 }}>{f.i}</div>
+                <h3 style={{ fontSize: "1.05rem", marginBottom: 8 }}>{f.t}</h3>
+                <p className="muted" style={{ margin: 0, fontSize: "0.92rem", lineHeight: 1.9 }}>
+                  {f.d}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
-      <section className="section section--pine home-method">
-        <div className="container home-method__grid">
-          <div className="home-method__intro"><p className="eyebrow">روش ما</p><h2>دانستن کافی نیست. <span>باید ساخت.</span></h2><p>در هر مرحله کنار شماییم؛ از شناخت ماده اولیه تا آزمون محصول نهایی. آموزش را با مشاهده شروع می‌کنیم و با تجربه واقعی کامل می‌کنیم.</p><Link href="/about" className="btn btn--light">بیشتر درباره آکادمی ←</Link></div>
-          <div className="home-method__steps">{steps.map((step) => <div key={step.number} className="home-method__step"><span>{step.number}</span><div><h3>{step.title}</h3><p>{step.text}</p></div></div>)}</div>
-        </div>
-      </section>
-
+      {/* ----------------------------- دوره‌ها ----------------------------- */}
       <section className="section section--cream">
         <div className="container">
-          <div className="section-heading"><div><p className="eyebrow">برای روی میز کار شما</p><h2>کتاب‌هایی برای رجوع دوباره.</h2></div><Link href="/books" className="text-link">ورود به فروشگاه کتاب ←</Link></div>
-          <div className="grid grid--3">{books.map((book) => <Link key={book.slug} href={`/books/${book.slug}`} className="card book-card"><div className="book-card__visual"><BookCover titre={book.titre} auteur={book.auteur} couleur={book.couleur} image={book.couverture} ratio="bandeau" /></div><div className="card-body"><span className="eyebrow">کتاب دیجیتال / {book.format}</span><h3 className="card-title">{book.titre}</h3><p className="card-sub">{book.sousTitre}</p><div className="card-end"><span className="price">{toman(book.prix)}</span><span className="card-end__arrow" aria-hidden="true">↗</span></div></div></Link>)}</div>
+          <p className="eyebrow">دوره‌های ویژه</p>
+          <h2 style={{ fontSize: "1.85rem" }}>مسیر یادگیری خود را آغاز کنید</h2>
+          <p className="lede" style={{ marginBottom: 32 }}>
+            از مبانی تا فرمولاسیون پیشرفته؛ هر دوره طراحی شده تا در پایان، محصول واقعی بسازید.
+          </p>
+
+          <div className="grid grid--3">
+            {cours.map((c) => (
+              <Link key={c.slug} href={"/courses/" + c.slug} className="card" style={{ textDecoration: "none", color: "inherit" }}>
+                <div style={{ height: 150, background: teinteFond(c.couleur), display: "grid", placeItems: "center" }}>
+                  <span style={{ fontSize: "2.4rem" }}>⚗️</span>
+                </div>
+                <div className="card-body">
+                  <span className="badge" style={{ alignSelf: "flex-start", marginBottom: 10 }}>
+                    {c.niveau}
+                  </span>
+                  <h3 className="card-title">{c.titre}</h3>
+                  <p className="card-sub">{c.sousTitre}</p>
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "auto" }}>
+                    <span className="price">{toman(c.prix)}</span>
+                    <span className="meta">{num(c.dureeHeures)} ساعت</span>
+                  </div>
+                </div>
+              </Link>
+            ))}
+          </div>
+
+          <div className="center" style={{ marginTop: 32 }}>
+            <Link href="/courses" className="btn btn--ghost">
+              مشاهده همه دوره‌ها ←
+            </Link>
+          </div>
         </div>
       </section>
 
-      <section className="section home-quote"><div className="container home-quote__grid"><div><p className="eyebrow">تجربه هنرجویان</p><h2>پشت هر فرمول، یک داستان یادگیری است.</h2></div><div className="home-quote__body"><span aria-hidden="true">“</span><blockquote>برای اولین بار توانستم فرمول کرم خودم را بنویسم و بعد از دو ماه هم پایدار بماند. انضباط آزمایشگاهی این دوره واقعاً فرق می‌کند.</blockquote><p>مریم احمدی <span>— فرمولیست مستقل</span></p></div></div></section>
+      {/* ------------------------------ کتاب‌ها ------------------------------ */}
+      <section className="section">
+        <div className="container">
+          <p className="eyebrow">فروشگاه کتاب دیجیتال</p>
+          <h2 style={{ fontSize: "1.85rem" }}>کتاب‌هایی که کنار دستتان می‌مانند</h2>
+          <p className="lede" style={{ marginBottom: 32 }}>
+            خرید فوری، دانلود نامحدود، دسترسی دائمی در «کتابخانه من».
+          </p>
 
-      <section className="section section--cream"><div className="container faq-preview"><div><p className="eyebrow">راهنمای شما</p><h2>شاید پاسخ سؤال شما همین‌جاست.</h2><p className="muted">درباره ثبت‌نام، دسترسی به دوره‌ها و کتاب‌ها بیشتر بدانید.</p><Link href="/faq" className="text-link">تمام پرسش‌ها ←</Link></div><div className="faq-list">{faq.map((item) => <details key={item.q} className="faq-item"><summary>{item.q}</summary><p>{item.a}</p></details>)}</div></div></section>
+          <div className="grid grid--3">
+            {livres.map((l) => (
+              <Link key={l.slug} href={"/books/" + l.slug} className="card" style={{ textDecoration: "none", color: "inherit" }}>
+                <div style={{ background: "#2b2118", height: 190, overflow: "hidden" }}>
+                  <BookCover titre={l.titre} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
+                </div>
+                <div className="card-body">
+                  <h3 className="card-title">{l.titre}</h3>
+                  <p className="card-sub">{l.sousTitre}</p>
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "auto" }}>
+                    <span className="price">{toman(l.prix)}</span>
+                    <span className="meta">
+                      {num(l.pages)} صفحه · {l.format}
+                    </span>
+                  </div>
+                </div>
+              </Link>
+            ))}
+          </div>
 
-      <section className="section"><div className="container"><div className="closing-cta"><div><p className="eyebrow">نوبت شماست</p><h2>اولین فرمول، از یک تصمیم شروع می‌شود.</h2><p>مسیر یادگیری خود را پیدا کنید. اگر هنوز مطمئن نیستید، ما راهنمای شما هستیم.</p></div><div className="closing-cta__actions"><Link href="/register" className="btn btn--gold">ثبت‌نام رایگان ←</Link><Link href="/contact" className="btn btn--outline-light">درخواست مشاوره</Link></div></div></div></section>
+          <div className="center" style={{ marginTop: 32 }}>
+            <Link href="/books" className="btn btn--primary">
+              ورود به فروشگاه کتاب ←
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ------------------------------ روش ما ------------------------------ */}
+      <section className="section section--pine">
+        <div className="container">
+          <p className="eyebrow">روش آموزشی ما</p>
+          <h2 style={{ fontSize: "1.85rem", maxWidth: 640 }}>
+            یادگیری فرمولاسیون، یک مسیر چهارمرحله‌ای است
+          </h2>
+          <div className="grid grid--4" style={{ marginTop: 36 }}>
+            {[
+              { n: "۱", t: "درک مفاهیم", d: "چرا هر جزء در فرمول حضور دارد؟" },
+              { n: "۲", t: "ساخت همراه مربی", d: "فرمول را خط‌به‌خط با هم می‌سازیم." },
+              { n: "۳", t: "آزمون و عیب‌یابی", d: "پایداری را می‌سنجیم و اصلاح می‌کنیم." },
+              { n: "۴", t: "محصول نهایی", d: "خروجی شما: فرمولی قابل تولید و مستند." },
+            ].map((e) => (
+              <div key={e.n}>
+                <div
+                  style={{
+                    width: 46,
+                    height: 46,
+                    borderRadius: "50%",
+                    background: "rgba(255,255,255,0.12)",
+                    display: "grid",
+                    placeItems: "center",
+                    fontWeight: 800,
+                    fontSize: "1.25rem",
+                    color: "#e8d5a8",
+                    marginBottom: 14,
+                  }}
+                >
+                  {e.n}
+                </div>
+                <h3 style={{ fontSize: "1.05rem" }}>{e.t}</h3>
+                <p style={{ margin: 0, fontSize: "0.92rem", lineHeight: 1.9 }}>{e.d}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ----------------------------- نظرات ----------------------------- */}
+      <section className="section">
+        <div className="container">
+          <p className="eyebrow">تجربه هنرجویان</p>
+          <h2 style={{ fontSize: "1.85rem", marginBottom: 32 }}>آن‌ها چه می‌گویند</h2>
+          <div className="grid grid--3">
+            {[
+              {
+                t: "برای اولین بار توانستم فرمول کرم خودم را بنویسم و بعد از دو ماه هم پایدار بماند. انضباط آزمایشگاهی این دوره واقعاً فرق می‌کند.",
+                n: "مریم احمدی",
+                r: "فرمولیست مستقل",
+              },
+              {
+                t: "کتاب امولسیون‌ها مثل یک مربی کنار میز کارم است؛ هر وقت کرمی می‌شکند، اول همان جدول‌ها را چک می‌کنم.",
+                n: "سارا کریمی",
+                r: "بنیان‌گذار برند مراقبت پوست",
+              },
+              {
+                t: "پشتیبانی آموزشی دقیق و سریع است. سؤالاتم در همان جلسه پاسخ داده می‌شد و این برای من ارزش زیادی داشت.",
+                n: "علی رضایی",
+                r: "دانش‌آموخته دوره شوینده‌ها",
+              },
+            ].map((v) => (
+              <div key={v.n} className="card" style={{ padding: 26 }}>
+                <div style={{ color: "var(--brass)", fontSize: "1.2rem", marginBottom: 10 }}>★★★★★</div>
+                <p style={{ margin: "0 0 18px", lineHeight: 2, fontSize: "0.95rem" }}>{v.t}</p>
+                <div style={{ marginTop: "auto" }}>
+                  <strong style={{ display: "block" }}>{v.n}</strong>
+                  <span className="meta">{v.r}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ------------------------------- FAQ ------------------------------- */}
+      <section className="section section--cream">
+        <div className="container">
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", flexWrap: "wrap", gap: 12 }}>
+            <h2 style={{ fontSize: "1.75rem", margin: 0 }}>پرسش‌های متداول</h2>
+            <Link href="/faq">مشاهده همه پرسش‌ها ←</Link>
+          </div>
+          <div style={{ marginTop: 26, display: "grid", gap: 12 }}>
+            {faq.map((f) => (
+              <details
+                key={f.q}
+                style={{
+                  background: "var(--white)",
+                  border: "1px solid var(--line)",
+                  borderRadius: 12,
+                  padding: "16px 20px",
+                }}
+              >
+                <summary style={{ cursor: "pointer", fontWeight: 800, fontSize: "1rem" }}>{f.q}</summary>
+                <p style={{ margin: "12px 0 0", lineHeight: 2, color: "var(--mut)", fontSize: "0.95rem" }}>{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ------------------------------- CTA ------------------------------- */}
+      <section className="section section--tight">
+        <div className="container">
+          <div
+            style={{
+              background: "var(--pine)",
+              borderRadius: 18,
+              padding: "46px 40px",
+              display: "flex",
+              flexWrap: "wrap",
+              gap: 20,
+              alignItems: "center",
+              justifyContent: "space-between",
+            }}
+          >
+            <div>
+              <h2 style={{ color: "#fff", fontSize: "1.55rem", marginBottom: 8 }}>
+                آماده‌اید اولین فرمول خود را بسازید؟
+              </h2>
+              <p style={{ color: "#d6e2dd", margin: 0 }}>
+                همین امروز ثبت‌نام کنید و از دوره مبانی شروع کنید.
+              </p>
+            </div>
+            <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+              <Link href="/register" className="btn btn--gold">
+                ثبت‌نام رایگان
+              </Link>
+              <Link href="/contact" className="btn btn--light">
+                مشاوره رایگان
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   );
+}
+
+function teinteFond(nom: string): string {
+  const teintes: Record<string, string> = {
+    pin: "#E4EFE7",
+    laiton: "#F6EBD6",
+    argile: "#F8E7DD",
+    prune: "#EFE2EE",
+    sauge: "#E7F0E8",
+    encre: "#E6EAEA",
+  };
+  return teintes[(nom || "").toLowerCase()] || "#E4EFE7";
 }

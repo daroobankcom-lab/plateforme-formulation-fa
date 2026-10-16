@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { lireCours, lireCoursParSlug } from "@/lib/catalog";
 import { toman, num, dateFa } from "@/lib/store";
 import Acheter from "@/components/Acheter";
+import JsonLd from "@/components/JsonLd";
+import { alternates } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -15,7 +17,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const cours = lireCoursParSlug(slug);
-  return { title: (cours ? cours.titre + " — " : "") + "دوره‌ها", description: cours?.resume };
+  return {
+    title: (cours ? cours.titre + " — " : "") + "دوره‌ها",
+    description: cours?.resume,
+    ...alternates(`/courses/${slug}`),
+  };
 }
 
 export default async function CourseDetailPage({ params }: Props) {
@@ -23,8 +29,39 @@ export default async function CourseDetailPage({ params }: Props) {
   const cours = lireCoursParSlug(slug);
   if (!cours) notFound();
 
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+  const urlCours = `${siteUrl}/courses/${cours.slug}`;
+
   return (
-    <main className="detail-page">
+    <main>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Course",
+          name: cours.titre,
+          description: cours.resume,
+          url: urlCours,
+          provider: { "@type": "Organization", name: "کاسمتیک‌پرو", url: siteUrl },
+          coursePrerequisites:
+            cours.niveau === "پیشرفته"
+              ? "آشنایی با دوره‌های مقدماتی فرمولاسیون"
+              : undefined,
+          hasCourseInstance: {
+            "@type": "CourseInstance",
+            courseMode: "https://schema.org/OnlineMode",
+            courseWorkload: cours.dureeHeures
+              ? `PT${cours.dureeHeures}H`
+              : undefined,
+          },
+          offers: {
+            "@type": "Offer",
+            price: cours.prix,
+            priceCurrency: "IRR",
+            url: urlCours,
+            availability: "https://schema.org/InStock",
+          },
+        }}
+      />
       <section className="section section--tight">
         <div className="container">
           <p style={{ fontSize: "0.88rem", color: "var(--mut)", marginBottom: 20 }}>

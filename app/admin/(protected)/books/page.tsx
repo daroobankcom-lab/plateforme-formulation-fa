@@ -49,7 +49,7 @@ export default async function AdminBooksPage({
       )}
 
       {/* فرم ایجاد / ویرایش */}
-      <div className="admin-panel" style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px", marginBottom: 24 }}>
+      <div style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px", marginBottom: 24 }}>
         <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.15rem", margin: "0 0 4px" }}>
           {enEdition ? "ویرایش کتاب" : "افزودن کتاب جدید"}
         </h3>
@@ -60,7 +60,7 @@ export default async function AdminBooksPage({
         <form action={enregistrerLivreAdmin}>
           <input type="hidden" name="slug" value={enEdition ? enEdition.slug : ""} />
 
-          <div className="admin-grid-2">
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16 }}>
             <label className="field">
               <span>عنوان کتاب *</span>
               <input type="text" name="titre" required defaultValue={enEdition?.titre || ""} />
@@ -92,7 +92,7 @@ export default async function AdminBooksPage({
             <textarea name="sommaire" style={{ minHeight: 100 }} defaultValue={(enEdition?.sommaire || []).join("\n")} />
           </label>
 
-          <div className="admin-grid-4">
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr 1fr", gap: 16 }}>
             <label className="field">
               <span>قیمت (تومان) *</span>
               <input type="number" name="prix" min="0" required defaultValue={enEdition?.prix ?? 190000} />
@@ -151,7 +151,7 @@ export default async function AdminBooksPage({
       </div>
 
       {/* کاتالوگ */}
-      <div className="admin-panel" style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px" }}>
+      <div style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px" }}>
         <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.15rem", margin: "0 0 14px" }}>کاتالوگ</h3>
         {livres.length === 0 ? (
           <p className="muted">هنوز کتابی ثبت نشده است.</p>

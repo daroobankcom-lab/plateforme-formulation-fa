@@ -59,14 +59,6 @@ npm run dev
 | `docker/` | اسکریپت راه‌اندازی کانتینر |
 | `docs/DISTRIBUTION.md` | راهنمای انتشار فارسی در ۲۴ مقصد با OmniRoute |
 
-## 🎨 راهنمای طراحی UI/UX
-
-مهارت‌های طراحی (UI/UX Pro Max، Taste Skill و Design Motion Principles) در پوشهٔ
-[`skills/`](skills/README.md) قرار دارند. راهنمای استفاده در
-[`docs/GUIDE-SKILLS-ARENA.md`](docs/GUIDE-SKILLS-ARENA.md) است. نصب آن‌ها به‌تنهایی
-ظاهر سایت را تغییر نمی‌دهد. برای دریافت نسخهٔ بازطراحی‌شده روی لپ‌تاپ و اجرای آن با Docker،
-[راهنمای فارسی‌سایت و Docker (فرانسوی)](docs/REFONTE-UI-UX-DOCKER.md) را ببینید.
-
 ## 🌐 انتشار چندکاناله مقاله‌ها
 
 مرکز `/admin/distribution` مقالهٔ اصلی، تولید فارسی با OmniRoute، بازبینی انسانی و انتشار API/دستی در ۲۴ مقصد را مدیریت می‌کند. راه‌اندازی کامل، متغیرهای محیطی و فرمان‌های PowerShell در [`docs/DISTRIBUTION.md`](docs/DISTRIBUTION.md) آمده است.
@@ -82,3 +74,25 @@ npm run dev
 
 خریدها در حالت نمایشی فوراً تأیید می‌شوند (بدون پرداخت واقعی). برای اتصال درگاه بانکی
 (زرین‌پال، Stripe و…) فقط کافی است منطق `lib/purchase.ts` گسترش یابد.
+
+## 🔍 سئو و ممیزی (SEO Audit)
+
+سایت به‌صورت پیش‌فرض تمام اجزای سئو را دارد:
+
+- `robots.txt` و `sitemap.xml` پویا (از مسیرهای `app/robots.ts` و `app/sitemap.ts`)
+- `canonical` و `openGraph` (fb/telegram) برای همهٔ صفحات عمومی؛ صفحات ورود/ثبت‌نام/حساب `noindex` هستند
+- داده‌های ساختاریافته JSON-LD: `Organization`+`WebSite` (خانه)، `Course` (دوره‌ها)، `Book` (کتاب‌ها)، `Article` (وبلاگ)، `FAQPage` (سؤالات متداول)
+- صفحهٔ خطای ۴۰۴ اختصاصی و favicon (`public/icon.svg`)
+- عنوان و توضیحات منحصربه‌فرد برای هر صفحه
+
+برای اجرا روی دامنهٔ واقعی، در فایل `.env` مقدار `NEXT_PUBLIC_SITE_URL` را با دامنهٔ HTTPS خود جایگزین کنید (مثلاً `https://www.example.com`) و دوباره build کنید — آدرس sitemap در robots.txt و همهٔ canonical/OG به‌طور خودسازی از همین متغیر ساخته می‌شوند.
+
+فرمان‌های ممیزی (سایت باید در حال اجرا باشد، مثلاً روی `http://localhost:3000`):
+
+```powershell
+npm run seo:audit       # بررسی کامل: عنوان، توضیحات، canonical، OG، h1، alt، JSON-LD، لینک‌های مرده، robots، sitemap
+npm run seo:lighthouse  # ممیزی گوگل Lighthouse (SEO + Best Practices + Accessibility)
+```
+
+`seo:audit` بدون نیاز به مرورگر کار می‌کند و خروجی تفصیلی می‌دهد. `seo:lighthouse`
+خروجی HTML/JSON در پوشهٔ `seo-report/` ذخیره می‌کند.

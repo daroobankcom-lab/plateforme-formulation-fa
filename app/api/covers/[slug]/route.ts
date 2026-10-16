@@ -6,8 +6,11 @@ import path from "path";
 export const dynamic = "force-dynamic";
 
 /* GET /api/covers/[slug] — servir l'image de couverture d'un livre */
-export async function GET(req: NextRequest, { params }: { params: { slug: string } }) {
-  const slug = params.slug;
+export async function GET(
+  req: NextRequest,
+  { params }: { params: Promise<{ slug: string }> },
+) {
+  const { slug } = await params;
 
   // Chercher l'image de couverture
   const coverDir = path.join(process.cwd(), "content", "livres", slug, "images", "couverture");

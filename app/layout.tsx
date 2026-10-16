@@ -7,10 +7,47 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+
+const TITRE_DEF = "کاسمتیک‌پرو — آموزش حرفه‌ای فرمولاسیون آرایشی و بهداشتی";
+const DESC_DEF =
+  "دوره‌های تخصصی فرمولاسیون آرایشی، کتاب‌های دیجیتال و آموزش کاربردی؛ از مبانی تا فرمولاسیون پیشرفته و پایداری.";
+
 export const metadata: Metadata = {
-  title: "کاسمتیک‌پرو — آموزش حرفه‌ای فرمولاسیون آرایشی و بهداشتی",
-  description:
-    "دوره‌های تخصصی فرمولاسیون آرایشی، کتاب‌های دیجیتال و آموزش کاربردی؛ از مبانی تا فرمولاسیون پیشرفته و پایداری.",
+  metadataBase: new URL(SITE_URL),
+  title: TITRE_DEF,
+  description: DESC_DEF,
+  applicationName: "کاسمتیک‌پرو",
+  // NB: pas de title/description explicites ici — ils héritent du
+  // title/description de chaque page, sinon toutes les partages
+  // (Facebook/Telegram) afficherait le même titre.
+  openGraph: {
+    type: "website",
+    locale: "fa_IR",
+    url: "/",
+    siteName: "کاسمتیک‌پرو",
+    images: [
+      {
+        url: "/images/hero-lab.jpg",
+        width: 1200,
+        height: 630,
+        alt: "کاسمتیک‌پرو — آزمایشگاه فرمولاسیون آرایشی",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITRE_DEF,
+    description: DESC_DEF,
+    images: ["/images/hero-lab.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  icons: {
+    icon: "/icon.svg",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
