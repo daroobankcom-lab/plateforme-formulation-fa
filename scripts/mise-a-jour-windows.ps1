@@ -23,6 +23,11 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
+# Sous PowerShell 7.3+, une commande native (git, docker) qui renvoie un code non nul
+# ne doit pas interrompre le script : on gere les erreurs nous-memes.
+if (Get-Variable -Name PSNativeCommandUseErrorActionPreference -ErrorAction SilentlyContinue) {
+  $PSNativeCommandUseErrorActionPreference = $false
+}
 
 # -- on se place a la racine du depot (le dossier parent de scripts\) --
 $racine = Split-Path -Parent $PSScriptRoot
@@ -55,13 +60,14 @@ if ($modifs) {
 # -- 3. commits locaux non pousses -> branche de secours (avant tout reset) --
 Titre "3. Verification des commits locaux non pousses"
 $brancheActuelle = (git branch --show-current).Trim()
-git fetch origin --prune | Out-Null
+git fetch origin --prune *> $null
 if ($brancheActuelle) {
-  $nonPousses = git log --oneline "origin/$brancheActuelle..$brancheActuelle" 2>$null
+  $nonPousses = ""
+  try { $nonPousses = git log --oneline "origin/$brancheActuelle..$brancheActuelle" 2>$null } catch { $nonPousses = "" }
   if ($nonPousses) {
     $secours = "sauvegarde-local-" + (Get-Date -Format "yyyy-MM-dd-HHmm")
     Alerte "Commits locaux non presents sur GitHub : ils seront conserves dans la branche $secours"
-    git branch $secours $brancheActuelle | Out-Null
+    git branch $secours $brancheActuelle *> $null
     Ok "Branche de secours creee : $secours"
   } else {
     Ok "Aucun commit local en attente : votre travail est deja sur GitHub"
@@ -76,7 +82,9 @@ Ok "Recuperation terminee"
 # -- 5. bascule sur la branche demandee, a l'identique de GitHub --
 Titre "5. Passage sur la branche '$Branche' a l'etat exact de GitHub"
 git checkout $Branche
+if ($LASTEXITCODE -ne 0) { throw "Branche '$Branche' introuvable. Branches disponibles : `n$(git branch -a)" }
 git reset --hard "origin/$Branche"
+if ($LASTEXITCODE -ne 0) { throw "Impossible de pointer sur origin/$Branche. Verifiez que 'git fetch origin' a bien fonctionne." }
 $commit = (git rev-parse --short HEAD).Trim()
 $date   = (git log -1 --format=%ci).Trim()
 Ok "Commit installe : $commit ($date)"
@@ -102,9 +110,18 @@ if ($SansDocker) {
 } else {
   Titre "7. Reconstruction et redemarrage du site Docker"
   docker compose version *> $null
-  if ($LASTEXITCODE -eq 0) { $compose = "docker compose" } else { $compose = "docker-compose" }
+  if ($LASTEXITCODE -eq 0) {
+    $compose = "docker compose"
+  } elseif (Get-Command docker-compose -ErrorAction SilentlyContinue) {
+    $compose = "docker-compose"
+  } else {
+    Alerte "Docker n'est pas trouve dans le PATH : lancez Docker Desktop, puis relancez ce script."
+    Write-Host "   Mise a jour Git terminee, sans reconstruction du conteneur." -ForegroundColor Yellow
+    exit 1
+  }
   Info "Commande utilisee : $compose up -d --build"
   Invoke-Expression "$compose up -d --build"
+  if ($LASTEXITCODE -ne 0) { throw "Echec de la reconstruction Docker (lisez les messages ci-dessus)." }
   Ok "Conteneur reconstruit"
   Titre "8. Etat du conteneur"
   Invoke-Expression "$compose ps"
