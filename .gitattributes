@@ -1,3 +1,5 @@
 # Les scripts exécutés dans les images Linux doivent conserver les fins de ligne LF.
 *.sh text eol=lf
 Dockerfile text eol=lf
+# Les scripts PowerShell sont destinés à Windows : fins de ligne CRLF.
+*.ps1 text eol=crlf
