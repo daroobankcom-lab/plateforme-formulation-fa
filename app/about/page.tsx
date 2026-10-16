@@ -1,4 +1,6 @@
+import { alternates } from "@/lib/seo";
 export const metadata = {
+  ...alternates("/about"),
   title: "درباره ما — کاسمتیک‌پرو",
   description: "آکادمی تخصصی آموزش فرمولاسیون آرایشی و بهداشتی؛ رسالت، روش و تیم ما.",
 };
@@ -6,7 +8,7 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <main>
-      <section className="section section--tight page-intro">
+      <section className="section section--tight">
         <div className="container">
           <p className="eyebrow">درباره ما</p>
           <h1 style={{ fontSize: "2.25rem" }}>آموزش فرمولاسیون، جدی و کاربردی</h1>

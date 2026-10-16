@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { lireArticle, lireArticles } from "@/lib/catalog";
 import { dateFa } from "@/lib/store";
+import JsonLd from "@/components/JsonLd";
+import { alternates } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -10,7 +12,11 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const a = lireArticle(slug);
-  return { title: (a ? a.titre + " — " : "") + "وبلاگ", description: a?.extrait };
+  return {
+    title: (a ? a.titre + " — " : "") + "وبلاگ",
+    description: a?.extrait,
+    ...alternates(`/blog/${slug}`),
+  };
 }
 
 export default async function ArticlePage({ params }: Props) {
@@ -22,8 +28,31 @@ export default async function ArticlePage({ params }: Props) {
     .filter((a) => a.slug !== slug)
     .slice(0, 2);
 
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+  const urlArticle = `${siteUrl}/blog/${article.slug}`;
+
   return (
-    <main className="detail-page">
+    <main>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Article",
+          headline: article.titre,
+          description: article.extrait,
+          url: urlArticle,
+          datePublished: article.date,
+          dateModified: article.date,
+          inLanguage: "fa",
+          author: { "@type": "Organization", name: article.auteur },
+          publisher: {
+            "@type": "Organization",
+            name: "کاسمتیک‌پرو",
+            url: siteUrl,
+            logo: { "@type": "ImageObject", url: `${siteUrl}/icon.svg` },
+          },
+          mainEntityOfPage: urlArticle,
+        }}
+      />
       <section className="section section--tight">
         <div className="container" style={{ maxWidth: 780 }}>
           <p style={{ fontSize: "0.88rem", color: "var(--mut)", marginBottom: 20 }}>
@@ -39,7 +68,7 @@ export default async function ArticlePage({ params }: Props) {
             {article.auteur} · {dateFa(article.date)}
           </p>
 
-          <article className="article-content" style={{ fontSize: "1.05rem", lineHeight: 2.2 }}>
+          <article style={{ fontSize: "1.05rem", lineHeight: 2.2 }}>
             {article.blocs.map((b, i) => {
               if (b.t === "h2") return <h2 key={i} style={{ fontSize: "1.4rem", marginTop: 34 }}>{b.c}</h2>;
               if (b.t === "h3") return <h3 key={i} style={{ fontSize: "1.15rem", marginTop: 26 }}>{b.c}</h3>;

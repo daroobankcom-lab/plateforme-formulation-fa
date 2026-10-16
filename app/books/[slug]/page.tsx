@@ -7,6 +7,8 @@ import { lireLivre, lireLivresPublies } from "@/lib/catalog";
 import { toman, num, dateFa } from "@/lib/store";
 import { verifierJeton } from "@/lib/auth";
 import { possede } from "@/lib/purchase";
+import JsonLd from "@/components/JsonLd";
+import { alternates } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -15,7 +17,11 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const livre = lireLivre(slug);
-  return { title: (livre ? livre.titre + " — " : "") + "کتاب‌ها", description: livre?.resume };
+  return {
+    title: (livre ? livre.titre + " — " : "") + "کتاب‌ها",
+    description: livre?.resume,
+    ...alternates(`/books/${slug}`),
+  };
 }
 
 export default async function BookDetailPage({ params }: Props) {
@@ -31,8 +37,32 @@ export default async function BookDetailPage({ params }: Props) {
     .filter((l) => l.slug !== livre.slug)
     .slice(0, 2);
 
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+  const urlLivre = `${siteUrl}/books/${livre.slug}`;
+
   return (
-    <main className="detail-page">
+    <main>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Book",
+          name: livre.titre,
+          description: livre.resume,
+          url: urlLivre,
+          inLanguage: "fa",
+          bookFormat: "https://schema.org/EBook",
+          numberOfPages: livre.pages,
+          author: { "@type": "Organization", name: livre.auteur },
+          publisher: { "@type": "Organization", name: "کاسمتیک‌پرو", url: siteUrl },
+          offers: {
+            "@type": "Offer",
+            price: livre.prix,
+            priceCurrency: "IRR",
+            url: urlLivre,
+            availability: "https://schema.org/InStock",
+          },
+        }}
+      />
       <section className="section section--tight">
         <div className="container">
           <p style={{ fontSize: "0.88rem", color: "var(--mut)", marginBottom: 20 }}>

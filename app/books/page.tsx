@@ -1,12 +1,13 @@
 import Link from "next/link";
 import BookCover from "@/components/BookCover";
-import Icon from "@/components/Icon";
 import { lireLivresPublies } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
+import { alternates } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
 export const metadata = {
+  ...alternates("/books"),
   title: "فروشگاه کتاب دیجیتال — کاسمتیک‌پرو",
   description: "کتاب‌های دیجیتال فرمولاسیون آرایشی: خرید فوری، دانلود نامحدود، دسترسی دائمی.",
 };
@@ -16,7 +17,7 @@ export default function BooksPage() {
 
   return (
     <main>
-      <section className="section section--tight page-intro">
+      <section className="section section--tight">
         <div className="container">
           <p className="eyebrow">فروشگاه کتاب</p>
           <h1 style={{ fontSize: "2.25rem" }}>کتاب‌های دیجیتال</h1>
@@ -31,8 +32,8 @@ export default function BooksPage() {
         <div className="container">
           <div className="grid grid--3">
             {livres.map((l) => (
-              <Link key={l.slug} href={"/books/" + l.slug} className="card book-card">
-                <div className="book-card__visual">
+              <Link key={l.slug} href={"/books/" + l.slug} className="card" style={{ textDecoration: "none", color: "inherit" }}>
+                <div style={{ background: "#2b2118", height: 210, overflow: "hidden" }}>
                   <BookCover titre={l.titre} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
                 </div>
                 <div className="card-body">
@@ -68,12 +69,12 @@ export default function BooksPage() {
             }}
           >
             {[
-              { i: "zap" as const, t: "خرید فوری", d: "دانلود بلافاصله پس از خرید" },
-              { i: "infinity" as const, t: "دسترسی دائمی", d: "کتابخانه شخصی شما، برای همیشه" },
-              { i: "lock" as const, t: "دانلود امن", d: "فایل‌ها فقط برای خریدار قابل دریافت‌اند" },
+              { i: "⚡", t: "خرید فوری", d: "دانلود بلافاصله پس از خرید" },
+              { i: "♾️", t: "دسترسی دائمی", d: "کتابخانه شخصی شما، برای همیشه" },
+              { i: "🔒", t: "دانلود امن", d: "فایل‌ها فقط برای خریدار قابل دریافت‌اند" },
             ].map((x) => (
               <div key={x.t} style={{ display: "flex", gap: 12, alignItems: "center", minWidth: 220 }}>
-                <span style={{ color: "var(--pine)", display: "inline-flex" }}><Icon name={x.i} size={26} /></span>
+                <span style={{ fontSize: "1.6rem" }}>{x.i}</span>
                 <div>
                   <strong style={{ display: "block", fontSize: "0.98rem" }}>{x.t}</strong>
                   <span className="meta">{x.d}</span>
