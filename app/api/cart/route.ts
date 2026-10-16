@@ -19,19 +19,35 @@ export async function POST(req: NextRequest) {
   const body = await req.json().catch(() => ({}));
   const type = body?.type === "book" || body?.type === "course" ? body.type : null;
   const slug = typeof body?.slug === "string" ? body.slug.trim() : "";
+  
+  console.log("[CART API] POST - type:", type, "slug:", slug);
+  
   if (!type || !slug) {
     return NextResponse.json({ error: "درخواست نامعتبر است." }, { status: 400 });
   }
 
   let cartId = req.cookies.get("cart_id")?.value;
   let cart = getCart(cartId);
+  
+  console.log("[CART API] Cart exists:", !!cart, "cartId:", cartId ? "yes" : "no");
+  
   if (!cart) {
     cart = createCart();
     cartId = cart.id;
+    console.log("[CART API] Created new cart:", cartId);
   }
 
   const updated = addToCart(cartId!, type, slug);
+  
+  console.log("[CART API] addToCart result:", !!updated);
+  
   if (!updated) {
+    // Vérifier pourquoi ça a échoué
+    if (type === "book") {
+      const { lireLivre } = await import("@/lib/catalog");
+      const livre = lireLivre(slug);
+      console.log("[CART API] Livre trouvé:", !!livre, "publie:", livre?.publie);
+    }
     return NextResponse.json({ error: "این محصول در دسترس نیست." }, { status: 404 });
   }
 

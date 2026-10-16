@@ -61,12 +61,30 @@ function genererResume(meta) {
   return `${meta.sousTitre}\n\nمناسب برای: ${cible}\n\n${objectif}`;
 }
 
-function genererSommaire(meta) {
+function genererSommaire(meta, slug) {
   if (!meta.chapitres || !Array.isArray(meta.chapitres)) return [];
-  return meta.chapitres.map((ch) => {
-    const nom = path.basename(ch, ".md");
+  
+  return meta.chapitres.map((chapitre) => {
+    // Essayer de lire le vrai titre depuis le fichier .md
+    const cheminFichier = path.join(LIVRES_DIR, slug, chapitre);
+    if (fs.existsSync(cheminFichier)) {
+      try {
+        const contenu = fs.readFileSync(cheminFichier, "utf8").replace(/^\uFEFF/, "");
+        const lignes = contenu.split("\n");
+        // Chercher la première ligne qui commence par #
+        for (const ligne of lignes) {
+          const trimmed = ligne.trim();
+          if (trimmed.startsWith("# ")) {
+            return trimmed.replace(/^#\s+/, "");
+          }
+        }
+      } catch {}
+    }
+    
+    // Fallback : utiliser le nom du fichier
+    const nom = path.basename(chapitre, ".md");
     return nom.replace(/^\d+-/, "").replace(/-/g, " ");
-  });
+  }).filter(titre => titre && titre.trim());
 }
 
 function main() {
@@ -140,10 +158,10 @@ function main() {
       auteur: meta.auteur || "گروه آموزشی کاسمتیک‌پرو",
       resume: genererResume(meta),
       description: `${meta.titre}\n\n${meta.sousTitre}\n\n${meta.cible || ""}`,
-      sommaire: genererSommaire(meta),
+      sommaire: genererSommaire(meta, slug),
       prix: PRIX_DEFAUT,
       pages: meta.stats?.pagesEstimees || 130,
-      format: "ZIP (HTML + images)",
+      format: "PDF",
       couleur,
       fichier,
       couverture: null, // BookCover générera un visuel
