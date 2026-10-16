@@ -1,11 +1,12 @@
 import Link from "next/link";
-import Icon from "@/components/Icon";
 import { lireCours } from "@/lib/catalog";
 import { num } from "@/lib/store";
 import CourseCatalog from "@/components/CourseCatalog";
+import { alternates } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 export const metadata = {
+  ...alternates("/courses"),
   title: "۳۱ دوره ویدیویی فرمولاسیون آرایشی — کاسمتیک‌پرو",
   description: "کاتالوگ کامل ۳۱ آموزش ویدیویی پیش‌ضبط‌شده فرمولاسیون آرایشی در شش حوزه تخصصی؛ با دسترسی مادام‌العمر.",
 };
@@ -41,15 +42,17 @@ export default function CoursesPage() {
 
       <section className="section section--cream">
         <div className="container learning-modes">
-          <Mode icon="video" title="ویدیوی پیش‌ضبط‌شده" text="شروع فوری، تماشای نامحدود و یادگیری با برنامه شخصی شما." href="#catalogue" cta="انتخاب از ۳۱ دوره" />
-          <Mode icon="circle-play" title="کلاس آنلاین زنده" text="جلسه تعاملی از هر شهر ایران، بازخورد مدرس و تمرین هدایت‌شده." href="/distance-learning" cta="مشاهده آموزش آنلاین" />
-          <Mode icon="flask" title="کارگاه حضوری" text="ساخت محصول در کارگاه، کار با تجهیزات و اصلاح فرمول کنار مدرس." href="/in-person" cta="مشاهده آموزش حضوری" />
+          <Mode icon="🎥" title="ویدیوی پیش‌ضبط‌شده" text="شروع فوری، تماشای نامحدود و یادگیری با برنامه شخصی شما." href="#catalogue" cta="انتخاب از ۳۱ دوره" />
+          <Mode icon="💻" title="کلاس آنلاین زنده" text="جلسه تعاملی از هر شهر ایران، بازخورد مدرس و تمرین هدایت‌شده." href="/distance-learning" cta="مشاهده آموزش آنلاین" />
+          <Mode icon="🧪" title="کارگاه حضوری" text="ساخت محصول در کارگاه، کار با تجهیزات و اصلاح فرمول کنار مدرس." href="/in-person" cta="مشاهده آموزش حضوری" />
         </div>
       </section>
-
+      <style>{`
+        .courses-hero{background:linear-gradient(145deg,#102d23,#1b5142);color:#fff;padding:72px 0 62px}.courses-hero .eyebrow{color:#ead49c}.courses-hero h1{color:#fff;max-width:850px;font-size:clamp(2rem,4vw,3rem)}.courses-lede{color:#d8e6e0;max-width:780px;font-size:1.08rem;line-height:2}.courses-stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.courses-stats span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:9px 14px}.courses-stats strong{color:#ead49c;margin-left:4px}.courses-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.btn--outline-light{display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.6);color:#fff;border-radius:999px;padding:13px 26px;font-weight:800}.btn--outline-light:hover{background:#fff;color:var(--pine)}.courses-intro{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:28px}.courses-intro h2{margin-bottom:0}.courses-intro>p{max-width:430px;color:var(--mut);margin:0}.learning-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.learning-mode{background:#fff;border:1px solid var(--line);border-radius:14px;padding:25px}.learning-mode>span{font-size:1.8rem}.learning-mode h2{font-size:1.15rem;margin-top:10px}.learning-mode p{color:var(--mut);font-size:.92rem;min-height:58px}@media(max-width:780px){.courses-intro{display:block}.courses-intro>p{margin-top:10px}.learning-modes{grid-template-columns:1fr}}
+      `}</style>
     </main>
   );
 }
-function Mode({ icon, title, text, href, cta }: { icon: "video" | "circle-play" | "flask"; title: string; text: string; href: string; cta: string }) {
-  return <div className="learning-mode"><span aria-hidden="true"><Icon name={icon} size={30} /></span><h2>{title}</h2><p>{text}</p><Link href={href} className="btn btn--primary btn--sm">{cta}</Link></div>;
+function Mode({ icon, title, text, href, cta }: { icon:string; title:string; text:string; href:string; cta:string }) {
+  return <div className="learning-mode"><span aria-hidden="true">{icon}</span><h2>{title}</h2><p>{text}</p><Link href={href} className="btn btn--primary btn--sm">{cta}</Link></div>;
 }

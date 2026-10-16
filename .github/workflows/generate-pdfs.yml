@@ -7,6 +7,9 @@ on:
       - 'content/livres/**/livre.html'
       - 'scripts/generer-tous-pdf.mjs'
 
+permissions:
+  contents: write
+
 jobs:
   generate-pdfs:
     runs-on: ubuntu-latest

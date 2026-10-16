@@ -43,7 +43,7 @@ export default async function AdminDashboard({
           { t: "کاتالوگ", v: num(livres.length) + " کتاب · " + num(cours.length) + " دوره", d: "عناوین فعال" },
           { t: "پیام‌های جدید", v: num(messages.length), d: "پاسخ‌داده‌نشده" },
         ].map((k) => (
-          <div key={k.t} className="admin-stat" style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 14, padding: "16px 18px" }}>
+          <div key={k.t} style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 14, padding: "16px 18px" }}>
             <div style={{ fontSize: "0.78rem", color: "var(--mut)", marginBottom: 6 }}>{k.t}</div>
             <div style={{ fontFamily: "var(--serif)", fontSize: "1.45rem", fontWeight: 800, lineHeight: 1.3 }}>{k.v}</div>
             <div style={{ fontSize: "0.78rem", color: "var(--mut)", marginTop: 6 }}>{k.d}</div>
@@ -51,14 +51,14 @@ export default async function AdminDashboard({
         ))}
       </div>
 
-      <div className="admin-panel" style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "20px 22px", marginBottom: 22 }}>
+      <div style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "20px 22px", marginBottom: 22 }}>
         <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.12rem", margin: "0 0 12px" }}>آخرین سفارش‌ها</h3>
         {achats.length === 0 ? (
           <p className="muted" style={{ margin: 0, fontSize: "0.9rem" }}>
             هنوز سفارشی ثبت نشده است.
           </p>
         ) : (
-          <div className="table-scroll"><table className="table">
+          <table className="table">
             <thead>
               <tr>
                 <th>شماره</th>
@@ -81,11 +81,11 @@ export default async function AdminDashboard({
                 </tr>
               ))}
             </tbody>
-          </table></div>
+          </table>
         )}
       </div>
 
-      <div className="admin-panel" style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "20px 22px" }}>
+      <div style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "20px 22px" }}>
         <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.12rem", margin: "0 0 12px" }}>پیام‌های خوانده‌نشده</h3>
         {messages.length === 0 ? (
           <p className="muted" style={{ margin: 0, fontSize: "0.9rem" }}>

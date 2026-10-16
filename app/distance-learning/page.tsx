@@ -1,16 +1,17 @@
 import Link from "next/link";
-import Icon from "@/components/Icon";
+import { alternates } from "@/lib/seo";
 
 export const metadata = {
+  ...alternates("/distance-learning"),
   title: "آموزش آنلاین زنده فرمولاسیون آرایشی — کاسمتیک‌پرو",
   description: "کلاس‌های آنلاین و تعاملی فرمولاسیون آرایشی برای هنرجویان سراسر ایران؛ جلسه زنده، تمرین، بازخورد مدرس و فایل ضبط‌شده کلاس.",
 };
 
 const FEATURES = [
-  { icon: "video" as const, title: "کلاس زنده و تعاملی", text: "مدرس فرایند را مرحله‌به‌مرحله اجرا می‌کند و شما همان لحظه پرسش می‌پرسید." },
-  { icon: "file-text" as const, title: "پروتکل پیش از کلاس", text: "فهرست مواد، تجهیزات، نکات ایمنی و برگه ساخت را پیش از جلسه دریافت می‌کنید." },
-  { icon: "circle-play" as const, title: "بازپخش جلسه", text: "فایل ضبط‌شده برای مرور مراحل و تکمیل تمرین در حساب شما قرار می‌گیرد." },
-  { icon: "message-circle" as const, title: "بازخورد روی فرمول", text: "تمرین و نتایج خود را می‌فرستید و درباره اصلاح فرمول بازخورد تخصصی می‌گیرید." },
+  { icon: "📡", title: "کلاس زنده و تعاملی", text: "مدرس فرایند را مرحله‌به‌مرحله اجرا می‌کند و شما همان لحظه پرسش می‌پرسید." },
+  { icon: "🧾", title: "پروتکل پیش از کلاس", text: "فهرست مواد، تجهیزات، نکات ایمنی و برگه ساخت را پیش از جلسه دریافت می‌کنید." },
+  { icon: "🎬", title: "بازپخش جلسه", text: "فایل ضبط‌شده برای مرور مراحل و تکمیل تمرین در حساب شما قرار می‌گیرد." },
+  { icon: "💬", title: "بازخورد روی فرمول", text: "تمرین و نتایج خود را می‌فرستید و درباره اصلاح فرمول بازخورد تخصصی می‌گیرید." },
 ];
 
 const PATHS = [
@@ -38,7 +39,7 @@ export default function DistanceLearningPage() {
           </div>
           <aside className="online-screen" aria-label="نمای کلاس آنلاین">
             <div className="online-screen__top"><i /><i /><i /><span>کلاس زنده فرمولاسیون</span></div>
-            <div className="online-screen__body"><span aria-hidden="true"><Icon name="flask" size={30} /></span><strong>آزمایشگاه مدرس</strong><small>نمایش زنده مراحل ساخت و کنترل کیفیت</small></div>
+            <div className="online-screen__body"><span aria-hidden="true">⚗️</span><strong>آزمایشگاه مدرس</strong><small>نمایش زنده مراحل ساخت و کنترل کیفیت</small></div>
             <div className="online-screen__people"><span>مدرس</span><span>پرسش زنده</span><span>تمرین گروهی</span></div>
           </aside>
         </div>
@@ -60,7 +61,7 @@ export default function DistanceLearningPage() {
           <p className="lede">هر چرخه از آماده‌سازی پیش از جلسه تا بازخورد بعد از تمرین همراه شماست.</p>
           <div className="online-features">
             {FEATURES.map((feature) => (
-              <article key={feature.title}><span aria-hidden="true"><Icon name={feature.icon} size={28} /></span><h3>{feature.title}</h3><p>{feature.text}</p></article>
+              <article key={feature.title}><span aria-hidden="true">{feature.icon}</span><h3>{feature.title}</h3><p>{feature.text}</p></article>
             ))}
           </div>
         </div>
@@ -111,7 +112,11 @@ export default function DistanceLearningPage() {
         </div>
       </section>
 
-
+      <style>{`
+        .online-hero{padding:72px 0;background:linear-gradient(135deg,#12273d,#185163);color:#fff}.online-hero .eyebrow{color:#f1d89a}.online-hero h1{color:#fff;font-size:clamp(2rem,4vw,3rem);max-width:780px}.online-hero__grid{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:52px;align-items:center}.online-lede{color:#d8e7eb;font-size:1.07rem;line-height:2;max-width:720px}.online-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.online-screen{border:1px solid rgba(255,255,255,.25);border-radius:18px;background:rgba(255,255,255,.1);padding:12px;box-shadow:0 22px 50px rgba(0,0,0,.2)}.online-screen__top{display:flex;align-items:center;gap:6px;padding:3px 4px 11px;font-size:.72rem;color:#d8e7eb}.online-screen__top i{width:8px;height:8px;border-radius:50%;background:#e2c176}.online-screen__top span{margin-right:auto}.online-screen__body{height:220px;border-radius:11px;background:linear-gradient(145deg,#f4ecdd,#d5e5de);display:grid;place-items:center;align-content:center;color:#143f36;text-align:center}.online-screen__body>span{font-size:3.6rem}.online-screen__body small{display:block;color:#52675f;margin-top:5px}.online-screen__people{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:9px}.online-screen__people span{background:rgba(255,255,255,.11);padding:7px;text-align:center;border-radius:7px;font-size:.7rem}.online-strip{background:#fff;border-bottom:1px solid var(--line)}.online-strip__grid{display:grid;grid-template-columns:repeat(4,1fr)}.online-strip__grid>div{padding:22px 16px;border-left:1px solid var(--line)}.online-strip strong,.online-strip span{display:block}.online-strip strong{color:var(--pine);font-size:1.04rem}.online-strip span{font-size:.82rem;color:var(--mut)}.online-features{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px}.online-features article{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}.online-features span{font-size:1.8rem}.online-features h3{font-size:1rem;margin-top:10px}.online-features p{color:var(--mut);font-size:.88rem;margin:0}.online-paths{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}.online-paths article{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px;overflow:hidden}.online-paths__number{position:absolute;left:15px;top:2px;font-size:4rem;font-weight:800;color:var(--pine-l);line-height:1}.online-paths__badges{position:relative;display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}.online-paths__badges span{font-size:.72rem;font-weight:800;padding:4px 9px;background:var(--brass-l);border-radius:999px}.online-paths h3{position:relative;font-size:1.15rem}.online-paths p{position:relative;color:var(--mut);min-height:84px}.online-paths a{position:relative;font-weight:800}.online-notice{background:#fff;border-right:4px solid var(--brass);padding:14px 17px;margin:24px 0 0;color:var(--mut);border-radius:8px}.online-two{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:55px;align-items:start}.online-checks{list-style:none;padding:0;margin:22px 0 0}.online-checks li{position:relative;padding:11px 38px 11px 0;border-bottom:1px solid var(--line)}.online-checks li:before{content:'✓';position:absolute;right:0;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:var(--pine-l);color:var(--pine);font-weight:900}.online-box{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:25px}.online-box h2{font-size:1.18rem}.online-box dl{margin:0 0 20px}.online-box dl div{display:flex;justify-content:space-between;gap:15px;padding:9px 0;border-bottom:1px solid #ddceb5}.online-box dt{font-weight:800}.online-box dd{margin:0;color:var(--mut);font-size:.85rem}.online-final{display:flex;justify-content:space-between;align-items:center;gap:30px}.online-final h2{margin-bottom:7px}.online-final p{max-width:700px}
+        @media(max-width:950px){.online-hero__grid,.online-two{grid-template-columns:1fr}.online-features{grid-template-columns:1fr 1fr}.online-paths{grid-template-columns:1fr}.online-final{display:block}}
+        @media(max-width:620px){.online-features{grid-template-columns:1fr}.online-strip__grid{grid-template-columns:1fr 1fr}.online-strip__grid>div{border-bottom:1px solid var(--line)}.online-screen__body{height:170px}}
+      `}</style>
     </main>
   );
 }

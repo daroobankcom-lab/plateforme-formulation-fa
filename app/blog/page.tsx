@@ -1,9 +1,11 @@
 import BlogCatalog from "@/components/BlogCatalog";
 import { lireArticles } from "@/lib/catalog";
+import { alternates } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
 export const metadata = {
+  ...alternates("/blog"),
   title: "وبلاگ آموزشی و دانشنامه تخصصی فرمولاسیون آرایشی ایران",
   description:
     "بیش از ۱۰۰ مقاله جامع و آزمایشگاهی درباره فرمولاسیون آرایشی و بهداشتی، درموکازمتیک، امولسیون‌ها، سورفکتانت‌ها، صابون‌سازی و کنترل کیفیت ویژه بازار و اقلیم ایران.",

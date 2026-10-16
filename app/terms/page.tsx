@@ -1,15 +1,17 @@
+import { alternates } from "@/lib/seo";
 export const metadata = {
+  ...alternates("/terms"),
   title: "شرایط استفاده — کاسمتیک‌پرو",
 };
 
 export default function TermsPage() {
   return (
     <main>
-      <section className="section section--tight page-intro">
+      <section className="section section--tight">
         <div className="container" style={{ maxWidth: 760 }}>
           <p className="eyebrow">قوانین</p>
           <h1 style={{ fontSize: "2.15rem" }}>شرایط استفاده از پلتفرم</h1>
-          <div className="prose-panel" style={{ fontSize: "1.02rem", lineHeight: 2.2 }}>
+          <div style={{ fontSize: "1.02rem", lineHeight: 2.2 }}>
             <p>
               با ثبت‌نام و استفاده از خدمات کاسمتیک‌پرو، شما با شرایط زیر موافقت می‌کنید. لطفاً پیش از
               خرید یا ثبت‌نام، این متن را به‌دقت مطالعه فرمایید.

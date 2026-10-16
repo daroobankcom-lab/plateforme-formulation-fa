@@ -24,7 +24,7 @@ export default async function ConfirmationPage({ params }: Props) {
   if (!achat) redirect("/books/" + slug);
 
   return (
-    <main className="detail-page">
+    <main>
       <section className="section">
         <div className="container" style={{ maxWidth: 760 }}>
           <div

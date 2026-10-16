@@ -7,6 +7,8 @@ import { lireLivre, lireLivresPublies } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
 import { verifierJeton } from "@/lib/auth";
 import { possede } from "@/lib/purchase";
+import JsonLd from "@/components/JsonLd";
+import { alternates, SITE_URL } from "@/lib/seo";
 import fs from "fs";
 import path from "path";
 
@@ -17,7 +19,11 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const livre = lireLivre(slug);
-  return { title: (livre ? livre.titre + " — " : "") + "کتاب‌ها", description: livre?.resume };
+  return {
+    title: (livre ? livre.titre + " — " : "") + "کتاب‌ها",
+    description: livre?.resume,
+    ...alternates(`/books/${slug}`),
+  };
 }
 
 // Lire l'aperçu du livre (premiers chapitres)
@@ -60,9 +66,30 @@ export default async function BookDetailPage({ params }: Props) {
     .slice(0, 4);
 
   const apercu = lireApercu(slug);
+  const urlLivre = new URL(`/books/${livre.slug}`, SITE_URL).toString();
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    name: livre.titre,
+    description: livre.resume,
+    url: urlLivre,
+    inLanguage: "fa-IR",
+    bookFormat: "https://schema.org/EBook",
+    numberOfPages: livre.pages,
+    author: { "@type": "Organization", name: livre.auteur },
+    publisher: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
+    offers: {
+      "@type": "Offer",
+      price: livre.prix,
+      priceCurrency: "IRR",
+      url: urlLivre,
+      availability: "https://schema.org/InStock",
+    },
+  };
 
   return (
     <main className="detail-page">
+      <JsonLd data={jsonLd} />
       <section className="section section--tight">
         <div className="container">
           {/* Fil d'Ariane */}

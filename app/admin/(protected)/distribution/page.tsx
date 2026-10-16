@@ -51,7 +51,7 @@ export default async function DistributionPage({ searchParams }: {
     {params.etat && <div className={"alert " + (params.etat === "ok" ? "alert--ok" : "alert--ko")} role="status">{params.message}</div>}
     <div className="alert alert--info">هیچ مدلی مستقیماً فراخوانی نمی‌شود: تمام تولیدها فقط از درگاه خصوصی <strong>OmniRoute</strong> و نام مستعار <code>fa-editorial</code> عبور می‌کنند. انتشار خودکار نیز همیشه پس از تأیید انسانی فعال است.</div>
 
-    <details className="admin-panel" open={!articles.length || Boolean(enEdition)} style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "18px 22px", marginBottom: 22 }}>
+    <details open={!articles.length || Boolean(enEdition)} style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "18px 22px", marginBottom: 22 }}>
       <summary style={{ cursor: "pointer", fontWeight: 800 }}>{enEdition ? "ویرایش مقاله اصلی" : "نوشتن مقاله اصلی جدید"}</summary>
       <form action={enregistrerArticleAdmin} style={{ marginTop: 18 }}>
         <input type="hidden" name="slug" value={enEdition?.slug || ""} />
@@ -70,7 +70,7 @@ export default async function DistributionPage({ searchParams }: {
     </details>
 
     {articles.length > 0 && <>
-      <div className="admin-panel" style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "18px 22px", marginBottom: 22 }}>
+      <div style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "18px 22px", marginBottom: 22 }}>
         <h3 style={{ fontSize: "1.1rem", marginBottom: 12 }}>انتخاب مقاله و تولید نسخه</h3>
         <form method="get" className="admin-inline-form">
           <label className="field" style={{ margin: 0, flex: 1 }}><span>مقاله اصلی</span><select name="article" defaultValue={selection}>{articles.map((a) => <option value={a.slug} key={a.slug}>{a.publie ? "● " : "○ پیش‌نویس — "}{a.titre}</option>)}</select></label>
@@ -94,7 +94,7 @@ export default async function DistributionPage({ searchParams }: {
       </div>
 
       <h3 style={{ fontSize: "1.2rem", marginBottom: 12 }}>پیش‌نویس‌ها و سوابق</h3>
-      {variantes.length === 0 ? <div className="alert alert--info">برای این مقاله هنوز نسخه‌ای تولید نشده است. مقصد را انتخاب و تولید را آغاز کنید.</div> : variantes.map((v) => { const p = plateforme(v.plateforme)!; const cfg = configurationPlateforme(p); const obsolete = !article || v.revision !== empreinteArticle(article); return <article key={v.id} className="admin-panel" style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "20px 22px", marginBottom: 16 }}>
+      {variantes.length === 0 ? <div className="alert alert--info">برای این مقاله هنوز نسخه‌ای تولید نشده است. مقصد را انتخاب و تولید را آغاز کنید.</div> : variantes.map((v) => { const p = plateforme(v.plateforme)!; const cfg = configurationPlateforme(p); const obsolete = !article || v.revision !== empreinteArticle(article); return <article key={v.id} style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "20px 22px", marginBottom: 16 }}>
         <div style={{ display: "flex", justifyContent: "space-between", gap: 12, flexWrap: "wrap", marginBottom: 14 }}>
           <div><h3 style={{ fontSize: "1.1rem", margin: 0 }}>{p.nom}</h3><span className="meta">{p.mode === "api" ? "API رسمی" : "گردش‌کار دستی"} · {dateCourtFa(v.majLe)} · OmniRoute/{v.provenance.alias}</span></div>
           <span className={"pill " + (v.etat === "publie" ? "pill--ok" : "pill--wait")}>{ETATS[v.etat]}</span>

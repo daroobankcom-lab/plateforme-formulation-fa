@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import JsonLd from "@/components/JsonLd";
 import { lireArticle, lireArticles, lireCoursParSlug } from "@/lib/catalog";
 import { dateFa, num } from "@/lib/store";
+import { alternates, SITE_URL } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -13,6 +15,7 @@ export async function generateMetadata({ params }: Props) {
   return {
     title: (a ? a.titre + " — " : "") + "وبلاگ تخصصی فرمولاسیون",
     description: a?.extrait,
+    ...alternates(`/blog/${slug}`),
   };
 }
 
@@ -27,27 +30,34 @@ export default async function ArticlePage({ params }: Props) {
   );
   const autres = (autresMemeCat.length >= 3 ? autresMemeCat : lireArticles().filter((a) => a.slug !== slug)).slice(0, 3);
 
+  const articleUrl = new URL(`/blog/${article.slug}`, SITE_URL).toString();
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: article.titre,
     description: article.extrait,
+    url: articleUrl,
     datePublished: article.date,
+    dateModified: article.date,
     inLanguage: "fa-IR",
     author: {
       "@type": "Organization",
       name: article.auteur,
     },
-    image: article.image || undefined,
+    publisher: {
+      "@type": "Organization",
+      name: "کاسمتیک‌پرو",
+      url: SITE_URL,
+      logo: { "@type": "ImageObject", url: new URL("/icon.svg", SITE_URL).toString() },
+    },
+    mainEntityOfPage: articleUrl,
+    image: article.image ? new URL(article.image, SITE_URL).toString() : undefined,
     articleSection: article.categorie,
   };
 
   return (
     <main className="detail-page">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
       <section className="section section--tight">
         <div className="container" style={{ maxWidth: 840 }}>
           <p style={{ fontSize: "0.88rem", color: "var(--mut)", marginBottom: 20 }}>
