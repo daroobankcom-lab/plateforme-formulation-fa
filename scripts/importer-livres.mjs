@@ -98,21 +98,36 @@ function main() {
 
   // Traiter chaque volume
   let ajoutes = 0;
+  let zipsCrees = 0;
   for (let i = 0; i < slugs.length; i++) {
     const slug = slugs[i];
     const meta = lireMeta(slug);
     if (!meta) continue;
 
-    // Vérifier si déjà présent
-    if (livres.some((l) => l.slug === slug)) {
-      console.log(`  ⏭️  ${i + 1}/${slugs.length} ${slug} (déjà présent)`);
+    // Vérifier si le ZIP existe déjà
+    const zipPath = path.join(CONTENT_BOOKS, slug, `${slug}.zip`);
+    const zipExiste = fs.existsSync(zipPath);
+
+    // Créer le ZIP s'il n'existe pas
+    let fichier = null;
+    if (!zipExiste) {
+      fichier = creerZip(slug);
+      if (fichier) {
+        zipsCrees++;
+        console.log(`  📦 ${i + 1}/${slugs.length} ${slug} → ${fichier}`);
+      }
+    } else {
+      fichier = `${slug}.zip`;
+      console.log(`  ✓ ${i + 1}/${slugs.length} ${slug} (ZIP existant)`);
+    }
+
+    if (!fichier) {
+      console.log(`  ⚠️  ${i + 1}/${slugs.length} ${slug} (pas de livre.html)`);
       continue;
     }
 
-    // Créer le ZIP
-    const fichier = creerZip(slug);
-    if (!fichier) {
-      console.log(`  ⚠️  ${i + 1}/${slugs.length} ${slug} (pas de livre.html)`);
+    // Vérifier si déjà présent dans books.json
+    if (livres.some((l) => l.slug === slug)) {
       continue;
     }
 
@@ -147,7 +162,7 @@ function main() {
   // Écrire
   fs.writeFileSync(BOOKS_JSON, JSON.stringify(livres, null, 2), "utf8");
 
-  console.log(`\n✅ Terminé : ${ajoutes} livres ajoutés, ${livres.length} total dans books.json`);
+  console.log(`\n✅ Terminé : ${ajoutes} livres ajoutés au catalogue, ${zipsCrees} ZIP créés, ${livres.length} total dans books.json`);
   console.log(`   Prochaine étape : docker compose up -d --build\n`);
 }
 
