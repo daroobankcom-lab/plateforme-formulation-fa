@@ -1,0 +1,58 @@
+{
+  "slug": "imeni-mahsoolat-koodakan-fa",
+  "titre": "ایمنی محصولات آرایشی و بهداشتی برای کودکان",
+  "sousTitre": "از فیزیولوژی پوست نوزاد و کودک تا انتخاب مواد، ارزیابی ایمنی ویژهٔ زیر سه سال، شوینده، مرطوب‌کننده، ضدآفتاب، ناحیهٔ پوشک، مو و دهان، آزمون‌ها، برچسب و هشدار، پنج فرمول کارگاهی و راهنمای والدین",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در حال نگارش",
+  "cible": "فرمولاتور، مسئول فنی، بنیان‌گذار برند کودک، داروساز، ماما و پرستار کودک، والد با پیش‌زمینهٔ علمی",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۲۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-pust-nozad-koodak.md",
+    "chapitres/02-koodak-bozorgsal-koochak-nist.md",
+    "chapitres/03-charchoob-moghararati-koodak.md",
+    "chapitres/04-entekhab-mavad-koodak.md",
+    "chapitres/05-shoyandehaye-koodak.md",
+    "chapitres/06-martoobkonandeh-moraghebat-roozaneh.md",
+    "chapitres/07-nahiyeh-pooshak.md",
+    "chapitres/08-zedaftab-koodak.md",
+    "chapitres/09-mo-dahan-mavared-vizheh.md",
+    "chapitres/10-formulnevisi-koodak-azmoonha.md",
+    "chapitres/11-arzyabi-imeni-zir-seh-sal.md",
+    "chapitres/12-barchasb-hoshdar-edaa-koodak.md",
+    "chapitres/13-kargah-panj-formul-koodak.md",
+    "chapitres/14-khatahaye-rayej-havades-rahnamaye-valedein.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار"
+    ],
+    "a_completer": [
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "plan": "content/livres/imeni-mahsoolat-koodakan-fa/00-plan.md"
+  },
+  "notesImages": "",
+  "couverture": "",
+  "stats": {}
+}
