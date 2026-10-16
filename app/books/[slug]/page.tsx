@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { cookies } from "next/headers";
 import BookCover from "@/components/BookCover";
-import Acheter from "@/components/Acheter";
+import AjouterPanier from "@/components/AjouterPanier";
 import { lireLivre, lireLivresPublies } from "@/lib/catalog";
 import { toman, num, dateFa } from "@/lib/store";
 import { verifierJeton } from "@/lib/auth";
@@ -100,7 +100,7 @@ export default async function BookDetailPage({ params }: Props) {
                     <span className="price price--lg">{toman(livre.prix)}</span>
                     <span className="meta">خرید امن · دانلود فوری</span>
                   </div>
-                  <Acheter type="book" slug={livre.slug} titre={livre.titre} />
+                  <AjouterPanier type="book" slug={livre.slug} titre={livre.titre} />
                   <p className="meta" style={{ margin: "12px 0 0", lineHeight: 1.8 }}>
                     کتاب پس از خرید به «کتابخانه من» اضافه می‌شود و برای همیشه قابل دانلود است.
                   </p>

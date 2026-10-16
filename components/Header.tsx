@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import CartIcon from "./CartIcon";
 
 const liens = [
   { href: "/", label: "خانه" },
@@ -10,6 +11,7 @@ const liens = [
   { href: "/in-person", label: "کارگاه حضوری" },
   { href: "/distance-learning", label: "کلاس آنلاین" },
   { href: "/books", label: "کتابخانه" },
+  { href: "/cart", label: "سبد خرید" },
   { href: "/blog", label: "مجله آموزشی" },
   { href: "/about", label: "درباره ما" },
   { href: "/contact", label: "تماس با ما" },
@@ -54,6 +56,7 @@ export default function Header() {
         </Link>
         <div className="header-main__aside">
           <span className="header-main__note">دانش علمی <span aria-hidden="true">/</span> تجربه عملی</span>
+          <CartIcon />
           {authenticated ? <Link href="/account" className="btn btn--primary btn--sm">حساب کاربری ←</Link> : (
             <div className="header-auth">
               <Link href="/login" className="header-auth__login">ورود</Link>

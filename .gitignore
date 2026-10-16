@@ -11,11 +11,13 @@ next-env.d.ts
 .env.*
 !.env.example
 
-# Donnees personnelles (comptes, achats, messages)
+# Donnees personnelles (comptes, achats, messages, paniers, commandes)
 data/users.json
 data/purchases.json
 data/messages.json
 data/distribution.json
+data/carts.json
+data/orders.json
 
 # Systeme
 .DS_Store
@@ -25,3 +27,7 @@ Thumbs.db
 # Python (moteur de recherche pro-max)
 __pycache__/
 *.pyc
+
+# Fichiers ZIP générés localement par scripts/importer-livres.mjs
+content/books/*/
+!content/books/.gitkeep

@@ -1,0 +1,154 @@
+#!/usr/bin/env node
+// scripts/importer-livres.mjs — Importe les 52 volumes de content/livres dans data/books.json
+// Crée un ZIP par volume (livre.html + images) dans content/books/<slug>/
+
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { execSync } from "node:child_process";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.join(__dirname, "..");
+const LIVRES_DIR = path.join(ROOT, "content", "livres");
+const BOOKS_JSON = path.join(ROOT, "data", "books.json");
+const CONTENT_BOOKS = path.join(ROOT, "content", "books");
+
+// Prix par défaut en toman (modifiable)
+const PRIX_DEFAUT = 190000;
+
+// Palette de couleurs (rotation)
+const COULEURS = ["laiton", "pin", "argile", "prune", "sauge", "encre"];
+
+function lireMeta(slug) {
+  const metaPath = path.join(LIVRES_DIR, slug, "meta.json");
+  if (!fs.existsSync(metaPath)) return null;
+  try {
+    return JSON.parse(fs.readFileSync(metaPath, "utf8").replace(/^\uFEFF/, ""));
+  } catch {
+    return null;
+  }
+}
+
+function creerZip(slug) {
+  const srcDir = path.join(LIVRES_DIR, slug);
+  const dstDir = path.join(CONTENT_BOOKS, slug);
+  const zipName = `${slug}.zip`;
+  const zipPath = path.join(dstDir, zipName);
+
+  if (!fs.existsSync(dstDir)) fs.mkdirSync(dstDir, { recursive: true });
+
+  // Fichiers à inclure dans le ZIP
+  const fichiers = ["livre.html", "images", "chapitres"].filter((f) =>
+    fs.existsSync(path.join(srcDir, f))
+  );
+
+  if (fichiers.length === 0) return null;
+
+  // Créer le ZIP avec tar + gzip (disponible sur Linux/macOS/Windows WSL)
+  try {
+    const cmd = `cd "${srcDir}" && tar -czf "${zipPath}" ${fichiers.join(" ")}`;
+    execSync(cmd, { stdio: "pipe" });
+    return zipName;
+  } catch (e) {
+    console.error(`  ⚠️  ZIP échoué pour ${slug}: ${e.message}`);
+    return null;
+  }
+}
+
+function genererResume(meta) {
+  const cible = meta.cible || "فرمولاتورها و علاقه‌مندان";
+  const objectif = meta.objectifPages || "۱۳۰ صفحه";
+  return `${meta.sousTitre}\n\nمناسب برای: ${cible}\n\n${objectif}`;
+}
+
+function genererSommaire(meta) {
+  if (!meta.chapitres || !Array.isArray(meta.chapitres)) return [];
+  return meta.chapitres.map((ch) => {
+    const nom = path.basename(ch, ".md");
+    return nom.replace(/^\d+-/, "").replace(/-/g, " ");
+  });
+}
+
+function main() {
+  console.log("📚 Import des 52 volumes dans le catalogue...\n");
+
+  // Lire books.json existant
+  let livres = [];
+  if (fs.existsSync(BOOKS_JSON)) {
+    try {
+      livres = JSON.parse(fs.readFileSync(BOOKS_JSON, "utf8").replace(/^\uFEFF/, ""));
+      console.log(`  ✓ ${livres.length} livres existants dans books.json\n`);
+    } catch {}
+  }
+
+  // Backup
+  if (fs.existsSync(BOOKS_JSON)) {
+    const backup = BOOKS_JSON + ".backup-" + Date.now();
+    fs.copyFileSync(BOOKS_JSON, backup);
+    console.log(`  ✓ Backup: ${path.basename(backup)}\n`);
+  }
+
+  // Lister tous les volumes
+  const slugs = fs.readdirSync(LIVRES_DIR).filter((d) => {
+    const p = path.join(LIVRES_DIR, d);
+    return fs.statSync(p).isDirectory() && fs.existsSync(path.join(p, "meta.json"));
+  });
+
+  console.log(`  → ${slugs.length} volumes trouvés dans content/livres\n`);
+
+  // Traiter chaque volume
+  let ajoutes = 0;
+  for (let i = 0; i < slugs.length; i++) {
+    const slug = slugs[i];
+    const meta = lireMeta(slug);
+    if (!meta) continue;
+
+    // Vérifier si déjà présent
+    if (livres.some((l) => l.slug === slug)) {
+      console.log(`  ⏭️  ${i + 1}/${slugs.length} ${slug} (déjà présent)`);
+      continue;
+    }
+
+    // Créer le ZIP
+    const fichier = creerZip(slug);
+    if (!fichier) {
+      console.log(`  ⚠️  ${i + 1}/${slugs.length} ${slug} (pas de livre.html)`);
+      continue;
+    }
+
+    // Construire l'entrée
+    const couleur = COULEURS[i % COULEURS.length];
+    const entree = {
+      slug: meta.slug || slug,
+      titre: meta.titre,
+      sousTitre: meta.sousTitre || "",
+      auteur: meta.auteur || "گروه آموزشی کاسمتیک‌پرو",
+      resume: genererResume(meta),
+      description: `${meta.titre}\n\n${meta.sousTitre}\n\n${meta.cible || ""}`,
+      sommaire: genererSommaire(meta),
+      prix: PRIX_DEFAUT,
+      pages: meta.stats?.pagesEstimees || 130,
+      format: "ZIP (HTML + images)",
+      couleur,
+      fichier,
+      couverture: null, // BookCover générera un visuel
+      publie: true,
+      maj: new Date().toISOString(),
+    };
+
+    livres.push(entree);
+    ajoutes++;
+    console.log(`  ✓ ${i + 1}/${slugs.length} ${slug} → ${fichier}`);
+  }
+
+  // Trier par titre
+  livres.sort((a, b) => a.titre.localeCompare(b.titre, "fa"));
+
+  // Écrire
+  fs.writeFileSync(BOOKS_JSON, JSON.stringify(livres, null, 2), "utf8");
+
+  console.log(`\n✅ Terminé : ${ajoutes} livres ajoutés, ${livres.length} total dans books.json`);
+  console.log(`   Prochaine étape : docker compose up -d --build\n`);
+}
+
+main();
