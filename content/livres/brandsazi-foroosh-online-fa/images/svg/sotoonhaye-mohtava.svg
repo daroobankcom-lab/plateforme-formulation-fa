@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>sotoonhaye-mohtava.svg</title>
+  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">شکل ۱۰-۱ ستون‌های محتوا و هفتهٔ یک نفر</text>
+  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">نسبت پیشنهادی و تقویم حداقلی</text>
+  <rect x="470.0" y="92.0" width="390.0" height="300.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="752.3" y="128.0" font-size="11.0" text-anchor="middle" fill="#22302b">آموزش (پوست، INCI، روتین)</text>
+  <rect x="484.0" y="134.0" width="362.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="701.2" y="134.0" width="144.8" height="10.0" rx="5" fill="#9dc4ab" stroke="#2f6b45"/>
+  <text direction="rtl" x="794.5" y="181.6" font-size="11.0" text-anchor="middle" fill="#22302b">کاربرد و بافت</text>
+  <rect x="484.0" y="187.6" width="362.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="773.6" y="187.6" width="72.4" height="10.0" rx="5" fill="#9dc4ab" stroke="#2f6b45"/>
+  <text direction="rtl" x="778.0" y="235.2" font-size="11.0" text-anchor="middle" fill="#22302b">شفافیت و پشت‌صحنه</text>
+  <rect x="484.0" y="241.2" width="362.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="791.7" y="241.2" width="54.3" height="10.0" rx="5" fill="#9dc4ab" stroke="#2f6b45"/>
+  <text direction="rtl" x="766.6" y="288.8" font-size="11.0" text-anchor="middle" fill="#22302b">جامعه و تجربهٔ کاربر</text>
+  <rect x="484.0" y="294.8" width="362.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="791.7" y="294.8" width="54.3" height="10.0" rx="5" fill="#9dc4ab" stroke="#2f6b45"/>
+  <text direction="rtl" x="790.3" y="342.4" font-size="11.0" text-anchor="middle" fill="#22302b">فروش و پیشنهاد</text>
+  <rect x="484.0" y="348.4" width="362.0" height="10.0" rx="5" fill="#f1ece4" stroke="#e6e0d6"/>
+  <rect x="809.8" y="348.4" width="36.2" height="10.0" rx="5" fill="#9dc4ab" stroke="#2f6b45"/>
+  <text direction="rtl" x="665.0" y="410.0" font-size="10.6" text-anchor="middle" fill="#5b6b64">نسبت پیشنهادی ستون‌های محتوا</text>
+  <rect x="50.0" y="92.0" width="390.0" height="300.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="329.3" y="122.0" font-size="13.0" text-anchor="middle" fill="#8a6a2f">هفتهٔ یک نفر پاره‌وقت</text>
+  <rect x="64.0" y="140.0" width="362.0" height="34.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="308.0" y="162.0" font-size="10.3" text-anchor="middle" fill="#22302b">شنبه: یک پست آموزشی (۴۵ دقیقه)</text>
+  <rect x="64.0" y="180.0" width="362.0" height="34.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="305.0" y="202.0" font-size="10.3" text-anchor="middle" fill="#22302b">دوشنبه: ویدئوی کاربرد ۳۰ ثانیه</text>
+  <rect x="64.0" y="220.0" width="362.0" height="34.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="328.2" y="242.0" font-size="10.3" text-anchor="middle" fill="#22302b">چهارشنبه: پاسخ به ۳ پرسش</text>
+  <rect x="64.0" y="260.0" width="362.0" height="34.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="262.6" y="282.0" font-size="10.3" text-anchor="middle" fill="#22302b">پنجشنبه: شفافیت یا تجربهٔ کاربر (با رضایت)</text>
+  <rect x="64.0" y="300.0" width="362.0" height="34.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="312.7" y="322.0" font-size="10.3" text-anchor="middle" fill="#22302b">دو هفته یک‌بار: ایمیل آموزشی</text>
+  <rect x="64.0" y="340.0" width="362.0" height="34.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="329.2" y="362.0" font-size="10.3" text-anchor="middle" fill="#22302b">هر پست: چک‌لیست ادعا ۳-۵</text>
+  <rect x="40.0" y="430.0" width="820.0" height="56.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="486.9" y="456.0" font-size="10.8" text-anchor="middle" fill="#22302b">ادعا، محتوا نیست؛ محتوا، آموزش است: سهم فروش مستقیم ۱۰ تا ۲۰٪ و بقیه ارزش رایگان برای مخاطب.</text>
+</svg>

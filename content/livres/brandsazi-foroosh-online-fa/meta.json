@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "در حال نگارش",
+  "statut": "کامل",
   "cible": "بنیان‌گذار برند کوچک مراقبت پوست، فرمولاتور کارآفرین، مدیر بازاریابی دیجیتال فراورده‌های سلامت، فروشندهٔ آنلاین، مشاور کسب‌وکار زیبایی",
   "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
   "protection": {
@@ -39,19 +39,16 @@
     "redige": [
       "طرح ساختار (00-plan.md)"
     ],
-    "a_completer": [
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۵",
-      "واژه‌نامه",
-      "منابع",
-      "پیوست‌ها",
-      "دربارهٔ نویسنده",
-      "تصاویر",
-      "طرح جلد"
-    ],
+    "a_completer": [],
     "plan": "content/livres/brandsazi-foroosh-online-fa/00-plan.md"
   },
   "notesImages": "",
-  "couverture": "",
-  "stats": {}
+  "couverture": "images/couverture/couverture-brandsazi-foroosh-online-fa.jpg",
+  "stats": {
+    "mots": 24366,
+    "tableaux": 94,
+    "svg": 22,
+    "photos": 6,
+    "pagesEstimees": 112
+  }
 }
