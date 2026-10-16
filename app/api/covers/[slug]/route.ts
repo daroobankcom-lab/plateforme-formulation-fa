@@ -32,6 +32,14 @@ export async function GET(
     }
   }
 
+  if (!coverPath && existsSync(coverDir)) {
+    const { readdirSync } = await import("fs");
+    const fallback = readdirSync(coverDir).find((f) => /\.(jpg|jpeg|png|webp)$/i.test(f));
+    if (fallback) {
+      coverPath = path.join(coverDir, fallback);
+    }
+  }
+
   if (!coverPath) {
     return NextResponse.json({ error: "Couverture non trouvée" }, { status: 404 });
   }

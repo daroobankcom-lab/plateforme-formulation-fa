@@ -1,5 +1,5 @@
 #!/bin/sh
-# Premier demarrage : si les volumes sont vides , on installe les donnees de demo.
+# Premier demarrage et synchronisation des PDF des livres
 set -e
 if [ ! -f /app/data/books.json ]; then
   cp -r /app/data-seed/. /app/data/
@@ -8,6 +8,20 @@ fi
 if [ ! -d /app/content/books ] || [ -z "$(ls -A /app/content/books 2>/dev/null)" ]; then
   mkdir -p /app/content/books
   cp -r /app/content-seed/. /app/content/ 2>/dev/null || true
-  echo "[entrypoint] Fichiers de demo copies dans /app/content"
+  echo "[entrypoint] Fichiers initiaux copies dans /app/content"
+elif [ -d /app/content-seed/books ]; then
+  for dir in /app/content-seed/books/*; do
+    [ -d "$dir" ] || continue
+    slug=$(basename "$dir")
+    mkdir -p "/app/content/books/$slug"
+    for pdf in "$dir"/*.pdf; do
+      [ -f "$pdf" ] || continue
+      fname=$(basename "$pdf")
+      target="/app/content/books/$slug/$fname"
+      if [ ! -f "$target" ]; then
+        cp "$pdf" "$target"
+      fi
+    done
+  done
 fi
 exec node server.js
