@@ -62,15 +62,18 @@ export function getCart(cartId: string | undefined | null): Cart | null {
 }
 
 export function createCart(): Cart {
-  const id = genererCartId();
+  const fullId = genererCartId();
+  const id = verifierCartId(fullId); // Extraire l'ID sans signature
+  if (!id) throw new Error("Impossible de créer un cart ID valide");
+  
   const cart: Cart = {
-    id,
+    id: fullId, // Stocker l'ID complet dans l'objet
     items: [],
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString(),
   };
   const carts = lireCarts();
-  carts[id] = cart;
+  carts[id] = cart; // Utiliser l'ID sans signature comme clé
   ecrireCarts(carts);
   return cart;
 }
