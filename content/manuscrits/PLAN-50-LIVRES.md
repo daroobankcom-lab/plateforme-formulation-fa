@@ -1,7 +1,7 @@
 # Plan des 50 livres — آموزش فرمولاسیون و مراقبت پوست
 
 **Auteur :** دکتر آریا مرادخانی — داروساز و متخصص علوم آرایشی و بهداشتی
-**Statut :** proposition, à valider par l'auteur avant rédaction.
+**Statut :** les 50 volumes sont rédigés (voir `content/livres/INDEX-COLLECTION.md`, généré par `scripts/index-collection.py`).
 
 ## Pourquoi ces sujets (tendances du marché iranien)
 

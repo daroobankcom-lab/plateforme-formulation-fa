@@ -24,7 +24,7 @@
 | *VP/VA Copolymer*, *PVP*, *Polyquaternium-11*, *Acrylates Copolymer*, *VP/Eicosene Copolymer*, *Acrylates/Octylacrylamide Copolymer*, *Polyurethane-34/-35*, *Trimethylsiloxysilicate*, *Polyester-5*, *Styrene/Acrylates Copolymer*, *Nitrocellulose* (لاک), *Hydrolyzed Wheat Protein*, *Pullulan*, *Hydroxypropyl Chitosan* | حالت‌دهندهٔ مو، ماندگاری آرایش، ضدآب‌کنندهٔ ضدآفتاب، ریمل، لاک، سفت‌کنندهٔ لحظه‌ای |
 
 خواندن: *Acrylates/Octylacrylamide Copolymer* یا *VP/Eicosene Copolymer* در ضدآفتاب یعنی
-**ادعای ضدآب احتمالی** (که باید با آزمون ثابت شود، جلد ۳۱/۳۵)؛ در ریمل یعنی «ضدآب» و نیاز
+**ادعای ضدآب احتمالی** (که باید با آزمون ثابت شود، جلد ۳/۳۳)؛ در ریمل یعنی «ضدآب» و نیاز
 به پاک‌کنندهٔ روغنی.
 
 ## ۶-۳ تنظیم‌کننده‌های pH و بافرها

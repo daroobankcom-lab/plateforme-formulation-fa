@@ -97,7 +97,7 @@ CPSR کامل توسط ارزیاب داروساز با مدرک ارزیابی 
 
 **فرمول (آموزشی):** امولسیون O/W با Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine ۳٪،
 Ethylhexyl Triazone ۳٪، Butyl Methoxydibenzoylmethane ۳٪، Ethylhexyl Salicylate ۵٪،
-Titanium Dioxide (nano) ۴٪؛ همان خانوادهٔ جلد ۳۵.
+Titanium Dioxide (nano) ۴٪؛ همان خانوادهٔ جلد ۳ (و فصل ۹ جلد ۳۵).
 
 **ایران:** دستهٔ ضدآفتاب با ضوابط ویژه؛ فیلترها در فهرست مجاز ✓؛ **آزمون SPF in vivo ISO
 24444** و UVA (ISO 24443) از آزمایشگاه **مجاز/مورد قبول** الزامی؛ پروندهٔ ارسالی گزارش SPF
