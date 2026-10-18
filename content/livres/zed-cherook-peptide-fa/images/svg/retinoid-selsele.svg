@@ -1,341 +1,71 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
   <title>خانوادهٔ ویتامین A: زنجیرهٔ تبدیل تا شکل فعال</title>
+  <desc>چهار مرحله از استرهای رتینیل تا اسید رتینوئیک، با افزایش تدریجی نزدیکی به شکل فعال؛ اسید رتینوئیک با گیرنده‌های هسته‌ای RAR و RXR بر بیان ژن اثر می‌گذارد.</desc>
+  <defs>
+    <marker id="arrow-left" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M8 0 L0 4 L8 8 z" fill="#b88d51"/>
+    </marker>
+  </defs>
   <rect width="900" height="520" fill="#faf7f2"/>
   <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">خانوادهٔ ویتامین A: زنجیرهٔ تبدیل تا شکل فعال</text>
-  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر گام به فعال‌تر شدن نزدیک‌تر است و هر مشتق، رفتار پایداری و تحریک خود را دارد</text>
-  <rect x="723" y="110" width="137" height="250" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="792" y="144" font-size="12.5" text-anchor="middle" fill="#2f6b45">استرهای رتینیل</text>
-  <line x1="739" y1="158" x2="844" y2="158" stroke="#9dc4ab"/>
-  <rect x="733" y="172" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="188" font-size="9.5" text-anchor="start" fill="#22302b">ش</text>
-  <rect x="733" y="200" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="216" font-size="9.5" text-anchor="start" fill="#22302b">ک</text>
-  <rect x="733" y="228" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="244" font-size="9.5" text-anchor="start" fill="#22302b">ل</text>
-  <rect x="733" y="256" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="272" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="733" y="284" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="300" font-size="9.5" text-anchor="start" fill="#22302b">پ</text>
-  <rect x="733" y="312" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="328" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="733" y="340" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="356" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="733" y="368" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="384" font-size="9.5" text-anchor="start" fill="#22302b">د</text>
-  <rect x="733" y="396" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="412" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="733" y="424" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="440" font-size="9.5" text-anchor="start" fill="#22302b">ر</text>
-  <rect x="733" y="452" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="468" font-size="9.5" text-anchor="start" fill="#22302b">ت</text>
-  <rect x="733" y="480" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="496" font-size="9.5" text-anchor="start" fill="#22302b">ر</text>
-  <rect x="733" y="508" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="524" font-size="9.5" text-anchor="start" fill="#22302b"></text>
-  <rect x="733" y="536" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="552" font-size="9.5" text-anchor="start" fill="#22302b"></text>
-  <rect x="733" y="564" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="580" font-size="9.5" text-anchor="start" fill="#22302b">ر</text>
-  <rect x="733" y="592" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="608" font-size="9.5" text-anchor="start" fill="#22302b">ت</text>
-  <rect x="733" y="620" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="636" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="733" y="648" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="664" font-size="9.5" text-anchor="start" fill="#22302b">ن</text>
-  <rect x="733" y="676" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="692" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="733" y="704" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="720" font-size="9.5" text-anchor="start" fill="#22302b">ل</text>
-  <rect x="733" y="732" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="748" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="733" y="760" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="776" font-size="9.5" text-anchor="start" fill="#22302b">پ</text>
-  <rect x="733" y="788" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="804" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="733" y="816" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="832" font-size="9.5" text-anchor="start" fill="#22302b">ل</text>
-  <rect x="733" y="844" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="860" font-size="9.5" text-anchor="start" fill="#22302b">م</text>
-  <rect x="733" y="872" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="888" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="733" y="900" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="916" font-size="9.5" text-anchor="start" fill="#22302b">ت</text>
-  <rect x="733" y="928" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="944" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="733" y="956" width="117" height="24" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="843" y="972" font-size="9.5" text-anchor="start" fill="#22302b">ت</text>
-  <text x="706" y="235" font-size="20" text-anchor="middle" fill="#b88d51">←</text>
-  <rect x="552" y="110" width="137" height="250" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
-  <text direction="rtl" x="621" y="144" font-size="12.5" text-anchor="middle" fill="#8a6a2f">رتینول</text>
-  <line x1="568" y1="158" x2="673" y2="158" stroke="#d8c39a"/>
-  <rect x="562" y="172" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="188" font-size="9.5" text-anchor="start" fill="#22302b">ش</text>
-  <rect x="562" y="200" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="216" font-size="9.5" text-anchor="start" fill="#22302b">ک</text>
-  <rect x="562" y="228" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="244" font-size="9.5" text-anchor="start" fill="#22302b">ل</text>
-  <rect x="562" y="256" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="272" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="562" y="284" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="300" font-size="9.5" text-anchor="start" fill="#22302b">ر</text>
-  <rect x="562" y="312" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="328" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="562" y="340" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="356" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="562" y="368" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="384" font-size="9.5" text-anchor="start" fill="#22302b">ج</text>
-  <rect x="562" y="396" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="412" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="562" y="424" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="440" font-size="9.5" text-anchor="start" fill="#22302b">م</text>
-  <rect x="562" y="452" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="468" font-size="9.5" text-anchor="start" fill="#22302b">ح</text>
-  <rect x="562" y="480" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="496" font-size="9.5" text-anchor="start" fill="#22302b">ص</text>
-  <rect x="562" y="508" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="524" font-size="9.5" text-anchor="start" fill="#22302b">و</text>
-  <rect x="562" y="536" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="552" font-size="9.5" text-anchor="start" fill="#22302b">ل</text>
-  <rect x="562" y="564" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="580" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="562" y="592" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="608" font-size="9.5" text-anchor="start" fill="#22302b">ت</text>
-  <rect x="562" y="620" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="636" font-size="9.5" text-anchor="start" fill="#22302b"></text>
-  <rect x="562" y="648" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="664" font-size="9.5" text-anchor="start" fill="#22302b"></text>
-  <rect x="562" y="676" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="692" font-size="9.5" text-anchor="start" fill="#22302b">د</text>
-  <rect x="562" y="704" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="720" font-size="9.5" text-anchor="start" fill="#22302b">و</text>
-  <rect x="562" y="732" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="748" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="562" y="760" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="776" font-size="9.5" text-anchor="start" fill="#22302b">گ</text>
-  <rect x="562" y="788" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="804" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="562" y="816" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="832" font-size="9.5" text-anchor="start" fill="#22302b">م</text>
-  <rect x="562" y="844" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="860" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="562" y="872" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="888" font-size="9.5" text-anchor="start" fill="#22302b">ت</text>
-  <rect x="562" y="900" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="916" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="562" y="928" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="944" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="562" y="956" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="972" font-size="9.5" text-anchor="start" fill="#22302b">ف</text>
-  <rect x="562" y="984" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="1000" font-size="9.5" text-anchor="start" fill="#22302b">ع</text>
-  <rect x="562" y="1012" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="1028" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="562" y="1040" width="117" height="24" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="672" y="1056" font-size="9.5" text-anchor="start" fill="#22302b">ل</text>
-  <text x="535" y="235" font-size="20" text-anchor="middle" fill="#b88d51">←</text>
-  <rect x="382" y="110" width="137" height="250" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
-  <text direction="rtl" x="450" y="144" font-size="12.5" text-anchor="middle" fill="#3d5a7a">رتینال</text>
-  <line x1="398" y1="158" x2="502" y2="158" stroke="#a9bcd0"/>
-  <rect x="392" y="172" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="188" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="392" y="200" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="216" font-size="9.5" text-anchor="start" fill="#22302b">ک</text>
-  <rect x="392" y="228" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="244" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="392" y="256" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="272" font-size="9.5" text-anchor="start" fill="#22302b">گ</text>
-  <rect x="392" y="284" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="300" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="392" y="312" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="328" font-size="9.5" text-anchor="start" fill="#22302b">م</text>
-  <rect x="392" y="340" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="356" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="392" y="368" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="384" font-size="9.5" text-anchor="start" fill="#22302b">ت</text>
-  <rect x="392" y="396" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="412" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="392" y="424" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="440" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="392" y="452" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="468" font-size="9.5" text-anchor="start" fill="#22302b">ف</text>
-  <rect x="392" y="480" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="496" font-size="9.5" text-anchor="start" fill="#22302b">ع</text>
-  <rect x="392" y="508" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="524" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="392" y="536" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="552" font-size="9.5" text-anchor="start" fill="#22302b">ل</text>
-  <rect x="392" y="564" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="580" font-size="9.5" text-anchor="start" fill="#22302b"></text>
-  <rect x="392" y="592" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="608" font-size="9.5" text-anchor="start" fill="#22302b"></text>
-  <rect x="392" y="620" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="636" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="392" y="648" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="664" font-size="9.5" text-anchor="start" fill="#22302b">ث</text>
-  <rect x="392" y="676" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="692" font-size="9.5" text-anchor="start" fill="#22302b">ر</text>
-  <rect x="392" y="704" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="720" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="392" y="732" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="748" font-size="9.5" text-anchor="start" fill="#22302b">س</text>
-  <rect x="392" y="760" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="776" font-size="9.5" text-anchor="start" fill="#22302b">ر</text>
-  <rect x="392" y="788" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="804" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="392" y="816" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="832" font-size="9.5" text-anchor="start" fill="#22302b">ع</text>
-  <rect x="392" y="844" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="860" font-size="9.5" text-anchor="start" fill="#22302b">‌</text>
-  <rect x="392" y="872" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="888" font-size="9.5" text-anchor="start" fill="#22302b">ت</text>
-  <rect x="392" y="900" width="117" height="24" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="501" y="916" font-size="9.5" text-anchor="start" fill="#22302b">ر</text>
-  <text x="365" y="235" font-size="20" text-anchor="middle" fill="#b88d51">←</text>
-  <rect x="211" y="110" width="137" height="250" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
-  <text direction="rtl" x="279" y="144" font-size="12.5" text-anchor="middle" fill="#a1563f">رتینوئیک اسید</text>
-  <line x1="227" y1="158" x2="332" y2="158" stroke="#dfbdb4"/>
-  <rect x="221" y="172" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="188" font-size="9.5" text-anchor="start" fill="#22302b">ش</text>
-  <rect x="221" y="200" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="216" font-size="9.5" text-anchor="start" fill="#22302b">ک</text>
-  <rect x="221" y="228" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="244" font-size="9.5" text-anchor="start" fill="#22302b">ل</text>
-  <rect x="221" y="256" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="272" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="221" y="284" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="300" font-size="9.5" text-anchor="start" fill="#22302b">ف</text>
-  <rect x="221" y="312" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="328" font-size="9.5" text-anchor="start" fill="#22302b">ع</text>
-  <rect x="221" y="340" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="356" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="221" y="368" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="384" font-size="9.5" text-anchor="start" fill="#22302b">ل</text>
-  <rect x="221" y="396" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="412" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="221" y="424" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="440" font-size="9.5" text-anchor="start" fill="#22302b">ز</text>
-  <rect x="221" y="452" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="468" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="221" y="480" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="496" font-size="9.5" text-anchor="start" fill="#22302b">س</text>
-  <rect x="221" y="508" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="524" font-size="9.5" text-anchor="start" fill="#22302b">ت</text>
-  <rect x="221" y="536" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="552" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="221" y="564" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="580" font-size="9.5" text-anchor="start" fill="#22302b"></text>
-  <rect x="221" y="592" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="608" font-size="9.5" text-anchor="start" fill="#22302b"></text>
-  <rect x="221" y="620" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="636" font-size="9.5" text-anchor="start" fill="#22302b">گ</text>
-  <rect x="221" y="648" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="664" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="221" y="676" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="692" font-size="9.5" text-anchor="start" fill="#22302b">ر</text>
-  <rect x="221" y="704" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="720" font-size="9.5" text-anchor="start" fill="#22302b">ن</text>
-  <rect x="221" y="732" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="748" font-size="9.5" text-anchor="start" fill="#22302b">د</text>
-  <rect x="221" y="760" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="776" font-size="9.5" text-anchor="start" fill="#22302b">ه</text>
-  <rect x="221" y="788" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="804" font-size="9.5" text-anchor="start" fill="#22302b">‌</text>
-  <rect x="221" y="816" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="832" font-size="9.5" text-anchor="start" fill="#22302b">ه</text>
-  <rect x="221" y="844" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="860" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="221" y="872" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="888" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="221" y="900" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="916" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="221" y="928" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="944" font-size="9.5" text-anchor="start" fill="#22302b">ه</text>
-  <rect x="221" y="956" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="972" font-size="9.5" text-anchor="start" fill="#22302b">س</text>
-  <rect x="221" y="984" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="1000" font-size="9.5" text-anchor="start" fill="#22302b">ت</text>
-  <rect x="221" y="1012" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="1028" font-size="9.5" text-anchor="start" fill="#22302b">ه</text>
-  <rect x="221" y="1040" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="1056" font-size="9.5" text-anchor="start" fill="#22302b">‌</text>
-  <rect x="221" y="1068" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="1084" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="221" y="1096" width="117" height="24" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="331" y="1112" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <text x="194" y="235" font-size="20" text-anchor="middle" fill="#b88d51">←</text>
-  <rect x="40" y="110" width="137" height="250" rx="14" fill="#f0f2ee" stroke="#bfc9b6"/>
-  <text direction="rtl" x="108" y="144" font-size="12.5" text-anchor="middle" fill="#4d5b46">بیان ژن</text>
-  <line x1="56" y1="158" x2="161" y2="158" stroke="#bfc9b6"/>
-  <rect x="50" y="172" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="188" font-size="9.5" text-anchor="start" fill="#22302b">ت</text>
-  <rect x="50" y="200" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="216" font-size="9.5" text-anchor="start" fill="#22302b">ن</text>
-  <rect x="50" y="228" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="244" font-size="9.5" text-anchor="start" fill="#22302b">ظ</text>
-  <rect x="50" y="256" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="272" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="50" y="284" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="300" font-size="9.5" text-anchor="start" fill="#22302b">م</text>
-  <rect x="50" y="312" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="328" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="50" y="340" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="356" font-size="9.5" text-anchor="start" fill="#22302b">س</text>
-  <rect x="50" y="368" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="384" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="50" y="396" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="412" font-size="9.5" text-anchor="start" fill="#22302b">خ</text>
-  <rect x="50" y="424" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="440" font-size="9.5" text-anchor="start" fill="#22302b">ت</text>
-  <rect x="50" y="452" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="468" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="50" y="480" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="496" font-size="9.5" text-anchor="start" fill="#22302b">ک</text>
-  <rect x="50" y="508" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="524" font-size="9.5" text-anchor="start" fill="#22302b">ل</text>
-  <rect x="50" y="536" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="552" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="50" y="564" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="580" font-size="9.5" text-anchor="start" fill="#22302b">ژ</text>
-  <rect x="50" y="592" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="608" font-size="9.5" text-anchor="start" fill="#22302b">ن</text>
-  <rect x="50" y="620" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="636" font-size="9.5" text-anchor="start" fill="#22302b"></text>
-  <rect x="50" y="648" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="664" font-size="9.5" text-anchor="start" fill="#22302b"></text>
-  <rect x="50" y="676" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="692" font-size="9.5" text-anchor="start" fill="#22302b">ک</text>
-  <rect x="50" y="704" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="720" font-size="9.5" text-anchor="start" fill="#22302b">ن</text>
-  <rect x="50" y="732" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="748" font-size="9.5" text-anchor="start" fill="#22302b">د</text>
-  <rect x="50" y="760" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="776" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="50" y="788" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="804" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="50" y="816" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="832" font-size="9.5" text-anchor="start" fill="#22302b">ن</text>
-  <rect x="50" y="844" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="860" font-size="9.5" text-anchor="start" fill="#22302b">و</text>
-  <rect x="50" y="872" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="888" font-size="9.5" text-anchor="start" fill="#22302b">س</text>
-  <rect x="50" y="900" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="916" font-size="9.5" text-anchor="start" fill="#22302b">ا</text>
-  <rect x="50" y="928" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="944" font-size="9.5" text-anchor="start" fill="#22302b">ز</text>
-  <rect x="50" y="956" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="972" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="50" y="984" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="1000" font-size="9.5" text-anchor="start" fill="#22302b"> </text>
-  <rect x="50" y="1012" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="1028" font-size="9.5" text-anchor="start" fill="#22302b">س</text>
-  <rect x="50" y="1040" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="1056" font-size="9.5" text-anchor="start" fill="#22302b">ط</text>
-  <rect x="50" y="1068" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="1084" font-size="9.5" text-anchor="start" fill="#22302b">ح</text>
-  <rect x="50" y="1096" width="117" height="24" rx="6" fill="#ffffff" stroke="#bfc9b6"/>
-  <text direction="rtl" x="160" y="1112" font-size="9.5" text-anchor="start" fill="#22302b">ی</text>
-  <rect x="40" y="400" width="820" height="96" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="427" font-size="12.5" text-anchor="end" fill="#22302b">شکل فعال‌تر، اثر بیشتر و تحریک بیشتر دارد؛ انتخاب مشتق، توازن اثر و تحمل است.</text>
-  <text direction="rtl" x="840" y="452" font-size="11.5" text-anchor="end" fill="#5b6b64">چهار سنجهٔ پایداری: افت رتینول، تغییر رنگ، تغییر pH و بوی نامطلوب در طول پایداری.</text>
-  <text direction="rtl" x="840" y="477" font-size="11.5" text-anchor="end" fill="#b88d51">سقف مقرراتی ویتامین A (رتینول و استرها) را از مرجع رسمی بازار خود بگیرید.</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر گام به شکل فعال نزدیک‌تر است؛ قدرت و تحمل مشتق‌ها یکسان نیست</text>
+
+  <!-- From right to left: retinyl esters, retinol, retinal, retinoic acid. -->
+  <g>
+    <rect x="670" y="94" width="184" height="238" rx="14" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1.5"/>
+    <circle cx="694" cy="112" r="11" fill="#4f8f6a"/>
+    <text x="694" y="116" font-size="10" text-anchor="middle" fill="#ffffff">1</text>
+    <text direction="rtl" x="762" y="126" font-size="14" text-anchor="middle" fill="#2f6b45">استرهای رتینیل</text>
+    <text direction="ltr" x="762" y="148" font-size="10.5" text-anchor="middle" fill="#5b6b64">Retinyl esters</text>
+    <line x1="686" y1="162" x2="838" y2="162" stroke="#9dc4ab"/>
+    <text direction="rtl" x="762" y="190" font-size="11.5" text-anchor="middle" fill="#22302b">ملایم‌ترین گروه</text>
+    <text direction="rtl" x="762" y="214" font-size="11.5" text-anchor="middle" fill="#22302b">چند مرحله تا فرم فعال</text>
+    <text direction="rtl" x="762" y="238" font-size="11" text-anchor="middle" fill="#5b6b64">اثر کندتر</text>
+    <text direction="rtl" x="762" y="270" font-size="10.5" text-anchor="middle" fill="#5b6b64">نمونه: رتینیل پالمیتات</text>
+
+    <rect x="462" y="94" width="184" height="238" rx="14" fill="#f4f0e8" stroke="#d8c39a" stroke-width="1.5"/>
+    <circle cx="486" cy="112" r="11" fill="#b88d51"/>
+    <text x="486" y="116" font-size="10" text-anchor="middle" fill="#ffffff">2</text>
+    <text direction="rtl" x="554" y="126" font-size="14" text-anchor="middle" fill="#8a6a2f">رتینول</text>
+    <text direction="ltr" x="554" y="148" font-size="10.5" text-anchor="middle" fill="#5b6b64">Retinol</text>
+    <line x1="478" y1="162" x2="630" y2="162" stroke="#d8c39a"/>
+    <text direction="rtl" x="554" y="190" font-size="11.5" text-anchor="middle" fill="#22302b">شکل رایج در محصولات</text>
+    <text direction="rtl" x="554" y="214" font-size="11.5" text-anchor="middle" fill="#22302b">دو مرحله تا فرم فعال</text>
+    <text direction="rtl" x="554" y="246" font-size="10.5" text-anchor="middle" fill="#5b6b64">اثربخشی و تحمل به فرمول</text>
+    <text direction="rtl" x="554" y="266" font-size="10.5" text-anchor="middle" fill="#5b6b64">و غلظت وابسته‌اند</text>
+
+    <rect x="254" y="94" width="184" height="238" rx="14" fill="#eef1f5" stroke="#a9bcd0" stroke-width="1.5"/>
+    <circle cx="278" cy="112" r="11" fill="#3d5a7a"/>
+    <text x="278" y="116" font-size="10" text-anchor="middle" fill="#ffffff">3</text>
+    <text direction="rtl" x="346" y="126" font-size="14" text-anchor="middle" fill="#3d5a7a">رتینال</text>
+    <text direction="ltr" x="346" y="148" font-size="10.5" text-anchor="middle" fill="#5b6b64">Retinal</text>
+    <line x1="270" y1="162" x2="422" y2="162" stroke="#a9bcd0"/>
+    <text direction="rtl" x="346" y="190" font-size="11.5" text-anchor="middle" fill="#22302b">یک مرحله تا فرم فعال</text>
+    <text direction="rtl" x="346" y="214" font-size="11.5" text-anchor="middle" fill="#22302b">قوی‌تر از رتینول</text>
+    <text direction="rtl" x="346" y="246" font-size="10.5" text-anchor="middle" fill="#5b6b64">شواهد و تحمل،</text>
+    <text direction="rtl" x="346" y="266" font-size="10.5" text-anchor="middle" fill="#5b6b64">وابسته به فرمول‌اند</text>
+
+    <rect x="46" y="94" width="184" height="238" rx="14" fill="#f7efec" stroke="#dfbdb4" stroke-width="1.5"/>
+    <circle cx="70" cy="112" r="11" fill="#a1563f"/>
+    <text x="70" y="116" font-size="10" text-anchor="middle" fill="#ffffff">4</text>
+    <text direction="rtl" x="138" y="126" font-size="14" text-anchor="middle" fill="#a1563f">اسید رتینوئیک</text>
+    <text direction="ltr" x="138" y="148" font-size="10.5" text-anchor="middle" fill="#5b6b64">Retinoic acid</text>
+    <line x1="62" y1="162" x2="214" y2="162" stroke="#dfbdb4"/>
+    <text direction="rtl" x="138" y="190" font-size="11.5" text-anchor="middle" fill="#22302b">شکل فعال</text>
+    <text direction="rtl" x="138" y="214" font-size="10.5" text-anchor="middle" fill="#22302b">به گیرنده‌های هسته‌ای</text>
+    <text direction="ltr" x="138" y="236" font-size="10.5" text-anchor="middle" fill="#22302b">RAR / RXR</text>
+    <text direction="rtl" x="138" y="260" font-size="10.5" text-anchor="middle" fill="#5b6b64">دارویی؛ خارج از</text>
+    <text direction="rtl" x="138" y="280" font-size="10.5" text-anchor="middle" fill="#5b6b64">محصول آرایشی</text>
+  </g>
+
+  <g fill="none" stroke="#b88d51" stroke-width="2" marker-end="url(#arrow-left)">
+    <line x1="668" y1="212" x2="649" y2="212"/>
+    <line x1="460" y1="212" x2="441" y2="212"/>
+    <line x1="252" y1="212" x2="233" y2="212"/>
+  </g>
+
+  <rect x="40" y="366" width="820" height="112" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="450" y="394" font-size="12.5" text-anchor="middle" fill="#22302b">مسیر تبدیل: استر رتینیل ← رتینول ← رتینال ← اسید رتینوئیک</text>
+  <text direction="rtl" x="450" y="424" font-size="11.5" text-anchor="middle" fill="#5b6b64">اسید رتینوئیک به گیرنده‌های هسته‌ای RAR/RXR متصل می‌شود و بیان ژن را تنظیم می‌کند.</text>
+  <text direction="rtl" x="450" y="454" font-size="11.5" text-anchor="middle" fill="#8a6a2f">درصد برابر رتینول و اسید رتینوئیک به معنی قدرت برابر نیست؛ هر گام تبدیل بخشی از اثر را مصرف می‌کند.</text>
 </svg>

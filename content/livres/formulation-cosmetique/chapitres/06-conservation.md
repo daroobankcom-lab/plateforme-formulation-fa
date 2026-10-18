@@ -12,13 +12,15 @@ Les contaminations peuvent venir de la matière première, du procédé, du cond
 
 Les conservateurs agissent sur les micro-organismes par différents mécanismes : perturbation de la membrane, inhibition d'enzymes, dérèglement du métabolisme. Quelques exemples couramment utilisés :
 
-| Famille | Exemples | Caractéristiques |
-|---|---|---|
-| Parabens | méthylparaben, propylparaben | efficaces à large spectre ; leur usage est réglementé et soumis à des limites de concentration |
-| Alcools aromatiques | alcool benzylique | efficaces, à surveiller pour la tolérance |
-| Phénoxyéthanol | phénoxyéthanol | large spectre, très utilisé ; limites de concentration dans l'Union européenne |
-| Acides organiques et sels | acide benzoïque, sorbate de potassium | plus efficaces à pH bas |
-| Alkylglycols et glycérols | éthylhexylglycérine | souvent utilisés en complément, pour renforcer l'effet |
+Pour **Parabens**, **Exemples :** méthylparaben, propylparaben; **Caractéristiques :** efficaces à large spectre ; leur usage est réglementé et soumis à des limites de concentration.
+
+Pour **Alcools aromatiques**, **Exemples :** alcool benzylique; **Caractéristiques :** efficaces, à surveiller pour la tolérance.
+
+Pour **Phénoxyéthanol**, **Exemples :** phénoxyéthanol; **Caractéristiques :** large spectre, très utilisé ; limites de concentration dans l'Union européenne.
+
+Pour **Acides organiques et sels**, **Exemples :** acide benzoïque, sorbate de potassium; **Caractéristiques :** plus efficaces à pH bas.
+
+Pour **Alkylglycols et glycérols**, **Exemples :** éthylhexylglycérine; **Caractéristiques :** souvent utilisés en complément, pour renforcer l'effet.
 
 La liste des conservateurs autorisés, leurs concentrations maximales et leurs restrictions d'usage figurent dans l'annexe V du règlement (CE) n° 1223/2009. Cette annexe évolue ; il faut toujours vérifier la version en vigueur.
 

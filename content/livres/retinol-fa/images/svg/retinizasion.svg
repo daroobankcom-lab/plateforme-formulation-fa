@@ -10,7 +10,7 @@
     <line x1="90" y1="110" x2="90" y2="400"/>
     <line x1="90" y1="330" x2="860" y2="330" stroke-dasharray="4 5"/>
   </g>
-  <text direction="rtl" x="60" y="118" font-size="11.5" fill="#5b6b64">شدت نشانه‌ها</text>
+  <text direction="rtl" x="90" y="118" font-size="11.5" text-anchor="middle" fill="#5b6b64">شدت نشانه‌ها</text>
   <text direction="rtl" x="60" y="404" font-size="11.5" fill="#5b6b64">۰</text>
   <g direction="rtl" font-size="11" fill="#5b6b64">
     <text x="130" y="422">هفتهٔ ۱</text>

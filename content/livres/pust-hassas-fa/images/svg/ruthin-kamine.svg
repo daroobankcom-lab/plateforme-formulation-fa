@@ -42,8 +42,9 @@
     <text direction="rtl" x="392" y="414" text-anchor="start">سه‌شنبه: مادهٔ فعال</text>
     <rect x="124" y="392" width="132" height="34" rx="7" fill="#eef4ef" stroke="#9dc4ab"/>
     <text direction="rtl" x="248" y="414" text-anchor="start">چهارشنبه: ترمیم</text>
-    <rect x="40" y="432" width="132" height="26" rx="7" fill="#f0f0f4" stroke="#b6b7c4"/>
-    <text direction="rtl" x="164" y="450" text-anchor="start">پنجشنبه: مادهٔ فعال (فقط با تحمل پایدار)</text>
-    <text direction="rtl" x="846" y="450" text-anchor="start">جمعه: ماسک/لایهٔ آبرسان ملایم</text>
+    <rect x="60" y="432" width="370" height="26" rx="7" fill="#f0f0f4" stroke="#b6b7c4"/>
+    <text direction="rtl" x="410" y="450" text-anchor="start">پنجشنبه: مادهٔ فعال (فقط با تحمل پایدار)</text>
+    <rect x="470" y="432" width="370" height="26" rx="7" fill="#eef4ef" stroke="#9dc4ab"/>
+    <text direction="rtl" x="820" y="450" text-anchor="start">جمعه: ماسک/لایهٔ آبرسان ملایم</text>
   </g>
 </svg>

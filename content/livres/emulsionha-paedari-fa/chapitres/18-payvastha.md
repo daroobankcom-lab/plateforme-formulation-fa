@@ -30,27 +30,43 @@
 
 ## پیوست ۳-۲ جدول HLB مورد نیاز روغن‌ها (فصل ۵)
 
-| روغن / INCI | HLB مورد نیاز (O/W) | HLB مورد نیاز (W/O) |
-|---|---|---|
-| *Paraffinum Liquidum* | ۱۰ تا ۱۲ | ۴ تا ۵ |
-| *Petrolatum* | ۷ تا ۸ | ۴ |
-| *Caprylic/Capric Triglyceride* | ≈ ۵ | — |
-| روغن‌های گیاهی تری‌گلیسریدی (زیتون، آفتابگردان، بادام) | ۶ تا ۸ | — |
-| *Butyrospermum Parkii Butter* | ≈ ۸ | — |
-| *Cocos Nucifera Oil* | ≈ ۸ | — |
-| *Ricinus Communis Seed Oil* | ≈ ۱۴ | — |
-| *Isopropyl Myristate* | ≈ ۱۱٫۵ | — |
-| *Isopropyl Palmitate* | ≈ ۱۱٫۵ | — |
-| *Cetearyl Ethylhexanoate* | ≈ ۱۱ | — |
-| *Dicaprylyl Carbonate* | ≈ ۱۰ | — |
-| *Squalane* | ≈ ۱۱ | — |
-| *Dimethicone* | ≈ ۵ | — |
-| *Cyclopentasiloxane* | ≈ ۷ تا ۸ | — |
-| *Cera Alba* | ۹ تا ۱۲ | ۵ |
-| *Cetyl Alcohol* | ≈ ۱۵ | — |
-| *Cetearyl Alcohol* | ≈ ۱۵٫۵ | — |
-| *Stearic Acid* | ≈ ۱۵ | ۶ |
-| *Lanolin* | ≈ ۱۲ | ۸ |
+دربارهٔ روغن / INCI «*Paraffinum Liquidum*»، **HLB مورد نیاز (O/W):** ۱۰ تا ۱۲؛ **HLB مورد نیاز (W/O):** ۴ تا ۵.
+
+دربارهٔ روغن / INCI «*Petrolatum*»، **HLB مورد نیاز (O/W):** ۷ تا ۸؛ **HLB مورد نیاز (W/O):** ۴.
+
+دربارهٔ روغن / INCI «*Caprylic/Capric Triglyceride*»، **HLB مورد نیاز (O/W):** ≈ ۵؛ **HLB مورد نیاز (W/O):** —.
+
+دربارهٔ روغن / INCI «روغن‌های گیاهی تری‌گلیسریدی (زیتون، آفتابگردان، بادام)»، **HLB مورد نیاز (O/W):** ۶ تا ۸؛ **HLB مورد نیاز (W/O):** —.
+
+دربارهٔ روغن / INCI «*Butyrospermum Parkii Butter*»، **HLB مورد نیاز (O/W):** ≈ ۸؛ **HLB مورد نیاز (W/O):** —.
+
+دربارهٔ روغن / INCI «*Cocos Nucifera Oil*»، **HLB مورد نیاز (O/W):** ≈ ۸؛ **HLB مورد نیاز (W/O):** —.
+
+دربارهٔ روغن / INCI «*Ricinus Communis Seed Oil*»، **HLB مورد نیاز (O/W):** ≈ ۱۴؛ **HLB مورد نیاز (W/O):** —.
+
+دربارهٔ روغن / INCI «*Isopropyl Myristate*»، **HLB مورد نیاز (O/W):** ≈ ۱۱٫۵؛ **HLB مورد نیاز (W/O):** —.
+
+دربارهٔ روغن / INCI «*Isopropyl Palmitate*»، **HLB مورد نیاز (O/W):** ≈ ۱۱٫۵؛ **HLB مورد نیاز (W/O):** —.
+
+دربارهٔ روغن / INCI «*Cetearyl Ethylhexanoate*»، **HLB مورد نیاز (O/W):** ≈ ۱۱؛ **HLB مورد نیاز (W/O):** —.
+
+دربارهٔ روغن / INCI «*Dicaprylyl Carbonate*»، **HLB مورد نیاز (O/W):** ≈ ۱۰؛ **HLB مورد نیاز (W/O):** —.
+
+دربارهٔ روغن / INCI «*Squalane*»، **HLB مورد نیاز (O/W):** ≈ ۱۱؛ **HLB مورد نیاز (W/O):** —.
+
+دربارهٔ روغن / INCI «*Dimethicone*»، **HLB مورد نیاز (O/W):** ≈ ۵؛ **HLB مورد نیاز (W/O):** —.
+
+دربارهٔ روغن / INCI «*Cyclopentasiloxane*»، **HLB مورد نیاز (O/W):** ≈ ۷ تا ۸؛ **HLB مورد نیاز (W/O):** —.
+
+دربارهٔ روغن / INCI «*Cera Alba*»، **HLB مورد نیاز (O/W):** ۹ تا ۱۲؛ **HLB مورد نیاز (W/O):** ۵.
+
+دربارهٔ روغن / INCI «*Cetyl Alcohol*»، **HLB مورد نیاز (O/W):** ≈ ۱۵؛ **HLB مورد نیاز (W/O):** —.
+
+دربارهٔ روغن / INCI «*Cetearyl Alcohol*»، **HLB مورد نیاز (O/W):** ≈ ۱۵٫۵؛ **HLB مورد نیاز (W/O):** —.
+
+دربارهٔ روغن / INCI «*Stearic Acid*»، **HLB مورد نیاز (O/W):** ≈ ۱۵؛ **HLB مورد نیاز (W/O):** ۶.
+
+دربارهٔ روغن / INCI «*Lanolin*»، **HLB مورد نیاز (O/W):** ≈ ۱۲؛ **HLB مورد نیاز (W/O):** ۸.
 
 ## پیوست ۳-۳ برگهٔ محاسبهٔ HLB (فصل ۳ و ۱۳)
 
@@ -170,12 +186,13 @@
 
 τ₀ > Δρ · g · r / 3 — با Δρ = ۱۰۰ kg/m³ و g = ۹٫۸۱ m/s²:
 
-| شعاع قطره | τ₀ تقریبی لازم |
-|---|---|
-| ۱ میکرومتر | ≈ ۰٫۰۰۰۳ Pa |
-| ۵ میکرومتر | ≈ ۰٫۰۰۲ Pa |
-| ۲۰ میکرومتر | ≈ ۰٫۰۰۷ Pa |
-| خوشهٔ ۲۰۰ میکرومتری (فلوک) | ≈ ۰٫۰۷ Pa |
+**۱ میکرومتر:** ≈ ۰٫۰۰۰۳ Pa.
+
+**۵ میکرومتر:** ≈ ۰٫۰۰۲ Pa.
+
+**۲۰ میکرومتر:** ≈ ۰٫۰۰۷ Pa.
+
+**خوشهٔ ۲۰۰ میکرومتری (فلوک):** ≈ ۰٫۰۷ Pa.
 
 عدد واقعی لازم به دلیل توزیع و فلوکولاسیون ده‌ها برابر بیشتر است؛ ۰٫۵ تا ۵ Pa در لوسیون‌ها
 معمول است.

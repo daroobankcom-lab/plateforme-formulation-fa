@@ -4,39 +4,36 @@
   <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">ماتریس ترکیب ویتامین C</text>
   <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">سبز: سازگار در یک فرمول · زرد: با شرط و آزمون · قرمز: جداسازی محصول یا زمان</text>
 
-  <g direction="rtl" font-size="12" fill="#22302b">
-    <!-- Vert -->
-    <rect x="40" y="80" width="820" height="56" rx="8" fill="#e6f2ea" stroke="#9dc4ab"/>
-    <text x="844" y="104" font-size="12.5" fill="#2f6b45">ویتامین E و فرولیک‌اسید</text>
-    <text x="560" y="114" font-size="11.5" fill="#5b6b64">یک فرمول · محافظت نوری بهتر و پایداری بیشتر (Lin 2005)</text>
-    <text x="200" y="114" font-size="11.5" fill="#5b6b64">⚠ ویتامین E در فاز آبی نیاز به حلال کمکی دارد</text>
+  <g direction="rtl" fill="#22302b">
+    <rect x="40" y="78" width="820" height="60" rx="8" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="844" y="99" font-size="12.5" fill="#2f6b45">ویتامین E و فرولیک‌اسید</text>
+    <text x="844" y="116" font-size="11" fill="#5b6b64">ارزیابی: یک فرمول؛ محافظت نوری بهتر و پایداری بیشتر (Lin 2005)</text>
+    <text x="844" y="132" font-size="11" fill="#5b6b64">پیشنهاد: ویتامین E در فاز آبی به حلال کمکی نیاز دارد.</text>
 
-    <rect x="40" y="146" width="820" height="56" rx="8" fill="#e6f2ea" stroke="#9dc4ab"/>
-    <text x="844" y="170" font-size="12.5" fill="#2f6b45">نیاسین‌آمید (با مشتق پایدار C و pH ۵ تا ۶)</text>
-    <text x="560" y="180" font-size="11.5" fill="#5b6b64">یک فرمول · تحمل بالا</text>
-    <text x="200" y="180" font-size="11.5" fill="#5b6b64">⚠ با L-AA خالص در pH ۳، تجویز نمی‌شود</text>
+    <rect x="40" y="144" width="820" height="60" rx="8" fill="#e6f2ea" stroke="#9dc4ab"/>
+    <text x="844" y="165" font-size="12.5" fill="#2f6b45">نیاسین‌آمید (با مشتق پایدار C و pH ۵ تا ۶)</text>
+    <text x="844" y="182" font-size="11" fill="#5b6b64">ارزیابی: یک فرمول با تحمل بالا.</text>
+    <text x="844" y="198" font-size="11" fill="#5b6b64">پیشنهاد: نیاسین‌آمید با L-AA خالص در pH ۳ توصیه نمی‌شود.</text>
 
-    <!-- Jaune -->
-    <rect x="40" y="212" width="820" height="56" rx="8" fill="#f6ebd6" stroke="#e0c9a0"/>
-    <text x="844" y="236" font-size="12.5" fill="#7d4a12">نیاسین‌آمید + L-AA در یک فرمول (pH ۳)</text>
-    <text x="560" y="246" font-size="11.5" fill="#5b6b64">ممکن، اما پایداری نیاسین‌آمید افت می‌کند</text>
-    <text x="200" y="246" font-size="11.5" fill="#5b6b64">آزمون پایداری و سنجش هر دو ماده لازم است</text>
+    <rect x="40" y="210" width="820" height="60" rx="8" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="844" y="231" font-size="12.5" fill="#7d4a12">نیاسین‌آمید + L-AA در یک فرمول (pH ۳)</text>
+    <text x="844" y="248" font-size="11" fill="#5b6b64">ارزیابی: ممکن است، اما پایداری نیاسین‌آمید افت می‌کند.</text>
+    <text x="844" y="264" font-size="11" fill="#5b6b64">پیشنهاد: آزمون پایداری و سنجش هر دو ماده لازم است.</text>
 
-    <rect x="40" y="278" width="820" height="56" rx="8" fill="#f6ebd6" stroke="#e0c9a0"/>
-    <text x="844" y="302" font-size="12.5" fill="#7d4a12">آزلائیک اسید و اسیدهای AHA/BHA</text>
-    <text x="560" y="312" font-size="11.5" fill="#5b6b64">تحریک جمع‌شونده؛ pH هر دو پایین</text>
-    <text x="200" y="312" font-size="11.5" fill="#5b6b64">جداسازی زمانی بهتر است: ویتامین C صبح، اسید شب</text>
+    <rect x="40" y="276" width="820" height="60" rx="8" fill="#f6ebd6" stroke="#e0c9a0"/>
+    <text x="844" y="297" font-size="12.5" fill="#7d4a12">آزلائیک اسید و اسیدهای AHA/BHA</text>
+    <text x="844" y="314" font-size="11" fill="#5b6b64">ارزیابی: تحریک جمع‌شونده؛ pH هر دو پایین است.</text>
+    <text x="844" y="330" font-size="11" fill="#5b6b64">پیشنهاد: ویتامین C صبح و اسید شب (جداسازی زمانی).</text>
 
-    <!-- Rouge -->
-    <rect x="40" y="344" width="820" height="56" rx="8" fill="#f6e7e2" stroke="#d6a9a9"/>
-    <text x="844" y="368" font-size="12.5" fill="#8f3f22">رتینول در یک فرمول با L-AA</text>
-    <text x="560" y="378" font-size="11.5" fill="#5b6b64">تعارض فاز و تعارض تحمل؛ در یک فرمول دشوار</text>
-    <text x="200" y="378" font-size="11.5" fill="#5b6b64">روتین توصیه‌شده: ویتامین C صبح، رتینول شب</text>
+    <rect x="40" y="342" width="820" height="60" rx="8" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="844" y="363" font-size="12.5" fill="#8f3f22">رتینول در یک فرمول با L-AA</text>
+    <text x="844" y="380" font-size="11" fill="#5b6b64">ارزیابی: تعارض فاز و تحمل؛ ساخت یک فرمول دشوار است.</text>
+    <text x="844" y="396" font-size="11" fill="#5b6b64">پیشنهاد: ویتامین C صبح و رتینول شب.</text>
 
-    <rect x="40" y="410" width="820" height="56" rx="8" fill="#f6e7e2" stroke="#d6a9a9"/>
-    <text x="844" y="434" font-size="12.5" fill="#8f3f22">بنزوئیل پروکسید و هیدروکینون</text>
-    <text x="560" y="444" font-size="11.5" fill="#5b6b64">اکسیدکنندهٔ قوی؛ و در مورد هیدروکینون، محدودیت مقرراتی</text>
-    <text x="200" y="444" font-size="11.5" fill="#5b6b64">جداسازی زمانی یا حذف از روتین آرایشی</text>
+    <rect x="40" y="408" width="820" height="60" rx="8" fill="#f6e7e2" stroke="#d6a9a9"/>
+    <text x="844" y="429" font-size="12.5" fill="#8f3f22">بنزوئیل پروکسید و هیدروکینون</text>
+    <text x="844" y="446" font-size="11" fill="#5b6b64">ارزیابی: اکسیدکنندهٔ قوی؛ هیدروکینون محدودیت مقرراتی دارد.</text>
+    <text x="844" y="462" font-size="11" fill="#5b6b64">پیشنهاد: جداسازی زمانی یا حذف از روتین آرایشی.</text>
   </g>
 
   <rect x="40" y="478" width="820" height="34" rx="8" fill="#eaeee9" stroke="#cdd8d1"/>

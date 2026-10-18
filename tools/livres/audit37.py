@@ -164,7 +164,7 @@ for k in ("ISO 11930", "۵ تا ۵٫۵", "۴٫۸ تا ۵٫۲"):
         warn(f"12: valeur de securite absente — « {k} »")
 whole = " ".join(open(f, encoding="utf-8").read() for f in FILES)
 # la definition technique de « دوآتشه » doit exister quelque part dans le livre (ch.3 et ch.13)
-if "دوباره تقطیر" not in whole and "به معنای فنی" not in whole:
+if not any(term in whole for term in ("دوباره تقطیر", "تقطیر دوباره", "به معنای فنی")):
     warn("definition technique de « دوآتشه » absente du livre")
 for k in ("ISO 11930", "ISO 3960", "ISO 22716", "ISO 21149", "ISO 16212"):
     if k not in whole:

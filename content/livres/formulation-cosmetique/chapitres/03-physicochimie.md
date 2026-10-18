@@ -20,12 +20,13 @@ Au-delà d'une certaine concentration, la **concentration micellaire critique (C
 
 On classe les tensioactifs selon la nature de leur tête polaire :
 
-| Type | Charge | Exemples courants | Usage typique |
-|---|---|---|---|
-| Anionique | négative | lauryl sulfate de sodium, lauryl éther sulfate de sodium | shampooings, gels douche (fort pouvoir moussant) |
-| Cationique | positive | chlorure de béhentrimonium, chlorure de cétrimonium | après-shampooings, démêlants |
-| Non ionique | aucune | polysorbates, alkylglucosides, esters de glycérol | émulsionnants, produits doux |
-| Amphotère | selon le pH | bétaïnes, cocamidopropyl bétaïne | co-tensioactifs, réduction de l'irritation |
+Pour **Anionique**, **Charge :** négative; **Exemples courants :** lauryl sulfate de sodium, lauryl éther sulfate de sodium; **Usage typique :** shampooings, gels douche (fort pouvoir moussant).
+
+Pour **Cationique**, **Charge :** positive; **Exemples courants :** chlorure de béhentrimonium, chlorure de cétrimonium; **Usage typique :** après-shampooings, démêlants.
+
+Pour **Non ionique**, **Charge :** aucune; **Exemples courants :** polysorbates, alkylglucosides, esters de glycérol; **Usage typique :** émulsionnants, produits doux.
+
+Pour **Amphotère**, **Charge :** selon le pH; **Exemples courants :** bétaïnes, cocamidopropyl bétaïne; **Usage typique :** co-tensioactifs, réduction de l'irritation.
 
 Le choix d'un tensioactif ne se fait jamais seul. Il dépend de la fonction recherchée (mousse, nettoyage, émulsion), de la douceur souhaitée et de la compatibilité avec les autres ingrédients. Un **système** de tensioactifs, combinant souvent un anionique principal et un amphotère, est généralement plus doux et plus stable qu'un tensioactif isolé.
 

@@ -49,7 +49,7 @@
   <text direction="rtl" x="170" y="200" font-size="10" text-anchor="start" fill="#22302b">ترمیم سد</text>
   <text direction="rtl" x="176" y="382" font-size="10" text-anchor="start" fill="#5b6b64">نیمی از برنامه</text>
   <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="end" fill="#22302b">شرط عرضه برای همهٔ فرمول‌ها: پچ تست، پایداری pH در سه زمان، آزمون چالش و فرآیند مستند (GMP).</text>
-  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="end" fill="#5b6b64">درصدها نمونهٔ آموزشی‌اند؛ سقف مقرراتی و کمینهٔ pH را از مرجع رسمی بازار خود بگیرید.</text>
-  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="end" fill="#b88d51">هشدار حساسیت نوری و دستور محافظت روزانه از آفتاب، بخشی از برچسب هر فرمول اسیدی است.</text>
+  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="start" fill="#22302b">شرط عرضه برای همهٔ فرمول‌ها: پچ تست، پایداری pH در سه زمان، آزمون چالش و فرآیند مستند (GMP).</text>
+  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="start" fill="#5b6b64">درصدها نمونهٔ آموزشی‌اند؛ سقف مقرراتی و کمینهٔ pH را از مرجع رسمی بازار خود بگیرید.</text>
+  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="start" fill="#b88d51">هشدار حساسیت نوری و دستور محافظت روزانه از آفتاب، بخشی از برچسب هر فرمول اسیدی است.</text>
 </svg>

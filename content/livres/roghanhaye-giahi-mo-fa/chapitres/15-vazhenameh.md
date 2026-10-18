@@ -5,76 +5,117 @@
 
 ## ۱۵-۱ اسیدهای چرب و اصطلاحات شیمی
 
-| فارسی | لاتین/نماد | توضیح |
-|---|---|---|
-| تری‌گلیسرید | Triglyceride | مولکول اصلی روغن: گلیسرول + سه اسید چرب |
-| اسید لوریک | Lauric Acid (C۱۲:۰) | اسید چرب کوتاه و اشباع؛ کلید نفوذ روغن نارگیل |
-| اسید میریستیک | Myristic Acid (C۱۴:۰) | اسید چرب اشباع با زنجیرهٔ متوسط |
-| اسید پالمیتیک | Palmitic Acid (C۱۶:۰) | اسید چرب اشباع رایج در روغن‌ها |
-| اسید اولئیک | Oleic Acid (C۱۸:۱) | اسید چرب تک‌پیوندی؛ غالب در زیتون و آرگان |
-| اسید لینولئیک | Linoleic Acid (C۱۸:۲) | اسید چرب دوپیوندی؛ غالب در آفتابگردان و انگور |
-| اسید لینولنیک | Linolenic Acid (C۱۸:۳) | اسید چرب سه‌پیوندی؛ بسیار مستعد تندی |
-| اسید ریشینولئیک | Ricinoleic Acid (C۱۸:۱-OH) | اسید چرب با گروه هیدروکسیل؛ کلید چسبندگی کرچک |
-| اشباع / غیراشباع | Saturated / Unsaturated | بدون پیوند دوگانه / با پیوند دوگانه |
-| استر مومی | Wax Ester | ساختار جوجوبا؛ اسید چرب + الکل بلند |
-| مواد غیرصابونی‌شونده | Unsaponifiables | توکوفرول، استرول و کاروتنوئیدها |
-| رادیکال آزاد | Free Radical | گونهٔ فعال و ناپایدار که اکسیداسیون را پیش می‌برد |
-| تندی / اکسیداسیون | Rancidity / Oxidation | تخریب روغن با هوا، نور و گرما |
+**تری‌گلیسرید (Triglyceride)**: مولکول اصلی روغن: گلیسرول + سه اسید چرب.
+
+**اسید لوریک (Lauric Acid (C۱۲:۰))**: اسید چرب کوتاه و اشباع؛ کلید نفوذ روغن نارگیل.
+
+**اسید میریستیک (Myristic Acid (C۱۴:۰))**: اسید چرب اشباع با زنجیرهٔ متوسط.
+
+**اسید پالمیتیک (Palmitic Acid (C۱۶:۰))**: اسید چرب اشباع رایج در روغن‌ها.
+
+**اسید اولئیک (Oleic Acid (C۱۸:۱))**: اسید چرب تک‌پیوندی؛ غالب در زیتون و آرگان.
+
+**اسید لینولئیک (Linoleic Acid (C۱۸:۲))**: اسید چرب دوپیوندی؛ غالب در آفتابگردان و انگور.
+
+**اسید لینولنیک (Linolenic Acid (C۱۸:۳))**: اسید چرب سه‌پیوندی؛ بسیار مستعد تندی.
+
+**اسید ریشینولئیک (Ricinoleic Acid (C۱۸:۱-OH))**: اسید چرب با گروه هیدروکسیل؛ کلید چسبندگی کرچک.
+
+**اشباع / غیراشباع (Saturated / Unsaturated)**: بدون پیوند دوگانه / با پیوند دوگانه.
+
+**استر مومی (Wax Ester)**: ساختار جوجوبا؛ اسید چرب + الکل بلند.
+
+**مواد غیرصابونی‌شونده (Unsaponifiables)**: توکوفرول، استرول و کاروتنوئیدها.
+
+**رادیکال آزاد (Free Radical)**: گونهٔ فعال و ناپایدار که اکسیداسیون را پیش می‌برد.
+
+**تندی / اکسیداسیون (Rancidity / Oxidation)**: تخریب روغن با هوا، نور و گرما.
 
 ## ۱۵-۲ معادل‌های INCI روغن‌های گیاهی
 
-| فارسی | INCI |
-|---|---|
-| روغن نارگیل | Cocos Nucifera (Coconut) Oil |
-| روغن زیتون | Olea Europaea (Olive) Fruit Oil |
-| روغن آفتابگردان | Helianthus Annuus (Sunflower) Seed Oil |
-| روغن کنجد | Sesamum Indicum (Sesame) Seed Oil |
-| روغن بادام شیرین | Prunus Amygdalus Dulcis (Sweet Almond) Oil |
-| روغن جوجوبا | Simmondsia Chinensis (Jojoba) Seed Oil |
-| روغن کرچک | Ricinus Communis (Castor) Seed Oil |
-| روغن آرگان | Argania Spinosa Kernel Oil |
-| روغن کاملیا | Camellia Oleifera Seed Oil |
-| روغن ماکادمیا | Macadamia Ternifolia Seed Oil |
-| روغن آووکادو | Persea Gratissima (Avocado) Oil |
-| روغن انگور | Vitis Vinifera (Grape) Seed Oil |
-| کرهٔ شی | Butyrospermum Parkii (Shea) Butter |
-| اسانس رزماری | Rosmarinus Officinalis (Rosemary) Leaf Oil |
-| اسانس نعناع | Mentha Piperita (Peppermint) Oil |
-| اسانس درخت چای | Melaleuca Alternifolia (Tea Tree) Leaf Oil |
-| اسانس اسطوخودوس | Lavandula Angustifolia (Lavender) Oil |
-| استر سبک | Caprylic/Capric Triglyceride |
-| ویتامین E | Tocopherol |
+**روغن نارگیل:** Cocos Nucifera (Coconut) Oil.
+
+**روغن زیتون:** Olea Europaea (Olive) Fruit Oil.
+
+**روغن آفتابگردان:** Helianthus Annuus (Sunflower) Seed Oil.
+
+**روغن کنجد:** Sesamum Indicum (Sesame) Seed Oil.
+
+**روغن بادام شیرین:** Prunus Amygdalus Dulcis (Sweet Almond) Oil.
+
+**روغن جوجوبا:** Simmondsia Chinensis (Jojoba) Seed Oil.
+
+**روغن کرچک:** Ricinus Communis (Castor) Seed Oil.
+
+**روغن آرگان:** Argania Spinosa Kernel Oil.
+
+**روغن کاملیا:** Camellia Oleifera Seed Oil.
+
+**روغن ماکادمیا:** Macadamia Ternifolia Seed Oil.
+
+**روغن آووکادو:** Persea Gratissima (Avocado) Oil.
+
+**روغن انگور:** Vitis Vinifera (Grape) Seed Oil.
+
+**کرهٔ شی:** Butyrospermum Parkii (Shea) Butter.
+
+**اسانس رزماری:** Rosmarinus Officinalis (Rosemary) Leaf Oil.
+
+**اسانس نعناع:** Mentha Piperita (Peppermint) Oil.
+
+**اسانس درخت چای:** Melaleuca Alternifolia (Tea Tree) Leaf Oil.
+
+**اسانس اسطوخودوس:** Lavandula Angustifolia (Lavender) Oil.
+
+**استر سبک:** Caprylic/Capric Triglyceride.
+
+**ویتامین E:** Tocopherol.
 
 ## ۱۵-۳ اصطلاحات کیفیت، فرمول و آزمون
 
-| فارسی | لاتین | توضیح |
-|---|---|---|
-| عدد ید | Iodine Value | معیار تعداد پیوندهای دوگانه؛ پیش‌بین پایداری |
-| عدد صابونی | Saponification Value | معیار میانگین طول زنجیرهٔ اسید چرب |
-| عدد پراکسید | Peroxide Value | معیار محصولات اولیهٔ اکسیداسیون |
-| آنتی‌اکسیدان | Antioxidant | ماده‌ای که روند اکسیداسیون را کند می‌کند |
-| بی‌آب | Anhydrous | محصول بدون فاز آبی؛ pH در آن بی‌معناست |
-| آزمون پایداری | Stability Test | ارزیابی تغییرات بو، رنگ، رسوب و جدایش |
-| چرخهٔ حرارتی | Thermal Cycling | آزمون سرما/گرمای متناوب |
-| پچ تست | Patch Test | آزمون ۲۴ ساعتهٔ حساسیت روی پوست محدود |
-| رقت اسانس | Dilution | کاهش درصد اسانس در روغن پایه |
-| فتوتوکسیسیته | Phototoxicity | حساس‌شدن پوست به نور، به‌ویژه با اسانس مرکبات |
-| انباشت | Build-up | تجمع لایه‌های محصول روی ساقه |
+**عدد ید (Iodine Value)**: معیار تعداد پیوندهای دوگانه؛ پیش‌بین پایداری.
+
+**عدد صابونی (Saponification Value)**: معیار میانگین طول زنجیرهٔ اسید چرب.
+
+**عدد پراکسید (Peroxide Value)**: معیار محصولات اولیهٔ اکسیداسیون.
+
+**آنتی‌اکسیدان (Antioxidant)**: ماده‌ای که روند اکسیداسیون را کند می‌کند.
+
+**بی‌آب (Anhydrous)**: محصول بدون فاز آبی؛ pH در آن بی‌معناست.
+
+**آزمون پایداری (Stability Test)**: ارزیابی تغییرات بو، رنگ، رسوب و جدایش.
+
+**چرخهٔ حرارتی (Thermal Cycling)**: آزمون سرما/گرمای متناوب.
+
+**پچ تست (Patch Test)**: آزمون ۲۴ ساعتهٔ حساسیت روی پوست محدود.
+
+**رقت اسانس (Dilution)**: کاهش درصد اسانس در روغن پایه.
+
+**فتوتوکسیسیته (Phototoxicity)**: حساس‌شدن پوست به نور، به‌ویژه با اسانس مرکبات.
+
+**انباشت (Build-up)**: تجمع لایه‌های محصول روی ساقه.
 
 ## ۱۵-۴ اصطلاحات ادعا، برچسب و مقررات
 
-| فارسی | لاتین | توضیح |
-|---|---|---|
-| ادعای عملکرد آرایشی | Cosmetic Claim | ادعای مجاز دربارهٔ ظاهر و حس محصول |
-| ادعای درمانی | Therapeutic Claim | ادعای اثر بر بیماری؛ خارج از قلمرو محصول آرایشی |
-| فهرست مواد | INCI List | نام‌گذاری بین‌المللی مواد تشکیل‌دهنده |
-| مسئول عرضه | Responsible Person | شخص/شرکت مسئول انطباق محصول در بازار هدف |
-| مادهٔ حساسیت‌زا | Fragrance Allergen | جزء اسانسی که باید روی برچسب ذکر شود |
-| پروندهٔ محصول | Product Information File | مجموعهٔ اسناد ایمنی، فرمول و برچسب |
-| CoA | Certificate of Analysis | برگهٔ آنالیز تأمین‌کننده |
-| SOP | Standard Operating Procedure | رویهٔ استاندارد انجام کار |
-| GMP | Good Manufacturing Practices | اصول تولید خوب (ISO 22716) |
-| عدد اسمی | Nominal Quantity | مقدار حجم/وزن اعلام‌شده روی بسته |
+**ادعای عملکرد آرایشی (Cosmetic Claim)**: ادعای مجاز دربارهٔ ظاهر و حس محصول.
+
+**ادعای درمانی (Therapeutic Claim)**: ادعای اثر بر بیماری؛ خارج از قلمرو محصول آرایشی.
+
+**فهرست مواد (INCI List)**: نام‌گذاری بین‌المللی مواد تشکیل‌دهنده.
+
+**مسئول عرضه (Responsible Person)**: شخص/شرکت مسئول انطباق محصول در بازار هدف.
+
+**مادهٔ حساسیت‌زا (Fragrance Allergen)**: جزء اسانسی که باید روی برچسب ذکر شود.
+
+**پروندهٔ محصول (Product Information File)**: مجموعهٔ اسناد ایمنی، فرمول و برچسب.
+
+**CoA (Certificate of Analysis)**: برگهٔ آنالیز تأمین‌کننده.
+
+**SOP (Standard Operating Procedure)**: رویهٔ استاندارد انجام کار.
+
+**GMP (Good Manufacturing Practices)**: اصول تولید خوب (ISO 22716).
+
+**عدد اسمی (Nominal Quantity)**: مقدار حجم/وزن اعلام‌شده روی بسته.
 
 ## ۱۵-۵ قواعد ثبت واژگان در این کتاب
 

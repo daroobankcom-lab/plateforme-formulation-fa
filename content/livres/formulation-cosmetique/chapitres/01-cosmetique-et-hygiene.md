@@ -24,14 +24,17 @@ La frontière est parfois mince. Un gel lavant pour les mains qui revendique une
 
 Pour organiser la formulation, il est utile de classer les produits selon leur usage principal :
 
-| Famille | Exemples | Enjeu technique principal |
-|---|---|---|
-| Soins de la peau | crèmes, sérums, lotions | stabilité d'émulsion, sensorialité, pénétration |
-| Protection solaire | laits, fluides, sprays | filtres UV, stabilité photochimique, enrobage |
-| Soins capillaires | shampooings, après-shampooings, masques | mousse, dépôt sur la fibre, démêlage |
-| Hygiène corporelle | savons, gels douche, déodorants | tensioactifs doux, pH, conservation |
-| Maquillage | fonds de teint, rouges à lèvres, mascaras | pigments, dispersion, tenue |
-| Hygiène bucco-dentaire | dentifrices, bains de bouche | fluor, abrasifs, goût, sécurité des muqueuses |
+Pour **Soins de la peau**, **Exemples :** crèmes, sérums, lotions; **Enjeu technique principal :** stabilité d'émulsion, sensorialité, pénétration.
+
+Pour **Protection solaire**, **Exemples :** laits, fluides, sprays; **Enjeu technique principal :** filtres UV, stabilité photochimique, enrobage.
+
+Pour **Soins capillaires**, **Exemples :** shampooings, après-shampooings, masques; **Enjeu technique principal :** mousse, dépôt sur la fibre, démêlage.
+
+Pour **Hygiène corporelle**, **Exemples :** savons, gels douche, déodorants; **Enjeu technique principal :** tensioactifs doux, pH, conservation.
+
+Pour **Maquillage**, **Exemples :** fonds de teint, rouges à lèvres, mascaras; **Enjeu technique principal :** pigments, dispersion, tenue.
+
+Pour **Hygiène bucco-dentaire**, **Exemples :** dentifrices, bains de bouche; **Enjeu technique principal :** fluor, abrasifs, goût, sécurité des muqueuses.
 
 ## 1.4 Le marché : chiffres et dynamiques
 

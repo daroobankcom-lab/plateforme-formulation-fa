@@ -19,8 +19,8 @@
   <g font-size="14" fill="#1e5c4f">
     <text x="770" y="84">barrière lipidique</text>
     <text x="770" y="154">renouvellement</text>
-    <text x="770" y="254">soutien et élasticité</text>
-    <text x="770" y="384">réserve et isolation</text>
+    <text x="770" y="254" font-size="12">soutien et élasticité</text>
+    <text x="770" y="384" font-size="12">réserve et isolation</text>
   </g>
   <text x="450" y="490" font-size="14" text-anchor="middle" fill="#5b6b64">Schéma pédagogique simplifié ; les épaisseurs ne sont pas à l'échelle.</text>
 </svg>

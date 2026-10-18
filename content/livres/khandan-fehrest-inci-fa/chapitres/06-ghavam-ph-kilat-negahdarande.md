@@ -6,22 +6,25 @@
 
 ## ۶-۱ قوام‌دهنده‌ها و پلیمرها
 
-| گروه | نام‌های رایج | خواندن |
-|---|---|---|
-| کربوکسی‌وینیل | *Carbomer*, *Acrylates/C10-30 Alkyl Acrylate Crosspolymer*, *Sodium Polyacrylate*, *Polyacrylate Crosspolymer-6*, *Ammonium Acryloyldimethyltaurate/VP Copolymer*, *Sodium Polyacryloyldimethyl Taurate*, *Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer* | ژل شفاف، کرم‌ژل؛ ۰٫۱ تا ۱٪؛ همراه با خنثی‌ساز (*Sodium Hydroxide*, *Triethanolamine*, *Aminomethyl Propanol*) |
-| صمغ‌های طبیعی | *Xanthan Gum*, *Sclerotium Gum*, *Gellan Gum*, *Cellulose Gum*, *Hydroxyethylcellulose*, *Hydroxypropyl Methylcellulose*, *Microcrystalline Cellulose*, *Carrageenan*, *Sodium Alginate*, *Acacia Senegal Gum*, *Tamarindus Indica Seed Gum* | ادعای «طبیعی»؛ ۰٫۱ تا ۱٪؛ حس گاهی کشدار |
-| نشاسته‌ها | *Tapioca Starch*, *Zea Mays Starch*, *Hydroxypropyl Starch Phosphate*, *Aluminum Starch Octenylsuccinate*, *Sodium Starch Octenylsuccinate* | حس پودری، مات؛ جاذب |
-| رسی و معدنی | *Bentonite*, *Hectorite*, *Disteardimonium Hectorite*, *Magnesium Aluminum Silicate*, *Silica*, *Silica Dimethyl Silylate*, *Kaolin* | قوام فاز روغنی (هکتوریت اصلاح‌شده)؛ ماسک؛ ضدآفتاب |
-| الکل‌ها و استرهای چرب | *Cetearyl Alcohol*, *Cetyl Alcohol*, *Stearyl Alcohol*, *Behenyl Alcohol*, *Glyceryl Stearate*, *Stearic Acid*, *Cetyl Palmitate*, *Myristyl Myristate*, *Glyceryl Dibehenate* | قوام کرم؛ ۱ تا ۵٪؛ **بالای لنگر ۱٪** |
-| موم‌ها | *Cera Alba*/*Beeswax*, *Candelilla Cera*, *Copernicia Cerifera Cera* (کارنوبا)، *Cera Microcristallina*, *Ozokerite*, *Synthetic Wax*, *Hydrogenated Castor Oil*, *Polyethylene*, *Rhus Verniciflua Peel Cera*, *Oryza Sativa Bran Wax* | ساختار استیک و بالم؛ در امولسیون W/O پایدارکننده |
-| قوام‌دهندهٔ شوینده | *Sodium Chloride*, *Cocamide MEA*, *PEG-150 Distearate*, *PEG-120 Methyl Glucose Dioleate*, *Acrylates Copolymer*, *Glycol Distearate* (صدفی‌کننده) | شامپو؛ نمک در انتها معمول |
-| سیلیکونی | *Dimethicone Crosspolymer*, *Dimethicone/Vinyl Dimethicone Crosspolymer* | ژل سیلیکونی |
+دربارهٔ گروه «کربوکسی‌وینیل»، **نام‌های رایج:** *Carbomer*, *Acrylates/C10-30 Alkyl Acrylate Crosspolymer*, *Sodium Polyacrylate*, *Polyacrylate Crosspolymer-6*, *Ammonium Acryloyldimethyltaurate/VP Copolymer*, *Sodium Polyacryloyldimethyl Taurate*, *Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer*؛ **خواندن:** ژل شفاف، کرم‌ژل؛ ۰٫۱ تا ۱٪؛ همراه با خنثی‌ساز (*Sodium Hydroxide*, *Triethanolamine*, *Aminomethyl Propanol*).
+
+دربارهٔ گروه «صمغ‌های طبیعی»، **نام‌های رایج:** *Xanthan Gum*, *Sclerotium Gum*, *Gellan Gum*, *Cellulose Gum*, *Hydroxyethylcellulose*, *Hydroxypropyl Methylcellulose*, *Microcrystalline Cellulose*, *Carrageenan*, *Sodium Alginate*, *Acacia Senegal Gum*, *Tamarindus Indica Seed Gum*؛ **خواندن:** ادعای «طبیعی»؛ ۰٫۱ تا ۱٪؛ حس گاهی کشدار.
+
+دربارهٔ گروه «نشاسته‌ها»، **نام‌های رایج:** *Tapioca Starch*, *Zea Mays Starch*, *Hydroxypropyl Starch Phosphate*, *Aluminum Starch Octenylsuccinate*, *Sodium Starch Octenylsuccinate*؛ **خواندن:** حس پودری، مات؛ جاذب.
+
+دربارهٔ گروه «رسی و معدنی»، **نام‌های رایج:** *Bentonite*, *Hectorite*, *Disteardimonium Hectorite*, *Magnesium Aluminum Silicate*, *Silica*, *Silica Dimethyl Silylate*, *Kaolin*؛ **خواندن:** قوام فاز روغنی (هکتوریت اصلاح‌شده)؛ ماسک؛ ضدآفتاب.
+
+دربارهٔ گروه «الکل‌ها و استرهای چرب»، **نام‌های رایج:** *Cetearyl Alcohol*, *Cetyl Alcohol*, *Stearyl Alcohol*, *Behenyl Alcohol*, *Glyceryl Stearate*, *Stearic Acid*, *Cetyl Palmitate*, *Myristyl Myristate*, *Glyceryl Dibehenate*؛ **خواندن:** قوام کرم؛ ۱ تا ۵٪؛ **بالای لنگر ۱٪**.
+
+دربارهٔ گروه «موم‌ها»، **نام‌های رایج:** *Cera Alba*/*Beeswax*, *Candelilla Cera*, *Copernicia Cerifera Cera* (کارنوبا)، *Cera Microcristallina*, *Ozokerite*, *Synthetic Wax*, *Hydrogenated Castor Oil*, *Polyethylene*, *Rhus Verniciflua Peel Cera*, *Oryza Sativa Bran Wax*؛ **خواندن:** ساختار استیک و بالم؛ در امولسیون W/O پایدارکننده.
+
+دربارهٔ گروه «قوام‌دهندهٔ شوینده»، **نام‌های رایج:** *Sodium Chloride*, *Cocamide MEA*, *PEG-150 Distearate*, *PEG-120 Methyl Glucose Dioleate*, *Acrylates Copolymer*, *Glycol Distearate* (صدفی‌کننده)؛ **خواندن:** شامپو؛ نمک در انتها معمول.
+
+دربارهٔ گروه «سیلیکونی»، **نام‌های رایج:** *Dimethicone Crosspolymer*, *Dimethicone/Vinyl Dimethicone Crosspolymer*؛ **خواندن:** ژل سیلیکونی.
 
 ## ۶-۲ فیلم‌سازها (Film Former)
 
-| نام | کاربرد |
-|---|---|
-| *VP/VA Copolymer*, *PVP*, *Polyquaternium-11*, *Acrylates Copolymer*, *VP/Eicosene Copolymer*, *Acrylates/Octylacrylamide Copolymer*, *Polyurethane-34/-35*, *Trimethylsiloxysilicate*, *Polyester-5*, *Styrene/Acrylates Copolymer*, *Nitrocellulose* (لاک), *Hydrolyzed Wheat Protein*, *Pullulan*, *Hydroxypropyl Chitosan* | حالت‌دهندهٔ مو، ماندگاری آرایش، ضدآب‌کنندهٔ ضدآفتاب، ریمل، لاک، سفت‌کنندهٔ لحظه‌ای |
+***VP/VA Copolymer*, *PVP*, *Polyquaternium-11*, *Acrylates Copolymer*, *VP/Eicosene Copolymer*, *Acrylates/Octylacrylamide Copolymer*, *Polyurethane-34/-35*, *Trimethylsiloxysilicate*, *Polyester-5*, *Styrene/Acrylates Copolymer*, *Nitrocellulose* (لاک), *Hydrolyzed Wheat Protein*, *Pullulan*, *Hydroxypropyl Chitosan*:** حالت‌دهندهٔ مو، ماندگاری آرایش، ضدآب‌کنندهٔ ضدآفتاب، ریمل، لاک، سفت‌کنندهٔ لحظه‌ای.
 
 خواندن: *Acrylates/Octylacrylamide Copolymer* یا *VP/Eicosene Copolymer* در ضدآفتاب یعنی
 **ادعای ضدآب احتمالی** (که باید با آزمون ثابت شود، جلد ۳/۳۳)؛ در ریمل یعنی «ضدآب» و نیاز
@@ -32,34 +35,36 @@
 ![خواندن pH تقریبی از نام‌ها: نگه‌دارندهٔ اسیدی، خنثی‌ساز، صابون و رنگ مو هر یک ناحیه‌ای از محور pH را نشان می‌دهند؛ حدس است، اندازه‌گیری نیست.](../images/svg/khandan-ph-az-namha.svg)
 
 
-| نام | نقش | خواندن |
-|---|---|---|
-| *Citric Acid*, *Lactic Acid*, *Sodium Citrate*, *Sodium Lactate* | اسیدی‌کننده / بافر | در انتهای فهرست: تنظیم pH به ۴٫۵ تا ۵٫۵؛ **نه** AHA لایه‌بردار (مگر بالا در فهرست) |
-| *Sodium Hydroxide*, *Potassium Hydroxide* | قلیا | همراه کاربومر/اسید چرب = خنثی‌سازی؛ **هیچ سود آزاد** در محصول نهایی؛ در صابون: واکنش‌داده |
-| *Triethanolamine*, *Aminomethyl Propanol*, *Tromethamine*, *Arginine* | خنثی‌سازهای آلی | ژل کاربومر؛ TEA محدود و بدون نیتروزآمین |
-| *Sodium Phosphate*, *Disodium Phosphate*, *Sodium Bicarbonate*, *Gluconolactone* | بافر | — |
-| *Glycolic/Salicylic/Mandelic Acid* بالا در فهرست | مادهٔ فعال (فصل ۷) | — |
+دربارهٔ نام «*Citric Acid*, *Lactic Acid*, *Sodium Citrate*, *Sodium Lactate*»، **نقش:** اسیدی‌کننده / بافر؛ **خواندن:** در انتهای فهرست: تنظیم pH به ۴٫۵ تا ۵٫۵؛ **نه** AHA لایه‌بردار (مگر بالا در فهرست).
+
+دربارهٔ نام «*Sodium Hydroxide*, *Potassium Hydroxide*»، **نقش:** قلیا؛ **خواندن:** همراه کاربومر/اسید چرب = خنثی‌سازی؛ **هیچ سود آزاد** در محصول نهایی؛ در صابون: واکنش‌داده.
+
+دربارهٔ نام «*Triethanolamine*, *Aminomethyl Propanol*, *Tromethamine*, *Arginine*»، **نقش:** خنثی‌سازهای آلی؛ **خواندن:** ژل کاربومر؛ TEA محدود و بدون نیتروزآمین.
+
+دربارهٔ نام «*Sodium Phosphate*, *Disodium Phosphate*, *Sodium Bicarbonate*, *Gluconolactone*»، **نقش:** بافر؛ **خواندن:** —.
+
+دربارهٔ نام «*Glycolic/Salicylic/Mandelic Acid* بالا در فهرست»، **نقش:** مادهٔ فعال (فصل ۷)؛ **خواندن:** —.
 
 **پیام:** *Sodium Hydroxide* در فهرست کرم، خطر نیست؛ ابزار است (جلد ۴۴).
 
 ## ۶-۴ کیلیت‌ها (Chelating agent)
 
-| نام | نکته |
-|---|---|
-| *Disodium EDTA*, *Tetrasodium EDTA*, *Trisodium EDTA* | ۰٫۰۵ تا ۰٫۲٪؛ همیشه پس از لنگر؛ **نشانهٔ فرمولاسیون آگاهانه** (پشتیبان نگه‌دارنده و پایداری رنگ) |
-| *Tetrasodium Glutamate Diacetate* (GLDA), *Trisodium Ethylenediamine Disuccinate* (EDDS), *Sodium Phytate*, *Phytic Acid*, *Sodium Gluconate*, *Caprylhydroxamic Acid*, *Pentasodium Pentetate* | جایگزین‌های «طبیعی/زیست‌تجزیه‌پذیر» EDTA |
+***Disodium EDTA*, *Tetrasodium EDTA*, *Trisodium EDTA*:** ۰٫۰۵ تا ۰٫۲٪؛ همیشه پس از لنگر؛ **نشانهٔ فرمولاسیون آگاهانه** (پشتیبان نگه‌دارنده و پایداری رنگ).
+
+***Tetrasodium Glutamate Diacetate* (GLDA), *Trisodium Ethylenediamine Disuccinate* (EDDS), *Sodium Phytate*, *Phytic Acid*, *Sodium Gluconate*, *Caprylhydroxamic Acid*, *Pentasodium Pentetate*:** جایگزین‌های «طبیعی/زیست‌تجزیه‌پذیر» EDTA.
 
 «بدون EDTA» معمولاً یعنی GLDA/فیتات؛ نبود هر کیلیتی در محصول آبی با عصاره و روغن،
 نشانهٔ فرمول ضعیف‌تر در برابر اکسایش و میکروب است (نه الزاماً ناایمن).
 
 ## ۶-۵ آنتی‌اکسیدان‌های فرمول (محافظ روغن، نه ادعای پوستی)
 
-| نام | خواندن |
-|---|---|
-| *Tocopherol* (مخلوط ایزومرها)، *Tocopheryl Acetate* | در انتهای فهرست با ۰٫۰۵ تا ۰٫۵٪: **محافظ روغن**؛ بالا در فهرست (۱ تا ۵٪): ادعای پوستی (فصل ۷) |
-| *BHT*, *BHA* (Butylated Hydroxyanisole)، *TBHQ* | سنتزی؛ ۰٫۰۱ تا ۰٫۱٪؛ BHT در اروپا از ۲۰۲۵ با سقف‌های جدید (دهان‌شویه ۰٫۰۰۱٪، leave-on ۰٫۸٪) |
-| *Ascorbyl Palmitate*, *Rosmarinus Officinalis Leaf Extract* (روزماری CO₂، کارنوزیک)، *Propyl Gallate*, *Hydroxyacetophenone* | جایگزین‌ها |
-| *Tocopherol* + *Helianthus Annuus Seed Oil* با هم | ویتامین E تجاری در حامل آفتابگردان؛ دو نام از یک مادهٔ اولیه |
+***Tocopherol* (مخلوط ایزومرها)، *Tocopheryl Acetate*:** در انتهای فهرست با ۰٫۰۵ تا ۰٫۵٪: **محافظ روغن**؛ بالا در فهرست (۱ تا ۵٪): ادعای پوستی (فصل ۷).
+
+***BHT*, *BHA* (Butylated Hydroxyanisole)، *TBHQ*:** سنتزی؛ ۰٫۰۱ تا ۰٫۱٪؛ BHT در اروپا از ۲۰۲۵ با سقف‌های جدید (دهان‌شویه ۰٫۰۰۱٪، leave-on ۰٫۸٪).
+
+***Ascorbyl Palmitate*, *Rosmarinus Officinalis Leaf Extract* (روزماری CO₂، کارنوزیک)، *Propyl Gallate*, *Hydroxyacetophenone*:** جایگزین‌ها.
+
+***Tocopherol* + *Helianthus Annuus Seed Oil* با هم:** ویتامین E تجاری در حامل آفتابگردان؛ دو نام از یک مادهٔ اولیه.
 
 **خط سرخ (جلد ۳۸ و ۴۵):** آنتی‌اکسیدان، نگه‌دارنده نیست.
 
@@ -70,51 +75,67 @@
 
 جلد ۴۳ انتخاب و ایمنی را گفته است؛ اینجا فقط **شناختن در فهرست** و **استفاده به‌عنوان لنگر**.
 
-| گروه | نام‌های INCI | سقف EU (پیوست V) | نقش لنگر |
-|---|---|---|---|
-| فنوکسی‌اتانول | *Phenoxyethanol* | ۱٪ | **لنگر طلایی**: هر چه پس از آن، ≤ ۱٪ بسیار محتمل |
-| پارابن‌ها | *Methylparaben*, *Ethylparaben*, *Propylparaben*, *Butylparaben*, *Sodium Methylparaben* | ۰٫۴٪ تک / ۰٫۸٪ مجموع؛ پروپیل+بوتیل ۰٫۱۴٪ | لنگر |
-| اسیدهای آلی | *Sodium Benzoate*, *Benzoic Acid*, *Potassium Sorbate*, *Sorbic Acid*, *Dehydroacetic Acid*, *Sodium Dehydroacetate*, *Levulinic Acid*/*Sodium Levulinate*, *Anisic Acid*/*Sodium Anisate*, *Salicylic Acid* (در نقش نگه‌دارنده) | ۰٫۵ تا ۲٫۵٪ بسته به ماده | لنگر؛ نیازمند pH < ۵٫۵ → نشانهٔ محصول اسیدی |
-| الکل‌ها و گلیکول‌ها | *Benzyl Alcohol* (۱٪)، *Phenethyl Alcohol*, *Caprylyl Glycol*, *Ethylhexylglycerin*, *1,2-Hexanediol*, *Pentylene Glycol*, *Propanediol*, *Glyceryl Caprylate*, *Glyceryl Undecylenate* | متفاوت | گلیکول‌ها رسمی «نگه‌دارنده» نیستند؛ «preservative-free» با این‌ها = بازی با واژه |
-| ایزوتیازولینون | *Methylisothiazolinone* (MI، فقط شسته‌شونده ۰٫۰۰۱۵٪)، *Methylchloroisothiazolinone/Methylisothiazolinone* (شسته‌شونده ۰٫۰۰۱۵٪)، *Benzisothiazolinone* (در آرایشی EU مجاز نیست) | — | لنگر «۰٫۰۱٪» |
-| آزادکنندهٔ فرمالدهید | *DMDM Hydantoin*, *Imidazolidinyl Urea*, *Diazolidinyl Urea*, *Quaternium-15* (ممنوع EU)، *Sodium Hydroxymethylglycinate* | ۰٫۲ تا ۰٫۶٪؛ برچسب «contains formaldehyde» > ۰٫۰۰۱٪ از ۲۰۲۲ | لنگر |
-| هالوژنه | *Chlorphenesin* (۰٫۳٪)، *Iodopropynyl Butylcarbamate* (۰٫۰۲ تا ۰٫۱٪)، *Chlorhexidine Digluconate*, *Triclosan* (محدود)، *Climbazole* (ضدشوره) | — | لنگر |
-| دیگر | *Sodium Hydroxymethylglycinate*, *Polyaminopropyl Biguanide* (۰٫۱٪)، *Zinc Pyrithione* (ممنوع EU از ۲۰۲۲)، *Piroctone Olamine* (ضدشوره/نگه‌دارنده) | — | — |
+دربارهٔ گروه «فنوکسی‌اتانول»، **نام‌های INCI:** *Phenoxyethanol*؛ **سقف EU (پیوست V):** ۱٪؛ **نقش لنگر:** **لنگر طلایی**: هر چه پس از آن، ≤ ۱٪ بسیار محتمل.
+
+دربارهٔ گروه «پارابن‌ها»، **نام‌های INCI:** *Methylparaben*, *Ethylparaben*, *Propylparaben*, *Butylparaben*, *Sodium Methylparaben*؛ **سقف EU (پیوست V):** ۰٫۴٪ تک / ۰٫۸٪ مجموع؛ پروپیل+بوتیل ۰٫۱۴٪؛ **نقش لنگر:** لنگر.
+
+دربارهٔ گروه «اسیدهای آلی»، **نام‌های INCI:** *Sodium Benzoate*, *Benzoic Acid*, *Potassium Sorbate*, *Sorbic Acid*, *Dehydroacetic Acid*, *Sodium Dehydroacetate*, *Levulinic Acid*/*Sodium Levulinate*, *Anisic Acid*/*Sodium Anisate*, *Salicylic Acid* (در نقش نگه‌دارنده)؛ **سقف EU (پیوست V):** ۰٫۵ تا ۲٫۵٪ بسته به ماده؛ **نقش لنگر:** لنگر؛ نیازمند pH < ۵٫۵ → نشانهٔ محصول اسیدی.
+
+دربارهٔ گروه «الکل‌ها و گلیکول‌ها»، **نام‌های INCI:** *Benzyl Alcohol* (۱٪)، *Phenethyl Alcohol*, *Caprylyl Glycol*, *Ethylhexylglycerin*, *1,2-Hexanediol*, *Pentylene Glycol*, *Propanediol*, *Glyceryl Caprylate*, *Glyceryl Undecylenate*؛ **سقف EU (پیوست V):** متفاوت؛ **نقش لنگر:** گلیکول‌ها رسمی «نگه‌دارنده» نیستند؛ «preservative-free» با این‌ها = بازی با واژه.
+
+دربارهٔ گروه «ایزوتیازولینون»، **نام‌های INCI:** *Methylisothiazolinone* (MI، فقط شسته‌شونده ۰٫۰۰۱۵٪)، *Methylchloroisothiazolinone/Methylisothiazolinone* (شسته‌شونده ۰٫۰۰۱۵٪)، *Benzisothiazolinone* (در آرایشی EU مجاز نیست)؛ **سقف EU (پیوست V):** —؛ **نقش لنگر:** لنگر «۰٫۰۱٪».
+
+دربارهٔ گروه «آزادکنندهٔ فرمالدهید»، **نام‌های INCI:** *DMDM Hydantoin*, *Imidazolidinyl Urea*, *Diazolidinyl Urea*, *Quaternium-15* (ممنوع EU)، *Sodium Hydroxymethylglycinate*؛ **سقف EU (پیوست V):** ۰٫۲ تا ۰٫۶٪؛ برچسب «contains formaldehyde» > ۰٫۰۰۱٪ از ۲۰۲۲؛ **نقش لنگر:** لنگر.
+
+دربارهٔ گروه «هالوژنه»، **نام‌های INCI:** *Chlorphenesin* (۰٫۳٪)، *Iodopropynyl Butylcarbamate* (۰٫۰۲ تا ۰٫۱٪)، *Chlorhexidine Digluconate*, *Triclosan* (محدود)، *Climbazole* (ضدشوره)؛ **سقف EU (پیوست V):** —؛ **نقش لنگر:** لنگر.
+
+دربارهٔ گروه «دیگر»، **نام‌های INCI:** *Sodium Hydroxymethylglycinate*, *Polyaminopropyl Biguanide* (۰٫۱٪)، *Zinc Pyrithione* (ممنوع EU از ۲۰۲۲)، *Piroctone Olamine* (ضدشوره/نگه‌دارنده)؛ **سقف EU (پیوست V):** —؛ **نقش لنگر:** —.
 
 ### خواندن سامانهٔ نگه‌دارنده از فهرست
 
-| آنچه می‌بینید | تفسیر |
-|---|---|
-| *Phenoxyethanol, Ethylhexylglycerin* | سامانهٔ کلاسیک پهن‌طیف؛ pH آزاد |
-| *Sodium Benzoate, Potassium Sorbate* (+ *Citric Acid*) | محصول اسیدی (pH ≤ ۵٫۵)؛ ادعای «بدون پارابن/فنوکسی» |
-| *Benzyl Alcohol, Dehydroacetic Acid* | سامانهٔ «طبیعی‌پسند» (Geogard 221)؛ آلرژن Benzyl Alcohol اعلام‌شده |
-| *Caprylyl Glycol, 1,2-Hexanediol* یا *Pentylene Glycol* تنها | «preservative-free» واژه‌ای؛ کارایی باید با چالش ثابت باشد |
-| *Leuconostoc/Radish Root Ferment Filtrate* تنها | ضعیف؛ محصول پرخطر اگر تنها باشد (جلد ۴۳) |
-| هیچ‌کدام در محصول آبی | هشدار: یا فراموشی برچسب، یا فرمول ناایمن، یا بسته‌بندی تک‌دوز/استریل |
-| هیچ‌کدام در بی‌آب (روغن، بالم، پودر) | طبیعی است؛ ISO 29621 (جلد ۴۵) |
+***Phenoxyethanol, Ethylhexylglycerin*:** سامانهٔ کلاسیک پهن‌طیف؛ pH آزاد.
+
+***Sodium Benzoate, Potassium Sorbate* (+ *Citric Acid*):** محصول اسیدی (pH ≤ ۵٫۵)؛ ادعای «بدون پارابن/فنوکسی».
+
+***Benzyl Alcohol, Dehydroacetic Acid*:** سامانهٔ «طبیعی‌پسند» (Geogard 221)؛ آلرژن Benzyl Alcohol اعلام‌شده.
+
+***Caprylyl Glycol, 1,2-Hexanediol* یا *Pentylene Glycol* تنها:** «preservative-free» واژه‌ای؛ کارایی باید با چالش ثابت باشد.
+
+***Leuconostoc/Radish Root Ferment Filtrate* تنها:** ضعیف؛ محصول پرخطر اگر تنها باشد (جلد ۴۳).
+
+**هیچ‌کدام در محصول آبی:** هشدار: یا فراموشی برچسب، یا فرمول ناایمن، یا بسته‌بندی تک‌دوز/استریل.
+
+**هیچ‌کدام در بی‌آب (روغن، بالم، پودر):** طبیعی است؛ ISO 29621 (جلد ۴۵).
 
 ## ۶-۷ مواد کمکی دیگر که در انتهای فهرست می‌بینید
 
-| نام | نقش |
-|---|---|
-| *Sodium Chloride* | قوام شوینده؛ پایدارکنندهٔ W/O |
-| *Magnesium Sulfate* | پایدارکنندهٔ W/O |
-| *Glycol Distearate* | صدفی‌کننده |
-| *Silica*, *Nylon-12*, *Polymethylsilsesquioxane*, *Boron Nitride*, *Talc*, *Mica* | مات‌کننده، حس نرم، پرکننده |
-| *Sodium Metabisulfite*, *Sodium Sulfite* | ضداکسایش رنگ مو/خودبرنزه؛ آلرژن سولفیت |
-| *Tin Oxide* | پوشش صدفی |
-| *Trideceth-6*, *PEG-7 Trimethylolpropane Coconut Ether* | کمک‌پراکنده‌ساز پلیمر |
-| *Dimethicone/PEG-10/15 Crosspolymer* | ژل سیلیکونی |
-| *Denatonium Benzoate*, *t-Butyl Alcohol* | تقلیب‌کنندهٔ الکل |
-| *Sodium Styrene/Acrylates Copolymer*, *Styrene/Acrylates Copolymer* | کدرکننده (opacifier) |
+***Sodium Chloride*:** قوام شوینده؛ پایدارکنندهٔ W/O.
+
+***Magnesium Sulfate*:** پایدارکنندهٔ W/O.
+
+***Glycol Distearate*:** صدفی‌کننده.
+
+***Silica*, *Nylon-12*, *Polymethylsilsesquioxane*, *Boron Nitride*, *Talc*, *Mica*:** مات‌کننده، حس نرم، پرکننده.
+
+***Sodium Metabisulfite*, *Sodium Sulfite*:** ضداکسایش رنگ مو/خودبرنزه؛ آلرژن سولفیت.
+
+***Tin Oxide*:** پوشش صدفی.
+
+***Trideceth-6*, *PEG-7 Trimethylolpropane Coconut Ether*:** کمک‌پراکنده‌ساز پلیمر.
+
+***Dimethicone/PEG-10/15 Crosspolymer*:** ژل سیلیکونی.
+
+***Denatonium Benzoate*, *t-Butyl Alcohol*:** تقلیب‌کنندهٔ الکل.
+
+***Sodium Styrene/Acrylates Copolymer*, *Styrene/Acrylates Copolymer*:** کدرکننده (opacifier).
 
 ## ۶-۸ سه سطح شواهد در این فصل
 
-| سطح | نمونه |
-|---|---|
-| تثبیت‌شده | پیوست V (نگه‌دارنده‌ها) و سقف‌ها؛ ارزیابی CIR پلیمرهای آکریلاتی و EDTA؛ ممنوعیت Quaternium-15 و ZPT در EU |
-| نوظهور | کیلیت‌های زیست‌تجزیه‌پذیر؛ «سامانه‌های نگه‌دارندهٔ چندعاملی» (multifunctional) بدون نام رسمی نگه‌دارنده؛ محدودیت‌های جدید BHT و MI |
-| روند تجاری | «preservative-free»؛ «بدون پارابن» به‌جای شواهد؛ «پلیمر = میکروپلاستیک» برای پلیمرهای محلول |
+برای سطح «تثبیت‌شده»، نمونهٔ شاخص پیوست V (نگه‌دارنده‌ها) و سقف‌ها؛ ارزیابی CIR پلیمرهای آکریلاتی و EDTA؛ ممنوعیت Quaternium-15 و ZPT در EU است.
+
+برای سطح «نوظهور»، نمونهٔ شاخص کیلیت‌های زیست‌تجزیه‌پذیر؛ «سامانه‌های نگه‌دارندهٔ چندعاملی» (multifunctional) بدون نام رسمی نگه‌دارنده؛ محدودیت‌های جدید BHT و MI است.
+
+برای سطح «روند تجاری»، نمونهٔ شاخص «preservative-free»؛ «بدون پارابن» به‌جای شواهد؛ «پلیمر = میکروپلاستیک» برای پلیمرهای محلول است.
 
 ## ۶-۹ پیام آموزشی
 

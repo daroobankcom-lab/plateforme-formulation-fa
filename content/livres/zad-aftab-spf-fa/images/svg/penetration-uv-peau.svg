@@ -48,18 +48,18 @@
       <path d="M420 300 q60 -18 120 0 t150 0"/>
       <path d="M470 322 q60 -16 120 0 t120 0"/>
     </g>
-    <text direction="rtl" x="828" y="322" font-size="12" fill="#8a5a3c" text-anchor="end">کلاژن و الاستین</text>
+    <text direction="rtl" x="828" y="322" font-size="12" fill="#8a5a3c" text-anchor="start">کلاژن و الاستین</text>
     <!-- cellules adipeuses -->
     <g fill="#ead9a8" stroke="#d6c187">
       <circle cx="140" cy="388" r="14"/>
       <circle cx="176" cy="382" r="12"/>
       <circle cx="206" cy="392" r="13"/>
     </g>
-    <text direction="rtl" x="828" y="392" font-size="12" fill="#8a6a1f" text-anchor="end">بافت زیرپوستی (چربی)</text>
+    <text direction="rtl" x="828" y="392" font-size="12" fill="#8a6a1f" text-anchor="start">بافت زیرپوستی (چربی)</text>
   </g>
 
   <!-- Étiquettes des couches -->
-  <g direction="rtl" font-size="14" fill="#22302b" text-anchor="end">
+  <g direction="rtl" font-size="14" fill="#22302b" text-anchor="start">
     <text x="828" y="200">لایهٔ شاخی و اپیدرم</text>
     <text x="828" y="284">درم</text>
   </g>

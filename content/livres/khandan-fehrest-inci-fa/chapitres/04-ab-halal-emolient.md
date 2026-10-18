@@ -9,32 +9,45 @@ Emollient، Skin Conditioning و غیره. این فصل و سه فصل بعد،
 
 ## ۴-۱ آب و حلال‌ها
 
-| نام INCI | چیست | چه می‌فهمیم |
-|---|---|---|
-| *Aqua* / *Water* | آب | جایگاه اول در اغلب محصولات؛ ۵۰ تا ۹۰٪ |
-| *Aqua (and) …* به‌شکل *Rosa Damascena Flower Water* | آب گل (هیدروسل) | ممکن است جایگزین کل آب باشد (گلاب، جلد ۳۷) یا ۱ تا ۵٪ برای ادعا |
-| *Aloe Barbadensis Leaf Juice* در جایگاه اول | آب‌افزوده‌شده به پودر ۲۰۰:۱ یا ژل تازه | «۹۹٪ آلوئه» از منظر برچسب درست است؛ از منظر فایده یعنی «۰٫۵٪ جامد» (جلد ۴۰) |
-| *Alcohol Denat.*, *Alcohol* | اتانول | جایگاه دوم یا سوم: تونر/اسپری خشک‌کننده‌تر و سریع‌خشک؛ پس از نگه‌دارنده: حلال عصاره |
-| *Isopropyl Alcohol* | ایزوپروپانول | ضدعفونی‌کننده/حلال |
-| *Butylene Glycol*, *Propylene Glycol*, *Propanediol*, *Pentylene Glycol*, *Hexylene Glycol*, *Dipropylene Glycol* | گلیکول‌ها | حلال + رطوبت‌گیر + کمک به نفوذ؛ بالا در فهرست یعنی ۳ تا ۱۰٪؛ **Propanediol** غالباً از ذرت (ادعای «طبیعی»)؛ **Pentylene/Hexylene** ضدمیکروب هم هستند |
-| *Glycerin* | گلیسرین | رطوبت‌گیر اصلی؛ ۲ تا ۱۰٪؛ بالای ۱۵٪ چسبنده |
-| *Cyclopentasiloxane*, *Cyclohexasiloxane* | سیلیکون حلقوی فرّار | حامل سبک؛ «خشک» می‌شود؛ اروپا D4 را محدود و D5 را در شسته‌شونده‌ها ≤ ۰٫۱٪ کرده است (Reg. 2018/35، 2024/1328) |
-| *Isododecane*, *Isohexadecane*, *C13-14 Isoparaffin* | هیدروکربن‌های سبک | حامل فرّار در آرایش ماندگار و پاک‌کننده‌ها |
-| *Dimethyl Isosorbide*, *Diethylene Glycol Monoethyl Ether* (Transcutol) | حلال نفوذ‌دهنده | کنار مواد فعال سخت‌حل |
-| *Ethylhexyl Palmitate* | استر | گاهی به‌عنوان «حلال» ضدآفتاب |
+دربارهٔ نام INCI «*Aqua* / *Water*»، **چیست:** آب؛ **چه می‌فهمیم:** جایگاه اول در اغلب محصولات؛ ۵۰ تا ۹۰٪.
+
+دربارهٔ نام INCI «*Aqua (and) …* به‌شکل *Rosa Damascena Flower Water*»، **چیست:** آب گل (هیدروسل)؛ **چه می‌فهمیم:** ممکن است جایگزین کل آب باشد (گلاب، جلد ۳۷) یا ۱ تا ۵٪ برای ادعا.
+
+دربارهٔ نام INCI «*Aloe Barbadensis Leaf Juice* در جایگاه اول»، **چیست:** آب‌افزوده‌شده به پودر ۲۰۰:۱ یا ژل تازه؛ **چه می‌فهمیم:** «۹۹٪ آلوئه» از منظر برچسب درست است؛ از منظر فایده یعنی «۰٫۵٪ جامد» (جلد ۴۰).
+
+دربارهٔ نام INCI «*Alcohol Denat.*, *Alcohol*»، **چیست:** اتانول؛ **چه می‌فهمیم:** جایگاه دوم یا سوم: تونر/اسپری خشک‌کننده‌تر و سریع‌خشک؛ پس از نگه‌دارنده: حلال عصاره.
+
+دربارهٔ نام INCI «*Isopropyl Alcohol*»، **چیست:** ایزوپروپانول؛ **چه می‌فهمیم:** ضدعفونی‌کننده/حلال.
+
+دربارهٔ نام INCI «*Butylene Glycol*, *Propylene Glycol*, *Propanediol*, *Pentylene Glycol*, *Hexylene Glycol*, *Dipropylene Glycol*»، **چیست:** گلیکول‌ها؛ **چه می‌فهمیم:** حلال + رطوبت‌گیر + کمک به نفوذ؛ بالا در فهرست یعنی ۳ تا ۱۰٪؛ **Propanediol** غالباً از ذرت (ادعای «طبیعی»)؛ **Pentylene/Hexylene** ضدمیکروب هم هستند.
+
+دربارهٔ نام INCI «*Glycerin*»، **چیست:** گلیسرین؛ **چه می‌فهمیم:** رطوبت‌گیر اصلی؛ ۲ تا ۱۰٪؛ بالای ۱۵٪ چسبنده.
+
+دربارهٔ نام INCI «*Cyclopentasiloxane*, *Cyclohexasiloxane*»، **چیست:** سیلیکون حلقوی فرّار؛ **چه می‌فهمیم:** حامل سبک؛ «خشک» می‌شود؛ اروپا D4 را محدود و D5 را در شسته‌شونده‌ها ≤ ۰٫۱٪ کرده است (Reg. 2018/35، 2024/1328).
+
+دربارهٔ نام INCI «*Isododecane*, *Isohexadecane*, *C13-14 Isoparaffin*»، **چیست:** هیدروکربن‌های سبک؛ **چه می‌فهمیم:** حامل فرّار در آرایش ماندگار و پاک‌کننده‌ها.
+
+دربارهٔ نام INCI «*Dimethyl Isosorbide*, *Diethylene Glycol Monoethyl Ether* (Transcutol)»، **چیست:** حلال نفوذ‌دهنده؛ **چه می‌فهمیم:** کنار مواد فعال سخت‌حل.
+
+دربارهٔ نام INCI «*Ethylhexyl Palmitate*»، **چیست:** استر؛ **چه می‌فهمیم:** گاهی به‌عنوان «حلال» ضدآفتاب.
 
 ## ۴-۲ رطوبت‌گیرها (Humectant)
 
-| نام INCI | ویژگی خواندنی |
-|---|---|
-| *Glycerin* | مرجع؛ کارآمدترین/ارزان‌ترین؛ جایگاه ۲ تا ۴ معمول |
-| *Sodium Hyaluronate*, *Hyaluronic Acid*, *Hydrolyzed Hyaluronic Acid*, *Sodium Acetylated Hyaluronate*, *Sodium Hyaluronate Crosspolymer* | هیالورونیک در وزن‌های مولکولی مختلف؛ برچسب وزن مولکولی نمی‌گوید؛ غلظت معمول ۰٫۰۵ تا ۱٪ → همیشه پس از لنگر ۱٪ (جلد ۲۸) |
-| *Urea* | اوره؛ بالای ۵٪ نرم‌کنندهٔ شاخی؛ ممکن است هشدار |
-| *Sodium PCA*, *Sodium Lactate*, *Lactic Acid* (در pH بالا)، *Betaine*, *Trehalose*, *Sorbitol*, *Xylitol*, *Erythritol* | اجزای NMF و قندها |
-| *Panthenol* | پرو-ویتامین B5؛ رطوبت‌گیر + آرام‌کننده؛ ۰٫۵ تا ۵٪ |
-| *Hydroxyethyl Urea*, *Diglycerin*, *Polyglycerin-3* | رطوبت‌گیرهای کم‌چسبندگی |
-| *Saccharide Isomerate*, *Ectoin*, *Beta-Glucan* | رطوبت‌گیرهای «ادعایی» گران؛ معمولاً ≤ ۱٪ |
-| *Propanediol*, *Butylene Glycol* | دوگانه: حلال + رطوبت‌گیر |
+***Glycerin*:** مرجع؛ کارآمدترین/ارزان‌ترین؛ جایگاه ۲ تا ۴ معمول.
+
+***Sodium Hyaluronate*, *Hyaluronic Acid*, *Hydrolyzed Hyaluronic Acid*, *Sodium Acetylated Hyaluronate*, *Sodium Hyaluronate Crosspolymer*:** هیالورونیک در وزن‌های مولکولی مختلف؛ برچسب وزن مولکولی نمی‌گوید؛ غلظت معمول ۰٫۰۵ تا ۱٪ → همیشه پس از لنگر ۱٪ (جلد ۲۸).
+
+***Urea*:** اوره؛ بالای ۵٪ نرم‌کنندهٔ شاخی؛ ممکن است هشدار.
+
+***Sodium PCA*, *Sodium Lactate*, *Lactic Acid* (در pH بالا)، *Betaine*, *Trehalose*, *Sorbitol*, *Xylitol*, *Erythritol*:** اجزای NMF و قندها.
+
+***Panthenol*:** پرو-ویتامین B5؛ رطوبت‌گیر + آرام‌کننده؛ ۰٫۵ تا ۵٪.
+
+***Hydroxyethyl Urea*, *Diglycerin*, *Polyglycerin-3*:** رطوبت‌گیرهای کم‌چسبندگی.
+
+***Saccharide Isomerate*, *Ectoin*, *Beta-Glucan*:** رطوبت‌گیرهای «ادعایی» گران؛ معمولاً ≤ ۱٪.
+
+***Propanediol*, *Butylene Glycol*:** دوگانه: حلال + رطوبت‌گیر.
 
 ## ۴-۳ امولینت‌ها (Emollient): چهار خانواده
 
@@ -42,60 +55,85 @@ Emollient، Skin Conditioning و غیره. این فصل و سه فصل بعد،
 
 نام: *[جنس گونه] [اندام] Oil/Butter*. چند نشانهٔ خواندنی:
 
-| نام | حس/پایداری تقریبی | نکته |
-|---|---|---|
-| *Simmondsia Chinensis Seed Oil* (جوجوبا) | سبک؛ موم مایع؛ بسیار پایدار | — |
-| *Argania Spinosa Kernel Oil* (آرگان) | متوسط؛ پایدار | جایگاه در انتهای فهرست = ادعای بازاریابی |
-| *Helianthus Annuus Seed Oil* (آفتابگردان) | سبک؛ لینولئیک بالا؛ اکسیدپذیر (مگر High Oleic، که برچسب نمی‌گوید) | ارزان و رایج |
-| *Olea Europaea Fruit Oil* (زیتون) | غنی؛ پایدار | — |
-| *Cocos Nucifera Oil* (نارگیل) | جامد زیر ۲۴ درجه؛ پایدار | کومدون‌زای بالقوه در برخی |
-| *Butyrospermum Parkii Butter* (شی) | غنی؛ پایدار | — |
-| *Theobroma Cacao Seed Butter* (کاکائو) | سفت | — |
-| *Oenothera Biennis Oil*, *Borago Officinalis Seed Oil*, *Rosa Canina Fruit Oil*, *Linum Usitatissimum Seed Oil* | غنی از GLA/ALA؛ **اکسیدپذیر**؛ معمولاً ≤ ۲٪ | ویتامین E همراه ≠ نگه‌دارنده (جلد ۳۸) |
-| *Squalane* | از زیتون/نیشکر (هیدروژنه)؛ سبک؛ بسیار پایدار | *Squalene* (بدون a) اکسیدپذیر است |
-| *Hydrogenated Vegetable Oil*, *Hydrogenated Olive Oil* | کرهٔ سنتزشده؛ پایدار | — |
+دربارهٔ نام «*Simmondsia Chinensis Seed Oil* (جوجوبا)»، **حس/پایداری تقریبی:** سبک؛ موم مایع؛ بسیار پایدار؛ **نکته:** —.
+
+دربارهٔ نام «*Argania Spinosa Kernel Oil* (آرگان)»، **حس/پایداری تقریبی:** متوسط؛ پایدار؛ **نکته:** جایگاه در انتهای فهرست = ادعای بازاریابی.
+
+دربارهٔ نام «*Helianthus Annuus Seed Oil* (آفتابگردان)»، **حس/پایداری تقریبی:** سبک؛ لینولئیک بالا؛ اکسیدپذیر (مگر High Oleic، که برچسب نمی‌گوید)؛ **نکته:** ارزان و رایج.
+
+دربارهٔ نام «*Olea Europaea Fruit Oil* (زیتون)»، **حس/پایداری تقریبی:** غنی؛ پایدار؛ **نکته:** —.
+
+دربارهٔ نام «*Cocos Nucifera Oil* (نارگیل)»، **حس/پایداری تقریبی:** جامد زیر ۲۴ درجه؛ پایدار؛ **نکته:** کومدون‌زای بالقوه در برخی.
+
+دربارهٔ نام «*Butyrospermum Parkii Butter* (شی)»، **حس/پایداری تقریبی:** غنی؛ پایدار؛ **نکته:** —.
+
+دربارهٔ نام «*Theobroma Cacao Seed Butter* (کاکائو)»، **حس/پایداری تقریبی:** سفت؛ **نکته:** —.
+
+دربارهٔ نام «*Oenothera Biennis Oil*, *Borago Officinalis Seed Oil*, *Rosa Canina Fruit Oil*, *Linum Usitatissimum Seed Oil*»، **حس/پایداری تقریبی:** غنی از GLA/ALA؛ **اکسیدپذیر**؛ معمولاً ≤ ۲٪؛ **نکته:** ویتامین E همراه ≠ نگه‌دارنده (جلد ۳۸).
+
+دربارهٔ نام «*Squalane*»، **حس/پایداری تقریبی:** از زیتون/نیشکر (هیدروژنه)؛ سبک؛ بسیار پایدار؛ **نکته:** *Squalene* (بدون a) اکسیدپذیر است.
+
+دربارهٔ نام «*Hydrogenated Vegetable Oil*, *Hydrogenated Olive Oil*»، **حس/پایداری تقریبی:** کرهٔ سنتزشده؛ پایدار؛ **نکته:** —.
 
 ### ب) استرها (سنتزی یا نیمه‌سنتزی)
 
-| نام | حس | کاربرد خواندنی |
-|---|---|---|
-| *Caprylic/Capric Triglyceride* | سبک تا متوسط، نرم | «روغن نارگیل تجزیه‌شده»؛ رایج‌ترین امولینت |
-| *Isopropyl Myristate*, *Isopropyl Palmitate* | بسیار سبک، نفوذ‌دهنده | پاک‌کننده، لوسیون؛ کومدون‌زای بالقوه در جدول‌های قدیمی |
-| *C12-15 Alkyl Benzoate* | سبک، خشک | حل‌کنندهٔ فیلترهای UV؛ در ضدآفتاب‌ها بالا |
-| *Ethylhexyl Palmitate*, *Ethylhexyl Stearate* | متوسط | — |
-| *Coco-Caprylate/Caprate*, *Coco-Caprylate* | سبک؛ «جایگزین سیلیکون» | برچسب «silicone-free» |
-| *Dicaprylyl Carbonate*, *Dicaprylyl Ether* | بسیار سبک، خشک | ضدآفتاب، سرم روغنی |
-| *Cetyl Ethylhexanoate*, *Cetearyl Ethylhexanoate* | نرم، براق | — |
-| *Isoamyl Laurate*, *Isoamyl Cocoate* | سبک؛ «طبیعی» | جایگزین سیلیکون |
-| *Triheptanoin*, *Neopentyl Glycol Diheptanoate* | سبک | — |
-| *Pentaerythrityl Tetraisostearate*, *Triisostearin* | غنی، چسبنده | رژ، بالم |
-| *Myristyl Myristate*, *Cetyl Palmitate* | جامد؛ قوام | کرم غنی |
-| *Diisostearyl Malate*, *Octyldodecanol* (الکل) | براق، چسبنده | رژ، گلاس |
+دربارهٔ نام «*Caprylic/Capric Triglyceride*»، **حس:** سبک تا متوسط، نرم؛ **کاربرد خواندنی:** «روغن نارگیل تجزیه‌شده»؛ رایج‌ترین امولینت.
+
+دربارهٔ نام «*Isopropyl Myristate*, *Isopropyl Palmitate*»، **حس:** بسیار سبک، نفوذ‌دهنده؛ **کاربرد خواندنی:** پاک‌کننده، لوسیون؛ کومدون‌زای بالقوه در جدول‌های قدیمی.
+
+دربارهٔ نام «*C12-15 Alkyl Benzoate*»، **حس:** سبک، خشک؛ **کاربرد خواندنی:** حل‌کنندهٔ فیلترهای UV؛ در ضدآفتاب‌ها بالا.
+
+دربارهٔ نام «*Ethylhexyl Palmitate*, *Ethylhexyl Stearate*»، **حس:** متوسط؛ **کاربرد خواندنی:** —.
+
+دربارهٔ نام «*Coco-Caprylate/Caprate*, *Coco-Caprylate*»، **حس:** سبک؛ «جایگزین سیلیکون»؛ **کاربرد خواندنی:** برچسب «silicone-free».
+
+دربارهٔ نام «*Dicaprylyl Carbonate*, *Dicaprylyl Ether*»، **حس:** بسیار سبک، خشک؛ **کاربرد خواندنی:** ضدآفتاب، سرم روغنی.
+
+دربارهٔ نام «*Cetyl Ethylhexanoate*, *Cetearyl Ethylhexanoate*»، **حس:** نرم، براق؛ **کاربرد خواندنی:** —.
+
+دربارهٔ نام «*Isoamyl Laurate*, *Isoamyl Cocoate*»، **حس:** سبک؛ «طبیعی»؛ **کاربرد خواندنی:** جایگزین سیلیکون.
+
+دربارهٔ نام «*Triheptanoin*, *Neopentyl Glycol Diheptanoate*»، **حس:** سبک؛ **کاربرد خواندنی:** —.
+
+دربارهٔ نام «*Pentaerythrityl Tetraisostearate*, *Triisostearin*»، **حس:** غنی، چسبنده؛ **کاربرد خواندنی:** رژ، بالم.
+
+دربارهٔ نام «*Myristyl Myristate*, *Cetyl Palmitate*»، **حس:** جامد؛ قوام؛ **کاربرد خواندنی:** کرم غنی.
+
+دربارهٔ نام «*Diisostearyl Malate*, *Octyldodecanol* (الکل)»، **حس:** براق، چسبنده؛ **کاربرد خواندنی:** رژ، گلاس.
 
 ### ج) هیدروکربن‌ها
 
-| نام | نکته |
-|---|---|
-| *Paraffinum Liquidum* / *Mineral Oil* | روغن معدنی؛ انسدادی؛ ایمنی تثبیت‌شده در درجهٔ آرایشی (CIR 2012؛ SCCS) ؛ برچسب «بدون روغن معدنی» تجاری |
-| *Petrolatum* | وازلین؛ انسدادی‌ترین (TEWL −۹۸٪)؛ مرجع ترمیم سد |
-| *Cera Microcristallina* / *Microcrystalline Wax*, *Paraffin*, *Ozokerite*, *Ceresin* | موم‌های معدنی؛ ساختار استیک |
-| *Hydrogenated Polyisobutene*, *Polyisobutene*, *Polydecene* | روغن‌های سنتزی سبک؛ براقیت رژ |
-| *Isododecane*, *Isohexadecane* | فرّار؛ آرایش ماندگار |
+***Paraffinum Liquidum* / *Mineral Oil*:** روغن معدنی؛ انسدادی؛ ایمنی تثبیت‌شده در درجهٔ آرایشی (CIR 2012؛ SCCS) ؛ برچسب «بدون روغن معدنی» تجاری.
+
+***Petrolatum*:** وازلین؛ انسدادی‌ترین (TEWL −۹۸٪)؛ مرجع ترمیم سد.
+
+***Cera Microcristallina* / *Microcrystalline Wax*, *Paraffin*, *Ozokerite*, *Ceresin*:** موم‌های معدنی؛ ساختار استیک.
+
+***Hydrogenated Polyisobutene*, *Polyisobutene*, *Polydecene*:** روغن‌های سنتزی سبک؛ براقیت رژ.
+
+***Isododecane*, *Isohexadecane*:** فرّار؛ آرایش ماندگار.
 
 ### د) سیلیکون‌ها
 
-| نام | نوع | خواندن |
-|---|---|---|
-| *Dimethicone* | خطی؛ گرانروی پنهان | «نرم، غیرچسبنده»؛ ۰٫۵ تا ۵٪ در کرم؛ در پرایمر بالا |
-| *Dimethiconol* | با OH انتهایی؛ غلیظ | براقیت مو |
-| *Cyclopentasiloxane*, *Cyclohexasiloxane* | حلقوی، فرّار | حس «خشک»، حامل |
-| *Cyclomethicone* | مخلوط حلقوی (نام قدیمی) | — |
-| *Phenyl Trimethicone* | فنیل‌دار؛ براق | سرم مو |
-| *Amodimethicone*, *Bis-Aminopropyl Dimethicone* | آمینی؛ کاتیونی‌مانند | نرم‌کنندهٔ مو؛ تجمع بالقوه |
-| *Dimethicone Crosspolymer*, *Vinyl Dimethicone/Methicone Silsesquioxane Crosspolymer* | ژل/پودر سیلیکونی | پرایمر، حس مخملی |
-| *PEG-12 Dimethicone*, *PEG/PPG-18/18 Dimethicone*, *Cetyl PEG/PPG-10/1 Dimethicone* | سیلیکون امولسیفایر | W/Si؛ کرم‌های «سیلیکونی» و ضدآفتاب |
-| *Trisiloxane*, *Caprylyl Methicone* | سبک، فرّار/نیمه‌فرّار | پخش سریع |
-| *Silica* | معدنی (نه سیلیکون!) | مات‌کننده/جاذب |
+دربارهٔ نام «*Dimethicone*»، **نوع:** خطی؛ گرانروی پنهان؛ **خواندن:** «نرم، غیرچسبنده»؛ ۰٫۵ تا ۵٪ در کرم؛ در پرایمر بالا.
+
+دربارهٔ نام «*Dimethiconol*»، **نوع:** با OH انتهایی؛ غلیظ؛ **خواندن:** براقیت مو.
+
+دربارهٔ نام «*Cyclopentasiloxane*, *Cyclohexasiloxane*»، **نوع:** حلقوی، فرّار؛ **خواندن:** حس «خشک»، حامل.
+
+دربارهٔ نام «*Cyclomethicone*»، **نوع:** مخلوط حلقوی (نام قدیمی)؛ **خواندن:** —.
+
+دربارهٔ نام «*Phenyl Trimethicone*»، **نوع:** فنیل‌دار؛ براق؛ **خواندن:** سرم مو.
+
+دربارهٔ نام «*Amodimethicone*, *Bis-Aminopropyl Dimethicone*»، **نوع:** آمینی؛ کاتیونی‌مانند؛ **خواندن:** نرم‌کنندهٔ مو؛ تجمع بالقوه.
+
+دربارهٔ نام «*Dimethicone Crosspolymer*, *Vinyl Dimethicone/Methicone Silsesquioxane Crosspolymer*»، **نوع:** ژل/پودر سیلیکونی؛ **خواندن:** پرایمر، حس مخملی.
+
+دربارهٔ نام «*PEG-12 Dimethicone*, *PEG/PPG-18/18 Dimethicone*, *Cetyl PEG/PPG-10/1 Dimethicone*»، **نوع:** سیلیکون امولسیفایر؛ **خواندن:** W/Si؛ کرم‌های «سیلیکونی» و ضدآفتاب.
+
+دربارهٔ نام «*Trisiloxane*, *Caprylyl Methicone*»، **نوع:** سبک، فرّار/نیمه‌فرّار؛ **خواندن:** پخش سریع.
+
+دربارهٔ نام «*Silica*»، **نوع:** معدنی (نه سیلیکون!)؛ **خواندن:** مات‌کننده/جاذب.
 
 **نکتهٔ خواندن:** «Silicone-free» با *Caprylyl Methicone* یا *Trisiloxane* در فهرست،
 تناقض است. «بدون سیلیکون» را از فهرست بررسی کنید: هر نامی با -methicone، -siloxane،
@@ -106,21 +144,23 @@ Emollient، Skin Conditioning و غیره. این فصل و سه فصل بعد،
 ![طیف امولینت‌ها از نام (شماتیک): از فرّارهای سبک (Isododecane) تا بسته‌کننده‌های سنگین (Petrolatum)؛ جایگاه نسبی آموزشی است.](../images/svg/teyf-emolienthaa.svg)
 
 
-| سه نام اول | تفسیر |
-|---|---|
-| *Aqua, Glycerin, Butylene Glycol, Carbomer…* | ژل آبی سبک، بدون فاز روغنی اصلی؛ سرم |
-| *Aqua, Caprylic/Capric Triglyceride, Glycerin, Cetearyl Alcohol…* | امولسیون O/W متوسط؛ کرم یا لوسیون غنی‌تر |
-| *Cyclopentasiloxane, Dimethicone, Isododecane…* | محصول سیلیکونی بی‌آب: پرایمر یا سرم مو |
-| *Helianthus Annuus Seed Oil, Cera Alba, Butyrospermum Parkii Butter…* | بالم بی‌آب |
-| *Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine…* | شوینده (فصل ۵) |
+***Aqua, Glycerin, Butylene Glycol, Carbomer…*:** ژل آبی سبک، بدون فاز روغنی اصلی؛ سرم.
+
+***Aqua, Caprylic/Capric Triglyceride, Glycerin, Cetearyl Alcohol…*:** امولسیون O/W متوسط؛ کرم یا لوسیون غنی‌تر.
+
+***Cyclopentasiloxane, Dimethicone, Isododecane…*:** محصول سیلیکونی بی‌آب: پرایمر یا سرم مو.
+
+***Helianthus Annuus Seed Oil, Cera Alba, Butyrospermum Parkii Butter…*:** بالم بی‌آب.
+
+***Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine…*:** شوینده (فصل ۵).
 
 ## ۴-۵ سه سطح شواهد در این فصل
 
-| سطح | نمونه |
-|---|---|
-| تثبیت‌شده | عملکردهای CosIng؛ ایمنی روغن معدنی و وازلین درجهٔ آرایشی (CIR)؛ TEWL وازلین (Ghadially 1992) |
-| نوظهور | استرهای «زیست‌پایه» جایگزین سیلیکون؛ آلکان‌های گیاهی (*Coconut Alkanes*, *Undecane/Tridecane*)؛ ارزیابی زیست‌تجزیه‌پذیری سیلیکون‌ها (D4/D5/D6 در ECHA) |
-| روند تجاری | «بدون روغن معدنی = پاک‌تر»؛ «silicone-free» با سیلیکون جایگزین؛ «۹۹٪ آلوئه» |
+برای سطح «تثبیت‌شده»، نمونهٔ شاخص عملکردهای CosIng؛ ایمنی روغن معدنی و وازلین درجهٔ آرایشی (CIR)؛ TEWL وازلین (Ghadially 1992) است.
+
+برای سطح «نوظهور»، نمونهٔ شاخص استرهای «زیست‌پایه» جایگزین سیلیکون؛ آلکان‌های گیاهی (*Coconut Alkanes*, *Undecane/Tridecane*)؛ ارزیابی زیست‌تجزیه‌پذیری سیلیکون‌ها (D4/D5/D6 در ECHA) است.
+
+برای سطح «روند تجاری»، نمونهٔ شاخص «بدون روغن معدنی = پاک‌تر»؛ «silicone-free» با سیلیکون جایگزین؛ «۹۹٪ آلوئه» است.
 
 ## ۴-۶ پیام آموزشی
 

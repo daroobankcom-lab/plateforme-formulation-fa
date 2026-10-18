@@ -7,45 +7,45 @@
   <g direction="rtl" font-size="11.5" fill="#22302b">
     <rect x="40" y="78" width="820" height="30" rx="6" fill="#eaeee9"/>
     <text x="844" y="99" font-size="12">فرمول</text>
-    <text x="640" y="99" font-size="12">مشتق و درصد</text>
-    <text x="440" y="99" font-size="12">پوست هدف</text>
-    <text x="240" y="99" font-size="12">بسته</text>
-    <text x="120" y="99" font-size="12">ریسک اصلی</text>
+    <text x="690" y="99" font-size="12">مشتق و درصد</text>
+    <text x="420" y="99" font-size="12">پوست هدف</text>
+    <text x="330" y="99" font-size="12">بسته</text>
+    <text x="190" y="99" font-size="12">ریسک اصلی</text>
 
     <rect x="40" y="114" width="820" height="44" rx="8" fill="#e6f2ea" stroke="#9dc4ab"/>
     <text x="844" y="141">۱ · کرم شب آغازین</text>
-    <text x="640" y="141">رتینول ۰٫۱٪</text>
-    <text x="440" y="141">معمولی تا حساس</text>
-    <text x="240" y="141">تیوب / پمپ</text>
-    <text x="120" y="141" fill="#2f6b45">کم — مناسب شروع</text>
+    <text x="690" y="141">رتینول ۰٫۱٪</text>
+    <text x="420" y="141">معمولی تا حساس</text>
+    <text x="330" y="141">تیوب / پمپ</text>
+    <text x="190" y="141" fill="#2f6b45">کم — مناسب شروع</text>
 
     <rect x="40" y="164" width="820" height="44" rx="8" fill="#dfeee6" stroke="#9dc4ab"/>
     <text x="844" y="191">۲ · کرم شب استاندارد</text>
-    <text x="640" y="191">رتینول ۰٫۳٪</text>
-    <text x="440" y="191">معمولی تا خشک</text>
-    <text x="240" y="191">تیوب آلومینیومی</text>
-    <text x="120" y="191" fill="#7d4a12">تحریک در شروع تند</text>
+    <text x="690" y="191">رتینول ۰٫۳٪</text>
+    <text x="420" y="191">معمولی تا خشک</text>
+    <text x="330" y="191">تیوب آلومینیومی</text>
+    <text x="190" y="191" fill="#7d4a12">تحریک در شروع تند</text>
 
     <rect x="40" y="214" width="820" height="44" rx="8" fill="#f6ebd6" stroke="#e0c9a0"/>
     <text x="844" y="241">۳ · سرم روغنی</text>
-    <text x="640" y="241">رتینال ۰٫۰۵٪</text>
-    <text x="440" y="241">حساس و خشک</text>
-    <text x="240" y="241">ویال کهربایی + پمپ</text>
-    <text x="120" y="241" fill="#7d4a12">حساسیت پوست بسیار نازک</text>
+    <text x="690" y="241">رتینال ۰٫۰۵٪</text>
+    <text x="420" y="241">حساس و خشک</text>
+    <text x="330" y="241">ویال کهربایی + پمپ</text>
+    <text x="190" y="241" fill="#7d4a12">حساسیت پوست بسیار نازک</text>
 
     <rect x="40" y="264" width="820" height="44" rx="8" fill="#e6ecf7" stroke="#9db2d6"/>
     <text x="844" y="291">۴ · ژل‌کرم آکنه</text>
-    <text x="640" y="291">رتینول کپسولی ۰٫۱٪ + نیاسین‌آمید ۴٪</text>
-    <text x="440" y="291">چرب و آکنه‌ای</text>
-    <text x="240" y="291">تیوب / پمپ</text>
-    <text x="120" y="291" fill="#8f3f22">شکستن کپسول در همزن</text>
+    <text x="690" y="291">رتینول کپسولی ۰٫۱٪ + نیاسین‌آمید ۴٪</text>
+    <text x="420" y="291">چرب و آکنه‌ای</text>
+    <text x="330" y="291">تیوب / پمپ</text>
+    <text x="190" y="291" fill="#8f3f22">شکستن کپسول در همزن</text>
 
     <rect x="40" y="314" width="820" height="44" rx="8" fill="#f6e7e2" stroke="#d6a9a9"/>
     <text x="844" y="341">۵ · بالم بدن</text>
-    <text x="640" y="341">رتینیل پالمیتات (سقف معادل)</text>
-    <text x="440" y="341">بدن</text>
-    <text x="240" y="341">تیوب / پمپ</text>
-    <text x="120" y="341" fill="#7d4a12">اکسایش فاز چرب</text>
+    <text x="690" y="341">رتینیل پالمیتات (سقف معادل)</text>
+    <text x="420" y="341">بدن</text>
+    <text x="330" y="341">تیوب / پمپ</text>
+    <text x="190" y="341" fill="#7d4a12">اکسایش فاز چرب</text>
   </g>
 
   <rect x="40" y="374" width="820" height="96" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>

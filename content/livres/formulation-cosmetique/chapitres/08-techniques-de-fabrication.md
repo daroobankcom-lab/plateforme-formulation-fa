@@ -44,14 +44,17 @@ Ce procédé permet d'obtenir des émulsions fines et stables avec relativement 
 
 À chaque étape, des contrôles permettent de sécuriser la fabrication :
 
-| Étape | Contrôle | Objectif |
-|---|---|---|
-| Préparation des phases | pesée, température, aspect | conformité des matières premières |
-| Émulsification | température, vitesse, durée de cisaillement | taille des gouttes |
-| Refroidissement | vitesse, température de transfert | cristallisation, viscosité |
-| Ajout des actifs | température, ordre d'ajout | intégrité des actifs |
-| Ajustement | pH, viscosité, aspect | conformité au cahier des charges |
-| Fin de fabrication | aspect, odeur, densité | conformité du lot |
+Pour **Préparation des phases**, **Contrôle :** pesée, température, aspect; **Objectif :** conformité des matières premières.
+
+Pour **Émulsification**, **Contrôle :** température, vitesse, durée de cisaillement; **Objectif :** taille des gouttes.
+
+Pour **Refroidissement**, **Contrôle :** vitesse, température de transfert; **Objectif :** cristallisation, viscosité.
+
+Pour **Ajout des actifs**, **Contrôle :** température, ordre d'ajout; **Objectif :** intégrité des actifs.
+
+Pour **Ajustement**, **Contrôle :** pH, viscosité, aspect; **Objectif :** conformité au cahier des charges.
+
+Pour **Fin de fabrication**, **Contrôle :** aspect, odeur, densité; **Objectif :** conformité du lot.
 
 ## 8.6 Documenter le procédé
 

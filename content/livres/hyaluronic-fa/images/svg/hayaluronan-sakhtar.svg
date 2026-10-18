@@ -28,7 +28,7 @@
 
   <!-- Chaîne -->
   <rect x="40" y="268" width="820" height="98" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="850" y="296" font-size="13" text-anchor="end" fill="#22302b">زنجیرهٔ پلیمری (نمایشی): هر گره یک دی‌ساکارید</text>
+  <text direction="rtl" x="850" y="296" font-size="13" text-anchor="start" fill="#22302b">زنجیرهٔ پلیمری (نمایشی): هر گره یک دی‌ساکارید</text>
   <g>
     <circle cx="790" cy="332" r="11" fill="#cfe3d3" stroke="#8ab39a"/>
     <circle cx="755" cy="332" r="11" fill="#cfe3d3" stroke="#8ab39a"/>
@@ -54,7 +54,7 @@
 
   <!-- Bandeau bas -->
   <rect x="40" y="384" width="820" height="96" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="850" y="412" font-size="13" text-anchor="end" fill="#2f6b45">چرا این ساختار برای آب‌رسانی مهم است؟</text>
-  <text direction="rtl" x="850" y="438" font-size="12" text-anchor="end" fill="#22302b">هر گرم هیالورونان می‌تواند چند صد برابر وزن خود آب بگیرد؛ ظرفیت بالا، ولی موقتی.</text>
-  <text direction="rtl" x="850" y="462" font-size="12" text-anchor="end" fill="#5b6b64">نگه‌داشتن این آب، کار لیپیدهای میان‌سلولی و پوشانندهٔ رویی است.</text>
+  <text direction="rtl" x="850" y="412" font-size="13" text-anchor="start" fill="#2f6b45">چرا این ساختار برای آب‌رسانی مهم است؟</text>
+  <text direction="rtl" x="850" y="438" font-size="12" text-anchor="start" fill="#22302b">هر گرم هیالورونان می‌تواند چند صد برابر وزن خود آب بگیرد؛ ظرفیت بالا، ولی موقتی.</text>
+  <text direction="rtl" x="850" y="462" font-size="12" text-anchor="start" fill="#5b6b64">نگه‌داشتن این آب، کار لیپیدهای میان‌سلولی و پوشانندهٔ رویی است.</text>
 </svg>

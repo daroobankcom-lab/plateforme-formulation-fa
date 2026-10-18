@@ -10,17 +10,23 @@ Trois règles simples s'appliquent à tout cahier. Chaque page est datée et sig
 
 ## 26.2 Modèle de fiche d'essai
 
-| Rubrique | Contenu attendu |
-|---|---|
-| Référence de l'essai | Code, version de formule, date |
-| Objectif | Une phrase : ce que l'on cherche à démontrer |
-| Matières premières | Nom INCI, fournisseur, numéro de lot, pourcentage |
-| Matériel | Équipements utilisés, réglages (vitesse, durée, température) |
-| Mode opératoire | Étapes dans l'ordre, avec les températures et les temps |
-| Observations | Aspect, couleur, odeur, texture, pH, viscosité, à chaque étape |
-| Résultats | Mesures chiffrées, comparaison au témoin |
-| Conclusion | Acceptée, à corriger, rejetée, avec la raison |
-| Suite à donner | Action suivante, responsable, échéance |
+**Référence de l'essai —** Code, version de formule, date.
+
+**Objectif —** Une phrase : ce que l'on cherche à démontrer.
+
+**Matières premières —** Nom INCI, fournisseur, numéro de lot, pourcentage.
+
+**Matériel —** Équipements utilisés, réglages (vitesse, durée, température).
+
+**Mode opératoire —** Étapes dans l'ordre, avec les températures et les temps.
+
+**Observations —** Aspect, couleur, odeur, texture, pH, viscosité, à chaque étape.
+
+**Résultats —** Mesures chiffrées, comparaison au témoin.
+
+**Conclusion —** Acceptée, à corriger, rejetée, avec la raison.
+
+**Suite à donner —** Action suivante, responsable, échéance.
 
 Un exemple de fiche rédigée pour une émulsion de soin :
 

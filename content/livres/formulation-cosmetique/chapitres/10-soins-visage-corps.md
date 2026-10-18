@@ -17,13 +17,15 @@ La forme galénique détermine l'usage, la sensation et la stabilité. Les princ
 
 Une crème O/W typique s'organise autour de cinq fonctions :
 
-| Fonction | Rôle | Exemples de matières |
-|---|---|---|
-| Émollients | confort, barrière | esters, huiles végétales |
-| Humectants | hydratation | glycérine, butylène glycol |
-| Système émulsionnant | stabilité | cétylstéaryl glucoside, émulsionnants non ioniques |
-| Épaississants | texture, stabilité | gommes, polymères acryliques |
-| Conservateurs | sécurité | systèmes conservateurs (chapitre 6) |
+Pour **Émollients**, **Rôle :** confort, barrière; **Exemples de matières :** esters, huiles végétales.
+
+Pour **Humectants**, **Rôle :** hydratation; **Exemples de matières :** glycérine, butylène glycol.
+
+Pour **Système émulsionnant**, **Rôle :** stabilité; **Exemples de matières :** cétylstéaryl glucoside, émulsionnants non ioniques.
+
+Pour **Épaississants**, **Rôle :** texture, stabilité; **Exemples de matières :** gommes, polymères acryliques.
+
+Pour **Conservateurs**, **Rôle :** sécurité; **Exemples de matières :** systèmes conservateurs (chapitre 6).
 
 La proportion de phase grasse, la nature des émollients et la présence de polymères déterminent la sensorialité : une crème peut être « riche » sans être grasse, si la phase huileuse est bien choisie.
 

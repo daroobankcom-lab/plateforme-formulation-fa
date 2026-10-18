@@ -73,11 +73,12 @@
 
 **واژه‌های کلیدی برای جست‌وجوی علمی (برای ادامهٔ مطالعه):**
 
-| موضوع | واژه‌های جست‌وجو |
-|---|---|
-| مولکول | hyaluronan, hyaluronic acid, CD44, hyaluronidase |
-| نفوذ | penetration, molecular weight, Raman spectroscopy, tape stripping |
-| سد و آب | TEWL, corneometry, NMF, ceramide, filaggrin |
-| فرمول | emulsion, gelling agent, stability, rheology, preservative |
-| ادعا | claim substantiation, in vivo hydration, ISO 24444 |
+**مولکول:** hyaluronan, hyaluronic acid, CD44, hyaluronidase.
 
+**نفوذ:** penetration, molecular weight, Raman spectroscopy, tape stripping.
+
+**سد و آب:** TEWL, corneometry, NMF, ceramide, filaggrin.
+
+**فرمول:** emulsion, gelling agent, stability, rheology, preservative.
+
+**ادعا:** claim substantiation, in vivo hydration, ISO 24444.

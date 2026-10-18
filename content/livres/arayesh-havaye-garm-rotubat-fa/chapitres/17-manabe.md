@@ -44,7 +44,7 @@
 
 | # | مرجع | موضوع |
 |---|---|---|
-| ۱ | Cosmetic Ingredient Review (CIR). Safety assessments | ارزیابی ایمنی پودرها، سیلیکون‌ها و فیلم‌سازها |
+| ۱ | Cosmetic Ingredient Review (CIR). Safety assessments | ارزیابی ایمنی پودر‌ها، سیلیکون‌ها و فیلم‌سازها |
 | ۲ | Scientific Committee on Consumer Safety (SCCS). Opinions | نظرهای علمی دربارهٔ فیلترها و مواد محدود |
 | ۳ | Loden M. Effect of moisturizers on epidermal barrier function. *Clin Dermatol.* | مبنای مرطوب‌سازی پیش از آرایش و تحمل پوست |
 | ۴ | Draelos ZD. The science behind skin care: Cleansers. *J Cosmet Dermatol.* | مبنای پاک‌سازی ملایم و پرهیز از مالش |

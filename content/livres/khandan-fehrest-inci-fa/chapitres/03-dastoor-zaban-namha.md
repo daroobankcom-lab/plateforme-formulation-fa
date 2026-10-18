@@ -6,18 +6,25 @@
 
 ## ۳-۱ ده قاعدهٔ عمومی
 
-| قاعده | نمونه |
-|---|---|
-| ۱. انگلیسی ساده‌شده با حروف بزرگ آغازین هر واژه | *Cetearyl Alcohol* |
-| ۲. نام‌های گیاهی: لاتین لینه‌ای (جنس + گونه) + اندام + شکل | *Rosa Damascena Flower Water* |
-| ۳. مشتق‌های شیمیایی: ریشهٔ مادهٔ مادر + پسوند گروه عاملی | *Tocopheryl Acetate* (استر توکوفرول) |
-| ۴. عدد پس از PEG/PPG/Polyglyceryl = تعداد متوسط واحد | *PEG-40 Hydrogenated Castor Oil* |
-| ۵. نمک‌ها: کاتیون + آنیون | *Sodium Lauryl Sulfate*، *Potassium Sorbate* |
-| ۶. پلیمرها: «Polymer»، «Copolymer»، «Crosspolymer» با مونومرها | *Acrylates/C10-30 Alkyl Acrylate Crosspolymer* |
-| ۷. زنجیره‌های آلکیل: نام رایج (Lauryl=C12، Myristyl=C14، Cetyl=C16، Stearyl=C18) یا بازه (C12-15) | *C12-15 Alkyl Benzoate* |
-| ۸. «Hydrogenated», «Hydrolyzed», «Hydroxylated», «Sulfated» = فرایند | *Hydrolyzed Wheat Protein* |
-| ۹. ترکیب دو ماده با «/» = مخلوط یا کوپلیمر | *Caprylic/Capric Triglyceride* |
-| ۱۰. مخفف‌های رسمی: PEG, PPG, TEA, MEA, DEA, MIPA, HCl, PCA, EDTA, BHT, BHA (butylated), PVP, HDI, DMDM | *TEA-Lauryl Sulfate* |
+**۱. انگلیسی ساده‌شده با حروف بزرگ آغازین هر واژه:** *Cetearyl Alcohol*.
+
+**۲. نام‌های گیاهی: لاتین لینه‌ای (جنس + گونه) + اندام + شکل:** *Rosa Damascena Flower Water*.
+
+**۳. مشتق‌های شیمیایی: ریشهٔ مادهٔ مادر + پسوند گروه عاملی:** *Tocopheryl Acetate* (استر توکوفرول).
+
+**۴. عدد پس از PEG/PPG/Polyglyceryl = تعداد متوسط واحد:** *PEG-40 Hydrogenated Castor Oil*.
+
+**۵. نمک‌ها: کاتیون + آنیون:** *Sodium Lauryl Sulfate*، *Potassium Sorbate*.
+
+**۶. پلیمرها: «Polymer»، «Copolymer»، «Crosspolymer» با مونومرها:** *Acrylates/C10-30 Alkyl Acrylate Crosspolymer*.
+
+**۷. زنجیره‌های آلکیل: نام رایج (Lauryl=C12، Myristyl=C14، Cetyl=C16، Stearyl=C18) یا بازه (C12-15):** *C12-15 Alkyl Benzoate*.
+
+**۸. «Hydrogenated», «Hydrolyzed», «Hydroxylated», «Sulfated» = فرایند:** *Hydrolyzed Wheat Protein*.
+
+**۹. ترکیب دو ماده با «/» = مخلوط یا کوپلیمر:** *Caprylic/Capric Triglyceride*.
+
+**۱۰. مخفف‌های رسمی: PEG, PPG, TEA, MEA, DEA, MIPA, HCl, PCA, EDTA, BHT, BHA (butylated), PVP, HDI, DMDM:** *TEA-Lauryl Sulfate*.
 
 ## ۳-۲ نام‌های گیاهی: ساختار چهاربخشی
 
@@ -26,13 +33,15 @@
 
 **[جنس] [گونه] [اندام] [شکل]** — با افزوده‌های اختیاری.
 
-| جزء | گزینه‌ها | نمونه |
-|---|---|---|
-| جنس + گونه | لاتین لینه‌ای؛ گاهی نام رایج در پرانتز (US) | *Simmondsia Chinensis* (جوجوبا) |
-| اندام | Seed, Kernel, Fruit, Flower, Leaf, Root, Bark, Stem, Peel, Bud, Sprout, Wood, Resin, Whole Plant | *Seed* |
-| شکل | Oil, Butter, Wax, Extract, Water, Juice, Powder, Meal, Flour, Cera (wax), Protein, Ferment Filtrate | *Oil* |
-| پیشوند فرایند | Hydrogenated, Hydrolyzed, Unsaponifiables, Oil Unsaponifiables | *Hydrogenated Jojoba Oil* |
-| پسوند فرایند | Extract در حلال → حلال جدا فهرست می‌شود | *Camellia Sinensis Leaf Extract* + *Glycerin* |
+دربارهٔ جزء «جنس + گونه»، **گزینه‌ها:** لاتین لینه‌ای؛ گاهی نام رایج در پرانتز (US)؛ **نمونه:** *Simmondsia Chinensis* (جوجوبا).
+
+دربارهٔ جزء «اندام»، **گزینه‌ها:** Seed, Kernel, Fruit, Flower, Leaf, Root, Bark, Stem, Peel, Bud, Sprout, Wood, Resin, Whole Plant؛ **نمونه:** *Seed*.
+
+دربارهٔ جزء «شکل»، **گزینه‌ها:** Oil, Butter, Wax, Extract, Water, Juice, Powder, Meal, Flour, Cera (wax), Protein, Ferment Filtrate؛ **نمونه:** *Oil*.
+
+دربارهٔ جزء «پیشوند فرایند»، **گزینه‌ها:** Hydrogenated, Hydrolyzed, Unsaponifiables, Oil Unsaponifiables؛ **نمونه:** *Hydrogenated Jojoba Oil*.
+
+دربارهٔ جزء «پسوند فرایند»، **گزینه‌ها:** Extract در حلال → حلال جدا فهرست می‌شود؛ **نمونه:** *Camellia Sinensis Leaf Extract* + *Glycerin*.
 
 **سه نکتهٔ خواندن:**
 ۱. «Extract» دربارهٔ **حلال و غلظت** هیچ نمی‌گوید؛ عصارهٔ تجاری اغلب ۱ تا ۵٪ مادهٔ گیاهی در
@@ -66,89 +75,127 @@
 ![دستور زبان یک نام INCI: شش نمونه که به ریشه، گروه عاملی، شمارنده و شکل تجزیه شده‌اند.](../images/svg/dastoor-zaban-yek-nam.svg)
 
 
-| پسوند | گروه | نمونه | کاربرد معمول |
-|---|---|---|---|
-| -ol | الکل | *Cetyl Alcohol* | قوام‌دهنده، هم‌امولسیفایر |
-| -ate (پس از -yl) | استر | *Isopropyl Palmitate* | امولینت |
-| -ate (پس از فلز) | نمک | *Sodium Benzoate* | نگه‌دارنده، تنظیم pH |
-| -ic Acid | اسید | *Stearic Acid* | قوام، pH |
-| -amide | آمید | *Cocamide MEA* | کف‌کننده |
-| -amine | آمین | *Triethanolamine* | خنثی‌ساز |
-| -eth-n | اتوکسیله (الکل) | *Laureth-4* | سورفکتانت غیریونی |
-| PEG-n | اتوکسیله (استر/روغن) | *PEG-7 Glyceryl Cocoate* | امولسیفایر، حل‌کننده |
-| PPG-n | پروپوکسیله | *PPG-15 Stearyl Ether* | امولینت |
-| -sulfate / -sulfonate / -sulfosuccinate | آنیونی | *Sodium Laureth Sulfate* | شوینده |
-| -glucoside | قند + الکل چرب | *Decyl Glucoside* | غیریونی ملایم |
-| -betaine / -sultaine | آمفوتری | *Cocamidopropyl Betaine* | هم‌سورفکتانت |
-| -ium Chloride / -monium | کاتیونی | *Cetrimonium Chloride* | نرم‌کننده |
-| -one (siloxane) / -methicone | سیلیکون | *Dimethicone*, *Cyclopentasiloxane* | حس، براقیت |
-| -crosspolymer / -copolymer | پلیمر شبکه‌ای / کوپلیمر | *Carbomer*, *Acrylates Copolymer* | قوام، فیلم |
-| Hydroxy- | هیدروکسیل | *Hydroxyethylcellulose* | قوام |
-| -yl Glycol / -diol | دی‌ال | *Pentylene Glycol*, *1,2-Hexanediol* | رطوبت‌گیر + ضدمیکروب |
+دربارهٔ پسوند «-ol»، **گروه:** الکل؛ **نمونه:** *Cetyl Alcohol*؛ **کاربرد معمول:** قوام‌دهنده، هم‌امولسیفایر.
+
+دربارهٔ پسوند «-ate (پس از -yl)»، **گروه:** استر؛ **نمونه:** *Isopropyl Palmitate*؛ **کاربرد معمول:** امولینت.
+
+دربارهٔ پسوند «-ate (پس از فلز)»، **گروه:** نمک؛ **نمونه:** *Sodium Benzoate*؛ **کاربرد معمول:** نگه‌دارنده، تنظیم pH.
+
+دربارهٔ پسوند «-ic Acid»، **گروه:** اسید؛ **نمونه:** *Stearic Acid*؛ **کاربرد معمول:** قوام، pH.
+
+دربارهٔ پسوند «-amide»، **گروه:** آمید؛ **نمونه:** *Cocamide MEA*؛ **کاربرد معمول:** کف‌کننده.
+
+دربارهٔ پسوند «-amine»، **گروه:** آمین؛ **نمونه:** *Triethanolamine*؛ **کاربرد معمول:** خنثی‌ساز.
+
+دربارهٔ پسوند «-eth-n»، **گروه:** اتوکسیله (الکل)؛ **نمونه:** *Laureth-4*؛ **کاربرد معمول:** سورفکتانت غیریونی.
+
+دربارهٔ پسوند «PEG-n»، **گروه:** اتوکسیله (استر/روغن)؛ **نمونه:** *PEG-7 Glyceryl Cocoate*؛ **کاربرد معمول:** امولسیفایر، حل‌کننده.
+
+دربارهٔ پسوند «PPG-n»، **گروه:** پروپوکسیله؛ **نمونه:** *PPG-15 Stearyl Ether*؛ **کاربرد معمول:** امولینت.
+
+دربارهٔ پسوند «-sulfate / -sulfonate / -sulfosuccinate»، **گروه:** آنیونی؛ **نمونه:** *Sodium Laureth Sulfate*؛ **کاربرد معمول:** شوینده.
+
+دربارهٔ پسوند «-glucoside»، **گروه:** قند + الکل چرب؛ **نمونه:** *Decyl Glucoside*؛ **کاربرد معمول:** غیریونی ملایم.
+
+دربارهٔ پسوند «-betaine / -sultaine»، **گروه:** آمفوتری؛ **نمونه:** *Cocamidopropyl Betaine*؛ **کاربرد معمول:** هم‌سورفکتانت.
+
+دربارهٔ پسوند «-ium Chloride / -monium»، **گروه:** کاتیونی؛ **نمونه:** *Cetrimonium Chloride*؛ **کاربرد معمول:** نرم‌کننده.
+
+دربارهٔ پسوند «-one (siloxane) / -methicone»، **گروه:** سیلیکون؛ **نمونه:** *Dimethicone*, *Cyclopentasiloxane*؛ **کاربرد معمول:** حس، براقیت.
+
+دربارهٔ پسوند «-crosspolymer / -copolymer»، **گروه:** پلیمر شبکه‌ای / کوپلیمر؛ **نمونه:** *Carbomer*, *Acrylates Copolymer*؛ **کاربرد معمول:** قوام، فیلم.
+
+دربارهٔ پسوند «Hydroxy-»، **گروه:** هیدروکسیل؛ **نمونه:** *Hydroxyethylcellulose*؛ **کاربرد معمول:** قوام.
+
+دربارهٔ پسوند «-yl Glycol / -diol»، **گروه:** دی‌ال؛ **نمونه:** *Pentylene Glycol*, *1,2-Hexanediol*؛ **کاربرد معمول:** رطوبت‌گیر + ضدمیکروب.
 
 ## ۳-۵ عددها در نام
 
-| عدد | معنا | نمونه | تفسیر |
-|---|---|---|---|
-| PEG-n / -eth-n | میانگین مول اکسید اتیلن | *Laureth-2* vs *Laureth-23* | عدد کوچک: چربی‌دوست‌تر (W/O، قوام)؛ بزرگ: آب‌دوست‌تر (حل‌کننده) |
-| Polyglyceryl-n | تعداد واحد گلیسرول | *Polyglyceryl-3 Diisostearate* (W/O) vs *Polyglyceryl-10 Laurate* (O/W) | همان منطق |
-| C-n | طول زنجیره | *C13-14 Isoparaffin* | — |
-| عدد در پلیمر | گاهی گرانروی/درجه | *Carbomer* بدون عدد در INCI (۹۴۰، ۹۸۰ نام تجاری) | — |
-| Acrylates/C10-30 | زنجیرهٔ جانبی | — | — |
-| CI 7xxxx | رنگ معدنی | *CI 77891* | 77xxx معدنی، 1xxxx تا 7xxxx آلی |
-| Dimethicone عدد ندارد | گرانروی روی برچسب نمی‌آید | *Dimethicone* | ۵ cSt و ۱۰۰۰ cSt یک نام |
+دربارهٔ عدد «PEG-n / -eth-n»، **معنا:** میانگین مول اکسید اتیلن؛ **نمونه:** *Laureth-2* vs *Laureth-23*؛ **تفسیر:** عدد کوچک: چربی‌دوست‌تر (W/O، قوام)؛ بزرگ: آب‌دوست‌تر (حل‌کننده).
+
+دربارهٔ عدد «Polyglyceryl-n»، **معنا:** تعداد واحد گلیسرول؛ **نمونه:** *Polyglyceryl-3 Diisostearate* (W/O) vs *Polyglyceryl-10 Laurate* (O/W)؛ **تفسیر:** همان منطق.
+
+دربارهٔ عدد «C-n»، **معنا:** طول زنجیره؛ **نمونه:** *C13-14 Isoparaffin*؛ **تفسیر:** —.
+
+دربارهٔ عدد «عدد در پلیمر»، **معنا:** گاهی گرانروی/درجه؛ **نمونه:** *Carbomer* بدون عدد در INCI (۹۴۰، ۹۸۰ نام تجاری)؛ **تفسیر:** —.
+
+دربارهٔ عدد «Acrylates/C10-30»، **معنا:** زنجیرهٔ جانبی؛ **نمونه:** —؛ **تفسیر:** —.
+
+دربارهٔ عدد «CI 7xxxx»، **معنا:** رنگ معدنی؛ **نمونه:** *CI 77891*؛ **تفسیر:** 77xxx معدنی، 1xxxx تا 7xxxx آلی.
+
+دربارهٔ عدد «Dimethicone عدد ندارد»، **معنا:** گرانروی روی برچسب نمی‌آید؛ **نمونه:** *Dimethicone*؛ **تفسیر:** ۵ cSt و ۱۰۰۰ cSt یک نام.
 
 ## ۳-۶ پیشوندهای فرایند و منبع
 
-| پیشوند | معنا | نمونه |
-|---|---|---|
-| Hydrogenated | اشباع‌شده (جامدتر، پایدارتر) | *Hydrogenated Vegetable Oil* |
-| Hydrolyzed | شکسته‌شده به قطعات کوچک‌تر | *Hydrolyzed Keratin* |
-| Hydroxypropyl / Hydroxyethyl | اتر سلولز | *Hydroxypropyl Methylcellulose* |
-| Quaternium-n / Polyquaternium-n | کاتیونی شماره‌دار | *Polyquaternium-7* |
-| Bis- / Tri- / Tetra- | تعداد گروه | *Bis-PEG-18 Methyl Ether Dimethyl Silane* |
-| Iso- | شاخه‌دار | *Isopropyl*, *Isostearyl* |
-| Sodium / Potassium / Ammonium / Magnesium / Zinc / TEA / MEA | کاتیون نمک | *Ammonium Lauryl Sulfate* |
-| Disodium / Trisodium / Tetrasodium | تعداد سدیم | *Tetrasodium EDTA* |
-| Cera / Oleum / Aqua / Lac / Mel | لاتین: موم، روغن، آب، شیر، عسل (کاربرد EU) | *Cera Alba* (موم زنبور) |
-| Sclerotium / Xanthomonas / Lactobacillus | نام میکروب تولیدکننده | *Sclerotium Gum*, *Lactobacillus Ferment* |
+دربارهٔ پیشوند «Hydrogenated»، **معنا:** اشباع‌شده (جامدتر، پایدارتر)؛ **نمونه:** *Hydrogenated Vegetable Oil*.
+
+دربارهٔ پیشوند «Hydrolyzed»، **معنا:** شکسته‌شده به قطعات کوچک‌تر؛ **نمونه:** *Hydrolyzed Keratin*.
+
+دربارهٔ پیشوند «Hydroxypropyl / Hydroxyethyl»، **معنا:** اتر سلولز؛ **نمونه:** *Hydroxypropyl Methylcellulose*.
+
+دربارهٔ پیشوند «Quaternium-n / Polyquaternium-n»، **معنا:** کاتیونی شماره‌دار؛ **نمونه:** *Polyquaternium-7*.
+
+دربارهٔ پیشوند «Bis- / Tri- / Tetra-»، **معنا:** تعداد گروه؛ **نمونه:** *Bis-PEG-18 Methyl Ether Dimethyl Silane*.
+
+دربارهٔ پیشوند «Iso-»، **معنا:** شاخه‌دار؛ **نمونه:** *Isopropyl*, *Isostearyl*.
+
+دربارهٔ پیشوند «Sodium / Potassium / Ammonium / Magnesium / Zinc / TEA / MEA»، **معنا:** کاتیون نمک؛ **نمونه:** *Ammonium Lauryl Sulfate*.
+
+دربارهٔ پیشوند «Disodium / Trisodium / Tetrasodium»، **معنا:** تعداد سدیم؛ **نمونه:** *Tetrasodium EDTA*.
+
+دربارهٔ پیشوند «Cera / Oleum / Aqua / Lac / Mel»، **معنا:** لاتین: موم، روغن، آب، شیر، عسل (کاربرد EU)؛ **نمونه:** *Cera Alba* (موم زنبور).
+
+دربارهٔ پیشوند «Sclerotium / Xanthomonas / Lactobacillus»، **معنا:** نام میکروب تولیدکننده؛ **نمونه:** *Sclerotium Gum*, *Lactobacillus Ferment*.
 
 ## ۳-۷ نام‌هایی که فریب می‌دهند
 
-| نام | به نظر می‌رسد | در واقع |
-|---|---|---|
-| *Cetearyl Alcohol*, *Cetyl Alcohol* | «الکل» خشک‌کننده | الکل چرب؛ نرم‌کننده و قوام‌دهنده |
-| *Alcohol Denat.* | الکل | اتانول تقلیب‌شده؛ این یکی فرّار و خشک‌کننده در غلظت بالا |
-| *Sodium Hyaluronate* | «سدیم» | نمک هیالورونیک؛ همان ماده |
-| *Tocopherol* | ویتامین E «درمانی» | غالباً آنتی‌اکسیدان روغن در ۰٫۰۵ تا ۰٫۵٪ |
-| *Parfum* | «پارافین»؟ | عطر |
-| *Paraffinum Liquidum* | — | روغن معدنی (mineral oil) |
-| *Petrolatum* | — | وازلین |
-| *Butylene Glycol* | «بوتیل = خطرناک»؟ | حلال/رطوبت‌گیر رایج و ایمن در ارزیابی CIR |
-| *Ethylhexylglycerin* | «گلیسیرین»؟ | تقویت‌کنندهٔ نگه‌دارنده |
-| *Benzyl Alcohol* | الکل | نگه‌دارنده و حلال عطر؛ آلرژن اعلام‌شونده |
-| *Sodium Benzoate*, *Potassium Sorbate* | «نمک» | نگه‌دارنده‌های اسیدی ملایم (pH < ۵٫۵) |
-| *Caprylyl Glycol*, *1,2-Hexanediol* | رطوبت‌گیر | هم رطوبت‌گیر، هم ضدمیکروب (نگه‌دارندهٔ «غیررسمی») |
-| *Fragrance-Free* روی جلو + *Parfum* نیست اما *Linalool* هست | بدون عطر | اسانس یا مواد معطر پوشانندهٔ بو (masking) می‌تواند حاضر باشد |
-| *Mineral Oil* / *Paraffinum Liquidum* | «نفتی = بد» | درجهٔ آرایشی خالص؛ ایمنی تثبیت‌شده (CIR) |
+دربارهٔ نام «*Cetearyl Alcohol*, *Cetyl Alcohol*»، **به نظر می‌رسد:** «الکل» خشک‌کننده؛ **در واقع:** الکل چرب؛ نرم‌کننده و قوام‌دهنده.
+
+دربارهٔ نام «*Alcohol Denat.*»، **به نظر می‌رسد:** الکل؛ **در واقع:** اتانول تقلیب‌شده؛ این یکی فرّار و خشک‌کننده در غلظت بالا.
+
+دربارهٔ نام «*Sodium Hyaluronate*»، **به نظر می‌رسد:** «سدیم»؛ **در واقع:** نمک هیالورونیک؛ همان ماده.
+
+دربارهٔ نام «*Tocopherol*»، **به نظر می‌رسد:** ویتامین E «درمانی»؛ **در واقع:** غالباً آنتی‌اکسیدان روغن در ۰٫۰۵ تا ۰٫۵٪.
+
+دربارهٔ نام «*Parfum*»، **به نظر می‌رسد:** «پارافین»؟؛ **در واقع:** عطر.
+
+دربارهٔ نام «*Paraffinum Liquidum*»، **به نظر می‌رسد:** —؛ **در واقع:** روغن معدنی (mineral oil).
+
+دربارهٔ نام «*Petrolatum*»، **به نظر می‌رسد:** —؛ **در واقع:** وازلین.
+
+دربارهٔ نام «*Butylene Glycol*»، **به نظر می‌رسد:** «بوتیل = خطرناک»؟؛ **در واقع:** حلال/رطوبت‌گیر رایج و ایمن در ارزیابی CIR.
+
+دربارهٔ نام «*Ethylhexylglycerin*»، **به نظر می‌رسد:** «گلیسیرین»؟؛ **در واقع:** تقویت‌کنندهٔ نگه‌دارنده.
+
+دربارهٔ نام «*Benzyl Alcohol*»، **به نظر می‌رسد:** الکل؛ **در واقع:** نگه‌دارنده و حلال عطر؛ آلرژن اعلام‌شونده.
+
+دربارهٔ نام «*Sodium Benzoate*, *Potassium Sorbate*»، **به نظر می‌رسد:** «نمک»؛ **در واقع:** نگه‌دارنده‌های اسیدی ملایم (pH < ۵٫۵).
+
+دربارهٔ نام «*Caprylyl Glycol*, *1,2-Hexanediol*»، **به نظر می‌رسد:** رطوبت‌گیر؛ **در واقع:** هم رطوبت‌گیر، هم ضدمیکروب (نگه‌دارندهٔ «غیررسمی»).
+
+دربارهٔ نام «*Fragrance-Free* روی جلو + *Parfum* نیست اما *Linalool* هست»، **به نظر می‌رسد:** بدون عطر؛ **در واقع:** اسانس یا مواد معطر پوشانندهٔ بو (masking) می‌تواند حاضر باشد.
+
+دربارهٔ نام «*Mineral Oil* / *Paraffinum Liquidum*»، **به نظر می‌رسد:** «نفتی = بد»؛ **در واقع:** درجهٔ آرایشی خالص؛ ایمنی تثبیت‌شده (CIR).
 
 ## ۳-۸ تمرین: پنج نام ناشناخته را بخوانید
 
-| نام | تجزیه | نتیجه |
-|---|---|---|
-| *Polyglyceryl-4 Caprate* | پلی‌گلیسرول ۴ واحد + استر C10 | امولسیفایر/حل‌کنندهٔ غیریونی ملایم، O/W سبک |
-| *Sodium Cocoyl Isethionate* | نمک سدیم + آسیل نارگیل + ایزتیونات | سورفکتانت آنیونی ملایم (سیندت) |
-| *Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine* | تریازین با دو گروه اتیل‌هگزیل | فیلتر UV آلی پهن‌طیف (Tinosorb S / Bemotrizinol) |
-| *Hydroxypropyl Starch Phosphate* | نشاستهٔ اتری‌شده و فسفاته | قوام‌دهنده/حس پودری |
-| *Cetearyl Olivate, Sorbitan Olivate* | الکل چرب + استر زیتون؛ سوربیتان + استر زیتون | جفت امولسیفایر O/W بر پایهٔ زیتون (Olivem 1000 نام تجاری) |
+دربارهٔ نام «*Polyglyceryl-4 Caprate*»، **تجزیه:** پلی‌گلیسرول ۴ واحد + استر C10؛ **نتیجه:** امولسیفایر/حل‌کنندهٔ غیریونی ملایم، O/W سبک.
+
+دربارهٔ نام «*Sodium Cocoyl Isethionate*»، **تجزیه:** نمک سدیم + آسیل نارگیل + ایزتیونات؛ **نتیجه:** سورفکتانت آنیونی ملایم (سیندت).
+
+دربارهٔ نام «*Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine*»، **تجزیه:** تریازین با دو گروه اتیل‌هگزیل؛ **نتیجه:** فیلتر UV آلی پهن‌طیف (Tinosorb S / Bemotrizinol).
+
+دربارهٔ نام «*Hydroxypropyl Starch Phosphate*»، **تجزیه:** نشاستهٔ اتری‌شده و فسفاته؛ **نتیجه:** قوام‌دهنده/حس پودری.
+
+دربارهٔ نام «*Cetearyl Olivate, Sorbitan Olivate*»، **تجزیه:** الکل چرب + استر زیتون؛ سوربیتان + استر زیتون؛ **نتیجه:** جفت امولسیفایر O/W بر پایهٔ زیتون (Olivem 1000 نام تجاری).
 
 ## ۳-۹ سه سطح شواهد در این فصل
 
-| سطح | نمونه |
-|---|---|
-| تثبیت‌شده | قواعد نام‌گذاری PCPC؛ ساختار چهاربخشی گیاهی؛ معنای PEG-n |
-| نوظهور | نام‌های جدید برای مواد زیست‌فناورانه (Ferment, Exosome) و معدنی مهندسی‌شده؛ بحث بر سر نام‌گذاری «Bio-» |
-| روند تجاری | نوشتن نام تجاری یا «Complex» در فهرست؛ «Vegetable Glycerin» به‌جای *Glycerin* |
+برای سطح «تثبیت‌شده»، نمونهٔ شاخص قواعد نام‌گذاری PCPC؛ ساختار چهاربخشی گیاهی؛ معنای PEG-n است.
+
+برای سطح «نوظهور»، نمونهٔ شاخص نام‌های جدید برای مواد زیست‌فناورانه (Ferment, Exosome) و معدنی مهندسی‌شده؛ بحث بر سر نام‌گذاری «Bio-» است.
+
+برای سطح «روند تجاری»، نمونهٔ شاخص نوشتن نام تجاری یا «Complex» در فهرست؛ «Vegetable Glycerin» به‌جای *Glycerin* است.
 
 ## ۳-۱۰ پیام آموزشی
 
