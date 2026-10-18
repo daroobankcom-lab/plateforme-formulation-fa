@@ -53,7 +53,7 @@ export default function Header() {
               height: 40,
               borderRadius: 10,
               background: "var(--pine)",
-              color: "#fff",
+              color: "var(--white)",
               display: "grid",
               placeItems: "center",
               fontWeight: 800,

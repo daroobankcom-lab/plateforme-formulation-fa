@@ -46,7 +46,7 @@ export default function CartIcon() {
             height: 20,
             borderRadius: 10,
             background: "var(--brass-d)",
-            color: "#fff",
+            color: "var(--white)",
             fontSize: "0.72rem",
             fontWeight: 800,
             display: "grid",

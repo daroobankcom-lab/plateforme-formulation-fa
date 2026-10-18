@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { lireCours, lireLivresPublies, lireArticles } from "@/lib/catalog";
+import { lireCours, lireLivresPublies, lireArticlesResumes } from "@/lib/catalog";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
@@ -39,7 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  const articles: MetadataRoute.Sitemap = lireArticles().map((a) => ({
+  const articles: MetadataRoute.Sitemap = lireArticlesResumes().map((a) => ({
     url: `${SITE_URL}/blog/${a.slug}`,
     lastModified: a.date ? new Date(a.date) : auj,
     changeFrequency: "yearly" as const,

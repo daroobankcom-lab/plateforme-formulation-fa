@@ -1,5 +1,6 @@
 import { envoyerMessage } from "./actions";
-import { alternates } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { alternates, SITE_URL } from "@/lib/seo";
 
 export const metadata = {
   ...alternates("/contact"),
@@ -11,6 +12,17 @@ export const metadata = {
 export default function ContactPage() {
   return (
     <main>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "ContactPage",
+          name: "تماس با کاسمتیک‌پرو",
+          description: "سؤال، مشاوره یا پیشنهاد خود را با تیم کاسمتیک‌پرو در میان بگذارید.",
+          url: new URL("/contact", SITE_URL).toString(),
+          inLanguage: "fa-IR",
+          publisher: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
+        }}
+      />
       <section className="section section--tight">
         <div className="container" style={{ maxWidth: 720 }}>
           <p className="eyebrow">تماس با ما</p>

@@ -5,8 +5,8 @@ export default function NotFound() {
     <main>
       <section
         style={{
-          background: "#143024",
-          color: "#E4EFE7",
+          background: "var(--pine-dd)",
+          color: "var(--mint-l)",
           textAlign: "center",
           padding: "120px 22px",
         }}
@@ -17,7 +17,7 @@ export default function NotFound() {
               fontSize: 14,
               fontWeight: 700,
               letterSpacing: 2,
-              color: "#e8d5a8",
+              color: "var(--sand-l)",
               margin: "0 0 16px",
             }}
           >
@@ -26,7 +26,7 @@ export default function NotFound() {
           <h1 style={{ fontSize: 40, fontWeight: 800, margin: "0 0 16px", lineHeight: 1.3 }}>
             این صفحه پیدا نشد
           </h1>
-          <p style={{ fontSize: 16, lineHeight: 1.9, color: "#9db0a8", margin: "0 0 32px" }}>
+          <p style={{ fontSize: 16, lineHeight: 1.9, color: "var(--sage)", margin: "0 0 32px" }}>
             صفحه‌ای که به دنبال آن هستید حذف شده، جابه‌جا شده یا هرگز وجود نداشته است.
             از صفحه اصلی به دوره‌ها، کتاب‌ها و مقالات بروید.
           </p>
@@ -41,8 +41,8 @@ export default function NotFound() {
             <Link
               href="/"
               style={{
-                background: "#e8d5a8",
-                color: "#143024",
+                background: "var(--sand-l)",
+                color: "var(--pine-dd)",
                 padding: "12px 28px",
                 borderRadius: 999,
                 fontWeight: 700,
@@ -54,8 +54,8 @@ export default function NotFound() {
             <Link
               href="/courses"
               style={{
-                border: "1px solid #9db0a8",
-                color: "#E4EFE7",
+                border: "1px solid var(--sage)",
+                color: "var(--mint-l)",
                 padding: "12px 28px",
                 borderRadius: 999,
                 fontWeight: 700,

@@ -19,6 +19,11 @@ data/distribution.json
 data/carts.json
 data/orders.json
 
+# Securite : jetons revoques (liste de deni) et fichiers JSON illisibles
+data/revoked.json
+data/corrompus/
+data/*.tmp
+
 # Systeme
 .DS_Store
 Thumbs.db

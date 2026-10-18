@@ -45,7 +45,7 @@ export default function HomePage() {
         }}
       />
       {/* ------------------------------- هدر ------------------------------- */}
-      <section style={{ position: "relative", overflow: "hidden", background: "#143024" }}>
+      <section style={{ position: "relative", overflow: "hidden", background: "var(--pine-dd)" }}>
         <img
           src="/images/hero-lab.jpg"
           alt=""
@@ -60,10 +60,10 @@ export default function HomePage() {
           }}
         />
         <div className="container" style={{ position: "relative", padding: "96px 22px 88px", maxWidth: 1160 }}>
-          <p className="eyebrow" style={{ color: "#e8d5a8" }}>
+          <p className="eyebrow" style={{ color: "var(--sand-l)" }}>
             آکادمی تخصصی فرمولاسیون آرایشی و بهداشتی
           </p>
-          <h1 style={{ color: "#fff", fontSize: "clamp(2rem, 4.6vw, 3.2rem)", maxWidth: 720, lineHeight: 1.45 }}>
+          <h1 style={{ color: "var(--white)", fontSize: "clamp(2rem, 4.6vw, 3.2rem)", maxWidth: 720, lineHeight: 1.45 }}>
             فرمولاسیون را حرفه‌ای بیاموزید؛ از ایده تا محصولی که می‌ماند
           </h1>
           <p style={{ color: "#d6e2dd", fontSize: "1.12rem", maxWidth: 620, lineHeight: 2, margin: "18px 0 32px" }}>
@@ -72,8 +72,8 @@ export default function HomePage() {
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
             <Link href="/courses" className="btn btn--gold">۳۱ دوره ویدیویی</Link>
-            <Link href="/in-person" className="btn btn--ghost" style={{ color: "#fff", borderColor: "rgba(255,255,255,0.55)" }}>آموزش حضوری</Link>
-            <Link href="/distance-learning" className="btn btn--ghost" style={{ color: "#fff", borderColor: "rgba(255,255,255,0.55)" }}>آموزش آنلاین زنده</Link>
+            <Link href="/in-person" className="btn btn--ghost" style={{ color: "var(--white)", borderColor: "rgba(255,255,255,0.55)" }}>آموزش حضوری</Link>
+            <Link href="/distance-learning" className="btn btn--ghost" style={{ color: "var(--white)", borderColor: "rgba(255,255,255,0.55)" }}>آموزش آنلاین زنده</Link>
           </div>
 
           <div
@@ -82,7 +82,7 @@ export default function HomePage() {
               flexWrap: "wrap",
               gap: 36,
               marginTop: 52,
-              color: "#e8d5a8",
+              color: "var(--sand-l)",
             }}
           >
             {[
@@ -93,7 +93,7 @@ export default function HomePage() {
             ].map((s) => (
               <div key={s.t}>
                 <div style={{ fontSize: "1.75rem", fontWeight: 800, lineHeight: 1.2 }}>{s.n}</div>
-                <div style={{ color: "#9db0a8", fontSize: "0.88rem" }}>{s.t}</div>
+                <div style={{ color: "var(--sage)", fontSize: "0.88rem" }}>{s.t}</div>
               </div>
             ))}
           </div>
@@ -172,7 +172,7 @@ export default function HomePage() {
           <div className="grid grid--3">
             {livres.map((l) => (
               <Link key={l.slug} href={"/books/" + l.slug} className="card" style={{ textDecoration: "none", color: "inherit" }}>
-                <div style={{ background: "#2b2118", height: 190, overflow: "hidden" }}>
+                <div style={{ background: "var(--espresso)", height: 190, overflow: "hidden" }}>
                   <BookCover titre={l.titre} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
                 </div>
                 <div className="card-body">
@@ -222,7 +222,7 @@ export default function HomePage() {
                     placeItems: "center",
                     fontWeight: 800,
                     fontSize: "1.25rem",
-                    color: "#e8d5a8",
+                    color: "var(--sand-l)",
                     marginBottom: 14,
                   }}
                 >
@@ -314,7 +314,7 @@ export default function HomePage() {
             }}
           >
             <div>
-              <h2 style={{ color: "#fff", fontSize: "1.55rem", marginBottom: 8 }}>
+              <h2 style={{ color: "var(--white)", fontSize: "1.55rem", marginBottom: 8 }}>
                 آماده‌اید اولین فرمول خود را بسازید؟
               </h2>
               <p style={{ color: "#d6e2dd", margin: 0 }}>
@@ -338,12 +338,12 @@ export default function HomePage() {
 
 function teinteFond(nom: string): string {
   const teintes: Record<string, string> = {
-    pin: "#E4EFE7",
-    laiton: "#F6EBD6",
-    argile: "#F8E7DD",
-    prune: "#EFE2EE",
-    sauge: "#E7F0E8",
-    encre: "#E6EAEA",
+    pin: "var(--mint-l)",
+    laiton: "var(--brass-l)",
+    argile: "var(--blush-l)",
+    prune: "var(--orchid-l)",
+    sauge: "var(--mint)",
+    encre: "var(--mist)",
   };
-  return teintes[(nom || "").toLowerCase()] || "#E4EFE7";
+  return teintes[(nom || "").toLowerCase()] || "var(--mint-l)";
 }

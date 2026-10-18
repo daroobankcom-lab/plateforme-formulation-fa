@@ -33,5 +33,16 @@ COPY docker/entrypoint.sh /entrypoint.sh
 RUN sed -i 's/\r$//' /entrypoint.sh \
     && chmod +x /entrypoint.sh \
     && mkdir -p /app/data /app/content
+
+# --- Securite : execution sans les droits root (audit 2026-10) -------------
+# Un processus root dans le conteneur donnait a un attaquant ayant reussi a
+# executer du code un acces total au conteneur et aux volumes montes
+# (data/ = comptes, achats ; content/ = livres). On cree un utilisateur
+# dedie et on lui donne la propriete des repertoires de travail.
+RUN addgroup -g 10001 -S nodejs \
+    && adduser -u 10001 -S nodejs -G nodejs \
+    && chown -R nodejs:nodejs /app /entrypoint.sh
+USER nodejs
+
 EXPOSE 3000
 ENTRYPOINT ["/entrypoint.sh"]

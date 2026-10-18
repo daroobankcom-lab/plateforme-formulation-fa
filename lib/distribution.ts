@@ -1,8 +1,6 @@
 import crypto from "node:crypto";
-import fs from "node:fs";
-import path from "node:path";
 import type { Article } from "./catalog";
-import { DATA_DIR, assurerData, lireJson } from "./store";
+import { lireJson, modifierJson } from "./store";
 
 export type ModePublication = "api" | "manuel";
 export type EtatDiffusion = "a_generer" | "brouillon" | "approuve" | "publie" | "echec";
@@ -66,17 +64,10 @@ export type Variante = {
 };
 
 const FICHIER = "distribution.json";
-const chemin = () => path.join(DATA_DIR, FICHIER);
 
 function lire(): Variante[] { return lireJson<Variante[]>(FICHIER, []); }
 
-function ecrireAtomique(valeur: Variante[]): void {
-  assurerData();
-  const cible = chemin();
-  const tmp = cible + ".tmp";
-  fs.writeFileSync(tmp, JSON.stringify(valeur, null, 2), "utf8");
-  fs.renameSync(tmp, cible);
-}
+/* Écriture désormais centralisée dans store.ts (atomique + cache invalidé). */
 
 export function lireVariantes(articleSlug?: string): Variante[] {
   const liste = lire();
@@ -168,20 +159,21 @@ L’URL source à inclure exactement est: ${source}`;
       provenance: { passerelle: "OmniRoute", alias, format: "fa-distribution-v1" },
     };
     const autres = lire().filter((x) => !(x.articleSlug === article.slug && x.revision === revision && x.plateforme === p.id));
-    ecrireAtomique([v, ...autres]);
+    modifierJson<Variante[]>(FICHIER, [], () => [v, ...autres]);
     return v;
   } finally { clearTimeout(minuteur); }
 }
 
 export function modifierVariante(id: string, patch: Partial<Pick<Variante, "titre" | "corps" | "etat" | "externalId" | "externalUrl" | "erreur" | "approuveLe" | "publieLe">>): Variante {
   let resultat: Variante | null = null;
-  const liste = lire().map((v) => {
-    if (v.id !== id) return v;
-    resultat = { ...v, ...patch, majLe: new Date().toISOString() };
-    return resultat;
-  });
+  modifierJson<Variante[]>(FICHIER, [], (liste) =>
+    liste.map((v) => {
+      if (v.id !== id) return v;
+      resultat = { ...v, ...patch, majLe: new Date().toISOString() };
+      return resultat;
+    }),
+  );
   if (!resultat) throw new Error("Brouillon introuvable.");
-  ecrireAtomique(liste);
   return resultat;
 }
 

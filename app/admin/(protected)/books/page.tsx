@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   basculerPublicationLivre,
   enregistrerLivreAdmin,
@@ -49,7 +50,7 @@ export default async function AdminBooksPage({
       )}
 
       {/* فرم ایجاد / ویرایش */}
-      <div style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px", marginBottom: 24 }}>
+      <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px", marginBottom: 24 }}>
         <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.15rem", margin: "0 0 4px" }}>
           {enEdition ? "ویرایش کتاب" : "افزودن کتاب جدید"}
         </h3>
@@ -142,16 +143,16 @@ export default async function AdminBooksPage({
               {enEdition ? "ذخیره تغییرات" : "ایجاد کتاب"}
             </button>
             {enEdition && (
-              <a href="/admin/books" className="btn btn--ghost">
+              <Link href="/admin/books" className="btn btn--ghost">
                 انصراف
-              </a>
+              </Link>
             )}
           </div>
         </form>
       </div>
 
       {/* کاتالوگ */}
-      <div style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px" }}>
+      <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px" }}>
         <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.15rem", margin: "0 0 14px" }}>کاتالوگ</h3>
         {livres.length === 0 ? (
           <p className="muted">هنوز کتابی ثبت نشده است.</p>
@@ -191,9 +192,12 @@ export default async function AdminBooksPage({
                     </td>
                     <td>
                       <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
-                        <a href={"/admin/books?edition=" + encodeURIComponent(l.slug)} className="btn btn--ghost btn--sm">
+                        <Link
+                          href={"/admin/books?edition=" + encodeURIComponent(l.slug)}
+                          className="btn btn--ghost btn--sm"
+                        >
                           ویرایش
-                        </a>
+                        </Link>
                         <form action={basculerPublicationLivre}>
                           <input type="hidden" name="slug" value={l.slug} />
                           <button className="btn btn--light btn--sm" type="submit">

@@ -1,6 +1,6 @@
 // lib/purchase.ts — ثبت خرید (حالت نمایشی : تأیید فوری، بدون پرداخت واقعی)
 // قیمت همیشه سمت سرور از کاتالوگ خوانده می‌شود — هرگز از مرورگر.
-import { ecrireJson, lireJson } from "./store";
+import { lireJson, modifierJson } from "./store";
 import { lireCoursParSlug, lireLivre, type Cours, type Livre } from "./catalog";
 
 export type Achat = {
@@ -20,9 +20,7 @@ export function lireAchats(): Achat[] {
   return Array.isArray(l) ? l : [];
 }
 
-function ecrireAchats(liste: Achat[]): void {
-  ecrireJson("purchases.json", liste);
-}
+const FICHIER = "purchases.json";
 
 export function achatsDe(email: string): Achat[] {
   const cible = (email || "").trim().toLowerCase();
@@ -38,42 +36,55 @@ export function possede(email: string, type: "book" | "course", slug: string): b
 /** خرید را ثبت می‌کند؛ اگر قبلاً خریداری شده باشد همان رکورد قبلی برمی‌گردد. */
 export function enregistrerAchat(email: string, type: "book" | "course", slug: string): Achat | null {
   const cible = email.trim().toLowerCase();
-  const existant = achatsDe(cible).find((a) => a.type === type && a.slug === slug);
-  if (existant) return existant;
 
-  let article: Livre | Cours | null = null;
+  // Prix et titre sont résolus AVANT l'écriture, depuis le catalogue :
+  // jamais depuis ce que le navigateur envoie.
   let titre = "";
   let montant = 0;
   if (type === "book") {
     const livre = lireLivre(slug);
     if (!livre || !livre.publie) return null;
-    article = livre;
     titre = livre.titre;
     montant = livre.prix;
   } else {
     const cours = lireCoursParSlug(slug);
     if (!cours) return null;
-    article = cours;
     titre = cours.titre;
     montant = cours.prix;
   }
 
-  const liste = lireAchats();
-  const ref = "ORD-" + new Date().getFullYear() + "-" + String(liste.length + 1).padStart(4, "0");
-  const achat: Achat = {
-    id: "ach_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
-    ref,
-    email: cible,
-    type,
-    slug,
-    titre,
-    montant,
-    statut: "paye",
-    createdAt: new Date().toISOString(),
-  };
-  liste.push(achat);
-  ecrireAchats(liste);
-  return achat;
+  let resultat: Achat | null = null;
+
+  // Cycle « lire → vérifier → écrire » réalisé en une seule opération
+  // atomique : un double clic ou deux requêtes simultanées ne créent plus
+  // qu'un seul achat.
+  modifierJson<Achat[]>(FICHIER, [], (liste) => {
+    const deja = liste.find(
+      (a) => a.email === cible && a.type === type && a.slug === slug && a.statut === "paye",
+    );
+    if (deja) {
+      resultat = deja;
+      return liste;
+    }
+
+    const achat: Achat = {
+      id: "ach_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
+      // Les achats utilisent le préfixe ACH- : ils ne peuvent plus être
+      // confondus avec les références de commande ORD-.
+      ref: "ACH-" + new Date().getFullYear() + "-" + Date.now().toString(36).toUpperCase(),
+      email: cible,
+      type,
+      slug,
+      titre,
+      montant,
+      statut: "paye",
+      createdAt: new Date().toISOString(),
+    };
+    resultat = achat;
+    return [...liste, achat];
+  });
+
+  return resultat;
 }
 
 export function statistiques() {

@@ -1,6 +1,14 @@
 // lib/orders.ts — مدیریت سفارشات
+//
+// Audit 2026-10 :
+//  • écritures ATOMIQUES via `modifierJson` (plus de fichier tronqué) ;
+//  • références de commande non devinables : avant, `ORD-2026-00001`…,
+//    `ORD-2026-00002`… permettaient d'énumérer les commandes d'un simple
+//    coup de boucle. Un suffixe aléatoire est ajouté ;
+//  • le compteur est dérivé du plus grand numéro existant : supprimer une
+//    commande ne peut plus produire deux références identiques.
 import crypto from "node:crypto";
-import { lireJson, ecrireJson } from "./store";
+import { lireJson, modifierJson } from "./store";
 import type { CartLine } from "./cart";
 
 export type OrderLine = {
@@ -25,12 +33,10 @@ export type Order = {
   paidAt?: string;
 };
 
-function lireOrders(): Order[] {
-  return lireJson<Order[]>("orders.json", []);
-}
+const FICHIER = "orders.json";
 
-function ecrireOrders(liste: Order[]): void {
-  ecrireJson("orders.json", liste);
+function lireOrders(): Order[] {
+  return lireJson<Order[]>(FICHIER, []);
 }
 
 export function lireOrder(ref: string): Order | null {
@@ -44,40 +50,71 @@ export function ordersDe(email: string): Order[] {
     .sort((a, b) => (a.createdAt < b.createdAt ? 1 : -1));
 }
 
+/** Prochain numéro de commande, dérivé du plus grand déjà utilisé. */
+function prochainNumero(liste: Order[], annee: number): number {
+  const prefixe = `ORD-${annee}-`;
+  let max = 0;
+  for (const o of liste) {
+    const m = /^ORD-(\d{4})-(\d+)/.exec(o.ref || "");
+    if (!m) continue;
+    if (Number(m[1]) !== annee) continue;
+    const n = Number(m[2]);
+    if (Number.isFinite(n) && n > max) max = n;
+  }
+  return max + 1;
+}
+
 export function creerOrder(email: string, lines: CartLine[], total: number): Order {
-  const liste = lireOrders();
-  const ref = "ORD-" + new Date().getFullYear() + "-" + String(liste.length + 1).padStart(5, "0");
-  const order: Order = {
-    id: "ord_" + crypto.randomBytes(16).toString("hex"),
-    ref,
-    email: email.trim().toLowerCase(),
-    lines: lines.map((l) => ({
-      type: l.type,
-      slug: l.slug,
-      titre: l.titre,
-      sousTitre: l.sousTitre,
-      prix: l.prix,
-      quantity: l.quantity,
-    })),
-    total,
-    statut: "en_attente",
-    createdAt: new Date().toISOString(),
-  };
-  liste.push(order);
-  ecrireOrders(liste);
+  const annee = new Date().getFullYear();
+  let order: Order | null = null;
+
+  modifierJson<Order[]>(FICHIER, [], (liste) => {
+    const numero = prochainNumero(liste, annee);
+    // Suffixe aléatoire : la référence n'est plus énumérable.
+    const ref = `ORD-${annee}-${String(numero).padStart(5, "0")}-${crypto
+      .randomBytes(2)
+      .toString("hex")
+      .toUpperCase()}`;
+    order = {
+      id: "ord_" + crypto.randomBytes(16).toString("hex"),
+      ref,
+      email: email.trim().toLowerCase(),
+      lines: lines.map((l) => ({
+        type: l.type,
+        slug: l.slug,
+        titre: l.titre,
+        sousTitre: l.sousTitre,
+        prix: l.prix,
+        quantity: l.quantity,
+      })),
+      total,
+      statut: "en_attente",
+      createdAt: new Date().toISOString(),
+    };
+    liste.push(order);
+    return liste;
+  });
+
+  if (!order) throw new Error("Impossible de créer la commande");
   return order;
 }
 
 export function marquerPaye(ref: string, provider?: string, paymentRef?: string): Order | null {
-  const liste = lireOrders();
-  const order = liste.find((o) => o.ref === ref);
-  if (!order) return null;
-  order.statut = "paye";
-  order.paidAt = new Date().toISOString();
-  if (provider) order.paymentProvider = provider;
-  if (paymentRef) order.paymentRef = paymentRef;
-  ecrireOrders(liste);
-  return order;
+  let maj: Order | null = null;
+
+  modifierJson<Order[]>(FICHIER, [], (liste) => {
+    const order = liste.find((o) => o.ref === ref);
+    if (!order) return liste;
+    // Idempotent : rejouer un callback de passerelle ne duplique rien.
+    order.statut = "paye";
+    order.paidAt = order.paidAt || new Date().toISOString();
+    if (provider) order.paymentProvider = provider;
+    if (paymentRef) order.paymentRef = paymentRef;
+    maj = order;
+    return liste;
+  });
+
+  return maj;
 }
 
 export function statistiquesOrders() {
@@ -85,7 +122,18 @@ export function statistiquesOrders() {
   return {
     nombre: payes.length,
     ca: payes.reduce((s, o) => s + (o.total || 0), 0),
-    livres: payes.reduce((s, o) => s + o.lines.filter((l) => l.type === "book").reduce((a, l) => a + l.quantity, 0), 0),
-    cours: payes.reduce((s, o) => s + o.lines.filter((l) => l.type === "course").reduce((a, l) => a + l.quantity, 0), 0),
+    livres: payes.reduce(
+      (s, o) => s + o.lines.filter((l) => l.type === "book").reduce((a, l) => a + l.quantity, 0),
+      0,
+    ),
+    cours: payes.reduce(
+      (s, o) => s + o.lines.filter((l) => l.type === "course").reduce((a, l) => a + l.quantity, 0),
+      0,
+    ),
   };
+}
+
+/** Exporté pour les tests : nombre de commandes enregistrées. */
+export function _nombreOrders(): number {
+  return lireOrders().length;
 }

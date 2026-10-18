@@ -1,6 +1,7 @@
 import { lireFaq } from "@/lib/catalog";
 import JsonLd from "@/components/JsonLd";
 import { alternates } from "@/lib/seo";
+import Link from "next/link";
 
 export const dynamic = "force-dynamic";
 
@@ -31,22 +32,14 @@ export default function FaqPage() {
           <p className="eyebrow">راهنما</p>
           <h1 style={{ fontSize: "2.25rem" }}>پرسش‌های متداول</h1>
           <p className="lede">
-            اگر پاسخ خود را اینجا پیدا نکردید، از <a href="/contact">صفحه تماس</a> با ما در میان بگذارید.
+            اگر پاسخ خود را اینجا پیدا نکردید، از <Link href="/contact">صفحه تماس</Link> با ما در میان بگذارید.
           </p>
 
           <div style={{ marginTop: 30, display: "grid", gap: 12 }}>
             {faq.map((f) => (
-              <details
-                key={f.q}
-                style={{
-                  background: "var(--white)",
-                  border: "1px solid var(--line)",
-                  borderRadius: 12,
-                  padding: "18px 22px",
-                }}
-              >
-                <summary style={{ cursor: "pointer", fontWeight: 800, fontSize: "1.02rem" }}>{f.q}</summary>
-                <p style={{ margin: "12px 0 0", lineHeight: 2.1, color: "var(--mut)" }}>{f.a}</p>
+              <details key={f.q} className="faq-item">
+                <summary>{f.q}</summary>
+                <p>{f.a}</p>
               </details>
             ))}
           </div>

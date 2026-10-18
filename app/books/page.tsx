@@ -2,7 +2,8 @@ import Link from "next/link";
 import BookCover from "@/components/BookCover";
 import { lireLivresPublies } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
-import { alternates } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { alternates, SITE_URL, descriptionSeo } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -15,8 +16,32 @@ export const metadata = {
 export default function BooksPage() {
   const livres = lireLivresPublies();
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "فروشگاه کتاب دیجیتال فرمولاسیون آرایشی",
+    url: new URL("/books", SITE_URL).toString(),
+    inLanguage: "fa-IR",
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: livres.length,
+      itemListElement: livres.map((l, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        item: {
+          "@type": "Book",
+          name: l.titre,
+          url: new URL(`/books/${l.slug}`, SITE_URL).toString(),
+          description: descriptionSeo(l.resume),
+          inLanguage: "fa-IR",
+        },
+      })),
+    },
+  };
+
   return (
     <main>
+      <JsonLd data={jsonLd} />
       <section className="section section--tight">
         <div className="container">
           <p className="eyebrow">فروشگاه کتاب</p>
@@ -33,7 +58,7 @@ export default function BooksPage() {
           <div className="grid grid--3">
             {livres.map((l) => (
               <Link key={l.slug} href={"/books/" + l.slug} className="card" style={{ textDecoration: "none", color: "inherit" }}>
-                <div style={{ background: "#2b2118", height: 210, overflow: "hidden" }}>
+                <div style={{ background: "var(--espresso)", height: 210, overflow: "hidden" }}>
                   <BookCover titre={l.titre} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
                 </div>
                 <div className="card-body">

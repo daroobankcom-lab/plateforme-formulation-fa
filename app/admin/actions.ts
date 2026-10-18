@@ -2,15 +2,17 @@
 
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import {
   creerJetonAdmin,
   identifiantsAdminValides,
+  revoquerJetonAdmin,
   verifierJetonAdmin,
   NOM_COOKIE_ADMIN,
   DUREE_COOKIE_ADMIN,
 } from "@/lib/auth";
-import { ecrireJson, lireJson, slugifier } from "@/lib/store";
+import { modifierJson, slugifier } from "@/lib/store";
+import { ipClient, tentative, reinitialiser } from "@/lib/rate-limit";
 import { lireArticle, lireLivre, lireLivres, lireTousArticles, slugLibreLivre, type Article, type BlocArticle, type Livre } from "@/lib/catalog";
 import { enregistrerFichier } from "@/lib/files";
 import { empreinteArticle, genererVariante, lireVariantes, modifierVariante, plateforme, publierVariante } from "@/lib/distribution";
@@ -41,11 +43,40 @@ function retourner(chemin: string, etat: "ok" | "ko", message: string): never {
 /* --------------------------------- نشست --------------------------------- */
 
 export async function connexionAdmin(fd: FormData): Promise<void> {
-  const utilisateur = texte(fd, "utilisateur");
+  const utilisateur = texte(fd, "utilisateur").slice(0, 120);
   const motDePasse = texte(fd, "motDePasse");
+
+  // --- Protection prioritaire de l'espace d'administration -------------
+  // Sans limite, un attaquant pouvait tester des milliers de mots de passe
+  // (force brute). Règle : 5 essais / 10 min par IP, puis blocage 30 min,
+  // et une seconde limite propre au nom d'utilisateur visé.
+  const ip = ipClient(await headers());
+  const parIp = tentative("admin-login", ip);
+  // Clé sur le nom d'utilisateur SEUL (sans l'IP) : un attaquant qui
+  // distribue ses requêtes sur plusieurs adresses reste bloqué.
+  const parCompte = tentative("admin-login", "compte:" + utilisateur.toLowerCase());
+  if (!parIp.ok || !parCompte.ok) {
+    const attente = Math.max(parIp.reessayerDans, parCompte.reessayerDans);
+    console.warn(
+      `[securite] Connexion admin bloquée (ip=${ip}, utilisateur="${utilisateur}") — réessai dans ${attente}s`,
+    );
+    retourner(
+      "/admin/login",
+      "ko",
+      `تلاش‌های زیادی انجام شد. لطفاً ${Math.ceil(attente / 60)} دقیقه دیگر امتحان کنید.`,
+    );
+  }
+
   if (!identifiantsAdminValides(utilisateur, motDePasse)) {
+    console.warn(
+      `[securite] Échec de connexion admin (ip=${ip}, utilisateur="${utilisateur}")`,
+    );
     retourner("/admin/login", "ko", "نام کاربری یا رمز عبور نادرست است.");
   }
+
+  // Réussite : on remet les compteurs à zéro.
+  reinitialiser("admin-login", ip);
+  reinitialiser("admin-login", "compte:" + utilisateur.toLowerCase());
   const jar = await cookies();
   jar.set(NOM_COOKIE_ADMIN, creerJetonAdmin(utilisateur), {
     httpOnly: true,
@@ -59,6 +90,8 @@ export async function connexionAdmin(fd: FormData): Promise<void> {
 
 export async function deconnexionAdmin(): Promise<void> {
   const jar = await cookies();
+  // Révocation serveur : le jeton ne reste pas valide 8 h après la sortie.
+  revoquerJetonAdmin(jar.get(NOM_COOKIE_ADMIN)?.value);
   jar.delete(NOM_COOKIE_ADMIN);
   redirect("/admin/login");
 }
@@ -105,11 +138,13 @@ export async function enregistrerLivreAdmin(fd: FormData): Promise<void> {
     livre.fichier = enregistrerFichier(slug, fichier.name, tampon);
   }
 
-  const tous = lireLivres();
-  const i = tous.findIndex((l) => l.slug === slug);
-  if (i >= 0) tous[i] = livre;
-  else tous.push(livre);
-  ecrireJson("books.json", tous);
+  // Écriture ATOMIQUE du catalogue (fichier temporaire + renommage).
+  modifierJson<Livre[]>("books.json", [], (tous) => {
+    const i = tous.findIndex((l) => l.slug === slug);
+    if (i >= 0) tous[i] = livre;
+    else tous.push(livre);
+    return tous;
+  });
 
   revalidatePath("/admin/books");
   revalidatePath("/books");
@@ -122,8 +157,9 @@ export async function basculerPublicationLivre(fd: FormData): Promise<void> {
   const livre = lireLivre(slug);
   if (!livre) retourner("/admin/books", "ko", "کتاب یافت نشد.");
 
-  const tous = lireLivres().map((l) => (l.slug === slug ? { ...l, publie: !l.publie, maj: new Date().toISOString() } : l));
-  ecrireJson("books.json", tous);
+  modifierJson<Livre[]>("books.json", [], (tous) =>
+    tous.map((l) => (l.slug === slug ? { ...l, publie: !l.publie, maj: new Date().toISOString() } : l)),
+  );
   revalidatePath("/admin/books");
   revalidatePath("/books");
   retourner("/admin/books", "ok", livre.publie ? "کتاب از فروش برداشته شد." : "کتاب منتشر شد.");
@@ -133,7 +169,9 @@ export async function supprimerLivreAdmin(fd: FormData): Promise<void> {
   await exigerAdmin();
   const slug = texte(fd, "slug");
   if (!lireLivre(slug)) retourner("/admin/books", "ko", "کتاب یافت نشد.");
-  ecrireJson("books.json", lireLivres().filter((l) => l.slug !== slug));
+  // Les achats déjà enregistrés ne sont PAS supprimés : on retire
+  // uniquement le livre du catalogue (comportement conservé).
+  modifierJson<Livre[]>("books.json", [], (tous) => tous.filter((l) => l.slug !== slug));
   revalidatePath("/admin/books");
   revalidatePath("/books");
   retourner("/admin/books", "ok", "کتاب از کاتالوگ حذف شد (سوابق خرید حفظ می‌شوند).");
@@ -175,9 +213,14 @@ export async function enregistrerArticleAdmin(fd: FormData): Promise<void> {
     extrait: texte(fd, "extrait"), image: null,
     blocs: blocsDepuisTexte(contenu), publie: texte(fd, "publie") === "on",
   };
-  const index = tous.findIndex((a) => a.slug === slug);
-  if (index >= 0) tous[index] = article; else tous.unshift(article);
-  ecrireJson("articles.json", tous);
+  // articles.json pèse ~4,8 Mo : l'écriture reste atomique, et la lecture
+  // suivante est servie depuis le cache invalidé par cette écriture.
+  modifierJson<Article[]>("articles.json", [], (liste) => {
+    const index = liste.findIndex((a) => a.slug === slug);
+    if (index >= 0) liste[index] = article;
+    else liste.unshift(article);
+    return liste;
+  });
   revalidatePath("/blog");
   revalidatePath("/blog/" + slug);
   revalidatePath("/admin/distribution");
@@ -267,10 +310,8 @@ export async function enregistrerPublicationManuelleAdmin(fd: FormData): Promise
 export async function marquerMessageLu(fd: FormData): Promise<void> {
   await exigerAdmin();
   const id = texte(fd, "id");
-  const liste = lireJson<{ id: string; lu: boolean }[]>("messages.json", []);
-  ecrireJson(
-    "messages.json",
-    liste.map((m) => (m.id === id ? { ...m, lu: true } : m))
+  modifierJson<{ id: string; lu: boolean }[]>("messages.json", [], (liste) =>
+    liste.map((m) => (m.id === id ? { ...m, lu: true } : m)),
   );
   revalidatePath("/admin/orders");
   retourner("/admin/orders", "ok", "پیام خوانده‌شده علامت خورد.");

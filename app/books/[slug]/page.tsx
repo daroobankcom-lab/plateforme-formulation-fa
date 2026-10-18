@@ -8,7 +8,7 @@ import { toman, num } from "@/lib/store";
 import { verifierJeton } from "@/lib/auth";
 import { possede } from "@/lib/purchase";
 import JsonLd from "@/components/JsonLd";
-import { alternates, SITE_URL } from "@/lib/seo";
+import { alternates, SITE_URL, titreSeoMarque, descriptionSeo } from "@/lib/seo";
 import fs from "fs";
 import path from "path";
 
@@ -20,8 +20,8 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const livre = lireLivre(slug);
   return {
-    title: (livre ? livre.titre + " — " : "") + "کتاب‌ها",
-    description: livre?.resume,
+    title: titreSeoMarque(livre?.titre, "کتاب‌ها"),
+    description: descriptionSeo(livre?.resume),
     ...alternates(`/books/${slug}`),
   };
 }
@@ -109,7 +109,7 @@ export default async function BookDetailPage({ params }: Props) {
                   overflow: "hidden",
                   border: "1px solid var(--line)",
                   boxShadow: "var(--shadow-l)",
-                  background: "#2b2118",
+                  background: "var(--espresso)",
                   marginBottom: 20,
                 }}
               >
@@ -296,7 +296,7 @@ export default async function BookDetailPage({ params }: Props) {
                     className="card"
                     style={{ flexDirection: "row", textDecoration: "none", color: "inherit", alignItems: "stretch" }}
                   >
-                    <div style={{ width: 140, flex: "none", background: "#2b2118", overflow: "hidden" }}>
+                    <div style={{ width: 140, flex: "none", background: "var(--espresso)", overflow: "hidden" }}>
                       <BookCover titre={l.titre} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
                     </div>
                     <div className="card-body" style={{ justifyContent: "center" }}>

@@ -23,7 +23,7 @@ export default function EchecPage() {
                 height: 72,
                 borderRadius: "50%",
                 background: "var(--danger)",
-                color: "#fff",
+                color: "var(--white)",
                 display: "grid",
                 placeItems: "center",
                 margin: "0 auto 18px",

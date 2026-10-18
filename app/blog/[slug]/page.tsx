@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import { lireArticle, lireArticles, lireCoursParSlug } from "@/lib/catalog";
 import { dateFa, num } from "@/lib/store";
-import { alternates, SITE_URL } from "@/lib/seo";
+import { alternates, SITE_URL, titreSeoMarque, descriptionSeo } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -13,8 +13,8 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const a = lireArticle(slug);
   return {
-    title: (a ? a.titre + " — " : "") + "وبلاگ تخصصی فرمولاسیون",
-    description: a?.extrait,
+    title: titreSeoMarque(a?.titre, "وبلاگ تخصصی فرمولاسیون"),
+    description: descriptionSeo(a?.extrait),
     ...alternates(`/blog/${slug}`),
   };
 }
@@ -25,10 +25,14 @@ export default async function ArticlePage({ params }: Props) {
   if (!article) notFound();
 
   const coursLie = article.coursLie ? lireCoursParSlug(article.coursLie) : null;
-  const autresMemeCat = lireArticles().filter(
-    (a) => a.slug !== slug && a.categorie === article.categorie
-  );
-  const autres = (autresMemeCat.length >= 3 ? autresMemeCat : lireArticles().filter((a) => a.slug !== slug)).slice(0, 3);
+
+  // « Articles liés » : on ne garde que les métadonnées (pas les blocs de
+  // texte) et on lit la liste UNE seule fois au lieu de deux.
+  const tous = lireArticles();
+  const autresMemeCat = tous.filter((a) => a.slug !== slug && a.categorie === article.categorie);
+  const autres = (
+    autresMemeCat.length >= 3 ? autresMemeCat : tous.filter((a) => a.slug !== slug)
+  ).slice(0, 3);
 
   const articleUrl = new URL(`/blog/${article.slug}`, SITE_URL).toString();
   const jsonLd = {

@@ -29,7 +29,7 @@ export default async function AdminUsersPage() {
         </Link>
       </div>
 
-      <div className="admin-panel" style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: "20px 22px" }}>
+      <div className="admin-panel" style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 16, padding: "20px 22px" }}>
         {comptes.length === 0 ? (
           <p className="muted" style={{ margin: 0, fontSize: "0.9rem" }}>
             Aucun utilisateur enregistré. Les utilisateurs apparaîtront ici après leur inscription.
@@ -73,7 +73,7 @@ export default async function AdminUsersPage() {
       <style>{`
         .pill--admin {
           background: var(--brass);
-          color: #fff;
+          color: var(--white);
         }
       `}</style>
     </>

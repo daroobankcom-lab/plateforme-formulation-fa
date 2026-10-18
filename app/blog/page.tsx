@@ -1,6 +1,7 @@
 import BlogCatalog from "@/components/BlogCatalog";
-import { lireArticles } from "@/lib/catalog";
-import { alternates } from "@/lib/seo";
+import { lireArticlesResumes } from "@/lib/catalog";
+import JsonLd from "@/components/JsonLd";
+import { alternates, SITE_URL, descriptionSeo } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -12,10 +13,27 @@ export const metadata = {
 };
 
 export default function BlogPage() {
-  const articles = lireArticles();
+  const articles = lireArticlesResumes();
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    name: "وبلاگ تخصصی فرمولاسیون آرایشی",
+    url: new URL("/blog", SITE_URL).toString(),
+    inLanguage: "fa-IR",
+    blogPost: articles.slice(0, 20).map((a) => ({
+      "@type": "BlogPosting",
+      headline: a.titre,
+      url: new URL(`/blog/${a.slug}`, SITE_URL).toString(),
+      description: descriptionSeo(a.extrait),
+      datePublished: a.date,
+      articleSection: a.categorie,
+    })),
+  };
 
   return (
     <main>
+      <JsonLd data={jsonLd} />
       <section className="section section--tight page-intro">
         <div className="container">
           <p className="eyebrow">دانشنامه و وبلاگ تخصصی آزمایشگاه</p>
