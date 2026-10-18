@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import { lireArticle, lireArticles, lireCoursParSlug } from "@/lib/catalog";
 import { dateFa, num } from "@/lib/store";
-import { alternates, SITE_URL } from "@/lib/seo";
+import { alternates, SITE_URL, titreSeoMarque, descriptionSeo } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -13,8 +13,8 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const a = lireArticle(slug);
   return {
-    title: (a ? a.titre + " — " : "") + "وبلاگ تخصصی فرمولاسیون",
-    description: a?.extrait,
+    title: titreSeoMarque(a?.titre, "وبلاگ تخصصی فرمولاسیون"),
+    description: descriptionSeo(a?.extrait),
     ...alternates(`/blog/${slug}`),
   };
 }

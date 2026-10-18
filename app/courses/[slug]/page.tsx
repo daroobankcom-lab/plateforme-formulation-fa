@@ -4,7 +4,7 @@ import { lireCours, lireCoursParSlug } from "@/lib/catalog";
 import { toman, num, dateFa } from "@/lib/store";
 import Acheter from "@/components/Acheter";
 import JsonLd from "@/components/JsonLd";
-import { alternates } from "@/lib/seo";
+import { alternates, titreSeoMarque, descriptionSeo } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -18,8 +18,8 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const cours = lireCoursParSlug(slug);
   return {
-    title: (cours ? cours.titre + " — " : "") + "دوره‌ها",
-    description: cours?.resume,
+    title: titreSeoMarque(cours?.titre, "دوره‌ها"),
+    description: descriptionSeo(cours?.resume),
     ...alternates(`/courses/${slug}`),
   };
 }

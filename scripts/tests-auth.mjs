@@ -2,12 +2,13 @@
 /**
  * tests-auth.mjs — tests unitaires de la couche d'authentification.
  *
- * Compile `lib/auth.ts` à la volée (TypeScript) puis exécute des tests
- * unitaires sur :
+ * Compile `lib/auth.ts` et `lib/seo.ts` à la volée (TypeScript) puis exécute
+ * des tests unitaires sur :
  *   • la vérification des identifiants administrateur (clair ET haché) ;
  *   • la création / vérification / falsification des jetons de session ;
  *   • la révocation des jetons (déconnexion) ;
- *   • le hachage scrypt des mots de passe.
+ *   • le hachage scrypt des mots de passe ;
+ *   • la sérialisation JSON-LD (échappement anti-XSS, skill « dompurify »).
  *
  * Usage : node scripts/tests-auth.mjs
  *
@@ -41,14 +42,16 @@ console.log("\n=== Tests unitaires — lib/auth.ts ===\n");
 
 /* --------------------------- compilation TypeScript --------------------------- */
 
-console.log("[0] Compilation de lib/auth.ts");
+console.log("[0] Compilation de lib/auth.ts et lib/seo.ts");
 let auth;
+let seo;
 try {
   execFileSync(
     process.execPath,
     [
       path.join(racine, "node_modules", "typescript", "bin", "tsc"),
       path.join(racine, "lib", "auth.ts"),
+      path.join(racine, "lib", "seo.ts"),
       "--outDir", temporaire,
       "--module", "commonjs",
       "--target", "es2022",
@@ -57,9 +60,9 @@ try {
     ],
     { stdio: "pipe" },
   );
-  const fichier = path.join(temporaire, "auth.js");
-  console.log(`  ✔ compilé vers ${fichier}`);
-  auth = require(fichier);
+  console.log("  ✔ compilé vers " + temporaire);
+  auth = require(path.join(temporaire, "auth.js"));
+  seo = require(path.join(temporaire, "seo.js"));
 } catch (e) {
   console.error("  ✘ compilation impossible :", e.stdout?.toString() || e.message);
   process.exit(1);
@@ -140,7 +143,59 @@ try {
   t("hachage vide refusé", auth.verifierMotDePasse("x", "") === false);
 
   /* ------------------------------------------------------------------ */
-  console.log("\n[6] Persistance de la liste de révocation");
+  console.log("\n[6] Sérialisation JSON-LD (échappement anti-XSS)");
+  const PAYLOAD = '</script><script>alert(document.cookie)</script>';
+  const jsonProduit = seo.jsonSur({ titre: PAYLOAD, suite: "<img src=x onerror=alert(1)>" });
+
+  t("aucun '<' littéral dans la sortie", !jsonProduit.includes("<"));
+  t("aucun '>' littéral dans la sortie", !jsonProduit.includes(">"));
+  t(
+    "la chaîne '</script>' est neutralisée",
+    !jsonProduit.includes("</script>"),
+    "échappée en \\u003c/script\\u003e",
+  );
+  t(
+    "le JSON reste valide après échappement",
+    (() => {
+      try {
+        const obj = JSON.parse(jsonProduit);
+        return obj.titre === PAYLOAD && obj.suite === "<img src=x onerror=alert(1)>";
+      } catch {
+        return false;
+      }
+    })(),
+    "JSON.parse() restitue le texte d'origine",
+  );
+  t(
+    "les séparateurs de ligne U+2028/U+2029 sont échappés",
+    !seo.jsonSur({ t: "\u2028\u2029" }).includes("\u2028"),
+  );
+  t(
+    "cas réel : un titre d'article malveillant ne rompt pas la balise",
+    !seo.jsonSur({
+      "@context": "https://schema.org",
+      headline: 'Astuces </script><img src=x onerror="alert(1)">',
+    }).includes("</script>"),
+  );
+
+  /* ------------------------------------------------------------------ */
+  console.log("\n[7] Troncature des balises SEO");
+  t("description longue ramenée à 160 caractères max", seo.descriptionSeo("الف ".repeat(200)).length <= 160);
+  t("titre long ramené à 65 caractères max", seo.titreSeo("ب ".repeat(200)).length <= 65);
+  t("texte court laissé intact", seo.descriptionSeo("متن کوتاه") === "متن کوتاه");
+  t("valeur nulle gérée sans erreur", seo.descriptionSeo(null) === "" && seo.titreSeo(undefined) === "");
+  t(
+    "sauts de ligne et espaces multiples normalisés",
+    seo.descriptionSeo("الف\n\n   ب") === "الف ب",
+  );
+  t(
+    "la marque n'est ajoutée que si elle tient dans la limite",
+    seo.titreSeoMarque("ت", "کاسمتیک‌پرو").includes("کاسمتیک‌پرو") &&
+      seo.titreSeoMarque("ب ".repeat(200), "کاسمتیک‌پرو").length <= 65,
+  );
+
+  /* ------------------------------------------------------------------ */
+  console.log("\n[8] Persistance de la liste de révocation");
   const fichierRevocation = path.join(temporaire, "data", "revoked.json");
   t(
     "les jetons révoqués sont enregistrés sur disque",

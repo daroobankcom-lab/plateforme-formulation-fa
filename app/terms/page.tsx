@@ -1,4 +1,5 @@
-import { alternates } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { alternates, SITE_URL } from "@/lib/seo";
 export const metadata = {
   ...alternates("/terms"),
   title: "شرایط استفاده — کاسمتیک‌پرو",
@@ -7,6 +8,17 @@ export const metadata = {
 export default function TermsPage() {
   return (
     <main>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          name: "شرایط استفاده از پلتفرم",
+          description: "قوانین ثبت‌نام، خرید و استفاده از خدمات کاسمتیک‌پرو.",
+          url: new URL("/terms", SITE_URL).toString(),
+          inLanguage: "fa-IR",
+          publisher: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
+        }}
+      />
       <section className="section section--tight">
         <div className="container" style={{ maxWidth: 760 }}>
           <p className="eyebrow">قوانین</p>

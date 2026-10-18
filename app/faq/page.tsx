@@ -1,6 +1,7 @@
 import { lireFaq } from "@/lib/catalog";
 import JsonLd from "@/components/JsonLd";
 import { alternates } from "@/lib/seo";
+import Link from "next/link";
 
 export const dynamic = "force-dynamic";
 
@@ -31,7 +32,7 @@ export default function FaqPage() {
           <p className="eyebrow">راهنما</p>
           <h1 style={{ fontSize: "2.25rem" }}>پرسش‌های متداول</h1>
           <p className="lede">
-            اگر پاسخ خود را اینجا پیدا نکردید، از <a href="/contact">صفحه تماس</a> با ما در میان بگذارید.
+            اگر پاسخ خود را اینجا پیدا نکردید، از <Link href="/contact">صفحه تماس</Link> با ما در میان بگذارید.
           </p>
 
           <div style={{ marginTop: 30, display: "grid", gap: 12 }}>

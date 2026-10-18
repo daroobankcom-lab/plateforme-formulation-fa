@@ -6,6 +6,12 @@
 **Périmètre :** code applicatif, architecture, sécurité, performances — 40 routes, 14 API,
 31 cours, 55 livres, 113 articles.
 
+**Deux phases :**
+- **Partie 1** — sécurité, programmation, performances (sections 1 à 9).
+- **Partie 2** — audit conduit avec les 20 paquets de compétences présents dans `skills/`
+  (320 fichiers `SKILL.md`) : `dompurify`, `helmet`, `nextjs`, `claude-seo`,
+  `pro-max-design-system`, `jakub-krehel/better-colors`… (section 10).
+
 ---
 
 ## 0. Cadrage — une précision importante avant toute chose
@@ -310,13 +316,16 @@ pour que chaque acteur dispose de sa propre adresse :
 | 6 | **Images non optimisées** | `images: { unoptimized: true }` conservé. Activer le pipeline `next/image` demande `sharp` et remplace les balises `<img>` ; je ne l'ai pas fait pour ne pas modifier le rendu sans validation visuelle. |
 | 7 | **Pas de tests de bout en bout** | Vitest/Playwright non ajoutés : l'installation de navigateurs est bloquée ici. Le squelette HTTP (`tests-securite.mjs`) est prêt et rejouable. |
 | 8 | **Aucune vérification d'e-mail à l'inscription** | Aucun service d'envoi configuré dans le projet ; à décider. |
+| 10 | **46 couleurs hexadécimales restent en dur** dans les composants | Chacune n'est utilisée qu'une ou deux fois, dans des illustrations ou dégradés décoratifs. Créer un token par teinte unique déplacerait la valeur sans gain de maintenabilité (skill `better-colors`). |
+| 11 | **JSON-LD non ajouté à `/login`, `/register`, `/account`, `/admin/login`** | Volontaire : ces pages sont déjà en `noindex`, un balisage structuré n'y apporterait rien. |
 | 9 | **Contenu dupliqué / livre en français** | 3 livres partagent la couverture d'un autre volume et `formulation-cosmetique` est rédigé en français sur un site persan. Signalé lors de l'examen initial, **non traité** : c'est une décision éditoriale, pas technique. |
 
 ---
 
 ## 8. Modifications enregistrées
 
-**35 fichiers modifiés, 6 fichiers créés** (+1 335 / −316 lignes).
+**Phase 1 : 35 fichiers modifiés, 6 fichiers créés** (+1 335 / −316 lignes).
+**Phase 2 (compétences) : ~30 fichiers modifiés, 2 créés** — voir la partie 2, section 10.
 
 ### Nouveaux fichiers
 
@@ -344,6 +353,155 @@ Aucune page, aucune route, aucune fonctionnalité, aucune donnée. Les fichiers 
 (`articles.json`, `books.json`, `courses.json`) sont **intacts** — seules les écritures
 futures passent par le nouveau mécanisme atomique. Les catalogues restent compatibles :
 les anciennes références de commande (`ORD-2026-00001`) continuent de fonctionner.
+
+---
+
+---
+
+# PARTIE 2 — Audit conduit avec les paquets de compétences (`skills/`)
+
+Le dépôt contient **20 paquets de compétences** (320 fichiers `SKILL.md`) : `claude-seo`,
+`dompurify`, `helmet`, `nextjs`, `pro-max-design-system`, `pro-max-ui-ux-pro-max`,
+`jakub-krehel` (8 sous-compétences), `taste-skill`, `design-motion-principles`,
+`emil-kowalski-animate`, `eslint`, `prettier`, `marketing-skills`, `scientific-skills`,
+`k-dense-scientific-writer`, `pro-max-banner-design`, `pro-max-brand`, `pro-max-design`,
+`pro-max-slides`, `pro-max-ui-styling`.
+
+Six d'entre eux ont produit des constats **vérifiables et corrigés**. Les autres décrivent
+des méthodes de travail (rédaction, mise en page, motion) sans défaut mesurable sur ce
+projet — je ne les ai pas invoqués pour gonfler le rapport.
+
+## 10.1 🔴 `dompurify` — XSS persistante dans l'injection JSON-LD
+
+**Constat.** `components/JsonLd.tsx` injectait le résultat de `JSON.stringify(data)` **tel
+quel** dans un élément `<script type="application/ld+json">`. Les données proviennent de
+`data/books.json` et `data/articles.json`, **éditables depuis l'administration** : un titre
+contenant `</script><script>alert(document.cookie)</script>` fermait la balise
+prématurément et faisait exécuter du JavaScript chez **tous les visiteurs** de la page.
+
+Le skill `dompurify` est explicite : *« ne jamais introduire `dangerouslySetInnerHTML` sans
+le nettoyer »* — or ce fichier en contenait un.
+
+**Correction.** Nouvelle fonction `jsonSur()` dans `lib/seo.ts` : elle échappe `<`, `>`,
+`&` (et les séparateurs de ligne U+2028/U+2029) en séquences `\u003c`, `\u003e`, `\u0026`.
+Ces séquences sont **valides en JSON** : le moteur de recherche les décode et retrouve le
+caractère d'origine, mais la réponse HTTP ne contient plus aucun `<` littéral.
+
+**Vérification** — 7 tests, dont un qui rejoue la charge utile réelle :
+
+```
+[6] Sérialisation JSON-LD (échappement anti-XSS)
+  ✔ aucun '<' littéral dans la sortie
+  ✔ aucun '>' littéral dans la sortie
+  ✔ la chaîne '</script>' est neutralisée  — échappée en \u003c/script\u003e
+  ✔ le JSON reste valide après échappement  — JSON.parse() restitue le texte d'origine
+  ✔ les séparateurs de ligne U+2028/U+2029 sont échappés
+  ✔ cas réel : un titre d'article malveillant ne rompt pas la balise
+```
+
+S'y ajoute un contrôle **au niveau HTTP** sur 6 pages réellement servies
+(`, /blog/why-cream-separates`, `/books/aloe-vera-fa`, `/books`, `/courses`, `/blog`) :
+extraction de chaque bloc `ld+json`, absence de `<` et `>` littéraux, et `JSON.parse()`
+réussi.
+
+## 10.2 🛡️ `helmet` — alignement de `Referrer-Policy`
+
+Le skill prescrit `Referrer-Policy: no-referrer` (valeur par défaut de Helmet). La valeur
+re tenue en partie 1 était `strict-origin-when-cross-origin`. Le site n'utilisant aucune
+analyse d'audience externe, la valeur du skill est la plus protectrice : **alignement
+effectué** dans `next.config.ts`.
+
+## 10.3 ⚙️ `nextjs` — conformité auditée point par point
+
+| Règle du skill | État | Détail |
+|---|---|---|
+| `params` / `searchParams` asynchrones | ✅ | Le défaut de `app/checkout/succes/[ref]` a été corrigé en partie 1 |
+| Aucun secret dans un Client Component | ✅ | vérifié : 0 variable non-`NEXT_PUBLIC` référencée dans un `.tsx` |
+| Aucun import serveur (`fs`, `crypto`, `lib/auth`) dans un `"use client"` | ✅ | vérifié : 0 occurrence |
+| Liens internes via `next/link` | ❌ → ✅ | **3 liens internes en `<a href="/…">`** contournaient le routeur (rechargement complet de page) → remplacés |
+| `metadata` / `generateMetadata` (pas de `<title>` manuel) | ✅ | 0 balise `<title>` écrite à la main |
+| `images.unoptimized` + `alt` pertinent | ✅ | 0 image sans `alt` (rapport SEO) |
+
+## 10.4 🔍 `claude-seo` — 162 pages en défaut, ramenées à 0
+
+Le dépôt fournit `scripts/seo-audit.mjs` (skill `claude-seo`) : 212 pages analysées.
+
+| Indicateur | Avant | Après |
+|---|---|---|
+| Pages avec un problème SEO | **162** | **0** |
+| Meta description > 170 caractères | 162 (jusqu'à **556**) | 0 |
+| `<title>` > 70 caractères | ~160 (jusqu'à **170**) | 0 |
+| Pages sans JSON-LD | 9 (sur le sitemap) | 0 |
+| Liens internes morts | 0 | 0 |
+| Images sans `alt` | 0 | 0 |
+
+**Corrections :**
+- Nouveaux helpers dans `lib/seo.ts` : `tronquer()`, `titreSeo()`, `titreSeoMarque()`,
+  `descriptionSeo()` (65 caractères pour le titre, 160 pour la description, coupure
+  **sur un espace** pour ne pas tronquer un mot, normalisation des sauts de ligne qui
+  gonflaient artificiellement la longueur). Appliqués sur `/blog/[slug]`, `/books/[slug]`,
+  `/courses/[slug]`.
+- JSON-LD ajouté aux 9 pages qui en étaient dépourvues : `/courses` et `/books`
+  (`CollectionPage` + `ItemList`), `/blog` (`Blog` + 20 derniers articles), `/about`
+  (`AboutPage`), `/contact` (`ContactPage`), `/distance-learning` et `/in-person`
+  (`Course`), `/privacy` et `/terms` (`WebPage`).
+- **`noindex` ajouté sur `/cart` et `/checkout/*`** : ces pages sont privées ou
+  transactionnelles et étaient indexables (`index, follow`). Les métadonnées ne pouvant
+  pas être exportées depuis un composant client, deux layouts serveurs ont été créés
+  (`app/cart/layout.tsx`, `app/checkout/layout.tsx`), selon le motif déjà employé pour
+  `/login`.
+
+## 10.5 🎨 `pro-max-design-system` + `jakub-krehel/better-colors` — 111 couleurs en dur
+
+**Constat.** 157 valeurs hexadécimales littérales étaient écrites **dans les composants**
+(`.tsx`), ce qui interdit de réorienter le thème sans reprendre chaque fichier. Le skill
+`better-colors` est catégorique : *« les primitives nomment une valeur, les tokens
+sémantiques nomment un rôle… si un rôle n'a pas de token, ajoutez le token »*.
+
+**Correction.** 12 tokens sémantiques ajoutés dans `:root` (`--espresso`, `--mint`,
+`--mint-l`, `--sage`, `--sage-l`, `--sand-l`, `--sand-m`, `--blush-l`, `--orchid-l`,
+`--mist`, `--pine-dd`) et **111 valeurs littérales remplacées** par des `var(--…)` dans
+21 composants, dont 57 qui correspondaient déjà exactement à un token existant
+(`#fff` → `var(--white)`, `#a67c34` → `var(--brass)`, `#f6ebd6` → `var(--brass-l)`).
+
+**Vérification.** La feuille de style compilée définit bien les 12 nouveaux tokens, et le
+HTML rendu contient les `var(--…)` attendus (40 occurrences de `var(--sage)`, 29 de
+`var(--white)`…). Aucune régression visuelle : les valeurs remplacées sont **identiques**
+à l'octet près.
+
+**Restent 46 valeurs littérales**, chacune utilisée **une ou deux fois** dans des
+illustrations ou des dégradés décoratifs. Le skill dit : *« ne générez pas un palier
+qu'aucun rôle ne consomme »* — créer un token pour une teinte unique déplacerait la valeur
+sans gagner en maintenabilité. Choix assumé et signalé.
+
+## 10.6 Compétences consultées sans défaut mesurable
+
+`eslint` (aucune règle à enfreindre : le projet n'a pas de configuration ESLint à corriger
+et `tsc` passe), `prettier` (mise en forme homogène), `taste-skill`,
+`design-motion-principles`, `emil-kowalski-animate` (les courbes `--ease-out-quint` et
+`--ease-out-cubic` déjà en place satisfont les principes énoncés), `marketing-skills`,
+`scientific-skills`, `k-dense-scientific-writer`, `pro-max-*` (banner, brand, design,
+slides, ui-styling, ui-ux-pro-max). Leur contenu porte sur la **création** de contenu et
+d'interfaces, pas sur l'audit d'un existant : je ne les ai pas mobilisés pour produire des
+constats de complaisance.
+
+## 10.7 Bilan des tests après la partie 2
+
+| Vérification | Résultat |
+|---|---|
+| `npm run typecheck` | ✅ 0 erreur |
+| `npm run build` | ✅ succès |
+| `npm run test:security` | ✅ **37 / 37** (36 de la partie 1 + le contrôle JSON-LD) |
+| `npm run test:auth` (tests unitaires) | ✅ **41 / 41** (29 de la partie 1 + 6 XSS + 6 troncature SEO) |
+| `npm run seo:audit` | ✅ **0 page en défaut** (162 avant) |
+| `npm audit` | ✅ 0 vulnérabilité |
+| Contrôle du rendu | ✅ les 12 nouveaux tokens sont présents dans le CSS compilé |
+
+**Performances après la partie 2** (production, médiane sur 13 requêtes) :
+`/` 12,7 ms · `/books` 13,2 ms · `/blog` 18,1 ms · `/courses` 11,2 ms ·
+`/blog/why-cream-separates` 21,5 ms · `/sitemap.xml` 1,7 ms · `/faq` 5,8 ms · `/cart` 1,5 ms.
+Les ajouts de JSON-LD coûtent environ 2 ms et 30 Ko par page de catalogue ; le gain net
+reste celui de la partie 1 (`/blog` : 4,51 Mo → **246 Ko**, soit **−95 %**).
 
 ---
 

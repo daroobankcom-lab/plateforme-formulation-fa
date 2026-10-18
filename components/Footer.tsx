@@ -41,7 +41,7 @@ const COLS = [
 
 export default function Footer() {
   return (
-    <footer style={{ background: "#12241e", color: "#d8e2dc", marginTop: 60 }}>
+    <footer style={{ background: "#12241e", color: "var(--sage-l)", marginTop: 60 }}>
       <div className="container" style={{ padding: "56px 22px 30px" }}>
         <div
           style={{
@@ -58,7 +58,7 @@ export default function Footer() {
                   height: 40,
                   borderRadius: 10,
                   background: "var(--brass)",
-                  color: "#fff",
+                  color: "var(--white)",
                   display: "grid",
                   placeItems: "center",
                   fontWeight: 800,
@@ -67,9 +67,9 @@ export default function Footer() {
               >
                 ک
               </span>
-              <strong style={{ color: "#fff", fontSize: "1.12rem" }}>کاسمتیک‌پرو</strong>
+              <strong style={{ color: "var(--white)", fontSize: "1.12rem" }}>کاسمتیک‌پرو</strong>
             </div>
-            <p style={{ fontSize: "0.9rem", lineHeight: 1.9, margin: 0, color: "#9db0a8" }}>
+            <p style={{ fontSize: "0.9rem", lineHeight: 1.9, margin: 0, color: "var(--sage)" }}>
               آموزش حرفه‌ای فرمولاسیون آرایشی و بهداشتی؛ از مبانی تا فرمولاسیون پیشرفته،
               با تمرکز بر کاربرد واقعی در آزمایشگاه.
             </p>
@@ -77,11 +77,11 @@ export default function Footer() {
 
           {COLS.map((c) => (
             <div key={c.titre}>
-              <h3 style={{ color: "#fff", fontSize: "0.98rem", marginBottom: 14 }}>{c.titre}</h3>
+              <h3 style={{ color: "var(--white)", fontSize: "0.98rem", marginBottom: 14 }}>{c.titre}</h3>
               <ul style={{ listStyle: "none", margin: 0, padding: 0 }}>
                 {c.liens.map((l) => (
                   <li key={l.href + l.label} style={{ marginBottom: 9 }}>
-                    <Link href={l.href} style={{ color: "#9db0a8", fontSize: "0.88rem" }}>
+                    <Link href={l.href} style={{ color: "var(--sage)", fontSize: "0.88rem" }}>
                       {l.label}
                     </Link>
                   </li>

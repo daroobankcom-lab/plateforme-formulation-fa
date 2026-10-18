@@ -5,12 +5,12 @@ import Link from "next/link";
 import type { Cours } from "@/lib/catalog";
 
 const TEINTES: Record<string, string> = {
-  pin: "#E4EFE7",
-  laiton: "#F6EBD6",
-  argile: "#F8E7DD",
-  prune: "#EFE2EE",
-  sauge: "#E7F0E8",
-  encre: "#E6EAEA",
+  pin: "var(--mint-l)",
+  laiton: "var(--brass-l)",
+  argile: "var(--blush-l)",
+  prune: "var(--orchid-l)",
+  sauge: "var(--mint)",
+  encre: "var(--mist)",
 };
 
 const NIVEAUX = ["همه", "مبتدی", "متوسط", "پیشرفته", "همه سطوح"];

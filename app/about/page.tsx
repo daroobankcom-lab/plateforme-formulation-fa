@@ -1,4 +1,5 @@
-import { alternates } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { alternates, SITE_URL } from "@/lib/seo";
 export const metadata = {
   ...alternates("/about"),
   title: "درباره ما — کاسمتیک‌پرو",
@@ -8,6 +9,17 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <main>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "AboutPage",
+          name: "درباره کاسمتیک‌پرو",
+          description: "آکادمی تخصصی آموزش فرمولاسیون آرایشی و بهداشتی؛ رسالت، روش و تیم ما.",
+          url: new URL("/about", SITE_URL).toString(),
+          inLanguage: "fa-IR",
+          mainEntity: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
+        }}
+      />
       <section className="section section--tight">
         <div className="container">
           <p className="eyebrow">درباره ما</p>

@@ -1,4 +1,6 @@
-import { alternates } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { alternates, SITE_URL } from "@/lib/seo";
+import Link from "next/link";
 export const metadata = {
   ...alternates("/privacy"),
   title: "سیاست حریم خصوصی — کاسمتیک‌پرو",
@@ -7,6 +9,17 @@ export const metadata = {
 export default function PrivacyPage() {
   return (
     <main>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          name: "سیاست حریم خصوصی",
+          description: "چه داده‌هایی از شما نگهداری می‌کنیم و چگونه از آن‌ها محافظت می‌شود.",
+          url: new URL("/privacy", SITE_URL).toString(),
+          inLanguage: "fa-IR",
+          publisher: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
+        }}
+      />
       <section className="section section--tight">
         <div className="container" style={{ maxWidth: 760 }}>
           <p className="eyebrow">حریم خصوصی</p>
@@ -33,7 +46,7 @@ export default function PrivacyPage() {
             </p>
             <h2 style={{ fontSize: "1.3rem", marginTop: 28 }}>تماس</h2>
             <p>
-              برای هر پرسشی درباره حریم خصوصی، از <a href="/contact">صفحه تماس</a> با ما در ارتباط باشید.
+              برای هر پرسشی درباره حریم خصوصی، از <Link href="/contact">صفحه تماس</Link> با ما در ارتباط باشید.
             </p>
           </div>
         </div>

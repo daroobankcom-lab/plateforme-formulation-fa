@@ -100,7 +100,7 @@ export default function SuccessPage({ params }: { params: Promise<{ ref: string 
           <div
             style={{
               background: "var(--pine-d)",
-              color: "#fff",
+              color: "var(--white)",
               borderRadius: 16,
               padding: "36px 32px",
               marginBottom: 30,
@@ -121,7 +121,7 @@ export default function SuccessPage({ params }: { params: Promise<{ ref: string 
             >
               ✓
             </div>
-            <h1 style={{ color: "#fff", fontSize: "1.85rem", marginBottom: 8 }}>
+            <h1 style={{ color: "var(--white)", fontSize: "1.85rem", marginBottom: 8 }}>
               خرید شما با موفقیت ثبت شد!
             </h1>
             <p style={{ color: "#d5e1d8", margin: 0 }}>

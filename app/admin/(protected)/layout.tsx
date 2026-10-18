@@ -26,8 +26,8 @@ export default async function LayoutAdmin({ children }: { children: React.ReactN
   return (
     <div style={{ display: "grid", gridTemplateColumns: "250px 1fr", minHeight: "100vh", background: "#f1eee7" }} className="adm-grille">
       <aside style={{ background: "#12241e", color: "#e9e4d8", padding: "26px 20px 34px", position: "sticky", top: 0, alignSelf: "start" }}>
-        <h1 style={{ color: "#fff", fontSize: "1.15rem", marginBottom: 2 }}>کاسمتیک‌پرو</h1>
-        <div style={{ fontSize: "0.74rem", letterSpacing: "0.1em", color: "#9db0a8", marginBottom: 22 }}>
+        <h1 style={{ color: "var(--white)", fontSize: "1.15rem", marginBottom: 2 }}>کاسمتیک‌پرو</h1>
+        <div style={{ fontSize: "0.74rem", letterSpacing: "0.1em", color: "var(--sage)", marginBottom: 22 }}>
           پنل مدیریت
         </div>
         <nav style={{ display: "grid", gap: 4, marginBottom: 22 }}>
@@ -39,7 +39,7 @@ export default async function LayoutAdmin({ children }: { children: React.ReactN
                 display: "block",
                 padding: "10px 12px",
                 borderRadius: 10,
-                color: "#d8e2dc",
+                color: "var(--sage-l)",
                 fontWeight: 700,
                 fontSize: "0.92rem",
               }}
@@ -48,8 +48,8 @@ export default async function LayoutAdmin({ children }: { children: React.ReactN
             </Link>
           ))}
         </nav>
-        <div style={{ fontSize: "0.78rem", color: "#9db0a8", lineHeight: 1.9, borderTop: "1px solid rgba(255,255,255,0.14)", paddingTop: 14 }}>
-          واردشده به‌عنوان <strong style={{ color: "#fff" }}>{utilisateur}</strong>
+        <div style={{ fontSize: "0.78rem", color: "var(--sage)", lineHeight: 1.9, borderTop: "1px solid rgba(255,255,255,0.14)", paddingTop: 14 }}>
+          واردشده به‌عنوان <strong style={{ color: "var(--white)" }}>{utilisateur}</strong>
         </div>
         <form action={deconnexionAdmin} style={{ marginTop: 14 }}>
           <button
@@ -60,7 +60,7 @@ export default async function LayoutAdmin({ children }: { children: React.ReactN
               borderRadius: 999,
               border: "1px solid rgba(255,255,255,0.3)",
               background: "transparent",
-              color: "#d8e2dc",
+              color: "var(--sage-l)",
               fontWeight: 700,
               cursor: "pointer",
             }}
@@ -69,7 +69,7 @@ export default async function LayoutAdmin({ children }: { children: React.ReactN
           </button>
         </form>
         <div style={{ marginTop: 16, fontSize: "0.82rem" }}>
-          <Link href="/" style={{ color: "#9db0a8" }}>
+          <Link href="/" style={{ color: "var(--sage)" }}>
             ← بازگشت به سایت
           </Link>
         </div>

@@ -444,6 +444,39 @@ await test("Corps de requête surdimensionné refusé (413)", async () => {
   return "413";
 });
 
+await test("JSON-LD : échappement anti-XSS (skill dompurify)", async () => {
+  // Le JSON-LD est injecté tel quel dans un <script>. Si un titre contenait
+  // « </script> », la balise serait fermée prématurément : XSS persistante.
+  // On vérifie sur les pages réellement servies que le bloc ne contient
+  // aucun « < » littéral et qu'il reste un JSON valide.
+  const pages = ["/", "/blog/why-cream-separates", "/books/aloe-vera-fa", "/books", "/courses", "/blog"];
+  let verifiees = 0;
+
+  for (const chemin of pages) {
+    const r = await requete(chemin, { headers: { "x-forwarded-for": ipUnique() } });
+    assert(r.statut === 200, `${chemin} a renvoyé ${r.statut}`);
+
+    const blocs = [
+      ...r.texte.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs),
+    ].map((m) => m[1]);
+    assert(blocs.length > 0, `${chemin} : aucun bloc JSON-LD`);
+
+    for (const bloc of blocs) {
+      assert(!bloc.includes("<"), `${chemin} : caractère « < » non échappé dans le JSON-LD`);
+      assert(!bloc.includes(">"), `${chemin} : caractère « > » non échappé dans le JSON-LD`);
+      let objet;
+      try {
+        objet = JSON.parse(bloc);
+      } catch (e) {
+        throw new Error(`${chemin} : JSON-LD invalide — ${e.message}`);
+      }
+      assert(objet && typeof objet === "object", `${chemin} : JSON-LD non objet`);
+    }
+    verifiees += blocs.length;
+  }
+  return `${pages.length} pages, ${verifiees} bloc(s) JSON-LD valides et échappés`;
+});
+
 await test("JSON invalide refusé (400)", async () => {
   const r = await requete("/api/cart", {
     method: "POST",

@@ -19,6 +19,19 @@
   --brass-l: #f6ebd6;
   --turquoise: #2e8b8b;
   --danger: #8a2020;
+  /* Teintes de cartes et d'illustrations (skill « better-colors » :
+     un token par rôle, jamais une valeur littérale dans un composant). */
+  --espresso: #2b2118;
+  --mint: #e7f0e8;
+  --mint-l: #e4efe7;
+  --sage: #9db0a8;
+  --sage-l: #d8e2dc;
+  --sand-l: #e8d5a8;
+  --sand-m: #ead49c;
+  --blush-l: #f8e7dd;
+  --orchid-l: #efe2ee;
+  --mist: #e6eaea;
+  --pine-dd: #143024;
   /* Anneau de focus (accessibilité) — voir plus bas. */
   --focus-ring: #1e5c4f;
   /* Courbes d'animation (skill « animate » / Emil Kowalski). */

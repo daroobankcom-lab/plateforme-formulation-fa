@@ -2,7 +2,8 @@ import Link from "next/link";
 import { lireCours } from "@/lib/catalog";
 import { num } from "@/lib/store";
 import CourseCatalog from "@/components/CourseCatalog";
-import { alternates } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { alternates, SITE_URL, descriptionSeo } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 export const metadata = {
@@ -14,8 +15,32 @@ export const metadata = {
 export default function CoursesPage() {
   const courses = lireCours();
   const hours = courses.reduce((total, course) => total + course.dureeHeures, 0);
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "دوره‌های ویدیویی فرمولاسیون آرایشی",
+    url: new URL("/courses", SITE_URL).toString(),
+    inLanguage: "fa-IR",
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: courses.length,
+      itemListElement: courses.map((c, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        item: {
+          "@type": "Course",
+          name: c.titre,
+          url: new URL(`/courses/${c.slug}`, SITE_URL).toString(),
+          description: descriptionSeo(c.resume),
+        },
+      })),
+    },
+  };
+
   return (
     <main>
+      <JsonLd data={jsonLd} />
       <section className="courses-hero">
         <div className="container">
           <p className="eyebrow">آموزش ویدیویی پیش‌ضبط‌شده</p>
@@ -48,7 +73,7 @@ export default function CoursesPage() {
         </div>
       </section>
       <style>{`
-        .courses-hero{background:linear-gradient(145deg,#102d23,#1b5142);color:#fff;padding:72px 0 62px}.courses-hero .eyebrow{color:#ead49c}.courses-hero h1{color:#fff;max-width:850px;font-size:clamp(2rem,4vw,3rem)}.courses-lede{color:#d8e6e0;max-width:780px;font-size:1.08rem;line-height:2}.courses-stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.courses-stats span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:9px 14px}.courses-stats strong{color:#ead49c;margin-left:4px}.courses-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.btn--outline-light{display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.6);color:#fff;border-radius:999px;padding:13px 26px;font-weight:800}.btn--outline-light:hover{background:#fff;color:var(--pine)}.courses-intro{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:28px}.courses-intro h2{margin-bottom:0}.courses-intro>p{max-width:430px;color:var(--mut);margin:0}.learning-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.learning-mode{background:#fff;border:1px solid var(--line);border-radius:14px;padding:25px}.learning-mode>span{font-size:1.8rem}.learning-mode h2{font-size:1.15rem;margin-top:10px}.learning-mode p{color:var(--mut);font-size:.92rem;min-height:58px}@media(max-width:780px){.courses-intro{display:block}.courses-intro>p{margin-top:10px}.learning-modes{grid-template-columns:1fr}}
+        .courses-hero{background:linear-gradient(145deg,#102d23,#1b5142);color:var(--white);padding:72px 0 62px}.courses-hero .eyebrow{color:var(--sand-m)}.courses-hero h1{color:var(--white);max-width:850px;font-size:clamp(2rem,4vw,3rem)}.courses-lede{color:#d8e6e0;max-width:780px;font-size:1.08rem;line-height:2}.courses-stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.courses-stats span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:9px 14px}.courses-stats strong{color:var(--sand-m);margin-left:4px}.courses-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.btn--outline-light{display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.6);color:var(--white);border-radius:999px;padding:13px 26px;font-weight:800}.btn--outline-light:hover{background:var(--white);color:var(--pine)}.courses-intro{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:28px}.courses-intro h2{margin-bottom:0}.courses-intro>p{max-width:430px;color:var(--mut);margin:0}.learning-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.learning-mode{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:25px}.learning-mode>span{font-size:1.8rem}.learning-mode h2{font-size:1.15rem;margin-top:10px}.learning-mode p{color:var(--mut);font-size:.92rem;min-height:58px}@media(max-width:780px){.courses-intro{display:block}.courses-intro>p{margin-top:10px}.learning-modes{grid-template-columns:1fr}}
       `}</style>
     </main>
   );
