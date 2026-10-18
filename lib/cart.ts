@@ -1,7 +1,12 @@
 // lib/cart.ts — سبد خرید سمت سرور با کوکی امضاشده
 // قیمت همیشه از کاتالوگ خوانده می‌شود، هرگز از مرورگر.
+//
+// Audit 2026-10 : toutes les mutations passent par `modifierJson`, qui lit
+// une copie fraîche puis écrit de façon ATOMIQUE (fichier temporaire +
+// renommage). Auparavant un arrêt brutal pendant `writeFileSync` laissait
+// un carts.json tronqué et le panier était perdu.
 import crypto from "node:crypto";
-import { lireJson, ecrireJson } from "./store";
+import { lireJson, modifierJson } from "./store";
 import { lireLivre, lireCoursParSlug, type Livre, type Cours } from "./catalog";
 
 export type CartItem = {
@@ -16,6 +21,8 @@ export type Cart = {
   createdAt: string;
   updatedAt: string;
 };
+
+const FICHIER = "carts.json";
 
 function secret(): string {
   const s = process.env.AUTH_SECRET;
@@ -47,11 +54,7 @@ function verifierCartId(cartId: string | undefined | null): string | null {
 }
 
 function lireCarts(): Record<string, Cart> {
-  return lireJson<Record<string, Cart>>("carts.json", {});
-}
-
-function ecrireCarts(carts: Record<string, Cart>): void {
-  ecrireJson("carts.json", carts);
+  return lireJson<Record<string, Cart>>(FICHIER, {});
 }
 
 export function getCart(cartId: string | undefined | null): Cart | null {
@@ -65,16 +68,19 @@ export function createCart(): Cart {
   const fullId = genererCartId();
   const id = verifierCartId(fullId); // Extraire l'ID sans signature
   if (!id) throw new Error("Impossible de créer un cart ID valide");
-  
+
   const cart: Cart = {
     id: fullId, // Stocker l'ID complet dans l'objet
     items: [],
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString(),
   };
-  const carts = lireCarts();
-  carts[id] = cart; // Utiliser l'ID sans signature comme clé
-  ecrireCarts(carts);
+
+  modifierJson<Record<string, Cart>>(FICHIER, {}, (carts) => {
+    carts[id] = cart; // Utiliser l'ID sans signature comme clé
+    return carts;
+  });
+
   return cart;
 }
 
@@ -91,50 +97,62 @@ export function addToCart(cartId: string, type: "book" | "course", slug: string)
     if (!cours) return null;
   }
 
-  const carts = lireCarts();
-  const cart = carts[id];
-  if (!cart) return null;
+  let misAJour: Cart | null = null;
 
-  const existing = cart.items.find((i) => i.type === type && i.slug === slug);
-  if (existing) {
-    existing.quantity += 1;
-  } else {
-    cart.items.push({ type, slug, quantity: 1 });
-  }
-  cart.updatedAt = new Date().toISOString();
-  carts[id] = cart;
-  ecrireCarts(carts);
-  return cart;
+  modifierJson<Record<string, Cart>>(FICHIER, {}, (carts) => {
+    const cart = carts[id];
+    if (!cart) return carts;
+    const existing = cart.items.find((i) => i.type === type && i.slug === slug);
+    if (existing) {
+      existing.quantity += 1;
+    } else {
+      cart.items.push({ type, slug, quantity: 1 });
+    }
+    cart.updatedAt = new Date().toISOString();
+    carts[id] = cart;
+    misAJour = cart;
+    return carts;
+  });
+
+  return misAJour;
 }
 
 export function removeFromCart(cartId: string, type: "book" | "course", slug: string): Cart | null {
   const id = verifierCartId(cartId);
   if (!id) return null;
 
-  const carts = lireCarts();
-  const cart = carts[id];
-  if (!cart) return null;
+  let misAJour: Cart | null = null;
 
-  cart.items = cart.items.filter((i) => !(i.type === type && i.slug === slug));
-  cart.updatedAt = new Date().toISOString();
-  carts[id] = cart;
-  ecrireCarts(carts);
-  return cart;
+  modifierJson<Record<string, Cart>>(FICHIER, {}, (carts) => {
+    const cart = carts[id];
+    if (!cart) return carts;
+    cart.items = cart.items.filter((i) => !(i.type === type && i.slug === slug));
+    cart.updatedAt = new Date().toISOString();
+    carts[id] = cart;
+    misAJour = cart;
+    return carts;
+  });
+
+  return misAJour;
 }
 
 export function clearCart(cartId: string): Cart | null {
   const id = verifierCartId(cartId);
   if (!id) return null;
 
-  const carts = lireCarts();
-  const cart = carts[id];
-  if (!cart) return null;
+  let misAJour: Cart | null = null;
 
-  cart.items = [];
-  cart.updatedAt = new Date().toISOString();
-  carts[id] = cart;
-  ecrireCarts(carts);
-  return cart;
+  modifierJson<Record<string, Cart>>(FICHIER, {}, (carts) => {
+    const cart = carts[id];
+    if (!cart) return carts;
+    cart.items = [];
+    cart.updatedAt = new Date().toISOString();
+    carts[id] = cart;
+    misAJour = cart;
+    return carts;
+  });
+
+  return misAJour;
 }
 
 export type CartLine = {

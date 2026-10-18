@@ -9,7 +9,12 @@
     "start": "next start",
     "gen:pdf": "node scripts/generate-demo-pdfs.mjs",
     "seo:audit": "node scripts/seo-audit.mjs",
-    "seo:lighthouse": "npx -y lighthouse@13 http://127.0.0.1:3000 --only-categories=seo,best-practices,accessibility --output=json --output=html --output-path=./seo-report --chrome-flags=\"--headless --no-sandbox\""
+    "seo:lighthouse": "npx -y lighthouse@13 http://127.0.0.1:3000 --only-categories=seo,best-practices,accessibility --output=json --output=html --output-path=./seo-report --chrome-flags=\"--headless --no-sandbox\"",
+    "typecheck": "tsc --noEmit",
+    "test:security": "node scripts/tests-securite.mjs",
+    "test:auth": "node scripts/tests-auth.mjs",
+    "test:visual": "node scripts/verification-visuelle.mjs",
+    "hash:admin": "node scripts/hasher-mot-de-passe-admin.mjs"
   },
   "dependencies": {
     "@fontsource/vazirmatn": "^5.3.0",

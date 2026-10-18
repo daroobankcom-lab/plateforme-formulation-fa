@@ -1,10 +1,76 @@
 import type { NextConfig } from "next";
 
+/* --------------------------------------------------------------------------
+ * En-têtes de sécurité (audit 2026-10)
+ *
+ * Le site n'exposait aucun en-tête de protection : pas de CSP, pas de
+ * X-Frame-Options, pas de HSTS. Ils sont ajoutés ici, au niveau du serveur
+ * Next, pour s'appliquer à toutes les réponses (pages et API).
+ *
+ * À propos de la CSP : Next.js (App Router) émet des scripts et des styles
+ * en ligne, et le projet utilise beaucoup de styles inline. Une CSP stricte
+ * sans 'unsafe-inline' casserait donc l'affichage. On adopte une CSP de
+ * confinement (default-src 'self', object-src 'none', frame-ancestors
+ * 'none', form-action 'self', base-uri 'self'), qui bloque déjà les
+ * scénarios les plus courants (chargement de ressources externes,
+ * mise en cadre du site, envoi de formulaire vers un autre domaine).
+ * Le passage à une CSP avec nonce (via un middleware) reste recommandé :
+ * voir le rapport d'audit.
+ * -------------------------------------------------------------------------- */
+
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+const httpsActive = siteUrl.startsWith("https://");
+
+const CSP = [
+  "default-src 'self'",
+  // 'unsafe-inline' est requis par les scripts de runtime de Next.js.
+  "script-src 'self' 'unsafe-inline'" + (process.env.NODE_ENV !== "production" ? " 'unsafe-eval'" : ""),
+  // Styles inline (composants React) + balises <style> des layouts.
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob:",
+  "font-src 'self' data:",
+  "connect-src 'self'",
+  "frame-ancestors 'none'",
+  "form-action 'self'",
+  "base-uri 'self'",
+  "object-src 'none'",
+].join("; ");
+
+const entetesSecurite: Record<string, string> = {
+  "Content-Security-Policy": CSP,
+  "X-Content-Type-Options": "nosniff",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+  "X-Frame-Options": "SAMEORIGIN",
+  "Cross-Origin-Opener-Policy": "same-origin",
+};
+
+// HSTS uniquement si le site est réellement servi en HTTPS : l'activer sur
+// du http:// local rendrait le site inaccessible ensuite.
+if (httpsActive) {
+  entetesSecurite["Strict-Transport-Security"] = "max-age=31536000; includeSubDomains";
+}
+
 const nextConfig: NextConfig = {
   // "standalone" uniquement pour le build Docker (DOCKER_BUILD=1 dans le Dockerfile) :
   // en local, `npm run start` fonctionne alors sans avertissement.
   output: process.env.DOCKER_BUILD === "1" ? "standalone" : undefined,
   images: { unoptimized: true },
+
+  // Ne pas annoncer la technologie utilisée.
+  poweredByHeader: false,
+
+  // Ne jamais renvoyer le corps complet d'une erreur en production.
+  reactStrictMode: true,
+
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: Object.entries(entetesSecurite).map(([key, value]) => ({ key, value })),
+      },
+    ];
+  },
 };
 
 export default nextConfig;

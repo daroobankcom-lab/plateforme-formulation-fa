@@ -1,5 +1,5 @@
 import BlogCatalog from "@/components/BlogCatalog";
-import { lireArticles } from "@/lib/catalog";
+import { lireArticlesResumes } from "@/lib/catalog";
 import { alternates } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
@@ -12,7 +12,7 @@ export const metadata = {
 };
 
 export default function BlogPage() {
-  const articles = lireArticles();
+  const articles = lireArticlesResumes();
 
   return (
     <main>

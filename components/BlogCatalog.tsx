@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import Icon from "@/components/Icon";
-import type { Article } from "@/lib/catalog";
+import type { ArticleResume } from "@/lib/catalog";
 
 const nombre = (n: number) => new Intl.NumberFormat("fa-IR").format(n);
 
@@ -17,7 +17,7 @@ function dateFaClient(iso: string): string {
   }
 }
 
-export default function BlogCatalog({ articles }: { articles: Article[] }) {
+export default function BlogCatalog({ articles }: { articles: ArticleResume[] }) {
   const [recherche, setRecherche] = useState("");
   const [categorie, setCategorie] = useState("همه");
   const [limite, setLimite] = useState(24);

@@ -1,5 +1,5 @@
 // lib/catalog.ts — کاتالوگ دوره‌ها، کتاب‌ها، مقالات و پرسش‌ها
-import { lireJson, slugifier } from "./store";
+import { ecrireJson, lireJson, slugifier } from "./store";
 
 export type Cours = {
   slug: string;
@@ -59,8 +59,38 @@ export type Article = {
 
 export type Qa = { q: string; a: string };
 
+/**
+ * Version allégée d'un article : uniquement les champs nécessaires à
+ * l'affichage d'une carte dans le catalogue.
+ *
+ * Pourquoi : `app/blog` est une page serveur qui transmet les articles à un
+ * composant CLIENT. Sans cette projection, les 113 articles complets (blocs
+ * de texte et images compris, 4,7 Mo) étaient sérialisés dans la réponse et
+ * téléchargés par chaque visiteur, alors que le catalogue n'affiche que le
+ * titre, l'extrait, la catégorie et la date.
+ */
+export type ArticleResume = Pick<
+  Article,
+  "slug" | "titre" | "extrait" | "categorie" | "date" | "auteur" | "image" | "tempsLecture"
+>;
+
+export function lireArticlesResumes(): ArticleResume[] {
+  return lireTousArticles()
+    .filter((a) => a.publie)
+    .map((a) => ({
+      slug: a.slug,
+      titre: a.titre,
+      extrait: a.extrait,
+      categorie: a.categorie,
+      date: a.date,
+      auteur: a.auteur,
+      image: a.image,
+      tempsLecture: a.tempsLecture,
+    }));
+}
+
 export function lireCours(): Cours[] {
-  return lireJson<Cours[]>("courses.json", []).filter((c) => c && c.publie);
+  return lireJson<Cours[]>("courses.json", []).filter((c): c is Cours => Boolean(c && c.slug && c.publie));
 }
 
 export function lireCoursParSlug(slug: string): Cours | null {
@@ -68,11 +98,12 @@ export function lireCoursParSlug(slug: string): Cours | null {
 }
 
 export function lireTousCours(): Cours[] {
-  return lireJson<Cours[]>("courses.json", []);
+  return lireJson<Cours[]>("courses.json", []).filter((c): c is Cours => Boolean(c && c.slug));
 }
 
 export function lireLivres(): Livre[] {
-  return lireJson<Livre[]>("books.json", []);
+  // `filter` protège contre d'éventuelles entrées nulles dans le JSON.
+  return lireJson<Livre[]>("books.json", []).filter((l): l is Livre => Boolean(l && l.slug));
 }
 
 export function lireLivresPublies(): Livre[] {
@@ -86,7 +117,9 @@ export function lireLivre(slug: string): Livre | null {
 }
 
 export function ecrireLivres(livres: Livre[]): void {
-  const { ecrireJson } = require("./store") as typeof import("./store");
+  // `require()` a été remplacé par un import direct : le module était chargé
+  // hors du graphe de bundling de Turbopack, ce qui cassait le traçage des
+  // fichiers pour la sortie « standalone » de Docker.
   ecrireJson("books.json", livres);
 }
 
@@ -101,7 +134,7 @@ export function slugLibreLivre(titre: string): string {
 
 export function lireTousArticles(): Article[] {
   return lireJson<Article[]>("articles.json", [])
-    .filter((a) => a && a.slug)
+    .filter((a): a is Article => Boolean(a && a.slug))
     .sort((a, b) => (a.date < b.date ? 1 : -1));
 }
 

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { verifierJeton } from "@/lib/auth";
 import { lireOrder } from "@/lib/orders";
+import { enTetesPrives } from "@/lib/http";
 
 export const dynamic = "force-dynamic";
 
@@ -19,5 +20,5 @@ export async function GET(req: NextRequest, { params }: Props) {
     return NextResponse.json({ error: "سفارش یافت نشد." }, { status: 404 });
   }
 
-  return NextResponse.json(order);
+  return NextResponse.json(order, { headers: enTetesPrives() });
 }

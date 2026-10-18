@@ -32,7 +32,8 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ slug: strin
     status: 200,
     headers: {
       "Content-Type": typeMime(livre.fichier || ""),
-      "Content-Disposition": `attachment; filename="${livre.fichier}"`,
+      "Content-Disposition": `attachment; filename="${encodeURIComponent(livre.fichier || "livre.pdf")}"`,
+      "X-Content-Type-Options": "nosniff",
       "Cache-Control": "private, no-store",
       "Content-Length": String(contenu.length),
     },

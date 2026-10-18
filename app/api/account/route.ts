@@ -4,6 +4,7 @@ import { sansSecret, trouverCompte } from "@/lib/users";
 import { achatsDe } from "@/lib/purchase";
 import { lireCoursParSlug, lireLivre } from "@/lib/catalog";
 import { toman, dateFa } from "@/lib/store";
+import { enTetesPrives } from "@/lib/http";
 
 export const dynamic = "force-dynamic";
 
@@ -53,5 +54,5 @@ export async function GET(req: NextRequest) {
     }
   }
 
-  return NextResponse.json({ user: sansSecret(compte), books, courses });
+  return NextResponse.json({ user: sansSecret(compte), books, courses }, { headers: enTetesPrives() });
 }

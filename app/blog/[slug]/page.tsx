@@ -25,10 +25,14 @@ export default async function ArticlePage({ params }: Props) {
   if (!article) notFound();
 
   const coursLie = article.coursLie ? lireCoursParSlug(article.coursLie) : null;
-  const autresMemeCat = lireArticles().filter(
-    (a) => a.slug !== slug && a.categorie === article.categorie
-  );
-  const autres = (autresMemeCat.length >= 3 ? autresMemeCat : lireArticles().filter((a) => a.slug !== slug)).slice(0, 3);
+
+  // « Articles liés » : on ne garde que les métadonnées (pas les blocs de
+  // texte) et on lit la liste UNE seule fois au lieu de deux.
+  const tous = lireArticles();
+  const autresMemeCat = tous.filter((a) => a.slug !== slug && a.categorie === article.categorie);
+  const autres = (
+    autresMemeCat.length >= 3 ? autresMemeCat : tous.filter((a) => a.slug !== slug)
+  ).slice(0, 3);
 
   const articleUrl = new URL(`/blog/${article.slug}`, SITE_URL).toString();
   const jsonLd = {

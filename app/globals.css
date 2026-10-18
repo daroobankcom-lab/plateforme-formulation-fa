@@ -15,9 +15,15 @@
   --pine-l: #e7f0ec;
   --brass: #a67c34;
   --brass-d: #7a5620;
+  --brass-dd: #5f4319;
   --brass-l: #f6ebd6;
   --turquoise: #2e8b8b;
   --danger: #8a2020;
+  /* Anneau de focus (accessibilité) — voir plus bas. */
+  --focus-ring: #1e5c4f;
+  /* Courbes d'animation (skill « animate » / Emil Kowalski). */
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out-cubic: cubic-bezier(0.33, 1, 0.68, 1);
   --serif: "Vazirmatn", -apple-system, "Segoe UI", Tahoma, sans-serif;
   --sans: "Vazirmatn", -apple-system, "Segoe UI", Tahoma, sans-serif;
   --radius: 14px;
@@ -111,8 +117,10 @@ img { max-width: 100%; }
 .btn--primary:hover { background: var(--pine-d); color: #fff; }
 .btn--ghost { background: transparent; color: var(--pine); border-color: var(--pine); }
 .btn--ghost:hover { background: var(--pine); color: #fff; }
-.btn--gold { background: var(--brass); color: #fff; }
-.btn--gold:hover { background: var(--brass-d); color: #fff; }
+/* WCAG 1.4.3 : blanc sur --brass (#a67c34) ne donnait que 3,78:1 (échec).
+   La base passe à --brass-d (6,60:1) et le survol à --brass-dd (9,12:1). */
+.btn--gold { background: var(--brass-d); color: #fff; }
+.btn--gold:hover { background: var(--brass-dd); color: #fff; }
 .btn--light { background: var(--cream); color: var(--ink); }
 .btn--light:hover { background: var(--sand); }
 .btn--sm { padding: 9px 18px; font-size: 0.86rem; }
@@ -214,6 +222,75 @@ img { max-width: 100%; }
   z-index: 200;
 }
 .skip-link:focus { right: 0; }
+
+/* --------------------- Accessibilité : focus visible ---------------------
+   Sans anneau de focus, la navigation au clavier était invisible :
+   un utilisateur ne savait pas où il se trouvait (critère WCAG 2.4.7). */
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Sur les fonds sombres, un anneau vert foncé serait invisible. */
+.section--pine :focus-visible,
+.section--pine a:focus-visible,
+.section--pine button:focus-visible,
+.nav-burger:focus-visible {
+  outline-color: #f6ebd6;
+}
+
+/* ------------------------- Accessibilité : mouvement -------------------------
+   Respect de `prefers-reduced-motion` (WCAG 2.3.3) : les animations et
+   transitions sont quasi instantanées pour les personnes sensibles au
+   mouvement. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ------------------------------ Questions fréquentes ------------------------------
+   Le <summary> par défaut offre une cible tactile trop fine. */
+.faq-item {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px 22px;
+}
+.faq-item > summary {
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 1.02rem;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  list-style: none;
+}
+.faq-item > summary::-webkit-details-marker { display: none; }
+.faq-item > summary::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  margin-inline-start: auto;
+  border-inline-end: 2px solid var(--brass-d);
+  border-block-end: 2px solid var(--brass-d);
+  transform: rotate(45deg);
+  transition: transform 0.18s var(--ease-out-quint);
+  flex: none;
+}
+.faq-item[open] > summary::after { transform: rotate(225deg); }
+.faq-item > p {
+  margin: 12px 0 0;
+  line-height: 2.1;
+  color: var(--mut);
+}
 
 .divider { height: 1px; background: var(--line); border: 0; margin: 2.4rem 0; }
 

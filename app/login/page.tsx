@@ -3,6 +3,26 @@
 import { useState } from "react";
 import Link from "next/link";
 
+/**
+ * Redirection sûre après connexion.
+ *
+ * L'ancien test (`commence par "/" et pas par "//"`) laissait passer
+ * `"/\evil.com"` : les navigateurs normalisent la barre oblique inversée
+ * en "/", ce qui transformait le lien en protocole-relative vers un autre
+ * domaine — une redirection ouverte utilisable pour du hameçonnage.
+ * On n'accepte désormais qu'un chemin relatif strict, sans barre oblique
+ * inversée ni caractère de contrôle.
+ */
+function destinationSure(next: string, defaut = "/account"): string {
+  if (!next) return defaut;
+  if (next.length > 512) return defaut;
+  if (!next.startsWith("/")) return defaut;
+  if (next.startsWith("//")) return defaut;
+  if (next.startsWith("/\\")) return defaut;
+  if (/[\\\u0000-\u001f\u007f]/.test(next)) return defaut;
+  return next;
+}
+
 export default function LoginPage() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -22,8 +42,7 @@ export default function LoginPage() {
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || "ورود ناموفق بود.");
       const next = new URLSearchParams(window.location.search).get("next") || "";
-      const sur = next.indexOf("/") === 0 && next.indexOf("//") !== 0;
-      window.location.href = sur ? next : "/account";
+      window.location.href = destinationSure(next);
     } catch (e: any) {
       setErreur(e.message || "خطایی رخ داد.");
       setEnCours(false);

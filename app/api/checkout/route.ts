@@ -4,25 +4,47 @@ import { getCart, computeCartLines, clearCart } from "@/lib/cart";
 import { creerOrder } from "@/lib/orders";
 import { initierPaiement } from "@/lib/payment";
 import { enregistrerAchat } from "@/lib/purchase";
+import { appliquerLimiteGlobale, enTetesPrives } from "@/lib/http";
+import { ipClient, tentative } from "@/lib/rate-limit";
 
 export const dynamic = "force-dynamic";
 
 /* POST /api/checkout — créer une commande depuis le panier */
 export async function POST(req: NextRequest) {
+  const refusGlobal = appliquerLimiteGlobale(req);
+  if (refusGlobal) return refusGlobal;
+
   const email = verifierJeton(req.cookies.get("auth_token")?.value);
   if (!email) {
-    return NextResponse.json({ error: "برای تکمیل خرید ابتدا وارد شوید." }, { status: 401 });
+    return NextResponse.json(
+      { error: "برای تکمیل خرید ابتدا وارد شوید." },
+      { status: 401, headers: enTetesPrives() },
+    );
+  }
+
+  const limite = tentative("checkout", `${ipClient(req.headers)}|${email}`);
+  if (!limite.ok) {
+    return NextResponse.json(
+      { error: "تلاش‌های زیادی انجام شد. کمی بعد دوباره امتحان کنید." },
+      { status: 429, headers: { "Retry-After": String(Math.max(1, limite.reessayerDans)), ...enTetesPrives() } },
+    );
   }
 
   const cartId = req.cookies.get("cart_id")?.value;
   const cart = getCart(cartId);
   if (!cart || cart.items.length === 0) {
-    return NextResponse.json({ error: "سبد خرید شما خالی است." }, { status: 400 });
+    return NextResponse.json(
+      { error: "سبد خرید شما خالی است." },
+      { status: 400, headers: enTetesPrives() },
+    );
   }
 
   const { lines, total } = computeCartLines(cart);
   if (lines.length === 0) {
-    return NextResponse.json({ error: "سبد خرید شما خالی است." }, { status: 400 });
+    return NextResponse.json(
+      { error: "سبد خرید شما خالی است." },
+      { status: 400, headers: enTetesPrives() },
+    );
   }
 
   // Créer la commande
@@ -32,7 +54,10 @@ export async function POST(req: NextRequest) {
   const payment = initierPaiement(order);
 
   if (!payment.ok) {
-    return NextResponse.json({ error: payment.error || "خطا در پردازش پرداخت." }, { status: 500 });
+    return NextResponse.json(
+      { error: payment.error || "خطا در پردازش پرداخت." },
+      { status: 500, headers: enTetesPrives() },
+    );
   }
 
   // Mode démo : marquer comme payé immédiatement et enregistrer les achats
@@ -45,23 +70,23 @@ export async function POST(req: NextRequest) {
       enregistrerAchat(email, line.type, line.slug);
     }
 
-    // Vider le panier
-    clearCart(cartId!);
+    // Vider le panier (cartId est vérifié non nul ci-dessus)
+    if (cartId) clearCart(cartId);
 
     // Rediriger vers la page de succès
-    return NextResponse.json({
-      ok: true,
-      redirect: `/checkout/succes/${order.ref}`,
-    });
+    return NextResponse.json(
+      { ok: true, redirect: `/checkout/succes/${order.ref}` },
+      { headers: enTetesPrives() },
+    );
   }
 
   // Mode réel : rediriger vers la passerelle
   if (payment.redirectUrl) {
-    return NextResponse.json({
-      ok: true,
-      redirect: payment.redirectUrl,
-    });
+    return NextResponse.json({ ok: true, redirect: payment.redirectUrl }, { headers: enTetesPrives() });
   }
 
-  return NextResponse.json({ error: "Configuration de paiement invalide." }, { status: 500 });
+  return NextResponse.json(
+    { error: "Configuration de paiement invalide." },
+    { status: 500, headers: enTetesPrives() },
+  );
 }

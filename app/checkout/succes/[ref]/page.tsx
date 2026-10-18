@@ -2,7 +2,7 @@
 
 /* صفحه موفقیت: دانلود خودکار پس از پرداخت */
 
-import { useEffect, useState } from "react";
+import { use, useEffect, useState } from "react";
 import Link from "next/link";
 import BookCover from "@/components/BookCover";
 import Icon from "@/components/Icon";
@@ -31,13 +31,19 @@ type Order = {
 const nombre = (n: number) => new Intl.NumberFormat("fa-IR").format(n);
 const toman = (n: number) => `${nombre(n)} تومان`;
 
-export default function SuccessPage({ params }: { params: { ref: string } }) {
+export default function SuccessPage({ params }: { params: Promise<{ ref: string }> }) {
+  // Next.js 15+ / 16 : `params` est une Promesse. L'ancien code lisait
+  // `params.ref` directement → `undefined` → appel à /api/orders/undefined
+  // → 404 → redirection systématique vers /account. La page de confirmation
+  // ne s'affichait donc JAMAIS. `use()` déplie correctement la promesse.
+  const { ref } = use(params);
+
   const [order, setOrder] = useState<Order | null>(null);
   const [chargement, setChargement] = useState(true);
   const [downloadStarted, setDownloadStarted] = useState(false);
 
   useEffect(() => {
-    fetch(`/api/orders/${params.ref}`)
+    fetch(`/api/orders/${encodeURIComponent(ref)}`)
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => {
         if (!d) {
@@ -50,7 +56,7 @@ export default function SuccessPage({ params }: { params: { ref: string } }) {
       .catch(() => {
         window.location.href = "/account";
       });
-  }, [params.ref]);
+  }, [ref]);
 
   // Télécharger automatiquement le premier livre
   useEffect(() => {
