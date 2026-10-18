@@ -2,7 +2,11 @@
 
 **Date :** 18 octobre 2026
 **Dépôt :** `daroobankcom-lab/plateforme-formulation-fa`
-**Branche :** `arena/81da5b8b-plateforme-formulation-fa`
+**Branche de travail :** `arena/81da5b8b-plateforme-formulation-fa`
+**Fusionné dans :** `main` — [PR #9](https://github.com/daroobankcom-lab/plateforme-formulation-fa/pull/9),
+commits [`6fdda33`](https://github.com/daroobankcom-lab/plateforme-formulation-fa/commit/6fdda33)
+et [`aebe61a`](https://github.com/daroobankcom-lab/plateforme-formulation-fa/commit/aebe61a),
+commit de fusion [`3e02961`](https://github.com/daroobankcom-lab/plateforme-formulation-fa/commit/3e02961).
 **Périmètre :** code applicatif, architecture, sécurité, performances — 40 routes, 14 API,
 31 cours, 55 livres, 113 articles.
 
@@ -326,6 +330,11 @@ pour que chaque acteur dispose de sa propre adresse :
 
 **Phase 1 : 35 fichiers modifiés, 6 fichiers créés** (+1 335 / −316 lignes).
 **Phase 2 (compétences) : ~30 fichiers modifiés, 2 créés** — voir la partie 2, section 10.
+
+**Total de la PR #9 : 72 fichiers, +3 544 / −433 lignes.** Aucun fichier `.env`,
+aucune donnée personnelle (`data/users.json`, `orders.json`…) n'a été versionné :
+ces fichiers sont couverts par `.gitignore`. Le seul fichier d'environnement
+modifié est `.env.example`, c'est-à-dire le **modèle** sans aucun secret.
 
 ### Nouveaux fichiers
 
