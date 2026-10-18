@@ -24,29 +24,29 @@
   <!-- Boîtes d'action -->
   <g font-size="13" fill="#22302b" direction="rtl">
     <rect x="40" y="130" width="164" height="96" rx="8" fill="#eef4ef" stroke="#cdd8d1"/>
-    <text x="196" y="152" text-anchor="end">محافظت پایه:</text>
-    <text x="196" y="174" text-anchor="end">کلاه، عینک</text>
-    <text x="196" y="196" text-anchor="end">ضدآفتاب روزمره</text>
+    <text x="122" y="152" text-anchor="middle">محافظت پایه:</text>
+    <text x="122" y="174" text-anchor="middle">کلاه، عینک</text>
+    <text x="122" y="196" text-anchor="middle">ضدآفتاب روزمره</text>
 
     <rect x="204" y="130" width="164" height="96" rx="8" fill="#f7f2df" stroke="#e0d4a8"/>
-    <text x="360" y="152" text-anchor="end">ضدآفتاب با مقدار کافی</text>
-    <text x="360" y="174" text-anchor="end">سایه در ساعات میانی</text>
-    <text x="360" y="196" text-anchor="end">پوشش نازک</text>
+    <text x="286" y="152" text-anchor="middle">ضدآفتاب با مقدار کافی</text>
+    <text x="286" y="174" text-anchor="middle">سایه در ساعات میانی</text>
+    <text x="286" y="196" text-anchor="middle">پوشش نازک</text>
 
     <rect x="368" y="130" width="164" height="96" rx="8" fill="#fbeee0" stroke="#e6c9a3"/>
-    <text x="524" y="152" text-anchor="end">پرهیز از آفتاب مستقیم</text>
-    <text x="524" y="174" text-anchor="end">تکرار مصرف</text>
-    <text x="524" y="196" text-anchor="end">پوشش سر و شانه</text>
+    <text x="450" y="152" text-anchor="middle">پرهیز از آفتاب مستقیم</text>
+    <text x="450" y="174" text-anchor="middle">تکرار مصرف</text>
+    <text x="450" y="196" text-anchor="middle">پوشش سر و شانه</text>
 
     <rect x="532" y="130" width="164" height="96" rx="8" fill="#f9e4e0" stroke="#e0a99f"/>
-    <text x="688" y="152" text-anchor="end">سایه اجباری در اوج</text>
-    <text x="688" y="174" text-anchor="end">ضدآفتاب مقاوم به آب</text>
-    <text x="688" y="196" text-anchor="end">عینک استاندارد UV</text>
+    <text x="614" y="152" text-anchor="middle">سایه اجباری در اوج</text>
+    <text x="614" y="174" text-anchor="middle">ضدآفتاب مقاوم به آب</text>
+    <text x="614" y="196" text-anchor="middle">عینک استاندارد UV</text>
 
     <rect x="696" y="130" width="164" height="96" rx="8" fill="#f1e5f1" stroke="#c9a9c9"/>
-    <text x="852" y="152" text-anchor="end">پرهیز از خروج غیرضروری</text>
-    <text x="852" y="174" text-anchor="end">از ۱۰ تا ۱۶</text>
-    <text x="852" y="196" text-anchor="end">بازبینی ویتامین D با پزشک</text>
+    <text x="778" y="152" text-anchor="middle">پرهیز از خروج غیرضروری</text>
+    <text x="778" y="174" text-anchor="middle">از ۱۰ تا ۱۶</text>
+    <text x="778" y="196" text-anchor="middle">بازبینی ویتامین D با پزشک</text>
   </g>
 
   <!-- Fenêtre horaire -->
@@ -61,6 +61,7 @@
   <text direction="rtl" x="844" y="382" font-size="14" fill="#7d4a12">ممکن است در چند دقیقه سرخی و آسیب پیدا کند.</text>
 
   <!-- Échelle de risque -->
-  <text direction="rtl" x="844" y="424" font-size="12" fill="#5b6b64">منبع طبقه‌بندی: راهنمای شاخص پرتو فرابنفش سازمان جهانی بهداشت (۲۰۰۲)؛ داده‌های ایران: گزارش‌های خبری ۲۰۲۳ و ۲۰۲۵ (برای عدد مشخص به مرجع هواشناسی رسمی مراجعه شود).</text>
-  <text direction="rtl" x="844" y="448" font-size="12" fill="#5b6b64">شکل ۱-۲ — مقیاس شاخص و اقدام‌های متناظر؛ ساده‌سازی توصیه‌های نهادهای بین‌المللی.</text>
+  <text direction="rtl" x="844" y="416" font-size="10.5" fill="#5b6b64">منبع طبقه‌بندی: راهنمای شاخص پرتو فرابنفش سازمان جهانی بهداشت (۲۰۰۲).</text>
+  <text direction="rtl" x="844" y="433" font-size="10.5" fill="#5b6b64">داده‌های ایران: گزارش‌های ۲۰۲۳ و ۲۰۲۵؛ برای عدد دقیق به مرجع هواشناسی رسمی مراجعه کنید.</text>
+  <text direction="rtl" x="844" y="451" font-size="10.5" fill="#5b6b64">شکل ۱-۲ — مقیاس شاخص و اقدام‌های متناظر؛ ساده‌سازی توصیه‌های بین‌المللی.</text>
 </svg>

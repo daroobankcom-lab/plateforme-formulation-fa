@@ -57,19 +57,27 @@
 
 ## ت. مقررات و اسناد رسمی
 
-| سند | موضوع |
-|---|---|
-| Regulation (EC) No 1223/2009 | چهارچوب فراورده‌های آرایشی اتحادیهٔ اروپا؛ Annex I (گزارش ایمنی)، Annex V (نگه‌دارنده‌ها)، Articles 8، 10، 11، 19 |
-| Regulation (EU) No 655/2013 | معیارهای مشترک توجیه ادعاها |
-| Regulation (EU) 2023/1545 | فهرست گسترش‌یافتهٔ آلرژن‌های عطری اعلامی |
-| Regulation (EU) 2021/1902 | ممنوعیت‌ها و محدودیت‌های به‌روزشده |
-| SCCS Notes of Guidance, 12th revision (2023) | راهنمای ارزیابی ایمنی اجزای آرایشی |
-| SCCS Opinion on Phenoxyethanol (SCCS/1575/16) | سقف ۱ درصد |
-| SCCS Opinions on Parabens (2010–2013) | سقف‌های پارابن‌ها |
-| IFRA Standards (51st Amendment, 2023) | سقف‌های اسانس و مواد معطر |
-| MoCRA (Modernization of Cosmetics Regulation Act), 2022 | ثبت تأسیسات و محصول، گزارش رویداد نامطلوب، GMP در آمریکا |
-| ضوابط سازمان غذا و دارو (ایران) | مجوز تولید و عرضهٔ فراورده‌های آرایشی و بهداشتی |
-| CosIng (European Commission) | پایگاه نام‌های INCI و وضعیت مقرراتی |
+**Regulation (EC) No 1223/2009:** چهارچوب فراورده‌های آرایشی اتحادیهٔ اروپا؛ Annex I (گزارش ایمنی)، Annex V (نگه‌دارنده‌ها)، Articles 8، 10، 11، 19.
+
+**Regulation (EU) No 655/2013:** معیارهای مشترک توجیه ادعاها.
+
+**Regulation (EU) 2023/1545:** فهرست گسترش‌یافتهٔ آلرژن‌های عطری اعلامی.
+
+**Regulation (EU) 2021/1902:** ممنوعیت‌ها و محدودیت‌های به‌روزشده.
+
+**SCCS Notes of Guidance, 12th revision (2023):** راهنمای ارزیابی ایمنی اجزای آرایشی.
+
+**SCCS Opinion on Phenoxyethanol (SCCS/1575/16):** سقف ۱ درصد.
+
+**SCCS Opinions on Parabens (2010–2013):** سقف‌های پارابن‌ها.
+
+**IFRA Standards (51st Amendment, 2023):** سقف‌های اسانس و مواد معطر.
+
+**MoCRA (Modernization of Cosmetics Regulation Act), 2022:** ثبت تأسیسات و محصول، گزارش رویداد نامطلوب، GMP در آمریکا.
+
+**ضوابط سازمان غذا و دارو (ایران):** مجوز تولید و عرضهٔ فراورده‌های آرایشی و بهداشتی.
+
+**CosIng (European Commission):** پایگاه نام‌های INCI و وضعیت مقرراتی.
 
 ## ث. چگونه یک منبع را ارزیابی کنیم
 

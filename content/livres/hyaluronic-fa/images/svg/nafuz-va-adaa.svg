@@ -39,6 +39,6 @@
 
   <!-- Bandeau bas -->
   <rect x="40" y="404" width="820" height="80" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="850" y="432" font-size="13" text-anchor="end" fill="#22302b">ادعای درست و قابل دفاع: «افزایش میزان آب لایهٔ شاخی و کاهش تبخیر، در شرایط آزمون اعلام‌شده».</text>
-  <text direction="rtl" x="850" y="460" font-size="12" text-anchor="end" fill="#5b6b64">ادعای بی‌داده: «نفوذ عمیق» و «پرکردن چین»؛ ریسک مقرراتی و بی‌اعتباری علمی.</text>
+  <text direction="rtl" x="850" y="432" font-size="13" text-anchor="start" fill="#22302b">ادعای درست و قابل دفاع: «افزایش میزان آب لایهٔ شاخی و کاهش تبخیر، در شرایط آزمون اعلام‌شده».</text>
+  <text direction="rtl" x="850" y="460" font-size="12" text-anchor="start" fill="#5b6b64">ادعای بی‌داده: «نفوذ عمیق» و «پرکردن چین»؛ ریسک مقرراتی و بی‌اعتباری علمی.</text>
 </svg>

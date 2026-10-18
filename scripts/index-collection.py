@@ -67,10 +67,21 @@ for n in range(1, 51):
     tot["complets"] += complet
     rows.append((n, slug, meta.get("titre", plan_titles.get(n, "")), complet, nch, ms, cov, html))
 
+slugs_principaux = set(SLUGS.values())
+references = []
+for d in sorted(glob.glob(os.path.join(LIVRES, "*"))):
+    slug = os.path.basename(d)
+    meta_path = os.path.join(d, "meta.json")
+    if slug in slugs_principaux or not os.path.isdir(d) or not os.path.exists(meta_path):
+        continue
+    meta = json.load(open(meta_path, encoding="utf-8"))
+    references.append((slug, meta, len(glob.glob(os.path.join(d, "chapitres/*.md"))), mesure(d) or (0, 0, 0, 0)))
+
 L = ["# فهرست مجموعهٔ پنجاه‌جلدی «فرمولاسیون و بهداشت»", "",
      "_تولید خودکار با `scripts/index-collection.py`؛ ویرایش دستی نکنید._", "",
      f"- جلدهای کامل: **{fa(tot['complets'])} از ۵۰**",
-     f"- مجموع: {fa(tot['mots'])} واژه · {fa(tot['tableaux'])} جدول · {fa(tot['illus'])} تصویر · ≈ {fa(tot['pages'])} صفحه",
+     f"- مجموع ۵۰ جلد اصلی: {fa(tot['mots'])} واژه · {fa(tot['tableaux'])} جدول · {fa(tot['illus'])} تصویر · ≈ {fa(tot['pages'])} صفحه",
+     f"- دامنهٔ بالا فقط ۵۰ جلد برنامهٔ اصلی را در بر می‌گیرد؛ {fa(len(references))} مرجع تکمیلی در بخش پایانی جداگانه فهرست شده‌اند.",
      "- بارم صفحه: ۳۱۰ واژه در صفحه، +۰٫۲۵ هر جدول، +۰٫۳۵ هر تصویر (`scripts/compte-pages-mots.py`)",
      "- هر جلد: `content/livres/<slug>/` → `meta.json`، `00-plan.md` (ساختار، تقسیم صفحات، جدول ضدتکرار)، `chapitres/`، `images/`، `livre.html`",
      "- پیش‌نمایش: `python3 tools/livres/make-preview.py` سپس `http://<host>:8000/<slug>/`", ""]
@@ -81,6 +92,16 @@ for a, b, name in SECTIONS:
     for n, slug, titre, complet, nch, ms, cov, html in rows[a - 1:b]:
         L.append(f"| {fa(n)} | {titre} | `{slug}` | {'✅ کامل' if complet else '⏳'} | {fa(nch)} | {fa(ms[0])} | {fa(ms[1])} | {fa(ms[2])} | {fa(ms[3])} | {'✅' if cov else '—'} | {'✅' if html else '—'} |")
     L.append("")
+if references:
+    extra_totals = [sum(ref[3][i] for ref in references) for i in range(4)]
+    L += ["## مراجع تکمیلی (خارج از ۵۰ جلد اصلی)", "",
+          "این مجلدها در برنامهٔ پنجاه‌جلدی نیستند و در جمع‌های بالای صفحه محاسبه نشده‌اند.", "",
+          "| عنوان | slug | زبان | فصل‌ها | واژه | جدول | تصویر | ≈ صفحه |",
+          "|---|---|---|---|---|---|---|---|"]
+    for slug, meta, nch, ms in references:
+        language = {"fa": "فارسی", "fr": "فرانسوی", "en": "انگلیسی"}.get(meta.get("langue"), meta.get("langue", "نامشخص"))
+        L.append(f"| {meta.get('titre', '')} | `{slug}` | {language} | {fa(nch)} | {fa(ms[0])} | {fa(ms[1])} | {fa(ms[2])} | {fa(ms[3])} |")
+    L += ["", f"جمع مراجع تکمیلی: {fa(extra_totals[0])} واژه · {fa(extra_totals[1])} جدول · {fa(extra_totals[2])} تصویر · ≈ {fa(extra_totals[3])} صفحه", ""]
 L += ["## یادداشت ارجاع‌های میان‌جلدی", "",
       "ارجاع «جلد N» در متن‌ها به شماره‌گذاری همین فهرست است. بازبینی سراسری (۲۰۲۶-۱۰-۱۶) ارجاع‌های",
       "اشتباه به ضدآفتاب (۳۵ → ۳)، مرطوب‌کننده (۳۱ → ۷)، کرم شب (۲ → ۱۷) و ضدآب (۳۱ → ۳۳) را اصلاح کرد.", ""]

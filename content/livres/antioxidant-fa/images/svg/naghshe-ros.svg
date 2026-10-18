@@ -40,7 +40,7 @@
   <text direction="rtl" x="204" y="208" font-size="11" text-anchor="start" fill="#22302b">خنثی‌سازی: کاروتنوئید</text>
   <text direction="rtl" x="214" y="380" font-size="10.5" text-anchor="start" fill="#5b6b64">هدف ضدآفتاب و آنتی‌اکسیدان</text>
   <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="438" font-size="13" text-anchor="end" fill="#22302b">نقشهٔ مداخله: آنتی‌اکسیدان‌های موضعی در مرحلهٔ خنثی‌سازی ROS عمل می‌کنند؛ جذب UV، کار فیلترهای ضدآفتاب است.</text>
-  <text direction="rtl" x="840" y="464" font-size="12" text-anchor="end" fill="#5b6b64">دو نکتهٔ فرمولی: کنترل فلز آزاد (EDTA، فیتات) و ترکیب آب‌دوست + چربی‌دوست، دو راهبرد پایه‌اند.</text>
-  <text direction="rtl" x="840" y="490" font-size="12" text-anchor="end" fill="#b88d51">سطح شواهد: نقش ROS در آسیب نوری و محیطی، تثبیت‌شده است؛ ترجمهٔ آن به اثر بالینی، وابسته به آزمون انسانی.</text>
+  <text direction="rtl" x="840" y="438" font-size="13" text-anchor="start" fill="#22302b">نقشهٔ مداخله: آنتی‌اکسیدان‌های موضعی در مرحلهٔ خنثی‌سازی ROS عمل می‌کنند؛ جذب UV، کار فیلترهای ضدآفتاب است.</text>
+  <text direction="rtl" x="840" y="464" font-size="12" text-anchor="start" fill="#5b6b64">دو نکتهٔ فرمولی: کنترل فلز آزاد (EDTA، فیتات) و ترکیب آب‌دوست + چربی‌دوست، دو راهبرد پایه‌اند.</text>
+  <text direction="rtl" x="840" y="490" font-size="12" text-anchor="start" fill="#b88d51">سطح شواهد: نقش ROS در آسیب نوری و محیطی، تثبیت‌شده است؛ ترجمهٔ آن به اثر بالینی، وابسته به آزمون انسانی.</text>
 </svg>

@@ -18,13 +18,15 @@ Ces fonctions se combinent. Un flacon opaque protège un sérum sensible à la l
 
 Plusieurs systèmes sont courants :
 
-| Système | Avantages | Limites |
-|---|---|---|
-| Pot | simple, économique | exposition à l'air et aux doigts, contamination possible |
-| Tube | dosage contrôlé, faible exposition à l'air | moins protecteur pour les produits très sensibles |
-| Flacon pompe | dosage précis, usage hygiénique | plus complexe, matériau multi-composants |
-| Airless | très faible exposition à l'air, protection des actifs | coût, complexité, difficulté de recyclage |
-| Stick et étui | sans contact avec les doigts, dosage fixe | limité aux formes solides |
+Pour **Pot**, **Avantages :** simple, économique; **Limites :** exposition à l'air et aux doigts, contamination possible.
+
+Pour **Tube**, **Avantages :** dosage contrôlé, faible exposition à l'air; **Limites :** moins protecteur pour les produits très sensibles.
+
+Pour **Flacon pompe**, **Avantages :** dosage précis, usage hygiénique; **Limites :** plus complexe, matériau multi-composants.
+
+Pour **Airless**, **Avantages :** très faible exposition à l'air, protection des actifs; **Limites :** coût, complexité, difficulté de recyclage.
+
+Pour **Stick et étui**, **Avantages :** sans contact avec les doigts, dosage fixe; **Limites :** limité aux formes solides.
 
 Le système airless est souvent choisi pour les actifs instables, car il limite le contact avec l'air. Il pose toutefois des défis de recyclage, car il combine plusieurs matériaux.
 

@@ -8,14 +8,17 @@ On distingue les **excipients**, qui assurent la fonction du produit (texture, s
 
 ## 5.2 Les grandes familles d'actifs
 
-| Famille | Exemples | Effet revendiqué | Niveau de preuve général |
-|---|---|---|---|
-| Vitamines et dérivés | niacinamide, vitamine C, vitamine E, panthénol | antioxydant, régulation du sébum, soutien de la barrière | variable selon l'actif et la forme |
-| Rétinoïdes | rétinol, rétinal, adapalène | renouvellement cellulaire, réduction des rides et de l'acné | fort, mais avec tolérance à surveiller |
-| Acides | acide glycolique, acide lactique, acide salicylique | exfoliation, régulation de la kératinisation | fort pour certains usages, dépend de la concentration et du pH |
-| Hydratants | acide hyaluronique, glycérine, urée | hydratation | bon pour l'hydratation de surface |
-| Extraits végétaux | thé vert, aloe vera, centella asiatica | antioxydant, apaisant | très variable ; souvent limité |
-| Peptides | palmitoyl pentapeptide, peptides de cuivre | soutien du collagène, réduction de rides | variable, plutôt modéré |
+Pour **Vitamines et dérivés**, **Exemples :** niacinamide, vitamine C, vitamine E, panthénol; **Effet revendiqué :** antioxydant, régulation du sébum, soutien de la barrière; **Niveau de preuve général :** variable selon l'actif et la forme.
+
+Pour **Rétinoïdes**, **Exemples :** rétinol, rétinal, adapalène; **Effet revendiqué :** renouvellement cellulaire, réduction des rides et de l'acné; **Niveau de preuve général :** fort, mais avec tolérance à surveiller.
+
+Pour **Acides**, **Exemples :** acide glycolique, acide lactique, acide salicylique; **Effet revendiqué :** exfoliation, régulation de la kératinisation; **Niveau de preuve général :** fort pour certains usages, dépend de la concentration et du pH.
+
+Pour **Hydratants**, **Exemples :** acide hyaluronique, glycérine, urée; **Effet revendiqué :** hydratation; **Niveau de preuve général :** bon pour l'hydratation de surface.
+
+Pour **Extraits végétaux**, **Exemples :** thé vert, aloe vera, centella asiatica; **Effet revendiqué :** antioxydant, apaisant; **Niveau de preuve général :** très variable ; souvent limité.
+
+Pour **Peptides**, **Exemples :** palmitoyl pentapeptide, peptides de cuivre; **Effet revendiqué :** soutien du collagène, réduction de rides; **Niveau de preuve général :** variable, plutôt modéré.
 
 Le niveau de preuve est un concept central. Un actif peut être efficace dans des conditions de laboratoire et peu performant dans une formule réelle, si sa pénétration, sa stabilité ou sa concentration sont insuffisantes.
 

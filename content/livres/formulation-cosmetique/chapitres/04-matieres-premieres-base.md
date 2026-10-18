@@ -29,12 +29,13 @@ Un humectant seul ne suffit pas à hydrater durablement la peau. Il doit être a
 
 Les épaississants augmentent la viscosité de la phase aqueuse ou de la phase grasse. Ils stabilisent les émulsions, empêchent la sédimentation des pigments et donnent la texture recherchée. On distingue :
 
-| Famille | Exemples | Points forts | Limites |
-|---|---|---|---|
-| Polymères acryliques réticulés | carbomères | effet élevé à faible dose, gels transparents | sensibles aux électrolytes et à la neutralisation |
-| Gommes naturelles | xanthane, gomme de guar | efficaces, origine naturelle | sensibilité microbienne, comportement variable selon les lots |
-| Dérivés cellulosiques | hydroxyéthylcellulose | stabilité et polyvalence | sensorialité parfois collante |
-| Cires et alcools gras | cire d'abeille, alcool cétylique | structurent les phases grasses | apportent du poids et peuvent cristalliser |
+Pour **Polymères acryliques réticulés**, **Exemples :** carbomères; **Points forts :** effet élevé à faible dose, gels transparents; **Limites :** sensibles aux électrolytes et à la neutralisation.
+
+Pour **Gommes naturelles**, **Exemples :** xanthane, gomme de guar; **Points forts :** efficaces, origine naturelle; **Limites :** sensibilité microbienne, comportement variable selon les lots.
+
+Pour **Dérivés cellulosiques**, **Exemples :** hydroxyéthylcellulose; **Points forts :** stabilité et polyvalence; **Limites :** sensorialité parfois collante.
+
+Pour **Cires et alcools gras**, **Exemples :** cire d'abeille, alcool cétylique; **Points forts :** structurent les phases grasses; **Limites :** apportent du poids et peuvent cristalliser.
 
 Le choix d'un épaississant ne se résume pas à sa capacité à augmenter la viscosité. Il faut vérifier sa compatibilité avec les électrolytes présents, le pH et les autres polymères, car certaines combinaisons provoquent une chute de viscosité ou une séparation.
 

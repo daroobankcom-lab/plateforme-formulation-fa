@@ -38,17 +38,23 @@
 این، طول موج جذب بلندتر می‌شود. از همین رابطهٔ ساده، رفتار طیفی خانواده‌های اصلی فیلترها بیرون
 می‌آید:
 
-| خانوادهٔ شیمیایی | نمونه‌ها (INCI) | رفتار طیفی |
-|---|---|---|
-| سالیسیلات‌ها و سالیسیلات‌های استری | Ethylhexyl Salicylate، Homosalate | جذب ضعیف در UVB؛ پایدار و کم‌حساس‌کننده؛ کمک‌کننده در ترکیب‌ها |
-| سینامات‌ها | Ethylhexyl Methoxycinnamate (Octinoxate) | جذب قوی UVB؛ در برابر نور ناپایدارتر |
-| بنزوفنون‌ها | Benzophenone-3 (Oxybenzone)، Benzophenone-4 | پوشش UVB و بخشی از UVA؛ نگرانی‌های جدید دربارهٔ اثرهای هورمونی |
-| دی‌بنزوئیل‌متان‌ها | Butyl Methoxydibenzoylmethane (Avobenzone) | جذب قوی و اختصاصی UVA؛ حساس به نور و نیازمند پایدارسازی |
-| کامفرهای سولفونه | Terephthalylidene Dicamphor Sulfonic Acid (Ecamsule) | UVA؛ آبدوست؛ جذب متوسط اما پایدار |
-| تریازین‌ها | Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine (BEMT)، Ethylhexyl Triazone (EHT)، Diethylhexyl Butamido Triazone | جذب قوی و پوشش گسترده؛ در ترکیب‌ها کارآمد |
-| بنزوتریازول‌ها و مشتقات آزو-بنزوتریازول | Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (MBBT/Bisoctrizole) | پوشش گستردهٔ UVB و UVA؛ در آب پراکنده می‌شود (ذره‌ای) |
-| مشتقات آمینوبنزوئیک اسید | Diethylamino Hydroxybenzoyl Hexyl Benzoate (DHHB) | UVA قوی و نورپایدار |
-| سولفونه‌های آبدوست | Phenylbenzimidazole Sulfonic Acid (PBSA/Ensulizole)، Disodium Phenyl Dibenzimidazole Tetrasulfonate | UVB یا UVA آبدوست؛ نیازمند تنظیم pH |
+دربارهٔ خانوادهٔ شیمیایی «سالیسیلات‌ها و سالیسیلات‌های استری»، **نمونه‌ها (INCI):** Ethylhexyl Salicylate، Homosalate؛ **رفتار طیفی:** جذب ضعیف در UVB؛ پایدار و کم‌حساس‌کننده؛ کمک‌کننده در ترکیب‌ها.
+
+دربارهٔ خانوادهٔ شیمیایی «سینامات‌ها»، **نمونه‌ها (INCI):** Ethylhexyl Methoxycinnamate (Octinoxate)؛ **رفتار طیفی:** جذب قوی UVB؛ در برابر نور ناپایدارتر.
+
+دربارهٔ خانوادهٔ شیمیایی «بنزوفنون‌ها»، **نمونه‌ها (INCI):** Benzophenone-3 (Oxybenzone)، Benzophenone-4؛ **رفتار طیفی:** پوشش UVB و بخشی از UVA؛ نگرانی‌های جدید دربارهٔ اثرهای هورمونی.
+
+دربارهٔ خانوادهٔ شیمیایی «دی‌بنزوئیل‌متان‌ها»، **نمونه‌ها (INCI):** Butyl Methoxydibenzoylmethane (Avobenzone)؛ **رفتار طیفی:** جذب قوی و اختصاصی UVA؛ حساس به نور و نیازمند پایدارسازی.
+
+دربارهٔ خانوادهٔ شیمیایی «کامفرهای سولفونه»، **نمونه‌ها (INCI):** Terephthalylidene Dicamphor Sulfonic Acid (Ecamsule)؛ **رفتار طیفی:** UVA؛ آبدوست؛ جذب متوسط اما پایدار.
+
+دربارهٔ خانوادهٔ شیمیایی «تریازین‌ها»، **نمونه‌ها (INCI):** Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine (BEMT)، Ethylhexyl Triazone (EHT)، Diethylhexyl Butamido Triazone؛ **رفتار طیفی:** جذب قوی و پوشش گسترده؛ در ترکیب‌ها کارآمد.
+
+دربارهٔ خانوادهٔ شیمیایی «بنزوتریازول‌ها و مشتقات آزو-بنزوتریازول»، **نمونه‌ها (INCI):** Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (MBBT/Bisoctrizole)؛ **رفتار طیفی:** پوشش گستردهٔ UVB و UVA؛ در آب پراکنده می‌شود (ذره‌ای).
+
+دربارهٔ خانوادهٔ شیمیایی «مشتقات آمینوبنزوئیک اسید»، **نمونه‌ها (INCI):** Diethylamino Hydroxybenzoyl Hexyl Benzoate (DHHB)؛ **رفتار طیفی:** UVA قوی و نورپایدار.
+
+دربارهٔ خانوادهٔ شیمیایی «سولفونه‌های آبدوست»، **نمونه‌ها (INCI):** Phenylbenzimidazole Sulfonic Acid (PBSA/Ensulizole)، Disodium Phenyl Dibenzimidazole Tetrasulfonate؛ **رفتار طیفی:** UVB یا UVA آبدوست؛ نیازمند تنظیم pH.
 
 ![طیف جذبی خانواده‌های اصلی فیلترهای UV](../images/svg/familles-filtres-spectres.svg)
 
@@ -163,12 +169,13 @@
 هدف: رسیدن به SPF بالا با سقف‌های رعایت‌شده. فرض کنیم سه فیلتر در دسترس است و سقف‌های
 مجاز (نمونه‌وار) چنین‌اند: اونوبرزون ۵٪، اکتوکریلن ۱۰٪، اتیل‌هکزیل تریازون ۵٪.
 
-| فیلتر | سقف مجاز | سهمیهٔ پیشنهادی | نسبت به سقف |
-|---|---:|---:|---:|
-| Butyl Methoxydibenzoylmethane (Avobenzone) | ۵٪ | ۴٪ | ۸۰٪ |
-| Octocrylene | ۱۰٪ | ۶٪ | ۶۰٪ |
-| Ethylhexyl Triazone (EHT) | ۵٪ | ۳٪ | ۶۰٪ |
-| **جمع فیلترهای آلی** | — | **۱۳٪** | — |
+دربارهٔ فیلتر «Butyl Methoxydibenzoylmethane (Avobenzone)»، **سقف مجاز:** ۵٪؛ **سهمیهٔ پیشنهادی:** ۴٪؛ **نسبت به سقف:** ۸۰٪.
+
+دربارهٔ فیلتر «Octocrylene»، **سقف مجاز:** ۱۰٪؛ **سهمیهٔ پیشنهادی:** ۶٪؛ **نسبت به سقف:** ۶۰٪.
+
+دربارهٔ فیلتر «Ethylhexyl Triazone (EHT)»، **سقف مجاز:** ۵٪؛ **سهمیهٔ پیشنهادی:** ۳٪؛ **نسبت به سقف:** ۶۰٪.
+
+دربارهٔ فیلتر «**جمع فیلترهای آلی**»، **سقف مجاز:** —؛ **سهمیهٔ پیشنهادی:** **۱۳٪**؛ **نسبت به سقف:** —.
 
 سپس بار فاز روغنی را جمع می‌زنیم: اگر امولینت‌ها و استرها ۱۵٪ و موم‌ها ۲٪ باشند، فاز روغنی
 حدود ۳۰٪ می‌شود که برای یک امولسیون سبک، مرزی و در امولسیون غنی‌تر، راحت است. نکتهٔ کلیدی

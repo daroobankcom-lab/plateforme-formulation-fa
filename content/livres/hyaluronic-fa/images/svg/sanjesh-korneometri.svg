@@ -44,12 +44,12 @@
   <text direction="rtl" x="350" y="324" font-size="10.5" text-anchor="middle" fill="#5b6b64">ماندگاری</text>
   <text direction="rtl" x="220" y="284" font-size="11" text-anchor="middle" fill="#22302b">۸ ساعت</text>
   <text direction="rtl" x="220" y="324" font-size="10.5" text-anchor="middle" fill="#5b6b64">ادعای بلندمدت</text>
-  <text direction="rtl" x="850" y="252" font-size="12" text-anchor="end" fill="#22302b">خط زمان اندازه‌گیری (نمونه)</text>
-  <text direction="rtl" x="850" y="356" font-size="11" text-anchor="end" fill="#5b6b64">هر اندازه‌گیری: حداقل سه تکرار در هر نقطه · میانگین ± انحراف معیار</text>
+  <text direction="rtl" x="850" y="252" font-size="12" text-anchor="start" fill="#22302b">خط زمان اندازه‌گیری (نمونه)</text>
+  <text direction="rtl" x="850" y="356" font-size="11" text-anchor="start" fill="#5b6b64">هر اندازه‌گیری: حداقل سه تکرار در هر نقطه · میانگین ± انحراف معیار</text>
 
   <!-- bandeau conditions -->
   <rect x="40" y="396" width="820" height="86" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="850" y="424" font-size="12.5" text-anchor="end" fill="#2f6b45">شرایط الزامی گزارش: دما ۲۰ تا ۲۲ درجه · رطوبت نسبی ۴۰ تا ۶۰٪ (یا اعلام‌شده)</text>
-  <text direction="rtl" x="850" y="448" font-size="12" text-anchor="end" fill="#22302b">مقدار مصرف: ۲ میلی‌گرم بر سانتی‌متر مربع · تطبیق آزمودنی: ۱۵ تا ۳۰ دقیقه</text>
-  <text direction="rtl" x="850" y="470" font-size="11.5" text-anchor="end" fill="#b88d51">نمونه: ۱۵ تا ۳۰ نفر · طرح شاهد-دار · گزارش تفاوت با فرمول پایه</text>
+  <text direction="rtl" x="850" y="424" font-size="12.5" text-anchor="start" fill="#2f6b45">شرایط الزامی گزارش: دما ۲۰ تا ۲۲ درجه · رطوبت نسبی ۴۰ تا ۶۰٪ (یا اعلام‌شده)</text>
+  <text direction="rtl" x="850" y="448" font-size="12" text-anchor="start" fill="#22302b">مقدار مصرف: ۲ میلی‌گرم بر سانتی‌متر مربع · تطبیق آزمودنی: ۱۵ تا ۳۰ دقیقه</text>
+  <text direction="rtl" x="850" y="470" font-size="11.5" text-anchor="start" fill="#b88d51">نمونه: ۱۵ تا ۳۰ نفر · طرح شاهد-دار · گزارش تفاوت با فرمول پایه</text>
 </svg>

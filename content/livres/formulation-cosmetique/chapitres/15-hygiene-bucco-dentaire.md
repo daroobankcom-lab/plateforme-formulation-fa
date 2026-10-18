@@ -16,15 +16,19 @@ Un dentifrice doit :
 
 On distingue les familles suivantes :
 
-| Composant | Rôle | Exemples |
-|---|---|---|
-| Abrasifs | nettoyage et polissage | carbonate de calcium, silice, phosphate de calcium |
-| Humectants | maintien de l'humidité | glycérine, sorbitol, xylitol |
-| Liants et épaississants | texture et tenue | gommes, silice, carraghénanes |
-| Tensioactifs | émulsion, mousse, nettoyage | lauryl sulfate de sodium, cocamidopropyl bétaïne |
-| Agents actifs | prévention | fluorures (fluorure de sodium, monofluorophosphate de sodium), agents antiplaque |
-| Arômes et édulcorants | goût | menthol, xylitol |
-| Conservateurs | conservation | systèmes compatibles avec la matrice aqueuse |
+Pour **Abrasifs**, **Rôle :** nettoyage et polissage; **Exemples :** carbonate de calcium, silice, phosphate de calcium.
+
+Pour **Humectants**, **Rôle :** maintien de l'humidité; **Exemples :** glycérine, sorbitol, xylitol.
+
+Pour **Liants et épaississants**, **Rôle :** texture et tenue; **Exemples :** gommes, silice, carraghénanes.
+
+Pour **Tensioactifs**, **Rôle :** émulsion, mousse, nettoyage; **Exemples :** lauryl sulfate de sodium, cocamidopropyl bétaïne.
+
+Pour **Agents actifs**, **Rôle :** prévention; **Exemples :** fluorures (fluorure de sodium, monofluorophosphate de sodium), agents antiplaque.
+
+Pour **Arômes et édulcorants**, **Rôle :** goût; **Exemples :** menthol, xylitol.
+
+Pour **Conservateurs**, **Rôle :** conservation; **Exemples :** systèmes compatibles avec la matrice aqueuse.
 
 Le tensioactif le plus utilisé reste le lauryl sulfate de sodium, mais certaines formules s'en détournent, car il peut irriter les muqueuses chez les personnes sensibles.
 

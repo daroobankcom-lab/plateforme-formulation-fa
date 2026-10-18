@@ -21,7 +21,7 @@
     <circle cx="320" cy="176" r="5"/><circle cx="380" cy="212" r="4"/><circle cx="430" cy="252" r="4"/>
   </g>
   <path d="M120 106 C180 120 240 150 300 180 C350 205 400 230 440 262" stroke="#285c49" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
-  <text direction="rtl" x="182" y="86" font-size="11.5" fill="#285c49">مسیر نفوذ، با گذر از هر لایه کم‌شدن غلظت</text>
+  <text direction="rtl" x="320" y="86" font-size="11.5" text-anchor="middle" fill="#285c49">مسیر نفوذ، با گذر از هر لایه کم‌شدن غلظت</text>
 
   <!-- Trois obstacles -->
   <g direction="rtl" font-size="12" fill="#22302b">

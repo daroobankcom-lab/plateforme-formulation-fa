@@ -40,7 +40,7 @@
   <text direction="rtl" x="212" y="200" font-size="11" text-anchor="start" fill="#22302b">پرهیز در پوست مستعد PIH</text>
   <text direction="rtl" x="218" y="382" font-size="10" text-anchor="start" fill="#5b6b64">برداشت رنگدانهٔ سطحی</text>
   <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="end" fill="#22302b">قاعدهٔ ساخت فرمول: برای هر ایستگاه یک مادهٔ کلیدی؛ جمعاً سه تا چهار مادهٔ مؤثر.</text>
-  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="end" fill="#5b6b64">افزودن مواد بیشتر، ایستگاه تازه نمی‌سازد؛ فقط ریسک تحریک را بالا می‌برد.</text>
-  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="end" fill="#b88d51">پیشگیری (ایستگاه یک) بخش اصلی برنامه است؛ مهار رنگدانه، بخش تکمیلی آن.</text>
+  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="start" fill="#22302b">قاعدهٔ ساخت فرمول: برای هر ایستگاه یک مادهٔ کلیدی؛ جمعاً سه تا چهار مادهٔ مؤثر.</text>
+  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="start" fill="#5b6b64">افزودن مواد بیشتر، ایستگاه تازه نمی‌سازد؛ فقط ریسک تحریک را بالا می‌برد.</text>
+  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="start" fill="#b88d51">پیشگیری (ایستگاه یک) بخش اصلی برنامه است؛ مهار رنگدانه، بخش تکمیلی آن.</text>
 </svg>

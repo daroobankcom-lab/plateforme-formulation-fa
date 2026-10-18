@@ -40,7 +40,7 @@
   <text direction="rtl" x="212" y="200" font-size="11" text-anchor="start" fill="#22302b">ثبت انحراف و اصلاح</text>
   <text direction="rtl" x="218" y="382" font-size="10" text-anchor="start" fill="#5b6b64">BPL / ISO 22716</text>
   <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="end" fill="#22302b">سه متغیر در افزایش مقیاس: زمان همگن‌سازی، سرعت سرمایش و ترتیب افزودن مواد حساس.</text>
-  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="end" fill="#5b6b64">مواد حساس (ویتامین C، کوجیک، رتینوئید) را در پایین‌ترین دمای ممکن بیفزایید.</text>
-  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="end" fill="#b88d51">افت pH یا تغییر رنگ در دسته، نشانهٔ خطای فرآیندی است، نه نشانهٔ کیفیت پایین مواد اولیه.</text>
+  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="start" fill="#22302b">سه متغیر در افزایش مقیاس: زمان همگن‌سازی، سرعت سرمایش و ترتیب افزودن مواد حساس.</text>
+  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="start" fill="#5b6b64">مواد حساس (ویتامین C، کوجیک، رتینوئید) را در پایین‌ترین دمای ممکن بیفزایید.</text>
+  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="start" fill="#b88d51">افت pH یا تغییر رنگ در دسته، نشانهٔ خطای فرآیندی است، نه نشانهٔ کیفیت پایین مواد اولیه.</text>
 </svg>

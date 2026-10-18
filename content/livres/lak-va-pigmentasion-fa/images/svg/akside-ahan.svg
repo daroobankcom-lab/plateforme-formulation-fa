@@ -49,7 +49,7 @@
   <text direction="rtl" x="170" y="200" font-size="10" text-anchor="start" fill="#22302b">یکنواختی: کلید اثر</text>
   <text direction="rtl" x="176" y="382" font-size="10" text-anchor="start" fill="#5b6b64">چالش فرمولی</text>
   <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="end" fill="#22302b">پوشش نور مرئی، تابع ضخامت و یکنواختی لایه است، نه فقط درصد رنگدانه در فرمول.</text>
-  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="end" fill="#5b6b64">ادعای «محافظت از نور مرئی» بدون سنجش رنگ‌سنجی، یک ادعای تجاری است.</text>
-  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="end" fill="#b88d51">پیش‌پخش رنگدانه (Slurry) پیش از امولسیون‌سازی، از کلوخه و نایکنواختی جلوگیری می‌کند.</text>
+  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="start" fill="#22302b">پوشش نور مرئی، تابع ضخامت و یکنواختی لایه است، نه فقط درصد رنگدانه در فرمول.</text>
+  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="start" fill="#5b6b64">ادعای «محافظت از نور مرئی» بدون سنجش رنگ‌سنجی، یک ادعای تجاری است.</text>
+  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="start" fill="#b88d51">پیش‌پخش رنگدانه (Slurry) پیش از امولسیون‌سازی، از کلوخه و نایکنواختی جلوگیری می‌کند.</text>
 </svg>

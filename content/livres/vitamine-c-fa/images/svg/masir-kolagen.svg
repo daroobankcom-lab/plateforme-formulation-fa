@@ -47,6 +47,7 @@
   <text direction="rtl" x="250" y="370" font-size="11.5" fill="#b88d51">کمبود ویتامین C ← هیدروکسیلاسیون ناقص</text>
 
   <rect x="60" y="420" width="800" height="60" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
-  <text direction="rtl" x="844" y="446" font-size="12" fill="#8f3f22">نکتهٔ ادعایی: «تقویت کلاژن» با کرم، ادعای بزرگی است؛ آنچه می‌توان گفت «کمک به حفظ و پشتیبانی از ساخت طبیعی کلاژن» است — و همان هم نیازمند مطالعه روی فرمول موضعی است.</text>
-  <text direction="rtl" x="844" y="468" font-size="11.5" fill="#8f3f22">نقش زیستی قطعی است؛ ترجمهٔ آن به «افزایش کلاژن در پوست شما» قطعی نیست.</text>
+  <text direction="rtl" x="460" y="440" font-size="10.8" text-anchor="middle" fill="#8f3f22">نکتهٔ ادعایی: «تقویت کلاژن» با کرم، ادعای بزرگی است؛</text>
+  <text direction="rtl" x="460" y="458" font-size="10.8" text-anchor="middle" fill="#8f3f22">«کمک به حفظ و پشتیبانی از ساخت طبیعی کلاژن» محتاطانه‌تر است، اما</text>
+  <text direction="rtl" x="460" y="476" font-size="10.8" text-anchor="middle" fill="#8f3f22">همین ادعا هم به مطالعه روی فرمول موضعی نیاز دارد؛ نقش زیستی قطعی است، نه نتیجهٔ پوستی.</text>
 </svg>

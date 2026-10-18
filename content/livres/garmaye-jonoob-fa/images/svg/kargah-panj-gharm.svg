@@ -49,7 +49,7 @@
   <text direction="rtl" x="170" y="200" font-size="10" text-anchor="start" fill="#22302b">پس از آفتاب/عرق‌سوز</text>
   <text direction="rtl" x="176" y="382" font-size="10" text-anchor="start" fill="#5b6b64">بدون عطر</text>
   <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="end" fill="#22302b">شرط عرضه برای هر پنج فرمول: پچ تست، آزمون پایداری و آزمون چالش در بستهٔ نهایی، و فرآیند مستند (GMP).</text>
-  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="end" fill="#5b6b64">درصدها نمونهٔ آموزشی‌اند؛ سقف مقرراتی هر ماده را از مرجع رسمی بازار خود بگیرید.</text>
-  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="end" fill="#b88d51">سه آزمون کلیدی: پایداری در دمای بالا، کارآمدی نگهدارنده در pH نهایی، و ارزیابی حسی در محیط گرم.</text>
+  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="start" fill="#22302b">شرط عرضه برای هر پنج فرمول: پچ تست، آزمون پایداری و آزمون چالش در بستهٔ نهایی، و فرآیند مستند (GMP).</text>
+  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="start" fill="#5b6b64">درصدها نمونهٔ آموزشی‌اند؛ سقف مقرراتی هر ماده را از مرجع رسمی بازار خود بگیرید.</text>
+  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="start" fill="#b88d51">سه آزمون کلیدی: پایداری در دمای بالا، کارآمدی نگهدارنده در pH نهایی، و ارزیابی حسی در محیط گرم.</text>
 </svg>

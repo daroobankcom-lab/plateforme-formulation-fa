@@ -3,44 +3,49 @@
   <rect width="900" height="520" fill="#faf7f2"/>
   <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">آبشار UV → ROS → آسیب</text>
   <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">از فوتون تا کلاژن: شش گام و نقطهٔ مداخلهٔ محصول</text>
+
   <rect x="670" y="86" width="190" height="310" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="844" y="116" font-size="14" text-anchor="start" fill="#2f6b45">۱ تا ۳: آغاز</text>
+  <text direction="rtl" x="765" y="116" font-size="14" text-anchor="middle" fill="#2f6b45">۱ تا ۳: آغاز</text>
   <rect x="686" y="126" width="158" height="26" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="834" y="144" font-size="11" text-anchor="start" fill="#22302b">جذب فوتون توسط کروموفورها</text>
+  <text direction="rtl" x="765" y="144" font-size="10.5" text-anchor="middle" fill="#22302b">جذب فوتون در کروموفورها</text>
   <rect x="686" y="158" width="158" height="26" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="834" y="176" font-size="11" text-anchor="start" fill="#22302b">تولید اکسیژن یگانه و سوپراکید</text>
+  <text direction="rtl" x="765" y="176" font-size="10.5" text-anchor="middle" fill="#22302b">اکسیژن یگانه و سوپراکسید</text>
   <rect x="686" y="190" width="158" height="26" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="834" y="208" font-size="11" text-anchor="start" fill="#22302b">فشار اکسیداتیو</text>
-  <text direction="rtl" x="844" y="380" font-size="10.5" text-anchor="start" fill="#5b6b64">مداخله: فیلتر UV</text>
+  <text direction="rtl" x="765" y="208" font-size="10.5" text-anchor="middle" fill="#22302b">تنش اکسیداتیو</text>
+  <text direction="rtl" x="765" y="380" font-size="10.5" text-anchor="middle" fill="#5b6b64">مداخله: فیلتر UV</text>
+
   <rect x="460" y="86" width="190" height="310" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
-  <text direction="rtl" x="634" y="116" font-size="14" text-anchor="start" fill="#8a6a2f">۴ تا ۵: آسیب</text>
+  <text direction="rtl" x="555" y="116" font-size="14" text-anchor="middle" fill="#8a6a2f">۴ تا ۵: آسیب</text>
   <rect x="476" y="126" width="158" height="26" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="624" y="144" font-size="11" text-anchor="start" fill="#22302b">پراکسیداسیون لیپید غشا</text>
+  <text direction="rtl" x="555" y="144" font-size="10.5" text-anchor="middle" fill="#22302b">پراکسیداسیون لیپید غشا</text>
   <rect x="476" y="158" width="158" height="26" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="624" y="176" font-size="11" text-anchor="start" fill="#22302b">دایمر تیمین و آسیب DNA</text>
+  <text direction="rtl" x="555" y="176" font-size="10.5" text-anchor="middle" fill="#22302b">دایمر تیمین؛ آسیب DNA</text>
   <rect x="476" y="190" width="158" height="26" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="624" y="208" font-size="11" text-anchor="start" fill="#22302b">پیام‌های التهابی</text>
-  <text direction="rtl" x="634" y="380" font-size="10.5" text-anchor="start" fill="#5b6b64">مداخله: آنتی‌اکسیدان</text>
+  <text direction="rtl" x="555" y="208" font-size="10.5" text-anchor="middle" fill="#22302b">پیام‌های التهابی</text>
+  <text direction="rtl" x="555" y="380" font-size="10.5" text-anchor="middle" fill="#5b6b64">مداخله: آنتی‌اکسیدان</text>
+
   <rect x="250" y="86" width="190" height="310" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
-  <text direction="rtl" x="424" y="116" font-size="14" text-anchor="start" fill="#3d5a7a">۶: پیامد بلندمدت</text>
+  <text direction="rtl" x="345" y="116" font-size="14" text-anchor="middle" fill="#3d5a7a">۶: پیامد بلندمدت</text>
   <rect x="266" y="126" width="158" height="26" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="414" y="144" font-size="11" text-anchor="start" fill="#22302b">تخریب کلاژن با متالوپروتئیناز</text>
+  <text direction="rtl" x="345" y="144" font-size="10.5" text-anchor="middle" fill="#22302b">تخریب کلاژن به‌دست MMP</text>
   <rect x="266" y="158" width="158" height="26" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="414" y="176" font-size="11" text-anchor="start" fill="#22302b">افت کشسانی</text>
+  <text direction="rtl" x="345" y="176" font-size="10.5" text-anchor="middle" fill="#22302b">افت کشسانی</text>
   <rect x="266" y="190" width="158" height="26" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="414" y="208" font-size="11" text-anchor="start" fill="#22302b">لک و زبری</text>
-  <text direction="rtl" x="424" y="380" font-size="10.5" text-anchor="start" fill="#5b6b64">مداخله: روتین صبح و شب</text>
+  <text direction="rtl" x="345" y="208" font-size="10.5" text-anchor="middle" fill="#22302b">لک و زبری</text>
+  <text direction="rtl" x="345" y="380" font-size="10.5" text-anchor="middle" fill="#5b6b64">مداخله: روتین روز و شب</text>
+
   <rect x="40" y="86" width="190" height="310" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
-  <text direction="rtl" x="214" y="116" font-size="14" text-anchor="start" fill="#a1563f">نقشهٔ مسئولیت</text>
+  <text direction="rtl" x="135" y="116" font-size="14" text-anchor="middle" fill="#a1563f">نقشهٔ مسئولیت</text>
   <rect x="56" y="126" width="158" height="26" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="204" y="144" font-size="11" text-anchor="start" fill="#22302b">ضدآفتاب: جذب و پراکندگی UV</text>
+  <text direction="rtl" x="135" y="144" font-size="10.5" text-anchor="middle" fill="#22302b">ضدآفتاب: مهار UV</text>
   <rect x="56" y="158" width="158" height="26" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="204" y="176" font-size="11" text-anchor="start" fill="#22302b">آنتی‌اکسیدان: خنثی‌سازی ROS باقی‌مانده</text>
+  <text direction="rtl" x="135" y="176" font-size="10.5" text-anchor="middle" fill="#22302b">آنتی‌اکسیدان: مهار ROS</text>
   <rect x="56" y="190" width="158" height="26" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="204" y="208" font-size="11" text-anchor="start" fill="#22302b">آرام‌کننده: کاهش التهاب</text>
-  <text direction="rtl" x="214" y="380" font-size="10.5" text-anchor="start" fill="#5b6b64">دو نقش، هم‌زمان</text>
+  <text direction="rtl" x="135" y="208" font-size="10.5" text-anchor="middle" fill="#22302b">آرام‌کننده: کاهش التهاب</text>
+  <text direction="rtl" x="135" y="380" font-size="10.5" text-anchor="middle" fill="#5b6b64">دو نقش، هم‌زمان</text>
+
   <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="438" font-size="13" text-anchor="end" fill="#22302b">قاعدهٔ طلایی: آنتی‌اکسیدان، جای ضدآفتاب را نمی‌گیرد؛ حتی در فرمول‌های C+E+Ferulic.</text>
-  <text direction="rtl" x="840" y="464" font-size="12" text-anchor="end" fill="#5b6b64">مکمل بودن، منطقی است: فیلتر، بیشتر UV را جذب می‌کند؛ آنتی‌اکسیدان، ROS حاصل از UV بازتابی و残留 را خنثی می‌کند.</text>
-  <text direction="rtl" x="840" y="490" font-size="12" text-anchor="end" fill="#b88d51">سطح شواهد: تثبیت‌شده برای آسیب اکسیداتیو UV؛ افزودهٔ پشتیبان آنتی‌اکسیدان، با مطالعات انسانی محدود ولی سازگار.</text>
+  <text direction="rtl" x="450" y="438" font-size="13" text-anchor="middle" fill="#22302b">قاعدهٔ طلایی: آنتی‌اکسیدان جای ضدآفتاب را نمی‌گیرد؛ حتی در فرمول‌های C+E+Ferulic.</text>
+  <text direction="rtl" x="450" y="464" font-size="12" text-anchor="middle" fill="#5b6b64">مکمل‌اند: فیلتر UV را جذب می‌کند؛ آنتی‌اکسیدان، ROS بازمانده را خنثی می‌کند.</text>
+  <text direction="rtl" x="450" y="490" font-size="11.5" text-anchor="middle" fill="#b88d51">شواهد: آسیب اکسیداتیو UV تثبیت‌شده است؛ شواهد انسانی برای آنتی‌اکسیدان‌ها محدود اما سازگار است.</text>
 </svg>

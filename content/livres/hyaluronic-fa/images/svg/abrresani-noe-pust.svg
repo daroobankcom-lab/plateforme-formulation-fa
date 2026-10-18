@@ -54,8 +54,8 @@
 
   <!-- Peau sensible -->
   <rect x="40" y="366" width="820" height="116" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
-  <text direction="rtl" x="850" y="394" font-size="13" text-anchor="end" fill="#a1563f">پوست حساس: کمینه‌سازی</text>
-  <text direction="rtl" x="850" y="420" font-size="12" text-anchor="end" fill="#22302b">کمترین تعداد مواد · بدون عطر و اسانس · نگهدارندهٔ کارآمد و ملایم</text>
-  <text direction="rtl" x="850" y="444" font-size="12" text-anchor="end" fill="#5b6b64">آب‌رسان‌های سبک: Glycerin ۴٪ · Panthenol ۲٪ · Sodium PCA ۱٪ · HA (MMW) ۰٫۳٪</text>
-  <text direction="rtl" x="850" y="468" font-size="11.5" text-anchor="end" fill="#b88d51">شروع تدریجی + پچ تست؛ در صورت سوزش، توقف و ارزیابی</text>
+  <text direction="rtl" x="850" y="394" font-size="13" text-anchor="start" fill="#a1563f">پوست حساس: کمینه‌سازی</text>
+  <text direction="rtl" x="850" y="420" font-size="12" text-anchor="start" fill="#22302b">کمترین تعداد مواد · بدون عطر و اسانس · نگهدارندهٔ کارآمد و ملایم</text>
+  <text direction="rtl" x="850" y="444" font-size="12" text-anchor="start" fill="#5b6b64">آب‌رسان‌های سبک: Glycerin ۴٪ · Panthenol ۲٪ · Sodium PCA ۱٪ · HA (MMW) ۰٫۳٪</text>
+  <text direction="rtl" x="850" y="468" font-size="11.5" text-anchor="start" fill="#b88d51">شروع تدریجی + پچ تست؛ در صورت سوزش، توقف و ارزیابی</text>
 </svg>

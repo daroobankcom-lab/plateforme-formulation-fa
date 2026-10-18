@@ -12,6 +12,22 @@ const LIVRES_DIR = path.join(ROOT, "content", "livres");
 const BOOKS_DIR = path.join(ROOT, "content", "books");
 const BOOKS_JSON = path.join(ROOT, "data", "books.json");
 
+function loadFontFace(weight) {
+  const fontPath = path.join(
+    ROOT,
+    "node_modules",
+    "@fontsource",
+    "vazirmatn",
+    "files",
+    `vazirmatn-arabic-${weight}-normal.woff2`
+  );
+  if (!fs.existsSync(fontPath)) return "";
+  const font = fs.readFileSync(fontPath).toString("base64");
+  return `@font-face { font-family: "Vazirmatn"; font-style: normal; font-weight: ${weight}; font-display: block; src: url(data:font/woff2;base64,${font}) format("woff2"); }`;
+}
+
+const PERSIAN_FONT_CSS = [400, 700].map(loadFontFace).filter(Boolean).join("\n");
+
 const DEMO_MAP = {
   "complete-guide-cosmetic-formulation": "formulation-cosmetique-fa",
   "handmade-soap-making": "saboon-sard-sonati-fa",
@@ -78,6 +94,7 @@ async function genererPDF(browser, slug) {
 
     await page.addStyleTag({
       content: `
+        ${isRtl ? PERSIAN_FONT_CSS : ""}
         @page {
           size: A4;
           margin: 22mm 20mm;
@@ -131,6 +148,7 @@ async function genererPDF(browser, slug) {
         }
       `,
     });
+    await page.evaluate(() => document.fonts.ready);
 
     await page.pdf({
       path: pdfPath,
@@ -149,9 +167,13 @@ async function genererPDF(browser, slug) {
 }
 
 async function main() {
-  console.log("📚 Génération des PDF pour TOUS les livres...\n");
-
   const Force = process.argv.includes("--force");
+  const slugOption = process.argv.indexOf("--slug");
+  const requestedSlug = slugOption >= 0 ? process.argv[slugOption + 1] : null;
+  if (slugOption >= 0 && (!requestedSlug || requestedSlug.startsWith("--"))) {
+    throw new Error("--slug doit être suivi du slug d’un livre source");
+  }
+  console.log(`📚 Génération des PDF ${requestedSlug ? `pour ${requestedSlug}` : "pour TOUS les livres"}...\n`);
 
   if (!fs.existsSync(BOOKS_JSON)) {
     console.log("  ✗ books.json non trouvé.");
@@ -159,10 +181,14 @@ async function main() {
   }
 
   const livres = JSON.parse(fs.readFileSync(BOOKS_JSON, "utf8").replace(/^\uFEFF/, ""));
-  const slugs = fs.readdirSync(LIVRES_DIR).filter((d) => {
+  const allSlugs = fs.readdirSync(LIVRES_DIR).filter((d) => {
     const p = path.join(LIVRES_DIR, d);
     return fs.statSync(p).isDirectory() && fs.existsSync(path.join(p, "livre.html"));
   }).sort();
+  const slugs = requestedSlug ? allSlugs.filter((slug) => slug === requestedSlug) : allSlugs;
+  if (requestedSlug && slugs.length === 0) {
+    throw new Error(`livre source introuvable : ${requestedSlug}`);
+  }
 
   const browser = await puppeteer.launch({
     headless: "new",

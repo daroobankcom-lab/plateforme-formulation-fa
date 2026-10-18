@@ -29,62 +29,83 @@
 
 ## ۷-۲ درخت ویتامین A (رتینوئیدها)
 
-| نام INCI | قدرت نسبی (تبدیل تا رتینوئیک اسید) | خواندن |
-|---|---|---|
-| *Retinol* | مرجع؛ یک تبدیل | ۰٫۰۱ تا ۱٪؛ **سقف EU: ۰٫۳٪ RE صورت/دست، ۰٫۰۵٪ بدن (Reg. 2024/996، اجرا ۲۰۲۷)**؛ بسته تیره/ایرلس |
-| *Retinyl Palmitate*, *Retinyl Acetate*, *Retinyl Propionate* | استر؛ دو تبدیل؛ ضعیف‌تر | اغلب در انتها به‌عنوان «ویتامین A» |
-| *Retinal* / *Retinaldehyde* | یک تبدیل کمتر از رتینول؛ قوی‌تر | ۰٫۰۵ تا ۰٫۱٪ |
-| *Hydroxypinacolone Retinoate* (HPR) | استر رتینوئیک؛ مستقیم | «granactive retinoid»؛ درصد تجاری ≠ درصد HPR |
-| *Retinyl Retinoate* | — | کره |
-| *Bakuchiol* | غیررتینوئید گیاهی («جایگزین رتینول») | ۰٫۵ تا ۱٪؛ یک RCT (Dhaliwal 2019) |
-| *Tretinoin* | دارو؛ در آرایشی مجاز نیست | — |
+دربارهٔ نام INCI «*Retinol*»، **قدرت نسبی (تبدیل تا رتینوئیک اسید):** مرجع؛ یک تبدیل؛ **خواندن:** ۰٫۰۱ تا ۱٪؛ **سقف EU: ۰٫۳٪ RE صورت/دست، ۰٫۰۵٪ بدن (Reg. 2024/996، اجرا ۲۰۲۷)**؛ بسته تیره/ایرلس.
+
+دربارهٔ نام INCI «*Retinyl Palmitate*, *Retinyl Acetate*, *Retinyl Propionate*»، **قدرت نسبی (تبدیل تا رتینوئیک اسید):** استر؛ دو تبدیل؛ ضعیف‌تر؛ **خواندن:** اغلب در انتها به‌عنوان «ویتامین A».
+
+دربارهٔ نام INCI «*Retinal* / *Retinaldehyde*»، **قدرت نسبی (تبدیل تا رتینوئیک اسید):** یک تبدیل کمتر از رتینول؛ قوی‌تر؛ **خواندن:** ۰٫۰۵ تا ۰٫۱٪.
+
+دربارهٔ نام INCI «*Hydroxypinacolone Retinoate* (HPR)»، **قدرت نسبی (تبدیل تا رتینوئیک اسید):** استر رتینوئیک؛ مستقیم؛ **خواندن:** «granactive retinoid»؛ درصد تجاری ≠ درصد HPR.
+
+دربارهٔ نام INCI «*Retinyl Retinoate*»، **قدرت نسبی (تبدیل تا رتینوئیک اسید):** —؛ **خواندن:** کره.
+
+دربارهٔ نام INCI «*Bakuchiol*»، **قدرت نسبی (تبدیل تا رتینوئیک اسید):** غیررتینوئید گیاهی («جایگزین رتینول»)؛ **خواندن:** ۰٫۵ تا ۱٪؛ یک RCT (Dhaliwal 2019).
+
+دربارهٔ نام INCI «*Tretinoin*»، **قدرت نسبی (تبدیل تا رتینوئیک اسید):** دارو؛ در آرایشی مجاز نیست؛ **خواندن:** —.
 
 **ایمنی خواندنی:** هر رتینوئید → توصیهٔ ضدآفتاب و هشدار بارداری (مرجع رسمی/پزشک)؛
 برچسب‌های EU از ۲۰۲۷ هشدار «حاوی ویتامین A؛ به مصرف روزانهٔ خود توجه کنید» خواهند داشت.
 
 ## ۷-۳ ویتامین‌های دیگر و مشتق‌ها
 
-| ویتامین | نام‌های INCI | خواندن |
-|---|---|---|
-| B3 | *Niacinamide* | ۲ تا ۵٪ معمول؛ ۱۰٪ «ادعای غلظت»؛ *Niacin* (نیکوتینیک اسید) قرمزکننده، متفاوت است |
-| B5 | *Panthenol* | ۰٫۵ تا ۵٪ |
-| E | *Tocopherol*, *Tocopheryl Acetate*, *Tocopheryl Linoleate*, *Tocopheryl Glucoside*, *Tocotrienols* | جایگاه تعیین می‌کند: فعال یا محافظ روغن |
-| C+E+فرولیک | *Ascorbic Acid, Tocopherol, Ferulic Acid* | ترکیب شناخته‌شده (Lin 2005) |
-| D | *Cholecalciferol* — محدود/دارویی در برخی بازارها | نادر |
-| K | *Phytonadione* — در EU ممنوع (پیوست II) | — |
-| B12 | *Cyanocobalamin* | صورتی‌کننده؛ نادر |
-| F | «ویتامین F» = *Linoleic Acid*، *Linolenic Acid* | نام بازاریابی |
-| H/B7 | *Biotin* | مو؛ شواهد موضعی ضعیف |
-| ویتامین‌های «اختصاصی» | *Tetrahexyldecyl Ascorbate* و غیره | فصل ۷-۱ |
+دربارهٔ ویتامین «B3»، **نام‌های INCI:** *Niacinamide*؛ **خواندن:** ۲ تا ۵٪ معمول؛ ۱۰٪ «ادعای غلظت»؛ *Niacin* (نیکوتینیک اسید) قرمزکننده، متفاوت است.
+
+دربارهٔ ویتامین «B5»، **نام‌های INCI:** *Panthenol*؛ **خواندن:** ۰٫۵ تا ۵٪.
+
+دربارهٔ ویتامین «E»، **نام‌های INCI:** *Tocopherol*, *Tocopheryl Acetate*, *Tocopheryl Linoleate*, *Tocopheryl Glucoside*, *Tocotrienols*؛ **خواندن:** جایگاه تعیین می‌کند: فعال یا محافظ روغن.
+
+دربارهٔ ویتامین «C+E+فرولیک»، **نام‌های INCI:** *Ascorbic Acid, Tocopherol, Ferulic Acid*؛ **خواندن:** ترکیب شناخته‌شده (Lin 2005).
+
+دربارهٔ ویتامین «D»، **نام‌های INCI:** *Cholecalciferol* — محدود/دارویی در برخی بازارها؛ **خواندن:** نادر.
+
+دربارهٔ ویتامین «K»، **نام‌های INCI:** *Phytonadione* — در EU ممنوع (پیوست II)؛ **خواندن:** —.
+
+دربارهٔ ویتامین «B12»، **نام‌های INCI:** *Cyanocobalamin*؛ **خواندن:** صورتی‌کننده؛ نادر.
+
+دربارهٔ ویتامین «F»، **نام‌های INCI:** «ویتامین F» = *Linoleic Acid*، *Linolenic Acid*؛ **خواندن:** نام بازاریابی.
+
+دربارهٔ ویتامین «H/B7»، **نام‌های INCI:** *Biotin*؛ **خواندن:** مو؛ شواهد موضعی ضعیف.
+
+دربارهٔ ویتامین «ویتامین‌های «اختصاصی»»، **نام‌های INCI:** *Tetrahexyldecyl Ascorbate* و غیره؛ **خواندن:** فصل ۷-۱.
 
 ## ۷-۴ اسیدها (لایه‌بردارها و تنظیم‌کننده‌ها)
 
-| نام | خانواده | خواندن از فهرست |
-|---|---|---|
-| *Glycolic Acid*, *Lactic Acid*, *Mandelic Acid*, *Malic Acid*, *Tartaric Acid*, *Citric Acid* | AHA | بالا در فهرست (۲ تا ۵) + *Sodium Hydroxide*/*Ammonium Hydroxide* برای تنظیم pH = لایه‌بردار؛ در انتها = تنظیم pH |
-| *Salicylic Acid* | BHA | ≤ ۲٪ (EU؛ محدودیت کودک < ۳ سال)؛ هم نگه‌دارنده (۰٫۵٪)؛ جایگاه تعیین‌کننده |
-| *Gluconolactone*, *Lactobionic Acid* | PHA | ملایم؛ ۲ تا ۱۰٪ |
-| *Azelaic Acid* | دی‌کربوکسیلیک | ≤ ۱۰٪ آرایشی در بسیاری بازارها؛ *Potassium Azeloyl Diglycinate* مشتق محلول |
-| *Tranexamic Acid* | ضدلک | ۲ تا ۵٪ |
-| *Kojic Acid*, *Kojic Dipalmitate* | روشن‌کننده | EU: ۱٪ (Reg. 2024/996) |
-| *Capryloyl Salicylic Acid* (LHA) | مشتق BHA | — |
-| *Hyaluronic Acid* | نه لایه‌بردار؛ رطوبت‌گیر | فصل ۴ |
-| *Ferulic Acid* | آنتی‌اکسیدان | با ویتامین C |
-| *Ascorbic Acid* | ویتامین C | فصل ۷-۱ |
-| *Linoleic Acid*, *Oleic Acid*, *Stearic Acid* | اسیدهای چرب؛ **نه لایه‌بردار** | قوام/امولینت |
-| *Ellagic Acid*, *Gallic Acid*, *Rosmarinic Acid* | پلی‌فنول | آنتی‌اکسیدان ادعایی |
+دربارهٔ نام «*Glycolic Acid*, *Lactic Acid*, *Mandelic Acid*, *Malic Acid*, *Tartaric Acid*, *Citric Acid*»، **خانواده:** AHA؛ **خواندن از فهرست:** بالا در فهرست (۲ تا ۵) + *Sodium Hydroxide*/*Ammonium Hydroxide* برای تنظیم pH = لایه‌بردار؛ در انتها = تنظیم pH.
+
+دربارهٔ نام «*Salicylic Acid*»، **خانواده:** BHA؛ **خواندن از فهرست:** ≤ ۲٪ (EU؛ محدودیت کودک < ۳ سال)؛ هم نگه‌دارنده (۰٫۵٪)؛ جایگاه تعیین‌کننده.
+
+دربارهٔ نام «*Gluconolactone*, *Lactobionic Acid*»، **خانواده:** PHA؛ **خواندن از فهرست:** ملایم؛ ۲ تا ۱۰٪.
+
+دربارهٔ نام «*Azelaic Acid*»، **خانواده:** دی‌کربوکسیلیک؛ **خواندن از فهرست:** ≤ ۱۰٪ آرایشی در بسیاری بازارها؛ *Potassium Azeloyl Diglycinate* مشتق محلول.
+
+دربارهٔ نام «*Tranexamic Acid*»، **خانواده:** ضدلک؛ **خواندن از فهرست:** ۲ تا ۵٪.
+
+دربارهٔ نام «*Kojic Acid*, *Kojic Dipalmitate*»، **خانواده:** روشن‌کننده؛ **خواندن از فهرست:** EU: ۱٪ (Reg. 2024/996).
+
+دربارهٔ نام «*Capryloyl Salicylic Acid* (LHA)»، **خانواده:** مشتق BHA؛ **خواندن از فهرست:** —.
+
+دربارهٔ نام «*Hyaluronic Acid*»، **خانواده:** نه لایه‌بردار؛ رطوبت‌گیر؛ **خواندن از فهرست:** فصل ۴.
+
+دربارهٔ نام «*Ferulic Acid*»، **خانواده:** آنتی‌اکسیدان؛ **خواندن از فهرست:** با ویتامین C.
+
+دربارهٔ نام «*Ascorbic Acid*»، **خانواده:** ویتامین C؛ **خواندن از فهرست:** فصل ۷-۱.
+
+دربارهٔ نام «*Linoleic Acid*, *Oleic Acid*, *Stearic Acid*»، **خانواده:** اسیدهای چرب؛ **نه لایه‌بردار**؛ **خواندن از فهرست:** قوام/امولینت.
+
+دربارهٔ نام «*Ellagic Acid*, *Gallic Acid*, *Rosmarinic Acid*»، **خانواده:** پلی‌فنول؛ **خواندن از فهرست:** آنتی‌اکسیدان ادعایی.
 
 **تله:** «با AHA» و *Citric Acid* در انتها پس از نگه‌دارنده = تنظیم‌کنندهٔ pH در ۰٫۱٪، نه
 لایه‌بردار. «اسید» در نام = نگرانی نیست (*Stearic Acid* نرم‌کننده است).
 
 ## ۷-۵ پپتیدها و پروتئین‌ها
 
-| نام INCI | الگوی نام | خواندن |
-|---|---|---|
-| *Palmitoyl Tripeptide-1*, *Palmitoyl Tetrapeptide-7* (با هم: Matrixyl 3000) | Palmitoyl + تعداد آمینواسید + شماره | همیشه ppm (۰٫۰۰۱ تا ۰٫۰۱٪ پپتید)؛ آنچه ۲ تا ۵٪ است، **محلول تجاری** (با *Aqua, Glycerin, Butylene Glycol, Carbomer, Polysorbate 20*) است که اجزایش جدا فهرست می‌شوند |
-| *Palmitoyl Pentapeptide-4* (Matrixyl)، *Acetyl Hexapeptide-8* (Argireline)، *Copper Tripeptide-1* (GHK-Cu)، *Palmitoyl Tripeptide-5*, *Acetyl Octapeptide-3*, *Dipeptide Diaminobutyroyl Benzylamide Diacetate* (Syn-Ake)، *Tripeptide-29*, *sh-Oligopeptide-1* (EGF-like) | — | شواهد عمدتاً شرکتی (in vitro و مطالعات کوچک)؛ سطح «نوظهور/تجاری» |
-| *Hydrolyzed Collagen*, *Soluble Collagen*, *Hydrolyzed Keratin*, *Hydrolyzed Wheat/Silk/Oat/Rice Protein*, *Hydrolyzed Elastin* | پروتئین‌ها | فیلم‌ساز و رطوبت‌گیر؛ **کلاژن موضعی جذب نمی‌شود** (اندازهٔ مولکول)؛ منبع (گاوی/ماهی/گیاهی) اغلب از نام پیدا نیست مگر *Hydrolyzed Fish Collagen*، *Hydrolyzed Vegetable Protein* |
-| *Hydrolyzed Hyaluronic Acid* | فصل ۴ | — |
+دربارهٔ نام INCI «*Palmitoyl Tripeptide-1*, *Palmitoyl Tetrapeptide-7* (با هم: Matrixyl 3000)»، **الگوی نام:** Palmitoyl + تعداد آمینواسید + شماره؛ **خواندن:** همیشه ppm (۰٫۰۰۱ تا ۰٫۰۱٪ پپتید)؛ آنچه ۲ تا ۵٪ است، **محلول تجاری** (با *Aqua, Glycerin, Butylene Glycol, Carbomer, Polysorbate 20*) است که اجزایش جدا فهرست می‌شوند.
+
+دربارهٔ نام INCI «*Palmitoyl Pentapeptide-4* (Matrixyl)، *Acetyl Hexapeptide-8* (Argireline)، *Copper Tripeptide-1* (GHK-Cu)، *Palmitoyl Tripeptide-5*, *Acetyl Octapeptide-3*, *Dipeptide Diaminobutyroyl Benzylamide Diacetate* (Syn-Ake)، *Tripeptide-29*, *sh-Oligopeptide-1* (EGF-like)»، **الگوی نام:** —؛ **خواندن:** شواهد عمدتاً شرکتی (in vitro و مطالعات کوچک)؛ سطح «نوظهور/تجاری».
+
+دربارهٔ نام INCI «*Hydrolyzed Collagen*, *Soluble Collagen*, *Hydrolyzed Keratin*, *Hydrolyzed Wheat/Silk/Oat/Rice Protein*, *Hydrolyzed Elastin*»، **الگوی نام:** پروتئین‌ها؛ **خواندن:** فیلم‌ساز و رطوبت‌گیر؛ **کلاژن موضعی جذب نمی‌شود** (اندازهٔ مولکول)؛ منبع (گاوی/ماهی/گیاهی) اغلب از نام پیدا نیست مگر *Hydrolyzed Fish Collagen*، *Hydrolyzed Vegetable Protein*.
+
+دربارهٔ نام INCI «*Hydrolyzed Hyaluronic Acid*»، **الگوی نام:** فصل ۴؛ **خواندن:** —.
 
 **خواندن:** «محصول پپتیدی» با پپتید در ۵ نام آخر پس از *Phenoxyethanol* — حالت عادی و
 درست؛ مقدار پپتید در همهٔ محصولات ppm است. تفاوت محصولات نه در جایگاه، که در ادعا و
@@ -92,64 +113,93 @@
 
 ## ۷-۶ عصاره‌ها و مواد گیاهی فعال
 
-| نام | خواندن |
-|---|---|
-| *[Genus species] Leaf/Root/… Extract* | غلظت ماده اولیهٔ تجاری ۰٫۱ تا ۲٪ معمول؛ ماده اولیه خود ۰٫۵ تا ۵٪ جامد گیاهی در حلال؛ پس گیاه واقعی اغلب < ۰٫۱٪. **ده عصاره در انتهای فهرست = «غبار فرشته»** (فصل ۹) |
-| *Centella Asiatica Extract* + *Asiaticoside, Madecassoside, Asiatic Acid, Madecassic Acid* | عصاره + ترکیب‌های استاندارد؛ دومی نشانهٔ استانداردسازی |
-| *Camellia Sinensis Leaf Extract* + *Epigallocatechin Gallate* | همان منطق |
-| *Glycyrrhiza Glabra Root Extract* + *Dipotassium Glycyrrhizate*, *Glabridin* | شیرین‌بیان؛ دی‌پتاسیم گلیسیریزات آرام‌کننده، ۰٫۱ تا ۰٫۵٪ |
-| *Bisabolol* (α-bisabolol)، *Allantoin* | آرام‌کننده‌ها؛ ۰٫۱ تا ۰٫۵٪؛ **Allantoin در فهرست غالباً پس از لنگر** |
-| *Aloe Barbadensis Leaf Juice Powder* | پودر ۲۰۰:۱؛ ۰٫۰۵ تا ۰٫۵٪ |
-| *Arbutin*, *Alpha-Arbutin* | روشن‌کننده؛ EU: آلفا ۲٪ صورت، ۰٫۵٪ بدن (Reg. 2024/996) |
-| *Resveratrol*, *Curcumin*, *Quercetin*, *Silymarin* | پلی‌فنول‌های «ادعایی» |
-| *Caffeine* | ۰٫۵ تا ۳٪؛ دور چشم و مو |
-| *Melaleuca Alternifolia Leaf Oil* (درخت چای) | اسانس؛ آلرژن؛ ۰٫۵ تا ۵٪ |
-| *Cannabis Sativa Seed Oil* (بدون کانابینوئید) vs *Cannabidiol* (CBD) | تفاوت کلیدی؛ CBD مقررات متفاوت |
-| *Lactobacillus Ferment*, *Bifida Ferment Lysate*, *Saccharomyces Ferment Filtrate*, *Galactomyces Ferment Filtrate* | «پروبیوتیک/پست‌بیوتیک»؛ در واقع لیزات/فیلترات غیرزنده |
-| *Snail Secretion Filtrate* | ترشح حلزون؛ ادعایی |
-| *Propolis Extract*, *Royal Jelly Extract*, *Mel* (عسل) | زنبوری؛ آلرژن‌پذیر |
+***[Genus species] Leaf/Root/… Extract*:** غلظت ماده اولیهٔ تجاری ۰٫۱ تا ۲٪ معمول؛ ماده اولیه خود ۰٫۵ تا ۵٪ جامد گیاهی در حلال؛ پس گیاه واقعی اغلب < ۰٫۱٪. **ده عصاره در انتهای فهرست = «غبار فرشته»** (فصل ۹).
+
+***Centella Asiatica Extract* + *Asiaticoside, Madecassoside, Asiatic Acid, Madecassic Acid*:** عصاره + ترکیب‌های استاندارد؛ دومی نشانهٔ استانداردسازی.
+
+***Camellia Sinensis Leaf Extract* + *Epigallocatechin Gallate*:** همان منطق.
+
+***Glycyrrhiza Glabra Root Extract* + *Dipotassium Glycyrrhizate*, *Glabridin*:** شیرین‌بیان؛ دی‌پتاسیم گلیسیریزات آرام‌کننده، ۰٫۱ تا ۰٫۵٪.
+
+***Bisabolol* (α-bisabolol)، *Allantoin*:** آرام‌کننده‌ها؛ ۰٫۱ تا ۰٫۵٪؛ **Allantoin در فهرست غالباً پس از لنگر**.
+
+***Aloe Barbadensis Leaf Juice Powder*:** پودر ۲۰۰:۱؛ ۰٫۰۵ تا ۰٫۵٪.
+
+***Arbutin*, *Alpha-Arbutin*:** روشن‌کننده؛ EU: آلفا ۲٪ صورت، ۰٫۵٪ بدن (Reg. 2024/996).
+
+***Resveratrol*, *Curcumin*, *Quercetin*, *Silymarin*:** پلی‌فنول‌های «ادعایی».
+
+***Caffeine*:** ۰٫۵ تا ۳٪؛ دور چشم و مو.
+
+***Melaleuca Alternifolia Leaf Oil* (درخت چای):** اسانس؛ آلرژن؛ ۰٫۵ تا ۵٪.
+
+***Cannabis Sativa Seed Oil* (بدون کانابینوئید) vs *Cannabidiol* (CBD):** تفاوت کلیدی؛ CBD مقررات متفاوت.
+
+***Lactobacillus Ferment*, *Bifida Ferment Lysate*, *Saccharomyces Ferment Filtrate*, *Galactomyces Ferment Filtrate*:** «پروبیوتیک/پست‌بیوتیک»؛ در واقع لیزات/فیلترات غیرزنده.
+
+***Snail Secretion Filtrate*:** ترشح حلزون؛ ادعایی.
+
+***Propolis Extract*, *Royal Jelly Extract*, *Mel* (عسل):** زنبوری؛ آلرژن‌پذیر.
 
 ## ۷-۷ سایر «فعال‌ها»ی پرتکرار
 
-| نام | خواندن |
-|---|---|
-| *Ceramide NP, AP, EOP, NS, AS* (نام‌گذاری جدید)، *Ceramide 3, 6 II, 1* (قدیمی) | سرامیدها؛ ppm تا ۰٫۵٪؛ همراه *Cholesterol* و *Phytosphingosine* = «سه‌گانهٔ سد» |
-| *Phytosphingosine*, *Sphingolipids* | — |
-| *Cholesterol* | نرم‌کننده/سد |
-| *Squalane* | امولینت (فصل ۴) |
-| *Adenosine* | ضدچروک تأییدشده در کره (۰٫۰۴٪) |
-| *Ubiquinone* (CoQ10)، *Idebenone* | آنتی‌اکسیدان |
-| *Alpha-Lipoic Acid*, *Thioctic Acid* | — |
-| *Dimethylaminoethanol* (DMAE) | سفت‌کنندهٔ ادعایی |
-| *Zinc PCA*, *Zinc Gluconate* | ضدچربی |
-| *Sulfur*, *Benzoyl Peroxide* (دارو در اکثر بازارها) | ضدجوش |
-| *Hydroquinone* | ممنوع در آرایشی EU/ایران؛ دارو | — |
-| *Mercury* ترکیبات، *Corticosteroids* | ممنوع؛ در محصولات تقلبی روشن‌کننده | هشدار |
+***Ceramide NP, AP, EOP, NS, AS* (نام‌گذاری جدید)، *Ceramide 3, 6 II, 1* (قدیمی):** سرامیدها؛ ppm تا ۰٫۵٪؛ همراه *Cholesterol* و *Phytosphingosine* = «سه‌گانهٔ سد».
+
+***Phytosphingosine*, *Sphingolipids*:** —.
+
+***Cholesterol*:** نرم‌کننده/سد.
+
+***Squalane*:** امولینت (فصل ۴).
+
+***Adenosine*:** ضدچروک تأییدشده در کره (۰٫۰۴٪).
+
+***Ubiquinone* (CoQ10)، *Idebenone*:** آنتی‌اکسیدان.
+
+***Alpha-Lipoic Acid*, *Thioctic Acid*:** —.
+
+***Dimethylaminoethanol* (DMAE):** سفت‌کنندهٔ ادعایی.
+
+***Zinc PCA*, *Zinc Gluconate*:** ضدچربی.
+
+***Sulfur*, *Benzoyl Peroxide* (دارو در اکثر بازارها):** ضدجوش.
+
+***Hydroquinone*:** ممنوع در آرایشی EU/ایران؛ دارو ؛ —.
+
+***Mercury* ترکیبات، *Corticosteroids*:** ممنوع؛ در محصولات تقلبی روشن‌کننده ؛ هشدار.
 
 ## ۷-۸ از نام به درصد: جدول «جایگاه منتظره»
 
-| ماده | اگر فعال است، انتظار جایگاه | اگر پس از نگه‌دارنده دیدید |
-|---|---|---|
-| *Niacinamide* ۴ تا ۵٪ | ۲ تا ۵ | «با نیاسینامید» تزئینی (< ۱٪) |
-| *Ascorbic Acid* ۱۰ تا ۲۰٪ | ۲ تا ۳ | بی‌معنا (خالص زیر ۱٪ ناپایدار و کم‌اثر) |
-| *Retinol* ۰٫۱ تا ۰٫۳٪ | همیشه پس از لنگر — **طبیعی است** | طبیعی |
-| *Glycolic Acid* ۵ تا ۱۰٪ | ۲ تا ۴ + *Sodium Hydroxide* | تنظیم pH |
-| *Salicylic Acid* ۱ تا ۲٪ | پیش از لنگر یا هم‌ردیف | نگه‌دارنده/۰٫۵٪ |
-| *Panthenol* ۱ تا ۵٪ | پیش از لنگر | ۰٫۲ تا ۰٫۵٪ |
-| *Sodium Hyaluronate* ۰٫۱ تا ۱٪ | پس از لنگر — طبیعی | طبیعی |
-| *Urea* ۵ تا ۱۰٪ | ۲ تا ۳ | رطوبت‌گیر کوچک |
-| *Azelaic Acid* ۱۰٪ | ۲ تا ۳ | تزئینی |
-| *Tocopherol* ۱٪+ فعال | پیش از لنگر | محافظ روغن |
-| پپتیدها | پس از لنگر — همیشه | — |
-| عصاره‌ها | پس از لنگر — معمول | — |
+دربارهٔ ماده «*Niacinamide* ۴ تا ۵٪»، **اگر فعال است، انتظار جایگاه:** ۲ تا ۵؛ **اگر پس از نگه‌دارنده دیدید:** «با نیاسینامید» تزئینی (< ۱٪).
+
+دربارهٔ ماده «*Ascorbic Acid* ۱۰ تا ۲۰٪»، **اگر فعال است، انتظار جایگاه:** ۲ تا ۳؛ **اگر پس از نگه‌دارنده دیدید:** بی‌معنا (خالص زیر ۱٪ ناپایدار و کم‌اثر).
+
+دربارهٔ ماده «*Retinol* ۰٫۱ تا ۰٫۳٪»، **اگر فعال است، انتظار جایگاه:** همیشه پس از لنگر — **طبیعی است**؛ **اگر پس از نگه‌دارنده دیدید:** طبیعی.
+
+دربارهٔ ماده «*Glycolic Acid* ۵ تا ۱۰٪»، **اگر فعال است، انتظار جایگاه:** ۲ تا ۴ + *Sodium Hydroxide*؛ **اگر پس از نگه‌دارنده دیدید:** تنظیم pH.
+
+دربارهٔ ماده «*Salicylic Acid* ۱ تا ۲٪»، **اگر فعال است، انتظار جایگاه:** پیش از لنگر یا هم‌ردیف؛ **اگر پس از نگه‌دارنده دیدید:** نگه‌دارنده/۰٫۵٪.
+
+دربارهٔ ماده «*Panthenol* ۱ تا ۵٪»، **اگر فعال است، انتظار جایگاه:** پیش از لنگر؛ **اگر پس از نگه‌دارنده دیدید:** ۰٫۲ تا ۰٫۵٪.
+
+دربارهٔ ماده «*Sodium Hyaluronate* ۰٫۱ تا ۱٪»، **اگر فعال است، انتظار جایگاه:** پس از لنگر — طبیعی؛ **اگر پس از نگه‌دارنده دیدید:** طبیعی.
+
+دربارهٔ ماده «*Urea* ۵ تا ۱۰٪»، **اگر فعال است، انتظار جایگاه:** ۲ تا ۳؛ **اگر پس از نگه‌دارنده دیدید:** رطوبت‌گیر کوچک.
+
+دربارهٔ ماده «*Azelaic Acid* ۱۰٪»، **اگر فعال است، انتظار جایگاه:** ۲ تا ۳؛ **اگر پس از نگه‌دارنده دیدید:** تزئینی.
+
+دربارهٔ ماده «*Tocopherol* ۱٪+ فعال»، **اگر فعال است، انتظار جایگاه:** پیش از لنگر؛ **اگر پس از نگه‌دارنده دیدید:** محافظ روغن.
+
+دربارهٔ ماده «پپتیدها»، **اگر فعال است، انتظار جایگاه:** پس از لنگر — همیشه؛ **اگر پس از نگه‌دارنده دیدید:** —.
+
+دربارهٔ ماده «عصاره‌ها»، **اگر فعال است، انتظار جایگاه:** پس از لنگر — معمول؛ **اگر پس از نگه‌دارنده دیدید:** —.
 
 ## ۷-۹ سه سطح شواهد در این فصل
 
-| سطح | نمونه |
-|---|---|
-| تثبیت‌شده | نام‌گذاری مشتق‌ها؛ سقف‌های EU (رتینول، آربوتین، کوجیک، سالیسیلیک)؛ ناپایداری L-AA؛ پپتیدها در ppm |
-| نوظهور | 3-O-Ethyl Ascorbic Acid، HPR، باکوچیول، پست‌بیوتیک‌ها، اگزوزوم‌ها (نام INCI در حال شکل‌گیری) |
-| روند تجاری | «۱۰٪ نیاسینامید» به‌عنوان بهتر؛ «کلاژن جذب‌شونده»؛ «ویتامین C» با پالمیتات در آخر؛ «EGF» بدون داده |
+برای سطح «تثبیت‌شده»، نمونهٔ شاخص نام‌گذاری مشتق‌ها؛ سقف‌های EU (رتینول، آربوتین، کوجیک، سالیسیلیک)؛ ناپایداری L-AA؛ پپتیدها در ppm است.
+
+برای سطح «نوظهور»، نمونهٔ شاخص 3-O-Ethyl Ascorbic Acid، HPR، باکوچیول، پست‌بیوتیک‌ها، اگزوزوم‌ها (نام INCI در حال شکل‌گیری) است.
+
+برای سطح «روند تجاری»، نمونهٔ شاخص «۱۰٪ نیاسینامید» به‌عنوان بهتر؛ «کلاژن جذب‌شونده»؛ «ویتامین C» با پالمیتات در آخر؛ «EGF» بدون داده است.
 
 ## ۷-۱۰ پیام آموزشی
 

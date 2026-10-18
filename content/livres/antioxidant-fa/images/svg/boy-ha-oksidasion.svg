@@ -40,7 +40,7 @@
   <text direction="rtl" x="204" y="208" font-size="11" text-anchor="start" fill="#22302b">نشانه: افت پس از افزودن آب</text>
   <text direction="rtl" x="214" y="380" font-size="10.5" text-anchor="start" fill="#5b6b64">آب تصفیه‌شده، کلاتور</text>
   <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="438" font-size="13" text-anchor="end" fill="#22302b">آزمون: پایداری ۱۲ هفته در ۲۵ و ۴۰ درجه + چرخهٔ دمایی + آزمون نور روی بستهٔ نهایی.</text>
-  <text direction="rtl" x="840" y="464" font-size="12" text-anchor="end" fill="#5b6b64">معیار پذیرش پیشنهادی: افت محتوای فعال کمتر از ۱۰٪، تغییر pH کمتر از ۰٫۳ واحد.</text>
-  <text direction="rtl" x="840" y="490" font-size="12" text-anchor="end" fill="#b88d51">یادآوری: بستهٔ بی‌هوا و مات، اثری بزرگ‌تر از هر افزودنی پایداری‌ساز دارد.</text>
+  <text direction="rtl" x="840" y="438" font-size="13" text-anchor="start" fill="#22302b">آزمون: پایداری ۱۲ هفته در ۲۵ و ۴۰ درجه + چرخهٔ دمایی + آزمون نور روی بستهٔ نهایی.</text>
+  <text direction="rtl" x="840" y="464" font-size="12" text-anchor="start" fill="#5b6b64">معیار پذیرش پیشنهادی: افت محتوای فعال کمتر از ۱۰٪، تغییر pH کمتر از ۰٫۳ واحد.</text>
+  <text direction="rtl" x="840" y="490" font-size="12" text-anchor="start" fill="#b88d51">یادآوری: بستهٔ بی‌هوا و مات، اثری بزرگ‌تر از هر افزودنی پایداری‌ساز دارد.</text>
 </svg>

@@ -7,45 +7,45 @@
   <g direction="rtl" font-size="11.5" fill="#22302b">
     <rect x="40" y="78" width="820" height="30" rx="6" fill="#eaeee9"/>
     <text x="844" y="99" font-size="12">فرمول</text>
-    <text x="600" y="99" font-size="12">مواد کلیدی</text>
-    <text x="360" y="99" font-size="12">pH هدف</text>
-    <text x="200" y="99" font-size="12">بسته</text>
-    <text x="100" y="99" font-size="12">ریسک اصلی</text>
+    <text x="680" y="99" font-size="12">مواد کلیدی</text>
+    <text x="440" y="99" font-size="12">pH هدف</text>
+    <text x="280" y="99" font-size="12">بسته</text>
+    <text x="164" y="99" font-size="12">ریسک اصلی</text>
 
     <rect x="40" y="114" width="820" height="46" rx="8" fill="#dfeee6" stroke="#9dc4ab"/>
     <text x="844" y="143">۱ · ژل‌شویندهٔ ملایم</text>
-    <text x="600" y="143" font-size="11">Isethionate · Betaine · Glucoside</text>
-    <text x="360" y="143">۵٫۲–۵٫۵</text>
-    <text x="200" y="143">پمپ پلاستیکی</text>
-    <text x="100" y="143" fill="#2f6b45">تحریک پوست حساس</text>
+    <text x="680" y="143" font-size="11">Isethionate · Betaine · Glucoside</text>
+    <text x="440" y="143">۵٫۲–۵٫۵</text>
+    <text x="280" y="143">پمپ پلاستیکی</text>
+    <text x="164" y="143" font-size="10" fill="#2f6b45">تحریک پوست حساس</text>
 
     <rect x="40" y="166" width="820" height="46" rx="8" fill="#e6ecf7" stroke="#9db2d6"/>
     <text x="844" y="195">۲ · ژل سالیسیلیک ۱٪</text>
-    <text x="600" y="195" font-size="11">+ نیاسین‌آمید ۴٪ · زینک PCA</text>
-    <text x="360" y="195">۳٫۵–۴٫۰</text>
-    <text x="200" y="195">تیوب / پمپ</text>
-    <text x="100" y="195" fill="#7d4a12">خشکی و تحریک با مصرف زیاد</text>
+    <text x="680" y="195" font-size="11">+ نیاسین‌آمید ۴٪ · زینک PCA</text>
+    <text x="440" y="195">۳٫۵–۴٫۰</text>
+    <text x="280" y="195">تیوب / پمپ</text>
+    <text x="164" y="195" font-size="10" fill="#7d4a12">خشکی و تحریک با مصرف زیاد</text>
 
     <rect x="40" y="218" width="820" height="46" rx="8" fill="#f6ebd6" stroke="#e0c9a0"/>
     <text x="844" y="247">۳ · ژل‌کرم رتینول کپسولی</text>
-    <text x="600" y="247" font-size="11">رتینول ۰٫۱٪ · سرامید/اسکوالان</text>
-    <text x="360" y="247">۵٫۵–۶٫۰</text>
-    <text x="200" y="247">پمپ بدون هوا</text>
-    <text x="100" y="247" fill="#8f3f22">شکستن کپسول در همزن</text>
+    <text x="680" y="247" font-size="11">رتینول ۰٫۱٪ · سرامید/اسکوالان</text>
+    <text x="440" y="247">۵٫۵–۶٫۰</text>
+    <text x="280" y="247">پمپ بدون هوا</text>
+    <text x="164" y="247" font-size="10" fill="#8f3f22">شکستن کپسول در همزن</text>
 
     <rect x="40" y="270" width="820" height="46" rx="8" fill="#e6f2ea" stroke="#9dc4ab"/>
     <text x="844" y="299">۴ · لوسیون مات روزانه</text>
-    <text x="600" y="299" font-size="11">سیلیکا · Dimethicone · گلیسرین</text>
-    <text x="360" y="299">۵٫۵–۶٫۰</text>
-    <text x="200" y="299">تیوب / پمپ</text>
-    <text x="100" y="299" fill="#2f6b45">حس خشکی در مصرف زیاد</text>
+    <text x="680" y="299" font-size="11">سیلیکا · Dimethicone · گلیسرین</text>
+    <text x="440" y="299">۵٫۵–۶٫۰</text>
+    <text x="280" y="299">تیوب / پمپ</text>
+    <text x="164" y="299" font-size="10" fill="#2f6b45">حس خشکی در مصرف زیاد</text>
 
     <rect x="40" y="322" width="820" height="46" rx="8" fill="#f6e7e2" stroke="#d6a9a9"/>
     <text x="844" y="351">۵ · تونیک بدون الکل</text>
-    <text x="600" y="351" font-size="11">نیاسین‌آمید · زینک PCA · پانتنول</text>
-    <text x="360" y="351">۵٫۰–۵٫۵</text>
-    <text x="200" y="351">پمپ / اسپری</text>
-    <text x="100" y="351" fill="#7d4a12">کدری جزئی زینک</text>
+    <text x="680" y="351" font-size="11">نیاسین‌آمید · زینک PCA · پانتنول</text>
+    <text x="440" y="351">۵٫۰–۵٫۵</text>
+    <text x="280" y="351">پمپ / اسپری</text>
+    <text x="164" y="351" font-size="10" fill="#7d4a12">کدری جزئی زینک</text>
   </g>
 
   <rect x="40" y="382" width="820" height="100" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>

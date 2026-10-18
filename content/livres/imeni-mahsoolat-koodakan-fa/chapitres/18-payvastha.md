@@ -34,32 +34,53 @@
 
 ### زرد — فقط با شرط و توجیه مکتوب
 
-| ماده | شرط |
-|---|---|
-| Phenoxyethanol | نه در هیچ محصولی که به ناحیهٔ پوشک می‌رسد؛ ≤ ۰٫۴٪ در بقیه (ANSM)؛ SED تجمعی |
-| Benzyl Alcohol | ≤ ۱٪؛ اعلام آلرژن؛ ترجیح ۰٫۵ تا ۰٫۸ |
-| Sodium Benzoate / Potassium Sorbate | pH ≤ ۵٫۵؛ قرمزی گذرای غیرایمنی در برخی |
-| Dehydroacetic Acid | ≤ ۰٫۶٪؛ pH ≤ ۶ |
-| Methylparaben / Ethylparaben | SCCS ایمن؛ نه در پوشک؛ پذیرش بازار |
-| Chlorphenesin | ≤ ۰٫۳٪؛ دادهٔ کودک محدود |
-| Cocamidopropyl Betaine | گرید کم‌آمیدوآمین/DMAPA؛ CoA |
-| Sodium Laureth Sulfate | غلظت کم؛ نه برای نوزاد؛ ۱٬۴-دیوکسان |
-| Decyl Glucoside | گزارش حساسیت نادر؛ معمولاً سبز |
-| Propylene Glycol | ≤ ۲ تا ۳٪؛ ترجیح Propanediol/Pentylene Glycol |
-| Olea Europaea Fruit Oil | نه برای ماساژ نوزاد؛ در امولسیون با غلظت کم قابل‌قبول |
-| Prunus Amygdalus Dulcis Oil | آلرژن درختی؛ پرهیز در خانوادهٔ آتوپیک |
-| Lanolin (دارویی، کم‌آلرژن) | غلظت کم؛ اعلام |
-| Cera Alba | معمولاً خوب؛ آلرژی نادر |
-| Chamomilla Recutita، Calendula Officinalis، Bisabolol طبیعی | خانوادهٔ کاسنی؛ عصارهٔ بدون آلرژن اثبات‌شده |
-| Avena Sativa (Colloidal Oatmeal / Extract) | گرید بدون پروتئین |
-| Aloe Barbadensis Leaf Juice | بی‌رنگ‌شده (بدون آلوئین)؛ نگه‌دارنده نیست |
-| Urea | ≤ ۲ تا ۳٪ از ۱ سال؛ نه نوزاد |
-| Zinc Oxide / Titanium Dioxide nano | فقط ضدآفتاب مالیدنی؛ اعلام [nano]؛ پوست سالم |
-| BEMT، MBBT، DHHB، Ethylhexyl Triazone، Avobenzone (پایدارشده) | از ۳ سال؛ ترجیح معدنی زیر ۳ |
-| Sodium Fluoride / Sodium Monofluorophosphate | ۱۰۰۰ تا ۱۵۰۰ ppm با هشدار اجباری ۰ تا ۶ سال |
-| Xylitol / Sorbitol | در خمیردندان؛ نه ساکارز |
-| PEG-emulsifiers | ۱٬۴-دیوکسان CoA |
-| Disodium EDTA | ترجیح Sodium Phytate / Sodium Gluconate |
+**Phenoxyethanol:** نه در هیچ محصولی که به ناحیهٔ پوشک می‌رسد؛ ≤ ۰٫۴٪ در بقیه (ANSM)؛ SED تجمعی.
+
+**Benzyl Alcohol:** ≤ ۱٪؛ اعلام آلرژن؛ ترجیح ۰٫۵ تا ۰٫۸.
+
+**Sodium Benzoate / Potassium Sorbate:** pH ≤ ۵٫۵؛ قرمزی گذرای غیرایمنی در برخی.
+
+**Dehydroacetic Acid:** ≤ ۰٫۶٪؛ pH ≤ ۶.
+
+**Methylparaben / Ethylparaben:** SCCS ایمن؛ نه در پوشک؛ پذیرش بازار.
+
+**Chlorphenesin:** ≤ ۰٫۳٪؛ دادهٔ کودک محدود.
+
+**Cocamidopropyl Betaine:** گرید کم‌آمیدوآمین/DMAPA؛ CoA.
+
+**Sodium Laureth Sulfate:** غلظت کم؛ نه برای نوزاد؛ ۱٬۴-دیوکسان.
+
+**Decyl Glucoside:** گزارش حساسیت نادر؛ معمولاً سبز.
+
+**Propylene Glycol:** ≤ ۲ تا ۳٪؛ ترجیح Propanediol/Pentylene Glycol.
+
+**Olea Europaea Fruit Oil:** نه برای ماساژ نوزاد؛ در امولسیون با غلظت کم قابل‌قبول.
+
+**Prunus Amygdalus Dulcis Oil:** آلرژن درختی؛ پرهیز در خانوادهٔ آتوپیک.
+
+**Lanolin (دارویی، کم‌آلرژن):** غلظت کم؛ اعلام.
+
+**Cera Alba:** معمولاً خوب؛ آلرژی نادر.
+
+**Chamomilla Recutita، Calendula Officinalis، Bisabolol طبیعی:** خانوادهٔ کاسنی؛ عصارهٔ بدون آلرژن اثبات‌شده.
+
+**Avena Sativa (Colloidal Oatmeal / Extract):** گرید بدون پروتئین.
+
+**Aloe Barbadensis Leaf Juice:** بی‌رنگ‌شده (بدون آلوئین)؛ نگه‌دارنده نیست.
+
+**Urea:** ≤ ۲ تا ۳٪ از ۱ سال؛ نه نوزاد.
+
+**Zinc Oxide / Titanium Dioxide nano:** فقط ضدآفتاب مالیدنی؛ اعلام [nano]؛ پوست سالم.
+
+**BEMT، MBBT، DHHB، Ethylhexyl Triazone، Avobenzone (پایدارشده):** از ۳ سال؛ ترجیح معدنی زیر ۳.
+
+**Sodium Fluoride / Sodium Monofluorophosphate:** ۱۰۰۰ تا ۱۵۰۰ ppm با هشدار اجباری ۰ تا ۶ سال.
+
+**Xylitol / Sorbitol:** در خمیردندان؛ نه ساکارز.
+
+**PEG-emulsifiers:** ۱٬۴-دیوکسان CoA.
+
+**Disodium EDTA:** ترجیح Sodium Phytate / Sodium Gluconate.
 
 ### سبز — پیش‌فرض مناسب (با گرید و CoA)
 
@@ -129,14 +150,17 @@ INCI کامل روی بستهٔ اولیه ☐ ۳۸ نام غیردرمانی؛ 
 
 **پوست کودک شما نازک‌تر و نفوذپذیرتر است. کمتر، بهتر است.**
 
-| کار | چگونه |
-|---|---|
-| حمام | ۲ تا ۳ بار در هفته؛ ۳۷ تا ۳۸ درجه؛ ۵ تا ۱۰ دقیقه؛ شویندهٔ ملایم بی‌عطر؛ بدون کف فراوان |
-| خشک‌کردن | با فشار آرام؛ چین‌ها خشک |
-| مرطوب‌کننده | فقط اگر پوست خشک است؛ طی ۳ دقیقه پس از حمام؛ نه روی چین‌ها |
-| پوشک | تعویض هر ۲ تا ۳ ساعت و بلافاصله پس از مدفوع؛ پاک‌کردن ملایم؛ هوا؛ پماد سد لایهٔ قابل‌دید |
-| آفتاب | زیر ۶ ماه: سایه، کلاه، لباس؛ بعد: ضدآفتاب معدنی SPF ۳۰ تا ۵۰+ هر ۲ ساعت؛ هیچ‌گاه اسپری |
-| دندان | از نخستین دندان: خمیردندان فلوراید ۱۰۰۰ ppm، اندازهٔ دانهٔ برنج؛ زیر نظارت |
+**حمام:** ۲ تا ۳ بار در هفته؛ ۳۷ تا ۳۸ درجه؛ ۵ تا ۱۰ دقیقه؛ شویندهٔ ملایم بی‌عطر؛ بدون کف فراوان.
+
+**خشک‌کردن:** با فشار آرام؛ چین‌ها خشک.
+
+**مرطوب‌کننده:** فقط اگر پوست خشک است؛ طی ۳ دقیقه پس از حمام؛ نه روی چین‌ها.
+
+**پوشک:** تعویض هر ۲ تا ۳ ساعت و بلافاصله پس از مدفوع؛ پاک‌کردن ملایم؛ هوا؛ پماد سد لایهٔ قابل‌دید.
+
+**آفتاب:** زیر ۶ ماه: سایه، کلاه، لباس؛ بعد: ضدآفتاب معدنی SPF ۳۰ تا ۵۰+ هر ۲ ساعت؛ هیچ‌گاه اسپری.
+
+**دندان:** از نخستین دندان: خمیردندان فلوراید ۱۰۰۰ ppm، اندازهٔ دانهٔ برنج؛ زیر نظارت.
 
 **هرگز زیر سه سال:** اسانس‌ها (منتول، کافور، اکالیپتوس، درخت چای، اسطوخودوس) · پودر
 بچه · ضدآفتاب اسپری · صابون قلیایی · محصول بزرگ‌سال · ژل الکلی · کرم خانگی · حنای

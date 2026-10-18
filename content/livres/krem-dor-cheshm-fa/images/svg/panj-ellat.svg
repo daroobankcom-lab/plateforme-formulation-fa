@@ -49,7 +49,7 @@
   <text direction="rtl" x="176" y="200" font-size="8.5" text-anchor="start" fill="#22302b">نیازمند برنامهٔ مرحله‌ای</text>
   <text direction="rtl" x="182" y="382" font-size="10" text-anchor="start" fill="#5b6b64">برنامهٔ ترکیبی</text>
   <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="end" fill="#22302b">پرسش درست: «با فشار تغییر می‌کند؟ با نور عوض می‌شود؟ از کودکی بوده یا تازه؟»</text>
-  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="end" fill="#5b6b64">تیرگی تازه، یک‌طرفه، همراه درد، قرمزی یا تورم، نشانهٔ ارجاع فوری پزشکی است.</text>
-  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="end" fill="#b88d51">سطح شواهد: تفکیک علت‌ها در متون بالینی پذیرفته است؛ اما هیچ محصولی جای اصلاح ساختار را نمی‌گیرد.</text>
+  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="start" fill="#22302b">پرسش درست: «با فشار تغییر می‌کند؟ با نور عوض می‌شود؟ از کودکی بوده یا تازه؟»</text>
+  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="start" fill="#5b6b64">تیرگی تازه، یک‌طرفه، همراه درد، قرمزی یا تورم، نشانهٔ ارجاع فوری پزشکی است.</text>
+  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="start" fill="#b88d51">سطح شواهد: تفکیک علت‌ها در متون بالینی پذیرفته است؛ اما هیچ محصولی جای اصلاح ساختار را نمی‌گیرد.</text>
 </svg>
