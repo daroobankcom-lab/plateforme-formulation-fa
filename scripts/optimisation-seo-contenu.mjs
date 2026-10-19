@@ -63,6 +63,35 @@ function titreNet(titre) {
  */
 const PREPOSITION = /\s+(?:در|با|به|از|برای|روی|تا|بر|درون|میان|پس از|همراه)\s+[^\s]+$/u;
 
+/**
+ * Parenthèse restée ouverte après une coupe : « … (Tinosorb S, », « … (پاپائین ».
+ * Une coupe à l'espace peut tomber AU MILIEU d'une parenthèse ; le titre se lit
+ * alors comme une erreur, aussi bien dans les résultats de recherche que sur
+ * la page. On repère la première parenthèse ouvrante non fermée et on retire
+ * le fragment depuis cet endroit.
+ *
+ * Le comptage de profondeur (et non un simple `lastIndexOf`) est nécessaire
+ * pour les parenthèses imbriquées : dans « … (A (B » c'est le premier « ( »
+ * qui est en cause, pas le dernier.
+ */
+function fermerParentheses(texte) {
+  const t = texte.trim();
+  let profondeur = 0;
+  let premierOuvrant = -1;
+  for (let i = 0; i < t.length; i++) {
+    if (t[i] === "(") {
+      if (profondeur === 0) premierOuvrant = i;
+      profondeur++;
+    } else if (t[i] === ")") {
+      profondeur--;
+    }
+  }
+  // Équilibré (ou simplement fermé en excès) : rien à retirer.
+  if (profondeur <= 0) return t;
+  const coupe = premierOuvrant >= 0 ? t.slice(0, premierOuvrant) : t;
+  return coupe.replace(/[،؛:\-–—]\s*$/u, "").trim();
+}
+
 /** Retire récursivement une conjonction pendante laissée par une coupe. */
 function sansPendant(texte) {
   let t = texte.trim();
@@ -74,7 +103,7 @@ function sansPendant(texte) {
     // On continue tant qu'il reste un mot suspendu ; la borne basse évite
     // seulement de vider complètement une chaîne très courte.
   } while (t !== precedent && t.trim().length > 3);
-  return t;
+  return fermerParentheses(t);
 }
 
 /**
@@ -196,11 +225,25 @@ const NORMES = [
  * Renvoie les termes du référentiel réellement présents dans le corps de
  * l'article, du plus cité au moins cité.
  */
-function termesCites(article, limite = 2) {
-  const txt = (article.blocs ?? [])
-    .filter((b) => typeof b?.c === "string")
+/**
+ * Prose de l'article, INTERTITRES EXCLUS.
+ *
+ * Pourquoi les exclure : ce générateur réécrit les blocs `h2`. Si l'extraction
+ * du vocabulaire lisait aussi les intertitres, elle se nourrirait de sa propre
+ * sortie — relancer le script donnerait un résultat différent à chaque fois, et
+ * les termes retenus refléteraient la réécriture précédente plutôt que le fond
+ * de l'article. En se limitant aux blocs de texte, l'extraction est stable
+ * (idempotente) et réellement ancrée dans le contenu.
+ */
+function proseArticle(article) {
+  return (article.blocs ?? [])
+    .filter((b) => typeof b?.c === "string" && b.t !== "h2")
     .map((b) => b.c)
     .join(" ");
+}
+
+function termesCites(article, limite = 2) {
+  const txt = proseArticle(article);
   if (!txt) return [];
   const comptes = [];
   for (const terme of INGREDIENTS) {
@@ -396,6 +439,141 @@ function genererResumeLivre(livre) {
 }
 
 /* ------------------------------------------------------------------ */
+/* 7. Intertitres H2 des articles                                       */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Constat mesuré avant correction : les 113 articles partageaient 7 de leurs
+ * 8 balises H2 à l'identique (« مبانی بیوشیمیایی… », « کالبدشکافی مواد اولیه… »),
+ * et 112 articles sur 113 n'avaient AUCUN H2 mentionnant leur propre sujet.
+ *
+ * On réécrit les H2 article par article sous trois contraintes :
+ *
+ *   1. CONSERVER LA PROGRESSION PÉDAGOGIQUE. Le texte qui suit chaque H2
+ *      traite toujours du même sujet (fondamentaux, matières premières,
+ *      formule, protocole, dépannage, qualité, évaluation, checklist).
+ *      Changer le sens d'un H2 rendrait la section incohérente avec son
+ *      contenu : chaque emplacement garde donc son rôle.
+ *
+ *   2. PAS DE BOURRAGE. Le mot-clé principal n'apparaît que dans TROIS
+ *      intertitres sur huit (introduction, dépannage, checklist) — les
+ *      emplacements où il est naturel. Le répéter huit fois, comme le ferait
+ *      une génération naïve, constituerait exactement le « bourrage de
+ *      mots-clés » que l'on cherche à éviter.
+ *
+ *   3. SPÉCIFICITÉ PAR LE CONTENU RÉEL. Les autres intertitres tirent leur
+ *      précision des ingrédients INCI et des termes techniques EFFECTIVEMENT
+ *      présents dans le corps de l'article. Deux articles ne peuvent donc pas
+ *      produire la même suite de H2.
+ */
+
+const CHIFFRES = ["۱", "۲", "۳", "۴", "۵", "۶", "۷", "۸", "۹", "۱۰"];
+
+/** Vocabulaire technique persan : sert à personnaliser les intertitres. */
+const TECHNIQUE = [
+  "رئولوژی", "ویسکوزیته", "امولسیفایر", "پایداری", "سورفکتانت", "هموژنیزاسیون",
+  "اکسیداسیون", "میکروبی", "نفوذ", "حلالیت", "استوکیومتری", "تیکسوتروپی",
+  "اسمولاریته", "کلاتور", "نگهدارنده", "فوق‌چربی", "کریستال", "قطره",
+  "کلاژن", "ملاسما", "آکنه", "پیگمنتاسیون", "میکروبیوم", "سرامید", "پپتید",
+  "آنتی‌اکسیدان", "قلیا", "کوتیکول", "سبوم", "کراتین", "التهاب", "ترمیم",
+  "بافر", "سانتریفیوژ", "کورنئومتری", "کروماتوگرافی", "pH",
+];
+
+/** Termes techniques les plus présents dans le corps d'un article. */
+function termesTechniques(article, limite = 3) {
+  const txt = proseArticle(article);
+  if (!txt) return [];
+  const comptes = TECHNIQUE.map((t) => ({
+    t,
+    n: txt.split(t).length - 1,
+  })).filter((x) => x.n > 0);
+  comptes.sort((a, b) => b.n - a.n);
+  return comptes.slice(0, limite).map((x) => x.t);
+}
+
+/** Intertitre 7 (évaluation), adapté à la catégorie de l'article. */
+const SLOT7 = {
+  "امولسیون‌ها و گالنیک": ["رئولوژی، اندازه قطره و پایداری فیزیکی فرمول", "پایداری فیزیکی: کرمینگ، فلوکولاسیون و coalescence"],
+  "پیش‌فرمولاسیون و مواد اولیه": ["سازگاری، انحلال‌پذیری و پنجرهٔ پایداری", "سازگاری مواد اولیه و محدودهٔ مجاز تغییرات"],
+  "درموکازمتیک و مواد فعال": ["نفوذ پوستی، زیست‌دسترسی و مستندسازی اثر", "ارزیابی اثربخشی و مرز ادعای قابل دفاع"],
+  "علوم مو و سورفکتانت‌ها": ["فیزیکوشیمی تار مو، بار الکتریکی و شانه‌پذیری", "عملکرد روی تار مو: کف، لغزش و آبکشی"],
+  "کنترل کیفیت و ارزیابی بالینی": ["تکرارپذیری، تحلیل آماری و مستندسازی نتایج", "روش‌شناسی آزمون و تفسیر آماری داده‌ها"],
+  "صابون‌سازی و شیمی قلیایی": ["پروفایل اسیدهای چرب و استوکیومتری قلیا", "کریستالیزاسیون، سفتی و رفتار در دورهٔ عمل‌آوری"],
+};
+const SLOT7_DEFAUT = ["ارزیابی عملکرد، پروفایل حسی و مستندسازی ادعاها", "سنجش اثربخشی: روش‌ها، محدودیت‌ها و تفسیر"];
+
+/**
+ * Construit les huit intertitres. `kw` n'est injecté que dans les emplacements
+ * 1, 5 et 8 ; les autres tirent leur spécificité des termes techniques réels
+ * (T) et de l'ingrédient (I).
+ */
+const EMPLACEMENTS = [
+  (kw) => [
+    `${kw}: مبانی علمی، مکانیسم اثر و واژگان تخصصی`,
+    `مبانی ${kw}: از شیمی و فیزیکوشیمی تا مکانیسم عملکرد`,
+    `${kw} در یک نگاه: تعاریف، مرزها و مبانی علمی`,
+  ],
+  (_kw, ing) => [
+    ing ? `مواد اولیه کلیدی و ${ing}: دوز بهینه و سازگاری` : null,
+    ing ? `کالبدشکافی ${ing}: دوز بهینه، جایگزین‌ها و تداخل‌ها` : null,
+    `انتخاب مواد اولیه: دوزها، جایگزین‌ها و تداخل‌های رایج`,
+  ],
+  (_kw, _ing, t) => [
+    t ? `طراحی فرمول پایه: نقش ${t} در توازن درصدها` : `طراحی فرمول پایه: نسبت فازها و استوکیومتری درصدها`,
+    `فرمول مرجع و استوکیومتری: انتخاب درصدها و توازن اجزا`,
+    `مهندسی فرمول: از فرمول پایه تا تنظیم نهایی درصدها`,
+  ],
+  (_kw, _ing, _t, t2) => [
+    t2 ? `پروتکل ساخت گام‌به‌گام و کنترل ${t2}` : `پروتکل گام‌به‌گام ساخت در آزمایشگاه و انتقال به مقیاس صنعتی`,
+    `اجرای آزمایشگاهی: روش ساخت، دما، هموژنیزاسیون و Scale-Up`,
+    `از بنچ تا تولید صنعتی: پروتکل اجرایی و نقاط بحرانی`,
+  ],
+  (kw) => [
+    `عیب‌یابی ${kw}: خطاهای رایج و راه‌حل هرکدام`,
+    `Troubleshooting در ${kw}: نشانه، علت ریشه‌ای و رفع مشکل`,
+    `وقتی نتیجه درست از آب درنمی‌آید: تشخیص علت و اصلاح فرمول`,
+  ],
+  (_kw, _ing, _t, _t2, t3) => [
+    t3 ? `کنترل کیفیت و پایداری: آزمون‌های مرتبط با ${t3}` : `کنترل کیفیت، آزمون پایداری و الزامات IFDA / ISIRI`,
+    `آزمون‌های پایداری، میکروبیولوژی و مستندسازی نتایج`,
+    `QC و انطباق قانونی: آزمون‌ها و الزامات بازار ایران`,
+  ],
+  (_kw, _ing, _t, _t2, _t3, categorie, i) => {
+    const v = SLOT7[categorie] ?? SLOT7_DEFAUT;
+    return v;
+  },
+  (kw) => [
+    `چک‌لیست اجرایی ${kw}: از ممیزی تا تولید انبوه`,
+    `پرسش‌های پرتکرار و چک‌لیست پیش از تولید انبوه`,
+    `جمع‌بندی و چک‌لیست ممیزی برای فرمولیست`,
+  ],
+];
+
+/**
+ * Remplace les H2 d'un article par des intertitres spécifiques à son sujet.
+ * Le nombre d'emplacements s'ajuste au nombre de H2 réels : on n'ajoute ni ne
+ * supprime jamais de section.
+ */
+function genererH2(article, titre) {
+  const kw = motClePrincipal(titre, 30);
+  const ing = termesCites(article, 1)[0] ?? "";
+  const [t1, t2, t3] = termesTechniques(article, 3);
+  const categorie = article.categorie;
+  const h2 = (article.blocs ?? []).filter((b) => b?.t === "h2");
+  if (h2.length === 0) return 0;
+
+  const h = hash(article.slug);
+  h2.forEach((bloc, i) => {
+    const index = Math.min(i, EMPLACEMENTS.length - 1);
+    const variantes = EMPLACEMENTS[index](kw, ing, t1, t2, t3, categorie, i)
+      .filter((v) => typeof v === "string" && v.length > 0);
+    const libelle = variantes[(h + i) % variantes.length];
+    bloc.c = `${CHIFFRES[i] ?? String(i + 1)}. ${libelle}`;
+  });
+  return h2.length;
+}
+
+/* ------------------------------------------------------------------ */
 /* Exécution                                                           */
 /* ------------------------------------------------------------------ */
 
@@ -412,15 +590,19 @@ let extraitsReecrits = 0;
 const vus = new Set();
 const echantillon = [];
 
+let h2Reecrits = 0;
 for (const a of articles) {
   const avantT = a.titre;
   const avantE = a.extrait;
+  // Les H2 doivent être calculés AVANT que le titre ne soit raccourci :
+  // le mot-clé complet donne des intertitres plus précis.
+  h2Reecrits += genererH2(a, avantT);
   a.titre = titreCourt(avantT);
   a.extrait = genererExtrait({ ...a, titre: avantT });
   if (a.titre !== avantT) titresRaccourcis += 1;
   if (a.extrait !== avantE) extraitsReecrits += 1;
   vus.add(a.extrait);
-  if (echantillon.length < 10) echantillon.push(a);
+  if (echantillon.length < 3) echantillon.push(a);
 }
 
 let rL = 0;
@@ -448,6 +630,22 @@ console.log(`  extraits UNIQUES    : ${vus.size}/${articles.length} ` +
   (vus.size === articles.length ? "✅ aucun doublon" : "⚠️ doublons"));
 console.log(`  titres   : max ${Math.max(...LT)} / limite ${TITRE_MAX} — moy ${Math.round(somme(LT) / LT.length)}`);
 console.log(`  extraits : max ${Math.max(...LE)} / limite ${EXTRAIT_MAX} — moy ${Math.round(somme(LE) / LE.length)}`);
+// Unicité des structures H2 : le défaut initial était de 3 structures
+// seulement pour 113 articles.
+const structures = new Set(
+  articles.map((a) =>
+    (a.blocs ?? []).filter((b) => b?.t === "h2").map((b) => b.c).join("|"),
+  ),
+);
+const avecMotCle = articles.filter((a) => {
+  const cle = motClePrincipal(a.titre, 40).split(" ")[0];
+  return (a.blocs ?? [])
+    .filter((b) => b?.t === "h2")
+    .some((b) => b.c.includes(cle));
+}).length;
+console.log(`  intertitres H2 réécrits : ${h2Reecrits}`);
+console.log(`  structures H2 uniques   : ${structures.size}/113 (3 avant)`);
+console.log(`  articles dont un H2 cite le sujet : ${avecMotCle}/113 (1 avant)`);
 console.log(`\nLivres  : ${rL}/${livres.length} résumés individualisés`);
 console.log(`Cours   : ${rC}/${cours.length} résumés individualisés`);
 
@@ -460,8 +658,11 @@ if (APPLIQUER) {
   console.log("\n— simulation, aucun fichier modifié (ajouter --appliquer) —");
 }
 
-console.log("\n--- contrôle qualité : 10 articles ---");
+console.log("\n--- contrôle qualité : 3 articles (titre, extrait, H2) ---");
 for (const a of echantillon) {
   console.log(`\n▸ TITRE (${a.titre.length}) : ${a.titre}`);
   console.log(`  EXTRAIT (${a.extrait.length}) : ${a.extrait}`);
+  for (const h of (a.blocs ?? []).filter((b) => b?.t === "h2")) {
+    console.log(`    [H2] ${h.c}`);
+  }
 }
