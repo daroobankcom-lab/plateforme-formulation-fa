@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import type { Cours } from "@/lib/catalog";
+import { resumeComplet } from "@/lib/seo";
 
 const TEINTES: Record<string, string> = {
   pin: "var(--mint-l)",
@@ -93,7 +94,7 @@ export default function CourseCatalog({ courses }: { courses: Cours[] }) {
                 </div>
                 <h2 className="card-title">{course.titre}</h2>
                 <p className="card-sub">{course.sousTitre}</p>
-                <p className="card-text">{course.resume}</p>
+                <p className="card-text">{resumeComplet(course.resume, course.description)}</p>
                 <div className="course-price-row">
                   <span className="price">{toman(course.prix)}</span>
                   <span className="btn btn--ghost btn--sm">مشاهده جزئیات ←</span>

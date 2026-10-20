@@ -3,7 +3,7 @@ import { alternates, SITE_URL } from "@/lib/seo";
 export const metadata = {
   ...alternates("/about"),
   title: "درباره ما — کاسمتیک‌پرو",
-  description: "آکادمی تخصصی آموزش فرمولاسیون آرایشی و بهداشتی؛ رسالت، روش و تیم ما.",
+  description: "آکادمی تخصصی آموزش فرمولاسیون آرایشی و بهداشتی؛ رسالت آموزشی، روش کار و تیم علمی ما در یک نگاه.",
 };
 
 export default function AboutPage() {
@@ -14,7 +14,7 @@ export default function AboutPage() {
           "@context": "https://schema.org",
           "@type": "AboutPage",
           name: "درباره کاسمتیک‌پرو",
-          description: "آکادمی تخصصی آموزش فرمولاسیون آرایشی و بهداشتی؛ رسالت، روش و تیم ما.",
+          description: "آکادمی تخصصی آموزش فرمولاسیون آرایشی و بهداشتی؛ رسالت آموزشی، روش کار و تیم علمی ما در یک نگاه.",
           url: new URL("/about", SITE_URL).toString(),
           inLanguage: "fa-IR",
           mainEntity: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },

@@ -41,10 +41,6 @@ export const metadata: Metadata = {
     description: DESC_DEF,
     images: ["/images/hero-lab.jpg"],
   },
-  robots: {
-    index: true,
-    follow: true,
-  },
   icons: {
     icon: "/icon.svg",
   },

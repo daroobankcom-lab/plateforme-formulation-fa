@@ -8,7 +8,7 @@ import { toman, num } from "@/lib/store";
 import { verifierJeton } from "@/lib/auth";
 import { possede } from "@/lib/purchase";
 import JsonLd from "@/components/JsonLd";
-import { alternates, SITE_URL, titreSeoMarque, descriptionSeo } from "@/lib/seo";
+import { alternates, SITE_URL, titreSeoMarque, descriptionSeo, resumeComplet, offreCatalogue } from "@/lib/seo";
 import fs from "fs";
 import path from "path";
 
@@ -19,9 +19,12 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const livre = lireLivre(slug);
+  // Les 8 résumés coupés à la génération (« … ») sont remplacés par la
+  // description éditoriale complète : plus aucune meta description tronquée.
+  const source = livre && /…$/.test((livre.resume ?? "").trim()) ? livre.description : livre?.resume;
   return {
     title: titreSeoMarque(livre?.titre, "کتاب‌ها"),
-    description: descriptionSeo(livre?.resume),
+    description: descriptionSeo(source),
     ...alternates(`/books/${slug}`),
   };
 }
@@ -66,25 +69,20 @@ export default async function BookDetailPage({ params }: Props) {
     .slice(0, 4);
 
   const apercu = lireApercu(slug);
+  const resume = resumeComplet(livre.resume, livre.description);
   const urlLivre = new URL(`/books/${livre.slug}`, SITE_URL).toString();
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Book",
     name: livre.titre,
-    description: livre.resume,
+    description: resume,
     url: urlLivre,
     inLanguage: "fa-IR",
     bookFormat: "https://schema.org/EBook",
     numberOfPages: livre.pages,
     author: { "@type": "Organization", name: livre.auteur },
     publisher: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
-    offers: {
-      "@type": "Offer",
-      price: livre.prix,
-      priceCurrency: "IRR",
-      url: urlLivre,
-      availability: "https://schema.org/InStock",
-    },
+    offers: offreCatalogue(livre.prix, urlLivre),
   };
 
   return (
@@ -171,7 +169,7 @@ export default async function BookDetailPage({ params }: Props) {
               {/* Résumé */}
               <div style={{ background: "var(--cream)", border: "1px solid var(--line)", borderRadius: 12, padding: "24px 28px", marginBottom: 32 }}>
                 <h2 style={{ fontSize: "1.25rem", marginBottom: 14 }}>خلاصه کتاب</h2>
-                <p style={{ fontSize: "1.05rem", lineHeight: 2.2, margin: 0, color: "var(--ink)" }}>{livre.resume}</p>
+                <p style={{ fontSize: "1.05rem", lineHeight: 2.2, margin: 0, color: "var(--ink)" }}>{resume}</p>
               </div>
 
               {/* Description détaillée */}

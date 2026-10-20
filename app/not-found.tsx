@@ -1,4 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+/**
+ * Métadonnées de la page 404.
+ *
+ * Auparavant, `app/layout.tsx` déclarait `robots: { index: true, follow: true }`
+ * pour tout le site : chaque réponse 404 contenait donc **deux** balises
+ * robots contradictoires (`noindex` ajouté par Next pour `notFound()` et
+ * `index, follow` hérité du layout). La directive globale a été retirée :
+ * Next n'émet plus qu'une seule balise `noindex` (suivi autorisé par défaut),
+ * et cette page porte enfin son propre titre et sa propre description.
+ */
+export const metadata: Metadata = {
+  title: "صفحه پیدا نشد — کاسمتیک‌پرو",
+  description:
+    "نشانی درخواستی وجود ندارد یا جابه‌جا شده است؛ از فهرست دوره‌ها، کتاب‌ها و وبلاگ مسیر خود را ادامه دهید.",
+};
 
 export default function NotFound() {
   return (

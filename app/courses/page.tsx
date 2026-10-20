@@ -32,7 +32,7 @@ export default function CoursesPage() {
           "@type": "Course",
           name: c.titre,
           url: new URL(`/courses/${c.slug}`, SITE_URL).toString(),
-          description: descriptionSeo(c.resume),
+          description: descriptionSeo(c.description || c.resume),
         },
       })),
     },

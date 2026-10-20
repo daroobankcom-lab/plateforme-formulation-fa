@@ -3,7 +3,7 @@ import BookCover from "@/components/BookCover";
 import { lireLivresPublies } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
 import JsonLd from "@/components/JsonLd";
-import { alternates, SITE_URL, descriptionSeo } from "@/lib/seo";
+import { alternates, SITE_URL, descriptionSeo, resumeComplet } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -32,7 +32,7 @@ export default function BooksPage() {
           "@type": "Book",
           name: l.titre,
           url: new URL(`/books/${l.slug}`, SITE_URL).toString(),
-          description: descriptionSeo(l.resume),
+          description: descriptionSeo(resumeComplet(l.resume, l.description)),
           inLanguage: "fa-IR",
         },
       })),
@@ -64,7 +64,7 @@ export default function BooksPage() {
                 <div className="card-body">
                   <h2 className="card-title">{l.titre}</h2>
                   <p className="card-sub">{l.sousTitre}</p>
-                  <p className="card-text">{l.resume}</p>
+                  <p className="card-text">{resumeComplet(l.resume, l.description)}</p>
                   <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
                     <span className="price">{toman(l.prix)}</span>
                     <span className="meta">
