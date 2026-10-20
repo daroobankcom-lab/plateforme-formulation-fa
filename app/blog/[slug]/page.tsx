@@ -26,13 +26,31 @@ export default async function ArticlePage({ params }: Props) {
 
   const coursLie = article.coursLie ? lireCoursParSlug(article.coursLie) : null;
 
-  // « Articles liés » : on ne garde que les métadonnées (pas les blocs de
-  // texte) et on lit la liste UNE seule fois au lieu de deux.
   const tous = lireArticles();
-  const autresMemeCat = tous.filter((a) => a.slug !== slug && a.categorie === article.categorie);
-  const autres = (
-    autresMemeCat.length >= 3 ? autresMemeCat : tous.filter((a) => a.slug !== slug)
-  ).slice(0, 3);
+  const total = tous.length;
+  const rang = Math.max(0, tous.findIndex((a) => a.slug === slug));
+
+  // 1) Deux voisins « en anneau » : l'article de rang N cite ceux de rangs N+1
+  //    et N+2 (modulo le nombre total). Dans un anneau, CHAQUE article est cité
+  //    par exactement deux autres — donc aucun article ne reste orphelin.
+  const anneau = [tous[(rang + 1) % total], tous[(rang + 2) % total]].filter(Boolean);
+
+  // 2) Deux articles de la même catégorie, pour la pertinence thématique.
+  const thematiques = tous.filter(
+    (a) => a.slug !== slug && a.categorie === article.categorie,
+  );
+
+  // 3) Fusion sans doublon : l'anneau passe en premier, car c'est lui qui
+  //    garantit la couverture ; la pertinence thématique complète ensuite.
+  const vus = new Set([slug]);
+  const autres = [];
+  for (const a of [...anneau, ...thematiques, ...tous]) {
+    if (autres.length >= 3) break;
+    if (a?.slug && !vus.has(a.slug)) {
+      vus.add(a.slug);
+      autres.push(a);
+    }
+  }
 
   const articleUrl = new URL(`/blog/${article.slug}`, SITE_URL).toString();
   const jsonLd = {

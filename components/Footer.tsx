@@ -1,11 +1,30 @@
 import Link from "next/link";
 
-/* پابرگ سایت — RTL */
+/* پابرگ سایت — RTL
+ *
+ * VERSION OPTIMISÉE POUR LE RÉFÉRENCEMENT (prête à intégrer)
+ *
+ * Trois modifications par rapport à la version actuelle :
+ *
+ *   1. Le bloc de marque devient un LIEN VERS L'ACCUEIL. Il ne l'était pas :
+ *      la page d'accueil n'était donc présente dans aucun pied de page.
+ *
+ *   2. Deux colonnes ajoutées — « دوره‌های پرطرفدار » et « کتاب‌های مرجع ».
+ *      Pourquoi : l'audit a montré que les fiches cours et livres ne
+ *      recevaient aucun lien depuis le pied de page, alors que ce sont les
+ *      pages à intention commerciale. Huit liens placés ici profitent à
+ *      l'ensemble du site, puisque le pied de page figure sur chaque page.
+ *
+ *   3. Les cibles ont été choisies depuis les données réelles :
+ *      les cours de niveau « مبتدی / همه سطوح » (meilleures portes d'entrée)
+ *      et les ouvrages les plus complets par pagination.
+ */
 
 const COLS = [
   {
     titre: "آموزش",
     liens: [
+      { href: "/", label: "صفحه اصلی" },
       { href: "/courses", label: "۳۱ دوره ویدیویی" },
       { href: "/in-person", label: "آموزش حضوری" },
       { href: "/distance-learning", label: "آموزش آنلاین زنده" },
@@ -13,11 +32,29 @@ const COLS = [
     ],
   },
   {
+    titre: "دوره‌های پرطرفدار",
+    liens: [
+      { href: "/courses/pre-formulation-design-strategie", label: "پیش‌فرمولاسیون و طراحی محصول" },
+      { href: "/courses/emulsions-fondamentales-hipe-texture", label: "امولسیون‌های O/W و W/O" },
+      { href: "/courses/humectants-hydratation-cutanee", label: "هومکتانت‌ها و آبرسانی پوست" },
+      { href: "/courses/emollients-esters-huiles-etalement", label: "امولینت‌ها و روغن‌های گیاهی" },
+    ],
+  },
+  {
+    titre: "کتاب‌های مرجع",
+    liens: [
+      { href: "/books/khandan-fehrest-inci-fa", label: "خواندن فهرست INCI" },
+      { href: "/books/arzyabi-hessi-paedari-fa", label: "ارزیابی حسی و پایداری" },
+      { href: "/books/zad-aftab-spf-fa", label: "ضدآفتاب و فرمولاسیون SPF" },
+      { href: "/books/pust-hassas-fa", label: "پوست حساس و قرمزی" },
+    ],
+  },
+  {
     titre: "منابع",
     liens: [
       { href: "/blog", label: "وبلاگ آموزشی" },
-      { href: "/about", label: "درباره ما" },
       { href: "/faq", label: "پرسش‌های متداول" },
+      { href: "/about", label: "درباره ما" },
       { href: "/contact", label: "تماس با ما" },
     ],
   },
@@ -41,17 +78,21 @@ const COLS = [
 
 export default function Footer() {
   return (
-    <footer style={{ background: "#12241e", color: "var(--sage-l)", marginTop: 60 }}>
+    <footer style={{ background: "var(--pine-dd)", color: "var(--sage-l)", marginTop: 60 }}>
       <div className="container" style={{ padding: "56px 22px 30px" }}>
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(190px, 1fr))",
+            gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))",
             gap: 32,
           }}
         >
           <div>
-            <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 14 }}>
+            {/* 1. Le bloc de marque renvoie désormais vers l'accueil. */}
+            <Link
+              href="/"
+              style={{ display: "flex", alignItems: "center", gap: 10, textDecoration: "none" }}
+            >
               <span
                 style={{
                   width: 40,
@@ -68,8 +109,8 @@ export default function Footer() {
                 ک
               </span>
               <strong style={{ color: "var(--white)", fontSize: "1.12rem" }}>کاسمتیک‌پرو</strong>
-            </div>
-            <p style={{ fontSize: "0.9rem", lineHeight: 1.9, margin: 0, color: "var(--sage)" }}>
+            </Link>
+            <p style={{ fontSize: "0.9rem", lineHeight: 1.9, marginTop: 14, color: "var(--sage)" }}>
               آموزش حرفه‌ای فرمولاسیون آرایشی و بهداشتی؛ از مبانی تا فرمولاسیون پیشرفته،
               با تمرکز بر کاربرد واقعی در آزمایشگاه.
             </p>
@@ -77,7 +118,9 @@ export default function Footer() {
 
           {COLS.map((c) => (
             <div key={c.titre}>
-              <h3 style={{ color: "var(--white)", fontSize: "0.98rem", marginBottom: 14 }}>{c.titre}</h3>
+              <h3 style={{ color: "var(--white)", fontSize: "0.98rem", marginBottom: 14 }}>
+                {c.titre}
+              </h3>
               <ul style={{ listStyle: "none", margin: 0, padding: 0 }}>
                 {c.liens.map((l) => (
                   <li key={l.href + l.label} style={{ marginBottom: 9 }}>
@@ -101,7 +144,7 @@ export default function Footer() {
             gap: 12,
             justifyContent: "space-between",
             fontSize: "0.82rem",
-            color: "#7d9088",
+            color: "var(--sage)",
           }}
         >
           <span>© {new Date().getFullYear()} کاسمتیک‌پرو — تمام حقوق محفوظ است.</span>
