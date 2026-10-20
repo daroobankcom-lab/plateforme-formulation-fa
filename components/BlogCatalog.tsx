@@ -17,10 +17,12 @@ function dateFaClient(iso: string): string {
   }
 }
 
+const LIMITE_INITIALE = 120;
+
 export default function BlogCatalog({ articles }: { articles: ArticleResume[] }) {
   const [recherche, setRecherche] = useState("");
   const [categorie, setCategorie] = useState("همه");
-  const [limite, setLimite] = useState(24);
+  const [limite, setLimite] = useState(LIMITE_INITIALE);
 
   const categories = useMemo(
     () => ["همه", ...Array.from(new Set(articles.map((a) => a.categorie)))],
@@ -93,7 +95,7 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
             onClick={() => {
               setCategorie("همه");
               setRecherche("");
-              setLimite(24);
+              setLimite(LIMITE_INITIALE);
             }}
           >
             پاک‌کردن فیلترها
