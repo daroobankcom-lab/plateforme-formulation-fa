@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import { lireArticle, lireArticles, lireCoursParSlug } from "@/lib/catalog";
 import { dateFa, num } from "@/lib/store";
-import { alternates, SITE_URL, titreSeoMarque, descriptionSeo } from "@/lib/seo";
+import { alternates, SITE_URL, titreSeoMarque, descriptionSeo, resumeComplet } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const a = lireArticle(slug);
   return {
-    title: titreSeoMarque(a?.titre, "وبلاگ تخصصی فرمولاسیون"),
+    title: titreSeoMarque(a?.titre, "کاسمتیک‌پرو"),
     description: descriptionSeo(a?.extrait),
     ...alternates(`/blog/${slug}`),
   };
@@ -223,7 +223,7 @@ export default async function ArticlePage({ params }: Props) {
             </h2>
             <p className="muted" style={{ margin: "0 0 16px" }}>
               {coursLie
-                ? coursLie.resume
+                ? resumeComplet(coursLie.resume, coursLie.description)
                 : "در دوره‌ها و کتاب‌های آزمایشگاهی ما، این مفاهیم را با فرمول‌های کامل، محاسبات دقیق و پروتکل‌های کنترل کیفیت BPL می‌آموزید."}
             </p>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>

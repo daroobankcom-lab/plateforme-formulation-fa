@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 export const metadata = {
   ...alternates("/faq"),
   title: "پرسش‌های متداول — کاسمتیک‌پرو",
-  description: "پاسخ پرسش‌های پرتکرار درباره دوره‌ها، کتاب‌ها، گواهی‌نامه و خرید.",
+  description: "پاسخ پرسش‌های پرتکرار درباره دوره‌های ویدیویی، کتاب‌های تخصصی، گواهی‌نامه پایان دوره و شیوهٔ خرید.",
 };
 
 export default function FaqPage() {

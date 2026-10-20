@@ -4,7 +4,8 @@ import { lireCours, lireCoursParSlug } from "@/lib/catalog";
 import { toman, num, dateFa } from "@/lib/store";
 import Acheter from "@/components/Acheter";
 import JsonLd from "@/components/JsonLd";
-import { alternates, titreSeoMarque, descriptionSeo } from "@/lib/seo";
+import { alternates, titreSeoMarque, descriptionSeo, resumeComplet, offreCatalogue } from "@/lib/seo";
+import { sectionsCours } from "@/lib/cours-contenu";
 
 export const dynamic = "force-dynamic";
 
@@ -19,7 +20,9 @@ export async function generateMetadata({ params }: Props) {
   const cours = lireCoursParSlug(slug);
   return {
     title: titreSeoMarque(cours?.titre, "دوره‌ها"),
-    description: descriptionSeo(cours?.resume),
+    // La description éditoriale est complète ; le résumé, lui, était coupé
+    // par un « … » dans 20 fiches sur 31.
+    description: descriptionSeo(cours?.description || cours?.resume),
     ...alternates(`/courses/${slug}`),
   };
 }
@@ -31,6 +34,11 @@ export default async function CourseDetailPage({ params }: Props) {
 
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
   const urlCours = `${siteUrl}/courses/${cours.slug}`;
+  const sections = sectionsCours(cours);
+  const accroche = resumeComplet(cours.resume, cours.description);
+  const lies = lireCours()
+    .filter((c) => c.slug !== cours.slug && c.pole === cours.pole)
+    .slice(0, 3);
 
   return (
     <main>
@@ -39,8 +47,12 @@ export default async function CourseDetailPage({ params }: Props) {
           "@context": "https://schema.org",
           "@type": "Course",
           name: cours.titre,
-          description: cours.resume,
+          description: cours.description || cours.resume,
           url: urlCours,
+          inLanguage: "fa-IR",
+          educationalLevel: cours.niveau,
+          timeRequired: `PT${cours.dureeHeures}H`,
+          teaches: cours.programme.slice(0, 6),
           provider: { "@type": "Organization", name: "کاسمتیک‌پرو", url: siteUrl },
           coursePrerequisites:
             cours.niveau === "پیشرفته"
@@ -53,13 +65,7 @@ export default async function CourseDetailPage({ params }: Props) {
               ? `PT${cours.dureeHeures}H`
               : undefined,
           },
-          offers: {
-            "@type": "Offer",
-            price: cours.prix,
-            priceCurrency: "IRR",
-            url: urlCours,
-            availability: "https://schema.org/InStock",
-          },
+          offers: offreCatalogue(cours.prix, urlCours),
         }}
       />
       <section className="section section--tight">
@@ -83,65 +89,67 @@ export default async function CourseDetailPage({ params }: Props) {
               <p style={{ fontFamily: "var(--serif)", fontSize: "1.15rem", color: "var(--mut)", margin: "0 0 22px" }}>
                 {cours.sousTitre}
               </p>
-              <p style={{ fontSize: "1.05rem", lineHeight: 2.1, maxWidth: 680 }}>{cours.resume}</p>
-              <div style={{ whiteSpace: "pre-line", lineHeight: 2.1, color: "var(--mut)", maxWidth: 680 }}>{cours.description}</div>
+              {/* Accroche : la première phrase complète du cours (le résumé
+                  d'origine était coupé par « … » dans 20 fiches sur 31). */}
+              <p style={{ fontSize: "1.05rem", lineHeight: 2.1, maxWidth: 680 }}>{accroche}</p>
 
-              <div style={{ marginTop: 34 }}>
-                <h2 style={{ fontSize: "1.35rem" }}>سرفصل‌های دوره</h2>
-                <ol style={{ padding: 0, margin: 0, listStyle: "none", counterReset: "sh" }}>
-                  {cours.programme.map((p, i) => (
-                    <li
-                      key={i}
-                      style={{
-                        display: "flex",
-                        gap: 14,
-                        padding: "13px 0",
-                        borderBottom: "1px solid var(--line)",
-                        fontSize: "0.98rem",
-                        lineHeight: 1.9,
-                      }}
-                    >
-                      <span
-                        style={{
-                          width: 32,
-                          height: 32,
-                          flex: "none",
-                          borderRadius: "50%",
-                          background: "var(--pine-l)",
-                          color: "var(--pine)",
-                          display: "grid",
-                          placeItems: "center",
-                          fontWeight: 800,
-                          fontSize: "0.9rem",
-                        }}
-                      >
-                        {num(i + 1)}
-                      </span>
-                      <span>{p}</span>
-                    </li>
+              {sections.map((sec) => (
+                <section key={sec.titre} style={{ marginTop: 36 }}>
+                  <h2 style={{ fontSize: "1.45rem", lineHeight: 1.6, marginBottom: 14 }}>
+                    {sec.titre}
+                  </h2>
+                  {sec.intro && (
+                    <p style={{ fontSize: "1.02rem", lineHeight: 2.1, maxWidth: 700 }}>{sec.intro}</p>
+                  )}
+                  {sec.paragraphes?.map((texte, i) => (
+                    <p key={i} style={{ fontSize: "1.02rem", lineHeight: 2.1, color: "var(--mut)", maxWidth: 700 }}>
+                      {texte}
+                    </p>
                   ))}
-                </ol>
-              </div>
+                  {sec.listeTitre && (
+                    <p style={{ fontSize: "1rem", fontWeight: 600, margin: "18px 0 6px" }}>{sec.listeTitre}</p>
+                  )}
+                  {sec.liste && (
+                    <ul style={{ margin: "0 0 10px", paddingInlineStart: 22, lineHeight: 2.05, maxWidth: 700 }}>
+                      {sec.liste.map((item, i) => (
+                        <li key={i}>{item}</li>
+                      ))}
+                    </ul>
+                  )}
+                  {sec.sousSections?.map((ss, i) => (
+                    <div key={ss.titre} style={{ marginTop: 22 }}>
+                      <h3 style={{ fontSize: "1.15rem", lineHeight: 1.7, marginBottom: 8 }}>
+                        {num(i + 1)}. {ss.titre}
+                      </h3>
+                      {ss.texte && (
+                        <p style={{ fontSize: "1rem", lineHeight: 2.05, color: "var(--mut)", maxWidth: 700, margin: 0 }}>
+                          {ss.texte}
+                        </p>
+                      )}
+                    </div>
+                  ))}
+                  {sec.faq?.map((f) => (
+                    <div key={f.q} style={{ marginTop: 20 }}>
+                      <h3 style={{ fontSize: "1.08rem", lineHeight: 1.8, marginBottom: 6 }}>{f.q}</h3>
+                      <p style={{ fontSize: "1rem", lineHeight: 2.05, color: "var(--mut)", maxWidth: 700, margin: 0 }}>
+                        {f.a}
+                      </p>
+                    </div>
+                  ))}
+                </section>
+              ))}
 
-              {cours.matieres.length > 0 && (
-                <div
-                  style={{
-                    marginTop: 30,
-                    background: "var(--cream)",
-                    border: "1px solid var(--line)",
-                    borderRadius: 12,
-                    padding: "22px 26px",
-                  }}
-                >
-                  <h2 style={{ fontSize: "1.12rem", marginBottom: 12 }}>مواد اولیه شاخص این دوره</h2>
-                  <ul style={{ margin: 0, padding: 0, listStyle: "none" }}>
-                    {cours.matieres.map((m, i) => (
-                      <li key={i} style={{ padding: "6px 0", fontSize: "0.95rem" }}>
-                        • {m}
+              {lies.length > 0 && (
+                <section style={{ marginTop: 40 }}>
+                  <h2 style={{ fontSize: "1.45rem", marginBottom: 14 }}>دوره‌های مرتبط</h2>
+                  <ul style={{ margin: 0, paddingInlineStart: 20, lineHeight: 2.05 }}>
+                    {lies.map((c) => (
+                      <li key={c.slug}>
+                        <Link href={`/courses/${c.slug}`}>{c.titre}</Link> — {num(c.dureeHeures)} ساعت
                       </li>
                     ))}
                   </ul>
-                </div>
+                </section>
               )}
             </div>
 
