@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, useEffect } from "react";
 import Link from "next/link";
 import Icon from "@/components/Icon";
 import type { ArticleResume } from "@/lib/catalog";
@@ -17,12 +17,12 @@ function dateFaClient(iso: string): string {
   }
 }
 
-const LIMITE_INITIALE = 120;
+const PAR_PAGE = 10;
 
 export default function BlogCatalog({ articles }: { articles: ArticleResume[] }) {
   const [recherche, setRecherche] = useState("");
   const [categorie, setCategorie] = useState("همه");
-  const [limite, setLimite] = useState(LIMITE_INITIALE);
+  const [page, setPage] = useState(1);
 
   const categories = useMemo(
     () => ["همه", ...Array.from(new Set(articles.map((a) => a.categorie)))],
@@ -40,7 +40,40 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
     });
   }, [articles, categorie, recherche]);
 
-  const affiches = visibles.slice(0, limite);
+  const totalPages = Math.max(1, Math.ceil(visibles.length / PAR_PAGE));
+  const pageSafe = Math.min(page, totalPages);
+  const debut = (pageSafe - 1) * PAR_PAGE;
+  const pagines = visibles.slice(debut, debut + PAR_PAGE);
+
+  // Reset to page 1 when filter changes
+  useEffect(() => {
+    setPage(1);
+  }, [recherche, categorie]);
+
+  // Scroll to top of list on page change
+  useEffect(() => {
+    if (typeof window !== "undefined" && pageSafe > 1) {
+      const el = document.querySelector(".blog-results");
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }, [pageSafe]);
+
+  // Build page numbers with ellipsis
+  const pages = useMemo(() => {
+    const nums: (number | "...")[] = [];
+    if (totalPages <= 7) {
+      for (let i = 1; i <= totalPages; i++) nums.push(i);
+    } else {
+      nums.push(1);
+      if (pageSafe > 3) nums.push("...");
+      const start = Math.max(2, pageSafe - 1);
+      const end = Math.min(totalPages - 1, pageSafe + 1);
+      for (let i = start; i <= end; i++) nums.push(i);
+      if (pageSafe < totalPages - 2) nums.push("...");
+      nums.push(totalPages);
+    }
+    return nums;
+  }, [totalPages, pageSafe]);
 
   return (
     <>
@@ -49,10 +82,7 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
           <span>جست‌وجو در {nombre(articles.length)} مقاله تخصصی فرمولاسیون و مواد اولیه INCI</span>
           <input
             value={recherche}
-            onChange={(e) => {
-              setRecherche(e.target.value);
-              setLimite(24);
-            }}
+            onChange={(e) => setRecherche(e.target.value)}
             placeholder="برای مثال: نیاسینامید، امولسیون، ضدآفتاب، سرامید، شامپو بدون سولفات، HLB یا pH..."
             type="search"
           />
@@ -72,10 +102,7 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
                   type="button"
                   aria-pressed={categorie === cat}
                   className={categorie === cat ? "is-active" : ""}
-                  onClick={() => {
-                    setCategorie(cat);
-                    setLimite(24);
-                  }}
+                  onClick={() => setCategorie(cat)}
                 >
                   {cat === "همه" ? `همه مقالات (${nombre(count)})` : `${cat} (${nombre(count)})`}
                 </button>
@@ -87,7 +114,12 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
 
       <div className="blog-results">
         <p>
-          نمایش <strong>{nombre(affiches.length)}</strong> از <strong>{nombre(visibles.length)}</strong> مقاله تخصصی
+          نمایش <strong>{nombre(pagines.length)}</strong> از <strong>{nombre(visibles.length)}</strong> مقاله تخصصی
+          {totalPages > 1 && (
+            <span style={{ marginInlineStart: 8 }}>
+              — صفحه <strong>{nombre(pageSafe)}</strong> از <strong>{nombre(totalPages)}</strong>
+            </span>
+          )}
         </p>
         {(categorie !== "همه" || recherche) && (
           <button
@@ -95,7 +127,6 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
             onClick={() => {
               setCategorie("همه");
               setRecherche("");
-              setLimite(LIMITE_INITIALE);
             }}
           >
             پاک‌کردن فیلترها
@@ -103,10 +134,10 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
         )}
       </div>
 
-      {affiches.length > 0 ? (
+      {pagines.length > 0 ? (
         <>
           <div className="grid grid--3">
-            {affiches.map((a) => (
+            {pagines.map((a) => (
               <Link
                 key={a.slug}
                 href={"/blog/" + a.slug}
@@ -142,17 +173,64 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
             ))}
           </div>
 
-          {visibles.length > limite && (
-            <div style={{ textAlign: "center", marginTop: 32 }}>
+          {totalPages > 1 && (
+            <nav
+              aria-label="صفحه‌بندی مقالات"
+              className="blog-pagination"
+            >
               <button
                 type="button"
-                className="btn btn--primary"
-                onClick={() => setLimite((prev) => prev + 24)}
+                className="blog-page-btn blog-page-nav"
+                disabled={pageSafe <= 1}
+                onClick={() => setPage((p) => Math.max(1, p - 1))}
+                aria-label="صفحه قبلی"
               >
-                نمایش مقالات بیشتر ({nombre(visibles.length - limite)} مقاله باقی‌مانده)
+                → قبلی
               </button>
-            </div>
+
+              <div className="blog-page-numbers">
+                {pages.map((num, idx) =>
+                  num === "..." ? (
+                    <span key={`dots-${idx}`} className="blog-page-dots">
+                      …
+                    </span>
+                  ) : (
+                    <button
+                      key={num}
+                      type="button"
+                      className={num === pageSafe ? "blog-page-btn is-active" : "blog-page-btn"}
+                      aria-current={num === pageSafe ? "page" : undefined}
+                      aria-label={`صفحه ${nombre(num as number)}`}
+                      onClick={() => setPage(num as number)}
+                    >
+                      {nombre(num as number)}
+                    </button>
+                  )
+                )}
+              </div>
+
+              <button
+                type="button"
+                className="blog-page-btn blog-page-nav"
+                disabled={pageSafe >= totalPages}
+                onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+                aria-label="صفحه بعدی"
+              >
+                بعدی ←
+              </button>
+            </nav>
           )}
+
+          <p
+            style={{
+              textAlign: "center",
+              marginTop: 16,
+              fontSize: "0.84rem",
+              color: "var(--mut)",
+            }}
+          >
+            {nombre(visibles.length)} مقاله در {nombre(totalPages)} صفحه — هر صفحه {nombre(PAR_PAGE)} مقاله
+          </p>
         </>
       ) : (
         <div className="blog-empty">
@@ -226,6 +304,8 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
           align-items: center;
           margin: 0 0 18px;
           color: var(--mut);
+          flex-wrap: wrap;
+          gap: 12px;
         }
         .blog-results p {
           margin: 0;
@@ -283,6 +363,61 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
         .blog-empty p {
           margin: 8px 0 0;
           color: var(--mut);
+        }
+        .blog-pagination {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 12px;
+          margin-top: 36px;
+          flex-wrap: wrap;
+          direction: rtl;
+        }
+        .blog-page-numbers {
+          display: flex;
+          gap: 6px;
+          align-items: center;
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+        .blog-page-btn {
+          min-width: 42px;
+          height: 42px;
+          padding: 0 12px;
+          border: 1px solid var(--line);
+          background: var(--white);
+          color: var(--ink);
+          border-radius: 10px;
+          font: 700 0.9rem var(--sans);
+          cursor: pointer;
+          transition: all 0.15s var(--ease-out-cubic);
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+        }
+        .blog-page-btn:hover:not(:disabled):not(.is-active) {
+          border-color: var(--pine);
+          color: var(--pine);
+          background: var(--cream);
+        }
+        .blog-page-btn.is-active {
+          background: var(--pine);
+          border-color: var(--pine);
+          color: var(--white);
+          box-shadow: var(--shadow);
+        }
+        .blog-page-btn:disabled {
+          opacity: 0.4;
+          cursor: not-allowed;
+        }
+        .blog-page-nav {
+          min-width: 90px;
+          background: var(--white);
+        }
+        .blog-page-dots {
+          padding: 0 6px;
+          color: var(--mut);
+          font-weight: 700;
         }
       `}</style>
     </>
