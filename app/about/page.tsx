@@ -20,10 +20,10 @@ export default function AboutPage() {
           mainEntity: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
         }}
       />
-      <section className="section section--tight">
+      <section className="page-hero">
         <div className="container">
           <p className="eyebrow">درباره ما</p>
-          <h1 style={{ fontSize: "2.25rem" }}>آموزش فرمولاسیون، جدی و کاربردی</h1>
+          <h1 style={{ marginBottom: 10 }}>آموزش فرمولاسیون، جدی و کاربردی</h1>
           <p className="lede">
             کاسمتیک‌پرو با هدف ساختن نسلی از فرمولیست‌های توانمند فارسی‌زبان شکل گرفت؛
             کسانی که نه‌تنها دستور پخت را حفظ می‌کنند، بلکه می‌دانند چرا هر جزء در فرمول حضور دارد.
@@ -31,34 +31,34 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="section" style={{ paddingTop: 10 }}>
+      <section className="section">
         <div className="container">
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 48, alignItems: "center" }} className="about-grid">
-            <div>
+          <div className="fiche-grid" style={{ alignItems: "center" }}>
+            <div className="about-photo">
               <img
                 src="/images/about-lab.jpg"
                 alt="میز کار فرمولاسیون"
-                style={{ borderRadius: 16, width: "100%", height: 380, objectFit: "cover", border: "1px solid var(--line)" }}
               />
             </div>
-            <div>
-              <h2 style={{ fontSize: "1.65rem" }}>چرا ما متفاوتیم؟</h2>
-              <p style={{ lineHeight: 2.1 }}>
+            <div className="prose" style={{ maxWidth: "none" }}>
+              <p className="eyebrow">چرا ما متفاوتیم؟</p>
+              <h2 style={{ fontSize: "1.6rem", marginTop: 4 }}>انضباط آزمایشگاهی، به زبان ساده</h2>
+              <p>
                 آموزش فرمولاسیون وقتی ارزش دارد که به محصول واقعی منجر شود. در تمام دوره‌ها و کتاب‌های ما،
                 تمرکز بر «ساختن» است: از نوشتن بریف محصول تا آزمون پایداری و مستندسازی فرمول.
               </p>
-              <p style={{ lineHeight: 2.1 }}>
+              <p>
                 ما به انضباط آزمایشگاهی باور داریم: اندازه‌گیری، ثبت، تکرار و عیب‌یابی. همین انضباط است
                 که تفاوت میان یک محصول دست‌ساز و یک محصول حرفه‌ای را رقم می‌زند.
               </p>
-              <div style={{ display: "flex", gap: 30, marginTop: 26, flexWrap: "wrap" }}>
+              <div className="about-stats">
                 {[
                   { n: "+۱٬۲۰۰", t: "هنرجو" },
-                  { n: "+۶", t: "دوره تخصصی" },
-                  { n: "+۳", t: "کتاب دیجیتال" },
+                  { n: "۳۱", t: "دوره تخصصی" },
+                  { n: "۵۵", t: "کتاب دیجیتال" },
                 ].map((s) => (
                   <div key={s.t}>
-                    <div style={{ fontSize: "1.7rem", fontWeight: 800, color: "var(--pine-d)" }}>{s.n}</div>
+                    <div className="stat__n" style={{ color: "var(--forest-700)" }}>{s.n}</div>
                     <div className="meta">{s.t}</div>
                   </div>
                 ))}
@@ -70,23 +70,45 @@ export default function AboutPage() {
 
       <section className="section section--cream">
         <div className="container">
-          <h2 style={{ fontSize: "1.75rem", textAlign: "center", marginBottom: 36 }}>ارزش‌های ما</h2>
-          <div className="grid grid--3">
+          <h2 style={{ textAlign: "center", marginBlockEnd: "36px" }}>ارزش‌های ما</h2>
+          <div className="grid grid--3 grid--loose">
             {[
               { t: "صحت علمی", d: "هر محتوا پیش از انتشار، از فیلتر دانش فنی و تجربه عملی می‌گذرد." },
               { t: "کاربردپذیری", d: "آنچه آموزش می‌دهیم را خودمان در آزمایشگاه اجرا کرده‌ایم." },
               { t: "دسترسی عادلانه", d: "قیمت‌گذاری منصفانه و پشتیبانی واقعی، حق هر یادگیرنده است." },
-            ].map((v) => (
-              <div key={v.t} className="card" style={{ padding: 28 }}>
-                <h3 style={{ fontSize: "1.12rem" }}>{v.t}</h3>
-                <p className="muted" style={{ margin: 0, lineHeight: 2 }}>{v.d}</p>
+            ].map((v, i) => (
+              <div key={v.t} className="feature-card" style={{ textAlign: "start" }}>
+                <span className="feature-icon" aria-hidden="true" style={{ background: "var(--saffron-50)", borderColor: "var(--saffron-100)", color: "var(--saffron-700)", fontSize: ".9rem", fontWeight: 800 }}>
+                  ۰{i + 1}
+                </span>
+                <h3>{v.t}</h3>
+                <p>{v.d}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <style>{`@media (max-width: 880px){.about-grid{grid-template-columns:1fr !important}}`}</style>
+      <style>{`
+        .about-photo { position: relative }
+        .about-photo::after {
+          content: ""; position: absolute; inset-inline-start: -14px; inset-block-end: -14px;
+          inline-size: 120px; block-size: 120px; border: 2px solid var(--saffron-200);
+          border-radius: var(--radius); z-index: -1;
+        }
+        .about-photo img {
+          border-radius: var(--radius-l);
+          width: 100%;
+          block-size: clamp(260px, 38vw, 400px);
+          object-fit: cover;
+          display: block;
+          border: 1px solid var(--border);
+          box-shadow: var(--shadow-l);
+        }
+        .about-stats { display: flex; gap: 40px; margin-top: 26px; flex-wrap: wrap; border-block-start: 1px solid var(--border); padding-block-start: 22px }
+        .about-stats .stat__n { font-size: 1.6rem }
+        @media (max-width: 900px) { .fiche-grid { grid-template-columns: 1fr } }
+      `}</style>
     </main>
   );
 }

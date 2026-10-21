@@ -18,16 +18,7 @@ export default function BoutonSuppression(props: {
       <button
         type="submit"
         onClick={confirmer}
-        style={{
-          padding: "9px 18px",
-          borderRadius: 999,
-          border: "1px solid #d9a8a8",
-          background: "var(--white)",
-          color: "var(--danger)",
-          fontWeight: 700,
-          fontSize: "0.86rem",
-          cursor: "pointer",
-        }}
+        className="btn btn--danger btn--sm"
       >
         {props.libelle || "حذف"}
       </button>

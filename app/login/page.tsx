@@ -51,11 +51,10 @@ export default function LoginPage() {
 
   return (
     <main>
-      <section className="section" style={{ paddingTop: 56, minHeight: "70vh" }}>
-        <div className="container" style={{ maxWidth: 440 }}>
-          <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 18, padding: "36px 34px", boxShadow: "var(--shadow)" }}>
+      <section className="auth-shell">
+        <div className="auth-card" style={{ marginInline: "auto" }}>
             <p className="eyebrow">خوش آمدید</p>
-            <h1 style={{ fontSize: "1.85rem", marginBottom: 6 }}>ورود به حساب کاربری</h1>
+            <h1>ورود به حساب کاربری</h1>
             <p className="muted" style={{ margin: "0 0 24px", fontSize: "0.95rem" }}>
               به دوره‌ها و کتابخانه خود دسترسی پیدا کنید.
             </p>
@@ -76,10 +75,9 @@ export default function LoginPage() {
               </button>
             </form>
 
-            <p className="center" style={{ margin: "20px 0 0", fontSize: "0.92rem" }}>
-              حساب ندارید؟ <Link href="/register" style={{ fontWeight: 800 }}>ثبت‌نام رایگان</Link>
+            <p className="auth-alt">
+              حساب ندارید؟ <Link href="/register">ثبت‌نام رایگان</Link>
             </p>
-          </div>
         </div>
       </section>
     </main>

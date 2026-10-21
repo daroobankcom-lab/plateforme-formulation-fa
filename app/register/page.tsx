@@ -35,11 +35,10 @@ export default function RegisterPage() {
 
   return (
     <main>
-      <section className="section" style={{ paddingTop: 56, minHeight: "70vh" }}>
-        <div className="container" style={{ maxWidth: 460 }}>
-          <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 18, padding: "36px 34px", boxShadow: "var(--shadow)" }}>
+      <section className="auth-shell">
+        <div className="auth-card" style={{ marginInline: "auto" }}>
             <p className="eyebrow">عضویت رایگان</p>
-            <h1 style={{ fontSize: "1.85rem", marginBottom: 6 }}>ساخت حساب کاربری</h1>
+            <h1>ساخت حساب کاربری</h1>
             <p className="muted" style={{ margin: "0 0 24px", fontSize: "0.95rem" }}>
               چند ثانیه وقت بگذارید تا مسیر یادگیری‌تان آغاز شود.
             </p>
@@ -65,10 +64,9 @@ export default function RegisterPage() {
               </button>
             </form>
 
-            <p className="center" style={{ margin: "20px 0 0", fontSize: "0.92rem" }}>
-              قبلاً ثبت‌نام کرده‌اید؟ <Link href="/login" style={{ fontWeight: 800 }}>ورود</Link>
+            <p className="auth-alt">
+              قبلاً ثبت‌نام کرده‌اید؟ <Link href="/login">ورود</Link>
             </p>
-          </div>
         </div>
       </section>
     </main>

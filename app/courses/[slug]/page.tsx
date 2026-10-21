@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { lireCours, lireCoursParSlug } from "@/lib/catalog";
-import { toman, num, dateFa } from "@/lib/store";
+import { toman, num } from "@/lib/store";
 import Acheter from "@/components/Acheter";
+import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
 import { alternates, titreSeoMarque, descriptionSeo, resumeComplet, offreCatalogue } from "@/lib/seo";
 import { sectionsCours } from "@/lib/cours-contenu";
@@ -68,46 +69,46 @@ export default async function CourseDetailPage({ params }: Props) {
           offers: offreCatalogue(cours.prix, urlCours),
         }}
       />
+
+      {/* Bandeau d'identification de la fiche */}
+      <section className="hero hero--plain hero--fiche">
+        <div className="container" style={{ paddingBlock: "clamp(36px,5vw,54px)" }}>
+          <p className="breadcrumbs" style={{ marginBlockEnd: 16, color: "var(--inverse-muted)" }}>
+            <Link href="/courses" style={{ color: "var(--inverse-muted)" }}>دوره‌ها</Link>
+            <span aria-hidden="true"> / </span>
+            {cours.titre}
+          </p>
+          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBlockEnd: 14 }}>
+            <span className="badge badge--inverse">{cours.niveau}</span>
+            <span className="badge badge--inverse">{cours.pole}</span>
+            <span className="badge badge--inverse-muted">
+              {num(cours.seances)} بخش ویدیویی · {num(cours.dureeHeures)} ساعت
+            </span>
+          </div>
+          <h1 style={{ fontSize: "clamp(1.7rem, 1.1rem + 2.4vw, 2.5rem)", maxWidth: "820px", marginBlockEnd: 10 }}>{cours.titre}</h1>
+          <p className="hero__lede" style={{ margin: 0, fontSize: "1.08rem" }}>{cours.sousTitre}</p>
+        </div>
+      </section>
+
       <section className="section section--tight">
         <div className="container">
-          <p style={{ fontSize: "0.88rem", color: "var(--mut)", marginBottom: 20 }}>
-            <Link href="/courses">دوره‌ها</Link>
-            <span aria-hidden="true"> / </span>
-            <span>{cours.titre}</span>
-          </p>
-
-          <div style={{ display: "grid", gridTemplateColumns: "1fr minmax(280px, 360px)", gap: 44, alignItems: "start" }} className="cours-fiche">
-            <div>
-              <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 14 }}>
-                <span className="badge">{cours.niveau}</span>
-                <span className="badge badge--pine">{cours.pole}</span>
-                <span className="badge badge--line">
-                  {num(cours.seances)} بخش ویدیویی · {num(cours.dureeHeures)} ساعت
-                </span>
-              </div>
-              <h1 style={{ fontSize: "2.15rem", lineHeight: 1.5 }}>{cours.titre}</h1>
-              <p style={{ fontFamily: "var(--serif)", fontSize: "1.15rem", color: "var(--mut)", margin: "0 0 22px" }}>
-                {cours.sousTitre}
-              </p>
-              {/* Accroche : la première phrase complète du cours (le résumé
-                  d'origine était coupé par « … » dans 20 fiches sur 31). */}
-              <p style={{ fontSize: "1.05rem", lineHeight: 2.1, maxWidth: 680 }}>{accroche}</p>
+          <div className="fiche-grid">
+            <article className="prose" style={{ maxWidth: "none" }}>
+              <p style={{ fontSize: "1.05rem", lineHeight: "2.15", marginBlockEnd: "1.4em" }}>{accroche}</p>
 
               {sections.map((sec) => (
-                <section key={sec.titre} style={{ marginTop: 36 }}>
-                  <h2 style={{ fontSize: "1.45rem", lineHeight: 1.6, marginBottom: 14 }}>
-                    {sec.titre}
-                  </h2>
+                <section key={sec.titre} style={{ marginTop: "40px" }}>
+                  <h2 style={{ fontSize: "1.4rem", lineHeight: 1.65, marginBlockEnd: 14 }}>{sec.titre}</h2>
                   {sec.intro && (
-                    <p style={{ fontSize: "1.02rem", lineHeight: 2.1, maxWidth: 700 }}>{sec.intro}</p>
+                    <p style={{ fontSize: "1.02rem", lineHeight: 2.1, maxWidth: "700px" }}>{sec.intro}</p>
                   )}
                   {sec.paragraphes?.map((texte, i) => (
-                    <p key={i} style={{ fontSize: "1.02rem", lineHeight: 2.1, color: "var(--mut)", maxWidth: 700 }}>
+                    <p key={i} style={{ fontSize: "1.02rem", lineHeight: 2.1, color: "var(--text-muted)", maxWidth: "700px" }}>
                       {texte}
                     </p>
                   ))}
                   {sec.listeTitre && (
-                    <p style={{ fontSize: "1rem", fontWeight: 600, margin: "18px 0 6px" }}>{sec.listeTitre}</p>
+                    <p style={{ fontSize: "1rem", fontWeight: 700, margin: "18px 0 6px" }}>{sec.listeTitre}</p>
                   )}
                   {sec.liste && (
                     <ul style={{ margin: "0 0 10px", paddingInlineStart: 22, lineHeight: 2.05, maxWidth: 700 }}>
@@ -117,21 +118,21 @@ export default async function CourseDetailPage({ params }: Props) {
                     </ul>
                   )}
                   {sec.sousSections?.map((ss, i) => (
-                    <div key={ss.titre} style={{ marginTop: 22 }}>
-                      <h3 style={{ fontSize: "1.15rem", lineHeight: 1.7, marginBottom: 8 }}>
+                    <div key={ss.titre} style={{ marginTop: "22px" }}>
+                      <h3 style={{ fontSize: "1.12rem", lineHeight: 1.75, marginBlockEnd: 8 }}>
                         {num(i + 1)}. {ss.titre}
                       </h3>
                       {ss.texte && (
-                        <p style={{ fontSize: "1rem", lineHeight: 2.05, color: "var(--mut)", maxWidth: 700, margin: 0 }}>
+                        <p style={{ fontSize: "1rem", lineHeight: 2.05, color: "var(--text-muted)", maxWidth: "700px", margin: 0 }}>
                           {ss.texte}
                         </p>
                       )}
                     </div>
                   ))}
                   {sec.faq?.map((f) => (
-                    <div key={f.q} style={{ marginTop: 20 }}>
-                      <h3 style={{ fontSize: "1.08rem", lineHeight: 1.8, marginBottom: 6 }}>{f.q}</h3>
-                      <p style={{ fontSize: "1rem", lineHeight: 2.05, color: "var(--mut)", maxWidth: 700, margin: 0 }}>
+                    <div key={f.q} style={{ marginTop: "20px" }}>
+                      <h3 style={{ fontSize: "1.06rem", lineHeight: 1.8, marginBlockEnd: 6 }}>{f.q}</h3>
+                      <p style={{ fontSize: "1rem", lineHeight: 2.05, color: "var(--text-muted)", maxWidth: "700px", margin: 0 }}>
                         {f.a}
                       </p>
                     </div>
@@ -140,42 +141,39 @@ export default async function CourseDetailPage({ params }: Props) {
               ))}
 
               {lies.length > 0 && (
-                <section style={{ marginTop: 40 }}>
-                  <h2 style={{ fontSize: "1.45rem", marginBottom: 14 }}>دوره‌های مرتبط</h2>
-                  <ul style={{ margin: 0, paddingInlineStart: 20, lineHeight: 2.05 }}>
+                <section style={{ marginTop: "48px" }}>
+                  <h2 style={{ fontSize: "1.35rem", marginBlockEnd: 16 }}>دوره‌های مرتبط</h2>
+                  <div className="grid grid--2">
                     {lies.map((c) => (
-                      <li key={c.slug}>
-                        <Link href={`/courses/${c.slug}`}>{c.titre}</Link> — {num(c.dureeHeures)} ساعت
-                      </li>
+                      <Link key={c.slug} href={`/courses/${c.slug}`} className="card" style={{ textDecoration: "none", color: "inherit" }}>
+                        <div className="card-body" style={{ padding: "18px 20px" }}>
+                          <span className="badge badge--pine" style={{ alignSelf: "flex-start", marginBlockEnd: 8 }}>{c.niveau}</span>
+                          <strong style={{ fontSize: "1.02rem", lineHeight: 1.7, display: "block" }}>{c.titre}</strong>
+                          <span className="meta" style={{ marginTop: 6, display: "block" }}>{num(c.dureeHeures)} ساعت · {toman(c.prix)}</span>
+                        </div>
+                      </Link>
                     ))}
-                  </ul>
+                  </div>
                 </section>
               )}
-            </div>
+            </article>
 
             {/* جعبه خرید */}
-            <aside style={{ position: "sticky", top: 100 }}>
-              <div
-                style={{
-                  background: "var(--white)",
-                  border: "1px solid var(--line)",
-                  borderRadius: 16,
-                  padding: 26,
-                  boxShadow: "var(--shadow)",
-                }}
-              >
-                <div style={{ fontSize: "0.86rem", color: "var(--mut)", marginBottom: 4 }}>سرمایه‌گذاری آموزشی شما</div>
-                <div className="price price--lg" style={{ marginBottom: 16 }}>
+            <aside className="price-box">
+              <div className="panel">
+                <div className="meta" style={{ marginBlockEnd: 4 }}>سرمایه‌گذاری آموزشی شما</div>
+                <div className="price price--lg" style={{ marginBlockEnd: 16 }}>
                   {toman(cours.prix)}
                 </div>
                 <Acheter type="course" slug={cours.slug} titre={cours.titre} />
-                <ul style={{ listStyle: "none", margin: "18px 0 0", padding: 0, fontSize: "0.9rem", color: "var(--mut)" }}>
-                  <li style={{ padding: "5px 0" }}>✓ دسترسی مادام‌العمر</li>
-                  <li style={{ padding: "5px 0" }}>✓ گواهی‌نامه پایان دوره</li>
-                  <li style={{ padding: "5px 0" }}>✓ پشتیبانی آموزشی</li>
-                  <li style={{ padding: "5px 0" }}>✓ به‌روزرسانی رایگان محتوا</li>
+                <ul className="checklist" style={{ marginTop: 18, fontSize: "0.9rem" }}>
+                  <li>دسترسی مادام‌العمر</li>
+                  <li>گواهی‌نامه پایان دوره</li>
+                  <li>پشتیبانی آموزشی</li>
+                  <li>به‌روزرسانی رایگان محتوا</li>
                 </ul>
-                <p className="meta" style={{ marginTop: 14, lineHeight: 1.8 }}>
+                <p className="meta" style={{ marginTop: 14, lineHeight: 1.8, display: "flex", gap: 7, alignItems: "center" }}>
+                  <Icon name="lock" size={14} style={{ color: "var(--accent-text)" }} />
                   حالت نمایشی: خرید بدون پرداخت واقعی تأیید می‌شود.
                 </p>
               </div>
@@ -183,8 +181,6 @@ export default async function CourseDetailPage({ params }: Props) {
           </div>
         </div>
       </section>
-
-      <style>{`@media (max-width: 900px){.cours-fiche{grid-template-columns:1fr !important}}`}</style>
     </main>
   );
 }

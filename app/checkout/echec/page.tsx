@@ -9,32 +9,13 @@ export default function EchecPage() {
     <main>
       <section className="section">
         <div className="container" style={{ maxWidth: 600, textAlign: "center" }}>
-          <div
-            style={{
-              background: "#fbecec",
-              borderRadius: 16,
-              padding: "36px 32px",
-              marginBottom: 30,
-            }}
-          >
-            <div
-              style={{
-                width: 72,
-                height: 72,
-                borderRadius: "50%",
-                background: "var(--danger)",
-                color: "var(--white)",
-                display: "grid",
-                placeItems: "center",
-                margin: "0 auto 18px",
-                fontSize: "2rem",
-              }}
-            >
-              ✕
+          <div className="result-hero" style={{ background: "radial-gradient(36rem 16rem at 50% -30%, rgba(160,48,36,.45), transparent 70%), var(--forest-900)" }}>
+            <div className="result-badge result-badge--fail" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
             </div>
-            <h1 style={{ fontSize: "1.65rem", marginBottom: 8 }}>پرداخت انجام نشد</h1>
-            <p className="muted" style={{ margin: 0 }}>
-              مشکلی در پردازش پرداخت رخ داد. لطفاً دوباره تلاش کنید یا با پشتیبانی تماس بگیرید.
+            <h1>پرداخت انجام نشد</h1>
+            <p>
+              مشکلی در پردازش پرداخت رخ داد. دوباره تلاش کنید یا با پشتیبانی تماس بگیرید — مبلغی از حساب شما کسر نشده است.
             </p>
           </div>
 

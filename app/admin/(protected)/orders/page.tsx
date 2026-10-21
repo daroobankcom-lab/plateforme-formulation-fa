@@ -28,8 +28,8 @@ export default async function AdminOrdersPage({
 
   return (
     <>
-      <div style={{ marginBottom: 20 }}>
-        <h2 style={{ fontFamily: "var(--serif)", fontSize: "1.55rem", margin: 0 }}>سفارش‌ها و پیام‌ها</h2>
+      <div className="adm-head" style={{ marginBottom: 20 }}>
+        <h2>سفارش‌ها و پیام‌ها</h2>
         <p className="muted" style={{ margin: 0, fontSize: "0.9rem" }}>
           هر سفارش، دسترسی مشتری به محصول را باز می‌کند. سوابق این صفحه برای پشتیبانی و حسابداری است.
         </p>
@@ -39,14 +39,14 @@ export default async function AdminOrdersPage({
         <div className={"alert " + (params.etat === "ok" ? "alert--ok" : "alert--ko")}>{params.message}</div>
       )}
 
-      <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px", marginBottom: 22 }}>
-        <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.12rem", margin: "0 0 14px" }}>
+      <div className="adm-panel">
+        <h3>
           سفارش‌ها ({num(achats.length)})
         </h3>
         {achats.length === 0 ? (
           <p className="muted">هنوز سفارشی ثبت نشده است.</p>
         ) : (
-          <div style={{ overflowX: "auto", maxHeight: 460, overflowY: "auto" }}>
+          <div className="table-scroll-460">
             <table className="table">
               <thead>
                 <tr>
@@ -62,7 +62,7 @@ export default async function AdminOrdersPage({
               <tbody>
                 {achats.map((a) => (
                   <tr key={a.id}>
-                    <td style={{ fontFamily: "monospace" }}>{a.ref}</td>
+                    <td className="ref" dir="ltr">{a.ref}</td>
                     <td>{dateCourtFa(a.createdAt)}</td>
                     <td dir="ltr" style={{ textAlign: "right" }}>{a.email}</td>
                     <td>{a.titre}</td>
@@ -85,8 +85,8 @@ export default async function AdminOrdersPage({
         )}
       </div>
 
-      <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px" }}>
-        <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.12rem", margin: "0 0 14px" }}>
+      <div className="adm-panel" style={{ marginBlockEnd: 0 }}>
+        <h3>
           پیام‌های تماس ({num(messages.length)})
         </h3>
         {messages.length === 0 ? (

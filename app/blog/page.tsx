@@ -34,17 +34,19 @@ export default function BlogPage() {
   return (
     <main>
       <JsonLd data={jsonLd} />
-      <section className="section section--tight page-intro">
-        <div className="container">
-          <p className="eyebrow">دانشنامه و وبلاگ تخصصی آزمایشگاه</p>
-          <h1 style={{ fontSize: "2.25rem" }}>مقالات و تجربه‌های عمیق فرمولاسیون آرایشی</h1>
-          <p className="lede">
-            راهنماهای جامع، انسانی و آزمایشگاهی از دل بنچ فرمولاسیون؛ طراحی‌شده بر اساس نیازهای پوست و موی ایرانی، شرایط اقلیمی ایران و استانداردهای جهانی.
-          </p>
+      <section className="page-hero">
+        <div className="container page-hero__row">
+          <div>
+            <p className="eyebrow">دانشنامه و وبلاگ تخصصی آزمایشگاه</p>
+            <h1 style={{ marginBottom: 10 }}>مقالات و تجربه‌های عمیق فرمولاسیون آرایشی</h1>
+            <p className="lede">
+              راهنماهای جامع، انسانی و آزمایشگاهی از دل بنچ فرمولاسیون؛ طراحی‌شده بر اساس نیازهای پوست و موی ایرانی، شرایط اقلیمی ایران و استانداردهای جهانی.
+            </p>
+          </div>
         </div>
       </section>
 
-      <section className="section" style={{ paddingTop: 20 }}>
+      <section className="section">
         <div className="container">
           <BlogCatalog articles={articles} />
         </div>

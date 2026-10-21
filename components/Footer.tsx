@@ -1,23 +1,12 @@
 import Link from "next/link";
 
-/* پابرگ سایت — RTL
+/* پابرگ سایت — نسخه ۲ (RTL)
  *
- * VERSION OPTIMISÉE POUR LE RÉFÉRENCEMENT (prête à intégrer)
- *
- * Trois modifications par rapport à la version actuelle :
- *
- *   1. Le bloc de marque devient un LIEN VERS L'ACCUEIL. Il ne l'était pas :
- *      la page d'accueil n'était donc présente dans aucun pied de page.
- *
- *   2. Deux colonnes ajoutées — « دوره‌های پرطرفدار » et « کتاب‌های مرجع ».
- *      Pourquoi : l'audit a montré que les fiches cours et livres ne
- *      recevaient aucun lien depuis le pied de page, alors que ce sont les
- *      pages à intention commerciale. Huit liens placés ici profitent à
- *      l'ensemble du site, puisque le pied de page figure sur chaque page.
- *
- *   3. Les cibles ont été choisies depuis les données réelles :
- *      les cours de niveau « مبتدی / همه سطوح » (meilleures portes d'entrée)
- *      et les ouvrages les plus complets par pagination.
+ * La version SEO « optimisée » est conservée à l'identique : la marque
+ * renvoie à l'accueil, les huit liens commerciaux (cours + livres) restent
+ * en place, idem pour les colonnes ressources/compte/règles. Seuls le
+ * gabarit et l'habillage changent : bandes sombres profondes, titres avec
+ * filet safran, grille 4 colonnes.
  */
 
 const COLS = [
@@ -78,78 +67,42 @@ const COLS = [
 
 export default function Footer() {
   return (
-    <footer style={{ background: "var(--pine-dd)", color: "var(--sage-l)", marginTop: 60 }}>
-      <div className="container" style={{ padding: "56px 22px 30px" }}>
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))",
-            gap: 32,
-          }}
-        >
-          <div>
-            {/* 1. Le bloc de marque renvoie désormais vers l'accueil. */}
-            <Link
-              href="/"
-              style={{ display: "flex", alignItems: "center", gap: 10, textDecoration: "none" }}
-            >
-              <span
-                style={{
-                  width: 40,
-                  height: 40,
-                  borderRadius: 10,
-                  background: "var(--brass)",
-                  color: "var(--white)",
-                  display: "grid",
-                  placeItems: "center",
-                  fontWeight: 800,
-                  fontSize: "1.15rem",
-                }}
-              >
-                ک
-              </span>
-              <strong style={{ color: "var(--white)", fontSize: "1.12rem" }}>کاسمتیک‌پرو</strong>
-            </Link>
-            <p style={{ fontSize: "0.9rem", lineHeight: 1.9, marginTop: 14, color: "var(--sage)" }}>
-              آموزش حرفه‌ای فرمولاسیون آرایشی و بهداشتی؛ از مبانی تا فرمولاسیون پیشرفته،
-              با تمرکز بر کاربرد واقعی در آزمایشگاه.
-            </p>
+    <footer className="site-footer">
+      <div className="container footer-grid">
+        <div className="footer-brand">
+          {/* Le bloc de marque renvoie à l'accueil (choix SEO, conservé). */}
+          <Link href="/" className="footer-brand__row">
+            <span className="brand__mark" aria-hidden="true">ک</span>
+            <strong style={{ color: "var(--inverse-fg-strong)", fontSize: "1.12rem" }}>کاسمتیک‌پرو</strong>
+          </Link>
+          <p>
+            آموزش حرفه‌ای فرمولاسیون آرایشی و بهداشتی؛ از مبانی تا فرمولاسیون پیشرفته،
+            با تمرکز بر کاربرد واقعی در آزمایشگاه.
+          </p>
+          <p className="meta" style={{ marginTop: 14, color: "var(--inverse-muted)" }}>
+            دوره‌های ویدیویی · کارگاه حضوری · کلاس آنلاین زنده · کتاب دیجیتال
+          </p>
+        </div>
+
+        {COLS.map((c) => (
+          <div key={c.titre}>
+            <h3 className="footer-title">{c.titre}</h3>
+            <ul className="footer-links">
+              {c.liens.map((l) => (
+                <li key={l.href + l.label}>
+                  <Link href={l.href}>{l.label}</Link>
+                </li>
+              ))}
+            </ul>
           </div>
+        ))}
+      </div>
 
-          {COLS.map((c) => (
-            <div key={c.titre}>
-              <h3 style={{ color: "var(--white)", fontSize: "0.98rem", marginBottom: 14 }}>
-                {c.titre}
-              </h3>
-              <ul style={{ listStyle: "none", margin: 0, padding: 0 }}>
-                {c.liens.map((l) => (
-                  <li key={l.href + l.label} style={{ marginBottom: 9 }}>
-                    <Link href={l.href} style={{ color: "var(--sage)", fontSize: "0.88rem" }}>
-                      {l.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-
-        <div
-          style={{
-            marginTop: 40,
-            paddingTop: 20,
-            borderTop: "1px solid rgba(255,255,255,0.12)",
-            display: "flex",
-            flexWrap: "wrap",
-            gap: 12,
-            justifyContent: "space-between",
-            fontSize: "0.82rem",
-            color: "var(--sage)",
-          }}
-        >
-          <span>© {new Date().getFullYear()} کاسمتیک‌پرو — تمام حقوق محفوظ است.</span>
-          <span>طراحی‌شده با ❤️ برای فرمولیست‌های فارسی‌زبان</span>
-        </div>
+      <div className="container footer-bottom">
+        <span>© {new Date().getFullYear()} کاسمتیک‌پرو — تمام حقوق محفوظ است.</span>
+        <span>
+          ساخته‌شده با <span className="footer-heart">♥</span> برای فرمولیست‌های فارسی‌زبان
+        </span>
       </div>
     </footer>
   );

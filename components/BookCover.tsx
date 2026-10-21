@@ -1,13 +1,14 @@
 /* جلد کتاب طراحی‌شده با SVG — مثل کارت‌های دوره، هیچ‌وقت خاکستری خالی نمی‌ماند.
-   اگر تصویر واقعی (کلید couverture) وجود داشته باشد، جایگزین طرح می‌شود. */
+   اگر تصویر واقعی (کلید couverture) وجود داشته باشد، جایگزین طرح می‌شود.
+   Palette v2 : « atelier sombre », liserés safran (tokens du globals.css). */
 
 const TEINTES: Record<string, { clair: string; moyen: string; fonce: string; encre: string }> = {
-  pin: { clair: "var(--mint-l)", moyen: "#2F6B4F", fonce: "#1E3D2F", encre: "var(--pine-dd)" },
-  laiton: { clair: "var(--brass-l)", moyen: "var(--brass)", fonce: "#7A5620", encre: "#4A3312" },
-  argile: { clair: "var(--blush-l)", moyen: "#B56A4A", fonce: "#8A4630", encre: "#54281A" },
-  prune: { clair: "var(--orchid-l)", moyen: "#5B3B57", fonce: "#3D2639", encre: "#2A1827" },
-  sauge: { clair: "var(--mint)", moyen: "#7D9B83", fonce: "#55705C", encre: "#33483A" },
-  encre: { clair: "var(--mist)", moyen: "#24312C", fonce: "#16211D", encre: "#0E1614" },
+  pin: { clair: "var(--forest-50)", moyen: "#2a6b57", fonce: "#123328", encre: "var(--pine-dd)" },
+  laiton: { clair: "var(--saffron-100)", moyen: "var(--brass)", fonce: "#74500f", encre: "#241505" },
+  argile: { clair: "var(--blush-l)", moyen: "#b5644a", fonce: "#77381f", encre: "#38140a" },
+  prune: { clair: "var(--orchid-l)", moyen: "#5b3b57", fonce: "#372234", encre: "#1e101d" },
+  sauge: { clair: "var(--mint)", moyen: "#7d9b83", fonce: "#4d6a55", encre: "#22382a" },
+  encre: { clair: "var(--mist)", moyen: "#24312c", fonce: "#131d19", encre: "#0a120f" },
 };
 
 function palette(nom: string) {
@@ -76,9 +77,9 @@ export default function BookCover(props: Props) {
       <rect x="0" y="0" width="320" height={hauteur} fill={t.fonce} />
       <rect x="0" y="0" width="310" height={hauteur} fill={`url(#${id}-f)`} />
       <rect x="310" y="0" width="10" height={hauteur} fill={t.moyen} opacity="0.9" />
-      <rect x="44" y="26" width="236" height={hauteur - 52} fill="none" stroke="var(--brass)" strokeWidth="1.5" opacity="0.85" />
-      <rect x="50" y="32" width="224" height={hauteur - 64} fill="none" stroke="var(--brass)" strokeWidth="0.6" opacity="0.5" />
-      <g stroke="var(--brass)" strokeWidth="1.6" fill="none" opacity="0.9">
+      <rect x="44" y="26" width="236" height={hauteur - 52} fill="none" stroke="var(--saffron-300)" strokeWidth="1.5" opacity="0.85" />
+      <rect x="50" y="32" width="224" height={hauteur - 64} fill="none" stroke="var(--saffron-300)" strokeWidth="0.6" opacity="0.5" />
+      <g stroke="var(--saffron-300)" strokeWidth="1.6" fill="none" opacity="0.9">
         <path d="M 148 66 L 172 66 M 160 56 L 160 76" />
         <circle cx="160" cy="66" r="9" />
       </g>
@@ -94,16 +95,16 @@ export default function BookCover(props: Props) {
         y1={yBase + titreLignes.length * 34 + 4}
         x2="224"
         y2={yBase + titreLignes.length * 34 + 4}
-        stroke="var(--brass)"
+        stroke="var(--saffron-300)"
         strokeWidth="1.2"
       />
       <rect x="44" y={hauteur - 118} width="236" height="66" fill={t.fonce} opacity="0.88" />
-      <text x="162" y={hauteur - 78} textAnchor="middle" fill="#FAF7F3" fontFamily="Vazirmatn, sans-serif" fontSize="13">
+      <text x="162" y={hauteur - 78} textAnchor="middle" fill="#f2efe4" fontFamily="Vazirmatn, sans-serif" fontSize="13">
         {(props.auteur || "کاسمتیک‌پرو").length > 30
           ? (props.auteur || "کاسمتیک‌پرو").slice(0, 29) + "…"
           : props.auteur || "کاسمتیک‌پرو"}
       </text>
-      <text x="162" y={hauteur - 54} textAnchor="middle" fill="var(--brass)" fontFamily="Vazirmatn, sans-serif" fontSize="10" letterSpacing="1">
+      <text x="162" y={hauteur - 54} textAnchor="middle" fill="var(--saffron-300)" fontFamily="Vazirmatn, sans-serif" fontSize="10" letterSpacing="1">
         COSMETIQUE PRO
       </text>
     </svg>

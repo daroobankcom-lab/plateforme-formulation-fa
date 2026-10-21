@@ -1,5 +1,6 @@
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
+import Icon from "@/components/Icon";
 import { alternates, SITE_URL } from "@/lib/seo";
 
 export const metadata = {
@@ -9,10 +10,10 @@ export const metadata = {
 };
 
 const FEATURES = [
-  { icon: "📡", title: "کلاس زنده و تعاملی", text: "مدرس فرایند را مرحله‌به‌مرحله اجرا می‌کند و شما همان لحظه پرسش می‌پرسید." },
-  { icon: "🧾", title: "پروتکل پیش از کلاس", text: "فهرست مواد، تجهیزات، نکات ایمنی و برگه ساخت را پیش از جلسه دریافت می‌کنید." },
-  { icon: "🎬", title: "بازپخش جلسه", text: "فایل ضبط‌شده برای مرور مراحل و تکمیل تمرین در حساب شما قرار می‌گیرد." },
-  { icon: "💬", title: "بازخورد روی فرمول", text: "تمرین و نتایج خود را می‌فرستید و درباره اصلاح فرمول بازخورد تخصصی می‌گیرید." },
+  { icon: "broadcast" as const, title: "کلاس زنده و تعاملی", text: "مدرس فرایند را مرحله‌به‌مرحله اجرا می‌کند و شما همان لحظه پرسش می‌پرسید." },
+  { icon: "file-text" as const, title: "پروتکل پیش از کلاس", text: "فهرست مواد، تجهیزات، نکات ایمنی و برگه ساخت را پیش از جلسه دریافت می‌کنید." },
+  { icon: "circle-play" as const, title: "بازپخش جلسه", text: "فایل ضبط‌شده برای مرور مراحل و تکمیل تمرین در حساب شما قرار می‌گیرد." },
+  { icon: "message-circle" as const, title: "بازخورد روی فرمول", text: "تمرین و نتایج خود را می‌فرستید و درباره اصلاح فرمول بازخورد تخصصی می‌گیرید." },
 ];
 
 const PATHS = [
@@ -36,45 +37,61 @@ export default function DistanceLearningPage() {
   return (
     <main>
       <JsonLd data={JSON_LD} />
-      <section className="online-hero">
-        <div className="container online-hero__grid">
-          <div>
+      <section className="hero">
+        <div className="container hero__inner">
+          <div className="hero__titles">
             <p className="eyebrow">کلاس مجازی از سراسر ایران</p>
             <h1>آموزش آنلاین زنده؛ نزدیک به کارگاه، بدون محدودیت شهر</h1>
-            <p className="online-lede">
+            <p className="hero__lede">
               جلسه را زنده دنبال کنید، هم‌زمان با مدرس فرمول بسازید و برای نتیجه کارتان بازخورد بگیرید.
               این مسیر برای کسانی طراحی شده که تعامل مستقیم می‌خواهند اما امکان حضور فیزیکی ندارند.
             </p>
-            <div className="online-actions">
-              <Link href="/contact" className="btn btn--gold">درخواست تقویم کلاس‌ها</Link>
-              <a href="#paths" className="btn btn--light">مشاهده مسیرها</a>
+            <div className="hero-actions">
+              <Link href="/contact" className="btn btn--gold btn--lg">درخواست تقویم کلاس‌ها</Link>
+              <a href="#paths" className="btn--outline-light">مشاهده مسیرها</a>
             </div>
           </div>
           <aside className="online-screen" aria-label="نمای کلاس آنلاین">
-            <div className="online-screen__top"><i /><i /><i /><span>کلاس زنده فرمولاسیون</span></div>
-            <div className="online-screen__body"><span aria-hidden="true">⚗️</span><strong>آزمایشگاه مدرس</strong><small>نمایش زنده مراحل ساخت و کنترل کیفیت</small></div>
-            <div className="online-screen__people"><span>مدرس</span><span>پرسش زنده</span><span>تمرین گروهی</span></div>
+            <div className="online-screen__top"><i aria-hidden="true" /><span>کلاس زنده فرمولاسیون</span></div>
+            <div className="online-screen__body">
+              <span aria-hidden="true"><Icon name="flask" size={44} /></span>
+              <strong>آزمایشگاه مدرس</strong>
+              <small>نمایش زنده مراحل ساخت و کنترل کیفیت</small>
+            </div>
+            <div className="online-screen__people">
+              <span>مدرس</span><span>پرسش زنده</span><span>تمرین گروهی</span>
+            </div>
           </aside>
         </div>
       </section>
 
-      <section className="online-strip">
-        <div className="container online-strip__grid">
-          <div><strong>زنده</strong><span>پرسش و پاسخ در همان جلسه</span></div>
-          <div><strong>آنلاین</strong><span>قابل شرکت از سراسر ایران</span></div>
-          <div><strong>ضبط جلسه</strong><span>فرصت مرور پس از کلاس</span></div>
-          <div><strong>گواهی</strong><span>پس از تکمیل مسیر و تمرین‌ها</span></div>
+      <section className="strip">
+        <div className="container strip__grid">
+          <div className="strip__cell"><strong>زنده</strong><span>پرسش و پاسخ در همان جلسه</span></div>
+          <div className="strip__cell"><strong>آنلاین</strong><span>قابل شرکت از سراسر ایران</span></div>
+          <div className="strip__cell"><strong>ضبط جلسه</strong><span>فرصت مرور پس از کلاس</span></div>
+          <div className="strip__cell"><strong>گواهی</strong><span>پس از تکمیل مسیر و تمرین‌ها</span></div>
         </div>
       </section>
 
       <section className="section">
         <div className="container">
-          <p className="eyebrow">تجربه کامل یادگیری</p>
-          <h2>کلاس آنلاین فقط تماشای یک ویدیو نیست</h2>
-          <p className="lede">هر چرخه از آماده‌سازی پیش از جلسه تا بازخورد بعد از تمرین همراه شماست.</p>
-          <div className="online-features">
+          <div className="section-head">
+            <div>
+              <p className="eyebrow">تجربه کامل یادگیری</p>
+              <h2 style={{ margin: 0 }}>کلاس آنلاین فقط تماشای یک ویدیو نیست</h2>
+            </div>
+            <p className="lede" style={{ margin: 0 }}>هر چرخه از آماده‌سازی پیش از جلسه تا بازخورد بعد از تمرین همراه شماست.</p>
+          </div>
+          <div className="grid grid--4 grid--loose">
             {FEATURES.map((feature) => (
-              <article key={feature.title}><span aria-hidden="true">{feature.icon}</span><h3>{feature.title}</h3><p>{feature.text}</p></article>
+              <div key={feature.title} className="feature-card">
+                <span className="feature-icon" aria-hidden="true">
+                  <Icon name={feature.icon} size={22} />
+                </span>
+                <h3>{feature.title}</h3>
+                <p>{feature.text}</p>
+              </div>
             ))}
           </div>
         </div>
@@ -84,25 +101,32 @@ export default function DistanceLearningPage() {
         <div className="container">
           <p className="eyebrow">مسیرهای کلاس زنده</p>
           <h2>متناسب با تجربه و هدف شما</h2>
-          <div className="online-paths">
+          <div className="grid grid--3 grid--loose" style={{ marginTop: 28 }}>
             {PATHS.map((path, index) => (
-              <article key={path.title}>
-                <div className="online-paths__number">{new Intl.NumberFormat("fa-IR").format(index + 1)}</div>
-                <div className="online-paths__badges"><span>{path.level}</span><span>{path.sessions}</span></div>
-                <h3>{path.title}</h3><p>{path.text}</p>
-                <Link href="/contact">دریافت برنامه این مسیر ←</Link>
+              <article key={path.title} className="panel online-path">
+                <div className="online-path__n">{new Intl.NumberFormat("fa-IR").format(index + 1)}</div>
+                <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBlockEnd: 14 }}>
+                  <span className="badge">{path.level}</span>
+                  <span className="badge badge--line">{path.sessions}</span>
+                </div>
+                <h3 style={{ fontSize: "1.12rem" }}>{path.title}</h3>
+                <p style={{ color: "var(--text-muted)", lineHeight: 2, minBlockSize: 84 }}>{path.text}</p>
+                <Link href="/contact" className="link-more">دریافت برنامه این مسیر <span aria-hidden="true">←</span></Link>
               </article>
             ))}
           </div>
-          <p className="online-notice">تاریخ شروع، ساعت جلسات، ظرفیت و شهریه هر چرخه پس از نهایی‌شدن تقویم در همین صفحه و از طریق پاسخ مشاوره اعلام می‌شود.</p>
+          <p className="notice" style={{ marginTop: 24 }}>
+            تاریخ شروع، ساعت جلسات، ظرفیت و شهریه هر چرخه پس از نهایی‌شدن تقویم در همین صفحه و از طریق پاسخ مشاوره اعلام می‌شود.
+          </p>
         </div>
       </section>
 
       <section className="section">
-        <div className="container online-two">
+        <div className="container mode-two">
           <div>
-            <p className="eyebrow">نحوه برگزاری</p><h2>پیش از نخستین جلسه چه دریافت می‌کنید؟</h2>
-            <ul className="online-checks">
+            <p className="eyebrow">نحوه برگزاری</p>
+            <h2>پیش از نخستین جلسه چه دریافت می‌کنید؟</h2>
+            <ul className="checklist" style={{ marginTop: 22 }}>
               <li>راهنمای ورود به کلاس و آزمون صدا و تصویر</li>
               <li>فهرست مواد اولیه با نام INCI و مقدار پیشنهادی</li>
               <li>فهرست تجهیزات جایگزین برای کار در خانه یا آزمایشگاه کوچک</li>
@@ -110,25 +134,69 @@ export default function DistanceLearningPage() {
               <li>قواعد ایمنی و مدیریت مواد حساس پیش از شروع ساخت</li>
             </ul>
           </div>
-          <aside className="online-box">
-            <h2>نیاز فنی ساده</h2>
-            <dl><div><dt>اینترنت</dt><dd>پایدار برای تصویر زنده</dd></div><div><dt>دستگاه</dt><dd>رایانه، تبلت یا تلفن همراه</dd></div><div><dt>تعامل</dt><dd>میکروفون برای پرسش و پاسخ</dd></div><div><dt>فضای کار</dt><dd>میز تمیز و قابل شست‌وشو</dd></div></dl>
+          <aside className="panel online-box">
+            <h2 style={{ fontSize: "1.16rem" }}>نیاز فنی ساده</h2>
+            <dl style={{ margin: "10px 0 20px" }}>
+              <div className="defrow"><dt>اینترنت</dt><dd>پایدار برای تصویر زنده</dd></div>
+              <div className="defrow"><dt>دستگاه</dt><dd>رایانه، تبلت یا تلفن همراه</dd></div>
+              <div className="defrow"><dt>تعامل</dt><dd>میکروفون برای پرسش و پاسخ</dd></div>
+              <div className="defrow"><dt>فضای کار</dt><dd>میز تمیز و قابل شست‌وشو</dd></div>
+            </dl>
             <Link href="/contact" className="btn btn--primary btn--block">بررسی مسیر مناسب من</Link>
           </aside>
         </div>
       </section>
 
-      <section className="section section--pine">
-        <div className="container online-final">
-          <div><p className="eyebrow">آماده شروع هستید؟</p><h2>شیوه یادگیری مناسب خود را انتخاب کنید</h2><p>کلاس زنده برای تعامل مستقیم، کارگاه برای تجربه آزمایشگاه، و دوره ویدیویی برای آزادی کامل زمان.</p></div>
-          <div className="online-actions"><Link href="/in-person" className="btn btn--gold">کارگاه حضوری</Link><Link href="/courses" className="btn btn--light">۳۱ دوره ویدیویی</Link></div>
+      <section className="section section--tight">
+        <div className="container">
+          <div className="cta-band">
+            <div>
+              <p className="eyebrow" style={{ color: "var(--saffron-300)" }}>آماده شروع هستید؟</p>
+              <h2>شیوه یادگیری مناسب خود را انتخاب کنید</h2>
+              <p>کلاس زنده برای تعامل مستقیم، کارگاه برای تجربه آزمایشگاه، و دوره ویدیویی برای آزادی کامل زمان.</p>
+            </div>
+            <div className="cta-actions">
+              <Link href="/in-person" className="btn btn--gold">کارگاه حضوری</Link>
+              <Link href="/courses" className="btn--outline-light">۳۱ دوره ویدیویی</Link>
+            </div>
+          </div>
         </div>
       </section>
 
       <style>{`
-        .online-hero{padding:72px 0;background:linear-gradient(135deg,#12273d,#185163);color:var(--white)}.online-hero .eyebrow{color:#f1d89a}.online-hero h1{color:var(--white);font-size:clamp(2rem,4vw,3rem);max-width:780px}.online-hero__grid{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:52px;align-items:center}.online-lede{color:#d8e7eb;font-size:1.07rem;line-height:2;max-width:720px}.online-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.online-screen{border:1px solid rgba(255,255,255,.25);border-radius:18px;background:rgba(255,255,255,.1);padding:12px;box-shadow:0 22px 50px rgba(0,0,0,.2)}.online-screen__top{display:flex;align-items:center;gap:6px;padding:3px 4px 11px;font-size:.72rem;color:#d8e7eb}.online-screen__top i{width:8px;height:8px;border-radius:50%;background:#e2c176}.online-screen__top span{margin-right:auto}.online-screen__body{height:220px;border-radius:11px;background:linear-gradient(145deg,var(--cream),#d5e5de);display:grid;place-items:center;align-content:center;color:#143f36;text-align:center}.online-screen__body>span{font-size:3.6rem}.online-screen__body small{display:block;color:#52675f;margin-top:5px}.online-screen__people{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:9px}.online-screen__people span{background:rgba(255,255,255,.11);padding:7px;text-align:center;border-radius:7px;font-size:.7rem}.online-strip{background:var(--white);border-bottom:1px solid var(--line)}.online-strip__grid{display:grid;grid-template-columns:repeat(4,1fr)}.online-strip__grid>div{padding:22px 16px;border-left:1px solid var(--line)}.online-strip strong,.online-strip span{display:block}.online-strip strong{color:var(--pine);font-size:1.04rem}.online-strip span{font-size:.82rem;color:var(--mut)}.online-features{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px}.online-features article{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px}.online-features span{font-size:1.8rem}.online-features h3{font-size:1rem;margin-top:10px}.online-features p{color:var(--mut);font-size:.88rem;margin:0}.online-paths{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}.online-paths article{position:relative;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:25px;overflow:hidden}.online-paths__number{position:absolute;left:15px;top:2px;font-size:4rem;font-weight:800;color:var(--pine-l);line-height:1}.online-paths__badges{position:relative;display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}.online-paths__badges span{font-size:.72rem;font-weight:800;padding:4px 9px;background:var(--brass-l);border-radius:999px}.online-paths h3{position:relative;font-size:1.15rem}.online-paths p{position:relative;color:var(--mut);min-height:84px}.online-paths a{position:relative;font-weight:800}.online-notice{background:var(--white);border-right:4px solid var(--brass);padding:14px 17px;margin:24px 0 0;color:var(--mut);border-radius:8px}.online-two{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:55px;align-items:start}.online-checks{list-style:none;padding:0;margin:22px 0 0}.online-checks li{position:relative;padding:11px 38px 11px 0;border-bottom:1px solid var(--line)}.online-checks li:before{content:'✓';position:absolute;right:0;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:var(--pine-l);color:var(--pine);font-weight:900}.online-box{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:25px}.online-box h2{font-size:1.18rem}.online-box dl{margin:0 0 20px}.online-box dl div{display:flex;justify-content:space-between;gap:15px;padding:9px 0;border-bottom:1px solid #ddceb5}.online-box dt{font-weight:800}.online-box dd{margin:0;color:var(--mut);font-size:.85rem}.online-final{display:flex;justify-content:space-between;align-items:center;gap:30px}.online-final h2{margin-bottom:7px}.online-final p{max-width:700px}
-        @media(max-width:950px){.online-hero__grid,.online-two{grid-template-columns:1fr}.online-features{grid-template-columns:1fr 1fr}.online-paths{grid-template-columns:1fr}.online-final{display:block}}
-        @media(max-width:620px){.online-features{grid-template-columns:1fr}.online-strip__grid{grid-template-columns:1fr 1fr}.online-strip__grid>div{border-bottom:1px solid var(--line)}.online-screen__body{height:170px}}
+        .online-screen {
+          border: 1px solid var(--inverse-border);
+          border-radius: var(--radius-l);
+          background: rgba(18, 41, 31, 0.78);
+          -webkit-backdrop-filter: blur(4px);
+          backdrop-filter: blur(4px);
+          padding: 14px;
+          box-shadow: 0 24px 60px rgba(7, 21, 18, .45);
+        }
+        .online-screen__top { display: flex; align-items: center; gap: 6px; padding: 3px 4px 12px; font-size: .74rem; color: var(--inverse-muted) }
+        .online-screen__top i { width: 9px; height: 9px; border-radius: 50%; background: var(--accent) }
+        .online-screen__top span { margin-inline-start: auto }
+        .online-screen__body {
+          min-height: 220px;
+          border-radius: var(--radius-s);
+          background: linear-gradient(160deg, var(--porcelain-100), var(--forest-50));
+          display: grid;
+          place-items: center;
+          align-content: center;
+          gap: 4px;
+          color: var(--forest-700);
+          text-align: center;
+          padding: 18px;
+        }
+        .online-screen__body small { display: block; color: var(--text-muted); margin-top: 5px }
+        .online-screen__people { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; margin-top: 10px }
+        .online-screen__people span { background: rgba(242,239,228,.08); padding: 8px; text-align: center; border-radius: var(--radius-xs); font-size: .72rem; color: #dfe7dd; border: 1px solid var(--inverse-border) }
+        .online-path { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 4px }
+        .online-path__n { position: absolute; inset-inline-end: 6px; inset-block-start: -14px; font-size: 4.4rem; font-weight: 800; color: var(--forest-50); line-height: 1; pointer-events: none }
+        .online-box { background: var(--surface-2) }
+        .online-box h2 + dl dt { font-weight: 800 }
+        @media (max-width: 900px) { .mode-two { grid-template-columns: 1fr } }
+        @media (max-width: 620px) { .online-screen__body { min-height: 170px } }
       `}</style>
     </main>
   );

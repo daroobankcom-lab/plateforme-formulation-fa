@@ -17,9 +17,9 @@ export default async function AdminUsersPage() {
 
   return (
     <>
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", flexWrap: "wrap", gap: 12, marginBottom: 20 }}>
+      <div className="adm-head">
         <div>
-          <h2 style={{ fontFamily: "var(--serif)", fontSize: "1.55rem", margin: 0 }}>Utilisateurs</h2>
+          <h2>Utilisateurs</h2>
           <p className="muted" style={{ margin: 0, fontSize: "0.9rem" }}>
             {num(comptes.length)} compte{comptes.length > 1 ? "s" : ""} enregistré{comptes.length > 1 ? "s" : ""}
           </p>
@@ -29,7 +29,7 @@ export default async function AdminUsersPage() {
         </Link>
       </div>
 
-      <div className="admin-panel" style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 16, padding: "20px 22px" }}>
+      <div className="adm-panel" style={{ marginBlockEnd: 0 }}>
         {comptes.length === 0 ? (
           <p className="muted" style={{ margin: 0, fontSize: "0.9rem" }}>
             Aucun utilisateur enregistré. Les utilisateurs apparaîtront ici après leur inscription.
@@ -70,12 +70,7 @@ export default async function AdminUsersPage() {
         )}
       </div>
 
-      <style>{`
-        .pill--admin {
-          background: var(--brass);
-          color: var(--white);
-        }
-      `}</style>
+
     </>
   );
 }

@@ -84,7 +84,13 @@ export default function CourseCatalog({ courses }: { courses: Cours[] }) {
           {visibles.map((course) => (
             <Link key={course.slug} href={`/courses/${course.slug}`} className="card course-card">
               <div className="course-visual" style={{ background: TEINTES[course.couleur] || TEINTES.pin }}>
-                <span aria-hidden="true">⚗️</span>
+                <span aria-hidden="true" className="course-visual__icon">
+                  <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2" />
+                    <path d="M8.5 2h7" />
+                    <path d="M7 16h10" />
+                  </svg>
+                </span>
                 <small>{course.pole.replace(/^قطب [۰-۹0-9]+ — /, "")}</small>
               </div>
               <div className="card-body">
@@ -111,27 +117,32 @@ export default function CourseCatalog({ courses }: { courses: Cours[] }) {
       )}
 
       <style jsx>{`
-        .course-filters { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 22px; margin-bottom: 24px; box-shadow: var(--shadow); }
-        .course-search span, .course-filter-block > strong { display: block; font-size: .78rem; color: var(--mut); margin-bottom: 8px; }
-        .course-search input { width: 100%; border: 1px solid var(--line); border-radius: 11px; padding: 13px 15px; font: inherit; color: var(--ink); background: var(--paper); }
-        .course-search input:focus { outline: 3px solid rgba(30,92,79,.13); border-color: var(--pine); }
+        .course-filters { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px 24px; margin-block-end: 26px; box-shadow: var(--shadow); }
+        .course-search span, .course-filter-block > strong { display: block; font-size: .79rem; font-weight: 700; color: var(--text-muted); margin-block-end: 9px; }
+        .course-search input { width: 100%; border: 1px solid var(--border-strong); border-radius: var(--radius-s); padding: 13px 16px; font: inherit; color: var(--text); background: var(--bg-raised); min-height: 48px; transition: border-color .15s var(--ease-standard), box-shadow .15s var(--ease-standard); }
+        .course-search input:hover { border-color: var(--forest-300); }
+        .course-search input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(42,107,87,.16); }
         .course-filter-block { margin-top: 18px; }
         .course-chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
-        .course-chips button, .course-results button { white-space: nowrap; border: 1px solid var(--line); background: var(--paper); color: var(--ink); border-radius: 999px; padding: 7px 13px; font: 700 .78rem var(--sans); cursor: pointer; }
-        .course-chips button.is-active { background: var(--pine); border-color: var(--pine); color: white; }
+        .course-chips button, .course-results button { white-space: nowrap; border: 1px solid var(--border-strong); background: var(--surface); color: var(--text); border-radius: var(--radius-xs); min-height: 40px; padding: 8px 14px; font: 700 .79rem var(--sans); cursor: pointer; transition: background .15s var(--ease-standard), color .15s, border-color .15s, transform .12s var(--ease-out-cubic); }
+        .course-chips button:hover { background: var(--forest-50); border-color: var(--forest-300); }
+        .course-chips button:active { transform: scale(.96); }
+        .course-chips button.is-active { background: var(--forest-900); border-color: var(--forest-900); color: #f2efe4; }
         .course-levels .course-chips { flex-wrap: wrap; }
-        .course-results { display: flex; justify-content: space-between; align-items: center; margin: 0 0 18px; color: var(--mut); }
+        .course-results { display: flex; justify-content: space-between; align-items: center; margin: 0 0 18px; color: var(--text-muted); }
         .course-results p { margin: 0; }
-        .course-results button { color: var(--pine); background: transparent; }
+        .course-results button { color: var(--link); background: transparent; border-color: transparent; }
+        .course-results button:hover { border-color: transparent; background: var(--forest-50); color: var(--link-hover); }
         .course-card { text-decoration: none; color: inherit; }
-        .course-visual { height: 160px; display: grid; place-items: center; align-content: center; gap: 8px; padding: 16px; text-align: center; }
-        .course-visual span { font-size: 2.5rem; }
-        .course-visual small { color: var(--pine-d); font-weight: 800; }
-        .course-badges { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+        .course-visual { height: 152px; display: grid; place-items: center; align-content: center; gap: 8px; padding: 16px; text-align: center; position: relative; overflow: hidden; }
+        .course-visual::after { content: ""; position: absolute; inset: 0; background-image: var(--grain); opacity: .05; pointer-events: none; }
+        .course-visual__icon { color: var(--forest-700); opacity: .9; display: grid; place-items: center; }
+        .course-visual small { color: var(--forest-700); font-weight: 800; position: relative; }
+        .course-badges { display: flex; gap: 8px; margin-block-end: 12px; flex-wrap: wrap; }
         .course-price-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: auto; }
         .course-price-row .btn { pointer-events: none; }
-        .course-empty { padding: 50px 22px; border: 1px dashed var(--line); border-radius: 14px; text-align: center; background: var(--white); }
-        .course-empty p { margin: 8px 0 0; color: var(--mut); }
+        .course-empty { padding: 50px 22px; border: 1px dashed var(--border-strong); border-radius: var(--radius); text-align: center; background: var(--surface); }
+        .course-empty p { margin: 8px 0 0; color: var(--text-muted); }
         @media (max-width: 520px) { .course-price-row { align-items: stretch; flex-direction: column; } .course-price-row .btn { width: 100%; } }
       `}</style>
     </>

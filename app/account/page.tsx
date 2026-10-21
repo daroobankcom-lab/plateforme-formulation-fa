@@ -1,10 +1,12 @@
 "use client";
 
-/* حساب کاربری: دوره‌های من + کتابخانه من + اطلاعات حساب */
+/* حساب کاربری: دوره‌های من + کتابخانه من + اطلاعات حساب — نسخه ۲
+   (logique API inchangée : fetch /api/account, /api/auth/logout) */
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import BookCover from "@/components/BookCover";
+import Icon from "@/components/Icon";
 
 type Compte = {
   user: { name: string; email: string } | null;
@@ -75,7 +77,9 @@ export default function AccountPage() {
     return (
       <main>
         <section className="section">
-          <div className="container center muted">در حال بارگذاری حساب کاربری…</div>
+          <div className="container center muted" role="status" aria-live="polite">
+            در حال بارگذاری حساب کاربری…
+          </div>
         </section>
       </main>
     );
@@ -88,40 +92,11 @@ export default function AccountPage() {
       <section className="section section--tight">
         <div className="container">
           {/* سربرگ حساب */}
-          <div
-            style={{
-              background: "var(--white)",
-              border: "1px solid var(--line)",
-              borderRadius: 16,
-              padding: "26px 30px",
-              display: "flex",
-              justifyContent: "space-between",
-              alignItems: "center",
-              flexWrap: "wrap",
-              gap: 16,
-              marginBottom: 34,
-            }}
-          >
+          <div className="account-head">
             <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-              <div
-                style={{
-                  width: 62,
-                  height: 62,
-                  borderRadius: "50%",
-                  background: "var(--pine)",
-                  color: "var(--white)",
-                  display: "grid",
-                  placeItems: "center",
-                  fontSize: "1.6rem",
-                  fontWeight: 800,
-                }}
-              >
-                {initiale}
-              </div>
+              <div className="avatar" aria-hidden="true">{initiale}</div>
               <div>
-                <span className="eyebrow" style={{ margin: 0 }}>
-                  حساب کاربری
-                </span>
+                <span className="eyebrow" style={{ margin: 0 }}>حساب کاربری</span>
                 <h1 style={{ fontSize: "1.55rem", margin: "2px 0" }}>سلام، {compte.user?.name || "کاربر گرامی"}</h1>
                 <p className="meta" style={{ margin: 0 }} dir="ltr">
                   {compte.user?.email}
@@ -132,7 +107,7 @@ export default function AccountPage() {
               <Link href="/courses" className="btn btn--light btn--sm">
                 مرور دوره‌ها
               </Link>
-              <button type="button" onClick={deconnexion} className="btn btn--sm" style={{ background: "#fbecec", color: "var(--danger)" }}>
+              <button type="button" onClick={deconnexion} className="btn btn--sm account-logout">
                 خروج از حساب
               </button>
             </div>
@@ -140,20 +115,12 @@ export default function AccountPage() {
 
           {/* دوره‌های من */}
           <div style={{ marginBottom: 38 }}>
-            <h2 style={{ fontSize: "1.45rem", marginBottom: 6 }}>دوره‌های من</h2>
+            <h2 style={{ fontSize: "1.4rem", marginBottom: 4 }}>دوره‌های من</h2>
             <p className="muted" style={{ marginBottom: 18 }}>
               دوره‌های خریداری‌شده شما؛ برای همیشه در دسترس.
             </p>
             {compte.courses.length === 0 ? (
-              <div
-                style={{
-                  background: "var(--white)",
-                  border: "1px dashed var(--line)",
-                  borderRadius: 14,
-                  padding: "28px",
-                  textAlign: "center",
-                }}
-              >
+              <div className="empty-box">
                 <p className="muted" style={{ margin: "0 0 14px" }}>
                   هنوز در دوره‌ای ثبت‌نام نکرده‌اید. از دوره مبانی شروع کنید!
                 </p>
@@ -164,15 +131,15 @@ export default function AccountPage() {
             ) : (
               <div className="grid grid--2">
                 {compte.courses.map((c) => (
-                  <div key={c.ref} className="card" style={{ flexDirection: "row", alignItems: "stretch" }}>
-                    <div style={{ width: 110, flex: "none", background: TEINTES[c.couleur] || "var(--mint-l)", display: "grid", placeItems: "center", fontSize: "1.9rem" }}>
-                      ⚗️
+                  <div key={c.ref} className="card row-card">
+                    <div className="row-card__media" style={{ background: TEINTES[c.couleur] || "var(--mint-l)", color: "var(--forest-700)" }}>
+                      <Icon name="flask" size={30} />
                     </div>
-                    <div className="card-body" style={{ justifyContent: "center" }}>
-                      <span className="badge" style={{ alignSelf: "flex-start", marginBottom: 8 }}>
+                    <div className="card-body">
+                      <span className="badge badge--pine" style={{ alignSelf: "flex-start", marginBottom: 8 }}>
                         {c.niveau}
                       </span>
-                      <strong style={{ fontSize: "1.05rem", display: "block", marginBottom: 4 }}>{c.titre}</strong>
+                      <strong style={{ fontSize: "1.05rem", display: "block", marginBottom: 4, lineHeight: 1.7 }}>{c.titre}</strong>
                       <span className="meta" style={{ display: "block", marginBottom: 12 }}>
                         {c.sousTitre}
                       </span>
@@ -188,20 +155,12 @@ export default function AccountPage() {
 
           {/* کتابخانه من */}
           <div>
-            <h2 style={{ fontSize: "1.45rem", marginBottom: 6 }}>کتابخانه من</h2>
+            <h2 style={{ fontSize: "1.4rem", marginBottom: 4 }}>کتابخانه من</h2>
             <p className="muted" style={{ marginBottom: 18 }}>
               کتاب‌های خریداری‌شده؛ دانلود نامحدود و دسترسی دائمی.
             </p>
             {compte.books.length === 0 ? (
-              <div
-                style={{
-                  background: "var(--white)",
-                  border: "1px dashed var(--line)",
-                  borderRadius: 14,
-                  padding: "28px",
-                  textAlign: "center",
-                }}
-              >
+              <div className="empty-box">
                 <p className="muted" style={{ margin: "0 0 14px" }}>
                   کتابخانه شما خالی است. کتاب‌های فروشگاه را ببینید.
                 </p>
@@ -212,19 +171,20 @@ export default function AccountPage() {
             ) : (
               <div className="grid grid--2">
                 {compte.books.map((b) => (
-                  <div key={b.ref} className="card" style={{ flexDirection: "row", alignItems: "stretch" }}>
-                    <div style={{ width: 110, flex: "none", background: "var(--espresso)", overflow: "hidden" }}>
+                  <div key={b.ref} className="card row-card">
+                    <div className="row-card__media">
                       <BookCover titre={b.titre} auteur={b.auteur} couleur={b.couleur} image={b.couverture} ratio="bandeau" />
                     </div>
-                    <div className="card-body" style={{ justifyContent: "center" }}>
-                      <strong style={{ fontSize: "1.05rem", display: "block", marginBottom: 4 }}>{b.titre}</strong>
+                    <div className="card-body">
+                      <strong style={{ fontSize: "1.05rem", display: "block", marginBottom: 4, lineHeight: 1.7 }}>{b.titre}</strong>
                       <span className="meta" style={{ display: "block", marginBottom: 12 }}>
                         خرید {b.date} · {b.pages} صفحه · {b.format}
                       </span>
                       <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
                         {b.telechargeable ? (
                           <a href={"/api/books/download/" + b.slug} className="btn btn--primary btn--sm">
-                            ⬇ دانلود
+                            <Icon name="download" size={16} />
+                            دانلود
                           </a>
                         ) : (
                           <span className="pill pill--wait">فایل در حال آماده‌سازی</span>
