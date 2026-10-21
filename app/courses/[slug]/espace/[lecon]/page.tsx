@@ -40,14 +40,16 @@ export default async function EspaceLeconPage({
   const l = lecons[id - 1];
   const fait = new Set(acces.eleve ? progressionDe(acces.email, slug) : []);
   const estFait = fait.has(id);
+  // espace-lecon v2 : lecteur video a cote du texte
   const video = videoDeLecon(slug, id);
+  const nVideos = lecons.reduce((s, x) => s + (videoDeLecon(slug, x.id) ? 1 : 0), 0);
   const prec = id > 1 ? lecons[id - 2] : null;
   const suiv = id < lecons.length ? lecons[id] : null;
 
   return (
     <main>
       <section className="section section--tight">
-        <div className="container lecon">
+        <div className="container lecon lecon--with-media">
           <nav className="lecon__fil" aria-label="مسیر صفحه">
             <Link href={`/courses/${slug}/espace`}>فضای دوره</Link>
             <span aria-hidden="true">←</span>
@@ -56,24 +58,42 @@ export default async function EspaceLeconPage({
             <strong>درس {nombre(id)} از {nombre(lecons.length)}</strong>
           </nav>
 
+          <div className="lecon__grille">
+            <aside className="lecon__media">
+              <div className="lecon__media-card">
+                {video ? (
+                  <figure className="lecon__player">
+                    <iframe
+                      src={video.embed}
+                      title={video.titre || `ویدیوی درس ${nombre(id)}`}
+                      allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
+                      allowFullScreen
+                      referrerPolicy="no-referrer"
+                      loading="lazy"
+                    />
+                  </figure>
+                ) : (
+                  <div className="lecon__player lecon__player--vide" role="img" aria-label="ویدیوی این درس هنوز منتشر نشده است">
+                    <span className="lecon__play" aria-hidden="true">
+                      <Icon name="circle-play" size={30} />
+                    </span>
+                    <strong>ویدیوی این درس</strong>
+                    <p>به‌زودی در همین قاب منتشر می‌شود؛ متن و خودآزمون همین درس از همین حالا کامل است.</p>
+                  </div>
+                )}
+                <div className="lecon__media-meta">
+                  <span>{`درس ${nombre(id)} از ${nombre(lecons.length)}`}</span>
+                  <span>{video ? `آمادهٔ پخش${video.dureeMin ? ` — ≈ ${nombre(video.dureeMin)} دقیقه` : ""}` : nVideos > 0 ? `${nombre(nVideos)} از ${nombre(lecons.length)} درس ویدیو دارد` : "ویدیوها در حال آماده‌سازی"}</span>
+                </div>
+              </div>
+            </aside>
+
+            <div className="lecon__texte">
+
           <header className="lecon__head">
             <h1>{l.titre}</h1>
             {l.objectif ? <p className="lecon__objectif">هدف درس: {l.objectif}</p> : null}
           </header>
-
-          {video ? (
-            <figure className="lecon__player">
-              <iframe
-                src={video.embed}
-                title={video.titre || `ویدیوی درس ${nombre(id)}`}
-                allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
-                allowFullScreen
-                referrerPolicy="no-referrer"
-                loading="lazy"
-              />
-              {video.dureeMin ? <figcaption>≈&nbsp;{nombre(video.dureeMin)} دقیقه</figcaption> : null}
-            </figure>
-          ) : null}
 
           <div className="lecon__corps">
             {l.corps.map((b, i) => {
@@ -166,6 +186,8 @@ export default async function EspaceLeconPage({
               </Link>
             )}
           </nav>
+            </div>
+          </div>
         </div>
       </section>
     </main>
