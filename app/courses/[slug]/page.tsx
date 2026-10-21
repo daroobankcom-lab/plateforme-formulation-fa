@@ -4,7 +4,7 @@ import { lireCours, lireCoursParSlug } from "@/lib/catalog";
 import { toman, num, dateFa } from "@/lib/store";
 import Acheter from "@/components/Acheter";
 import JsonLd from "@/components/JsonLd";
-import { alternates, titreSeoMarque, descriptionSeo, resumeComplet, offreCatalogue } from "@/lib/seo";
+import { alternates, SITE_URL, titreSeoMarque, descriptionSeo, resumeComplet, offreCatalogue } from "@/lib/seo";
 import { sectionsCours } from "@/lib/cours-contenu";
 
 export const dynamic = "force-dynamic";
@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const cours = lireCoursParSlug(slug);
   return {
-    title: titreSeoMarque(cours?.titre, "دوره‌ها"),
+    title: titreSeoMarque(cours?.titre, "کاسمتیک‌پرو"),
     // La description éditoriale est complète ; le résumé, lui, était coupé
     // par un « … » dans 20 fiches sur 31.
     description: descriptionSeo(cours?.description || cours?.resume),
@@ -32,7 +32,7 @@ export default async function CourseDetailPage({ params }: Props) {
   const cours = lireCoursParSlug(slug);
   if (!cours) notFound();
 
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+  const siteUrl = SITE_URL;
   const urlCours = `${siteUrl}/courses/${cours.slug}`;
   const sections = sectionsCours(cours);
   const accroche = resumeComplet(cours.resume, cours.description);
@@ -170,10 +170,8 @@ export default async function CourseDetailPage({ params }: Props) {
                 </div>
                 <Acheter type="course" slug={cours.slug} titre={cours.titre} />
                 <ul style={{ listStyle: "none", margin: "18px 0 0", padding: 0, fontSize: "0.9rem", color: "var(--mut)" }}>
-                  <li style={{ padding: "5px 0" }}>✓ دسترسی مادام‌العمر</li>
-                  <li style={{ padding: "5px 0" }}>✓ گواهی‌نامه پایان دوره</li>
-                  <li style={{ padding: "5px 0" }}>✓ پشتیبانی آموزشی</li>
-                  <li style={{ padding: "5px 0" }}>✓ به‌روزرسانی رایگان محتوا</li>
+                  <li style={{ padding: "5px 0" }}>✓ دسترسی به محتوای خریداری‌شده طبق شرایط استفاده</li>
+                  <li style={{ padding: "5px 0" }}>✓ به‌روزرسانی همان محصول طبق شرایط استفاده</li>
                 </ul>
                 <p className="meta" style={{ marginTop: 14, lineHeight: 1.8 }}>
                   حالت نمایشی: خرید بدون پرداخت واقعی تأیید می‌شود.

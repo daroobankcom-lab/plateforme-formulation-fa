@@ -7,18 +7,20 @@ export const dynamic = "force-dynamic";
 
 export const metadata = {
   ...alternates("/blog"),
-  title: "وبلاگ آموزشی و دانشنامه تخصصی فرمولاسیون آرایشی ایران",
+  title: "مقالات فرمولاسیون آرایشی و بهداشتی | وبلاگ کاسمتیک‌پرو",
   description:
-    "بیش از ۱۰۰ مقاله جامع و آزمایشگاهی درباره فرمولاسیون آرایشی، درموکازمتیک، امولسیون‌ها، سورفکتانت‌ها، صابون‌سازی و کنترل کیفیت، ویژه اقلیم ایران.",
+    "مقاله‌های فرمولاسیون آرایشی و بهداشتی درباره امولسیون، مواد اولیه، مراقبت پوست و مو، شامپو، صابون، نگهدارنده و کنترل کیفیت.",
 };
 
 export default function BlogPage() {
-  const articles = lireArticlesResumes();
+  // Les articles temporairement noindex restent accessibles par leur URL, mais
+  // ne sont pas promus depuis l’index éditorial tant que leur corps est dupliqué.
+  const articles = lireArticlesResumes().filter((article) => !article.noindex);
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Blog",
-    name: "وبلاگ تخصصی فرمولاسیون آرایشی",
+    name: "مقالات فرمولاسیون آرایشی و بهداشتی",
     url: new URL("/blog", SITE_URL).toString(),
     inLanguage: "fa-IR",
     blogPost: articles.slice(0, 20).map((a) => ({
@@ -36,10 +38,11 @@ export default function BlogPage() {
       <JsonLd data={jsonLd} />
       <section className="section section--tight page-intro">
         <div className="container">
-          <p className="eyebrow">دانشنامه و وبلاگ تخصصی آزمایشگاه</p>
-          <h1 style={{ fontSize: "2.25rem" }}>مقالات و تجربه‌های عمیق فرمولاسیون آرایشی</h1>
+          <p className="eyebrow">دانشنامه تخصصی</p>
+          <h1 style={{ fontSize: "2.25rem" }}>مقالات فرمولاسیون آرایشی و بهداشتی</h1>
           <p className="lede">
-            راهنماهای جامع، انسانی و آزمایشگاهی از دل بنچ فرمولاسیون؛ طراحی‌شده بر اساس نیازهای پوست و موی ایرانی، شرایط اقلیمی ایران و استانداردهای جهانی.
+            مقاله‌های آموزشی درباره انتخاب مواد اولیه، امولسیون‌ها و محصولات مراقبت پوست و مو؛
+            همراه با موضوعاتی مانند شامپو، صابون‌سازی، نگهدارنده، پایداری و ارزیابی کیفیت.
           </p>
         </div>
       </section>

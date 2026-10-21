@@ -9,9 +9,9 @@ import Footer from "@/components/Footer";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
-const TITRE_DEF = "کاسمتیک‌پرو — آموزش حرفه‌ای فرمولاسیون آرایشی و بهداشتی";
+const TITRE_DEF = "آموزش فرمولاسیون آرایشی و بهداشتی | کاسمتیک‌پرو";
 const DESC_DEF =
-  "دوره‌های تخصصی فرمولاسیون آرایشی، کتاب‌های دیجیتال و آموزش کاربردی؛ از مبانی تا فرمولاسیون پیشرفته و پایداری.";
+  "دوره‌های ویدیویی، کتاب‌های تخصصی و مقاله‌های فرمولاسیون آرایشی و بهداشتی؛ برای اطلاع از کلاس آنلاین و کارگاه حضوری، شرایط هر نوبت را بررسی کنید.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

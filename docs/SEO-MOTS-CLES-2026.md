@@ -1,5 +1,9 @@
 # 🔍 Recherche de mots-clés et optimisation éditoriale SEO — کاسمتیک‌پرو
 
+> **Note de vérification (21 octobre 2026).** Ce document est un rapport historique daté du 19 octobre. Ses chiffres de tendances et de volumes cités à partir de sources sectorielles **ne sont pas des mesures Google Trends directes** pour les requêtes persanes du site; ne pas les présenter comme tels. Lors du contrôle actuel, Google Trends a renvoyé HTTP 429, Google Ads n’était pas configuré et aucun accès Search Console/DataForSEO n’était disponible. Le ciblage par pays Iran reste une hypothèse à confirmer. Voir [`RECHERCHE-SEO-GOOGLE-2026-10-21.md`](RECHERCHE-SEO-GOOGLE-2026-10-21.md) et la cartographie page par page [`seo-page-map-fa-2026-10-21.csv`](seo-page-map-fa-2026-10-21.csv) pour les résultats actuels et les limites de mesure.
+>
+> Les affirmations « aucune modification de code », « 212 pages » et les résultats de validation décrivent uniquement l’état historique du rapport, pas les changements réalisés dans cette branche le 21 octobre.
+
 **Date :** 19 octobre 2026
 **Dépôt :** `daroobankcom-lab/plateforme-formulation-fa`
 **Périmètre :** 212 pages analysées · 113 articles · 55 livres · 31 cours

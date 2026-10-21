@@ -8,8 +8,8 @@ import { alternates, SITE_URL, descriptionSeo } from "@/lib/seo";
 export const dynamic = "force-dynamic";
 export const metadata = {
   ...alternates("/courses"),
-  title: "۳۱ دوره ویدیویی فرمولاسیون آرایشی — کاسمتیک‌پرو",
-  description: "کاتالوگ کامل ۳۱ آموزش ویدیویی پیش‌ضبط‌شده فرمولاسیون آرایشی در شش حوزه تخصصی؛ با دسترسی مادام‌العمر.",
+  title: "دوره فرمولاسیون آرایشی و بهداشتی | کاسمتیک‌پرو",
+  description: "از میان ۳۱ دوره ویدیویی فرمولاسیون آرایشی و بهداشتی در شش حوزه انتخاب کنید؛ مبانی، پوست و مو، امولسیون، صابون و کنترل کیفیت.",
 };
 
 export default function CoursesPage() {
@@ -45,7 +45,7 @@ export default function CoursesPage() {
         <div className="container">
           <p className="eyebrow">آموزش ویدیویی پیش‌ضبط‌شده</p>
           <h1>۳۱ دوره حرفه‌ای فرمولاسیون آرایشی و بهداشتی</h1>
-          <p className="courses-lede">همان کاتالوگ کامل مرجع فرانسوی، اکنون به زبان فارسی: از پیش‌فرمولاسیون و مواد اولیه تا درموکازمتیک، علوم مو، صابون‌سازی و ارزیابی بالینی. با سرعت خودتان یاد بگیرید و برای همیشه به محتوای خریداری‌شده دسترسی داشته باشید.</p>
+          <p className="courses-lede">دوره‌های ویدیویی فرمولاسیون آرایشی و بهداشتی را بر اساس موضوع و سطح بررسی کنید: از پیش‌فرمولاسیون و مواد اولیه تا مراقبت پوست و مو، شوینده، صابون‌سازی و ارزیابی محصول. جزئیات، برنامه و مدت هر دوره در صفحه اختصاصی آن آمده است.</p>
           <div className="courses-stats">
             <span><strong>{num(courses.length)}</strong> دوره تخصصی</span><span><strong>۶</strong> قطب آموزشی</span>
             <span><strong>{num(hours)}</strong> ساعت آموزش</span><span><strong>∞</strong> دسترسی مادام‌العمر</span>
