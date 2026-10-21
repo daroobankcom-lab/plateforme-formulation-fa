@@ -5,29 +5,29 @@ import { alternates, SITE_URL } from "@/lib/seo";
 
 export const metadata = {
   ...alternates("/distance-learning"),
-  title: "آموزش آنلاین زنده فرمولاسیون آرایشی — کاسمتیک‌پرو",
-  description: "کلاس‌های آنلاین و تعاملی فرمولاسیون آرایشی برای هنرجویان سراسر ایران؛ جلسه زنده، تمرین، بازخورد مدرس و فایل ضبط‌شده کلاس.",
+  title: "دوره آنلاین فرمولاسیون آرایشی | کاسمتیک‌پرو",
+  description: "برای اطلاع از کلاس آنلاین فرمولاسیون آرایشی و بهداشتی درخواست بفرستید؛ زمان، سرفصل، شهریه و شیوه برگزاری هر نوبت پس از تأیید برنامه اعلام می‌شود.",
 };
 
 const FEATURES = [
-  { icon: "broadcast" as const, title: "کلاس زنده و تعاملی", text: "مدرس فرایند را مرحله‌به‌مرحله اجرا می‌کند و شما همان لحظه پرسش می‌پرسید." },
-  { icon: "file-text" as const, title: "پروتکل پیش از کلاس", text: "فهرست مواد، تجهیزات، نکات ایمنی و برگه ساخت را پیش از جلسه دریافت می‌کنید." },
-  { icon: "circle-play" as const, title: "بازپخش جلسه", text: "فایل ضبط‌شده برای مرور مراحل و تکمیل تمرین در حساب شما قرار می‌گیرد." },
-  { icon: "message-circle" as const, title: "بازخورد روی فرمول", text: "تمرین و نتایج خود را می‌فرستید و درباره اصلاح فرمول بازخورد تخصصی می‌گیرید." },
+  { icon: "broadcast" as const, title: "شیوه برگزاری", text: "زنده، ترکیبی یا ویدیویی‌بودن هر نوبت باید در برنامه همان دوره تأیید شود." },
+  { icon: "file-text" as const, title: "سرفصل و پیش‌نیاز", text: "موضوع‌ها، سطح و پیش‌نیازها را پیش از تصمیم‌گیری از برگزارکننده بپرسید." },
+  { icon: "circle-play" as const, title: "ضبط جلسه", text: "وجود بازپخش یا فایل ضبط‌شده به شرایط هر نوبت بستگی دارد و باید جداگانه تأیید شود." },
+  { icon: "message-circle" as const, title: "تعامل و پشتیبانی", text: "شیوه پرسش‌وپاسخ، تمرین و بازخورد در جزئیات نهایی هر برنامه اعلام می‌شود." },
 ];
 
 const PATHS = [
-  { title: "مبانی تا اولین فرمول", level: "مبتدی", sessions: "۴ جلسه زنده", text: "خواندن فرمول، درصدها، انتخاب مواد و ساخت نخستین امولسیون ساده." },
-  { title: "امولسیون و طراحی بافت", level: "متوسط", sessions: "۵ جلسه زنده", text: "HLB، امولسیفایر، رئولوژی، همگن‌سازی و عیب‌یابی کرم و لوسیون." },
-  { title: "پایداری و کنترل کیفیت", level: "پیشرفته", sessions: "۴ جلسه زنده", text: "طراحی آزمون، تحلیل pH و ویسکوزیته، چرخه دمایی و اصلاح داده‌محور." },
+  { title: "مبانی فرمولاسیون", text: "موضوع‌های پیشنهادی: خواندن فرمول، درصدها، انتخاب مواد اولیه و مبانی ساخت." },
+  { title: "امولسیون و طراحی بافت", text: "موضوع‌های پیشنهادی: امولسیفایر، رئولوژی، فرایند ساخت و عیب‌یابی کرم." },
+  { title: "پایداری و کنترل کیفیت", text: "موضوع‌های پیشنهادی: طراحی آزمون، ثبت pH و ویسکوزیته و تحلیل نتایج." },
 ];
 
 const JSON_LD = {
   "@context": "https://schema.org",
-  "@type": "Course",
-  name: "آموزش آنلاین زنده فرمولاسیون آرایشی",
+  "@type": "WebPage",
+  name: "اطلاعات کلاس آنلاین فرمولاسیون آرایشی",
   description:
-    "کلاس‌های آنلاین و تعاملی فرمولاسیون آرایشی برای هنرجویان سراسر ایران؛ جلسه زنده، تمرین، بازخورد مدرس و فایل ضبط‌شده کلاس.",
+    "موضوعات پیشنهادی برای کلاس آنلاین فرمولاسیون آرایشی؛ زمان، شیوه برگزاری، سرفصل و شهریه پس از تأیید هر نوبت اعلام می‌شود.",
   url: new URL("/distance-learning", SITE_URL).toString(),
   inLanguage: "fa-IR",
   provider: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
@@ -40,26 +40,26 @@ export default function DistanceLearningPage() {
       <section className="hero">
         <div className="container hero__inner">
           <div className="hero__titles">
-            <p className="eyebrow">کلاس مجازی از سراسر ایران</p>
-            <h1>آموزش آنلاین زنده؛ نزدیک به کارگاه، بدون محدودیت شهر</h1>
+            <p className="eyebrow">اطلاعات و درخواست کلاس آنلاین</p>
+            <h1>کلاس آنلاین فرمولاسیون آرایشی و بهداشتی</h1>
             <p className="hero__lede">
-              جلسه را زنده دنبال کنید، هم‌زمان با مدرس فرمول بسازید و برای نتیجه کارتان بازخورد بگیرید.
-              این مسیر برای کسانی طراحی شده که تعامل مستقیم می‌خواهند اما امکان حضور فیزیکی ندارند.
+              برای اطلاع از امکان برگزاری کلاس آنلاین زنده درباره فرمولاسیون آرایشی و بهداشتی،
+              موضوع و سطح موردنظر را بفرستید. زمان، شیوه اجرا و شهریه هر نوبت پس از تأیید برنامه اعلام می‌شود.
             </p>
             <div className="hero-actions">
-              <Link href="/contact" className="btn btn--gold btn--lg">درخواست تقویم کلاس‌ها</Link>
-              <a href="#paths" className="btn--outline-light">مشاهده مسیرها</a>
+              <Link href="/contact" className="btn btn--gold btn--lg">درخواست اطلاع از برنامه</Link>
+              <a href="#paths" className="btn--outline-light">موضوعات پیشنهادی</a>
             </div>
           </div>
-          <aside className="online-screen" aria-label="نمای کلاس آنلاین">
-            <div className="online-screen__top"><i aria-hidden="true" /><span>کلاس زنده فرمولاسیون</span></div>
+          <aside className="online-screen" aria-label="اطلاعات کلاس آنلاین">
+            <div className="online-screen__top"><i aria-hidden="true" /><span>برنامه کلاس آنلاین</span></div>
             <div className="online-screen__body">
               <span aria-hidden="true"><Icon name="flask" size={44} /></span>
-              <strong>آزمایشگاه مدرس</strong>
-              <small>نمایش زنده مراحل ساخت و کنترل کیفیت</small>
+              <strong>موضوع و سرفصل</strong>
+              <small>جزئیات پس از تأیید هر نوبت اعلام می‌شود</small>
             </div>
             <div className="online-screen__people">
-              <span>مدرس</span><span>پرسش زنده</span><span>تمرین گروهی</span>
+              <span>زمان</span><span>شیوه اجرا</span><span>شرایط</span>
             </div>
           </aside>
         </div>
@@ -67,10 +67,10 @@ export default function DistanceLearningPage() {
 
       <section className="strip">
         <div className="container strip__grid">
-          <div className="strip__cell"><strong>زنده</strong><span>پرسش و پاسخ در همان جلسه</span></div>
-          <div className="strip__cell"><strong>آنلاین</strong><span>قابل شرکت از سراسر ایران</span></div>
-          <div className="strip__cell"><strong>ضبط جلسه</strong><span>فرصت مرور پس از کلاس</span></div>
-          <div className="strip__cell"><strong>گواهی</strong><span>پس از تکمیل مسیر و تمرین‌ها</span></div>
+          <div className="strip__cell"><strong>برگزاری</strong><span>پس از نهایی‌شدن برنامه اعلام می‌شود</span></div>
+          <div className="strip__cell"><strong>شیوه اجرا</strong><span>شرایط هر نوبت باید تأیید شود</span></div>
+          <div className="strip__cell"><strong>بازپخش</strong><span>در صورت ارائه، در توضیحات دوره درج می‌شود</span></div>
+          <div className="strip__cell"><strong>گواهی</strong><span>شرایط صدور باید برای هر نوبت اعلام شود</span></div>
         </div>
       </section>
 
@@ -78,10 +78,10 @@ export default function DistanceLearningPage() {
         <div className="container">
           <div className="section-head">
             <div>
-              <p className="eyebrow">تجربه کامل یادگیری</p>
-              <h2 style={{ margin: 0 }}>کلاس آنلاین فقط تماشای یک ویدیو نیست</h2>
+              <p className="eyebrow">پیش از انتخاب</p>
+              <h2 style={{ margin: 0 }}>چه جزئیاتی را درباره کلاس آنلاین بررسی کنید؟</h2>
             </div>
-            <p className="lede" style={{ margin: 0 }}>هر چرخه از آماده‌سازی پیش از جلسه تا بازخورد بعد از تمرین همراه شماست.</p>
+            <p className="lede" style={{ margin: 0 }}>شیوه برگزاری، سرفصل، تمرین، بازپخش و پشتیبانی را برای هر نوبت جداگانه تأیید کنید.</p>
           </div>
           <div className="grid grid--4 grid--loose">
             {FEATURES.map((feature) => (
@@ -99,24 +99,23 @@ export default function DistanceLearningPage() {
 
       <section id="paths" className="section section--cream" style={{ scrollMarginTop: 90 }}>
         <div className="container">
-          <p className="eyebrow">مسیرهای کلاس زنده</p>
-          <h2>متناسب با تجربه و هدف شما</h2>
+          <p className="eyebrow">موضوعات پیشنهادی کلاس آنلاین</p>
+          <h2>موضوع را بر اساس سطح و هدف خود بررسی کنید</h2>
           <div className="grid grid--3 grid--loose" style={{ marginTop: 28 }}>
             {PATHS.map((path, index) => (
               <article key={path.title} className="panel online-path">
                 <div className="online-path__n">{new Intl.NumberFormat("fa-IR").format(index + 1)}</div>
                 <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBlockEnd: 14 }}>
-                  <span className="badge">{path.level}</span>
-                  <span className="badge badge--line">{path.sessions}</span>
+                  <span className="badge">موضوع پیشنهادی</span>
                 </div>
                 <h3 style={{ fontSize: "1.12rem" }}>{path.title}</h3>
                 <p style={{ color: "var(--text-muted)", lineHeight: 2, minBlockSize: 84 }}>{path.text}</p>
-                <Link href="/contact" className="link-more">دریافت برنامه این مسیر <span aria-hidden="true">←</span></Link>
+                <Link href="/contact" className="link-more">درخواست اطلاعات این موضوع <span aria-hidden="true">←</span></Link>
               </article>
             ))}
           </div>
           <p className="notice" style={{ marginTop: 24 }}>
-            تاریخ شروع، ساعت جلسات، ظرفیت و شهریه هر چرخه پس از نهایی‌شدن تقویم در همین صفحه و از طریق پاسخ مشاوره اعلام می‌شود.
+            پیش از ثبت‌نام، تاریخ شروع، ساعت، ظرفیت، شهریه و شیوه ارائه را برای همان نوبت از برگزارکننده تأیید کنید.
           </p>
         </div>
       </section>
@@ -124,25 +123,25 @@ export default function DistanceLearningPage() {
       <section className="section">
         <div className="container mode-two">
           <div>
-            <p className="eyebrow">نحوه برگزاری</p>
-            <h2>پیش از نخستین جلسه چه دریافت می‌کنید؟</h2>
+            <p className="eyebrow">پرسش‌های پیش از ثبت‌نام</p>
+            <h2>چه اطلاعاتی را از برگزارکننده بخواهید؟</h2>
             <ul className="checklist" style={{ marginTop: 22 }}>
-              <li>راهنمای ورود به کلاس و آزمون صدا و تصویر</li>
-              <li>فهرست مواد اولیه با نام INCI و مقدار پیشنهادی</li>
-              <li>فهرست تجهیزات جایگزین برای کار در خانه یا آزمایشگاه کوچک</li>
-              <li>برگه فرمول، جدول ثبت دما، pH، زمان و مشاهده‌های حسی</li>
-              <li>قواعد ایمنی و مدیریت مواد حساس پیش از شروع ساخت</li>
+              <li>سرفصل‌ها، سطح و پیش‌نیازهای کلاس</li>
+              <li>آنلاین یا ترکیبی‌بودن شیوه برگزاری هر نوبت</li>
+              <li>مواد اولیه و تجهیزاتی که برای تمرین لازم است</li>
+              <li>وجود یا نبود بازپخش، فایل‌ها و پشتیبانی</li>
+              <li>قواعد ایمنی در صورت انجام تمرین عملی</li>
             </ul>
           </div>
           <aside className="panel online-box">
-            <h2 style={{ fontSize: "1.16rem" }}>نیاز فنی ساده</h2>
+            <h2 style={{ fontSize: "1.16rem" }}>نیازهای احتمالی کلاس</h2>
             <dl style={{ margin: "10px 0 20px" }}>
-              <div className="defrow"><dt>اینترنت</dt><dd>پایدار برای تصویر زنده</dd></div>
-              <div className="defrow"><dt>دستگاه</dt><dd>رایانه، تبلت یا تلفن همراه</dd></div>
-              <div className="defrow"><dt>تعامل</dt><dd>میکروفون برای پرسش و پاسخ</dd></div>
-              <div className="defrow"><dt>فضای کار</dt><dd>میز تمیز و قابل شست‌وشو</dd></div>
+              <div className="defrow"><dt>اینترنت</dt><dd>در صورت برگزاری جلسه زنده، کیفیت کافی</dd></div>
+              <div className="defrow"><dt>دستگاه</dt><dd>بر اساس شیوه اجرای همان نوبت</dd></div>
+              <div className="defrow"><dt>تعامل</dt><dd>میکروفون، اگر پرسش‌وپاسخ زنده ارائه شود</dd></div>
+              <div className="defrow"><dt>تمرین عملی</dt><dd>فضای مناسب، فقط در صورت اعلام تمرین ساخت</dd></div>
             </dl>
-            <Link href="/contact" className="btn btn--primary btn--block">بررسی مسیر مناسب من</Link>
+            <Link href="/contact" className="btn btn--primary btn--block">پرسش درباره شرایط کلاس</Link>
           </aside>
         </div>
       </section>
@@ -151,12 +150,12 @@ export default function DistanceLearningPage() {
         <div className="container">
           <div className="cta-band">
             <div>
-              <p className="eyebrow" style={{ color: "var(--saffron-300)" }}>آماده شروع هستید؟</p>
-              <h2>شیوه یادگیری مناسب خود را انتخاب کنید</h2>
-              <p>کلاس زنده برای تعامل مستقیم، کارگاه برای تجربه آزمایشگاه، و دوره ویدیویی برای آزادی کامل زمان.</p>
+              <p className="eyebrow" style={{ color: "var(--saffron-300)" }}>گزینه‌های آموزشی</p>
+              <h2>شیوه یادگیری موردنظر خود را بررسی کنید</h2>
+              <p>برای دوره‌های ویدیویی، کاتالوگ دوره‌ها را ببینید؛ برای آگاهی از امکان کلاس آنلاین یا کارگاه حضوری، درخواست اطلاعات بفرستید.</p>
             </div>
             <div className="cta-actions">
-              <Link href="/in-person" className="btn btn--gold">کارگاه حضوری</Link>
+              <Link href="/in-person" className="btn btn--gold">اطلاع از کارگاه حضوری</Link>
               <Link href="/courses" className="btn--outline-light">۳۱ دوره ویدیویی</Link>
             </div>
           </div>

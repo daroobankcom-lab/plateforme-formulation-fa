@@ -2,22 +2,28 @@ import Link from "next/link";
 import BookCover from "@/components/BookCover";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
-import { lireCours, lireLivresPublies, lireFaq } from "@/lib/catalog";
+import { lireCours, lireLivresPublies, lireFaq, lireArticlesResumes } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
-import { alternates } from "@/lib/seo";
+import { alternates, SITE_URL } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
 export const metadata = {
   ...alternates("/"),
+  title: "آموزش فرمولاسیون آرایشی و بهداشتی | کاسمتیک‌پرو",
+  description:
+    "دوره‌های ویدیویی فرمولاسیون آرایشی و بهداشتی، اطلاعات کلاس آنلاین و کارگاه حضوری، کتاب‌های تخصصی و مقاله‌های تخصصی مواد اولیه، پوست، مو و کنترل کیفیت.",
 };
 
 export default function HomePage() {
-  const cours = lireCours().slice(0, 3);
-  const livres = lireLivresPublies().slice(0, 3);
+  const tousLesCours = lireCours();
+  const tousLesLivres = lireLivresPublies();
+  const articles = lireArticlesResumes().filter((article) => !article.noindex);
+  const cours = tousLesCours.slice(0, 3);
+  const livres = tousLesLivres.slice(0, 3);
   const faq = lireFaq().slice(0, 4);
 
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+  const siteUrl = SITE_URL;
 
   return (
     <main>
@@ -32,7 +38,7 @@ export default function HomePage() {
               url: siteUrl,
               logo: `${siteUrl}/icon.svg`,
               description:
-                "آکادمی تخصصی آموزش فرمولاسیون آرایشی و بهداشتی؛ دوره‌های عملی، کتاب‌های دیجیتال و پشتیبانی آزمایشگاهی.",
+                "دوره‌های آموزشی، کتاب‌های دیجیتال و مقاله‌های تخصصی درباره فرمولاسیون محصولات آرایشی و بهداشتی.",
             },
             {
               "@type": "WebSite",
@@ -59,30 +65,30 @@ export default function HomePage() {
           <div className="hero__titles">
             <p className="eyebrow">آکادمی تخصصی فرمولاسیون آرایشی و بهداشتی</p>
             <h1>
-              فرمولاسیون را <em>حرفه‌ای</em> بیاموزید؛
+              آموزش فرمولاسیون <em>آرایشی و بهداشتی</em>؛
               <br />
-              از ایده تا محصولی که می‌ماند
+              از ایده تا محصول
             </h1>
             <p className="hero__lede">
-              دوره‌های کاربردی، کتاب‌های دیجیتال و آموزش گام‌به‌گام برای ساخت محصولات آرایشی و
-              بهداشتی — با انضباط آزمایشگاهی، به زبان ساده.
+              دوره‌های ویدیویی، کتاب‌های تخصصی و مقاله‌های فرمولاسیون محصولات آرایشی و بهداشتی را بررسی کنید؛
+              برای کلاس آنلاین زنده یا کارگاه حضوری، زمان و شرایط هر نوبت را پیش از ثبت‌نام تأیید کنید.
             </p>
             <div className="hero-actions">
               <Link href="/courses" className="btn btn--gold btn--lg">
                 <Icon name="circle-play" size={19} />
-                ۳۱ دوره ویدیویی
+                {num(tousLesCours.length)} دوره ویدیویی
               </Link>
-              <Link href="/in-person" className="btn--outline-light">کارگاه حضوری</Link>
-              <Link href="/distance-learning" className="btn--outline-light">کلاس آنلاین زنده</Link>
+              <Link href="/in-person" className="btn--outline-light">اطلاع از کارگاه حضوری</Link>
+              <Link href="/distance-learning" className="btn--outline-light">درخواست برنامه کلاس آنلاین</Link>
             </div>
           </div>
 
           <div className="hero-stats" role="list">
             {[
-              { n: "۳۱", t: "دوره ویدیویی تخصصی" },
-              { n: "+۱٬۲۰۰", t: "هنرجوی فعال" },
-              { n: "۵۵", t: "کتاب دیجیتال" },
-              { n: "۹۸٪", t: "رضایت هنرجویان" },
+              { n: num(tousLesCours.length), t: "دوره ویدیویی" },
+              { n: num(articles.length), t: "مقاله آموزشی" },
+              { n: num(tousLesLivres.length), t: "کتاب دیجیتال" },
+              { n: "۶", t: "حوزه آموزشی" },
             ].map((s) => (
               <div className="stat" role="listitem" key={s.t}>
                 <div className="stat__n">{s.n}</div>
@@ -98,10 +104,10 @@ export default function HomePage() {
         <div className="container">
           <div className="grid grid--4">
             {[
-              { i: "flask", t: "آموزش کاربردی", d: "هر درس با پروتکل عملی و قابل اجرا در خانه یا آزمایشگاه." },
-              { i: "book", t: "منابع معتبر", d: "کتاب‌ها و جزوه‌هایی که از دل تجربه واقعی نوشته شده‌اند." },
-              { i: "award", t: "گواهی‌نامه قابل استعلام", d: "در پایان هر دوره، گواهی دیجیتال رسمی صادر می‌شود." },
-              { i: "infinity", t: "دسترسی مادام‌العمر", d: "خریدهای شما برای همیشه در حساب کاربری‌تان می‌مانند." },
+              { i: "flask", t: "موضوع‌های تخصصی", d: "مقاله‌ها و دوره‌ها موضوعاتی مانند امولسیون، مواد اولیه، محصولات پوست و مو و کنترل کیفیت را پوشش می‌دهند." },
+              { i: "book", t: "کتاب‌های دیجیتال", d: "مجموعه کتاب‌های PDF را بر اساس موضوع و توضیحات هر عنوان بررسی کنید." },
+              { i: "file-text", t: "انتخاب با جزئیات", d: "سرفصل، سطح و مدت هر دوره را در صفحه اختصاصی آن ببینید." },
+              { i: "infinity", t: "دسترسی آنلاین", d: "پس از تأیید سفارش، محتوای دیجیتال طبق شرایط استفاده در حساب کاربری قرار می‌گیرد." },
             ].map((f) => (
               <div key={f.t} className="feature-card">
                 <span className="feature-icon" aria-hidden="true">
@@ -123,7 +129,7 @@ export default function HomePage() {
               <p className="eyebrow">۰۱ — دوره‌های ویژه</p>
               <h2>مسیر یادگیری خود را آغاز کنید</h2>
               <p className="lede" style={{ margin: "10px 0 0" }}>
-                از مبانی تا فرمولاسیون پیشرفته؛ هر دوره طراحی شده تا در پایان، محصول واقعی بسازید.
+                دوره‌های ویدیویی را بر اساس موضوع، سطح، سرفصل و مدتِ درج‌شده در صفحه هر دوره مقایسه کنید.
               </p>
             </div>
             <Link href="/courses" className="link-more">
@@ -200,16 +206,16 @@ export default function HomePage() {
       {/* ------------------------------ روش ما ------------------------------ */}
       <section className="section section--pine">
         <div className="container">
-          <p className="eyebrow">۰۳ — روش آموزشی ما</p>
+          <p className="eyebrow">۰۳ — موضوع‌های آموزشی</p>
           <h2 style={{ maxWidth: "640px" }}>
-            یادگیری فرمولاسیون، یک مسیر چهارمرحله‌ای است
+            از شناخت مواد تا ارزیابی فرمولاسیون
           </h2>
           <div className="grid grid--4" style={{ marginTop: "40px" }}>
             {[
-              { n: "۱", t: "درک مفاهیم", d: "چرا هر جزء در فرمول حضور دارد؟" },
-              { n: "۲", t: "ساخت همراه مربی", d: "فرمول را خط‌به‌خط با هم می‌سازیم." },
-              { n: "۳", t: "آزمون و عیب‌یابی", d: "پایداری را می‌سنجیم و اصلاح می‌کنیم." },
-              { n: "۴", t: "محصول نهایی", d: "خروجی شما: فرمولی قابل تولید و مستند." },
+              { n: "۱", t: "مفاهیم پایه", d: "واژگان و اصولی را که در فرمولاسیون به‌کار می‌روند مرور کنید." },
+              { n: "۲", t: "انتخاب مواد", d: "کارکرد مواد اولیه و نقش آن‌ها در فرمول را بررسی کنید." },
+              { n: "۳", t: "طراحی و ارزیابی", d: "با سرفصل‌های طراحی فرمول و کنترل ویژگی‌های محصول آشنا شوید." },
+              { n: "۴", t: "مطالعه بیشتر", d: "برای جزئیات هر موضوع، مقاله‌ها و دوره‌های مرتبط را ببینید." },
             ].map((e) => (
               <div key={e.n}>
                 <div
@@ -237,41 +243,37 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ----------------------------- نظرات ----------------------------- */}
+      {/* --------------------------- مقاله‌های منتخب --------------------------- */}
       <section className="section">
         <div className="container">
-          <p className="eyebrow">۰۴ — تجربه هنرجویان</p>
-          <h2 style={{ marginBlockEnd: "32px" }}>آن‌ها چه می‌گویند</h2>
+          <div className="section-head">
+            <div>
+              <p className="eyebrow">۰۴ — از دانشنامه شروع کنید</p>
+              <h2>راهنماهای فرمولاسیون برای مسئله‌های واقعی</h2>
+              <p className="lede" style={{ margin: "10px 0 0" }}>
+                از عیب‌یابی امولسیون تا انتخاب نگهدارنده و طراحی شامپو؛ هر مقاله روی یک موضوع مشخص تمرکز دارد.
+              </p>
+            </div>
+            <Link href="/blog" className="link-more">
+              همه مقاله‌ها
+              <span aria-hidden="true">←</span>
+            </Link>
+          </div>
+
           <div className="grid grid--3 grid--loose">
             {[
-              {
-                t: "برای اولین بار توانستم فرمول کرم خودم را بنویسم و بعد از دو ماه هم پایدار بماند. انضباط آزمایشگاهی این دوره واقعاً فرق می‌کند.",
-                n: "مریم احمدی",
-                r: "فرمولیست مستقل",
-              },
-              {
-                t: "کتاب امولسیون‌ها مثل یک مربی کنار میز کارم است؛ هر وقت کرمی می‌شکند، اول همان جدول‌ها را چک می‌کنم.",
-                n: "سارا کریمی",
-                r: "بنیان‌گذار برند مراقبت پوست",
-              },
-              {
-                t: "پشتیبانی آموزشی دقیق و سریع است. سؤالاتم در همان جلسه پاسخ داده می‌شد و این برای من ارزش زیادی داشت.",
-                n: "علی رضایی",
-                r: "دانش‌آموخته دوره شوینده‌ها",
-              },
-            ].map((v) => (
-              <figure key={v.n} className="card quote-card" style={{ margin: 0 }}>
-                <div className="stars" aria-label="امتیاز ۵ از ۵" role="img">
-                  {[...Array(5)].map((_, i) => (
-                    <Icon key={i} name="star" size={15} />
-                  ))}
-                </div>
-                <blockquote style={{ margin: 0 }}>{v.t}</blockquote>
-                <figcaption>
-                  <strong style={{ display: "block" }}>{v.n}</strong>
-                  <span className="meta">{v.r}</span>
-                </figcaption>
-              </figure>
+              { href: "/blog/why-cream-separates", title: "جدایش فاز کرم", text: "نشانه‌ها و علت‌های احتمالی ناپایداری امولسیون را از هم تفکیک کنید." },
+              { href: "/blog/rheology-modifiers-gums-polymers-thixotropy", title: "رئولوژی و ویسکوزیته فرمول", text: "نقش پلیمرها و رفتار بافت در طراحی محصولات آرایشی را مرور کنید." },
+              { href: "/blog/sulfate-free-shampoo-formulation-viscosity-salt-curve-foam", title: "فرمولاسیون شامپو", text: "سورفکتانت، ویسکوزیته و کف را در طراحی شامپو بررسی کنید." },
+            ].map((item) => (
+              <Link key={item.href} href={item.href} className="card" style={{ padding: 24, textDecoration: "none", color: "inherit" }}>
+                <h3 className="card-title">{item.title}</h3>
+                <p className="card-sub" style={{ margin: 0 }}>{item.text}</p>
+                <span className="link-more" style={{ marginTop: "auto" }}>
+                  خواندن مقاله
+                  <span aria-hidden="true">←</span>
+                </span>
+              </Link>
             ))}
           </div>
         </div>
@@ -303,15 +305,15 @@ export default function HomePage() {
         <div className="container">
           <div className="cta-band">
             <div>
-              <h2>آماده‌اید اولین فرمول خود را بسازید؟</h2>
-              <p>همین امروز ثبت‌نام کنید و از دوره مبانی شروع کنید.</p>
+              <h2>به‌دنبال یادگیری فرمولاسیون هستید؟</h2>
+              <p>دوره‌های موجود و اطلاعات هرکدام را بررسی کنید؛ برای پرسش درباره انتخاب دوره با ما تماس بگیرید.</p>
             </div>
             <div className="cta-actions">
-              <Link href="/register" className="btn btn--gold btn--lg">
-                ثبت‌نام رایگان
+              <Link href="/courses" className="btn btn--gold btn--lg">
+                مشاهده دوره‌ها
               </Link>
               <Link href="/contact" className="btn--outline-light">
-                مشاوره رایگان
+                ارسال پرسش
               </Link>
             </div>
           </div>

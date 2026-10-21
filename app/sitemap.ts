@@ -39,12 +39,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  const articles: MetadataRoute.Sitemap = lireArticlesResumes().map((a) => ({
-    url: `${SITE_URL}/blog/${a.slug}`,
-    lastModified: a.date ? new Date(a.date) : auj,
-    changeFrequency: "yearly" as const,
-    priority: 0.6,
-  }));
+  const articles: MetadataRoute.Sitemap = lireArticlesResumes()
+    .filter((a) => !a.noindex)
+    .map((a) => ({
+      url: `${SITE_URL}/blog/${a.slug}`,
+      lastModified: a.date ? new Date(a.date) : auj,
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
+    }));
 
   return [...statiques, ...cours, ...livres, ...articles];
 }

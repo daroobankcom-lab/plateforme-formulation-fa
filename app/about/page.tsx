@@ -1,12 +1,18 @@
 import JsonLd from "@/components/JsonLd";
+import { lireArticlesResumes, lireCours, lireLivresPublies } from "@/lib/catalog";
+import { num } from "@/lib/store";
 import { alternates, SITE_URL } from "@/lib/seo";
 export const metadata = {
   ...alternates("/about"),
-  title: "درباره ما — کاسمتیک‌پرو",
-  description: "آکادمی تخصصی آموزش فرمولاسیون آرایشی و بهداشتی؛ رسالت آموزشی، روش کار و تیم علمی ما در یک نگاه.",
+  title: "درباره کاسمتیک‌پرو | آموزش فرمولاسیون آرایشی",
+  description: "با ساختار آموزشی کاسمتیک‌پرو آشنا شوید: دوره‌های فرمولاسیون آرایشی، کتاب‌های دیجیتال و مقالات تخصصی درباره محصولات پوست و مو.",
 };
 
 export default function AboutPage() {
+  const courseCount = lireCours().length;
+  const bookCount = lireLivresPublies().length;
+  const articleCount = lireArticlesResumes().filter((article) => !article.noindex).length;
+
   return (
     <main>
       <JsonLd
@@ -14,7 +20,7 @@ export default function AboutPage() {
           "@context": "https://schema.org",
           "@type": "AboutPage",
           name: "درباره کاسمتیک‌پرو",
-          description: "آکادمی تخصصی آموزش فرمولاسیون آرایشی و بهداشتی؛ رسالت آموزشی، روش کار و تیم علمی ما در یک نگاه.",
+          description: "مجموعه‌ای فارسی از دوره‌ها، کتاب‌های دیجیتال و مقاله‌های تخصصی درباره فرمولاسیون آرایشی و بهداشتی.",
           url: new URL("/about", SITE_URL).toString(),
           inLanguage: "fa-IR",
           mainEntity: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
@@ -23,10 +29,10 @@ export default function AboutPage() {
       <section className="page-hero">
         <div className="container">
           <p className="eyebrow">درباره ما</p>
-          <h1 style={{ marginBottom: 10 }}>آموزش فرمولاسیون، جدی و کاربردی</h1>
+          <h1 style={{ marginBottom: 10 }}>آموزش فرمولاسیون آرایشی و بهداشتی؛ ساختار و محتوا</h1>
           <p className="lede">
-            کاسمتیک‌پرو با هدف ساختن نسلی از فرمولیست‌های توانمند فارسی‌زبان شکل گرفت؛
-            کسانی که نه‌تنها دستور پخت را حفظ می‌کنند، بلکه می‌دانند چرا هر جزء در فرمول حضور دارد.
+            کاسمتیک‌پرو مجموعه‌ای فارسی از دوره‌ها، کتاب‌های دیجیتال و مقاله‌های تخصصی درباره طراحی
+            محصولات آرایشی و بهداشتی است؛ از شناخت مواد اولیه و فرایند ساخت تا پایداری و کنترل کیفیت.
           </p>
         </div>
       </section>
@@ -44,18 +50,19 @@ export default function AboutPage() {
               <p className="eyebrow">چرا ما متفاوتیم؟</p>
               <h2 style={{ fontSize: "1.6rem", marginTop: 4 }}>انضباط آزمایشگاهی، به زبان ساده</h2>
               <p>
-                آموزش فرمولاسیون وقتی ارزش دارد که به محصول واقعی منجر شود. در تمام دوره‌ها و کتاب‌های ما،
-                تمرکز بر «ساختن» است: از نوشتن بریف محصول تا آزمون پایداری و مستندسازی فرمول.
+                محتوای آموزشی از مبانی طراحی فرمول تا موضوعات تخصصی پوست، مو، شوینده، صابون و ارزیابی
+                محصول را پوشش می‌دهد. هدف، توضیح نقش مواد و مراحل تصمیم‌گیری در کنار فرمول‌نویسی است.
               </p>
               <p>
-                ما به انضباط آزمایشگاهی باور داریم: اندازه‌گیری، ثبت، تکرار و عیب‌یابی. همین انضباط است
-                که تفاوت میان یک محصول دست‌ساز و یک محصول حرفه‌ای را رقم می‌زند.
+                در هر موضوع می‌توانید ابتدا مقاله یا کتاب مرتبط را مرور کنید و سپس از میان دوره‌های
+                ویدیویی، مسیر متناسب با سطح و مسئله خود را انتخاب کنید. ادعاهای ایمنی و کارایی محصول
+                نهایی همچنان به آزمون و بررسی تخصصی نیاز دارند.
               </p>
               <div className="about-stats">
                 {[
-                  { n: "+۱٬۲۰۰", t: "هنرجو" },
-                  { n: "۳۱", t: "دوره تخصصی" },
-                  { n: "۵۵", t: "کتاب دیجیتال" },
+                  { n: num(courseCount), t: "دوره ویدیویی" },
+                  { n: num(bookCount), t: "کتاب دیجیتال" },
+                  { n: num(articleCount), t: "مقاله آموزشی" },
                 ].map((s) => (
                   <div key={s.t}>
                     <div className="stat__n" style={{ color: "var(--forest-700)" }}>{s.n}</div>
@@ -73,9 +80,9 @@ export default function AboutPage() {
           <h2 style={{ textAlign: "center", marginBlockEnd: "36px" }}>ارزش‌های ما</h2>
           <div className="grid grid--3 grid--loose">
             {[
-              { t: "صحت علمی", d: "هر محتوا پیش از انتشار، از فیلتر دانش فنی و تجربه عملی می‌گذرد." },
-              { t: "کاربردپذیری", d: "آنچه آموزش می‌دهیم را خودمان در آزمایشگاه اجرا کرده‌ایم." },
-              { t: "دسترسی عادلانه", d: "قیمت‌گذاری منصفانه و پشتیبانی واقعی، حق هر یادگیرنده است." },
+              { t: "ساختار آموزشی", d: "مقاله‌ها، کتاب‌ها و دوره‌ها موضوعات فرمولاسیون را از مبانی تا انتخاب مواد و فرایند ساخت پوشش می‌دهند." },
+              { t: "شفافیت درباره آزمون", d: "محتوای آموزشی جایگزین آزمون ایمنی، کنترل کیفیت یا تأیید مقرراتی محصول نهایی نیست." },
+              { t: "یادگیری فارسی", d: "منابع دیجیتال و دوره‌های فارسی درباره محصولات پوست، مو، شوینده و موضوعات مرتبط را یک‌جا مرور کنید." },
             ].map((v, i) => (
               <div key={v.t} className="feature-card" style={{ textAlign: "start" }}>
                 <span className="feature-icon" aria-hidden="true" style={{ background: "var(--saffron-50)", borderColor: "var(--saffron-100)", color: "var(--saffron-700)", fontSize: ".9rem", fontWeight: 800 }}>

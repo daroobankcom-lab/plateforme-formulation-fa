@@ -10,8 +10,8 @@ export const dynamic = "force-dynamic";
 
 export const metadata = {
   ...alternates("/books"),
-  title: "فروشگاه کتاب دیجیتال — کاسمتیک‌پرو",
-  description: "کتاب‌های دیجیتال فرمولاسیون آرایشی: خرید فوری، دانلود نامحدود، دسترسی دائمی.",
+  title: "کتاب فرمولاسیون آرایشی و بهداشتی | کاسمتیک‌پرو",
+  description: "مجموعه ۵۵ کتاب دیجیتال PDF درباره فرمولاسیون محصولات آرایشی، مراقبت پوست و مو، مواد اولیه، صابون‌سازی، ایمنی و آزمون پایداری.",
 };
 
 export default function BooksPage() {
@@ -20,7 +20,7 @@ export default function BooksPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "فروشگاه کتاب دیجیتال فرمولاسیون آرایشی",
+    name: "کتاب‌های فرمولاسیون آرایشی و بهداشتی",
     url: new URL("/books", SITE_URL).toString(),
     inLanguage: "fa-IR",
     mainEntity: {
@@ -47,10 +47,10 @@ export default function BooksPage() {
         <div className="container page-hero__row">
           <div>
             <p className="eyebrow">فروشگاه کتاب</p>
-            <h1 style={{ marginBottom: 10 }}>کتاب‌های دیجیتال</h1>
+            <h1 style={{ marginBottom: 10 }}>کتاب‌های فرمولاسیون آرایشی و بهداشتی</h1>
             <p className="lede">
-              کتاب‌هایی که در آزمایشگاه نوشته شده‌اند: روش کار، پروتکل‌ها و فایل‌های آماده چاپ.
-              بلافاصله پس از خرید، در «کتابخانه من» قابل دانلود می‌شوند.
+              ۵۵ کتاب دیجیتال درباره فرمولاسیون محصولات پوست و مو، شوینده‌ها، صابون، مواد اولیه،
+              نگهدارنده‌ها و کنترل کیفیت. در صفحه هر عنوان، موضوع، فهرست و مشخصات فایل PDF را بررسی کنید.
             </p>
           </div>
           <span className="pill">{num(livres.length)} عنوان منتشرشده</span>

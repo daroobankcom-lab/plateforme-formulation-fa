@@ -7,8 +7,8 @@ export const dynamic = "force-dynamic";
 
 export const metadata = {
   ...alternates("/faq"),
-  title: "پرسش‌های متداول — کاسمتیک‌پرو",
-  description: "پاسخ پرسش‌های پرتکرار درباره دوره‌های ویدیویی، کتاب‌های تخصصی، گواهی‌نامه پایان دوره و شیوهٔ خرید.",
+  title: "پرسش‌های متداول دوره و کتاب فرمولاسیون | کاسمتیک‌پرو",
+  description: "پاسخ پرسش‌های رایج درباره دوره‌های فرمولاسیون آرایشی، کلاس آنلاین، کتاب‌های PDF، پیش‌نیازها، دسترسی و پشتیبانی آموزشی.",
 };
 
 export default function FaqPage() {
@@ -30,7 +30,7 @@ export default function FaqPage() {
       <section className="page-hero">
         <div className="container" style={{ maxWidth: 860 }}>
           <p className="eyebrow">راهنما</p>
-          <h1 style={{ marginBottom: 10 }}>پرسش‌های متداول</h1>
+          <h1 style={{ marginBottom: 10 }}>پرسش‌های متداول درباره دوره‌ها و کتاب‌ها</h1>
           <p className="lede">
             اگر پاسخ خود را اینجا پیدا نکردید، از <Link href="/contact">صفحه تماس</Link> با ما در میان بگذارید.
           </p>

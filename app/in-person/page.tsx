@@ -5,40 +5,34 @@ import { alternates, SITE_URL } from "@/lib/seo";
 
 export const metadata = {
   ...alternates("/in-person"),
-  title: "آموزش حضوری فرمولاسیون آرایشی در ایران — کاسمتیک‌پرو",
-  description: "کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی؛ ساخت محصول در آزمایشگاه، گروه کوچک، بازخورد مستقیم مدرس و گواهی پایان دوره.",
+  title: "کارگاه حضوری فرمولاسیون آرایشی | کاسمتیک‌پرو",
+  description: "کارگاه حضوری فرمولاسیون آرایشی و بهداشتی درباره کرم، شامپو و پایداری محصول؛ شهر، تاریخ، ظرفیت و شهریه هر نوبت پس از نهایی‌شدن برنامه اعلام می‌شود.",
 };
 
 const ATELIERS = [
   {
     icon: "droplets" as const,
-    title: "کارگاه کرم و امولسیون",
-    text: "ساخت یک لوسیون و یک کرم پایدار؛ انتخاب امولسیفایر، کنترل دما، همگن‌سازی و ارزیابی بافت.",
-    duration: "۲ روز · ۱۲ ساعت",
-    level: "مبتدی تا متوسط",
+    title: "کرم و امولسیون",
+    text: "موضوع‌های قابل بررسی: انتخاب امولسیفایر، ترتیب افزودن، فرایند ساخت و ارزیابی بافت.",
   },
   {
     icon: "droplet" as const,
-    title: "کارگاه شوینده و شامپو",
-    text: "طراحی سامانه سورفکتانت، کنترل کف و ملایمت، تنظیم ویسکوزیته، pH و نگهدارنده.",
-    duration: "۲ روز · ۱۰ ساعت",
-    level: "متوسط",
+    title: "شوینده و شامپو",
+    text: "موضوع‌های قابل بررسی: سامانه سورفکتانت، کف، ویسکوزیته، pH و انتخاب نگهدارنده.",
   },
   {
     icon: "flask" as const,
-    title: "کارگاه عیب‌یابی و پایداری",
-    text: "بررسی فرمول‌های واقعی هنرجویان، آزمون سانتریفیوژ و چرخه دمایی، تحلیل شکست و اصلاح فرمول.",
-    duration: "۱ روز · ۷ ساعت",
-    level: "پیشرفته",
+    title: "عیب‌یابی و پایداری",
+    text: "موضوع‌های قابل بررسی: طراحی آزمون، مشاهده ناپایداری و شیوه مستندسازی نتایج.",
   },
 ];
 
 const JSON_LD = {
   "@context": "https://schema.org",
-  "@type": "Course",
-  name: "کارگاه حضوری فرمولاسیون آرایشی",
+  "@type": "WebPage",
+  name: "اطلاعات کارگاه حضوری فرمولاسیون آرایشی",
   description:
-    "کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی؛ ساخت محصول در آزمایشگاه، گروه کوچک، بازخورد مستقیم مدرس و گواهی پایان دوره.",
+    "موضوعات پیشنهادی کارگاه حضوری فرمولاسیون آرایشی و بهداشتی؛ شهر، تاریخ، ظرفیت، پیش‌نیاز و شهریه پس از نهایی‌شدن هر نوبت اعلام می‌شود.",
   url: new URL("/in-person", SITE_URL).toString(),
   inLanguage: "fa-IR",
   provider: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
@@ -52,26 +46,26 @@ export default function InPersonPage() {
         <div className="container hero__inner">
           <div className="hero__titles">
             <p className="eyebrow">آموزش در کارگاه</p>
-            <h1>دوره‌های حضوری فرمولاسیون آرایشی و بهداشتی</h1>
+            <h1>کارگاه حضوری فرمولاسیون آرایشی و بهداشتی</h1>
             <p className="hero__lede">
-              مواد را وزن کنید، فرمول را بسازید و نتیجه را همان‌جا کنار مدرس تحلیل کنید. کارگاه‌های
-              حضوری در گروه‌های کوچک برگزار می‌شوند تا هر هنرجو زمان کافی برای کار عملی و پرسش داشته باشد.
+              این صفحه موضوع‌های پیشنهادی برای کارگاه حضوری فرمولاسیون را معرفی می‌کند. زمان، شهر،
+              ظرفیت، شهریه و شرایط هر نوبت هنوز باید نهایی و از طریق صفحه تماس تأیید شود.
             </p>
             <div className="hero-actions">
               <Link href="/contact" className="btn btn--gold btn--lg">درخواست برنامه و ثبت علاقه‌مندی</Link>
               <a href="#workshops" className="btn--outline-light">مشاهده کارگاه‌ها</a>
             </div>
           </div>
-          <aside className="mode-summary" aria-label="مشخصات آموزش حضوری">
+          <aside className="mode-summary" aria-label="اطلاعات موردنیاز برای هر نوبت">
             <span className="feature-icon" style={{ background: "rgba(242,239,228,.1)", borderColor: "var(--inverse-border)", color: "var(--saffron-300)" }} aria-hidden="true">
               <Icon name="users" size={22} />
             </span>
-            <h2>یادگیری واقعی پشت میز آزمایشگاه</h2>
+            <h2>اطلاعاتی که باید برای هر نوبت تأیید شود</h2>
             <ul className="checklist" style={{ color: "var(--inverse-muted)" }}>
-              <li>گروه کوچک و بازخورد مستقیم مدرس</li>
-              <li>مواد اولیه و تجهیزات کارگاهی</li>
-              <li>جزوه، پروتکل ساخت و برگه ثبت نتایج</li>
-              <li>گواهی پایان کارگاه</li>
+              <li>شهر، محل و تاریخ برگزاری</li>
+              <li>ظرفیت، سطح و پیش‌نیازها</li>
+              <li>محتوا، امکانات و وسایل موردنیاز</li>
+              <li>شهریه و شرایط ثبت‌نام</li>
             </ul>
           </aside>
         </div>
@@ -79,10 +73,10 @@ export default function InPersonPage() {
 
       <section className="strip">
         <div className="container strip__grid">
-          <div className="strip__cell"><strong>۱۰۰٪ عملی</strong><span>ساخت محصول توسط خود هنرجو</span></div>
-          <div className="strip__cell"><strong>ظرفیت محدود</strong><span>برای حفظ کیفیت آموزش</span></div>
-          <div className="strip__cell"><strong>در ایران</strong><span>محل دقیق با هر نوبت اعلام می‌شود</span></div>
-          <div className="strip__cell"><strong>پشتیبانی</strong><span>پیگیری پرسش‌ها پس از کارگاه</span></div>
+          <div className="strip__cell"><strong>موضوع‌ها</strong><span>کرم، امولسیون، شامپو و پایداری</span></div>
+          <div className="strip__cell"><strong>زمان</strong><span>پس از نهایی‌شدن برنامه اعلام می‌شود</span></div>
+          <div className="strip__cell"><strong>مکان</strong><span>شهر هر نوبت باید تأیید شود</span></div>
+          <div className="strip__cell"><strong>هزینه</strong><span>شهریه پیش از ثبت‌نام اعلام می‌شود</span></div>
         </div>
       </section>
 
@@ -90,11 +84,11 @@ export default function InPersonPage() {
         <div className="container">
           <div className="section-head">
             <div>
-              <p className="eyebrow">کارگاه‌های پیشنهادی</p>
-              <h2 style={{ margin: 0 }}>یک موضوع، یک خروجی قابل اندازه‌گیری</h2>
+              <p className="eyebrow">موضوع‌های پیشنهادی</p>
+              <h2 style={{ margin: 0 }}>موضوع‌های قابل بررسی در کارگاه حضوری</h2>
             </div>
             <p className="lede" style={{ margin: 0 }}>
-              تاریخ، شهر محل برگزاری، ظرفیت و شهریه هر نوبت پس از قطعی‌شدن برنامه اعلام می‌شود.
+              این موارد فهرست موضوعی هستند، نه برنامه قطعی. جزئیات هر کارگاه پس از تأیید برگزارکننده اعلام خواهد شد.
             </p>
           </div>
           <div className="grid grid--3 grid--loose">
@@ -104,8 +98,7 @@ export default function InPersonPage() {
                   <Icon name={item.icon} size={22} />
                 </span>
                 <div className="mode-card__badges">
-                  <span className="badge badge--pine">{item.level}</span>
-                  <span className="badge badge--line">{item.duration}</span>
+                  <span className="badge badge--line">موضوع پیشنهادی</span>
                 </div>
                 <h3>{item.title}</h3>
                 <p>{item.text}</p>
@@ -120,21 +113,21 @@ export default function InPersonPage() {
         <div className="container mode-two">
           <div>
             <p className="eyebrow">روند حضور</p>
-            <h2>از انتخاب کارگاه تا محصول نهایی</h2>
+            <h2>چطور درباره برگزاری کارگاه اطلاعات بگیرید</h2>
             <ol className="steps">
-              <li><span>۱</span><div><strong>ثبت علاقه‌مندی</strong><p>موضوع موردنظر، سطح تجربه و شهر خود را برای ما بفرستید.</p></div></li>
-              <li><span>۲</span><div><strong>دریافت برنامه قطعی</strong><p>تاریخ، نشانی، ظرفیت، شهریه و فهرست وسایل شخصی اعلام می‌شود.</p></div></li>
-              <li><span>۳</span><div><strong>کار عملی هدایت‌شده</strong><p>هر مرحله را اجرا، اندازه‌گیری و در برگه ساخت ثبت می‌کنید.</p></div></li>
-              <li><span>۴</span><div><strong>ارزیابی و پشتیبانی</strong><p>محصول، فرمول و نتایج شما مرور می‌شود و گواهی دریافت می‌کنید.</p></div></li>
+              <li><span>۱</span><div><strong>ارسال درخواست</strong><p>موضوع موردنظر، سطح تجربه و شهر پیشنهادی خود را در فرم تماس بنویسید.</p></div></li>
+              <li><span>۲</span><div><strong>تأیید امکان برگزاری</strong><p>برگزاری هر موضوع و شهر باید جداگانه بررسی و نهایی شود.</p></div></li>
+              <li><span>۳</span><div><strong>دریافت جزئیات</strong><p>در صورت برنامه‌ریزی، تاریخ، نشانی، ظرفیت، شهریه و پیش‌نیازها اعلام می‌شود.</p></div></li>
+              <li><span>۴</span><div><strong>تصمیم برای ثبت‌نام</strong><p>پس از دریافت شرایط کامل، می‌توانید درباره ثبت‌نام تصمیم بگیرید.</p></div></li>
             </ol>
           </div>
           <aside className="panel mode-note">
-            <h2>برای چه کسانی مناسب است؟</h2>
-            <p>فرمولیست‌های تازه‌کار، صاحبان برند، مسئولان تولید و علاقه‌مندانی که می‌خواهند پیش از سرمایه‌گذاری، فرایند آزمایشگاهی را تجربه کنند.</p>
+            <h2>مخاطبان احتمالی</h2>
+            <p>موضوع‌های پیشنهادی می‌توانند برای فرمولیست‌های تازه‌کار، صاحبان برند و مسئولان تولید جالب باشند؛ سطح و پیش‌نیاز هر نوبت باید جداگانه اعلام شود.</p>
             <hr className="hairline" style={{ margin: "20px 0" }} />
-            <h3>کارگاه اختصاصی سازمانی</h3>
-            <p>برای آزمایشگاه‌ها و تیم‌های تولید، امکان طراحی محتوای اختصاصی بر اساس تجهیزات و محصولات مجموعه وجود دارد.</p>
-            <Link href="/contact" className="btn btn--primary btn--block">درخواست مشاوره</Link>
+            <h3>درخواست گروهی یا سازمانی</h3>
+            <p>اگر برای تیم خود کارگاه حضوری می‌خواهید، موضوع، شهر و تعداد افراد را ارسال کنید تا امکان برگزاری بررسی شود.</p>
+            <Link href="/contact" className="btn btn--primary btn--block">ارسال درخواست</Link>
           </aside>
         </div>
       </section>
@@ -143,11 +136,12 @@ export default function InPersonPage() {
         <div className="container">
           <div className="cta-band">
             <div>
-              <h2>امکان حضور در کارگاه را ندارید؟</h2>
-              <p>در کلاس آنلاین زنده از هر شهر ایران شرکت کنید یا آموزش‌های ویدیویی را با برنامه خودتان ببینید.</p>
+              <p className="eyebrow" style={{ color: "var(--saffron-300)" }}>گزینه دیگر</p>
+              <h2>اگر ترجیح می‌دهید از راه دور یاد بگیرید</h2>
+              <p>برای اطلاع از امکان کلاس آنلاین زنده، درباره برنامه هر نوبت پرس‌وجو کنید؛ دوره‌های ویدیویی را نیز می‌توانید با برنامه خودتان بررسی کنید.</p>
             </div>
             <div className="cta-actions">
-              <Link href="/distance-learning" className="btn btn--gold">آموزش آنلاین زنده</Link>
+              <Link href="/distance-learning" className="btn btn--gold">درخواست اطلاعات کلاس آنلاین</Link>
               <Link href="/courses" className="btn--outline-light">۳۱ دوره ویدیویی</Link>
             </div>
           </div>
