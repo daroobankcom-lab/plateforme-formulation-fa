@@ -618,7 +618,7 @@ img { max-width: 100%; height: auto; }
     box-shadow var(--dur-slow) var(--ease-out-quint),
     border-color var(--dur-med) var(--ease-standard);
 }
-.card:hover {
+a.card:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-l);
   border-color: var(--card-hover-border);
@@ -1863,4 +1863,239 @@ img { max-width: 100%; height: auto; }
   .site-header, .site-footer, .cta-band, .skip-link { display: none !important; }
   body { background: #fff; }
   .card, .panel { box-shadow: none; }
+}
+
+/* --------------------------- فضای دوره (LMS) --------------------------- */
+/* Espace d'apprentissage réservé aux inscrits. Uniquement des tokens du
+   thème ; propriétés logiques (RTL) ; pas de valeur hors charte. */
+.espace__head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-block-end: 22px;
+}
+.espace__jauge {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.espace__jauge-piste {
+  flex: 1 1 220px;
+  block-size: 8px;
+  border-radius: 999px;
+  background: var(--surface-3);
+  overflow: hidden;
+}
+.espace__jauge-piste > span {
+  display: block;
+  block-size: 100%;
+  inline-size: var(--p, 0%);
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--primary), var(--ok));
+  transition: inline-size var(--dur-slow, 520ms) var(--ease-out-quint, ease);
+}
+.espace__modules {
+  display: grid;
+  gap: 18px;
+  margin-block-start: 26px;
+}
+.espace__module { padding: 22px 24px 8px; }
+.espace__module-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-block-end: 8px;
+}
+.espace__module-head h2 {
+  font-size: 1.08rem;
+  margin: 0;
+  line-height: 1.7;
+}
+.espace__module ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: none;
+}
+.espace__module li + li { border-block-start: 1px solid var(--border); }
+.espace__module li a {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 2px;
+  color: var(--text);
+  text-decoration: none;
+  border-radius: 10px;
+  transition: color var(--dur-med, 200ms) ease;
+}
+.espace__module li a:hover strong { color: var(--primary-hover); }
+.espace__module li a:hover .espace__dot { border-color: var(--primary); color: var(--primary); }
+.espace__dot {
+  flex: none;
+  inline-size: 30px;
+  block-size: 30px;
+  margin-block-start: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  transition: border-color var(--dur-med, 200ms) ease, color var(--dur-med, 200ms) ease, background var(--dur-med, 200ms) ease;
+}
+.espace__dot.is-fait {
+  background: var(--ok);
+  border-color: var(--ok);
+  color: #fff;
+}
+.espace__lecon-txt { display: flex; flex-direction: column; gap: 2px; }
+.espace__lecon-txt strong { font-size: 0.98rem; line-height: 1.7; transition: color var(--dur-med, 200ms) ease; }
+.espace__lecon-txt small { color: var(--text-muted); font-size: 0.82rem; line-height: 1.7; }
+.espace__sources { padding: 20px 24px; margin-block-start: 26px; background: var(--surface-2); }
+.espace__sources h2 { font-size: 1rem; margin: 0 0 10px; }
+.espace__sources ol { margin: 0; padding-inline-start: 22px; display: grid; gap: 8px; }
+.espace__sources li { font-size: 0.86rem; line-height: 1.8; color: var(--text-muted); }
+
+.lecon { max-inline-size: 46rem; }
+.lecon__fil {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  margin-block-end: 18px;
+}
+.lecon__fil a { color: var(--primary); text-decoration: none; font-weight: 600; }
+.lecon__fil a:hover { text-decoration: underline; }
+.lecon__head h1 { font-size: clamp(1.35rem, 2.6vw, 1.75rem); line-height: 1.75; margin: 0 0 8px; }
+.lecon__objectif {
+  margin: 0 0 22px;
+  padding: 10px 16px;
+  border-inline-start: 3px solid var(--accent);
+  background: var(--accent-tint);
+  border-radius: 0 10px 10px 0;
+  font-size: 0.92rem;
+  line-height: 1.8;
+  color: var(--text);
+}
+.lecon__corps { font-size: 1rem; line-height: 2.05; }
+.lecon__corps h2 { font-size: 1.12rem; margin-block: 26px 10px; line-height: 1.7; }
+.lecon__corps p { margin: 0 0 14px; }
+.lecon__corps ul { margin: 0 0 16px; padding-inline-start: 22px; display: grid; gap: 7px; }
+.lecon__corps li::marker { color: var(--primary); }
+.bloc-note {
+  margin: 18px 0;
+  padding: 14px 18px;
+  background: var(--blush-l);
+  border: 1px solid var(--danger-border);
+  border-inline-start: 4px solid var(--danger);
+  border-radius: 12px;
+  font-size: 0.92rem;
+  line-height: 1.9;
+}
+.lecon__video { inline-size: 100%; border-radius: 14px; margin-block: 18px; }
+.lecon__retenir {
+  margin-block: 28px 8px;
+  padding: 18px 22px;
+  background: var(--mint-l);
+  border: 1px solid var(--ok-border);
+  border-radius: 14px;
+}
+.lecon__retenir h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.98rem;
+  margin: 0 0 10px;
+  color: var(--forest-800);
+}
+.lecon__retenir ul { margin: 0; padding-inline-start: 20px; display: grid; gap: 7px; }
+.lecon__retenir li { font-size: 0.92rem; line-height: 1.9; }
+.lecon__quiz { margin-block: 28px 8px; }
+.lecon__quiz h2 { font-size: 1.12rem; margin-block-end: 6px; }
+.lecon__quiz details {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  margin-block-end: 10px;
+  overflow: clip;
+}
+.lecon__quiz summary {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 13px 16px;
+  cursor: pointer;
+  font-weight: 600;
+  line-height: 1.8;
+  list-style: none;
+}
+.lecon__quiz summary::-webkit-details-marker { display: none; }
+.lecon__quiz summary:hover { color: var(--primary-hover); }
+.lecon__quiz-n {
+  flex: none;
+  inline-size: 24px;
+  block-size: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--surface-3);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.lecon__quiz details[open] summary { border-block-end: 1px dashed var(--border); }
+.lecon__quiz details p { margin: 0; padding: 13px 16px; line-height: 2; font-size: 0.94rem; }
+.lecon__sources { margin-block: 22px 0; font-size: 0.82rem; color: var(--text-faint); line-height: 1.9; }
+.lecon__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-block: 30px 10px;
+  padding-block-start: 22px;
+  border-block-start: 1px solid var(--border);
+}
+.lecon__ok {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--ok-tint);
+  border: 1px solid var(--ok-border);
+  color: var(--forest-800);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+.lecon__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-block-start: 18px;
+}
+.espace-cta {
+  margin-block-start: 16px;
+  padding: 16px 18px;
+  border: 1px solid var(--ok-border);
+  background: var(--ok-tint);
+  border-radius: 14px;
+  color: var(--forest-800);
+}
+@media (max-width: 720px) {
+  .espace__module { padding: 18px 18px 6px; }
+  .lecon__nav { flex-direction: column; align-items: stretch; }
+  .lecon__nav .btn { text-align: center; }
 }

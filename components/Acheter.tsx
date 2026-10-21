@@ -31,7 +31,7 @@ export default function Acheter(props: {
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || "خرید در حال حاضر ممکن نیست.");
       setOk(true);
-      window.location.href = props.type === "book" ? "/books/confirmation/" + props.slug : "/account?welcome=1";
+      window.location.href = props.type === "book" ? "/books/confirmation/" + props.slug : "/courses/" + props.slug + "/espace";
     } catch (e: any) {
       setErreur(e.message || "خطایی رخ داد.");
       setEnCours(false);

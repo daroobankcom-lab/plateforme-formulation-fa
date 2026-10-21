@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { lireCours, lireCoursParSlug } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
 import Acheter from "@/components/Acheter";
+import DejaInscrit from "@/components/DejaInscrit";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
 import { alternates, SITE_URL, titreSeoMarque, descriptionSeo, resumeComplet, offreCatalogue } from "@/lib/seo";
@@ -166,6 +167,7 @@ export default async function CourseDetailPage({ params }: Props) {
                   {toman(cours.prix)}
                 </div>
                 <Acheter type="course" slug={cours.slug} titre={cours.titre} />
+                <DejaInscrit slug={cours.slug} />
                 <ul className="checklist" style={{ marginTop: 18, fontSize: "0.9rem" }}>
                   <li>دسترسی به محتوای خریداری‌شده طبق شرایط استفاده</li>
                   <li>به‌روزرسانی همان محصول طبق شرایط استفاده</li>
