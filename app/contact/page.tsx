@@ -4,9 +4,9 @@ import { alternates, SITE_URL } from "@/lib/seo";
 
 export const metadata = {
   ...alternates("/contact"),
-  title: "تماس با ما — کاسمتیک‌پرو",
+  title: "تماس و مشاوره دوره فرمولاسیون | کاسمتیک‌پرو",
   description:
-    "سؤال، مشاوره یا پیشنهاد خود را با تیم کاسمتیک‌پرو در میان بگذارید؛ پاسخ ما معمولاً در کمتر از ۲۴ ساعت کاری ارسال می‌شود.",
+    "برای پرسش درباره دوره‌های فرمولاسیون آرایشی و بهداشتی، کتاب‌های دیجیتال یا همکاری آموزشی، پیام خود را از طریق فرم تماس ارسال کنید.",
 };
 
 export default function ContactPage() {
@@ -16,8 +16,8 @@ export default function ContactPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "ContactPage",
-          name: "تماس با کاسمتیک‌پرو",
-          description: "سؤال، مشاوره یا پیشنهاد خود را با تیم کاسمتیک‌پرو در میان بگذارید.",
+          name: "تماس و مشاوره کاسمتیک‌پرو",
+          description: "برای پرسش درباره دوره‌ها، کتاب‌های دیجیتال یا همکاری آموزشی، از فرم تماس استفاده کنید.",
           url: new URL("/contact", SITE_URL).toString(),
           inLanguage: "fa-IR",
           publisher: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
@@ -26,10 +26,10 @@ export default function ContactPage() {
       <section className="section section--tight">
         <div className="container" style={{ maxWidth: 720 }}>
           <p className="eyebrow">تماس با ما</p>
-          <h1 style={{ fontSize: "2.25rem" }}>گفت‌وگو کنیم</h1>
+          <h1 style={{ fontSize: "2.25rem" }}>مشاوره و تماس درباره دوره‌های فرمولاسیون</h1>
           <p className="lede">
-            برای مشاوره آموزشی، ثبت‌نام گروهی یا هر پرسشی، پیام خود را بفرستید؛
-            در اولین فرصت پاسخ می‌دهیم.
+            برای انتخاب دوره، پرسش درباره کتاب‌های آموزشی یا درخواست همکاری، موضوع و پیام خود را
+            از طریق فرم زیر بفرستید.
           </p>
 
           <form
@@ -73,9 +73,9 @@ export default function ContactPage() {
 
           <div className="grid grid--3" style={{ marginTop: 36 }}>
             {[
-              { t: "ایمیل", d: "info@cosmetique-pro.example", i: "✉️" },
-              { t: "ساعات پاسخ‌گویی", d: "شنبه تا پنجشنبه، ۹ تا ۱۷", i: "🕘" },
-              { t: "پشتیبانی آموزشی", d: "پاسخ در کمتر از ۲۴ ساعت", i: "💬" },
+              { t: "مشاوره آموزشی", d: "برای انتخاب دوره یا کتاب، موضوع را در فرم بنویسید.", i: "📚" },
+              { t: "ثبت‌نام گروهی", d: "درخواست خود و تعداد افراد را در پیام ذکر کنید.", i: "👥" },
+              { t: "ارسال درخواست", d: "فرم برای ثبت پرسش شماست؛ زمان پاسخ‌گویی عمومی اعلام نشده است.", i: "💬" },
             ].map((x) => (
               <div key={x.t} className="card" style={{ padding: 22 }}>
                 <div style={{ fontSize: "1.5rem", marginBottom: 8 }}>{x.i}</div>

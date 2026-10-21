@@ -55,6 +55,8 @@ export type Article = {
   tempsLecture?: number;
   blocs: BlocArticle[];
   publie: boolean;
+  /** Keep accessible for visitors, but exclude from search while content is duplicated. */
+  noindex?: boolean;
 };
 
 export type Qa = { q: string; a: string };
@@ -71,7 +73,7 @@ export type Qa = { q: string; a: string };
  */
 export type ArticleResume = Pick<
   Article,
-  "slug" | "titre" | "extrait" | "categorie" | "date" | "auteur" | "image" | "tempsLecture"
+  "slug" | "titre" | "extrait" | "categorie" | "date" | "auteur" | "image" | "tempsLecture" | "noindex"
 >;
 
 export function lireArticlesResumes(): ArticleResume[] {
@@ -86,6 +88,7 @@ export function lireArticlesResumes(): ArticleResume[] {
       auteur: a.auteur,
       image: a.image,
       tempsLecture: a.tempsLecture,
+      noindex: a.noindex,
     }));
 }
 

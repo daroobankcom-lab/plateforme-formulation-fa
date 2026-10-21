@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props) {
   // description éditoriale complète : plus aucune meta description tronquée.
   const source = livre && /…$/.test((livre.resume ?? "").trim()) ? livre.description : livre?.resume;
   return {
-    title: titreSeoMarque(livre?.titre, "کتاب‌ها"),
+    title: titreSeoMarque(livre?.titre, "کاسمتیک‌پرو"),
     description: descriptionSeo(source),
     ...alternates(`/books/${slug}`),
   };
