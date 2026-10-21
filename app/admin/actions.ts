@@ -15,6 +15,7 @@ import { modifierJson, slugifier } from "@/lib/store";
 import { ipClient, tentative, reinitialiser } from "@/lib/rate-limit";
 import { lireArticle, lireLivre, lireLivres, lireTousArticles, slugLibreLivre, type Article, type BlocArticle, type Livre } from "@/lib/catalog";
 import { enregistrerFichier } from "@/lib/files";
+import { definirVideo, retirerVideo, definirLibrary } from "@/lib/videos";
 import { empreinteArticle, genererVariante, lireVariantes, modifierVariante, plateforme, publierVariante } from "@/lib/distribution";
 
 /* اکشن‌های پنل مدیریت — هر تغییری ابتدا نشست مدیر را بررسی می‌کند. */
@@ -315,4 +316,45 @@ export async function marquerMessageLu(fd: FormData): Promise<void> {
   );
   revalidatePath("/admin/orders");
   retourner("/admin/orders", "ok", "پیام خوانده‌شده علامت خورد.");
+}
+
+
+/* ------------------------------- Vidéos (Bunny Stream) ------------------------------- */
+
+export async function enregistrerVideoAdmin(fd: FormData): Promise<void> {
+  await exigerAdmin();
+  const cours = texte(fd, "cours");
+  const lecon = Number(texte(fd, "lecon"));
+  const retour = "/admin/videos" + (cours ? "?cours=" + encodeURIComponent(cours) : "");
+  if (!cours || !Number.isInteger(lecon) || lecon < 1) {
+    retourner(retour, "ko", "دوره یا شمارهٔ درس نامعتبر است.");
+  }
+  const duree = nombre(fd, "duree", 0);
+  const res = definirVideo(cours, lecon, texte(fd, "video"), duree > 0 ? duree : undefined);
+  if (!res.ok) retourner(retour, "ko", res.message);
+  revalidatePath(`/courses/${cours}/espace`);
+  retourner(retour, "ok", `ویدیوی درس ${lecon} ذخیره شد.`);
+}
+
+export async function retirerVideoAdmin(fd: FormData): Promise<void> {
+  await exigerAdmin();
+  const cours = texte(fd, "cours");
+  const lecon = Number(texte(fd, "lecon"));
+  const retour = "/admin/videos" + (cours ? "?cours=" + encodeURIComponent(cours) : "");
+  if (!cours || !Number.isInteger(lecon) || lecon < 1) {
+    retourner(retour, "ko", "دوره یا شمارهٔ درس نامعتبر است.");
+  }
+  retirerVideo(cours, lecon);
+  revalidatePath(`/courses/${cours}/espace`);
+  retourner(retour, "ok", `ویدیوی درس ${lecon} حذف شد.`);
+}
+
+export async function enregistrerLibraryAdmin(fd: FormData): Promise<void> {
+  await exigerAdmin();
+  const cours = texte(fd, "cours");
+  const retour = "/admin/videos" + (cours ? "?cours=" + encodeURIComponent(cours) : "");
+  if (!cours) retourner(retour, "ko", "دوره نامعتبر است.");
+  const res = definirLibrary(cours, texte(fd, "library"));
+  if (!res.ok) retourner(retour, "ko", res.message);
+  retourner(retour, "ok", "شناسهٔ کتابخانهٔ Bunny ذخیره شد.");
 }

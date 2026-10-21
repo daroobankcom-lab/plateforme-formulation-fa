@@ -2,6 +2,7 @@ import Link from "next/link";
 import { lireLivres, lireCours } from "@/lib/catalog";
 import { statistiques, lireAchats } from "@/lib/purchase";
 import { lireJson, num, toman, dateCourtFa } from "@/lib/store";
+import { exigerAdminPage } from "@/lib/admin-page";
 
 export const dynamic = "force-dynamic";
 
@@ -10,6 +11,7 @@ export default async function AdminDashboard({
 }: {
   searchParams: Promise<{ etat?: string; message?: string }>;
 }) {
+  await exigerAdminPage();
   const params = await searchParams;
   const livres = lireLivres();
   const cours = lireCours();

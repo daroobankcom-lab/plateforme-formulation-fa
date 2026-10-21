@@ -97,8 +97,12 @@ type ModuleBrut = {
 type ContenuEtendu = { sources?: string[]; modules: ModuleBrut[] };
 
 function extension(slug: string): ContenuEtendu | null {
+  // `cours-lecons.local.json` (donnée locale, gitignorée) écrase le slug du
+  // fichier du dépôt : l'éditeur peut ajouter/détailler des leçons (ex. un
+  // cours de ۶–۷ h éclaté en ۱۲ leçons vidéo de ~۳۰ min) sans toucher Git.
   const brut = lireJson<Record<string, ContenuEtendu>>("cours-lecons.json", {});
-  const e = brut?.[slug];
+  const local = lireJson<Record<string, ContenuEtendu>>("cours-lecons.local.json", {});
+  const e = local?.[slug] ?? brut?.[slug];
   return e && Array.isArray(e.modules) && e.modules.length > 0 ? e : null;
 }
 

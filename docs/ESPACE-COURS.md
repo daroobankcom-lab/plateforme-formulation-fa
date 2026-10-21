@@ -47,6 +47,34 @@ session + achat + borne 1..n avant écriture.
 - Fiche de cours : bandeau « ثبت‌نام کرده‌اید » + bouton d'entrée (`components/DejaInscrit.tsx`, vérification client via `/api/account` ; la vraie garde reste serveur).
 - Bouton « Acheter » (cours) : redirection immédiate vers l'espace après achat.
 
+**Nombre de leçons** = contenu étendu (`modules`) + leçon de synthèse. Pour
+    éclater un cours de ۶–۷ h en ۱۲ leçons vidéo (~۳۰ min chacune) sans toucher
+    Git : créer `data/cours-lecons.local.json` (donnée locale, gitignorée, même
+    schéma) — le slug local écrase celui du dépôt ; puis brancher chaque vidéo
+    dans l'admin (`/admin/videos`) sur le numéro de leçon correspondant.
+
+## Vidéos (Bunny Stream)
+
+- Réglage admin : `/admin/videos` — par cours, une vidéo par numéro de leçon.
+  Saisies admises : URL d'intégration complète (`https://iframe.mediadelivery.net/embed/…`),
+  `libraryId/videoId`, ou GUID seul si la Bibliothèque du cours est renseignée.
+  Hôtes autorisés (validés à l'enregistrement **et** à la lecture) :
+  `iframe.mediadelivery.net`, `*.mediadelivery.net`, `player.bunny.net`,
+  `iframe.videa.hu`, `*.stream.bunnycdn.net`.
+- Stockage : `data/course-videos.json` (gitignoré — donnée locale, jamais touchée
+  par un pull/reset). Durée optionnelle par vidéo → affichée sur le tableau de
+  bord (« ≈ ۳۰ دقیقه ») et cumulée (« مجموعاً ≈ … دقیقه »).
+- Lecture : iframe 16/9 en tête de leçon, au-dessus du texte ; `title`
+  accessible, `referrerPolicy=no-referrer`, `loading=lazy`. La progression
+  (bouton « fait ») reste le mécanisme de séquencement : une leçon vidéo se
+  marque faite après visionnage, et le tableau de bord propose « reprendre à
+  la leçon n » — cours de ۶–۷ h ⇒ ۱۲ leçons vidéo de ~۳۰ min, sans autre
+  structure à créer : les leçons existantes (rédigées ou de repli) servent de
+  squelette.
+- CSP : `frame-src` et `media-src` limités aux hôtes Bunny (next.config.ts).
+  Activer « Domain restriction » côté Bunny sur le domaine du site pour que
+  la vidéo ne se lise que depuis lui.
+
 ## État du contenu rédigé
 
 Pôle 1 : `pre-formulation-design-strategie` (8 leçons),

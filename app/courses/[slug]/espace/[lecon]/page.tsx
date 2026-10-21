@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { accesEspace, leconsDuCours, progressionDe, sessionActuelle } from "@/lib/espace";
+import { videoDeLecon } from "@/lib/videos";
 import { lireCoursParSlug } from "@/lib/catalog";
 import LeconActions from "@/components/LeconActions";
 import Icon from "@/components/Icon";
@@ -39,6 +40,7 @@ export default async function EspaceLeconPage({
   const l = lecons[id - 1];
   const fait = new Set(acces.eleve ? progressionDe(acces.email, slug) : []);
   const estFait = fait.has(id);
+  const video = videoDeLecon(slug, id);
   const prec = id > 1 ? lecons[id - 2] : null;
   const suiv = id < lecons.length ? lecons[id] : null;
 
@@ -58,6 +60,20 @@ export default async function EspaceLeconPage({
             <h1>{l.titre}</h1>
             {l.objectif ? <p className="lecon__objectif">هدف درس: {l.objectif}</p> : null}
           </header>
+
+          {video ? (
+            <figure className="lecon__player">
+              <iframe
+                src={video.embed}
+                title={video.titre || `ویدیوی درس ${nombre(id)}`}
+                allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
+                allowFullScreen
+                referrerPolicy="no-referrer"
+                loading="lazy"
+              />
+              {video.dureeMin ? <figcaption>≈&nbsp;{nombre(video.dureeMin)} دقیقه</figcaption> : null}
+            </figure>
+          ) : null}
 
           <div className="lecon__corps">
             {l.corps.map((b, i) => {

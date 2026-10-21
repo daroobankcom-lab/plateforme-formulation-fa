@@ -1,6 +1,7 @@
 import { marquerMessageLu } from "../../actions";
 import { lireAchats, statistiques } from "@/lib/purchase";
 import { lireJson, num, toman, dateCourtFa, dateFa } from "@/lib/store";
+import { exigerAdminPage } from "@/lib/admin-page";
 
 export const dynamic = "force-dynamic";
 
@@ -19,6 +20,7 @@ export default async function AdminOrdersPage({
 }: {
   searchParams: Promise<{ etat?: string; message?: string }>;
 }) {
+  await exigerAdminPage();
   const params = await searchParams;
   const achats = lireAchats().sort((a, b) => (a.createdAt < b.createdAt ? 1 : -1));
   const messages = lireJson<Message[]>("messages.json", []).sort((a, b) =>

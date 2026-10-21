@@ -8,6 +8,7 @@ import BoutonSuppression from "./BoutonSuppression";
 import { lireLivre, lireLivres } from "@/lib/catalog";
 import { ventesParSlug } from "@/lib/purchase";
 import { num, toman } from "@/lib/store";
+import { exigerAdminPage } from "@/lib/admin-page";
 
 export const dynamic = "force-dynamic";
 
@@ -27,6 +28,7 @@ export default async function AdminBooksPage({
 }: {
   searchParams: Promise<{ etat?: string; message?: string; edition?: string }>;
 }) {
+  await exigerAdminPage();
   const params = await searchParams;
   const livres = lireLivres();
   const ventes = ventesParSlug("book");
