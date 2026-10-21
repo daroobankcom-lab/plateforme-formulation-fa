@@ -11,7 +11,7 @@ import {
   NOM_COOKIE_ADMIN,
   DUREE_COOKIE_ADMIN,
 } from "@/lib/auth";
-import { modifierJson, slugifier } from "@/lib/store";
+import { modifierJson, num, slugifier } from "@/lib/store";
 import { ipClient, tentative, reinitialiser } from "@/lib/rate-limit";
 import { lireArticle, lireLivre, lireLivres, lireTousArticles, slugLibreLivre, type Article, type BlocArticle, type Livre } from "@/lib/catalog";
 import { enregistrerFichier } from "@/lib/files";
@@ -38,7 +38,10 @@ function nombre(fd: FormData, cle: string, defaut: number): number {
 }
 
 function retourner(chemin: string, etat: "ok" | "ko", message: string): never {
-  redirect(chemin + "?etat=" + etat + "&message=" + encodeURIComponent(message));
+  // « /admin/videos?cours=… » contient déjà un « ? » : sans ce test, le
+  // message atterrit dans la valeur de cours et la page ne le voit pas.
+  const sep = chemin.includes("?") ? "&" : "?";
+  redirect(chemin + sep + "etat=" + etat + "&message=" + encodeURIComponent(message));
 }
 
 /* --------------------------------- نشست --------------------------------- */
@@ -333,7 +336,7 @@ export async function enregistrerVideoAdmin(fd: FormData): Promise<void> {
   const res = definirVideo(cours, lecon, texte(fd, "video"), duree > 0 ? duree : undefined);
   if (!res.ok) retourner(retour, "ko", res.message);
   revalidatePath(`/courses/${cours}/espace`);
-  retourner(retour, "ok", `ویدیوی درس ${lecon} ذخیره شد.`);
+  retourner(retour, "ok", `ویدیوی درس ${num(lecon)} ذخیره شد.`);
 }
 
 export async function retirerVideoAdmin(fd: FormData): Promise<void> {
@@ -346,7 +349,7 @@ export async function retirerVideoAdmin(fd: FormData): Promise<void> {
   }
   retirerVideo(cours, lecon);
   revalidatePath(`/courses/${cours}/espace`);
-  retourner(retour, "ok", `ویدیوی درس ${lecon} حذف شد.`);
+  retourner(retour, "ok", `ویدیوی درس ${num(lecon)} حذف شد.`);
 }
 
 export async function enregistrerLibraryAdmin(fd: FormData): Promise<void> {

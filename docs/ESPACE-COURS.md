@@ -80,3 +80,24 @@ session + achat + borne 1..n avant écriture.
 Pôle 1 : `pre-formulation-design-strategie` (8 leçons),
 `humectants-hydratation-cutanee` (4 leçons). À compléter cours par cours —
 le repli assure la continuité pendant la rédaction.
+
+## Le lecteur n'apparaît pas : checklist
+
+1. **Le cadre vidéo est TOUJOURS visible** sur la page de leçon (à droite du
+   texte en RTL, au-dessus sur mobile) : soit le lecteur, soit l'emplacement
+   réservé « ویدیوی این درس ». Si aucun cadre n'apparaît, la version déployée
+   date d'avant la PR « espace v2 » → `git pull` puis `docker compose up -d --build`.
+2. **Vidéo configurée ≠ vidéo téléversée** : téléverser dans Bunny Stream ne
+   suffit pas ; il faut coller le lien d'intégration (ou « Library/GUID », ou
+   GUID seul après avoir réglé la Library ID du cours) dans `/admin/videos`,
+   sur la ligne du bon numéro de leçon.
+3. **Le numéro de leçon du formulaire admin = la clé de `videos`** : si un
+   cours possède un fichier `data/cours-lecons.local.json` qui redéfinit le
+   découpage, re-vérifier la correspondance leçon ↔ vidéo après modification.
+4. **Bannière de confirmation** : après « اتصال », la page doit afficher
+   « ویدیوی درس N ذخیره شد » en vert. (Un bug de double « ? » dans l'URL de
+   retour masquait ce bandeau et ramenait au premier cours ; corrigé.)
+5. **Domain restriction Bunny** : si l'iframe reste noir avec une URL valide,
+   ajouter son domaine (dont `https://iframe.mediadelivery.net`) dans la
+   configuration du média Bunny, et vérifier `frame-src`/`media-src` dans
+   `next.config.ts` si l'hôte d'intégration diffère des trois par défaut.

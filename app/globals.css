@@ -2211,3 +2211,79 @@ a.card:hover {
   .vid-row { grid-template-columns: 1fr; }
   .vid-row--head { display: none; }
 }
+
+/* ---------------- Espace v2 : cadre video a cote du texte ---------------- */
+/* Grille media+texte ; le cadre 16/9 est reserve meme sans video pour que
+   l'emplacement soit identifiable et stable d'une lecon a l'autre. */
+.lecon--with-media {
+  max-inline-size: 78rem;
+}
+.lecon__grille {
+  display: grid;
+  gap: 26px;
+  align-items: start;
+}
+@media (min-width: 1080px) {
+  .lecon__grille {
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    gap: 34px;
+  }
+  .lecon__media {
+    position: sticky;
+    inset-block-start: 20px;
+  }
+}
+.lecon__media-card {
+  padding: 12px 12px 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgb(23 32 27 / 7%);
+}
+.lecon__media-card .lecon__player {
+  margin: 0;
+}
+.lecon__player--vide {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 10px;
+  aspect-ratio: 16 / 9;
+  text-align: center;
+  padding: 22px;
+  border: 1.5px dashed var(--border-strong);
+  border-radius: 14px;
+  background: linear-gradient(180deg, var(--surface-2), var(--surface));
+}
+.lecon__player--vide strong {
+  font-size: 1.02rem;
+  color: var(--text);
+}
+.lecon__player--vide p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  max-inline-size: 34ch;
+}
+.lecon__play {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 60px;
+  block-size: 60px;
+  border-radius: 50%;
+  color: var(--surface);
+  background: var(--primary);
+  opacity: 0.92;
+}
+.lecon__media-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 4px 2px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+.lecon__texte {
+  min-inline-size: 0;
+}
