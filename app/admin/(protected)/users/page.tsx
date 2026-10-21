@@ -2,10 +2,12 @@ import Link from "next/link";
 import { lireComptes } from "@/lib/users";
 import { lireAchats } from "@/lib/purchase";
 import { num, dateCourtFa } from "@/lib/store";
+import { exigerAdminPage } from "@/lib/admin-page";
 
 export const dynamic = "force-dynamic";
 
 export default async function AdminUsersPage() {
+  await exigerAdminPage();
   const comptes = lireComptes();
   const achats = lireAchats();
 

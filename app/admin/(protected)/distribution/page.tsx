@@ -10,6 +10,7 @@ import { lireTousArticles, type Article } from "@/lib/catalog";
 import { configurationPlateforme, empreinteArticle, lireVariantes, plateforme, PLATEFORMES } from "@/lib/distribution";
 import { dateCourtFa, num } from "@/lib/store";
 import CopyButton from "./CopyButton";
+import { exigerAdminPage } from "@/lib/admin-page";
 
 export const dynamic = "force-dynamic";
 
@@ -32,6 +33,7 @@ const ETATS: Record<string, string> = {
 export default async function DistributionPage({ searchParams }: {
   searchParams: Promise<{ etat?: string; message?: string; article?: string; edition?: string }>;
 }) {
+  await exigerAdminPage();
   const params = await searchParams;
   const articles = lireTousArticles();
   const selection = params.article || articles.find((a) => a.publie)?.slug || articles[0]?.slug || "";

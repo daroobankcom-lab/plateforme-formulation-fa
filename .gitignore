@@ -18,6 +18,8 @@ data/messages.json
 data/distribution.json
 data/carts.json
 data/progress.json
+data/course-videos.json
+data/cours-lecons.local.json
 data/orders.json
 
 # Securite : jetons revoques (liste de deni) et fichiers JSON illisibles

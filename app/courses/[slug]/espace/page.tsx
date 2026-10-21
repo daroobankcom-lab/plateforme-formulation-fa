@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import type { CSSProperties } from "react";
 import { accesEspace, leconsDuCours, progressionDe, sessionActuelle } from "@/lib/espace";
+import { videosValides, minutesTotal, nbVideos } from "@/lib/videos";
 import { lireCoursParSlug } from "@/lib/catalog";
 import Icon from "@/components/Icon";
 
@@ -29,6 +30,9 @@ export default async function EspaceCoursPage({ params }: { params: Promise<{ sl
   }
 
   const { lecons, sources } = leconsDuCours(cours);
+  const reglage = videosValides(slug);
+  const nVideos = nbVideos(slug);
+  const minutes = minutesTotal(slug);
   const fait = new Set(acces.eleve ? progressionDe(acces.email, slug) : []);
   const pct = lecons.length ? Math.round((fait.size / lecons.length) * 100) : 0;
   const prochaine = lecons.find((l) => !fait.has(l.id));
@@ -60,6 +64,12 @@ export default async function EspaceCoursPage({ params }: { params: Promise<{ sl
             <div className="alert" style={{ marginBottom: 18 }}>
               پیش‌نمایش مدیریتی — پیشرفت درس‌ها فقط برای حساب‌های خریدار ذخیره می‌شود.
             </div>
+          )}
+
+          {nVideos > 0 && (
+            <p className="espace__videos">
+              ▶ {nombre(nVideos)} درس ویدیویی{minutes > 0 ? ` — مجموعاً ≈ ${nombre(minutes)} دقیقه` : ""}
+            </p>
           )}
 
           <div className="espace__jauge">
@@ -98,7 +108,14 @@ export default async function EspaceCoursPage({ params }: { params: Promise<{ sl
                           {fait.has(l.id) ? <Icon name="check" size={14} /> : nombre(l.id)}
                         </span>
                         <span className="espace__lecon-txt">
-                          <strong>{l.titre}</strong>
+                          <strong>
+                            {l.titre}
+                            {reglage[String(l.id)] ? (
+                              <span className="espace__duree">
+                                ▶{reglage[String(l.id)].dureeMin ? " ≈ " + nombre(reglage[String(l.id)].dureeMin as number) + " دقیقه" : ""}
+                              </span>
+                            ) : null}
+                          </strong>
                           {l.objectif ? <small>{l.objectif}</small> : null}
                         </span>
                       </Link>

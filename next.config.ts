@@ -30,6 +30,10 @@ const CSP = [
   "img-src 'self' data: blob:",
   "font-src 'self' data:",
   "connect-src 'self'",
+  // Lecteur vidéo : seules les intégrations Bunny Stream/Videa sont admises en
+  // iframe ; l'hôte est re-validé à l'enregistrement (lib/videos.ts).
+  "frame-src 'self' https://iframe.mediadelivery.net https://player.bunny.net https://iframe.videa.hu https://*.bunnycdn.net https://*.mediadelivery.net",
+  "media-src 'self' blob: https://*.bunnycdn.net https://*.mediadelivery.net",
   "frame-ancestors 'none'",
   "form-action 'self'",
   "base-uri 'self'",
