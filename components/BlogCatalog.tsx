@@ -241,32 +241,37 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
 
       <style jsx>{`
         .blog-filters {
-          background: var(--white);
-          border: 1px solid var(--line);
+          background: var(--surface);
+          border: 1px solid var(--border);
           border-radius: var(--radius);
-          padding: 22px;
+          padding: 22px 24px;
           margin-bottom: 24px;
           box-shadow: var(--shadow);
         }
         .blog-search span,
         .blog-filter-block > strong {
           display: block;
-          font-size: 0.82rem;
-          color: var(--mut);
-          margin-bottom: 8px;
+          font-size: 0.81rem;
+          font-weight: 700;
+          color: var(--text-muted);
+          margin-bottom: 9px;
         }
         .blog-search input {
           width: 100%;
-          border: 1px solid var(--line);
+          border: 1px solid var(--border-strong);
           border-radius: var(--radius-s);
-          padding: 13px 15px;
+          padding: 13px 16px;
+          min-height: 48px;
           font: inherit;
-          color: var(--ink);
-          background: var(--paper);
+          color: var(--text);
+          background: var(--bg-raised);
+          transition: border-color 0.15s var(--ease-standard), box-shadow 0.15s var(--ease-standard);
         }
+        .blog-search input:hover { border-color: var(--forest-300); }
         .blog-search input:focus {
           outline: none;
-          border-color: var(--pine);
+          border-color: var(--primary);
+          box-shadow: 0 0 0 3px rgba(42, 107, 87, 0.16);
         }
         .blog-filter-block {
           margin-top: 18px;
@@ -279,31 +284,34 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
         .blog-chips button,
         .blog-results button {
           white-space: nowrap;
-          border: 1px solid var(--line);
-          background: var(--paper);
-          color: var(--ink);
-          border-radius: 999px;
+          border: 1px solid var(--border-strong);
+          background: var(--surface);
+          color: var(--text);
+          border-radius: var(--radius-xs);
           min-height: 40px;
           padding: 8px 15px;
-          font: 700 0.83rem var(--sans);
+          font: 700 0.81rem var(--sans);
           cursor: pointer;
-          transition: background 0.15s var(--ease-out-cubic), color 0.15s var(--ease-out-cubic), border-color 0.15s var(--ease-out-cubic), transform 0.12s var(--ease-out-cubic);
+          transition: background 0.15s var(--ease-standard), color 0.15s var(--ease-standard), border-color 0.15s var(--ease-standard), transform 0.12s var(--ease-out-cubic);
         }
+        .blog-chips button:hover,
+        .blog-results button:hover { background: var(--forest-50); border-color: var(--forest-300); }
         .blog-chips button:active,
         .blog-results button:active {
           transform: scale(0.96);
         }
-        .blog-chips button.is-active {
-          background: var(--pine);
-          border-color: var(--pine);
-          color: var(--white);
+        .blog-chips button.is-active,
+        .blog-chips button[aria-pressed="true"] {
+          background: var(--forest-900);
+          border-color: var(--forest-900);
+          color: var(--inverse-fg);
         }
         .blog-results {
           display: flex;
           justify-content: space-between;
           align-items: center;
           margin: 0 0 18px;
-          color: var(--mut);
+          color: var(--text-muted);
           flex-wrap: wrap;
           gap: 12px;
         }
@@ -311,9 +319,11 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
           margin: 0;
         }
         .blog-results button {
-          color: var(--pine);
+          color: var(--link);
           background: transparent;
+          border-color: transparent;
         }
+        .blog-results button:hover { background: var(--forest-50); border-color: transparent; color: var(--link-hover); }
         .blog-card {
           text-decoration: none;
           color: inherit;
@@ -321,16 +331,24 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
         }
         .blog-card-media {
           height: 185px;
-          background: linear-gradient(135deg, var(--pine-l), var(--cream));
+          background: linear-gradient(150deg, var(--forest-50), var(--sand-l));
           overflow: hidden;
           position: relative;
+        }
+        .blog-card-media::after {
+          content: "";
+          position: absolute;
+          inset: 0;
+          background-image: var(--grain);
+          opacity: 0.05;
+          pointer-events: none;
         }
         .blog-card-img {
           width: 100%;
           height: 100%;
           object-fit: cover;
           display: block;
-          transition: transform 0.28s var(--ease-out-quint);
+          transition: transform 0.3s var(--ease-out-quint);
         }
         .blog-card:hover .blog-card-img {
           transform: scale(1.03);
@@ -348,21 +366,28 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
           flex-wrap: wrap;
         }
         .blog-readmore {
-          color: var(--pine);
+          color: var(--link);
           font-weight: 800;
           font-size: 0.9rem;
           margin-top: auto;
+          display: inline-flex;
+          align-items: center;
+          gap: 6px;
+          border-block-end: 2px solid var(--saffron-200);
+          padding-block-end: 2px;
+          transition: border-color 0.15s var(--ease-standard), color 0.15s var(--ease-standard);
         }
+        .blog-card:hover .blog-readmore { border-block-end-color: var(--accent); color: var(--link-hover); }
         .blog-empty {
           padding: 50px 22px;
-          border: 1px dashed var(--line);
+          border: 1px dashed var(--border-strong);
           border-radius: var(--radius);
           text-align: center;
-          background: var(--white);
+          background: var(--surface);
         }
         .blog-empty p {
           margin: 8px 0 0;
-          color: var(--mut);
+          color: var(--text-muted);
         }
         .blog-pagination {
           display: flex;
@@ -384,26 +409,26 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
           min-width: 42px;
           height: 42px;
           padding: 0 12px;
-          border: 1px solid var(--line);
-          background: var(--white);
-          color: var(--ink);
-          border-radius: 10px;
+          border: 1px solid var(--border);
+          background: var(--surface);
+          color: var(--text);
+          border-radius: var(--radius-s);
           font: 700 0.9rem var(--sans);
           cursor: pointer;
-          transition: all 0.15s var(--ease-out-cubic);
+          transition: border-color 0.15s var(--ease-standard), color 0.15s, background 0.15s, box-shadow 0.2s var(--ease-out-quint);
           display: inline-flex;
           align-items: center;
           justify-content: center;
         }
         .blog-page-btn:hover:not(:disabled):not(.is-active) {
-          border-color: var(--pine);
-          color: var(--pine);
-          background: var(--cream);
+          border-color: var(--primary);
+          color: var(--forest-700);
+          background: var(--forest-50);
         }
         .blog-page-btn.is-active {
-          background: var(--pine);
-          border-color: var(--pine);
-          color: var(--white);
+          background: var(--forest-900);
+          border-color: var(--forest-900);
+          color: var(--inverse-fg);
           box-shadow: var(--shadow);
         }
         .blog-page-btn:disabled {
@@ -412,11 +437,11 @@ export default function BlogCatalog({ articles }: { articles: ArticleResume[] })
         }
         .blog-page-nav {
           min-width: 90px;
-          background: var(--white);
+          background: var(--surface);
         }
         .blog-page-dots {
           padding: 0 6px;
-          color: var(--mut);
+          color: var(--text-muted);
           font-weight: 700;
         }
       `}</style>

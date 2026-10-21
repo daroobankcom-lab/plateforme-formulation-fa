@@ -10,11 +10,11 @@ export default async function AdminLoginPage({
   const params = await searchParams;
 
   return (
-    <main style={{ minHeight: "80vh", background: "var(--cream)" }}>
-      <div className="container" style={{ maxWidth: 440, paddingTop: 70 }}>
-        <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 18, padding: "36px 34px", boxShadow: "var(--shadow)" }}>
+    <main>
+      <div className="auth-shell">
+        <div className="auth-card">
           <p className="eyebrow">ناحیه مدیریت</p>
-          <h1 style={{ fontSize: "1.85rem", marginBottom: 8 }}>ورود مدیران</h1>
+          <h1 style={{ marginBottom: 8 }}>ورود مدیران</h1>
           <p className="muted" style={{ margin: "0 0 22px", fontSize: "0.93rem" }}>
             دسترسی محدود به مدیران سایت.
           </p>

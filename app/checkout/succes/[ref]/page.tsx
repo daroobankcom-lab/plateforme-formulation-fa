@@ -97,34 +97,14 @@ export default function SuccessPage({ params }: { params: Promise<{ ref: string 
       <section className="section">
         <div className="container" style={{ maxWidth: 800 }}>
           {/* En-tête succès */}
-          <div
-            style={{
-              background: "var(--pine-d)",
-              color: "var(--white)",
-              borderRadius: 16,
-              padding: "36px 32px",
-              marginBottom: 30,
-              textAlign: "center",
-            }}
-          >
-            <div
-              style={{
-                width: 72,
-                height: 72,
-                borderRadius: "50%",
-                background: "rgba(255,255,255,0.15)",
-                display: "grid",
-                placeItems: "center",
-                margin: "0 auto 18px",
-                fontSize: "2rem",
-              }}
-            >
-              ✓
+          <div className="result-hero">
+            <div className="result-badge" aria-hidden="true">
+              <Icon name="check" size={30} />
             </div>
-            <h1 style={{ color: "var(--white)", fontSize: "1.85rem", marginBottom: 8 }}>
-              خرید شما با موفقیت ثبت شد!
+            <h1 style={{ marginBlockEnd: 8 }}>
+              خرید شما با موفقیت ثبت شد
             </h1>
-            <p style={{ color: "#d5e1d8", margin: 0 }}>
+            <p>
               سفارش <strong dir="ltr">{order.ref}</strong> · {toman(order.total)}
             </p>
           </div>
@@ -155,8 +135,8 @@ export default function SuccessPage({ params }: { params: Promise<{ ref: string 
               </h2>
               <div style={{ display: "grid", gap: 14 }}>
                 {books.map((line) => (
-                  <div key={line.slug} className="card" style={{ flexDirection: "row", alignItems: "stretch" }}>
-                    <div style={{ width: 110, flex: "none", overflow: "hidden" }}>
+                  <div key={line.slug} className="card row-card">
+                    <div className="row-card__media">
                       <BookCover
                         titre={line.titre}
                         auteur=""
@@ -165,15 +145,16 @@ export default function SuccessPage({ params }: { params: Promise<{ ref: string 
                         ratio="bandeau"
                       />
                     </div>
-                    <div className="card-body" style={{ justifyContent: "center" }}>
-                      <strong style={{ fontSize: "1.05rem", display: "block", marginBottom: 4 }}>
+                    <div className="card-body">
+                      <strong style={{ fontSize: "1.05rem", display: "block", marginBottom: 4, lineHeight: 1.7 }}>
                         {line.titre}
                       </strong>
                       <span className="meta" style={{ display: "block", marginBottom: 12 }}>
                         {line.sousTitre}
                       </span>
                       <a href={`/api/books/download/${line.slug}`} className="btn btn--primary btn--sm" style={{ alignSelf: "flex-start" }}>
-                        ⬇ دانلود {line.quantity > 1 ? `(${nombre(line.quantity)})` : ""}
+                        <Icon name="download" size={16} />
+                        دانلود {line.quantity > 1 ? `(${nombre(line.quantity)})` : ""}
                       </a>
                     </div>
                   </div>
@@ -190,12 +171,14 @@ export default function SuccessPage({ params }: { params: Promise<{ ref: string 
               </h2>
               <div style={{ display: "grid", gap: 14 }}>
                 {courses.map((line) => (
-                  <div key={line.slug} className="card" style={{ flexDirection: "row", alignItems: "stretch" }}>
-                    <div style={{ width: 110, flex: "none", background: "var(--pine-l)", display: "grid", placeItems: "center", color: "var(--pine-d)" }}>
-                      <Icon name="flask" size={30} />
+                  <div key={line.slug} className="card row-card">
+                    <div className="row-card__media">
+                      <div className="row-card__course">
+                        <Icon name="flask" size={28} />
+                      </div>
                     </div>
-                    <div className="card-body" style={{ justifyContent: "center" }}>
-                      <strong style={{ fontSize: "1.05rem", display: "block", marginBottom: 4 }}>
+                    <div className="card-body">
+                      <strong style={{ fontSize: "1.05rem", display: "block", marginBottom: 4, lineHeight: 1.7 }}>
                         {line.titre}
                       </strong>
                       <span className="meta" style={{ display: "block", marginBottom: 12 }}>

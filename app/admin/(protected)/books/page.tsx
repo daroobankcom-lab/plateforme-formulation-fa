@@ -34,9 +34,9 @@ export default async function AdminBooksPage({
 
   return (
     <>
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", flexWrap: "wrap", gap: 12, marginBottom: 20 }}>
+      <div className="adm-head">
         <div>
-          <h2 style={{ fontFamily: "var(--serif)", fontSize: "1.55rem", margin: 0 }}>کتاب‌ها و کتابخانه</h2>
+          <h2>کتاب‌ها و کتابخانه</h2>
           <p className="muted" style={{ margin: 0, fontSize: "0.9rem" }}>
             کاتالوگ فروشگاه، فایل‌های فروشی و سوابق دانلود. کتاب‌های منتشرشده بلافاصله در /books نمایش داده می‌شوند.
           </p>
@@ -51,7 +51,7 @@ export default async function AdminBooksPage({
 
       {/* فرم ایجاد / ویرایش */}
       <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px", marginBottom: 24 }}>
-        <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.15rem", margin: "0 0 4px" }}>
+        <h3>
           {enEdition ? "ویرایش کتاب" : "افزودن کتاب جدید"}
         </h3>
         <p className="muted" style={{ margin: "0 0 18px", fontSize: "0.87rem" }}>
@@ -152,7 +152,7 @@ export default async function AdminBooksPage({
       </div>
 
       {/* کاتالوگ */}
-      <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 16, padding: "22px 24px" }}>
+      <div className="adm-panel" style={{ marginBlockEnd: 0 }}>
         <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.15rem", margin: "0 0 14px" }}>کاتالوگ</h3>
         {livres.length === 0 ? (
           <p className="muted">هنوز کتابی ثبت نشده است.</p>

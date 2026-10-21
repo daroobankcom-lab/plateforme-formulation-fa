@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Icon from "@/components/Icon";
 
 /**
  * Métadonnées de la page 404.
@@ -20,66 +21,26 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <main>
-      <section
-        style={{
-          background: "var(--pine-dd)",
-          color: "var(--mint-l)",
-          textAlign: "center",
-          padding: "120px 22px",
-        }}
-      >
-        <div style={{ maxWidth: 640, margin: "0 auto" }}>
-          <p
-            style={{
-              fontSize: 14,
-              fontWeight: 700,
-              letterSpacing: 2,
-              color: "var(--sand-l)",
-              margin: "0 0 16px",
-            }}
-          >
-            خطا ۴۰۴
-          </p>
-          <h1 style={{ fontSize: 40, fontWeight: 800, margin: "0 0 16px", lineHeight: 1.3 }}>
-            این صفحه پیدا نشد
-          </h1>
-          <p style={{ fontSize: 16, lineHeight: 1.9, color: "var(--sage)", margin: "0 0 32px" }}>
+      <section className="error-404">
+        <div style={{ maxWidth: 680, margin: "0 auto", padding: "90px 22px" }}>
+          <span className="result-badge" aria-hidden="true" style={{ marginBottom: 22 }}>
+            <Icon name="flask" size={30} />
+          </span>
+          <p className="code">خطای ۴۰۴ — ظرف آزمایشگاه خالی است</p>
+          <h1 style={{ marginBlockEnd: 16 }}>این صفحه پیدا نشد</h1>
+          <p style={{ marginBlockEnd: 34 }}>
             صفحه‌ای که به دنبال آن هستید حذف شده، جابه‌جا شده یا هرگز وجود نداشته است.
             از صفحه اصلی به دوره‌ها، کتاب‌ها و مقالات بروید.
           </p>
-          <div
-            style={{
-              display: "flex",
-              gap: 12,
-              justifyContent: "center",
-              flexWrap: "wrap",
-            }}
-          >
-            <Link
-              href="/"
-              style={{
-                background: "var(--sand-l)",
-                color: "var(--pine-dd)",
-                padding: "12px 28px",
-                borderRadius: 999,
-                fontWeight: 700,
-                fontSize: 14,
-              }}
-            >
+          <div className="hero-actions" style={{ justifyContent: "center" }}>
+            <Link href="/" className="btn btn--gold">
               بازگشت به صفحه اصلی
             </Link>
-            <Link
-              href="/courses"
-              style={{
-                border: "1px solid var(--sage)",
-                color: "var(--mint-l)",
-                padding: "12px 28px",
-                borderRadius: 999,
-                fontWeight: 700,
-                fontSize: 14,
-              }}
-            >
+            <Link href="/courses" className="btn--outline-light">
               مشاهده دوره‌ها
+            </Link>
+            <Link href="/blog" className="btn--outline-light">
+              مقالات آزمایشگاه
             </Link>
           </div>
         </div>

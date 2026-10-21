@@ -14,7 +14,7 @@ export const metadata = {
 
 export default function BlogPage() {
   // Les articles temporairement noindex restent accessibles par leur URL, mais
-  // ne sont pas promus depuis l’index éditorial tant que leur corps est dupliqué.
+  // ne sont pas promus depuis l'index éditorial tant que leur corps est dupliqué.
   const articles = lireArticlesResumes().filter((article) => !article.noindex);
 
   const jsonLd = {
@@ -36,18 +36,20 @@ export default function BlogPage() {
   return (
     <main>
       <JsonLd data={jsonLd} />
-      <section className="section section--tight page-intro">
-        <div className="container">
-          <p className="eyebrow">دانشنامه تخصصی</p>
-          <h1 style={{ fontSize: "2.25rem" }}>مقالات فرمولاسیون آرایشی و بهداشتی</h1>
-          <p className="lede">
-            مقاله‌های آموزشی درباره انتخاب مواد اولیه، امولسیون‌ها و محصولات مراقبت پوست و مو؛
-            همراه با موضوعاتی مانند شامپو، صابون‌سازی، نگهدارنده، پایداری و ارزیابی کیفیت.
-          </p>
+      <section className="page-hero">
+        <div className="container page-hero__row">
+          <div>
+            <p className="eyebrow">دانشنامه تخصصی</p>
+            <h1 style={{ marginBottom: 10 }}>مقالات فرمولاسیون آرایشی و بهداشتی</h1>
+            <p className="lede">
+              مقاله‌های آموزشی درباره انتخاب مواد اولیه، امولسیون‌ها و محصولات مراقبت پوست و مو؛
+              همراه با موضوعاتی مانند شامپو، صابون‌سازی، نگهدارنده، پایداری و ارزیابی کیفیت.
+            </p>
+          </div>
         </div>
       </section>
 
-      <section className="section" style={{ paddingTop: 20 }}>
+      <section className="section">
         <div className="container">
           <BlogCatalog articles={articles} />
         </div>

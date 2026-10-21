@@ -27,62 +27,41 @@ export default async function ConfirmationPage({ params }: Props) {
     <main>
       <section className="section">
         <div className="container" style={{ maxWidth: 760 }}>
-          <div
-            style={{
-              background: "var(--white)",
-              border: "1px solid var(--line)",
-              borderRadius: 18,
-              padding: "38px 42px",
-              boxShadow: "var(--shadow)",
-            }}
-          >
+          <div className="panel panel--l" style={{ boxShadow: "var(--shadow-l)" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 10 }}>
               <span
                 aria-hidden="true"
                 style={{
-                  width: 44,
-                  height: 44,
-                  borderRadius: "50%",
-                  background: "var(--pine-l)",
-                  color: "var(--pine)",
+                  inlineSize: 44,
+                  blockSize: 44,
+                  borderRadius: 12,
+                  background: "var(--forest-50)",
+                  color: "var(--forest-600)",
                   display: "grid",
                   placeItems: "center",
-                  fontSize: "1.3rem",
-                  fontWeight: 800,
+                  flex: "none",
                 }}
               >
-                ✓
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
               </span>
               <p className="eyebrow" style={{ margin: 0 }}>
                 خرید با موفقیت ثبت شد
               </p>
             </div>
 
-            <h1 style={{ fontSize: "1.9rem", marginBottom: 8 }}>از خرید شما سپاسگزاریم!</h1>
-            <p style={{ color: "var(--mut)", fontSize: "1.05rem", lineHeight: 2, margin: "0 0 26px" }}>
+            <h1 style={{ fontSize: "1.8rem", marginBottom: 8 }}>از خرید شما سپاسگزاریم</h1>
+            <p style={{ color: "var(--text-muted)", fontSize: "1.05rem", lineHeight: 2, margin: "0 0 26px" }}>
               کتاب <strong>«{livre.titre}»</strong> به کتابخانه شما اضافه شد. همین حالا می‌توانید آن را
               دانلود کنید و هر زمان از حساب کاربری‌تان دوباره دریافت نمایید.
             </p>
 
-            <div
-              style={{
-                display: "flex",
-                gap: 20,
-                alignItems: "center",
-                background: "var(--cream)",
-                border: "1px solid var(--line)",
-                borderRadius: 12,
-                padding: 18,
-                marginBottom: 26,
-                flexWrap: "wrap",
-              }}
-            >
-              <div style={{ width: 110, flex: "none", borderRadius: 8, overflow: "hidden" }}>
+            <div className="conf-line">
+              <div className="conf-line__media">
                 <BookCover titre={livre.titre} auteur={livre.auteur} couleur={livre.couleur} image={livre.couverture} ratio="bandeau" />
               </div>
-              <div style={{ fontSize: "0.95rem", lineHeight: 2 }}>
+              <div className="prose" style={{ maxWidth: "none", fontSize: "0.95rem", lineHeight: 2 }}>
                 <div>
-                  شماره سفارش: <strong style={{ fontFamily: "monospace" }}>{achat.ref}</strong>
+                  شماره سفارش: <strong dir="ltr" style={{ fontFamily: "var(--mono)" }}>{achat.ref}</strong>
                 </div>
                 <div>
                   مبلغ: <strong>{toman(achat.montant)}</strong> · {dateFa(achat.createdAt)}
@@ -93,14 +72,15 @@ export default async function ConfirmationPage({ params }: Props) {
               </div>
             </div>
 
-            <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
-              <a href={"/api/books/download/" + livre.slug} className="btn btn--primary">
-                ⬇ دانلود کتاب
+            <div className="cta-actions">
+              <a href={"/api/books/download/" + livre.slug} className="btn btn--primary btn--lg">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" x2="12" y1="15" y2="3" /></svg>
+                دانلود کتاب
               </a>
-              <Link href="/account" className="btn btn--ghost">
+              <Link href="/account" className="btn btn--ghost btn--lg">
                 کتابخانه من
               </Link>
-              <Link href="/books" style={{ alignSelf: "center", fontSize: "0.92rem", textDecoration: "underline" }}>
+              <Link href="/books" className="link-more" style={{ alignSelf: "center" }}>
                 ادامه خرید
               </Link>
             </div>
@@ -110,3 +90,4 @@ export default async function ConfirmationPage({ params }: Props) {
     </main>
   );
 }
+

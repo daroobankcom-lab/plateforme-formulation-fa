@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { cookies } from "next/headers";
 import BookCover from "@/components/BookCover";
 import AjouterPanier from "@/components/AjouterPanier";
+import Icon from "@/components/Icon";
 import { lireLivre, lireLivresPublies } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
 import { verifierJeton } from "@/lib/auth";
@@ -33,22 +34,22 @@ export async function generateMetadata({ params }: Props) {
 function lireApercu(slug: string): string | null {
   const livresDir = path.join(process.cwd(), "content", "livres", slug);
   const chapitresDir = path.join(livresDir, "chapitres");
-  
+
   if (!fs.existsSync(chapitresDir)) return null;
-  
+
   try {
     const fichiers = fs.readdirSync(chapitresDir)
       .filter(f => f.endsWith(".md"))
       .sort()
       .slice(0, 3); // Premiers 3 chapitres pour l'aperçu
-    
+
     let contenu = "";
     for (const fichier of fichiers) {
-      const chemin = path.join(chapitresDir, fichier);
+      const chemin = path.join(livresDir, "chapitres", fichier);
       const texte = fs.readFileSync(chemin, "utf8").replace(/^\uFEFF/, "");
       contenu += texte + "\n\n---\n\n";
     }
-    
+
     return contenu.substring(0, 8000); // Limiter à ~10 pages
   } catch {
     return null;
@@ -86,46 +87,45 @@ export default async function BookDetailPage({ params }: Props) {
   };
 
   return (
-    <main className="detail-page">
+    <main>
       <JsonLd data={jsonLd} />
       <section className="section section--tight">
         <div className="container">
           {/* Fil d'Ariane */}
-          <p style={{ fontSize: "0.88rem", color: "var(--mut)", marginBottom: 20 }}>
+          <p className="breadcrumbs">
             <Link href="/books">کتاب‌ها</Link>
             <span aria-hidden="true"> / </span>
             <span>{livre.titre}</span>
           </p>
 
-          {/* En-tête avec couverture et infos principales */}
-          <div style={{ display: "grid", gridTemplateColumns: "minmax(280px, 380px) 1fr", gap: 48, alignItems: "start", marginBottom: 48 }} className="livre-fiche">
-            {/* Couverture */}
+          {/* En-tête : couverture + colonne d'achat, puis informations */}
+          <div className="fiche-grid" style={{ marginBottom: 48 }}>
             <div>
-              <div
-                style={{
-                  borderRadius: 16,
-                  overflow: "hidden",
-                  border: "1px solid var(--line)",
-                  boxShadow: "var(--shadow-l)",
-                  background: "var(--espresso)",
-                  marginBottom: 20,
-                }}
-              >
+              <div className="livre-couverture">
                 <BookCover titre={livre.titre} auteur={livre.auteur} couleur={livre.couleur} image={livre.couverture} />
               </div>
-              
+
+              <div className="spec-grid" style={{ marginTop: 20 }}>
+                <div className="spec">
+                  <span className="meta">فرمت</span>
+                  <strong>PDF قابل چاپ</strong>
+                </div>
+                <div className="spec">
+                  <span className="meta">تعداد صفحات</span>
+                  <strong>{num(livre.pages)} صفحه</strong>
+                </div>
+                <div className="spec">
+                  <span className="meta">دسترسی</span>
+                  <strong>دائمی و نامحدود</strong>
+                </div>
+              </div>
+            </div>
+
+            <div>
               {/* Prix et achat */}
-              {!dejaAchete && (
-                <div
-                  style={{
-                    background: "var(--white)",
-                    border: "1px solid var(--line)",
-                    borderRadius: 14,
-                    padding: "24px",
-                    boxShadow: "var(--shadow)",
-                  }}
-                >
-                  <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 14, marginBottom: 16 }}>
+              {!dejaAchete ? (
+                <div className="panel price-box" style={{ boxShadow: "var(--shadow)", marginBottom: 20 }}>
+                  <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 14, marginBlockEnd: 16 }}>
                     <span className="price price--lg">{toman(livre.prix)}</span>
                     <span className="meta">دانلود فوری PDF</span>
                   </div>
@@ -134,99 +134,52 @@ export default async function BookDetailPage({ params }: Props) {
                     پس از خرید، فایل PDF کامل کتاب به «کتابخانه من» اضافه می‌شود و برای همیشه قابل دانلود است.
                   </p>
                 </div>
-              )}
-
-              {dejaAchete && (
-                <div
-                  style={{
-                    background: "var(--white)",
-                    border: "2px solid var(--pine-l)",
-                    borderRadius: 14,
-                    padding: "24px",
-                  }}
-                >
-                  <p style={{ margin: "0 0 14px", color: "var(--pine)", fontWeight: 800, fontSize: "1.05rem" }}>
-                    ✓ این کتاب در کتابخانه شماست
+              ) : (
+                <div className="panel price-box" style={{ borderColor: "var(--ok-border)", background: "var(--ok-tint)", marginBottom: 20 }}>
+                  <p style={{ margin: "0 0 14px", color: "var(--forest-700)", fontWeight: 800, fontSize: "1.02rem", display: "flex", alignItems: "center", gap: 8 }}>
+                    <Icon name="check" size={18} />
+                    این کتاب در کتابخانه شماست
                   </p>
                   <Link href="/account" className="btn btn--primary btn--block">
                     رفتن به کتابخانه من ←
                   </Link>
                 </div>
               )}
-            </div>
 
-            {/* Informations principales */}
-            <div>
-              <span className="badge" style={{ marginBottom: 14, fontSize: "0.82rem" }}>
+              <span className="badge" style={{ marginBlockEnd: 14, fontSize: "0.8rem" }}>
                 کتاب دیجیتال · {livre.format} · {num(livre.pages)} صفحه
               </span>
-              <h1 style={{ fontSize: "2.4rem", lineHeight: 1.4, marginBottom: 12 }}>{livre.titre}</h1>
-              <p style={{ fontSize: "1.2rem", color: "var(--mut)", margin: "0 0 14px", lineHeight: 1.8 }}>{livre.sousTitre}</p>
-              <p className="meta" style={{ margin: "0 0 28px", fontSize: "0.95rem" }}>
-                نویسنده: <strong style={{ color: "var(--pine-d)" }}>{livre.auteur}</strong>
+              <h1 style={{ fontSize: "clamp(1.8rem, 1.2rem + 2.6vw, 2.45rem)", lineHeight: 1.5, marginBlockEnd: 12 }}>{livre.titre}</h1>
+              <p style={{ fontSize: "1.16rem", color: "var(--text-muted)", margin: "0 0 14px", lineHeight: 1.9 }}>{livre.sousTitre}</p>
+              <p className="meta" style={{ margin: "0 0 26px", fontSize: "0.95rem" }}>
+                نویسنده: <strong style={{ color: "var(--forest-700)" }}>{livre.auteur}</strong>
               </p>
 
               {/* Résumé */}
-              <div style={{ background: "var(--cream)", border: "1px solid var(--line)", borderRadius: 12, padding: "24px 28px", marginBottom: 32 }}>
-                <h2 style={{ fontSize: "1.25rem", marginBottom: 14 }}>خلاصه کتاب</h2>
-                <p style={{ fontSize: "1.05rem", lineHeight: 2.2, margin: 0, color: "var(--ink)" }}>{resume}</p>
+              <div className="panel panel--tint" style={{ marginBlockEnd: 30 }}>
+                <h2 style={{ fontSize: "1.2rem", marginBlockEnd: 12 }}>خلاصه کتاب</h2>
+                <p style={{ fontSize: "1.02rem", lineHeight: 2.2, margin: 0, color: "var(--text)" }}>{resume}</p>
               </div>
 
               {/* Description détaillée */}
-              <div style={{ marginBottom: 36 }}>
-                <h2 style={{ fontSize: "1.35rem", marginBottom: 18 }}>درباره این کتاب</h2>
+              <div className="prose" style={{ maxWidth: "none" }}>
+                <h2 style={{ fontSize: "1.3rem", marginBlockEnd: 16 }}>درباره این کتاب</h2>
                 {livre.description.split("\n\n").map((p, i) => (
-                  <p key={i} style={{ lineHeight: 2.2, margin: "0 0 16px", fontSize: "1.02rem" }}>
-                    {p}
-                  </p>
+                  <p key={i}>{p}</p>
                 ))}
-              </div>
-
-              {/* Caractéristiques */}
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 16, marginBottom: 36 }}>
-                <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 10, padding: "18px" }}>
-                  <span className="meta" style={{ display: "block", marginBottom: 6, fontSize: "0.82rem" }}>فرمت</span>
-                  <strong style={{ fontSize: "1.05rem" }}>PDF قابل چاپ</strong>
-                </div>
-                <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 10, padding: "18px" }}>
-                  <span className="meta" style={{ display: "block", marginBottom: 6, fontSize: "0.82rem" }}>تعداد صفحات</span>
-                  <strong style={{ fontSize: "1.05rem" }}>{num(livre.pages)} صفحه</strong>
-                </div>
-                <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 10, padding: "18px" }}>
-                  <span className="meta" style={{ display: "block", marginBottom: 6, fontSize: "0.82rem" }}>دسترسی</span>
-                  <strong style={{ fontSize: "1.05rem" }}>دائمی و نامحدود</strong>
-                </div>
               </div>
             </div>
           </div>
 
           {/* Sommaire */}
           {livre.sommaire.length > 0 && (
-            <div
-              style={{
-                background: "var(--white)",
-                border: "1px solid var(--line)",
-                borderRadius: 16,
-                padding: "32px 36px",
-                marginBottom: 48,
-              }}
-            >
-              <h2 style={{ fontSize: "1.45rem", marginBottom: 20 }}>فهرست مطالب</h2>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "12px 32px" }}>
+            <div className="panel panel--l" style={{ marginBlockEnd: 44 }}>
+              <h2 style={{ fontSize: "1.4rem", marginBlockEnd: 20 }}>فهرست مطالب</h2>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "0 36px" }}>
                 {livre.sommaire.map((s, i) => (
-                  <div
-                    key={i}
-                    style={{
-                      display: "flex",
-                      gap: 12,
-                      padding: "12px 0",
-                      borderBottom: "1px solid var(--line)",
-                      fontSize: "0.98rem",
-                      lineHeight: 1.9,
-                    }}
-                  >
-                    <span style={{ color: "var(--brass-d)", fontWeight: 800, minWidth: 24 }}>{num(i + 1)}.</span>
-                    <span>{s}</span>
+                  <div key={i} className="toc-row">
+                    <span>{num(i + 1)}</span>
+                    <p>{s}</p>
                   </div>
                 ))}
               </div>
@@ -235,43 +188,24 @@ export default async function BookDetailPage({ params }: Props) {
 
           {/* Aperçu du livre */}
           {apercu && (
-            <div
-              style={{
-                background: "var(--cream)",
-                border: "1px solid var(--line)",
-                borderRadius: 16,
-                padding: "32px 36px",
-                marginBottom: 48,
-              }}
-            >
-              <h2 style={{ fontSize: "1.45rem", marginBottom: 20 }}>پیش‌نمایش کتاب</h2>
-              <p className="meta" style={{ marginBottom: 20, fontSize: "0.9rem" }}>
+            <div className="panel panel--l" style={{ marginBlockEnd: 44, background: "var(--surface-2)" }}>
+              <h2 style={{ fontSize: "1.4rem", marginBlockEnd: 8 }}>پیش‌نمایش کتاب</h2>
+              <p className="meta" style={{ marginBlockEnd: 20, fontSize: "0.9rem" }}>
                 بخشی از محتوای کتاب را قبل از خرید مطالعه کنید (حدود ۱۰ صفحه)
               </p>
-              <div
-                style={{
-                  background: "var(--white)",
-                  border: "1px solid var(--line)",
-                  borderRadius: 12,
-                  padding: "28px 32px",
-                  maxHeight: 600,
-                  overflowY: "auto",
-                  lineHeight: 2.2,
-                  fontSize: "0.98rem",
-                }}
-              >
+              <div className="livre-apercu">
                 {apercu.split("\n").map((ligne, i) => {
                   if (ligne.startsWith("# ")) {
-                    return <h3 key={i} style={{ fontSize: "1.3rem", margin: "24px 0 12px", color: "var(--pine-d)" }}>{ligne.replace(/^#\s+/, "")}</h3>;
+                    return <h3 key={i}>{ligne.replace(/^#\s+/, "")}</h3>;
                   }
                   if (ligne.startsWith("## ")) {
-                    return <h4 key={i} style={{ fontSize: "1.15rem", margin: "20px 0 10px", color: "var(--ink)" }}>{ligne.replace(/^##\s+/, "")}</h4>;
+                    return <h4 key={i}>{ligne.replace(/^##\s+/, "")}</h4>;
                   }
                   if (ligne.startsWith("---")) {
-                    return <hr key={i} style={{ border: "none", borderTop: "1px solid var(--line)", margin: "24px 0" }} />;
+                    return <hr key={i} className="hairline" style={{ margin: "24px 0" }} />;
                   }
                   if (ligne.trim()) {
-                    return <p key={i} style={{ margin: "0 0 14px" }}>{ligne}</p>;
+                    return <p key={i}>{ligne}</p>;
                   }
                   return null;
                 })}
@@ -285,23 +219,16 @@ export default async function BookDetailPage({ params }: Props) {
           {/* Autres livres */}
           {autres.length > 0 && (
             <div>
-              <h2 style={{ fontSize: "1.45rem", marginBottom: 24 }}>کتاب‌های پیشنهادی دیگر</h2>
+              <h2 style={{ fontSize: "1.4rem", marginBlockEnd: 20 }}>کتاب‌های پیشنهادی دیگر</h2>
               <div className="grid grid--2">
                 {autres.map((l) => (
-                  <Link
-                    key={l.slug}
-                    href={"/books/" + l.slug}
-                    className="card"
-                    style={{ flexDirection: "row", textDecoration: "none", color: "inherit", alignItems: "stretch" }}
-                  >
-                    <div style={{ width: 140, flex: "none", background: "var(--espresso)", overflow: "hidden" }}>
+                  <Link key={l.slug} href={"/books/" + l.slug} className="card row-card" style={{ textDecoration: "none", color: "inherit" }}>
+                    <div className="row-card__media" style={{ inlineSize: 140 }}>
                       <BookCover titre={l.titre} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
                     </div>
                     <div className="card-body" style={{ justifyContent: "center" }}>
-                      <strong style={{ fontFamily: "var(--serif)", fontSize: "1.1rem", display: "block", marginBottom: 8 }}>
-                        {l.titre}
-                      </strong>
-                      <p className="meta" style={{ margin: "0 0 12px", fontSize: "0.88rem" }}>{l.sousTitre}</p>
+                      <strong style={{ fontSize: "1.08rem", display: "block", marginBlockEnd: 6, lineHeight: 1.7 }}>{l.titre}</strong>
+                      <p className="meta" style={{ margin: "0 0 10px", fontSize: "0.87rem" }}>{l.sousTitre}</p>
                       <span className="price">{toman(l.prix)}</span>
                     </div>
                   </Link>
@@ -311,8 +238,6 @@ export default async function BookDetailPage({ params }: Props) {
           )}
         </div>
       </section>
-
-      <style>{`@media (max-width: 880px){.livre-fiche{grid-template-columns:1fr !important}}`}</style>
     </main>
   );
 }

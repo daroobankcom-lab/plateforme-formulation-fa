@@ -19,9 +19,9 @@ export default async function AdminDashboard({
 
   return (
     <>
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", flexWrap: "wrap", gap: 12, marginBottom: 20 }}>
+      <div className="adm-head">
         <div>
-          <h2 style={{ fontFamily: "var(--serif)", fontSize: "1.55rem", margin: 0 }}>نمای کلی</h2>
+          <h2>نمای کلی</h2>
           <p className="muted" style={{ margin: 0, fontSize: "0.9rem" }}>
             وضعیت فروش، کاتالوگ و پیام‌های سایت.
           </p>
@@ -35,7 +35,7 @@ export default async function AdminDashboard({
         <div className={"alert " + (params.etat === "ok" ? "alert--ok" : "alert--ko")}>{params.message}</div>
       )}
 
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 14, marginBottom: 24 }}>
+      <div className="kpi-grid">
         {[
           { t: "کل فروش", v: toman(stats.ca), d: num(stats.nombre) + " سفارش پرداخت‌شده" },
           { t: "فروش کتاب", v: num(stats.livres), d: "نسخه دیجیتال" },
@@ -43,16 +43,16 @@ export default async function AdminDashboard({
           { t: "کاتالوگ", v: num(livres.length) + " کتاب · " + num(cours.length) + " دوره", d: "عناوین فعال" },
           { t: "پیام‌های جدید", v: num(messages.length), d: "پاسخ‌داده‌نشده" },
         ].map((k) => (
-          <div key={k.t} style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 14, padding: "16px 18px" }}>
-            <div style={{ fontSize: "0.78rem", color: "var(--mut)", marginBottom: 6 }}>{k.t}</div>
-            <div style={{ fontFamily: "var(--serif)", fontSize: "1.45rem", fontWeight: 800, lineHeight: 1.3 }}>{k.v}</div>
-            <div style={{ fontSize: "0.78rem", color: "var(--mut)", marginTop: 6 }}>{k.d}</div>
+          <div key={k.t} className="kpi">
+            <div className="kpi-t">{k.t}</div>
+            <strong>{k.v}</strong>
+            <div className="kpi-d">{k.d}</div>
           </div>
         ))}
       </div>
 
-      <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 16, padding: "20px 22px", marginBottom: 22 }}>
-        <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.12rem", margin: "0 0 12px" }}>آخرین سفارش‌ها</h3>
+      <div className="adm-panel">
+        <h3>آخرین سفارش‌ها</h3>
         {achats.length === 0 ? (
           <p className="muted" style={{ margin: 0, fontSize: "0.9rem" }}>
             هنوز سفارشی ثبت نشده است.
@@ -71,7 +71,7 @@ export default async function AdminDashboard({
             <tbody>
               {achats.map((a) => (
                 <tr key={a.id}>
-                  <td style={{ fontFamily: "monospace" }}>{a.ref}</td>
+                  <td className="ref" dir="ltr">{a.ref}</td>
                   <td>{dateCourtFa(a.createdAt)}</td>
                   <td>{a.titre}</td>
                   <td>
@@ -85,8 +85,8 @@ export default async function AdminDashboard({
         )}
       </div>
 
-      <div style={{ background: "var(--white)", border: "1px solid var(--line)", borderRadius: 16, padding: "20px 22px" }}>
-        <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.12rem", margin: "0 0 12px" }}>پیام‌های خوانده‌نشده</h3>
+      <div className="adm-panel" style={{ marginBlockEnd: 0 }}>
+        <h3>پیام‌های خوانده‌نشده</h3>
         {messages.length === 0 ? (
           <p className="muted" style={{ margin: 0, fontSize: "0.9rem" }}>
             صندوق پیام‌ها خالی است.

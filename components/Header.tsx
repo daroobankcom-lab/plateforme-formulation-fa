@@ -1,11 +1,18 @@
 "use client";
 
-/* سربرگ سایت — RTL، منوی موبایل و وضعیت ورود کاربر */
+/* سربرگ سایت — نسخه ۲ (RTL)
+ *
+ * Refonte visuelle complète : en-tête encre (vert forêt quasi noir) avec
+ * filet safran, navigation à soulignement actif, panneau mobile plein
+ * large. La logique est identique à la version précédente : mêmes liens,
+ * détection de session via /api/auth/me, état du menu, aria-*.
+ */
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import CartIcon from "./CartIcon";
+import Icon from "./Icon";
 
 const LIENS = [
   { href: "/", label: "خانه" },
@@ -35,73 +42,41 @@ export default function Header() {
     href === "/" ? chemin === "/" : chemin === href || chemin.startsWith(href + "/");
 
   return (
-    <header
-      style={{
-        position: "sticky",
-        top: 0,
-        zIndex: 50,
-        background: "rgba(255,253,250,0.96)",
-        backdropFilter: "blur(8px)",
-        borderBottom: "1px solid var(--line)",
-      }}
-    >
-      <div className="container header-row" style={{ display: "flex", direction: "rtl", justifyContent: "flex-start", alignItems: "center", gap: 14, minHeight: 68, flexWrap: "nowrap" }}>
-        <Link href="/" style={{ display: "flex", alignItems: "center", gap: 10, textDecoration: "none" }}>
-          <span
-            style={{
-              width: 40,
-              height: 40,
-              borderRadius: 10,
-              background: "var(--pine)",
-              color: "var(--white)",
-              display: "grid",
-              placeItems: "center",
-              fontWeight: 800,
-              fontSize: "1.15rem",
-            }}
-          >
-            ک
-          </span>
-          <span style={{ display: "flex", flexDirection: "column", lineHeight: 1.3 }}>
-            <strong style={{ color: "var(--ink)", fontSize: "1.06rem" }}>کاسمتیک‌پرو</strong>
-            <small style={{ color: "var(--brass-d)", fontSize: "0.68rem", letterSpacing: "0.05em", fontWeight: 700 }}>
-              آموزش فرمولاسیون آرایشی
-            </small>
+    <header className="site-header">
+      <div className="container header-row">
+        <Link href="/" className="brand">
+          <span className="brand__mark" aria-hidden="true">ک</span>
+          <span>
+            <strong className="brand__name">کاسمتیک‌پرو</strong>
+            <small className="brand__tag">آموزش فرمولاسیون آرایشی</small>
           </span>
         </Link>
 
-        <nav style={{ display: "flex", direction: "rtl", justifyContent: "flex-start", gap: 2 }} className="nav-desktop" aria-label="ناوبری اصلی">
+        <nav className="nav-desktop" aria-label="ناوبری اصلی">
           {LIENS.map((l) => (
             <Link
               key={l.href}
               href={l.href}
+              className="nav-link"
               aria-current={estIci(l.href) ? "page" : undefined}
-              style={{
-                padding: "9px 9px",
-                borderRadius: 999,
-                fontWeight: estIci(l.href) ? 800 : 600,
-                fontSize: "0.93rem",
-                color: estIci(l.href) ? "var(--pine-d)" : "var(--ink)",
-                background: estIci(l.href) ? "var(--pine-l)" : "transparent",
-              }}
             >
               {l.label}
             </Link>
           ))}
         </nav>
 
-        <div style={{ display: "flex", direction: "rtl", alignItems: "center", gap: 7 }} className="nav-actions">
+        <div className="nav-actions">
           <CartIcon />
           {connecte ? (
-            <Link href="/account" className="btn btn--primary btn--sm">
+            <Link href="/account" className="btn btn--gold btn--sm">
               حساب کاربری
             </Link>
           ) : (
             <>
-              <Link href="/login" className="btn btn--ghost btn--sm">
+              <Link href="/login" className="btn btn--sm header-login">
                 ورود
               </Link>
-              <Link href="/register" className="btn btn--primary btn--sm">
+              <Link href="/register" className="btn btn--gold btn--sm">
                 ثبت‌نام
               </Link>
             </>
@@ -113,57 +88,28 @@ export default function Header() {
             aria-expanded={ouvert}
             aria-controls="main-navigation-mobile"
             className="nav-burger"
-            style={{
-              display: "none",
-              background: "var(--cream)",
-              border: "1px solid var(--line)",
-              borderRadius: 9,
-              width: 42,
-              height: 42,
-              cursor: "pointer",
-              fontSize: "1.15rem",
-            }}
           >
-            ☰
+            <Icon name={ouvert ? "close" : "menu"} size={20} />
           </button>
         </div>
       </div>
 
       <nav
         id="main-navigation-mobile"
-        className="container"
+        className="container nav-mobile"
         hidden={!ouvert}
-        style={{ paddingBottom: 14, direction: "rtl", textAlign: "right" }}
         aria-label="ناوبری موبایل"
       >
-          {LIENS.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              onClick={() => setOuvert(false)}
-              style={{
-                display: "block",
-                padding: "11px 8px",
-                borderBottom: "1px solid var(--line)",
-                fontWeight: 700,
-                color: "var(--ink)",
-              }}
-            >
-              {l.label}
-            </Link>
-          ))}
+        {LIENS.map((l) => (
+          <Link key={l.href} href={l.href} onClick={() => setOuvert(false)}>
+            {l.label}
+          </Link>
+        ))}
       </nav>
 
       <style>{`
-        @media (max-width: 1040px) {
-          .nav-desktop { display: none !important; }
-          .nav-burger { display: block !important; }
-          .header-row { justify-content: flex-start !important; flex-wrap: wrap !important; padding-top: 8px; padding-bottom: 8px; }
-          .nav-actions { margin-inline-start: 0 !important; }
-        }
-        @media (min-width: 1041px) {
-          .nav-actions { margin-inline-start: 0 !important; }
-        }
+        .header-login { background: transparent; color: var(--inverse-fg); border-color: var(--inverse-border); }
+        .header-login:hover { background: rgba(242,239,228,.12); color: var(--inverse-fg-strong); }
       `}</style>
     </header>
   );

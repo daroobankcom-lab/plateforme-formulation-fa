@@ -95,21 +95,13 @@ export default function CartPage() {
     <main>
       <section className="section">
         <div className="container">
-          <h1>سبد خرید</h1>
-          <p className="muted" style={{ marginBottom: 30 }}>
+          <h1 style={{ marginBottom: 4 }}>سبد خرید</h1>
+          <p className="muted" style={{ marginBottom: 26 }}>
             {count === 0 ? "سبد خرید شما خالی است." : `${nombre(count)} محصول در سبد خرید شما`}
           </p>
 
           {lines.length === 0 ? (
-            <div
-              style={{
-                background: "var(--white)",
-                border: "1px dashed var(--line)",
-                borderRadius: 14,
-                padding: "40px 20px",
-                textAlign: "center",
-              }}
-            >
+            <div className="empty-box" style={{ padding: "48px 22px" }}>
               <p className="muted" style={{ margin: "0 0 18px" }}>
                 هنوز محصولی به سبد اضافه نکرده‌اید. فروشگاه را مرور کنید.
               </p>
@@ -123,40 +115,32 @@ export default function CartPage() {
               </div>
             </div>
           ) : (
-            <div style={{ display: "grid", gridTemplateColumns: "1fr 340px", gap: 30, alignItems: "start" }}>
+            <div className="cart-grid">
               {/* Lignes du panier */}
-              <div style={{ display: "grid", gap: 14 }}>
+              <div className="cart-lines">
                 {lines.map((line) => (
-                  <div key={`${line.type}-${line.slug}`} className="card" style={{ flexDirection: "row", alignItems: "stretch" }}>
-                    <div style={{ width: 120, flex: "none", overflow: "hidden" }}>
+                  <div key={`${line.type}-${line.slug}`} className="card row-card">
+                    <div className="row-card__media">
                       {line.type === "book" ? (
                         <BookCover titre={line.titre} auteur="" couleur={line.couleur} image={line.image} ratio="bandeau" />
                       ) : (
-                        <div style={{ height: "100%", background: "var(--pine-l)", display: "grid", placeItems: "center", color: "var(--pine-d)" }}>
-                          <Icon name="flask" size={32} />
+                        <div className="row-card__course">
+                          <Icon name="flask" size={30} />
                         </div>
                       )}
                     </div>
-                    <div className="card-body" style={{ justifyContent: "center" }}>
+                    <div className="card-body">
                       <span className="badge" style={{ alignSelf: "flex-start", marginBottom: 6 }}>
                         {line.type === "book" ? "کتاب دیجیتال" : "دوره آموزشی"}
                       </span>
-                      <strong style={{ fontSize: "1.05rem", display: "block", marginBottom: 4 }}>{line.titre}</strong>
+                      <strong style={{ fontSize: "1.05rem", display: "block", marginBottom: 4, lineHeight: 1.7 }}>{line.titre}</strong>
                       <span className="meta" style={{ display: "block", marginBottom: 10 }}>{line.sousTitre}</span>
-                      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12 }}>
+                      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
                         <span className="price">{toman(line.prix)}</span>
                         <button
                           type="button"
                           onClick={() => retirer(line.type, line.slug)}
-                          style={{
-                            background: "transparent",
-                            border: "1px solid var(--line)",
-                            borderRadius: 6,
-                            padding: "6px 12px",
-                            fontSize: "0.82rem",
-                            color: "var(--danger)",
-                            cursor: "pointer",
-                          }}
+                          className="btn btn--danger btn--sm"
                         >
                           حذف
                         </button>
@@ -167,41 +151,24 @@ export default function CartPage() {
                 <button
                   type="button"
                   onClick={vider}
-                  style={{
-                    background: "transparent",
-                    border: "none",
-                    color: "var(--mut)",
-                    fontSize: "0.85rem",
-                    cursor: "pointer",
-                    padding: "10px 0",
-                    textAlign: "start",
-                  }}
+                  className="cart-clear"
                 >
                   پاک‌کردن سبد خرید
                 </button>
               </div>
 
               {/* Résumé */}
-              <div
-                style={{
-                  background: "var(--white)",
-                  border: "1px solid var(--line)",
-                  borderRadius: 14,
-                  padding: 24,
-                  position: "sticky",
-                  top: 100,
-                }}
-              >
+              <aside className="sum-card">
                 <h2 style={{ fontSize: "1.2rem", marginBottom: 18 }}>خلاصه سفارش</h2>
-                <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 10, fontSize: "0.9rem" }}>
+                <div className="sum-row">
                   <span className="muted">تعداد محصولات</span>
                   <strong>{nombre(count)}</strong>
                 </div>
-                <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 18, fontSize: "0.9rem" }}>
+                <div className="sum-row sum-total">
                   <span className="muted">جمع کل</span>
                   <strong className="price">{toman(total)}</strong>
                 </div>
-                <hr style={{ border: "none", borderTop: "1px solid var(--line)", margin: "18px 0" }} />
+                <hr className="hairline" style={{ margin: "18px 0" }} />
                 <button
                   type="button"
                   onClick={passerCommande}
@@ -218,7 +185,7 @@ export default function CartPage() {
                 <p className="muted" style={{ fontSize: "0.78rem", margin: "14px 0 0", lineHeight: 1.8 }}>
                   با تکمیل خرید، به صفحه پرداخت هدایت می‌شوید. پس از تأیید، فایل‌ها به‌صورت خودکار دانلود می‌شوند.
                 </p>
-              </div>
+              </aside>
             </div>
           )}
         </div>
