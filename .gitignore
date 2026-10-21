@@ -17,6 +17,7 @@ data/purchases.json
 data/messages.json
 data/distribution.json
 data/carts.json
+data/progress.json
 data/orders.json
 
 # Securite : jetons revoques (liste de deni) et fichiers JSON illisibles

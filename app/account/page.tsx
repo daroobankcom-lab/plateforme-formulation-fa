@@ -131,7 +131,12 @@ export default function AccountPage() {
             ) : (
               <div className="grid grid--2">
                 {compte.courses.map((c) => (
-                  <div key={c.ref} className="card row-card">
+                  <Link
+                    key={c.ref}
+                    href={"/courses/" + c.slug + "/espace"}
+                    className="card row-card"
+                    style={{ textDecoration: "none", color: "inherit" }}
+                  >
                     <div className="row-card__media" style={{ background: TEINTES[c.couleur] || "var(--mint-l)", color: "var(--forest-700)" }}>
                       <Icon name="flask" size={30} />
                     </div>
@@ -143,11 +148,11 @@ export default function AccountPage() {
                       <span className="meta" style={{ display: "block", marginBottom: 12 }}>
                         {c.sousTitre}
                       </span>
-                      <Link href={"/courses/" + c.slug} className="btn btn--primary btn--sm" style={{ alignSelf: "flex-start" }}>
-                        ادامه یادگیری ←
-                      </Link>
+                      <span className="btn btn--primary btn--sm" style={{ alignSelf: "flex-start" }}>
+                        ورود به فضای دوره ←
+                      </span>
                     </div>
-                  </div>
+                  </Link>
                 ))}
               </div>
             )}
