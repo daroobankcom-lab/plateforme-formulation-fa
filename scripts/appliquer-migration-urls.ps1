@@ -8,7 +8,10 @@
 #     de l'article concerne, en conservant les autres champs et enregistrements;
 #   - reconstruit/redemarre seulement le service Docker "web" (pas de volume,
 #     pas de service de base de donnees, pas de docker compose down -v).
+# L'accolade de script ci-dessous permet un collage integral dans la console :
+# une erreur stoppe le bloc et n'execute pas les commandes Docker restantes.
 
+& {
 # Git/Docker peuvent ecrire leur progression sur stderr meme en cas de succes.
 $ErrorActionPreference = "Continue"
 if (Get-Variable -Name PSNativeCommandUseErrorActionPreference -ErrorAction SilentlyContinue) {
@@ -78,7 +81,10 @@ foreach ($fichier in $catalogues) {
 Write-Ok "Copie de secours : $repertoireSauvegarde"
 
 function Read-JsonArray([string]$Path) {
-  $texte = [IO.File]::ReadAllText($Path, [Text.Encoding]::UTF8)
+  # .NET lit les chemins relatifs depuis C:\Windows\System32 sous Windows PowerShell;
+  # utiliser explicitement la racine du depot, pas seulement Set-Location.
+  $cheminAbsolu = Join-Path $racine $Path
+  $texte = [IO.File]::ReadAllText($cheminAbsolu, [Text.Encoding]::UTF8)
   $donnees = ConvertFrom-Json -InputObject $texte -ErrorAction Stop
   if ($null -eq $donnees -or $donnees -isnot [System.Array]) {
     throw "Le fichier doit contenir un tableau JSON : $Path"
@@ -169,7 +175,8 @@ function New-UrlSlugMap([object[]]$Records) {
 }
 
 function Patch-JsonArray([string]$Path, [hashtable]$Map, [string]$PropertyName) {
-  $json = [IO.File]::ReadAllText($Path, [Text.Encoding]::UTF8)
+  $cheminAbsolu = Join-Path $racine $Path
+  $json = [IO.File]::ReadAllText($cheminAbsolu, [Text.Encoding]::UTF8)
   $ranges = @(Get-RootObjectRanges $json)
   $edits = New-Object 'System.Collections.Generic.List[object]'
   $matches = 0
@@ -197,10 +204,10 @@ function Patch-JsonArray([string]$Path, [hashtable]$Map, [string]$PropertyName) 
   }
 
   if ($edits.Count -gt 0) {
-    $temp = "$Path.url-migration.tmp"
+    $temp = "$cheminAbsolu.url-migration.tmp"
     $utf8SansBom = New-Object System.Text.UTF8Encoding($false)
     [IO.File]::WriteAllText($temp, $json, $utf8SansBom)
-    Move-Item -LiteralPath $temp -Destination $Path -Force -ErrorAction Stop
+    Move-Item -LiteralPath $temp -Destination $cheminAbsolu -Force -ErrorAction Stop
   }
 
   return [pscustomobject]@{ Matched = $matches; Updated = $edits.Count }
@@ -281,3 +288,4 @@ if ($dockerComposeV2) {
 }
 
 Write-Host "`nMigration URL terminee. Aucune reconstruction de base de donnees n'a ete effectuee." -ForegroundColor Green
+}
