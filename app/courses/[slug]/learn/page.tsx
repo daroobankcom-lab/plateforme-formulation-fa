@@ -3,7 +3,7 @@ import { notFound, redirect } from "next/navigation";
 import type { CSSProperties } from "react";
 import { accesEspace, leconsDuCours, progressionDe, sessionActuelle } from "@/lib/espace";
 import { videosValides, minutesTotal, nbVideos } from "@/lib/videos";
-import { lireCoursParSlug } from "@/lib/catalog";
+import { lireCoursParSlug, urlSlugCours } from "@/lib/catalog";
 import Icon from "@/components/Icon";
 
 export const dynamic = "force-dynamic";
@@ -14,26 +14,28 @@ export const metadata = {
 
 const nombre = (n: number) => new Intl.NumberFormat("fa-IR").format(n);
 
-/* /courses/[slug]/espace — tableau de bord du cours pour l'inscrit :
+/* /courses/[slug]/learn — tableau de bord du cours pour l'inscrit :
    progression, liste séquencée des leçons par module, sources. */
 export default async function EspaceCoursPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const cours = lireCoursParSlug(slug);
   if (!cours) notFound();
+  const coursId = cours.slug;
+  const slugPublic = urlSlugCours(cours);
 
-  const acces = await accesEspace(slug);
+  const acces = await accesEspace(coursId);
   if (!acces) {
     // Connecté sans achat -> vers la fiche (page d'achat) ; anonyme -> login avec retour.
     const email = await sessionActuelle();
-    if (email) redirect(`/courses/${slug}`);
-    redirect(`/login?next=${encodeURIComponent(`/courses/${slug}/espace`)}`);
+    if (email) redirect(`/courses/${slugPublic}`);
+    redirect(`/login?next=${encodeURIComponent(`/courses/${slugPublic}/learn`)}`);
   }
 
   const { lecons, sources } = leconsDuCours(cours);
-  const reglage = videosValides(slug);
-  const nVideos = nbVideos(slug);
-  const minutes = minutesTotal(slug);
-  const fait = new Set(acces.eleve ? progressionDe(acces.email, slug) : []);
+  const reglage = videosValides(coursId);
+  const nVideos = nbVideos(coursId);
+  const minutes = minutesTotal(coursId);
+  const fait = new Set(acces.eleve ? progressionDe(acces.email, coursId) : []);
   const pct = lecons.length ? Math.round((fait.size / lecons.length) * 100) : 0;
   const prochaine = lecons.find((l) => !fait.has(l.id));
 
@@ -55,7 +57,7 @@ export default async function EspaceCoursPage({ params }: { params: Promise<{ sl
               <p className="muted" style={{ margin: 0 }}>{cours.sousTitre}</p>
             </div>
             <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
-              <Link href={`/courses/${slug}`} className="btn btn--ghost btn--sm">صفحهٔ دوره</Link>
+              <Link href={`/courses/${slugPublic}`} className="btn btn--ghost btn--sm">صفحهٔ دوره</Link>
               <Link href="/account" className="btn btn--ghost btn--sm">حساب کاربری</Link>
             </div>
           </div>
@@ -83,7 +85,7 @@ export default async function EspaceCoursPage({ params }: { params: Promise<{ sl
 
           {prochaine ? (
             <p style={{ margin: "18px 0 26px" }}>
-              <Link className="btn btn--primary" href={`/courses/${slug}/espace/${prochaine.id}`}>
+              <Link className="btn btn--primary" href={`/courses/${slugPublic}/learn/${prochaine.id}`}>
                 {fait.size ? "ادامهٔ دوره از درس" : "شروع دوره"} {nombre(prochaine.id)} ←
               </Link>
             </p>
@@ -103,7 +105,7 @@ export default async function EspaceCoursPage({ params }: { params: Promise<{ sl
                 <ol>
                   {m.lecons.map((l) => (
                     <li key={l.id}>
-                      <Link href={`/courses/${slug}/espace/${l.id}`}>
+                      <Link href={`/courses/${slugPublic}/learn/${l.id}`}>
                         <span className={"espace__dot" + (fait.has(l.id) ? " is-fait" : "")} aria-hidden="true">
                           {fait.has(l.id) ? <Icon name="check" size={14} /> : nombre(l.id)}
                         </span>

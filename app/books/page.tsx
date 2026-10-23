@@ -1,7 +1,7 @@
 import Link from "next/link";
 import BookCover from "@/components/BookCover";
 import Icon from "@/components/Icon";
-import { lireLivresPublies } from "@/lib/catalog";
+import { lireLivresPublies, urlSlugLivre } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
 import JsonLd from "@/components/JsonLd";
 import { alternates, SITE_URL, descriptionSeo, resumeComplet } from "@/lib/seo";
@@ -32,7 +32,7 @@ export default function BooksPage() {
         item: {
           "@type": "Book",
           name: l.titre,
-          url: new URL(`/books/${l.slug}`, SITE_URL).toString(),
+          url: new URL(`/books/${urlSlugLivre(l)}`, SITE_URL).toString(),
           description: descriptionSeo(resumeComplet(l.resume, l.description)),
           inLanguage: "fa-IR",
         },
@@ -61,7 +61,7 @@ export default function BooksPage() {
         <div className="container">
           <div className="grid grid--3 grid--loose">
             {livres.map((l) => (
-              <Link key={l.slug} href={"/books/" + l.slug} className="card" style={{ textDecoration: "none", color: "inherit" }}>
+              <Link key={l.slug} href={"/books/" + urlSlugLivre(l)} className="card" style={{ textDecoration: "none", color: "inherit" }}>
                 <div style={{ background: "var(--espresso)", minHeight: 210, overflow: "hidden" }}>
                   <BookCover titre={l.titre} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
                 </div>

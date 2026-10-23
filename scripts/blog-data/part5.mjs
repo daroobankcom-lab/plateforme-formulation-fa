@@ -301,7 +301,7 @@ export const PART5 = [
     quote: "مشتری پیش از آنکه بافت کرم شما را لمس کند، رنگ آن را با چشم می‌خرد؛ تغییر رنگ محصول در قفسه فروشگاه، حتی اگر فرمول کاملاً سالم باشد، در ذهن مصرف‌کننده به معنای فساد است."
   },
   {
-    slug: "sensory-evaluation-panel-Quantitative-Descriptive-Analysis-QDA-cosmetics",
+    slug: "cosmetic-sensory-evaluation-panel-quantitative-descriptive-analysis",
     titre: "آنالیز حسی کمی (QDA) و طراحی پنل ارزیابی حسی در آزمایشگاه فرمولاسیون: تبدیل «حس خوب روی پوست» به اعداد و نمودارهای عنکبوتی",
     categorie: "کنترل کیفیت و ارزیابی بالینی",
     date: "2026-06-28",

@@ -75,7 +75,7 @@ export async function POST(req: NextRequest) {
 
     // Rediriger vers la page de succès
     return NextResponse.json(
-      { ok: true, redirect: `/checkout/succes/${order.ref}` },
+      { ok: true, redirect: `/checkout/success/${order.ref}` },
       { headers: enTetesPrives() },
     );
   }

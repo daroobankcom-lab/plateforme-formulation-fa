@@ -7,7 +7,10 @@ import { useState } from "react";
 
 export default function Acheter(props: {
   type: "book" | "course";
+  /** Stable internal identifier sent to the purchase API. */
   slug: string;
+  /** Public English slug used in browser-facing routes. */
+  urlSlug: string;
   titre: string;
   libelle?: string;
 }) {
@@ -31,7 +34,10 @@ export default function Acheter(props: {
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || "خرید در حال حاضر ممکن نیست.");
       setOk(true);
-      window.location.href = props.type === "book" ? "/books/confirmation/" + props.slug : "/courses/" + props.slug + "/espace";
+      window.location.href =
+        props.type === "book"
+          ? "/books/confirmation/" + props.urlSlug
+          : "/courses/" + props.urlSlug + "/learn";
     } catch (e: any) {
       setErreur(e.message || "خطایی رخ داد.");
       setEnCours(false);

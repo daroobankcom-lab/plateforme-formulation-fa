@@ -35,7 +35,8 @@
     "fichier": "arayesh-havaye-garm-rotubat-fa.pdf",
     "couverture": "/api/covers/arayesh-havaye-garm-rotubat-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "cosmetics-for-hot-and-humid-climates"
   },
   {
     "slug": "arayesh-zedab-mandegar-fa",
@@ -73,7 +74,8 @@
     "fichier": "arayesh-zedab-mandegar-fa.pdf",
     "couverture": "/api/covers/arayesh-zedab-mandegar-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "waterproof-and-long-wear-cosmetics"
   },
   {
     "slug": "asib-shimiai-mo-bazsazi-fa",
@@ -110,7 +112,8 @@
     "fichier": "asib-shimiai-mo-bazsazi-fa.pdf",
     "couverture": "/api/covers/asib-shimiai-mo-bazsazi-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "chemical-hair-damage-and-repair"
   },
   {
     "slug": "aloe-vera-fa",
@@ -148,7 +151,8 @@
     "fichier": "aloe-vera-fa.pdf",
     "couverture": "/api/covers/aloe-vera-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "aloe-vera-in-cosmetics"
   },
   {
     "slug": "antioxidant-fa",
@@ -185,7 +189,8 @@
     "fichier": "antioxidant-fa.pdf",
     "couverture": "/api/covers/antioxidant-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "antioxidants-in-skincare-formulation"
   },
   {
     "slug": "arzyabi-hessi-paedari-fa",
@@ -223,7 +228,8 @@
     "fichier": "arzyabi-hessi-paedari-fa.pdf",
     "couverture": "/api/covers/arzyabi-hessi-paedari-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "sensory-and-stability-testing"
   },
   {
     "slug": "sabt-mahsool-arayeshi-fa",
@@ -261,7 +267,8 @@
     "fichier": "sabt-mahsool-arayeshi-fa.pdf",
     "couverture": "/api/covers/sabt-mahsool-arayeshi-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "cosmetic-product-registration"
   },
   {
     "slug": "emulsionha-paedari-fa",
@@ -299,7 +306,8 @@
     "fichier": "emulsionha-paedari-fa.pdf",
     "couverture": "/api/covers/emulsionha-paedari-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "emulsion-stability-and-separation"
   },
   {
     "slug": "stable-emulsions-lab-notebook",
@@ -322,7 +330,8 @@
     "fichier": "stable-emulsions-lab-notebook.pdf",
     "couverture": "/api/covers/emulsionha-paedari-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "stable-emulsions-lab-notebook"
   },
   {
     "slug": "imeni-mahsoolat-koodakan-fa",
@@ -360,7 +369,8 @@
     "fichier": "imeni-mahsoolat-koodakan-fa.pdf",
     "couverture": "/api/covers/imeni-mahsoolat-koodakan-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "cosmetic-safety-for-children"
   },
   {
     "slug": "brandsazi-foroosh-online-fa",
@@ -398,7 +408,8 @@
     "fichier": "brandsazi-foroosh-online-fa.pdf",
     "couverture": "/api/covers/brandsazi-foroosh-online-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "skincare-brand-building-and-online-sales"
   },
   {
     "slug": "poodr-kansiler-mandegari-fa",
@@ -436,7 +447,8 @@
     "fichier": "poodr-kansiler-mandegari-fa.pdf",
     "couverture": "/api/covers/poodr-kansiler-mandegari-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "powder-and-concealer-formulation"
   },
   {
     "slug": "pust-charb-akne-fa",
@@ -473,7 +485,8 @@
     "fichier": "pust-charb-akne-fa.pdf",
     "couverture": "/api/covers/pust-charb-akne-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "oily-skin-and-acne-care"
   },
   {
     "slug": "pust-hassas-fa",
@@ -510,7 +523,8 @@
     "fichier": "pust-hassas-fa.pdf",
     "couverture": "/api/covers/pust-hassas-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "sensitive-skin-and-redness"
   },
   {
     "slug": "pust-mokhtalet-fa",
@@ -547,7 +561,8 @@
     "fichier": "pust-mokhtalet-fa.pdf",
     "couverture": "/api/covers/pust-mokhtalet-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "combination-skin-in-dry-climates"
   },
   {
     "slug": "piling-asidi-fa",
@@ -584,7 +599,8 @@
     "fichier": "piling-asidi-fa.pdf",
     "couverture": "/api/covers/piling-asidi-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.249Z"
+    "maj": "2026-10-16T17:59:55.249Z",
+    "urlSlug": "aha-bha-acid-peels"
   },
   {
     "slug": "tolid-koochak-meghyas-fa",
@@ -622,7 +638,8 @@
     "fichier": "tolid-koochak-meghyas-fa.pdf",
     "couverture": "/api/covers/tolid-koochak-meghyas-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "small-batch-cosmetics-manufacturing"
   },
   {
     "slug": "khandan-fehrest-inci-fa",
@@ -660,7 +677,8 @@
     "fichier": "khandan-fehrest-inci-fa.pdf",
     "couverture": "/api/covers/khandan-fehrest-inci-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "how-to-read-an-inci-list"
   },
   {
     "slug": "complete-guide-cosmetic-formulation",
@@ -683,7 +701,8 @@
     "fichier": "complete-guide-cosmetic-formulation.pdf",
     "couverture": "/api/covers/formulation-cosmetique-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "complete-guide-to-cosmetic-formulation"
   },
   {
     "slug": "retinol-fa",
@@ -720,7 +739,8 @@
     "fichier": "retinol-fa.pdf",
     "couverture": "/api/covers/retinol-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "retinol-and-retinoids-safety-guide"
   },
   {
     "slug": "rojleb-bedoon-khoshki-fa",
@@ -758,7 +778,8 @@
     "fichier": "rojleb-bedoon-khoshki-fa.pdf",
     "couverture": "/api/covers/rojleb-bedoon-khoshki-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "non-drying-lipstick-formulation"
   },
   {
     "slug": "roghan-zeytoon-argan-joojoba-fa",
@@ -796,7 +817,8 @@
     "fichier": "roghan-zeytoon-argan-joojoba-fa.pdf",
     "couverture": "/api/covers/roghan-zeytoon-argan-joojoba-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "olive-argan-and-jojoba-oils"
   },
   {
     "slug": "roghanhaye-giahi-mo-fa",
@@ -833,7 +855,8 @@
     "fichier": "roghanhaye-giahi-mo-fa.pdf",
     "couverture": "/api/covers/roghanhaye-giahi-mo-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "plant-oils-for-hair"
   },
   {
     "slug": "rizesh-mo-fa",
@@ -870,7 +893,8 @@
     "fichier": "rizesh-mo-fa.pdf",
     "couverture": "/api/covers/rizesh-mo-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "hair-loss-causes-and-treatments"
   },
   {
     "slug": "rimel-mozheh-imani-fa",
@@ -907,7 +931,8 @@
     "fichier": "rimel-mozheh-imani-fa.pdf",
     "couverture": "/api/covers/rimel-mozheh-imani-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "mascara-and-eyelash-safety"
   },
   {
     "slug": "serm-mo-aminoasid-fa",
@@ -944,7 +969,8 @@
     "fichier": "serm-mo-aminoasid-fa.pdf",
     "couverture": "/api/covers/serm-mo-aminoasid-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "hair-serums-and-amino-acids"
   },
   {
     "slug": "shampoo-bedoone-sls-sles-fa",
@@ -981,7 +1007,8 @@
     "fichier": "shampoo-bedoone-sls-sles-fa.pdf",
     "couverture": "/api/covers/shampoo-bedoone-sls-sles-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "sulfate-free-shampoo-formulation"
   },
   {
     "slug": "shampoo-zed-shure-fa",
@@ -1019,7 +1046,8 @@
     "fichier": "shampoo-zed-shure-fa.pdf",
     "couverture": "/api/covers/shampoo-zed-shure-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "anti-dandruff-shampoo-formulation"
   },
   {
     "slug": "saboon-sard-sonati-fa",
@@ -1057,7 +1085,8 @@
     "fichier": "saboon-sard-sonati-fa.pdf",
     "couverture": "/api/covers/saboon-sard-sonati-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "cold-process-and-traditional-soapmaking"
   },
   {
     "slug": "handmade-soap-making",
@@ -1080,7 +1109,8 @@
     "fichier": "handmade-soap-making.pdf",
     "couverture": "/api/covers/saboon-sard-sonati-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "handmade-soap-making"
   },
   {
     "slug": "zad-aftab-spf-fa",
@@ -1115,7 +1145,8 @@
     "fichier": "zad-aftab-spf-fa.pdf",
     "couverture": "/api/covers/zad-aftab-spf-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "sunscreen-spf-formulation-for-iran"
   },
   {
     "slug": "zed-cherook-peptide-fa",
@@ -1152,7 +1183,8 @@
     "fichier": "zed-cherook-peptide-fa.pdf",
     "couverture": "/api/covers/zed-cherook-peptide-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "anti-wrinkle-peptide-formulation"
   },
   {
     "slug": "atr-odkolon-fa",
@@ -1190,7 +1222,8 @@
     "fichier": "atr-odkolon-fa.pdf",
     "couverture": "/api/covers/atr-odkolon-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "perfume-and-cologne-formulation"
   },
   {
     "slug": "formulation-cosmetique-fa",
@@ -1240,7 +1273,8 @@
     "fichier": "formulation-cosmetique-fa.pdf",
     "couverture": "/api/covers/formulation-cosmetique-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "cosmetic-and-personal-care-formulation"
   },
   {
     "slug": "kerm-powder-pooshesh-fa",
@@ -1277,7 +1311,8 @@
     "fichier": "kerm-powder-pooshesh-fa.pdf",
     "couverture": "/api/covers/kerm-powder-pooshesh-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "foundation-and-coverage-formulation"
   },
   {
     "slug": "krem-dor-cheshm-fa",
@@ -1314,7 +1349,8 @@
     "fichier": "krem-dor-cheshm-fa.pdf",
     "couverture": "/api/covers/krem-dor-cheshm-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "eye-cream-facts-and-myths"
   },
   {
     "slug": "krem-shab-fa",
@@ -1351,7 +1387,8 @@
     "fichier": "krem-shab-fa.pdf",
     "couverture": "/api/covers/krem-shab-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "night-cream-formulation"
   },
   {
     "slug": "krem-giahi-khaneghi-fa",
@@ -1389,7 +1426,8 @@
     "fichier": "krem-giahi-khaneghi-fa.pdf",
     "couverture": "/api/covers/krem-giahi-khaneghi-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "homemade-herbal-cream-safety"
   },
   {
     "slug": "golab-gol-mohammadi-fa",
@@ -1427,7 +1465,8 @@
     "fichier": "golab-gol-mohammadi-fa.pdf",
     "couverture": "/api/covers/golab-gol-mohammadi-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "rose-water-and-damask-rose-extract"
   },
   {
     "slug": "giyahan-darouei-mahsoolat-arayeshi-fa",
@@ -1465,7 +1504,8 @@
     "fichier": "giyahan-darouei-mahsoolat-arayeshi-fa.pdf",
     "couverture": "/api/covers/giyahan-darouei-mahsoolat-arayeshi-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "medicinal-plants-in-cosmetics"
   },
   {
     "slug": "piling-molayem-fa",
@@ -1502,7 +1542,8 @@
     "fichier": "piling-molayem-fa.pdf",
     "couverture": "/api/covers/piling-molayem-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "gentle-at-home-exfoliation"
   },
   {
     "slug": "lak-va-pigmentasion-fa",
@@ -1539,7 +1580,8 @@
     "fichier": "lak-va-pigmentasion-fa.pdf",
     "couverture": "/api/covers/lak-va-pigmentasion-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "dark-spots-and-hyperpigmentation"
   },
   {
     "slug": "mask-mo-rang-shode-fa",
@@ -1576,7 +1618,8 @@
     "fichier": "mask-mo-rang-shode-fa.pdf",
     "couverture": "/api/covers/mask-mo-rang-shode-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "hair-mask-for-colored-hair"
   },
   {
     "slug": "mask-soorat-fa",
@@ -1613,7 +1656,8 @@
     "fichier": "mask-soorat-fa.pdf",
     "couverture": "/api/covers/mask-soorat-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "facial-mask-selection-and-formulation"
   },
   {
     "slug": "garmaye-jonoob-fa",
@@ -1650,7 +1694,8 @@
     "fichier": "garmaye-jonoob-fa.pdf",
     "couverture": "/api/covers/garmaye-jonoob-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "skincare-in-southern-iran-heat"
   },
   {
     "slug": "dast-pa-nakhon-fa",
@@ -1687,7 +1732,8 @@
     "fichier": "dast-pa-nakhon-fa.pdf",
     "couverture": "/api/covers/dast-pa-nakhon-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "hand-foot-and-nail-skincare"
   },
   {
     "slug": "mo-farfari-mojad-fa",
@@ -1724,7 +1770,8 @@
     "fichier": "mo-farfari-mojad-fa.pdf",
     "couverture": "/api/covers/mo-farfari-mojad-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "curly-and-coily-hair-care"
   },
   {
     "slug": "posht-az-darman-fa",
@@ -1761,7 +1808,8 @@
     "fichier": "posht-az-darman-fa.pdf",
     "couverture": "/api/covers/posht-az-darman-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "skincare-after-cosmetic-treatments"
   },
   {
     "slug": "grooming-mardane-fa",
@@ -1798,7 +1846,8 @@
     "fichier": "grooming-mardane-fa.pdf",
     "couverture": "/api/covers/grooming-mardane-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "mens-grooming-and-skincare"
   },
   {
     "slug": "negahdarandeha-fa",
@@ -1836,7 +1885,8 @@
     "fichier": "negahdarandeha-fa.pdf",
     "couverture": "/api/covers/negahdarandeha-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "cosmetic-preservatives-selection-and-safety"
   },
   {
     "slug": "niacinamide-fa",
@@ -1873,7 +1923,8 @@
     "fichier": "niacinamide-fa.pdf",
     "couverture": "/api/covers/niacinamide-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "niacinamide-in-skincare"
   },
   {
     "slug": "vitamine-c-fa",
@@ -1910,7 +1961,8 @@
     "fichier": "vitamine-c-fa.pdf",
     "couverture": "/api/covers/vitamine-c-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "stable-vitamin-c-skincare-formulation"
   },
   {
     "slug": "hyaluronic-fa",
@@ -1947,7 +1999,8 @@
     "fichier": "hyaluronic-fa.pdf",
     "couverture": "/api/covers/hyaluronic-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "hyaluronic-acid-and-skin-hydration"
   },
   {
     "slug": "formulation-cosmetique",
@@ -1996,7 +2049,8 @@
     "fichier": "formulation-cosmetique.pdf",
     "couverture": "/api/covers/formulation-cosmetique",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "cosmetic-formulation-and-hygiene-products"
   },
   {
     "slug": "ph-mahsoolat-moraghebati-fa",
@@ -2034,6 +2088,7 @@
     "fichier": "ph-mahsoolat-moraghebati-fa.pdf",
     "couverture": "/api/covers/ph-mahsoolat-moraghebati-fa",
     "publie": true,
-    "maj": "2026-10-16T17:59:55.250Z"
+    "maj": "2026-10-16T17:59:55.250Z",
+    "urlSlug": "ph-in-skincare-products"
   }
 ]

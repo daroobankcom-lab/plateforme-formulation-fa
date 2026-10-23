@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { accesEspace, leconsDuCours, progressionDe, sessionActuelle } from "@/lib/espace";
 import { videoDeLecon } from "@/lib/videos";
-import { lireCoursParSlug } from "@/lib/catalog";
+import { lireCoursParSlug, urlSlugCours } from "@/lib/catalog";
 import LeconActions from "@/components/LeconActions";
 import Icon from "@/components/Icon";
 
@@ -14,35 +14,37 @@ export const metadata = {
 
 const nombre = (n: number) => new Intl.NumberFormat("fa-IR").format(n);
 
-/* /courses/[slug]/espace/[lecon] — une leçon : contenu, points à retenir,
+/* /courses/[slug]/learn/[lesson] — une leçon : contenu, points à retenir,
    auto-évaluation (questions/réponses), navigation et bouton « fait ». */
 export default async function EspaceLeconPage({
   params,
 }: {
-  params: Promise<{ slug: string; lecon: string }>;
+  params: Promise<{ slug: string; lesson: string }>;
 }) {
-  const { slug, lecon } = await params;
+  const { slug, lesson } = await params;
   const cours = lireCoursParSlug(slug);
   if (!cours) notFound();
+  const coursId = cours.slug;
+  const slugPublic = urlSlugCours(cours);
 
-  const acces = await accesEspace(slug);
+  const acces = await accesEspace(coursId);
   if (!acces) {
     // Connecté sans achat -> vers la fiche (page d'achat) ; anonyme -> login avec retour.
     const email = await sessionActuelle();
-    if (email) redirect(`/courses/${slug}`);
-    redirect(`/login?next=${encodeURIComponent(`/courses/${slug}/espace/${lecon}`)}`);
+    if (email) redirect(`/courses/${slugPublic}`);
+    redirect(`/login?next=${encodeURIComponent(`/courses/${slugPublic}/learn/${lesson}`)}`);
   }
 
   const { lecons, sources } = leconsDuCours(cours);
-  const id = Number(lecon);
-  if (!Number.isInteger(id) || id < 1 || id > lecons.length) redirect(`/courses/${slug}/espace`);
+  const id = Number(lesson);
+  if (!Number.isInteger(id) || id < 1 || id > lecons.length) redirect(`/courses/${slugPublic}/learn`);
 
   const l = lecons[id - 1];
-  const fait = new Set(acces.eleve ? progressionDe(acces.email, slug) : []);
+  const fait = new Set(acces.eleve ? progressionDe(acces.email, coursId) : []);
   const estFait = fait.has(id);
-  // espace-lecon v2 : lecteur video a cote du texte
-  const video = videoDeLecon(slug, id);
-  const nVideos = lecons.reduce((s, x) => s + (videoDeLecon(slug, x.id) ? 1 : 0), 0);
+  // lecteur vidéo à côté du texte
+  const video = videoDeLecon(coursId, id);
+  const nVideos = lecons.reduce((s, x) => s + (videoDeLecon(coursId, x.id) ? 1 : 0), 0);
   const prec = id > 1 ? lecons[id - 2] : null;
   const suiv = id < lecons.length ? lecons[id] : null;
 
@@ -51,7 +53,7 @@ export default async function EspaceLeconPage({
       <section className="section section--tight">
         <div className="container lecon lecon--with-media">
           <nav className="lecon__fil" aria-label="مسیر صفحه">
-            <Link href={`/courses/${slug}/espace`}>فضای دوره</Link>
+            <Link href={`/courses/${slugPublic}/learn`}>فضای دوره</Link>
             <span aria-hidden="true">←</span>
             <span>{l.module}</span>
             <span aria-hidden="true">←</span>
@@ -161,7 +163,8 @@ export default async function EspaceLeconPage({
           )}
 
           <LeconActions
-            cours={slug}
+            cours={coursId}
+            urlSlug={slugPublic}
             id={id}
             fait={estFait}
             suivant={suiv?.id ?? null}
@@ -170,18 +173,18 @@ export default async function EspaceLeconPage({
 
           <nav className="lecon__nav" aria-label="درس بعدی و قبلی">
             {prec ? (
-              <Link className="btn btn--ghost btn--sm" href={`/courses/${slug}/espace/${prec.id}`}>
+              <Link className="btn btn--ghost btn--sm" href={`/courses/${slugPublic}/learn/${prec.id}`}>
                 → درس {nombre(prec.id)}: {prec.titre}
               </Link>
             ) : (
               <span />
             )}
             {suiv ? (
-              <Link className="btn btn--ghost btn--sm" href={`/courses/${slug}/espace/${suiv.id}`}>
+              <Link className="btn btn--ghost btn--sm" href={`/courses/${slugPublic}/learn/${suiv.id}`}>
                 درس {nombre(suiv.id)}: {suiv.titre} ←
               </Link>
             ) : (
-              <Link className="btn btn--ghost btn--sm" href={`/courses/${slug}/espace`}>
+              <Link className="btn btn--ghost btn--sm" href={`/courses/${slugPublic}/learn`}>
                 بازگشت به فضای دوره ←
               </Link>
             )}

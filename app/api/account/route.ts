@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { verifierJeton } from "@/lib/auth";
 import { sansSecret, trouverCompte } from "@/lib/users";
 import { achatsDe } from "@/lib/purchase";
-import { lireCoursParSlug, lireLivre } from "@/lib/catalog";
+import { lireCoursParSlug, lireLivre, urlSlugCours, urlSlugLivre } from "@/lib/catalog";
 import { toman, dateFa } from "@/lib/store";
 import { enTetesPrives } from "@/lib/http";
 
@@ -30,6 +30,7 @@ export async function GET(req: NextRequest) {
         sousTitre: livre.sousTitre,
         auteur: livre.auteur,
         slug: livre.slug,
+        urlSlug: urlSlugLivre(livre),
         pages: livre.pages,
         format: livre.format,
         couleur: livre.couleur,
@@ -45,6 +46,7 @@ export async function GET(req: NextRequest) {
         titre: cours.titre,
         sousTitre: cours.sousTitre,
         slug: cours.slug,
+        urlSlug: urlSlugCours(cours),
         niveau: cours.niveau,
         seances: cours.seances,
         dureeHeures: cours.dureeHeures,

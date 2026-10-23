@@ -1,5 +1,7 @@
 # 🛒 Système de vente de livres numériques — Guide complet
 
+> **Mise à jour 22 octobre 2026 :** les routes de paiement actuelles sont `/checkout/success/[ref]` et `/checkout/failure`. Les anciens chemins `/checkout/succes/[ref]` et `/checkout/echec` restent disponibles via redirection permanente 308.
+
 **PR :** https://github.com/daroobankcom-lab/plateforme-formulation-fa/pull/5  
 **Date :** 16 octobre 2026  
 **Build :** ✅ 45 pages (Next.js 16.4.0, Turbopack)

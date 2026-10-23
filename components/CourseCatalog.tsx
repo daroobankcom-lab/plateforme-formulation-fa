@@ -82,7 +82,7 @@ export default function CourseCatalog({ courses }: { courses: Cours[] }) {
       {visibles.length ? (
         <div className="grid grid--3">
           {visibles.map((course) => (
-            <Link key={course.slug} href={`/courses/${course.slug}`} className="card course-card">
+            <Link key={course.slug} href={`/courses/${course.urlSlug || course.slug}`} className="card course-card">
               <div className="course-visual" style={{ background: TEINTES[course.couleur] || TEINTES.pin }}>
                 <span aria-hidden="true" className="course-visual__icon">
                   <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round">

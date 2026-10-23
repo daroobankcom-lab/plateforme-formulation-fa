@@ -23,19 +23,19 @@ const COLS = [
   {
     titre: "دوره‌های پرطرفدار",
     liens: [
-      { href: "/courses/pre-formulation-design-strategie", label: "پیش‌فرمولاسیون و طراحی محصول" },
-      { href: "/courses/emulsions-fondamentales-hipe-texture", label: "امولسیون‌های O/W و W/O" },
-      { href: "/courses/humectants-hydratation-cutanee", label: "هومکتانت‌ها و آبرسانی پوست" },
-      { href: "/courses/emollients-esters-huiles-etalement", label: "امولینت‌ها و روغن‌های گیاهی" },
+      { href: "/courses/pre-formulation-and-product-design", label: "پیش‌فرمولاسیون و طراحی محصول" },
+      { href: "/courses/emulsion-formulation-and-texture", label: "امولسیون‌های O/W و W/O" },
+      { href: "/courses/humectants-and-skin-hydration", label: "هومکتانت‌ها و آبرسانی پوست" },
+      { href: "/courses/emollients-esters-and-spreadability", label: "امولینت‌ها و روغن‌های گیاهی" },
     ],
   },
   {
     titre: "کتاب‌های مرجع",
     liens: [
-      { href: "/books/khandan-fehrest-inci-fa", label: "خواندن فهرست INCI" },
-      { href: "/books/arzyabi-hessi-paedari-fa", label: "ارزیابی حسی و پایداری" },
-      { href: "/books/zad-aftab-spf-fa", label: "ضدآفتاب و فرمولاسیون SPF" },
-      { href: "/books/pust-hassas-fa", label: "پوست حساس و قرمزی" },
+      { href: "/books/how-to-read-an-inci-list", label: "خواندن فهرست INCI" },
+      { href: "/books/sensory-and-stability-testing", label: "ارزیابی حسی و پایداری" },
+      { href: "/books/sunscreen-spf-formulation-for-iran", label: "ضدآفتاب و فرمولاسیون SPF" },
+      { href: "/books/sensitive-skin-and-redness", label: "پوست حساس و قرمزی" },
     ],
   },
   {

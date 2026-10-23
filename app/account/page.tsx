@@ -17,6 +17,7 @@ type Compte = {
     sousTitre: string;
     auteur: string;
     slug: string;
+    urlSlug: string;
     pages: number;
     format: string;
     couleur: string;
@@ -29,6 +30,7 @@ type Compte = {
     titre: string;
     sousTitre: string;
     slug: string;
+    urlSlug: string;
     niveau: string;
     seances: number;
     dureeHeures: number;
@@ -133,7 +135,7 @@ export default function AccountPage() {
                 {compte.courses.map((c) => (
                   <Link
                     key={c.ref}
-                    href={"/courses/" + c.slug + "/espace"}
+                    href={"/courses/" + c.urlSlug + "/learn"}
                     className="card row-card"
                     style={{ textDecoration: "none", color: "inherit" }}
                   >
@@ -194,7 +196,7 @@ export default function AccountPage() {
                         ) : (
                           <span className="pill pill--wait">فایل در حال آماده‌سازی</span>
                         )}
-                        <Link href={"/books/" + b.slug} className="btn btn--ghost btn--sm">
+                        <Link href={"/books/" + b.urlSlug} className="btn btn--ghost btn--sm">
                           مشاهده
                         </Link>
                       </div>

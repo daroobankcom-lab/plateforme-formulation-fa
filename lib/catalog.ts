@@ -2,7 +2,10 @@
 import { ecrireJson, lireJson, slugifier } from "./store";
 
 export type Cours = {
+  /** Stable internal identifier used by purchases, videos and progress storage. */
   slug: string;
+  /** Public, English URL slug; keeping it separate preserves existing records. */
+  urlSlug?: string;
   titre: string;
   sousTitre: string;
   pole: string;
@@ -20,7 +23,10 @@ export type Cours = {
 };
 
 export type Livre = {
+  /** Stable internal identifier used by purchases, files and downloads. */
   slug: string;
+  /** Public, English URL slug; keeping it separate preserves existing records. */
+  urlSlug?: string;
   titre: string;
   sousTitre: string;
   auteur: string;
@@ -96,8 +102,21 @@ export function lireCours(): Cours[] {
   return lireJson<Cours[]>("courses.json", []).filter((c): c is Cours => Boolean(c && c.slug && c.publie));
 }
 
+export function urlSlugCours(cours: Pick<Cours, "slug" | "urlSlug">): string {
+  return cours.urlSlug || cours.slug;
+}
+
+export function urlSlugLivre(livre: Pick<Livre, "slug" | "urlSlug">): string {
+  return livre.urlSlug || livre.slug;
+}
+
+/** Résout le cours par son identifiant historique ou son slug public. */
 export function lireCoursParSlug(slug: string): Cours | null {
-  return lireJson<Cours[]>("courses.json", []).find((c) => c.slug === slug && c.publie) || null;
+  return (
+    lireJson<Cours[]>("courses.json", []).find(
+      (c) => (c.slug === slug || urlSlugCours(c) === slug) && c.publie,
+    ) || null
+  );
 }
 
 export function lireTousCours(): Cours[] {
@@ -115,8 +134,9 @@ export function lireLivresPublies(): Livre[] {
     .sort((a, b) => a.titre.localeCompare(b.titre, "fa"));
 }
 
+/** Résout le livre par son identifiant historique ou son slug public. */
 export function lireLivre(slug: string): Livre | null {
-  return lireLivres().find((l) => l.slug === slug) || null;
+  return lireLivres().find((l) => l.slug === slug || urlSlugLivre(l) === slug) || null;
 }
 
 export function ecrireLivres(livres: Livre[]): void {

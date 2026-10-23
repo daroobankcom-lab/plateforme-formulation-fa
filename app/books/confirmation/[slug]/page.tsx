@@ -4,7 +4,7 @@ import { cookies } from "next/headers";
 import BookCover from "@/components/BookCover";
 import { verifierJeton } from "@/lib/auth";
 import { achatsDe } from "@/lib/purchase";
-import { lireLivre } from "@/lib/catalog";
+import { lireLivre, urlSlugLivre } from "@/lib/catalog";
 import { toman, num, dateFa } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
@@ -20,8 +20,8 @@ export default async function ConfirmationPage({ params }: Props) {
 
   const jar = await cookies();
   const email = verifierJeton(jar.get("auth_token")?.value);
-  const achat = email ? achatsDe(email).find((a) => a.type === "book" && a.slug === slug) : undefined;
-  if (!achat) redirect("/books/" + slug);
+  const achat = email ? achatsDe(email).find((a) => a.type === "book" && a.slug === livre.slug) : undefined;
+  if (!achat) redirect("/books/" + urlSlugLivre(livre));
 
   return (
     <main>

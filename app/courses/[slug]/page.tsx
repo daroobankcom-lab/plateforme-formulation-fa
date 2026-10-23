@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { lireCours, lireCoursParSlug } from "@/lib/catalog";
+import { lireCours, lireCoursParSlug, urlSlugCours } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
 import Acheter from "@/components/Acheter";
 import DejaInscrit from "@/components/DejaInscrit";
@@ -14,7 +14,7 @@ export const dynamic = "force-dynamic";
 type Props = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
-  return lireCours().map((c) => ({ slug: c.slug }));
+  return lireCours().map((c) => ({ slug: urlSlugCours(c) }));
 }
 
 export async function generateMetadata({ params }: Props) {
@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props) {
     // La description éditoriale est complète ; le résumé, lui, était coupé
     // par un « … » dans 20 fiches sur 31.
     description: descriptionSeo(cours?.description || cours?.resume),
-    ...alternates(`/courses/${slug}`),
+    ...alternates(`/courses/${cours ? urlSlugCours(cours) : slug}`),
   };
 }
 
@@ -35,7 +35,8 @@ export default async function CourseDetailPage({ params }: Props) {
   if (!cours) notFound();
 
   const siteUrl = SITE_URL;
-  const urlCours = `${siteUrl}/courses/${cours.slug}`;
+  const coursSlugPublic = urlSlugCours(cours);
+  const urlCours = `${siteUrl}/courses/${coursSlugPublic}`;
   const sections = sectionsCours(cours);
   const accroche = resumeComplet(cours.resume, cours.description);
   const lies = lireCours()
@@ -146,7 +147,7 @@ export default async function CourseDetailPage({ params }: Props) {
                   <h2 style={{ fontSize: "1.35rem", marginBlockEnd: 16 }}>دوره‌های مرتبط</h2>
                   <div className="grid grid--2">
                     {lies.map((c) => (
-                      <Link key={c.slug} href={`/courses/${c.slug}`} className="card" style={{ textDecoration: "none", color: "inherit" }}>
+                      <Link key={c.slug} href={`/courses/${urlSlugCours(c)}`} className="card" style={{ textDecoration: "none", color: "inherit" }}>
                         <div className="card-body" style={{ padding: "18px 20px" }}>
                           <span className="badge badge--pine" style={{ alignSelf: "flex-start", marginBlockEnd: 8 }}>{c.niveau}</span>
                           <strong style={{ fontSize: "1.02rem", lineHeight: 1.7, display: "block" }}>{c.titre}</strong>
@@ -166,8 +167,8 @@ export default async function CourseDetailPage({ params }: Props) {
                 <div className="price price--lg" style={{ marginBlockEnd: 16 }}>
                   {toman(cours.prix)}
                 </div>
-                <Acheter type="course" slug={cours.slug} titre={cours.titre} />
-                <DejaInscrit slug={cours.slug} />
+                <Acheter type="course" slug={cours.slug} urlSlug={coursSlugPublic} titre={cours.titre} />
+                <DejaInscrit slug={cours.slug} urlSlug={coursSlugPublic} />
                 <ul className="checklist" style={{ marginTop: 18, fontSize: "0.9rem" }}>
                   <li>دسترسی به محتوای خریداری‌شده طبق شرایط استفاده</li>
                   <li>به‌روزرسانی همان محصول طبق شرایط استفاده</li>
