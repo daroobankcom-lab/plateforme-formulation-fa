@@ -13,7 +13,7 @@ import {
 } from "@/lib/auth";
 import { modifierJson, num, slugifier } from "@/lib/store";
 import { ipClient, tentative, reinitialiser } from "@/lib/rate-limit";
-import { lireArticle, lireLivre, lireLivres, lireTousArticles, slugLibreLivre, type Article, type BlocArticle, type Livre } from "@/lib/catalog";
+import { lireArticle, lireCoursParSlug, lireLivre, lireLivres, lireTousArticles, slugLibreLivre, urlSlugCours, type Article, type BlocArticle, type Livre } from "@/lib/catalog";
 import { enregistrerFichier } from "@/lib/files";
 import { definirVideo, retirerVideo, definirLibrary } from "@/lib/videos";
 import { empreinteArticle, genererVariante, lireVariantes, modifierVariante, plateforme, publierVariante } from "@/lib/distribution";
@@ -111,9 +111,21 @@ export async function enregistrerLivreAdmin(fd: FormData): Promise<void> {
 
   const existant = slugInitial ? lireLivre(slugInitial) : null;
   const slug = existant ? existant.slug : slugLibreLivre(titre);
+  // Le slug d'URL est distinct de l'identifiant historique utilisé par les
+  // achats et téléchargements. On le fige après publication pour éviter une
+  // modification d'URL sans redirection permanente correspondante.
+  const urlSlug = existant ? existant.urlSlug || existant.slug : texte(fd, "urlSlug");
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(urlSlug)) {
+    retourner("/admin/books", "ko", "آدرس عمومی باید به انگلیسی و فقط با حروف کوچک، عدد و خط تیره باشد.");
+  }
+  const conflitUrl = lireLivres().find(
+    (l) => l.slug !== slug && ((l.urlSlug || l.slug) === urlSlug || l.slug === urlSlug),
+  );
+  if (conflitUrl) retourner("/admin/books", "ko", "این آدرس عمومی برای کتاب دیگری استفاده شده است.");
 
   const livre: Livre = {
     slug,
+    urlSlug,
     titre,
     sousTitre: texte(fd, "sousTitre"),
     auteur: texte(fd, "auteur") || "گروه آموزشی کاسمتیک‌پرو",
@@ -152,6 +164,7 @@ export async function enregistrerLivreAdmin(fd: FormData): Promise<void> {
 
   revalidatePath("/admin/books");
   revalidatePath("/books");
+  revalidatePath(`/books/${urlSlug}`);
   retourner("/admin/books", "ok", existant ? "کتاب به‌روزرسانی شد." : "کتاب ایجاد شد.");
 }
 
@@ -335,7 +348,8 @@ export async function enregistrerVideoAdmin(fd: FormData): Promise<void> {
   const duree = nombre(fd, "duree", 0);
   const res = definirVideo(cours, lecon, texte(fd, "video"), duree > 0 ? duree : undefined);
   if (!res.ok) retourner(retour, "ko", res.message);
-  revalidatePath(`/courses/${cours}/espace`);
+  const coursPublic = lireCoursParSlug(cours);
+  if (coursPublic) revalidatePath(`/courses/${urlSlugCours(coursPublic)}/learn`);
   retourner(retour, "ok", `ویدیوی درس ${num(lecon)} ذخیره شد.`);
 }
 
@@ -348,7 +362,8 @@ export async function retirerVideoAdmin(fd: FormData): Promise<void> {
     retourner(retour, "ko", "دوره یا شمارهٔ درس نامعتبر است.");
   }
   retirerVideo(cours, lecon);
-  revalidatePath(`/courses/${cours}/espace`);
+  const coursPublic = lireCoursParSlug(cours);
+  if (coursPublic) revalidatePath(`/courses/${urlSlugCours(coursPublic)}/learn`);
   retourner(retour, "ok", `ویدیوی درس ${num(lecon)} حذف شد.`);
 }
 

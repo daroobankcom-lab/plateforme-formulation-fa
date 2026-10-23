@@ -2,7 +2,7 @@ import Link from "next/link";
 import BookCover from "@/components/BookCover";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
-import { lireCours, lireLivresPublies, lireFaq, lireArticlesResumes } from "@/lib/catalog";
+import { lireCours, lireLivresPublies, lireFaq, lireArticlesResumes, urlSlugCours, urlSlugLivre } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
 import { alternates, SITE_URL } from "@/lib/seo";
 
@@ -140,7 +140,7 @@ export default function HomePage() {
 
           <div className="grid grid--3 grid--loose">
             {cours.map((c) => (
-              <Link key={c.slug} href={"/courses/" + c.slug} className="card" style={{ textDecoration: "none", color: "inherit" }}>
+              <Link key={c.slug} href={"/courses/" + urlSlugCours(c)} className="card" style={{ textDecoration: "none", color: "inherit" }}>
                 <div className="card-media" style={{ height: 148, background: teinteFond(c.couleur) }}>
                   <span className="card-media__icon" aria-hidden="true">
                     <Icon name="flask" size={34} />
@@ -183,7 +183,7 @@ export default function HomePage() {
 
           <div className="grid grid--3 grid--loose">
             {livres.map((l) => (
-              <Link key={l.slug} href={"/books/" + l.slug} className="card" style={{ textDecoration: "none", color: "inherit" }}>
+              <Link key={l.slug} href={"/books/" + urlSlugLivre(l)} className="card" style={{ textDecoration: "none", color: "inherit" }}>
                 <div style={{ background: "var(--espresso)", minHeight: 190, overflow: "hidden" }}>
                   <BookCover titre={l.titre} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
                 </div>

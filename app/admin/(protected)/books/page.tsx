@@ -69,6 +69,21 @@ export default async function AdminBooksPage({
               <input type="text" name="titre" required defaultValue={enEdition?.titre || ""} />
             </label>
             <label className="field">
+              <span>نشانی عمومی انگلیسی * {enEdition ? "(پس از انتشار ثابت است)" : ""}</span>
+              <input
+                type="text"
+                name="urlSlug"
+                required
+                pattern="[a-z0-9]+(?:-[a-z0-9]+)*"
+                title="فقط حروف کوچک انگلیسی، عدد و خط تیره"
+                dir="ltr"
+                readOnly={Boolean(enEdition)}
+                defaultValue={enEdition?.urlSlug || enEdition?.slug || ""}
+                placeholder="مثلاً cosmetic-product-registration"
+              />
+              <small>آدرس عمومی /books/…؛ شناسه‌های خرید و فایل جداگانه و ثابت می‌مانند.</small>
+            </label>
+            <label className="field">
               <span>زیرعنوان</span>
               <input type="text" name="sousTitre" defaultValue={enEdition?.sousTitre || ""} />
             </label>
@@ -177,7 +192,7 @@ export default async function AdminBooksPage({
                     <td>
                       <strong>{l.titre}</strong>
                       <div className="meta">
-                        /books/{l.slug} · {num(l.pages)} صفحه · {l.format}
+                        /books/{l.urlSlug || l.slug} · {num(l.pages)} صفحه · {l.format}
                       </div>
                     </td>
                     <td>{toman(l.prix)}</td>

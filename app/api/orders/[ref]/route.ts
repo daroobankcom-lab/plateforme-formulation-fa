@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { verifierJeton } from "@/lib/auth";
 import { lireOrder } from "@/lib/orders";
+import { lireCoursParSlug, lireLivre, urlSlugCours, urlSlugLivre } from "@/lib/catalog";
 import { enTetesPrives } from "@/lib/http";
 
 export const dynamic = "force-dynamic";
@@ -20,5 +21,17 @@ export async function GET(req: NextRequest, { params }: Props) {
     return NextResponse.json({ error: "سفارش یافت نشد." }, { status: 404 });
   }
 
-  return NextResponse.json(order, { headers: enTetesPrives() });
+  const commandeAvecSlugsPublics = {
+    ...order,
+    lines: order.lines.map((line) => {
+      const cours = line.type === "course" ? lireCoursParSlug(line.slug) : null;
+      const livre = line.type === "book" ? lireLivre(line.slug) : null;
+      return {
+        ...line,
+        urlSlug: cours ? urlSlugCours(cours) : livre ? urlSlugLivre(livre) : line.slug,
+      };
+    }),
+  };
+
+  return NextResponse.json(commandeAvecSlugsPublics, { headers: enTetesPrives() });
 }

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { lireCours, lireLivresPublies, lireArticlesResumes } from "@/lib/catalog";
+import { lireCours, lireLivresPublies, lireArticlesResumes, urlSlugCours, urlSlugLivre } from "@/lib/catalog";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
@@ -26,14 +26,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const cours: MetadataRoute.Sitemap = lireCours().map((c) => ({
-    url: `${SITE_URL}/courses/${c.slug}`,
+    url: `${SITE_URL}/courses/${urlSlugCours(c)}`,
     lastModified: auj,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
 
   const livres: MetadataRoute.Sitemap = lireLivresPublies().map((l) => ({
-    url: `${SITE_URL}/books/${l.slug}`,
+    url: `${SITE_URL}/books/${urlSlugLivre(l)}`,
     lastModified: auj,
     changeFrequency: "monthly" as const,
     priority: 0.8,

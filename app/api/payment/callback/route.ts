@@ -33,7 +33,7 @@ export async function GET(req: NextRequest) {
     // Sans session, on ne peut pas rattacher le paiement à un utilisateur :
     // on renvoie vers la page d'échec au lieu d'agir à l'aveugle.
     return NextResponse.redirect(
-      new URL("/checkout/echec?error=" + encodeURIComponent("نشست شما منقضی شده است؛ دوباره وارد شوید."), req.url),
+      new URL("/checkout/failure?error=" + encodeURIComponent("نشست شما منقضی شده است؛ دوباره وارد شوید."), req.url),
     );
   }
 
@@ -42,25 +42,25 @@ export async function GET(req: NextRequest) {
 
   if (!verification.ok || !verification.orderRef) {
     return NextResponse.redirect(
-      new URL("/checkout/echec?error=" + encodeURIComponent(verification.error || "Paiement échoué"), req.url),
+      new URL("/checkout/failure?error=" + encodeURIComponent(verification.error || "Paiement échoué"), req.url),
     );
   }
 
   const order = lireOrder(verification.orderRef);
   if (!order) {
-    return NextResponse.redirect(new URL("/checkout/echec?error=Commande+introuvable", req.url));
+    return NextResponse.redirect(new URL("/checkout/failure?error=Commande+introuvable", req.url));
   }
 
   // Contrôle d'accès : la commande doit appartenir à l'utilisateur connecté.
   if (order.email !== email.trim().toLowerCase()) {
     return NextResponse.redirect(
-      new URL("/checkout/echec?error=" + encodeURIComponent("این سفارش متعلق به شما نیست."), req.url),
+      new URL("/checkout/failure?error=" + encodeURIComponent("این سفارش متعلق به شما نیست."), req.url),
     );
   }
 
   if (order.statut === "paye") {
     // Déjà payé, rediriger vers succès
-    return NextResponse.redirect(new URL(`/checkout/succes/${order.ref}`, req.url));
+    return NextResponse.redirect(new URL(`/checkout/success/${order.ref}`, req.url));
   }
 
   // Marquer comme payé
@@ -76,5 +76,5 @@ export async function GET(req: NextRequest) {
   if (cartId) clearCart(cartId);
 
   // Rediriger vers la page de succès
-  return NextResponse.redirect(new URL(`/checkout/succes/${order.ref}`, req.url));
+  return NextResponse.redirect(new URL(`/checkout/success/${order.ref}`, req.url));
 }

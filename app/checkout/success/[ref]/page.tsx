@@ -9,7 +9,10 @@ import Icon from "@/components/Icon";
 
 type OrderLine = {
   type: "book" | "course";
+  /** Stable product ID used by download and purchase APIs. */
   slug: string;
+  /** Public English slug used by public links. */
+  urlSlug: string;
   titre: string;
   sousTitre: string;
   prix: number;
@@ -184,7 +187,7 @@ export default function SuccessPage({ params }: { params: Promise<{ ref: string 
                       <span className="meta" style={{ display: "block", marginBottom: 12 }}>
                         {line.sousTitre}
                       </span>
-                      <Link href={`/courses/${line.slug}`} className="btn btn--primary btn--sm" style={{ alignSelf: "flex-start" }}>
+                      <Link href={`/courses/${line.urlSlug}`} className="btn btn--primary btn--sm" style={{ alignSelf: "flex-start" }}>
                         شروع دوره ←
                       </Link>
                     </div>

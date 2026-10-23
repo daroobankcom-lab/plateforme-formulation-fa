@@ -52,9 +52,15 @@ const routes = [
   "/terms",
   "/login",
   "/register",
-  ...cours.map((c) => `/courses/${c.slug}`),
-  ...livres.map((l) => `/books/${l.slug}`),
+  ...cours.map((c) => `/courses/${c.urlSlug || c.slug}`),
+  ...livres.map((l) => `/books/${l.urlSlug || l.slug}`),
   ...articles.map((a) => `/blog/${a.slug}`),
+];
+
+const routesLegacy = [
+  ...cours.filter((c) => c.slug !== (c.urlSlug || c.slug)).map((c) => `/courses/${c.slug}`),
+  ...livres.filter((l) => l.slug !== (l.urlSlug || l.slug)).map((l) => `/books/${l.slug}`),
+  "/blog/sensory-evaluation-panel-Quantitative-Descriptive-Analysis-QDA-cosmetics",
 ];
 
 const resultats = [];
@@ -120,6 +126,14 @@ function auditerHtml(chemin, html, statut) {
   // les pages noindex (login, register, compte, admin) n'ont PAS de
   // canonical par design — contrôle ignoré pour elles
   if (!p.noindex && !p.canonical) pb.push("pas de balise canonical");
+  if (!p.noindex && p.canonical) {
+    try {
+      const canonique = new URL(p.canonical, BASE).pathname;
+      if (canonique !== chemin) pb.push(`canonical pointe vers ${canonique} au lieu de ${chemin}`);
+    } catch {
+      pb.push("balise canonical invalide");
+    }
+  }
   if (!p.ogTitre) pb.push("pas d'og:title");
   if (!p.ogDescription) pb.push("pas d'og:description");
   if (!p.ogImage) pb.push("pas d'og:image");
@@ -193,6 +207,7 @@ const routesNonDansSitemap = routes.filter(
     !urlsSitemap.includes(r) &&
     !(resultats.find((x) => x.chemin === r) ?? {}).noindex
 );
+const anciennesRoutesDansSitemap = routesLegacy.filter((r) => urlsSitemap.includes(r));
 
 /* ------------------------------------------------------------------ */
 /* Rapport                                                             */
@@ -212,6 +227,11 @@ console.log(`\n--- Fichiers de site ---`);
 console.log(`robots.txt   : ${robots.statut === 200 ? "✅ présent" : "❌ MANQUANT (statut " + robots.statut + ")"}`);
 console.log(`sitemap.xml  : ${sitemap.statut === 200 ? "✅ présent (" + urlsSitemap.length + " URL)" : "❌ MANQUANT (statut " + sitemap.statut + ")"}`);
 console.log(`favicon (svg): ${favicon.statut === 200 ? "✅ présent" : "⚠️ absent (statut " + favicon.statut + ")"}`);
+console.log(
+  anciennesRoutesDansSitemap.length
+    ? `⚠️ anciennes URL encore dans le sitemap : ${anciennesRoutesDansSitemap.join(", ")}`
+    : `Anciennes URL de catalogue dans le sitemap : 0/${routesLegacy.length}`,
+);
 if (sitemap.statut === 200 && routesNonDansSitemap.length) {
   console.log(`\nRoutes ABSENTES du sitemap (${routesNonDansSitemap.length}) :`);
   routesNonDansSitemap.forEach((r) => console.log(`   - ${r}`));

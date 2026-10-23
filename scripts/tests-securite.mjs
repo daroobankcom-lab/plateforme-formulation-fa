@@ -368,8 +368,8 @@ await test("Callback de paiement refusé sans authentification", async () => {
   });
   assert([302, 307].includes(r.statut), `attendu une redirection, obtenu ${r.statut}`);
   const loc = r.entetes.location || "";
-  assert(loc.includes("/checkout/echec"), "devrait échouer, obtenu : " + loc);
-  return "redirigé vers /checkout/echec";
+  assert(loc.includes("/checkout/failure"), "devrait échouer, obtenu : " + loc);
+  return "redirigé vers /checkout/failure";
 });
 
 await test("Callback de paiement refusé même pour une commande d'autrui", async () => {
@@ -379,7 +379,7 @@ await test("Callback de paiement refusé même pour une commande d'autrui", asyn
   });
   assert([302, 307].includes(r.statut), `attendu une redirection, obtenu ${r.statut}`);
   const loc = decodeURIComponent(r.entetes.location || "");
-  assert(!loc.includes("/checkout/succes"), "a validé la commande d'un autre !");
+  assert(!loc.includes("/checkout/success"), "a validé la commande d'un autre !");
   return "refusé";
 });
 
@@ -449,7 +449,7 @@ await test("JSON-LD : échappement anti-XSS (skill dompurify)", async () => {
   // « </script> », la balise serait fermée prématurément : XSS persistante.
   // On vérifie sur les pages réellement servies que le bloc ne contient
   // aucun « < » littéral et qu'il reste un JSON valide.
-  const pages = ["/", "/blog/why-cream-separates", "/books/aloe-vera-fa", "/books", "/courses", "/blog"];
+  const pages = ["/", "/blog/why-cream-separates", "/books/aloe-vera-in-cosmetics", "/books", "/courses", "/blog"];
   let verifiees = 0;
 
   for (const chemin of pages) {

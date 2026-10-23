@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { lireCours } from "@/lib/catalog";
+import { lireCours, urlSlugCours } from "@/lib/catalog";
 import { num } from "@/lib/store";
 import CourseCatalog from "@/components/CourseCatalog";
 import Icon from "@/components/Icon";
@@ -32,7 +32,7 @@ export default function CoursesPage() {
         item: {
           "@type": "Course",
           name: c.titre,
-          url: new URL(`/courses/${c.slug}`, SITE_URL).toString(),
+          url: new URL(`/courses/${urlSlugCours(c)}`, SITE_URL).toString(),
           description: descriptionSeo(c.description || c.resume),
         },
       })),

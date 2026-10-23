@@ -106,9 +106,9 @@ try {
 
   /* ---------- 3. LA page qui était cassée ---------- */
   console.log("\n[3] Page de confirmation de commande (bug corrigé)");
-  await verifier("Affichage de /checkout/succes/[ref]", async () => {
+  await verifier("Affichage de /checkout/success/[ref]", async () => {
     if (!refCommande) throw new Error("aucune commande créée");
-    await page.goto(`${BASE}/checkout/succes/${refCommande}`, {
+    await page.goto(`${BASE}/checkout/success/${refCommande}`, {
       waitUntil: "networkidle2",
       timeout: 30000,
     });

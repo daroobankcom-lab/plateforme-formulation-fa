@@ -1,4 +1,58 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import type { NextConfig } from "next";
+
+type RouteSlug = { slug: string; urlSlug?: string };
+
+function lireSlugsRoute(fichier: string): RouteSlug[] {
+  return JSON.parse(readFileSync(path.join(process.cwd(), "data", fichier), "utf8")) as RouteSlug[];
+}
+
+const redirectionsCatalogue = [
+  ...lireSlugsRoute("books.json").flatMap((book) => {
+    const publicSlug = book.urlSlug || book.slug;
+    if (publicSlug === book.slug) return [];
+    return [
+      { source: `/books/${book.slug}`, destination: `/books/${publicSlug}`, permanent: true },
+      {
+        source: `/books/confirmation/${book.slug}`,
+        destination: `/books/confirmation/${publicSlug}`,
+        permanent: true,
+      },
+    ];
+  }),
+  ...lireSlugsRoute("courses.json").flatMap((course) => {
+    const publicSlug = course.urlSlug || course.slug;
+    if (publicSlug === course.slug) return [];
+    return [
+      { source: `/courses/${course.slug}`, destination: `/courses/${publicSlug}`, permanent: true },
+      {
+        source: `/courses/${course.slug}/espace`,
+        destination: `/courses/${publicSlug}/learn`,
+        permanent: true,
+      },
+      {
+        source: `/courses/${course.slug}/espace/:lecon`,
+        destination: `/courses/${publicSlug}/learn/:lecon`,
+        permanent: true,
+      },
+    ];
+  }),
+];
+
+const redirectionsStatiques = [
+  {
+    source: "/checkout/succes/:ref",
+    destination: "/checkout/success/:ref",
+    permanent: true,
+  },
+  { source: "/checkout/echec", destination: "/checkout/failure", permanent: true },
+  {
+    source: "/blog/sensory-evaluation-panel-Quantitative-Descriptive-Analysis-QDA-cosmetics",
+    destination: "/blog/cosmetic-sensory-evaluation-panel-quantitative-descriptive-analysis",
+    permanent: true,
+  },
+];
 
 /* --------------------------------------------------------------------------
  * En-têtes de sécurité (audit 2026-10)
@@ -66,6 +120,11 @@ const nextConfig: NextConfig = {
 
   // Ne jamais renvoyer le corps complet d'une erreur en production.
   reactStrictMode: true,
+
+  // Redirections permanentes vers les URL publiques en anglais.
+  async redirects() {
+    return [...redirectionsStatiques, ...redirectionsCatalogue];
+  },
 
   async headers() {
     return [

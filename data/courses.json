@@ -23,7 +23,8 @@
     ],
     "couleur": "laiton",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "pre-formulation-and-product-design"
   },
   {
     "slug": "humectants-hydratation-cutanee",
@@ -49,7 +50,8 @@
     ],
     "couleur": "laiton",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "humectants-and-skin-hydration"
   },
   {
     "slug": "emollients-esters-huiles-etalement",
@@ -75,7 +77,8 @@
     ],
     "couleur": "laiton",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "emollients-esters-and-spreadability"
   },
   {
     "slug": "lipides-biologiques-barriere-stratum-corneum",
@@ -101,7 +104,8 @@
     ],
     "couleur": "laiton",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "skin-barrier-lipids"
   },
   {
     "slug": "occlusion-cires-alternatives-vegetales",
@@ -126,7 +130,8 @@
     ],
     "couleur": "laiton",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "occlusives-and-plant-based-waxes"
   },
   {
     "slug": "epaississants-gommes-rheologie",
@@ -152,7 +157,8 @@
     ],
     "couleur": "laiton",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "thickeners-gums-and-rheology"
   },
   {
     "slug": "proteines-peptides-soin-cutane-capillaire",
@@ -178,7 +184,8 @@
     ],
     "couleur": "laiton",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "proteins-and-peptides-for-skin-and-hair"
   },
   {
     "slug": "emulsions-fondamentales-hipe-texture",
@@ -206,7 +213,8 @@
     ],
     "couleur": "pin",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "emulsion-formulation-and-texture"
   },
   {
     "slug": "mousses-galeniques-systemes-moussants",
@@ -232,7 +240,8 @@
     ],
     "couleur": "pin",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "cosmetic-foams-and-foaming-systems"
   },
   {
     "slug": "silicones-soins-peau-strategies",
@@ -258,7 +267,8 @@
     ],
     "couleur": "pin",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "silicones-in-skincare-formulation"
   },
   {
     "slug": "polymeres-siloxanes-conditionnement-peau",
@@ -284,7 +294,8 @@
     ],
     "couleur": "pin",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "silicone-polymers-and-skin-conditioning"
   },
   {
     "slug": "formulation-anti-acne-seboregulation",
@@ -310,7 +321,8 @@
     ],
     "couleur": "argile",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "acne-formulation-and-sebum-control"
   },
   {
     "slug": "retinoides-bakuchiol-anti-age",
@@ -337,7 +349,8 @@
     ],
     "couleur": "argile",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "retinoids-bakuchiol-and-anti-aging"
   },
   {
     "slug": "hydroxy-acides-aha-bha-pha",
@@ -363,7 +376,8 @@
     ],
     "couleur": "argile",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "aha-bha-pha-formulation"
   },
   {
     "slug": "peeling-chimique-exfoliation-regenerante",
@@ -389,7 +403,8 @@
     ],
     "couleur": "argile",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "chemical-peels-and-exfoliation"
   },
   {
     "slug": "depigmentation-eclaircissant-anti-taches",
@@ -415,7 +430,8 @@
     ],
     "couleur": "argile",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "hyperpigmentation-and-skin-brightening"
   },
   {
     "slug": "peaux-reactives-dermatite-apaisement",
@@ -441,7 +457,8 @@
     ],
     "couleur": "argile",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "sensitive-skin-and-dermatitis-care"
   },
   {
     "slug": "dermatite-inflammation-microcirculation-cutanee",
@@ -467,7 +484,8 @@
     ],
     "couleur": "argile",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "skin-inflammation-and-repair"
   },
   {
     "slug": "photoprotection-minerale-solaire-spf",
@@ -494,7 +512,8 @@
     ],
     "couleur": "argile",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "mineral-sunscreen-and-spf-formulation"
   },
   {
     "slug": "nettoyants-cutanes-emulsions-demaquillantes",
@@ -520,7 +539,8 @@
     ],
     "couleur": "argile",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "facial-cleansers-and-makeup-removers"
   },
   {
     "slug": "masques-visage-argiles-gels-actifs",
@@ -545,7 +565,8 @@
     ],
     "couleur": "argile",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "face-masks-clays-and-active-gels"
   },
   {
     "slug": "astringents-lotions-toniques-reequilibrantes",
@@ -570,7 +591,8 @@
     ],
     "couleur": "argile",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "astringents-and-balancing-toners"
   },
   {
     "slug": "biologie-structure-fibre-capillaire",
@@ -596,7 +618,8 @@
     ],
     "couleur": "prune",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "hair-fiber-biology-and-structure"
   },
   {
     "slug": "shampoings-liquides-tensioactifs-mousse",
@@ -622,7 +645,8 @@
     ],
     "couleur": "prune",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "shampoo-formulation-and-surfactants"
   },
   {
     "slug": "conditionneurs-cationiques-apres-shampoings",
@@ -648,7 +672,8 @@
     ],
     "couleur": "prune",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "hair-conditioners-and-cationic-surfactants"
   },
   {
     "slug": "evaluation-performance-soins-capillaires",
@@ -674,7 +699,8 @@
     ],
     "couleur": "prune",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "hair-care-performance-testing"
   },
   {
     "slug": "chimie-fondamentale-saponification-materiel",
@@ -700,7 +726,8 @@
     ],
     "couleur": "sauge",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "soapmaking-chemistry-and-lab-equipment"
   },
   {
     "slug": "savonnerie-a-froid-cold-process-cure",
@@ -726,7 +753,8 @@
     ],
     "couleur": "sauge",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "cold-process-soap-formulation"
   },
   {
     "slug": "savonnerie-a-chaud-hot-process-gel",
@@ -752,7 +780,8 @@
     ],
     "couleur": "sauge",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "hot-process-soapmaking"
   },
   {
     "slug": "aromatisation-huiles-essentielles-savon",
@@ -778,7 +807,8 @@
     ],
     "couleur": "sauge",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "soap-fragrance-and-essential-oils"
   },
   {
     "slug": "evaluation-performance-soins-peau-humaine",
@@ -804,6 +834,7 @@
     ],
     "couleur": "encre",
     "image": null,
-    "publie": true
+    "publie": true,
+    "urlSlug": "skin-care-performance-testing"
   }
 ]

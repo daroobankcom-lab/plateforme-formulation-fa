@@ -4,7 +4,7 @@ import { cookies } from "next/headers";
 import BookCover from "@/components/BookCover";
 import AjouterPanier from "@/components/AjouterPanier";
 import Icon from "@/components/Icon";
-import { lireLivre, lireLivresPublies } from "@/lib/catalog";
+import { lireLivre, lireLivresPublies, urlSlugLivre } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
 import { verifierJeton } from "@/lib/auth";
 import { possede } from "@/lib/purchase";
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props) {
   return {
     title: titreSeoMarque(livre?.titre, "کاسمتیک‌پرو"),
     description: descriptionSeo(source),
-    ...alternates(`/books/${slug}`),
+    ...alternates(`/books/${livre ? urlSlugLivre(livre) : slug}`),
   };
 }
 
@@ -60,6 +60,7 @@ export default async function BookDetailPage({ params }: Props) {
   const { slug } = await params;
   const livre = lireLivre(slug);
   if (!livre || !livre.publie) notFound();
+  const slugPublic = urlSlugLivre(livre);
 
   const jar = await cookies();
   const email = verifierJeton(jar.get("auth_token")?.value);
@@ -69,9 +70,9 @@ export default async function BookDetailPage({ params }: Props) {
     .filter((l) => l.slug !== livre.slug)
     .slice(0, 4);
 
-  const apercu = lireApercu(slug);
+  const apercu = lireApercu(livre.slug);
   const resume = resumeComplet(livre.resume, livre.description);
-  const urlLivre = new URL(`/books/${livre.slug}`, SITE_URL).toString();
+  const urlLivre = new URL(`/books/${slugPublic}`, SITE_URL).toString();
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Book",
@@ -222,7 +223,7 @@ export default async function BookDetailPage({ params }: Props) {
               <h2 style={{ fontSize: "1.4rem", marginBlockEnd: 20 }}>کتاب‌های پیشنهادی دیگر</h2>
               <div className="grid grid--2">
                 {autres.map((l) => (
-                  <Link key={l.slug} href={"/books/" + l.slug} className="card row-card" style={{ textDecoration: "none", color: "inherit" }}>
+                  <Link key={l.slug} href={"/books/" + urlSlugLivre(l)} className="card row-card" style={{ textDecoration: "none", color: "inherit" }}>
                     <div className="row-card__media" style={{ inlineSize: 140 }}>
                       <BookCover titre={l.titre} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
                     </div>

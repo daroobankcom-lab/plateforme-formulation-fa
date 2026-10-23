@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import Icon from "@/components/Icon";
-import { lireArticle, lireArticles, lireCoursParSlug } from "@/lib/catalog";
+import { lireArticle, lireArticles, lireCoursParSlug, urlSlugCours } from "@/lib/catalog";
 import { dateFa, num } from "@/lib/store";
 import { alternates, SITE_URL, titreSeoMarque, descriptionSeo, resumeComplet } from "@/lib/seo";
 
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props) {
     title: titreSeoMarque(a?.titre, "کاسمتیک‌پرو"),
     description: descriptionSeo(a?.extrait),
     robots: a?.noindex ? { index: false, follow: true } : undefined,
-    ...alternates(`/blog/${slug}`),
+    ...alternates(`/blog/${a?.slug || slug}`),
   };
 }
 
@@ -148,7 +148,7 @@ export default async function ArticlePage({ params }: Props) {
           </div>
           <div className="cta-actions">
             {coursLie && (
-              <Link href={`/courses/${coursLie.slug}`} className="btn btn--primary">
+              <Link href={`/courses/${urlSlugCours(coursLie)}`} className="btn btn--primary">
                 مشاهده دوره تخصصی ←
               </Link>
             )}

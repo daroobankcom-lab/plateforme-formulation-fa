@@ -78,7 +78,7 @@ def main() -> None:
         title = item["titre"].strip()
         primary = title if title.startswith("دوره ") else f"دوره {title}"
         rows.append({
-            "route": f"/courses/{item['slug']}",
+            "route": f"/courses/{item.get('urlSlug') or item['slug']}",
             "type_page": "fiche cours",
             "indexation": "indexable",
             "requete_cible_candidate": primary,
@@ -93,7 +93,7 @@ def main() -> None:
         title = item["titre"].strip()
         primary = title if title.startswith("کتاب ") else f"کتاب {title}"
         rows.append({
-            "route": f"/books/{item['slug']}",
+            "route": f"/books/{item.get('urlSlug') or item['slug']}",
             "type_page": "fiche livre",
             "indexation": "indexable",
             "requete_cible_candidate": primary,
@@ -127,7 +127,7 @@ def main() -> None:
     rows.sort(key=lambda row: (row["route"].count("/"), row["route"]))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with OUT.open("w", encoding="utf-8-sig", newline="") as fp:
-        writer = csv.DictWriter(fp, fieldnames=list(rows[0].keys()))
+        writer = csv.DictWriter(fp, fieldnames=list(rows[0].keys()), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     indexables = sum(row["indexation"] == "indexable" for row in rows)

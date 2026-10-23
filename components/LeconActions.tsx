@@ -6,7 +6,10 @@
 import { useState } from "react";
 
 export default function LeconActions(props: {
+  /** Stable internal course ID used by the progress API. */
   cours: string;
+  /** Public English course slug used only to build browser URLs. */
+  urlSlug: string;
   id: number;
   fait: boolean;
   suivant: number | null;
@@ -26,13 +29,13 @@ export default function LeconActions(props: {
       });
       if (res.status === 401) {
         window.location.href =
-          "/login?next=" + encodeURIComponent(`/courses/${props.cours}/espace/${props.id}`);
+          "/login?next=" + encodeURIComponent(`/courses/${props.urlSlug}/learn/${props.id}`);
         return;
       }
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data?.error || "ثبت نشد؛ دوباره تلاش کنید.");
       window.location.href =
-        prochain && props.suivant ? `/courses/${props.cours}/espace/${props.suivant}` : `/courses/${props.cours}/espace`;
+        prochain && props.suivant ? `/courses/${props.urlSlug}/learn/${props.suivant}` : `/courses/${props.urlSlug}/learn`;
     } catch (e) {
       setErreur(e instanceof Error ? e.message : "خطایی رخ داد.");
       setBusy(false);
@@ -71,7 +74,7 @@ export default function LeconActions(props: {
               type="button"
               className="btn btn--primary btn--sm"
               disabled={busy}
-              onClick={() => (window.location.href = `/courses/${props.cours}/espace/${props.suivant}`)}
+              onClick={() => (window.location.href = `/courses/${props.urlSlug}/learn/${props.suivant}`)}
             >
               درس بعدی ←
             </button>

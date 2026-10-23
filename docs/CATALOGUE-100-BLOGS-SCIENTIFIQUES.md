@@ -164,5 +164,5 @@ Chaque article est rédigé en persan (`fa`) avec le ton authentique d'un formul
 - `iso-22716-gmp-bpl-documentation-traceability-cosmetic-lab` — Norme ISO 22716 (BPF/GMP cosmétiques), BPL et traçabilité des lots
 - `iran-ifda-isiri-cosmetic-regulations-pif-safety-assessment` — Réglementation iranienne IFDA (TTAC), normes ISIRI et Dossier d'Information Produit (PIF)
 - `rheology-brookfield-viscometry-yield-stress-thixotropic-loop-qc` — Viscosimétrie Brookfield (mobiles RV/LV, Helipath T-bar) et contrôle qualité rhéologique
-- `sensory-evaluation-panel-Quantitative-Descriptive-Analysis-QDA-cosmetics` — Analyse descriptive quantitative (QDA) et panels sensoriels sur diagramme radar
+- `cosmetic-sensory-evaluation-panel-quantitative-descriptive-analysis` — Analyse descriptive quantitative (QDA) et panels sensoriels sur diagramme radar
 - `complete-cosmetic-brand-launch-roadmap-iran-r-and-d-to-market` — Feuille de route complète pour lancer une marque dermocosmétique en Iran (de la R&D au marché)

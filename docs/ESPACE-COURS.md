@@ -1,8 +1,10 @@
 # Espace de cours (LMS) — architecture
 
-Route privée par cours : `/courses/[slug]/espace` (tableau de bord) et
-`/courses/[slug]/espace/[n]` (leçon n). Réservée aux acheteurs, vérifiée
-côté serveur — même règle que le téléchargement des livres.
+Route privée par cours : `/courses/{urlSlug}/learn` (tableau de bord) et
+`/courses/{urlSlug}/learn/{lesson}` (leçon). Réservée aux acheteurs, vérifiée
+côté serveur — même règle que le téléchargement des livres. L’identifiant
+interne historique du cours reste la clé des achats, vidéos et progressions;
+les anciennes routes françaises redirigent de façon permanente.
 
 ## Accès
 
@@ -43,7 +45,7 @@ session + achat + borne 1..n avant écriture.
 
 ## Entrées dans l'espace
 
-- `/account` : la carte d'un cours acheté est un lien plein `/courses/slug/espace`.
+- `/account` : la carte d'un cours acheté est un lien plein `/courses/{urlSlug}/learn`.
 - Fiche de cours : bandeau « ثبت‌نام کرده‌اید » + bouton d'entrée (`components/DejaInscrit.tsx`, vérification client via `/api/account` ; la vraie garde reste serveur).
 - Bouton « Acheter » (cours) : redirection immédiate vers l'espace après achat.
 
