@@ -1630,6 +1630,43 @@ Ce contrôle visuel et olfactif prend cinq minutes et détecte la majorité des 
 
 La qualité d'une huile se juge donc à trois niveaux : ce que l'on voit et sent, ce que l'on mesure, et ce que l'on documente. Les trois se complètent, et aucun ne suffit seul.
 
+
+## 59. Ce que change une décision documentée
+
+Il peut sembler excessif de documenter chaque décision concernant une huile. En pratique, c'est ce qui distingue une équipe qui apprend d'une équipe qui répète.
+
+Une décision documentée contient quatre éléments : la question posée, les données disponibles, l'option retenue et la raison du choix. Ces quatre éléments tiennent en un paragraphe et suffisent, six mois plus tard, à comprendre pourquoi une formule a été retenue.
+
+Sans ce paragraphe, la mémoire collective se réduit aux souvenirs des plus anciens. Lorsqu'ils changent de poste, l'information disparaît, et la même question est reposée, souvent avec les mêmes erreurs.
+
+La documentation a aussi un effet immédiat : elle oblige à formuler clairement la question. Beaucoup de projets avancent sur des questions mal posées, et la rédaction révèle l'ambiguïté avant les essais.
+
+Enfin, elle protège l'équipe en cas de réclamation. Une décision argumentée, prise avec les données disponibles à l'époque, reste défendable même si le résultat n'a pas été parfait. Une décision non documentée devient, avec le recul, une négligence présumée.
+
+| Élément | Question à laquelle il répond |
+|---|---|
+| Question posée | Que cherchions-nous ? |
+| Données | Que savions-nous ? |
+| Option retenue | Qu'avons-nous choisi ? |
+| Raison | Pourquoi ce choix ? |
+
+C'est pourquoi cette partie insiste autant sur les rapports et les fiches que sur les mécanismes. Le mécanisme explique le monde ; le document explique la décision, et c'est la décision qui se transmet.
+
+
+## 60. Trois erreurs de raisonnement fréquentes
+
+La première erreur consiste à confondre absence de preuve et preuve d'absence. Un produit qui n'a pas montré d'odeur pendant huit semaines n'est pas prouvé stable : il n'a simplement pas encore échoué. La formulation correcte est « aucune évolution observée dans les conditions testées », pas « produit stable ».
+
+La deuxième erreur consiste à généraliser un résultat obtenu sur une matière à toutes les matières du même nom. Une huile de tournesol haut oléique et une huile de tournesol classique portent le même nom commercial et n'ont pas le même comportement. Généraliser conduit à des spécifications fausses.
+
+La troisième erreur consiste à traiter un résultat instrumental comme une vérité définitive. Un indice est une estimation, avec une méthode, une incertitude et des limites. Il informe une décision, il ne la remplace pas.
+
+Ces trois erreurs ont un point commun : elles simplifient une réalité complexe pour gagner du temps, et coûtent plus de temps qu'elles n'en font gagner. Les éviter ne demande pas plus de travail, seulement plus de précision dans le langage.
+
+Une équipe qui écrit « aucune évolution observée à douze semaines dans trois conditions » au lieu de « stable » protège sa crédibilité. Une équipe qui précise la variété de tournesol protège sa formule. Une équipe qui accompagne un indice de sa méthode protège sa décision.
+
+Ce sont des habitudes modestes, et ce sont elles qui font la différence entre un dossier solide et un dossier fragile.
+
 ## Références
 
 1. Gunstone, F. D. Fatty Acid and Lipid Chemistry. Blackie Academic and Professional, 1996.
