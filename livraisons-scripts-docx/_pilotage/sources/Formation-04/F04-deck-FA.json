@@ -1,0 +1,21 @@
+{
+ "formation": "آموزش ۰۴ از ۳۱ · لیپیدهای زیستی و سد پوستی",
+ "footer": "آموزش ۰۴ از ۳۱ · لیپیدهای زیستی و سد پوستی",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "rtl": true,
+ "decks": [
+  "F04-Partie-01-FA-deck.json",
+  "F04-Partie-02-FA-deck.json",
+  "F04-Partie-03-FA-deck.json",
+  "F04-Partie-04-FA-deck.json"
+ ],
+ "slides": [
+  {
+   "type": "end",
+   "title": "پایان آموزش ۰۴: از مولکول تا شاهد",
+   "subtitle": "چهار بخش، یک الزام: فهم ساختار، انتخاب ماده، محاسبه نسبت، مستندسازی شاهد.\nآموزش بعدی: امولسیون‌ها، ژل‌ها و سامانه‌های پراکنده.",
+   "notes": "با یادآوری معیار موفقیت پایان دهید: هر نفر سوم باید بتواند محاسبه را تکرار کند، از یک نسبت دفاع کند و یک ادعا را توجیه کند."
+  }
+ ]
+}

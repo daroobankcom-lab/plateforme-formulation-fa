@@ -255,8 +255,25 @@ Les durées de la Formation 04 (3 h par partie) restent **déduites** du plan (`
   check-list d'audit interne, quinze questions réglementaires, bibliothèque de phrases de rapport,
   session de recyclage de 30 min, 20 phrases clés, 20 questions d'examen corrigées.
 
+### Formation 04 — présentation livrée (FR + FA)
+
+Deux fichiers, contenu identique, 84 diapositives chacune :
+
+- `presentations/F04-Lipides-biologiques-et-barriere-cutanee-FR.pptx` (Georgia, pagination latine)
+- `presentations/F04-Lipides-biologiques-et-barriere-cutanee-FA.pptx` (Tahoma, RTL, pagination en chiffres persans)
+
+0 alerte de débordement (`check_pptx.py`) sur les deux fichiers ; notes de présentateur sur les 84 diapositives.
+Onze figures nouvelles (`outils/figures_f04.py`) : `f04-quatre-etages`, `f04-phases-lamellaires`,
+`f04-familles-ceramides`, `f04-un-facteur-variable`, `f04-plan-trois-echantillons`, `f04-protocole-tewl`,
+`f04-molaire-massique`, `f04-plan-90-jours`, `f04-cas-comparatif`, `f04-chaine-preuve`,
+`f04-familles-allegations` (PNG 200 dpi + SVG). Quatre photos photoréalistes : `f04-melange-lipides`,
+`f04-enceinte-pilotage`, `f04-mesure-tewl`, `f04-corneometrie`.
+
+Décks : `outils/decks_f04.py` (FR, 4 parties) et `outils/decks_f04_fa.py` (FA, 4 parties),
+agrégateurs `sources/Formation-04/F04-deck.json` et `F04-deck-FA.json`.
+
 ## 9. Prochain lot immédiat
 
-1. Formation 04 — présentation : figures (`figures_f04.py`), photos, decks JSON FR/FA
-   (`rtl: true`), agrégateurs, `build_pptx.py` ×2, `check_pptx.py` → 0 alerte.
-2. Ensuite Formation 05 (7 h, 7 parties, 21 p./h) selon `plan.json`.
+1. Formation 05 (7 h, 7 parties, 21 p./h) : texte FR + FA, puis présentation FR + FA selon `plan.json`.
+2. Vérifier les points ouverts : durées déduites (F02, F04, F20, F23, F25→F31), coquille
+   « Massses théoriques » dans `F01-Partie-08-deck.json`, « تقکیک » (§49.4 de F04 P01 FA).
