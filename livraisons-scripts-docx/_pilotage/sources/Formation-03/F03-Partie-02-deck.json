@@ -1,0 +1,351 @@
+{
+ "formation": "Formation 03 / 31 · Émollients, huiles et matières structurantes",
+ "footer": "Formation 03 · Partie 02 / 04 · Qualifier trois émollients clés",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Qualifier une matière, pas choisir une marque",
+   "subtitle": "Coco-caprylate/caprate, cire de jojoba, squalane : contrôles, stabilité, approvisionnement, coût",
+   "meta": "Partie 02 / 04 · 2 h · Exposé et atelier de qualification",
+   "notes": "Ouvrir en annonçant que « qualifier » signifie produire des preuves documentées, pas exprimer une préférence."
+  },
+  {
+   "type": "photo",
+   "title": "Ce que l'on reçoit réellement",
+   "image": "f01-banc-formulation.jpg",
+   "caption": "Un fût, une fiche technique, un certificat d'analyse et un échantillon : quatre objets qui ne disent pas la même chose.",
+   "notes": "Photo d'ouverture. Demander ce qui est vérifié à réception dans les entreprises du groupe : souvent seulement le bon de livraison."
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Ce que « qualifier » veut dire",
+   "subtitle": "Trois preuves : conformité, régularité, compatibilité",
+   "notes": "Distinguer qualification de la matière (fournisseur + lot) et validation de la formule (essais internes)."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois preuves à produire",
+   "bullets": [
+    "**Conformité** : la matière correspond à sa spécification, lot après lot, avec méthodes explicites.",
+    "**Régularité** : la dispersion entre lots reste dans une fourchette acceptable pour la formule.",
+    "**Compatibilité** : la matière fonctionne avec les autres ingrédients et le procédé de l'entreprise.",
+    "**Traçabilité** : chaque affirmation peut être reliée à un document daté.",
+    "**Réévaluation** : une qualification n'est pas définitive ; elle est revue à chaque changement de site, d'origine ou de procédé."
+   ],
+   "note": "Une matière qualifiée sans dossier de qualification n'est pas qualifiée : elle est tolérée.",
+   "notes": "Faire lister par le groupe les preuves qu'il possède déjà pour une matière : le constat est souvent instructif."
+  },
+  {
+   "type": "table",
+   "title": "Le dossier de qualification en sept pièces",
+   "headers": [
+    "Pièce",
+    "Contenu",
+    "Qui la produit"
+   ],
+   "rows": [
+    [
+     "Fiche technique",
+     "Identité, spécifications, usages",
+     "Fournisseur"
+    ],
+    [
+     "Fiche de données de sécurité",
+     "Dangers, précautions, stockage",
+     "Fournisseur"
+    ],
+    [
+     "Certificat d'analyse du lot",
+     "Valeurs mesurées, méthodes",
+     "Fournisseur"
+    ],
+    [
+     "Échantillon de référence",
+     "Lot conservé, daté",
+     "Acheteur"
+    ],
+    [
+     "Résultats de contrôle à réception",
+     "Mesures internes",
+     "Laboratoire"
+    ],
+    [
+     "Essais de compatibilité",
+     "Formule réelle, conditions réelles",
+     "Formulation"
+    ],
+    [
+     "Décision datée",
+     "Accepté, accepté sous conditions, refusé",
+     "Qualité"
+    ]
+   ],
+   "size": 10,
+   "notes": "Insister sur la dernière pièce : un dossier sans décision datée ne permet pas de savoir si la matière est utilisable."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Trois matières, trois logiques",
+   "subtitle": "Comprendre avant de comparer",
+   "notes": "Pour chaque matière : nature chimique, atout, limite, contrôle pertinent. Trois minutes chacune."
+  },
+  {
+   "type": "bullets",
+   "title": "Coco-caprylate : la légèreté par la structure",
+   "bullets": [
+    "**Nature** : esters d'acides gras à chaîne moyenne et de triglycérides de coco fractionné.",
+    "**Atout** : très faible viscosité perçue, étalement rapide, toucher sec.",
+    "**Limite** : pouvoir occlusif faible, sensation de barrière insuffisante pour une peau très sèche.",
+    "**Contrôle pertinent** : indice d'acide, couleur, odeur, viscosité à température définie.",
+    "**Emploi typique** : sérums, laits légers, démaquillants, bases de parfum."
+   ],
+   "notes": "Rappeler que la légèreté perçue vient surtout de la masse molaire et de la ramification, pas du nom commercial.",
+   "size": 15
+  },
+  {
+   "type": "bullets",
+   "title": "Cire de jojoba : une cire qui se comporte comme une huile",
+   "bullets": [
+    "**Nature** : esters d'acides gras et d'alcools à longue chaîne, liquides à température ambiante.",
+    "**Atout** : résistance à l'oxydation élevée, affinité cutanée reconnue, film souple.",
+    "**Limite** : coût plus élevé, toucher plus riche, pouvoir solubilisant plus faible que certains esters.",
+    "**Contrôle pertinent** : indice de peroxyde, indice d'acide, couleur, absence de cristaux.",
+    "**Emploi typique** : soins riches, baumes, produits pour peau sèche."
+   ],
+   "notes": "Le caractère « cireux » explique à la fois la stabilité et le toucher : un seul fait, deux conséquences."
+  },
+  {
+   "type": "bullets",
+   "title": "Squalane : la stabilité par absence de double liaison",
+   "bullets": [
+    "**Nature** : hydrocarbure ramifié saturé, d'origine végétale ou de synthèse selon les filières.",
+    "**Atout** : très grande stabilité oxydative, inodore, couleur quasi nulle, affinité cutanée forte.",
+    "**Limite** : coût élevé, pouvoir solubilisant limité, sensation parfois « sèche » en forte proportion.",
+    "**Contrôle pertinent** : chromatographie, indice de peroxyde, couleur, origine documentée.",
+    "**Emploi typique** : soins sensibles, produits pour bébé, formules sans parfum."
+   ],
+   "notes": "Insister sur l'origine : selon la filière, l'argumentaire et le prix changent fortement."
+  },
+  {
+   "type": "figure",
+   "title": "Comparer sans confondre",
+   "image": "f03-trois-emollients.png",
+   "caption": "Cinq critères, trois matières : le meilleur choix dépend de la phase du geste à piloter.",
+   "notes": "Refaire l'exercice de la partie 01 mais avec un cahier des charges différent : crème riche, produit bébé, sérum mat."
+  },
+  {
+   "type": "table",
+   "title": "Grille de positionnement",
+   "headers": [
+    "Critère",
+    "Coco-caprylate",
+    "Jojoba",
+    "Squalane"
+   ],
+   "rows": [
+    [
+     "Légèreté perçue",
+     "Élevée",
+     "Moyenne",
+     "Moyenne à élevée"
+    ],
+    [
+     "Occlusivité",
+     "Faible",
+     "Moyenne",
+     "Moyenne"
+    ],
+    [
+     "Stabilité oxydative",
+     "Bonne",
+     "Très bonne",
+     "Très bonne"
+    ],
+    [
+     "Pouvoir solubilisant",
+     "Bon",
+     "Moyen",
+     "Moyen"
+    ],
+    [
+     "Coût relatif",
+     "Modéré",
+     "Élevé",
+     "Élevé"
+    ],
+    [
+     "Usage privilégié",
+     "Sérums, laits",
+     "Baumes, soins riches",
+     "Soins sensibles"
+    ]
+   ],
+   "size": 10.5,
+   "notes": "Ces mentions sont qualitatives : elles servent à discuter, pas à chiffrer un cahier des charges."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Contrôler à réception",
+   "subtitle": "Trois niveaux, du document à l'instrument",
+   "notes": "Le contrôle à réception est la moins chère des assurances : il coûte quelques minutes et évite des lots entiers."
+  },
+  {
+   "type": "photo",
+   "title": "Peser, mesurer, comparer",
+   "image": "f01-balance-precision.jpg",
+   "caption": "Le contrôle commence par une balance juste et un échantillon représentatif.",
+   "notes": "Photo de méthode : rappeler l'étalonnage et la conservation de l'échantillon de référence."
+  },
+  {
+   "type": "table",
+   "title": "Contrôle à réception : trois niveaux",
+   "headers": [
+    "Niveau",
+    "Actions",
+    "Fréquence"
+   ],
+   "rows": [
+    [
+     "Documentaire",
+     "Fiche technique, FDS, certificat d'analyse, étiquetage du lot",
+     "Chaque lot"
+    ],
+    [
+     "Sensible",
+     "Couleur, odeur, aspect, homogénéité, température de livraison",
+     "Chaque lot"
+    ],
+    [
+     "Instrumental",
+     "Indice de peroxyde, indice d'acide, viscosité, chromatographie",
+     "Nouveau lot, nouveau fournisseur, puis périodique"
+    ]
+   ],
+   "size": 11,
+   "notes": "Faire le lien avec la partie 03 : l'indice de peroxyde est la mesure d'entrée de toute la logique d'oxydation."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois pièges du contrôle à réception",
+   "bullets": [
+    "**Échantillon non représentatif** : prélever en surface d'un fût n'est pas prélever le fût.",
+    "**Méthode non écrite** : sans mode opératoire, deux opérateurs obtiennent deux résultats.",
+    "**Absence de seuil d'acceptation** : un résultat sans seuil ne permet aucune décision.",
+    "**Ajout** : ne jamais valider un lot sur la seule apparence quand un seuil instrumental existe."
+   ],
+   "note": "Un contrôle sans seuil d'acceptation décrit le passé : il ne décide pas l'avenir.",
+   "notes": "Faire écrire un seuil d'acceptation pour l'indice de peroxyde d'une huile de la formule d'un participant."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Stabilité, coût, approvisionnement",
+   "subtitle": "Les trois contraintes qui décident vraiment",
+   "notes": "Un choix techniquement bon mais non approvisionnable n'est pas un choix."
+  },
+  {
+   "type": "table",
+   "title": "Trois risques à évaluer avant de choisir",
+   "headers": [
+    "Risque",
+    "Signature",
+    "Réponse"
+   ],
+   "rows": [
+    [
+     "Oxydation",
+     "Peroxyde en hausse, odeur de rance",
+     "Antioxydant, flacon ambré, rotation des stocks"
+    ],
+    [
+     "Variabilité fournisseur",
+     "Écarts de couleur, de viscosité, d'odeur",
+     "Spécification, échantillon de référence, audits"
+    ],
+    [
+     "Dépendance mono-fournisseur",
+     "Rupture, hausse de prix, changement de procédé",
+     "Deuxième source qualifiée, stock tampon"
+    ]
+   ],
+   "size": 11,
+   "notes": "Faire nommer par chaque participant son risque principal : la réponse sera différente selon la taille de l'entreprise."
+  },
+  {
+   "type": "bullets",
+   "title": "Le coût ne se lit pas au kilo",
+   "bullets": [
+    "**Coût dans la formule** : pourcentage × prix au kilo, pas prix au kilo seul.",
+    "**Coût de l'échec** : un lot refusé coûte le lot, le retard et l'essai refait.",
+    "**Coût du stock** : une matière chère mais stable se stocke mieux qu'une matière bon marché qui s'oxyde.",
+    "**Coût de la complexité** : chaque matière supplémentaire ajoute un contrôle, un seuil et une décision.",
+    "**Arbitrage** : réduire le nombre de matières avant de négocier les prix."
+   ],
+   "note": "Exemple pédagogique : 8 % d'une matière à 20 €/kg pèse 1,60 €/kg de produit fini.",
+   "notes": "Préciser que les valeurs de coût sont des exemples destinés au raisonnement, jamais des références de marché."
+  },
+  {
+   "type": "table",
+   "title": "Trois profils de produit, trois choix",
+   "headers": [
+    "Produit",
+    "Priorité",
+    "Matière dominante",
+    "Compromis accepté"
+   ],
+   "rows": [
+    [
+     "Sérum léger",
+     "Étalement, toucher sec",
+     "Coco-caprylate",
+     "Occlusivité faible"
+    ],
+    [
+     "Baume nourrissant",
+     "Film, confort durable",
+     "Jojoba",
+     "Coût et toucher plus riche"
+    ],
+    [
+     "Soin sensible sans parfum",
+     "Stabilité, neutralité",
+     "Squalane",
+     "Coût élevé"
+    ]
+   ],
+   "size": 11,
+   "notes": "Faire justifier chaque ligne par une mesure et un essai, pas par une préférence."
+  },
+  {
+   "type": "bullets",
+   "title": "Atelier : qualifier une matière en deux heures",
+   "bullets": [
+    "**0–20 min** : lire la fiche technique et le certificat d'analyse, lister ce qui manque.",
+    "**20–50 min** : contrôle sensible et instrumental sur l'échantillon reçu.",
+    "**50–80 min** : essai de compatibilité dans une formule réelle, avec témoin.",
+    "**80–105 min** : calcul du coût dans la formule et du risque d'approvisionnement.",
+    "**105–120 min** : décision écrite, datée et signée."
+   ],
+   "size": 15,
+   "note": "La séance se termine par une décision, pas par un compte rendu d'observations.",
+   "notes": "Distribuer un canevas de dossier de qualification vierge : le groupe le remplit pendant l'atelier."
+  },
+  {
+   "type": "quote",
+   "text": "Une matière n'est pas qualifiée parce qu'on l'aime bien : elle est qualifiée parce qu'on peut le prouver.",
+   "author": "Règle de travail de la partie 02",
+   "notes": "Phrase à garder pour la partie 04, quand il faudra justifier un choix devant une direction."
+  },
+  {
+   "type": "end",
+   "title": "À retenir de la partie 02",
+   "subtitle": "Trois preuves : conformité, régularité, compatibilité.\nSept pièces dans un dossier, une décision datée à la fin.\nPartie 03 : les huiles insaturées et la lecture de l'oxydation.",
+   "notes": "Annoncer la partie 03 : le même raisonnement, appliqué à des matières beaucoup plus fragiles."
+  }
+ ]
+}

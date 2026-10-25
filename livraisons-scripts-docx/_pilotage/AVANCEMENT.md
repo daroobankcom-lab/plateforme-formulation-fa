@@ -142,8 +142,26 @@ allégation clinique n'est avancé sans référence vérifiable.
 | 01 — Comprendre les émollients et mesurer l'étalement | 41,2 p. | 41,9 p. | livrés |
 | 02 — Choisir et qualifier trois émollients clés | 42,1 p. | 41,7 p. | livrés |
 | 03 — Huiles végétales insaturées et oxydation | 41,5 p. | 42,0 p. | livrés |
-| 04 — Beurres et matières structurantes | à faire | à faire | — |
+| 04 — Beurres et matières structurantes | 42,1 p. | 41,9 p. | livrés |
 
 Sources : `sources/Formation-03/F03-Partie-0N-{FR,FA}.md` ; sorties :
 `enrichi-21p/Formation-03/{FR,FA}/`. Pagination FR = 342 mots/page ; FA = 2 600 caractères/page.
-Deck de formation 03 (FR + FA) non commencé.
+
+### Présentations de la Formation 03
+
+| Élément | Contenu |
+|---|---|
+| Figures | `outils/figures_f03.py` → 9 figures PNG 200 dpi + SVG dans `assets/figures/` : profils de fusion, réseau cristallin, polymorphisme (Wille & Lutton 1966), eutectique, arbre de diagnostic, échelle des mesures, cascade d'étalement, trois émollients, cinétique d'oxydation |
+| Photos | 4 visuels photoréalistes dans `assets/photos/` : `f03-karite-brut`, `f03-cacao-cire`, `f03-sticks-baumes`, `f03-penetrometrie` |
+| Decks de parties | `sources/Formation-03/F03-Partie-0N-deck.json` (FR) et `F03-Partie-0N-FA-deck.json` (FA) |
+| Fusion | `sources/Formation-03/F03-deck.json` (FR) et `F03-deck-FA.json` (FA, `rtl: true`) |
+| Sorties | `presentations/F03-Emollients-huiles-matieres-structurantes-FR.pptx` et `-FA.pptx`, 84 diapositives chacune, 0 alerte |
+
+Les figures marquées « schéma de principe » (profils de fusion, eutectique, cinétique d'oxydation)
+portent une mention explicite : l'allure est qualitative et les courbes ne sont pas des données mesurées.
+Les scores comparatifs des trois émollients sont des repères pédagogiques, signalés comme tels.
+
+## 8. Prochain lot
+
+Formation 04 (4 parties × 3 h → 63 pages chacune, 21 600 mots par partie) : texte FR puis FA,
+puis figures, decks et deux PPTX.
