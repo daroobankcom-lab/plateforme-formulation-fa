@@ -1,0 +1,194 @@
+{
+ "formation": "Formation 01 · Pré-formulation et stratégie de design",
+ "footer": "Formation 01 · Pré-formulation et stratégie de design",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "slides": [
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Familles fonctionnelles, phases et rôles",
+   "subtitle": "Quatre régions fonctionnelles, une règle de trois questions, et des ingrédients qui coopèrent",
+   "notes": "Objectif : cesser de voir une liste d'ingrédients et commencer à voir un système."
+  },
+  {
+   "type": "bullets",
+   "title": "Quatre régions fonctionnelles",
+   "bullets": [
+    "**La phase continue** : le milieu qui porte tout le reste",
+    "**L'interface** : la zone où se jouent la stabilité et la texture",
+    "**La phase dispersée** : gouttes, particules, cristaux",
+    "**Les adjuvants** : conservateurs, chélatants, antioxydants, parfums, ajusteurs",
+    "Un ingrédient peut appartenir à deux régions : l'émulsifiant est à l'interface et dans la phase grasse"
+   ],
+   "size": 16,
+   "notes": "Cette lecture par régions explique pourquoi deux formules de même liste INCI peuvent avoir des propriétés très différentes : la répartition n'est pas la même."
+  },
+  {
+   "type": "bullets",
+   "title": "La règle des trois questions",
+   "bullets": [
+    "**Où** l'ingrédient doit-il agir : phase aqueuse, phase huileuse, interface, surface ?",
+    "**Quand** doit-il agir : à la fabrication, au stockage, à l'usage ?",
+    "**Contre quoi** agit-il : une coalescence, une oxydation, une contamination, une sensation ?",
+    "Sans réponse à ces trois questions, un ingrédient est un ingrédient de trop",
+    "Cette règle s'applique aussi bien à l'ajout qu'au retrait d'une matière"
+   ],
+   "size": 16,
+   "notes": "Exercice : appliquer la règle à trois ingrédients tirés d'une formule réelle, et voir lesquels ne répondent à aucune des trois questions."
+  },
+  {
+   "type": "bullets",
+   "title": "L'eau disponible : la notion d'activité de l'eau",
+   "bullets": [
+    "L'**activité de l'eau** (aw) mesure l'eau libre, disponible pour les réactions et les micro-organismes",
+    "Un produit très riche en glycérine ou en sucres a une aw basse malgré une teneur en eau élevée",
+    "aw basse : croissance microbienne ralentie, mais pas protection suffisante à elle seule",
+    "aw élevée : hydrolyses plus rapides, oxydations sensibles à la mobilité",
+    "La teneur en eau et l'aw ne se confondent jamais"
+   ],
+   "size": 16,
+   "notes": "Deux produits à 70 % d'eau peuvent avoir des aw très différentes : la formulation compte plus que le pourcentage."
+  },
+  {
+   "type": "figure",
+   "title": "HLB : chaque fonction a une plage, pas une valeur unique",
+   "image": "09-hlb-fonctions.png",
+   "caption": "Le HLB requis varie de 1,5 (antimousse) à 16,5 (solubilisant) ; un mélange se calcule par moyenne pondérée.",
+   "notes": "Un mélange à HLB 11,5 s'obtient avec 68,2 % d'un émulsifiant à HLB 15 et 31,8 % d'un autre à HLB 4,5."
+  },
+  {
+   "type": "bullets",
+   "title": "Le HLB d'un mélange se calcule, il ne s'improvise pas",
+   "bullets": [
+    "HLB du mélange = Σ (fraction massique × HLB de chaque tensioactif)",
+    "Objectif 11,5 : **68,2 %** d'un tensioactif à HLB 15 et **31,8 %** d'un à HLB 4,5",
+    "Le HLB décrit la balance hydrophile/lipophile, pas la performance : deux tensioactifs de même HLB se comportent différemment",
+    "Le paramètre de packing P = v / (a₀ · l) décide de la forme des agrégats : sphères, cylindres, lamelles",
+    "Un HLB correct avec un packing défavorable donne une émulsion instable"
+   ],
+   "size": 16,
+   "notes": "Insister : le HLB est une condition nécessaire, pas suffisante. C'est le packing qui détermine la géométrie de l'interface."
+  },
+  {
+   "type": "table",
+   "title": "Quatre mécanismes de structuration",
+   "head": [
+    "Mécanisme",
+    "Ce qui structure",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Réseau de cristaux liquides",
+     "Phase lamellaire gonflée",
+     "Alcool gras + émulsifiant"
+    ],
+    [
+     "Gel de polymère",
+     "Enchevêtrement et réticulation",
+     "Polymère réticulé neutralisé"
+    ],
+    [
+     "Réseau de particules",
+     "Interactions entre particules",
+     "Silice, argiles"
+    ],
+    [
+     "Cristallisation grasse",
+     "Réseau de cristaux dans l'huile",
+     "Beurre de karité, cires"
+    ]
+   ],
+   "size": 13,
+   "notes": "Un même produit peut combiner deux ou trois de ces mécanismes : c'est souvent ce qui explique sa robustesse."
+  },
+  {
+   "type": "figure",
+   "title": "Rhéologie : le classement s'inverse selon le cisaillement",
+   "image": "10-ostwald.png",
+   "caption": "Loi d'Ostwald-de Waele : τ = K · γ̇ⁿ. À 1 s⁻¹, A domine ; à 100 s⁻¹, B domine.",
+   "notes": "Conséquence pratique : « la » viscosité d'un produit n'existe pas. Il faut préciser le taux de cisaillement, qui doit correspondre à l'usage."
+  },
+  {
+   "type": "bullets",
+   "title": "Sédimentation et crémation : la loi de Stokes",
+   "bullets": [
+    "Vitesse de crémation : v = 2 r² (ρ₁ − ρ₂) g / (9 η)",
+    "Une goutte de 10 µm dans une émulsion de viscosité 5 Pa·s : **v ≈ 1,05 × 10⁻⁹ m·s⁻¹**",
+    "Soit environ **2,7 mm par mois** : invisible en une journée, visible en un an",
+    "Trois leviers : réduire le rayon, réduire l'écart de densité, augmenter la viscosité",
+    "Le rayon agit au carré : diviser par deux la taille des gouttes divise par quatre la vitesse"
+   ],
+   "size": 15,
+   "notes": "Faire le calcul au tableau : le facteur 4 sur le rayon est le levier le plus puissant, et il est accessible par l'émulsification."
+  },
+  {
+   "type": "table",
+   "title": "Lire une formule de crème H/E par régions",
+   "head": [
+    "Région",
+    "Fonction",
+    "Ingrédients typiques"
+   ],
+   "rows": [
+    [
+     "Phase continue aqueuse",
+     "Véhicule, hydratation",
+     "Eau, glycérine, propanediol"
+    ],
+    [
+     "Interface",
+     "Stabilisation, film",
+     "Émulsifiant, alcool gras"
+    ],
+    [
+     "Phase dispersée",
+     "Émollience, occlusion",
+     "Triglycérides, diméthicone"
+    ],
+    [
+     "Structure",
+     "Viscosité, seuil d'écoulement",
+     "Polymère, gomme"
+    ],
+    [
+     "Protection",
+     "Microbiologie, oxydation",
+     "Conservateur, chélatant, antioxydant"
+    ],
+    [
+     "Perception",
+     "Odeur, couleur",
+     "Parfum, colorant"
+    ]
+   ],
+   "size": 12,
+   "notes": "Cette grille permet de vérifier qu'aucune fonction n'est manquante avant de passer au tableau de formule."
+  },
+  {
+   "type": "bullets",
+   "title": "Parfums et allergènes : une contrainte de formule",
+   "bullets": [
+    "Un parfum est un mélange de plusieurs dizaines de molécules, avec des polarités et des volatilités différentes",
+    "Les allergènes soumis à déclaration doivent être connus au niveau de la formule",
+    "Seuils de déclaration : **0,001 %** en produit sans rinçage, **0,01 %** en produit à rincer",
+    "Effets secondaires possibles : déstabilisation de la phase lamellaire, coloration par réaction avec des amines",
+    "Le fournisseur doit fournir la composition allergénique, pas seulement la fiche technique"
+   ],
+   "size": 15,
+   "notes": "Sans composition allergénique, l'étiquetage ne peut pas être vérifié : c'est un point bloquant du dossier produit."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois idées à retenir",
+   "bullets": [
+    "Un ingrédient se définit par une **région**, un **moment** et une **cible**",
+    "Le HLB est nécessaire mais pas suffisant : le packing décide de la géométrie",
+    "La viscosité n'est pas une propriété du produit, mais une réponse à un cisaillement"
+   ],
+   "size": 18,
+   "notes": "Transition vers la partie 04 : deux ingrédients qui répondent chacun aux trois questions peuvent néanmoins être incompatibles entre eux."
+  }
+ ]
+}

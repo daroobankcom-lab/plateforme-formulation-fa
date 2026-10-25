@@ -1,0 +1,136 @@
+# Avancement du chantier « 21 pages par heure » + présentations
+
+## 1. Ce qui est mesuré dans le dépôt d'origine
+
+| Indicateur | Valeur |
+|---|---|
+| Parties au total (FR) | 216 |
+| Formations | 31 |
+| Volume actuel des scripts FR | 342 502 mots |
+| Durée cumulée déclarée ou reconstituée | 298,5 h |
+| Volume cible à 342 mots/page (21 p/h) | 2 149 212 mots |
+| Volume à écrire | ≈ 1 806 710 mots |
+| Facteur d'expansion moyen | × 6,3 |
+
+Projection : 21 pages par heure × 298,5 h ≈ **6 270 pages**, soit environ 2,15 millions de mots.
+
+## 2. Standard typographique retenu
+
+Voir `STANDARD-PAGES.md`. Georgia 11 pt, interligne 1,5, marges 2,5 cm, Letter.
+Base : **342 mots par page**, c'est-à-dire 21 pages pour 7 200 mots (1 h).
+
+## 3. Livré dans cet incrément
+
+### Formation 01 — Partie 01 (1 h 15 → 26 pages cibles)
+- **23,0 pages** (7 857 mots) : `enrichi-21p/Formation-01/FR/F01-Partie-01-Brief-QTPP-CQA-Specifications-FR.docx`
+- Contenu ajouté : statut exact des textes ICH, chaîne QbD, matrice de criticité I×P×D,
+  FMEA commentée, CMA/CPP, méthode TEWL et rhéologie, calcul de marge de sécurité
+  déroulé en 4 étapes sur deux jeux d'hypothèses, critères ISO 11930 A/B, coût matière
+  chiffré, transfert d'échelle, atelier, 10 pièges, 10 questions, glossaire, 17 références.
+- **Présentation** : `presentations/Formation-01-Partie-01-Du-brief-au-profil-qualite.pptx`
+  — 37 diapositives, 8 figures scientifiques, notes de présentateur.
+
+### Formation 01 — Partie 02 (1 h 15 → 26 pages cibles)
+- **21,2 pages** (7 255 mots) : `enrichi-21p/Formation-01/FR/F01-Partie-02-Vocabulaire-INCI-CAS-CoA-TDS-SDS-FR.docx`
+- Contenu ajouté : quatre identités, limites de l'INCI et du CAS, matière livrée contre
+  matière active, calculs de prémélange vérifiés, overage encadré, lecture critique du CoA,
+  TDS et SDS, grille de réconciliation, densité et dosage volumétrique, spécification
+  d'achat, cas complet de substitution de grade, fiche de matière en 12 rubriques, archivage.
+
+## 4. Outils créés (réutilisables pour les 214 parties restantes)
+
+| Outil | Fonction |
+|---|---|
+| `outils/build_docx.py` | Markdown → DOCX paginé selon le standard, comptage de pages |
+| `outils/figures_f01.py` | Figures scientifiques SVG + PNG 300 dpi |
+| `outils/build_pptx.py` | Description JSON → PPTX 16:9 (7 gabarits, notes orateur, fusion de decks) |
+| `outils/check_pptx.py` | Contrôle géométrique : détecte les débordements de texte |
+| `plan.json` | Durée, cible en mots et en pages, écart, pour chacune des 216 parties |
+
+### Formation 01 — parties 02 à 08 (1 h 15 chacune → 26 pages cibles)
+
+| Partie | Sujet | Pages | Mots | État |
+|---|---|---|---|---|
+| 02 | Vocabulaire INCI / CAS / CoA / TDS / SDS | 21,2 | 7 439 | livré |
+| 03 | Familles fonctionnelles, phases et rôles | 22,1 | 7 951 | livré (reconstruit avec sections 22–26) |
+| 04 | Matrice d'incompatibilités et interactions | 21,3 | 7 619 | livré (33 sections) |
+| 05 | Tableau de formule, bilan, pesée, mise à l'échelle | 21,1 | 7 770 | livré (32 sections) |
+| 06 | Méthode de fabrication : température, cisaillement, refroidissement | 21,3 | 7 725 | livré (28 sections) |
+| 07 | Évaluation initiale : apparence, pH, viscosité, stress | 21,1 | 7 767 | livré (32 sections) |
+| 08 | Documentation, données, BPL, dossier de lot | 21,0 | 7 607 | livré (34 sections) |
+
+Tous les fichiers sont dans `enrichi-21p/Formation-01/FR/`. Les sources Markdown sont dans
+`sources/Formation-01/F01-Partie-0N-FR.md`.
+
+### Présentation de la Formation 01
+
+`presentations/Formation-01-Pre-formulation-et-strategie-design.pptx` :
+**126 diapositives**, 2,5 Mo, 0 alerte géométrique, **20 images**, **38 tableaux**,
+**126 diapositives avec notes d'orateur**, ≈ 6 100 mots à l'écran.
+
+Assemblage automatique par la clé `decks` de `build_pptx.py` : chaque partie possède son
+descripteur `F01-Partie-0N-deck.json`, la fusion est décrite dans `F01-deck.json`.
+Les 8 figures de la partie 01 sont complétées par 7 figures nouvelles
+(`09-hlb-fonctions`, `10-ostwald`, `11-changement-echelle`, `12-refroidissement`,
+`13-plan-stabilite`, `14-pyramide-documentaire`, `15-arrhenius`, en SVG et PNG 300 dpi)
+et par 2 photos photoréalistes supplémentaires (`f01-balance-precision`,
+`f01-enceinte-stabilite`).
+
+### Corrections de sourçage apportées
+
+- Le point de l'annexe I du règlement (CE) 1223/2009 relatif à la stabilité est le
+  **point 2 de la partie A** (« caractéristiques physico-chimiques et stabilité »),
+  et non le point 5 ; les renvois des parties 06 et 07 ont été corrigés.
+- Le contenu du dossier d'information produit est cité d'après l'**article 11, paragraphe 2**
+  (a à e), avec la durée de conservation de l'article 11, paragraphe 1 (dix ans).
+
+## 5. Reste à faire
+
+- Formations 02 à 31 : 208 parties (la Formation 01 est complète en FR, texte et présentation).
+- Décision à prendre : FR seul (208 parties) ou FR + FA (416 parties) pour la suite.
+- Traduction persane des parties enrichies (les 216 fichiers FA sont à parité).
+- Présentation unique par formation (assemblage automatique des decks de parties).
+
+## 7. État au 25 octobre 2026 (Formation 02 terminée)
+
+### Textes enrichis à 21 pages par heure
+
+| Formation | Partie | FR | FA | Pages FR / FA |
+|---|---|---|---|---|
+| 02 | P01 Physiologie | livré | livré | 21,1 / 21,0 |
+| 02 | P02 Banque de molécules | livré | livré | 21,7 / 20,8 |
+| 02 | P03 Sérum 500 g | livré | livré | 21,0 / 20,8 |
+| 02 | P04 Performance et dépannage | livré | livré | 20,6 / 20,6 |
+
+Les quatre parties se lisent séparément et forment un parcours continu :
+comprendre la barrière, choisir les molécules, construire et documenter le produit,
+mesurer et diagnostiquer.
+
+### Présentation
+
+Deux versions, contenu identique : `Formation-02-Hydratation-et-humectants.pptx` (FR) et
+`Formation-02-Hydratation-et-humectants-FA.pptx` (FA, RTL). Chacune compte **88 diapositives**,
+4 parties, 0 alerte de débordement (`check_pptx.py`), 6 figures nouvelles
+(`f02-cinetique-hydratation`, `f02-humectants-positionnement`, `f02-quatre-signaux`,
+`f02-arbre-diagnostic`, `f02-cout-matiere`, `f02-fraction-libre`) et 3 photos
+photoréalistes (`f02-flacon-serum`, `f02-texture-serum`, `f02-mesure-corneometrie`).
+
+### Outils
+
+- `outils/figures_f02.py` : génération des 6 figures (PNG 200 dpi + SVG).
+- `outils/decks_f02_p1.py` à `p4.py` : construction des decks de parties.
+- `build_pptx.py` accepte `headers` comme synonyme de `head`, résout les chemins des decks
+  fusionnés par rapport au fichier maître, et gère le mode `rtl` (paragraphes bidirectionnels
+  alignés à droite, police Tahoma, colonnes de tableau inversées, pagination en chiffres persans).
+- `outils/decks_f02_fa_p1.py` à `p4.py` : decks persans, fusionnés par `F02-deck-FA.json`.
+
+### Reste à faire
+
+- Présentation persane de la Formation 02 : livrée (`Formation-02-Hydratation-et-humectants-FA.pptx`, 88 diapositives, RTL, Tahoma, tableaux inversés, pagination en chiffres persans, 0 alerte).
+- Formations 03 à 31 : 204 parties (Formation 03 : 4 × 42 pages ; Formation 04 : 4 × 63 pages).
+
+## 6. Règle de sourçage appliquée
+
+Chaque valeur quantitative est soit référencée (DOI, PMID, norme ISO, texte réglementaire),
+soit explicitement marquée comme exemple pédagogique. Aucune dose, aucun seuil et aucune
+allégation clinique n'est avancé sans référence vérifiable.

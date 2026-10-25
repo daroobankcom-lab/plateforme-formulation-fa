@@ -1,0 +1,24 @@
+{
+ "formation": "Formation 01 · Pré-formulation et stratégie de design",
+ "footer": "Formation 01 · Pré-formulation et stratégie de design",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "decks": [
+  "F01-Partie-01-deck.json",
+  "F01-Partie-02-deck.json",
+  "F01-Partie-03-deck.json",
+  "F01-Partie-04-deck.json",
+  "F01-Partie-05-deck.json",
+  "F01-Partie-06-deck.json",
+  "F01-Partie-07-deck.json",
+  "F01-Partie-08-deck.json"
+ ],
+ "slides": [
+  {
+   "type": "end",
+   "title": "Fin de la Formation 01 : de l'intention au dossier démontrable",
+   "subtitle": "Huit parties, une méthode : profil qualité, identités, fonctions, interactions, quantités, procédé, mesures, preuves.\nFormation suivante : les familles de produits et leurs contraintes propres.",
+   "notes": "Clore en rappelant le critère de réussite : un tiers doit pouvoir refaire le produit, comprendre les choix et retrouver les données."
+  }
+ ]
+}
