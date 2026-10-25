@@ -747,3 +747,5 @@ Deuxième exercice, en binôme, vingt minutes : réécrire cinq instructions flo
 Troisième exercice, collectif, vingt minutes : construire une fiche de non-conformité complète à partir d'un constat formulé oralement. L'exercice met en évidence la difficulté du champ « constat » et la tentation de conclure avant d'avoir décrit.
 
 Ces trois exercices couvrent les trois compétences de la partie : lire un dossier, rédiger une instruction, documenter un écart. Ils peuvent être évalués avec une grille simple à quatre niveaux — absent, partiel, conforme, exemplaire — ce qui permet une correction rapide et une comparaison entre participants.
+
+Une dernière remarque, pratique : la qualité d'un système documentaire se mesure rarement à son volume. Un jeu de dix documents utilisés vaut mieux qu'un jeu de cent documents consultés une fois. La question à poser à chaque nouveau document est donc la même : qui l'utilisera, quand, et pour décider quoi ? Sans réponse claire, le document ne sera pas lu, et il finira par être contourné.
