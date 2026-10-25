@@ -166,7 +166,7 @@ Les scores comparatifs des trois émollients sont des repères pédagogiques, si
 | Partie | FR | FA | DOCX | Deck |
 |---|---|---|---|---|
 | 01 — Architecture lipidique de la couche cornée | 62,6 p. (25 130 mots sources) | 62,9 p. (163 445 car.) | livrés | à faire |
-| 02 — Céramides, phytosphingosine, matières premières | en cours | — | — | — |
+| 02 — Céramides, phytosphingosine, matières premières | 63,3 p. (23 009 mots sources) | à faire | livré (FR) | — |
 | 03 — Cholestérol, phytostérols, proportions molaires | à faire | — | — | — |
 | 04 — Atelier comparatif, stabilité, TEWL, allégations | à faire | — | — | — |
 
@@ -194,7 +194,7 @@ Les durées de la Formation 04 (3 h par partie) restent **déduites** du plan (`
 
 ## 9. Prochain lot immédiat
 
-1. Formation 04 — Partie 02 FR (céramides, phytosphingosine, lecture des matières premières) : sources lues
-   (1 737 mots d'origine, 44 paragraphes), cible 21 600 mots / 63 p.
-2. Puis Partie 02 FA (163 800 car.), Partie 03 FR/FA, Partie 04 FR/FA.
+1. Formation 04 — Partie 02 FA (163 800 car. → 63 p.). Le texte FR est livré (63,3 p.) : 57 sections
+   + annexes A→K + 11 références.
+2. Puis Partie 03 FR/FA (cholestérol, phytostérols, proportions molaires), Partie 04 FR/FA (atelier).
 3. Ensuite figures (`figures_f04.py`), photos, decks FR/FA, agrégateurs, PPTX ×2, `check_pptx.py` → 0 alerte.
