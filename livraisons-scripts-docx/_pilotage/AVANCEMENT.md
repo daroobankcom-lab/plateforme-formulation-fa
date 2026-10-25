@@ -134,3 +134,16 @@ photoréalistes (`f02-flacon-serum`, `f02-texture-serum`, `f02-mesure-corneometr
 Chaque valeur quantitative est soit référencée (DOI, PMID, norme ISO, texte réglementaire),
 soit explicitement marquée comme exemple pédagogique. Aucune dose, aucun seuil et aucune
 allégation clinique n'est avancé sans référence vérifiable.
+
+## 7. Formation 03 — état au 26/10/2026
+
+| Partie | FR | FA | DOCX |
+|---|---|---|---|
+| 01 — Comprendre les émollients et mesurer l'étalement | 41,2 p. | 41,9 p. | livrés |
+| 02 — Choisir et qualifier trois émollients clés | 42,1 p. | 41,7 p. | livrés |
+| 03 — Huiles végétales insaturées et oxydation | 41,5 p. | 42,0 p. | livrés |
+| 04 — Beurres et matières structurantes | à faire | à faire | — |
+
+Sources : `sources/Formation-03/F03-Partie-0N-{FR,FA}.md` ; sorties :
+`enrichi-21p/Formation-03/{FR,FA}/`. Pagination FR = 342 mots/page ; FA = 2 600 caractères/page.
+Deck de formation 03 (FR + FA) non commencé.
