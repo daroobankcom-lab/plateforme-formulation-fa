@@ -58,6 +58,29 @@ def inline(par, text, base_size=CORPS, color=NOIR, italic_all=False):
         r.font.name = POLICE; r.font.size = Pt(base_size); r.font.color.rgb = color
         if italic_all: r.italic = True
 
+
+def apply_rtl(doc):
+    """Bascule le document en écriture de droite à gauche (persan, arabe)."""
+    for par in doc.paragraphs:
+        pPr = par._p.get_or_add_pPr()
+        bidi = OxmlElement('w:bidi'); bidi.set(qn('w:val'), '1'); pPr.append(bidi)
+        if par.alignment in (None, WD_ALIGN_PARAGRAPH.LEFT, WD_ALIGN_PARAGRAPH.JUSTIFY):
+            par.alignment = WD_ALIGN_PARAGRAPH.RIGHT if par.alignment != WD_ALIGN_PARAGRAPH.JUSTIFY else WD_ALIGN_PARAGRAPH.JUSTIFY
+        elif par.alignment == WD_ALIGN_PARAGRAPH.LEFT:
+            par.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+    for tbl in doc.tables:
+        for row in tbl.rows:
+            for cell in row.cells:
+                for par in cell.paragraphs:
+                    pPr = par._p.get_or_add_pPr()
+                    bidi = OxmlElement('w:bidi'); bidi.set(qn('w:val'), '1'); pPr.append(bidi)
+                    par.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+    for sec in doc.sections:
+        for par in sec.footer.paragraphs:
+            pPr = par._p.get_or_add_pPr()
+            bidi = OxmlElement('w:bidi'); bidi.set(qn('w:val'), '1'); pPr.append(bidi)
+
+
 def add_footer(section, texte):
     p = section.footer.paragraphs[0]
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -67,6 +90,10 @@ def add_footer(section, texte):
     p._p.append(fld)
 
 def main(src, out, footer_text=""):
+    rtl = '-FA' in os.path.basename(src) or 'rtl' in os.path.basename(out).lower()
+    global POLICE
+    if rtl:
+        POLICE = 'Tahoma'
     md = open(src, encoding='utf-8').read().replace('\r\n', '\n')
     doc = Document()
 
@@ -170,6 +197,8 @@ def main(src, out, footer_text=""):
         inline(p, line.strip())
         i += 1
 
+    if rtl:
+        apply_rtl(doc)
     doc.save(out)
 
     # statistiques
@@ -178,7 +207,11 @@ def main(src, out, footer_text=""):
     mots = sum(len(x.text.split()) for x in d2.paragraphs)
     mots += sum(len(c.text.split()) for t in d2.tables for r in t.rows for c in r.cells)
     pages = mots / MOTS_PAR_PAGE
-    print(f"{os.path.basename(out)} : {mots} mots ≈ {pages:.1f} pages (base {MOTS_PAR_PAGE} mots/page)")
+    if rtl:
+        pages = len(md) / 2600.0
+        print(f"{os.path.basename(out)} : {mots} mots ≈ {pages:.1f} pages (base RTL 2600 caractères/page)")
+    else:
+        print(f"{os.path.basename(out)} : {mots} mots ≈ {pages:.1f} pages (base {MOTS_PAR_PAGE} mots/page)")
 
 if __name__ == '__main__':
     main(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "")
