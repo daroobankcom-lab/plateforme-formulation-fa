@@ -161,7 +161,40 @@ Les figures marquées « schéma de principe » (profils de fusion, eutectique, 
 portent une mention explicite : l'allure est qualitative et les courbes ne sont pas des données mesurées.
 Les scores comparatifs des trois émollients sont des repères pédagogiques, signalés comme tels.
 
-## 8. Prochain lot
+## 8. Formation 04 — état au 26/10/2026
 
-Formation 04 (4 parties × 3 h → 63 pages chacune, 21 600 mots par partie) : texte FR puis FA,
-puis figures, decks et deux PPTX.
+| Partie | FR | FA | DOCX | Deck |
+|---|---|---|---|---|
+| 01 — Architecture lipidique de la couche cornée | 62,6 p. (25 130 mots sources) | 62,9 p. (163 445 car.) | livrés | à faire |
+| 02 — Céramides, phytosphingosine, matières premières | en cours | — | — | — |
+| 03 — Cholestérol, phytostérols, proportions molaires | à faire | — | — | — |
+| 04 — Atelier comparatif, stabilité, TEWL, allégations | à faire | — | — | — |
+
+Sources : `sources/Formation-04/F04-Partie-0N-{FR,FA}.md` ; sorties :
+`enrichi-21p/Formation-04/{FR,FA}/`. Pagination FR = 342 mots/page ; FA = 2 600 caractères/page.
+
+### Formation 04 — Partie 01, contenu livré
+
+- **FR** : 60 sections. Socle structural (quatre étages, corps lamellaires, enveloppe cornée,
+  cornéodesmosomes, modèle brique-mortier et ses limites, trois familles lipidiques, nomenclature
+  ABC, phases 6 nm / 13 nm, rapports 1:1:1 et 3:1:1, calcul molaire chiffré, trois niveaux de preuve,
+  TEWL/hydratation, modèles, vieillissement, dermatite atopique et Chamlin 2002, surfactants).
+  Ajouts d'ingénierie pédagogique : cadre réglementaire (1223/2009, 655/2013, annexe I, ISO 22716),
+  coût et approvisionnement, documentation, plan de séance 3 h, exercices 1→12, FAQ, glossaire,
+  note de méthode, synthèse, transition, plan de 43 diapositives, 20 questions de contrôle,
+  15 erreurs, 6 cas, questions de direction, travail fournisseur, 3 protocoles, cas long,
+  méthodes de composition (stripping, biopsie, LC-MS), lecture d'un thermogramme, FAQ marketing,
+  points non tranchés par la littérature, 8 tableaux de référence, habitudes de langage, 6 objections.
+- **FA** : traduction persane autonome en 90 sections + annexes (glossaire bilingue FR/EN/FA,
+  30 questions d'auto-évaluation, protocoles complémentaires, historique de la recherche,
+  lecture de trois articles, trois formules détaillées, trois cas supplémentaires, chèk-list
+  fournisseur, travaux pratiques 3 h, 12 principes, 20 questions de discussion), 16 références.
+
+Les durées de la Formation 04 (3 h par partie) restent **déduites** du plan (`plan.json`), non confirmées par le commanditaire.
+
+## 9. Prochain lot immédiat
+
+1. Formation 04 — Partie 02 FR (céramides, phytosphingosine, lecture des matières premières) : sources lues
+   (1 737 mots d'origine, 44 paragraphes), cible 21 600 mots / 63 p.
+2. Puis Partie 02 FA (163 800 car.), Partie 03 FR/FA, Partie 04 FR/FA.
+3. Ensuite figures (`figures_f04.py`), photos, decks FR/FA, agrégateurs, PPTX ×2, `check_pptx.py` → 0 alerte.
