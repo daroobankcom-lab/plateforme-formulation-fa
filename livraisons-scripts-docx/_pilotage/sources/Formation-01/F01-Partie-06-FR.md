@@ -657,3 +657,25 @@ La dernière ligne mérite une remarque. La sensation ne se mesure pas avec un a
 Le piège de la conversion des tours par minute est le plus coûteux. Une vitesse en bout de pale calculée avec N en tr·min⁻¹ au lieu de tr·s⁻¹ donne une valeur soixante fois trop grande, donc un résultat absurde que l'on identifie facilement. Le piège plus dangereux est le calcul de la puissance, où l'erreur sur D, porté à la puissance cinq, change le résultat d'un facteur 100 000 entre millimètres et mètres.
 
 Un mobile de 100 mm pris en millimètres dans la formule P = Np·ρ·N³·D⁵ donne une puissance 100 000 fois trop grande. Ce type d'erreur se détecte en vérifiant l'ordre de grandeur : une cuve de 5 L ne dissipe pas 5 MW.
+
+## 28. Trois questions à poser à tout nouveau procédé
+
+Première question : quelle grandeur physique limite le résultat ? Tant que cette question n'a pas de réponse, tout réglage est empirique et aucun transfert d'échelle n'est justifiable. Pour une émulsion, c'est souvent la contrainte appliquée aux gouttes. Pour une dispersion de poudre, c'est souvent le temps d'humectation. Pour un gel, c'est souvent l'énergie cumulée.
+
+Deuxième question : quelle est la plage acceptable de cette grandeur ? Une plage se mesure, par des essais aux bornes, et non se suppose. Un procédé dont on ignore la plage ne peut pas être piloté, seulement répété.
+
+Troisième question : comment vérifie-t-on, en cours de fabrication, que l'on est dans la plage ? Sans contrôle en cours de procédé, l'opérateur ne dispose que d'un constat final, trop tardif pour corriger.
+
+Ces trois questions constituent un test de maturité d'un procédé. Un procédé qui y répond peut être transféré. Un procédé qui n'y répond pas peut encore produire, mais il produit sans garantie de répétabilité, et chaque lot est un pari.
+
+## Note finale : le procédé comme mémoire du produit
+
+Un procédé bien écrit conserve la mémoire de ce qui a été essayé : quelles températures ont échoué, quelles vitesses ont donné un grain, quel refroidissement a produit un huilage. Cette mémoire n'est pas dans la tête de l'opérateur, elle est dans le document et dans les données qui l'accompagnent.
+
+C'est pourquoi la partie 08 du programme traite de la documentation et des données. Un procédé sans enregistrement se perd à chaque changement de personne ; un procédé documenté se transmet, se critique et s'améliore. La compétence du formulateur se mesure autant à ce qu'il écrit qu'à ce qu'il obtient.
+
+Trois acquis sont attendus à la fin de cette séance, et ils servent de critères d'évaluation pédagogique.
+
+Le premier est la capacité à calculer, sans aide, une vitesse en bout de pale et une puissance spécifique, et à en déduire ce qui change lors d'un passage d'échelle. Le deuxième est la capacité à expliquer, en trois phrases, pourquoi un refroidissement rapide peut produire une émulsion qui huile. Le troisième est la capacité à réécrire une instruction floue en instruction vérifiable, avec action, conditions et critère de fin.
+
+Ces trois acquis ne sont pas des connaissances isolées : ils se combinent dans la rédaction du mode opératoire, qui est l'exercice pratique de la séance. Un stagiaire qui sait rédiger un mode opératoire lisible par un tiers a compris cette partie ; un stagiaire qui sait seulement citer des températures a mémorisé une recette.
