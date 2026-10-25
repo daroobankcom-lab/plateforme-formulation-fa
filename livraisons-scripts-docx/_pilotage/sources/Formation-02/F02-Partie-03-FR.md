@@ -746,3 +746,42 @@ Un projet se juge sur ses documents autant que sur son produit. La formule la pl
 ### 27.3 La transition
 
 La dernière partie de cette formation traite précisément de ce qui reste à faire une fois le produit fabriqué : évaluer sa performance réelle, interpréter les écarts, diagnostiquer les échecs et corriger sans reconstruire. C'est la partie où les compétences des trois premières se rencontrent.
+
+## 28. Glossaire du projet
+
+**Attribut critique** : caractéristique dont la variation compromet la sécurité ou la fonction du produit.
+**Chemin critique** : suite de tâches dont le retard décale la fin du projet.
+**Densité** : rapport entre la masse et le volume d'un produit, en g·mL⁻¹.
+**Fermeture du bilan** : ajustement de la ligne d'eau pour que la somme des pourcentages égale 100,000.
+**Fraction libre** : proportion d'un ingrédient non liée, donc disponible pour agir.
+**Poids net déclaré** : masse annoncée sur l'étiquetage, à laquelle le lot doit satisfaire en moyenne.
+**Tolérance** : écart maximal accepté autour d'une valeur cible.
+**Viscosité apparente** : rapport entre la contrainte et le taux de cisaillement à un point donné.
+
+## 29. Auto-évaluation complémentaire
+
+**11. Pourquoi le polymère est-il dispersé avant les humectants ?** Parce que les humectants augmentent la viscosité et rendraient la dispersion des poudres plus difficile.
+
+**12. Quelle est la conséquence d'un ajout de polymère sur un gel mal hydraté ?** Le produit devient trop visqueux après hydratation complète, souvent après plusieurs jours.
+
+**13. Pourquoi le mode opératoire précise-t-il une vitesse maximale ?** Parce qu'une agitation excessive dégrade le polymère et fait chuter la viscosité de façon irréversible.
+
+**14. Quel est le critère de réussite sensorielle du projet ?** Un collant inférieur ou égal à 2 sur 5 et un confort supérieur ou égal à 3,5 sur 5.
+
+**15. Pourquoi l'allégation de renforcement de barrière n'est-elle pas revendiquée ?** Parce que le produit ne contient pas de lipides de barrière et que l'essai correspondant n'est pas prévu.
+
+**16. Quelle est la durée totale réaliste du projet ?** Environ vingt à vingt-cinq semaines, dont douze semaines d'essais de stabilité sur le chemin critique.
+
+**17. Pourquoi conserver trois échantillons par lot ?** Pour la stabilité, les réclamations et la réserve réglementaire.
+
+**18. Quel est le poste de coût dominant par unité ?** Le conditionnement, cinq à dix fois supérieur au coût matière.
+
+**19. Pourquoi documenter les formules rejetées ?** Pour éviter de refaire les mêmes essais lors d'une reformulation ultérieure.
+
+**20. Quel est le risque principal du passage à l'échelle ?** Un cisaillement excessif ou insuffisant selon la règle d'extrapolation choisie, avec un écart de viscosité à contrôler dès le premier lot pilote.
+
+## 30. Note finale sur les valeurs de coût
+
+Les prix utilisés dans cette partie sont des ordres de grandeur destinés à l'exercice, et non des prix de marché. Ils varient fortement selon le volume d'achat, la qualité, l'origine et la date. Ce qui est transférable n'est pas le chiffre, mais la méthode : décomposer le coût, calculer la contribution par ligne, rapporter au format conditionné, et comparer le surcoût à la valeur perçue.
+
+Une formule dont on connaît la structure de coût se discute ; une formule dont on ne connaît que le prix total se subit. C'est cette différence que la séance cherche à installer.
