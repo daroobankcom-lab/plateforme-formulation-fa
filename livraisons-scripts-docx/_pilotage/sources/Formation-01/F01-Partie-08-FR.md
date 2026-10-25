@@ -688,3 +688,62 @@ Le quatrième effet est différé : la documentation rend l'amélioration possib
 Le coût de la documentation est souvent surestimé parce qu'il est visible immédiatement, alors que son bénéfice est diffus. Un formulaire bien conçu coûte une heure de conception et fait gagner cette heure à chaque lot. Un dossier de lot complet coûte vingt minutes et évite une reconstitution de deux heures.
 
 Le raisonnement économique est donc favorable, à condition que la documentation soit conçue pour l'usage et non pour l'apparence. Un document qui existe pour être montré mais non pour être utilisé est un coût pur.
+
+## 32. Arborescence type d'un dossier produit
+
+### 32.1 L'organisation physique
+
+Un dossier produit se range selon une arborescence stable, qui ne dépend pas des personnes. Une organisation courante distingue six répertoires : administration, formule et matières, fabrication, contrôle, stabilité, et correspondance.
+
+| Répertoire | Contenu | Durée de conservation |
+|---|---|---|
+| Administration | Description produit, étiquettes, déclarations | 10 ans après le dernier lot |
+| Formule et matières | Formule versionnée, fiches de sécurité, spécifications | Idem |
+| Fabrication | Modes opératoires, dossiers de lot | Idem |
+| Contrôle | Méthodes, résultats, étalonnages | Idem |
+| Stabilité | Plans, résultats, rapports | Idem |
+| Correspondance | Échanges avec fournisseurs, autorités | Idem |
+
+### 32.2 La règle du lien
+
+Chaque pièce doit pouvoir être reliée au produit par un identifiant unique. Sans cet identifiant, deux produits de nom proche finissent par se mélanger dans les archives, et la démonstration de conformité devient incertaine au moment précis où elle est nécessaire.
+
+### 32.3 La revue annuelle
+
+Une revue annuelle du dossier produit permet de vérifier que toutes les pièces sont présentes, que la formule en vigueur est bien celle du dossier, et que les données de stabilité couvrent la durée de vie annoncée. Une heure par an et par produit suffit à éviter les surprises.
+
+## 33. Dix expressions à éviter dans un document qualité
+
+Certaines formulations reviennent dans presque tous les documents, et presque toutes affaiblissent le contenu. Les repérer est un exercice rapide et utile.
+
+« Autant que possible » : indique une intention sans critère. Remplacer par une valeur ou une condition.
+
+« Environ » : sans signification en qualité. Remplacer par une tolérance.
+
+« Si nécessaire » : renvoie à l'appréciation de l'opérateur. Remplacer par une condition mesurable.
+
+« Bien mélanger » : ne définit ni la vitesse, ni la durée, ni le critère de fin.
+
+« Aspect normal » : ne définit pas la normale. Remplacer par un référentiel photographique.
+
+« Conforme à la spécification » sans chiffre : à compléter par la valeur et la limite.
+
+« Selon la procédure en vigueur » : acceptable seulement si la procédure est identifiée par un code et une version.
+
+« Éviter tout risque » : un objectif inatteignable n'est pas un objectif. Remplacer par une mesure de maîtrise.
+
+« Faire attention à » : n'est pas une instruction.
+
+« En cas de besoin, contacter le responsable » : indiquer qui, quand, et par quel moyen.
+
+Une séance d'une heure consistant à traquer ces expressions dans les documents existants produit généralement plusieurs dizaines de corrections, et une amélioration immédiate de la lisibilité des documents. C'est un exercice à faible coût et à effet mesurable, que l'on peut proposer comme travail pratique de fin de formation.
+
+## 34. Trois exercices pour ancrer la séance
+
+Premier exercice, individuel, vingt minutes : à partir d'un dossier de lot réel anonymisé, retrouver les six points de contrôle rapide et lister les défauts observés, avec pour chacun une proposition de traitement. L'exercice porte sur la lecture, pas sur la rédaction.
+
+Deuxième exercice, en binôme, vingt minutes : réécrire cinq instructions floues tirées d'un mode opératoire existant, en ajoutant action, condition et critère de fin. La comparaison des productions montre que plusieurs rédactions correctes coexistent, et que le critère de choix est la vérifiabilité, non le style.
+
+Troisième exercice, collectif, vingt minutes : construire une fiche de non-conformité complète à partir d'un constat formulé oralement. L'exercice met en évidence la difficulté du champ « constat » et la tentation de conclure avant d'avoir décrit.
+
+Ces trois exercices couvrent les trois compétences de la partie : lire un dossier, rédiger une instruction, documenter un écart. Ils peuvent être évalués avec une grille simple à quatre niveaux — absent, partiel, conforme, exemplaire — ce qui permet une correction rapide et une comparaison entre participants.
