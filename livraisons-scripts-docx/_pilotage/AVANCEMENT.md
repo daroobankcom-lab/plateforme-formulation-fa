@@ -167,7 +167,7 @@ Les scores comparatifs des trois émollients sont des repères pédagogiques, si
 |---|---|---|---|---|
 | 01 — Architecture lipidique de la couche cornée | 62,6 p. (25 130 mots sources) | 62,9 p. (163 445 car.) | livrés | à faire |
 | 02 — Céramides, phytosphingosine, matières premières | 63,3 p. (23 009 mots sources) | 62,9 p. (163 470 car.) | livrés | — |
-| 03 — Cholestérol, phytostérols, proportions molaires | à faire | — | — | — |
+| 03 — Cholestérol, phytostérols, proportions molaires | 62,8 p. (22 227 mots sources) | en cours | FR livré | — |
 | 04 — Atelier comparatif, stabilité, TEWL, allégations | à faire | — | — | — |
 
 Sources : `sources/Formation-04/F04-Partie-0N-{FR,FA}.md` ; sorties :
@@ -190,12 +190,27 @@ Sources : `sources/Formation-04/F04-Partie-0N-{FR,FA}.md` ; sorties :
   lecture de trois articles, trois formules détaillées, trois cas supplémentaires, chèk-list
   fournisseur, travaux pratiques 3 h, 12 principes, 20 questions de discussion), 16 références.
 
+### Formation 04 — Partie 03, contenu livré (FR)
+
+- **FR** : 49 chapitres + 8 annexes. Quatre familles chimiques (cholestérol 386,65 ; bêta-sitostérol
+  414,71 ; acides gras libres ; triglycérides), huiles végétales et cas du jojoba, huile d'onagre,
+  distinction ratio molaire / massique, formule de conversion démontrée et dix calculs refaits
+  (1:1:1 → 44,5/29,5/26,0 % ; 3:1:1 → 70,7/15,6/13,7 %), deux niveaux (fraction / formule / effet),
+  feuille à six colonnes, atelier, trois protocoles d'incorporation, stabilité, toucher, quatre cas,
+  quinze erreurs, FAQ, glossaire, plan de séance 3 h, exercices corrigés, 20 questions de contrôle,
+  8 tableaux de référence, céramides végétales et pseudo-céramides, phytostérols (formes, solubilité,
+  limites), choix de l'acide gras, chimie du cholestérol (cristallisation, oxystérols, origine),
+  organisation lamellaire, mesure de la barrière (TEWL, cornéométrie), lecture critique de Man 1996
+  et Chamlin 2002 et Bouwstra 2023, tensioactifs et cristaux liquides, trois formules commentées
+  (crème 1:1:1, baume 3:1:1, sérum 1:1:1), réglementation et allégations (1223/2009, 655/2013),
+  sécurité, qualité fournisseur, coût et industrialisation, compatibilité et dosage, atelier de
+  dépouillement de trois dossiers, neuf fiches pratiques, deux études de cas industrielles,
+  unités et pièges de conversion, annexes A→H (formules, fiches de calcul, checklists, références).
+
 Les durées de la Formation 04 (3 h par partie) restent **déduites** du plan (`plan.json`), non confirmées par le commanditaire.
 
 ## 9. Prochain lot immédiat
 
-1. Formation 04 — Partie 03 FR (cholestérol, phytostérols, acides gras, proportions molaires), cible 63 p.,
-   puis sa version FA (163 800 car.).
+1. Formation 04 — Partie 03 FA (traduction persane autonome, cible 163 800 car.) puis DOCX FA.
 2. Puis Partie 04 FR/FA (atelier comparatif, stabilité, TEWL, allégations).
-3. Ensuite figures (`figures_f04.py`), photos, decks FR/FA, agrégateurs, PPTX ×2, `check_pptx.py` → 0 alerte.
 3. Ensuite figures (`figures_f04.py`), photos, decks FR/FA, agrégateurs, PPTX ×2, `check_pptx.py` → 0 alerte.
