@@ -168,7 +168,7 @@ Les scores comparatifs des trois émollients sont des repères pédagogiques, si
 | 01 — Architecture lipidique de la couche cornée | 62,6 p. (25 130 mots sources) | 62,9 p. (163 445 car.) | livrés | à faire |
 | 02 — Céramides, phytosphingosine, matières premières | 63,3 p. (23 009 mots sources) | 62,9 p. (163 470 car.) | livrés | — |
 | 03 — Cholestérol, phytostérols, proportions molaires | 62,8 p. (22 227 mots sources) | 62,8 p. (163 171 car.) | livrés | — |
-| 04 — Atelier comparatif, stabilité, TEWL, allégations | à faire | — | — | — |
+| 04 — Atelier comparatif, stabilité, TEWL, allégations | 62,7 p. (24 078 mots sources) | à faire | FR livré | — |
 
 Sources : `sources/Formation-04/F04-Partie-0N-{FR,FA}.md` ; sorties :
 `enrichi-21p/Formation-04/{FR,FA}/`. Pagination FR = 342 mots/page ; FA = 2 600 caractères/page.
@@ -221,10 +221,25 @@ Sources : `sources/Formation-04/F04-Partie-0N-{FR,FA}.md` ; sorties :
   présentateur, 30 questions ouvertes, 20 QCM corrigés, 15 questions d'entraînement, 8 tableaux de
   conversion prêts.
 
+### Formation 04 — Partie 04, contenu livré (FR)
+
+- **FR** : 90 chapitres + 6 annexes, 73 tableaux. Comparaison interprétable (un seul facteur variable,
+  six facteurs à contrôler), plan à trois échantillons (véhicule, A, B, benchmark facultatif), question
+  en quatre éléments, fiche de lot, quatre contrôles immédiats (pH triplicats, viscosité mobile/vitesse/
+  repos, sensoriel codé), stratégie de stabilité ISO/TR 18811 (4/25/40 °C + cyclage + lumière, témoin,
+  critères d'investigation pré-écrits, plan 90 jours), TEWL contextualisée (effet occlusif, conditions,
+  protocole pré-spécifié), mesures complémentaires, BPL/BPF et intégrité des données, six critères du
+  règlement 655/2013, frontière cosmétique/thérapeutique, trois familles d'allégations, sept allégations
+  à éviter avec alternatives, cas de retrait d'allégation, atelier d'une page + grille notée sur 20,
+  trois phrases de conclusion modèles, taille d'effet et variabilité, statistiques minimales, douze
+  erreurs d'essai, structure de rapport, cas complet (V 14,2→13,8 ; A 14,5→12,4 ; B 14,3→12,1 g/m²/h ;
+  séparation de B à 40 °C à 90 j), trois dossiers comparés, répétabilité instrumentale, trois mises en
+  situation, plan de 30 diapositives, annexes A→F (protocole modèle, grille, fiche de lot, checklist,
+  références, note de version).
+
 Les durées de la Formation 04 (3 h par partie) restent **déduites** du plan (`plan.json`), non confirmées par le commanditaire.
 
 ## 9. Prochain lot immédiat
 
-1. Formation 04 — Partie 04 FR (atelier comparatif, stabilité, TEWL, allégations), cible 63 p.,
-   puis sa version FA (163 800 car.).
+1. Formation 04 — Partie 04 FA (traduction persane autonome, cible 163 800 car.) puis DOCX FA.
 2. Ensuite figures (`figures_f04.py`), photos, decks FR/FA, agrégateurs, PPTX ×2, `check_pptx.py` → 0 alerte.

@@ -43,7 +43,6 @@ Un raisonnement d'allégation fondé sur les critères du règlement (UE) n° 65
 Cette partie ne forme pas à la conduite d'un essai clinique. Elle forme à la conception d'une comparaison exploratoire, à la lecture critique de ses résultats et à la rédaction prudente de ses conclusions.
 
 La frontière est importante : un atelier de formulation produit des observations, un essai clinique produit des preuves de niveau différent. Confondre les deux est la source d'allégations fragiles.
-
 ## 1. Comparer, c'est isoler une variable
 
 ### Le principe
@@ -88,7 +87,6 @@ Comparer un pilote fabriqué il y a trois mois avec un pilote fabriqué la semai
 ### La règle
 
 Un seul facteur varie. Tous les autres sont écrits et contrôlés.
-
 ## 2. Les trois échantillons
 
 ### Le véhicule
@@ -135,7 +133,6 @@ Pour une allégation, il faut un effectif calculé, un protocole écrit et une a
 ### Ce que trois échantillons ne permettent pas
 
 Ils ne permettent pas de conclure sur un optimum. Ils permettent seulement de dire si les deux ratios produisent des réponses différentes dans ces conditions.
-
 ## 3. Écrire la question avant de fabriquer
 
 ### La forme de la question
@@ -177,7 +174,6 @@ Un essai qui cherche à répondre à trois questions à la fois ne répond bien 
 | les ratios diffèrent-ils en stabilité ? | séparation | 30 j à 40 °C | A contre B |
 | les ratios diffèrent-ils en TEWL ? | flux d'eau | 28 j d'usage | A contre B contre V |
 | les ratios diffèrent-ils au toucher ? | échelle sensorielle | application unique | A contre B |
-
 ## 4. La fiche de lot
 
 ### Pourquoi une fiche
@@ -214,7 +210,6 @@ Cette perte n'est pas anodine : si elle touche préférentiellement une phase, l
 Toute différence entre la théorie et la réalité doit être notée : une masse pesée différente, une température dépassée, une agitation plus longue.
 
 Un écart noté est une information. Un écart caché est un risque.
-
 ## 5. Les contrôles immédiats
 
 ### Pourquoi immédiats
@@ -261,7 +256,6 @@ On ne conclut pas sur la stabilité à partir du produit frais. On ne conclut pa
 ### La règle
 
 Un contrôle immédiat n'est pas une preuve. C'est un feu vert pour continuer.
-
 ## 6. Le pH : méthode, matrice, température
 
 ### Pourquoi le pH compte
@@ -313,7 +307,6 @@ Un pilote plus riche en acide gras libre peut avoir un pH plus bas dès la fabri
 ### La règle
 
 Même méthode, même température, même nombre de mesures, pour tous les échantillons.
-
 ## 7. La viscosité : instrument, géométrie, histoire
 
 ### Pourquoi la viscosité compte
@@ -361,7 +354,6 @@ Un pilote plus riche en céramide peut être plus visqueux. Ce n'est pas un déf
 ### La règle
 
 Une viscosité sans paramètres n'est pas une donnée. C'est un nombre.
-
 ## 8. L'évaluation sensorielle
 
 ### Pourquoi elle est indispensable
@@ -410,7 +402,6 @@ Un seul panéliste ne fait pas un panel. Trois avis concordants valent mieux qu'
 ### La règle
 
 Protocole écrit, échantillons codés, échelle ancrée, plusieurs panélistes.
-
 ## 9. La stabilité : une stratégie, pas une recette
 
 ### Le principe
@@ -466,7 +457,6 @@ Jour zéro, jour sept, jour trente, jour quatre-vingt-dix. Pour un suivi long, a
 ### La règle du témoin
 
 Chaque condition doit avoir un témoin conservé dans les conditions de référence. Sans témoin, on ne sait pas si le changement vient du temps ou de la condition.
-
 ## 10. Le plan de stabilité en quatre-vingt-dix jours
 
 ### Structure
@@ -515,7 +505,6 @@ Un tableau par condition, une photo par point de mesure, et une conclusion qui d
 « Stable » n'est pas un état absolu. C'est un état relatif à des conditions, à une durée et à des critères.
 
 Écrire « stable » sans ces trois éléments n'informe pas.
-
 ## 11. La TEWL : ce que mesure l'instrument
 
 ### Définition
@@ -571,7 +560,6 @@ Il faut donc, soit mesurer après nettoyage standardisé, soit interpréter avec
 ### La règle
 
 La TEWL est une mesure de contexte. Sans le contexte, la valeur ne veut rien dire.
-
 ## 12. Écrire le protocole avant de mesurer
 
 ### La séquence
@@ -641,7 +629,6 @@ Toujours rapporter l'effet estimé et son intervalle de confiance, pas seulement
 ### La règle
 
 Un protocole écrit après la mesure n'est pas un protocole. C'est une reconstruction.
-
 ## 13. Les mesures complémentaires
 
 ### La cornéométrie
@@ -691,7 +678,6 @@ Une mesure isolée est fragile. Deux mesures concordantes sont plus solides. Tro
 ### La prudence
 
 Un faisceau de mesures ne remplace pas une hypothèse. Si l'hypothèse n'est pas écrite, le faisceau ne dit rien.
-
 ## 14. Recherche, BPL, BPF et intégrité des données
 
 ### Les BPL
@@ -743,7 +729,6 @@ Une moyenne sans données brutes n'est pas vérifiable.
 ### La règle
 
 Une donnée non conservée n'existe pas. Une donnée modifiée sans trace n'est pas une donnée.
-
 ## 15. De l'observation à l'allégation
 
 ### Le cadre
@@ -790,7 +775,6 @@ Un ratio molaire est un critère technique. Il ne constitue pas une preuve d'eff
 ### La règle
 
 L'allégation se construit après les données, jamais avant.
-
 ## 16. Cosmétique et thérapeutique : la frontière
 
 ### La distinction
@@ -844,7 +828,6 @@ En cas de doute, la prudence consiste à reformuler l'allégation en termes de c
 ### La règle
 
 La frontière n'est pas dans le pot. Elle est dans la phrase.
-
 ## 17. Trois familles d'allégations
 
 ### Les allégations de composition
@@ -898,7 +881,6 @@ Exemple : « contient un ratio 3:1:1, donc restaure la barrière ». Le premier 
 ### La règle
 
 À chaque membre de phrase, sa preuve.
-
 ## 18. Les allégations à éviter
 
 ### « Répare la barrière »
@@ -958,7 +940,6 @@ Alternative : nommer le test et sa durée.
 ### La règle
 
 Chaque adjectif doit pouvoir être remplacé par une mesure.
-
 ## 19. Un cas de retrait d'allégation
 
 ### La situation
@@ -1014,7 +995,6 @@ Une allégation forte sans données est une dette. Elle se rembourse plus tard, 
 ### La leçon
 
 Retirer une allégation n'est pas perdre un argument. C'est gagner une crédibilité.
-
 ## 20. L'atelier final : un protocole d'une page
 
 ### La consigne
@@ -1076,7 +1056,6 @@ En dessous, il doit être révisé avant d'être exécuté.
 ### Ce que l'atelier enseigne
 
 Il enseigne que la difficulté n'est pas de mesurer, mais de décider quoi mesurer et comment conclure.
-
 ## 21. Trois phrases de conclusion possibles
 
 ### La phrase prudente
@@ -1116,7 +1095,6 @@ Cette phrase attribue la cause sans essai permettant de l'isoler, et utilise un 
 ### L'exercice
 
 Demander à chaque équipe d'écrire une quatrième phrase qui serait excessive, puis d'expliquer pourquoi. Reconnaître l'excès est plus formateur que l'éviter.
-
 ## 22. Lire un résultat : taille d'effet et variabilité
 
 ### Le problème
@@ -1161,7 +1139,6 @@ Il faut donc connaître la variabilité de son instrument, par des mesures rép�
 ### La règle
 
 Rapporter l'effet, l'intervalle et l'effectif. Trois nombres valent mieux qu'une valeur de p.
-
 ## 23. Les statistiques minimales
 
 ### Ce qu'il faut savoir
@@ -1207,7 +1184,6 @@ Il n'a pas besoin de conduire l'analyse, mais il doit pouvoir lire un rapport et
 ### La règle
 
 Un rapport sans effectif et sans intervalle n'est pas lisible.
-
 ## 24. Douze erreurs classiques d'essai
 
 ### Erreur un
@@ -1302,7 +1278,6 @@ Conséquence : la crédibilité du dossier s'effondre à la première vérificat
 ### La règle
 
 Chaque erreur a une parade simple. Le problème n'est pas de les connaître, mais de les appliquer sous pression.
-
 ## 25. Le rapport d'essai
 
 ### La structure
@@ -1362,7 +1337,6 @@ Une conclusion qui dépasse les limites est la première chose qu'un relecteur r
 ### La règle
 
 La conclusion doit pouvoir être coupée et collée dans un dossier réglementaire sans modification.
-
 ## 26. Archivage et documentation
 
 ### Ce qu'on archive
@@ -1404,7 +1378,6 @@ Une fois par an, vérifier que les archives sont complètes et lisibles. Un arch
 ### La règle
 
 Ce qui n'est pas retrouvable n'a pas été fait.
-
 ## 27. Coût et calendrier d'une comparaison
 
 ### Les postes de coût
@@ -1443,7 +1416,6 @@ Si le budget est limité, mieux vaut un essai petit et bien conduit qu'un essai 
 ### La règle
 
 Un essai qui ne peut pas être analysé est un coût, pas un investissement.
-
 ## 28. Éthique et volontaires
 
 ### Le principe
@@ -1484,7 +1456,6 @@ Un test qui altère volontairement la barrière (tensioactif, stripping) doit ê
 ### La règle
 
 Aucun résultat ne justifie de traiter un volontaire comme un instrument.
-
 ## 29. Ce que la formation a établi
 
 ### Partie un
@@ -1521,7 +1492,6 @@ Structure, identité, calcul, essai. Quatre étapes, un même principe : ne pas 
 | 02 | quelles matières premières ? | céramides documentées |
 | 03 | quel ratio, sur quelle base ? | calcul molaire explicite |
 | 04 | comment le vérifier ? | protocole et mesure |
-
 ## 30. Ce que la formation n'établit pas
 
 ### Une loi universelle du ratio
@@ -1573,7 +1543,6 @@ Deux appareils de TEWL ne donnent pas les mêmes valeurs. Les résultats ne se c
 ### La règle
 
 Une formation honnête dit aussi ce qu'elle ne permet pas de conclure.
-
 ## 31. Quinze erreurs fréquentes, toutes parties confondues
 
 ### Erreur un
@@ -1663,7 +1632,6 @@ Les erreurs un, deux et trois sont les plus fréquentes. Elles sont aussi les pl
 ### La règle
 
 Corriger les trois premières erreurs améliore plus de dossiers que corriger les douze autres.
-
 ## 32. Questions fréquentes
 
 ### Peut-on comparer deux ratios sans véhicule ?
@@ -1713,7 +1681,6 @@ Commencer par les contrôles immédiats et la stabilité, qui coûtent peu et é
 ### Que répondre à une demande commerciale d'allégation forte ?
 
 Demander la donnée qui la soutiendrait, puis proposer la formulation la plus proche que les données permettent.
-
 ## 33. Glossaire
 
 **TEWL** : perte insensible d'eau, flux de vapeur d'eau à travers la peau.
@@ -1791,7 +1758,6 @@ Il sert à écrire un protocole sans ambiguïté. Un mot mal défini dans un pro
 ### La règle
 
 Un glossaire n'est pas un ornement. C'est un outil de contrôle.
-
 ## 34. Plan de séance pour trois heures
 
 ### Découpage
@@ -1845,7 +1811,6 @@ Trois pots codés, pH-mètre, viscosimètre, sonde de TEWL si disponible, fiches
 ### Le piège de l'atelier
 
 Vouloir tout mesurer. L'atelier réussit si les protocoles sont exécutables, pas si les mesures sont nombreuses.
-
 ## 35. Exercices corrigés
 
 ### Exercice un
@@ -1907,7 +1872,6 @@ Réponse : l'absence de différence peut venir d'un effectif insuffisant ou d'un
 Un dossier de stabilité ne mentionne pas les critères d'investigation. Quel est le risque ?
 
 Réponse : les défauts seront jugés après coup, avec le risque de les minimiser pour tenir le calendrier.
-
 ## 36. Contrôle des acquis
 
 1) Combien d'échantillons au minimum pour une comparaison interprétable ? Trois : véhicule, A, B.
@@ -1949,7 +1913,6 @@ Réponse : les défauts seront jugés après coup, avec le risque de les minimis
 19) Pourquoi un intervalle de confiance ? Pour exprimer l'incertitude de l'estimation.
 
 20) Quelle phrase conclut correctement ? Une phrase qui nomme la condition, le critère et la population.
-
 ## 37. Cas complet : du protocole au rapport
 
 ### Le contexte
@@ -2062,78 +2025,6 @@ Trois choses. La stabilité peut contredire une intuition de performance. La dif
 | allégation composition | retenue | vérifiable |
 | allégation TEWL | retenue | essai documenté |
 | allégation « répare » | écartée | non mesurée |
-
-## Annexe A — Modèle de protocole d'une page
-
-**Titre de l'essai** : comparaison de deux pilotes lipidiques, référence P04-2026.
-
-**Question** : chez des adultes à peau sèche, à concentration lipidique et procédé constants, les ratios A et B conduisent-ils à des différences de séparation macroscopique à 40 °C après 30 jours et de TEWL après 28 jours ?
-
-**Échantillons** : V (base sans mélange), A (ratio 1:1:1), B (ratio 3:1:1). Concentration lipidique totale : 4 % pour A et B. Contenants identiques.
-
-**Matières** : céramide NP (lot, teneur), cholestérol (lot, teneur), acide béhnique (lot, teneur). Masses calculées selon la feuille à six colonnes, avec correction de teneur.
-
-**Procédé** : phase grasse 75 °C, phase aqueuse 75 °C, émulsification 3 minutes à 3 000 tr/min, refroidissement linéaire sur 40 minutes, pH ajusté à 5,5 à 40 °C.
-
-**Contrôles immédiats** : aspect, pH (3 mesures), viscosité (mobile, vitesse et température fixés), sensoriel (4 descripteurs, panel de 6, échantillons codés).
-
-**Stabilité** : 4, 25 et 40 °C ; jours 0, 30, 90 ; critères d'investigation écrits (séparation, grains, variation de pH > 0,3, variation de viscosité > 15 %, changement d'odeur).
-
-**TEWL** : 20 adultes ; avant-bras ; 21 ± 1 °C ; 45 ± 5 % HR ; acclimatation 20 min ; 3 lectures par point ; mesures à 0, 14 et 28 jours ; application matin et soir, quantité standardisée ; délai de mesure après application défini.
-
-**Analyse** : critère principal unique (variation de TEWL à 28 jours) ; comparaison A contre B et chacun contre V ; test adapté au plan ; effet estimé et intervalle de confiance ; données manquantes traitées selon règle écrite.
-
-**Limites prévues** : effectif modéré, durée de 28 jours, une seule zone, absence de mesure structurale.
-
-**Signature** : responsable de l'essai, date, version du protocole.
-
-## Annexe B — Grille d'évaluation du protocole
-
-| Rubrique | Insuffisant | Acceptable | Complet |
-|---|---|---|---|
-| question | absente | partielle | quatre éléments |
-| échantillons | deux | trois | trois et rôles définis |
-| facteurs constants | non listés | listés | listés et contrôlés |
-| matières | nom seul | nom et lot | nom, lot, teneur |
-| procédé | résumé | températures | températures, durées, vitesses |
-| contrôles | un contrôle | trois contrôles | quatre contrôles détaillés |
-| stabilité | absente | conditions | conditions, points, critères |
-| TEWL | absente | méthode | méthode, conditions, délai |
-| analyse | absente | test | test, effet, intervalle |
-| limites | absentes | une | argumentées |
-
-**Barème** : 0, 1 ou 2 points par rubrique, sur 20.
-
-**Seuil d'acceptation** : 15 sur 20.
-
-## Annexe C — Fiche de lot vierge
-
-| Rubrique | Valeur |
-|---|---|
-| code produit | |
-| version de formule | |
-| date | |
-| opérateur | |
-| matière 1 : code, lot, masse pesée | |
-| matière 2 : code, lot, masse pesée | |
-| matière 3 : code, lot, masse pesée | |
-| autres matières | |
-| balance : modèle, résolution | |
-| température phase grasse | |
-| température phase aqueuse | |
-| température d'émulsification | |
-| vitesse et durée d'agitation | |
-| rampe de refroidissement | |
-| pH mesuré, température | |
-| aspect, couleur, odeur | |
-| masse théorique | |
-| masse obtenue | |
-| rendement | |
-| écarts constatés | |
-| signature | |
-
-**Remarque** : toute case vide est une information manquante, pas une case sans importance.
-
 ## 38. Conclusion générale de la formation
 
 ### Le parcours
@@ -2185,55 +2076,6 @@ Les températures, le pH et les cycles de stabilité se justifient pour chaque s
 La mesure, elle, reste la même partout : une question écrite, un protocole respecté, des données conservées, une conclusion bornée.
 
 C'est cela, une formulation défendable.
-
-## Annexe D — Checklist finale de l'atelier
-
-- La question est écrite, avec ses quatre éléments.
-- Trois échantillons au minimum sont prévus, avec leur rôle.
-- Un seul facteur varie.
-- Les facteurs constants sont listés et contrôlés.
-- Les matières sont identifiées par nom, lot et teneur.
-- Les masses sont calculées avec correction de teneur.
-- Le procédé est décrit avec températures, durées et vitesses.
-- Quatre contrôles immédiats sont prévus.
-- Le plan de stabilité indique conditions, points et critères.
-- Le protocole TEWL indique conditions, délai, répétitions.
-- Le critère principal est unique.
-- L'analyse prévoit effet et intervalle.
-- Les données manquantes ont une règle.
-- Les limites sont écrites avant l'essai.
-- Les documents sont archivés et versionnés.
-
-## Annexe E — Références
-
-Du Plessis J., Stefaniak A., Eloff F. et al. International guidelines for the in vivo assessment of skin properties in non-clinical settings: Part 2. Transepidermal water loss and skin hydration. Skin Research and Technology.
-
-ISO/TR 18811:2018. Cosmétiques — Lignes directrices relatives aux essais de stabilité des produits cosmétiques. Organisation internationale de normalisation.
-
-Règlement (UE) n° 655/2013 de la Commission établissant les critères communs auxquels les allégations relatives aux produits cosmétiques doivent répondre.
-
-Man M.-Q., Feingold K. R., Thornfeldt C. R., Elias P. M. Optimization of physiological lipid mixtures for barrier repair. Journal of Investigative Dermatology, 1996, 106(5), 1096-1101.
-
-Chamlin S. L., Kao J., Frieden I. J. et al. Ceramide-dominant barrier repair lipids alleviate childhood atopic dermatitis: changes in barrier function provide a sensitive indicator of disease activity. Journal of the American Academy of Dermatology, 2002, 47(2), 198-208.
-
-OCDE. Principes de bonnes pratiques de laboratoire.
-
-ISO 22716:2007. Cosmétiques — Bonnes pratiques de fabrication.
-
-Règlement (CE) n° 1223/2009 relatif aux produits cosmétiques.
-
-Bouwstra J. A., Nădăban A., Bras W., McCabe C., Bunge A. L., Gooris G. S. The skin barrier: an extraordinary interface with an exceptional lipid organization. Progress in Lipid Research, 2023, 92, 101252.
-
-## Annexe F — Note de version
-
-Version 1.0. Rédaction initiale de la partie 4 de la formation 04 : atelier comparatif, stabilité, TEWL et allégations responsables.
-
-Les références ont été lues dans leur périmètre. Les exemples numériques sont pédagogiques et ne constituent pas des recommandations.
-
-Les durées de la formation (3 heures par partie) sont déduites du plan de formation et restent à confirmer par le commanditaire.
-
-Prochaine révision : intégration des retours d'atelier et mise à jour des références réglementaires.
-
 ## 39. Trois protocoles de mesure détaillés
 
 ### Protocole un : pH du produit
@@ -2286,7 +2128,6 @@ Piège : mesurer juste après application d'un produit riche en lipides.
 ### La règle commune
 
 Trois protocoles, une même logique : préparer, standardiser, répéter, enregistrer.
-
 ## 40. Lire trois rapports d'essai
 
 ### Rapport un
@@ -2322,3 +2163,2007 @@ Trois rapports, trois niveaux de lisibilité. La qualité d'un rapport ne tient 
 ### La règle
 
 Un rapport doit permettre à un tiers de refaire l'essai. Sinon, il documente une opinion.
+## 41. Trois dossiers comparés
+
+### Dossier un : le dossier complet
+
+Il contient la question écrite, la fiche de lot signée, les certificats des matières, les contrôles immédiats en triplicats, le plan de stabilité avec critères pré-écrits, le protocole de mesure, les données brutes, l'analyse statistique et le rapport signé.
+
+Un auditeur peut, avec ce dossier, refaire l'essai. C'est la définition d'un dossier complet.
+
+### Dossier deux : le dossier partiel
+
+Il contient la formule, les résultats de stabilité et une conclusion. Il manque la fiche de lot, les teneurs actives et les critères d'investigation.
+
+Un auditeur ne peut pas savoir si les échantillons comparés étaient réellement conformes à la formule. Le dossier documente un résultat, pas une démarche.
+
+### Dossier trois : le dossier promotionnel
+
+Il contient des affirmations, des photographies avant-après et une mention « testé » sans rapport.
+
+Un auditeur ne peut rien vérifier. Le dossier n'est pas un dossier, c'est un support de communication.
+
+### Le tableau comparatif
+
+| Élément | Dossier 1 | Dossier 2 | Dossier 3 |
+|---|---|---|---|
+| question écrite | oui | non | non |
+| fiche de lot | oui | non | non |
+| teneurs actives | oui | non | non |
+| critères pré-écrits | oui | non | non |
+| données brutes | oui | partielles | non |
+| rapport signé | oui | oui | non |
+| vérifiabilité | complète | partielle | nulle |
+
+### Ce que ces dossiers enseignent
+
+Le premier coûte plus de temps à produire et moins de temps à défendre.
+
+Le troisième coûte peu à produire et beaucoup à défendre, le jour où quelqu'un demande le rapport.
+
+### La règle
+
+Un dossier se juge à ce qu'un tiers peut refaire, pas à ce qu'il affirme.
+## 42. Variabilité instrumentale et répétabilité
+
+### Pourquoi la connaître
+
+Sans connaître la variabilité de son instrument, on ne peut pas interpréter une différence. Un écart de 0,05 unité de pH peut être du bruit ; un écart de 0,3 ne l'est pas.
+
+### La répétabilité
+
+La répétabilité est l'écart entre mesures successives du même échantillon par le même opérateur, avec le même instrument.
+
+Elle se mesure simplement : dix lectures, moyenne, écart-type.
+
+### La reproductibilité
+
+La reproductibilité est l'écart entre opérateurs, entre jours ou entre instruments.
+
+Elle se mesure en faisant mesurer le même échantillon par deux opérateurs, à deux moments.
+
+### Le tableau de répétabilité
+
+| Mesure | Lectures | Écart-type type | Interprétation |
+|---|---|---|---|
+| pH | 10 | 0,02 | écart de 0,1 significatif |
+| viscosité | 10 | 2 % | écart de 8 % significatif |
+| TEWL | 10 | 8 % | écart de 20 % significatif |
+
+Ces valeurs sont des exemples de niveau attendu, à remplacer par les valeurs mesurées dans votre laboratoire.
+
+### L'usage
+
+Connaître l'écart-type permet de fixer les critères d'investigation : une variation inférieure à trois écarts-types n'est pas un signal.
+
+### Le piège
+
+Changer d'opérateur entre deux séries peut produire une différence plus grande que l'effet étudié.
+
+### La règle
+
+Un instrument sans variabilité connue n'est pas un instrument de mesure. C'est une source de chiffres.
+## 43. Trois mises en situation pour l'atelier
+
+### Mise en situation un : le pilote qui se sépare
+
+Une équipe présente un pilote B qui se sépare à 40 °C après trente jours. Elle propose de réduire la concentration lipidique totale.
+
+Consigne : expliquer pourquoi cette solution rend la comparaison avec A impossible, puis proposer deux alternatives.
+
+Réponse attendue : réduire la concentration change le facteur contrôlé. Alternatives : ajuster le système émulsifiant, modifier la rampe de refroidissement, ou accepter que B ne soit pas comparable et refaire l'essai.
+
+### Mise en situation deux : la TEWL trop belle
+
+Une équipe obtient une baisse de 40 % de TEWL à jour zéro, dix minutes après application.
+
+Consigne : identifier le problème et proposer une correction.
+
+Réponse attendue : effet occlusif. Correction : mesurer avant application, ou après un délai et un nettoyage standardisé.
+
+### Mise en situation trois : l'allégation impossible
+
+Le service marketing demande d'écrire « restaure la barrière en 5 jours ».
+
+Consigne : rédiger trois réponses possibles, de la plus défendable à la moins défendable, et expliquer le critère de choix.
+
+Réponse attendue : proposer une formulation soutenue par les données existantes, demander un essai complémentaire, ou refuser l'allégation. Le critère de choix est la chaîne de preuve disponible.
+
+### Le déroulé
+
+Vingt minutes par situation, en sous-groupes. Restitution de cinq minutes. Le formateur ne donne pas la réponse avant la restitution.
+
+### Ce que ces situations travaillent
+
+La capacité à dire non à une demande commerciale, en proposant une alternative.
+
+C'est l'une des compétences les plus utiles et les moins enseignées.
+
+### Le tableau des réponses
+
+| Situation | Erreur fréquente | Bonne réponse |
+|---|---|---|
+| séparation | changer la concentration | ajuster le système |
+| TEWL | garder la mesure | corriger le protocole |
+| allégation | accepter la phrase | reformuler avec preuve |
+## 44. Tableaux de référence de la partie
+
+### Tableau des conditions de mesure
+
+| Mesure | Température | Humidité | Acclimatation |
+|---|---|---|---|
+| pH produit | ambiante, notée | non critique | non |
+| viscosité | 25 °C | non critique | repos 24 h |
+| TEWL | 21 ± 1 °C | 45 ± 5 % | 20 à 30 min |
+| cornéométrie | 21 ± 1 °C | 45 ± 5 % | 20 à 30 min |
+
+### Tableau des critères d'investigation
+
+| Critère | Seuil proposé |
+|---|---|
+| séparation visible | toute apparition |
+| grains | toute apparition |
+| variation de pH | plus de 0,3 unité |
+| variation de viscosité | plus de 15 % |
+| changement d'odeur | toute apparition |
+| variation de couleur | écart visible sur photo standardisée |
+
+### Tableau des durées
+
+| Étape | Durée |
+|---|---|
+| fabrication des trois lots | 1 jour |
+| contrôles immédiats | 2 à 3 jours |
+| stabilité 90 jours | 3 mois |
+| mesures TEWL 28 jours | 4 semaines |
+| analyse et rapport | 2 à 3 semaines |
+
+### Tableau des documents
+
+| Document | Auteur | Vérificateur |
+|---|---|---|
+| question et protocole | formule | responsable technique |
+| fiche de lot | opérateur | responsable production |
+| contrôles | laboratoire | responsable qualité |
+| rapport d'essai | responsable d'essai | direction technique |
+| dossier d'allégation | réglementaire | direction |
+
+### Tableau des niveaux de preuve
+
+| Niveau | Exemple | Ce qu'on peut dire |
+|---|---|---|
+| composition | formule | « contient » |
+| sensoriel | panel | « texture » |
+| instrumenté | TEWL | « réduit » |
+| clinique | score | « améliore » (avec prudence) |
+
+### L'usage de ces tableaux
+
+Ils servent de référentiel commun en réunion. Quand une question se pose, on ouvre le tableau au lieu de discuter de mémoire.
+
+### La règle
+
+Un tableau partagé vaut mieux que dix opinions.
+## 45. La rédaction du rapport : cinq défauts fréquents
+
+### Défaut un : la méthode racontée au passé indéfini
+
+« Le produit a été appliqué sur la peau. » Sur quelle zone, quelle quantité, à quelle fréquence ?
+
+Une méthode sans précision n'est pas une méthode.
+
+Correction : décrire au présent, avec paramètres chiffrés.
+
+### Défaut deux : le résultat sans dispersion
+
+« La TEWL a diminué de 18 %. » Avec quelle variabilité, sur combien de sujets ?
+
+Une moyenne sans dispersion cache l'incertitude.
+
+Correction : donner la moyenne, l'écart-type ou l'intervalle, et l'effectif.
+
+### Défaut trois : la conclusion en avance
+
+La conclusion apparaît dans l'introduction, sous forme d'hypothèse orientée.
+
+Correction : formuler la question, pas la réponse attendue.
+
+### Défaut quatre : les limites oubliées
+
+Le rapport ne mentionne ni le nombre de sujets, ni la durée, ni l'absence de comparateur.
+
+Correction : une section « limites » obligatoire, rédigée avant la conclusion.
+
+### Défaut cinq : les annexes manquantes
+
+Les données brutes ne sont pas jointes, les certificats non plus.
+
+Correction : une liste d'annexes en fin de rapport, avec renvoi dans le texte.
+
+### Le tableau des corrections
+
+| Défaut | Signe | Correction |
+|---|---|---|
+| méthode vague | verbes sans paramètres | chiffres et conditions |
+| dispersion absente | moyenne seule | écart et effectif |
+| conclusion en avance | hypothèse orientée | question neutre |
+| limites oubliées | section absente | section obligatoire |
+| annexes manquantes | pas de renvoi | liste d'annexes |
+
+### La règle
+
+Un rapport doit pouvoir être lu par trois personnes : le formulateur, le réglementaire, l'auditeur.
+## 46. Ce qu'un auditeur regarde
+
+### Premier réflexe
+
+Il cherche la question. Sans question, il ne peut pas juger la pertinence des mesures.
+
+### Deuxième réflexe
+
+Il cherche la comparabilité. Les échantillons ont-ils été fabriqués de la même façon, au même moment, dans le même contenant ?
+
+### Troisième réflexe
+
+Il cherche les critères. Ont-ils été écrits avant l'essai, ou après ?
+
+### Quatrième réflexe
+
+Il cherche les données brutes. Peut-il recalculer une moyenne ?
+
+### Cinquième réflexe
+
+Il cherche les limites. Le rapport reconnaît-il ce qu'il ne peut pas conclure ?
+
+### Sixième réflexe
+
+Il cherche la cohérence entre la conclusion et les données. Une conclusion plus forte que les données est un signal d'alerte.
+
+### Le tableau des vérifications
+
+| Vérification | Question |
+|---|---|
+| question | existe-t-elle, est-elle testable ? |
+| comparabilité | un seul facteur a-t-il varié ? |
+| critères | sont-ils antérieurs aux résultats ? |
+| données | sont-elles disponibles ? |
+| limites | sont-elles explicites ? |
+| cohérence | la conclusion suit-elle les données ? |
+
+### Ce qui rassure un auditeur
+
+La présence d'un écart documenté, d'un défaut reconnu, d'une limite écrite. Un dossier parfait sans limite est souvent un dossier incomplet.
+
+### La règle
+
+Un dossier crédible reconnaît au moins une faiblesse. Un dossier sans faiblesse est un dossier non lu.
+## 47. Transposer dans son entreprise
+
+### Trois chantiers
+
+Chantier un : la standardisation des mesures. Une fiche de conditions par instrument, affichée à côté de l'appareil.
+
+Chantier deux : la fiche de lot unique. Un modèle, une signature, un archivage.
+
+Chantier trois : la chaîne de preuve. Pour chaque allégation, un document identifié.
+
+### Le calendrier
+
+Mois un : fiches de conditions et fiche de lot.
+
+Mois deux : un essai pilote complet, avec protocole écrit.
+
+Mois trois : révision des allégations existantes à la lumière des données disponibles.
+
+### Les résistances
+
+« Cela prend du temps. » Réponse : le temps est pris une fois, au lieu d'être repris à chaque audit.
+
+« Nous n'avons pas d'instrument. » Réponse : commencez par la fiche de lot et les critères. Une partie du gain ne dépend d'aucun instrument.
+
+« Nos produits sont simples. » Réponse : un produit simple se documente plus vite. C'est un avantage, pas une excuse.
+
+### Les indicateurs
+
+Nombre de fiches de lot complètes.
+
+Nombre d'allégations reliées à un document.
+
+Nombre d'essais avec critère pré-spécifié.
+
+Écart-type de répétabilité connu pour chaque instrument.
+
+### La règle
+
+Quatre indicateurs suffisent à savoir si la démarche est installée.
+## 48. Le mot de la fin de la partie
+
+### Ce que nous avons construit
+
+Un plan à trois échantillons, une fiche de lot, quatre contrôles, une stratégie de stabilité, un protocole de mesure, une analyse et une règle d'allégation.
+
+### Ce que cela change
+
+Cela change la nature de la preuve. On ne dit plus « nous pensons que » ; on dit « dans ces conditions, sur ces sujets, avec ce protocole, nous avons observé ».
+
+### Ce que cela coûte
+
+Du temps, de la rigueur et parfois l'abandon d'une allégation séduisante.
+
+### Ce que cela rapporte
+
+Une crédibilité qui résiste à la question la plus simple : « pouvez-vous me montrer le rapport ? »
+
+### La phrase à retenir
+
+Écrire avant de mesurer, mesurer avant de conclure, conclure avant de communiquer.
+## 49. Plan de présentation en trente diapositives
+
+### Diapositives 1 à 3 : ouverture
+
+1 — Titre de la partie : atelier comparatif, stabilité, TEWL, allégations.
+
+2 — La question : comment comparer deux pilotes sans se tromper ?
+
+3 — Le programme : trois échantillons, quatre contrôles, une stratégie, un protocole, une allégation.
+
+### Diapositives 4 à 8 : comparer
+
+4 — Un seul facteur varie.
+
+5 — Les six facteurs à contrôler.
+
+6 — Le piège de la concentration.
+
+7 — Le piège du procédé et du contenant.
+
+8 — Les quatre échantillons possibles, avec leurs rôles.
+
+### Diapositives 9 à 12 : écrire
+
+9 — La question en quatre éléments.
+
+10 — Une question par essai.
+
+11 — La fiche de lot : rubriques.
+
+12 — Le rendement et les écarts.
+
+### Diapositives 13 à 17 : contrôler
+
+13 — Les quatre contrôles immédiats.
+
+14 — Le pH : matrice, température, triplicats.
+
+15 — La viscosité : mobile, vitesse, repos.
+
+16 — Le sensoriel : quantité, ordre, aveugle.
+
+17 — Le tableau des résultats immédiats.
+
+### Diapositives 18 à 21 : stabiliser
+
+18 — ISO/TR 18811 : la stratégie avant le cycle.
+
+19 — Quatre conditions, un témoin.
+
+20 — Les critères d'investigation écrits avant.
+
+21 — Le plan à 90 jours.
+
+### Diapositives 22 à 24 : mesurer
+
+22 — Ce que mesure la TEWL.
+
+23 — Les conditions et l'effet occlusif.
+
+24 — Le protocole : critère principal, temps, exclusions, analyse.
+
+### Diapositives 25 à 27 : alléguer
+
+25 — Les six critères du règlement 655/2013.
+
+26 — Cosmétique ou thérapeutique : la frontière est dans la phrase.
+
+27 — Trois familles d'allégations, trois types de preuve.
+
+### Diapositives 28 à 30 : conclure
+
+28 — Atelier : le protocole d'une page.
+
+29 — Trois phrases de conclusion, trois niveaux de prudence.
+
+30 — Le message final : écrire avant, mesurer avant, conclure avant.
+
+### Les trois messages à répéter
+
+Un seul facteur varie.
+
+Un protocole s'écrit avant la mesure.
+
+Une allégation se construit après les données.
+
+### Le piège d'animation
+
+Passer trop vite sur les contrôles immédiats, qui paraissent banals mais déterminent la comparabilité.
+## 50. Douze questions de contrôle supplémentaires
+
+### Question un
+
+Pourquoi le véhicule est-il nécessaire ?
+
+Pour distinguer l'effet du mélange lipidique de l'effet de la base.
+
+### Question deux
+
+Que se passe-t-il si les contenants diffèrent ?
+
+L'exposition à la lumière et à l'oxygène diffère, donc le vieillissement diffère.
+
+### Question trois
+
+Que signifie un rendement de 96 % ?
+
+Une perte de 4 % de matière, souvent par adhérence, à documenter.
+
+### Question quatre
+
+Pourquoi trois lectures de pH ?
+
+Pour distinguer la variabilité instrumentale de la valeur réelle.
+
+### Question cinq
+
+Pourquoi le repos de 24 heures avant la viscosité ?
+
+Parce que la structure continue de se former après fabrication.
+
+### Question six
+
+Que révèle un cyclage 4 ↔ 40 °C ?
+
+La fatigue de structure et les défauts qui n'apparaissent que sous contrainte répétée.
+
+### Question sept
+
+Pourquoi un témoin par condition ?
+
+Pour distinguer l'effet du temps de l'effet de la condition.
+
+### Question huit
+
+Qu'est-ce qu'un critère d'investigation ?
+
+Un seuil écrit avant l'essai qui déclenche une analyse en cas de dépassement.
+
+### Question neuf
+
+Pourquoi la TEWL basse n'est-elle pas toujours bonne ?
+
+Parce qu'un film occlusif en surface abaisse la valeur sans améliorer la barrière.
+
+### Question dix
+
+Quel est le rôle des BPL dans une étude exploratoire ?
+
+Elles ne s'appliquent pas automatiquement, mais l'esprit de rigueur et de traçabilité reste requis.
+
+### Question onze
+
+Que signifie « intégrité des données » ?
+
+Conservation, traçabilité et non-modification non tracée.
+
+### Question douze
+
+Quelle est la différence entre observation et preuve ?
+
+L'observation est un constat local ; la preuve est une observation reproduite, comparée et analysée.
+
+### Le tableau des réponses courtes
+
+| Question | Mot clé |
+|---|---|
+| véhicule | attribution |
+| contenants | vieillissement |
+| rendement | perte |
+| triplicats | variabilité |
+| repos | structure |
+| cyclage | fatigue |
+| témoin | temps |
+| critère | seuil |
+| TEWL basse | occlusion |
+| BPL | rigueur |
+| intégrité | traçabilité |
+| preuve | reproduction |
+## 51. Trois plans de stabilité selon le produit
+
+### Plan pour une émulsion huile-dans-eau
+
+Conditions : 4, 25 et 40 °C, plus cyclage.
+
+Points de mesure : 0, 7, 30, 90 jours.
+
+Critères : séparation, crémage, taille des gouttelettes si mesurable, pH, viscosité, odeur.
+
+Durée recommandée : 90 jours en développement, 6 à 12 mois pour la durée de conservation.
+
+Piège spécifique : la synérèse, qui apparaît souvent après plusieurs semaines, pas au premier jour.
+
+### Plan pour un produit anhydre
+
+Conditions : 25 et 40 °C, plus exposition contrôlée à la lumière.
+
+Points de mesure : 0, 30, 90 jours.
+
+Critères : cristallisation, exsudation d'huile, changement de teinte, odeur, indice de peroxyde.
+
+Durée recommandée : 90 jours minimum, avec un point à 6 mois pour les produits riches en insaturations.
+
+Piège spécifique : la cristallisation à froid, invisible à 40 °C, fréquente à 4 °C.
+
+### Plan pour un gel aqueux
+
+Conditions : 4, 25 et 40 °C.
+
+Points de mesure : 0, 7, 30, 90 jours.
+
+Critères : viscosité, synérèse, pH, limpidité, odeur.
+
+Durée recommandée : 90 jours.
+
+Piège spécifique : la perte d'eau par évaporation si le contenant n'est pas étanche, qui concentre la formule et modifie la viscosité.
+
+### Le tableau des plans
+
+| Type | Conditions | Piège principal |
+|---|---|---|
+| émulsion | 4, 25, 40, cycles | synérèse |
+| anhydre | 25, 40, lumière | cristallisation à froid |
+| gel | 4, 25, 40 | évaporation |
+
+### Ce qui ne change pas
+
+Le témoin, les critères écrits avant, la photographie standardisée, la fiche de lot.
+
+### La règle
+
+Le plan s'adapte au produit. Le principe, non.
+## 52. Annexe G — Grille de lecture d'un rapport d'essai
+
+| Rubrique | Question | Réponse attendue |
+|---|---|---|
+| objectif | la question est-elle écrite ? | oui, en quatre éléments |
+| produits | les versions et lots sont-ils donnés ? | oui, avec âge |
+| comparabilité | un seul facteur a-t-il varié ? | oui, documenté |
+| méthodes | les conditions sont-elles chiffrées ? | oui, température et HR |
+| résultats | les valeurs individuelles sont-elles données ? | oui, ou au moins la dispersion |
+| analyse | le test et l'intervalle sont-ils donnés ? | oui |
+| limites | sont-elles explicites ? | oui, au moins deux |
+| conclusion | reste-t-elle dans les données ? | oui, pas de généralisation |
+| annexes | les données brutes sont-elles jointes ? | oui |
+
+### Comment l'utiliser
+
+Lire la grille avant le rapport, puis cocher. Le nombre de cases vides indique la solidité du document.
+
+### Le score
+
+Neuf cases cochées : rapport solide.
+
+Six à huit : rapport utilisable avec réserves.
+
+Moins de six : rapport à compléter avant usage.
+
+### La règle
+
+Une grille de lecture protège le lecteur de l'enthousiasme du rédacteur.
+## 53. Annexe H — Aide-mémoire des allégations
+
+### Par famille
+
+Composition : vérifiable par la formule et les certificats.
+
+Sensorielle : vérifiable par un panel et un protocole.
+
+Effet : vérifiable par un essai instrumenté.
+
+### Par niveau de preuve
+
+Composition : fiche technique, certificat, calcul.
+
+Sensorielle : rapport de panel, échelle, nombre de panélistes.
+
+Effet : rapport d'essai, effectif, durée, comparateur, intervalle.
+
+### Les mots à éviter
+
+Réparer, restaurer, guérir, traiter, prévenir, prouver, garantir, hypoallergénique, 100 % naturel, sans produits chimiques.
+
+### Les mots utilisables avec preuve
+
+Contenir, contribuer, aider à, réduire (avec critère et durée), améliorer (avec mesure), protéger (avec méthode).
+
+### Le test des trois questions
+
+Que contient le produit ? Que fait-il ? Comment le sait-on ?
+
+Si les trois réponses existent, l'allégation peut être rédigée. Sinon, elle attend.
+
+### La règle
+
+Pas de phrase sans document.
+## 54. Annexe I — Dix règles pour un dossier défendable
+
+1 — Écrire la question avant l'essai.
+
+2 — Ne faire varier qu'un facteur.
+
+3 — Identifier chaque matière par nom, lot et teneur.
+
+4 — Documenter le procédé, pas seulement le résultat.
+
+5 — Pré-écrire les critères d'investigation.
+
+6 — Mesurer dans des conditions notées.
+
+7 — Conserver les données brutes.
+
+8 — Rapporter l'effet, l'intervalle et l'effectif.
+
+9 — Écrire les limites avant la conclusion.
+
+10 — Construire l'allégation après les données.
+
+### Pourquoi dix et pas trente
+
+Parce qu'une liste de trente règles n'est pas appliquée. Dix règles, affichées, le sont.
+
+### La règle
+
+Une règle sans affichage n'existe pas.
+## 55. Questions fréquentes supplémentaires
+
+### Peut-on comparer deux lots du même produit ?
+
+Oui, c'est la base du contrôle de reproductibilité industrielle. Il faut alors la même méthode, les mêmes conditions et la même grille de lecture.
+
+### Combien de points de mesure faut-il en stabilité ?
+
+Trois au minimum : zéro, intermédiaire et final. Quatre est préférable pour voir une tendance.
+
+### Faut-il mesurer la TEWL sur peau lésée ?
+
+Cela dépend de la question. Sur peau lésée, l'amplitude est plus grande, mais les conditions éthiques et méthodologiques sont plus exigeantes.
+
+### Peut-on utiliser un smartphone pour la colorimétrie ?
+
+Avec des précautions importantes : lumière contrôlée, référence de couleur, protocole strict. Pour une allégation, un instrument dédié reste préférable.
+
+### Que faire si deux opérateurs obtiennent des résultats différents ?
+
+Mesurer la reproductibilité, identifier la source (pression, angle, temps), puis standardiser. La différence entre opérateurs est une donnée, pas un incident.
+
+### Peut-on faire un essai sans panel externe ?
+
+Pour un usage interne, oui. Pour une allégation sensorielle publique, un panel externe ou un laboratoire spécialisé apporte une garantie supplémentaire.
+
+### Comment traiter un résultat aberrant ?
+
+Vérifier la condition de mesure, puis appliquer la règle d'exclusion écrite. Ne jamais supprimer une valeur sans justification documentée.
+
+### Combien de temps conserver les données ?
+
+Selon la politique interne et la réglementation applicable. La durée se décide avant l'archivage, pas après.
+
+### Peut-on modifier un rapport déjà signé ?
+
+Non. On émet une version corrigée, avec un motif et une date. L'original est conservé.
+
+### Que faire si le client demande une allégation non soutenable ?
+
+Proposer la formulation la plus proche soutenable, et documenter le refus. Un refus écrit protège le formulateur et l'entreprise.
+
+### Le tableau des réponses
+
+| Question | Réponse courte |
+|---|---|
+| deux lots | même méthode |
+| points de stabilité | trois minimum |
+| peau lésée | possible, plus exigeant |
+| smartphone | précautions fortes |
+| opérateurs | mesurer la reproductibilité |
+| panel externe | recommandé pour publier |
+| valeur aberrante | vérifier puis règle écrite |
+| conservation | définie à l'avance |
+| rapport signé | version corrigée |
+| demande excessive | alternative + refus écrit |
+## 56. Glossaire complémentaire
+
+**Fiche de conditions** : document qui fixe température, humidité, délai et répétitions pour une mesure donnée.
+
+**Répétabilité** : accord entre mesures successives par le même opérateur.
+
+**Reproductibilité** : accord entre opérateurs, jours ou instruments.
+
+**Critère d'investigation** : seuil qui déclenche une analyse.
+
+**Témoin** : échantillon conservé en condition de référence.
+
+**Plan apparié** : plan où chaque sujet est son propre comparateur.
+
+**Effet confondant** : facteur non contrôlé qui se superpose à l'effet étudié.
+
+**Biais de sélection** : distortion produite par le choix des sujets ou des mesures.
+
+**Donnée brute** : valeur produite par l'instrument, avant transformation.
+
+**Version de formule** : identification d'un état donné de la formule.
+
+**Rapport d'essai** : document qui décrit objectif, méthodes, résultats, analyse, limites et conclusion.
+
+**Dossier d'allégation** : ensemble des pièces qui soutiennent une allégation.
+
+**Chaîne de preuve** : enchaînement logique de l'allégation à la donnée.
+
+**Mention dépréciée** : terme retiré du vocabulaire commercial pour absence de preuve.
+
+**Faisceau d'indices** : ensemble de mesures concordantes, sans preuve unique.
+
+### La règle
+
+Un glossaire partagé réduit les malentendus en réunion.
+## 57. Trois protocoles ratés et leur correction
+
+### Protocole raté un
+
+« Comparer A et B par mesure de TEWL. » Aucune condition, aucun délai, aucun critère.
+
+Correction : ajouter population, zone, conditions, délai après application, nombre de lectures, critère principal et analyse.
+
+### Protocole raté deux
+
+« Tester la stabilité sur trois mois. » Aucune température, aucun point de mesure, aucun critère.
+
+Correction : nommer les conditions, les points, les critères d'investigation et le témoin.
+
+### Protocole raté trois
+
+« Évaluer le toucher par un panel. » Aucune quantité, aucun ordre, aucune échelle.
+
+Correction : fixer quantité, zone, geste, ordre randomisé, échantillons codés et échelle ancrée.
+
+### Le tableau des corrections
+
+| Protocole | Manque | Ajout |
+|---|---|---|
+| TEWL | contexte | conditions, délai, critère |
+| stabilité | cadre | conditions, points, seuils |
+| sensoriel | méthode | quantité, ordre, échelle |
+
+### La leçon
+
+Un protocole raté n'est pas un protocole ambitieux mal exécuté. C'est un protocole qui ne permet aucune conclusion, même si les mesures ont été faites.
+
+### La règle
+
+Un protocole se juge à sa capacité à produire une conclusion bornée.
+## 58. Trois résultats commentés
+
+### Résultat un : TEWL en baisse
+
+Données : V 14,2 → 13,8 ; A 14,5 → 12,4 ; B 14,3 → 12,1 g/m²/h sur 28 jours, 20 sujets.
+
+Commentaire possible : « Les trois produits montrent une diminution, plus marquée pour A et B que pour V. L'écart entre A et B est inférieur à la variabilité observée. »
+
+Commentaire à éviter : « B est le plus efficace. » L'écart entre A et B ne le permet pas.
+
+### Résultat deux : pH qui dérive
+
+Données : pilote A 5,48 au jour 0, 5,24 au jour 30, 5,11 au jour 90, à 40 °C.
+
+Commentaire possible : « Le pH a diminué de 0,37 unité sur 90 jours à 40 °C, suggérant une hydrolyse ou une neutralisation progressive. Un renforcement du système tampon est recommandé. »
+
+Commentaire à éviter : « Le pH est stable. » Il ne l'est pas.
+
+### Résultat trois : viscosité qui augmente
+
+Données : pilote B 52 000 mPa·s au jour 0, 58 500 au jour 30, à 25 °C, avec apparition d'une brillance en surface à 40 °C.
+
+Commentaire possible : « L'augmentation de viscosité et la brillance de surface suggèrent une réorganisation de la phase grasse. Une analyse de la phase lipidique est recommandée. »
+
+Commentaire à éviter : « Le produit est plus riche, c'est normal. » L'observation n'est pas une explication.
+
+### Le tableau des commentaires
+
+| Donnée | Commentaire possible | À éviter |
+|---|---|---|
+| TEWL A/B | écart non concluant | supériorité |
+| pH en baisse | dérive à investiguer | stabilité |
+| viscosité en hausse | réorganisation | normalité |
+
+### La leçon
+
+Un résultat s'interprète en trois temps : décrire, proposer une explication, proposer une vérification. Sauter la troisième étape transforme une hypothèse en conclusion.
+
+### La règle
+
+Tout commentaire doit contenir une action de vérification.
+## 59. Ce que la formation n'aborde pas
+
+### Les essais cliniques complets
+
+La formation décrit la logique d'un essai exploratoire. Elle ne forme pas à la conduite d'un essai clinique avec plan statistique, comité d'éthique et suivi réglementaire complet.
+
+### L'évaluation de la sécurité
+
+L'évaluation de sécurité du produit fini relève d'un expert qualifié, avec un dossier dédié. Elle est mentionnée ici comme exigence, pas traitée en détail.
+
+### La microbiologie
+
+Les tests de conservation et les challenges microbiologiques ne sont pas traités. Ils sont pourtant indispensables pour tout produit aqueux.
+
+### Le conditionnement
+
+Le choix du contenant, sa compatibilité et son étanchéité sont évoqués, mais ne font pas l'objet d'un développement.
+
+### Le droit des marchés hors Union européenne
+
+Les réglementations varient. La formation rappelle des principes, sans prétendre couvrir chaque marché.
+
+### Les statistiques avancées
+
+La formation donne les notions minimales pour lire un rapport. Elle ne forme pas à la modélisation.
+
+### La règle
+
+Une formation est honnête quand elle dit ce qu'elle laisse à d'autres.
+## 60. Transition vers la suite du programme
+
+### Ce que la formation 04 laisse en héritage
+
+Une grille de lecture de la barrière cutanée.
+
+Une méthode de documentation des matières lipidiques.
+
+Une feuille de calcul de proportions.
+
+Un protocole de comparaison.
+
+Une règle d'allégation.
+
+### Ce que les formations suivantes apporteront
+
+Les formations suivantes du programme traitent d'autres familles de produits, d'autres mécanismes et d'autres contraintes réglementaires.
+
+Les quatre outils ci-dessus restent valables : ils ne dépendent pas du type de produit.
+
+### Le conseil de lecture
+
+Relire la partie 03 après avoir suivi la partie 04. Les calculs prennent une autre dimension quand on sait comment ils seront vérifiés.
+
+### Le conseil de pratique
+
+Choisir un produit existant, et remplir rétrospectivement sa fiche de lot, son protocole de stabilité et sa grille d'allégation. Les manques apparaissent immédiatement.
+
+### La règle
+
+Une formation se mesure à ce qu'on en fait la semaine suivante.
+## 61. Atelier d'analyse de données
+
+### La consigne
+
+Distribuer un jeu de données simulé : trois groupes, trois temps, dix sujets, TEWL.
+
+Demander à chaque équipe de produire : une table de moyennes, une figure, une phrase de résultat, une limite.
+
+### Ce que l'atelier révèle
+
+Les équipes oublient souvent l'écart-type, ou choisissent la comparaison la plus flatteuse.
+
+Elles écrivent aussi des phrases qui dépassent les données : « le produit A est meilleur », alors que la différence n'est pas concluante.
+
+### La correction collective
+
+Reprendre trois phrases produites et les réécrire ensemble. Montrer que la version corrigée est plus courte et plus solide.
+
+### Le tableau d'analyse simulé
+
+| Groupe | J0 | J14 | J28 | variation |
+|---|---|---|---|---|
+| V | 14,0 | 13,8 | 13,7 | −2 % |
+| A | 14,4 | 13,2 | 12,5 | −13 % |
+| B | 14,2 | 13,0 | 12,3 | −13 % |
+
+### La lecture
+
+Les variations de A et B sont proches. Le commentaire doit donc éviter toute supériorité.
+
+### La phrase attendue
+
+« Les groupes A et B ont montré une diminution d'environ 13 % de la perte insensible d'eau sur 28 jours, contre 2 % pour le véhicule, sans différence concluante entre A et B. »
+
+### La leçon
+
+Écrire la phrase avant de dessiner la figure. Si la phrase est juste, la figure la sert. Si la phrase est excessive, la figure devient une décoration.
+
+### La règle
+
+Un graphique illustre une phrase, il ne la remplace pas.
+## 62. Trois fiches pratiques
+
+### Fiche pratique un : préparer une session de mesures
+
+Vérifier la pièce, la température et l'humidité.
+
+Étalonner les instruments.
+
+Préparer les fiches de saisie.
+
+Coder les échantillons.
+
+Prévoir un temps d'acclimatation.
+
+Prévoir une personne dédiée à la saisie.
+
+Noter l'opérateur.
+
+### Fiche pratique deux : rédiger une conclusion
+
+Nommer la condition.
+
+Nommer le critère.
+
+Nommer la population.
+
+Donner l'effet et l'incertitude.
+
+Indiquer ce qui ne peut pas être conclu.
+
+### Fiche pratique trois : répondre à une demande d'allégation
+
+Demander la donnée disponible.
+
+Identifier la famille d'allégation.
+
+Vérifier la chaîne de preuve.
+
+Proposer une formulation soutenable.
+
+Documenter la réponse écrite.
+
+### Le tableau des fiches
+
+| Fiche | Objectif | Risque évité |
+|---|---|---|
+| session de mesures | standardiser | variabilité |
+| conclusion | borner | sur-promesse |
+| demande d'allégation | cadrer | engagement impossible |
+
+### La règle
+
+Trois fiches, une page chacune, affichées là où le travail se fait.
+## 63. Le mot de la fin
+
+### Ce que la formation a voulu transmettre
+
+Que la formulation défendable n'est pas une formulation prudente et terne. C'est une formulation dont chaque affirmation peut être vérifiée.
+
+### Ce qu'elle a voulu éviter
+
+Que le vocabulaire technique serve à impressionner plutôt qu'à décrire.
+
+### Ce qu'elle laisse
+
+Une méthode, quatre outils, une habitude.
+
+### La phrase finale
+
+Écrire avant de mesurer, mesurer avant de conclure, conclure avant de communiquer.
+## 64. Cas long : un projet de A à Z
+
+### Semaine un : la décision
+
+Une marque décide de lancer une crème barrière. Le comité valide un objectif : un produit pour peau sèche, avec une mention de trio lipidique et une mesure de TEWL.
+
+Le laboratoire propose deux ratios et une base commune.
+
+### Semaine deux : la préparation
+
+Les matières sont commandées. Les certificats arrivent avec des teneurs différentes de celles attendues : la céramide titre 93 %, le cholestérol 97 %.
+
+La feuille de calcul est reprise : les masses sont recalculées avec ces teneurs.
+
+### Semaine trois : la fabrication
+
+Trois lots sont fabriqués le même jour. Les rendements sont de 96,5 %, 96,2 % et 96,8 %.
+
+Un écart est noté sur le lot B : la température d'émulsification a atteint 78 °C au lieu de 75 °C. L'écart est documenté.
+
+### Semaine quatre : les contrôles
+
+Les contrôles immédiats sont conformes. Le lot B est légèrement plus visqueux.
+
+Le pH est de 5,49, 5,47 et 5,44.
+
+### Mois deux : la stabilité
+
+À 30 jours, aucune séparation. À 40 °C, le lot B montre une brillance en surface.
+
+L'équipe décide de ne pas modifier la formule avant la fin des 90 jours, pour ne pas confondre deux causes.
+
+### Mois trois : la décision sur la stabilité
+
+À 90 jours, le lot B se sépare à 40 °C. Les lots V et A restent homogènes.
+
+Décision : conserver B comme variante à ajuster, poursuivre avec A.
+
+### Mois quatre : les mesures
+
+Vingt sujets mesurés à jour 0, 14 et 28. Les conditions sont notées à chaque session.
+
+Résultats : V −2 %, A −13 %, B −12 %.
+
+### Mois cinq : l'analyse
+
+L'analyse montre une différence entre les produits et le véhicule, sans différence concluante entre A et B.
+
+Un point est ajouté dans les limites : l'écart de température du lot B.
+
+### Mois six : les allégations
+
+Deux allégations sont rédigées et validées : composition et réduction de TEWL.
+
+Une allégation est écartée : restauration de la barrière.
+
+### Mois sept : la communication
+
+Les supports sont rédigés à partir du rapport, et non l'inverse. Le service marketing reçoit une fiche de trois phrases autorisées.
+
+### Ce que ce cas montre
+
+Un projet complet se déroule sur plusieurs mois, avec des écarts, des décisions et des renoncements.
+
+La qualité ne vient pas de l'absence d'écart, mais de leur documentation.
+
+### Le tableau du projet
+
+| Étape | Durée | Livrable |
+|---|---|---|
+| décision | 1 semaine | objectif et plan |
+| préparation | 1 semaine | matières et feuille de calcul |
+| fabrication | 1 jour | trois lots et fiches |
+| contrôles | 1 semaine | résultats immédiats |
+| stabilité | 3 mois | rapport de stabilité |
+| mesures | 1 mois | données TEWL |
+| analyse | 3 semaines | rapport d'essai |
+| allégations | 2 semaines | dossier |
+| communication | 2 semaines | supports validés |
+## 65. Analyse de risque d'un projet d'essai
+
+### Les risques
+
+Risque de comparabilité : deux facteurs changent.
+
+Risque de mesure : conditions non contrôlées.
+
+Risque de calendrier : stabilité trop courte.
+
+Risque documentaire : données non conservées.
+
+Risque commercial : allégation rédigée trop tôt.
+
+### La cotation
+
+Chaque risque est coté selon sa probabilité et son impact : faible, moyen, élevé.
+
+### Le tableau des risques
+
+| Risque | Probabilité | Impact | Parade |
+|---|---|---|---|
+| comparabilité | moyenne | élevé | un seul facteur |
+| mesure | moyenne | élevé | fiche de conditions |
+| calendrier | élevée | moyen | planifier 90 jours |
+| documentaire | moyenne | élevé | archivage |
+| commercial | élevée | élevé | rédiger après |
+
+### L'usage
+
+Revoir le tableau à chaque étape du projet. Un risque qui augmente signale une décision à prendre.
+
+### La règle
+
+Un risque écrit se gère. Un risque implicite se subit.
+## 66. Cinq leçons de terrain
+
+### Leçon un
+
+Les écarts de teneur des matières premières sont plus fréquents qu'on ne le croit. Prévoir une marge dans le calcul.
+
+### Leçon deux
+
+La stabilité est souvent la contrainte de calendrier, pas la mesure. Commencer la stabilité le plus tôt possible.
+
+### Leçon trois
+
+Les écarts de température en fabrication sont fréquents. Les documenter évite de chercher une cause inexistante plus tard.
+
+### Leçon quatre
+
+Les demandes d'allégation arrivent avant les données. Répondre « donnez-moi la donnée » fait gagner du temps à tout le monde.
+
+### Leçon cinq
+
+Les rapports les plus utiles sont les plus courts : une question, un résultat, une limite, une conclusion.
+
+### La règle
+
+Cinq leçons, aucune théorie. Elles viennent de projets, pas de manuels.
+## 67. Annexe J — Formulaire de demande d'essai
+
+| Rubrique | Contenu |
+|---|---|
+| demandeur | nom, fonction, service |
+| produit | code, version de formule |
+| objectif commercial | ce que l'on veut pouvoir dire |
+| question technique | population, intervention, comparaison, critère |
+| échantillons | nombre, codes, rôles |
+| facteurs constants | liste et valeurs |
+| mesures | instrumentales et sensorielles |
+| durée | dates prévues |
+| contraintes | budget, délai, disponibilité |
+| documents attendus | rapport, données, synthèse |
+| validation | nom et date |
+
+### Comment l'utiliser
+
+Le formulaire force le demandeur à écrire l'objectif commercial avant la question technique. Cet ordre révèle les attentes irréalistes tôt, avant les dépenses.
+
+### La règle
+
+Aucun essai ne commence sans formulaire signé.
+## 68. Annexe K — Tableau des décisions
+
+| Situation observée | Décision recommandée |
+|---|---|
+| séparation à 40 °C | ajuster la formule, refaire un lot |
+| séparation à 4 °C uniquement | vérifier la cristallisation, adapter le stockage |
+| pH en baisse régulière | renforcer le tampon |
+| viscosité en hausse | analyser la phase grasse |
+| TEWL en baisse, sans comparateur | ne pas revendiquer de supériorité |
+| TEWL inchangée | rapporter le résultat négatif |
+| différence A/B non concluante | ne pas classer les ratios |
+| différence A/B concluante | vérifier la comparabilité avant conclusion |
+| allégation non soutenue | reformuler ou retirer |
+
+### L'usage
+
+Ce tableau ne remplace pas le jugement. Il évite les réactions réflexes.
+
+### La règle
+
+Une décision écrite vaut mieux qu'une décision rejouée à chaque réunion.
+## 69. Questions de direction
+
+### Question une
+
+Combien coûte un dossier incomplet ?
+
+Le coût apparaît en retard de lancement, en réécriture de supports et en perte de crédibilité lors d'un contrôle.
+
+### Question deux
+
+Combien rapporte un essai bien conduit ?
+
+Il permet une allégation solide, une durée de conservation justifiée et une défense en cas de contestation.
+
+### Question trois
+
+Quel est le risque principal de notre portefeuille ?
+
+Réponse probable : des allégations anciennes sans données retrouvables.
+
+### Question quatre
+
+Que peut-on faire en trois mois ?
+
+Standardiser les mesures, créer la fiche de lot unique, et réviser les allégations des trois produits principaux.
+
+### Question cinq
+
+Comment mesurer le progrès ?
+
+Par quatre indicateurs : fiches de lot complètes, allégations reliées à un document, essais avec critère pré-spécifié, répétabilité connue des instruments.
+
+### Le tableau pour la direction
+
+| Question | Réponse en une ligne |
+|---|---|
+| coût du dossier incomplet | retard et réécriture |
+| bénéfice de l'essai | allégation défendable |
+| risque principal | allégations sans données |
+| action à trois mois | standardiser et réviser |
+| mesure du progrès | quatre indicateurs |
+
+### La règle
+
+Une direction ne décide pas sur des protocoles. Elle décide sur des risques et des coûts. Parler son langage.
+## 70. Trois objections et leurs réponses
+
+### Objection un
+
+« Nos concurrents font des allégations plus fortes. »
+
+Réponse : ils prennent un risque que vous ne prenez pas. Une allégation forte sans donnée est une dette, pas un avantage.
+
+### Objection deux
+
+« Le consommateur ne lit pas les rapports. »
+
+Réponse : il ne les lit pas, mais les autorités, les distributeurs et les journalistes les demandent.
+
+### Objection trois
+
+« Nous n'avons pas le budget pour mesurer. »
+
+Réponse : commencez par ce qui ne coûte rien — fiche de lot, critères écrits, archivage, reformulation des allégations. Puis mesurez ce qui compte.
+
+### La règle
+
+Chaque objection a une réponse qui ne demande pas plus de budget, seulement plus de méthode.
+## 71. Trois protocoles de mesure complémentaires
+
+### Protocole de cornéométrie
+
+Préparation : pièce à température et humidité contrôlées, sujet acclimaté vingt minutes, zone dégagée et non traitée depuis le délai défini.
+
+Mesure : appliquer la sonde perpendiculairement, pression constante, attendre la stabilisation, trois lectures espacées de trente secondes.
+
+Enregistrement : valeurs, conditions, opérateur, zone, heure.
+
+Critère : moyenne des trois lectures, écart-type intra-sujet noté.
+
+Piège : mesurer sur une zone où le produit vient d'être appliqué.
+
+### Protocole de pH cutané
+
+Préparation : peau non lavée depuis un délai défini, conditions notées, électrode plane adaptée.
+
+Mesure : appliquer l'électrode, attendre la stabilisation, trois lectures.
+
+Enregistrement : valeurs, conditions, opérateur.
+
+Critère : moyenne et dispersion.
+
+Piège : mesurer après un nettoyage qui modifie le pH de surface pendant plusieurs heures.
+
+### Protocole de colorimétrie
+
+Préparation : lumière contrôlée, zone dégagée, sujet acclimaté, position standardisée.
+
+Mesure : trois mesures par zone, appareil étalonné sur blanc de référence.
+
+Enregistrement : valeurs dans l'espace colorimétrique utilisé, conditions, opérateur.
+
+Critère : moyenne et dispersion, comparaison avant-après sur la même zone.
+
+Piège : changer la source de lumière entre deux sessions.
+
+### Le tableau des protocoles
+
+| Mesure | Répétitions | Condition critique | Piège |
+|---|---|---|---|
+| cornéométrie | 3 | humidité | produit en surface |
+| pH cutané | 3 | délai depuis lavage | lavage récent |
+| colorimétrie | 3 | lumière | source changée |
+
+### La règle commune
+
+Préparer, standardiser, répéter, enregistrer. Valable pour toute mesure, quel que soit l'instrument.
+## 72. Atelier complémentaire : analyser deux rapports
+
+### La consigne
+
+Distribuer deux rapports d'essai, l'un complet, l'autre partiel. Demander aux équipes de les analyser avec la grille de l'annexe G, puis de rédiger une phrase de conclusion pour chacun.
+
+### Ce que l'on observe
+
+Sur le rapport complet, les équipes écrivent une phrase prudente.
+
+Sur le rapport partiel, elles écrivent souvent une phrase plus forte que les données, parce que la présentation est convaincante.
+
+### La discussion
+
+Pourquoi un rapport bien présenté mais incomplet convainc-il plus qu'un rapport austère mais solide ?
+
+Parce que la forme produit un effet de crédibilité. L'analyse méthodique est la seule parade.
+
+### L'exercice inverse
+
+Demander à chaque équipe de rédiger un rapport volontairement incomplet, puis de le faire analyser par une autre équipe. L'exercice révèle les failles que l'on ne voit pas dans son propre travail.
+
+### La leçon
+
+La lecture critique s'apprend en lisant le travail des autres, puis le sien.
+
+### La règle
+
+Un rapport se juge à sa grille, pas à son élégance.
+## 73. Douze définitions opérationnelles
+
+**Comparaison interprétable** : comparaison dans laquelle un seul facteur varie, les autres étant documentés et contrôlés.
+
+**Échantillon témoin** : échantillon conservé dans des conditions de référence, permettant de distinguer l'effet du temps.
+
+**Condition de mesure** : ensemble des paramètres (température, humidité, délai, opérateur) fixés pour une mesure.
+
+**Répétition** : mesure multiple du même échantillon, permettant d'estimer la variabilité.
+
+**Critère principal** : critère unique, défini avant l'essai, servant à juger le résultat.
+
+**Critère d'investigation** : seuil qui déclenche une analyse complémentaire en cas de dépassement.
+
+**Effet confondant** : facteur non contrôlé dont l'effet se superpose à celui du facteur étudié.
+
+**Donnée brute** : valeur produite par l'instrument avant tout calcul.
+
+**Version de formule** : identification d'un état donné de la formule, utilisé pour rattacher les résultats à une composition précise.
+
+**Chaîne de preuve** : enchaînement allégation, critère, mesure, données, rapport.
+
+**Limite** : énoncé explicite de ce que l'essai ne permet pas de conclure.
+
+**Conclusion bornée** : conclusion qui reste dans le périmètre des conditions, du critère et de la population.
+
+### L'usage
+
+Ces douze définitions suffisent à écrire un protocole sans ambiguïté.
+
+### Le test
+
+Confier le protocole à un collègue extérieur au projet. S'il ne pose pas de question, les définitions ont été respectées.
+
+### La règle
+
+Une définition opérationnelle est une définition qui permet d'agir.
+## 74. Annexe L — Tableau des instruments
+
+| Instrument | Mesure | Condition critique | Entretien |
+|---|---|---|---|
+| pH-mètre | pH | étalonnage, température | électrode, solutions |
+| viscosimètre rotatif | viscosité | mobile, vitesse, repos | mobile, nettoyage |
+| rhéomètre | courbe d'écoulement | géométrie, température | géométrie, étalonnage |
+| sonde TEWL | flux d'eau | T, HR, pression | capteur, calibration |
+| cornéomètre | capacitance | T, HR, délai | sonde, référence |
+| colorimètre | couleur | lumière, blanc de référence | référence, calibration |
+| balance | masse | résolution, niveau | calibrage |
+| thermomètre | température | immersion, temps | vérification |
+
+### Comment l'utiliser
+
+Chaque instrument doit avoir une fiche de conditions affichée à côté de lui, avec les paramètres et la périodicité d'étalonnage.
+
+### Le point faible fréquent
+
+L'étalonnage est souvent fait, mais non documenté. Une calibration non écrite ne vaut pas mieux qu'une calibration absente.
+
+### La règle
+
+Un instrument sans fiche de conditions est un instrument mal utilisé.
+## 75. Note de méthode
+
+### Statut des exemples numériques
+
+Les valeurs présentées dans cette partie sont pédagogiques. Elles illustrent des ordres de grandeur et des raisonnements, et ne constituent pas des recommandations.
+
+Les résultats du cas complet sont construits pour l'exercice. Ils ne proviennent pas d'une étude réelle.
+
+### Statut des références
+
+Les références citées portent sur des normes, des règlements et des travaux scientifiques. Elles ont été lues dans leur périmètre.
+
+L'ISO/TR 18811:2018 est citée comme cadre de réflexion, non comme mode opératoire détaillé.
+
+Le règlement (UE) n° 655/2013 est cité dans ses principes, sans interprétation juridique.
+
+### Statut des durées
+
+Les durées de formation (trois heures par partie) sont déduites du plan de formation. Elles restent à confirmer par le commanditaire.
+
+### Limites de la partie
+
+Cette partie ne traite pas l'évaluation de sécurité, la microbiologie, le conditionnement, ni les réglementations de chaque marché.
+
+### La règle
+
+Une note de méthode protège l'auteur et le lecteur.
+## 76. Clôture de la formation 04
+
+### Quatre parties, un parcours
+
+La structure de la barrière, l'identité des lipides, le calcul des proportions, la vérification par l'essai.
+
+### Un principe
+
+Ne pas confondre ce que l'on croit avec ce que l'on a mesuré.
+
+### Une invitation
+
+Reprendre un produit existant, remplir sa fiche de lot, écrire son protocole de stabilité, rédiger sa grille d'allégation. Les manques apparaîtront d'eux-mêmes, et le travail commencera là.
+
+### Une phrase
+
+La formulation défendable n'est pas une formulation sans ambition. C'est une formulation dont chaque promesse tient debout.
+## 77. Récapitulatif des quatre parties en tableaux
+
+### Partie 01 — structure
+
+| Notion | Contenu | Conséquence pratique |
+|---|---|---|
+| quatre étages | épiderme, couche cornée, jonction | cibler la bonne profondeur |
+| cornéocytes | cellules aplaties, enveloppe cornée | comprendre l'hydratation |
+| cornéodesmosomes | jonctions entre cellules | lien avec la desquamation |
+| phases lamellaires | organisation lipidique | dépend de la composition |
+| modèle brique-mortier | représentation simplifiée | utile, mais incomplet |
+
+### Partie 02 — matières premières
+
+| Notion | Contenu | Conséquence pratique |
+|---|---|---|
+| familles de céramides | nomenclature, structures | choisir la bonne matière |
+| phytosphingosine | base hydroxylée | attention au pH |
+| teneur active | part réellement utile | corriger les masses |
+| pureté | impuretés | contrôler les certificats |
+| nom commercial | ne dit pas la structure | exiger la fiche technique |
+
+### Partie 03 — calcul
+
+| Notion | Contenu | Conséquence pratique |
+|---|---|---|
+| mole et masse molaire | conversion de base | calculer les masses |
+| ratio molaire | base du calcul | écrire la base |
+| ratio massique | autre langage | ne pas confondre |
+| feuille à six colonnes | outil de travail | reproductibilité |
+| vérification croisée | contrôle des sommes | détecter les erreurs |
+
+### Partie 04 — essai
+
+| Notion | Contenu | Conséquence pratique |
+|---|---|---|
+| un seul facteur | comparabilité | isoler l'effet |
+| fiche de lot | traçabilité | rattacher les résultats |
+| contrôles immédiats | feu vert | éviter de poursuivre à tort |
+| stabilité | stratégie adaptée | justifier la conservation |
+| TEWL | mesure contextualisée | éviter les conclusions hâtives |
+| allégation | après les données | construire la crédibilité |
+
+### La lecture transversale
+
+Chaque partie répond à une question et prépare la suivante. La structure donne le cadre, les matières donnent le vocabulaire, le calcul donne les quantités, l'essai donne la preuve.
+
+### La règle
+
+Un parcours se juge à sa cohérence, pas à son volume.
+## 78. Dix questions pour la direction générale
+
+1) Savons-nous, pour chaque produit, quel ratio lipidique est utilisé et sur quelle base ?
+
+2) Chaque matière première a-t-elle une fiche interne avec teneur active et source ?
+
+3) Les masses sont-elles calculées avec correction de teneur ?
+
+4) Existe-t-il une fiche de lot unique et signée ?
+
+5) Les instruments ont-ils une fiche de conditions et un étalonnage documenté ?
+
+6) Les plans de stabilité sont-ils adaptés au produit, avec critères écrits avant l'essai ?
+
+7) Les allégations sont-elles reliées à un document identifié ?
+
+8) Les rapports d'essai comportent-ils effectif, effet et intervalle ?
+
+9) Les données brutes sont-elles archivées et retrouvables ?
+
+10) Combien d'allégations de notre portefeuille ne résisteraient pas à une demande de rapport ?
+
+### Comment utiliser ces questions
+
+Les poser en revue de direction, une fois par an. Les réponses dessinent une feuille de route.
+
+### La question la plus utile
+
+La dixième. Elle transforme une discussion méthodologique en décision de gestion.
+
+### La règle
+
+Une bonne question de direction produit une action dans le mois.
+## 79. Trois demandes d'allégation traitées
+
+### Demande un
+
+Le service commercial demande : « Peau réparée en 3 jours ».
+
+Analyse : le verbe réparer suggère une action structurale. Aucune mesure structurale n'est disponible. La durée de trois jours n'est appuyée par aucun essai.
+
+Réponse écrite : proposition de « apaise les sensations d'inconfort dès l'application », appuyée par un panel sensoriel de vingt personnes, et de « réduit la perte insensible d'eau après 28 jours », appuyée par l'essai existant.
+
+Décision : la formulation proposée est acceptée. La mention de trois jours est retirée.
+
+### Demande deux
+
+Le service commercial demande : « 3:1:1, comme la peau ».
+
+Analyse : le ratio n'est pas défini dans sa base, et l'expression « comme la peau » suppose une référence non établie.
+
+Réponse écrite : proposition de « contient un mélange de céramide, de cholestérol et d'acide gras au ratio molaire 3:1:1 », avec la méthode de calcul en annexe.
+
+Décision : acceptée, avec suppression de la comparaison avec la peau.
+
+### Demande trois
+
+Le service commercial demande : « Cliniquement prouvé ».
+
+Analyse : aucun rapport d'étude clinique n'est disponible. Un essai instrumenté existe, mais il n'est pas clinique.
+
+Réponse écrite : proposition de « testé sous contrôle dermatologique pendant 28 jours sur 20 volontaires », appuyée par le rapport correspondant.
+
+Décision : acceptée. La mention « cliniquement prouvé » est supprimée.
+
+### Ce que ces trois demandes enseignent
+
+La réponse n'est pas « non », mais « voici ce que nous pouvons dire ».
+
+Une alternative défendable est toujours plus utile qu'un refus sec, à condition qu'elle soit soutenue.
+
+### Le tableau des demandes
+
+| Demande | Problème | Alternative retenue |
+|---|---|---|
+| réparé en 3 jours | non mesuré | apaise + TEWL 28 jours |
+| comme la peau | référence non établie | ratio molaire défini |
+| cliniquement prouvé | pas d'étude clinique | test dermatologique 28 jours |
+
+### La règle
+
+Une allégation se négocie avec des documents, pas avec des arguments.
+## 80. Le rôle du formulaire dans la relation client
+
+### Avant
+
+Le formulaire de demande d'essai transforme une demande orale en engagement écrit.
+
+Il oblige le demandeur à préciser l'objectif commercial, la question technique et les documents attendus.
+
+### Pendant
+
+Le formulaire sert de référence en cas de désaccord sur le périmètre. Il évite les demandes ajoutées en cours de route sans contrepartie de délai ou de budget.
+
+### Après
+
+Le formulaire rappelle ce qui a été livré et ce qui ne l'a pas été. Il protège les deux parties.
+
+### Le cas des demandes tardives
+
+Une demande ajoutée après le début de l'essai fait l'objet d'un avenant écrit, avec un nouveau délai.
+
+### L'effet culturel
+
+Un formulaire simple, utilisé systématiquement, change la nature des échanges : on discute de critères au lieu de discuter d'intentions.
+
+### La règle
+
+Ce qui n'est pas écrit dans le formulaire n'est pas attendu. Ce qui est attendu est écrit.
+## 81. Ce que nous ferions différemment
+
+### Sur la formation
+
+Nous commencerions l'atelier plus tôt, car les participants comprennent la méthode en rédigeant, pas en écoutant.
+
+Nous préparerions un jeu de données réel, anonymisé, pour l'analyse collective.
+
+Nous inviterions une personne du service réglementaire, dont la présence change la nature des questions.
+
+### Sur la documentation
+
+Nous créerions la fiche de lot avant le premier essai, et non après.
+
+Nous fixerions la durée d'archivage dès le début du projet.
+
+Nous écririons les critères d'investigation en même temps que le plan de stabilité.
+
+### Sur les allégations
+
+Nous demanderions au service commercial d'écrire ses souhaits en début de projet, pour savoir quelle donnée produire.
+
+Nous rédigerions les mentions autorisées en même temps que le rapport, pas après.
+
+### Sur la mesure
+
+Nous mesurerions la répétabilité des instruments avant de lancer l'essai principal.
+
+Nous noterions systématiquement opérateur et conditions, même quand tout va bien.
+
+### La leçon générale
+
+La qualité d'un projet tient moins à la compétence des individus qu'à l'ordre des opérations.
+
+Faire les choses dans le bon ordre coûte moins cher que les rattraper.
+## 82. Postface
+
+### Un mot pour les formateurs
+
+Ce support est un matériau, pas un script. Chaque animateur doit l'adapter à son public : un laboratoire de startup n'a pas les mêmes contraintes qu'un service d'innovation d'un grand groupe.
+
+Les exemples numériques sont là pour être discutés, corrigés, contestés. C'est en les contestant qu'on apprend.
+
+### Un mot pour les participants
+
+Vous n'appliquerez pas tout. Choisissez une chose : la fiche de lot, ou la base du ratio, ou les critères écrits.
+
+Une chose appliquée vaut mieux que dix choses comprises.
+
+### Un mot pour les décideurs
+
+La méthode décrite ici ne coûte pas cher. Elle demande du temps, de la constance et l'acceptation d'un principe : une promesse doit pouvoir être vérifiée.
+
+Ce principe, appliqué pendant un an, transforme la qualité d'un portefeuille.
+
+### Le dernier mot
+
+La barrière cutanée est un objet complexe. Les lipides qui la composent le sont aussi. Les produits qui prétendent l'aider méritent une méthode à la hauteur de cette complexité.
+
+Cette méthode tient en trois verbes : documenter, mesurer, borner ses conclusions.
+
+## Annexe A — Modèle de protocole d'une page
+
+**Titre de l'essai** : comparaison de deux pilotes lipidiques, référence P04-2026.
+
+**Question** : chez des adultes à peau sèche, à concentration lipidique et procédé constants, les ratios A et B conduisent-ils à des différences de séparation macroscopique à 40 °C après 30 jours et de TEWL après 28 jours ?
+
+**Échantillons** : V (base sans mélange), A (ratio 1:1:1), B (ratio 3:1:1). Concentration lipidique totale : 4 % pour A et B. Contenants identiques.
+
+**Matières** : céramide NP (lot, teneur), cholestérol (lot, teneur), acide béhnique (lot, teneur). Masses calculées selon la feuille à six colonnes, avec correction de teneur.
+
+**Procédé** : phase grasse 75 °C, phase aqueuse 75 °C, émulsification 3 minutes à 3 000 tr/min, refroidissement linéaire sur 40 minutes, pH ajusté à 5,5 à 40 °C.
+
+**Contrôles immédiats** : aspect, pH (3 mesures), viscosité (mobile, vitesse et température fixés), sensoriel (4 descripteurs, panel de 6, échantillons codés).
+
+**Stabilité** : 4, 25 et 40 °C ; jours 0, 30, 90 ; critères d'investigation écrits (séparation, grains, variation de pH > 0,3, variation de viscosité > 15 %, changement d'odeur).
+
+**TEWL** : 20 adultes ; avant-bras ; 21 ± 1 °C ; 45 ± 5 % HR ; acclimatation 20 min ; 3 lectures par point ; mesures à 0, 14 et 28 jours ; application matin et soir, quantité standardisée ; délai de mesure après application défini.
+
+**Analyse** : critère principal unique (variation de TEWL à 28 jours) ; comparaison A contre B et chacun contre V ; test adapté au plan ; effet estimé et intervalle de confiance ; données manquantes traitées selon règle écrite.
+
+**Limites prévues** : effectif modéré, durée de 28 jours, une seule zone, absence de mesure structurale.
+
+**Signature** : responsable de l'essai, date, version du protocole.
+## Annexe B — Grille d'évaluation du protocole
+
+| Rubrique | Insuffisant | Acceptable | Complet |
+|---|---|---|---|
+| question | absente | partielle | quatre éléments |
+| échantillons | deux | trois | trois et rôles définis |
+| facteurs constants | non listés | listés | listés et contrôlés |
+| matières | nom seul | nom et lot | nom, lot, teneur |
+| procédé | résumé | températures | températures, durées, vitesses |
+| contrôles | un contrôle | trois contrôles | quatre contrôles détaillés |
+| stabilité | absente | conditions | conditions, points, critères |
+| TEWL | absente | méthode | méthode, conditions, délai |
+| analyse | absente | test | test, effet, intervalle |
+| limites | absentes | une | argumentées |
+
+**Barème** : 0, 1 ou 2 points par rubrique, sur 20.
+
+**Seuil d'acceptation** : 15 sur 20.
+## Annexe C — Fiche de lot vierge
+
+| Rubrique | Valeur |
+|---|---|
+| code produit | |
+| version de formule | |
+| date | |
+| opérateur | |
+| matière 1 : code, lot, masse pesée | |
+| matière 2 : code, lot, masse pesée | |
+| matière 3 : code, lot, masse pesée | |
+| autres matières | |
+| balance : modèle, résolution | |
+| température phase grasse | |
+| température phase aqueuse | |
+| température d'émulsification | |
+| vitesse et durée d'agitation | |
+| rampe de refroidissement | |
+| pH mesuré, température | |
+| aspect, couleur, odeur | |
+| masse théorique | |
+| masse obtenue | |
+| rendement | |
+| écarts constatés | |
+| signature | |
+
+**Remarque** : toute case vide est une information manquante, pas une case sans importance.
+## Annexe D — Checklist finale de l'atelier
+
+- La question est écrite, avec ses quatre éléments.
+- Trois échantillons au minimum sont prévus, avec leur rôle.
+- Un seul facteur varie.
+- Les facteurs constants sont listés et contrôlés.
+- Les matières sont identifiées par nom, lot et teneur.
+- Les masses sont calculées avec correction de teneur.
+- Le procédé est décrit avec températures, durées et vitesses.
+- Quatre contrôles immédiats sont prévus.
+- Le plan de stabilité indique conditions, points et critères.
+- Le protocole TEWL indique conditions, délai, répétitions.
+- Le critère principal est unique.
+- L'analyse prévoit effet et intervalle.
+- Les données manquantes ont une règle.
+- Les limites sont écrites avant l'essai.
+- Les documents sont archivés et versionnés.
+## Annexe E — Références
+
+Du Plessis J., Stefaniak A., Eloff F. et al. International guidelines for the in vivo assessment of skin properties in non-clinical settings: Part 2. Transepidermal water loss and skin hydration. Skin Research and Technology.
+
+ISO/TR 18811:2018. Cosmétiques — Lignes directrices relatives aux essais de stabilité des produits cosmétiques. Organisation internationale de normalisation.
+
+Règlement (UE) n° 655/2013 de la Commission établissant les critères communs auxquels les allégations relatives aux produits cosmétiques doivent répondre.
+
+Man M.-Q., Feingold K. R., Thornfeldt C. R., Elias P. M. Optimization of physiological lipid mixtures for barrier repair. Journal of Investigative Dermatology, 1996, 106(5), 1096-1101.
+
+Chamlin S. L., Kao J., Frieden I. J. et al. Ceramide-dominant barrier repair lipids alleviate childhood atopic dermatitis: changes in barrier function provide a sensitive indicator of disease activity. Journal of the American Academy of Dermatology, 2002, 47(2), 198-208.
+
+OCDE. Principes de bonnes pratiques de laboratoire.
+
+ISO 22716:2007. Cosmétiques — Bonnes pratiques de fabrication.
+
+Règlement (CE) n° 1223/2009 relatif aux produits cosmétiques.
+
+Bouwstra J. A., Nădăban A., Bras W., McCabe C., Bunge A. L., Gooris G. S. The skin barrier: an extraordinary interface with an exceptional lipid organization. Progress in Lipid Research, 2023, 92, 101252.
+## Annexe F — Note de version
+
+Version 1.0. Rédaction initiale de la partie 4 de la formation 04 : atelier comparatif, stabilité, TEWL et allégations responsables.
+
+Les références ont été lues dans leur périmètre. Les exemples numériques sont pédagogiques et ne constituent pas des recommandations.
+
+Les durées de la formation (3 heures par partie) sont déduites du plan de formation et restent à confirmer par le commanditaire.
+
+Prochaine révision : intégration des retours d'atelier et mise à jour des références réglementaires.
+
+## 83. Trois exercices appliqués à l'essai
+
+### Exercice un
+
+Une étude mesure la TEWL chez 20 sujets. La moyenne passe de 14,4 à 12,5. Quelle variation relative cela représente-t-il, et que manque-t-il pour conclure ?
+
+Réponse : une baisse de 1,9 unité, soit environ 13 %. Il manque la dispersion, l'intervalle de confiance, le comparateur et l'effectif du groupe de comparaison.
+
+### Exercice deux
+
+Un protocole prévoit une mesure à jour 0 et jour 28, et une application deux fois par jour. Quelle mesure manque pour distinguer l'effet du produit de l'évolution naturelle ?
+
+Réponse : un groupe véhicule, ou un groupe sans traitement. Sans lui, l'évolution naturelle et l'effet du geste d'application ne peuvent être séparés.
+
+### Exercice trois
+
+Un pilote contient 4 % de lipides dont un mélange ternaire à 3:1:1. Quelle est la fraction massique de céramide dans la formule ?
+
+Réponse : le mélange ternaire représente une partie des 4 %. Si le mélange ternaire est de 4 %, la céramide représente 70,7 % de ces 4 %, soit environ 2,83 %. Si le mélange ternaire n'est qu'une partie des 4 %, il faut connaître cette part avant de calculer.
+
+### Le tableau des exercices
+
+| Exercice | Compétence | Piège |
+|---|---|---|
+| un | lecture de résultat | oublier la dispersion |
+| deux | plan d'essai | oublier le témoin |
+| trois | calcul de fraction | confondre mélange et lipides totaux |
+
+### La règle
+
+Chaque exercice renvoie à une décision. C'est la décision qui compte, pas le calcul.
+
+## 84. Quatre indicateurs de maturité documentaire
+
+### Indicateur un
+
+Le pourcentage de produits disposant d'une fiche de lot complète et signée.
+
+### Indicateur deux
+
+Le pourcentage d'allégations reliées à un document identifié.
+
+### Indicateur trois
+
+Le pourcentage d'essais disposant d'un critère principal pré-spécifié.
+
+### Indicateur quatre
+
+Le nombre d'instruments dont la répétabilité est documentée.
+
+### Le tableau de suivi
+
+| Indicateur | Cible | Mesure |
+|---|---|---|
+| fiches de lot | 100 % | audit interne |
+| allégations documentées | 100 % | revue annuelle |
+| critère pré-spécifié | 90 % | revue de projet |
+| répétabilité connue | 100 % | registre instruments |
+
+### La progression attendue
+
+La première année, les cibles ne sont pas atteintes. L'objectif est la trajectoire, pas le score initial.
+
+### La règle
+
+Quatre indicateurs suffisent. Dix indicateurs ne sont plus suivis.
+
+## 85. Trois contrôles de routine
+
+### Contrôle un : le contrôle libératoire
+
+À chaque lot industriel, vérifier aspect, pH, viscosité et odeur, selon la spécification du produit.
+
+Ces quatre contrôles, rapides, détectent la majorité des dérives.
+
+### Contrôle deux : le contrôle de conformation
+
+Comparer le lot industriel au lot pilote de référence sur les quatre mêmes critères, avec les mêmes méthodes et les mêmes conditions.
+
+Un écart supérieur aux limites fixées déclenche une investigation.
+
+### Contrôle trois : le contrôle périodique de stabilité
+
+Prélever un lot de production par période définie et le placer en suivi de stabilité, pour vérifier que la formule industrielle se comporte comme la formule pilote.
+
+### Le tableau des contrôles
+
+| Contrôle | Fréquence | Objet |
+|---|---|---|
+| libératoire | chaque lot | conformité |
+| conformation | chaque lot | comparabilité au pilote |
+| stabilité périodique | par période | dérive industrielle |
+
+### La règle
+
+La qualité ne se vérifie pas une fois. Elle se vérifie à chaque lot.
+
+## 86. Dernier mot du document
+
+### Ce que contient ce document
+
+Une méthode de comparaison, des protocoles, des grilles, des exemples commentés et des règles de rédaction.
+
+### Ce qu'il ne contient pas
+
+Une formule prête à vendre, ni une étude réelle, ni une interprétation juridique.
+
+### Comment l'utiliser
+
+En atelier, en réunion de projet, en revue de direction. Chaque chapitre peut servir de support de discussion.
+
+### La cohérence avec les trois premières parties
+
+La partie 01 a donné la structure, la partie 02 les matières, la partie 03 le calcul. Cette partie donne la vérification.
+
+Sans les trois premières, la vérification serait formelle. Sans la quatrième, les trois premières resteraient théoriques.
+
+### La phrase à retenir
+
+Documenter, mesurer, borner ses conclusions : trois verbes, une méthode.
+
+## 87. Trois questions avant d'acheter un instrument
+
+### Question un
+
+Quelle question l'instrument permet-il de trancher ?
+
+Un instrument qui ne tranche aucune décision est un coût sans bénéfice. La question doit exister avant l'achat.
+
+### Question deux
+
+Quelle est sa répétabilité, et comment sera-t-elle documentée ?
+
+Un instrument dont la variabilité n'est pas connue produit des chiffres, pas des mesures.
+
+### Question trois
+
+Qui l'utilisera, et sera-t-il formé ?
+
+Un instrument utilisé par des opérateurs non formés produit une variabilité opérateur qui masque l'effet étudié.
+
+### Les questions secondaires
+
+L'instrument est-il comparable à ceux du marché ? Les données sont-elles exportables dans un format ouvert ? L'entretien est-il documenté ? Le coût total inclut-il consommables et étalonnage ?
+
+### Le tableau de décision
+
+| Question | Si la réponse est non |
+|---|---|
+| question tranchée | ne pas acheter |
+| répétabilité connue | ne pas acheter avant mesure |
+| opérateur formé | prévoir la formation |
+| données exportables | vérifier avant achat |
+
+### La règle
+
+Un instrument s'achète pour une décision, pas pour un catalogue.
+
+## 88. Clôture
+
+### Le parcours accompli
+
+De la structure de la barrière à la rédaction d'une allégation, en quatre parties et une même exigence de précision.
+
+### Ce qui reste à faire
+
+Appliquer. Choisir un produit, remplir les documents, mesurer, conclure, rédiger.
+
+### Ce qui restera utile
+
+Les quatre outils : la grille de lecture de la barrière, la fiche matière, la feuille de calcul à six colonnes, le protocole d'une page.
+
+### Une dernière phrase
+
+La formulation défendable n'est pas une formulation qui promet peu. C'est une formulation dont chaque promesse peut être montrée.
+
+## 89. Trois rappels pour la mise en œuvre
+
+### Rappel un
+
+Commencez par un produit, pas par un système. Choisir un produit existant et remplir ses documents révèle les manques plus vite qu'une refonte globale.
+
+### Rappel deux
+
+Écrivez les critères avant les mesures. Un critère écrit après coup n'est pas un critère, c'est une justification.
+
+### Rappel trois
+
+Gardez les résultats négatifs. Ils évitent de refaire une impasse et ils montrent que l'essai a été conduit sans filtrage.
+
+### Le tableau des rappels
+
+| Rappel | Erreur évitée |
+|---|---|
+| un produit d'abord | réforme abstraite |
+| critères avant | justification a posteriori |
+| résultats négatifs conservés | biais de publication interne |
+
+### La règle
+
+Trois rappels, trois erreurs évitées. C'est peu, et c'est suffisant pour commencer.
+
+## 90. Trois signatures
+
+### La signature du formulateur
+
+Elle engage la composition réelle : les masses pesées, les teneurs utilisées, le procédé suivi.
+
+Signer une fiche de lot, c'est affirmer que le produit fabriqué correspond à la formule déclarée.
+
+### La signature du responsable qualité
+
+Elle engage la conformité : contrôles réalisés, résultats dans les limites, documents archivés.
+
+Signer un contrôle libératoire, c'est autoriser la sortie du lot.
+
+### La signature du responsable d'essai
+
+Elle engage la méthode : protocole respecté, données conservées, analyse conforme au plan.
+
+Signer un rapport, c'est accepter que le document soit lu par un tiers.
+
+### Le tableau des signatures
+
+| Signature | Engagement |
+|---|---|
+| formulateur | composition réelle |
+| qualité | conformité du lot |
+| responsable d'essai | méthode et données |
+
+### Ce que la signature protège
+
+Elle protège le professionnel qui a fait le travail : si un écart survient plus tard, la fiche de lot montre ce qui a été fait, et par qui.
+
+Elle protège aussi l'entreprise : un dossier signé se défend, un dossier anonyme se conteste.
+
+### La règle
+
+Une signature n'est pas une formalité. C'est la prise de responsabilité d'une affirmation vérifiable.
