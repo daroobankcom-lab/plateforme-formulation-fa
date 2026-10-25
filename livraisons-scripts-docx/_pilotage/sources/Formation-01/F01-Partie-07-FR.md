@@ -697,3 +697,40 @@ La viscosité varie donc d'un facteur 16 sur trois décades de cisaillement. C'e
 8. Arrhenius s'applique aux réactions chimiques, pas aux phénomènes physiques.
 9. Les critères d'acceptation se posent avant l'essai.
 10. Une tendance conforme annonce parfois une non-conformité future.
+
+## 31. Le référentiel interne : l'outil qui rend les mesures comparables
+
+### 31.1 Pourquoi constituer un référentiel
+
+Un référentiel est un échantillon conservé, dont les caractéristiques ont été mesurées et acceptées, et qui sert de point de comparaison pour tous les lots suivants. Sans référentiel, chaque comparaison se fait par rapport au lot précédent, et les dérives lentes deviennent invisibles : un produit peut évoluer de 2 % par lot pendant vingt lots sans qu'aucune comparaison consécutive ne le signale.
+
+### 31.2 Comment le constituer
+
+On prélève une quantité suffisante du premier lot conforme, conditionnée dans des unités identiques, conservée à une température définie et à l'abri de la lumière. On documente ses valeurs de référence : couleur, pH, viscosité, odeur, aspect. On fixe une périodicité de remplacement, par exemple deux ans, en vérifiant au préalable que le référentiel lui-même n'a pas évolué.
+
+| Élément | Contenu | Fréquence de vérification |
+|---|---|---|
+| Quantité | Plusieurs unités | Selon consommation |
+| Conditionnement | Identique au produit | — |
+| Conservation | 20 °C, à l'abri de la lumière | Continue |
+| Valeurs de référence | Toutes les grandeurs suivies | À la constitution |
+| Vérification du référentiel | Remesure | Annuelle |
+| Remplacement | Après deux ans ou dérive | Périodique |
+
+### 31.3 Le piège du référentiel vieilli
+
+Un référentiel qui vieillit devient un mauvais point de comparaison : il peut conduire à accepter des lots dérivés, parce qu'ils ressemblent à un référentiel lui-même dérivé. C'est pourquoi le référentiel doit être vérifié, et remplacé avant d'être altéré.
+
+### 31.4 Le lien avec la formation du personnel
+
+Un référentiel ne remplace pas l'entraînement, il le complète. Un opérateur qui n'a jamais vu un défaut ne le reconnaîtra pas, même avec un référentiel à côté de lui. La formation à la reconnaissance des défauts, sur des échantillons réels présentant séparation, grain, jaunissement ou odeur anormale, est un investissement à faible coût et à effet durable.
+
+## 32. Trois questions à poser avant de déclarer un lot conforme
+
+Première question : les conditions de mesure sont-elles celles de la spécification ? Un pH à 20 °C comparé à une spécification établie à 25 °C n'est pas comparable.
+
+Deuxième question : la méthode est-elle dans son domaine de validité ? Une diffraction laser sur une émulsion non diluable, une électrode de verre dans un produit à 5 % d'eau, une centrifugation sur un produit très visqueux : trois situations où la méthode donne un chiffre et pas une information.
+
+Troisième question : le résultat est-il cohérent avec l'ensemble des autres mesures ? Un pH stable avec une viscosité qui chute, une couleur stable avec une odeur qui change : les incohérences sont souvent plus informatives que les valeurs elles-mêmes.
+
+Un lot déclaré conforme sur la base d'une seule mesure est un lot déclaré conforme par habitude. La conformité se juge sur un faisceau, et ce faisceau commence par la cohérence interne des résultats.
