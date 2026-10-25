@@ -147,7 +147,8 @@ def main(src, out, footer_text=""):
             p.paragraph_format.left_indent = Cm(0.6)
             p.paragraph_format.space_before = Pt(4); p.paragraph_format.space_after = Pt(10)
             p.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.LEFT
-            inline(p, "▸ À l'écran : " + txt, base_size=9.5, color=SAFRAN, italic_all=True)
+            prefixe = "▸ روی پرده : " if rtl else "▸ À l'écran : "
+            inline(p, prefixe + txt, base_size=9.5, color=SAFRAN, italic_all=True)
             i += 1; continue
 
         if line.lstrip().startswith('|'):
