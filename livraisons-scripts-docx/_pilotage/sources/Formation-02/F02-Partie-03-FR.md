@@ -785,3 +785,28 @@ La dernière partie de cette formation traite précisément de ce qui reste à f
 Les prix utilisés dans cette partie sont des ordres de grandeur destinés à l'exercice, et non des prix de marché. Ils varient fortement selon le volume d'achat, la qualité, l'origine et la date. Ce qui est transférable n'est pas le chiffre, mais la méthode : décomposer le coût, calculer la contribution par ligne, rapporter au format conditionné, et comparer le surcoût à la valeur perçue.
 
 Une formule dont on connaît la structure de coût se discute ; une formule dont on ne connaît que le prix total se subit. C'est cette différence que la séance cherche à installer.
+
+## 31. Trois exercices de clôture
+
+Premier exercice, individuel, quinze minutes : reprendre le tableau de formule et remplacer la bétaïne par de la glycérine à effet équivalent, puis recalculer la somme, la masse d'eau et le coût. L'exercice révèle que la substitution ne change pas seulement le prix : elle change la sensation, la viscosité et la teneur en électrolytes.
+
+Deuxième exercice, en binôme, vingt minutes : rédiger le mode opératoire de l'étape de dispersion du polymère, avec action, condition et critère de fin, de manière qu'un opérateur extérieur puisse l'exécuter sans question. La comparaison des productions montre que la précision du critère de fin fait toute la différence.
+
+Troisième exercice, collectif, quinze minutes : à partir du profil qualité, identifier les trois attributs les plus sensibles à l'exécution et proposer pour chacun un contrôle en cours de fabrication. L'exercice fait apparaître que la viscosité, le pH et la conservation reviennent systématiquement, et que ce sont bien des attributs de procédé autant que de formule.
+
+## 32. Ce que le chef de projet doit savoir demander
+
+Un projet de sérum hydratant échoue rarement pour une raison chimique. Il échoue parce qu'une question n'a pas été posée au bon moment. Six questions reviennent.
+
+À la qualité : quel attribut est critique, et avec quelle tolérance ? Aux achats : quel grade exact est disponible, et avec quelle fiche technique ? À la production : quelle vitesse, quel mobile, quelle capacité minimale ? Au marketing : quelle allégation, avec quelle preuve attendue ? Au conditionnement : quel matériau, testé avec quel produit ? À la réglementation : quels seuils de déclaration s'appliquent ?
+
+Ces six questions, posées lors de la première réunion, évitent la plupart des reprises. Posées après les douze semaines de stabilité, elles coûtent un trimestre.
+
+| Question | Posée à | Coût si posée trop tard |
+|---|---|---|
+| Attribut critique | Qualité | Reformulation |
+| Grade disponible | Achats | Bascule de grade, nouvel essai |
+| Paramètres machine | Production | Lot pilote non conforme |
+| Allégation visée | Marketing | Étude à refaire |
+| Matériau testé | Conditionnement | Jaunissement, fuite |
+| Seuils réglementaires | Réglementation | Étiquetage à réimprimer |
