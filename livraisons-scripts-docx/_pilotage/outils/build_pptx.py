@@ -102,7 +102,8 @@ def build(deck_path, out_path):
     d = json.load(open(deck_path, encoding="utf-8"))
     if d.get("decks"):
         fusion = {"formation": d.get("formation", ""), "footer": d.get("footer", ""),
-                  "assets": d.get("assets", ""), "slides": []}
+                  "assets": d.get("assets", ""),
+                  "assets_photos": d.get("assets_photos", ""), "slides": []}
         for f in d["decks"]:
             sub = json.load(open(f, encoding="utf-8"))
             for sl in sub["slides"]:

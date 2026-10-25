@@ -47,10 +47,47 @@ Base : **342 mots par page**, c'est-à-dire 21 pages pour 7 200 mots (1 h).
 | `outils/check_pptx.py` | Contrôle géométrique : détecte les débordements de texte |
 | `plan.json` | Durée, cible en mots et en pages, écart, pour chacune des 216 parties |
 
+### Formation 01 — parties 02 à 08 (1 h 15 chacune → 26 pages cibles)
+
+| Partie | Sujet | Pages | Mots | État |
+|---|---|---|---|---|
+| 02 | Vocabulaire INCI / CAS / CoA / TDS / SDS | 21,2 | 7 439 | livré |
+| 03 | Familles fonctionnelles, phases et rôles | 22,1 | 7 951 | livré (reconstruit avec sections 22–26) |
+| 04 | Matrice d'incompatibilités et interactions | 21,3 | 7 619 | livré (33 sections) |
+| 05 | Tableau de formule, bilan, pesée, mise à l'échelle | 21,1 | 7 770 | livré (32 sections) |
+| 06 | Méthode de fabrication : température, cisaillement, refroidissement | 21,3 | 7 725 | livré (28 sections) |
+| 07 | Évaluation initiale : apparence, pH, viscosité, stress | 21,1 | 7 767 | livré (32 sections) |
+| 08 | Documentation, données, BPL, dossier de lot | 21,0 | 7 607 | livré (34 sections) |
+
+Tous les fichiers sont dans `enrichi-21p/Formation-01/FR/`. Les sources Markdown sont dans
+`sources/Formation-01/F01-Partie-0N-FR.md`.
+
+### Présentation de la Formation 01
+
+`presentations/Formation-01-Pre-formulation-et-strategie-design.pptx` :
+**126 diapositives**, 2,5 Mo, 0 alerte géométrique, **20 images**, **38 tableaux**,
+**126 diapositives avec notes d'orateur**, ≈ 6 100 mots à l'écran.
+
+Assemblage automatique par la clé `decks` de `build_pptx.py` : chaque partie possède son
+descripteur `F01-Partie-0N-deck.json`, la fusion est décrite dans `F01-deck.json`.
+Les 8 figures de la partie 01 sont complétées par 7 figures nouvelles
+(`09-hlb-fonctions`, `10-ostwald`, `11-changement-echelle`, `12-refroidissement`,
+`13-plan-stabilite`, `14-pyramide-documentaire`, `15-arrhenius`, en SVG et PNG 300 dpi)
+et par 2 photos photoréalistes supplémentaires (`f01-balance-precision`,
+`f01-enceinte-stabilite`).
+
+### Corrections de sourçage apportées
+
+- Le point de l'annexe I du règlement (CE) 1223/2009 relatif à la stabilité est le
+  **point 2 de la partie A** (« caractéristiques physico-chimiques et stabilité »),
+  et non le point 5 ; les renvois des parties 06 et 07 ont été corrigés.
+- Le contenu du dossier d'information produit est cité d'après l'**article 11, paragraphe 2**
+  (a à e), avec la durée de conservation de l'article 11, paragraphe 1 (dix ans).
+
 ## 5. Reste à faire
 
-- Formation 01 : parties 03 à 08 (6 parties).
-- Formations 02 à 31 : 208 parties.
+- Formations 02 à 31 : 208 parties (la Formation 01 est complète en FR, texte et présentation).
+- Décision à prendre : FR seul (208 parties) ou FR + FA (416 parties) pour la suite.
 - Traduction persane des parties enrichies (les 216 fichiers FA sont à parité).
 - Présentation unique par formation (assemblage automatique des decks de parties).
 

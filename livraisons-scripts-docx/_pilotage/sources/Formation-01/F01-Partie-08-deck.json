@@ -1,0 +1,315 @@
+{
+ "formation": "Formation 01 · Pré-formulation et stratégie de design",
+ "footer": "Formation 01 · Pré-formulation et stratégie de design",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "slides": [
+  {
+   "type": "section",
+   "num": "08",
+   "title": "Documentation, données et dossier de lot",
+   "subtitle": "Ce qui n'est pas écrit n'existe pas — la conformité doit être démontrable",
+   "notes": "Objectif : rendre le travail retrouvable, contestable et transmissible."
+  },
+  {
+   "type": "figure",
+   "title": "Quatre niveaux documentaires",
+   "image": "14-pyramide-documentaire.png",
+   "caption": "Politique, procédures, instructions, enregistrements : chaque niveau répond à une seule question.",
+   "notes": "L'erreur de niveau la plus fréquente : mettre une exigence d'exécution dans une politique, ou un engagement dans une instruction."
+  },
+  {
+   "type": "table",
+   "title": "Le dossier de lot : douze pièces",
+   "head": [
+    "Pièce",
+    "Contenu",
+    "Rôle"
+   ],
+   "rows": [
+    [
+     "Ordre de fabrication",
+     "Code, version, quantité",
+     "Autorise la fabrication"
+    ],
+    [
+     "Feuille de pesée",
+     "Massses théoriques et réelles",
+     "Preuve des quantités"
+    ],
+    [
+     "Enregistrement de procédé",
+     "Températures, vitesses, durées",
+     "Preuve du procédé"
+    ],
+    [
+     "Contrôles en cours",
+     "Résultats et décisions",
+     "Preuve de maîtrise"
+    ],
+    [
+     "Contrôle final",
+     "Conformité",
+     "Libération"
+    ],
+    [
+     "Écarts et actions",
+     "Déviations, corrections",
+     "Amélioration"
+    ],
+    [
+     "Décision de libération",
+     "Signature",
+     "Responsabilité"
+    ]
+   ],
+   "size": 12,
+   "note": "Les cinq autres pièces : fiches matières, échantillons, rapport d'évaluation, étiquettes, conditions de stockage.",
+   "notes": "Un dossier est complet lorsqu'un tiers peut reconstituer le lot de bout en bout."
+  },
+  {
+   "type": "table",
+   "title": "Intégrité des données : le cadre ALCOA",
+   "head": [
+    "Critère",
+    "Question",
+    "Défaut typique"
+   ],
+   "rows": [
+    [
+     "Attribuable",
+     "Qui a saisi ?",
+     "Compte partagé"
+    ],
+    [
+     "Lisible",
+     "Lisible dans dix ans ?",
+     "Format obsolète"
+    ],
+    [
+     "Contemporain",
+     "Saisi au moment du geste ?",
+     "Saisie différée"
+    ],
+    [
+     "Original",
+     "Est-ce la valeur d'origine ?",
+     "Copie non identifiée"
+    ],
+    [
+     "Exact",
+     "Sans erreur de saisie ?",
+     "Double saisie divergente"
+    ]
+   ],
+   "size": 13,
+   "note": "ALCOA+ ajoute : complet, cohérent, durable, disponible.",
+   "notes": "Une donnée modifiée sans piste d'audit n'est pas seulement suspecte : elle est inexploitable pour une décision."
+  },
+  {
+   "type": "table",
+   "title": "Le dossier d'information produit : cinq éléments",
+   "head": [
+    "Élément",
+    "Contenu",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Description",
+     "Lien clair produit ↔ dossier",
+     "Article 11, 2 a"
+    ],
+    [
+     "Rapport de sécurité",
+     "Parties A et B",
+     "Article 11, 2 b"
+    ],
+    [
+     "Fabrication et BPF",
+     "Méthode et déclaration de conformité",
+     "Article 11, 2 c"
+    ],
+    [
+     "Preuves d'effet",
+     "Si la nature du produit le justifie",
+     "Article 11, 2 d"
+    ],
+    [
+     "Données animales",
+     "Expérimentations réalisées",
+     "Article 11, 2 e"
+    ]
+   ],
+   "size": 13,
+   "note": "Conservation : dix ans à partir de la mise sur le marché du dernier lot.",
+   "notes": "Le dossier produit est propre au produit ; le dossier de lot est propre à une fabrication. Les deux se rejoignent par la version de formule."
+  },
+  {
+   "type": "table",
+   "title": "Le rapport de sécurité : partie A et partie B",
+   "head": [
+    "Partie",
+    "Nature",
+    "Contenu clé"
+   ],
+   "rows": [
+    [
+     "A",
+     "Données",
+     "Formule, stabilité, microbiologie"
+    ],
+    [
+     "A",
+     "Données",
+     "Impuretés, emballage, usage, exposition"
+    ],
+    [
+     "A",
+     "Données",
+     "Profil toxicologique, effets indésirables"
+    ],
+    [
+     "B",
+     "Raisonnement",
+     "Évaluation, conclusion, étiquetage"
+    ],
+    [
+     "B",
+     "Signature",
+     "Évaluateur qualifié"
+    ]
+   ],
+   "size": 13,
+   "notes": "La partie B expose le raisonnement qui mène de la dose d'exposition à la marge de sécurité ; la partie A ne fait que rassembler."
+  },
+  {
+   "type": "table",
+   "title": "Écarts : quatre mots à distinguer",
+   "head": [
+    "Terme",
+    "Objet",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Non-conformité",
+     "Constat d'un écart",
+     "pH hors spécification"
+    ],
+    [
+     "Déviation",
+     "Écart autorisé et justifié",
+     "72 °C au lieu de 75 °C"
+    ],
+    [
+     "Action curative",
+     "Traite l'effet",
+     "Réajuster le pH"
+    ],
+    [
+     "Action corrective",
+     "Traite la cause",
+     "Revoir l'étalonnage"
+    ]
+   ],
+   "size": 13,
+   "notes": "Confondre les deux dernières conduit à répéter le même écart : on corrige le lot, pas la cause."
+  },
+  {
+   "type": "bullets",
+   "title": "Trouver la cause : cinq pourquoi",
+   "bullets": [
+    "pH hors spécification → ajusteur mal pesé",
+    "→ balance déréglée",
+    "→ étalonnage non réalisé à la date prévue",
+    "→ responsable absent, tâche non déléguée",
+    "La cause actionnable est organisationnelle, pas analytique"
+   ],
+   "size": 16,
+   "notes": "L'efficacité d'une action corrective se vérifie : sur combien de lots l'écart s'est-il reproduit après l'action ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Cas : une feuille de pesée non signée",
+   "bullets": [
+    "Constat : une ligne de 3,000 g sans signature d'opérateur ni de contrôleur",
+    "Option 1 : signature tardive **avec mention** → défaut tracé, acceptable",
+    "Option 2 : signature sans mention → falsification, inacceptable",
+    "Option 3 : évaluation de l'impact → contrôle renforcé de la viscosité",
+    "Action corrective : champ obligatoire, blocage de la validation si vide"
+   ],
+   "size": 16,
+   "notes": "Le défaut s'est réglé par la conception du formulaire, pas par un rappel à la discipline."
+  },
+  {
+   "type": "table",
+   "title": "Se préparer à un audit : huit questions",
+   "head": [
+    "Question",
+    "Défaut fréquent",
+    "Correction"
+   ],
+   "rows": [
+    [
+     "Liste des documents à jour ?",
+     "Documents obsolètes",
+     "Index unique"
+    ],
+    [
+     "Versions périmées retirées ?",
+     "Double version au poste",
+     "Retrait physique"
+    ],
+    [
+     "Enregistrements signés ?",
+     "Champs vides",
+     "Blocage électronique"
+    ],
+    [
+     "Écarts traités ?",
+     "Non documentés",
+     "Fiche d'écart"
+    ],
+    [
+     "Étalonnages à jour ?",
+     "Étiquette absente",
+     "Marquage systématique"
+    ],
+    [
+     "Archives retrouvables ?",
+     "Délai long",
+     "Procédure de délégation"
+    ]
+   ],
+   "size": 12,
+   "notes": "Ce que l'auditeur regarde d'abord : l'écart entre ce qui est écrit et ce qui est fait."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois documents à ne jamais modifier",
+   "bullets": [
+    "Un **enregistrement rempli** : on l'annote, on ne le réécrit pas",
+    "Un **rapport signé** : on ajoute un addendum daté et signé",
+    "Une **donnée brute** : on la recalcule, on ne l'efface pas",
+    "Conséquence pratique : prévoir un espace de commentaire dans les formulaires",
+    "Dix pièges : compte partagé, correction effacée, tableur non verrouillé…"
+   ],
+   "size": 16,
+   "notes": "Un formulaire sans espace de commentaire pousse mécaniquement à la réécriture."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que la Formation 01 laisse comme méthode",
+   "bullets": [
+    "Partie 01 : que doit être le produit ? → profil qualité, attributs critiques",
+    "Parties 02 – 03 : de quoi est-il fait, comment coopèrent les matières ?",
+    "Partie 04 : que peut-il échouer ? → mécanismes et essais discriminants",
+    "Parties 05 – 06 : en quelles quantités, dans quelles conditions ?",
+    "Parties 07 – 08 : comment le mesure-t-on, comment le démontre-t-on ?"
+   ],
+   "size": 15,
+   "notes": "Une formation de pré-formulation ne forme pas à une recette, mais à un raisonnement transposable aux 30 formations suivantes."
+  }
+ ]
+}

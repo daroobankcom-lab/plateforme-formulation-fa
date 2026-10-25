@@ -1,0 +1,222 @@
+{
+ "formation": "Formation 01 · Pré-formulation et stratégie de design",
+ "footer": "Formation 01 · Pré-formulation et stratégie de design",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "slides": [
+  {
+   "type": "section",
+   "num": "07",
+   "title": "Évaluation initiale : apparence, pH, viscosité, stress",
+   "subtitle": "Transformer une impression en données comparables",
+   "notes": "Objectif : mesurer sans prêter aux essais accélérés une précision qu'ils n'ont pas."
+  },
+  {
+   "type": "table",
+   "title": "Ce que doit contenir une évaluation initiale",
+   "head": [
+    "Famille",
+    "Mesure",
+    "Fréquence"
+   ],
+   "rows": [
+    [
+     "Apparence",
+     "Couleur, brillance, homogénéité",
+     "Chaque lot"
+    ],
+    [
+     "Odeur",
+     "Profil sensoriel",
+     "Chaque lot"
+    ],
+    [
+     "pH",
+     "pH à 25 °C",
+     "Chaque lot"
+    ],
+    [
+     "Rhéologie",
+     "Viscosité à taux défini",
+     "Chaque lot"
+    ],
+    [
+     "Structure",
+     "Taille de goutte",
+     "Développement"
+    ],
+    [
+     "Stabilité",
+     "Séparation, évolution",
+     "Développement et suivi"
+    ]
+   ],
+   "size": 13,
+   "notes": "Une mesure sans condition (température, méthode, état de l'échantillon) n'est pas une mesure."
+  },
+  {
+   "type": "table",
+   "title": "Couleur : interpréter un écart ΔE*",
+   "head": [
+    "ΔE*",
+    "Perception",
+    "Usage industriel"
+   ],
+   "rows": [
+    [
+     "Moins de 1",
+     "Imperceptible",
+     "Tolérance de lot"
+    ],
+    [
+     "1 – 2",
+     "Œil entraîné",
+     "Alerte"
+    ],
+    [
+     "2 – 3,5",
+     "Œil non entraîné",
+     "Défaut visible"
+    ],
+    [
+     "Plus de 5",
+     "Couleurs différentes",
+     "Non-conformité"
+    ]
+   ],
+   "size": 13,
+   "note": "ΔE* = √(ΔL*² + Δa*² + Δb*²) : clarté, axe vert-rouge, axe bleu-jaune.",
+   "notes": "Les seuils dépendent de la teinte et de la texture : une spécification se construit sur le produit réel."
+  },
+  {
+   "type": "bullets",
+   "title": "pH : Nernst, étalonnage, température",
+   "bullets": [
+    "Relation de Nernst : E = E° − 2,303 · (RT/F) · pH",
+    "À 25 °C, la pente théorique vaut **59,16 mV** par unité de pH",
+    "Une pente mesurée hors de 95 – 105 % signale une électrode en fin de vie",
+    "L'étalonnage se fait avec deux tampons encadrant la plage",
+    "Le pH d'une émulsion ne décrit que la phase aqueuse, pas l'interface"
+   ],
+   "size": 16,
+   "notes": "Un pH mesuré à 20 °C et un pH mesuré à 25 °C ne sont pas comparables : la température de mesure se spécifie."
+  },
+  {
+   "type": "bullets",
+   "title": "Viscosité : un chiffre sans cisaillement ne veut rien dire",
+   "bullets": [
+    "Produit A : K = 40, n = 0,25 → 40 Pa·s à 1 s⁻¹, **1,26 Pa·s** à 100 s⁻¹",
+    "Produit B : K = 8, n = 0,70 → 8 Pa·s à 1 s⁻¹, **2,01 Pa·s** à 100 s⁻¹",
+    "Le classement s'inverse entre le repos et l'étalement",
+    "Le protocole précise géométrie, entrefer, température, rampe et repos préalable",
+    "Un échantillon prélevé après homogénéisation n'a pas la même histoire mécanique"
+   ],
+   "size": 15,
+   "notes": "Trois mesures consécutives donnent 1,4 % de dispersion ; deux opérateurs donnent 12 % : la reproductibilité se mesure."
+  },
+  {
+   "type": "photo",
+   "title": "Essais de stress : accélérer sans se tromper",
+   "image": "f01-enceinte-stabilite.jpg",
+   "caption": "Enceinte climatique : 40 °C / 75 % HR pour l'accéléré, 25 °C / 60 % HR pour l'ambiant.",
+   "note": "Un essai accéléré est un dépistage, jamais une preuve de durée de vie.",
+   "notes": "Rappeler les quatre familles : température, cycles, centrifugation, lumière — et ce que chacune ne révèle pas."
+  },
+  {
+   "type": "figure",
+   "title": "Le plan de stabilité en un regard",
+   "image": "13-plan-stabilite.png",
+   "caption": "Points de mesure resserrés au début, témoin à l'abri de la lumière, échantillons de réserve.",
+   "notes": "Il n'existe pas, pour les cosmétiques, un texte unique imposant un plan : le règlement exige une stabilité démontrée, pas une méthode."
+  },
+  {
+   "type": "figure",
+   "title": "Arrhenius : ce qu'elle permet, ce qu'elle ne permet pas",
+   "image": "15-arrhenius.png",
+   "caption": "Ea = 75 kJ·mol⁻¹ : × 4,3 entre 25 et 40 °C, soit 3 mois ≈ 13 mois. Indicatif, non normatif.",
+   "notes": "Arrhenius ne s'applique pas aux phénomènes physiques : séparation, crémation, cristallisation."
+  },
+  {
+   "type": "bullets",
+   "title": "Centrifugation : calculer la contrainte",
+   "bullets": [
+    "RCF = 1,118 × 10⁻⁵ × r × N², avec r en cm et N en tr·min⁻¹",
+    "r = 10 cm et N = 3 000 tr·min⁻¹ : **RCF ≈ 1 006**",
+    "Une centrifugation révèle une instabilité potentielle, sans équivalence temporelle",
+    "Un anneau huileux peut être un artefact ou de l'huile libre résiduelle",
+    "La microscopie avant et après tranche : gouttes intactes ou coalescence"
+   ],
+   "size": 16,
+   "notes": "Un résultat positif de centrifugation impose une investigation ; il ne constitue pas une non-conformité à lui seul."
+  },
+  {
+   "type": "table",
+   "title": "Critères d'acceptation : trois catégories",
+   "head": [
+    "Grandeur",
+    "Critère type",
+    "Catégorie"
+   ],
+   "rows": [
+    [
+     "Aspect",
+     "Absence de séparation",
+     "Absolu"
+    ],
+    [
+     "pH",
+     "± 0,3 unité",
+     "Gradué"
+    ],
+    [
+     "Viscosité",
+     "± 20 % de la valeur initiale",
+     "Gradué"
+    ],
+    [
+     "Couleur",
+     "ΔE inférieur à 3",
+     "Gradué"
+    ],
+    [
+     "Odeur",
+     "Conforme au référentiel",
+     "Qualitatif"
+    ],
+    [
+     "Microbiologie",
+     "Conforme à l'ISO 11930",
+     "Absolu"
+    ]
+   ],
+   "size": 13,
+   "notes": "Un critère posé après l'essai n'est pas un critère : c'est une rationalisation."
+  },
+  {
+   "type": "bullets",
+   "title": "Cas : un pH qui dérive de 5,2 à 6,1",
+   "bullets": [
+    "Trois mois à 40 °C : pH 6,10 ; six mois à 25 °C : pH 5,35",
+    "Récipient scellé sous azote : dérive de + 0,25 seulement",
+    "Récipient ouvert : dérive de + 0,95",
+    "Dosage de l'actif acide : − 12 %",
+    "Conclusion : consommation de l'acide et échange avec le CO₂ atmosphérique"
+   ],
+   "size": 16,
+   "notes": "Deux causes additives : une dérive de pH n'a pas toujours une cause interne au produit."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que l'évaluation ne peut pas dire",
+   "bullets": [
+    "Elle ne prédit pas l'usage réel : doigts, salle de bain, soleil",
+    "Elle ne remplace pas la cosmétovigilance après commercialisation",
+    "Elle ne garantit pas qu'un lot provient d'un procédé conforme",
+    "Une tendance conforme annonce parfois une sortie de critère",
+    "Dix pièges : pH sans température, mobiles différents, un seul résultat de centrifugation…"
+   ],
+   "size": 16,
+   "notes": "Reconnaître les limites de la méthode permet de la compléter au bon endroit, sans la discréditer."
+  }
+ ]
+}
