@@ -167,7 +167,7 @@ Les scores comparatifs des trois émollients sont des repères pédagogiques, si
 |---|---|---|---|---|
 | 01 — Architecture lipidique de la couche cornée | 62,6 p. (25 130 mots sources) | 62,9 p. (163 445 car.) | livrés | à faire |
 | 02 — Céramides, phytosphingosine, matières premières | 63,3 p. (23 009 mots sources) | 62,9 p. (163 470 car.) | livrés | — |
-| 03 — Cholestérol, phytostérols, proportions molaires | 62,8 p. (22 227 mots sources) | en cours | FR livré | — |
+| 03 — Cholestérol, phytostérols, proportions molaires | 62,8 p. (22 227 mots sources) | 62,8 p. (163 171 car.) | livrés | — |
 | 04 — Atelier comparatif, stabilité, TEWL, allégations | à faire | — | — | — |
 
 Sources : `sources/Formation-04/F04-Partie-0N-{FR,FA}.md` ; sorties :
@@ -207,10 +207,24 @@ Sources : `sources/Formation-04/F04-Partie-0N-{FR,FA}.md` ; sorties :
   dépouillement de trois dossiers, neuf fiches pratiques, deux études de cas industrielles,
   unités et pièges de conversion, annexes A→H (formules, fiches de calcul, checklists, références).
 
+### Formation 04 — Partie 03, contenu livré (FA)
+
+- **FA** : 108 sections + 8 annexes + lexique FR/EN/FA. Traduction autonome enrichie : quatre familles
+  et leurs pièges, formule de conversion démontrée, deux démonstrations chiffrées (1:1:1 →
+  4,454/2,949/2,598 g ; 3:1:1 → 7,067/1,560/1,374 g), feuille à six colonnes remplie, trois protocoles
+  d'incorporation, stabilité et cristallisation, toucher, quatre cas, quinze erreurs, FAQ, glossaire,
+  plan de séance 3 h, exercices corrigés, 20 questions de contrôle, 8 tableaux de référence, céramides
+  végétales, organisation lamellaire, mesure de la barrière, lecture critique de Man 1996 / Chamlin 2002
+  / Bouwstra 2023, tensioactifs et cristaux liquides, trois formules commentées, réglementation et
+  allégations, sécurité, fournisseurs, coût, compatibilité et dosage, atelier de dépouillement, neuf
+  fiches pratiques, deux cas industriels, unités et pièges, plan de 36 diapositives avec notes de
+  présentateur, 30 questions ouvertes, 20 QCM corrigés, 15 questions d'entraînement, 8 tableaux de
+  conversion prêts.
+
 Les durées de la Formation 04 (3 h par partie) restent **déduites** du plan (`plan.json`), non confirmées par le commanditaire.
 
 ## 9. Prochain lot immédiat
 
-1. Formation 04 — Partie 03 FA (traduction persane autonome, cible 163 800 car.) puis DOCX FA.
-2. Puis Partie 04 FR/FA (atelier comparatif, stabilité, TEWL, allégations).
-3. Ensuite figures (`figures_f04.py`), photos, decks FR/FA, agrégateurs, PPTX ×2, `check_pptx.py` → 0 alerte.
+1. Formation 04 — Partie 04 FR (atelier comparatif, stabilité, TEWL, allégations), cible 63 p.,
+   puis sa version FA (163 800 car.).
+2. Ensuite figures (`figures_f04.py`), photos, decks FR/FA, agrégateurs, PPTX ×2, `check_pptx.py` → 0 alerte.
