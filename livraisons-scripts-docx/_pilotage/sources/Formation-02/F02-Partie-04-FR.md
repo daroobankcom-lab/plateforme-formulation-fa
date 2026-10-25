@@ -763,6 +763,64 @@ Cinquième : un défaut corrigé sans verrouillage revient. La dernière étape 
 
 La formation suivante quitte l'hydratation pour les émollients, les esters et la cascade d'étalement. Les mêmes outils s'y appliquent : mesure de la perte insensible en eau, évaluation sensorielle, diagnostic de stabilité. Ce qui change est la chimie : des lipides, des esters et des mélanges dont le comportement dépend fortement de la température et de la cristallinité.
 
+
+## 27. Le diagnostic en pratique : trois outils de terrain
+
+### 27.1 La fiche de traçabilité inversée
+
+La fiche de traçabilité inversée part du flacon et remonte à la matière. Elle indique, pour une unité donnée, le numéro de bain, le lot de chaque matière, les paramètres de procédé enregistrés et l'opérateur. Son intérêt est de rendre la remontée faisable en quelques minutes plutôt qu'en plusieurs jours.
+
+Une fiche de traçabilité qui demande deux jours de recherche n'est pas un outil de diagnostic, c'est une archive.
+
+### 27.2 L'essai de confirmation en double aveugle
+
+Quand la cause est supposée mais non prouvée, un essai de confirmation en double aveugle est le seul moyen de la valider. Deux échantillons sont préparés, l'un avec la matière suspecte, l'autre avec la matière de référence, et l'évaluateur ne sait pas lequel est lequel.
+
+Cet essai coûte peu et vaut mieux que trois réunions de discussion. Son résultat est binaire : la différence apparaît ou elle n'apparaît pas.
+
+### 27.3 Le journal de bord du produit
+
+Le journal de bord consigne, pour chaque essai réalisé sur le produit, la date, l'objectif, le résultat et la décision. Il évite de refaire un essai déjà fait, erreur fréquente dans les équipes qui se relaient.
+
+| Outil | Question à laquelle il répond | Temps de mise en œuvre |
+|---|---|---|
+| Traçabilité inversée | D'où vient cette unité ? | Minutes |
+| Confirmation en aveugle | La cause est-elle prouvée ? | Quelques jours |
+| Journal de bord | A-t-on déjà essayé ? | Consultation |
+
+### 27.4 Le rôle du doute méthodique
+
+Le doute méthodique n'est pas la suspicion généralisée. C'est l'habitude de distinguer ce qui est prouvé de ce qui est supposé, dans ses propres conclusions comme dans celles des autres. C'est la compétence la plus transférable de cette formation.
+
+
+## 28. Atelier final : le cas complet
+
+### 28.1 Le dossier
+
+L'atelier fournit un dossier de six pages : une formule, trois lots avec leurs paramètres, un tableau de mesures instrumentales, un rapport de réclamations et une allégation envisagée. Le dossier contient deux erreurs volontaires.
+
+### 28.2 La consigne
+
+En quarante minutes, les groupes doivent produire quatre livrables : une analyse de l'essai instrumental, une hypothèse de défaut de lot avec son plan de vérification, une reformulation de l'allégation et une liste de trois actions de verrouillage.
+
+### 28.3 Les deux erreurs volontaires
+
+La première erreur est une allégation qui dépasse les données : une revendication de 24 heures appuyée par des mesures à 8 heures. La seconde est un écart de traçabilité : un lot dont la matière n'est pas identifiée.
+
+Détecter ces deux erreurs est l'objectif principal de l'atelier. Les groupes qui les trouvent ont acquis le réflexe de vérification ; ceux qui ne les trouvent pas ont surtout travaillé sur la forme.
+
+### 28.4 La restitution
+
+Chaque groupe présente en cinq minutes, avec un support de trois diapositives : le constat, la preuve, la décision. La contrainte de trois diapositives force la hiérarchisation et révèle immédiatement les raisonnements flous.
+
+### 28.5 L'évaluation
+
+L'évaluation porte sur trois critères : la qualité de la description factuelle, la solidité du lien entre preuve et conclusion, et le réalisme des actions proposées. Le style de présentation n'est pas évalué ; la rigueur l'est.
+
+### 28.6 Ce que l'atelier enseigne
+
+L'atelier montre que la difficulté n'est presque jamais de trouver une idée. Elle est de choisir laquelle est soutenue par une preuve, et d'accepter de renoncer aux autres. C'est cette discipline qui distingue un diagnostic d'une opinion.
+
 ## Références
 
 1. Rogiers V. EEMCO guidance for the assessment of transepidermal water loss in cosmetic sciences. Skin Pharmacol Appl Skin Physiol. 2001;14(2):117–128. DOI 10.1159/000056341.
