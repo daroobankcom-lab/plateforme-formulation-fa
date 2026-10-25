@@ -2101,6 +2101,13 @@ La compétence acquise ici n'est pas une connaissance encyclopédique de trois p
 
 Reste une exigence, la plus difficile : la constance. Écrire la fiche, chaque fois. Contrôler le lot, chaque fois. Noter la température, chaque fois. Rien de tout cela n'est spectaculaire, et c'est précisément pourquoi cela fait la différence entre une formule qui fonctionne une fois et un produit qui fonctionne mille fois.
 
+
+## 51. Une dernière vérification avant de clore
+
+Avant de quitter cette partie, une vérification pratique vaut mieux qu'une révision théorique. Prenez la dernière matière première que vous avez utilisée et répondez, sans documents, à cinq questions. Quel est son nom INCI exact ? Quelles sont les deux valeurs garanties de sa fiche technique ? Quelle mesure interne avez-vous réalisée sur le dernier lot ? Quel est le nom de son fournisseur de secours ? Quelle est la date de la dernière révision de votre spécification ?
+
+Si l'une des réponses manque, vous connaissez désormais la première tâche à accomplir en revenant au laboratoire. Ce n'est pas un examen, c'est un point de départ.
+
 ## Références
 
 1. Gad, H. A.; Roberts, A.; Hamzi, S. H.; et al. « Jojoba Oil: An Updated Comprehensive Review on Chemistry, Pharmaceutical Uses, and Toxicity ». Polymers 2021, 13(11), 1711. DOI 10.3390/polym13111711.
