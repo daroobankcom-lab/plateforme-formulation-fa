@@ -2108,6 +2108,13 @@ Avant de quitter cette partie, une vérification pratique vaut mieux qu'une rév
 
 Si l'une des réponses manque, vous connaissez désormais la première tâche à accomplir en revenant au laboratoire. Ce n'est pas un examen, c'est un point de départ.
 
+
+## 52. Le mot de la fin pour l'animateur
+
+Animer cette partie demande moins de science que de discipline. Trois réflexes suffisent : faire écrire avant de faire mesurer, faire comparer plutôt que faire juger, et terminer chaque séquence par une décision explicite.
+
+Si le temps manque, sacrifiez la comparaison détaillée des trois matières et gardez l'atelier : les participants retiendront davantage d'une fiche de qualification rédigée que de trois tableaux de propriétés récités.
+
 ## Références
 
 1. Gad, H. A.; Roberts, A.; Hamzi, S. H.; et al. « Jojoba Oil: An Updated Comprehensive Review on Chemistry, Pharmaceutical Uses, and Toxicity ». Polymers 2021, 13(11), 1711. DOI 10.3390/polym13111711.
