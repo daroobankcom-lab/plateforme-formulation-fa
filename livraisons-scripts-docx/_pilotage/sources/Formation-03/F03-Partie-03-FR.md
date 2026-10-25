@@ -1605,6 +1605,31 @@ Précaution : les prélèvements réduisent le volume et modifient la phase gaze
 
 Ce protocole est volontairement simple. Il peut être conduit dans un laboratoire modestement équipé et fournit une information exploitable en trois mois, ce qui est compatible avec la plupart des calendriers de développement.
 
+
+## 58. Comment reconnaître une huile de qualité à la réception
+
+Reconnaître une huile de qualité ne demande pas d'appareil sophistiqué. Cela demande de l'attention et une référence. Une huile fraîche a une odeur discrète, une couleur conforme à la famille, un écoulement fluide et régulier, et aucun dépôt.
+
+Une odeur de peinture, de carton ou de vieux papier signale une oxydation avancée. Une odeur de vinaigre signale plutôt une hydrolyse. Une odeur de bougie ou de cire peut indiquer une fraction lourde ou un raffinage insuffisant.
+
+La couleur doit être comparée à la référence du fournisseur, pas à une idée générale de ce que devrait être une huile. Une huile de tournesol raffinée est claire ; une huile vierge est plus colorée. Comparer les deux n'a pas de sens.
+
+L'écoulement renseigne sur la viscosité et sur la présence éventuelle de dépôts. Une huile qui coule en laissant un film épais n'a pas le même comportement qu'une huile fluide, et cette différence se retrouve en formule.
+
+Le dépôt, enfin, peut être de la matière cristallisée, de l'eau ou une impureté. Il faut l'identifier avant de conclure : un dépôt qui disparaît au réchauffement est probablement physique.
+
+| Observation | Signal possible | Suite à donner |
+|---|---|---|
+| Odeur de carton | Oxydation | Mesurer l'anisidine |
+| Odeur de vinaigre | Hydrolyse | Mesurer l'indice d'acide |
+| Couleur plus foncée | Oxydation ou raffinage | Comparer à la référence |
+| Dépôt blanc | Cristallisation | Réchauffer doucement |
+| Dépôt trouble | Eau ou impureté | Analyser |
+
+Ce contrôle visuel et olfactif prend cinq minutes et détecte la majorité des problèmes grossiers. Il ne remplace pas les indices, mais il les précède utilement : un lot qui sent mauvais n'a pas besoin d'une analyse pour être écarté.
+
+La qualité d'une huile se juge donc à trois niveaux : ce que l'on voit et sent, ce que l'on mesure, et ce que l'on documente. Les trois se complètent, et aucun ne suffit seul.
+
 ## Références
 
 1. Gunstone, F. D. Fatty Acid and Lipid Chemistry. Blackie Academic and Professional, 1996.
