@@ -108,7 +108,8 @@ mesurer et diagnostiquer.
 
 ### Présentation
 
-`presentations/Formation-02-Hydratation-et-humectants.pptx` : **88 diapositives**,
+Deux versions, contenu identique : `Formation-02-Hydratation-et-humectants.pptx` (FR) et
+`Formation-02-Hydratation-et-humectants-FA.pptx` (FA, RTL). Chacune compte **88 diapositives**,
 4 parties, 0 alerte de débordement (`check_pptx.py`), 6 figures nouvelles
 (`f02-cinetique-hydratation`, `f02-humectants-positionnement`, `f02-quatre-signaux`,
 `f02-arbre-diagnostic`, `f02-cout-matiere`, `f02-fraction-libre`) et 3 photos
@@ -118,12 +119,14 @@ photoréalistes (`f02-flacon-serum`, `f02-texture-serum`, `f02-mesure-corneometr
 
 - `outils/figures_f02.py` : génération des 6 figures (PNG 200 dpi + SVG).
 - `outils/decks_f02_p1.py` à `p4.py` : construction des decks de parties.
-- `build_pptx.py` accepte désormais `headers` comme synonyme de `head` et résout les
-  chemins des decks fusionnés par rapport au fichier maître.
+- `build_pptx.py` accepte `headers` comme synonyme de `head`, résout les chemins des decks
+  fusionnés par rapport au fichier maître, et gère le mode `rtl` (paragraphes bidirectionnels
+  alignés à droite, police Tahoma, colonnes de tableau inversées, pagination en chiffres persans).
+- `outils/decks_f02_fa_p1.py` à `p4.py` : decks persans, fusionnés par `F02-deck-FA.json`.
 
 ### Reste à faire
 
-- Formation 02 : version persane de la présentation (les textes sont en FR et FA).
+- Présentation persane de la Formation 02 : livrée (`Formation-02-Hydratation-et-humectants-FA.pptx`, 88 diapositives, RTL, Tahoma, tableaux inversés, pagination en chiffres persans, 0 alerte).
 - Formations 03 à 31 : 204 parties (Formation 03 : 4 × 42 pages ; Formation 04 : 4 × 63 pages).
 
 ## 6. Règle de sourçage appliquée

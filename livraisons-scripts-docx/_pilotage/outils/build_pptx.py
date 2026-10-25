@@ -26,6 +26,15 @@ POLICE = "Georgia"
 
 W, H = Inches(13.333), Inches(7.5)
 
+# État global de mise en page (persan : lecture de droite à gauche)
+RTL = {"on": False, "police": "Tahoma"}
+
+
+def _bidi(p):
+    """Active l'écriture bidirectionnelle sur un paragraphe."""
+    pPr = p._p.get_or_add_pPr()
+    pPr.set("rtl", "1")
+
 
 def fond(slide, couleur):
     r = slide.shapes.add_shape(MSO_SHAPE.RECTANGLE, 0, 0, W, H)
@@ -44,6 +53,9 @@ def bande(slide, couleur, x, y, w, h):
 def txt(slide, texte, x, y, w, h, taille=18, couleur=ENCRE, gras=False,
         italique=False, align=PP_ALIGN.LEFT, police=POLICE, interligne=1.15,
         espace_apres=6, ancre=MSO_ANCHOR.TOP):
+    if RTL["on"]:
+        police = RTL["police"]
+        align = PP_ALIGN.RIGHT
     tb = slide.shapes.add_textbox(x, y, w, h)
     tf = tb.text_frame
     tf.word_wrap = True
@@ -52,6 +64,8 @@ def txt(slide, texte, x, y, w, h, taille=18, couleur=ENCRE, gras=False,
     for i, bloc in enumerate(blocs):
         p = tf.paragraphs[0] if i == 0 else tf.add_paragraph()
         p.alignment = align
+        if RTL["on"]:
+            _bidi(p)
         p.line_spacing = interligne
         p.space_after = Pt(espace_apres)
         # segments **gras**
@@ -73,6 +87,9 @@ def puces(slide, items, x, y, w, h, taille=17):
     tf = tb.text_frame; tf.word_wrap = True
     for i, item in enumerate(items):
         p = tf.paragraphs[0] if i == 0 else tf.add_paragraph()
+        if RTL["on"]:
+            p.alignment = PP_ALIGN.RIGHT
+            _bidi(p)
         p.line_spacing = 1.2
         p.space_after = Pt(10)
         import re
@@ -83,7 +100,8 @@ def puces(slide, items, x, y, w, h, taille=17):
                 r.text = seg[2:-2]; r.font.bold = True
             else:
                 r.text = seg; r.font.bold = False
-            r.font.size = Pt(taille); r.font.color.rgb = ENCRE; r.font.name = POLICE
+            r.font.size = Pt(taille); r.font.color.rgb = ENCRE
+            r.font.name = RTL["police"] if RTL["on"] else POLICE
         p.level = 0
         r0 = p.runs[0]
         r0.text = "▪  " + r0.text
@@ -92,6 +110,14 @@ def puces(slide, items, x, y, w, h, taille=17):
 
 def pied(slide, texte, numero, sombre=False):
     c = RGBColor(0xC9, 0xD3, 0xCD) if sombre else GRIS_C
+    if RTL["on"]:
+        # pagination en chiffres persans, texte du pied à droite
+        numero = str(numero).translate(str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹"))
+        txt(slide, str(numero), Inches(0.55), H - Inches(0.55), Inches(0.8), Inches(0.3),
+            taille=9.5, couleur=c)
+        txt(slide, texte, Inches(1.5), H - Inches(0.55), Inches(11.3), Inches(0.3),
+            taille=9.5, couleur=c, align=PP_ALIGN.RIGHT)
+        return
     txt(slide, texte, Inches(0.55), H - Inches(0.55), Inches(10), Inches(0.3),
         taille=9.5, couleur=c)
     txt(slide, str(numero), W - Inches(1.1), H - Inches(0.55), Inches(0.6), Inches(0.3),
@@ -102,6 +128,7 @@ def build(deck_path, out_path):
     d = json.load(open(deck_path, encoding="utf-8"))
     if d.get("decks"):
         fusion = {"formation": d.get("formation", ""), "footer": d.get("footer", ""),
+                  "rtl": d.get("rtl", False),
                   "assets": d.get("assets", ""),
                   "assets_photos": d.get("assets_photos", ""), "slides": []}
         for f in d["decks"]:
@@ -117,6 +144,7 @@ def build(deck_path, out_path):
         for sl in d.get("slides", []):
             fusion["slides"].append(sl)
         d = fusion
+    RTL["on"] = bool(d.get("rtl"))
     prs = Presentation()
     prs.slide_width, prs.slide_height = W, H
     vierge = prs.slide_layouts[6]
@@ -189,6 +217,9 @@ def build(deck_path, out_path):
             txt(sl, s["title"], Inches(0.75), Inches(0.42), Inches(11.9), Inches(0.8),
                 taille=24, couleur=FORET, gras=True)
             entetes = s.get("head") or s.get("headers"); lignes = s["rows"]
+            if RTL["on"]:
+                entetes = list(reversed(entetes))
+                lignes = [list(reversed(l)) for l in lignes]
             ncol = len(entetes); nrow = len(lignes) + 1
             hauteur = Inches(0.34) + Inches(0.32) * len(lignes)
             forme = sl.shapes.add_table(nrow, ncol, Inches(0.75), Inches(1.45),
@@ -200,7 +231,10 @@ def build(deck_path, out_path):
                 p = c.text_frame.paragraphs[0]
                 r = p.add_run(); r.text = e
                 r.font.bold = True; r.font.size = Pt(s.get("head_size", 12))
-                r.font.color.rgb = FORET; r.font.name = POLICE
+                r.font.color.rgb = FORET
+                r.font.name = RTL["police"] if RTL["on"] else POLICE
+                if RTL["on"]:
+                    p.alignment = PP_ALIGN.RIGHT; _bidi(p)
                 c.fill.solid(); c.fill.fore_color.rgb = MINT
                 c.margin_left = c.margin_right = Inches(0.08)
                 c.vertical_anchor = MSO_ANCHOR.MIDDLE
@@ -211,7 +245,9 @@ def build(deck_path, out_path):
                     p = c.text_frame.paragraphs[0]
                     r = p.add_run(); r.text = str(val)
                     r.font.size = Pt(s.get("size", 11)); r.font.color.rgb = ENCRE
-                    r.font.name = POLICE
+                    r.font.name = RTL["police"] if RTL["on"] else POLICE
+                    if RTL["on"]:
+                        p.alignment = PP_ALIGN.RIGHT; _bidi(p)
                     c.fill.solid()
                     c.fill.fore_color.rgb = BLANC if i % 2 else PORCELAINE
                     c.margin_left = c.margin_right = Inches(0.08)
