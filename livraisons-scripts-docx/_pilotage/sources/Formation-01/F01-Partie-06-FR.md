@@ -599,7 +599,7 @@ La partie 07 change de point de vue : nous allons mesurer le produit fini. Aspec
 3. Barel, A. O.; Paye, M.; Maibach, H. I., eds. *Handbook of Cosmetic Science and Technology*, 4e éd., CRC Press, 2014.
 4. ISO 22716:2007. Bonnes pratiques de fabrication des cosmétiques.
 5. ISO 3219-1:2021 et ISO 3219-2:2021. Rhéologie — viscosimètres rotationnels.
-6. Règlement (CE) n° 1223/2009, annexe I, partie A, point 5 : données sur la stabilité.
+6. Règlement (CE) n° 1223/2009, annexe I, partie A, point 2 : caractéristiques physico-chimiques et stabilité.
 
 ## 25. Cas guidé 4 : un lot pilote plus visqueux que le lot de laboratoire
 

@@ -582,7 +582,7 @@ La partie 08 referme le cycle : elle traite de la documentation, des données, d
 2. ISO 2555:2018. Plastiques — résines à l'état liquide ou en émulsion ou dispersion — détermination de la viscosité apparente par la méthode du viscosimètre à rotation du type Brookfield.
 3. Barel, A. O.; Paye, M.; Maibach, H. I., eds. *Handbook of Cosmetic Science and Technology*, 4e éd., CRC Press, 2014.
 4. ISO 11930:2019. Évaluation de la protection antimicrobienne d'un produit cosmétique.
-5. Règlement (CE) n° 1223/2009, annexe I, partie A, points 5 et 6.
+5. Règlement (CE) n° 1223/2009, annexe I, partie A, points 2 et 3 : stabilité et qualité microbiologique.
 6. Tadros, T. F. *Emulsion Formation and Stability*, Wiley-VCH, 2013.
 
 ## 25. Texture : décrire ce que la main ressent
