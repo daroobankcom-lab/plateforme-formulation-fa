@@ -1576,6 +1576,35 @@ Troisième phrase : le conditionnement n'est pas un coût accessoire, c'est un a
 
 Si ces trois phrases sont retenues, la partie a atteint son but. Le reste est affaire de pratique, de références internes et de rigueur quotidienne. Une équipe qui relit sa composition, mesure ses deux indices et compare à une référence fera mieux que n'importe quel protocole sophistiqué appliqué sans constance.
 
+
+## 57. Annexe : protocole de test comparatif d'antioxydants
+
+Objectif : comparer l'effet de trois systèmes antioxydants sur une même huile, dans des conditions identiques.
+
+Matériel : quatre flacons identiques, une étuve à 40 °C, un jeu de réactifs pour l'indice de peroxyde et l'indice d'anisidine, un carnet de mesure, une référence olfactive.
+
+Échantillons : huile témoin sans antioxydant, huile avec antioxydant primaire, huile avec antioxydant primaire et chélatant, huile avec antioxydant secondaire.
+
+Mode opératoire : répartir l'huile dans les quatre flacons à volume égal, fermer, placer à l'étuve, prélever à intervalle régulier, mesurer les deux indices et évaluer l'odeur à chaque prélèvement.
+
+Fréquence : semaine zéro, semaine deux, semaine quatre, semaine huit et semaine douze.
+
+Expression des résultats : tableau par échantillon et par temps, avec moyenne et écart, et commentaire olfactif daté.
+
+Critère de décision : un système est retenu s'il ralentit l'augmentation de l'indice d'anisidine par rapport au témoin, sans modifier l'odeur ni la couleur à semaine zéro.
+
+Précaution : les prélèvements réduisent le volume et modifient la phase gazeuse. Il est préférable de préparer des flacons dédiés à chaque temps plutôt que de prélever dans un flacon unique.
+
+| Temps | Mesures | Observation |
+|---|---|---|
+| Semaine 0 | Peroxyde, anisidine, odeur | Référence |
+| Semaine 2 | Peroxyde, odeur | Début |
+| Semaine 4 | Peroxyde, anisidine | Premier signal |
+| Semaine 8 | Peroxyde, anisidine, couleur | Tendance |
+| Semaine 12 | Toutes | Conclusion |
+
+Ce protocole est volontairement simple. Il peut être conduit dans un laboratoire modestement équipé et fournit une information exploitable en trois mois, ce qui est compatible avec la plupart des calendriers de développement.
+
 ## Références
 
 1. Gunstone, F. D. Fatty Acid and Lipid Chemistry. Blackie Academic and Professional, 1996.
