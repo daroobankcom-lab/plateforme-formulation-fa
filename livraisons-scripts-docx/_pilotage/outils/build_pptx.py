@@ -105,6 +105,8 @@ def build(deck_path, out_path):
                   "assets": d.get("assets", ""),
                   "assets_photos": d.get("assets_photos", ""), "slides": []}
         for f in d["decks"]:
+            if not os.path.isabs(f):
+                f = os.path.join(os.path.dirname(os.path.abspath(deck_path)), f)
             sub = json.load(open(f, encoding="utf-8"))
             for sl in sub["slides"]:
                 if sl.get("type") in ("end",):
@@ -186,7 +188,7 @@ def build(deck_path, out_path):
             fond(sl, PORCELAINE)
             txt(sl, s["title"], Inches(0.75), Inches(0.42), Inches(11.9), Inches(0.8),
                 taille=24, couleur=FORET, gras=True)
-            entetes = s["head"]; lignes = s["rows"]
+            entetes = s.get("head") or s.get("headers"); lignes = s["rows"]
             ncol = len(entetes); nrow = len(lignes) + 1
             hauteur = Inches(0.34) + Inches(0.32) * len(lignes)
             forme = sl.shapes.add_table(nrow, ncol, Inches(0.75), Inches(1.45),

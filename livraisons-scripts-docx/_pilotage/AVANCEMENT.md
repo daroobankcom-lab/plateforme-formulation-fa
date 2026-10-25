@@ -91,6 +91,41 @@ et par 2 photos photoréalistes supplémentaires (`f01-balance-precision`,
 - Traduction persane des parties enrichies (les 216 fichiers FA sont à parité).
 - Présentation unique par formation (assemblage automatique des decks de parties).
 
+## 7. État au 25 octobre 2026 (Formation 02 terminée)
+
+### Textes enrichis à 21 pages par heure
+
+| Formation | Partie | FR | FA | Pages FR / FA |
+|---|---|---|---|---|
+| 02 | P01 Physiologie | livré | livré | 21,1 / 21,0 |
+| 02 | P02 Banque de molécules | livré | livré | 21,7 / 20,8 |
+| 02 | P03 Sérum 500 g | livré | livré | 21,0 / 20,8 |
+| 02 | P04 Performance et dépannage | livré | livré | 20,6 / 20,6 |
+
+Les quatre parties se lisent séparément et forment un parcours continu :
+comprendre la barrière, choisir les molécules, construire et documenter le produit,
+mesurer et diagnostiquer.
+
+### Présentation
+
+`presentations/Formation-02-Hydratation-et-humectants.pptx` : **88 diapositives**,
+4 parties, 0 alerte de débordement (`check_pptx.py`), 6 figures nouvelles
+(`f02-cinetique-hydratation`, `f02-humectants-positionnement`, `f02-quatre-signaux`,
+`f02-arbre-diagnostic`, `f02-cout-matiere`, `f02-fraction-libre`) et 3 photos
+photoréalistes (`f02-flacon-serum`, `f02-texture-serum`, `f02-mesure-corneometrie`).
+
+### Outils
+
+- `outils/figures_f02.py` : génération des 6 figures (PNG 200 dpi + SVG).
+- `outils/decks_f02_p1.py` à `p4.py` : construction des decks de parties.
+- `build_pptx.py` accepte désormais `headers` comme synonyme de `head` et résout les
+  chemins des decks fusionnés par rapport au fichier maître.
+
+### Reste à faire
+
+- Formation 02 : version persane de la présentation (les textes sont en FR et FA).
+- Formations 03 à 31 : 204 parties (Formation 03 : 4 × 42 pages ; Formation 04 : 4 × 63 pages).
+
 ## 6. Règle de sourçage appliquée
 
 Chaque valeur quantitative est soit référencée (DOI, PMID, norme ISO, texte réglementaire),

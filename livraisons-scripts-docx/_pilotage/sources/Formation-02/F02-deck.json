@@ -1,0 +1,20 @@
+{
+ "formation": "Formation 02 / 31 · Hydratation cutanée et humectants",
+ "footer": "Formation 02 / 31 · Hydratation cutanée et humectants",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "decks": [
+  "F02-Partie-01-deck.json",
+  "F02-Partie-02-deck.json",
+  "F02-Partie-03-deck.json",
+  "F02-Partie-04-deck.json"
+ ],
+ "slides": [
+  {
+   "type": "end",
+   "title": "Fin de la Formation 02 : de l'eau retenue à l'allégation démontrée",
+   "subtitle": "Quatre parties, une méthode : comprendre la barrière, choisir les molécules, construire le produit, prouver et diagnostiquer.\nFormation suivante : émollients, esters et cascade d'étalement.",
+   "notes": "Clore en rappelant le critère de réussite : un tiers doit pouvoir refaire le sérum, expliquer chaque choix et retrouver les données."
+  }
+ ]
+}
