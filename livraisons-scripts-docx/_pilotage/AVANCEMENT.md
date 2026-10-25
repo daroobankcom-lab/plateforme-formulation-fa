@@ -168,7 +168,7 @@ Les scores comparatifs des trois émollients sont des repères pédagogiques, si
 | 01 — Architecture lipidique de la couche cornée | 62,6 p. (25 130 mots sources) | 62,9 p. (163 445 car.) | livrés | à faire |
 | 02 — Céramides, phytosphingosine, matières premières | 63,3 p. (23 009 mots sources) | 62,9 p. (163 470 car.) | livrés | — |
 | 03 — Cholestérol, phytostérols, proportions molaires | 62,8 p. (22 227 mots sources) | 62,8 p. (163 171 car.) | livrés | — |
-| 04 — Atelier comparatif, stabilité, TEWL, allégations | 62,7 p. (24 078 mots sources) | à faire | FR livré | — |
+| 04 — Atelier comparatif, stabilité, TEWL, allégations | 62,7 p. (24 078 mots sources) | 62,9 p. (163 438 car.) | livrés | à faire |
 
 Sources : `sources/Formation-04/F04-Partie-0N-{FR,FA}.md` ; sorties :
 `enrichi-21p/Formation-04/{FR,FA}/`. Pagination FR = 342 mots/page ; FA = 2 600 caractères/page.
@@ -239,7 +239,24 @@ Sources : `sources/Formation-04/F04-Partie-0N-{FR,FA}.md` ; sorties :
 
 Les durées de la Formation 04 (3 h par partie) restent **déduites** du plan (`plan.json`), non confirmées par le commanditaire.
 
+### Formation 04 — Partie 04, contenu livré (FA)
+
+- **FA** : 134 sections + 15 annexes, 116 tableaux. Traduction persane autonome enrichie : comparaison
+  interprétable (un seul facteur variable), plan à trois échantillons, question en quatre éléments,
+  fiche de lot, quatre contrôles immédiats, stabilité (ISO/TR 18811, plan 90 jours, critères
+  d'investigation), TEWL et physique de la mesure (chambre ouverte / fermée, effet occlusif),
+  cornéométrie, colorimétrie, biomécanique, imagerie, statistiques (taille d'effet, plans d'expérience),
+  zones climatiques, compatibilité emballage, montée en échelle, qualification fournisseurs,
+  OOS/OOT, dossiers de preuve par famille d'allégation, méthodes d'analyse des céramides
+  (HPTLC, HPLC-CAD, LC-MS), organisation lamellaire (SAXS/WAXS, FTIR, DSC), modèles de diffusion,
+  indices cliniques, éthique, lecture critique de Chamlin 2002 et Bouwstra 2023, bibliographie
+  (12 sources + 7 textes réglementaires), conversions vérifiées (5 g et 25 g en 1:1:1 et 3:1:1,
+  substitution cholestérol → bêta-sitostérol ×1,0726), six tableaux de dépannage, unités,
+  check-list d'audit interne, quinze questions réglementaires, bibliothèque de phrases de rapport,
+  session de recyclage de 30 min, 20 phrases clés, 20 questions d'examen corrigées.
+
 ## 9. Prochain lot immédiat
 
-1. Formation 04 — Partie 04 FA (traduction persane autonome, cible 163 800 car.) puis DOCX FA.
-2. Ensuite figures (`figures_f04.py`), photos, decks FR/FA, agrégateurs, PPTX ×2, `check_pptx.py` → 0 alerte.
+1. Formation 04 — présentation : figures (`figures_f04.py`), photos, decks JSON FR/FA
+   (`rtl: true`), agrégateurs, `build_pptx.py` ×2, `check_pptx.py` → 0 alerte.
+2. Ensuite Formation 05 (7 h, 7 parties, 21 p./h) selon `plan.json`.
