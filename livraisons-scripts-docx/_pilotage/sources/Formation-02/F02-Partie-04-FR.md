@@ -821,6 +821,24 @@ L'évaluation porte sur trois critères : la qualité de la description factuell
 
 L'atelier montre que la difficulté n'est presque jamais de trouver une idée. Elle est de choisir laquelle est soutenue par une preuve, et d'accepter de renoncer aux autres. C'est cette discipline qui distingue un diagnostic d'une opinion.
 
+
+## 29. Trois questions pour finir
+
+**Question 1.** Un essai montre un effet significatif à 1 heure, mais aucune mesure n'existe à 4 et 8 heures. Peut-on écrire « action prolongée » ? Non, et la raison n'est pas statistique mais logique : l'absence de mesure n'est pas une preuve d'absence.
+
+**Question 2.** Un produit est conforme à toutes les spécifications et pourtant les réclamations augmentent. Quelle est la première hypothèse ? Une spécification qui ne couvre pas la cause de l'insatisfaction : un défaut qui compte pour le client mais qui n'a pas été identifié comme critique.
+
+**Question 3.** Un diagnostic conclut à une cause probable sans preuve, et l'action corrige le défaut. Peut-on considérer le diagnostic comme validé ? Non : le défaut peut avoir disparu pour une autre raison, et la même cause produire le même effet ultérieurement.
+
+Ces trois questions résument l'esprit de la partie : préférer une conclusion limitée mais solide à une conclusion large mais fragile.
+
+
+## 30. Note sur les valeurs citées
+
+Les valeurs instrumentales de cette partie servent d'illustration pédagogique : capacités de détection, écarts de capacitance et niveaux de turbidité varient selon l'appareil, la sonde et le protocole. Les conditions de mesure citées suivent les recommandations EEMCO pour le TEWL et l'hydratation ; les seuils de décision, eux, se fixent étude par étude, en accord avec la question posée.
+
+Le seul principe qui ne se négocie pas est celui de la comparabilité : mêmes appareils, mêmes conditions, mêmes opérateurs, et un témoin à chaque point de mesure.
+
 ## Références
 
 1. Rogiers V. EEMCO guidance for the assessment of transepidermal water loss in cosmetic sciences. Skin Pharmacol Appl Skin Physiol. 2001;14(2):117–128. DOI 10.1159/000056341.
