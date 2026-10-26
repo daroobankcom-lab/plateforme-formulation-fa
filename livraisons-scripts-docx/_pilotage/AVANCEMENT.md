@@ -279,7 +279,7 @@ agrégateurs `sources/Formation-04/F04-deck.json` et `F04-deck-FA.json`.
 | Partie | Durée | Cible | Texte FR | Texte FA | DOCX FR | DOCX FA | PPTX FR | PPTX FA |
 |---|---|---|---|---|---|---|---|---|
 | P01 — Occlusion, mesure gravimétrique | 2,333 h | 49 p. | 18 552 mots | 126 495 car. | 49,0 p. | 48,7 p. | à faire | à faire |
-| P02 — Cires végétales, karité, cristallisation | 2,333 h | 49 p. | 18 563 mots | en cours (8 889 car.) | 48,8 p. | en cours | à faire | à faire |
+| P02 — Cires végétales, karité, cristallisation | 2,333 h | 49 p. | 18 563 mots | 126 740 car. | 48,8 p. | 48,7 p. | à faire | à faire |
 | P03 — Atelier baumes + crème protectrice | 2,333 h | 49 p. | à faire | à faire | à faire | à faire | à faire | à faire |
 
 Notes :
