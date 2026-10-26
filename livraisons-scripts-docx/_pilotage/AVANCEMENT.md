@@ -306,3 +306,23 @@ Notes :
 2. Formation 05 (7 h, 3 parties, 21 p./h) : **terminée** — 3 DOCX FR + 3 DOCX FA (48,5 à 49,0 p.), 3 decks FR + 3 decks FA (29, 46, 39 diapos) et 2 PPTX agrégés (109 diapos, FR + FA).
 2. Vérifier les points ouverts : durées déduites (F02, F04, F20, F23, F25→F31), coquille
    « Massses théoriques » dans `F01-Partie-08-deck.json`, « تقکیک » (§49.4 de F04 P01 FA).
+
+## 4 quater. Formation 07 — Protéines, peptides, soin cutané et capillaire (11 h) — état au 26 octobre
+
+8 parties × 1 h 22,5 (1,375 h) → 29 p. / ≈ 9 900 mots par partie (21 p./h).
+
+| Partie | Durée | Cible | Texte FR | Texte FA | DOCX FR | DOCX FA | PPTX FR | PPTX FA |
+|---|---|---|---|---|---|---|---|---|
+| P01 — Fondations moléculaires et biologiques (acides aminés → peptides, hydrolysats, barrière cutanée, fibre capillaire, règle des 500 Da) | 1,375 h | 29 p. | 9 877 mots (22 sections + 9 annexes) | à faire | 28,9 p. | à faire | à faire | à faire |
+| P02 — Matières premières, dosages, compatibilité, choix, applications | 1,375 h | 29 p. | à faire | à faire | à faire | à faire | à faire | à faire |
+| P03 — Charge, compatibilité tensioactifs et électrolytes, protocoles | 1,375 h | 29 p. | à faire | à faire | à faire | à faire | à faire | à faire |
+| P04 — Stabilité : pH, température, lumière, emballage | 1,375 h | 29 p. | à faire | à faire | à faire | à faire | à faire | à faire |
+| P05 — Deux sérums peptidiques : calculs et procédés | 1,375 h | 29 p. | à faire | à faire | à faire | à faire | à faire | à faire |
+| P06 — Masque capillaire protéiné : tests et mèches | 1,375 h | 29 p. | à faire | à faire | à faire | à faire | à faire | à faire |
+| P07 — Atelier BPL : fabrication, échantillonnage, données | 1,375 h | 29 p. | à faire | à faire | à faire | à faire | à faire | à faire |
+| P08 — Évaluation de sécurité, revendications, examen final | 1,375 h | 29 p. | à faire | à faire | à faire | à faire | à faire | à faire |
+
+Notes :
+- F07 P01 FR : 22 sections (alphabet des acides aminés, classes de chaînes latérales, charge et point isoélectrique, liaison peptidique, quatre niveaux de structure, dénaturation/hydrolyse/agrégation, hydrolysats commerciaux, moyennes de masse et polydispersité, méthodes analytiques, barrière cutanée, règle des 500 Da, méthodes de preuve, fibre capillaire, adsorption/pénétration/réparation, cas du blé et allergénicité, sécurité et allégations, dix questions au fournisseur, trois cas d'école, atelier de calculs, dix exercices corrigés, quinze questions, dix FAQ, glossaire, synthèse) + 9 annexes (protocole de lecture d'une fiche, tableau des masses, références, grille d'évaluation, dix calculs, plan de séance et questions ouvertes, douze vérifications d'achat, lexique des erreurs, note d'usage).
+- Toutes les valeurs numériques sont des ordres de grandeur explicitement signalés ; les références citées sont celles du document source (Bos & Meinardi 2000 ; Burnett et al. ; Laurière et al. 2006 ; Malinauskyte et al. 2021 ; Fernandes et al. 2023 ; SCCS ; règlements 1223/2009 et 655/2013).
+- Prochaines étapes F07 : P01 FA, puis P02 à P08 (FR + FA), puis les 8 decks JSON et 16 PPTX.
