@@ -1487,6 +1487,16 @@ Trois temps : 1 mois, 2 mois, 3 mois.
 
 Observation visuelle, mesure de dureté, mesure de la fusion, et évaluation de l'odeur.
 
+### Le protocole détaillé
+
+Préparer six pots identiques de chaque formule, numérotés. Placer deux pots à 25 °C, deux à 40 °C, deux en cycles entre 4 °C et 40 °C sur vingt-quatre heures.
+
+À chaque échéance, sortir un pot de chaque condition, le laisser revenir à température ambiante pendant deux heures, puis observer et mesurer.
+
+Observer l'aspect, la surface, la présence de grains, la présence d'huile libre, l'odeur. Mesurer la dureté et la fusion.
+
+Comparer ensuite les trois conditions. Un défaut qui apparaît à 40 °C seulement indique un mécanisme thermique. Un défaut qui apparaît en cycles indique un mécanisme de migration ou de transition.
+
 ### Tableau
 
 | Condition | Détecte | Ne détecte pas |
@@ -1620,8 +1630,1131 @@ C'est pourquoi les gammes proposent parfois deux versions, ou des formats diffé
 | Usage intensif | Cire à fusion haute | Ferme |
 | Usage nocturne | Beurre dominant | Très fondant |
 
+### Le test des trois températures
+
+Placer trois pots du même lot à 20 °C, 30 °C et 40 °C pendant quarante-huit heures, puis les remettre deux heures à température ambiante avant observation.
+
+Si le pot resté à 40 °C a changé d'aspect — surface lisse devenue granuleuse, brillance disparue, pellicule grasse — le produit a une limite thermique.
+
+Cette information se note dans la fiche produit, parce qu'elle détermine les conditions de transport et de stockage, et parfois la formulation elle-même.
+
 ### La vérification
 
 Un test simple : placer un pot à 40 °C pendant 48 heures, puis observer.
 
 S'il tient, il tiendra probablement dans la plupart des situations réelles. S'il s'effondre, il faut revoir la formule ou l'emballage.
+
+### Ce que l'on note dans la fiche produit
+
+Trois lignes suffisent : température maximale de tenue observée, température à laquelle un défaut apparaît, et durée du test. Ces trois lignes évitent les discussions ultérieures sur les conditions de transport.
+
+## 35. Les allégations autour du karité
+
+### Ce qui est défendable
+
+« Contient du beurre de karité » : défendable si la quantité est indiquée et si la traçabilité existe.
+
+« Beurre de karité non raffiné » : défendable si le procédé est documenté chez le fournisseur.
+
+« Filière équitable » : défendable si une certification existe et si elle couvre le lot utilisé.
+
+### Ce qui est difficile à défendre
+
+« Nourrit la peau en profondeur » : aucune mesure ne soutient une nutrition profonde.
+
+« Restaure la barrière cutanée » : nécessite des données sur peau, et une définition de la restauration.
+
+« Hydratation 24 heures » : nécessite une mesure d'hydratation dans le temps, sur sujets.
+
+« 100 % naturel » : dépend d'une définition qui n'est pas universelle, et de la présence d'ingrédients non naturels dans la formule complète.
+
+### Le cadre général
+
+Le règlement européen sur les allégations cosmétiques impose des critères de justification : les allégations doivent être véridiques, soutenues par des preuves adéquates, et compréhensibles pour le consommateur.
+
+Une allégation de composition ne demande pas la même preuve qu'une allégation de performance, et une allégation de performance ne demande pas la même preuve qu'une allégation clinique.
+
+### Le cas de l'origine
+
+« Fabriqué en France » ne dit rien de l'origine des matières premières.
+
+« Karité du Burkina Faso » demande une traçabilité documentée jusqu'au lot.
+
+Une allégation d'origine sans document est un risque, pas un argument.
+
+### Tableau des allégations
+
+| Allégation | Niveau de preuve | Risque |
+|---|---|---|
+| Contient du karité | Composition, traçabilité | Faible |
+| Non raffiné | Procédé documenté | Moyen |
+| Filière équitable | Certification | Moyen |
+| Nourrit en profondeur | Aucune mesure | Élevé |
+| Restaure la barrière | Étude sur peau | Élevé |
+| 100 % naturel | Définition + formule | Moyen |
+
+### La règle de prudence
+
+Une allégation qui ne peut pas être documentée en une page ne doit pas être écrite.
+
+### Un mot sur les odeurs
+
+Une cire jaune peut porter une odeur de miel ou de végétal sec. Un karité non raffiné peut porter une odeur de noisette, de fumée ou de lait. Ces odeurs ne sont pas des défauts en soi, mais elles se combinent avec les huiles et les parfums.
+
+Une formule parfumée construite sans tenir compte de l'odeur de la matière première peut donner un résultat inattendu, parfois jugé désagréable par le panel. Le test olfactif fait partie du contrôle, au même titre que la dureté.
+
+## 36. Le cadre réglementaire : dénominations et évaluations
+
+### Les dénominations INCI
+
+Les ingrédients sont désignés par leur nom INCI, qui assure une compréhension commune entre pays.
+
+Quelques exemples : la cire de candelilla, la cire de carnauba, la cire d'abeille, le beurre de karité.
+
+La dénomination INCI ne dit rien de la qualité ni du grade. Deux produits de même nom INCI peuvent avoir des propriétés différentes.
+
+### Les évaluations de sécurité
+
+Le Cosmetic Ingredient Review a évalué en 1984 plusieurs cires, dont la candelilla, la carnauba, la cire de Japon et la cire d'abeille, et a conclu à un usage sûr dans les conditions cosmétiques.
+
+Ces évaluations sont des points de départ. Elles ne remplacent pas l'évaluation de sécurité du produit fini, qui incombe au responsable de la mise sur le marché.
+
+### Les spécifications alimentaires
+
+Certaines cires ont aussi un usage alimentaire, avec des spécifications propres. La candelilla, par exemple, figure parmi les additifs évalués par le comité mixte d'experts sur les additifs alimentaires.
+
+Ces spécifications ne s'appliquent pas telles quelles en cosmétique, mais elles donnent des repères de pureté.
+
+### Le cas du karité
+
+Le karité est utilisé en cosmétique et en alimentaire. Sa qualité cosmétique dépend du raffinage et des spécifications du fournisseur.
+
+Une fiche technique complète doit inclure la composition, les indices, la teneur en insaponifiables, et les limites microbiologiques.
+
+### Tableau des repères
+
+| Repère | Ce qu'il donne | Ce qu'il ne donne pas |
+|---|---|---|
+| INCI | Nom commun | Qualité |
+| CIR | Sécurité de l'ingrédient | Sécurité du produit |
+| JECFA | Spécifications alimentaires | Applicabilité cosmétique |
+| Fiche technique | Caractéristiques | Comportement en formule |
+
+### La responsabilité
+
+L'évaluation de sécurité du produit fini reste la responsabilité du metteur sur le marché, appuyée par un dossier d'information.
+
+## 37. Les fiches de données de sécurité et la documentation
+
+### Ce qu'il faut obtenir
+
+Pour chaque matière première : la fiche de données de sécurité, la fiche technique, le certificat d'analyse du lot, et le cas échéant le certificat d'origine ou de certification.
+
+### Ce que contient une fiche de données de sécurité
+
+L'identification du produit et du fournisseur, les dangers, la composition, les premiers secours, les mesures de lutte contre l'incendie, les mesures en cas de rejet, la manipulation et le stockage, les contrôles d'exposition, les propriétés physiques et chimiques, la stabilité et la réactivité, les informations toxicologiques et écologiques, l'élimination, le transport, et les informations réglementaires.
+
+### Ce qu'elle ne contient pas
+
+Elle ne contient pas les données de formulation : compatibilité avec les autres ingrédients, comportement à la fusion dans un mélange, cinétique de cristallisation.
+
+Ces données doivent être demandées au fournisseur ou produites en interne.
+
+### Le certificat d'analyse
+
+Il donne, pour un lot précis, les valeurs mesurées des paramètres spécifiés.
+
+C'est le document le plus utile pour le formulateur, parce qu'il décrit le lot réellement utilisé.
+
+### Tableau des documents
+
+| Document | Contenu | Usage |
+|---|---|---|
+| Fiche de données de sécurité | Dangers, manipulation | Sécurité |
+| Fiche technique | Caractéristiques générales | Choix |
+| Certificat d'analyse | Valeurs du lot | Vérification |
+| Certificat d'origine | Provenance | Allégation |
+
+### La règle d'archivage
+
+Chaque lot utilisé doit être relié à son certificat d'analyse, et le numéro de lot doit figurer sur la fiche de fabrication.
+
+Sans ce lien, une réclamation ne peut pas être instruite.
+
+## 38. Le protocole de laboratoire : fusion et coulée
+
+### Objectif
+
+Produire un baume reproductible, avec une histoire thermique contrôlée.
+
+### Matériel
+
+Une balance au dixième de gramme, une plaque chauffante avec agitation magnétique, un thermomètre à sonde, des béchers, des moules ou des pots, un bain froid ou une étuve selon le refroidissement visé.
+
+### Étape 1 : pesée
+
+Peser chaque ingrédient séparément, dans des récipients tarés.
+
+Noter les masses réelles et calculer la somme.
+
+Vérifier que la somme correspond à la masse visée, à la tolérance près.
+
+### Étape 2 : fusion de la phase grasse dure
+
+Chauffer la cire et le beurre ensemble, doucement, sous agitation.
+
+La température ne doit pas dépasser de plus de dix degrés la température de fusion de la cire la plus haute.
+
+Une surchauffe accélère l'oxydation et peut modifier la cristallisation.
+
+### Étape 3 : incorporation de la phase liquide
+
+Ajouter les huiles, préchauffées à la même température, sous agitation.
+
+Homogénéiser jusqu'à ce que la phase soit limpide et sans particules.
+
+Vérifier en lumière rasante.
+
+### Étape 4 : contrôle avant coulée
+
+Vérifier la température, l'aspect, l'absence de particules.
+
+Noter la température exacte de coulée : c'est une donnée de procédé, pas un détail.
+
+### Étape 5 : coulée
+
+Couler dans les contenants, à température ambiante contrôlée.
+
+Éviter les courants d'air, qui créent des gradients.
+
+### Étape 6 : refroidissement
+
+Laisser refroidir sans déplacer, pendant au moins quelques heures.
+
+Noter la température ambiante et, si possible, la courbe de refroidissement d'un témoin.
+
+### Tableau du protocole
+
+| Étape | Paramètre | À noter |
+|---|---|---|
+| Pesée | Masse de chaque ingrédient | Masses réelles |
+| Fusion | Température maximale | Pic atteint |
+| Incorporation | Température d'ajout | Température |
+| Contrôle | Aspect | Observation |
+| Coulée | Température de coulée | Valeur |
+| Refroidissement | Température ambiante | Durée |
+
+### Les erreurs fréquentes
+
+Chauffer trop fort et trop longtemps.
+
+Ajouter les huiles froides dans la cire chaude, ce qui provoque une prise prématurée.
+
+Couler dans un contenant froid, ce qui crée un choc thermique.
+
+Déplacer les pots pendant la prise.
+
+## 39. Les contrôles en cours de fabrication
+
+### Les contrôles de matière
+
+À la réception : vérifier le certificat d'analyse, l'aspect, l'odeur, la date.
+
+À la pesée : vérifier la masse et l'identification de chaque ingrédient.
+
+### Les contrôles de procédé
+
+Température de fusion atteinte.
+
+Température de coulée.
+
+Temps d'agitation.
+
+Température ambiante de refroidissement.
+
+### Les contrôles de produit
+
+Aspect à la sortie du moule.
+
+Dureté après 24 heures.
+
+Fusion après 24 heures.
+
+Aspect après 24 heures, 7 jours, 30 jours.
+
+### Le principe
+
+Un contrôle qui n'est pas noté n'existe pas. Un contrôle noté sans critère n'est pas un contrôle.
+
+Chaque contrôle doit avoir un critère d'acceptation écrit.
+
+### Tableau des contrôles
+
+| Contrôle | Moment | Critère |
+|---|---|---|
+| Réception | À l'arrivée | Conforme au certificat |
+| Pesée | Avant fusion | Masse exacte |
+| Fusion | Pendant | Température cible |
+| Coulée | Avant remplissage | Température cible |
+| Aspect | Après 24 heures | Homogène |
+| Dureté | Après 24 heures | Dans la fourchette |
+| Fusion | Après 24 heures | Dans la fourchette |
+| Stabilité | 7 et 30 jours | Pas de défaut |
+
+### Le cas particulier du grainage
+
+Le grainage apparaît souvent après deux à quatre semaines. Un contrôle à 24 heures ne le voit pas.
+
+Il faut donc un contrôle à 30 jours, et parfois à 90 jours, avant de conclure.
+
+## 40. La fiche de lot
+
+### Pourquoi
+
+La fiche de lot est le document qui relie le produit fini aux matières et aux opérations.
+
+Elle permet de retrouver, en cas de réclamation, ce qui a été utilisé et comment.
+
+### Contenu
+
+Numéro de lot et date. Nom du produit et code. Quantité produite.
+
+Pour chaque ingrédient : nom, fournisseur, numéro de lot, masse pesée.
+
+Pour chaque opération : heure, température, durée, opérateur.
+
+Contrôles : résultats et observations.
+
+Signature de l'opérateur et du vérificateur.
+
+### Le modèle
+
+| Rubrique | Contenu |
+|---|---|
+| Identification | Lot, produit, date |
+| Matières | Nom, fournisseur, lot, masse |
+| Procédé | Heures, températures, durées |
+| Contrôles | Résultats, critères |
+| Observations | Aspect, anomalies |
+| Signatures | Opérateur, vérificateur |
+
+### La règle de traçabilité
+
+Si un lot de matière est retiré du marché par le fournisseur, la fiche de lot doit permettre d'identifier immédiatement les produits finis concernés.
+
+Sans cette capacité, la traçabilité est théorique.
+
+## 41. Exercices
+
+### Exercice 1
+
+Un baume contient 12 % de candelilla, 30 % de karité, 53 % de jojoba et 5 % de tournesol. Quelle est la masse de chaque ingrédient pour 2,5 kilogrammes ?
+
+Réponse : 300 g, 750 g, 1 325 g et 125 g.
+
+### Exercice 2
+
+Un baume de 100 grammes contient 12 grammes de cire. Quel est le pourcentage ? Comment le ramener à 8 % en gardant le reste proportionnel ?
+
+Réponse : 12 %. Pour 8 %, il faut 8 grammes de cire, et 92 grammes répartis proportionnellement entre karité, jojoba et tournesol.
+
+### Exercice 3
+
+Un baume graine après trois semaines. Trois causes possibles. Comment les distinguer ?
+
+Réponse : transition polymorphe, nucléation secondaire due à un gradient thermique, incompatibilité. On distingue par la cinétique, la localisation et la présence ou non d'exsudation.
+
+### Exercice 4
+
+Deux cires, l'une à 70 °C et l'autre à 84 °C, sont mélangées à parts égales. Peut-on dire que la fusion du mélange est 77 °C ?
+
+Réponse : non. La fusion d'un mélange dépend de la miscibilité et de l'eutectique. Elle doit être mesurée.
+
+### Exercice 5
+
+Un baume tient à 25 °C mais s'effondre à 40 °C. Trois options pour améliorer la tenue, avec leur inconvénient.
+
+Réponse : augmenter la cire dure (toucher plus sec), ajouter de la carnauba (coût, tirage), réduire la phase liquide (moins fondant).
+
+### Exercice 6
+
+Un lot présente une pellicule grasse en surface. Quelles mesures avant de conclure ?
+
+Réponse : mesurer la dureté, observer à 30 jours, vérifier la température de stockage, calculer la phase liquide, envisager un essai de reformulation.
+
+### Exercice 7
+
+Un karité raffiné remplace un non raffiné à pourcentage égal. Quelles propriétés peuvent changer ?
+
+Réponse : la cristallisation, la couleur, l'odeur, la stabilité oxydative, la texture.
+
+### Exercice 8
+
+Un client demande un baume « sans cire ». Est-ce possible, et à quel prix ?
+
+Réponse : possible avec des beurres durs et des agents de consistance, mais la tenue à la chaleur et la structure seront limitées. Le compromis doit être explicité.
+
+### Tableau des réponses
+
+| Exercice | Réponse courte |
+|---|---|
+| 1 | 300 / 750 / 1 325 / 125 g |
+| 2 | 12 % ; 8 g + 92 g |
+| 3 | Cinétique, localisation, exsudation |
+| 4 | Non, mesurer |
+| 5 | Cire dure, carnauba, moins de liquide |
+| 6 | Dureté, stockage, phase liquide |
+| 7 | Cristallisation, odeur, stabilité |
+| 8 | Possible, tenue limitée |
+
+## 42. Questions de contrôle
+
+### Sur les matières
+
+1. Quelle est la différence chimique entre une cire et un beurre ?
+
+2. Pourquoi l'huile de jojoba est-elle une cire au sens chimique ?
+
+3. Que mesure l'indice d'acide, et que ne mesure-t-il pas ?
+
+4. Quel est l'ordre de grandeur du point de fusion de la carnauba ?
+
+5. Pourquoi la cire d'abeille donne-t-elle un baume plus fondant que la candelilla à pourcentage égal ?
+
+### Sur la cristallisation
+
+6. Quelles sont les deux étapes de la cristallisation ?
+
+7. Quel est l'effet d'un refroidissement rapide sur la taille des cristaux ?
+
+8. Qu'est-ce que le polymorphisme ?
+
+9. Quelle forme est la plus stable, et comment se manifeste-t-elle ?
+
+10. Pourquoi un baume peut-il grainer après trois semaines ?
+
+### Sur le karité
+
+11. Quels sont les deux acides gras majoritaires du karité ?
+
+12. Quel est le rôle des insaponifiables dans la cristallisation ?
+
+13. Quelle différence de comportement entre un karité raffiné et un non raffiné ?
+
+14. Pourquoi deux lots de karité peuvent-ils donner deux baumes différents ?
+
+### Sur la formulation
+
+15. Quelle est la fenêtre typique cire/beurre/huile pour un baume corporel ?
+
+16. Pourquoi le HLB ne s'applique-t-il pas à un baume anhydre ?
+
+17. Que se passe-t-il si l'on augmente la cire sans ajuster le reste ?
+
+18. Pourquoi la température de coulée doit-elle être notée ?
+
+### Tableau des réponses
+
+| Question | Réponse courte |
+|---|---|
+| 1 | Ester contre triglycéride |
+| 2 | Esters d'acides et d'alcools longs |
+| 3 | Acides libres ; pas la cristallisation |
+| 4 | 82–86 °C |
+| 5 | Fusion plus basse, réseau plus souple |
+| 6 | Nucléation et croissance |
+| 7 | Cristaux petits et nombreux |
+| 8 | Plusieurs arrangements cristallins |
+| 9 | Bêta, cristaux plus grands, texture grenue |
+| 10 | Transition polymorphe |
+| 11 | Stéarique et oléique |
+| 12 | Modulation de la nucléation et de la croissance |
+| 13 | Cristallisation et stabilité différentes |
+| 14 | Composition et histoire thermique |
+| 15 | 10–20 / 20–40 / 40–65 |
+| 16 | Pas d'interface eau-huile |
+| 17 | Baume plus dur, toucher plus sec |
+| 18 | Elle détermine la cristallisation |
+
+## 43. FAQ
+
+### 1. Peut-on remplacer la cire d'abeille par la candelilla à pourcentage égal ?
+
+Non. La candelilla a un point de fusion plus haut et un réseau plus fin. À pourcentage égal, le baume est plus dur et moins fondant. Il faut ajuster puis mesurer.
+
+### 2. Pourquoi mon baume est-il granuleux au bout de deux semaines ?
+
+Le plus souvent, une transition polymorphe vers une forme plus stable, avec croissance des cristaux. Le refroidissement et le stockage sont les premiers facteurs à examiner.
+
+### 3. Peut-on empêcher le grainage par un additif ?
+
+Certains additifs modifient la cristallisation, mais aucun ne garantit l'absence de grainage. Le plus efficace reste de contrôler le refroidissement et de choisir des matières régulières.
+
+### 4. Le karité raffiné est-il moins bon ?
+
+Il est plus régulier et plus stable, mais moins riche en insaponifiables. « Meilleur » dépend de l'objectif : régularité industrielle ou richesse sensorielle.
+
+### 5. Faut-il chauffer au-delà du point de fusion de la cire la plus haute ?
+
+Oui, mais pas beaucoup au-delà. Dix degrés au-dessus suffisent généralement. Une surchauffe prolongée oxyde les huiles et peut modifier la cristallisation.
+
+### 6. Pourquoi mon baume sue-t-il l'huile ?
+
+Le réseau cristallin ne retient plus la phase liquide : teneur en solide insuffisante, cristaux trop grands, ou excès d'huile. La reformulation ou le refroidissement sont les leviers.
+
+### 7. Peut-on utiliser un baume comme base d'actifs ?
+
+Oui, mais il faut vérifier la compatibilité : un actif polaire peut se séparer d'une phase anhydre, ou provoquer une exsudation.
+
+### 8. Combien de temps faut-il attendre avant de juger un baume ?
+
+Au moins 24 heures pour la structure, une semaine pour la surface, et un mois pour le grainage.
+
+### 9. Un baume peut-il être « hydratant » ?
+
+Un baume anhydre ne contient pas d'eau. Il peut réduire la perte d'eau et donner une sensation de confort, mais le mot « hydratant » doit être employé avec précaution.
+
+### 10. Faut-il un conservateur ?
+
+Un baume anhydre n'a pas besoin de conservateur pour la croissance microbienne, à condition d'être protégé de l'eau. Mais une contamination à la fabrication reste possible, et l'hygiène de production est essentielle.
+
+## 44. Glossaire
+
+### Cire
+
+Ester d'acide gras et d'alcool à longue chaîne, solide à température ambiante, structurant en formule anhydre.
+
+### Beurre
+
+Mélange de triglycérides solide à température ambiante, riche en acides gras saturés.
+
+### Polymorphisme
+
+Capacité d'une substance à cristalliser en plusieurs formes, avec des propriétés différentes.
+
+### Nucléation
+
+Apparition de germes cristallins stables dans une phase fondue ou surfondue.
+
+### Surfusion
+
+État d'un liquide maintenu en dessous de sa température de fusion sans cristalliser.
+
+### Eutectique
+
+Composition et température les plus basses auxquelles un mélange est entièrement liquide.
+
+### Teneur en solide
+
+Proportion de matière cristalline à une température donnée.
+
+### Grainage
+
+Apparition de cristaux perceptibles à la surface ou dans la masse d'un produit.
+
+### Exsudation
+
+Séparation d'une phase liquide à la surface ou dans la masse.
+
+### Pénétrométrie
+
+Mesure de la profondeur de pénétration d'un corps normalisé dans un échantillon.
+
+### Insaponifiable
+
+Fraction d'une matière grasse qui ne se transforme pas en savon lors de la saponification.
+
+### Indice d'acide
+
+Masse de potasse nécessaire pour neutraliser les acides libres d'un gramme de matière grasse.
+
+### Indice de saponification
+
+Masse de potasse nécessaire pour saponifier un gramme de matière grasse.
+
+### Histoire thermique
+
+Ensemble des températures subies par un produit, de la fusion au stockage.
+
+### Fenêtre d'usage
+
+Domaine de composition dans lequel un produit tient ses propriétés.
+
+## 45. Plan de séance
+
+### Séquence 1 : la question du réseau (20 minutes)
+
+Ouvrir avec trois baumes : un lisse, un granuleux, un qui a exsudé.
+
+Demander : qu'est-ce qui diffère ? Puis : qu'est-ce qui, dans la formule ou dans le procédé, peut produire ces différences ?
+
+L'objectif est de faire émerger l'idée de réseau cristallin avant de la nommer.
+
+### Séquence 2 : les quatre familles (30 minutes)
+
+Cire, huile, beurre, cire liquide.
+
+Manipulation : cinq coupelles, cinq matières, observation à température ambiante, puis au contact de la main.
+
+### Séquence 3 : les cires, une par une (45 minutes)
+
+Candelilla, carnauba, abeille, riz, tournesol.
+
+Pour chacune : origine, fusion, dureté, rôle, limite, point de vigilance.
+
+### Séquence 4 : le mélange et l'eutectique (30 minutes)
+
+Démonstration : deux cires, trois mélanges, mesure approximative de la fusion par banc chauffant.
+
+Discussion : pourquoi le mélange ne fond pas à la moyenne.
+
+### Séquence 5 : la cristallisation (40 minutes)
+
+Nucléation, croissance, polymorphisme.
+
+Démonstration : deux coulées identiques, l'une refroidie à l'air, l'autre sur plaque froide. Observation à 24 heures.
+
+### Séquence 6 : le karité (35 minutes)
+
+Composition, insaponifiables, polymorphisme, raffiné contre non raffiné.
+
+### Séquence 7 : les défauts (30 minutes)
+
+Grainage, blanchiment, exsudation. Trois échantillons réels si possible.
+
+Exercice de diagnostic en petits groupes.
+
+### Séquence 8 : formuler et calculer (40 minutes)
+
+Chaque groupe compose une formule dans la fenêtre d'usage, calcule les masses pour 100 grammes et pour 1 kilogramme.
+
+### Séquence 9 : contrôler et conclure (25 minutes)
+
+Protocole, contrôles, fiche de lot. Synthèse et transition vers la partie suivante.
+
+### Préparation matérielle de la séance
+
+Six béchers de 250 millilitres, une plaque chauffante avec agitation, deux thermomètres à sonde, une balance au dixième, cinq coupelles de verre, un banc chauffant, un pénétromètre ou, à défaut, un test de pénétration simplifié avec une aiguille et une masse calibrée.
+
+Prévoir deux heures de préparation : les cires doivent être pesées à l'avance, les beurres sortis du froid, les pots étiquetés, et les fiches de lot imprimées.
+
+Un atelier sans fiches imprimées se termine toujours par des observations non notées, et donc perdues.
+
+### Tableau du plan
+
+| Séquence | Thème | Durée |
+|---|---|---|
+| 1 | Question du réseau | 20 min |
+| 2 | Quatre familles | 30 min |
+| 3 | Les cires | 45 min |
+| 4 | Mélange et eutectique | 30 min |
+| 5 | Cristallisation | 40 min |
+| 6 | Karité | 35 min |
+| 7 | Défauts | 30 min |
+| 8 | Formuler | 40 min |
+| 9 | Contrôler | 25 min |
+| — | Total | 4 h 55 |
+
+## 46. Synthèse et transition
+
+### Cinq idées à retenir
+
+Première idée : une cire est un ester, un beurre est un triglycéride. La différence n'est pas sémantique, elle détermine le comportement.
+
+Deuxième idée : le point de fusion d'un mélange n'est pas une moyenne. Il se mesure.
+
+Troisième idée : la cristallisation se joue en deux étapes, et la vitesse de refroidissement décide de la taille des cristaux, donc de la texture.
+
+Quatrième idée : le karité est un système cristallin à part entière, avec ses formes polymorphes et ses insaponifiables.
+
+Cinquième idée : les défauts — grainage, blanchiment, exsudation — ont des causes distinctes et des diagnostics distincts.
+
+### Ce qui reste ouvert
+
+La relation entre structure cristalline et perméabilité au film n'est pas entièrement élucidée. La partie précédente a montré comment mesurer l'occlusion ; cette partie montre comment la construire ; mais le lien fin entre morphologie et performance reste un sujet de recherche.
+
+### Vers la partie suivante
+
+La partie suivante est un atelier : construire un baume et une crème protectrice, avec les outils des deux premières parties.
+
+On y appliquera :
+
+- le calcul de formule et la balance de matière ;
+- le protocole de fusion et de coulée ;
+- le contrôle de la dureté et de la fusion ;
+- le test gravimétrique pour évaluer le film ;
+- la rédaction d'un compte rendu qui reste dans les limites de ce qui a été mesuré.
+
+### Une phrase de transition
+
+Une formule n'est pas une recette : c'est une hypothèse sur un comportement, qu'il faut ensuite vérifier.
+
+## 47. Trois baumes comparés
+
+### Le baume A
+
+Formule : 12 % candelilla, 30 % karité, 53 % jojoba, 5 % tournesol.
+
+Observations à 24 heures : surface lisse, brillance modérée, dureté ferme.
+
+À 30 jours : léger grainage au centre, pas d'exsudation.
+
+Interprétation : réseau fin mais gradient thermique au centre. Piste : refroidissement plus contrôlé.
+
+### Le baume B
+
+Formule : 8 % candelilla, 4 % carnauba, 32 % karité, 51 % jojoba, 5 % tournesol.
+
+Observations à 24 heures : surface plus dure, brillance plus élevée.
+
+À 30 jours : pas de grainage, mais toucher jugé « cireux » par le panel.
+
+Interprétation : la carnauba apporte la tenue et le brillant, au prix du toucher. Piste : réduire la carnauba, augmenter le karité.
+
+### Le baume C
+
+Formule : 10 % candelilla, 25 % karité, 10 % beurre de mangue, 50 % jojoba, 5 % tournesol.
+
+Observations à 24 heures : surface lisse, dureté moyenne.
+
+À 30 jours : exsudation légère sur le bord.
+
+Interprétation : phase liquide trop élevée pour la teneur en solide. Piste : réduire l'huile, augmenter la cire, ou ajouter du kokum.
+
+### Tableau comparatif
+
+| Baume | Cire | Beurre | Défaut observé | Piste |
+|---|---|---|---|---|
+| A | 12 % | 30 % | Grainage central | Refroidissement |
+| B | 12 % | 32 % | Toucher cireux | Moins de carnauba |
+| C | 10 % | 35 % | Exsudation | Moins d'huile |
+
+### La leçon
+
+Trois formules proches, trois défauts différents. La différence ne vient pas du pourcentage total de matière grasse, mais de la répartition et du procédé.
+
+## 48. Le baume qui a grainé en trois semaines
+
+### Le cas
+
+Une petite série de baumes à la lavande est jugée parfaite à la sortie. Trois semaines plus tard, les pots présentent un grain visible au centre et un toucher rugueux.
+
+### Enquête
+
+Première observation : le grain est localisé au centre des pots, pas sur les bords.
+
+Deuxième observation : les pots stockés dans un local à 28 °C sont plus touchés que ceux stockés à 20 °C.
+
+Troisième observation : le lot de karité utilisé cette fois provenait d'un fournisseur différent.
+
+### Hypothèses
+
+Hypothèse 1 : gradient thermique au refroidissement, favorisant une croissance cristalline au centre.
+
+Hypothèse 2 : karité plus riche en composés polaires, cristallisant plus lentement.
+
+Hypothèse 3 : combinaison des deux.
+
+### Vérifications
+
+Un essai avec le karité précédent, à procédé identique : grainage réduit mais non nul.
+
+Un essai avec le nouveau karité, refroidissement contrôlé : grainage réduit.
+
+Un essai avec les deux changements : pas de grainage à 30 jours.
+
+### Conclusion
+
+Les deux facteurs contribuaient. Le changement de fournisseur a abaissé le seuil, le refroidissement a fait le reste.
+
+### Ce que le cas enseigne
+
+Un défaut a rarement une cause unique.
+
+La traçabilité des lots est un outil de diagnostic, pas seulement une obligation.
+
+Un essai qui ne change qu'un facteur à la fois est plus long, mais il permet de conclure.
+
+### Tableau des essais
+
+| Essai | Karité | Refroidissement | Grainage à 30 jours |
+|---|---|---|---|
+| Référence | Ancien | Atelier | Faible |
+| 1 | Nouveau | Atelier | Marquée |
+| 2 | Ancien | Contrôlé | Aucun |
+| 3 | Nouveau | Contrôlé | Aucun |
+
+## 49. Ce que cette partie ne couvre pas
+
+### Les émusions
+
+Un baume anhydre n'est pas une crème. Les crèmes, qui contiennent de l'eau, obéissent à d'autres règles : émulsifiants, stabilité de l'interface, conservateurs.
+
+Cette partie ne traite pas ces questions.
+
+### La sécurité du produit fini
+
+L'évaluation de sécurité, les tests de tolérance cutanée et les dossiers réglementaires ne sont pas traités ici.
+
+### Les actifs
+
+L'incorporation d'actifs, leur stabilité et leur libération ne sont pas couvertes.
+
+### La production industrielle
+
+Les équipements de production, le changement d'échelle, et les contraintes de ligne sont évoqués mais pas détaillés.
+
+### La mesure sensorielle formalisée
+
+Le vocabulaire du toucher est présenté, mais un panel entraîné et une méthode d'analyse sensorielle complète ne sont pas décrits.
+
+### Tableau du périmètre
+
+| Sujet | Couvert | Renvoi |
+|---|---|---|
+| Cires et beurres | Oui | — |
+| Cristallisation | Oui | — |
+| Émulsions | Non | Autres formations |
+| Actifs | Non | Autres formations |
+| Sécurité | Non | Dossier réglementaire |
+| Sensoriel formalisé | Partiellement | Méthodes sensorielles |
+
+## 50. Trois questions avant de commencer l'atelier
+
+### Première question
+
+Quel est le geste attendu par l'utilisateur : prélever avec les doigts, appliquer avec un bâton, masser ?
+
+Un baume prélevé au doigt peut être plus mou qu'un baume en stick. Le format impose la dureté.
+
+### Deuxième question
+
+Dans quelles conditions le produit sera-t-il stocké ?
+
+Un produit vendu en climat chaud doit tenir à 40 °C. Un produit vendu en Europe du Nord peut se permettre d'être plus fondant.
+
+### Troisième question
+
+Quelle est la promesse sensorielle ?
+
+Un baume « riche » et un baume « sec » n'ont pas la même formule, même s'ils ont la même fonction.
+
+### Tableau
+
+| Question | Ce qu'elle détermine | Conséquence |
+|---|---|---|
+| Geste | Dureté | Ratio cire |
+| Stockage | Tenue | Fusion |
+| Promesse | Toucher | Choix du beurre |
+
+### La règle
+
+Ces trois questions doivent être posées avant la première pesée. Une formule composée sans ces réponses sera révisée au moins deux fois.
+
+## 51. Six mots des résultats
+
+### Dur
+
+Le produit résiste à la pression du doigt. Il peut être cassant ou plastique.
+
+### Cassant
+
+Le produit se fracture au lieu de se déformer. Souvent lié à un excès de cire dure.
+
+### Granuleux
+
+Le produit présente des grains perceptibles. Signe d'une cristallisation hétérogène.
+
+### Lisse
+
+Le produit présente une surface continue, sans aspérités. Signe d'un réseau fin et régulier.
+
+### Fondant
+
+Le produit fond rapidement au contact. Lié à une fusion basse et à une teneur en solide qui chute vite.
+
+### Collant
+
+Le produit adhère et retient. Peut venir d'une phase grasse riche en insaponifiables, ou de polymères.
+
+### Tableau
+
+| Mot | Ce qu'il décrit | Cause fréquente |
+|---|---|---|
+| Dur | Résistance | Teneur en solide élevée |
+| Cassant | Fracture | Excès de cire dure |
+| Granuleux | Hétérogénéité | Cristallisation irrégulière |
+| Lisse | Continuité | Réseau fin |
+| Fondant | Cinétique de fusion | Fusion basse |
+| Collant | Adhérence | Insaponifiables, polymères |
+
+### La règle d'usage
+
+Un mot de résultat doit être accompagné d'une cause probable et d'une action. Sans cela, il décrit une impression, pas un état.
+
+## 52. Un exercice de rédaction
+
+### Les données
+
+Un baume contient 12 % de candelilla, 30 % de karité, 53 % de jojoba, 5 % de tournesol.
+
+La dureté mesurée après 24 heures est de 145 unités de pénétration, contre 180 pour le témoin commercial.
+
+La fusion mesurée est de 68 °C en début et 74 °C en fin.
+
+À 30 jours, un grain léger est observé au centre.
+
+### La phrase correcte
+
+« Le baume présente une dureté supérieure au témoin commercial (145 contre 180 unités de pénétration, mesurées après 24 heures dans les mêmes conditions), une fusion comprise entre 68 et 74 °C, et un grain léger au centre à 30 jours, sans exsudation. »
+
+### La phrase incorrecte
+
+« Le baume est plus dur que le témoin et reste stable, avec une texture parfaite. »
+
+### Pourquoi
+
+La seconde phrase ne donne pas les nombres, ne précise pas les conditions, et qualifie de « parfaite » une texture qui présente un grain.
+
+### Tableau
+
+| Élément | Phrase correcte | Phrase incorrecte |
+|---|---|---|
+| Dureté | Chiffrée | Qualitative |
+| Fusion | Plage | Absente |
+| Défaut | Mentionné | Nié |
+| Conditions | Précisées | Absentes |
+
+## 53. Vérifier les instruments
+
+### Le pénétromètre
+
+Vérifier la géométrie de l'aiguille, la masse appliquée, la durée, et la température de l'échantillon.
+
+Un pénétromètre mal nivelé donne des valeurs dispersées.
+
+### Le banc chauffant
+
+Vérifier l'étalonnage avec une substance de référence, et la vitesse de montée en température.
+
+Une montée trop rapide surestime le point de fusion.
+
+### La balance
+
+Vérifier le zéro, la réponse à un poids étalon, et la dérive.
+
+### Le thermomètre
+
+Vérifier au point de glace et, si possible, à une seconde température de référence.
+
+### Tableau
+
+| Instrument | Vérification | Fréquence |
+|---|---|---|
+| Pénétromètre | Géométrie, niveau | Avant chaque série |
+| Banc chauffant | Étalonnage, vitesse | Mensuelle |
+| Balance | Zéro, étalon, dérive | Avant chaque pesée |
+| Thermomètre | Point de glace | Mensuelle |
+
+## 54. Le dossier de l'essai
+
+### Contenu
+
+La formule et les masses pesées.
+
+Les fiches techniques et certificats d'analyse des matières.
+
+Les paramètres de procédé : températures, durées, refroidissement.
+
+Les observations : aspect à 24 heures, 7 jours, 30 jours.
+
+Les mesures : dureté, fusion.
+
+Les photographies.
+
+### La conservation
+
+Un échantillon de chaque lot doit être conservé, dans les mêmes conditions que le produit commercial, pendant la durée de vie déclarée.
+
+### Tableau
+
+| Document | Rôle | Durée |
+|---|---|---|
+| Formule | Traçabilité | Vie du produit |
+| Certificats | Qualité des matières | Vie du produit |
+| Paramètres | Reproductibilité | Vie du produit |
+| Observations | Diagnostic | Vie du produit |
+| Échantillons | Vérification | Durée de vie |
+
+## 55. Trois pièges de comparaison entre cires
+
+### Premier piège : comparer à pourcentage égal
+
+Remplacer une cire par une autre à pourcentage égal revient à changer deux variables : la nature de la cire et la quantité de phase structurante réelle.
+
+Une cire à haut point de fusion structure davantage à masse égale, parce que sa fraction cristalline à température ambiante est plus élevée.
+
+### Deuxième piège : comparer des lots différents
+
+Deux cires de même nom, de deux fournisseurs, peuvent différer par la distribution des chaînes, l'indice d'acide et la couleur.
+
+Une comparaison valide se fait avec des certificats d'analyse connus et, idéalement, avec des échantillons mesurés dans la même série.
+
+### Troisième piège : comparer des procédés différents
+
+Une cire refroidie lentement et une cire refroidie rapidement ne donnent pas le même réseau, même à formule identique.
+
+Comparer deux cires dans deux procédés différents, c'est comparer deux effets simultanément.
+
+### Tableau
+
+| Piège | Variable cachée | Correction |
+|---|---|---|
+| Pourcentage égal | Fraction cristalline | Raisonner en teneur en solide |
+| Lots différents | Composition | Certificats, même série |
+| Procédés différents | Histoire thermique | Procédé standardisé |
+
+## 56. Cinq questions du laboratoire
+
+### Première question
+
+Pourquoi le baume d'hier est-il plus dur que celui d'aujourd'hui ?
+
+Vérifier la température de coulée, la température ambiante, la vitesse de refroidissement, et le lot de cire.
+
+### Deuxième question
+
+Pourquoi le baume sent-il différemment ?
+
+Vérifier l'oxydation des huiles, la température de fusion atteinte, et la durée de chauffe.
+
+### Troisième question
+
+Peut-on remplacer la carnauba par de la candelilla sans changer le toucher ?
+
+Non. Il faut ajuster le pourcentage et mesurer.
+
+### Quatrième question
+
+Combien de temps conserver un échantillon ?
+
+Pendant toute la durée de vie déclarée du produit, et au moins jusqu'à la fin de la commercialisation du lot.
+
+### Cinquième question
+
+Que faire d'un lot qui graine ?
+
+Identifier la cause, documenter, décider entre reformulation, reprise ou retrait. Ne pas masquer.
+
+### Tableau
+
+| Question | Vérification | Décision |
+|---|---|---|
+| Dureté variable | Températures, lot | Standardiser |
+| Odeur | Oxydation, chauffe | Reformuler |
+| Substitution | Mesure | Ajuster |
+| Conservation | Durée de vie | Archiver |
+| Grainage | Cause | Documenter |
+
+## 57. Une dernière vérification de cohérence
+
+### Dix questions
+
+Un : la formule totalise-t-elle 100 % ?
+
+Deux : les masses pesées correspondent-elles aux pourcentages ?
+
+Trois : la température de fusion maximale est-elle notée ?
+
+Quatre : la température de coulée est-elle notée ?
+
+Cinq : le refroidissement est-il décrit ?
+
+Six : la dureté a-t-elle été mesurée dans des conditions standardisées ?
+
+Sept : la fusion a-t-elle été mesurée par une méthode précisée ?
+
+Huit : les observations à 30 jours existent-elles ?
+
+Neuf : les certificats d'analyse des lots sont-ils archivés ?
+
+Dix : les allégations du produit sont-elles soutenues par des documents ?
+
+### Tableau
+
+| Question | Document | Si non |
+|---|---|---|
+| 1 | Formule | Recalculer |
+| 2 | Pesée | Refaire |
+| 3 | Procédé | Compléter |
+| 4 | Procédé | Compléter |
+| 5 | Procédé | Décrire |
+| 6 | Mesure | Mesurer |
+| 7 | Mesure | Préciser |
+| 8 | Observation | Observer |
+| 9 | Dossier | Archiver |
+| 10 | Allégation | Retirer ou documenter |
+
+### La règle finale
+
+Une formule est complète quand elle peut être reproduite par quelqu'un d'autre, avec le même résultat dans les limites de tolérance annoncées.
+
+Tant que ce n'est pas le cas, c'est un essai, pas une formule.
+
+## 58. Dix phrases à retenir
+
+Une cire est un ester, un beurre est un triglycéride : c'est la structure qui décide du comportement, pas le nom commercial.
+
+Le point de fusion d'un mélange ne se calcule pas, il se mesure.
+
+Un réseau cristallin fin retient l'huile ; un réseau grossier la laisse partir.
+
+La vitesse de refroidissement est un paramètre de formule, même si elle ne figure pas dans la formule.
+
+Le grainage est une évolution thermodynamique, pas une contamination.
+
+Le karité n'est pas un ingrédient inerte : c'est un système cristallin avec ses formes et ses insaponifiables.
+
+Deux lots d'une même matière peuvent donner deux produits différents ; la traçabilité est un outil technique.
+
+Le HLB n'a pas de sens dans un baume anhydre, parce qu'il n'y a pas d'interface eau-huile à stabiliser.
+
+Une allégation sans document est un risque, pas un argument.
+
+Une formule est complète quand une autre personne peut la reproduire avec le même résultat.
+
+### La dernière vérification
+
+Si l'une de ces dix phrases surprend encore, la partie correspondante mérite une seconde lecture. Elles ne résument pas le contenu : elles indiquent ce qui doit rester quand les détails seront oubliés.
+
+### Ce que l'atelier demandera
+
+L'atelier de la partie suivante ne demandera pas de réciter ces phrases. Il demandera de les appliquer : composer une formule, la couler, l'observer, la mesurer, et écrire ce qui a été fait sans dépasser ce qui a été montré.
+
+C'est là que la formation devient une compétence.
+
+## Références — F05 P02
+
+**de Clermont-Gallerande H., Pense-Lheritier A. M., Roulleau M. et al.** — Étude du comportement des cires végétales dans les rouges à lèvres : analyse calorimétrique, fermeté et formule. OCL — Oilseeds and fats, Crops and Lipids, 2022 ; 29 : article 19. DOI 10.1051/ocl/2022010.
+
+**Ray J., Smith K. W., Bhaggan K. et al.** — Shea butter stearin: polymorphism and the influence of polar compounds on crystallisation. European Journal of Lipid Science and Technology, 2013 ; 115 (10) : 1094–1106. DOI 10.1002/ejlt.201200434.
+
+**Cosmetic Ingredient Review** — Final report on the safety assessment of candelilla wax, carnauba wax, Japan wax and beeswax. International Journal of Toxicology, 1984 ; 3 (3) : 1–41. DOI 10.3109/10915818409010515.
+
+**JECFA** — Candelilla wax, spécifications monographiques, 65e réunion du comité mixte FAO/OMS d'experts sur les additifs alimentaires, 2005.
+
+**Ramírez M. et al.** — Vegetal waxes in cosmetic formulation: composition, thermal behaviour and applications. Molecules, 2022 ; 27 (12) : 3735. DOI 10.3390/molecules27123735.
+
+**Ghazani S. M., Marangoni A. G.** — Molecular and solid-state structure of fats and oils. Annual Review of Food Science and Technology, 2021. DOI 10.1146/annurev-food-070620-022551.
+
+**Wille R. L., Lutton E. S.** — Polymorphism of cocoa butter. Journal of the American Oil Chemists' Society, 1966. DOI 10.1007/BF02641273.
+
+**ISO/TR 18811:2018** — Cosmétiques : lignes directrices pour l'évaluation de la stabilité des produits cosmétiques.
+
+**Règlement (UE) n° 655/2013** — critères communs pour la justification des allégations relatives aux produits cosmétiques.
+
+### Note d'usage
+
+Les points de fusion, indices d'acide et de saponification cités proviennent des fiches techniques et de la littérature. Les compositions du karité sont des moyennes publiées, avec une variabilité réelle selon l'origine et le lot.
+
+Les exemples de formules et les valeurs de dureté sont des illustrations pédagogiques, non des résultats d'essais publiés. Toute valeur doit être vérifiée sur le lot effectivement utilisé.
