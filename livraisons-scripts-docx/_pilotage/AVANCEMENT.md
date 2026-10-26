@@ -404,3 +404,4 @@ Notes :
 - **F08 P06 — validation utilisateur (FR)** : « Oui et continue ». Passage à la traduction FA (sections 1 à 69, annexes FA-only si nécessaire).
 - **F08 P06 FA lot A (sections 1 à 8)** rédigé dans `/home/user/work/f08p06/fa_a.md` (16 427 caractères). Reste : lots FA B (9–18), C (19–30), D (31–42), E (43–55), F (56–69), annexes FR A–I à traduire, puis assemblage, DOCX, decks, PPTX.
 - **F08 P06 FA lot B (sections 9 à 18)** rédigé dans `/home/user/work/f08p06/fa_b.md` (18 357 caractères). Reste : lots FA C (19–30), D (31–42), E (43–55), F (56–69), annexes FR A–I à traduire, assemblage, DOCX, decks, PPTX.
+- **F08 P06 FA lot C (sections 19 à 30)** rédigé dans `/home/user/work/f08p06/fa_c.md`. Reste : lots FA D (31–42), E (43–55), F (56–69), annexes FR A–I, assemblage, DOCX, decks, PPTX.
