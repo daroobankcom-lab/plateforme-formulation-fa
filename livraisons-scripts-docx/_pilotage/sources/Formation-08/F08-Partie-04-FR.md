@@ -538,7 +538,7 @@ Les exercices suivants utilisent des valeurs d'exemple. Chaque solution donne l'
 
 **Analyse.** Le calcul doit être refait sur l'actif. A apporte 6,0 × 0,70 = 4,2 g d'actif ; B apporte 4,0 × 0,50 = 2,0 g. HLB = (4,2 × 14 + 2,0 × 4) ÷ 6,2 = (58,8 + 8,0) ÷ 6,2 = 66,8 ÷ 6,2 = **10,8**.
 
-Le HLB réel est donc 10,8 et non 10,0 : l'écart de 0,8 vient d'une confusion entre produit et actif. La formule était trop lipophile, et la séparation est cohérente avec un écart de cette taille, si la zone de stabilité est étroite.
+Le HLB réel est donc 10,8 et non 10,0 : l'écart de 0,8 vient d'une confusion entre produit et actif. La formule était donc plus hydrophile que prévu (un HLB plus élevé signifie un tensioactif plus hydrosoluble), et la séparation est cohérente avec un écart de cette taille, si la zone de stabilité est étroite.
 
 **Démarche proposée.** Refaire la formule sur l'actif, puis réaliser un balayage autour de 10,0 pour retrouver la zone réelle. Ne pas corriger la séparation par une dose supplémentaire de tensioactif avant d'avoir corrigé le calcul.
 
