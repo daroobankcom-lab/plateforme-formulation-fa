@@ -1,0 +1,495 @@
+{
+ "formation": "Formation 06 / 31 · Épaississants, gommes et rhéologie",
+ "footer": "Formation 06 · Partie 02 / 04 · Xanthane, sclérotique, HEC : comparaison",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Xanthane, sclérotique, HEC : comparer sans se tromper",
+   "subtitle": "Structure, hydratation, électrolytes, pH, coût : six critères et une méthode pour choisir",
+   "meta": "Partie 02 / 04 · 2 h 15 · Comparaison chiffrée et arbre de décision",
+   "notes": "Ouvrir sur trois pots de gel identiques à l'œil : le choix se fait dans la fiche technique, pas dans le pot."
+  },
+  {
+   "type": "photo",
+   "image": "f01-banc-formulation.jpg",
+   "title": "Trois poudres, un même geste",
+   "caption": "La même cuillère, la même eau, le même agitateur : ce sont les différences de structure qui produiront les écarts.",
+   "notes": "Faire nommer les trois poudres avant d'en donner les familles chimiques."
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Trois chimies, trois mécanismes",
+   "subtitle": "Ce que la poudre fait dans l'eau",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Trois familles en une page",
+   "bullets": [
+    "Xanthane : polysaccharide anionique issu de fermentation, très rhéofluidifiant",
+    "Sclérotique : polysaccharide fongique, rendement élevé, seuil marqué",
+    "HEC : cellulose modifiée non ionique, comportement plus doux, moins sensible aux ions"
+   ],
+   "size": 17,
+   "note": "Anionique = sensible aux ions ; non ionique = tolérant ; c'est la première clé de choix.",
+   "notes": "Insister : la charge est le premier critère, avant la viscosité."
+  },
+  {
+   "type": "table",
+   "title": "Structure et conséquences",
+   "head": [
+    "Famille",
+    "Charge",
+    "Conséquence directe",
+    "Point faible"
+   ],
+   "rows": [
+    [
+     "Xanthane",
+     "anionique",
+     "excellent au repos, stable en pH",
+     "sensible au sel"
+    ],
+    [
+     "Sclérotique",
+     "non ionique",
+     "tolère les ions, seuil élevé",
+     "hydratation lente"
+    ],
+    [
+     "HEC",
+     "non ionique",
+     "tolérant, doux en bouche",
+     "mousse, moins efficace"
+    ]
+   ],
+   "size": 11,
+   "note": "Aucune famille n'est « meilleure » : chacune a une fenêtre.",
+   "notes": "Faire associer chaque point faible à un type de produit."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Hydrater : le vrai temps de travail",
+   "subtitle": "",
+   "notes": ""
+  },
+  {
+   "type": "figure",
+   "title": "Trois cinétiques, un même protocole",
+   "image": "f06-cinetique-hydratation.png",
+   "caption": "À trente minutes, le xanthane atteint environ un quart de sa viscosité finale : mesurer trop tôt, c'est mesurer un autre produit.",
+   "notes": "Faire lire les valeurs à 30 min et à 24 h pour chaque courbe."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois vitesses, trois stratégies",
+   "bullets": [
+    "Xanthane : montée rapide, palier long — pré-dispersion et versement en pluie",
+    "Sclérotique : montée plus lente, réseau qui se construit longtemps — laisser reposer",
+    "HEC : montée intermédiaire, mousse au versement — disperser lentement, dégazer"
+   ],
+   "size": 17,
+   "note": "La stratégie de dispersion dépend de la cinétique, pas de l'habitude.",
+   "notes": "Faire écrire la stratégie de dispersion du produit que chacun fabrique."
+  },
+  {
+   "type": "table",
+   "title": "Protocole de dispersion comparé",
+   "head": [
+    "Étape",
+    "Xanthane",
+    "Sclérotique",
+    "HEC"
+   ],
+   "rows": [
+    [
+     "Pré-dispersion",
+     "dans un polyol",
+     "dans un polyol ou à sec",
+     "à sec, lentement"
+    ],
+    [
+     "Versement",
+     "en pluie, vortex court",
+     "en pluie, agitation douce",
+     "en pluie fine"
+    ],
+    [
+     "Temps d'hydratation",
+     "60 à 120 min",
+     "90 à 180 min",
+     "30 à 60 min"
+    ],
+    [
+     "Dégazage",
+     "repos 24 h",
+     "repos 24 h",
+     "repos + vide"
+    ]
+   ],
+   "size": 11,
+   "note": "Les temps sont des ordres de grandeur à confirmer sur votre produit.",
+   "notes": "Ces temps sont ceux du protocole de la partie 03."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Électrolytes : le test qui tranche",
+   "subtitle": "",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Viscosité (mPa·s) selon le sel, à viscosité iso en eau",
+   "head": [
+    "Système",
+    "0 %",
+    "0,1 %",
+    "0,5 %",
+    "1 %",
+    "2 %"
+   ],
+   "rows": [
+    [
+     "Xanthane 0,35 %",
+     "12 000",
+     "11 500",
+     "9 800",
+     "7 200",
+     "6 000"
+    ],
+    [
+     "Sclérotique 0,30 %",
+     "12 200",
+     "12 000",
+     "11 600",
+     "11 000",
+     "10 200"
+    ],
+    [
+     "HEC 1,5 %",
+     "11 800",
+     "11 700",
+     "11 400",
+     "11 000",
+     "10 800"
+    ],
+    [
+     "Carbomère 0,25 %",
+     "11 900",
+     "9 400",
+     "6 100",
+     "3 100",
+     "1 500"
+    ]
+   ],
+   "size": 11,
+   "note": "Données simulées pour l'atelier : la tendance est robuste, les valeurs doivent être refaites chez vous.",
+   "notes": "Faire calculer le pourcentage de perte pour chaque ligne : c'est l'exercice clé."
+  },
+  {
+   "type": "bullets",
+   "title": "Lire le tableau en trois phrases",
+   "bullets": [
+    "Le xanthane perd 40 % à 1 % de sel : acceptable en produit peu chargé, risqué au-delà",
+    "La sclérotique et le HEC perdent moins de 12 % : ce sont les options des formules salines",
+    "Le carbomère s'effondre au-delà de 0,5 % : il n'est pas fait pour les milieux ioniques"
+   ],
+   "size": 17,
+   "note": "Un gel « qui ne tient pas » en formule saline n'est presque jamais un défaut de dosage.",
+   "notes": "Faire raconter un échec de gel en milieu salin."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "pH et température",
+   "subtitle": "Deux fenêtres à connaître",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Fenêtres de travail",
+   "head": [
+    "Système",
+    "pH favorable",
+    "Température limite",
+    "Remarque"
+   ],
+   "rows": [
+    [
+     "Xanthane",
+     "4 à 10",
+     "cycles réversibles",
+     "hydrolyse hors fenêtre"
+    ],
+    [
+     "Sclérotique",
+     "2 à 12",
+     "jusqu'à 90 °C en gel",
+     "bonne stabilité"
+    ],
+    [
+     "HEC",
+     "3 à 11",
+     "60 °C en tenue",
+     "hydrolyse à chaud prolongé"
+    ],
+    [
+     "Carbomère",
+     "6 à 9 après neutralisation",
+     "50 °C",
+     "perd sa structure hors fenêtre"
+    ]
+   ],
+   "size": 11,
+   "note": "La fenêtre de pH se vérifie après 24 h : le réseau peut déplacer le pH.",
+   "notes": "Relier à la partie 04, où les seuils d'acceptation pH sont détaillés."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois conséquences pratiques",
+   "bullets": [
+    "Un produit acide (pH 4) élimine le carbomère neutralisé",
+    "Un produit chauffé à 80 °C élimine les systèmes sensibles à la chaleur",
+    "Un produit destiné à un entrepôt à 40 °C doit être testé à 40 °C"
+   ],
+   "size": 17,
+   "note": "",
+   "notes": "Faire lister les contraintes réelles des produits du groupe."
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Coût : le calcul qui change les décisions",
+   "subtitle": "",
+   "notes": ""
+  },
+  {
+   "type": "figure",
+   "title": "Le prix au kilo de poudre ne dit rien du coût au kilo de produit",
+   "image": "f06-cout-matiere.png",
+   "caption": "Un polymère deux fois plus cher mais utilisé trois fois moins peut être moins coûteux au kilo de produit fini.",
+   "notes": "Faire refaire le calcul avec les prix réels du groupe."
+  },
+  {
+   "type": "table",
+   "title": "Coût matière par kg de produit",
+   "head": [
+    "Système",
+    "Dose",
+    "Prix indicatif",
+    "Coût par kg"
+   ],
+   "rows": [
+    [
+     "Xanthane",
+     "1,2 %",
+     "9 €/kg",
+     "0,108 €"
+    ],
+    [
+     "Sclérotique",
+     "0,8 %",
+     "29 €/kg",
+     "0,232 €"
+    ],
+    [
+     "HEC",
+     "1,5 %",
+     "9 €/kg",
+     "0,135 €"
+    ],
+    [
+     "Carbomère",
+     "0,25 %",
+     "22 €/kg",
+     "0,055 €"
+    ]
+   ],
+   "size": 11,
+   "note": "Prix indicatifs pour l'exercice ; à remplacer par vos conditions d'achat.",
+   "notes": "Faire discuter : le moins cher au kilo de produit est-il le meilleur choix ?"
+  },
+  {
+   "type": "section",
+   "num": "06",
+   "title": "Le rendement épaississant",
+   "subtitle": "Combien de mPa·s par pourcent ?",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Rendement comparé",
+   "bullets": [
+    "Xanthane : rendement élevé, environ 30 000 mPa·s par pourcent en eau",
+    "Sclérotique : rendement très élevé, mais cinétique lente",
+    "HEC : rendement plus faible, d'où les doses de 1 à 2 %",
+    "Le rendement dépend de la masse molaire : deux lots peuvent différer"
+   ],
+   "size": 17,
+   "note": "Un rendement élevé permet une dose faible : moins de matière, moins de coût, moins d'impact.",
+   "notes": "Faire calculer le rendement à partir de la dose et de la viscosité mesurée."
+  },
+  {
+   "type": "section",
+   "num": "07",
+   "title": "Choisir : l'arbre de décision",
+   "subtitle": "",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Quatre questions, dans cet ordre",
+   "bullets": [
+    "Le milieu est-il ionique (plus de 0,5 % de sel) ? Si oui, écarter l'anionique et le carbomère",
+    "Le pH est-il hors de 6 à 9 ? Si oui, écarter le carbomère",
+    "La température dépasse-t-elle 60 °C ? Si oui, écarter le HEC en tenue prolongée",
+    "Le coût matière est-il contraignant ? Alors comparer au kilo de produit, pas au kilo de poudre"
+   ],
+   "size": 16,
+   "note": "L'ordre compte : les questions éliminatoires passent avant les questions de préférence.",
+   "notes": "Faire passer un produit réel dans l'arbre, en groupe."
+  },
+  {
+   "type": "table",
+   "title": "Exemples de décisions",
+   "head": [
+    "Produit",
+    "Contrainte",
+    "Choix",
+    "Pourquoi"
+   ],
+   "rows": [
+    [
+     "Gel douche",
+     "sels + tensioactifs",
+     "HEC ou xanthane",
+     "tolérance ionique"
+    ],
+    [
+     "Sérum acide",
+     "pH 4",
+     "xanthane ou sclérotique",
+     "carbomère hors fenêtre"
+    ],
+    [
+     "Gel translucide",
+     "pH 6, sans sel",
+     "carbomère",
+     "clarté et rendement"
+    ],
+    [
+     "Lotion saline",
+     "1 % de sel",
+     "sclérotique",
+     "peu de perte"
+    ]
+   ],
+   "size": 11,
+   "note": "",
+   "notes": "Faire justifier chaque choix par le critère éliminatoire."
+  },
+  {
+   "type": "section",
+   "num": "08",
+   "title": "Sensations : ce que la poudre change au toucher",
+   "subtitle": "",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Trois textures, trois perceptions",
+   "bullets": [
+    "Xanthane : film souple, sensation de glissant, parfois collant",
+    "Sclérotique : gel plus « court », sensation de tenue",
+    "HEC : texture douce, moins de film, parfois sensation de savonneux"
+   ],
+   "size": 17,
+   "note": "La perception se mesure par un panel, pas par un chiffre : prévoir un test à l'aveugle.",
+   "notes": "Faire décrire par le groupe trois produits du commerce avec ces trois familles."
+  },
+  {
+   "type": "section",
+   "num": "09",
+   "title": "Erreurs de comparaison",
+   "subtitle": "",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Cinq erreurs qui faussent le choix",
+   "head": [
+    "Erreur",
+    "Conséquence",
+    "Correction"
+   ],
+   "rows": [
+    [
+     "Comparer à dose égale",
+     "avantage au plus dosé",
+     "comparer à viscosité égale"
+    ],
+    [
+     "Mesurer à 30 min",
+     "sous-estimer le lent",
+     "mesurer à 24 h"
+    ],
+    [
+     "Oublier le sel de la formule",
+     "échec en production",
+     "tester avec le sel réel"
+    ],
+    [
+     "Comparer les prix au kilo",
+     "choix coûteux",
+     "calculer au kilo de produit"
+    ],
+    [
+     "Ignorer la sensation",
+     "rejet consommateur",
+     "panel à l'aveugle"
+    ]
+   ],
+   "size": 11,
+   "note": "Ces cinq erreurs expliquent la plupart des « changements de polymère » ratés.",
+   "notes": "Faire identifier laquelle est la plus fréquente dans l'entreprise."
+  },
+  {
+   "type": "section",
+   "num": "10",
+   "title": "Synthèse et décision",
+   "subtitle": "",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Ce qu'il faut retenir",
+   "bullets": [
+    "La charge décide de la tolérance aux ions",
+    "La cinétique décide du temps de fabrication",
+    "La fenêtre pH décide de la compatibilité",
+    "Le coût se calcule au kilo de produit",
+    "La sensation se vérifie à l'aveugle"
+   ],
+   "size": 18,
+   "note": "",
+   "notes": "Faire reformuler chaque point."
+  },
+  {
+   "type": "quote",
+   "text": "Choisir un épaississant sans tester le sel de sa propre formule, c'est choisir un manteau sans connaître la saison.",
+   "author": "Règle d'atelier",
+   "notes": "Transition vers la partie 03 : hydratation, dispersion, gel et lotion."
+  },
+  {
+   "type": "end",
+   "title": "La bonne poudre est celle qui tient dans votre formule",
+   "subtitle": "Partie 03 : disperser, hydrater, gélifier, puis construire une lotion — le geste et le temps.",
+   "notes": "Annoncer l'atelier de la partie 03 : gel en 45 minutes, lotion en 75 minutes."
+  }
+ ]
+}
