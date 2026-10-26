@@ -1306,7 +1306,7 @@ Un CoA indique un résultat de 3 mg/kg pour une impureté, avec une limite de qu
 Le résultat est inférieur à la limite de quantification : il ne peut pas être quantifié avec précision. La conclusion correcte est « non quantifiable au-dessous de 5 mg/kg », et non « absence totale ». **Réponse : la présence ne peut pas être affirmée ni chiffrée ; la limite de quantification doit être lue.**
 
 
-## 58. Lire une fiche de données de sécurité
+## 57. Lire une fiche de données de sécurité
 
 ### Structure
 
@@ -1321,7 +1321,7 @@ Pour la formulation, les rubriques les plus utiles sont la 2 (dangers), la 7 (ma
 Une SDS décrit une substance ou un mélange tel qu'il est livré. Elle ne décrit pas la formule cosmétique finie. L'évaluation de sécurité du produit fini est un autre document.
 
 
-## 59. Glossaire de la partie 02
+## 58. Glossaire de la partie 02
 
 **CAS** : numéro d'identification unique d'une substance chimique.
 
@@ -1349,11 +1349,11 @@ Une SDS décrit une substance ou un mélange tel qu'il est livré. Elle ne décr
 
 **Teneur active** : pourcentage de matière active dans un produit commercial.
 
-## 60. Carte de la partie
+## 59. Carte de la partie
 
 Cette partie compte sept repères principaux. Le premier est la lecture de la matière (document, nom, teneur). Le deuxième est le choix d'un émulsifiant selon le type d'émulsion. Le troisième et le quatrième sont les deux familles d'émulsifiants du catalogue (APG et PGPR). Le cinquième est le sel, avec son double effet. Le sixième est la sécurité et le stockage. Le septième est la traçabilité, qui relie tout le reste.
 
-## 61. Sources et réserves
+## 60. Sources et réserves
 
 Les références suivantes sont citées pour le cadre et doivent être consultées avant diffusion :
 
