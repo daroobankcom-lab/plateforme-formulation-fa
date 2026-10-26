@@ -319,7 +319,7 @@ Notes :
 | P04 — Stabilité : pH, température, lumière, emballage | 1,375 h | 29 p. | 9 824 mots (27 sections + 32 annexes) | 13 523 mots / 73 933 car. (27 sections + 40 annexes) | 28,7 p. | 28,4 p. | 28 diapos | 28 diapos |
 | P05 — Deux sérums peptidiques : calculs et procédés | 1,375 h | 29 p. | 9 766 mots (27 sections + 30 annexes A→AD) | 14 097 mots / 74 177 car. (27 بخش + ۶۵ پیوست: الف تا ژ + تکمیلی ۱ تا ۳۸) | 28,6 p. | 28,5 p. | 30 diapos | 30 diapos |
 | P06 — Masque capillaire protéiné : tests et mèches | 1,375 h | 29 p. | 9 860 mots (27 sections + 8 annexes A→H) | 48 000+ car. traduits + annexes complémentaires (27 sections + annexes الف→ذ, تکمیلی ۱→۳۱) ; compteur 28,3 p. | 28,8 p. | 30 diapos | 30 diapos | 30 diapos | 30 diapos |
-| P07 — Atelier BPL : fabrication, échantillonnage, données | 1,375 h | 29 p. | 9 797 mots / 28,6 p. (FR complet, 22 sections + exercices, cas, glossaire, sources) | traduction fidèle : 8 503 mots, 18,8 p. (écart −10 p. : décision en attente) | à faire | à faire | à faire | à faire | à faire | à faire | à faire | à faire |
+| P07 — Atelier BPL : fabrication, échantillonnage, données | 1,375 h | 29 p. | 9 797 mots / 28,6 p. (FR complet, 22 sections + exercices, cas, glossaire, sources) | FA : 12 970 mots, 28,5 p. (traduction fidèle + annexes FA-only ۱–۲۵, ajouts signalés, validés par l'utilisateur) | à faire | à faire | à faire | à faire | à faire | à faire | à faire |
 | P08 — Évaluation de sécurité, revendications, examen final | 1,375 h | 29 p. | à faire | à faire | à faire | à faire | à faire | à faire |
 
 Notes :
@@ -352,3 +352,5 @@ Notes :
 - P07 FR : complet (`F07-Partie-07-FR.md`, DOCX `enrichi-21p/Formation-07/FR/F07-Partie-07-Atelier-BPL-FR.docx`, 28,6 p.). FA, DOCX FA, figures et decks non commencés.
 
 - P07 FA : traduction fidèle complète (`sources/Formation-07/F07-Partie-07-FA.md`, DOCX `enrichi-21p/Formation-07/FA/F07-Partie-07-Atelier-BPL-FA.docx`) : 18,8 p. au compteur FA, soit 10 p. sous la cible. Le FA P06 avait été complété par des annexes FA-only validées ; pour P07, la décision reste à prendre (annexes complémentaires ou acceptation de l'écart). Figures, decks FR/FA et PPTX non commencés.
+
+- P07 FA : décision utilisateur « annexes » retenue. Annexes complémentaires ۱–۲۵ ajoutées (non des traductions : séries de fiches, mise à l'échelle 5 kg, pH, pesée à rétention, cas, questions). Source : `F07-Partie-07-FA.md`, DOCX 28,5 p. Les nombres des annexes ont été recalculés (P0/P1 à 1 000 g, moyenne P1 59,2 %, écart type 0,36, IC 95 % sur n = 3 : 58,3–60,1).
