@@ -613,7 +613,7 @@ La partie 01 a donné les principes (tension, Laplace, HLB). La partie 02 donne 
 
 ## 24. Questions de révision
 
-Les réponses se déduisent du texte de chaque section, et les calculs sont repris dans la section 25.
+Les réponses se déduisent du texte de chaque section, et les calculs sont repris dans la section 25, la section 36, la section 53 et la section 56 pour des exercices complémentaires.
 
 1. Qu'indique le nom INCI d'une matière première, et que ne dit-il pas ?
 2. Quelle est la différence entre un CoA, une TDS et une SDS ?
@@ -694,7 +694,634 @@ La dose de 1 % est à la limite haute de la plage d'exemple (0,2 à 1 %). L'exc�
 
 La dose est ramenée à 0,5 % dans la formule, comme dans l'exemple de la section 6. La viscosité est mesurée avant et après addition, et le suivi de stabilité est repris à 7, 14 et 30 jours.
 
-## 28. Glossaire de la partie 02
+
+## 28. Lire une fiche technique, pas à pas
+
+### Pourquoi lire la TDS en entier
+
+La fiche technique contient des informations réparties dans plusieurs rubriques. La dose recommandée peut se trouver en fin de document, et les mises en garde sur la compatibilité sont souvent dans une rubrique à part. Une lecture partielle conduit à des erreurs de formulation. La méthode proposée est une lecture en six temps.
+
+### Méthode en six temps
+
+Premier temps : vérifier l'identité (nom INCI, numéro CAS, nom commercial, version et date). Deuxième temps : relever la teneur active et la forme (liquide, pâte, poudre, émulsion). Troisième temps : relever les caractéristiques physico-chimiques (pH, viscosité, point de fusion, HLB ou rHLB si indiqué). Quatrième temps : relever la dose recommandée, la dose maximale et les conditions d'emploi. Cinquième temps : relever les compatibilités et les incompatibilités. Sixième temps : relever les conditions de stockage et la durée de conservation.
+
+### Exemple de TDS fictive
+
+Le tableau suivant montre comment une TDS fictive est relue. Les valeurs sont inventées pour l'exercice.
+
+| Rubrique | Contenu de la TDS (fictive) | Ce qu'on en retient |
+|---|---|---|
+| Identité | émulsifiant, version 3, date 2026 | vérifier la version avant usage |
+| Teneur active | 50 % | calculer la quantité de produit |
+| Forme | pâte fluide à température ambiante | pesée à température contrôlée |
+| pH (solution à 1 %) | 5,5 à 6,5 | compatible avec une formule O/W usuelle |
+| Dose recommandée | 2 à 4 % de matière active | point de départ |
+| Incompatibilités | sels divalents à forte dose | tester avant ajout de sel |
+| Stockage | à l'abri de la chaleur, fermé | noter la date d'ouverture |
+| Durée de conservation | 24 mois (fermé) | surveiller la date |
+
+### Point de vigilance
+
+Une TDS donne des valeurs typiques. Elle ne peut pas dire ce qui se passera dans une formule donnée avec un autre tensioactif, un autre pH ou un autre procédé. C'est pourquoi l'essai reste nécessaire.
+
+## 29. Caractérisation à la réception
+
+### Objectif
+
+La caractérisation à réception vérifie que la matière reçue correspond à ce qui est annoncé par le CoA et la TDS. Elle se fait par des tests simples, réalisés avant la mise en stock.
+
+### Tests usuels
+
+L'aspect est comparé à l'échantillon de référence : couleur, odeur, présence de grumeaux ou de particules. Le pH est mesuré pour les matières aqueuses, après étalonnage de l'électrode. La teneur active est vérifiée si le CoA la donne par une méthode donnée, ou par une méthode interne lorsque le laboratoire en dispose. Le point de fusion est vérifié pour les corps gras solides, avec un appareil étalonné. La viscosité est mesurée pour les matières visqueuses comme le PGPR, à température fixée.
+
+### Tableau : tests à réception
+
+| Matière | Test | Référence | Tolérance (à fixer) |
+|---|---|---|---|
+| Cetearyl Glucoside + Cetearyl Alcohol | aspect, point de fusion | échantillon de référence | selon procédure |
+| PGPR | aspect, viscosité à température fixée | échantillon de référence | selon procédure |
+| Magnesium Sulfate | aspect, solubilité, pH en solution | CoA | selon procédure |
+
+### Décision
+
+Si un test est hors tolérance, la matière est mise en quarantaine. Le fournisseur est contacté avec la référence de lot, la méthode utilisée et les résultats. Une décision d'acceptation avec réserve est possible si le fournisseur confirme la conformité et si l'écart n'affecte pas la fonction. Cette décision est écrite et signée.
+
+## 30. Matières sensibles à l'oxydation et à la chaleur
+
+### Huiles insaturées et oxydation
+
+Les huiles riches en acides gras insaturés s'oxydent au contact de l'air, de la lumière et de la chaleur. L'oxydation donne des produits de dégradation qui modifient l'odeur, la couleur et parfois la sécurité du produit. Le suivi se fait par des indices (indice de peroxyde, indice d'acide, couleur) mesurés sur le lot à réception et à l'ouverture.
+
+### Protection
+
+Les matières sensibles sont stockées à l'abri de la lumière, dans un contenant fermé, à température basse et contrôlée. Une protection par gaz inerte (azote) est utilisée pour les matières très sensibles. Un antioxydant peut être ajouté à la formule, à la dose définie par le fournisseur ou par l'essai ; son efficacité est vérifiée par suivi de l'oxydation.
+
+### Chaleur et répétition
+
+Une matière qui subit plusieurs cycles de fusion et de refroidissement peut se dégrader. Ce risque est particulièrement présent pour les corps gras et les émulsifiants fusibles. Le formulateur limite le nombre de fusions et note les conditions de chaque fusion.
+
+### Tableau : sensibilité et précautions
+
+| Famille | Sensibilité principale | Précaution |
+|---|---|---|
+| Huiles insaturées | oxydation | stockage à l'abri de la lumière et de l'air |
+| Alcools gras et corps gras fusibles | fusion répétée | limiter les cycles thermiques |
+| Émulsifiants visqueux (PGPR) | température de dissolution | chauffer selon la fiche |
+| Extraits aqueux | micro-organismes | conservation au froid, durée limitée après ouverture |
+
+### Point de vigilance
+
+Une odeur de rance dans une matière reçue est un motif de refus, même si le CoA est conforme. Le CoA décrit le lot à la sortie du fournisseur, pas son état après un stockage mal conduit.
+
+## 31. Compatibilités entre familles de matières
+
+### Principe
+
+La compatibilité entre deux matières ne se résume pas à une règle. Elle dépend de la charge des tensioactifs, du pH, de la concentration en sels, de la température et de l'ordre d'addition. Le tableau suivant donne des tendances générales, à vérifier pour chaque formule.
+
+### Tableau : tendances de compatibilité
+
+| Combinaison | Tendance | Risque principal | Test à faire |
+|---|---|---|---|
+| APG + alcool gras | généralement compatible | fermeté excessive | viscosité et aspect |
+| PGPR + phase aqueuse seule | peu compatible en O/W | inversion ou séparation | essai de type d'émulsion |
+| Sel divalent + savon | peu compatible | précipité | test à dose faible |
+| Sel + non ionique | variable | viscosité modifiée | viscosité avant et après |
+| Acide fort + tensioactif sensible | variable | hydrolyse, irritation | pH et stabilité |
+| Matière aqueuse + corps gras fusible | compatible si procédé maîtrisé | séparation à la fusion | ordre d'addition |
+
+### Point de vigilance
+
+Une compatibilité inscrite sur une fiche n'est pas une garantie pour la formule. Elle doit être confirmée par un essai de la formule complète, dans les conditions de fabrication.
+
+## 32. Dossier de matière
+
+### Contenu du dossier
+
+Le dossier de matière rassemble le CoA du lot, la TDS en vigueur, la SDS, la fiche de matière interne (section 14), le résultat de la caractérisation à réception (section 29), les dates de réception et d'ouverture, et les décisions prises. Il doit être conservé pendant la durée prévue par la procédure et au moins aussi longtemps que les produits qui l'utilisent.
+
+### Ce qui doit se retrouver
+
+Pour chaque lot utilisé dans une fabrication, il doit être possible de retrouver le dossier de matière, la version de la formule et le numéro de fabrication. Cette traçabilité est exigée par les bonnes pratiques de fabrication (norme ISO 22716, à consulter dans sa version en vigueur).
+
+### Point de vigilance
+
+Un dossier incomplet est un dossier inutilisable en cas de réclamation. Chaque document ajouté doit porter une date, un auteur et une version.
+
+## 33. Cas 3 : deux lots de PGPR différents
+
+### Présentation
+
+Un atelier utilise deux lots de PGPR fournis par le même fournisseur. Avec le premier lot, un baume W/O est homogène. Avec le second, la masse reste plus fluide et la goutte d'eau s'organise moins bien. Les deux CoA sont conformes à la spécification.
+
+### Analyse
+
+Les CoA décrivent des valeurs dans une plage, pas une valeur unique. Deux lots peuvent être conformes et différer par leur viscosité ou leur composition. La mesure de viscosité à température fixée, faite à réception (section 29), est le contrôle qui révèle l'écart. Il faut comparer les deux lots dans les mêmes conditions.
+
+### Décision
+
+Le second lot est utilisé après mesure sur une petite fabrication témoin, avec ajustement de la dose si nécessaire, validé par l'essai de stabilité. Le fournisseur est informé de l'écart. Le dossier de matière des deux lots est complété.
+
+## 34. Cas 4 : un sel qui précipite dans une formule anionique
+
+### Présentation
+
+Une formule nettoyante contient un tensioactif anionique et un agent épaississant. Lors de l'ajout de 1 % de sulfate de magnésium, un précipité blanc apparaît, et la formule perd son homogénéité.
+
+### Analyse
+
+Les sels divalents forment des sels peu solubles avec les tensioactifs anioniques, ce qui explique le précipité. L'erreur est l'ordre d'addition : le sel a été ajouté à une solution concentrée en tensioactif, avant dilution. La dose est aussi élevée.
+
+### Décision
+
+La formule n'est pas corrigée par un changement de dose seule. Le sel est retiré, ou remplacé par un électrolyte monovalent si l'effet de viscosité est recherché. Un essai à dose faible, ajouté en fin de fabrication et après dilution, est fait avant toute reprise.
+
+## 35. Atelier 5 : comparer deux fournisseurs
+
+### Objectif
+
+Comparer deux références de Cetearyl Glucoside + Cetearyl Alcohol de deux fournisseurs, pour décider lequel retenir. Les données sont fictives.
+
+### Grille de comparaison
+
+| Critère | Fournisseur A (fictif) | Fournisseur B (fictif) | Poids |
+|---|---|---|---|
+| Teneur active (CoA) | 50 % | 40 % | fort |
+| Dose d'emploi recommandée (TDS) | 2 à 4 % | 3 à 6 % | fort |
+| Coût par kilo de matière active (calcul) | à calculer | à calculer | fort |
+| Aspect après 24 h (essai) | homogène | homogène | moyen |
+| Stabilité à 30 jours (essai) | conforme | conforme | fort |
+| Documentation (TDS, SDS, CoA) | complète | partielle | moyen |
+
+### Calcul à faire
+
+Le coût par kilo de matière active se calcule ainsi : prix par kilo de produit divisé par la teneur active. Si le fournisseur A vend 20 € le kilo de produit à 50 %, la matière active coûte 40 € le kilo. Si le fournisseur B vend 18 € le kilo à 40 %, elle coûte 45 € le kilo. Le fournisseur A est moins cher par kilo de matière active, malgré un prix de produit plus élevé. Ces prix sont fictifs.
+
+### Discussion
+
+Le choix ne doit pas reposer sur le prix seul. La documentation incomplète du fournisseur B est un critère de risque. Le choix final est justifié par écrit.
+
+## 36. Exercices complémentaires
+
+### Exercice 7 : quantité pour un lot
+
+Un lot de 500 g demande 2 % de matière active. La teneur active du produit est de 40 %. Quelle masse de produit faut-il peser ?
+
+2 % × 500 g = 10 g de matière active ; 10 g / 0,40 = 25 g. **Réponse : 25 g.**
+
+### Exercice 8 : HLB d'un mélange de trois tensioactifs
+
+Un mélange contient 50 % d'un tensioactif à HLB 12, 30 % à HLB 6 et 20 % à HLB 2. Quel est son HLB ?
+
+0,50 × 12 + 0,30 × 6 + 0,20 × 2 = 6,0 + 1,8 + 0,4 = 8,2. **Réponse : 8,2.**
+
+### Exercice 9 : dose de sel dans un lot
+
+Une formule de 1,2 kg contient 0,25 % de sulfate de magnésium. Quelle masse faut-il ajouter ?
+
+0,25 % × 1 200 g = 3,0 g. **Réponse : 3,0 g.**
+
+### Exercice 10 : matière active dans un produit à 60 %
+
+Il faut 5 g de matière active dans 250 g de formule. La teneur active du produit est de 60 %. Quelle masse de produit faut-il peser ?
+
+5 g / 0,60 = 8,33 g. **Réponse : environ 8,3 g.**
+
+### Exercice 11 : pesée par différence
+
+Un récipient vide pèse 60,00 g. Avec le PGPR, il pèse 63,50 g. Après transfert, il pèse 60,20 g. Quelle masse a été transférée, et quel est le résidu ?
+
+Masse transférée : 63,50 − 60,20 = 3,30 g. Résidu : 60,20 − 60,00 = 0,20 g. **Réponse : 3,30 g transférés, 0,20 g de résidu.**
+
+### Exercice 12 : variation de viscosité
+
+Une phase aqueuse a une viscosité de 2 400 mPa·s avant sel, et de 3 100 mPa·s après. Quelle est la variation relative ? Même question avec une viscosité de 1 900 mPa·s.
+
+(3 100 − 2 400) / 2 400 = +29 %. (1 900 − 2 400) / 2 400 = −21 %. **Réponse : +29 % puis −21 %.**
+
+## 37. Checklist avant fabrication
+
+Avant toute fabrication, vérifier les points suivants : chaque matière a un CoA du lot en vigueur ; chaque matière a une TDS en vigueur et une SDS accessible ; la teneur active est reportée dans les calculs ; le HLB ou le rHLB est calculé et justifié ; les incompatibilités connues sont relues ; l'ordre d'addition est écrit ; les températures sont fixées ; les pesées sont faites avec la méthode appropriée ; les dossiers de matière sont complets.
+
+## 38. Questions à poser au fournisseur
+
+Les questions suivantes doivent être posées avant une première utilisation : quel est le nom INCI exact, et le numéro CAS du produit livré ? Quelle est la teneur active, et par quelle méthode est-elle mesurée ? Quelles sont les doses recommandées et les doses maximales ? Quelles sont les incompatibilités connues ? Quelle est la durée de conservation après ouverture ? Quelle est la version de la TDS et de la SDS ? Le fournisseur peut-il fournir des CoA pour plusieurs lots ?
+
+
+## 39. Cadre réglementaire des matières
+
+### Ce que le règlement impose à la composition
+
+Le règlement (CE) n° 1223/2009 relatif aux produits cosmétiques encadre la composition des produits finis. Il comporte des annexes qui listent les substances interdites (annexe II), les substances soumises à restriction (annexe III), les filtres UV autorisés (annexe VI) et les colorants autorisés (annexe IV). Les émulsifiants et les électrolytes de cette partie ne figurent pas, en général, dans la liste des interdits. Ils peuvent toutefois être soumis à des restrictions ou à des conditions d'emploi. La vérification se fait à la date de mise sur le marché, dans la version consolidée du texte.
+
+### Ce que le règlement impose à l'étiquetage
+
+L'article 19 du même règlement impose l'indication de la liste des ingrédients, avec les noms INCI, dans l'ordre décroissant de concentration pour les ingrédients présents à plus de 1 %. Les ingrédients présents à 1 % ou moins peuvent être listés dans un ordre quelconque. Cette règle explique pourquoi la teneur active et la teneur du produit doivent être connues : l'ordre d'étiquetage dépend des masses réelles introduites dans la formule.
+
+### Ce que le règlement impose aux matières
+
+Une matière utilisée dans un produit cosmétique doit être compatible avec la sécurité du produit fini. L'évaluation de sécurité (formation 07, partie 08) couvre la formule complète, et non chaque matière isolément. Le fournisseur doit donc fournir les informations nécessaires à cette évaluation : composition, pureté, impuretés connues.
+
+### Point de vigilance
+
+Cette section ne donne pas la liste complète des règles applicables. Elle indique où les chercher. La version en vigueur des annexes doit être consultée avant toute mise sur le marché.
+
+## 40. Le procédé de fabrication des alkylpolyglucosides
+
+### Pourquoi un APG est un mélange
+
+Les alkylpolyglucosides sont fabriqués par réaction d'un sucre (le glucose, ou un oligosaccharide) avec un alcool gras, en présence d'un catalyseur acide. La réaction produit un mélange de molécules : le nombre d'unités de glucose attachées à la chaîne grasse varie, et la chaîne grasse elle-même est un mélange d'alcools. Ce mélange est décrit par son degré de polymérisation moyen et par sa distribution de chaînes.
+
+### Conséquence pour le formulateur
+
+Deux APG de même nom INCI peuvent donc différer par leur degré de polymérisation moyen, ce qui modifie leur HLB et leur comportement dans l'eau. Le CoA ou la TDS doit préciser le degré de polymérisation, ou au moins une valeur de HLB. À défaut, la comparaison entre deux fournisseurs n'est pas possible.
+
+### Alcool gras résiduel
+
+La fabrication laisse souvent une fraction d'alcool gras libre, dont la teneur est indiquée par le fournisseur. Cet alcool libre contribue à la structure, mais il modifie la texture. Une teneur élevée en alcool libre peut donner une émulsion plus ferme. La teneur résiduelle doit donc être vérifiée sur le lot.
+
+### Point de vigilance
+
+Le nom INCI « Cetearyl Glucoside (et) Cetearyl Alcohol » désigne un produit prêt à l'emploi, déjà mélangé par le fournisseur. Si le formulateur ajoute à part de l'alcool cétéarylique, il modifie le rapport et donc la structure. Ce cas doit être décidé explicitement, et noté dans la fiche de formule.
+
+## 41. Les variantes du PGPR
+
+### Une matière, plusieurs qualités
+
+Le PGPR est un ester de polyglycérol et d'acide polyricinoléique. Le degré de polymérisation du polyglycérol, la longueur de la chaîne de polyricinoléate et le degré d'estérification varient selon le fabricant. Ces variations modifient le HLB, la viscosité et la température de dissolution. Deux fiches peuvent annoncer des valeurs proches, mais des qualités différentes peuvent se comporter différemment dans une même formule.
+
+### Ce qu'il faut demander
+
+Pour un PGPR, il faut demander la fiche technique de la qualité exacte, le HLB annoncé et sa méthode de détermination, la viscosité à une température donnée, la température de dissolution recommandée, et la teneur en acide ricinoléique libre si elle est fournie. Ces informations permettent de comparer deux qualités.
+
+### Une précaution alimentaire
+
+Le PGPR est autorisé comme additif alimentaire sous le code E476 dans l'Union européenne. Cette autorisation ne dit rien de la pureté ou de la qualité cosmétique. Le fournisseur doit fournir la qualité destinée à l'usage cosmétique, avec les spécifications correspondantes.
+
+### Tableau : données à comparer entre deux qualités
+
+| Donnée | Qualité 1 | Qualité 2 | Décision |
+|---|---|---|---|
+| HLB annoncé | (à compléter) | (à compléter) | comparer la méthode |
+| Viscosité à 25 °C | (à compléter) | (à compléter) | mesurer en interne |
+| Température de dissolution | (à compléter) | (à compléter) | fixer le procédé |
+| Acide ricinoléique libre | (à compléter) | (à compléter) | vérifier la teneur |
+
+## 42. Le magnésium : source et qualité
+
+### Deux usages, deux exigences
+
+Le sulfate de magnésium peut être utilisé comme électrolyte dans une formule, ou comme source de magnésium dans un procédé (par exemple pour la reminéralisation d'une eau). Les exigences de qualité ne sont pas les mêmes. Pour un électrolyte cosmétique, la pureté, l'absence de métaux lourds et la teneur en eau d'hydratation doivent être vérifiées.
+
+### Teneur en eau d'hydratation
+
+Le sulfate de magnésium existe sous plusieurs formes hydratées. Une même dose en poids ne représente donc pas la même quantité de sel anhydre. Si la forme du lot n'est pas connue, la dose ne peut pas être calculée avec précision. Il faut donc relever la forme sur le CoA et corriger le calcul en conséquence.
+
+### Calcul avec la forme hydratée
+
+Pour une dose de 0,5 % de sel anhydre dans 200 g de formule, il faut 1,0 g de sel anhydre. Si le lot est un heptahydrate, dont la masse molaire est plus élevée (environ 246 g/mol contre 120 g/mol pour l'anhydre, valeurs à confirmer), la masse à peser est plus grande dans le rapport des masses molaires : 1,0 × 246 / 120 ≈ 2,0 g. Ce calcul est un exemple : il doit être refait avec les masses molaires du CoA.
+
+### Point de vigilance
+
+Une erreur de forme hydratée peut doubler la quantité de sel. Ce point est un exemple classique de dérive entre la formule écrite et la formule fabriquée.
+
+## 43. Démarche de sélection en quatre étapes
+
+### Étape 1 : définir le type d'émulsion et la cible
+
+La première étape est de décrire la cible : type d'émulsion (O/W, W/O, HIPE), sensation, texture, stabilité attendue, usage. La cible doit être écrite avant de choisir une matière.
+
+### Étape 2 : calculer le HLB requis
+
+Le HLB requis est le rHLB de la phase huileuse, déterminé par comparaison ou par tables. Il sert de point de départ pour le choix du tensioactif ou du mélange.
+
+### Étape 3 : choisir les matières et vérifier leur documentation
+
+Les matières sont choisies selon le HLB, la compatibilité et la sensation. Chacune doit avoir son CoA, sa TDS et sa SDS. Une matière sans documentation n'est pas retenue.
+
+### Étape 4 : tester et documenter
+
+Un essai est réalisé sur une petite quantité, avec les conditions de la fiche de formule. Le résultat est consigné. La formule n'est retenue qu'après un essai de stabilité.
+
+### Exemple chiffré
+
+Cible : crème O/W légère, phase huileuse de rHLB 10 (valeur d'exemple). Choix : un mélange de 85 % d'un tensioactif à HLB 11 et de 15 % d'un tensioactif à HLB 2 (valeurs d'exemple), soit un HLB de 9,65 (voir section 16). Documentation : CoA et TDS reçus et vérifiés. Essai : fabrication de 100 g, observation à 24 heures et à 7 jours. Décision : retenir si l'aspect est homogène et la séparation absente à 7 jours.
+
+## 44. Erreurs de documentation
+
+### Erreur 1 : une TDS sans version
+
+Une TDS sans numéro de version ni de date ne peut pas être reliée à un lot. Elle doit être refusée comme référence de formule, ou complétée par le fournisseur.
+
+### Erreur 2 : un CoA qui ne mentionne pas le lot
+
+Un CoA générique, sans numéro de lot, ne peut pas être utilisé pour qualifier une matière. Il doit être remplacé par le CoA du lot.
+
+### Erreur 3 : une SDS qui ne correspond pas au produit
+
+Une SDS d'une autre référence ou d'un autre fournisseur ne peut pas être utilisée. Les dangers et les mesures de premiers secours doivent correspondre à la matière exacte.
+
+### Erreur 4 : des valeurs de la littérature recopiées sans source
+
+Une valeur de HLB ou de dose lue dans un article ou un forum, sans source, ne doit pas entrer dans une fiche de matière. Chaque valeur doit renvoyer à un document de fournisseur, à une norme ou à une publication identifiée.
+
+### Tableau : documents à citer
+
+| Information | Document à citer | Exemple de référence |
+|---|---|---|
+| Teneur active | CoA du lot | numéro de lot |
+| Dose d'emploi | TDS en vigueur | version et date |
+| Dangers | SDS | version et date |
+| HLB | fiche fournisseur ou méthode | méthode et date |
+
+## 45. Atelier 6 : rédiger une fiche de matière
+
+### Objectif
+
+Rédiger la fiche de matière du Cetearyl Glucoside + Cetearyl Alcohol à partir d'un jeu de documents fictifs, en respectant le modèle de la section 14.
+
+### Documents fournis (fictifs)
+
+Le CoA du lot indique une teneur active de 50 % et une identité conforme au nom INCI et au numéro CAS. La TDS indique une dose de 2 à 4 % de matière active, un pH de 5 à 7 en solution à 1 %, et une incompatibilité avec les sels divalents à forte dose. La SDS indique une irritation des yeux possible, et des gants de protection recommandés.
+
+### Consignes
+
+Compléter chaque rubrique du modèle de la section 14. Ne pas recopier de valeur sans la sourcer. Indiquer, pour chaque valeur, le document d'origine. Relever les points à confirmer avec le fournisseur.
+
+### Corrigé attendu
+
+Identité : Cetearyl Glucoside (et) Cetearyl Alcohol, source fictive. Fonction : émulsifiant O/W. Dose : 2 à 4 % de matière active, source TDS. Données : pH de 5 à 7 en solution à 1 %, source TDS. Incompatibilités : sels divalents à forte dose, source TDS. Sécurité : irritation oculaire possible, source SDS. Stockage : selon TDS. Points à confirmer : numéro de version de la TDS et de la SDS, méthode de mesure du pH.
+
+## 46. Synthèse chiffrée des valeurs d'exemple
+
+### Pourquoi une synthèse
+
+Les valeurs numériques de cette partie sont nombreuses. Elles doivent toutes être identifiées comme exemples, ou comme valeurs à confirmer. Le tableau suivant les rassemble pour éviter qu'une valeur d'exemple soit reprise par erreur.
+
+### Tableau
+
+| Valeur | Section | Statut |
+|---|---|---|
+| HLB du PGPR, environ 1,5 à 3 | 5 | à confirmer sur fiche |
+| Dose de Cetearyl Glucoside, 2 à 5 % | 4 | exemple, à valider sur essai |
+| Dose de PGPR, 1 à 4 % | 5 | exemple, à valider sur essai |
+| Dose de sulfate de magnésium, 0,2 à 1 % | 6 | exemple, à valider sur essai |
+| Viscosité avant et après sel | 21 | exemple pédagogique |
+| Résidu de pesée, 0,05 g | 20 | exemple de procédure |
+| Coût par kilo de matière active | 35 | fictif |
+
+### Point de vigilance
+
+Une valeur de cette synthèse ne doit pas être utilisée seule. Elle est un point de départ, et doit être confirmée par le document du lot et par l'essai.
+
+
+## 47. Recette complète d'une formule de 500 g
+
+### Objectif
+
+Montrer comment passer d'une formule exprimée en pourcentages de matière active à une recette de pesée, pour un lot de 500 g. L'exemple est pédagogique : il ne constitue pas une formule validée.
+
+### Formule cible (valeurs d'exemple)
+
+Phase huileuse : 15 % de la masse totale, avec une huile liquide dont le rHLB est supposé de 10. Émulsifiant : Cetearyl Glucoside (et) Cetearyl Alcohol, 4 % de matière active. Électrolyte : sulfate de magnésium anhydre, 0,5 %. Phase aqueuse : eau, qualifiée, en quantité suffisante pour 500 g.
+
+### Calcul pas à pas
+
+Étape 1 : huile = 15 % × 500 g = 75 g.
+
+Étape 2 : matière active de l'émulsifiant = 4 % × 500 g = 20 g. Le produit a une teneur active de 50 % (CoA, exemple). Masse de produit = 20 g / 0,50 = 40 g.
+
+Étape 3 : sulfate de magnésium anhydre = 0,5 % × 500 g = 2,5 g.
+
+Étape 4 : eau = 500 − 75 − 40 − 2,5 = 382,5 g. Vérification : 75 + 40 + 2,5 + 382,5 = 500 g.
+
+### Tableau de recette
+
+| Matière | Pourcentage (formule) | Masse (500 g) | Remarque |
+|---|---|---|---|
+| Huile liquide | 15 % | 75,0 g | rHLB à déterminer |
+| Cetearyl Glucoside (et) Cetearyl Alcohol | 8 % de produit (4 % de matière active) | 40,0 g | teneur active 50 % (exemple) |
+| Magnesium Sulfate (anhydre) | 0,5 % | 2,5 g | forme à confirmer |
+| Eau | q.s. | 382,5 g | qualité à préciser |
+| Total | 100 % | 500,0 g | vérification |
+
+### Point de vigilance
+
+La formule est écrite en matière active, mais la recette est écrite en produit. Les deux doivent être présentes sur la fiche de formule. Une recette sans les pourcentages rend la vérification impossible à un autre opérateur.
+
+## 48. Stabilité des matières en stock
+
+### Pourquoi suivre le stock
+
+Une matière stockée dans de mauvaises conditions peut perdre sa qualité avant la date limite. Le suivi du stock permet d'utiliser les lots dans l'ordre et de repérer une dégradation. Il est aussi un contrôle de la traçabilité : un lot retrouvé sans étiquette ne peut pas être utilisé.
+
+### Règle du premier entré, premier sorti
+
+Les lots sont utilisés dans l'ordre de réception, sauf si la date de péremption impose un autre ordre. Chaque ouverture est notée. Une matière ouverte depuis longtemps est contrôlée avant emploi.
+
+### Tableau : suivi d'un stock
+
+| Matière | Lot | Date de réception | Date d'ouverture | Contrôle avant emploi | Statut |
+|---|---|---|---|---|---|
+| Cetearyl Glucoside (et) Cetearyl Alcohol | (fictif) | (à compléter) | (à compléter) | aspect, point de fusion | utilisable |
+| PGPR | (fictif) | (à compléter) | (à compléter) | aspect, viscosité | utilisable |
+| Magnesium Sulfate | (fictif) | (à compléter) | (à compléter) | aspect, solubilité | utilisable |
+
+### Point de vigilance
+
+Une matière qui change d'aspect pendant le stockage (durcissement, coloration, grumeaux, odeur) n'est pas utilisée. Le fournisseur est informé, avec la référence du lot.
+
+## 49. Checklist de réception
+
+### Étapes
+
+Vérifier le bon de livraison : nom, quantité, lot. Vérifier l'étiquette : nom INCI, numéro de lot, date de péremption. Vérifier le CoA du lot. Vérifier la présence de la TDS et de la SDS en vigueur. Prélever un échantillon de référence selon la procédure. Réaliser les tests de caractérisation (section 29). Enregistrer la décision : acceptée, mise en quarantaine ou refusée.
+
+### Motifs de refus
+
+Un lot est refusé si le CoA ne correspond pas au lot, si l'étiquette est illisible ou incohérente, si l'aspect est non conforme, si la matière est périmée, ou si la documentation est absente. Un lot en quarantaine ne peut être utilisé qu'après une décision écrite du responsable qualité.
+
+### Tableau : décisions de réception
+
+| Constat | Décision |
+|---|---|
+| CoA conforme, étiquette conforme, aspect conforme | acceptée |
+| CoA conforme, aspect légèrement différent | quarantaine, avec contrôle complémentaire |
+| CoA absent ou non relié au lot | refusée |
+| Étiquette et CoA incohérents | refusée |
+| Date de péremption dépassée | refusée |
+
+## 50. Lecture d'un CoA fictif complet
+
+### Présentation
+
+Le certificat ci-dessous est fictif. Il sert à exercer la lecture, et ne décrit aucun produit réel.
+
+| Champ | Valeur (fictive) | Spécification (fictive) | Résultat |
+|---|---|---|---|
+| Produit | Émulsifiant exemple | nom INCI à confirmer | conforme |
+| Numéro de lot | EX-2026-014 | identique à l'étiquette | conforme |
+| Teneur active | 49,6 % | 48 à 52 % | conforme |
+| Aspect | pâte blanche | pâte blanche homogène | conforme |
+| pH (solution à 1 %) | 6,1 | 5,0 à 7,0 | conforme |
+| Teneur en eau | 1,2 % | ≤ 2,0 % | conforme |
+| Microbiologie | conforme | selon procédure | conforme |
+
+### Lecture
+
+Le lot est conforme sur tous les champs. La teneur active de 49,6 % est dans la spécification, mais proche de la borne basse. Si la formule est calculée avec la valeur nominale de 50 %, l'écart est de 0,8 % relatif, faible. Le formulateur retient la valeur du CoA, et non la valeur nominale, pour le calcul de ce lot.
+
+### Point de vigilance
+
+Une valeur conforme n'est pas une valeur exacte. Le calcul doit utiliser la valeur réelle du CoA pour le lot pesé.
+
+## 51. Effet d'une erreur de pesée
+
+### Exemple
+
+Une formule demande 4 % de matière active. Par erreur, l'opérateur pèse 4 % de produit à 50 % de teneur active. La matière active réelle est donc de 2 %, soit la moitié de la dose prévue.
+
+### Conséquence
+
+La dose réelle est divisée par deux. Si le rapport tensioactif et alcool gras est modifié, la structure lamellaire peut être moins bien formée, et l'émulsion peut présenter un crémage plus rapide. La même erreur, en sens inverse (dose double), peut donner une texture trop ferme.
+
+### Calcul de l'écart
+
+Écart relatif = (dose réelle − dose prévue) / dose prévue = (2 − 4) / 4 = −50 %.
+
+### Contrôle
+
+Le calcul est fait sur la fiche de formule, avec une seconde vérification. Les masses de produit et de matière active sont écrites l'une à côté de l'autre. Une erreur de cet ordre est visible si l'on relit la ligne de la teneur active.
+
+## 52. Habilitation des opérateurs
+
+### Pourquoi une habilitation
+
+Les opérations de pesée, de fusion, d'émulsification et de contrôle demandent des gestes précis et une bonne connaissance des matières. Un opérateur doit être formé à la procédure avant de la réaliser seul. La formation est enregistrée.
+
+### Contenu minimal
+
+La formation doit couvrir la lecture de la fiche de formule, la lecture des CoA et des TDS, les calculs de dose, les méthodes de pesée, la sécurité (SDS, équipements de protection), et les méthodes de contrôle de la partie 05 et de la partie 07.
+
+### Vérification
+
+L'habilitation est vérifiée par une évaluation pratique : un opérateur réalise une recette fictive, avec contrôle de ses calculs et de sa pesée. Il est habilité si le résultat est conforme à la procédure.
+
+## 53. Exercices complémentaires (suite)
+
+### Exercice 13 : quantité de produit
+
+Une formule de 500 g demande 3 % de matière active. La teneur active du produit est de 60 %. Quelle masse de produit faut-il peser ?
+
+3 % × 500 g = 15 g de matière active ; 15 g / 0,60 = 25 g. **Réponse : 25 g.**
+
+### Exercice 14 : écart de dose
+
+Une formule demande 4 % de matière active. L'opérateur pèse 4 % de produit à 50 % de matière active. Quelle est la dose réelle, et quel est l'écart relatif ?
+
+Dose réelle : 4 % × 0,50 = 2 %. Écart relatif : (2 − 4) / 4 = −50 %. **Réponse : 2 %, soit un écart de −50 %.**
+
+### Exercice 15 : masse de matière active en stock
+
+Un fût contient 2 kg de produit à 40 % de matière active. Quelle masse de matière active contient-il ?
+
+2 kg × 0,40 = 0,8 kg. **Réponse : 0,8 kg de matière active.**
+
+### Exercice 16 : sel anhydre et heptahydrate
+
+Une formule demande 1,0 g de sulfate de magnésium anhydre. Le lot est un heptahydrate. Avec des masses molaires d'environ 120 g/mol (anhydre) et 246 g/mol (heptahydrate, valeurs à confirmer), quelle masse d'heptahydrate faut-il peser pour apporter la même quantité de sel anhydre ?
+
+1,0 × 246 / 120 ≈ 2,05 g. **Réponse : environ 2,0 g d'heptahydrate.**
+
+
+## 54. Test de compatibilité en petit volume
+
+### Objectif
+
+Vérifier, avant une fabrication, si deux matières ou une matière et une phase aqueuse sont compatibles, sans consommer de grandes quantités. Le test ne remplace pas l'essai de stabilité de la formule complète, mais il permet d'éliminer rapidement les combinaisons qui échouent.
+
+### Matériel
+
+Des tubes ou des flacons de 10 g, identiques, numérotés. Une balance précise au centigramme. Un bain-marie ou une étuve réglable. Une lampe et un fond noir pour observer l'aspect. Un microscope pour les cas douteux.
+
+### Mode opératoire
+
+Préparer la phase aqueuse et la phase grasse selon la fiche de formule. Peser les deux phases dans chaque tube, avec la matière à tester. Fondre la phase grasse si nécessaire. Émulsionner à la main ou au vortex pendant 30 secondes, en suivant une même séquence pour tous les tubes. Conserver les tubes à trois températures : 4 °C, 25 °C et 40 °C.
+
+### Observations
+
+Noter l'aspect à 1 heure, 24 heures, 7 jours et 14 jours : homogène, crémage, séparation d'eau, séparation d'huile, précipité, grains, changement de couleur. Une observation au microscope est faite si l'aspect est douteux. Les observations sont consignées dans un tableau, avec la date et l'opérateur.
+
+### Tableau : exemple de lecture
+
+| Tube | Matière testée | 1 h | 24 h | 7 j (25 °C) | 7 j (40 °C) | Conclusion (exemple) |
+|---|---|---|---|---|---|---|
+| T1 | témoin sans sel | homogène | homogène | homogène | homogène | référence |
+| T2 | 0,5 % sel | homogène | homogène | homogène | léger crémage | à surveiller |
+| T3 | 1,0 % sel | homogène | léger précipité | précipité | séparation | exclu |
+
+### Point de vigilance
+
+Un test de 7 jours à 40 °C indique une tendance, pas une durée de conservation. Un tube qui réussit n'est pas un produit validé. Un tube qui échoue est exclu, sauf si la cause est identifiée et corrigée.
+
+## 55. Impuretés et métaux lourds
+
+### Ce que le CoA peut donner
+
+Selon la matière, le CoA peut indiquer des résultats sur des impuretés ou des contaminants : métaux lourds, résidus de solvants, sous-produits de synthèse, teneur en eau, indice d'acide ou d'hydroxyle, et résultats microbiologiques. Toutes ces valeurs ne sont pas présentes pour toutes les matières. Un CoA incomplet doit être complété par le fournisseur, si l'usage l'exige.
+
+### Ce que les impuretés changent
+
+Une impureté peut modifier la couleur, l'odeur, le pH, la stabilité à l'oxydation, la sécurité ou la réglementation. Un résidu de solvant peut poser un problème de sécurité ; un sous-produit peut modifier le HLB. Le formulateur ne peut pas juger d'une impureté seul : il consulte la fiche de sécurité et le dossier fournisseur.
+
+### Métaux lourds
+
+Les métaux lourds (plomb, arsenic, mercure, cadmium) sont régulés dans les cosmétiques par le règlement (CE) n° 1223/2009 et ses annexes. Les limites et les méthodes doivent être vérifiées dans la version en vigueur. Le CoA doit indiquer le résultat de la méthode utilisée et la limite de quantification.
+
+### Tableau : impuretés à vérifier selon la matière
+
+| Matière | Impuretés à surveiller | Document à consulter |
+|---|---|---|
+| APG et alcools gras | alcool libre, sucres résiduels, couleur | CoA, TDS |
+| PGPR | acide ricinoléique libre, couleur | CoA, fiche qualité |
+| Sel minéral | métaux lourds, teneur en eau, insolubles | CoA, spécification |
+| Corps gras naturel | indice de peroxyde, acidité | CoA, bulletin d'analyse |
+
+### Point de vigilance
+
+L'absence d'une mention dans le CoA ne signifie pas l'absence de l'impureté. Elle signifie que le fournisseur ne l'a pas mesurée. Il faut demander la méthode et la limite de quantification.
+
+## 56. Exercices complémentaires (fin)
+
+### Exercice 17 : nombre de tubes
+
+Un test porte sur quatre formules, chacune conservée à trois températures (4 °C, 25 °C, 40 °C), dans des tubes séparés. Combien de tubes faut-il préparer, hors témoins ?
+
+4 formules × 3 températures = 12 tubes. **Réponse : 12 tubes.**
+
+### Exercice 18 : impureté et limite
+
+Un CoA indique un résultat de 3 mg/kg pour une impureté, avec une limite de quantification de 5 mg/kg. Peut-on conclure à la présence de l'impureté ?
+
+Le résultat est inférieur à la limite de quantification : il ne peut pas être quantifié avec précision. La conclusion correcte est « non quantifiable au-dessous de 5 mg/kg », et non « absence totale ». **Réponse : la présence ne peut pas être affirmée ni chiffrée ; la limite de quantification doit être lue.**
+
+
+## 58. Lire une fiche de données de sécurité
+
+### Structure
+
+La fiche de données de sécurité (SDS) suit une structure en seize rubriques, définie à l'annexe II du règlement REACH (règlement (CE) n° 1907/2006). Les rubriques sont : identification, dangers, composition, premiers secours, mesures de lutte contre l'incendie, mesures en cas de rejet accidentel, manipulation et stockage, contrôles de l'exposition et protection individuelle, propriétés physiques et chimiques, stabilité et réactivité, informations toxicologiques, informations écologiques, considérations relatives à l'élimination, informations relatives au transport, informations réglementaires, autres informations.
+
+### Rubriques utiles au laboratoire
+
+Pour la formulation, les rubriques les plus utiles sont la 2 (dangers), la 7 (manipulation et stockage), la 8 (protection individuelle), la 9 (propriétés physiques et chimiques) et la 10 (stabilité et réactivité). La rubrique 9 peut donner le point d'éclair, le pH ou la solubilité, à comparer avec la fiche technique.
+
+### Point de vigilance
+
+Une SDS décrit une substance ou un mélange tel qu'il est livré. Elle ne décrit pas la formule cosmétique finie. L'évaluation de sécurité du produit fini est un autre document.
+
+
+## 59. Glossaire de la partie 02
 
 **CAS** : numéro d'identification unique d'une substance chimique.
 
@@ -722,11 +1349,11 @@ La dose est ramenée à 0,5 % dans la formule, comme dans l'exemple de la sectio
 
 **Teneur active** : pourcentage de matière active dans un produit commercial.
 
-## 29. Carte de la partie
+## 60. Carte de la partie
 
 Cette partie compte sept repères principaux. Le premier est la lecture de la matière (document, nom, teneur). Le deuxième est le choix d'un émulsifiant selon le type d'émulsion. Le troisième et le quatrième sont les deux familles d'émulsifiants du catalogue (APG et PGPR). Le cinquième est le sel, avec son double effet. Le sixième est la sécurité et le stockage. Le septième est la traçabilité, qui relie tout le reste.
 
-## 30. Sources et réserves
+## 61. Sources et réserves
 
 Les références suivantes sont citées pour le cadre et doivent être consultées avant diffusion :
 
