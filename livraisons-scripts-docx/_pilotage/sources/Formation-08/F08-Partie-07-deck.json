@@ -1,0 +1,396 @@
+{
+ "formation": "Formation 08 — Émulsions complètes O/W, W/O, HIPE et texture",
+ "footer": "Formation 08 · Partie 07 · Travaux pratiques : microscopie et centrifugation",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Travaux pratiques : microscopie et centrifugation",
+   "subtitle": "Observer, centrifuger, comparer : une décision de stabilité traçable",
+   "meta": "Partie 07 / 08 · 2 h · Une seule méthode ne suffit pas",
+   "notes": "Annoncer : à la fin, chacun saura préparer une lame, compter des gouttes, lire une centrifugation et rédiger une conclusion vérifiable."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette séance doit vous permettre",
+   "bullets": [
+    "Préparer une lame sans écrasement et la calibrer",
+    "Compter 200 gouttes et construire deux distributions",
+    "Régler une centrifugation en RCF et lire les tubes",
+    "Corréler centrifugation et stockage accéléré"
+   ],
+   "size": 18,
+   "note": "Les valeurs numériques sont des exemples pédagogiques.",
+   "notes": "Demander : pourquoi une lame écrasée peut-elle faire paraître un échantillon plus grossier ?"
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Observer une émulsion",
+   "subtitle": "Sécurité, principe, préparation",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Sécurité avant tout",
+   "bullets": [
+    "Équilibrer les tubes par paires à 0,01 g près",
+    "Ne jamais ouvrir la centrifugeuse avant l'arrêt complet",
+    "Jeter les lames brisées dans le bac prévu",
+    "Signaler toute fuite, odeur ou vibration"
+   ],
+   "size": 17,
+   "note": "Sections 2 et 5 de la partie 07.",
+   "notes": "Un tube mal équilibré peut endommager le rotor : la vérification prend une minute."
+  },
+  {
+   "type": "bullets",
+   "title": "Le microscope montre ce que la mesure moyenne cache",
+   "bullets": [
+    "Forme des gouttes et amas de gouttes",
+    "Populations fines ou grossières peu nombreuses",
+    "Résolution limitée : d = λ ÷ (2 × NA), soit environ 0,2 µm",
+    "Observation qualitative : elle complète la mesure, ne la remplace pas"
+   ],
+   "size": 17,
+   "note": "Sections 3 et 4 de la partie 07.",
+   "notes": "Rappeler : les gouttes inférieures à 0,5 µm relèvent surtout de la diffusion laser."
+  },
+  {
+   "type": "table",
+   "title": "Calibration : exemple pédagogique",
+   "headers": [
+    "Donnée",
+    "Valeur",
+    "Conséquence"
+   ],
+   "rows": [
+    [
+     "Micromètre objet",
+     "1 mm en 100 divisions",
+     "10 µm par division"
+    ],
+    [
+     "Oculaire",
+     "40 divisions = 100 µm",
+     "2,5 µm par division"
+    ],
+    [
+     "Goutte",
+     "8 divisions",
+     "≈ 20 µm"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 6 de la partie 07 ; calibrer chaque objectif.",
+   "notes": "Une erreur de 10 % sur l'échelle se retrouve directement dans la taille annoncée."
+  },
+  {
+   "type": "bullets",
+   "title": "Préparer la lame",
+   "bullets": [
+    "Prélever dans la zone de référence de la fiche",
+    "Diluer dans la phase continue, jamais dans l'eau seule",
+    "Poser la lamelle sans pression",
+    "Refaire la lame en cas de bulle ou d'écrasement"
+   ],
+   "size": 17,
+   "note": "Section 5 de la partie 07.",
+   "notes": "Erreur fréquente : écraser la lamelle, qui déforme et rapproche les gouttes."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Compter et distribuer",
+   "subtitle": "De la goutte à la distribution",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Diamètre équivalent et diamètre de Feret",
+   "bullets": [
+    "Feret : distance entre tangentes parallèles, dans une direction",
+    "Équivalent : diamètre d'un disque de même aire",
+    "Le protocole précise la définition retenue",
+    "Gouttes coupées par le bord : exclues et notées à part"
+   ],
+   "size": 17,
+   "note": "Section 10 de la partie 07.",
+   "notes": "Demander : quelle définition permet une comparaison entre laboratoires ?"
+  },
+  {
+   "type": "table",
+   "title": "Nombre ou volume : même échantillon, deux lectures",
+   "headers": [
+    "Base",
+    "Calcul",
+    "Lecture"
+   ],
+   "rows": [
+    [
+     "En nombre",
+     "(180 × 1 + 20 × 4) ÷ 200",
+     "1,3 µm"
+    ],
+    [
+     "En volume",
+     "20 gouttes de 4 µm = 1 280 ; 180 de 1 µm = 180",
+     "Dominé par les grosses gouttes"
+    ],
+    [
+     "Conclusion",
+     "Toujours écrire la base",
+     "Sans base, la valeur est inutilisable"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 11 de la partie 07 ; exemple pédagogique.",
+   "notes": "Refaire le calcul au tableau : le volume croît avec le cube du diamètre."
+  },
+  {
+   "type": "bullets",
+   "title": "Comptage : le protocole du TP 2",
+   "bullets": [
+    "Cinq champs espacés, sans choix selon la forme",
+    "200 gouttes minimum (pédagogique)",
+    "Grille de comptage par classes de diamètre",
+    "Double aveugle quand c'est possible"
+   ],
+   "size": 17,
+   "note": "Sections 22 et 34 de la partie 07.",
+   "notes": "Un écart de plus de 10 % entre opérateurs signale un problème de protocole."
+  },
+  {
+   "type": "quote",
+   "title": "Incertitude du D50",
+   "text": "« Erreur-type = s ÷ √n : 0,8 ÷ √200 ≈ 0,057 µm »",
+   "notes": "Annexe K. Hypothèse : gouttes indépendantes ; approximation à retenir pour un ordre de grandeur."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Centrifuger",
+   "subtitle": "RCF, Stokes et lecture",
+   "notes": ""
+  },
+  {
+   "type": "quote",
+   "title": "Force relative centrifuge",
+   "text": "« RCF = 1,118 × 10⁻⁵ × r × N² (r en cm, N en tr/min) »",
+   "notes": "Exemple : r = 10 cm, N = 3 000 tr/min donne environ 1 000 g. Toujours noter la RCF, pas seulement les tours."
+  },
+  {
+   "type": "table",
+   "title": "Stokes en centrifugeuse : ordre de grandeur",
+   "headers": [
+    "Situation",
+    "Vitesse",
+    "Remarque"
+   ],
+   "rows": [
+    [
+     "Gravité, goutte de 1 µm",
+     "≈ 2,6 × 10⁻⁹ m/s (≈ 0,009 mm/h)",
+     "Δρ = 60 kg/m³, η = 0,05 Pa·s"
+    ],
+    [
+     "RCF de 1 000 g",
+     "≈ 1 000 fois plus rapide (≈ 9 mm/h)",
+     "Ordre de grandeur uniquement"
+    ],
+    [
+     "Décision",
+     "Ne pas prédire la stabilité réelle",
+     "Corréler avec des témoins"
+    ]
+   ],
+   "size": 15,
+   "note": "Sections 12 à 14 de la partie 07 ; exemple pédagogique.",
+   "notes": "La centrifugation accélère les mécanismes, elle ne les change pas."
+  },
+  {
+   "type": "bullets",
+   "title": "Lire les tubes",
+   "bullets": [
+    "Hauteur de la phase séparée ÷ hauteur totale × 100",
+    "Attendre dix minutes après l'arrêt complet",
+    "Lire au même repère : haut du liquide au centre du tube",
+    "Noter le volume, la température et l'heure"
+   ],
+   "size": 17,
+   "note": "Sections 15 à 17 et annexe N.",
+   "notes": "Une bulle piégée peut être prise pour une phase séparée : exclure ces tubes."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Quatre travaux pratiques",
+   "subtitle": "Du comptage à la décision",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "TP 3 : centrifugation à trois niveaux (exemple)",
+   "headers": [
+    "Échantillon",
+    "500 g",
+    "1 500 g",
+    "3 000 g"
+   ],
+   "rows": [
+    [
+     "E1 (référence)",
+     "0 %",
+     "1 %",
+     "2 %"
+    ],
+    [
+     "E2 (cisaillement réduit)",
+     "1 %",
+     "4 %",
+     "9 %"
+    ],
+    [
+     "E3 (épaississant en excès)",
+     "0 %",
+     "1 %",
+     "3 %"
+    ],
+    [
+     "E4 (témoin instable)",
+     "6 %",
+     "18 %",
+     "31 %"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 25 de la partie 07 ; valeurs pédagogiques.",
+   "notes": "E2 croît vite entre 500 et 3 000 g : hypothèse de grosses gouttes à confronter à la microscopie."
+  },
+  {
+   "type": "table",
+   "title": "TP 4 : stockage accéléré à 40 °C, quatre semaines (exemple)",
+   "headers": [
+    "Échantillon",
+    "Observation",
+    "D50 (µm)"
+   ],
+   "rows": [
+    [
+     "E1",
+     "Aucune séparation",
+     "1,6 inchangé"
+    ],
+    [
+     "E2",
+     "Léger crémage",
+     "2,4 → 2,9"
+    ],
+    [
+     "E3",
+     "Aucune séparation, viscosité en baisse",
+     "—"
+    ],
+    [
+     "E4",
+     "Huile libre",
+     "→ 6"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 28 de la partie 07 ; valeurs pédagogiques.",
+   "notes": "E3 ne se sépare pas mais change de viscosité : seul le stockage le révèle."
+  },
+  {
+   "type": "bullets",
+   "title": "Limites d'une corrélation",
+   "bullets": [
+    "Quatre échantillons ne valident pas une méthode",
+    "Vérifier sur des témoins supplémentaires connus",
+    "Un désaccord entre méthodes est une information",
+    "Ne pas choisir la méthode qui arrange la décision"
+   ],
+   "size": 17,
+   "note": "Sections 29 et 30 de la partie 07.",
+   "notes": "Demander : quel témoin choisir pour valider une nouvelle méthode ?"
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Décider et conclure",
+   "subtitle": "Preuves, limites, suite",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Conclure en quatre temps",
+   "bullets": [
+    "Ce que montrent les données, sans interprétation",
+    "La conclusion la plus probable, distincte du résultat",
+    "La confiance : appuis et limites",
+    "La suite : la mesure qui lèverait le doute"
+   ],
+   "size": 17,
+   "note": "Annexe U de la partie 07.",
+   "notes": "Une conclusion vérifiable n'est pas plus longue, seulement explicite."
+  },
+  {
+   "type": "quote",
+   "title": "Étude de cas : crème qui se sépare",
+   "text": "« Durée de cisaillement en retrait de 20 % ; D90 en volume plus élevé ; séparation de 14 % contre 2 % : cause probable, cisaillement insuffisant »",
+   "notes": "Section 43. Corriger le procédé, pas la formule ; lot de vérification avant libération."
+  },
+  {
+   "type": "bullets",
+   "title": "Épaississant et défaut masqué",
+   "bullets": [
+    "L'épaississant ralentit la séparation à faible force",
+    "À forte force, les grosses gouttes se séparent quand même",
+    "Le seuil de détection a bougé, le défaut est resté",
+    "Le protocole doit inclure un niveau de force élevé"
+   ],
+   "size": 17,
+   "note": "Section 45 de la partie 07.",
+   "notes": "Une correction qui améliore un test à faible force ne prouve pas la stabilité."
+  },
+  {
+   "type": "table",
+   "title": "Termes à ne pas confondre",
+   "headers": [
+    "Terme",
+    "Sens",
+    "Piège"
+   ],
+   "rows": [
+    [
+     "Crémage / sédimentation",
+     "Remontée / descente",
+     "Dépend de la densité"
+    ],
+    [
+     "Coalescence / floculation",
+     "Fusion / agrégation réversible",
+     "Signature différente"
+    ],
+    [
+     "RCF / tours par minute",
+     "Force / vitesse",
+     "Dépend du rayon du rotor"
+    ],
+    [
+     "Feret / équivalent",
+     "Deux définitions",
+     "Préciser la définition"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 66 de la partie 07.",
+   "notes": "Demander : quelle distinction change le plus une décision ?"
+  },
+  {
+   "type": "end",
+   "title": "Trois phrases pour retenir",
+   "subtitle": "La microscopie montre les gouttes ; la centrifugation teste leur résistance ; le stockage révèle le temps. Une décision en combine au moins deux, avec témoins et limites.",
+   "notes": ""
+  }
+ ]
+}
