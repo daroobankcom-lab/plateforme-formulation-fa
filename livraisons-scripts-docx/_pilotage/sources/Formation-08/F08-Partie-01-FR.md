@@ -1026,13 +1026,21 @@ Une formule de 100 g contient 0,50 g d'un tensioactif. Avec une balance au centi
 
 ## 42. Cas de réflexion
 
-**Cas 1 : la crème qui se sépare en huit jours.** Une crème O/W passe les contrôles à J+1 mais montre une séparation légère à J+8, à 40 °C. Analyse : le suivi à 40 °C révèle une déstabilisation lente. Hypothèses : mûrissement d'Ostwald (distribution de tailles large), tensioactif insuffisant pour la nouvelle huile, ou épaississant dégradé à chaud. Démarche : mesurer la taille des gouttes à J+1 et J+8, vérifier le rHLB de la phase grasse, et comparer avec une version à épaississant renforcé.
+### Cas 1 : la crème qui se sépare en huit jours
 
-**Cas 2 : la baume qui devient granuleuse.** Un baume W/O est fabriqué en lot, et la texture est granuleuse dans un lot sur trois. Analyse : la variable la plus probable est la vitesse de refroidissement. Démarche : enregistrer les courbes de température de chaque lot, comparer les lots granuleux et les lots lisses, et fixer une vitesse de refroidissement dans le protocole.
+Une crème O/W passe les contrôles à J+1 mais montre une séparation légère à J+8, à 40 °C. Analyse : le suivi à 40 °C révèle une déstabilisation lente. Hypothèses : mûrissement d'Ostwald (distribution de tailles large), tensioactif insuffisant pour la nouvelle huile, ou épaississant dégradé à chaud. Démarche : mesurer la taille des gouttes à J+1 et J+8, vérifier le rHLB de la phase grasse, et comparer avec une version à épaississant renforcé.
 
-**Cas 3 : la HIPE qui coalesce à l'addition.** Une HIPE coalesce partiellement quand la phase dispersée est ajoutée d'un seul bloc. Analyse : l'addition rapide dépasse la capacité de l'émulsionnant à couvrir les nouvelles gouttes. Démarche : passer à une addition en plusieurs fractions, avec un temps de stabilisation entre chaque fraction, et mesurer la taille des gouttes après chaque étape.
+### Cas 2 : le baume qui devient granuleux
 
-**Cas 4 : l'électrolyte qui n'a rien changé.** Un chef de projet affirme que le sulfate de magnésium « renforce la stabilité ». Analyse : l'affirmation n'est pas une mesure. Démarche : comparer deux séries (avec et sans sel) sur la même formule, avec le même procédé, et mesurer la stabilité à 24 heures, 7 jours et 30 jours. La conclusion doit reposer sur les données.
+Un baume W/O est fabriqué en lot, et la texture est granuleuse dans un lot sur trois. Analyse : la variable la plus probable est la vitesse de refroidissement. Démarche : enregistrer les courbes de température de chaque lot, comparer les lots granuleux et les lots lisses, et fixer une vitesse de refroidissement dans le protocole.
+
+### Cas 3 : la HIPE qui coalesce à l'addition
+
+Une HIPE coalesce partiellement quand la phase dispersée est ajoutée d'un seul bloc. Analyse : l'addition rapide dépasse la capacité de l'émulsionnant à couvrir les nouvelles gouttes. Démarche : passer à une addition en plusieurs fractions, avec un temps de stabilisation entre chaque fraction, et mesurer la taille des gouttes après chaque étape.
+
+### Cas 4 : l'électrolyte qui n'a rien changé
+
+Un chef de projet affirme que le sulfate de magnésium « renforce la stabilité ». Analyse : l'affirmation n'est pas une mesure. Démarche : comparer deux séries (avec et sans sel) sur la même formule, avec le même procédé, et mesurer la stabilité à 24 heures, 7 jours et 30 jours. La conclusion doit reposer sur les données.
 
 ### Cas 5 : la mesure de tension qui change d'un lot à l'autre
 
