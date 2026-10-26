@@ -272,6 +272,19 @@ Onze figures nouvelles (`outils/figures_f04.py`) : `f04-quatre-etages`, `f04-pha
 Décks : `outils/decks_f04.py` (FR, 4 parties) et `outils/decks_f04_fa.py` (FA, 4 parties),
 agrégateurs `sources/Formation-04/F04-deck.json` et `F04-deck-FA.json`.
 
+## 4 bis. Formation 06 — état au 26 octobre
+
+| Partie | Durée | Cible | Texte FR | Texte FA | DOCX FR | DOCX FA | PPTX FR | PPTX FA |
+|---|---|---|---|---|---|---|---|---|
+| P01 — Fondamentaux de rhéologie, courbes d'écoulement | 2,25 h | 47 p. | 17 691 mots | à faire | 46,9 p. | à faire | à faire | à faire |
+| P02 — Xanthane, sclérotique, HEC : comparaison | 2,25 h | 47 p. | à faire | à faire | à faire | à faire | à faire | à faire |
+| P03 — Hydratation, dispersion, gel et lotion | 2,25 h | 47 p. | à faire | à faire | à faire | à faire | à faire | à faire |
+| P04 — Comparatif gels, électrolytes, suspension, stabilité | 2,25 h | 47 p. | à faire | à faire | à faire | à faire | à faire | à faire |
+
+Notes :
+- F06 P01 FR : 55 sections (grandeurs, comportements, modèles, unités, température, instrumentation, préconditionnement, erreurs, suspension, concentration, électrolytes, vieillissement, rédaction) + 15 annexes (protocole complet, données simulées, comparatif des méthodes, 12 vérifications, incertitude, 3 cas résolus, unités, 18 exercices corrigés, modèle de rapport, fiche de synthèse, lexique des erreurs) + 3 références normatives et 2 références scientifiques.
+- Toutes les valeurs numériques sont soit des ordres de grandeur signalés, soit des données explicitement simulées (loi de puissance K = 10, n = 0,5).
+
 ## 9. Prochain lot immédiat
 
 ## 4. Formation 05 — état au 26 octobre
@@ -285,6 +298,7 @@ agrégateurs `sources/Formation-04/F04-deck.json` et `F04-deck-FA.json`.
 Notes :
 - P01 FR : 57 sections + 9 références. P01 FA : 55 sections + 12 annexes (châssis prêts pour l'atelier, feuille de calcul complète, conversions d'unités, liste de contrôle et lettre de transmission, examen final, scénarios de décision, guide de l'intervenant, exercices de réécriture, erreurs numériques, carte de la partie, questions ouvertes).
 
-1. Formation 05 (7 h, 3 parties, 21 p./h) : **terminée** — 3 DOCX FR + 3 DOCX FA (48,5 à 49,0 p.), 3 decks FR + 3 decks FA (29, 46, 39 diapos) et 2 PPTX agrégés (109 diapos, FR + FA).
+1. **Formation 06** (9 h, 4 parties × 2,25 h, 21 p./h) : P01 FR livrée (46,9 p.) ; reste P01 FA, P02, P03, P04.
+2. Formation 05 (7 h, 3 parties, 21 p./h) : **terminée** — 3 DOCX FR + 3 DOCX FA (48,5 à 49,0 p.), 3 decks FR + 3 decks FA (29, 46, 39 diapos) et 2 PPTX agrégés (109 diapos, FR + FA).
 2. Vérifier les points ouverts : durées déduites (F02, F04, F20, F23, F25→F31), coquille
    « Massses théoriques » dans `F01-Partie-08-deck.json`, « تقکیک » (§49.4 de F04 P01 FA).
