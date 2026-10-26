@@ -274,6 +274,17 @@ agrégateurs `sources/Formation-04/F04-deck.json` et `F04-deck-FA.json`.
 
 ## 9. Prochain lot immédiat
 
+## 4. Formation 05 — état au 26 octobre
+
+| Partie | Durée | Cible | Texte FR | Texte FA | DOCX FR | DOCX FA | PPTX FR | PPTX FA |
+|---|---|---|---|---|---|---|---|---|
+| P01 — Occlusion, mesure gravimétrique | 2,333 h | 49 p. | 18 552 mots | 126 495 car. | 49,0 p. | 48,7 p. | à faire | à faire |
+| P02 — Cires végétales, karité, cristallisation | 2,333 h | 49 p. | 18 563 mots | en cours (8 889 car.) | 48,8 p. | en cours | à faire | à faire |
+| P03 — Atelier baumes + crème protectrice | 2,333 h | 49 p. | à faire | à faire | à faire | à faire | à faire | à faire |
+
+Notes :
+- P01 FR : 57 sections + 9 références. P01 FA : 55 sections + 12 annexes (chidman-hā-ye āmāde, bargé-ye mohāsebé, jadval-e tabdil, list-e bāz-bini, āzmūn-e pāyāni, sonāryo-hā-ye tasmim, rāhnāmā-ye modarres, matn-hā-ye bāz-nevisi, khatā-hā-ye adadi, naghshé-ye bakhsh, porsesh-hā-ye bāz).
+
 1. Formation 05 (7 h, 7 parties, 21 p./h) : texte FR + FA, puis présentation FR + FA selon `plan.json`.
 2. Vérifier les points ouverts : durées déduites (F02, F04, F20, F23, F25→F31), coquille
    « Massses théoriques » dans `F01-Partie-08-deck.json`, « تقکیک » (§49.4 de F04 P01 FA).
