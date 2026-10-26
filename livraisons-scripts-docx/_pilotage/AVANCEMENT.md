@@ -319,7 +319,7 @@ Notes :
 | P04 — Stabilité : pH, température, lumière, emballage | 1,375 h | 29 p. | 9 824 mots (27 sections + 32 annexes) | 13 523 mots / 73 933 car. (27 sections + 40 annexes) | 28,7 p. | 28,4 p. | 28 diapos | 28 diapos |
 | P05 — Deux sérums peptidiques : calculs et procédés | 1,375 h | 29 p. | 9 766 mots (27 sections + 30 annexes A→AD) | 14 097 mots / 74 177 car. (27 بخش + ۶۵ پیوست: الف تا ژ + تکمیلی ۱ تا ۳۸) | 28,6 p. | 28,5 p. | 30 diapos | 30 diapos |
 | P06 — Masque capillaire protéiné : tests et mèches | 1,375 h | 29 p. | 9 860 mots (27 sections + 8 annexes A→H) | 48 000+ car. traduits + annexes complémentaires (27 sections + annexes الف→ذ, تکمیلی ۱→۳۱) ; compteur 28,3 p. | 28,8 p. | 30 diapos | 30 diapos | 30 diapos | 30 diapos |
-| P07 — Atelier BPL : fabrication, échantillonnage, données | 1,375 h | 29 p. | à faire | à faire | à faire | à faire | à faire | à faire |
+| P07 — Atelier BPL : fabrication, échantillonnage, données | 1,375 h | 29 p. | FR partiel : 4 919 mots (≈ 14 p.), à compléter d'environ 5 000 mots | à faire | à faire | à faire | à faire | à faire | à faire |
 | P08 — Évaluation de sécurité, revendications, examen final | 1,375 h | 29 p. | à faire | à faire | à faire | à faire | à faire | à faire |
 
 Notes :
@@ -343,3 +343,10 @@ Notes :
 - F07 P06 : 7 figures `f07p6-*` (PNG + SVG) générées par `outils/figures_f07_p06.py` et relues (légende et annotation corrigées). Valeurs de tenue, de peignage et de résultats = données pédagogiques. Corrections scientifiques appliquées (aucune méthode au biuret sur acides aminés libres ; réduction de force de peigne citée avec sa source). P06 : decks FR/FA (30 diapos) générés par `outils/decks_f07_p06.py`, 2 PPTX, `check_pptx.py` 0 alerte. **P06 terminée.**
 - Prochaines étapes F07 : P06 decks/PPTX, P07 (atelier BPL), P08 (sécurité et allégations), puis les 2 PPTX agrégés de la formation.
 
+
+
+**Décisions et suivi (session P06–P07)**
+- P06 : annexes FA-only (exercices, cas 4–6, glossaire, examen, annexes complémentaires 1–31) **validées par l'utilisateur** ; elles restent dans le FA.
+- P06 : attribution corrigée dans les decks (Tham et al. 2026 : rang de réduction de force de peigne, non dépôt).
+- P06 à vérifier avant diffusion : point isoélectrique de la kératine « voisin de 3,7 » (deck, non sourcé) ; « huit mèches par formule » et seuils de détection (deck, non sourcés) ; cas d'école chiffrés (valeurs pédagogiques, à signaler comme telles).
+- P07 FR : sections 1–10, exercices, cas, glossaire, carte de révision, sources (`F07-Partie-07-FR.md`). Brouillon incomplet ; FA et decks non commencés.
