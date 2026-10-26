@@ -1,0 +1,260 @@
+{
+  "formation": "Formation 07 — Protéines, peptides, hydrolysats et soin cutané-capillaire",
+  "footer": "Formation 07 · Partie 02 · Matières premières, dosages, compatibilité",
+  "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+  "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Choisir une matière première, c'est d'abord lire une fiche",
+      "subtitle": "Dosage en matière active, compatibilité ionique et coût réel : trois décisions qui se prennent avant le premier essai",
+      "meta": "Partie 02 / 08 · 1 h 22,5 · Lecture de fiches, calculs de dosage et matrice de décision",
+      "notes": "Ouvrir par une fiche anonymisée : demander ce qui manque avant de connaître le contenu du cours."
+    },
+    {
+      "type": "photo",
+      "image": "f01-banc-formulation.jpg",
+      "title": "Un fût n'entre pas dans une formule : une fiche y entre",
+      "caption": "Ce qui décide, ce n'est pas la couleur du bidon mais quatre nombres : matière sèche, matière active, masse molaire avec sa méthode, charge au pH de la formule.",
+      "notes": "Faire nommer les quatre nombres avant de les afficher."
+    },
+    {
+      "type": "section",
+      "num": "01",
+      "title": "Lire et exiger",
+      "subtitle": "Dix-huit lignes, trois niveaux de nom, et une règle : pas de chiffre, pas de décision",
+      "notes": ""
+    },
+    {
+      "type": "bullets",
+      "title": "Dix-huit lignes, quatre blocs",
+      "bullets": [
+        "Identité : nom commercial, dénomination INCI, numéro CAS, procédé",
+        "Matière : matière sèche, matière active, masse molaire et méthode, distribution",
+        "Comportement : charge, solubilité, pH, viscosité, conservateurs",
+        "Cadre : données de sécurité, limites d'emploi, statut réglementaire, conservation, traçabilité"
+      ],
+      "size": 17,
+      "note": "Chaque ligne manquante déplace le risque : dosage faux, argument faux, dossier incomplet.",
+      "notes": "Faire classer cinq lignes réelles d'une fiche dans les quatre blocs."
+    },
+    {
+      "type": "figure",
+      "title": "Quatre blocs, dix-huit lignes",
+      "image": "f07p2-fiche-18-lignes.png",
+      "caption": "Les fiches courtes parlent d'effet ; les fiches sérieuses donnent des chiffres, des méthodes et des limites.",
+      "notes": "Question de tri à retenir : quelle valeur, mesurée comment, sur quel lot ?"
+    },
+    {
+      "type": "table",
+      "title": "Trois niveaux de nom, trois garanties différentes",
+      "head": ["Niveau", "Ce qu'il garantit", "Ce qu'il ne dit pas"],
+      "rows": [
+        ["Nom commercial", "l'identification chez un fournisseur", "la composition"],
+        ["Dénomination INCI", "la déclaration réglementaire", "la masse ni la pureté"],
+        ["Numéro CAS", "l'identité d'une substance unique", "le comportement en mélange"]
+      ],
+      "size": 13,
+      "note": "Deux hydrolysats de blé de même INCI peuvent différer par la masse, la charge, la couleur et les sels.",
+      "notes": "Faire chercher un exemple réel de deux produits « même INCI, comportements différents »."
+    },
+    {
+      "type": "section",
+      "num": "02",
+      "title": "Comprendre la matière",
+      "subtitle": "Trois procédés, huit familles, et ce que le procédé laisse dans le produit",
+      "notes": ""
+    },
+    {
+      "type": "bullets",
+      "title": "Trois procédés, trois distributions",
+      "bullets": [
+        "Hydrolyse acide : coupe large, masses faibles, beaucoup d'acides aminés libres",
+        "Hydrolyse alcaline : rapide, économique, couleur et odeur à surveiller",
+        "Hydrolyse enzymatique : sélective, peptides de dix à trente résidus conservés, plus chère",
+        "Dans les trois cas : demander le degré d'hydrolyse, la distribution et la teneur en cendres"
+      ],
+      "size": 17,
+      "note": "Le degré d'hydrolyse ne remplace pas la distribution : deux produits à 20 % peuvent être très différents.",
+      "notes": "Faire associer chaque procédé à un usage : soin cutané, produit capillaire économique, application technique."
+    },
+    {
+      "type": "figure",
+      "title": "Le procédé laisse une empreinte",
+      "image": "f07p2-trois-procedes.png",
+      "caption": "Même matière première, trois distributions : le toucher, la solubilité et la couleur changent avant même le dosage.",
+      "notes": "Demander quelle distribution conviendrait à un sérum transparent, et pourquoi."
+    },
+    {
+      "type": "table",
+      "title": "Huit familles, huit profils",
+      "head": ["Famille", "Acides aminés dominants", "Charge à pH 5", "Emploi privilégié"],
+      "rows": [
+        ["Soie", "glycine, alanine, sérine", "légèrement anionique", "soin cutané, toucher"],
+        ["Blé", "acides, proline", "anionique", "capillaire, film"],
+        ["Collagène", "glycine, proline, hydroxyproline", "variable", "soin cutané"],
+        ["Kératine", "cystéine, glutamique", "variable", "capillaire, sans rinçage"],
+        ["Riz", "soufrés, glutamique", "légèrement anionique", "alternative au blé"],
+        ["Pois", "arginine, lysine", "cationique à pH acide", "adsorption capillaire"],
+        ["Lait", "caséines, lactosérum", "variable", "film, douceur"],
+        ["Levure", "acides aminés libres", "variable", "hydratation"]
+      ],
+      "size": 11,
+      "note": "La colonne de charge décide le plus souvent de la compatibilité : la lire avec le système tensioactif.",
+      "notes": "Faire choisir une famille pour un shampooing et justifier par la colonne de charge."
+    },
+    {
+      "type": "section",
+      "num": "03",
+      "title": "Doser juste",
+      "subtitle": "Matière active, fourchettes par application, lots qui diffèrent à moyenne égale",
+      "notes": ""
+    },
+    {
+      "type": "figure",
+      "title": "Du fût au produit fini",
+      "image": "f07p2-trois-niveaux.png",
+      "caption": "0,60 % de matière active ne veut pas dire 0,60 % de produit : ici 32,1 g de solution à 22 % de matière sèche pour 1 000 g.",
+      "notes": "Faire refaire le calcul inverse : c'est la seule vérification qui attrape les erreurs de conversion."
+    },
+    {
+      "type": "table",
+      "title": "Fourchettes usuelles de matière active",
+      "head": ["Application", "Fourchette", "Contrainte dominante"],
+      "rows": [
+        ["Sérum", "0,2 à 1,5 %", "solubilité, pH"],
+        ["Crème", "0,5 à 2,5 %", "compatibilité émulsion"],
+        ["Sérum capillaire", "0,2 à 1 %", "toucher, film"],
+        ["Shampooing", "0,1 à 0,5 %", "rinçage, charge"],
+        ["Après-shampooing", "0,3 à 1,5 %", "dépôt"],
+        ["Masque capillaire", "0,5 à 2 %", "temps de pose"],
+        ["Gel douche", "0,1 à 0,5 %", "tensioactifs"]
+      ],
+      "size": 11,
+      "note": "Ordres de grandeur pédagogiques : la fiche du fournisseur et l'évaluation de sécurité restent prioritaires.",
+      "notes": "Faire comparer avec les dosages réellement pratiqués par les participants."
+    },
+    {
+      "type": "figure",
+      "title": "Deux lots, une même moyenne",
+      "image": "f07p2-deux-lots.png",
+      "caption": "Un lot étroit et un lot large peuvent afficher la même masse moyenne : la queue lourde change le film, la rétention et la sensation.",
+      "notes": "Relier à la partie 01 : Mn, Mw et indice de polydispersité."
+    },
+    {
+      "type": "bullets",
+      "title": "Solutions mères : trois gestes, trois bénéfices",
+      "bullets": [
+        "Peser et disperser lentement : éviter les grumeaux qui protègent l'intérieur de la particule",
+        "Titrer et vérifier la matière sèche : rendre le dosage reproductible",
+        "Dater, conserver au froid, fixer une durée : éviter la solution qui vieillit en silence",
+        "Une solution trouble se jette : ce n'est pas une perte, c'est une mesure de sécurité"
+      ],
+      "size": 16,
+      "note": "Une solution mère non conservée est un milieu de culture : acides aminés, sels, eau.",
+      "notes": "Faire décrire la procédure de solution mère réellement utilisée dans l'atelier."
+    },
+    {
+      "type": "section",
+      "num": "04",
+      "title": "Vérifier la compatibilité",
+      "subtitle": "Tensioactifs, conservateurs, électrolytes : les trois causes d'échec les plus fréquentes",
+      "notes": ""
+    },
+    {
+      "type": "figure",
+      "title": "Lire la charge avant le dosage",
+      "image": "f07p2-compatibilite.png",
+      "caption": "Un peptide cationique dans un système anionique s'adsorbe mais perturbe mousse et viscosité ; un peptide anionique ne s'adsorbe pas.",
+      "notes": "Faire remplir la matrice pour la formule de chaque participant."
+    },
+    {
+      "type": "table",
+      "title": "Conservateurs et peptides : les cas à tester",
+      "head": ["Conservateur", "Interaction", "Conduite"],
+      "rows": [
+        ["Cationiques", "complexation du peptide anionique", "éviter ou tester finement"],
+        ["Phénoxyéthanol", "faible", "usage courant"],
+        ["Acides organiques", "activité liée au pH", "vérifier la plage"],
+        ["Alcools", "solubilisent et déstabilisent", "limiter la dose"],
+        ["Chélatants associés", "effet synergique", "vérifier la compatibilité"]
+      ],
+      "size": 12,
+      "note": "Un test de challenge sur base sans peptide ne prédit pas la formule complète.",
+      "notes": "Faire raconter un échec de challenge et chercher la cause dans cette liste."
+    },
+    {
+      "type": "bullets",
+      "title": "Électrolytes et épaississants",
+      "bullets": [
+        "Les sels écrantent les répulsions : 1 % de chlorure de sodium peut troubler une solution limpide",
+        "Les polymères anioniques interagissent avec les peptides cationiques",
+        "L'ordre d'ajout compte plus que la quantité : avant ou après neutralisation",
+        "Le test de seuil de trouble donne une marge, pas une garantie"
+      ],
+      "size": 16,
+      "note": "Dans un shampooing, la viscosité peut chuter ou monter brutalement après ajout du peptide.",
+      "notes": "Faire calculer la marge entre le seuil de trouble et la teneur réelle en sel de la formule."
+    },
+    {
+      "type": "section",
+      "num": "05",
+      "title": "Décider et documenter",
+      "subtitle": "Coût réel, dix erreurs d'achat, trois protocoles",
+      "notes": ""
+    },
+    {
+      "type": "figure",
+      "title": "Le prix du fût ne dit rien",
+      "image": "f07p2-cout-matiere-active.png",
+      "caption": "Trois matières, trois coûts par kilogramme de produit : la plus chère au kilo est ici la moins chère à l'usage.",
+      "notes": "Faire refaire le calcul avec deux matières réelles du participant."
+    },
+    {
+      "type": "table",
+      "title": "Trois matières, un classement qui change",
+      "head": ["Matière", "Prix apparent", "Coût par kg de produit"],
+      "rows": [
+        ["A — 12 €, MS 20 %", "le moins cher", "0,80 €"],
+        ["B — 38 €, MS 45 %", "le plus cher", "0,53 €"],
+        ["C — 5 €, MS 12 %", "le plus bas", "0,71 €"]
+      ],
+      "size": 13,
+      "note": "Le classement par prix apparent et le classement par coût réel ne coïncident presque jamais.",
+      "notes": "Faire écrire la phrase qui explique l'écart à un acheteur non technique."
+    },
+    {
+      "type": "bullets",
+      "title": "Dix erreurs d'achat, en cinq réflexes",
+      "bullets": [
+        "Acheter un nom plutôt qu'une fiche chiffrée",
+        "Comparer des prix sans ramener au kilogramme de matière active",
+        "Ignorer la teneur en sels, la distribution et l'odeur à la concentration d'emploi",
+        "Accepter un lot pilote sans spécification écrite, puis découvrir l'écart en production",
+        "Oublier la conservation, la traçabilité et le plan B d'approvisionnement"
+      ],
+      "size": 16,
+      "note": "Une décision non écrite se perd et se répète : le document de décision est le meilleur outil de mémoire.",
+      "notes": "Faire choisir l'erreur la plus coûteuse dans l'expérience de chacun."
+    },
+    {
+      "type": "figure",
+      "title": "Trois protocoles, trois durées",
+      "image": "f07p2-trois-protocoles.png",
+      "caption": "Binaire pour identifier un partenaire, formule pour voir les interactions multiples, vieillissement pour connaître le mécanisme de dérive.",
+      "notes": "Faire choisir le protocole adapté à trois situations concrètes."
+    },
+    {
+      "type": "quote",
+      "text": "Le prix du fût ne dit rien ; la matière active décide, et le test court dans la vraie formule arbitre.",
+      "author": "Règle d'achat de la partie 02",
+      "notes": "Faire formuler la règle en une phrase propre à l'entreprise du participant."
+    },
+    {
+      "type": "end",
+      "title": "Trois phrases pour la prochaine réunion d'achat",
+      "subtitle": "« Donnez-moi la matière active, pas le pourcentage du flacon. » — « Quelle masse, avec quelle moyenne et quelle méthode ? » — « Qu'a-t-on mesuré dans une formule proche de la mienne ? »",
+      "notes": "Annoncer la partie 03 : charge, tensioactifs, électrolytes et protocoles de mesure."
+    }
+  ]
+}
