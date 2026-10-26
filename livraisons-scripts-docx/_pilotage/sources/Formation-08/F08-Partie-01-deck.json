@@ -1,0 +1,463 @@
+{
+ "formation": "Formation 08 — Émulsions complètes O/W, W/O, HIPE et texture",
+ "footer": "Formation 08 · Partie 01 · Fondations",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Fondations : interface, phases, HLB et HIPE",
+   "subtitle": "Ce qui tient une émulsion ensemble, et pourquoi elle se défait",
+   "meta": "Partie 01 / 08 · 2 h · Une émulsion est un équilibre maintenu, pas un état stable",
+   "notes": "Annoncer la promesse : à la fin, chacun saura expliquer la tension interfaciale, lire un HLB et calculer celui d'un mélange."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette partie doit vous permettre",
+   "bullets": [
+    "Expliquer pourquoi une émulsion est instable par nature",
+    "Relier tension interfaciale, rayon de goutte et pression de Laplace",
+    "Choisir un type d'émulsion et un tensioactif à partir d'une cible",
+    "Calculer le HLB d'un mélange et lire une fiche fournisseur"
+   ],
+   "size": 18,
+   "note": "Les valeurs numériques sont pédagogiques, à confirmer sur fiche.",
+   "notes": "Demander : quelle émulsion avez-vous déjà vue se défaire, et au bout de combien de temps ?"
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Interface et énergie",
+   "subtitle": "Pourquoi l'eau et l'huile se séparent",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Une émulsion est un état hors équilibre",
+   "bullets": [
+    "Eau et huile ne se mélangent pas : la dispersion tend à se défaire",
+    "Plus les gouttes sont petites, plus la surface totale est grande et plus l'énergie est élevée",
+    "Émulsifier demande de l'énergie ; le tensioactif abaisse l'énergie de l'interface et la protège",
+    "On ne supprime pas l'instabilité, on maîtrise sa cinétique"
+   ],
+   "size": 17,
+   "note": "Source : cours partie 01, sections 1 et 2.",
+   "notes": "Insister sur la différence entre instabilité thermodynamique et cinétique lente."
+  },
+  {
+   "type": "table",
+   "title": "Les grandeurs qui gouvernent l'interface",
+   "headers": [
+    "Grandeur",
+    "Symbole",
+    "Unité",
+    "Effet sur l'émulsion"
+   ],
+   "rows": [
+    [
+     "Tension interfaciale",
+     "γ (ou σ)",
+     "mN/m",
+     "plus elle est basse, plus la dispersion est facile"
+    ],
+    [
+     "Rayon des gouttes",
+     "r",
+     "µm",
+     "plus il est petit, plus l'énergie est élevée"
+    ],
+    [
+     "Fraction dispersée",
+     "φ",
+     "sans unité",
+     "densité de contacts entre gouttes"
+    ],
+    [
+     "Viscosité de la phase continue",
+     "η",
+     "mPa·s",
+     "ralentit crémage et sédimentation"
+    ],
+    [
+     "Charge ou encombrement",
+     "—",
+     "—",
+     "s'oppose au rapprochement des gouttes"
+    ]
+   ],
+   "size": 14,
+   "notes": "Chaque ligne se mesure ou se choisit : c'est la base du contrôle d'une formule."
+  },
+  {
+   "type": "bullets",
+   "title": "Laplace : la petite goutte est sous pression",
+   "bullets": [
+    "ΔP = 2γ / r : la surpression interne croît quand le rayon diminue",
+    "Exemple : r = 1 µm, γ = 10 mN/m → ΔP = 2 × 10⁴ Pa, soit environ 0,2 bar",
+    "Pour r = 0,1 µm, la même tension donne 2 × 10⁵ Pa : dix fois plus",
+    "Conséquence : les gouttes fines mûrissent et exigent une couche robuste"
+   ],
+   "size": 17,
+   "note": "Calcul pédagogique ; unités SI obligatoires.",
+   "notes": "Refaire le calcul au tableau en gardant les unités."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Tensioactifs et type d'émulsion",
+   "subtitle": "Une molécule à deux faces",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Un tensioactif est amphiphile",
+   "bullets": [
+    "Partie hydrophile (tête polaire, ionique ou non) et partie lipophile (chaîne de 8 à 22 carbones)",
+    "Il se place à l'interface, la tête dans l'eau, la queue dans l'huile",
+    "Au-delà de la CMC, les molécules forment des micelles",
+    "Couvrir les gouttes demande une quantité, pas seulement une concentration"
+   ],
+   "size": 17,
+   "note": "CMC : concentration micellaire critique.",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Classes de tensioactifs en cosmétique",
+   "headers": [
+    "Classe",
+    "Exemples génériques",
+    "Usage",
+    "Remarque"
+   ],
+   "rows": [
+    [
+     "Anionique",
+     "savons, sulfates",
+     "nettoyage",
+     "sensibilité aux électrolytes"
+    ],
+    [
+     "Cationique",
+     "ammoniums quaternaires",
+     "conditionneurs",
+     "adsorption sur fibres"
+    ],
+    [
+     "Amphotère",
+     "bétaïnes",
+     "shampoings doux",
+     "dépend du pH"
+    ],
+    [
+     "Non ionique",
+     "esters de polyols, APG",
+     "émulsions, crèmes",
+     "tolérance élevée, stable aux sels"
+    ]
+   ],
+   "size": 14,
+   "notes": "Les non ioniques dominent les émulsions cosmétiques."
+  },
+  {
+   "type": "bullets",
+   "title": "Bancroft : le tensioactif favorise sa phase continue",
+   "bullets": [
+    "Règle empirique de 1913 : soluble dans l'eau → O/W ; soluble dans l'huile → W/O",
+    "Ce n'est pas une loi : concentration, température et huile comptent",
+    "O/W : légère, fraîche, se dilue ; W/O : riche, occlusive, rinçage difficile",
+    "Repère de départ pour le choix initial, pas une conclusion"
+   ],
+   "size": 17,
+   "note": "Bancroft WD, 1913 (référence à contrôler avant diffusion).",
+   "notes": ""
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "HLB et rHLB",
+   "subtitle": "Classer les tensioactifs, caractériser les huiles",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Griffin classe les non ioniques par HLB",
+   "bullets": [
+    "Échelle de 0 à 20 pour les non ioniques (Griffin, 1949)",
+    "HLB bas (environ 3 à 6) : plutôt W/O ; HLB élevé (environ 8 à 18) : plutôt O/W",
+    "Esters de polyols : HLB = 20 × Mh / M (Mh : masse de la partie hydrophile)",
+    "Davies (1957) : méthode par contributions de groupes, valeurs à prendre dans les tables"
+   ],
+   "size": 17,
+   "note": "Le HLB est une propriété du tensioactif, non de l'émulsion.",
+   "notes": "Rappeler : le HLB oriente le choix, il ne le termine pas."
+  },
+  {
+   "type": "bullets",
+   "title": "HLB d'un mélange : une moyenne pondérée",
+   "bullets": [
+    "HLB mélange = (mA × HLBA + mB × HLBB) / (mA + mB)",
+    "Exemple : 60 % à HLB 14 et 40 % à HLB 4 → 0,6 × 14 + 0,4 × 4 = 10,0",
+    "Une huile qui demande HLB 10 : ce mélange est un point de départ",
+    "Les HLB d'exemple doivent être remplacés par ceux de la fiche fournisseur"
+   ],
+   "size": 17,
+   "note": "Les valeurs A et B sont des exemples.",
+   "notes": "Faire calculer un second mélange à 50/50 par les participants."
+  },
+  {
+   "type": "table",
+   "title": "Fourchettes indicatives de HLB",
+   "headers": [
+    "Plage",
+    "Usage principal",
+    "Exemple de rôle"
+   ],
+   "rows": [
+    [
+     "1 à 3",
+     "antimousse, dispersant lipophile",
+     "dispersion de pigments hydrophobes"
+    ],
+    [
+     "3 à 6",
+     "émulsionnant W/O",
+     "beurres, baumes"
+    ],
+    [
+     "7 à 9",
+     "agent mouillant, dispersant",
+     "zone de transition"
+    ],
+    [
+     "8 à 18",
+     "émulsionnant O/W",
+     "crèmes, lotions"
+    ],
+    [
+     "13 à 16",
+     "solubilisant",
+     "huiles essentielles dans l'eau"
+    ]
+   ],
+   "size": 15,
+   "note": "Repères pédagogiques, pas des normes.",
+   "notes": ""
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Procédé et stabilité",
+   "subtitle": "Crémage, coalescence, mûrissement, fraction",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Diagnostic des instabilités",
+   "headers": [
+    "Phénomène",
+    "Aspect",
+    "Réversible ?",
+    "Première parade"
+   ],
+   "rows": [
+    [
+     "Crémage",
+     "couche fluide en surface",
+     "oui, par agitation",
+     "épaississant, petites gouttes"
+    ],
+    [
+     "Floculation",
+     "grumeaux",
+     "souvent",
+     "renforcer la couche protectrice"
+    ],
+    [
+     "Coalescence",
+     "séparation nette",
+     "non",
+     "tensioactif plus efficace, procédé"
+    ],
+    [
+     "Mûrissement",
+     "grossissement progressif",
+     "non",
+     "distribution étroite, huile peu soluble"
+    ]
+   ],
+   "size": 14,
+   "notes": "La loi de Stokes gouverne le crémage : la vitesse croît avec le carré du rayon."
+  },
+  {
+   "type": "bullets",
+   "title": "La fraction interne fixe le régime",
+   "bullets": [
+    "φ < 0,2 : gouttes isolées, comportement presque newtonien",
+    "Au-delà de 0,74 (empilement compact de sphères) : gouttes polyédriques, émulsion dite HIPE",
+    "Princen et Kiss (1986) relient module, tension, rayon et fraction (G = 1,769 σ R₃₂⁻¹ φ^(1/3)(φ − 0,712))",
+    "La relation sert de repère, non de calcul de production"
+   ],
+   "size": 16,
+   "note": "Princen HM, Kiss AD, J. Colloid Interface Sci., 1986, 112 : 427–437.",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "HIPE : la surface à protéger",
+   "bullets": [
+    "Surface spécifique approchée : 3φ / R₃₂",
+    "Exemple : φ = 0,8, R₃₂ = 2 µm → 1,2 × 10⁶ m² par m³ d'émulsion",
+    "Diviser le rayon par deux double la surface à couvrir",
+    "D'où un tensioactif associé à un co-émulsionnant ou à un polymère"
+   ],
+   "size": 17,
+   "note": "Valeur pédagogique.",
+   "notes": "Demander pourquoi une HIPE est plus sensible à la coalescence qu'une crème."
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Matières du catalogue et calcul",
+   "subtitle": "Trois matières, trois rôles, une quantité",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Trois matières du catalogue",
+   "headers": [
+    "Matière",
+    "Rôle principal",
+    "Point de vigilance"
+   ],
+   "rows": [
+    [
+     "Cetearyl Glucoside + Cetearyl Alcohol",
+     "émulsionnant O/W, structure lamellaire",
+     "proportion, texture cireuse à forte dose"
+    ],
+    [
+     "Polyglyceryl-3 Polyricinoleate",
+     "émulsionnant W/O (HLB faible)",
+     "inadapté aux O/W"
+    ],
+    [
+     "Magnesium Sulfate",
+     "électrolyte, viscosité",
+     "effet dépendant du système"
+    ]
+   ],
+   "size": 15,
+   "note": "HLB, dosage et sécurité : à confirmer sur fiche fournisseur et FDS.",
+   "notes": "Rappeler que le sel ne se transpose jamais d'une formule à l'autre."
+  },
+  {
+   "type": "bullets",
+   "title": "Calculer la quantité de tensioactif",
+   "bullets": [
+    "1. Volume de phase dispersée : V = φM / ρ",
+    "2. Surface totale : S = 3V / R₃₂",
+    "3. Nombre de molécules : N = S / a (a : aire par molécule, à vérifier)",
+    "4. Masse : m = N × M / N_A ; exemple : 0,045 g pour 100 g (valeur pédagogique)",
+    "La couverture théorique est un minimum : la formule réelle en contient plus"
+   ],
+   "size": 16,
+   "note": "Exemple : φ = 0,20, R₃₂ = 2 µm, a = 60 Å², M = 500 g/mol.",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Atelier : balayage HLB pas à pas",
+   "bullets": [
+    "Cinq mélanges dont le HLB varie par pas de 1 autour du rHLB",
+    "Même composition globale (exemple : 20 % huile, 5 % tensioactifs, 75 % eau)",
+    "Même cisaillement, même durée, même température de fabrication",
+    "Observer à 1 h, 24 h, 7 jours : volume séparé, aspect, taille des gouttes"
+   ],
+   "size": 17,
+   "note": "Consigner le protocole avant de fabriquer.",
+   "notes": "Comparer les résultats du groupe et discuter des variables cachées."
+  },
+  {
+   "type": "section",
+   "num": "06",
+   "title": "Démarches et erreurs",
+   "subtitle": "Trois démarches, cinq erreurs",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Trois démarches de formulation",
+   "headers": [
+    "Critère",
+    "O/W légère",
+    "W/O riche",
+    "HIPE"
+   ],
+   "rows": [
+    [
+     "Phase continue",
+     "eau",
+     "huile structurée",
+     "eau (le plus souvent)"
+    ],
+    [
+     "Fraction dispersée",
+     "modeste",
+     "modérée à élevée",
+     "au-delà de 0,74"
+    ],
+    [
+     "Tensioactif",
+     "HLB élevé",
+     "HLB faible",
+     "émulsionnant + co-émulsionnant"
+    ],
+    [
+     "Point critique",
+     "crémage",
+     "cristallisation, fermeté",
+     "coalescence, addition"
+    ],
+    [
+     "Contrôle clé",
+     "viscosité, taille",
+     "température de fusion",
+     "vitesse d'addition"
+    ]
+   ],
+   "size": 14,
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Cinq erreurs fréquentes",
+   "bullets": [
+    "Choisir le tensioactif par habitude, sans calculer le rHLB",
+    "Négliger l'ordre d'addition et les températures",
+    "Conclure à 1 heure, alors que la déstabilisation se joue sur des jours",
+    "Confondre crémage réversible et rupture",
+    "Oublier qu'un électrolyte modifie la stabilité"
+   ],
+   "size": 17,
+   "note": "Chaque erreur a une parade et une observation.",
+   "notes": ""
+  },
+  {
+   "type": "quote",
+   "title": "Version défendable",
+   "text": "« Aucune séparation après 7 jours à 25 °C, sur un échantillon ; un essai répété et un suivi à 30 jours sont nécessaires pour conclure à la stabilité. »",
+   "notes": "Une phrase de conclusion doit dire la condition, la durée, le nombre de répétitions et la limite."
+  },
+  {
+   "type": "end",
+   "title": "Trois phrases à retenir",
+   "bullets": [
+    "« Une émulsion est un état maintenu : on maîtrise sa cinétique. »",
+    "« Le HLB classe le tensioactif ; le rHLB caractérise l'huile. »",
+    "« Une fiche donne une garantie, pas un résultat dans votre formule. »"
+   ],
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "formation": "آموزش ۰۷ — پروتئین‌ها، پپتیدها، هیدرولیزات‌ها و مراقبت از پوست و مو — مسیر کامل",
+ "footer": "آموزش ۰۷ · مسیر کامل (۸ بخش)",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "decks": [
+  "F07-Partie-01-deck-FA.json",
+  "F07-Partie-02-deck-FA.json",
+  "F07-Partie-03-deck-FA.json",
+  "F07-Partie-04-deck-FA.json",
+  "F07-Partie-05-deck-FA.json",
+  "F07-Partie-06-deck-FA.json",
+  "F07-Partie-07-deck-FA.json",
+  "F07-Partie-08-deck-FA.json"
+ ],
+ "slides": [],
+ "rtl": true
+}
