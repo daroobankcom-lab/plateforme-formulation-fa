@@ -1,0 +1,389 @@
+{
+ "formation": "Formation 07 — Protéines, peptides, hydrolysats et soin cutané-capillaire",
+ "footer": "Formation 07 · Partie 03 · Charge, compatibilité, tensioactifs, électrolytes",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "La charge décide avant le dosage",
+   "subtitle": "Compatibilité ionique, tensioactifs et électrolytes : ce qui fait qu'une formule tient ou qu'elle trouble",
+   "meta": "Partie 03 / 08 · 1 h 22,5 · Charge nette, quatre mécanismes, cinq protocoles, douze symptômes",
+   "notes": "Ouvrir par la question : pourquoi deux formules au même peptide ne se comportent pas pareil ?"
+  },
+  {
+   "type": "photo",
+   "image": "f02-flacon-serum.jpg",
+   "title": "Un peptide dans une formule n'est jamais seul",
+   "caption": "Autour de lui : de l'eau, des ions, des tensioactifs, des polymères, un conservateur et une surface chargée. La compatibilité, c'est cette conversation.",
+   "notes": "Faire nommer trois voisins du peptide dans une formule réelle."
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "La charge, une fonction du pH",
+   "subtitle": "Aspartique, glutamique, histidine, lysine, arginine : cinq groupes, une courbe",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Cinq groupes ionisables, deux sens",
+   "bullets": [
+    "Acides : aspartique et glutamique perdent un proton, charge négative",
+    "Basiques : lysine et arginine gagnent un proton, charge positive",
+    "Histidine : basique faible, bascule autour de pH 6",
+    "Extrémités : une amine et un acide carboxylique, toujours présents",
+    "Résultat : la charge nette est une somme algébrique, pas une étiquette"
+   ],
+   "size": 17,
+   "note": "Un peptide « anionique » ou « cationique » l'est toujours à un pH donné : sans le pH, l'étiquette ne veut rien dire.",
+   "notes": "Faire calculer la charge d'un tripeptide simple au tableau."
+  },
+  {
+   "type": "figure",
+   "title": "La charge n'est pas une propriété : c'est une courbe",
+   "image": "f07p3-charge-ph.png",
+   "caption": "Trois peptides, trois points isoélectriques : à pH 5, l'un est négatif, l'autre déjà positif, le troisième presque neutre.",
+   "notes": "Insister : la zone verte est le pH réel d'un soin capillaire."
+  },
+  {
+   "type": "table",
+   "title": "Le point isoélectrique, et ce qu'il change",
+   "head": [
+    "Peptide",
+    "pI",
+    "Charge à pH 5",
+    "Conséquence en formule"
+   ],
+   "rows": [
+    [
+     "Acide",
+     "≈ 4,5",
+     "négative",
+     "répulsion avec la fibre, peu d'adsorption"
+    ],
+    [
+     "Neutre",
+     "≈ 7,0",
+     "faiblement positive",
+     "adsorption modérée, sensible au sel"
+    ],
+    [
+     "Basique",
+     "≈ 9,5",
+     "positive",
+     "adsorption forte, compétition avec les cations"
+    ]
+   ],
+   "size": 12,
+   "note": "Valeurs pédagogiques : pour un peptide réel, demandez la courbe ou mesurez-la.",
+   "notes": "Faire classer trois peptides réels dans ce tableau."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "La fibre et les quatre mécanismes",
+   "subtitle": "Une surface chargée négativement, quatre façons d'y adhérer",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Le cheveu, une surface qui se charge",
+   "bullets": [
+    "La cuticule expose des groupes acides : la fibre est anionique en pH cosmétique",
+    "Un cheveu abîmé expose davantage de groupes : plus de sites, plus d'adsorption",
+    "Le pH déplace la charge de la fibre comme celle du peptide",
+    "L'adsorption est un équilibre : elle dépend de la concentration libre",
+    "Le rinçage déplace l'équilibre sans l'annuler"
+   ],
+   "size": 17,
+   "note": "Adsorption forte ne veut pas dire pénétration : deux phénomènes, deux tests.",
+   "notes": "Demander ce qui change entre cheveu vierge et cheveu décoloré."
+  },
+  {
+   "type": "figure",
+   "title": "Quatre mécanismes, quatre tests",
+   "image": "f07p3-quatre-mecanismes.png",
+   "caption": "Électrostatique, hydrophobe, liaisons hydrogène, covalent : le sel sépare le premier, le pH sépare le troisième.",
+   "notes": "Faire associer à chaque mécanisme l'essai qui le démasque."
+  },
+  {
+   "type": "table",
+   "title": "Ce que chaque mécanisme laisse comme indice",
+   "head": [
+    "Mécanisme",
+    "Sensible au sel",
+    "Sensible au pH",
+    "Réversible au rinçage"
+   ],
+   "rows": [
+    [
+     "Électrostatique",
+     "oui, fortement",
+     "oui",
+     "en grande partie"
+    ],
+    [
+     "Hydrophobe",
+     "peu",
+     "peu",
+     "partiellement"
+    ],
+    [
+     "Liaisons hydrogène",
+     "non",
+     "oui",
+     "partiellement"
+    ],
+    [
+     "Covalent",
+     "non",
+     "non",
+     "non"
+    ]
+   ],
+   "size": 12,
+   "note": "Un effet qui résiste au sel, au pH et au rinçage mérite une vérification analytique.",
+   "notes": "Faire construire l'arbre de décision à partir de ce tableau."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "La compétition pour les sites",
+   "subtitle": "Polymère, conservateur, tensioactif : trois rivaux et une surface limitée",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Quatre partenaires, une seule surface",
+   "bullets": [
+    "Polymère cationique : occupe les sites, apporte du conditionnement",
+    "Conservateur cationique : a besoin de sa charge pour agir",
+    "Tensioactif anionique : neutralise le peptide cationique en solution",
+    "Chélatant : capte les cations et déplace les équilibres",
+    "Résultat : la dose utile du peptide dépend de la formule, pas de la fiche"
+   ],
+   "size": 16,
+   "note": "Deux cations dans la même phase sont toujours concurrents : la question est de savoir lequel gagne.",
+   "notes": "Faire lister les partenaires chargés d'une formule réelle."
+  },
+  {
+   "type": "figure",
+   "title": "La compétition se compte en sites",
+   "image": "f07p3-competition.png",
+   "caption": "Exemple pédagogique : la part de sites occupés par le peptide chute dès qu'un partenaire chargé entre dans la phase.",
+   "notes": "Rappeler que les chiffres sont illustratifs ; le protocole binaire donne les vrais."
+  },
+  {
+   "type": "table",
+   "title": "Quatre familles de tensioactifs, quatre comportements",
+   "head": [
+    "Famille",
+    "Charge",
+    "Avec un peptide cationique",
+    "Risque principal"
+   ],
+   "rows": [
+    [
+     "Anionique",
+     "négative",
+     "complexation, mousse en baisse",
+     "perte de mousse et de dose utile"
+    ],
+    [
+     "Non ionique",
+     "neutre",
+     "peu d'interaction directe",
+     "solubilisation du peptide"
+    ],
+    [
+     "Amphotère",
+     "variable",
+     "compatible au pH acide",
+     "bascule au point isoélectrique"
+    ],
+    [
+     "Cationique",
+     "positive",
+     "compétition directe",
+     "surcharge, sensation lourde"
+    ]
+   ],
+   "size": 12,
+   "note": "La famille compte plus que le pourcentage : à 12 %, un anionique et un non ionique ne font pas le même travail.",
+   "notes": "Faire choisir la famille pour un shampooing doux et pour un masque."
+  },
+  {
+   "type": "figure",
+   "title": "Le pourcentage cache le nombre de molécules",
+   "image": "f07p3-ratio-molaire.png",
+   "caption": "0,6 % d'un peptide de 1 200 Da = 5 mmol/L ; 12 % d'un tensioactif de 372 Da = 323 mmol/L : rapport 1 pour 65.",
+   "notes": "Refaire le calcul avec un peptide de 3 000 Da : le rapport double."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Électrolytes et seuil de trouble",
+   "subtitle": "Le réglage invisible : ce qui passe aujourd'hui peut troubler demain",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Cinq sources d'électrolytes, un seul compteur",
+   "bullets": [
+    "Sels apportés par les matières premières (sulfates, chlorures)",
+    "Agents d'ajustement du pH : hydroxyde, acide, citrate",
+    "Conservateurs et chélatants, souvent sous forme de sel",
+    "Eau de process : dureté et conductivité variables",
+    "Actifs eux-mêmes : un peptide est un sel quand il est chargé"
+   ],
+   "size": 17,
+   "note": "La force ionique ne se lit pas sur un seul pourcentage : elle se calcule sur tous les ions.",
+   "notes": "Faire estimer l'apport en sel d'une formule simple."
+  },
+  {
+   "type": "figure",
+   "title": "Deux formules, deux marges",
+   "image": "f07p3-seuil-trouble.png",
+   "caption": "Seuil mesuré 1,2 % contre 0,45 % de sel apporté : marge 62 %. Même produit, autre base : seuil 0,9 %, marge d'un tiers.",
+   "notes": "Insister : la marge se mesure, elle ne s'espère pas."
+  },
+  {
+   "type": "table",
+   "title": "Lire une marge avant de valider",
+   "head": [
+    "Cas",
+    "Seuil mesuré",
+    "Sel apporté",
+    "Marge",
+    "Décision"
+   ],
+   "rows": [
+    [
+     "Formule A",
+     "1,2 %",
+     "0,45 %",
+     "0,75 pt (62 %)",
+     "valider, surveiller la dureté d'eau"
+    ],
+    [
+     "Formule B",
+     "0,9 %",
+     "0,60 %",
+     "0,30 pt (33 %)",
+     "réduire le sel ou changer d'ajusteur"
+    ],
+    [
+     "Formule C",
+     "0,6 %",
+     "0,55 %",
+     "0,05 pt (8 %)",
+     "arrêter : marge non défendable"
+    ]
+   ],
+   "size": 12,
+   "note": "Sous 20 % de marge, le trouble devient une question de lot, pas de formule.",
+   "notes": "Faire calculer la marge d'une formule apportée par un participant."
+  },
+  {
+   "type": "photo",
+   "image": "f01-enceinte-stabilite.jpg",
+   "title": "Le sel ne disparaît pas : il se concentre",
+   "caption": "Évaporation, migration, vieillissement : la marge de départ est la seule réserve. Une enceinte ne remplace pas un calcul de marge.",
+   "notes": "Relier au cycle de vie : de la fabrication au flacon ouvert."
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Cinq protocoles, douze symptômes",
+   "subtitle": "Mesurer la compatibilité au lieu de la supposer",
+   "notes": ""
+  },
+  {
+   "type": "figure",
+   "title": "Douze essais, quatre blocs, quatre décisions",
+   "image": "f07p3-programme-essais.png",
+   "caption": "Témoin, doses, pH, partenaires puis milieu : chaque bloc se termine par une décision écrite.",
+   "notes": "Faire remplir le bloc 1 sur une formule réelle en séance."
+  },
+  {
+   "type": "bullets",
+   "title": "Cinq protocoles, du plus simple au plus long",
+   "bullets": [
+    "Binaire : deux matières, trois tubes, un pH, sept jours",
+    "Dans la formule : le peptide ajouté à la base complète",
+    "Viscosité et mousse : deux vitesses, trois temps",
+    "Seuil de trouble : une échelle de sel, une lecture",
+    "Adsorption sur mèches : trois mèches, trois cycles, une mesure"
+   ],
+   "size": 16,
+   "note": "Le protocole le plus utile est celui qui tient dans une journée et se répète.",
+   "notes": "Associer chaque symptôme à son protocole."
+  },
+  {
+   "type": "figure",
+   "title": "Douze symptômes, douze premiers réflexes",
+   "image": "f07p3-douze-symptomes.png",
+   "caption": "Le symptôme ouvre une question ; il ne nomme jamais la cause. Trouble immédiat : pH et sel. Aucun effet : charge et pH.",
+   "notes": "Faire choisir, pour trois symptômes, l'essai qui tranche."
+  },
+  {
+   "type": "table",
+   "title": "Quatre cas, quatre risques dominants",
+   "head": [
+    "Formule",
+    "Risque principal",
+    "Essai décisif"
+   ],
+   "rows": [
+    [
+     "Shampooing doux",
+     "compétition et mousse",
+     "viscosité et mousse"
+    ],
+    [
+     "Masque capillaire",
+     "surdosage et film",
+     "friction sur mèches"
+    ],
+    [
+     "Sérum aqueux",
+     "absence d'adsorption",
+     "seuil de trouble"
+    ],
+    [
+     "Gel douche",
+     "rinçage immédiat",
+     "panel sensoriel"
+    ]
+   ],
+   "size": 12,
+   "note": "Le même peptide change de rôle selon la formule : c'est la formule qui décide du rôle.",
+   "notes": "Faire relier chaque cas au protocole correspondant."
+  },
+  {
+   "type": "quote",
+   "text": "Le pourcentage dit ce qu'on a versé ; la charge dit ce qui va se passer.",
+   "author": "Règle de la partie 03",
+   "notes": "Faire reformuler la règle par un participant."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois erreurs de diagnostic à éviter",
+   "bullets": [
+    "Prendre le symptôme pour la cause : trouble n'est pas « problème de peptide »",
+    "Changer plusieurs variables à la fois : on ne sait plus ce qui a marché",
+    "Se fier à un seul essai : une température, une eau, une mèche ne suffisent pas"
+   ],
+   "size": 17,
+   "note": "Une erreur de diagnostic coûte une semaine ; une erreur de méthode coûte un an.",
+   "notes": "Relier aux annexes du texte : trois erreurs, sept vérifications."
+  },
+  {
+   "type": "end",
+   "title": "Trois chiffres à retenir pour demain",
+   "subtitle": "1 pour 65 : le rapport molaire peptide/tensioactif. 62 % : une marge confortable. Un tiers : une marge qui demande un plan.",
+   "notes": "Annoncer la partie 04 : stabilité, pH, chaleur, lumière et vieillissement."
+  }
+ ]
+}
