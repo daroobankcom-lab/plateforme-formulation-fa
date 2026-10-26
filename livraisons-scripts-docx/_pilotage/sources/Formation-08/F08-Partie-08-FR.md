@@ -800,3 +800,313 @@ Le tableau suivant applique les deux règles à une même référence : 20 L, D 
 Lecture du tableau. La colonne « P/V relatif » vaut D₁ ÷ D₂ : plus la cuve est grande, plus la puissance par volume à bout de pale constante baisse. Pour une cuve de 1 000 L, la règle de bout de pale conserve la vitesse de pale mais ne fournit qu'environ 27 % de la puissance par volume du pilote. Cette observation justifie de ne jamais choisir une règle sans l'avoir confrontée au mécanisme du produit.
 
 Limite. Ce tableau suppose une géométrie semblable, un régime turbulent et un agitateur de même type. Un changement d'agitateur, de chicane ou de rapport hauteur-diamètre rend le tableau inutilisable sans recalcul et sans essai.
+## Annexe D — Corrigés détaillés des QCM
+
+**QCM 1 — réponse (b).** Dans la règle de puissance par volume constante, N₂ = N₁ × (D₁ ÷ D₂)^(2/3). La vitesse varie donc comme D^(-2/3). La réponse (a) correspond à la règle de bout de pale, la (c) à une règle de Reynolds constant en régime visqueux, et la (d) à une vitesse indépendante de la taille, ce qui n'est jamais une règle d'échelle.
+
+**QCM 2 — réponse (b).** Le critère de 95 % d'homogénéité est une convention de mesure. Il doit être choisi, justifié et fixé avant l'essai, puis appliqué à tous les essais comparés. Les réponses (a) et (c) sont fausses : le critère n'est pas universel et ne dépend pas directement de la viscosité. La réponse (d) est fausse : sans critère, le temps de mélange n'est pas mesurable.
+
+**QCM 3 — réponse (b).** Une mesure de viscosité à une température différente de la référence ne permet pas de conclure sur le lot. La première hypothèse à vérifier est la température de mesure. La réponse (a) est une conclusion hâtive, la (c) suppose un changement de formule qui n'a pas été vérifié, et la (d) présume la conformité du procédé sans preuve.
+
+**QCM 4 — réponse (b).** Une déviation est enregistrée au moment où elle est constatée, avec la consigne prévue, la valeur réelle et l'évaluation d'impact. Un enregistrement tardif ou une absence de trace rend l'analyse impossible et contrevient aux principes de traçabilité.
+
+**QCM 5 — réponse (b).** Trois lots dans le critère sont un signal positif, mais insuffisant pour estimer la variabilité d'un procédé. La conclusion défendable est qu'il est probablement conforme, sous réserve de lots supplémentaires et d'une revue après transfert.
+
+## Annexe E — Questions d'examen, avec corrigé
+
+**Question 1 (6 points).** Un pilote de 5 litres, de diamètre d'agitateur 0,10 m, tourne à 600 tr/min. La cuve cible a un volume de 100 litres. Calculer le diamètre de l'agitateur à géométrie semblable, la vitesse avec la règle de bout de pale constante, et le rapport de puissance par volume.
+
+*Corrigé.* Le volume est multiplié par 20. Le diamètre est donc multiplié par 20^(1/3) ≈ 2,714, soit D₂ ≈ 0,271 m. Vitesse à bout de pale constante : N₂ = 600 × (0,10 ÷ 0,271) ≈ 221 tr/min. Rapport P/V à bout de pale constante : D₁ ÷ D₂ ≈ 0,37. La cuve cible dissipe donc environ 37 % de la puissance par volume du pilote. Points : diamètre (2), vitesse (2), rapport (2).
+
+**Question 2 (5 points).** Un lot industriel a un D50 en volume de 2,1 µm, mais un D90 de 6,5 µm, alors que la référence a un D50 de 2,0 µm et un D90 de 3,6 µm. Quelle hypothèse est la plus probable, et quelle mesure la confirmerait ?
+
+*Corrigé.* Le D50 stable et le D90 élevé indiquent une population de grosses gouttes peu nombreuses, qui pèsent fortement en volume. Les causes possibles sont une homogénéisation insuffisante, un point d'addition mal placé ou une hétérogénéité de prélèvement. Une comparaison de prélèvements à deux positions, avec la même méthode de mesure et un contrôle du seuil de détection (section 24), permet de trancher. Points : hypothèse (3), mesure de confirmation (2).
+
+**Question 3 (4 points).** Pourquoi un critère d'acceptation doit-il être fixé avant la validation ?
+
+*Corrigé.* Un critère fixé après les résultats peut être choisi pour faire passer le lot. Il perd alors sa valeur de décision et ne permet plus de distinguer un procédé conforme d'un procédé dérivé. Il doit être justifié par les exigences du produit et par la variabilité du procédé de référence (section 33). Points : raison (2), lien avec la référence (2).
+
+**Question 4 (5 points).** Pendant un lot de validation, la température du centre est restée 4 °C sous la consigne pendant 15 minutes. Le lot est conforme sur tous les critères. Que décidez-vous ?
+
+*Corrigé.* L'écart doit être enregistré comme déviation (section 37), avec son impact possible. Le lot n'est pas libéré automatiquement : l'évaluation doit établir si la température a modifié la taille de goutte, la viscosité ou la stabilité, et si la sonde a été mal placée. Selon le résultat, le lot est libéré avec justification ou retenu. Points : enregistrement (2), évaluation d'impact (2), décision motivée (1).
+
+**Question 5 (5 points).** Citer les trois éléments qu'un dossier de transfert doit contenir pour qu'un tiers puisse reproduire le lot.
+
+*Corrigé.* Le procédé maître avec consignes et tolérances, les paramètres réels de fabrication (vitesse effective, puissance, température, temps, débit d'ajout), et la position et la méthode des prélèvements. Points : un point par élément, deux points pour une justification.
+
+## Annexe F — Grille de revue d'un dossier de transfert
+
+La grille suivante sert à relire un dossier avant la décision de libération. Chaque ligne se coche par « oui », « non » ou « non applicable », avec une justification pour « non ».
+
+| Rubrique | Question de contrôle | Réponse attendue |
+|---|---|---|
+| Formule | Les matières premières sont-elles identifiées par lot et par certificat ? | Oui |
+| Procédé de référence | Les vitesses, températures et durées sont-elles les valeurs réelles ? | Oui |
+| Équipement | Le volume, l'agitateur et la puissance installée sont-ils décrits ? | Oui |
+| Règle d'échelle | La règle est-elle justifiée par le mécanisme dominant ? | Oui |
+| Essai intermédiaire | Les critères ont-ils été fixés avant l'essai ? | Oui |
+| Critères | Les critères sont-ils justifiés par la référence et le produit ? | Oui |
+| Validation | Y a-t-il au moins trois lots consécutifs ? | Oui |
+| Mesures | Les méthodes sont-elles décrites avec leur version ? | Oui |
+| Écarts | Toutes les déviations sont-elles enregistrées et évaluées ? | Oui |
+| Décision | La décision est-elle motivée et signée ? | Oui |
+
+Une réponse « non » sur la règle d'échelle, les critères ou les écarts bloque la décision. Une réponse « non » sur la formulation d'un document peut être corrigée sans bloquer le lot, mais elle doit être corrigée avant archivage.
+
+## Annexe G — Compte rendu d'essai intermédiaire, modèle
+
+**Titre.** Essai intermédiaire de transfert, émulsion de référence, 60 litres.
+
+**Objectif.** Comparer deux règles d'échelle à 60 litres avant le passage à 200 litres.
+
+**Équipement.** Cuve de 60 litres, agitateur de diamètre 0,216 m, chauffage par enveloppe, sonde de température au centre et près de la paroi.
+
+**Conditions.** Deux vitesses : 347 tr/min (bout de pale constante) et 392 tr/min (P/V constant), en plus du lot de référence à 20 litres à 500 tr/min. Même formule, même ordre d'addition, même débit d'ajout.
+
+**Méthodes.** Taille de goutte par diffraction laser, avec contrôle par microscopie sur un échantillon, selon la partie 07. Viscosité à 25 °C, même cisaillement que la référence. Stabilité : une semaine à 40 °C, témoin inclus.
+
+**Résultats.** Présentés dans un tableau, lot par lot, avec les paramètres réels (vitesse, puissance, température, temps).
+
+**Écarts.** Liste des écarts constatés, avec leur numéro de déviation et leur évaluation.
+
+**Interprétation.** Limitée aux données. Toute cause avancée est présentée comme une hypothèse, avec le test qui la confirmerait.
+
+**Conclusion.** Recommandation de règle et de vitesse pour l'équipement cible, sous réserve des lots de validation.
+
+**Signatures.** Auteur, relecteur qualité, date.
+
+Ce modèle est volontairement sobre. Un compte rendu doit permettre de décider, pas de raconter l'essai.
+
+## Annexe H — Exercices supplémentaires, avec réponses
+
+**Exercice H1.** Un pilote de 10 litres (D = 0,12 m) tourne à 400 tr/min. Calculer la vitesse en bout de pale et la vitesse de rotation à 100 litres avec la règle de bout de pale constante.
+
+*Réponse.* Vitesse de pale au pilote : π × 0,12 × 6,67 tr/s ≈ 2,51 m/s. Diamètre à 100 litres : 0,12 × 10^(1/3) ≈ 0,258 m. Vitesse : N₂ = 400 × (0,12 ÷ 0,258) ≈ 186 tr/min.
+
+**Exercice H2.** Avec les données de H1, calculer le rapport de puissance par volume à bout de pale constante.
+
+*Réponse.* D₁ ÷ D₂ ≈ 0,12 ÷ 0,2585 ≈ 0,46.
+
+**Exercice H3.** Un traceur atteint 95 % de l'homogénéité en 30 s à 400 tr/min. Estimer le temps à 186 tr/min, avec la règle de premier ordre de la section 52.
+
+*Réponse.* t = 30 × (400 ÷ 186) ≈ 65 s. Cette estimation doit être vérifiée sur l'équipement cible.
+
+**Exercice H4.** Un lot présente un D50 de 2,4 µm et un D90 de 4,2 µm, la référence ayant 2,0 µm et 3,6 µm. Le critère est D50 entre 1,7 et 2,3 µm. Le lot est-il conforme ?
+
+*Réponse.* Non : le D50 de 2,4 µm dépasse la limite de 2,3 µm. Le lot doit être retenu et examiné ; le D90 plus élevé suggère une cause de distribution à rechercher (section 53).
+
+**Exercice H5.** Quatre lots de validation donnent des D50 de 2,0, 2,1, 2,2 et 2,4 µm. Calculer la moyenne et l'écart-type d'échantillon.
+
+*Réponse.* Moyenne : 2,175 µm. Écart-type d'échantillon : environ 0,17 µm. Le coefficient de variation est d'environ 8 %. Les quatre lots sont dans l'intervalle de 1,7 à 2,3 µm, sauf le quatrième (2,4 µm), qui dépasse la limite.
+## Annexe I — Étude de cas : la vitesse réelle n'est pas la consigne
+
+**Contexte.** La cuve de 200 litres de la section 43 a été réglée à 232 tr/min, soit la vitesse de bout de pale constante, pour un agitateur de 0,323 m. Le contrôleur affiche bien 232 tr/min. Pourtant, le lot de validation n°1 présente un crémage léger, et la distribution est plus large que prévu.
+
+**Premier réflexe, et sa limite.** La tentation est de conclure que la règle d'échelle est fausse. Avant de changer la règle, la vitesse réelle doit être vérifiée. La vitesse affichée est une consigne ; elle peut ne pas correspondre à la rotation effective de l'agitateur, surtout si le couple résistant augmente avec la viscosité.
+
+**Mesure.** Un tachymètre optique, pointé sur l'arbre, donne 210 tr/min pendant le lot. La puissance absorbée, relevée sur l'afficheur de l'entraînement, est inférieure à la valeur attendue.
+
+**Calcul.**
+
+- Vitesse de bout de pale à 232 tr/min : π × 0,323 × (232 ÷ 60) ≈ 3,92 m/s.
+- Vitesse de bout de pale à 210 tr/min : π × 0,323 × (210 ÷ 60) ≈ 3,55 m/s.
+- Écart de vitesse : (210 ÷ 232) ≈ 0,905, soit environ 9,5 % de moins.
+- Puissance absorbée : elle varie comme N³. Le rapport vaut (210 ÷ 232)³ ≈ 0,742, soit environ 26 % de moins que la puissance attendue.
+
+**Interprétation.** La cuve travaille donc avec une énergie moyenne et une vitesse de pale nettement plus faibles que prévu. Le crémage et la distribution élargie sont cohérents avec cette sous-énergie, ce qui renforce l'hypothèse du mécanisme d'énergie moyenne (section 45). La cause n'est pas la formule, ni la règle d'échelle, mais l'écart entre consigne et rotation réelle.
+
+**Actions.** Vérifier le couple résistant et la puissance installée de l'entraînement ; contrôler la tension de courroie ou le réducteur ; mesurer la vitesse réelle à chaque lot ; ajuster la consigne après correction, puis refaire un lot de validation. Consigner l'écart dans une déviation (section 37), avec la mesure de vitesse réelle et l'évaluation d'impact sur les lots déjà produits.
+
+**Question de discussion.** Pourquoi la puissance absorbée est-elle un meilleur indicateur de la sous-énergie que la seule consigne de vitesse ? *Réponse attendue : la puissance dépend de N³ et révèle une baisse de rotation même faible ; la consigne ne dit rien sur la rotation effective.*
+
+## Annexe J — Questions de réflexion, avec éléments de réponse
+
+**J1. Pourquoi une même règle d'échelle peut-elle réussir pour une émulsion et échouer pour une autre ?**
+Éléments : le mécanisme dominant diffère. Une émulsion dont la taille de goutte dépend surtout du cisaillement près de l'agitateur répond à la vitesse de pale. Une émulsion sensible à l'énergie moyenne (dispersion d'une phase grasse très visqueuse, par exemple) répond à la puissance par volume. Le choix de règle doit donc être relié à la nature du produit, et vérifié sur un essai.
+
+**J2. Un fournisseur propose un agitateur différent de celui du pilote. Que devient le calcul ?**
+Éléments : les formules de la section 5 supposent une géométrie semblable et un agitateur de même type. Avec un autre agitateur, le nombre de puissance Np change, la relation entre vitesse et débit de pompage change, et la règle d'échelle n'est plus directement applicable. Il faut recalculer avec la fiche du nouvel agitateur et refaire un essai intermédiaire.
+
+**J3. Faut-il toujours faire un essai intermédiaire ?**
+Éléments : oui pour un produit nouveau, un changement important de volume ou un équipement inconnu. Pour un produit déjà transféré avec succès sur un équipement identique, un contrôle sur un lot pilote peut suffire, à condition que le dossier le justifie. Le choix doit être documenté.
+
+**J4. Comment expliquer à un responsable de production qu'un lot conforme ne suffit pas pour libérer la série ?**
+Éléments : un lot est une observation ponctuelle. La série exige une variabilité connue, qui se mesure sur plusieurs lots, et un procédé dont les paramètres réels sont enregistrés. Libérer la série sur un lot isolé revient à accepter un risque non quantifié.
+
+**J5. Quelle est la différence entre une déviation et un changement contrôlé ?**
+Éléments : une déviation est un écart ponctuel, constaté pendant un lot, à traiter et à documenter. Un changement contrôlé est une modification volontaire du procédé, de la formule ou de l'équipement, qui demande une évaluation avant sa mise en œuvre.
+
+## Annexe K — Communiquer une décision de transfert
+
+Une décision de transfert doit être compréhensible par des personnes qui ne sont pas spécialistes de l'émulsion. Le message suit cinq points.
+
+1. **La décision.** Par exemple : « Nous recommandons une vitesse de 300 tr/min pour la cuve de 200 litres, sous réserve de trois lots de validation. »
+2. **La raison.** « Le calcul à bout de pale constante donne une énergie par volume d'environ 46 % de celle du pilote, ce qui est insuffisant pour la distribution attendue. »
+3. **La preuve.** « L'essai à 60 litres, à 300 tr/min, reste dans les critères, tandis qu'à 232 tr/min un crémage apparaît. »
+4. **Le risque restant.** « Trois lots ne donnent pas encore la variabilité de la série. La revue à trois mois est prévue. »
+5. **Ce qui est demandé.** « Validation du procédé maître et autorisation de fabrication des lots de validation. »
+
+Éviter les formulations vagues comme « le procédé semble bon » ou « les résultats sont prometteurs ». Une décision se formule avec un chiffre, une condition et une échéance.
+
+Pour un public technique, ajouter les tableaux de l'annexe C et les mesures de l'annexe G. Pour un public de direction, une page suffit, avec la décision, le risque et le coût de l'attente.
+## Annexe L — Questions d'examen supplémentaires, avec corrigé
+
+**Question L1 (5 points).** Un agitateur de 0,20 m tourne à 300 tr/min. Calculer la vitesse en bout de pale en m/s.
+
+*Corrigé.* N = 300 ÷ 60 = 5 tr/s. v = π × 0,20 × 5 ≈ 3,14 m/s. Points : conversion en tr/s (2), formule (2), résultat (1).
+
+**Question L2 (6 points).** Une cuve pilote de 20 litres est remplacée par une cuve de 500 litres, à géométrie semblable. Quel est le rapport des diamètres d'agitateur, et quel est le rapport des vitesses avec la règle de puissance par volume constante ?
+
+*Corrigé.* Rapport de volume : 25. Rapport de diamètres : 25^(1/3) ≈ 2,92. Rapport de vitesses : N₂ ÷ N₁ = (D₁ ÷ D₂)^(2/3) = (1 ÷ 2,92)^(2/3) ≈ 0,49. La vitesse de la cuve de 500 litres est donc environ la moitié de celle du pilote. Points : volume (1), diamètre (2), vitesse (3).
+
+**Question L3 (5 points).** Un traceur de conductivité indique que l'homogénéité atteint 95 % en 55 s à un point de la cuve, et en 80 s à un autre point. Quel temps de mélange faut-il retenir, et pourquoi ?
+
+*Corrigé.* Il faut retenir le temps le plus long, soit 80 s, parce que la cuve n'est homogène qu'au moment où tous les points de mesure le sont. Retenir la moyenne ou le point le plus rapide donnerait une image trop optimiste du mélange. Points : valeur retenue (2), justification (3).
+
+**Question L4 (6 points).** Un lot présente une viscosité 15 % plus basse que la référence, à la même température. La taille de goutte est conforme. Quelles hypothèses testez-vous ?
+
+*Corrigé.* Vérifier d'abord la mesure : vitesse de cisaillement, température et temps de repos avant lecture. Vérifier ensuite la matière : teneur en épaississant, hydratation. Puis le procédé : température de la phase épaississante, vitesse et durée de traitement. Tester une variable à la fois (section 27). Points : mesure (2), matière (2), procédé (2).
+
+**Question L5 (6 points).** Rédiger en trois phrases la conclusion d'un essai dont les résultats sont : aucune séparation, D50 conforme, une seule semaine d'observation.
+
+*Corrigé.* Exemple acceptable : « Sur ce lot, aucune séparation n'a été observée après une semaine à 40 °C, et le D50 est dans le critère. Le résultat ne permet pas de conclure sur la stabilité à long terme, qui demande une observation plus longue et des lots supplémentaires. » Points : constat (2), limite (2), suite (2).
+
+## Annexe M — Lexique bilingue anglais-français
+
+Ce lexique aide à lire la littérature et les fiches techniques en anglais. Les équivalents sont donnés à titre indicatif ; le sens exact dépend du contexte.
+
+| Anglais | Français | Remarque |
+|---|---|---|
+| scale-up | changement d'échelle | Passage à un volume plus grand |
+| tip speed | vitesse en bout de pale | Vitesse linéaire de l'extrémité de l'agitateur |
+| power number | nombre de puissance (Np) | Sans dimension, dépend de l'agitateur |
+| power input | puissance absorbée | En W |
+| specific power | puissance spécifique | En W/kg |
+| mixing time | temps de mélange | Défini par un critère d'homogénéité |
+| tracer | traceur | Substance suivie pour mesurer le mélange |
+| baffle | chicane | Élément fixe qui limite le vortex |
+| impeller | agitateur, mobile | Organe tournant de la cuve |
+| dead zone | zone morte | Région peu renouvelée par l'agitation |
+| batch record | fiche de lot, procédé maître | Selon l'usage de l'entreprise |
+| deviation | déviation | Écart constaté par rapport au procédé |
+| acceptance criteria | critères d'acceptation | Seuils de décision |
+| hold time | temps de maintien | Durée passée à une température donnée |
+| release | libération | Autorisation de mise sur le marché ou en stock |
+
+## Annexe N — Exercices complémentaires de calcul, avec corrigé
+
+**Exercice N1.** Une cuve de 40 litres tourne à 350 tr/min avec un agitateur de 0,18 m. Une cuve de 320 litres est prévue. Calculer le diamètre cible à géométrie semblable et la vitesse à bout de pale constante.
+
+*Corrigé.* Rapport de volume : 8. Rapport de diamètres : 8^(1/3) = 2. Diamètre cible : 0,36 m. Vitesse : 350 × (0,18 ÷ 0,36) = 175 tr/min.
+
+**Exercice N2.** Avec les données de N1, calculer le rapport P/V à bout de pale constante.
+
+*Corrigé.* D₁ ÷ D₂ = 0,18 ÷ 0,36 = 0,5. La puissance par volume est divisée par deux.
+
+**Exercice N3.** Une puissance mesurée de 12 W dans une cuve de 40 litres. Calculer la puissance spécifique, en W/kg, avec ρ = 1 000 kg/m³.
+
+*Corrigé.* V = 0,040 m³ ; masse = 40 kg ; ε = 12 ÷ 40 = 0,3 W/kg.
+
+**Exercice N4.** Un lot de validation donne des D50 de 2,1, 2,2 et 2,0 µm. Le critère est de 1,7 à 2,3 µm. Calculer la moyenne et conclure.
+
+*Corrigé.* Moyenne : 2,1 µm. Les trois valeurs sont dans le critère. La conclusion doit tenir compte du nombre limité de lots (section 35).
+
+**Exercice N5.** Une déviation de vitesse de 5 % sur un lot de 200 litres est constatée. Quel est l'écart de puissance attendu si la puissance varie comme N³ ?
+
+*Corrigé.* Vitesse réduite de 5 % : rapport 0,95. Puissance : 0,95³ ≈ 0,857, soit environ 14 % de moins. Une baisse de vitesse faible produit une baisse de puissance plus forte, ce qui justifie de surveiller la puissance en plus de la vitesse.
+## Annexe O — Outils de terrain pour un transfert
+
+Cette annexe rassemble les outils utilisés sur le terrain : fiche de lot de validation, plan de formation des opérateurs, calendrier type et questions à poser à l'équipe de production. Les exemples sont pédagogiques.
+
+### O.1 — Fiche de lot de validation
+
+| Champ | Contenu | Exemple |
+|---|---|---|
+| Numéro de lot | Identifiant unique | VAL-200-01 |
+| Date et heure de début | Au format jour, mois, année, heure | 12/03, 08 h 30 |
+| Opérateur et contrôleur | Deux personnes distinctes pour les contrôles | Nom A (production), Nom B (qualité) |
+| Matières premières | Numéros de lot et certificats | Tensioactif, lot T-2041 ; épaississant, lot E-0917 |
+| Vitesse consigne et réelle | Consigne et valeur mesurée au tachymètre | 232 tr/min ; 210 tr/min mesurés |
+| Puissance absorbée | Valeur relevée pendant la phase principale | À compléter sur l'équipement |
+| Températures | Au centre et près de la paroi, avec l'heure | 24 °C au centre à 10 h 05 |
+| Durée du traitement | De la fin de l'ajout à l'arrêt | 35 min |
+| Prélèvements | Deux positions, deux hauteurs, heure | P1 haut, P2 bas |
+| Résultats | D50, D90, viscosité, aspect | À compléter après analyse |
+| Écarts | Numéros de déviation, ou « aucun » | Aucun |
+| Décision | Libérer, retenir, retester, rejeter | En attente d'analyse |
+
+Cette fiche ne se remplit pas après coup. Chaque ligne est renseignée au moment où l'information est disponible. Une valeur absente est écrite « non mesurée », jamais laissée vide.
+
+### O.2 — Plan de formation des opérateurs
+
+Un transfert échoue souvent parce que les personnes qui conduisent la cuve n'ont pas la même compréhension du procédé que celles qui l'ont conçu. Le plan de formation vise à éviter cet écart.
+
+- **Module 1 (1 h) : principes.** Objectifs du procédé, paramètres critiques, différence entre consigne et valeur réelle.
+- **Module 2 (2 h) : équipement.** Tachymètre, lecture de la puissance, positionnement des sondes, nettoyage et consignation.
+- **Module 3 (1 h) : prélèvements.** Positions, homogénéisation, étiquetage, traçabilité.
+- **Module 4 (1 h) : écarts.** Reconnaître un écart, le déclarer, ne pas le corriger seul sans consigne écrite.
+
+Chaque module se termine par une évaluation pratique : un opérateur réalise une étape sous observation, et son résultat est consigné. Une formation sans évaluation pratique n'est pas une preuve de compétence.
+
+### O.3 — Calendrier type d'un transfert
+
+| Semaine | Activité | Responsable |
+|---|---|---|
+| 1 | Caractérisation du procédé de référence, dossier initial | R&D |
+| 2 | Calcul d'échelle, choix de la règle, plan d'essai intermédiaire | R&D, production |
+| 3 | Essai intermédiaire (60 L), mesures, premier compte rendu | R&D, qualité |
+| 4 | Revue de l'essai, décision sur la règle et la vitesse | Direction technique |
+| 5 à 6 | Formation des opérateurs, préparation de l'équipement cible | Production |
+| 7 à 8 | Lots de validation (trois lots au minimum) | Production, qualité |
+| 9 | Analyse des lots, décision de libération | Qualité |
+| 12 à 14 | Premier suivi de série, revue prévue à trois mois | Qualité, R&D |
+
+Ce calendrier est indicatif. Il doit être adapté à la complexité du produit et aux contraintes de l'équipement. La durée réelle dépend souvent de l'attente des résultats d'analyse, notamment de la stabilité accélérée, qui ne se conclut pas en quelques jours.
+
+### O.4 — Questions à poser à l'équipe de production
+
+Avant de lancer un transfert, poser les questions suivantes. Les réponses doivent figurer dans le dossier.
+
+1. Quelle est la puissance installée de l'entraînement, et à quelle vitesse maximale l'agitateur peut-il tourner à pleine charge ?
+2. Le système de chauffage peut-il atteindre la température de consigne dans le délai prévu, avec le volume maximal ?
+3. Quels sont les points de prélèvement accessibles, et leur hauteur ?
+4. Comment le débit d'ajout est-il mesuré et enregistré ?
+5. Quel est le temps de nettoyage entre deux lots, et quelles sont les exigences de propreté ?
+6. Quels relevés sont automatiquement enregistrés, et lesquels doivent être notés à la main ?
+7. Qui a l'autorité d'arrêter un lot en cas d'anomalie, et à quelle heure au plus tard ?
+8. Quelles matières premières sont en stock, et avec quels numéros de lot ?
+9. Quel est le planning de maintenance de l'équipement pendant les lots de validation ?
+10. Quels sont les documents exigés par la qualité pour l'archivage ?
+
+Ces questions évitent les hypothèses implicites. Une réponse « on verra sur place » doit être transformée en une action datée et attribuée.
+## Annexe P — Exercice de synthèse : transfert d'une crème de 5 litres à 500 litres
+
+Cet exercice reprend l'ensemble de la partie. Il doit être résolu sans regarder les corrigés des annexes précédentes. Les données sont fictives et pédagogiques.
+
+**Énoncé.** Une crème de référence est fabriquée à 5 litres avec un agitateur de 0,10 m tournant à 600 tr/min. Le produit est prévu à 500 litres. Le dossier doit proposer une vitesse de départ, justifier la règle, décrire le contrôle de vitesse réelle et fixer le plan de validation.
+
+**Question 1.** Calculer le diamètre de l'agitateur à géométrie semblable pour 500 litres.
+
+*Corrigé.* Rapport de volume : 100. Rapport de diamètres : 100^(1/3) ≈ 4,64. Diamètre cible : 0,10 × 4,64 ≈ 0,464 m.
+
+**Question 2.** Calculer la vitesse à bout de pale constante et la vitesse à puissance par volume constante.
+
+*Corrigé.* Bout de pale constante : N₂ = 600 × (0,10 ÷ 0,464) ≈ 129 tr/min. P/V constant : N₂ = 600 × (0,10 ÷ 0,464)^(2/3) ≈ 216 tr/min. Vérification : la vitesse de pale est de 3,14 m/s au pilote comme à la règle de bout de pale constante (π × 0,464 × 2,15 ≈ 3,14).
+
+**Question 3.** Quel est le rapport de puissance par volume si l'on retient la règle à bout de pale constante ?
+
+*Corrigé.* D₁ ÷ D₂ ≈ 0,215. La puissance par volume est environ 22 % de celle du pilote. Cette valeur est très faible pour une dispersion. Elle rend la règle à bout de pale constante peu sûre pour un produit dont la taille de goutte dépend de l'énergie moyenne.
+
+**Question 4.** Quelle règle recommandez-vous pour le premier essai intermédiaire, et pourquoi ?
+
+*Corrigé.* La règle de puissance par volume constante (216 tr/min) est la plus prudente pour une émulsion dont le mécanisme dominant n'est pas connu. Elle maintient l'énergie moyenne par volume. Elle doit être comparée à la règle de bout de pale sur un essai intermédiaire, avec les mêmes critères, pour trancher de manière documentée.
+
+**Question 5.** Le lot de validation n°1 est fabriqué à 216 tr/min consigne. Le tachymètre mesure 198 tr/min. Calculer l'écart de vitesse et l'écart de puissance attendu.
+
+*Corrigé.* Rapport : 198 ÷ 216 ≈ 0,917, soit environ 8 % de moins. Puissance : 0,917³ ≈ 0,771, soit environ 23 % de moins que prévu. L'écart doit être enregistré comme déviation (section 37), et le lot évalué avant toute décision.
+
+**Question 6.** Proposer un plan de validation minimal, avec les critères et la décision.
+
+*Corrigé.* Trois lots consécutifs à 216 tr/min vérifiée, avec tachymètre et relevé de puissance pour chaque lot. Critères fixés avant l'essai : D50 et D90 conformes à la référence dans l'intervalle défini, viscosité dans la plage prévue, aucune séparation après une semaine à 40 °C avec témoin. Décision : libération de la série si les trois lots sont conformes et si la vitesse réelle est dans la tolérance ; sinon, retenue et examen.
+
+**Points d'évaluation indicatifs.** Question 1 (2 points), question 2 (4 points), question 3 (3 points), question 4 (4 points), question 5 (4 points), question 6 (3 points). Total : 20 points.
