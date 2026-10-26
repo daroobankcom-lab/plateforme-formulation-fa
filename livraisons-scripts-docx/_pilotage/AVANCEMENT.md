@@ -313,7 +313,7 @@ Notes :
 
 | Partie | Durée | Cible | Texte FR | Texte FA | DOCX FR | DOCX FA | PPTX FR | PPTX FA |
 |---|---|---|---|---|---|---|---|---|
-| P01 — Fondations moléculaires et biologiques (acides aminés → peptides, hydrolysats, barrière cutanée, fibre capillaire, règle des 500 Da) | 1,375 h | 29 p. | 9 877 mots (22 sections + 9 annexes) | à faire | 28,9 p. | à faire | à faire | à faire |
+| P01 — Fondations moléculaires et biologiques (acides aminés → peptides, hydrolysats, barrière cutanée, fibre capillaire, règle des 500 Da) | 1,375 h | 29 p. | 9 877 mots (22 sections + 9 annexes) | 11 481 car. (en cours : درآمد + §۱ تا §۵) | 28,9 p. | à faire | à faire | à faire |
 | P02 — Matières premières, dosages, compatibilité, choix, applications | 1,375 h | 29 p. | à faire | à faire | à faire | à faire | à faire | à faire |
 | P03 — Charge, compatibilité tensioactifs et électrolytes, protocoles | 1,375 h | 29 p. | à faire | à faire | à faire | à faire | à faire | à faire |
 | P04 — Stabilité : pH, température, lumière, emballage | 1,375 h | 29 p. | à faire | à faire | à faire | à faire | à faire | à faire |
