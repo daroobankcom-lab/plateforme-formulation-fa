@@ -412,3 +412,4 @@ Notes :
 - **F08 P07 FR : validation utilisateur** (« je valide »). Passage aux decks et PPTX FR de P07, puis FA de P07 et P08 (FR et FA).
 - **F08 P07 decks et PPTX FR** : `outils/decks_f08_p07.py`, deck JSON 26 diapositives, PPTX `presentations/F08-Partie-07-Travaux-Pratiques-Microscopie-Centrifugation-FR.pptx`, 0 alerte. Reste : FA de P07 (texte, DOCX, deck, PPTX), puis P08 FR et FA.
 - **F08 P07 FA en cours** : lots FA A (1–8), B (9–18), C (19–30), D (31–42) rédigés dans `/home/user/work/f08p07/fa_*.md`. Reste : lots FA E (43–55), F (56–69), annexes FA A–Z, assemblage, DOCX FA, deck FA, PPTX FA. Puis P08 FR et FA.
+- **F08 P07 FA : 69 sections traduites** (`/home/user/work/f08p07/P07_FA_sections.md`, 39 963 caractères, ~15,4 p.). Reste : annexes FA A à Z (traduction des annexes FR et annexes FA-only pour atteindre ~42 p.), assemblage, DOCX FA, deck FA (26 diapositives), PPTX FA. Puis P08 FR (rédaction, DOCX, deck, PPTX) et P08 FA.
