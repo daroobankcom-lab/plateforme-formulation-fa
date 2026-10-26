@@ -119,33 +119,33 @@
    "headers": [
     "Agent",
     "Chaîne",
-    "Dépôt relatif (étude citée)",
+    "Rang de réduction de force de peigne",
     "Point d'attention"
    ],
    "rows": [
     [
-     "CTAC (C16)",
-     "courte",
-     "moyen",
-     "film plus fin"
-    ],
-    [
-     "STAC (C18)",
-     "moyenne",
-     "plus faible",
-     "encombrement"
+     "BTMC (C22)",
+     "longue",
+     "1 (la plus forte)",
+     "chlorure de béhentrimonium"
     ],
     [
      "BTMS (C22)",
      "longue",
-     "élevé",
-     "contre-ion méthosulfate"
+     "2",
+     "méthosulfate"
     ],
     [
-     "BTMC (C22)",
-     "longue",
-     "le plus élevé",
-     "toucher plus riche"
+     "CTAC (C16)",
+     "courte",
+     "3",
+     "chaîne plus courte"
+    ],
+    [
+     "STAC (C18)",
+     "moyenne",
+     "4 (la plus faible)",
+     "stéaryl, chaîne moyenne"
     ]
    ],
    "size": 12,

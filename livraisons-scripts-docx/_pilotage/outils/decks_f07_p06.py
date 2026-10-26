@@ -54,11 +54,11 @@ def deck(lang):
         add(type="section", num="03", title="Agent cationique et protéine",
             subtitle="Chaîne, contre-ion, point isoélectrique", notes="")
         add(type="table", title="Agents cationiques : chaîne et contre-ion",
-            headers=["Agent", "Chaîne", "Dépôt relatif (étude citée)", "Point d'attention"],
-            rows=[["CTAC (C16)", "courte", "moyen", "film plus fin"],
-                  ["STAC (C18)", "moyenne", "plus faible", "encombrement"],
-                  ["BTMS (C22)", "longue", "élevé", "contre-ion méthosulfate"],
-                  ["BTMC (C22)", "longue", "le plus élevé", "toucher plus riche"]],
+            headers=["Agent", "Chaîne", "Rang de réduction de force de peigne", "Point d'attention"],
+            rows=[["BTMC (C22)", "longue", "1 (la plus forte)", "chlorure de béhentrimonium"],
+                  ["BTMS (C22)", "longue", "2", "méthosulfate"],
+                  ["CTAC (C16)", "courte", "3", "chaîne plus courte"],
+                  ["STAC (C18)", "moyenne", "4 (la plus faible)", "stéaryl, chaîne moyenne"]],
             size=12, notes="Source : Tham et al. 2026, DOI 10.1111/ics.70038, sur mèches.")
         add(type="bullets", title="Le piège : hydrolysat anionique et quaternaire",
             bullets=["Au-dessus de son point isoélectrique, l'hydrolysat est anionique",
@@ -195,11 +195,11 @@ def deck(lang):
         add(type="section", num="۰۳", title="عامل کاتیونی و پروتئین",
             subtitle="طول زنجیره، یون مخالف و نقطهٔ ایزوالکتریک", notes="")
         add(type="table", title="عامل‌های کاتیونی: زنجیره و یون مخالف",
-            headers=["عامل", "زنجیره", "نشست نسبی (مطالعهٔ ذکرشده)", "نکتهٔ توجه"],
-            rows=[["CTAC (C16)", "کوتاه", "متوسط", "فیلم نازک‌تر"],
-                  ["STAC (C18)", "متوسط", "کمتر", "حجم فضایی"],
-                  ["BTMS (C22)", "بلند", "بالا", "یون متوسولفات"],
-                  ["BTMC (C22)", "بلند", "بیشترین", "بافت غنی‌تر"]],
+            headers=["عامل", "زنجیره", "رتبهٔ کاهش نیروی شانه", "نکتهٔ توجه"],
+            rows=[["BTMC (C22)", "بلند", "۱ (بیشترین)", "کلرید بِهِنترایمونیوم"],
+                  ["BTMS (C22)", "بلند", "۲", "متوسولفات"],
+                  ["CTAC (C16)", "کوتاه", "۳", "زنجیرهٔ کوتاه‌تر"],
+                  ["STAC (C18)", "متوسط", "۴ (کمترین)", "زنجیرهٔ استئاریل"]],
             size=12, notes="منبع: Tham و همکاران، ۲۰۲۶، DOI 10.1111/ics.70038، روی تار.")
         add(type="bullets", title="دام: هیدرولیزات آنیونی و کواترنری",
             bullets=["بالاتر از نقطهٔ ایزوالکتریک، هیدرولیزات آنیونی است",
