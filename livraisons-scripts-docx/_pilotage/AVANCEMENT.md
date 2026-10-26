@@ -283,7 +283,7 @@ agrégateurs `sources/Formation-04/F04-deck.json` et `F04-deck-FA.json`.
 | P03 — Atelier baumes + crème protectrice | 2,333 h | 49 p. | à faire | à faire | à faire | à faire | à faire | à faire |
 
 Notes :
-- P01 FR : 57 sections + 9 références. P01 FA : 55 sections + 12 annexes (chidman-hā-ye āmāde, bargé-ye mohāsebé, jadval-e tabdil, list-e bāz-bini, āzmūn-e pāyāni, sonāryo-hā-ye tasmim, rāhnāmā-ye modarres, matn-hā-ye bāz-nevisi, khatā-hā-ye adadi, naghshé-ye bakhsh, porsesh-hā-ye bāz).
+- P01 FR : 57 sections + 9 références. P01 FA : 55 sections + 12 annexes (châssis prêts pour l'atelier, feuille de calcul complète, conversions d'unités, liste de contrôle et lettre de transmission, examen final, scénarios de décision, guide de l'intervenant, exercices de réécriture, erreurs numériques, carte de la partie, questions ouvertes).
 
 1. Formation 05 (7 h, 7 parties, 21 p./h) : texte FR + FA, puis présentation FR + FA selon `plan.json`.
 2. Vérifier les points ouverts : durées déduites (F02, F04, F20, F23, F25→F31), coquille
