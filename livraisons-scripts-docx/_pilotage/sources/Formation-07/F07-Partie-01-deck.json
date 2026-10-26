@@ -1,0 +1,391 @@
+{
+ "formation": "Formation 07 — Protéines, peptides, hydrolysats et soin cutané-capillaire",
+ "footer": "Formation 07 · Partie 01 · Fondations moléculaires et biologiques",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Des acides aminés aux peptides : ce que le mot promet, ce que la molécule fait",
+   "subtitle": "Structure, hydrolyse, masse molaire et barrières : les quatre notions qui décident d'une allégation",
+   "meta": "Partie 01 / 08 · 1 h 22,5 · Exposé, lecture de fiches techniques et calculs d'ordre de grandeur",
+   "notes": "Ouvrir par une question : « peptide » sur une étiquette — que peut-on en déduire ? Noter les réponses au tableau, y revenir en fin de séance."
+  },
+  {
+   "type": "photo",
+   "image": "f02-flacon-serum.jpg",
+   "title": "Deux mots sur l'étiquette, quatre objets différents",
+   "caption": "« Peptide », « protéine », « hydrolysat », « acides aminés » : derrière un même flacon, quatre natures chimiques et quatre comportements en formule.",
+   "notes": "Demander au groupe de classer les quatre mots du plus petit au plus grand, avant toute explication."
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "L'alphabet et la liaison",
+   "subtitle": "Vingt briques, une liaison plane, et déjà trois propriétés qui gouvernent tout",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Quatre objets, quatre échelles",
+   "bullets": [
+    "Acide aminé : une molécule, deux fonctions, une chaîne latérale — masse de l'ordre de 75 à 200 Da",
+    "Peptide : quelques résidus liés, masse de 300 à 3 000 Da, séquence souvent connue",
+    "Hydrolysat : un mélange de peptides issu d'une protéine, jamais une molécule unique",
+    "Protéine : chaîne longue et repliée, masse de 10 000 Da et plus, fonction biologique"
+   ],
+   "size": 17,
+   "note": "Le mot « peptide » employé pour un hydrolysat n'est pas une nuance : c'est une erreur de dossier.",
+   "notes": "Faire écrire la masse approximative de chaque objet avant de l'afficher."
+  },
+  {
+   "type": "figure",
+   "title": "Quatre niveaux, quatre types de liens",
+   "image": "f07-quatre-niveaux.png",
+   "caption": "La dénaturation détruit les niveaux 2, 3 et 4 sans toucher au niveau 1 ; l'hydrolyse coupe la liaison peptidique, donc le niveau 1.",
+   "notes": "Insister : beaucoup de discours commerciaux confondent dénaturer (réversible parfois) et hydrolyser (irréversible)."
+  },
+  {
+   "type": "bullets",
+   "title": "La liaison peptidique n'est pas une charnière",
+   "bullets": [
+    "Formée par condensation : un groupe amine, un groupe carboxyle, une molécule d'eau libérée",
+    "Caractère partiel de double liaison : le groupe est plan, la rotation est bloquée",
+    "Conséquence : la chaîne a des angles préférés, donc des structures locales prévisibles",
+    "Conséquence pratique : le calcul de masse doit retirer une eau par liaison"
+   ],
+   "size": 17,
+   "note": "Erreur fréquente : additionner les masses d'acides aminés libres — surestimation d'environ 18 Da par liaison.",
+   "notes": "Faire le calcul pour un tripeptide : 3 résidus, 2 eaux retirées."
+  },
+  {
+   "type": "table",
+   "title": "Trois classes de chaînes latérales, trois conséquences",
+   "head": [
+    "Classe",
+    "Exemples",
+    "Conséquence en formule"
+   ],
+   "rows": [
+    [
+     "Polaires non chargées",
+     "sérine, thréonine, glutamine",
+     "hydratation, liaisons hydrogène"
+    ],
+    [
+     "Chargées",
+     "lysine, arginine (base) ; aspartique, glutamique (acide)",
+     "charge nette, point isoélectrique, adsorption"
+    ],
+    [
+     "Hydrophobes et aromatiques",
+     "leucine, valine, phénylalanine, tyrosine, tryptophane",
+     "agrégation, sensibilité à la lumière"
+    ]
+   ],
+   "size": 12,
+   "note": "Le point isoélectrique est le pH où la charge nette s'annule : c'est là que la solubilité est souvent la plus faible.",
+   "notes": "Faire relier chaque classe à un risque : précipitation, incompatibilité, photo-instabilité."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Trois mécanismes à ne pas confondre",
+   "subtitle": "Dénaturer, hydrolyser, agréger : trois mots voisins, trois effets mesurables différents",
+   "notes": ""
+  },
+  {
+   "type": "figure",
+   "title": "Dénaturation, hydrolyse, agrégation",
+   "image": "f07-trois-mecanismes.png",
+   "caption": "La dénaturation perd la structure et garde la masse ; l'hydrolyse coupe et fait baisser la masse ; l'agrégation colle et fait monter la masse apparente.",
+   "notes": "Demander lequel de ces trois mécanismes explique une baisse de pH en cours de stockage, puis discuter."
+  },
+  {
+   "type": "table",
+   "title": "Ce qu'on observe, ce qu'on en déduit",
+   "head": [
+    "Mécanisme",
+    "Marqueur",
+    "Ce qu'il change en pratique"
+   ],
+   "rows": [
+    [
+     "Dénaturation",
+     "perte de structure secondaire, activité",
+     "toucher, film, parfois activité"
+    ],
+    [
+     "Hydrolyse",
+     "masse molaire qui baisse, DH qui monte",
+     "pénétration, goût, moussage"
+    ],
+    [
+     "Agrégation",
+     "trouble, viscosité, masse apparente",
+     "stabilité, aspect, dosage réel"
+    ]
+   ],
+   "size": 12,
+   "note": "Un même flacon peut cumuler les trois : la chaleur dénature puis agrège, l'acide hydrolyse.",
+   "notes": "Faire nommer un cas vécu par les participants pour chaque ligne."
+  },
+  {
+   "type": "bullets",
+   "title": "Le degré d'hydrolyse, utile et trompeur",
+   "bullets": [
+    "DH = part des liaisons peptidiques coupées, en pourcentage",
+    "Un DH élevé donne des peptides courts — mais ne dit rien de la distribution",
+    "Un DH faible laisse des chaînes longues, souvent filmogènes, parfois allergisantes",
+    "Toujours demander : DH, masse moyenne, méthode, et si possible distribution"
+   ],
+   "size": 17,
+   "note": "Deux hydrolysats à 20 % de DH peuvent avoir des distributions très différentes : le DH ne remplace pas la courbe.",
+   "notes": "Écrire au tableau : DH ≠ distribution ≠ masse moyenne. Trois informations, trois usages."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Lire une masse molaire sans se tromper",
+   "subtitle": "Mn, Mw, indice de polydispersité : trois nombres, trois lectures",
+   "notes": ""
+  },
+  {
+   "type": "figure",
+   "title": "Des masses qui ne se recouvrent pas",
+   "image": "f07-masses-peptides.png",
+   "caption": "Acide aminé, peptide, hydrolysat, protéine : des ordres de grandeur distincts, mais des frontières poreuses à l'intérieur d'une famille.",
+   "notes": "Faire placer chaque matière première du participant sur cette échelle, puis comparer."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois moyennes, trois significations",
+   "bullets": [
+    "Mn : moyenne pondérée par le nombre de molécules — sensible aux petites espèces",
+    "Mw : moyenne pondérée par la masse — sensible aux grosses espèces",
+    "Ip = Mw / Mn : largeur de la distribution ; proche de 1, mélange étroit",
+    "Un hydrolysat « de 1 000 Da » peut contenir 30 % de molécules au-dessus de 3 000 Da"
+   ],
+   "size": 17,
+   "note": "La masse annoncée sans type de moyenne ni méthode n'est pas une donnée : c'est un argument.",
+   "notes": "Faire calculer Ip pour deux jeux de valeurs, puis discuter lequel décrit le mieux le ressenti en formule."
+  },
+  {
+   "type": "figure",
+   "title": "Le même mélange, deux moyennes",
+   "image": "f07-mn-mw.png",
+   "caption": "40 % à 300 Da, 40 % à 900 Da, 20 % à 4 000 Da : Mn ≈ 1 280 Da, Mw ≈ 2 781 Da, Ip ≈ 2,17.",
+   "notes": "Faire refaire le calcul à la main : c'est court et cela fixe la notion de pondération."
+  },
+  {
+   "type": "table",
+   "title": "Quatre méthodes, quatre réponses différentes",
+   "head": [
+    "Méthode",
+    "Ce qu'elle mesure",
+    "Limite"
+   ],
+   "rows": [
+    [
+     "Chromatographie d'exclusion stérique",
+     "distribution, masse apparente",
+     "étalonnage, forme des molécules"
+    ],
+    [
+     "SDS-PAGE",
+     "profil des chaînes",
+     "semi-quantitatif, dénaturant"
+    ],
+    [
+     "Spectrométrie de masse",
+     "masse exacte des espèces",
+     "mélanges complexes"
+    ],
+    [
+     "Kjeldahl, acides aminés",
+     "azote total, composition",
+     "ne donne pas la distribution"
+    ]
+   ],
+   "size": 12,
+   "note": "Chaque méthode répond à une question ; aucune ne répond à toutes.",
+   "notes": "Faire associer à chaque méthode la question qu'elle tranche dans un dossier."
+  },
+  {
+   "type": "quote",
+   "text": "Une masse sans méthode et sans distribution n'est pas une donnée : c'est une opinion bien imprimée.",
+   "author": "Règle de lecture des fiches techniques",
+   "notes": "Faire relire une fiche réelle en cherchant les trois informations manquantes."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Les barrières : peau et fibre",
+   "subtitle": "Ce qui entre, ce qui reste en surface, et ce qu'on peut réellement prouver",
+   "notes": ""
+  },
+  {
+   "type": "figure",
+   "title": "Trois voies, une seule peau",
+   "image": "f07-trois-voies.png",
+   "caption": "Intercellulaire pour les molécules lipophiles, transcellulaire pour les petites molécules polaires, annexielle pour les plus grosses.",
+   "notes": "Faire nommer les trois voies et le principal obstacle de chacune."
+  },
+  {
+   "type": "bullets",
+   "title": "La règle des 500 Da, et ses limites",
+   "bullets": [
+    "Observation : la plupart des molécules qui traversent ont une masse inférieure à 500 Da",
+    "Ce n'est pas une loi physique mais une probabilité, dépendante de la lipophilie et de la charge",
+    "Trois mauvais usages : l'appliquer à une masse moyenne, ignorer la charge, ignorer la formule",
+    "Pour un produit capillaire, la question n'est pas la traversée de la peau mais l'adsorption sur la fibre"
+   ],
+   "size": 17,
+   "note": "Bos & Meinardi 2000 : la référence à citer, et à lire avant de reprendre l'argument.",
+   "notes": "Demander pourquoi un peptide de 400 Da chargé passe moins bien qu'un autre de 450 Da neutre."
+  },
+  {
+   "type": "figure",
+   "title": "Une probabilité, pas une frontière",
+   "image": "f07-500-da.png",
+   "caption": "Sous 500 Da, le passage est plausible ; au-delà, il demande une exception documentée — et un mélange n'a pas une masse, il a une distribution.",
+   "notes": "Faire reformuler la règle en une phrase qui ne soit ni fausse ni absolue."
+  },
+  {
+   "type": "figure",
+   "title": "La fibre : trois zones, trois comportements",
+   "image": "f07-fibre-capillaire.png",
+   "caption": "Cuticule, cortex, médulla : la cuticule gouverne l'entrée, le cortex porte la mécanique, les liaisons disulfure portent la mémoire chimique.",
+   "notes": "Faire classer trois traitements capillaires selon le type de liaison qu'ils modifient."
+  },
+  {
+   "type": "table",
+   "title": "Adsorption, pénétration, réparation : trois niveaux de preuve",
+   "head": [
+    "Terme",
+    "Ce que cela veut dire",
+    "Preuve attendue"
+   ],
+   "rows": [
+    [
+     "Adsorption",
+     "la molécule se fixe en surface",
+     "mesure de surface, angle de contact, friction"
+    ],
+    [
+     "Pénétration",
+     "la molécule entre dans la fibre ou la peau",
+     "profil de distribution, quantification"
+    ],
+    [
+     "Réparation",
+     "la structure est restaurée",
+     "données mécaniques et structurales"
+    ]
+   ],
+   "size": 12,
+   "note": "Un test d'adsorption ne démontre jamais une réparation : ce sont deux niveaux d'allégation différents.",
+   "notes": "Faire réécrire une allégation lue sur un pack, en choisissant le niveau de preuve réellement disponible."
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Décider : matière, dosage, allégation",
+   "subtitle": "Dix questions, trois cas, une règle de sécurité",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Dix questions à poser avant tout essai",
+   "bullets": [
+    "Quelle est la nature exacte : peptide de synthèse, hydrolysat, mélange ?",
+    "Quelle masse, avec quel type de moyenne, et par quelle méthode ?",
+    "Quelle distribution, même approximative ?",
+    "Quel taux de matière sèche, donc quelle matière active réelle ?",
+    "Quel point isoélectrique, ou à défaut quelle charge à pH 5 et 7 ?",
+    "Quelle solubilité en eau, en alcool, en huile ?",
+    "Quel procédé, et quel degré d'hydrolyse s'il s'agit d'un hydrolysat ?",
+    "Quels conservateurs, sels et contre-ions sont présents ?",
+    "Quelles données de sécurité et quelles limites d'emploi ?",
+    "Quelle stabilité à pH et température, seul et en formule ?"
+   ],
+   "size": 15,
+   "note": "Huit réponses sur dix et deux documents : c'est le profil d'un fournisseur sérieux.",
+   "notes": "Faire jouer la scène : le fournisseur répond « masse très faible ». Quelles questions suivent ?"
+  },
+  {
+   "type": "table",
+   "title": "Trois cas d'école",
+   "head": [
+    "Cas",
+    "Ce que dit la fiche",
+    "Décision de formulation"
+   ],
+   "rows": [
+    [
+     "Acides aminés de soie",
+     "30 % de matière sèche, 60 % d'acides aminés libres",
+     "hydratation et toucher, pas d'allégation de réparation"
+    ],
+    [
+     "Hydrolysat de blé",
+     "25 % de matière sèche, Mn 1 200 Da, allergénicité non documentée",
+     "demander le profil allergénique, ou remplacer par riz ou pois"
+    ],
+    [
+     "Peptide de synthèse",
+     "620 Da, charge nette négative à pH 6, données complètes",
+     "essai sans promesse de pénétration, mesure de l'effet de surface"
+    ]
+   ],
+   "size": 12,
+   "note": "Dans les trois cas, la décision ne porte pas sur la qualité du produit mais sur l'adéquation avec l'effet annoncé.",
+   "notes": "Faire choisir un cas par table et rédiger la décision en trois lignes, avec la preuve associée."
+  },
+  {
+   "type": "table",
+   "title": "Allégation et niveau de preuve : la correspondance à tenir",
+   "head": [
+    "Allégation",
+    "Preuve minimale",
+    "Difficulté"
+   ],
+   "rows": [
+    [
+     "Douceur, toucher",
+     "panel entraîné",
+     "moyenne"
+    ],
+    [
+     "Brillance",
+     "mesure optique",
+     "moyenne"
+    ],
+    [
+     "Film de surface",
+     "microscopie",
+     "moyenne"
+    ],
+    [
+     "Pénétration",
+     "profil de distribution",
+     "élevée"
+    ],
+    [
+     "Réparation structurale",
+     "données mécaniques et structurales",
+     "très élevée"
+    ]
+   ],
+   "size": 12,
+   "note": "Règlement (CE) 1223/2009 pour le dossier, règlement (UE) 655/2013 pour les allégations : deux textes, deux obligations.",
+   "notes": "Faire repérer, sur un pack réel, une allégation qui dépasse son niveau de preuve."
+  },
+  {
+   "type": "end",
+   "title": "Trois phrases à retenir",
+   "subtitle": "Un hydrolysat n'est pas un peptide ; une masse sans méthode ne dit rien ; une allégation se mesure avant de s'écrire.",
+   "notes": "Annoncer la partie 02 : matières premières, dosages, compatibilité et choix par application."
+  }
+ ]
+}
