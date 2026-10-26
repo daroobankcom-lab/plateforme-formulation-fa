@@ -277,7 +277,7 @@ agrégateurs `sources/Formation-04/F04-deck.json` et `F04-deck-FA.json`.
 | Partie | Durée | Cible | Texte FR | Texte FA | DOCX FR | DOCX FA | PPTX FR | PPTX FA |
 |---|---|---|---|---|---|---|---|---|
 | P01 — Fondamentaux de rhéologie, courbes d'écoulement | 2,25 h | 47 p. | 17 691 mots | 120 155 car. (55 sections + 20 annexes) | 46,9 p. | 46,2 p. | à faire | à faire |
-| P02 — Xanthane, sclérotique, HEC : comparaison | 2,25 h | 47 p. | 18 071 mots | à faire | 46,6 p. | à faire | à faire | à faire |
+| P02 — Xanthane, sclérotique, HEC : comparaison | 2,25 h | 47 p. | 18 071 mots | en cours (53 323 car., ~20,5 p.) | 46,6 p. | à faire | à faire | à faire |
 | P03 — Hydratation, dispersion, gel et lotion | 2,25 h | 47 p. | à faire | à faire | à faire | à faire | à faire | à faire |
 | P04 — Comparatif gels, électrolytes, suspension, stabilité | 2,25 h | 47 p. | à faire | à faire | à faire | à faire | à faire | à faire |
 
