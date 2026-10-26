@@ -280,7 +280,7 @@ agrégateurs `sources/Formation-04/F04-deck.json` et `F04-deck-FA.json`.
 |---|---|---|---|---|---|---|---|---|
 | P01 — Occlusion, mesure gravimétrique | 2,333 h | 49 p. | 18 552 mots | 126 495 car. | 49,0 p. | 48,7 p. | à faire | à faire |
 | P02 — Cires végétales, karité, cristallisation | 2,333 h | 49 p. | 18 563 mots | 126 740 car. | 48,8 p. | 48,7 p. | à faire | à faire |
-| P03 — Atelier baumes + crème protectrice | 2,333 h | 49 p. | à faire | à faire | à faire | à faire | à faire | à faire |
+| P03 — Atelier baumes + crème protectrice | 2,333 h | 49 p. | 18 723 mots | 126 196 car. | 48,6 p. | 48,5 p. | à faire | à faire |
 
 Notes :
 - P01 FR : 57 sections + 9 références. P01 FA : 55 sections + 12 annexes (châssis prêts pour l'atelier, feuille de calcul complète, conversions d'unités, liste de contrôle et lettre de transmission, examen final, scénarios de décision, guide de l'intervenant, exercices de réécriture, erreurs numériques, carte de la partie, questions ouvertes).
