@@ -421,3 +421,4 @@ Notes :
 - F08 P08 FR, lot B (sections 9 à 18) rédigé en brouillon : `sources/Formation-08/F08-Partie-08-FR-lot-B-brouillon.md`. Lots A et B en attente de validation de ton et de densité.
 - F08 P08 FR : lots A et B validés par l utilisateur (« C est bon continue »). Lot C (sections 19 à 30) rédigé en brouillon : `sources/Formation-08/F08-Partie-08-FR-lot-C-brouillon.md`, en attente de validation.
 - F08 P08 FR : lot C validé ( je valide et maintenant continue ). Lot D (sections 31 à 42, dossier de transfert, critères, validation, libération) rédigé en brouillon : `sources/Formation-08/F08-Partie-08-FR-lot-D-brouillon.md`, en attente de validation.
+- F08 P08 FR : lot E (sections 43 à 55 : étude de cas complète 20 L vers 200 L, corrigés P1 à P4, QCM 1 à 5, réflexion Q1 à Q3) rédigé en brouillon : `sources/Formation-08/F08-Partie-08-FR-lot-E-brouillon.md`. Lot D en attente de validation.
