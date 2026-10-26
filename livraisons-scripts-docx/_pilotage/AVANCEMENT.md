@@ -364,3 +364,9 @@ Notes :
 - **Contrôle du 2026-10-26** : décomptes FA recalculés à partir des sources (caractères / 2 600) et des DOCX reconstruits. P01 28,9 ; P02 28,4 ; P03 30,8 ; P04 30,6 ; P05 31,2 ; P06 28,3 ; P07 28,6 ; P08 28,6. P03, P04 et P05 FA dépassent la tolérance de ±0,5 p. et demandent une décision (réduction des annexes FA-only ou validation de l'écart).
 - **Décision utilisateur (2026-10-26)** : écart FA accepté pour P03 (30,8 p.), P04 (30,6 p.) et P05 (31,2 p.). Aucune coupe.
 - **F07 — PPTX agrégés « Parcours complet »** : `presentations/Formation-07-Parcours-Complet-{FR,FA}.pptx`, 215 diapos chacun (8 decks de partie, couvertures et fins intermédiaires retirées), 0 alerte. Decks : `sources/Formation-07/F07-Parcours-complet-deck{,-FA}.json`. **Lot F07 terminé** (textes FR et FA, DOCX, decks et PPTX des parties 01 à 08, et agrégés). En attente de validation du ton et de la densité avant F08.
+
+## Formation 08 — Émulsions complètes (16 h, 8 parties de 2 h, cible 42 p. par partie)
+
+- **F08 P01 FR : complet** (`sources/Formation-08/F08-Partie-01-FR.md`, DOCX `enrichi-21p/Formation-08/FR/F08-Partie-01-Fondements-Interface-Phases-HLB-HIPE-FR.docx`, 14 386 mots, **42,1 p.**). Sections 1 à 45 : tension interfaciale, tensioactifs, HLB, HIPE, procédé, contrôle, matières du catalogue, atelier HLB, exercices (26), cas (9), glossaire, carte, sources.
+- À vérifier avant publication : Bancroft 1913, Griffin 1954 (pagination), Davies 1957 (pagination) signalés « non vérifiés » dans les sources ; toutes les valeurs de HLB, rHLB, dosages et exemples statistiques sont marquées pédagogiques ou à confirmer sur fiche.
+- F08 P01 FA, decks FR/FA et PPTX : non commencés.
