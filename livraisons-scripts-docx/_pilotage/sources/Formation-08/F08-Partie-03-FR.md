@@ -12,23 +12,24 @@ Les valeurs numériques de cette partie sont des ordres de grandeur pédagogique
 
 ## 1. Pourquoi raisonner en rapport de phase
 
-Deux formules peuvent contenir les mêmes ingrédients dans des proportions proches et produire des textures très différentes. La raison tient souvent à la fraction de phase dispersée. Une émulsion à 15 % d'huile dans l'eau reste fluide et légère. Une émulsion à 40 % d'huile, avec le même tensioactif, peut devenir épaisse, et à 75 % d'eau dispersée dans l'huile elle peut devenir une pâte ferme.
+Prenons trois formules qui utilisent le même tensioactif. Avec 15 % d'huile dans l'eau, l'émulsion est fluide et légère. Avec 40 % d'huile, la même chimie peut donner une crème épaisse. Avec 75 % d'eau dispersée dans l'huile, on peut obtenir une pâte ferme. Le tensioactif n'a pas changé : c'est la fraction de phase dispersée qui a changé.
 
-Le rapport de phase fixe la densité de contacts entre gouttes. Quand les gouttes sont espacées, elles se déplacent librement et la viscosité reste proche de celle de la phase continue. Quand elles se touchent et se compriment, elles se déforment, se bloquent et forment un réseau qui résiste à l'écoulement. C'est ce passage qui explique la montée de la viscosité avec φ et l'apparition d'un comportement élastique.
+La raison est géométrique. Quand les gouttes sont espacées, elles se déplacent librement et la viscosité reste proche de celle de la phase continue. Quand la fraction augmente, les gouttes se touchent, se compriment, se bloquent et forment un réseau qui résiste à l'écoulement. C'est ce passage qui explique la hausse de la viscosité avec φ et l'apparition d'un comportement élastique.
 
-Le rapport de phase ne décide pas seul. Le tensioactif, le procédé, la taille des gouttes et la composition de la phase continue interviennent. Mais une formule dont le rapport de phase n'a pas été calculé est une formule dont on ignore une partie de son comportement.
+**Conséquence pratique.** Le rapport de phase ne décide pas seul : tensioactif, procédé, taille des gouttes et composition de la phase continue interviennent. Mais une formule dont φ n'a pas été calculé est une formule dont on ignore une partie de son comportement.
 
 ## 2. Définition de la fraction volumique φ
 
-La fraction volumique de la phase dispersée est le volume de cette phase divisé par le volume total de l'émulsion :
+La fraction volumique de la phase dispersée est le volume de cette phase divisé par le volume total :
 
 **φ = V_dispersée ÷ (V_dispersée + V_continue)**
 
-Pour une émulsion O/W, la phase dispersée est l'huile et la phase continue est l'eau. Pour une émulsion W/O, c'est l'inverse. Dans une HIPE, la phase dispersée est la phase interne, qui est souvent l'eau, et elle occupe la plus grande partie du volume.
+Pour une O/W, la phase dispersée est l'huile et la continue est l'eau ; pour une W/O, c'est l'inverse. Dans une HIPE, la phase dispersée est la phase interne, souvent l'eau, et elle occupe la plus grande part du volume.
 
-Le symbole φ est parfois remplacé par « fraction interne » pour les HIPE, ou par « taux de phase interne ». Dans cette partie, φ désigne toujours la fraction de la phase dispersée. Lorsqu'une source utilise une autre convention, l'équivalence doit être vérifiée avant comparaison.
-
-Le volume n'est pas une masse. Il faut passer par la densité. Cette étape est la première source d'erreur, et elle est souvent oubliée dans les calculs rapides.
+**Trois points à vérifier avant chaque calcul.**
+1. Le volume est calculé, pas la masse : φ se lit sur des volumes.
+2. Le symbole φ désigne toujours la fraction de la phase dispersée. Certaines sources parlent de « taux de phase interne » pour les HIPE ; leur convention doit être vérifiée avant toute comparaison.
+3. Un volume s'obtient à partir d'une masse et d'une densité. Cette étape est la première source d'erreur dans les calculs rapides.
 
 ## 3. Des masses aux volumes : la densité
 
@@ -36,15 +37,20 @@ Le volume d'un composant est sa masse divisée par sa densité :
 
 **V = m ÷ ρ**
 
-Une huile de densité 0,90 g/mL occupe 1,11 mL par gramme. Une eau de densité 1,00 g/mL occupe 1,00 mL par gramme. Une même masse de deux phases n'a donc pas le même volume, et si l'on raisonne en masse, on sous-estime la phase la moins dense.
+Une huile de densité 0,90 g/mL occupe 1,11 mL par gramme ; une eau de densité 1,00 g/mL occupe 1,00 mL par gramme. Une même masse ne représente donc pas le même volume selon la phase, et raisonner en masse sous-estime la phase la moins dense.
 
-### Exemple : huile et eau à masses égales
+### Exemple pas à pas : huile et eau à masses égales
 
-Soit 50 g d'huile de densité 0,90 et 50 g d'eau. Le volume d'huile est 50 ÷ 0,90 = 55,6 mL. Le volume d'eau est 50 mL. La fraction volumique d'huile est donc 55,6 ÷ (55,6 + 50) = 0,53. Avec une lecture naïve en masse, on aurait trouvé 0,50. L'écart est petit ici, mais il augmente avec les proportions.
+On prend 50 g d'huile (ρ = 0,90) et 50 g d'eau (ρ = 1,00).
+- Volume d'huile : 50 ÷ 0,90 = 55,6 mL.
+- Volume d'eau : 50 ÷ 1,00 = 50,0 mL.
+- Fraction d'huile : 55,6 ÷ (55,6 + 50,0) = 0,53.
+
+Une lecture naïve en masse donnerait 50 ÷ 100 = 0,50. L'écart de trois points paraît petit, mais il grandit avec les proportions et avec les densités éloignées de 1.
 
 ### Densités indicatives
 
-Les densités ci-dessous servent aux exercices. Elles ne remplacent pas la fiche du lot.
+Ces densités servent aux exercices. Elles ne remplacent pas la fiche du lot.
 
 | Phase ou matière | Densité indicative (g/mL) | Remarque |
 |---|---|---|
@@ -54,7 +60,7 @@ Les densités ci-dessous servent aux exercices. Elles ne remplacent pas la fiche
 | Phase cireuse fondue | 0,85 à 0,90 | dépend de la température |
 | Solution aqueuse diluée | 1,00 à 1,05 | selon la concentration |
 
-**Règle pratique.** Lorsque la densité n'est pas connue pour un lot, mesurez-la ou demandez-la au fournisseur. Une erreur de 0,05 sur la densité d'une phase grasse déplace φ de un à deux points, ce qui peut suffire à changer la texture.
+**Règle pratique.** Si la densité d'un lot n'est pas connue, mesurez-la ou demandez-la au fournisseur. Une erreur de 0,05 sur la densité d'une phase grasse déplace φ d'environ un à deux points, ce qui peut suffire à changer la texture.
 
 ## 4. Les trois régimes
 
@@ -122,9 +128,11 @@ Le volume de la phase interne est 80,0 mL. Le volume de la phase externe est 20,
 
 ## 9. Ce que φ change dans la texture
 
-Quand φ augmente, la densité de contacts entre gouttes augmente. La viscosité apparente monte, parfois très vite au-delà de 0,50. La texture passe de fluide à crémeuse, puis à ferme. Dans une O/W, un φ trop élevé avec un tensioactif faible produit une crème molle qui se sépare plus facilement. Dans une HIPE, le φ au-dessus de 0,74 est la condition de la structure, mais il rend la coalescence plus dangereuse si la couche interfaciale est mince.
+Quand φ augmente, le nombre de contacts entre gouttes augmente. La viscosité apparente monte, souvent très vite au-delà de 0,50. La texture passe donc de fluide à crémeuse, puis à ferme.
 
-**Repère.** Pour une même formule, augmentez φ par pas de 5 points et observez trois choses : la viscosité, l'aspect après 24 heures et la séparation après centrifugation d'essai. Le seuil de changement de comportement est souvent plus utile que la valeur de φ elle-même.
+Deux cas opposés illustrent le phénomène. Dans une O/W, un φ élevé avec un tensioactif faible donne une crème molle qui se sépare plus facilement : les gouttes sont nombreuses mais peu protégées. Dans une HIPE, le φ au-dessus de 0,74 est la condition de la structure ; mais si la couche interfaciale est mince, la coalescence devient plus dangereuse, car chaque contact est un risque.
+
+**Repère de travail.** Pour une même formule, augmentez φ par pas de 5 points et observez trois choses : la viscosité, l'aspect après 24 heures et la séparation après centrifugation d'essai. Le seuil où le comportement change est souvent plus utile que la valeur de φ elle-même.
 
 ## 10. La surface à couvrir
 
@@ -164,11 +172,11 @@ Avec S_totale = 240 m² et le même Γ, m = 720 mg, soit 0,72 g pour 100 mL. Dan
 
 ## 12. Viscosité et fraction de phase
 
-La viscosité d'une émulsion augmente avec φ. Pour les émulsions diluées, où les gouttes sont espacées, la relation est proche de celle des suspensions de sphères rigides. Quand φ approche de la fraction d'empilement, la viscosité augmente fortement. Les modèles décrivent cette hausse par une divergence à une fraction maximale d'empilement. Pour les sphères identiques, cette valeur est proche de 0,64 en empilement aléatoire et de 0,74 en empilement compact.
+La viscosité d'une émulsion augmente avec φ. Pour les émulsions diluées, la relation est proche de celle des suspensions de sphères rigides. Quand φ approche de la fraction maximale d'empilement, la viscosité croît fortement, et les modèles décrivent cette hausse par une divergence à cette valeur. Pour des sphères identiques, la fraction maximale vaut environ 0,64 en empilement aléatoire et 0,74 en empilement compact.
 
-Dans une émulsion réelle, les gouttes ne sont pas identiques, elles se déforment et elles interagissent par la couche interfaciale. Le modèle de sphères rigides donne donc une tendance, pas une prévision. Il est utile pour comprendre pourquoi la texture change nettement autour de 0,5 à 0,6, et pourquoi la limite de 0,74 est un seuil structurel dans une HIPE.
+Une émulsion réelle diffère du modèle : les gouttes ne sont pas identiques, elles se déforment et interagissent par la couche interfaciale. Le modèle donne donc une tendance, pas une prévision. Il explique pourquoi la texture change nettement entre 0,5 et 0,6, et pourquoi 0,74 est un seuil structurel pour une HIPE.
 
-**Mesure.** La viscosité se mesure à une vitesse de cisaillement donnée et à une température contrôlée. Une seule mesure ne suffit pas : il faut une courbe d'écoulement, ou au moins deux vitesses, pour savoir si l'émulsion est fluidifiante. Ces mesures sont reprises en partie 06.
+**Mesure.** La viscosité se mesure à un cisaillement donné et à température contrôlée. Une seule mesure ne suffit pas : deux vitesses au minimum, ou une courbe d'écoulement, sont nécessaires pour savoir si l'émulsion est fluidifiante. Ces mesures sont reprises en partie 06.
 
 ## 13. Inversion de phase
 
@@ -204,11 +212,11 @@ Les émulsions se défont par trois mécanismes principaux, qui se combinent sou
 
 ## 16. Ce que chaque régime demande au procédé
 
-L'O/W demande surtout une maîtrise de la taille de gouttes et de la viscosité de la phase continue. Le procédé doit fournir assez de cisaillement pour réduire la taille, sans introduire d'air ni échauffer la formule au point de dénaturer les ingrédients sensibles.
+**O/W.** Le procédé doit maîtriser la taille des gouttes et la viscosité de la phase continue. Il doit fournir assez de cisaillement pour réduire la taille, sans introduire d'air ni chauffer au point de dénaturer les ingrédients sensibles.
 
-La W/O demande un ordre d'addition précis : le tensioactif doit être dissous dans la phase grasse avant l'ajout lent de l'eau, sous agitation contrôlée. Une eau ajoutée trop vite forme des gouttes grossières qui coalescent. Une température trop basse rend la phase grasse trop visqueuse pour que l'eau s'y disperse.
+**W/O.** L'ordre d'addition compte : le tensioactif est dissous dans la phase grasse avant l'ajout lent de l'eau, sous agitation contrôlée. Une eau ajoutée trop vite forme des gouttes grossières qui coalescent. Une phase grasse trop froide est trop visqueuse pour que l'eau s'y disperse.
 
-La HIPE demande la vitesse d'ajout la plus contrôlée de toutes. La phase interne doit être introduite progressivement, car chaque goutte nouvelle doit être recouverte immédiatement. Une addition brusque ou une agitation insuffisante laisse des zones non protégées, qui coalescent et forment des poches d'eau libre.
+**HIPE.** C'est le régime le plus exigeant sur la vitesse d'ajout. La phase interne doit être introduite progressivement, car chaque goutte nouvelle doit être recouverte immédiatement. Une addition brusque ou une agitation insuffisante laisse des zones non protégées, qui coalescent et forment des poches d'eau libre.
 
 Ces exigences sont développées en partie 05 (procédé et émulsification) et en partie 06 (cisaillement et viscosité).
 
