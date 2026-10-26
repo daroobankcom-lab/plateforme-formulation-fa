@@ -399,3 +399,4 @@ Notes :
 - **F08 P06 — en cours** : plan dans `/home/user/work/f08p06/PLAN.md`; lot FR A (sections 1 à 8) rédigé dans `fr_a.md` (1 043 mots, à densifier avant validation). Lots B à F, FA, DOCX, decks et PPTX à faire.
 - **F08 P06 — lot FR A densifié (1 346 mots) et lot FR B (sections 9 à 18, 1 452 mots) rédigés** dans `/home/user/work/f08p06/`. Reste : lots C à F, FR complet, validation FR, FA, DOCX, decks, PPTX.
 - **F08 P06 — lot FR C (sections 19 à 30, 1 605 mots) rédigé** dans `/home/user/work/f08p06/fr_c.md`. Reste : lots D (31–42), E (43–55), F (56–69), FR complet, validation FR, FA, DOCX, decks, PPTX.
+- **F08 P06 — FR complet en brouillon** : lots A à F rédigés, assemblage `/home/user/work/f08p06/P06_FR_complet.md` (69 sections, 9 057 mots, soit environ 26 p. contre la cible 42 p. ; P05 FR faisait 14 285 mots). Relecture de densité en attente de décision utilisateur. FA, DOCX, decks et PPTX non commencés.
