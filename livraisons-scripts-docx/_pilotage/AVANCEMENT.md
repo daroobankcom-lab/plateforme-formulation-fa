@@ -278,13 +278,13 @@ agrégateurs `sources/Formation-04/F04-deck.json` et `F04-deck-FA.json`.
 
 | Partie | Durée | Cible | Texte FR | Texte FA | DOCX FR | DOCX FA | PPTX FR | PPTX FA |
 |---|---|---|---|---|---|---|---|---|
-| P01 — Occlusion, mesure gravimétrique | 2,333 h | 49 p. | 18 552 mots | 126 495 car. | 49,0 p. | 48,7 p. | à faire | à faire |
-| P02 — Cires végétales, karité, cristallisation | 2,333 h | 49 p. | 18 563 mots | 126 740 car. | 48,8 p. | 48,7 p. | à faire | à faire |
-| P03 — Atelier baumes + crème protectrice | 2,333 h | 49 p. | 18 723 mots | 126 196 car. | 48,6 p. | 48,5 p. | à faire | à faire |
+| P01 — Occlusion, mesure gravimétrique | 2,333 h | 49 p. | 18 552 mots | 126 495 car. | 49,0 p. | 48,7 p. | livré (29 diapo) | livré (29 diapo) |
+| P02 — Cires végétales, karité, cristallisation | 2,333 h | 49 p. | 18 563 mots | 126 740 car. | 48,8 p. | 48,7 p. | livré (46 diapo) | livré (46 diapo) |
+| P03 — Atelier baumes + crème protectrice | 2,333 h | 49 p. | 18 723 mots | 126 196 car. | 48,6 p. | 48,5 p. | livré (39 diapo) | livré (39 diapo) |
 
 Notes :
 - P01 FR : 57 sections + 9 références. P01 FA : 55 sections + 12 annexes (châssis prêts pour l'atelier, feuille de calcul complète, conversions d'unités, liste de contrôle et lettre de transmission, examen final, scénarios de décision, guide de l'intervenant, exercices de réécriture, erreurs numériques, carte de la partie, questions ouvertes).
 
-1. Formation 05 (7 h, 7 parties, 21 p./h) : texte FR + FA, puis présentation FR + FA selon `plan.json`.
+1. Formation 05 (7 h, 3 parties, 21 p./h) : **terminée** — 3 DOCX FR + 3 DOCX FA (48,5 à 49,0 p.), 3 decks FR + 3 decks FA (29, 46, 39 diapos) et 2 PPTX agrégés (109 diapos, FR + FA).
 2. Vérifier les points ouverts : durées déduites (F02, F04, F20, F23, F25→F31), coquille
    « Massses théoriques » dans `F01-Partie-08-deck.json`, « تقکیک » (§49.4 de F04 P01 FA).

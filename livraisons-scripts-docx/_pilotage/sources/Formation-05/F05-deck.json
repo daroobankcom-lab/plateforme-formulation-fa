@@ -1,0 +1,11 @@
+{
+ "formation": "Formation 05 / 31 · Occlusion, cires et alternatives végétales",
+ "footer": "Formation 05 · 3 parties · 7 h",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "decks": [
+  "F05-Partie-01-deck.json",
+  "F05-Partie-02-deck.json",
+  "F05-Partie-03-deck.json"
+ ]
+}

@@ -1,0 +1,547 @@
+{
+ "formation": "Formation 05 / 31 · Occlusion, cires et alternatives végétales",
+ "footer": "Formation 05 · Partie 03 / 03 · Atelier : baume et crème protectrice",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Atelier : un baume, une crème, un dossier",
+   "subtitle": "Deux prototypes, six mesures, une grille d'évaluation : ce que les mains apprennent et que le texte ne peut pas donner",
+   "meta": "Partie 03 / 03 · 2 h 20 · Atelier en six groupes, mesures et rédaction",
+   "notes": "Annoncer la règle de l'atelier dès la première minute : aucun résultat sans son procédé. C'est ce qui distingue un atelier de cuisine d'un atelier de formulation."
+  },
+  {
+   "type": "photo",
+   "title": "Le geste laisse une trace, ou il n'apprend rien",
+   "image": "f01-banc-formulation.jpg",
+   "caption": "Carnet ouvert, balance tarée, thermomètre en place : trois objets qui rendent l'atelier reproductible.",
+   "notes": "Faire nommer les trois objets et demander lequel est le plus souvent oublié. La réponse est presque toujours le carnet."
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Le carnet : premier mouvement",
+   "subtitle": "Ce qu'on écrit, ce qu'on n'écrit pas, et le test des trois mois",
+   "notes": "Le carnet n'est pas une formalité administrative : c'est la mémoire externe de l'expérience."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce qui entre dans le carnet",
+   "bullets": [
+    "**Date et heure** de chaque étape, pas seulement du début.",
+    "**Formule réelle** : pourcentages et masses pesées, avec le numéro de lot de chaque matière.",
+    "**Procédé** : températures, durées, ordre des opérations, équipement utilisé.",
+    "**Observations** notées sur le moment — y compris ce qui paraît anodin.",
+    "**Mesures** avec l'instrument et les conditions.",
+    "**Événements** : la goutte d'eau dans le bécher, la coupure de courant, l'outil changé."
+   ],
+   "note": "Test des trois mois : un tiers peut-il refaire l'essai à l'identique avec ce seul carnet ?",
+   "notes": "Faire écrire au groupe la première ligne du carnet avant toute pesée. Ce geste règle la moitié des problèmes de traçabilité."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce qui n'y entre pas",
+   "bullets": [
+    "**Les résultats souhaités** — le carnet enregistre, il ne plaide pas.",
+    "**Les conclusions générales** — elles iront dans le compte rendu, pas dans le carnet.",
+    "**Les jugements sans description** : « c'est bon », « c'est raté » n'informent personne.",
+    "**Les corrections effacées** : une erreur se barre et se justifie, elle ne se gomme pas."
+   ],
+   "notes": "Montrer un carnet type avec une rature justifiée : le groupe comprend immédiatement la logique."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Le plan de l'atelier",
+   "subtitle": "Huit séquences, sept heures utiles, un ordre qui n'est pas négociable",
+   "notes": "Le baume avant la crème : le baume n'a pas d'eau, donc pas d'interface à faire échouer."
+  },
+  {
+   "type": "figure",
+   "title": "Huit séquences, sept heures",
+   "image": "f05-deroule-atelier.png",
+   "caption": "Accueil 20′, formule 40′, baume 60′, crème 75′, mesures 45′, gravimétrie 90′, rédaction 60′, bilan 30′.",
+   "notes": "Faire calculer la somme : 420 minutes. Puis demander où se perd le temps dans un atelier réel — la réponse est presque toujours la séquence 4."
+  },
+  {
+   "type": "bullets",
+   "title": "Pourquoi cet ordre",
+   "bullets": [
+    "**Le baume d'abord** : sans eau, il ne peut pas échouer sur l'interface — le groupe apprend d'abord le refroidissement.",
+    "**La crème ensuite** : elle ajoute l'émulsification, c'est-à-dire la difficulté principale.",
+    "**Les mesures après les deux** : le groupe compare deux objets au lieu d'un objet et d'un souvenir.",
+    "**La gravimétrie en cinquième** : les deux films sont stabilisés, la comparaison porte sur des structures fixées.",
+    "**La rédaction en dernier** : elle dépend de tout le reste."
+   ],
+   "notes": "Insister : inverser l'ordre oblige à mesurer une crème encore chaude, ce qui fausse la viscosité."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois contraintes de formule",
+   "bullets": [
+    "**La fenêtre d'usage** : rester dans le triangle cire / beurre / huile vu en partie 02.",
+    "**La disponibilité** : une formule ne vaut que si les matières existent, avec un lot identifié.",
+    "**La simplicité du procédé** : une émulsion qui exige une turbine sous vide ne se fait pas au rotor-stator de paillasse."
+   ],
+   "note": "L'arbitrage se fait toujours en faveur de la contrainte la plus dure : presque toujours la disponibilité.",
+   "notes": "Faire lister par chaque groupe ce qui manque dans sa paillasse : la liste révèle les contraintes réelles mieux qu'un discours."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Le baume : formule et procédé",
+   "subtitle": "8 / 4 / 30 / 50 / 8 pour 300 g : cinq lignes, trois pièges",
+   "notes": "La formule est volontairement classique : elle ne surprend personne et laisse l'attention au procédé."
+  },
+  {
+   "type": "table",
+   "title": "Un baume à cinq lignes",
+   "headers": [
+    "Ingrédient",
+    "%",
+    "Pour 300 g",
+    "Rôle"
+   ],
+   "rows": [
+    [
+     "Candelilla",
+     "8",
+     "24 g",
+     "dureté, tenue"
+    ],
+    [
+     "Abeille",
+     "4",
+     "12 g",
+     "plasticité, toucher"
+    ],
+    [
+     "Karité",
+     "30",
+     "90 g",
+     "structure, fondant"
+    ],
+    [
+     "Jojoba",
+     "50",
+     "150 g",
+     "glissant, stabilité"
+    ],
+    [
+     "Tournesol",
+     "8",
+     "24 g",
+     "légèreté, toucher"
+    ]
+   ],
+   "size": 12,
+   "note": "Somme : 24 + 12 + 90 + 150 + 24 = 300 g. Vérifier par le calcul, pas par confiance.",
+   "notes": "Faire vérifier la somme au tableau. Puis demander ce qui change si l'on passe à 500 g : tous les chiffres, sans changement de structure."
+  },
+  {
+   "type": "bullets",
+   "title": "Le procédé, en cinq gestes",
+   "bullets": [
+    "**Fusion à 80 °C** : les deux cires ensemble, jusqu'à disparition complète des paillettes.",
+    "**Ajout du karité à 75 °C** : il fond vers 30–35 °C, il n'a pas besoin d'être chauffé plus.",
+    "**Ajout des huiles à 70–75 °C** : préchauffées, pour éviter un choc thermique.",
+    "**Coulée à 65–70 °C** : assez chaud pour couler, assez froid pour que la cristallisation démarre vite.",
+    "**Quatre heures à l'ambiant** : refroidissement lent, sans courant d'air ni surface froide."
+   ],
+   "note": "Un seul chiffre faux — 85 °C à la coulée — suffit à produire un baume qui ne prend pas.",
+   "notes": "Faire relier chaque geste à un défaut possible : le groupe comprend que le procédé est un choix, pas une tradition."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois défauts classiques du baume",
+   "bullets": [
+    "**Il ne prend pas** : coulée trop chaude, ou pesée de cire fautive — vérifier le procédé avant la formule.",
+    "**Il est granuleux** : refroidissement trop rapide en surface, karité hétérogène, ou paillette non fondue.",
+    "**Il creuse au centre** : retrait volumique à la cristallisation, aggravé par un refroidissement rapide — couler en deux fois."
+   ],
+   "note": "Aucun de ces trois défauts ne vient uniquement de la formule.",
+   "notes": "Rappeler le cas de la partie 02 : un baume refait à 68 °C a pris, avec la même formule. Le procédé était la variable."
+  },
+  {
+   "type": "figure",
+   "title": "Trois questions avant de reformuler",
+   "image": "f05-arbre-defaut.png",
+   "caption": "Procédé respecté ? Pesées conformes ? Même lot de matière ? Et seulement ensuite, la formule.",
+   "notes": "Faire passer un défaut réel dans l'arbre, en direct : le groupe voit que la formule arrive en dernier."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "La crème : l'eau change tout",
+   "subtitle": "Deux phases, une interface, quatre paramètres : la difficulté principale de l'atelier",
+   "notes": "Annoncer que la crème est l'étape où les groupes perdent le plus de temps, et que c'est normal."
+  },
+  {
+   "type": "figure",
+   "title": "Deux structures, deux physiques",
+   "image": "f05-baume-contre-creme.png",
+   "caption": "À gauche, un réseau cristallin continu ; à droite, des gouttelettes dispersées et une interface à stabiliser.",
+   "notes": "Faire nommer ce qui se passe si l'on retire l'émulsionnant de la crème : les gouttelettes coalescent en quelques minutes."
+  },
+  {
+   "type": "table",
+   "title": "Une crème à trois blocs",
+   "headers": [
+    "Bloc",
+    "Constituants",
+    "%",
+    "Pour 400 g"
+   ],
+   "rows": [
+    [
+     "Phase grasse",
+     "karité 10, jojoba 8, tournesol 4, candelilla 1,5, alcool cétylique 2",
+     "25,5",
+     "102 g"
+    ],
+    [
+     "Phase aqueuse",
+     "eau 66,5, glycérine 5",
+     "71,5",
+     "286 g"
+    ],
+    [
+     "Interface",
+     "émulsionnant 2,5, consistant 0,3, conservateur 0,7",
+     "3,5",
+     "14 g"
+    ],
+    [
+     "Ajustement",
+     "pH, qsp",
+     "—",
+     "mesuré"
+    ]
+   ],
+   "size": 11,
+   "note": "25,5 + 71,5 + 3,5 = 100,5 : le 0,5 % correspond au régulateur de pH, pesé à part.",
+   "notes": "Faire lire la ligne d'ajustement : c'est celle qui provoque les erreurs de somme, car elle est pesée après coup."
+  },
+  {
+   "type": "figure",
+   "title": "Quatre paramètres, aucun rattrapage",
+   "image": "f05-quatre-parametres.png",
+   "caption": "Température, ordre, énergie, vitesse de refroidissement : une erreur sur un seul ne se corrige pas après la coulée.",
+   "notes": "Faire raconter par un groupe ce qui arrive s'il verse l'eau trop vite : émulsion inversée ou grossière."
+  },
+  {
+   "type": "bullets",
+   "title": "Le procédé de la crème",
+   "bullets": [
+    "**Chauffer les deux phases à 75 °C** : écart inférieur à 2 °C, sinon choc thermique et gouttelettes grossières.",
+    "**Verser la phase aqueuse dans la phase grasse**, lentement, sous agitation douce.",
+    "**Homogénéiser 1 à 2 minutes** à vitesse moyenne : plus longtemps n'apporte rien et incorpore de l'air.",
+    "**Refroidir sous agitation lente jusqu'à 40 °C**, puis ajouter le conservateur.",
+    "**Ajuster le pH goutte à goutte**, en mesurant entre chaque ajout."
+   ],
+   "note": "Le conservateur ajouté à chaud est le défaut invisible : rien ne se voit, mais la protection est perdue.",
+   "notes": "Insister sur ce défaut : il ne se voit ni à l'œil ni au pH, seulement au test de challenge."
+  },
+  {
+   "type": "bullets",
+   "title": "HLB : ce qu'il dit et ce qu'il ne dit pas",
+   "bullets": [
+    "**Ce qu'il dit** : dans quelle direction chercher — plutôt lipophile (4–6) ou plutôt hydrophile (10–12).",
+    "**Ce qu'il ne dit pas** : la quantité nécessaire, la tolérance cutanée, la stabilité en température.",
+    "**Le calcul** : le HLB d'un mélange est la moyenne pondérée des HLB des constituants.",
+    "**La limite** : le HLB requis dépend de la phase grasse — et cette valeur n'est pas une constante universelle."
+   ],
+   "note": "Le HLB oriente, l'essai décide.",
+   "notes": "Faire calculer un HLB de mélange à 50/50 : le calcul est simple et donne confiance, avant de rappeler sa limite."
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Mesurer : six gestes, un ordre",
+   "subtitle": "Ce qui se mesure, avec quoi, et pourquoi le destructif passe en dernier",
+   "notes": "La mesure est la partie que les groupes écourtent quand ils sont en retard — d'où l'heure limite."
+  },
+  {
+   "type": "figure",
+   "title": "Du non destructif au destructif",
+   "image": "f05-ordre-mesures.png",
+   "caption": "Observer, pH et conductivité, viscosité, pénétrométrie : l'ordre protège l'échantillon.",
+   "notes": "Rappeler : un groupe qui commence par la pénétrométrie perd l'échantillon pour tout le reste."
+  },
+  {
+   "type": "table",
+   "title": "Six mesures, six instruments",
+   "headers": [
+    "Mesure",
+    "Instrument",
+    "Condition",
+    "Valeur d'exemple"
+   ],
+   "rows": [
+    [
+     "Dureté du baume",
+     "pénétromètre",
+     "24 h, 3 points",
+     "152 u (ET 4)"
+    ],
+    [
+     "Fusion du baume",
+     "banc chauffant",
+     "montée lente",
+     "66,8–73,1 °C"
+    ],
+    [
+     "pH crème",
+     "pH-mètre calibré",
+     "échantillon homogène",
+     "5,6"
+    ],
+    [
+     "pH baume",
+     "pH-mètre",
+     "après fonte douce",
+     "6,2"
+    ],
+    [
+     "Viscosité crème",
+     "viscosimètre",
+     "consigne notée",
+     "32 000 mPa·s"
+    ],
+    [
+     "Sens de l'émulsion",
+     "conductimètre",
+     "immersion",
+     "positif"
+    ]
+   ],
+   "size": 11,
+   "note": "Sans instrument et sans condition, une valeur n'est pas une donnée : c'est un chiffre.",
+   "notes": "Faire répéter la phrase « sans instrument, c'est un chiffre » : elle résume la partie 01 et sert de règle de rédaction."
+  },
+  {
+   "type": "figure",
+   "title": "Comparer à dose égale",
+   "image": "f05-cinetique-gravimetrie.png",
+   "caption": "Témoin nu, baume, crème : trois courbes, une seule variable, le film déposé.",
+   "notes": "Faire identifier les trois courbes avant d'annoncer les valeurs : le groupe lit le graphique, il ne le reçoit pas."
+  },
+  {
+   "type": "bullets",
+   "title": "Le montage gravimétrique, en cinq points",
+   "bullets": [
+    "**Six cellules** : deux témoins nus, deux baume, deux crème.",
+    "**Même membrane**, même dose : 2 mg/cm² pour chaque produit — pesée, pas estimée.",
+    "**Six heures**, avec pesées à 0, 3 et 6 h.",
+    "**Conditions notées** : 22 °C, 48 % HR, sans courant d'air.",
+    "**Résultat attendu** : baume −58 %, crème −22 % — ordre de grandeur d'atelier, pas valeur publiée."
+   ],
+   "note": "Une dose différente invalide la comparaison : c'est l'erreur la plus fréquente des groupes.",
+   "notes": "Faire peser la dose devant le groupe au moins une fois : la différence entre 2 mg et 4 mg est invisible à l'œil."
+  },
+  {
+   "type": "bullets",
+   "title": "Le conservateur n'est pas négociable",
+   "bullets": [
+    "**Une crème contient de l'eau** : c'est un milieu favorable à la croissance microbienne.",
+    "**Le cadre** : ISO 11930 décrit l'évaluation de la protection antimicrobienne — une obligation, pas une option.",
+    "**L'erreur d'atelier** : réduire le conservateur « parce que la formule est naturelle ».",
+    "**La conséquence** : un produit non conforme, et potentiellement dangereux sur peau lésée.",
+    "**Dans le rapport** : le produit d'atelier n'est pas destiné à la vente — et cela doit être écrit."
+   ],
+   "note": "Un produit anhydre peut se passer de conservateur ; un produit aqueux ne le peut pas.",
+   "notes": "Faire distinguer les deux cas par le groupe, puis demander ce qui change dans la formulation si l'on retire l'eau."
+  },
+  {
+   "type": "figure",
+   "title": "La dose explique le flux",
+   "image": "f05-flux-dose.png",
+   "caption": "Flux mesuré pour cinq doses déposées : c'est la dose qui commande, d'où la règle du dépôt pesé.",
+   "notes": "Relier à la partie 01 : au-delà d'une certaine dose, l'effet plafonne — la couche n'est plus homogène."
+  },
+  {
+   "type": "section",
+   "num": "06",
+   "title": "Écrire : six sections, une limite",
+   "subtitle": "Le compte rendu est la dernière étape technique, pas la formalité finale",
+   "notes": "Annoncer que le compte rendu est noté, et que la note dépend plus de la limite que de la conclusion."
+  },
+  {
+   "type": "bullets",
+   "title": "Les six sections",
+   "bullets": [
+    "**Objectif** : une à trois phrases, avec le critère d'acceptation.",
+    "**Formule et matières** : tableau des pourcentages et des masses, avec les lots.",
+    "**Procédé** : tableau horodaté, températures et durées réelles.",
+    "**Mesures** : instrument, conditions, valeur, dispersion.",
+    "**Conclusion limitée** : ce que les données disent, sans ajout.",
+    "**Limites et suite** : ce qui n'a pas été mesuré, et ce qu'il faudrait mesurer."
+   ],
+   "note": "Chaque phrase de conclusion doit renvoyer à une mesure identifiée, sinon elle sort.",
+   "notes": "Faire rédiger la section limites en premier : elle cadre la conclusion et évite les débordements."
+  },
+  {
+   "type": "bullets",
+   "title": "Les trois phrases qui suffisent",
+   "bullets": [
+    "**Formule** : ce qui a été fait, avec les chiffres et le procédé — une phrase dense.",
+    "**Mesure** : comment cela a été mesuré, avec l'instrument, le nombre de répétitions et la dispersion.",
+    "**Limite** : ce qui n'a pas été mesuré, et dans quelles conditions le résultat reste valable."
+   ],
+   "note": "Trois phrases, trois fonctions : refaire, croire, et ne pas extrapoler.",
+   "notes": "Faire écrire ces trois phrases par chaque groupe, puis les échanger : le groupe voisin doit pouvoir refaire l'essai."
+  },
+  {
+   "type": "bullets",
+   "title": "Expressions à bannir",
+   "bullets": [
+    "« **C'est bon** » → décrire ce qui est observé, avec la valeur.",
+    "« **Ça marche** » → nommer l'objectif et le résultat.",
+    "« **Stable** » → préciser la durée : « pas de séparation à sept jours ».",
+    "« **Naturel** » → donner la liste des ingrédients, le mot n'a pas de contenu réglementaire unique.",
+    "« **Meilleur** » → nommer le critère et la comparaison.",
+    "« **Comme prévu** » → citer la prévision écrite, ou retirer la phrase."
+   ],
+   "notes": "Faire remplacer une expression par groupe, à l'oral. Le passage du jugement à la description est l'exercice central."
+  },
+  {
+   "type": "table",
+   "title": "Trois comptes rendus comparés",
+   "headers": [
+    "Compte rendu",
+    "Données",
+    "Conclusion",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "1 — sobre",
+     "complètes",
+     "limitée",
+     "acceptable"
+    ],
+    [
+     "2 — insuffisant",
+     "incomplètes",
+     "générale",
+     "rejeté"
+    ],
+    [
+     "3 — excessif",
+     "complètes",
+     "dépasse les données",
+     "rejeté"
+    ]
+   ],
+   "size": 12,
+   "note": "Un compte rendu se juge sur sa phrase la plus faible, pas sur la plus forte.",
+   "notes": "Faire lire les trois en trois minutes, puis voter. Le groupe découvre que le plus modeste est le plus solide."
+  },
+  {
+   "type": "bullets",
+   "title": "Douze vérifications avant signature",
+   "bullets": [
+    "**Le carnet** est horodaté, sans blanc.",
+    "**Les sommes** égalent la masse du mélange.",
+    "**Chaque matière** porte un numéro de lot.",
+    "**Le procédé** indique les températures réelles.",
+    "**Les mesures** nomment l'instrument et les conditions.",
+    "**Les répétitions** et la dispersion sont écrites.",
+    "**La dose** du montage gravimétrique est pesée.",
+    "**La conclusion** ne dépasse aucune mesure.",
+    "**Deux limites** au moins sont explicites.",
+    "**Les unités** sont cohérentes partout."
+   ],
+   "note": "Douze points, dix minutes : le contrôle le plus rentable de l'atelier.",
+   "notes": "Distribuer la liste et faire vérifier le compte rendu d'un autre groupe, pas le sien.",
+   "size": 14
+  },
+  {
+   "type": "section",
+   "num": "07",
+   "title": "Évaluer et conclure",
+   "subtitle": "Cinq critères, deux points chacun, et un plafond qui surprend",
+   "notes": "La grille est annoncée au début de l'atelier : elle oriente le travail, elle ne le sanctionne pas après coup."
+  },
+  {
+   "type": "table",
+   "title": "La grille, cinq fois deux points",
+   "headers": [
+    "Critère",
+    "2 points",
+    "1 point",
+    "0"
+   ],
+   "rows": [
+    [
+     "Carnet",
+     "complet, horodaté",
+     "lacunes mineures",
+     "absent"
+    ],
+    [
+     "Calculs et pesées",
+     "sommes justes, écarts < 2 %",
+     "somme juste, écarts",
+     "faux"
+    ],
+    [
+     "Produits",
+     "deux conformes",
+     "un conforme",
+     "aucun"
+    ],
+    [
+     "Mesures",
+     "instrument, conditions, répétitions",
+     "instrument seul",
+     "sans instrument"
+    ],
+    [
+     "Compte rendu",
+     "six sections, limites",
+     "conclusion excessive",
+     "non refaisable"
+    ]
+   ],
+   "size": 11,
+   "note": "Critère 4 absent : plafond à 6. Critère 5 absent : plafond à 5.",
+   "notes": "Faire constater que l'apparence du produit ne vaut que deux points sur dix : c'est le message de la grille."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois profils, trois remédiations",
+   "bullets": [
+    "**Habiles des mains, faibles à l'écrit** : produits corrects, carnet lacunaire — travailler les critères 1 et 5.",
+    "**Précis à l'écrit, lents à la main** : carnet parfait, produit défaillant — travailler le critère 3 et le minutage.",
+    "**Rapides, impatients de tracer** : tout fait, rien de noté — refaire le produit le lendemain à partir du seul carnet."
+   ],
+   "note": "La remédiation porte toujours sur le critère le plus faible, pas sur le plus flatteur.",
+   "notes": "Demander à chaque groupe de s'auto-positionner sur un profil : l'aveu est plus efficace qu'un verdict extérieur."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que l'atelier ne peut pas apprendre",
+   "bullets": [
+    "**La patience** : refaire une pesée, attendre trente jours — cela s'acquiert par la pratique.",
+    "**Le jugement commercial** : choisir entre deux formules acceptables n'est pas une compétence de paillasse.",
+    "**La relation fournisseur** : négocier un lot, obtenir un certificat d'analyse.",
+    "**La décision sous incertitude** : lancer un produit dont la stabilité à trois ans n'est pas connue."
+   ],
+   "notes": "Terminer sur cette honnêteté : un atelier de deux jours installe une méthode, il ne forme pas un formulateur confirmé."
+  },
+  {
+   "type": "quote",
+   "text": "L'atelier laisse des produits ; la formation laisse une méthode. Les produits se jettent, la méthode se transmet.",
+   "author": "Formation 05 · Partie 03",
+   "notes": "Clore ici, puis annoncer la suite du programme : les formations suivantes reprennent la méthode sur d'autres familles de produits."
+  },
+  {
+   "type": "end",
+   "title": "Fin de la formation 05",
+   "subtitle": "Occlusion, cires, atelier : trois parties, une même exigence — mesurer, tracer, limiter.",
+   "notes": "Rappeler la grille des trois parties et la suite du parcours."
+  }
+ ]
+}

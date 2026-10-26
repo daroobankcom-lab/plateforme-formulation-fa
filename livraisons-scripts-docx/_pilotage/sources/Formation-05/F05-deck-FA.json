@@ -1,0 +1,12 @@
+{
+ "formation": "آموزش ۰۵ از ۳۱ · انسداد، موم‌ها و جانشین‌های گیاهی",
+ "footer": "آموزش ۰۵ · سه بخش · ۷ ساعت",
+ "rtl": true,
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "decks": [
+  "F05-Partie-01-FA-deck.json",
+  "F05-Partie-02-FA-deck.json",
+  "F05-Partie-03-FA-deck.json"
+ ]
+}
