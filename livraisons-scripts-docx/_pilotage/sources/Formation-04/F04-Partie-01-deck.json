@@ -1,0 +1,306 @@
+{
+ "formation": "Formation 04 / 31 · Lipides biologiques et barrière cutanée",
+ "footer": "Formation 04 · Partie 01 / 04 · Architecture lipidique de la couche cornée",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "La barrière cutanée : quatre étages, une seule fonction",
+   "subtitle": "Architecture lipidique de la couche cornée, organisation lamellaire et conséquences pour la formulation",
+   "meta": "Partie 01 / 04 · 3 h · Exposé, lecture de figures et calcul molaire",
+   "notes": "Ouvrir sur une question simple : pourquoi un même céramide peut-il donner deux produits de qualité opposée ? La réponse est dans l'architecture, pas dans la liste INCI."
+  },
+  {
+   "type": "photo",
+   "title": "Ce que l'on mesure commence ici",
+   "image": "f04-mesure-tewl.jpg",
+   "caption": "Le TEWL mesure la perméabilité de l'ensemble de la barrière : il ne dit pas où le défaut se situe.",
+   "notes": "Photo d'ouverture. Demander ce que le geste mesure exactement, puis ce qu'il ne mesure pas. La discussion fait émerger la différence entre perméabilité globale et structure locale."
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Pourquoi la barrière est un système",
+   "subtitle": "Trois fonctions, quatre étages, une conséquence pratique",
+   "notes": "Annoncer le fil : structure → fonction → mesure → allégation. Chaque niveau a ses outils et ses pièges."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois fonctions inséparables",
+   "bullets": [
+    "**Barrière mécanique** : les cornéocytes et les cornéodesmosomes résistent à la friction et à la déformation.",
+    "**Barrière chimique** : les lipides intercellulaires ralentissent la diffusion de l'eau et des solutés.",
+    "**Barrière antimicrobienne** : pH acide, peptides antimicrobiens et microbiote commensal limitent la colonisation.",
+    "**Conséquence** : altérer une fonction altère souvent les deux autres — un tensioactif agit sur les trois.",
+    "**Lecture juste** : « réparer la barrière » n'a de sens que si l'on précise quelle fonction et quel niveau."
+   ],
+   "note": "Une barrière n'est pas une paroi inerte : c'est un système en renouvellement permanent.",
+   "notes": "Faire nommer par le groupe un produit qui prétend « réparer la barrière » et demander de quelle fonction il parle réellement."
+  },
+  {
+   "type": "figure",
+   "title": "Quatre étages, une seule barrière",
+   "image": "f04-quatre-etages.png",
+   "caption": "Du film hydrolipidique à l'épiderme vivant : chaque étage a sa physique et ses méthodes.",
+   "notes": "Suivre la flèche de profondeur. Insister : le TEWL intègre tous les étages ; il ne localise pas le défaut."
+  },
+  {
+   "type": "table",
+   "title": "Chaque étage, sa mesure",
+   "headers": [
+    "Étage",
+    "Rôle principal",
+    "Mesure accessible",
+    "Limite"
+   ],
+   "rows": [
+    [
+     "Film hydrolipidique",
+     "Souplesse, pH de surface",
+     "pH-métrie de surface",
+     "Consomme le film"
+    ],
+    [
+     "Couche cornée",
+     "Diffusion de l'eau",
+     "TEWL, cornéométrie",
+     "Effet occlusif du produit"
+    ],
+    [
+     "Enveloppe cornée",
+     "Cohésion, imperméabilité",
+     "Desquamation, imagerie",
+     "Accès indirect"
+    ],
+    [
+     "Épiderme vivant",
+     "Renouvellement, réparation",
+     "Biopsie, marqueurs",
+     "Invasif"
+    ]
+   ],
+   "size": 10.5,
+   "note": "Aucune méthode non invasive ne mesure directement l'organisation lamellaire in vivo.",
+   "notes": "Préciser que la plupart des allégations reposent sur les deux premières lignes : c'est là que la preuve est accessible."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "La brique et le mortier, et après ?",
+   "subtitle": "Ce que le modèle historique explique et ce qu'il laisse de côté",
+   "notes": "Le modèle brique-mortier reste pédagogiquement utile, mais il est incomplet : il ne dit rien de l'organisation des lipides."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois limites du modèle brique-mortier",
+   "bullets": [
+    "**Il suppose des briques inertes** : les cornéocytes contiennent des protéines qui retiennent l'eau et des enzymes actives.",
+    "**Il traite le mortier comme homogène** : les lipides forment des phases organisées, avec des périodicités mesurables.",
+    "**Il ignore les annexes** : follicules, glandes sudoripares et microrelief créent des chemins préférentiels.",
+    "**Ce qu'il garde d'utile** : la continuité de la phase lipidique est indispensable à la fonction de barrière.",
+    "**Formulation** : viser la continuité et la bonne géométrie des lipides, pas seulement une quantité totale."
+   ],
+   "note": "Un modèle se juge à ce qu'il permet de prédire, pas à sa ressemblance avec un dessin.",
+   "notes": "Demander au groupe de dessiner la barrière : le schéma obtenu est presque toujours un mur, rarement un empilement lamellaire."
+  },
+  {
+   "type": "figure",
+   "title": "Deux périodicités, deux organisations",
+   "image": "f04-phases-lamellaires.png",
+   "caption": "Les phases dites courtes et longues coexistent ; leur proportion change la perméabilité.",
+   "notes": "Préciser que les valeurs 6 nm et 13 nm sont des ordres de grandeur publiés par diffusion des rayons X, pas des constantes universelles."
+  },
+  {
+   "type": "table",
+   "title": "Ce que change l'organisation",
+   "headers": [
+    "Paramètre",
+    "Effet sur la diffusion",
+    "Conséquence produit"
+   ],
+   "rows": [
+    [
+     "Proportion de phase longue",
+     "Augmente la perméabilité",
+     "Toucher plus fluide, barrière plus faible"
+    ],
+    [
+     "Longueur des chaînes",
+     "Allonge le trajet de diffusion",
+     "Meilleure occlusion, toucher plus riche"
+    ],
+    [
+     "Taux de cholestérol",
+     "Module la fluidité",
+     "Trop ou trop peu déstabilise la phase"
+    ],
+    [
+     "Eau interlamellaire",
+     "Ouvre les espaces",
+     "Sensation fraîche, barrière fragilisée"
+    ]
+   ],
+   "size": 11,
+   "note": "Schéma de principe : les grandeurs citées sont qualitatives, les périodicités sont mesurées.",
+   "notes": "Faire le lien avec la partie 03 : c'est ici que le ratio molaire devient un paramètre de conception."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Les trois familles lipidiques",
+   "subtitle": "Céramides, cholestérol, acides gras libres : rôles distincts, proportions couplées",
+   "notes": "Annoncer que les trois familles sont interdépendantes : modifier l'une sans les autres produit rarement un gain."
+  },
+  {
+   "type": "figure",
+   "title": "Nomenclature ABC : lire un nom de céramide",
+   "image": "f04-familles-ceramides.png",
+   "caption": "Les céramides simples, les ω-hydroxylés et les dérivés n'ont ni le même rôle ni la même géométrie.",
+   "notes": "Faire décoder trois noms INCI réels. Le groupe découvre que le nom ne dit ni la chaîne, ni la pureté, ni le taux réel."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois rôles, trois géométries",
+   "bullets": [
+    "**Céramides** : squelette de la bicouche, ancre la phase lamellaire par leurs chaînes longues et leurs fonctions hydroxyles.",
+    "**Cholestérol** : module la fluidité et l'épaisseur de la bicouche ; en excès, il déstabilise l'empilement.",
+    "**Acides gras libres** : complètent la bicouche, tamponnent l'effet du cholestérol, participent au pH de surface.",
+    "**Couplage** : le rapport céramide / cholestérol / acide gras conditionne la phase obtenue.",
+    "**Repère historique** : les travaux publiés en 1996 puis en 2002 ont popularisé les rapports 1:1:1 et 3:1:1."
+   ],
+   "note": "Aucune des trois familles ne fonctionne seule : la barrière est un équilibre, pas un ingrédient.",
+   "notes": "Écrire les trois rôles au tableau et demander lequel est le plus souvent oublié en formulation : c'est presque toujours l'acide gras libre."
+  },
+  {
+   "type": "figure",
+   "title": "Le TEWL : une mesure d'ensemble",
+   "image": "08-tewl.png",
+   "caption": "Un gradient de vapeur, une chambre de mesure, une unité : g/m²/h.",
+   "notes": "Figure réutilisée de la formation 01. Rappeler que la valeur dépend du site, de la température et de la charge occlusive du produit."
+  },
+  {
+   "type": "bullets",
+   "title": "Quatre lectures d'un même chiffre",
+   "bullets": [
+    "**Valeur absolue** : compare un site à une référence de population, jamais deux laboratoires.",
+    "**Delta avant/après** : la lecture la plus robuste pour un produit, car elle neutralise la variabilité individuelle.",
+    "**Cinétique** : le délai de retour au niveau de base distingue un effet de surface d'un effet durable.",
+    "**Écart au témoin** : sans véhicule, le delta contient l'effet du geste, de la saison et du temps.",
+    "**Erreur classique** : mesurer immédiatement après application — le film occlusif fabrique une baisse artificielle."
+   ],
+   "note": "Un chiffre de TEWL sans conditions d'essai n'est pas interprétable.",
+   "notes": "Faire raconter un essai raté : le groupe cite presque toujours une mesure trop précoce."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Du concept au calcul",
+   "subtitle": "Ce que la structure impose à la formule",
+   "notes": "Transition vers les parties 02 et 03 : choisir les matières, puis calculer les proportions."
+  },
+  {
+   "type": "table",
+   "title": "Trois décisions structurantes",
+   "headers": [
+    "Décision",
+    "Ce qu'elle fixe",
+    "Erreur fréquente"
+   ],
+   "rows": [
+    [
+     "Famille de céramide",
+     "Géométrie de la phase",
+     "Choisir sur le nom commercial"
+    ],
+    [
+     "Ratio molaire",
+     "Équilibre de la bicouche",
+     "Confondre ratio molaire et massique"
+    ],
+    [
+     "Taux d'incorporation",
+     "Densité de lipides au dépôt",
+     "Augmenter le taux sans vérifier la stabilité"
+    ]
+   ],
+   "size": 11.5,
+   "note": "Ces trois décisions se prennent ensemble ; les séparer crée des formules instables.",
+   "notes": "Montrer qu'un même ratio à deux taux donne deux produits : la densité de dépôt compte autant que la proportion."
+  },
+  {
+   "type": "figure",
+   "title": "La chaîne de conception",
+   "image": "01-chaine-qbd.png",
+   "caption": "Du brief au profil qualité : la barrière est un critère, pas un argument.",
+   "notes": "Figure de la formation 01 : rappeler que le profil qualité doit contenir un critère de barrière mesurable."
+  },
+  {
+   "type": "table",
+   "title": "Trois niveaux de preuve en barrière",
+   "headers": [
+    "Niveau",
+    "Question posée",
+    "Réponse typique"
+   ],
+   "rows": [
+    [
+     "Composition",
+     "Que contient le produit ?",
+     "Formule et certificats"
+    ],
+    [
+     "Fonction mesurée",
+     "Modifie-t-il la perméabilité ?",
+     "TEWL avec témoin"
+    ],
+    [
+     "Bénéfice perçu",
+     "Le consommateur le ressent-il ?",
+     "Panel et questionnaire"
+    ]
+   ],
+   "size": 11.5,
+   "note": "Les trois niveaux ne se remplacent pas : ils se complètent.",
+   "notes": "Faire classer cinq allégations réelles dans les trois niveaux : l'exercice révèle les promesses sans niveau."
+  },
+  {
+   "type": "bullets",
+   "title": "La barrière change avec l'âge et la saison",
+   "bullets": [
+    "**Âge** : la teneur en lipides intercellulaires et la vitesse de renouvellement diminuent progressivement.",
+    "**Saison** : l'humidité relative basse de l'hiver augmente le TEWL de base sur une même personne.",
+    "**Site** : avant-bras, visage et jambe n'ont ni la même épaisseur ni la même densité de lipides.",
+    "**Conséquence pour les essais** : comparer dans la même saison, sur le même site, avec randomization.",
+    "**Conséquence pour les formules** : un produit conçu pour l'hiver n'est pas automatiquement adapté à l'été."
+   ],
+   "note": "Un essai conduit en janvier ne se compare pas à un essai conduit en juillet.",
+   "notes": "Demander quelles données mensuelles existent dans l'entreprise : la réponse montre souvent un trou de suivi saisonnier."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce qu'il faut retenir de la partie 01",
+   "bullets": [
+    "**La barrière est un système** : quatre étages, trois fonctions, un renouvellement permanent.",
+    "**Le modèle brique-mortier est utile mais incomplet** : l'organisation lamellaire porte la fonction.",
+    "**Trois familles couplées** : céramides, cholestérol, acides gras libres.",
+    "**Le TEWL mesure un ensemble** : il exige des conditions, un témoin et un délai.",
+    "**Suite** : partie 02 — choisir les céramides et les matières premières, avec les contrôles à réception."
+   ],
+   "note": "Quatre notions, une seule phrase : sans organisation, il n'y a pas de barrière.",
+   "notes": "Terminer en annonçant la partie 02 : le choix des matières premières et la lecture des certificats."
+  },
+  {
+   "type": "quote",
+   "text": "Une barrière ne se répare pas avec un ingrédient : elle se reconstruit avec une organisation.",
+   "author": "Règle de travail de la partie 01",
+   "notes": "Phrase à répéter chaque fois qu'un participant propose d'ajouter « un peu de céramide » pour régler un problème de barrière."
+  },
+  {
+   "type": "end",
+   "title": "À retenir de la partie 01",
+   "subtitle": "Quatre étages, trois familles, une organisation.\nLe TEWL mesure l'ensemble, pas le défaut.\nPartie 02 : les céramides et les matières premières, du nom INCI au certificat de lot.",
+   "notes": "Clore sur la partie 02 : de la structure à l'approvisionnement."
+  }
+ ]
+}

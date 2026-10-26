@@ -1,0 +1,21 @@
+{
+ "formation": "Formation 06 / 31 · Épaississants, gommes et rhéologie",
+ "footer": "Formation 06 · Parcours complet · 4 parties · 9 h",
+ "rtl": false,
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "decks": [
+  "F06-Partie-01-deck.json",
+  "F06-Partie-02-deck.json",
+  "F06-Partie-03-deck.json",
+  "F06-Partie-04-deck.json"
+ ],
+ "slides": [
+  {
+   "type": "end",
+   "title": "Un parcours complet, quatre décisions",
+   "subtitle": "Mesurer, comparer, fabriquer, prouver : la même logique du premier au dernier essai.",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "formation": "Formation 07 — Protéines, peptides, hydrolysats et soin de la peau et du cheveu",
+ "footer": "Formation 07 · Partie 05 · Deux sérums peptidiques : calculs et procédés",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Deux sérums, deux calculs",
+   "subtitle": "Du brief au bain de 5 kg : dosage, tampon, procédé, coût et rendement",
+   "meta": "Partie 05 / 08 · 1 h 22,5 · Deux formules complètes, atelier de cinq calculs, dix exercices",
+   "notes": "Annoncer la promesse : à la fin de la séance, chacun sait construire la feuille de calcul d'un sérum."
+  },
+  {
+   "type": "photo",
+   "image": "f02-flacon-serum.jpg",
+   "title": "Un sérum est une formule qui tient dans un flacon",
+   "caption": "Vingt-cinq lignes, dix pesées, six contrôles : la simplicité de l'usage cache la densité du travail.",
+   "notes": "Demander combien de lignes compte la formule d'un sérum réel dans l'entreprise."
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Deux briefs, deux jeux de décisions",
+   "subtitle": "Fermeté contre barrière : deux promesses qui n'ont pas les mêmes contraintes",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que le brief ne dit pas",
+   "bullets": [
+    "« Fermeté » : fermeté de quoi, mesurée comment, à quel terme ?",
+    "« Peau sensible » : sans parfum, sans alcool, sans quoi exactement ?",
+    "Le brief ne fixe ni le pH, ni le conservateur, ni l'emballage",
+    "Ni la durée de vie, ni la tolérance, ni le coût cible",
+    "Cinq décisions à écrire avant le premier gramme"
+   ],
+   "size": 16,
+   "note": "Un brief qui ne tranche pas ces cinq points sera tranché par la production, au pire moment."
+  },
+  {
+   "type": "figure",
+   "title": "Deux briefs, deux jeux de décisions",
+   "caption": "Même base aqueuse, deux actifs, deux pH, deux textures : quatre décisions en cascade.",
+   "image": "f07p5-deux-briefs.png"
+  },
+  {
+   "type": "table",
+   "title": "Brief, contrainte, conséquence",
+   "rows": [
+    [
+     "Fermeté",
+     "peptide cationique",
+     "tampon citrate pH 5,2"
+    ],
+    [
+     "Barrière",
+     "niacinamide 3 %",
+     "pH ≤ 6 et tolérance"
+    ],
+    [
+     "Peau sensible",
+     "sans parfum, sans alcool",
+     "conservateur doux, pH proche"
+    ],
+    [
+     "Texture fluide",
+     "HEC 0,35 %",
+     "hydratation 90 min"
+    ],
+    [
+     "Texture riche",
+     "xanthane 0,25 %",
+     "dispersion sans grumeaux"
+    ]
+   ],
+   "size": 12,
+   "headers": [
+    "Brief",
+    "Contrainte",
+    "Conséquence technique"
+   ]
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Ce qu'on pèse n'est pas ce qu'on vise",
+   "subtitle": "Matière active, matière première, solution : trois conversions à ne pas confondre",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Trois conversions, une seule règle",
+   "bullets": [
+    "La dose utile est une dose de matière active, jamais de poudre",
+    "Matière première = matière active ÷ teneur du lot",
+    "Pour une solution à 20 %, il faut 2,5 % de solution",
+    "L'eau apportée par la solution se déduit du qsp",
+    "Une teneur fausse de 5 % donne une dose fausse de 5 %"
+   ],
+   "size": 16,
+   "note": "La teneur se lit sur le bulletin d'analyse du lot, pas sur la fiche commerciale."
+  },
+  {
+   "type": "figure",
+   "title": "0,50 % visé, 0,556 % pesé",
+   "caption": "L'écart entre la cible et la pesée n'est pas une erreur : c'est la teneur.",
+   "image": "f07p5-matiere-active.png"
+  },
+  {
+   "type": "table",
+   "title": "Dosage : de la cible à la balance",
+   "rows": [
+    [
+     "Matière active visée",
+     "0,50 %",
+     "0,40 %"
+    ],
+    [
+     "Teneur du lot",
+     "90 %",
+     "95 %"
+    ],
+    [
+     "Matière première",
+     "0,556 %",
+     "0,421 %"
+    ],
+    [
+     "Pour 5 kg",
+     "27,8 g → 28 g",
+     "21,0 g"
+    ],
+    [
+     "Matière active réelle",
+     "25,2 g (0,504 %)",
+     "19,95 g (0,399 %)"
+    ]
+   ],
+   "size": 12,
+   "headers": [
+    "Donnée",
+    "Sérum A",
+    "Sérum B"
+   ]
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Deux formules, deux équilibres",
+   "subtitle": "Dix lignes pour A, onze pour B : ce qui bouge et ce qui ne bouge pas",
+   "notes": ""
+  },
+  {
+   "type": "figure",
+   "title": "L'eau domine, l'actif décide",
+   "caption": "89,4 % contre 87,5 % d'eau : la différence tient dans les onze lignes restantes.",
+   "image": "f07p5-composition.png"
+  },
+  {
+   "type": "table",
+   "title": "Sérum A : dix lignes",
+   "rows": [
+    [
+     "Eau",
+     "89,39",
+     "solvant"
+    ],
+    [
+     "Glycérine",
+     "4,00",
+     "humectant"
+    ],
+    [
+     "Propanediol",
+     "3,00",
+     "humectant, conservation"
+    ],
+    [
+     "Panthénol",
+     "1,00",
+     "apaisant"
+    ],
+    [
+     "HEC",
+     "0,35",
+     "gélifiant"
+    ],
+    [
+     "Citrate Na + acide citrique",
+     "0,45 + 0,15",
+     "tampon pH 5,2"
+    ],
+    [
+     "EDTA disodique",
+     "0,10",
+     "chélatant"
+    ],
+    [
+     "Peptide cationique",
+     "0,56",
+     "actif"
+    ],
+    [
+     "Conservateur",
+     "1,00",
+     "protection"
+    ],
+    [
+     "—",
+     "100,00",
+     "total"
+    ]
+   ],
+   "size": 12,
+   "headers": [
+    "Ingrédient",
+    "%",
+    "Rôle"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Sérum B : onze lignes",
+   "rows": [
+    [
+     "Eau",
+     "87,53",
+     "solvant"
+    ],
+    [
+     "Glycérine",
+     "5,00",
+     "humectant"
+    ],
+    [
+     "Bétaïne",
+     "2,00",
+     "humectant, douceur"
+    ],
+    [
+     "Xanthane",
+     "0,25",
+     "gélifiant"
+    ],
+    [
+     "Niacinamide",
+     "3,00",
+     "barrière"
+    ],
+    [
+     "Citrate Na + acide citrique",
+     "0,50 + 0,10",
+     "tampon pH 5,6"
+    ],
+    [
+     "EDTA disodique",
+     "0,10",
+     "chélatant"
+    ],
+    [
+     "Allantoïne",
+     "0,20",
+     "apaisant"
+    ],
+    [
+     "Peptide anionique",
+     "0,42",
+     "actif"
+    ],
+    [
+     "Conservateur",
+     "0,90",
+     "protection"
+    ],
+    [
+     "—",
+     "100,00",
+     "total"
+    ]
+   ],
+   "size": 11,
+   "headers": [
+    "Ingrédient",
+    "%",
+    "Rôle"
+   ]
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Le tampon se calcule avant de se mesurer",
+   "subtitle": "Trois pKa, un rapport, une capacité : le pH n'est pas un réglage, c'est un calcul",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Trois pKa, un rapport",
+   "bullets": [
+    "Acide citrique : pKa 3,1 · 4,8 · 6,4",
+    "pH 5,2 : rapport base/acide ≈ 2,5",
+    "pH 5,6 : rapport ≈ 6,3 ; pH 4,5 : rapport ≈ 23",
+    "Capacité utile : 10 à 15 mmol/L",
+    "Le calcul donne un point de départ ; la mesure confirme"
+   ],
+   "size": 16,
+   "note": "Faire vérifier à l'auditoire que le rapport 23 à pH 4,5 n'est pas 0,25."
+  },
+  {
+   "type": "figure",
+   "title": "Deux formules, deux points sur la courbe",
+   "caption": "Sérum A : rapport 1,96 calculé, pH 5,09 mesuré. Sérum B : rapport 6,3, pH 5,56.",
+   "image": "f07p5-tampon.png"
+  },
+  {
+   "type": "table",
+   "title": "Capacité tampon : ce qu'on peut absorber",
+   "rows": [
+    [
+     "Eau pure",
+     "pH libre",
+     "aucune réserve"
+    ],
+    [
+     "Citrate 10 mmol/L",
+     "dérive limitée",
+     "marge étroite"
+    ],
+    [
+     "Citrate 23 mmol/L en espèces",
+     "≈ 10–15 mmol/L utiles",
+     "marge confortable"
+    ],
+    [
+     "Acide ajouté sans tampon",
+     "chute brutale",
+     "précipitation possible"
+    ]
+   ],
+   "size": 12,
+   "headers": [
+    "Ajout",
+    "Effet estimé",
+    "Conséquence"
+   ]
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Le procédé décide de la texture",
+   "subtitle": "150 minutes pour A, 135 pour B : quatre points de non-retour",
+   "notes": ""
+  },
+  {
+   "type": "figure",
+   "title": "150 minutes, dont 90 d'hydratation",
+   "caption": "Le temps d'hydratation du gélifiant n'est pas une variable d'ajustement.",
+   "image": "f07p5-procede.png"
+  },
+  {
+   "type": "bullets",
+   "title": "Quatre points de non-retour",
+   "bullets": [
+    "Dispersion du gélifiant : grumeaux irréversibles",
+    "Hydratation : 90 min à 25 °C, sans raccourci",
+    "pH avant peptide : jamais l'inverse",
+    "Conservateur en dernier, sous 40 °C",
+    "Chaque étape a son contrôle et sa signature"
+   ],
+   "size": 16,
+   "note": "Un grumeau de xanthane ne se rattrape pas : il se filtre, et le rendement baisse."
+  },
+  {
+   "type": "photo",
+   "image": "f01-balance-precision.jpg",
+   "title": "Peser est un acte de traçabilité",
+   "caption": "28 g de peptide : une balance à 0,01 g, un ticket, une signature, un lot.",
+   "notes": "Rappeler que le peptide est le poste le plus cher : c'est là que l'erreur de pesée coûte."
+  },
+  {
+   "type": "section",
+   "num": "06",
+   "title": "Coût, rendement, échelle",
+   "subtitle": "8,86 € et 7,44 € pour 5 kg : le peptide porte le coût, la perte porte la marge",
+   "notes": ""
+  },
+  {
+   "type": "figure",
+   "title": "Le peptide pèse 57 % du coût de A",
+   "caption": "Prix pédagogiques : ils servent à comparer les postes, pas à fixer un prix de vente.",
+   "image": "f07p5-cout.png"
+  },
+  {
+   "type": "figure",
+   "title": "5 000 g donnent 147 flacons, pas 163",
+   "caption": "115 g de pertes, puis 12 flacons de contrôle : le rendement se calcule jusqu'à la palette.",
+   "image": "f07p5-bilan-matiere.png"
+  },
+  {
+   "type": "bullets",
+   "title": "Cinq changements à 50 kg",
+   "bullets": [
+    "Temps de mélange ×1,5 à ×2 : 10 → 15–20 min",
+    "Vitesse en bout de pale constante : 800 → 350–450 tr/min",
+    "Hydratation inchangée : 90 min",
+    "Contrôles en cours doublés, prélèvements comptés",
+    "Pertes proportionnelles, pas linéaires"
+   ],
+   "size": 16,
+   "note": "À 50 kg, la perte de fond de cuve change d'ordre de grandeur : elle se mesure, elle ne s'estime plus."
+  },
+  {
+   "type": "table",
+   "title": "Onze contrôles en cours de fabrication",
+   "rows": [
+    [
+     "Eau",
+     "conductivité",
+     "≤ 5 µS/cm"
+    ],
+    [
+     "Gélifiant",
+     "aspect",
+     "sans grumeau"
+    ],
+    [
+     "Hydratation",
+     "viscosité",
+     "cible ±10 %"
+    ],
+    [
+     "Tampon",
+     "pH",
+     "5,15–5,25 (A)"
+    ],
+    [
+     "Peptide",
+     "masse pesée",
+     "±1 %"
+    ],
+    [
+     "Conservateur",
+     "température",
+     "< 40 °C"
+    ],
+    [
+     "Produit fini",
+     "pH, aspect",
+     "conforme"
+    ],
+    [
+     "Produit fini",
+     "viscosité",
+     "conforme"
+    ],
+    [
+     "Produit fini",
+     "densité",
+     "conforme"
+    ],
+    [
+     "Produit fini",
+     "dosage actif",
+     "±5 %"
+    ],
+    [
+     "Produit fini",
+     "défi microbiologique",
+     "conforme"
+    ]
+   ],
+   "size": 11,
+   "headers": [
+    "Étape",
+    "Contrôle",
+    "Critère"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Un sérum réussi n'est pas celui qu'on sait refaire une fois, mais celui qu'un autre sait refaire sans nous.",
+   "author": "Règle de transfert industriel",
+   "notes": "Laisser le silence après la citation, puis demander qui, dans la salle, pourrait refaire le bain."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois erreurs de diagnostic",
+   "bullets": [
+    "« Le peptide ne fonctionne pas » : vérifier d'abord le dosage réel",
+    "« Le gélifiant est mauvais » : vérifier l'hydratation et le pH",
+    "« Le conservateur est inefficace » : vérifier l'activité de l'eau et le défi"
+   ],
+   "size": 16,
+   "note": "Dans les trois cas, la formule est rarement en cause : le procédé ou la mesure le sont."
+  },
+  {
+   "type": "end",
+   "title": "Trois phrases pour la prochaine réunion",
+   "bullets": [
+    "« Voici les deux formules, calculées ligne par ligne. »",
+    "« Voici le rendement réel : 147 flacons par bain de 5 kg. »",
+    "« Voici les quatre points du procédé où l'on ne transige pas. »"
+   ]
+  }
+ ]
+}

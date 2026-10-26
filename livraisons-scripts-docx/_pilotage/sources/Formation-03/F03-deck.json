@@ -1,0 +1,15 @@
+{
+ "formation": "Formation 03 / 31 · Émollients, huiles et matières structurantes",
+ "footer": "Formation 03 / 31 · Émollients, huiles et matières structurantes",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "decks": [
+  "F03-Partie-01-deck.json",
+  "F03-Partie-02-deck.json",
+  "F03-Partie-03-deck.json",
+  "F03-Partie-04-deck.json"
+ ],
+ "slides": [
+  {"type": "end", "title": "Fin de la Formation 03 : de la molécule au solide", "subtitle": "Quatre parties, une même exigence : comprendre la fonction, mesurer, comparer à un témoin, documenter la décision.\nFormation suivante : émulsions, gels et systèmes dispersés.", "notes": "Clore en rappelant le critère de réussite : un tiers doit pouvoir refaire l'essai d'étalement, diagnostiquer un défaut solide et expliquer chaque choix."}
+ ]
+}

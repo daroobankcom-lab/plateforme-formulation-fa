@@ -1,0 +1,16 @@
+{
+ "formation": "آموزش ۰۳ از ۳۱ · نرم‌کننده‌ها، روغن‌ها و مواد ساختاری",
+ "footer": "آموزش ۰۳ از ۳۱ · نرم‌کننده‌ها، روغن‌ها و مواد ساختاری",
+ "assets": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/figures",
+ "assets_photos": "/home/user/plateforme-formulation-fa/livraisons-scripts-docx/presentations/assets/photos",
+ "rtl": true,
+ "decks": [
+  "F03-Partie-01-FA-deck.json",
+  "F03-Partie-02-FA-deck.json",
+  "F03-Partie-03-FA-deck.json",
+  "F03-Partie-04-FA-deck.json"
+ ],
+ "slides": [
+  {"type": "end", "title": "پایان آموزش ۰۳: از مولکول تا جامد", "subtitle": "چهار بخش، یک الزام: فهم کارکرد، اندازه‌گیری، مقایسه با شاهد، مستندسازی تصمیم.\nآموزش بعدی: امولسیون‌ها، ژل‌ها و سیستم‌های پخش.", "notes": "با یادآوری معیار موفقیت پایان دهید: یک همکار سوم باید بتواند آزمون پخش‌شوندگی را تکرار کند، عیب جامد را تشخیص دهد و هر انتخاب را توضیح دهد."}
+ ]
+}

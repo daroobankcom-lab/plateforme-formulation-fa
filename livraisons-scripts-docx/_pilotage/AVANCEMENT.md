@@ -134,3 +134,219 @@ photoréalistes (`f02-flacon-serum`, `f02-texture-serum`, `f02-mesure-corneometr
 Chaque valeur quantitative est soit référencée (DOI, PMID, norme ISO, texte réglementaire),
 soit explicitement marquée comme exemple pédagogique. Aucune dose, aucun seuil et aucune
 allégation clinique n'est avancé sans référence vérifiable.
+
+## 7. Formation 03 — état au 26/10/2026
+
+| Partie | FR | FA | DOCX |
+|---|---|---|---|
+| 01 — Comprendre les émollients et mesurer l'étalement | 41,2 p. | 41,9 p. | livrés |
+| 02 — Choisir et qualifier trois émollients clés | 42,1 p. | 41,7 p. | livrés |
+| 03 — Huiles végétales insaturées et oxydation | 41,5 p. | 42,0 p. | livrés |
+| 04 — Beurres et matières structurantes | 42,1 p. | 41,9 p. | livrés |
+
+Sources : `sources/Formation-03/F03-Partie-0N-{FR,FA}.md` ; sorties :
+`enrichi-21p/Formation-03/{FR,FA}/`. Pagination FR = 342 mots/page ; FA = 2 600 caractères/page.
+
+### Présentations de la Formation 03
+
+| Élément | Contenu |
+|---|---|
+| Figures | `outils/figures_f03.py` → 9 figures PNG 200 dpi + SVG dans `assets/figures/` : profils de fusion, réseau cristallin, polymorphisme (Wille & Lutton 1966), eutectique, arbre de diagnostic, échelle des mesures, cascade d'étalement, trois émollients, cinétique d'oxydation |
+| Photos | 4 visuels photoréalistes dans `assets/photos/` : `f03-karite-brut`, `f03-cacao-cire`, `f03-sticks-baumes`, `f03-penetrometrie` |
+| Decks de parties | `sources/Formation-03/F03-Partie-0N-deck.json` (FR) et `F03-Partie-0N-FA-deck.json` (FA) |
+| Fusion | `sources/Formation-03/F03-deck.json` (FR) et `F03-deck-FA.json` (FA, `rtl: true`) |
+| Sorties | `presentations/F03-Emollients-huiles-matieres-structurantes-FR.pptx` et `-FA.pptx`, 84 diapositives chacune, 0 alerte |
+
+Les figures marquées « schéma de principe » (profils de fusion, eutectique, cinétique d'oxydation)
+portent une mention explicite : l'allure est qualitative et les courbes ne sont pas des données mesurées.
+Les scores comparatifs des trois émollients sont des repères pédagogiques, signalés comme tels.
+
+## 8. Formation 04 — état au 26/10/2026
+
+| Partie | FR | FA | DOCX | Deck |
+|---|---|---|---|---|
+| 01 — Architecture lipidique de la couche cornée | 62,6 p. (25 130 mots sources) | 62,9 p. (163 445 car.) | livrés | à faire |
+| 02 — Céramides, phytosphingosine, matières premières | 63,3 p. (23 009 mots sources) | 62,9 p. (163 470 car.) | livrés | — |
+| 03 — Cholestérol, phytostérols, proportions molaires | 62,8 p. (22 227 mots sources) | 62,8 p. (163 171 car.) | livrés | — |
+| 04 — Atelier comparatif, stabilité, TEWL, allégations | 62,7 p. (24 078 mots sources) | 62,9 p. (163 438 car.) | livrés | à faire |
+
+Sources : `sources/Formation-04/F04-Partie-0N-{FR,FA}.md` ; sorties :
+`enrichi-21p/Formation-04/{FR,FA}/`. Pagination FR = 342 mots/page ; FA = 2 600 caractères/page.
+
+### Formation 04 — Partie 01, contenu livré
+
+- **FR** : 60 sections. Socle structural (quatre étages, corps lamellaires, enveloppe cornée,
+  cornéodesmosomes, modèle brique-mortier et ses limites, trois familles lipidiques, nomenclature
+  ABC, phases 6 nm / 13 nm, rapports 1:1:1 et 3:1:1, calcul molaire chiffré, trois niveaux de preuve,
+  TEWL/hydratation, modèles, vieillissement, dermatite atopique et Chamlin 2002, surfactants).
+  Ajouts d'ingénierie pédagogique : cadre réglementaire (1223/2009, 655/2013, annexe I, ISO 22716),
+  coût et approvisionnement, documentation, plan de séance 3 h, exercices 1→12, FAQ, glossaire,
+  note de méthode, synthèse, transition, plan de 43 diapositives, 20 questions de contrôle,
+  15 erreurs, 6 cas, questions de direction, travail fournisseur, 3 protocoles, cas long,
+  méthodes de composition (stripping, biopsie, LC-MS), lecture d'un thermogramme, FAQ marketing,
+  points non tranchés par la littérature, 8 tableaux de référence, habitudes de langage, 6 objections.
+- **FA** : traduction persane autonome en 90 sections + annexes (glossaire bilingue FR/EN/FA,
+  30 questions d'auto-évaluation, protocoles complémentaires, historique de la recherche,
+  lecture de trois articles, trois formules détaillées, trois cas supplémentaires, chèk-list
+  fournisseur, travaux pratiques 3 h, 12 principes, 20 questions de discussion), 16 références.
+
+### Formation 04 — Partie 03, contenu livré (FR)
+
+- **FR** : 49 chapitres + 8 annexes. Quatre familles chimiques (cholestérol 386,65 ; bêta-sitostérol
+  414,71 ; acides gras libres ; triglycérides), huiles végétales et cas du jojoba, huile d'onagre,
+  distinction ratio molaire / massique, formule de conversion démontrée et dix calculs refaits
+  (1:1:1 → 44,5/29,5/26,0 % ; 3:1:1 → 70,7/15,6/13,7 %), deux niveaux (fraction / formule / effet),
+  feuille à six colonnes, atelier, trois protocoles d'incorporation, stabilité, toucher, quatre cas,
+  quinze erreurs, FAQ, glossaire, plan de séance 3 h, exercices corrigés, 20 questions de contrôle,
+  8 tableaux de référence, céramides végétales et pseudo-céramides, phytostérols (formes, solubilité,
+  limites), choix de l'acide gras, chimie du cholestérol (cristallisation, oxystérols, origine),
+  organisation lamellaire, mesure de la barrière (TEWL, cornéométrie), lecture critique de Man 1996
+  et Chamlin 2002 et Bouwstra 2023, tensioactifs et cristaux liquides, trois formules commentées
+  (crème 1:1:1, baume 3:1:1, sérum 1:1:1), réglementation et allégations (1223/2009, 655/2013),
+  sécurité, qualité fournisseur, coût et industrialisation, compatibilité et dosage, atelier de
+  dépouillement de trois dossiers, neuf fiches pratiques, deux études de cas industrielles,
+  unités et pièges de conversion, annexes A→H (formules, fiches de calcul, checklists, références).
+
+### Formation 04 — Partie 03, contenu livré (FA)
+
+- **FA** : 108 sections + 8 annexes + lexique FR/EN/FA. Traduction autonome enrichie : quatre familles
+  et leurs pièges, formule de conversion démontrée, deux démonstrations chiffrées (1:1:1 →
+  4,454/2,949/2,598 g ; 3:1:1 → 7,067/1,560/1,374 g), feuille à six colonnes remplie, trois protocoles
+  d'incorporation, stabilité et cristallisation, toucher, quatre cas, quinze erreurs, FAQ, glossaire,
+  plan de séance 3 h, exercices corrigés, 20 questions de contrôle, 8 tableaux de référence, céramides
+  végétales, organisation lamellaire, mesure de la barrière, lecture critique de Man 1996 / Chamlin 2002
+  / Bouwstra 2023, tensioactifs et cristaux liquides, trois formules commentées, réglementation et
+  allégations, sécurité, fournisseurs, coût, compatibilité et dosage, atelier de dépouillement, neuf
+  fiches pratiques, deux cas industriels, unités et pièges, plan de 36 diapositives avec notes de
+  présentateur, 30 questions ouvertes, 20 QCM corrigés, 15 questions d'entraînement, 8 tableaux de
+  conversion prêts.
+
+### Formation 04 — Partie 04, contenu livré (FR)
+
+- **FR** : 90 chapitres + 6 annexes, 73 tableaux. Comparaison interprétable (un seul facteur variable,
+  six facteurs à contrôler), plan à trois échantillons (véhicule, A, B, benchmark facultatif), question
+  en quatre éléments, fiche de lot, quatre contrôles immédiats (pH triplicats, viscosité mobile/vitesse/
+  repos, sensoriel codé), stratégie de stabilité ISO/TR 18811 (4/25/40 °C + cyclage + lumière, témoin,
+  critères d'investigation pré-écrits, plan 90 jours), TEWL contextualisée (effet occlusif, conditions,
+  protocole pré-spécifié), mesures complémentaires, BPL/BPF et intégrité des données, six critères du
+  règlement 655/2013, frontière cosmétique/thérapeutique, trois familles d'allégations, sept allégations
+  à éviter avec alternatives, cas de retrait d'allégation, atelier d'une page + grille notée sur 20,
+  trois phrases de conclusion modèles, taille d'effet et variabilité, statistiques minimales, douze
+  erreurs d'essai, structure de rapport, cas complet (V 14,2→13,8 ; A 14,5→12,4 ; B 14,3→12,1 g/m²/h ;
+  séparation de B à 40 °C à 90 j), trois dossiers comparés, répétabilité instrumentale, trois mises en
+  situation, plan de 30 diapositives, annexes A→F (protocole modèle, grille, fiche de lot, checklist,
+  références, note de version).
+
+Les durées de la Formation 04 (3 h par partie) restent **déduites** du plan (`plan.json`), non confirmées par le commanditaire.
+
+### Formation 04 — Partie 04, contenu livré (FA)
+
+- **FA** : 134 sections + 15 annexes, 116 tableaux. Traduction persane autonome enrichie : comparaison
+  interprétable (un seul facteur variable), plan à trois échantillons, question en quatre éléments,
+  fiche de lot, quatre contrôles immédiats, stabilité (ISO/TR 18811, plan 90 jours, critères
+  d'investigation), TEWL et physique de la mesure (chambre ouverte / fermée, effet occlusif),
+  cornéométrie, colorimétrie, biomécanique, imagerie, statistiques (taille d'effet, plans d'expérience),
+  zones climatiques, compatibilité emballage, montée en échelle, qualification fournisseurs,
+  OOS/OOT, dossiers de preuve par famille d'allégation, méthodes d'analyse des céramides
+  (HPTLC, HPLC-CAD, LC-MS), organisation lamellaire (SAXS/WAXS, FTIR, DSC), modèles de diffusion,
+  indices cliniques, éthique, lecture critique de Chamlin 2002 et Bouwstra 2023, bibliographie
+  (12 sources + 7 textes réglementaires), conversions vérifiées (5 g et 25 g en 1:1:1 et 3:1:1,
+  substitution cholestérol → bêta-sitostérol ×1,0726), six tableaux de dépannage, unités,
+  check-list d'audit interne, quinze questions réglementaires, bibliothèque de phrases de rapport,
+  session de recyclage de 30 min, 20 phrases clés, 20 questions d'examen corrigées.
+
+### Formation 04 — présentation livrée (FR + FA)
+
+Deux fichiers, contenu identique, 84 diapositives chacune :
+
+- `presentations/F04-Lipides-biologiques-et-barriere-cutanee-FR.pptx` (Georgia, pagination latine)
+- `presentations/F04-Lipides-biologiques-et-barriere-cutanee-FA.pptx` (Tahoma, RTL, pagination en chiffres persans)
+
+0 alerte de débordement (`check_pptx.py`) sur les deux fichiers ; notes de présentateur sur les 84 diapositives.
+Onze figures nouvelles (`outils/figures_f04.py`) : `f04-quatre-etages`, `f04-phases-lamellaires`,
+`f04-familles-ceramides`, `f04-un-facteur-variable`, `f04-plan-trois-echantillons`, `f04-protocole-tewl`,
+`f04-molaire-massique`, `f04-plan-90-jours`, `f04-cas-comparatif`, `f04-chaine-preuve`,
+`f04-familles-allegations` (PNG 200 dpi + SVG). Quatre photos photoréalistes : `f04-melange-lipides`,
+`f04-enceinte-pilotage`, `f04-mesure-tewl`, `f04-corneometrie`.
+
+Décks : `outils/decks_f04.py` (FR, 4 parties) et `outils/decks_f04_fa.py` (FA, 4 parties),
+agrégateurs `sources/Formation-04/F04-deck.json` et `F04-deck-FA.json`.
+
+## 4 bis. Formation 06 — état au 26 octobre
+
+| Partie | Durée | Cible | Texte FR | Texte FA | DOCX FR | DOCX FA | PPTX FR | PPTX FA |
+|---|---|---|---|---|---|---|---|---|
+| P01 — Fondamentaux de rhéologie, courbes d'écoulement | 2,25 h | 47 p. | 17 691 mots | 120 155 car. (55 sections + 20 annexes) | 46,9 p. | 46,2 p. | livré (41 diapo) | livré (41 diapo) |
+| P02 — Xanthane, sclérotique, HEC : comparaison | 2,25 h | 47 p. | 18 071 mots | 119 910 car. (26 sections + 33 annexes) | 46,6 p. | 46,1 p. | livré (31 diapo) | livré (31 diapo) |
+| P03 — Hydratation, dispersion, gel et lotion | 2,25 h | 47 p. | 17 630 mots (26 sections + 26 annexes) | 119 727 car. (26 sections + 20 annexes + 6 ضمیمه) | 46,2 p. | 46,0 p. | livré (34 diapo) | livré (34 diapo) |
+| P04 — Comparatif gels, électrolytes, suspension, stabilité | 2,25 h | 47 p. | 17 924 mots (28 sections + 28 annexes) | 119 009 car. (28 sections + 28 annexes + 19 ضمیمه) | 46,3 p. | 45,8 p. | livré (33 diapo) | livré (33 diapo) |
+
+Notes :
+- F06 P01 FR : 55 sections (grandeurs, comportements, modèles, unités, température, instrumentation, préconditionnement, erreurs, suspension, concentration, électrolytes, vieillissement, rédaction) + 15 annexes (protocole complet, données simulées, comparatif des méthodes, 12 vérifications, incertitude, 3 cas résolus, unités, 18 exercices corrigés, modèle de rapport, fiche de synthèse, lexique des erreurs) + 3 références normatives et 2 références scientifiques.
+- Toutes les valeurs numériques sont soit des ordres de grandeur signalés, soit des données explicitement simulées (loi de puissance K = 10, n = 0,5).
+- F06 PPTX : 13 figures créées (outils/figures_f06.py) — trois étapes, cinétique d'hydratation, trois régimes d'agitation, gel contre lotion, refroidissement agité, arbre de défauts, matrice 108, plan de stabilité, coût matière, courbes d'écoulement, loi de puissance, hystérésis, géométries. Decks JSON : F06-Partie-0N-deck.json et -deck-FA.json (rtl), agrégés F06-deck.json / F06-deck-FA.json.
+- F06 P04 FA : 28 sections (effet cible et équivalence, matrice 108 mesures, comparatif des 3 familles, interpolation en loi de puissance, indice de sensibilité, 4 pièges, électrolytes, essai sel, pH, températures, suspension et Stokes, éprouvettes, stabilité, microbiologie, essais accélérés 3 températures, seuils, interactions, matrice pondérée, atelier, écarts, 10 erreurs, 3 dossiers, 12 exercices, 20 questions, 10 FAQ, glossaire, synthèse) + 28 annexes persanes (protocole de choix en 5 étapes, données 3 systèmes sur 3 mois, sédimentation, fiche éprouvette, rapport 6 pages, grille, 15 vérifications, 12 situations, lectures, séance 2 h 15, 30 calculs, 8 erreurs de lecture, 3 tableaux, 10 règles, 15 questions, fiche 1 page, 3 profils, rétention, 3 dossiers fautifs, grille 4 niveaux, protocole stabilité, interactions, 30 calculs, 5 protocoles, 20 diagnostics, 10 exercices, 5 indicateurs, plan 4 semaines) + 19 ضمیمه (25 QCM, 15 situations, 40 défauts, 3 études de cas, 10 feuilles, atelier changement d'échelle, lexique, 20 questions, tableaux d'acceptation, synthèse finale, unités, guide formateur, 20 règles, 30 mesurages, liste finale, rédaction du rapport, tableau des essais, revue annuelle, transfert à la production).
+- F06 P03 FA : 26 sections (poudre et eau, hydratation, dispersion, gélification, répétabilité, lotion vs gel, 8 étapes de la lotion, changement d'échelle, eau, températures, air occlus, nettoyage, sécurité, 2 ateliers, 12 défauts, feuille de fabrication, 4 contrôles, dossier de lot, 10 erreurs, 3 dossiers, 10 exercices, 18 questions, 10 FAQ, glossaire, synthèse) + 20 annexes (protocole gel 2 kg, données d'hydratation 0→1 440 min, 5 méthodes de dispersion, 12 vérifications, répétabilité, unités, 30 calculs, rapport de fabrication, lexique des défauts, 15 questions ouvertes, lectures, séance 2 h 15, 3 mois après, grille d'évaluation, 25 questions corrigées, 5 protocoles, 5 jeux de données, 25 QCM, 4 études de cas, 12 FAQ, sources, plan 30 jours, 10 points, 15 règles, 30 défauts, mot final) + 6 ضمیمه (15 questions de conception, atelier de diagnostic 3 h, 5 tableaux de décision, liste de contrôle, notes du formateur, index conceptuel). Toutes les valeurs chiffrées sont des ordres de grandeur ou des données simulées explicitement signalées.
+- F06 P01 FA : 55 sections + 20 annexes (conversions, 15 calculs résolus, 3 protocoles, 12 diagnostics, 12 situations de travail, lexique, 10 exercices corrigés, 5 séries de données, 6 courbes commentées, contrôle de cohérence, 30 vérifications, 5 fiches de lecture, plan de diffusion, 6 fiches de séance, lettres types, 60 questions/réponses, 15 questions ouvertes, 20 questions à choix, 8 situations d'évaluation) + ressources.
+
+## 9. Prochain lot immédiat
+
+## 4. Formation 05 — état au 26 octobre
+
+| Partie | Durée | Cible | Texte FR | Texte FA | DOCX FR | DOCX FA | PPTX FR | PPTX FA |
+|---|---|---|---|---|---|---|---|---|
+| P01 — Occlusion, mesure gravimétrique | 2,333 h | 49 p. | 18 552 mots | 126 495 car. | 49,0 p. | 48,7 p. | livré (29 diapo) | livré (29 diapo) |
+| P02 — Cires végétales, karité, cristallisation | 2,333 h | 49 p. | 18 563 mots | 126 740 car. | 48,8 p. | 48,7 p. | livré (46 diapo) | livré (46 diapo) |
+| P03 — Atelier baumes + crème protectrice | 2,333 h | 49 p. | 18 723 mots | 126 196 car. | 48,6 p. | 48,5 p. | livré (39 diapo) | livré (39 diapo) |
+
+Notes :
+- P01 FR : 57 sections + 9 références. P01 FA : 55 sections + 12 annexes (châssis prêts pour l'atelier, feuille de calcul complète, conversions d'unités, liste de contrôle et lettre de transmission, examen final, scénarios de décision, guide de l'intervenant, exercices de réécriture, erreurs numériques, carte de la partie, questions ouvertes).
+
+1. **Formation 06** (9 h, 4 parties × 2,25 h, 21 p./h) : **terminée** — 8 DOCX (FR 46,9 / 46,6 / 46,2 / 46,3 p. ; FA 46,2 / 46,1 / 46,0 / 45,8 p.), 8 decks et 8 PPTX de partie (41, 31, 34, 33 diapos par langue) plus 2 PPTX agrégés « Parcours complet » de 133 diapos (FR + FA), 13 figures F06 (PNG + SVG). Prochain lot : Formation 07 (11 h), 08 (16 h), 09 (8 h).
+2. Formation 05 (7 h, 3 parties, 21 p./h) : **terminée** — 3 DOCX FR + 3 DOCX FA (48,5 à 49,0 p.), 3 decks FR + 3 decks FA (29, 46, 39 diapos) et 2 PPTX agrégés (109 diapos, FR + FA).
+2. Vérifier les points ouverts : durées déduites (F02, F04, F20, F23, F25→F31), coquille
+   « Massses théoriques » dans `F01-Partie-08-deck.json`, « تقکیک » (§49.4 de F04 P01 FA).
+
+## 4 quater. Formation 07 — Protéines, peptides, soin cutané et capillaire (11 h) — état au 26 octobre
+
+8 parties × 1 h 22,5 (1,375 h) → 29 p. / ≈ 9 900 mots par partie (21 p./h).
+
+| Partie | Durée | Cible | Texte FR | Texte FA | DOCX FR | DOCX FA | PPTX FR | PPTX FA |
+|---|---|---|---|---|---|---|---|---|
+| P01 — Fondations moléculaires et biologiques (acides aminés → peptides, hydrolysats, barrière cutanée, fibre capillaire, règle des 500 Da) | 1,375 h | 29 p. | 9 877 mots (22 sections + 9 annexes) | 75 159 car. / 13 856 mots (26 sections + 17 annexes) | 28,9 p. | 28,9 p. | 28 diapos | 28 diapos |
+| P02 — Matières premières, dosages, compatibilité, choix, applications | 1,375 h | 29 p. | 9 714 mots (27 sections + 11 annexes) | 12 423 mots / 72 680 car. (28 sections + 26 annexes) | 28,4 p. | 28,4 p. | 26 diapos | 26 diapos |
+| P03 — Charge, compatibilité tensioactifs et électrolytes, protocoles | 1,375 h | 29 p. | 9 754 mots (26 sections + 20 annexes) | 13 600 mots / 79 995 car. (26 sections + 20 annexes) | 28,5 p. | 28,1 p. | 28 diapos | 28 diapos |
+| P04 — Stabilité : pH, température, lumière, emballage | 1,375 h | 29 p. | 9 824 mots (27 sections + 32 annexes) | 13 523 mots / 73 933 car. (27 sections + 40 annexes) | 28,7 p. | 28,4 p. | 28 diapos | 28 diapos |
+| P05 — Deux sérums peptidiques : calculs et procédés | 1,375 h | 29 p. | 9 766 mots (27 sections + 30 annexes A→AD) | 14 097 mots / 74 177 car. (27 بخش + ۶۵ پیوست: الف تا ژ + تکمیلی ۱ تا ۳۸) | 28,6 p. | 28,5 p. | 30 diapos | 30 diapos |
+| P06 — Masque capillaire protéiné : tests et mèches | 1,375 h | 29 p. | 9 860 mots (27 sections + 8 annexes A→H) | 48 000+ car. traduits + annexes complémentaires (27 sections + annexes الف→ذ, تکمیلی ۱→۳۱) ; compteur 28,3 p. | 28,8 p. | 30 diapos | 30 diapos | 30 diapos | 30 diapos |
+| P07 — Atelier BPL : fabrication, échantillonnage, données | 1,375 h | 29 p. | 9 797 mots / 28,6 p. (FR complet, 22 sections + exercices, cas, glossaire, sources) | à faire | à faire | à faire | à faire | à faire | à faire | à faire | à faire | à faire |
+| P08 — Évaluation de sécurité, revendications, examen final | 1,375 h | 29 p. | à faire | à faire | à faire | à faire | à faire | à faire |
+
+Notes :
+- F07 P01 FR : 22 sections (alphabet des acides aminés, classes de chaînes latérales, charge et point isoélectrique, liaison peptidique, quatre niveaux de structure, dénaturation/hydrolyse/agrégation, hydrolysats commerciaux, moyennes de masse et polydispersité, méthodes analytiques, barrière cutanée, règle des 500 Da, méthodes de preuve, fibre capillaire, adsorption/pénétration/réparation, cas du blé et allergénicité, sécurité et allégations, dix questions au fournisseur, trois cas d'école, atelier de calculs, dix exercices corrigés, quinze questions, dix FAQ, glossaire, synthèse) + 9 annexes (protocole de lecture d'une fiche, tableau des masses, références, grille d'évaluation, dix calculs, plan de séance et questions ouvertes, douze vérifications d'achat, lexique des erreurs, note d'usage).
+- Toutes les valeurs numériques sont des ordres de grandeur explicitement signalés ; les références citées sont celles du document source (Bos & Meinardi 2000 ; Burnett et al. ; Laurière et al. 2006 ; Malinauskyte et al. 2021 ; Fernandes et al. 2023 ; SCCS ; règlements 1223/2009 et 655/2013).
+- F07 P01 FA : درآمد + ۲۶ بخش (الفبای اسیدهای آمینه، پیوند پپتیدی، چهار سطح ساختار، واسرشتگی/هیدرولیز/تجمع، هیدرولیزات تجاری، میانگین جرم و پلی‌دیسپرسیتی، روش‌های شناسایی، سد پوستی، قاعدهٔ ۵۰۰ دالتون، اثبات نفوذ، تار مو، جذب/نفوذ/ترمیم، پروندهٔ گندم، ایمنی و ادعا، خواندن برگهٔ فنی، سه پروندهٔ آموزنده، کارگاه محاسبات، ده تمرین، پانزده پرسش کنترل، ده پرسش متداول، واژه‌نامه، جمع‌بندی، هفت خوان توسعه، طبقه‌بندی مواد، سناریوهای تولید، چهار جدول تصمیم) + ۱۷ پیوست (پروتکل خواندن برگه، جدول جرم‌ها، منابع، شبکهٔ ارزیابی، پانزده محاسبه، سه پروتکل، عیب‌یابی دوازده حالت، ده برگهٔ تمرین، چهار کاربرد، جدول بیست اسید آمینه، برنامهٔ جلسه، دوازده بررسی خرید، پایداری، ایمنی کار، چک‌لیست، خلاصهٔ یک‌صفحه‌ای، پل به بخش دو).
+- F07 P01 : 7 figures créées (`f07-quatre-niveaux`, `f07-masses-peptides`, `f07-mn-mw`, `f07-trois-voies`, `f07-500-da`, `f07-fibre-capillaire`, `f07-trois-mecanismes`), 2 decks JSON (FR + FA, 28 diapos chacun) et 2 PPTX, 0 alerte de débordement.
+- F07 P02 FR : 27 sections (fiche technique 18 lignes, nomenclatures, trois procédés d'hydrolyse, huit familles d'hydrolysats, peptides de synthèse, dosage en matière active, fourchettes par application, solutions mères, pH et charge, tensioactifs, conservateurs, électrolytes, oxydation, microbiologie, quatre cas d'application, matrice de décision, coût réel, allégations, dix erreurs d'achat, trois cas d'approvisionnement, atelier de cinq calculs, dix exercices, quinze questions, glossaire, synthèse, passage à l'échelle) + 11 annexes (protocole de solution mère, compatibilité rapide, plan de séance, références, grille d'évaluation, spécification d'achat type, lexique des erreurs, note d'usage, sept vérifications, dix documents à archiver, trois phrases pour l'achat).
+- Attention au compteur : le nombre de mots retenu est celui du DOCX (paragraphes + cellules) ; compter sur le markdown surestime d'environ 8 % à cause des barres de tableau.
+- F07 P02 FA : ۲۸ بخش + ۲۶ پیوست (الف تا و) — برگهٔ فنی، نام‌ها، روش‌های هیدرولیز، هشت خانواده، پپتیدهای سنتزی، دوز بر مبنای مادهٔ مؤثر، بازه‌های مصرف، محلول مادر، pH و بار، سورفکتانت‌ها، نگه‌دارنده‌ها، الکترولیت‌ها، اکسیداسیون، میکروبیولوژی، چهار کاربرد، ماتریس تصمیم، هزینهٔ واقعی، مقررات و ادعا، ده خطای خرید، سه پروندهٔ تأمین، کارگاه پنج محاسبه، ده تمرین، پانزده پرسش کنترل، واژه‌نامه، جمع‌بندی، سه پروتکل، انتقال به مقیاس؛ پیوست‌ها شامل ۱۵ محاسبه، عیب‌یابی ۱۲ حالت، مشخصهٔ خرید، آزمون پایان، ۲۰ سند، سه تأمین‌کننده و راهنمای یک‌صفحه‌ای.
+- F07 P02 : 7 figures (`f07p2-fiche-18-lignes`, `f07p2-trois-procedes`, `f07p2-trois-niveaux`, `f07p2-deux-lots`, `f07p2-cout-matiere-active`, `f07p2-compatibilite`, `f07p2-trois-protocoles`), 2 decks JSON (26 diapos) et 2 PPTX, 0 alerte.
+- F07 P03 FR : 26 sections (origine de la charge, pH/charge/solubilité, quatre méthodes de mesure, point isoélectrique pratique, fibre chargée, quatre mécanismes d'adsorption, compétition, quatre familles de tensioactifs, rapport molaire calculé, électrolytes et seuil de trouble, polymères, conservateurs cationiques, chélatants, cinq protocoles, plan d'essai à douze expériences, quatre cas de formule, douze symptômes, atelier de charge, exercices, quinze questions, glossaire, synthèse) + 20 annexes (fiche de test, décision rapide, plan de séance, références, grille, plan d'essai rempli, lexique, dix règles, trois erreurs de diagnostic, sept vérifications, note d'usage, protocoles de terrain, vingt essais, exercices supplémentaires, trois systèmes tensioactifs, glossaire des interactions, dix FAQ, trois phrases, une page, clôture).
+- F07 P03 FA : ۲۶ بخش + ۲۰ پیوست (الف تا غ) — خاستگاه بار، pH و انحلال‌پذیری، چهار روش اندازه‌گیری، نقطهٔ ایزوالکتریک، تار مو، چهار سازوکار جذب، رقابت، چهار خانوادهٔ سورفکتانت، نسبت مولی، الکترولیت و آستانهٔ کدری، پلیمرها، نگه‌دارنده‌های کاتیونی، کلات‌کننده‌ها، پنج پروتکل، برنامهٔ دوازده آزمایش، چهار پروندهٔ فرمول، دوازده نشانه، کارگاه پنج محاسبه، ده تمرین، پانزده پرسش، واژه‌نامه، جمع‌بندی؛ پیوست‌ها: برگهٔ آزمون، درخت تصمیم، طرح جلسه، منابع، شبکهٔ ارزیابی، جدول عیب‌یابی تفصیلی، چهار مطالعهٔ موردی، ده قاعده، آزمون بیست‌گانه، واژه‌نامهٔ دوزبانه، ده پرسش متداول، سه پروتکل، مقایسهٔ سامانه‌ها، سه خطای تشخیص، هفت بررسی، سند تصمیم نمونه، یک صفحه، شش محاسبه، پرسش‌های کار گروهی، سه سناریوی کارگاهی و چهار تمرین ترکیبی. Latin contrôle : 0 (`pKa` → « پی‌کا ») ; seuls le glossaire bilingue et les sigles (CMC, FDS) restent en latin.
+- F07 P03 : 7 figures (`f07p3-charge-ph`, `f07p3-quatre-mecanismes`, `f07p3-ratio-molaire`, `f07p3-seuil-trouble`, `f07p3-competition`, `f07p3-douze-symptomes`, `f07p3-programme-essais`) en PNG + SVG, 2 decks JSON (28 diapos) et 2 PPTX, 0 alerte de débordement.
+- F07 P04 FR : 27 sections (trois stabilités, six mécanismes, pH et profils de vitesse, Arrhenius et Q10, lumière, oxygène et métaux, eau et migration, emballage, vieillissement des interactions, challenge ISO 11930, plan de stabilité, zones climatiques et PAO, six méthodes de mesure, critères d'acceptation, extrapolation honnête, onze échecs typiques, trois cas — sérum, masque, shampooing, atelier de cinq calculs, dix exercices, quinze questions, glossaire, synthèse, coût d'une instabilité, atelier de trois situations) + 32 annexes (fiche de stabilité, plan type, dix calculs, références, grille, tableau des emballages, lexique, dix règles, trois erreurs, sept vérifications, protocole couleur, résumé du challenge, trois protocoles de terrain, vingt essais, cinq exercices, glossaire des interactions, dix FAQ, trois phrases, une page, clôture, plan rempli, six mécanismes, produit anhydre, gel douche, vingt valeurs, deux stress, dix documents, note d'usage, trois phrases, douze points d'usine, cinq questions d'emballage, dernière vérification).
+- F07 P04 FA : ۲۷ بخش + ۴۰ پیوست (الف تا م و پیوست‌های تکمیلی ۱ تا ۱۸) — سه پایداری، شش سازوکار، آرنیوس، نور، اکسیژن، آب، بسته‌بندی، آزمون چالش، برنامه، مناطق اقلیمی، شش روش، معیارها، برون‌یابی، یازده شکست، سه پرونده، کارگاه پنج محاسبه، ده تمرین، پانزده پرسش، واژه‌نامه، جمع‌بندی، هزینه، سه وضعیت؛ پیوست‌ها: برگه، برنامهٔ نمونه، ده محاسبه، منابع، شبکهٔ ارزیابی، جدول بسته‌بندی، واژه‌نامهٔ خطاها، ده قاعده، سه خطا، هفت بررسی، واژه‌نامهٔ برهم‌کنش، سه پروتکل، رنگ، چالش، بیست آزمون، پنج تمرین، ده پرسش، یک صفحه، نمونهٔ پرشده، شش سازوکار، بیست مقدار، محصول بی‌آب، ژل دوش، دو تنش، دوازده نقطهٔ کارخانه، ده سند، پنج پرسش بسته‌بندی، آخرین بررسی، طرح جلسه، ۲۴ آزمون بسته‌بندی، ۱۴ خانوادهٔ محصول، سه سناریو، هشت خطای محاسبه، مقایسهٔ روش‌ها، پانزده اصطلاح دوزبانه، بیست پرسش پایانی، پرسش‌های گروهی، خلاصهٔ اجرایی، برنامهٔ چهار هفته‌ای، جدول تصمیم، ده پرسش از تأمین‌کننده، هشت درس، ۲۴ معیار، پرسش و پاسخ مدیریت، پانزده جمله و سه جدول پرونده.
+- F07 P04 : 7 figures (`f07p4-trois-stabilites`, `f07p4-facteurs-vitesse`, `f07p4-projection`, `f07p4-fenetre-ph`, `f07p4-plan-stabilite`, `f07p4-emballages`, `f07p4-cout`) en PNG + SVG, 2 decks JSON (28 diapos) et 2 PPTX, 0 alerte. Facteurs de vitesse vérifiés par le calcul (Ea 50/80/100 kJ/mol : 2,6/4,7/6,9 à 25 → 40 °C ; 4,8/12,1/22,6 à 25 → 50 °C ; 4,3/10,2/18,2 à 5 → 25 °C).
+- F07 P05 FR : 27 sections (deux briefs, cahier des charges, choix des peptides, dosage en matière active, formule A ligne par ligne, formule B ligne par ligne, tampon citrate calculé et mesuré, conservateurs, chélatant, gélifiants, solubilisation, coût matière, procédé A, procédé B, points critiques, contrôles en cours, rendement et flacons, passage de 5 à 50 kg, spécifications, plan de stabilité, deux erreurs classiques, atelier de cinq calculs, dix exercices corrigés, quinze questions, glossaire, synthèse, passage à la partie 06) + 30 annexes A→AD (fiche de calcul, tableau des pesées, plan de séance, références, grille d'évaluation, spécification d'achat, lexique des erreurs, note d'usage, sept vérifications, dix documents, trois phrases, une page pour le poste, note de clôture, puis variantes de formule, Q/R courtes, vérifications de lancement, calculs détaillés, guides de dépannage et tableaux de conversion).
+- F07 P05 FA : ۲۷ بخش + ۶۵ پیوست (الف تا ژ و « تکمیلی ۱ تا ۳۸ » : برگهٔ محاسبه، جدول توزین، طرح جلسه، منابع، شبکهٔ ارزیابی، مشخصهٔ خرید پپتید، واژه‌نامهٔ خطاها، یادداشت کاربری، هفت بررسی، ده سند، سه جمله، یک صفحه برای خط تولید، سه درس، سه پرسش، صفحهٔ مرجع محاسبات، عیب‌یابی، ۸ جدول توزین ۵ و ۲۰ کیلوگرمی، ۱۶ جدول مقایسه‌ای، ۲۴ بررسی پیش از ساخت، ۲۰ پرسش و پاسخ، ۱۵ پرسش پایانی). Contrôles : 0 résidu `**`/`## `/`|---`, 0 CJK, latin limité aux sigles (HEC, EDTA, ISO, pH) ; « pKa » → « پی‌کا ».
+- F07 P05 : 7 figures (`f07p5-deux-briefs`, `f07p5-matiere-active`, `f07p5-composition`, `f07p5-procede`, `f07p5-tampon`, `f07p5-cout`, `f07p5-bilan-matiere`) en PNG + SVG, 2 decks JSON (30 diapos chacun) et 2 PPTX, 0 alerte de débordement. Chiffres pivots : dosage 0,556 % (28 g) et 0,421 % (21 g) ; citrate rapport 2,5 à pH 5,2 et 6,3 à 5,6 ; coût 8,86 €/5 kg (A) et 7,44 €/5 kg (B) ; rendement 4 885 g → 159 flacons → 147.
+- F07 P06 : 7 figures `f07p6-*` (PNG + SVG) générées par `outils/figures_f07_p06.py` et relues (légende et annotation corrigées). Valeurs de tenue, de peignage et de résultats = données pédagogiques. Corrections scientifiques appliquées (aucune méthode au biuret sur acides aminés libres ; réduction de force de peigne citée avec sa source). P06 : decks FR/FA (30 diapos) générés par `outils/decks_f07_p06.py`, 2 PPTX, `check_pptx.py` 0 alerte. **P06 terminée.**
+- Prochaines étapes F07 : P06 decks/PPTX, P07 (atelier BPL), P08 (sécurité et allégations), puis les 2 PPTX agrégés de la formation.
+
+
+
+**Décisions et suivi (session P06–P07)**
+- P06 : annexes FA-only (exercices, cas 4–6, glossaire, examen, annexes complémentaires 1–31) **validées par l'utilisateur** ; elles restent dans le FA.
+- P06 : attribution corrigée dans les decks (Tham et al. 2026 : rang de réduction de force de peigne, non dépôt).
+- P06 à vérifier avant diffusion : point isoélectrique de la kératine « voisin de 3,7 » (deck, non sourcé) ; « huit mèches par formule » et seuils de détection (deck, non sourcés) ; cas d'école chiffrés (valeurs pédagogiques, à signaler comme telles).
+- P07 FR : complet (`F07-Partie-07-FR.md`, DOCX `enrichi-21p/Formation-07/FR/F07-Partie-07-Atelier-BPL-FR.docx`, 28,6 p.). FA, DOCX FA, figures et decks non commencés.
