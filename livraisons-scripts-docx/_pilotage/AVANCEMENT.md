@@ -419,3 +419,4 @@ Notes :
 - F08 P07 FA : validé par l utilisateur (« je valide »). Deck FA 26 diapositives (`_pilotage/outils/decks_f08_p07_fa.py`, `sources/Formation-08/F08-Partie-07-deck-FA.json`), PPTX FA `presentations/F08-Partie-07-Travaux-Pratiques-Microscopie-Centrifugation-FA.pptx`, 0 alerte. P07 terminée (FR et FA).
 - F08 P08 FR, lot A (sections 1 à 8) rédigé : `sources/Formation-08/F08-Partie-08-FR-lot-A-brouillon.md` (plan : `/home/user/work/f08p08/PLAN.md`). En attente de validation de ton et densité avant les lots B à F.
 - F08 P08 FR, lot B (sections 9 à 18) rédigé en brouillon : `sources/Formation-08/F08-Partie-08-FR-lot-B-brouillon.md`. Lots A et B en attente de validation de ton et de densité.
+- F08 P08 FR : lots A et B validés par l utilisateur (« C est bon continue »). Lot C (sections 19 à 30) rédigé en brouillon : `sources/Formation-08/F08-Partie-08-FR-lot-C-brouillon.md`, en attente de validation.
