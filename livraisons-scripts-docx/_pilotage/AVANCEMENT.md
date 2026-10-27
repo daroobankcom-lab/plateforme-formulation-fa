@@ -611,3 +611,15 @@ Ordre : FR de chaque partie, validation du FR, puis FA, décks et PPTX. Formatio
 - **F11 P08 décks** : `outils/decks_f11_p08.py` → `sources/Formation-11/F11-Partie-08-deck-{FR,FA}.json` (54 diapositives FR, 53 FA). PPTX `presentations/F11-Partie-08-Cas-Industriel-Diagnostic-Decision-{FR,FA}.pptx`, `check_pptx.py` 0 alerte (FA en RTL).
 - **Points [À DOCUMENTER] F11 P08** : HLB d'un silicone polyéther ; plage de pH et de température de stabilité des silicones polyéther ; méthode de taille de gouttelettes ; seuils de pré-dispersion, de séparation et de film collant ; critères d'arrêt et de pilote ; éditions des normes sensorielles et de friction (partie 06) ; fiches fournisseur à demander ; ambition d'allégations selon le produit fini ; CosIng 57121 (fonction à confirmer) ; pagination de Fiume et coll. 2023 et de Griffin 1949 ; dates du règlement (UE) 2024/1328 ; auteurs et année de PMC11187014.
 - **Formation 11 (10 h) : parties 01 à 08 terminées.** Décks FR/FA et PPTX présents pour P01 à P08 ; `check_pptx.py` 0 alerte sur les PPTX P01, P06, P07 et P08 (P05 régénéré après correction des diapositives `quote`, 0 alerte).
+
+## Formation 12 — Formulation anti-acné et séborégulation ciblée (11 h, 8 parties)
+
+Ordre : FR de chaque partie, validation, FA, décks et PPTX. Cadre : formulation cosmétique uniquement ; aucun diagnostic, aucun test cutané ; données fictives identifiées.
+
+### F12 P01 — Physiopathologie, vocabulaire et limites cosmétiques
+
+- **F12 P01 FR** (validé) : `sources/Formation-12/F12-Partie-01-Acne-Seboregulation-FR.md`, DOCX `enrichi-21p/Formation-12/FR/F12-Partie-01-Acne-Seboregulation-FR.docx` : **8 579 mots, 25,1 p.** (cible du plan : 28 p. ; écart accepté à la validation). Sections 1 à 4 (terrain multifactoriel, lésions, allégations, carte de preuves), atelier (section 5), dix erreurs, exercices, auto-évaluation, glossaire, déroulé 80 min, limites, sources, annexes A à E.
+- **F12 P01 FA** (validé) : `sources/Formation-12/F12-Partie-01-Acne-Seboregulation-FA.md`, DOCX `enrichi-21p/Formation-12/FA/F12-Partie-01-Acne-Seboregulation-FA.docx` : **9 774 mots, 21,4 p.** Traduction de l'ensemble du FR, plus **annexes FA-only** (ج à س : glossaire bilingue, unités, exemples d'allégations, cas fictif, FAQ, notes de formateur, fiche de données, termes marketing, questions de groupe, corrigés des exercices 1 à 10). **Parité FR/FA à trancher** (même point que F11).
+- **F12 P01 décks** : `outils/decks_f12_p01.py` → `sources/Formation-12/F12-Partie-01-deck-{FR,FA}.json` (32 diapositives chacun). PPTX `presentations/F12-Partie-01-Physiopathologie-Vocabulaire-Limites-Cosmetiques-{FR,FA}.pptx`, `check_pptx.py` 0 alerte.
+- **Points [À DOCUMENTER] F12 P01** : pages de Scholz et Kilian (2016, *Int J Syst Evol Microbiol*) ; pagination de Picardo et coll. (2009, *Dermatoendocrinology* 1(2), doi 10.4161/derm.1.2.8472) ; édition de la norme ASTM D523 (D523-14 à confirmer) ; statut réglementaire des actifs cités (section 3.2) selon le marché visé.
+- **Reste F12 : P02 à P08** (FR, validation, FA, décks, PPTX).

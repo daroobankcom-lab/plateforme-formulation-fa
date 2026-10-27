@@ -1,0 +1,478 @@
+{
+ "rtl": false,
+ "formation": "Formation 12 — Formulation anti-acné et séborégulation ciblée",
+ "footer": "Formation 12 · Partie 01 · Physiopathologie, vocabulaire et limites cosmétiques",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Physiopathologie, vocabulaire et limites cosmétiques",
+   "subtitle": "Décrire sans diagnostiquer ; relier un objectif à une mesure",
+   "meta": "Partie 01 de 08 · 1 h 20 · cadre cosmétique ; aucun diagnostic ; données fictives",
+   "notes": "Rappeler le cadre dès l'ouverture : formulation cosmétique, pas de diagnostic, pas de test cutané."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette partie doit vous donner",
+   "bullets": [
+    "Décrire le terrain multifactoriel de l'acné sans le réduire à une cause",
+    "Employer le vocabulaire des lésions sans poser de diagnostic",
+    "Séparer objectif cosmétique, allégation et promesse thérapeutique",
+    "Relier chaque objectif à un indicateur, un témoin et une limite"
+   ],
+   "size": 18,
+   "note": "Plan : 1 terrain, 2 lésions, 3 allégations, 4 preuves, 5 atelier.",
+   "notes": "Trois idées : multifactoriel ; vocabulaire ≠ diagnostic ; preuve sur le produit fini."
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Le terrain multifactoriel",
+   "subtitle": "Unité pilosébacée, sébum, bactéries, inflammation",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Quatre composantes liées",
+   "bullets": [
+    "Production de sébum, sous contrôle androgénique",
+    "Kératinisation folliculaire modifiée",
+    "Colonisation par des bactéries (Cutibacterium acnes)",
+    "Réponse inflammatoire"
+   ],
+   "size": 18,
+   "note": "Section 1.1 du texte ; référence [1] Williams et coll., Lancet 2012.",
+   "notes": "Les quatre composantes ne sont pas au même niveau dans chaque cas."
+  },
+  {
+   "type": "quote",
+   "title": "La bactérie n'explique pas tout",
+   "notes": "Demander : que faut-il savoir d'autre pour parler d'acné ?",
+   "text": "Cutibacterium acnes est présente sur la peau de presque tout le monde, y compris sans acné. Sa présence ne suffit donc pas à expliquer la maladie.",
+   "author": "La bactérie n'explique pas tout · Section 1.1 du texte"
+  },
+  {
+   "type": "bullets",
+   "title": "Le sébum : une sécrétion holocrine",
+   "bullets": [
+    "La cellule sébocytaire se désintègre pour libérer le sébum",
+    "Une glande très active produit beaucoup de matière",
+    "La composition dépend de la maturation des cellules",
+    "Le sébum protège aussi la surface : ce n'est pas un ennemi"
+   ],
+   "size": 18,
+   "note": "Sections 1.1 et 1.6 du texte.",
+   "notes": "Une peau sans sébum n'est pas un idéal cosmétique."
+  },
+  {
+   "type": "table",
+   "title": "Tableau 1 · Composition moyenne du sébum",
+   "headers": [
+    "Composante",
+    "Part moyenne",
+    "Pour 0,80 mg"
+   ],
+   "rows": [
+    [
+     "Triglycérides et acides gras",
+     "57,5 %",
+     "0,460 mg"
+    ],
+    [
+     "Cires (esters de cire)",
+     "26 %",
+     "0,208 mg"
+    ],
+    [
+     "Squalène",
+     "12 %",
+     "0,096 mg"
+    ],
+    [
+     "Cholestérol et esters",
+     "4,5 %",
+     "0,036 mg"
+    ],
+    [
+     "Total",
+     "100 %",
+     "0,800 mg"
+    ]
+   ],
+   "size": 14,
+   "note": "Valeurs moyennes, source [3] Picardo et coll., 2009 (fictif pour l'échantillon).",
+   "notes": "Le total doit retomber sur l'échantillon. Une moyenne sans méthode ne sert pas de référence."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 1 : lire une composition",
+   "bullets": [
+    "Échantillon fictif de 0,80 mg de sébum",
+    "0,80 × 57,5 % = 0,460 mg ; 0,80 × 26 % = 0,208 mg",
+    "Somme des quatre composantes : 0,800 mg",
+    "Un rapport sans méthode ni masse n'est pas une donnée de référence"
+   ],
+   "size": 17,
+   "note": "Section 1.4 du texte.",
+   "notes": "Vérifier l'unité avant tout calcul : mg, µg, pourcentage massique."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Décrire les lésions",
+   "subtitle": "Vocabulaire sans diagnostic",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Tableau 2 · Vocabulaire des lésions",
+   "headers": [
+    "Terme",
+    "Description",
+    "Relève d'un avis médical ?"
+   ],
+   "rows": [
+    [
+     "Comédon ouvert",
+     "Follicule dilaté, ouverture visible",
+     "Non, description"
+    ],
+    [
+     "Comédon fermé",
+     "Follicule obstrué, sans ouverture",
+     "Non, description"
+    ],
+    [
+     "Papule",
+     "Élévation inflammatoire ferme, sans pus",
+     "Oui si persistante ou douloureuse"
+    ],
+    [
+     "Pustule",
+     "Lésion contenant du pus visible",
+     "Oui"
+    ],
+    [
+     "Nodule / kyste",
+     "Lésion profonde, volumineuse",
+     "Oui, toujours"
+    ]
+   ],
+   "size": 13,
+   "note": "Section 2.1 du texte. Le vocabulaire n'est pas un diagnostic.",
+   "notes": "Les comédons relèvent de l'obstruction ; les lésions inflammatoires impliquent une réponse."
+  },
+  {
+   "type": "bullets",
+   "title": "Quand orienter vers un professionnel",
+   "bullets": [
+    "Nodules profonds ou cicatrices",
+    "Douleur importante, aggravation rapide",
+    "Lésion qui saigne sans cause claire",
+    "Éruption brutale, prurigineuse ou douloureuse, doute diagnostique"
+   ],
+   "size": 18,
+   "note": "Section 2.3 du texte.",
+   "notes": "Le formulateur ne tranche pas ces situations ; il les signale dans le brief."
+  },
+  {
+   "type": "quote",
+   "title": "Exemples, pas outil de diagnostic",
+   "notes": "Rappeler le phototype : une même lésion ne se voit pas de la même façon selon la peau.",
+   "text": "Une photographie pédagogique ne sert qu'à apprendre des termes. Elle ne permet ni de décider d'une affection, ni de choisir un produit.",
+   "author": "Exemples, pas outil de diagnostic · Section 2.2 du texte"
+  },
+  {
+   "type": "bullets",
+   "title": "Phototype, éclairage, photographie",
+   "bullets": [
+    "Éclairage, distance, angle et capteur doivent être fixés",
+    "Une cible de référence et un traitement d'image identique",
+    "Une photo n'est une mesure que si elle est standardisée",
+    "Une photo de téléphone sous lumière ambiante n'est pas comparable"
+   ],
+   "size": 17,
+   "note": "Section 2.5 du texte.",
+   "notes": "Demander : quels réglages changeraient le résultat sans que le produit ait changé ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Affections à différencier",
+   "bullets": [
+    "Rosacée : rougeurs du centre du visage",
+    "Dermatite périorale : autour de la bouche et des yeux",
+    "Folliculite ; dermatite de contact",
+    "Acné induite par des produits : le produit peut être un facteur"
+   ],
+   "size": 17,
+   "note": "Section 2.6 du texte. Différenciation : professionnel de santé.",
+   "notes": "Le formulateur doit savoir qu'un produit peut aussi être un facteur."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Séparer les objectifs",
+   "subtitle": "Objectif, allégation, promesse",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Tableau 3 · Quatre formulations, quatre niveaux",
+   "headers": [
+    "Formulation",
+    "Niveau",
+    "Statut"
+   ],
+   "rows": [
+    [
+     "« Nettoyer en douceur »",
+     "Hygiène cutanée",
+     "Objectif cosmétique courant"
+    ],
+    [
+     "« Réduire l'apparence de brillance »",
+     "Aspect mesurable",
+     "Objectif cosmétique courant"
+    ],
+    [
+     "« Améliorer l'aspect irrégulier »",
+     "Apparence",
+     "À définir précisément"
+    ],
+    [
+     "« Traiter l'acné »",
+     "Maladie",
+     "Hors cadre cosmétique dans la plupart des cas"
+    ]
+   ],
+   "size": 13,
+   "note": "Section 3.1 du texte.",
+   "notes": "Le quatrième niveau décrit une action sur une affection : la classification en dépend."
+  },
+  {
+   "type": "bullets",
+   "title": "Les six critères des allégations",
+   "bullets": [
+    "Conformité légale",
+    "Véracité : l'ingrédient cité doit être réellement présent",
+    "Preuve à l'appui : adéquate et vérifiable",
+    "Honnêteté ; loyauté ; information pour une décision éclairée"
+   ],
+   "size": 17,
+   "note": "Règlement (UE) n° 655/2013, annexe ; référence [5].",
+   "notes": "Les six critères ont la même importance."
+  },
+  {
+   "type": "quote",
+   "title": "Ingrédient cité, ingrédient présent",
+   "notes": "Une preuve sur un extrait dans la littérature ne prouve pas l'effet du produit fini.",
+   "text": "Si le brief dit « contient un extrait apaisant », l'équipe doit démontrer la présence de cet extrait à la concentration annoncée.",
+   "author": "Ingrédient cité, ingrédient présent · Section 3.3 du texte"
+  },
+  {
+   "type": "bullets",
+   "title": "Les mots qui déplacent la classification",
+   "bullets": [
+    "Évidents : « traite », « guérit », « supprime les boutons »",
+    "Subtils : « purifie en profondeur », « rééquilibre durablement »",
+    "Un mot peut suggérer une action sur une cause",
+    "Reformuler en propriétés observables, puis vérifier le statut"
+   ],
+   "size": 17,
+   "note": "Section 3.4 du texte.",
+   "notes": "Plus une allégation décrit une maladie, plus elle sort du champ cosmétique."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 2 : dispersion d'un comptage (fictif)",
+   "bullets": [
+    "Trois comptages d'une zone de 5 cm² : 38, 44, 41",
+    "Moyenne : 41,0 lésions",
+    "Étendue : 44 − 38 = 6 ; 6 ÷ 41,0 = 14,6 %",
+    "Prévoir répétition, critères écrits, formation des observateurs"
+   ],
+   "size": 17,
+   "note": "Section 3.5 du texte. Données fictives.",
+   "notes": "Une variation de quelques lésions ne se lit pas sans cette dispersion."
+  },
+  {
+   "type": "bullets",
+   "title": "« Non comédogène » et chiffres",
+   "bullets": [
+    "« Non comédogène » : pas de définition réglementaire harmonisée en Europe",
+    "Justifier par une méthode décrite, un témoin, le produit fini",
+    "« Jusqu'à 50 % » : valeur maximale, non typique",
+    "Toute valeur doit avoir son contexte : produit, méthode, conditions, limite"
+   ],
+   "size": 16,
+   "note": "Sections 3.6 et 3.7 du texte.",
+   "notes": "Une valeur sans contexte est une donnée, non une allégation."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Carte de besoins et de preuves",
+   "subtitle": "Matrice, mesures, témoin",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Tableau 4 · Matrice à quatre colonnes",
+   "headers": [
+    "Colonne",
+    "Question",
+    "Exemple : brillance"
+   ],
+   "rows": [
+    [
+     "Objectif",
+     "Que veut-on obtenir ?",
+     "Réduire la brillance en milieu de journée"
+    ],
+    [
+     "Mécanisme plausible",
+     "Pourquoi le croit-on ?",
+     "Couche de surface (à démontrer)"
+    ],
+    [
+     "Indicateur",
+     "Comment le mesure-t-on ?",
+     "Brillancemètre, géométrie fixée"
+    ],
+    [
+     "Limite",
+     "Que ne dit pas la mesure ?",
+     "Ni comédons, ni inflammation"
+    ]
+   ],
+   "size": 14,
+   "note": "Sections 4.1 et 4.10 du texte.",
+   "notes": "Une ligne sans limite est une ligne incomplète."
+  },
+  {
+   "type": "bullets",
+   "title": "Mesurer le sébum de surface",
+   "bullets": [
+    "Méthodes photométriques, films absorbants, mesures optiques",
+    "Fixer acclimatation, zone, heure, température, humidité",
+    "Une mesure de sébum ne prouve pas la guérison de l'acné",
+    "Brillance et texture ne décrivent pas la même chose"
+   ],
+   "size": 17,
+   "note": "Sections 4.2 et 4.3 du texte.",
+   "notes": "Un produit peut paraître « moins gras » sans changer le sébum de surface."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 3 : variation sans témoin (fictif)",
+   "bullets": [
+    "1,20 µg/cm² à T0 ; 0,95 µg/cm² à T1",
+    "Variation : −0,25 µg/cm², soit −20,8 %",
+    "Calcul exact, mais aucune conclusion sans témoin",
+    "Témoin : même zone, même instant, mêmes conditions"
+   ],
+   "size": 17,
+   "note": "Section 4.5 du texte. Valeurs fictives.",
+   "notes": "Un calcul correct ne rend pas une comparaison valable."
+  },
+  {
+   "type": "bullets",
+   "title": "Protocole pilote : décider avant de mesurer",
+   "bullets": [
+    "Objectif en une phrase ; méthode et validation",
+    "Témoin ; critère d'arrêt ou de réorientation",
+    "Rapport incluant les valeurs défavorables",
+    "Un résultat sous le seuil conclut à l'absence d'effet mesurable"
+   ],
+   "size": 17,
+   "note": "Section 4.7 du texte.",
+   "notes": "Écrire le critère avant le premier relevé."
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Atelier",
+   "subtitle": "Relier une cible à une mesure",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Atelier · Quatre cartes, trois catégories",
+   "headers": [
+    "Carte de brief",
+    "Catégorie probable",
+    "Reformulation prudente"
+   ],
+   "rows": [
+    [
+     "Brillance en milieu de journée",
+     "Objectif d'apparence",
+     "Brillance instrumentale, témoin"
+    ],
+    [
+     "Comédons",
+     "Description de lésion",
+     "« Aspect des pores visibles », démontré"
+    ],
+    [
+     "Papules douloureuses",
+     "Signe à avis médical",
+     "Hors cadre ; orientation"
+    ],
+    [
+     "Irritation après plusieurs actifs",
+     "Situation à signaler",
+     "Pas de nouvelle formule"
+    ]
+   ],
+   "size": 13,
+   "note": "Section 5.2 du texte. Corrigé indicatif, à discuter.",
+   "notes": "La correction insiste sur la prudence."
+  },
+  {
+   "type": "bullets",
+   "title": "Dix erreurs fréquentes (extrait)",
+   "bullets": [
+    "Confondre l'acné avec une lésion isolée",
+    "Attribuer la cause à la bactérie seule",
+    "Lire le sébum comme indicateur de guérison",
+    "Oublier le témoin ; tirer une conclusion d'un comptage unique",
+    "Présenter un résultat d'ingrédient comme résultat du produit fini"
+   ],
+   "size": 16,
+   "note": "Section 6 du texte : dix erreurs avec correction.",
+   "notes": "Demander au groupe d'en choisir deux et de proposer la correction."
+  },
+  {
+   "type": "bullets",
+   "title": "Limites de cette partie",
+   "bullets": [
+    "Pas de traitements, posologies ni effets indésirables",
+    "Pas de contre-indications ni de populations particulières",
+    "Pas de méthode de diagnostic",
+    "Pas de choix d'ingrédient : objet de la partie 02"
+   ],
+   "size": 18,
+   "note": "Section 11 du texte.",
+   "notes": "Rappeler la frontière avant la question des ingrédients."
+  },
+  {
+   "type": "bullets",
+   "title": "Sources à vérifier",
+   "bullets": [
+    "Williams et coll., Lancet 2012 ; doi 10.1016/S0140-6736(11)60321-8",
+    "Scholz et Kilian, 2016 : pages à compléter",
+    "Picardo et coll., 2009 : pagination à compléter",
+    "Règlements 1223/2009 (art. 2) et 655/2013 ; ASTM D523 : édition à vérifier"
+   ],
+   "size": 16,
+   "note": "Section « Sources et points à vérifier » du texte.",
+   "notes": "Les points à vérifier doivent être clos avant publication."
+  },
+  {
+   "type": "end",
+   "title": "Merci",
+   "subtitle": "Partie 01 : vocabulaire, limites, preuves",
+   "notes": ""
+  }
+ ]
+}
