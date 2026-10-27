@@ -61,7 +61,7 @@ Un groupe veut vérifier la fraction non ionisée à pH 3, avec un pKa de 2,97.
 - Fraction non ionisée : 1 ÷ (1 + 1,072) = 1 ÷ 2,072 ≈ 0,483, soit 48,3 %.
 - Fraction ionisée : 100 − 48,3 = 51,7 %.
 
-**Lecture.** À pH 3, la moitié environ de l'acide est sous forme non ionisée. Ce résultat est sensible au pKa : un pKa à 3,20 donnerait une fraction non ionisée nettement plus faible à pH 3. C'est la raison pour laquelle la source du pKa doit être notée.
+**Lecture.** À pH 3, la moitié environ de l'acide est sous forme non ionisée. Ce résultat est sensible au pKa : un pKa à 3,20 donnerait une fraction non ionisée nettement plus élevée à pH 3 (≈ 61 % au lieu de 48 %), car le pH est alors plus proche du pKa. C'est la raison pour laquelle la source du pKa doit être notée.
 
 ### 1.4 Calcul 2 : vérifier une valeur à pH 4 (fictif)
 
