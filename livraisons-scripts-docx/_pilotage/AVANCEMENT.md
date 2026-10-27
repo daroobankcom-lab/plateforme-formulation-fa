@@ -488,3 +488,10 @@ Ordre : FR de chaque partie, validation du FR, puis FA, décks et PPTX. Formatio
 - **Points à vérifier avant publication externe (P02)** : pression de vapeur (0,04 et 0,08 Pa) et point d'éclair 135 °C du L19 ; indice de réfraction 1,434 du L19 ; CAS 64741-76-0 ; plages de spécification du CoA HEO (table 4) ; libellé en vigueur de l'entrée 875 ; année et pages du CIR méthicones 2003 (réf. 17) ; CAS de l'HEO (trois valeurs citées) ; composition détaillée de la fiche fournisseur HEO (réf. 10).
 - **Écart P02 FR** : 22,6 p., sous la cible de 26 p. pour 1 h 15 ; accepté à la validation FR.
 - Reste F10 : P03 à P08 (FR puis validation, FA, décks, PPTX).
+
+### F10 P03 — Quatre mélanges sensoriels à partir de trois matières
+
+- **F10 P03 FR** (en attente de validation) : texte complet, sections 1 à 16 avec sous-sections 3.1, 4.1, 4.2, 5.1, 6.5, 7.4, 7.5, 8.2, 9.1, 10.2, 10.3, 11.1, 12.2, 12.3, 13.1, glossaire complémentaire. Source `sources/Formation-10/F10-Partie-03-Quatre-Melanges-Sensoriels-FR.md`, DOCX `enrichi-21p/Formation-10/FR/` : **7 280 mots, 21,3 p.** (minimum 21 p. pour 1 h ; cible 26 p. non atteinte).
+- Quatre mélanges à phase de 12 g : A (100 % diméthicone), B (100 % alcane L15), C (L19 + HEO, 50/50), D (tiers). Densités idéales 0,965 / 0,785 / 0,819 / 0,862 g/cm³ (hypothèse de mélange idéal, à vérifier). Toutes les données de panel de la partie sont **fictives** et étiquetées comme telles.
+- **Points à vérifier avant publication** : références 18 à 20 (ISO 4121:2023, ISO 5492:2008, méthode de test de données appariées) ; statut et année exacts ; quantité d'application de 0,10 g (valeur pédagogique, à fixer par le protocole) ; hypothèses du tableau 5 et de la matrice 5 bis (à confirmer par panel).
+- FA P03 : non commencé, en attente de la validation du FR.
