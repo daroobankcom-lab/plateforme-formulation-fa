@@ -1,0 +1,347 @@
+{
+ "rtl": false,
+ "formation": "Formation 09 — Mousses galéniques et systèmes moussants",
+ "footer": "Formation 09 · Partie 03 · Concevoir trois bases moussantes",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Concevoir trois bases moussantes",
+   "subtitle": "SCAA seul, glucoside seul, mélange 70 / 30",
+   "meta": "Partie 03 de 08 · 1 h · exemples pédagogiques, données simulées",
+   "notes": "Annoncer : nous construisons un plan d'essai, pas un produit. Les chiffres sont des exemples. Cible de 6 % d'actif : un exercice de calcul."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette heure doit vous donner",
+   "bullets": [
+    "Définir une comparaison équitable de trois bases",
+    "Fermer le bilan de formule, eau comprise",
+    "Calculer trois prototypes et un lot de 250 g",
+    "Écrire une prédiction et des critères avant la mesure"
+   ],
+   "size": 18,
+   "note": "Plan : architecture, bilan, trois prototypes, calculs, cas, pièges, exercices.",
+   "notes": "Demander : que faut-il fixer pour que deux mousses se comparent ?"
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Architecture",
+   "subtitle": "Quelle question on pose",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Deux questions, deux comparaisons",
+   "headers": [
+    "Question",
+    "Ce qui est fixé",
+    "Limite"
+   ],
+   "rows": [
+    [
+     "Q1 : actif total constant",
+     "6 % d'actif tensioactif",
+     "Pas la concentration d'emploi"
+    ],
+    [
+     "Q2 : concentration d'emploi",
+     "Concentration de chaque produit",
+     "Les écarts de concentration faussent"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 2.2 du texte.",
+   "notes": "Cette partie travaille Q1. Pour une décision de formulation, il faudra revenir à Q2."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce qui doit être identique",
+   "bullets": [
+    "Quantité totale (100 g) et actif total (6 g)",
+    "Eau de dilution et sa dureté (25 °f)",
+    "pH cible 6,5 et même ajusteur",
+    "Protocole de mousse, conservateur, température"
+   ],
+   "size": 17,
+   "note": "Section 2.4 du texte.",
+   "notes": "Un seul élément différent (eau, pH) rend la comparaison de mousse non interprétable."
+  },
+  {
+   "type": "bullets",
+   "title": "Prédire avant de mesurer",
+   "bullets": [
+    "Mousse initiale : qui forme le plus vite ?",
+    "Mousse à 5 minutes : qui tient ?",
+    "Eau dure : qui perd le plus ?"
+   ],
+   "size": 18,
+   "note": "Section 2.5 du texte.",
+   "notes": "Une prédiction écrite avant l'essai protège contre l'interprétation après coup."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Bilan de formule",
+   "subtitle": "Eau par différence",
+   "notes": ""
+  },
+  {
+   "type": "quote",
+   "text": "eau = 100 % − somme des autres matières",
+   "source": "Toutes les matières listées : tensioactifs, conservateur, ajusteur, aloe si présent",
+   "notes": "Si une matière est oubliée, l'eau est surestimée et le bilan paraît fermé à tort."
+  },
+  {
+   "type": "table",
+   "title": "Bilan de référence (exemple, 100 g)",
+   "headers": [
+    "Matière",
+    "Masse commerciale",
+    "Actif tensioactif"
+   ],
+   "rows": [
+    [
+     "SCAA (30 %)",
+     "20,0 g",
+     "6,0 g"
+    ],
+    [
+     "Conservateur (exemple)",
+     "1,0 g",
+     "0 g"
+    ],
+    [
+     "Ajusteur de pH (noté)",
+     "0,5 g (exemple)",
+     "0 g"
+    ],
+    [
+     "Eau",
+     "78,5 g",
+     "0 g"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 5.2 du texte (prototype A).",
+   "notes": "Le conservateur entre dans la masse, pas dans l'actif tensioactif."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Trois prototypes",
+   "subtitle": "A, B, C",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Calcul de la matière commerciale",
+   "headers": [
+    "Prototype",
+    "Actif visé",
+    "Calcul",
+    "Masse commerciale"
+   ],
+   "rows": [
+    [
+     "A : SCAA seul",
+     "6,0 g",
+     "6,0 ÷ 0,30",
+     "20,0 g"
+    ],
+    [
+     "B : glucoside seul",
+     "6,0 g",
+     "6,0 ÷ 0,60",
+     "10,0 g"
+    ],
+    [
+     "C : 70 / 30",
+     "4,2 + 1,8 g",
+     "4,2 ÷ 0,30 ; 1,8 ÷ 0,60",
+     "14,0 g + 3,0 g"
+    ]
+   ],
+   "size": 15,
+   "note": "Sections 5 à 7 du texte.",
+   "notes": "Demander au groupe de vérifier : 14,0 × 0,30 = 4,2 g et 3,0 × 0,60 = 1,8 g."
+  },
+  {
+   "type": "table",
+   "title": "Tableau comparatif (100 g)",
+   "headers": [
+    "Critère",
+    "A (SCAA)",
+    "B (glucoside)",
+    "C (70 / 30)"
+   ],
+   "rows": [
+    [
+     "Actif tensioactif",
+     "6,0 g",
+     "6,0 g",
+     "6,0 g"
+    ],
+    [
+     "Masse tensioactifs",
+     "20,0 g",
+     "10,0 g",
+     "17,0 g"
+    ],
+    [
+     "Eau (sans aloe)",
+     "78,5 g",
+     "88,5 g",
+     "81,5 g"
+    ],
+    [
+     "Point de vigilance",
+     "Eau dure, pH",
+     "Trouble à froid",
+     "Interaction"
+    ]
+   ],
+   "size": 14,
+   "note": "Section 8 du texte.",
+   "notes": "Même actif, masses et eau différentes : chaque écart doit être noté."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Calculs",
+   "subtitle": "Erreur, lot, dureté",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Une erreur de fraction se propage",
+   "bullets": [
+    "Fiche à 28 % au lieu de 30 % pour 20,0 g : −6,7 % d'actif",
+    "Fiche à 32 % : +6,7 % d'actif",
+    "Deux points de fraction = 6,7 % sur le résultat"
+   ],
+   "size": 18,
+   "note": "Section 9.1 du texte.",
+   "notes": "Demander : quelle fiche faut-il demander avant de peser ?"
+  },
+  {
+   "type": "table",
+   "title": "Lot de 250 g à 6 % d'actif",
+   "headers": [
+    "Prototype",
+    "Actif requis",
+    "Masse commerciale",
+    "Contrôle"
+   ],
+   "rows": [
+    [
+     "A",
+     "15,0 g",
+     "50,0 g SCAA",
+     "50,0 × 0,30 = 15,0 g"
+    ],
+    [
+     "B",
+     "15,0 g",
+     "25,0 g glucoside",
+     "25,0 × 0,60 = 15,0 g"
+    ],
+    [
+     "C",
+     "10,5 + 4,5 g",
+     "35,0 g + 7,5 g",
+     "10,5 + 4,5 = 15,0 g"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 9.4 et 10.2 du texte.",
+   "notes": "La matière active sert à la comparaison ; la masse commerciale sert à la pesée."
+  },
+  {
+   "type": "quote",
+   "text": "25 °f = 250 mg/L de CaCO₃",
+   "source": "Définition usuelle (1 °f = 10 mg/L de CaCO₃), à confirmer par la norme de l'eau d'essai",
+   "notes": "Une eau de dureté non précisée rend le protocole non reproductible."
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Pièges et sécurité",
+   "subtitle": "Ce qu'il ne faut pas faire",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Dix pièges fréquents",
+   "bullets": [
+    "Comparer des masses commerciales au lieu de l'actif",
+    "Mettre le conservateur dans le total tensioactif",
+    "Changer d'eau ou de pH entre deux essais",
+    "Conclure sur une seule mesure",
+    "Recopier 6 % comme une recommandation"
+   ],
+   "size": 16,
+   "note": "Section 11 du texte.",
+   "notes": "Choisir un piège et le mettre en situation en binôme."
+  },
+  {
+   "type": "bullets",
+   "title": "Sécurité et limite de l'essai",
+   "bullets": [
+    "Lire la fiche de sécurité avant la pesée",
+    "Conservateur : réglementation (règlement 1223/2009, annexe V à vérifier)",
+    "Prototypes non destinés à être appliqués sur une personne",
+    "Un essai de mousse ne mesure pas la douceur"
+   ],
+   "size": 16,
+   "note": "Sections 12.1 à 12.4 du texte.",
+   "notes": "Rappeler : une allégation de douceur exige d'autres méthodes et autorisations."
+  },
+  {
+   "type": "section",
+   "num": "06",
+   "title": "Activité",
+   "subtitle": "12 minutes en binôme",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Activité guidée",
+   "bullets": [
+    "Calculer les masses A et B pour 250 g",
+    "Calculer C et vérifier l'actif (15,0 g)",
+    "Écart de matière active si fiche à 28 % : 6,7 %",
+    "Citer deux éléments identiques entre les trois prototypes"
+   ],
+   "size": 17,
+   "note": "Section 13 du texte. Réponses attendues dans le texte.",
+   "notes": "Chaque binôme dit une phrase : ce qui peut fausser la comparaison."
+  },
+  {
+   "type": "section",
+   "num": "07",
+   "title": "Synthèse",
+   "subtitle": "Ce qu'il faut retenir",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Retenir",
+   "bullets": [
+    "Comparaison équitable : actif, eau, pH, conservateur, méthode",
+    "Calcul sur l'actif, puis traduction en masse commerciale",
+    "Eau par différence, après liste complète",
+    "Aucune conclusion avant mesure et répétition"
+   ],
+   "size": 18,
+   "note": "Pont vers la partie 04 : fabrication, pH et viscosité.",
+   "notes": "Question finale : quelle mesure manquerait pour choisir un prototype ?"
+  },
+  {
+   "type": "end",
+   "title": "Trois phrases à retenir",
+   "subtitle": "Fixez ce qui doit être identique. Calculez l'actif. Ne concluez qu'après répétition.",
+   "notes": ""
+  }
+ ]
+}
