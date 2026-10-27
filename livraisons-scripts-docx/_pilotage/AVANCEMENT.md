@@ -432,3 +432,4 @@ Notes :
 - F08 P08 FA terminée : texte 108 933 caractères (41,9 p.), annexes AE (abréviations) et AF (modèle de décision) ajoutées ; DOCX FA reconstruit. Deck FA (25 diapositives) et PPTX FA (0 alerte) à jour pour la version précédente du texte (le deck ne reprend pas les corrections de contenu).
 - F09 : plan d'enrichissement créé (sources/Formation-09/PLAN-F09.md). Huit parties de 1 h, cible 21 p. chacune. Aucune partie enrichie encore. Début : partie 01 FR.
 - F09 P01 FR : rédigée (sources/Formation-09/F09-Partie-01-Mousse-Interfaces-Foamabilite-Nettoyage-FR.md ; DOCX enrichi-21p/Formation-09/FR/). Sections 1 à 19, ≈ 21 p. Références : ASTM D1173 et ISO 696 vérifiées ; Ross & Miles 1941, Rosen & Kunjappu 2012, Exerowa & Kruglyakov 1998 à vérifier (marqués).
+- F09 P01 FA : traduction complète + annexes FA-only (ض, آ à ش), 20,9 p. DOCX enrichi-21p/Formation-09/FA/. Source : sources/Formation-09/F09-Partie-01-...-FA.md.
