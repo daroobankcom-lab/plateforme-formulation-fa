@@ -34,6 +34,7 @@ const VERIFIE_LE = new Date().toISOString();
 const LIBRE = "آزاد";
 const PRIS = "ثبت‌شده";
 const RESERVE = "رزرو/غیرقابل ثبت";
+const CONDITIONNEL = "مشروط/رزرو";
 const INCONNU = "نامشخص";
 
 /* ------------------------------------------------------------------ outils */
@@ -155,6 +156,11 @@ function interpreterIrnic(texte) {
   if (/ERROR:101:\s*no entries found/i.test(texte)) {
     return { statut: LIBRE, detail: "ERROR:101: no entries found" };
   }
+  // Certains noms existent dans la base IRNIC sans être attribués : ils sont
+  // réservés (ou soumis à conditions, ex. noms proches d'une banque).
+  if (/only available for registration under certain conditions/i.test(texte)) {
+    return { statut: CONDITIONNEL, detail: "This domain is only available for registration under certain conditions (réservé IRNIC)" };
+  }
   if (/not available for registration/i.test(texte)) {
     return { statut: RESERVE, detail: "not available for registration (réservé IRNIC)" };
   }
@@ -174,7 +180,7 @@ async function verifierIr(candidat) {
 
   let trouve = reponse.body ? interpreterIrnic(reponse.body) : null;
   let source = "WHOIS web IRNIC";
-  let extrait = reponse.body.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 400);
+  let extrait = reponse.body.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 2500);
 
   if (!trouve) {
     try {
@@ -182,7 +188,7 @@ async function verifierIr(candidat) {
       trouve = interpreterIrnic(brut);
       if (trouve) {
         source = "WHOIS port 43 whois.nic.ir";
-        extrait = brut.replace(/\s+/g, " ").trim().slice(0, 400);
+        extrait = brut.replace(/\s+/g, " ").trim().slice(0, 2500);
       }
     } catch (error) {
       extrait += ` | repli 43: ${String(error?.message || error)}`;
@@ -211,7 +217,7 @@ async function verifierIr(candidat) {
 function scoreFinal(candidat, com, ir) {
   let s = Number(candidat.score_editorial) || 3;
   if (com.statut === LIBRE) s += 2; else if (com.statut === PRIS) s -= 2;
-  if (ir.statut === LIBRE) s += 1; else if (ir.statut === PRIS) s -= 1;
+  if (ir.statut === LIBRE) s += 1; else if ([PRIS, RESERVE, CONDITIONNEL].includes(ir.statut)) s -= 1;
   if (com.statut === LIBRE && ir.statut === LIBRE) s += 1;
   if (candidat.longueur > 12) s -= 1;
   if (/formul|noskhe|dastoor|krem|poost|dars|maharat/.test(candidat.latin)) s += 0.5;
@@ -242,7 +248,7 @@ const comResults = await mapLimit(candidats, 4, verifierCom, 220);
 console.log(`  .com : ${comResults.filter((r) => r.statut === LIBRE).length} libres, ${comResults.filter((r) => r.statut === PRIS).length} pris, ${comResults.filter((r) => r.statut === INCONNU).length} incertains`);
 
 const irResults = await mapLimit(candidats, 4, verifierIr, 250);
-console.log(`  .ir  : ${irResults.filter((r) => r.statut === LIBRE).length} libres, ${irResults.filter((r) => r.statut === PRIS).length} pris, ${irResults.filter((r) => r.statut === RESERVE).length} réservés, ${irResults.filter((r) => r.statut === INCONNU).length} incertains`);
+console.log(`  .ir  : ${irResults.filter((r) => r.statut === LIBRE).length} libres, ${irResults.filter((r) => r.statut === PRIS).length} pris, ${irResults.filter((r) => [RESERVE, CONDITIONNEL].includes(r.statut)).length} réservés/conditionnels, ${irResults.filter((r) => r.statut === INCONNU).length} incertains`);
 
 const rows = candidats.map((c, i) => {
   const com = comResults[i] || {};
