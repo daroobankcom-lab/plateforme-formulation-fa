@@ -70,7 +70,7 @@
 
 سپر + کتاب + قطره — ترکیب آموزش و فرمولاسیون. سبز و بنفش.
 
-![اتود 06 امblem](apercu/06-emblem.png)
+![اتود 06 امبلم](apercu/06-emblem.png)
 
 [SVG](apercu/06-emblem.svg) · [PNG](apercu/06-emblem.png) · [favicon](apercu/06-emblem-favicon.svg)
 
