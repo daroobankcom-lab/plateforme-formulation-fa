@@ -467,3 +467,11 @@ Notes :
 - F09 P08 FA : traduction complète des sections 1 à 20 et annexes FA-only (cinq annexes : برگه‌ی مرجع پرشده, ارزیابی تغییر, جدول تبدیل‌ها, گزارش انتقال, نقشه‌ی زمانی, روش‌شناسی ; puis فیش دسته، تحلیل E1–E3، الگوی گزارش، ماتریس خطر، واژگان، پرسش‌های مربی، پروتکل دمای پایان افزودن، بررسی گزینه‌ها). Source `sources/Formation-09/F09-Partie-08-Cas-Industriel-Diagnostic-Evaluation-FA.md`, DOCX FA `enrichi-21p/Formation-09/FA/`. **Mise à niveau : 21,0 p. au build** par ajout d'annexes substantielles FA-only : ظ (étude de stabilité simulée à 5, 25 et 40 °C, avec calculs, décision et limites) et ع (exercice d'analyse de dépôt incomplet, avec corrigé et note formateur).
 - F09 P08 : decks FR et FA (30 diapositives chacun, `outils/decks_f09_p08.py`), PPTX `presentations/F09-Partie-08-Cas-Industriel-Diagnostic-Evaluation-FR.pptx` et `-FA.pptx`, 0 alerte. À vérifier avant usage externe : ISO 22716:2007 (contenu), 1223/2009 (articles sur l'évaluation de sécurité), requirements de stabilité (protocole séparé).
 - F09 : **P01 à P08 rédigées (FR et FA) à 21 p. au build.** Reste à faire : validation des lots F09 ; vérification des sources externes listées ci-dessus ; decks P08 à régénérer si le texte FA est modifié.
+
+## Formation 10 — Silicones et émollients volatils (10 h, 8 parties de 1 h 15, cible 26 p. par partie)
+
+Ordre : FR de chaque partie, validation du FR, puis FA, décks et PPTX. Formation 09 terminée (huit parties FR et FA, décks et PPTX, dont P08 FA à 21,0 p.).
+
+- F10 P01 FR : texte de 8 842 mots, DOCX de 25,9 p. (cible 26), sources dans `_pilotage/sources/Formation-10/F10-Partie-01-Films-Silicones-Volatilite-Sensoriel-FR.md`, DOCX dans `enrichi-21p/Formation-10/FR/`. Sources vérifiées pour les chiffres du D5 (SCCS/1549/15, Mackay et al. 2015, ECHA, Health Canada) et pour les données de viscosité et de masse volumique des diméthicones (The Cosmetic Chemist). Marqueurs « À DOCUMENTER » : 6 (ISO 13299, texte réglementaire D4/D5/D6, année CIR, numéros de normes de caractérisation, auteurs de l'article d'évaporation).
+- Reste F10 : P01 FA, décks et PPTX de P01 ; P02 à P08 FR puis FA, décks, PPTX.
+- Statut F09 P08 : complet (FR et FA, décks FR/FA 30 diapositives, PPTX 0 alerte, DOCX FA 21,0 p.), vérifié au 27/10/2026.
