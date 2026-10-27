@@ -498,3 +498,10 @@ Ordre : FR de chaque partie, validation du FR, puis FA, décks et PPTX. Formatio
 - **F10 P03 décks** : `sources/Formation-10/F10-Partie-03-deck-{FR,FA}.json` (générateur `outils/decks_f10_p03.py`) ; PPTX `presentations/F10-Partie-03-Quatre-Melanges-Sensoriels-{FR,FA}.pptx`, 42 diapositives chacun, 0 alerte (FA en RTL).
 - Corrections relevées en relisant le FR : texte persan parasite retiré de la section 7.1.
 - Point ouvert : la densité de B (0,785 g/cm³) est celle de l'alcane L19 ; la densité du L15 n'est pas donnée dans la partie 02. Le calcul de B utilise donc une valeur à confirmer (ou à remplacer par la fiche du L15).
+
+### F10 P04 — Incorporer les émollients dans une émulsion O/E et E/H
+
+- **F10 P04 FR** (en attente de validation) : 16 sections, dont 2.1, 3.1, 3.2, 4.1, 5.1 à 5.3, 6.1, 7.1, 8.1 à 8.3, 9.1 à 9.3, 10.1, 11, 12.1 à 12.3, 13.1, 13.2, glossaire, bibliographie. Source `sources/Formation-10/F10-Partie-04-Incorporation-Emollients-OW-WO-FR.md`, DOCX `enrichi-21p/Formation-10/FR/` : **7 250 mots, 21,2 p.**
+- Sources vérifiées : règlement (UE) 2024/1328, entrée 70 de l'annexe XVII (D4, D5, D6 à 0,1 %) ; dates d'application D4/D5 en rinçage (31 janvier 2020) et sans rinçage (6 juin 2027) selon les analyses publiées, à confirmer sur le texte officiel ; HLB de Griffin (1949) et plages d'usage E/H (3–6) et O/E (8–16).
+- Points à vérifier : pagination exacte de Griffin 1949 ; plages de températures (70–75 °C) et de phase grasse (5–30 % O/E, 20–60 % E/H) présentées comme ordres de grandeur ; valeurs de HLB requis non reprises ; données de stabilité entièrement fictives et étiquetées.
+- FA P04 et décks : non commencés, en attente de la validation du FR.
