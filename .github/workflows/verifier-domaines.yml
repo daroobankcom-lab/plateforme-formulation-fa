@@ -8,8 +8,10 @@ on:
   workflow_dispatch:
   push:
     paths:
+      # Un nouveau lot de candidats déclenche la vérification. Les modifications
+      # du script/rapport seules ne relancent pas 200 requêtes inutilement :
+      # utiliser « Run workflow » (workflow_dispatch) dans ce cas.
       - 'docs/domaines/candidats-*.json'
-      - 'scripts/verifier-domaines.mjs'
 
 permissions:
   contents: write

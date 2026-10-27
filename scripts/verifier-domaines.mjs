@@ -233,34 +233,15 @@ function csvCell(value) {
 
 function toCsv(rows, columns) {
   return "\uFEFF" + [columns.map((c) => csvCell(c.titre)).join(",")]
-    .concat(rows.map((row) => columns.map((c) => csvCell(c.get(row))).join(",")))
+    .concat(rows.map((row, i) => columns.map((c) => csvCell(c.get(row, i))).join(",")))
     .join("\r\n") + "\r\n";
 }
 
 /* -------------------------------------------------------------------- main */
 
+const FROM_JSON = process.argv.includes("--from-json");
 const source = JSON.parse(await fs.readFile(path.join(ROOT, INPUT), "utf8"));
 const candidats = source.candidats;
-console.log(`Vérification de ${candidats.length} candidats — .com (RDAP Verisign) + .ir (WHOIS IRNIC)`);
-console.log(`Horodatage UTC : ${VERIFIE_LE}`);
-
-const comResults = await mapLimit(candidats, 4, verifierCom, 220);
-console.log(`  .com : ${comResults.filter((r) => r.statut === LIBRE).length} libres, ${comResults.filter((r) => r.statut === PRIS).length} pris, ${comResults.filter((r) => r.statut === INCONNU).length} incertains`);
-
-const irResults = await mapLimit(candidats, 4, verifierIr, 250);
-console.log(`  .ir  : ${irResults.filter((r) => r.statut === LIBRE).length} libres, ${irResults.filter((r) => r.statut === PRIS).length} pris, ${irResults.filter((r) => [RESERVE, CONDITIONNEL].includes(r.statut)).length} réservés/conditionnels, ${irResults.filter((r) => r.statut === INCONNU).length} incertains`);
-
-const rows = candidats.map((c, i) => {
-  const com = comResults[i] || {};
-  const ir = irResults[i] || {};
-  return {
-    ...c,
-    com: { ...com, preuve: com.preuve || `https://rdap.verisign.com/com/v1/domain/${c.domain_com}` },
-    ir: { ...ir, preuve: ir.preuve || `https://whois.nic.ir/WHOIS?name=${c.domain_ir}` },
-    priorite: scoreFinal(c, com, ir),
-    verifie_le: VERIFIE_LE,
-  };
-}).sort((a, b) => b.priorite - a.priorite || a.id - b.id);
 
 const columns = [
   { titre: "رتبه", get: (r, i) => i + 1 },
@@ -286,17 +267,51 @@ const columns = [
   { titre: "زمان استعلام (UTC)", get: (r) => r.verifie_le },
 ];
 
+let rows;
+let horodatage = VERIFIE_LE;
+
+if (FROM_JSON) {
+  // Mode hors-ligne : reconstruit uniquement le CSV depuis le dernier JSON.
+  const precedent = JSON.parse(await fs.readFile(OUT_JSON, "utf8"));
+  rows = precedent.resultats;
+  horodatage = precedent.verifie_le;
+  console.log(`Reconstruction du CSV depuis ${path.relative(ROOT, OUT_JSON)} (${rows.length} lignes, sans nouvel appel réseau).`);
+} else {
+  console.log(`Vérification de ${candidats.length} candidats — .com (RDAP Verisign) + .ir (WHOIS IRNIC)`);
+  console.log(`Horodatage UTC : ${VERIFIE_LE}`);
+
+  const comResults = await mapLimit(candidats, 4, verifierCom, 220);
+  console.log(`  .com : ${comResults.filter((r) => r.statut === LIBRE).length} libres, ${comResults.filter((r) => r.statut === PRIS).length} pris, ${comResults.filter((r) => r.statut === INCONNU).length} incertains`);
+
+  const irResults = await mapLimit(candidats, 4, verifierIr, 250);
+  console.log(`  .ir  : ${irResults.filter((r) => r.statut === LIBRE).length} libres, ${irResults.filter((r) => r.statut === PRIS).length} pris, ${irResults.filter((r) => [RESERVE, CONDITIONNEL].includes(r.statut)).length} réservés/conditionnels, ${irResults.filter((r) => r.statut === INCONNU).length} incertains`);
+
+  rows = candidats.map((c, i) => {
+    const com = comResults[i] || {};
+    const ir = irResults[i] || {};
+    return {
+      ...c,
+      com: { ...com, preuve: com.preuve || `https://rdap.verisign.com/com/v1/domain/${c.domain_com}` },
+      ir: { ...ir, preuve: ir.preuve || `https://whois.nic.ir/WHOIS?name=${c.domain_ir}` },
+      priorite: scoreFinal(c, com, ir),
+      verifie_le: VERIFIE_LE,
+    };
+  }).sort((a, b) => b.priorite - a.priorite || a.id - b.id);
+}
+
 await fs.mkdir(path.join(ROOT, "docs/domaines"), { recursive: true });
 await fs.writeFile(OUT_CSV, toCsv(rows, columns), "utf8");
-await fs.writeFile(OUT_JSON, JSON.stringify({
-  verifie_le: VERIFIE_LE,
-  methode: {
-    com: "RDAP registre Verisign — 404 = libre, 200 = enregistré",
-    ir: "WHOIS officiel IRNIC (web, repli port 43, repli DNS)",
-    limites: "Disponibilité indicative à l'instant T ; confirmer au moment de l'achat chez le registrar, et vérifier la marque déposée (classes 3 et 41).",
-  },
-  resultats: rows,
-}, null, 2) + "\n", "utf8");
+if (!FROM_JSON) {
+  await fs.writeFile(OUT_JSON, JSON.stringify({
+    verifie_le: horodatage,
+    methode: {
+      com: "RDAP registre Verisign — 404 = libre, 200 = enregistré",
+      ir: "WHOIS officiel IRNIC (web, repli port 43, repli DNS)",
+      limites: "Disponibilité indicative à l'instant T ; confirmer au moment de l'achat chez le registrar, et vérifier la marque déposée (classes 3 et 41).",
+    },
+    resultats: rows,
+  }, null, 2) + "\n", "utf8");
+}
 
 console.log("\nTop 15 :");
 rows.slice(0, 15).forEach((r, i) => {

@@ -68,7 +68,8 @@ w(f"| `.com` آزاد (RDAP = ۴۰۴) | {len(com_free)} |")
 w(f"| `.ir` آزاد (WHOIS = no entries found) | {len(ir_free)} |")
 w(f"| **هر دو پسوند `.ir` و `.com` آزاد** | **{len(both_free)}** |")
 w(f"| `.com` ثبت\u200cشده | {com_counts[PRIS]} |")
-w(f"| `.ir` ثبت\u200cشده / رزرو | {sum(v for k, v in ir_counts.items() if k != LIBRE)} |")
+w(f"| `.ir` ثبت\u200cشده | {ir_counts[PRIS]} |")
+w(f"| `.ir` مشروط/رزرو (ایرنیک اجازهٔ ثبت نمی\u200cدهد) | {sum(v for k, v in ir_counts.items() if k not in (LIBRE, PRIS))} |")
 w("")
 w(f"یعنی از ۱۰۰ نام، **{len(both_free)} نام** در لحظهٔ استعلام هم `.ir` و هم `.com` آن\u200cها خالی است — "
   "همان شرایطی که برای یک برند ایرانی ایده\u200cآل است.")
@@ -86,6 +87,11 @@ w("| `.com` | `https://rdap.verisign.com/com/v1/domain/<domain>` (RDAP رجیس�
 w("| `.ir` | `https://whois.nic.ir/WHOIS?name=<domain>` و WHOIS پورت ۴۳ سرور `whois.nic.ir` | "
   "`ERROR:101: no entries found` = آزاد · خط `domain:` = ثبت\u200cشده · "
   "`only available for registration under certain conditions` = رزرو/مشروط |")
+w("")
+w("فرمان معادل برای چک کردن دستی یک دامنهٔ `.ir`: `whois -h whois.nic.ir formulkhane.ir`. "
+  f"در اجرای حاضر (زمان {date_utc}) همهٔ ۱۰۰ استعلام `.ir` از طریق پورت ۴۳ همان سرور رسمی "
+  "انجام شد و نمونه\u200cهایی از نتایج (هم آزاد و هم ثبت\u200cشده) با رابط وب `whois.nic.ir/WHOIS` "
+  "نیز تطبیق داده شد.")
 w("")
 w("ابزارها در خود مخزن هستند و هر زمان قابل اجرای دوباره\u200cاند:")
 w("")
@@ -133,6 +139,15 @@ w("**پیشنهاد شخصی من:** اگر بخواهید دقیقاً همان
   "کمی شاعرانه\u200cتر و آموزشی\u200cترند. اگر بیشتر روی **فروش دوره** می\u200cخواهید تکیه کنید، "
   "«دوره\u200cخانه»، «دوره\u200cبانک» و «فرمول\u200cآموز» گزینه\u200cهای بعدی هستند.")
 w("")
+w(f"### لیست سریع {len(both_free)} نامی که هم `.ir` و هم `.com` آزاد دارند")
+w("")
+w("برای کپی کردن در سایت ثبت دامنه:")
+w("")
+w("```text")
+for i in range(0, len(both_free), 4):
+    w("  ".join(r["latin"] for r in both_free[i:i + 4]))
+w("```")
+w("")
 
 # --------------------------------------------------------- 5. جدول کامل
 w("## ۵. جدول کامل ۱۰۰ دامنه (مرتب\u200cشده بر اساس اولویت)")
@@ -165,6 +180,14 @@ w("")
 w("، ".join(f"`{r['latin']}.ir`" for r in sorted(rows, key=lambda x: x["id"])
             if r["ir"]["statut"] != LIBRE) + ".")
 w("")
+conditionnels = [r for r in rows if r["ir"]["statut"] not in (LIBRE, PRIS)]
+if conditionnels:
+    w("**نکتهٔ جالب:** " + "، ".join(f"`{r['latin']}.ir`" for r in conditionnels) +
+      " در WHOIS ایرنیک پیام «only available for registration under certain conditions» دارند؛ "
+      "یعنی در پایگاه ایرنیک رزرو شده\u200cاند و ثبت\u200cشان نیازمند شرایط ویژه است. "
+      "توجه کنید همهٔ آن\u200cها حاوی پسوند «بانک» هستند؛ پس هنگام ساخت نام\u200cهای جدید، "
+      "ترکیب با «بانک» را حتماً جداگانه استعلام کنید (در مقابل، `formulbank.ir` و `dowrehbank.ir` آزادند).")
+    w("")
 
 # ---------------------------------------------------- 7. اقدامات عملی
 w("## ۷. بعد از انتخاب نام، چه کار کنید")

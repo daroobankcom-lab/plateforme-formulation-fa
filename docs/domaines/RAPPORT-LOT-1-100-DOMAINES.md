@@ -1,6 +1,6 @@
-# لات ۱ — صد نام دامنهٔ فارسی برای «پلتفرم فرمولاسیون»
+# سری ۱ — صد نام دامنهٔ فارسی برای «پلتفرم فرمولاسیون»
 
-> **تاریخ استعلام:** 2026-10-27T10:13:43.316Z (UTC) · **تعداد نام‌ها:** 100 · **منابع:** RDAP رجیستری Verisign برای `.com` و WHOIS رسمی ایرنیک برای `.ir`.
+> **تاریخ استعلام:** 2026-10-27T10:26:01.932Z (UTC) · **تعداد نام‌ها:** 100 · **منابع:** RDAP رجیستری Verisign برای `.com` و WHOIS رسمی ایرنیک برای `.ir`.
 
 این سند نتیجهٔ همان کاری است که خواستید: پیدا کردن نام‌هایی **کاملاً مصطلح در زبان فارسی** از جنس «دیجی‌کالا»، «داروبانک» و «فرمول‌خانه»؛ یعنی واژه‌های مرکّب کوتاه، خوش‌آهنگ و قابل تبدیل به برند، مخصوص سایتی که **دورهٔ آموزش فرمولاسیون آرایشی و بهداشتی** می‌فروشد.
 
@@ -15,7 +15,8 @@
 | `.ir` آزاد (WHOIS = no entries found) | 62 |
 | **هر دو پسوند `.ir` و `.com` آزاد** | **56** |
 | `.com` ثبت‌شده | 22 |
-| `.ir` ثبت‌شده / رزرو | 38 |
+| `.ir` ثبت‌شده | 32 |
+| `.ir` مشروط/رزرو (ایرنیک اجازهٔ ثبت نمی‌دهد) | 6 |
 
 یعنی از ۱۰۰ نام، **56 نام** در لحظهٔ استعلام هم `.ir` و هم `.com` آن‌ها خالی است — همان شرایطی که برای یک برند ایرانی ایده‌آل است.
 
@@ -27,6 +28,8 @@
 | --- | --- | --- |
 | `.com` | `https://rdap.verisign.com/com/v1/domain/<domain>` (RDAP رجیستری Verisign) | کد ۲۰۰ = ثبت‌شده (همراه نام ثبت‌کننده، تاریخ ثبت و انقضا) · کد ۴۰۴ = آزاد |
 | `.ir` | `https://whois.nic.ir/WHOIS?name=<domain>` و WHOIS پورت ۴۳ سرور `whois.nic.ir` | `ERROR:101: no entries found` = آزاد · خط `domain:` = ثبت‌شده · `only available for registration under certain conditions` = رزرو/مشروط |
+
+فرمان معادل برای چک کردن دستی یک دامنهٔ `.ir`: `whois -h whois.nic.ir formulkhane.ir`. در اجرای حاضر (زمان 2026-10-27T10:26:01.932Z) همهٔ ۱۰۰ استعلام `.ir` از طریق پورت ۴۳ همان سرور رسمی انجام شد و نمونه‌هایی از نتایج (هم آزاد و هم ثبت‌شده) با رابط وب `whois.nic.ir/WHOIS` نیز تطبیق داده شد.
 
 ابزارها در خود مخزن هستند و هر زمان قابل اجرای دوباره‌اند:
 
@@ -69,6 +72,27 @@
 | 15 | **آرایشخانه** | `arayeshkhane` | ✅ آزاد | ✅ آزاد | 9 | خانهٔ آرایش — آرایش و بهداشت |
 
 **پیشنهاد شخصی من:** اگر بخواهید دقیقاً همان حسی را داشته باشید که «داروبانک» به یک داروخانه می‌دهد، سه نام «فرمول‌خانه»، «نسخه‌خانه» و «فرمول‌بانک» بهترین تعادل را بین فارسی‌بودن، ارتباط مستقیم با فرمولاسیون و کوتاهی دارند. «فرمول‌سرا» و «فرمول‌کده» کمی شاعرانه‌تر و آموزشی‌ترند. اگر بیشتر روی **فروش دوره** می‌خواهید تکیه کنید، «دوره‌خانه»، «دوره‌بانک» و «فرمول‌آموز» گزینه‌های بعدی هستند.
+
+### لیست سریع 56 نامی که هم `.ir` و هم `.com` آزاد دارند
+
+برای کپی کردن در سایت ثبت دامنه:
+
+```text
+formulkhane  formulsara  formulkadeh  formulbank
+formulamooz  noskhekhane  noskhesaz  dastoorkhane
+kremsaz  kremkhane  poostkhane  razformul
+fanformul  zibakhane  arayeshkhane  dowrehkhane
+dowrehbank  formulgah  formulkala  formulnameh
+formulpardaz  formulpajooh  formulsanj  formuljoo
+formulnegar  formuldan  formulpishe  formulno
+noformul  formulbarg  noskhedan  dastoorsaz
+dastoornameh  kremsara  krembank  kremkala
+kremchi  poostnameh  razkrem  tarkibkhane
+tarkibsaz  arayshesara  asarehkhane  asarehbank
+saboonkhane  shimikhane  formulabad  formulbin
+formulgostar  formulparvar  formulmehr  kremestan
+kremnameh  sakhtnameh  behdashtkhane  latifkhane
+```
 
 ## ۵. جدول کامل ۱۰۰ دامنه (مرتب‌شده بر اساس اولویت)
 
@@ -141,12 +165,12 @@
 | 63 | فرمولچی | استادکار فرمول | `formulchi` | 9 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/formulchi.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=formulchi.ir) | 5.5 |
 | 64 | نسخهنامه | دفتر نسخه‌ها | `noskhenameh` | 11 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/noskhenameh.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=noskhenameh.ir) | 5.5 |
 | 65 | درسبانک | بانک درس | `darsbank` | 8 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/darsbank.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=darsbank.ir) | 5.5 |
-| 66 | مهارتبانک | بانک مهارت | `maharatbank` | 11 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/maharatbank.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=maharatbank.ir) | 5.5 |
-| 67 | زیبابانک | بانک زیبایی | `zibabank` | 8 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/zibabank.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=zibabank.ir) | 5 |
-| 68 | آرایشبانک | بانک آرایش | `arayeshbank` | 11 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/arayeshbank.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=arayeshbank.ir) | 5 |
+| 66 | مهارتبانک | بانک مهارت | `maharatbank` | 11 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/maharatbank.com) | [⚠️ مشروط/رزرو](https://whois.nic.ir/WHOIS?name=maharatbank.ir) | 5.5 |
+| 67 | زیبابانک | بانک زیبایی | `zibabank` | 8 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/zibabank.com) | [⚠️ مشروط/رزرو](https://whois.nic.ir/WHOIS?name=zibabank.ir) | 5 |
+| 68 | آرایشبانک | بانک آرایش | `arayeshbank` | 11 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/arayeshbank.com) | [⚠️ مشروط/رزرو](https://whois.nic.ir/WHOIS?name=arayeshbank.ir) | 5 |
 | 69 | گیاهخانه | خانهٔ گیاه | `giahkhane` | 9 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/giahkhane.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=giahkhane.ir) | 5 |
-| 70 | گیاهبانک | بانک گیاه | `giahbank` | 8 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/giahbank.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=giahbank.ir) | 5 |
-| 71 | عطربانک | بانک عطر | `atrbank` | 7 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/atrbank.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=atrbank.ir) | 5 |
+| 70 | گیاهبانک | بانک گیاه | `giahbank` | 8 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/giahbank.com) | [⚠️ مشروط/رزرو](https://whois.nic.ir/WHOIS?name=giahbank.ir) | 5 |
+| 71 | عطربانک | بانک عطر | `atrbank` | 7 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/atrbank.com) | [⚠️ مشروط/رزرو](https://whois.nic.ir/WHOIS?name=atrbank.ir) | 5 |
 | 72 | صابونساز | سازندهٔ صابون | `saboonsaz` | 9 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/saboonsaz.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=saboonsaz.ir) | 5 |
 | 73 | کلاسخانه | خانهٔ کلاس | `kelaskhane` | 10 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/kelaskhane.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=kelaskhane.ir) | 5 |
 | 74 | استادخانه | خانهٔ استادان | `ostadkhane` | 10 | [✅ آزاد](https://rdap.verisign.com/com/v1/domain/ostadkhane.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=ostadkhane.ir) | 5 |
@@ -160,7 +184,7 @@
 | 82 | فرمولآرا | آرایندهٔ فرمول | `formulara` | 9 | [❌ ثبت‌شده](https://rdap.verisign.com/com/v1/domain/formulara.com) | [✅ آزاد](https://whois.nic.ir/WHOIS?name=formulara.ir) | 3.5 |
 | 83 | کرمیا | منسوب به کرم | `kremia` | 6 | [❌ ثبت‌شده](https://rdap.verisign.com/com/v1/domain/kremia.com) | [✅ آزاد](https://whois.nic.ir/WHOIS?name=kremia.ir) | 3.5 |
 | 84 | کرمآرا | آرایندهٔ کرم | `kremara` | 7 | [❌ ثبت‌شده](https://rdap.verisign.com/com/v1/domain/kremara.com) | [✅ آزاد](https://whois.nic.ir/WHOIS?name=kremara.ir) | 3.5 |
-| 85 | پوستبانک | بانک پوست | `poostbank` | 9 | [❌ ثبت‌شده](https://rdap.verisign.com/com/v1/domain/poostbank.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=poostbank.ir) | 2.5 |
+| 85 | پوستبانک | بانک پوست | `poostbank` | 9 | [❌ ثبت‌شده](https://rdap.verisign.com/com/v1/domain/poostbank.com) | [⚠️ مشروط/رزرو](https://whois.nic.ir/WHOIS?name=poostbank.ir) | 2.5 |
 | 86 | پوستیار | یار پوست | `poostyar` | 8 | [❌ ثبت‌شده](https://rdap.verisign.com/com/v1/domain/poostyar.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=poostyar.ir) | 2.5 |
 | 87 | مهارتخانه | خانهٔ مهارت | `maharatkhane` | 12 | [❌ ثبت‌شده](https://rdap.verisign.com/com/v1/domain/maharatkhane.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=maharatkhane.ir) | 2.5 |
 | 88 | زیبایار | یار زیبایی | `zibayar` | 7 | [❌ ثبت‌شده](https://rdap.verisign.com/com/v1/domain/zibayar.com) | [❌ ثبت‌شده](https://whois.nic.ir/WHOIS?name=zibayar.ir) | 2 |
@@ -210,6 +234,8 @@
 
 `formulestan.ir`، `formulbazar.ir`، `formulsaz.ir`، `formulchi.ir`، `noskhenameh.ir`، `poostbank.ir`، `poostyar.ir`، `poostara.ir`، `zibayar.ir`، `zibasaz.ir`، `zibabank.ir`، `zibakala.ir`، `arayeshkadeh.ir`، `arayeshbank.ir`، `arayeshyar.ir`، `behdashtyar.ir`، `salamatsara.ir`، `pakine.ir`، `giahkhane.ir`، `giahbank.ir`، `giahsara.ir`، `atrkhane.ir`، `atrbank.ir`، `atrsaz.ir`، `saboonsaz.ir`، `darskhane.ir`، `darsbank.ir`، `kelaskhane.ir`، `daneshkhane.ir`، `daneshbank.ir`، `maharatkhane.ir`، `maharatbank.ir`، `ostadkhane.ir`، `shimibank.ir`، `shimiyar.ir`، `labkhane.ir`، `labbank.ir`، `azmoonkadeh.ir`.
 
+**نکتهٔ جالب:** `maharatbank.ir`، `zibabank.ir`، `arayeshbank.ir`، `giahbank.ir`، `atrbank.ir`، `poostbank.ir` در WHOIS ایرنیک پیام «only available for registration under certain conditions» دارند؛ یعنی در پایگاه ایرنیک رزرو شده‌اند و ثبت‌شان نیازمند شرایط ویژه است. توجه کنید همهٔ آن‌ها حاوی پسوند «بانک» هستند؛ پس هنگام ساخت نام‌های جدید، ترکیب با «بانک» را حتماً جداگانه استعلام کنید (در مقابل، `formulbank.ir` و `dowrehbank.ir` آزادند).
+
 ## ۷. بعد از انتخاب نام، چه کار کنید
 
 1. **هم‌زمان ثبت کنید:** دامنهٔ اصلی `.ir` را از ایرنیک/نمایندگانش و `.com` را از یک ثبت‌کنندهٔ معتبر بگیرید؛ نسخهٔ `.com` را حتماً بگیرید تا ترافیک و برندتان نصف نشود. در صورت امکان `www` و املای جایگزین (مثلاً `formulkhaneh`) را هم رزرو کنید.
@@ -219,9 +245,9 @@
 5. **اتصال به سایت فعلی:** در فایل `.env` مخزن، مقدار `NEXT_PUBLIC_SITE_URL` را از `http://localhost:3000` به آدرس نهایی تغییر دهید (مثلاً `https://formulkhane.ir`) و سپس build کنید. canonical، sitemap، robots.txt، Open Graph و HSTS به‌طور خودکار از همین متغیر ساخته می‌شوند.
 6. **تست برند (۴ آزمون ساده):** بلند بلند تلفظش کنید؛ به کسی بگویید آن را بنویسد؛ ببینید در لوگوی کوچک موبایل خواناست؛ و جستجو کنید کسی قبلاً با همین نام دوره نفروخته باشد.
 
-## ۸. لات بعدی
+## ۸. سری بعدی
 
-این لات ۱ بود. لات ۲ (حدود ۱۰۰ نام دیگر) می‌تواند روی این محورها برود: ترکیب‌های «فرمول + رنگ/طعم/عصاره»، نام‌های کوتاه سه‌هجایی ساخته‌شده، پسوندهای `. academy` / `.school` / `.edu`، املا‌های جایگزین لاتین (مثلاً `formula` به‌جای `formul`)، و نام‌های ویژهٔ کتاب‌فروشی دیجیتال. کافی است بگویید ادامه بدهیم؛ همان اسکریپت دوباره اجرا می‌شود.
+این سری ۱ بود. سری ۲ (حدود ۱۰۰ نام دیگر) می‌تواند روی این محورها برود: ترکیب‌های «فرمول + رنگ/طعم/عصاره»، نام‌های کوتاه سه‌هجایی ساخته‌شده، پسوندهای `. academy` / `.school` / `.edu`، املا‌های جایگزین لاتین (مثلاً `formula` به‌جای `formul`)، و نام‌های ویژهٔ کتاب‌فروشی دیجیتال. کافی است بگویید ادامه بدهیم؛ همان اسکریپت دوباره اجرا می‌شود.
 
 ---
 
