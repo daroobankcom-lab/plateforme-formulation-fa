@@ -7,7 +7,7 @@ on:
       - '.github/scripts/verifier-s4.mjs'
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: verification-domaines-s4
@@ -16,7 +16,7 @@ concurrency:
 jobs:
   verifier:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -31,3 +31,13 @@ jobs:
             .github/tmp/resultats-s4.json
             .github/tmp/resultats-s4.csv
           if-no-files-found: error
+      - name: Publier temporairement le JSON pour lecture via Contents API
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp .github/tmp/resultats-s4.json .github/tmp/_resultats.json
+          git add -f .github/tmp/_resultats.json
+          if ! git diff --cached --quiet; then
+            git commit -m "tmp: resultats verification serie 4 [skip ci]" -q
+            git push origin HEAD:"${GITHUB_REF_NAME}" -q
+          fi
