@@ -527,10 +527,10 @@ Caprylyl/Capryl Glucoside یک آلکیل‌پلی‌گلوکوزید، عامل
 ۱. INCIDecoder — Caprylyl/Capryl Glucoside (INCI، CAS ۶۸۵۱۵-۷۳-۱، کارکردها): https://incidecoder.com/ingredients/caprylyl-capryl-glucoside
 ۲. SpecialChem — Caprylyl/Capryl Glucoside (CAS ۶۸۵۱۵-۷۳-۱، EINECS ۵۰۰-۲۲۰-۱): https://www.specialchem.com/cosmetics/inci-ingredients/caprylyl-capryl-glucoside
 ۳. SpecialChem — Sodium Cocoyl Apple Amino Acids (INCI، توصیف شیمیایی): https://www.specialchem.com/cosmetics/inci-ingredients/sodium-cocoyl-apple-amino-acids
-۴. SEPPIC — PROTEOL APL EF، فهرست Knowde (INCI، طبقه‌ی آنیونی، بدون سولفات): https://www.knowde.com/stores/seppic-inc/products/proteol-apl-ef — با برگه‌ی تأمین‌کننده تأیید شود.
+۴. SEPPIC — PROTEOL APL EF، فهرست Knowde (INCI، طبقه‌ی آنیونی، بدون سولفات و بدون نگه‌دارنده): https://www.knowde.com/stores/seppic-inc/products/proteol-apl-ef. محتوای خشک ۲۹ تا ۳۴ درصد از یک برگه‌ی SEPPIC که توسط توزیع‌کننده بازتولید شده؛ با برگه‌ی رسمی SEPPIC تأیید شود.
 ۵. مقررات (EC) شماره‌ی ۱۲۲۳/۲۰۰۹ پارلمان اروپا و شورا درباره‌ی محصولات آرایشی.
-۶. پایگاه داده‌ی اروپایی CosIng: https://ec.europa.eu/growth/tools-databases/cosing/ — [بررسی شود: نشانی در دسترسی فعلی].
-۷. مقررات (EC) شماره‌ی ۱۹۰۷/۲۰۰۶ (REACH)، از جمله برگه‌های داده‌ی ایمنی — [بررسی شود: ماده و پیوست دقیق].
+۶. کمیسیون اروپا، پایگاه داده‌ی CosIng (مواد اولیه‌ی آرایشی): https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database_en (صفحه بررسی شد؛ نشانی قدیمی ec.europa.eu/growth/tools-databases/cosing/ در راهنماها آمده است).
+۷. مقررات (EC) شماره‌ی ۱۹۰۷/۲۰۰۶ (REACH)، ماده‌ی ۳۱ و پیوست ۲: محتوای برگه‌های داده‌ی ایمنی (شانزده رکن).
 ۸. ISO 22716:2007 — آرایشی‌ها — راهنمای خوب ساخت.
 ۹. OECD — اصول راهنمای خوب آزمایشگاهی (GLP).
 
@@ -710,7 +710,7 @@ Caprylyl/Capryl Glucoside یک آلکیل‌پلی‌گلوکوزید، عامل
 ## پیوست ج — یادداشت روش‌شناختی بر منابع
 
 - **تأییدشده در منابع قابل دسترس:** INCI و CAS گلوکوزید (68515-73-1)، ماهیت غیریونی آن؛ نام INCI و طبقه‌ی آنیونی SCAA، و منشأ آن از اسیدهای آمینه‌ی جوانه‌ی سیب و اسید چرب نارگیل؛ وجود گرید بدون سولفات در یک فهرست تأمین‌کننده.
-- **نیازمند بررسی پیش از استناد:** مشخصات دقیق هر گرید و pH آن؛ نشانی فعلی CosIng؛ ماده‌ی دقیق REACH برای برگه‌های ایمنی؛ وضعیت فهرست‌های محدودیت.
+- **نیازمند بررسی پیش از استناد:** مشخصات دقیق هر گرید و pH آن؛ وضعیت فهرست‌های محدودیت (CosIng و پیوست‌های مقررات ۱۲۲۳/۲۰۰۹ در نسخه‌ی معتبر).
 - **تصمیم نگارش:** هیچ دوز یا نسبت قطعی برای یک گرید از منبعی عمومی گرفته نشده است. ادعاهای اثر (آبرسانی، تسکین‌دهندگی) بدون شاهد ارائه نشده‌اند.
 
 ---

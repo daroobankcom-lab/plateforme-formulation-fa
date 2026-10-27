@@ -551,9 +551,9 @@
 
 منابع زیر در منابع قابل دسترس کنترل شده‌اند. منابعی که با «[بررسی شود]» مشخص شده‌اند، پیش از انتشار باید تأیید شوند (جلد، صفحات، ویرایش).
 
-۱. Ross J، Miles GD. مقاله‌ی اصلی درباره‌ی روش اندازه‌گیری کف. *Oil & Soap*. ۱۹۴۱؛ ۱۸: ۹۹–۱۰۲. [بررسی شود: عنوان، جلد و صفحات.]
-۲. ASTM D1173 — Standard Test Method for Foaming Properties of Surface-Active Agents (روش Ross-Miles). ASTM International. کاتالوگ ASTM: https://www.astm.org/Standards/D1173.htm
-۳. ISO 696:1975 — Surface active agents — Measurement of foaming power — Modified Ross-Miles method. وضعیت استاندارد باید تأیید شود.
+۱. Ross J، Miles GD. «An apparatus for comparison of foaming properties of soaps and detergents». *Oil & Soap*. ۱۹۴۱؛ ۱۸ (۵): ۹۹–۱۰۲. DOI: 10.1007/BF02545418. **تأییدشده** (عنوان، جلد، صفحات و DOI در ناشر و AOCS یکسان است).
+۲. ASTM D1173 — Standard Test Method for Foaming Properties of Surface-Active Agents (روش Ross-Miles). ASTM International. نسخه‌ی معتبر: D1173-23 (منتشرشده در ۳۰ ژوئن ۲۰۲۳)؛ نسخه‌ی D1173-07 (تأیید مجدد ۲۰۱۵) پس‌گرفته شده است. خواندن‌ها در ۰، ۱، ۳ و ۵ دقیقه. کاتالوگ ASTM: https://www.astm.org/Standards/D1173.htm
+۳. ISO 696:1975 — Surface active agents — Measurement of foaming power — Modified Ross-Miles method. ویرایش ۱ (۱۹۷۵-۰۷). فیش ISO بررسی‌شده: در ۲۰۱۹ تأیید شده و در آن تاریخ معتبر است؛ وضعیت را روز انتشار در iso.org بخوانید.
 ۴. Kruss Scientific — واژه‌نامه، روش Ross-Miles: https://www.kruss-scientific.com/en/know-how/glossary/ross-miles-method
 ۵. Rosen MJ، Kunjappu JT. *Surfactants and Interfacial Phenomena*. ویرایش ۴. Hoboken: Wiley؛ ۲۰۱۲. [بررسی شود: صفحات.]
 ۶. Exerowa D، Kruglyakov PM. *Foam and Foam Films*. Amsterdam: Elsevier؛ ۱۹۹۸. [بررسی شود: صفحات.]
@@ -716,7 +716,7 @@
 این یادداشت وضعیت منابع بخش ۰۱ را ثبت می‌کند تا خواننده بداند کدام مرجع تأیید شده و کدام نه.
 
 - **تأییدشده در منابع قابل دسترس:** ASTM D1173 (روش Ross-Miles)؛ توصیف روش Ross-Miles در واژه‌نامه‌ی Kruss Scientific (ارتفاع در صفر، ۱، ۳ و ۵ دقیقه)؛ عنوان ISO 696:1975 و مشخصات اصلی روش اصلاح‌شده (۵۰۰ mL از ارتفاع ۴۵۰ mm، اندازه‌گیری حجم در ۳۰ ثانیه، ۳ دقیقه و ۵ دقیقه).
-- **نیازمند بررسی پیش از استناد:** وضعیت فعلی ISO 696؛ جلد و صفحات مقاله‌ی Ross و Miles (۱۹۴۱)؛ صفحات Rosen و Kunjappu (۲۰۱۲)؛ صفحات Exerowa و Kruglyakov (۱۹۹۸).
+- **نیازمند بررسی پیش از استناد:** صفحات Rosen و Kunjappu (۲۰۱۲)؛ صفحات Exerowa و Kruglyakov (۱۹۹۸).
 - **تصمیم نگارش:** هیچ عددی از منبعی که تأیید نشده باشد به‌عنوان نتیجه‌ی تجربی ارائه نشده است؛ همه‌ی اعداد در بخش ۰۱ یا محاسبه‌اند یا نمونه‌ی آموزشی.
 
 ---

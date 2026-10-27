@@ -93,7 +93,7 @@ Avant de calculer, chaque matière doit avoir un dossier. Le dossier contient au
 **Hypothèses de grade utilisées dans cette partie** (à confirmer sur les fiches réelles) :
 
 - SCAA : **30 % de matière active**, méthode prescrite, bornes de 28 à 32 %.
-- Caprylyl/Capryl Glucoside : **60 % de matière active**, grade à confirmer.
+- Caprylyl/Capryl Glucoside : **60 % de matière active**, valeur courante des fiches fournisseurs (les grades commerciaux vont d'environ 50 à 65 %) ; la fiche du grade utilisé fait foi.
 - Matière commerciale : toutes les valeurs de calcul sont calculées sur ces hypothèses. Si le certificat de lot donne une autre valeur, recalculer immédiatement.
 
 ### 3.2 Compatibilité
@@ -119,7 +119,7 @@ Une fiche doit donner, pour chaque matière, la teneur active, la méthode, le p
 
 | Rubrique | Matière à 30 % (SCAA) | Matière à 60 % (glucoside) | Action |
 |---|---|---|---|
-| Teneur active | 30 % (bornes 28–32 %) | 60 % à confirmer | Fixe le calcul |
+| Teneur active | 30 % (bornes 28–32 %) | 60 % (valeur courante, à lire sur la fiche) | Fixe le calcul |
 | Méthode | prescrite par le fournisseur | à préciser | Permet de comparer |
 | pH en solution | à relever à la concentration indiquée | à relever | Guide l'ajustement |
 | Conservation | à relever | à relever | Stabilité du lot |
@@ -252,7 +252,7 @@ Le glucoside est non ionique. Ses observations attendues sont : la mousse initia
 
 Le glucoside est souvent décrit comme un tensioactif « doux » ; cette expression n'est pas une mesure. Elle ne dit ni la teneur active, ni le pH du grade, ni la sensibilité à la température. Avant d'utiliser un glucoside dans un prototype, il faut relever :
 
-- la **teneur active** et la méthode (60 % est une hypothèse de cette partie, à confirmer) ;
+- la **teneur active** et la méthode (60 % est une valeur courante de fiches fournisseurs, mais la fiche du grade utilisé fait foi ; des grades de 50 à 65 % existent) ;
 - le **pH** de la solution à la concentration indiquée, car un glucoside peut être légèrement alcalin ;
 - la **température de stockage** et le risque de cristallisation ou de trouble à basse température ;
 - la **compatibilité** annoncée avec les anioniques et les conservateurs.
@@ -385,7 +385,7 @@ Pour la comparaison de mousse, cela signifie qu'il faut mesurer le mélange, et 
 Une équipe pédagogique veut comparer trois prototypes d'un nettoyant moussant à 6 % de matière active, pour un lot de 250 g chacun. Les données sont les suivantes :
 
 - SCAA : grade à 30 % d'actif (bornes 28–32 %), pH 6,5 à 10 % (valeur simulée) ;
-- Caprylyl/Capryl Glucoside : grade à 60 % d'actif (à confirmer) ;
+- Caprylyl/Capryl Glucoside : grade à 60 % d'actif (valeur courante, à lire sur la fiche du grade) ;
 - conservateur : dose fournisseur, exemple 1,0 g pour 100 g ;
 - ajusteur de pH : quantité notée ;
 - eau d'essai : 25 °f.
@@ -436,7 +436,7 @@ La fiche suivante est remplie à chaque préparation. Elle sert à retrouver les
 | Champ | Prototype A | Prototype B | Prototype C |
 |---|---|---|---|
 | Lot du tensioactif | à noter | à noter | à noter (deux lots) |
-| Fraction active (certificat) | 30 % (exemple) | 60 % (à confirmer) | 30 % et 60 % |
+| Fraction active (certificat) | 30 % (exemple) | 60 % (valeur courante, à lire sur la fiche) | 30 % et 60 % |
 | Masse calculée (g) | 50,0 | 25,0 | 35,0 et 7,5 |
 | Masse pesée réelle (g) | à noter | à noter | à noter |
 | Écart de pesée (g) | pesée − calcul | pesée − calcul | pesée − calcul |
@@ -596,10 +596,10 @@ Les participants travaillent en binômes sur un lot de 250 g, à partir des donn
 
 Les sources ci-dessous sont listées avec leur statut de vérification. Une référence marquée « à vérifier » doit être confirmée avant toute citation externe.
 
-1. Règlement (CE) n° 1223/2009 du Parlement européen et du Conseil relatif aux produits cosmétiques. Texte consolidé, annexe V (conservateurs) : **à vérifier sur la version en vigueur à la date de l'usage.**
-2. ASTM D1173, méthode de mesure de la hauteur de mousse (dite Ross-Miles), consultée sur le site de l'ASTM. **Vérifiée** pour son objet et sa référence.
-3. ISO 696:1975, relative à la mesure de la mousse des tensioactifs. **Statut à confirmer** (la révision en vigueur doit être contrôlée).
-4. Ross J., Miles G. D., *Oil & Soap*, 1941, vol. 18, p. 99–102. **Titre et pagination à vérifier** ; ne pas citer sans confirmation.
+1. Règlement (CE) n° 1223/2009 du Parlement européen et du Conseil relatif aux produits cosmétiques, annexe V (liste des conservateurs). La liste de l'ECHA indique la version modifiée par le règlement (UE) 2026/78 (JO L du 13 janvier 2026). **Vérifiée sur la liste ECHA ; l'entrée et la concentration maximale applicables doivent être lues à la date d'usage.**
+2. ASTM D1173, méthode de mesure de la hauteur de mousse (dite Ross-Miles). Version en vigueur : D1173-23 (2023). Extraits consultés : pipette de 200 mL, hauteur de chute de 90 cm, lectures à 0, 1, 3 et 5 min. **Vérifiée sur extraits ; le texte intégral reste à lire avant reproduction.**
+3. ISO 696:1975, mesure du pouvoir moussant des agents de surface (Ross-Miles modifiée). Fiche ISO consultée : confirmée en 2019. **Vérifiée** ; statut à relire sur iso.org le jour de la diffusion.
+4. Ross J., Miles G. D., « An apparatus for comparison of foaming properties of soaps and detergents », *Oil & Soap*, 1941, vol. 18 (5), p. 99–102, DOI 10.1007/BF02545418. **Vérifiée.**
 5. INCIDecoder, fiche Caprylyl/Capryl Glucoside (INCI, CAS 68515-73-1). **Vérifiée.**
 6. SpecialChem, fiche Caprylyl/Capryl Glucoside (CAS 68515-73-1, EINECS 500-220-1). **Vérifiée.**
 7. Rosen M. J., Kunjappu J. T., *Surfactants and Interfacial Phenomena*, 4e édition, Wiley, 2012. **Pagination à vérifier.**

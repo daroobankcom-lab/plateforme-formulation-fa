@@ -385,9 +385,9 @@ La base A a la plus forte mousse initiale mais perd un quart de sa hauteur en ci
 
 Les références suivantes ont été contrôlées dans les sources accessibles. Les références marquées « [À VÉRIFIER] » doivent être confirmées (volume, pages, édition) avant diffusion.
 
-1. Ross J, Miles GD. Article originel sur la méthode de mesure de la mousse. *Oil & Soap*. 1941 ; 18 : 99–102. [À VÉRIFIER : titre, volume et pages.]
-2. ASTM D1173 — Standard Test Method for Foaming Properties of Surface-Active Agents (méthode Ross-Miles). ASTM International. Voir le catalogue ASTM : https://www.astm.org/Standards/D1173.htm
-3. ISO 696:1975 — Surface active agents — Measurement of foaming power — Modified Ross-Miles method. Statut de la norme à confirmer.
+1. Ross J, Miles GD. « An apparatus for comparison of foaming properties of soaps and detergents ». *Oil & Soap*. 1941 ; 18 (5) : 99–102. DOI : 10.1007/BF02545418. **Vérifié** (titre, volume, pages et DOI concordants sur la notice Springer et la base AOCS).
+2. ASTM D1173 — Standard Test Method for Foaming Properties of Surface-Active Agents (méthode Ross-Miles). ASTM International. Version en vigueur : D1173-23 (publiée le 30 juin 2023) ; la version D1173-07 (réapprouvée 2015) est retirée. Lectures à 0, 1, 3 et 5 min. Catalogue : https://www.astm.org/Standards/D1173.htm
+3. ISO 696:1975 — Surface active agents — Measurement of foaming power — Modified Ross-Miles method. Édition 1 (1975-07). Fiche ISO consultée : confirmée en 2019, en vigueur à cette date ; statut à relire sur iso.org le jour de la diffusion.
 4. Kruss Scientific — glossaire, méthode Ross-Miles : https://www.kruss-scientific.com/en/know-how/glossary/ross-miles-method
 5. Rosen MJ, Kunjappu JT. *Surfactants and Interfacial Phenomena*. 4e éd. Hoboken : Wiley ; 2012. [À VÉRIFIER : pagination.]
 6. Exerowa D, Kruglyakov PM. *Foam and Foam Films*. Amsterdam : Elsevier ; 1998. [À VÉRIFIER : pagination.]

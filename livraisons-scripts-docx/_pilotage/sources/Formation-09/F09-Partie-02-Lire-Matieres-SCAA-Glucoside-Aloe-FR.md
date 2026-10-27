@@ -537,10 +537,10 @@ Les références suivantes ont été contrôlées dans les sources accessibles. 
 1. INCIDecoder — Caprylyl/Capryl Glucoside (INCI, CAS 68515-73-1, fonctions) : https://incidecoder.com/ingredients/caprylyl-capryl-glucoside
 2. SpecialChem — Caprylyl/Capryl Glucoside (CAS 68515-73-1, EINECS 500-220-1) : https://www.specialchem.com/cosmetics/inci-ingredients/caprylyl-capryl-glucoside
 3. SpecialChem — Sodium Cocoyl Apple Amino Acids (INCI, description chimique) : https://www.specialchem.com/cosmetics/inci-ingredients/sodium-cocoyl-apple-amino-acids
-4. SEPPIC — PROTEOL APL EF, fiche Knowde (INCI, classe anionique, sans sulfate) : https://www.knowde.com/stores/seppic-inc/products/proteol-apl-ef — à confirmer sur la fiche du fournisseur.
+4. SEPPIC — PROTEOL APL EF, fiche Knowde (INCI, classe anionique, sans sulfate, sans conservateur) : https://www.knowde.com/stores/seppic-inc/products/proteol-apl-ef. Teneur en extrait sec de 29 à 34 % : selon une fiche SEPPIC reproduite par un distributeur ; à relire sur la fiche SEPPIC officielle du lot.
 5. Règlement (CE) n° 1223/2009 du Parlement européen et du Conseil relatif aux produits cosmétiques.
-6. Base de données européenne CosIng (ingrédients cosmétiques) : https://ec.europa.eu/growth/tools-databases/cosing/ — [À VÉRIFIER : URL à l'accès actuel].
-7. Règlement (CE) n° 1907/2006 (REACH), dont les fiches de données de sécurité — [À VÉRIFIER : article et annexe précis].
+6. Commission européenne, base de données CosIng (ingrédients cosmétiques) : https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database_en (page consultée ; ancienne adresse ec.europa.eu/growth/tools-databases/cosing/ citée dans les guides).
+7. Règlement (CE) n° 1907/2006 (REACH), article 31 et annexe II : contenu des fiches de données de sécurité (seize rubriques).
 8. ISO 22716:2007 — Cosmétiques — Bonnes pratiques de fabrication.
 9. OCDE — Principes de bonnes pratiques de laboratoire (BPL).
 
