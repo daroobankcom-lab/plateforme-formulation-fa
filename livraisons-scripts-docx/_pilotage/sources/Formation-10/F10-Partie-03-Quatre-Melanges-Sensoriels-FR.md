@@ -262,7 +262,7 @@ Une fiche de données de panel contient, pour chaque mélange et chaque descript
 
 ### 7.1 Exemple fictif
 
-**Données fictives (nom « نمونهٔ آموزشی » dans l'annexe de la version FA).** Huit panélistes notent le **film résiduel à 30 minutes** sur une échelle de 0 à 10.
+**Données fictives (étiquetées comme telles dans toutes les versions).** Huit panélistes notent le **film résiduel à 30 minutes** sur une échelle de 0 à 10.
 
 **Tableau 4. Notes de film à 30 minutes (fictives, huit panélistes)**
 
