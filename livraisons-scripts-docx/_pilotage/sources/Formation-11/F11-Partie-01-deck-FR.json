@@ -1,0 +1,486 @@
+{
+ "rtl": false,
+ "formation": "Formation 11 — Polymères siloxanes modifiés et conditionnement cutané",
+ "footer": "Formation 11 · Partie 01 · Architecture des siloxanes et conditionnement",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Architecture des siloxanes et conditionnement",
+   "subtitle": "« Silicone » désigne une famille, pas un effet",
+   "meta": "Partie 01 de 08 · 1 h 15 · données pédagogiques fictives étiquetées",
+   "notes": "Annoncer : chaque affirmation sur un matériau doit pouvoir être reliée à une mesure."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette partie doit vous donner",
+   "bullets": [
+    "Distinguer structure, fonction formulatoire et preuve",
+    "Lire une architecture (fluide, résine, élastomère, cire, copolymère)",
+    "Ne jamais déduire une charge ou un mécanisme du seul nom",
+    "Choisir une mesure en fonction d'une question précise"
+   ],
+   "size": 18,
+   "note": "Plan : 4 sections, cas, atelier, exercices, glossaire.",
+   "notes": "Demander : que signifie « silicone » sur une étiquette ?"
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Architecture de la famille",
+   "subtitle": "Une chimie, des comportements",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Une famille, pas une molécule",
+   "bullets": [
+    "Squelette Si–O–Si, flexible et à faible tension superficielle",
+    "Groupes latéraux, extrémités de chaîne, longueur, distribution des masses",
+    "Modifications organiques : polyéther, alkyle, amine",
+    "Deux grades au même nom peuvent se comporter très différemment"
+   ],
+   "size": 17,
+   "note": "Section 1.1 du texte.",
+   "notes": "Insister : le nom décrit une chimie, pas une fonction."
+  },
+  {
+   "type": "table",
+   "title": "Cinq grandes architectures",
+   "headers": [
+    "Catégorie",
+    "Structure",
+    "Rôle typique",
+    "Limite"
+   ],
+   "rows": [
+    [
+     "Fluide",
+     "Linéaire ou peu ramifiée",
+     "Étalement, glisse",
+     "Ne forme pas de réseau"
+    ],
+    [
+     "Résine",
+     "Très ramifiée, souvent rigide",
+     "Film, tenue",
+     "Dépend du véhicule"
+    ],
+    [
+     "Élastomère",
+     "Réseau réticulé",
+     "Film souple, déformation",
+     "Peu soluble, dispersé"
+    ],
+    [
+     "Cire silicone",
+     "Point de fusion défini",
+     "Structure, toucher",
+     "Dépend du point de fusion"
+    ],
+    [
+     "Copolymère modifié",
+     "Blocs organiques",
+     "Émulsion, dispersion",
+     "Rôle dépend de l'architecture"
+    ]
+   ],
+   "size": 13,
+   "note": "Section 1.2 du texte. Catégories indicatives, non normalisées.",
+   "notes": "Un grade annoncé « élastomère » peut être dispersé dans un porteur."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que l'INCI apprend, et ce qu'il n'apprend pas",
+   "bullets": [
+    "Identifie la famille (Dimethicone, Dimethiconol, Dimethicone/Vinyl…)",
+    "Ordre décroissant pour les ingrédients au-dessus de 1 %",
+    "Ne donne ni distribution moléculaire, ni teneur active, ni porteur",
+    "Relever : INCI complet, nom commercial, fabricant, grade, lot"
+   ],
+   "size": 17,
+   "note": "Section 1.3 du texte.",
+   "notes": "Un dossier fournisseur incomplet ne permet pas de conclure."
+  },
+  {
+   "type": "bullets",
+   "title": "Pourquoi la chaîne change le toucher",
+   "bullets": [
+    "Chaîne courte : s'étale vite, s'évapore davantage, film plus fin",
+    "Chaîne longue : film plus épais et cohésif, parfois sensation plus dense",
+    "Concentration, phase d'introduction, huiles voisines, procédé comptent aussi",
+    "Tendances générales : jamais une règle absolue"
+   ],
+   "size": 17,
+   "note": "Section 1.4 du texte.",
+   "notes": "La même chaîne peut être lourde à forte dose et invisible à faible dose."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Polymère, tensioactif et film",
+   "subtitle": "Trois rôles distincts",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Trois rôles qu'il ne faut pas confondre",
+   "bullets": [
+    "Polymère : rhéologie, cohésion, dépôt de film",
+    "Tensioactif : réduit la tension interfaciale, organise l'interface",
+    "Certaines molécules cumulent plusieurs rôles",
+    "Cumuler ne signifie pas être interchangeable"
+   ],
+   "size": 18,
+   "note": "Section 2.1 du texte.",
+   "notes": "Un émulsifiant n'est pas un agent de conditionnement par défaut."
+  },
+  {
+   "type": "bullets",
+   "title": "Silicones polyéther : PEG/PPG-18/18 Dimethicone",
+   "bullets": [
+    "Segment polyéther hydrophile ; partie siloxane hydrophobe",
+    "Proportion et longueur des blocs fixent le type d'émulsion",
+    "Sensibilité à l'électrolyte, à la température, au pH",
+    "Sa seule présence ne prouve ni adsorption cutanée ni compatibilité"
+   ],
+   "size": 17,
+   "note": "Section 2.2 du texte.",
+   "notes": "Demander la fiche technique et le numéro de grade avant toute conclusion."
+  },
+  {
+   "type": "bullets",
+   "title": "Charge : ne pas la déduire du nom",
+   "bullets": [
+    "Charge = groupes ionisables + pH du milieu",
+    "Polyéther-silicone sans groupe ionisable : pas cationique ni anionique",
+    "Démarche : groupes, pKa, pH, mesure (potentiel zêta) si nécessaire",
+    "L'INCI seul ne prouve ni charge nette ni mécanisme électrostatique"
+   ],
+   "size": 17,
+   "note": "Section 2.3 du texte.",
+   "notes": "Dire « cationique » sans preuve est une erreur fréquente."
+  },
+  {
+   "type": "bullets",
+   "title": "Masse moléculaire et tenue",
+   "bullets": [
+    "Tenue = architecture + compatibilité + quantité déposée + séchage",
+    "Masse élevée mais mal compatible : migration, film discontinu",
+    "Masse modeste, compatible et bien déposée : tenue possible",
+    "La masse est une information, jamais une conclusion"
+   ],
+   "size": 17,
+   "note": "Section 2.4 du texte.",
+   "notes": "Le mot « film » doit toujours être défini."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Conditionnement : définition opérationnelle",
+   "subtitle": "Une description fonctionnelle",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Le conditionnement est un ensemble de résultats",
+   "bullets": [
+    "Friction, étalement, souplesse apparente, transfert, résidu, rinçage",
+    "Description fonctionnelle, non un mécanisme unique",
+    "Une plaque plus lisse ne prouve ni barrière ni efficacité clinique",
+    "Le passage à la revendication demande une étape justifiée"
+   ],
+   "size": 18,
+   "note": "Section 3.1 du texte.",
+   "notes": "Un résultat sensoriel n'est pas une preuve biologique."
+  },
+  {
+   "type": "table",
+   "title": "Trois supports, trois conclusions",
+   "headers": [
+    "Support",
+    "Ce qu'il renseigne",
+    "Ce qu'il ne prouve pas"
+   ],
+   "rows": [
+    [
+     "Peau humaine",
+     "Comportement réel",
+     "Accessible seulement sous protocole éthique"
+    ],
+    [
+     "Peau artificielle",
+     "Comparaisons contrôlées",
+     "Ne remplace pas une étude clinique"
+    ],
+    [
+     "Tresse de cheveux",
+     "Friction sur fibre kératinique",
+     "Performance sur la peau"
+    ]
+   ],
+   "size": 14,
+   "note": "Section 3.2 du texte.",
+   "notes": "Le support fait partie de la conclusion."
+  },
+  {
+   "type": "bullets",
+   "title": "Une même formule, quatre mesures",
+   "bullets": [
+    "Friction instrumentale : glissement dans une géométrie",
+    "Score de panel : perception sensorielle",
+    "Résidu après rinçage : protocole de rinçage précis",
+    "Tenue dans le temps : critère de fin d'essai"
+   ],
+   "size": 17,
+   "note": "Section 3.3 du texte.",
+   "notes": "Une formule peut être glissante et laisser un résidu."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Carte des mécanismes et des preuves",
+   "subtitle": "Fonction, mesure, limite",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "La carte à trois colonnes",
+   "headers": [
+    "Fonction revendiquée",
+    "Mesure possible",
+    "Limite de conclusion"
+   ],
+   "rows": [
+    [
+     "Réduit la friction",
+     "Essai tribologique sur substrat défini",
+     "Pas de transfert à la peau réelle"
+    ],
+    [
+     "Résiste au rinçage",
+     "Résidu après protocole de rinçage",
+     "Protocole peut différer de l'usage"
+    ],
+    [
+     "Protège la peau",
+     "Évaluation du produit fini, protocole approuvé",
+     "Aucun essai sur substrat suffit"
+    ]
+   ],
+   "size": 14,
+   "note": "Section 4.1 du texte.",
+   "notes": "Aucun chiffre de performance n'est présupposé."
+  },
+  {
+   "type": "table",
+   "title": "Quelle mesure pour quelle question",
+   "headers": [
+    "Mesure",
+    "Question à laquelle elle répond"
+   ],
+   "rows": [
+    [
+     "Friction instrumentale",
+     "Le glissement est-il plus faible dans une géométrie donnée ?"
+    ],
+    [
+     "Force d'arrachement",
+     "Le film résiste-t-il à une traction sur un support ?"
+    ],
+    [
+     "Perte de masse",
+     "La masse du montage varie-t-elle ? (pas quelle substance)"
+    ],
+    [
+     "Score de panel en aveugle",
+     "Comment les évaluateurs formés perçoivent-ils ?"
+    ],
+    [
+     "Essais réglementaires adaptés",
+     "Revendications de sécurité ou d'efficacité"
+    ]
+   ],
+   "size": 14,
+   "note": "Section 4.2 du texte.",
+   "notes": "Aucune mesure ne répond à toutes les questions."
+  },
+  {
+   "type": "bullets",
+   "title": "Règles de manipulation des prototypes",
+   "bullets": [
+    "Supports inertes uniquement : plaques, tresses, substrats d'essai",
+    "Pas de formulation aqueuse non conservée ou non évaluée",
+    "Étiquette : code, date, mention « non destiné à un usage humain »",
+    "Témoin conservé et nommé dans le compte rendu"
+   ],
+   "size": 17,
+   "note": "Section 4.3 du texte.",
+   "notes": "Ces règles évitent qu'une observation de classe devienne une donnée de sécurité."
+  },
+  {
+   "type": "bullets",
+   "title": "Six questions avant toute conclusion",
+   "bullets": [
+    "1. Structure exacte : grade, lot, INCI complet ?",
+    "2. Support : pourquoi correspond-il à la question ?",
+    "3. Mesure et unité : quelle réponse à la question ?",
+    "4. Répétitions et dispersion ?",
+    "5. Témoin dans les mêmes conditions ?",
+    "6. Conclusion autorisée, et conclusion interdite ?"
+   ],
+   "size": 16,
+   "note": "Section 4.4 du texte.",
+   "notes": "Si une réponse manque, la conclusion est plus prudente ou reportée."
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Atelier et cas",
+   "subtitle": "Structure, fonction, preuve",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Atelier : trois cartes, trois mécanismes",
+   "bullets": [
+    "Diméthicone fluide : étalement, glisse ; preuve de friction",
+    "Silicone polyéther : émulsification ; preuve de stabilité",
+    "Polymère réticulé : film élastique ; preuve de déformation",
+    "Refuser un mécanisme d'adhésion commun aux trois"
+   ],
+   "size": 17,
+   "note": "Atelier modulable, 12 à 20 minutes.",
+   "notes": "Le tableau empêche de confondre trois histoires différentes."
+  },
+  {
+   "type": "bullets",
+   "title": "Cas 1 : le sérum « lissant longue durée »",
+   "bullets": [
+    "Revendications : lissant, film protecteur, longue durée",
+    "Fiche : diméthicone fluide et copolymère polyéther, sans grade",
+    "Lissant = friction sur substrat ; film = définition + continuité",
+    "Autorisé : « contient une diméthicone et un copolymère »"
+   ],
+   "size": 17,
+   "note": "Cas 1 du texte.",
+   "notes": "Demander : quelle affirmation n'a pas encore de preuve ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Cas 2 : la tresse qui glisse",
+   "bullets": [
+    "Friction réduite sur tresse standardisée",
+    "Proposition : « réduit la friction cutanée »",
+    "Formulation correcte : « sur tresse standardisée, contre témoin »",
+    "Affirmation cutanée : essai sur peau ou peau artificielle comparable"
+   ],
+   "size": 17,
+   "note": "Cas 2 du texte.",
+   "notes": "Le nom du support doit figurer dans chaque phrase de rapport."
+  },
+  {
+   "type": "bullets",
+   "title": "Cas 3 : le polymère « qui adhère »",
+   "bullets": [
+    "« S'adsorbe fortement et reste jusqu'au rinçage » : sans mesure",
+    "Adsorption = interaction à l'interface, à mesurer",
+    "INCI : aucune information sur l'interaction",
+    "Reformulation : « dépôt résistant à une traction définie »"
+   ],
+   "size": 17,
+   "note": "Cas 3 du texte.",
+   "notes": "Un toucher doux ne démontre pas l'adsorption."
+  },
+  {
+   "type": "section",
+   "num": "06",
+   "title": "Calculs pédagogiques",
+   "subtitle": "Valeurs fictives, logique de lecture",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Matière active et dilution",
+   "bullets": [
+    "Flacon 30 g à 2,0 % de copolymère : 0,60 g",
+    "Grade à 50 % de matière active : 0,30 g réels",
+    "Dilution 5 % de 50 g avec grade à 20 % : 12,5 g de grade",
+    "Porteur : 50 − 12,5 = 37,5 g"
+   ],
+   "size": 17,
+   "note": "Calculs 1 et 2 du texte (hypothèses).",
+   "notes": "Une erreur de teneur active fausse toute la série d'essais."
+  },
+  {
+   "type": "bullets",
+   "title": "Répétitions et dispersion",
+   "bullets": [
+    "Mesures : 0,42 ; 0,45 ; 0,39 ; 0,44",
+    "Moyenne 0,425 ; étendue 0,06",
+    "Étendue ≈ 14 % de la moyenne",
+    "Un écart de 0,02 entre deux formules ne permet pas de conclure"
+   ],
+   "size": 17,
+   "note": "Calcul 3 du texte (hypothèse).",
+   "notes": "Ne jamais comparer des moyennes sans leur dispersion."
+  },
+  {
+   "type": "section",
+   "num": "07",
+   "title": "Erreurs fréquentes et révision",
+   "subtitle": "Huit erreurs à éviter",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Erreurs 1 à 4",
+   "bullets": [
+    "1. Déduire la fonction du nom",
+    "2. Confondre émulsifiant et agent de conditionnement",
+    "3. Attribuer une charge à partir de la famille",
+    "4. Conclure sur la peau à partir d'un essai sur tresse"
+   ],
+   "size": 18,
+   "note": "Section erreurs du texte.",
+   "notes": "Demander un exemple pour chacune."
+  },
+  {
+   "type": "bullets",
+   "title": "Erreurs 5 à 8",
+   "bullets": [
+    "5. Prendre un toucher agréable pour une preuve",
+    "6. Présenter une valeur hypothétique comme mesurée",
+    "7. Comparer deux moyennes sans dispersion",
+    "8. Utiliser un prototype non conservé sur la peau"
+   ],
+   "size": 18,
+   "note": "Section erreurs du texte.",
+   "notes": "Les valeurs de classe doivent toujours être étiquetées."
+  },
+  {
+   "type": "quote",
+   "text": "Architecture et grade priment sur l'étiquette « silicone » ; le conditionnement est un résultat à définir.",
+   "source": "Section « À retenir » du texte",
+   "notes": "Rappeler la phrase avant la synthèse."
+  },
+  {
+   "type": "bullets",
+   "title": "Synthèse de la partie 01",
+   "bullets": [
+    "Nom ≠ structure : lire le grade",
+    "Fonction ≠ preuve : traduire en question mesurable",
+    "Résultat ≠ conclusion : limiter au support et au protocole",
+    "Partie 02 : trois matières de référence, sans généraliser"
+   ],
+   "size": 18,
+   "note": "Section synthèse du texte.",
+   "notes": "Donner la préparation à la partie 02 : structure, fonction, preuve."
+  },
+  {
+   "type": "end",
+   "title": "Merci",
+   "subtitle": "Partie 01 : architecture des siloxanes et conditionnement",
+   "notes": ""
+  }
+ ]
+}
