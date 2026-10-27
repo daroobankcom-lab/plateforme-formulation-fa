@@ -575,6 +575,6 @@ Retenir cinq points :
 4. La stabilité se juge par le vieillissement réel et par des tests accélérés documentés ; une séparation se diagnostique par élimination.
 5. Une pesée d'émulsifiant erronée se répercute sur la stabilité : la pesée est une étape du procédé, pas une formalité.
 
-La partie 05 reprend la question de la stabilité à long terme : comment concevoir un protocole de vieillissement, quelles mesures faire, et comment lire les résultats sur plusieurs mois.
+La partie 05 passe au procédé à froid : comment ajouter les actifs et les matières volatiles sans chauffer inutilement, et comment maîtriser l'air incorporé pendant la fabrication. La stabilité à long terme, avec les cycles thermiques et les bonnes pratiques de laboratoire, est traitée en partie 07.
 
 **Avant la partie 05.** Trois habitudes : noter chaque température et chaque vitesse, peser l'émulsifiant comme la matière la plus chère, et vérifier la date réglementaire avant de choisir une matière volatile.

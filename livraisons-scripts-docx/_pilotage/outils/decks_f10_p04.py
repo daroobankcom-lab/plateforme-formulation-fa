@@ -87,7 +87,7 @@ FR = {
                  "Garder la date d'application et la source du contrôle",
                  "Ne pas se fier à un blog pour une décision réglementaire"],
      "size": 17, "note": "Sections 5.2 et 5.3 du texte.",
-     "notes": "Ce point revient dans la partie 05 sur la stabilité à long terme."},
+     "notes": "Ce point revient en partie 07, consacrée à la stabilité à long terme."},
     {"type": "section", "num": "06", "title": "Procédé", "subtitle": "Taille de goutte et cisaillement", "notes": ""},
     {"type": "bullets", "title": "Taille de goutte",
      "bullets": ["Plus la goutte est fine, plus la surface d'interface est grande",
@@ -207,9 +207,9 @@ FR = {
                  "L'ordre d'ajout et les températures décident de la stabilité",
                  "Les dates réglementaires se relisent sur le texte officiel",
                  "Un tableau accéléré montre une tendance, pas une durée"],
-     "size": 17, "note": "Section 16 du texte. Suite : partie 05, pérennité et tests de stabilité.",
+     "size": 17, "note": "Section 16 du texte. Suite : partie 05, procédé à froid et maîtrise de l'air.",
      "notes": "Terminer : une émulsion se juge sur des lots comparés, pas sur une impression."},
-    {"type": "end", "title": "Merci", "subtitle": "Partie 05 : pérennité et stabilité", "notes": ""}
+    {"type": "end", "title": "Merci", "subtitle": "Partie 05 : procédé à froid et maîtrise de l'air", "notes": ""}
   ]
 }
 
@@ -296,7 +296,7 @@ FA = {
                  "نگهداری تاریخ اعمال و منبع کنترل",
                  "به وبلاگ برای تصمیم حقوقی اعتماد نکنید"],
      "size": 17, "note": "بخش‌های ۵٫۲ و ۵٫۳ متن.",
-     "notes": "این نکته در بخش ۰۵ دربارهٔ پایداری بلندمدت دوباره می‌آید."},
+     "notes": "این نکته در بخش ۰۷ دربارهٔ پایداری دوباره می‌آید."},
     {"type": "section", "num": "۰۶", "title": "فرایند", "subtitle": "اندازهٔ قطره و برش", "notes": ""},
     {"type": "bullets", "title": "اندازهٔ قطره",
      "bullets": ["قطرهٔ ریزتر، سطح مشترک بزرگ‌تر",
@@ -416,9 +416,9 @@ FA = {
                  "ترتیب ورود و دما در پایداری تعیین‌کننده‌اند",
                  "تاریخ‌های مقرراتی را در متن رسمی بخوانید",
                  "جدول شتاب‌یافته یک روند نشان می‌دهد، نه مدت"],
-     "size": 17, "note": "بخش ۱۶ متن. ادامه: بخش ۰۵، پایداری بلندمدت.",
+     "size": 17, "note": "بخش ۱۶ متن. ادامه: بخش ۰۵، فرایند سرد و کنترل هوا.",
      "notes": "پایان: امولسیون را با مقایسهٔ لات‌ها قضاوت کنید، نه با یک برداشت."},
-    {"type": "end", "title": "سپاس", "subtitle": "بخش ۰۵: پایداری بلندمدت", "notes": ""}
+    {"type": "end", "title": "سپاس", "subtitle": "بخش ۰۵: فرایند سرد و کنترل هوا", "notes": ""}
   ]
 }
 

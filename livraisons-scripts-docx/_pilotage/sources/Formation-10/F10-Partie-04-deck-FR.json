@@ -193,7 +193,7 @@
    ],
    "size": 17,
    "note": "Sections 5.2 et 5.3 du texte.",
-   "notes": "Ce point revient dans la partie 05 sur la stabilité à long terme."
+   "notes": "Ce point revient en partie 07, consacrée à la stabilité à long terme."
   },
   {
    "type": "section",
@@ -510,13 +510,13 @@
     "Un tableau accéléré montre une tendance, pas une durée"
    ],
    "size": 17,
-   "note": "Section 16 du texte. Suite : partie 05, pérennité et tests de stabilité.",
+   "note": "Section 16 du texte. Suite : partie 05, procédé à froid et maîtrise de l'air.",
    "notes": "Terminer : une émulsion se juge sur des lots comparés, pas sur une impression."
   },
   {
    "type": "end",
    "title": "Merci",
-   "subtitle": "Partie 05 : pérennité et stabilité",
+   "subtitle": "Partie 05 : procédé à froid et maîtrise de l'air",
    "notes": ""
   }
  ]
