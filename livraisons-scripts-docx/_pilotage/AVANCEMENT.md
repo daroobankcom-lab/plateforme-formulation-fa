@@ -479,3 +479,12 @@ Ordre : FR de chaque partie, validation du FR, puis FA, décks et PPTX. Formatio
 - **F10 P01 FA** : texte complet (9 sections et 15 sections du plan, annexes FA-only الف à غ et ف), `sources/Formation-10/F10-Partie-01-Films-Silicones-Volatilite-Sensoriel-FA.md`, DOCX `enrichi-21p/Formation-10/FA/` à **25,2 p.** (FR 25,9 p.). Annexe ض corrigée (valeurs de temps 6,3 min et 13,5 min).
 - **F10 P01 décks** : `_pilotage/outils/decks_f10_p01.py` → `sources/Formation-10/F10-Partie-01-deck-{FR,FA}.json` (30 diapositives chacun). PPTX `presentations/F10-Partie-01-Films-Silicones-Volatilite-Sensoriel-{FR,FA}.pptx`, `check_pptx.py` 0 alerte.
 - **F10 : reste P02 à P08** (FR, FA, décks, PPTX), dans l'ordre FR → validation → FA.
+
+### F10 P02 — Trois matières de référence (diméthicone, C15-19 alkane, HEO)
+
+- **F10 P02 FR** : validé par l'utilisateur (« Je valide et continue »). Source `sources/Formation-10/F10-Partie-02-Trois-Matieres-Reference-FR.md`, DOCX `enrichi-21p/Formation-10/FR/` : **7 739 mots, 22,6 p.** (cible 26 p. pour 1 h 15 ; minimum 21 p. respecté). Sections 1 à 16, annexes incluses dans les sections 4.4, 4.5, 5.6, 6.5, 6.6, 7.1, 8.1, 9.1, 10.2, 10.3, 11.1, 12.1 à 12.3.
+- **F10 P02 FA** : traduction complète des sections 1 à 16, puis annexes FA-only الف à ح (tableau de conversions, fiche de vérification sensorielle, calculs complémentaires, lot non conforme, exemples chiffrés marqués « نمونهٔ آموزشی », واژه‌نامه, parcours d'apprentissage). Source `sources/Formation-10/F10-Partie-02-Trois-Matieres-Reference-FA.md`, DOCX `enrichi-21p/Formation-10/FA/` : **9 586 mots, 21,2 p.** (minimum 21 p. atteint, sans remplissage : annexes procédurales et calculs vérifiés).
+- **F10 P02 décks** : `outils/decks_f10_p02.py` → `sources/Formation-10/F10-Partie-02-deck-{FR,FA}.json` (33 diapositives chacun). PPTX `presentations/F10-Partie-02-Trois-Matieres-Reference-{FR,FA}.pptx`, `check_pptx.py` 0 alerte.
+- **Points à vérifier avant publication externe (P02)** : pression de vapeur (0,04 et 0,08 Pa) et point d'éclair 135 °C du L19 ; indice de réfraction 1,434 du L19 ; CAS 64741-76-0 ; plages de spécification du CoA HEO (table 4) ; libellé en vigueur de l'entrée 875 ; année et pages du CIR méthicones 2003 (réf. 17) ; CAS de l'HEO (trois valeurs citées) ; composition détaillée de la fiche fournisseur HEO (réf. 10).
+- **Écart P02 FR** : 22,6 p., sous la cible de 26 p. pour 1 h 15 ; accepté à la validation FR.
+- Reste F10 : P03 à P08 (FR puis validation, FA, décks, PPTX).
