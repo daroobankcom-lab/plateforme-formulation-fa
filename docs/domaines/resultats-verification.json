@@ -1,0 +1,3020 @@
+{
+  "verifie_le": "2026-10-27T10:13:43.316Z",
+  "methode": {
+    "com": "RDAP registre Verisign — 404 = libre, 200 = enregistré",
+    "ir": "WHOIS officiel IRNIC (web, repli port 43, repli DNS)",
+    "limites": "Disponibilité indicative à l'instant T ; confirmer au moment de l'achat chez le registrar, et vérifier la marque déposée (classes 3 et 41)."
+  },
+  "resultats": [
+    {
+      "id": 1,
+      "fa": "فرمولخانه",
+      "latin": "formulkhane",
+      "domain_com": "formulkhane.com",
+      "domain_ir": "formulkhane.ir",
+      "longueur": 11,
+      "sens": "خانهٔ فرمول‌ها",
+      "famille": "فرمول + مکان",
+      "note_famille": "ترکیب «فرمول» با پسوندهای مکانی فارسی (خانه، سرا، کده، استان…)؛ همان الگوی دیجی‌کالا/داروبانک.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "formulkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulkhane.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulkhane.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 2,
+      "fa": "فرمولسرا",
+      "latin": "formulsara",
+      "domain_com": "formulsara.com",
+      "domain_ir": "formulsara.ir",
+      "longueur": 10,
+      "sens": "سرای فرمول و آموزش",
+      "famille": "فرمول + مکان",
+      "note_famille": "ترکیب «فرمول» با پسوندهای مکانی فارسی (خانه، سرا، کده، استان…)؛ همان الگوی دیجی‌کالا/داروبانک.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "formulsara.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulsara.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulsara.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulsara.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulsara.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 3,
+      "fa": "فرمولکده",
+      "latin": "formulkadeh",
+      "domain_com": "formulkadeh.com",
+      "domain_ir": "formulkadeh.ir",
+      "longueur": 11,
+      "sens": "کدهٔ فرمولاسیون",
+      "famille": "فرمول + مکان",
+      "note_famille": "ترکیب «فرمول» با پسوندهای مکانی فارسی (خانه، سرا، کده، استان…)؛ همان الگوی دیجی‌کالا/داروبانک.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "formulkadeh.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulkadeh.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulkadeh.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulkadeh.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulkadeh.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 6,
+      "fa": "فرمولبانک",
+      "latin": "formulbank",
+      "domain_com": "formulbank.com",
+      "domain_ir": "formulbank.ir",
+      "longueur": 10,
+      "sens": "بانک فرمول‌ها",
+      "famille": "فرمول + مکان",
+      "note_famille": "ترکیب «فرمول» با پسوندهای مکانی فارسی (خانه، سرا، کده، استان…)؛ همان الگوی دیجی‌کالا/داروبانک.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "formulbank.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulbank.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulbank.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulbank.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulbank.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 14,
+      "fa": "فرمولآموز",
+      "latin": "formulamooz",
+      "domain_com": "formulamooz.com",
+      "domain_ir": "formulamooz.ir",
+      "longueur": 11,
+      "sens": "آموزشگر فرمول",
+      "famille": "فرمول + کنشگر",
+      "note_famille": "ترکیب «فرمول» با پسوندهای کنشگر (ساز، پرداز، پژوه، آموز…) که در فارسی بسیار رایج است.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "formulamooz.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulamooz.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulamooz.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulamooz.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulamooz.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 31,
+      "fa": "نسخهخانه",
+      "latin": "noskhekhane",
+      "domain_com": "noskhekhane.com",
+      "domain_ir": "noskhekhane.ir",
+      "longueur": 11,
+      "sens": "خانهٔ نسخه‌های ساخت",
+      "famille": "نسخه و دستور ساخت",
+      "note_famille": "«نسخه» و «دستور» همان واژه‌هایی هستند که فرمولاتورها برای فرمول به کار می‌برند.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "noskhekhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/noskhekhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "noskhekhane.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=noskhekhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'noskhekhane.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 32,
+      "fa": "نسخهساز",
+      "latin": "noskhesaz",
+      "domain_com": "noskhesaz.com",
+      "domain_ir": "noskhesaz.ir",
+      "longueur": 9,
+      "sens": "سازندهٔ نسخه",
+      "famille": "نسخه و دستور ساخت",
+      "note_famille": "«نسخه» و «دستور» همان واژه‌هایی هستند که فرمولاتورها برای فرمول به کار می‌برند.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "noskhesaz.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/noskhesaz.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "noskhesaz.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=noskhesaz.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'noskhesaz.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 35,
+      "fa": "دستورخانه",
+      "latin": "dastoorkhane",
+      "domain_com": "dastoorkhane.com",
+      "domain_ir": "dastoorkhane.ir",
+      "longueur": 12,
+      "sens": "خانهٔ دستورالعمل ساخت",
+      "famille": "نسخه و دستور ساخت",
+      "note_famille": "«نسخه» و «دستور» همان واژه‌هایی هستند که فرمولاتورها برای فرمول به کار می‌برند.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "dastoorkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/dastoorkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "dastoorkhane.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=dastoorkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'dastoorkhane.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 41,
+      "fa": "کرمساز",
+      "latin": "kremsaz",
+      "domain_com": "kremsaz.com",
+      "domain_ir": "kremsaz.ir",
+      "longueur": 7,
+      "sens": "سازندهٔ کرم",
+      "famille": "کرم و محصول",
+      "note_famille": "اشاره مستقیم به کرم — پرجستجوترین محصول فرمولاسیون آرایشی. تلفظ لاتین krem برای پرهیز از ابهام «کـَرم = حشره».",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "kremsaz.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/kremsaz.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "kremsaz.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=kremsaz.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'kremsaz.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 42,
+      "fa": "کرمخانه",
+      "latin": "kremkhane",
+      "domain_com": "kremkhane.com",
+      "domain_ir": "kremkhane.ir",
+      "longueur": 9,
+      "sens": "خانهٔ کرم",
+      "famille": "کرم و محصول",
+      "note_famille": "اشاره مستقیم به کرم — پرجستجوترین محصول فرمولاسیون آرایشی. تلفظ لاتین krem برای پرهیز از ابهام «کـَرم = حشره».",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "kremkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/kremkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "kremkhane.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=kremkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'kremkhane.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 51,
+      "fa": "پوستخانه",
+      "latin": "poostkhane",
+      "domain_com": "poostkhane.com",
+      "domain_ir": "poostkhane.ir",
+      "longueur": 10,
+      "sens": "خانهٔ پوست",
+      "famille": "پوست و زیبایی",
+      "note_famille": "محور مصرف‌کننده نهایی: پوست و زیبایی؛ مناسب برند آموزشی-تجاری.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "poostkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/poostkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "poostkhane.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=poostkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'poostkhane.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 97,
+      "fa": "رازفرمول",
+      "latin": "razformul",
+      "domain_com": "razformul.com",
+      "domain_ir": "razformul.ir",
+      "longueur": 9,
+      "sens": "راز فرمول",
+      "famille": "علم، آزمایشگاه و نام‌های ساخته",
+      "note_famille": "وجه علمی فرمولاسیون به همراه چند نام کوتاه و ساختگی.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "razformul.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/razformul.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "razformul.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=razformul.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'razformul.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 99,
+      "fa": "فنفرمول",
+      "latin": "fanformul",
+      "domain_com": "fanformul.com",
+      "domain_ir": "fanformul.ir",
+      "longueur": 9,
+      "sens": "فن فرمول",
+      "famille": "علم، آزمایشگاه و نام‌های ساخته",
+      "note_famille": "وجه علمی فرمولاسیون به همراه چند نام کوتاه و ساختگی.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "fanformul.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/fanformul.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "fanformul.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=fanformul.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'fanformul.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 56,
+      "fa": "زیباخانه",
+      "latin": "zibakhane",
+      "domain_com": "zibakhane.com",
+      "domain_ir": "zibakhane.ir",
+      "longueur": 9,
+      "sens": "خانهٔ زیبایی",
+      "famille": "پوست و زیبایی",
+      "note_famille": "محور مصرف‌کننده نهایی: پوست و زیبایی؛ مناسب برند آموزشی-تجاری.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "zibakhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/zibakhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "zibakhane.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=zibakhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'zibakhane.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 61,
+      "fa": "آرایشخانه",
+      "latin": "arayeshkhane",
+      "domain_com": "arayeshkhane.com",
+      "domain_ir": "arayeshkhane.ir",
+      "longueur": 12,
+      "sens": "خانهٔ آرایش",
+      "famille": "آرایش و بهداشت",
+      "note_famille": "همان حوزهٔ رسمی «آرایشی و بهداشتی»؛ مناسب سئو و ثبت علامت.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "arayeshkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/arayeshkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "arayeshkhane.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=arayeshkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'arayeshkhane.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 81,
+      "fa": "دورهخانه",
+      "latin": "dowrehkhane",
+      "domain_com": "dowrehkhane.com",
+      "domain_ir": "dowrehkhane.ir",
+      "longueur": 11,
+      "sens": "خانهٔ دوره‌ها",
+      "famille": "آموزش و مهارت",
+      "note_famille": "بازتاب مدل کسب‌وکار (فروش دوره)؛ الگوی «خانه/بانک دوره».",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "dowrehkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/dowrehkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "dowrehkhane.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=dowrehkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'dowrehkhane.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 82,
+      "fa": "دورهبانک",
+      "latin": "dowrehbank",
+      "domain_com": "dowrehbank.com",
+      "domain_ir": "dowrehbank.ir",
+      "longueur": 10,
+      "sens": "بانک دوره‌ها",
+      "famille": "آموزش و مهارت",
+      "note_famille": "بازتاب مدل کسب‌وکار (فروش دوره)؛ الگوی «خانه/بانک دوره».",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "dowrehbank.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/dowrehbank.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "dowrehbank.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=dowrehbank.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'dowrehbank.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 9,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 5,
+      "fa": "فرمولگاه",
+      "latin": "formulgah",
+      "domain_com": "formulgah.com",
+      "domain_ir": "formulgah.ir",
+      "longueur": 9,
+      "sens": "محل فرمول و یادگیری",
+      "famille": "فرمول + مکان",
+      "note_famille": "ترکیب «فرمول» با پسوندهای مکانی فارسی (خانه، سرا، کده، استان…)؛ همان الگوی دیجی‌کالا/داروبانک.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formulgah.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulgah.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulgah.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulgah.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulgah.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 7,
+      "fa": "فرمولکالا",
+      "latin": "formulkala",
+      "domain_com": "formulkala.com",
+      "domain_ir": "formulkala.ir",
+      "longueur": 10,
+      "sens": "کالا و محصول فرمول",
+      "famille": "فرمول + مکان",
+      "note_famille": "ترکیب «فرمول» با پسوندهای مکانی فارسی (خانه، سرا، کده، استان…)؛ همان الگوی دیجی‌کالا/داروبانک.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formulkala.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulkala.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulkala.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulkala.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulkala.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 9,
+      "fa": "فرمولنامه",
+      "latin": "formulnameh",
+      "domain_com": "formulnameh.com",
+      "domain_ir": "formulnameh.ir",
+      "longueur": 11,
+      "sens": "دفتر فرمول‌ها",
+      "famille": "فرمول + مکان",
+      "note_famille": "ترکیب «فرمول» با پسوندهای مکانی فارسی (خانه، سرا، کده، استان…)؛ همان الگوی دیجی‌کالا/داروبانک.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formulnameh.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulnameh.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulnameh.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulnameh.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulnameh.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 12,
+      "fa": "فرمولپرداز",
+      "latin": "formulpardaz",
+      "domain_com": "formulpardaz.com",
+      "domain_ir": "formulpardaz.ir",
+      "longueur": 12,
+      "sens": "پردازشگر فرمول",
+      "famille": "فرمول + کنشگر",
+      "note_famille": "ترکیب «فرمول» با پسوندهای کنشگر (ساز، پرداز، پژوه، آموز…) که در فارسی بسیار رایج است.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formulpardaz.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulpardaz.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulpardaz.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulpardaz.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulpardaz.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 13,
+      "fa": "فرمولپژوه",
+      "latin": "formulpajooh",
+      "domain_com": "formulpajooh.com",
+      "domain_ir": "formulpajooh.ir",
+      "longueur": 12,
+      "sens": "پژوهشگر فرمول",
+      "famille": "فرمول + کنشگر",
+      "note_famille": "ترکیب «فرمول» با پسوندهای کنشگر (ساز، پرداز، پژوه، آموز…) که در فارسی بسیار رایج است.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formulpajooh.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulpajooh.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulpajooh.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulpajooh.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulpajooh.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 15,
+      "fa": "فرمولسنج",
+      "latin": "formulsanj",
+      "domain_com": "formulsanj.com",
+      "domain_ir": "formulsanj.ir",
+      "longueur": 10,
+      "sens": "سنجشگر فرمول",
+      "famille": "فرمول + کنشگر",
+      "note_famille": "ترکیب «فرمول» با پسوندهای کنشگر (ساز، پرداز، پژوه، آموز…) که در فارسی بسیار رایج است.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formulsanj.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulsanj.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulsanj.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulsanj.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulsanj.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 16,
+      "fa": "فرمولجو",
+      "latin": "formuljoo",
+      "domain_com": "formuljoo.com",
+      "domain_ir": "formuljoo.ir",
+      "longueur": 9,
+      "sens": "جویندهٔ فرمول",
+      "famille": "فرمول + کنشگر",
+      "note_famille": "ترکیب «فرمول» با پسوندهای کنشگر (ساز، پرداز، پژوه، آموز…) که در فارسی بسیار رایج است.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formuljoo.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formuljoo.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formuljoo.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formuljoo.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formuljoo.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 20,
+      "fa": "فرمولنگار",
+      "latin": "formulnegar",
+      "domain_com": "formulnegar.com",
+      "domain_ir": "formulnegar.ir",
+      "longueur": 11,
+      "sens": "نگارندهٔ فرمول",
+      "famille": "فرمول + کنشگر",
+      "note_famille": "ترکیب «فرمول» با پسوندهای کنشگر (ساز، پرداز، پژوه، آموز…) که در فارسی بسیار رایج است.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formulnegar.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulnegar.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulnegar.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulnegar.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulnegar.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 23,
+      "fa": "فرمولدان",
+      "latin": "formuldan",
+      "domain_com": "formuldan.com",
+      "domain_ir": "formuldan.ir",
+      "longueur": 9,
+      "sens": "دانای فرمول",
+      "famille": "فرمول + همراه و صفت",
+      "note_famille": "نام‌های کوتاه، صمیمی و لاتین‌پسند با بار معنایی «همراه، نو، حرفه».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formuldan.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formuldan.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formuldan.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formuldan.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formuldan.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 24,
+      "fa": "فرمولپیشه",
+      "latin": "formulpishe",
+      "domain_com": "formulpishe.com",
+      "domain_ir": "formulpishe.ir",
+      "longueur": 11,
+      "sens": "پیشهٔ فرمولاسیون",
+      "famille": "فرمول + همراه و صفت",
+      "note_famille": "نام‌های کوتاه، صمیمی و لاتین‌پسند با بار معنایی «همراه، نو، حرفه».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formulpishe.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulpishe.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulpishe.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulpishe.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulpishe.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 25,
+      "fa": "فرمولنو",
+      "latin": "formulno",
+      "domain_com": "formulno.com",
+      "domain_ir": "formulno.ir",
+      "longueur": 8,
+      "sens": "فرمول نو",
+      "famille": "فرمول + همراه و صفت",
+      "note_famille": "نام‌های کوتاه، صمیمی و لاتین‌پسند با بار معنایی «همراه، نو، حرفه».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formulno.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulno.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulno.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulno.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulno.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 26,
+      "fa": "نوفرمول",
+      "latin": "noformul",
+      "domain_com": "noformul.com",
+      "domain_ir": "noformul.ir",
+      "longueur": 8,
+      "sens": "فرمول تازه",
+      "famille": "فرمول + همراه و صفت",
+      "note_famille": "نام‌های کوتاه، صمیمی و لاتین‌پسند با بار معنایی «همراه، نو، حرفه».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "noformul.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/noformul.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "noformul.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=noformul.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'noformul.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 27,
+      "fa": "فرمولبرگ",
+      "latin": "formulbarg",
+      "domain_com": "formulbarg.com",
+      "domain_ir": "formulbarg.ir",
+      "longueur": 10,
+      "sens": "برگ فرمول، دفترچه",
+      "famille": "فرمول + همراه و صفت",
+      "note_famille": "نام‌های کوتاه، صمیمی و لاتین‌پسند با بار معنایی «همراه، نو، حرفه».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formulbarg.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulbarg.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulbarg.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulbarg.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulbarg.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 33,
+      "fa": "نسخهدان",
+      "latin": "noskhedan",
+      "domain_com": "noskhedan.com",
+      "domain_ir": "noskhedan.ir",
+      "longueur": 9,
+      "sens": "دانای نسخه",
+      "famille": "نسخه و دستور ساخت",
+      "note_famille": "«نسخه» و «دستور» همان واژه‌هایی هستند که فرمولاتورها برای فرمول به کار می‌برند.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "noskhedan.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/noskhedan.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "noskhedan.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=noskhedan.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'noskhedan.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 36,
+      "fa": "دستورساز",
+      "latin": "dastoorsaz",
+      "domain_com": "dastoorsaz.com",
+      "domain_ir": "dastoorsaz.ir",
+      "longueur": 10,
+      "sens": "سازندهٔ دستور ساخت",
+      "famille": "نسخه و دستور ساخت",
+      "note_famille": "«نسخه» و «دستور» همان واژه‌هایی هستند که فرمولاتورها برای فرمول به کار می‌برند.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "dastoorsaz.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/dastoorsaz.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "dastoorsaz.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=dastoorsaz.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'dastoorsaz.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 37,
+      "fa": "دستورنامه",
+      "latin": "dastoornameh",
+      "domain_com": "dastoornameh.com",
+      "domain_ir": "dastoornameh.ir",
+      "longueur": 12,
+      "sens": "کتاب دستورها",
+      "famille": "نسخه و دستور ساخت",
+      "note_famille": "«نسخه» و «دستور» همان واژه‌هایی هستند که فرمولاتورها برای فرمول به کار می‌برند.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "dastoornameh.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/dastoornameh.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "dastoornameh.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=dastoornameh.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'dastoornameh.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 43,
+      "fa": "کرمسرا",
+      "latin": "kremsara",
+      "domain_com": "kremsara.com",
+      "domain_ir": "kremsara.ir",
+      "longueur": 8,
+      "sens": "سرای کرم",
+      "famille": "کرم و محصول",
+      "note_famille": "اشاره مستقیم به کرم — پرجستجوترین محصول فرمولاسیون آرایشی. تلفظ لاتین krem برای پرهیز از ابهام «کـَرم = حشره».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "kremsara.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/kremsara.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "kremsara.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=kremsara.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'kremsara.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 45,
+      "fa": "کرمبانک",
+      "latin": "krembank",
+      "domain_com": "krembank.com",
+      "domain_ir": "krembank.ir",
+      "longueur": 8,
+      "sens": "بانک کرم",
+      "famille": "کرم و محصول",
+      "note_famille": "اشاره مستقیم به کرم — پرجستجوترین محصول فرمولاسیون آرایشی. تلفظ لاتین krem برای پرهیز از ابهام «کـَرم = حشره».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "krembank.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/krembank.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "krembank.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=krembank.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'krembank.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 46,
+      "fa": "کرمکالا",
+      "latin": "kremkala",
+      "domain_com": "kremkala.com",
+      "domain_ir": "kremkala.ir",
+      "longueur": 8,
+      "sens": "کالای کرم",
+      "famille": "کرم و محصول",
+      "note_famille": "اشاره مستقیم به کرم — پرجستجوترین محصول فرمولاسیون آرایشی. تلفظ لاتین krem برای پرهیز از ابهام «کـَرم = حشره».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "kremkala.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/kremkala.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "kremkala.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=kremkala.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'kremkala.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 47,
+      "fa": "کرمچی",
+      "latin": "kremchi",
+      "domain_com": "kremchi.com",
+      "domain_ir": "kremchi.ir",
+      "longueur": 7,
+      "sens": "استادکار کرم",
+      "famille": "کرم و محصول",
+      "note_famille": "اشاره مستقیم به کرم — پرجستجوترین محصول فرمولاسیون آرایشی. تلفظ لاتین krem برای پرهیز از ابهام «کـَرم = حشره».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "kremchi.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/kremchi.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "kremchi.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=kremchi.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'kremchi.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 55,
+      "fa": "پوستنامه",
+      "latin": "poostnameh",
+      "domain_com": "poostnameh.com",
+      "domain_ir": "poostnameh.ir",
+      "longueur": 10,
+      "sens": "دفتر پوست",
+      "famille": "پوست و زیبایی",
+      "note_famille": "محور مصرف‌کننده نهایی: پوست و زیبایی؛ مناسب برند آموزشی-تجاری.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "poostnameh.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/poostnameh.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "poostnameh.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=poostnameh.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'poostnameh.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 98,
+      "fa": "رازکرم",
+      "latin": "razkrem",
+      "domain_com": "razkrem.com",
+      "domain_ir": "razkrem.ir",
+      "longueur": 7,
+      "sens": "راز کرم",
+      "famille": "علم، آزمایشگاه و نام‌های ساخته",
+      "note_famille": "وجه علمی فرمولاسیون به همراه چند نام کوتاه و ساختگی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "razkrem.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/razkrem.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "razkrem.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=razkrem.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'razkrem.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 38,
+      "fa": "ترکیبخانه",
+      "latin": "tarkibkhane",
+      "domain_com": "tarkibkhane.com",
+      "domain_ir": "tarkibkhane.ir",
+      "longueur": 11,
+      "sens": "خانهٔ ترکیبات",
+      "famille": "نسخه و دستور ساخت",
+      "note_famille": "«نسخه» و «دستور» همان واژه‌هایی هستند که فرمولاتورها برای فرمول به کار می‌برند.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "tarkibkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/tarkibkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "tarkibkhane.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=tarkibkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'tarkibkhane.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 39,
+      "fa": "ترکیبساز",
+      "latin": "tarkibsaz",
+      "domain_com": "tarkibsaz.com",
+      "domain_ir": "tarkibsaz.ir",
+      "longueur": 9,
+      "sens": "سازندهٔ ترکیب",
+      "famille": "نسخه و دستور ساخت",
+      "note_famille": "«نسخه» و «دستور» همان واژه‌هایی هستند که فرمولاتورها برای فرمول به کار می‌برند.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "tarkibsaz.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/tarkibsaz.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "tarkibsaz.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=tarkibsaz.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'tarkibsaz.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 64,
+      "fa": "آرایشسرا",
+      "latin": "arayshesara",
+      "domain_com": "arayshesara.com",
+      "domain_ir": "arayshesara.ir",
+      "longueur": 11,
+      "sens": "سرای آرایش",
+      "famille": "آرایش و بهداشت",
+      "note_famille": "همان حوزهٔ رسمی «آرایشی و بهداشتی»؛ مناسب سئو و ثبت علامت.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "arayshesara.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/arayshesara.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "arayshesara.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=arayshesara.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'arayshesara.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 74,
+      "fa": "عصارهخانه",
+      "latin": "asarehkhane",
+      "domain_com": "asarehkhane.com",
+      "domain_ir": "asarehkhane.ir",
+      "longueur": 11,
+      "sens": "خانهٔ عصاره",
+      "famille": "گیاه و عطر",
+      "note_famille": "مواد اولیه و عطر؛ تداعی فرمولاسیون طبیعی و گیاهی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "asarehkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/asarehkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "asarehkhane.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=asarehkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'asarehkhane.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 75,
+      "fa": "عصارهبانک",
+      "latin": "asarehbank",
+      "domain_com": "asarehbank.com",
+      "domain_ir": "asarehbank.ir",
+      "longueur": 10,
+      "sens": "بانک عصاره",
+      "famille": "گیاه و عطر",
+      "note_famille": "مواد اولیه و عطر؛ تداعی فرمولاسیون طبیعی و گیاهی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "asarehbank.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/asarehbank.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "asarehbank.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=asarehbank.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'asarehbank.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 79,
+      "fa": "صابونخانه",
+      "latin": "saboonkhane",
+      "domain_com": "saboonkhane.com",
+      "domain_ir": "saboonkhane.ir",
+      "longueur": 11,
+      "sens": "خانهٔ صابون",
+      "famille": "گیاه و عطر",
+      "note_famille": "مواد اولیه و عطر؛ تداعی فرمولاسیون طبیعی و گیاهی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "saboonkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/saboonkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "saboonkhane.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=saboonkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'saboonkhane.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 91,
+      "fa": "شیمیخانه",
+      "latin": "shimikhane",
+      "domain_com": "shimikhane.com",
+      "domain_ir": "shimikhane.ir",
+      "longueur": 10,
+      "sens": "خانهٔ شیمی",
+      "famille": "علم، آزمایشگاه و نام‌های ساخته",
+      "note_famille": "وجه علمی فرمولاسیون به همراه چند نام کوتاه و ساختگی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "shimikhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/shimikhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "shimikhane.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=shimikhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'shimikhane.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 8,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 10,
+      "fa": "فرمولآباد",
+      "latin": "formulabad",
+      "domain_com": "formulabad.com",
+      "domain_ir": "formulabad.ir",
+      "longueur": 10,
+      "sens": "شهر آباد فرمول (پسوند کهن فارسی)",
+      "famille": "فرمول + مکان",
+      "note_famille": "ترکیب «فرمول» با پسوندهای مکانی فارسی (خانه، سرا، کده، استان…)؛ همان الگوی دیجی‌کالا/داروبانک.",
+      "score_editorial": 3,
+      "com": {
+        "domaine": "formulabad.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulabad.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulabad.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulabad.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulabad.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 7.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 17,
+      "fa": "فرمولبین",
+      "latin": "formulbin",
+      "domain_com": "formulbin.com",
+      "domain_ir": "formulbin.ir",
+      "longueur": 9,
+      "sens": "تحلیلگر فرمول",
+      "famille": "فرمول + کنشگر",
+      "note_famille": "ترکیب «فرمول» با پسوندهای کنشگر (ساز، پرداز، پژوه، آموز…) که در فارسی بسیار رایج است.",
+      "score_editorial": 3,
+      "com": {
+        "domaine": "formulbin.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulbin.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulbin.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulbin.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulbin.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 7.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 18,
+      "fa": "فرمولگستر",
+      "latin": "formulgostar",
+      "domain_com": "formulgostar.com",
+      "domain_ir": "formulgostar.ir",
+      "longueur": 12,
+      "sens": "گسترشگر فرمول",
+      "famille": "فرمول + کنشگر",
+      "note_famille": "ترکیب «فرمول» با پسوندهای کنشگر (ساز، پرداز، پژوه، آموز…) که در فارسی بسیار رایج است.",
+      "score_editorial": 3,
+      "com": {
+        "domaine": "formulgostar.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulgostar.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulgostar.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulgostar.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulgostar.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 7.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 19,
+      "fa": "فرمولپرور",
+      "latin": "formulparvar",
+      "domain_com": "formulparvar.com",
+      "domain_ir": "formulparvar.ir",
+      "longueur": 12,
+      "sens": "پرورشگر فرمول",
+      "famille": "فرمول + کنشگر",
+      "note_famille": "ترکیب «فرمول» با پسوندهای کنشگر (ساز، پرداز، پژوه، آموز…) که در فارسی بسیار رایج است.",
+      "score_editorial": 3,
+      "com": {
+        "domaine": "formulparvar.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulparvar.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulparvar.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulparvar.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulparvar.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 7.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 30,
+      "fa": "فرمولمهر",
+      "latin": "formulmehr",
+      "domain_com": "formulmehr.com",
+      "domain_ir": "formulmehr.ir",
+      "longueur": 10,
+      "sens": "مهر و نشان فرمول",
+      "famille": "فرمول + همراه و صفت",
+      "note_famille": "نام‌های کوتاه، صمیمی و لاتین‌پسند با بار معنایی «همراه، نو، حرفه».",
+      "score_editorial": 3,
+      "com": {
+        "domaine": "formulmehr.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulmehr.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulmehr.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulmehr.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulmehr.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 7.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 44,
+      "fa": "کرمستان",
+      "latin": "kremestan",
+      "domain_com": "kremestan.com",
+      "domain_ir": "kremestan.ir",
+      "longueur": 9,
+      "sens": "سرزمین کرم",
+      "famille": "کرم و محصول",
+      "note_famille": "اشاره مستقیم به کرم — پرجستجوترین محصول فرمولاسیون آرایشی. تلفظ لاتین krem برای پرهیز از ابهام «کـَرم = حشره».",
+      "score_editorial": 3,
+      "com": {
+        "domaine": "kremestan.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/kremestan.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "kremestan.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=kremestan.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'kremestan.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 7.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 50,
+      "fa": "کرمنامه",
+      "latin": "kremnameh",
+      "domain_com": "kremnameh.com",
+      "domain_ir": "kremnameh.ir",
+      "longueur": 9,
+      "sens": "دفتر کرم",
+      "famille": "کرم و محصول",
+      "note_famille": "اشاره مستقیم به کرم — پرجستجوترین محصول فرمولاسیون آرایشی. تلفظ لاتین krem برای پرهیز از ابهام «کـَرم = حشره».",
+      "score_editorial": 3,
+      "com": {
+        "domaine": "kremnameh.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/kremnameh.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "kremnameh.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=kremnameh.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'kremnameh.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 7.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 40,
+      "fa": "ساختنامه",
+      "latin": "sakhtnameh",
+      "domain_com": "sakhtnameh.com",
+      "domain_ir": "sakhtnameh.ir",
+      "longueur": 10,
+      "sens": "نامهٔ ساخت",
+      "famille": "نسخه و دستور ساخت",
+      "note_famille": "«نسخه» و «دستور» همان واژه‌هایی هستند که فرمولاتورها برای فرمول به کار می‌برند.",
+      "score_editorial": 3,
+      "com": {
+        "domaine": "sakhtnameh.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/sakhtnameh.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "sakhtnameh.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=sakhtnameh.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'sakhtnameh.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 7,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 66,
+      "fa": "بهداشتخانه",
+      "latin": "behdashtkhane",
+      "domain_com": "behdashtkhane.com",
+      "domain_ir": "behdashtkhane.ir",
+      "longueur": 13,
+      "sens": "خانهٔ بهداشت",
+      "famille": "آرایش و بهداشت",
+      "note_famille": "همان حوزهٔ رسمی «آرایشی و بهداشتی»؛ مناسب سئو و ثبت علامت.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "behdashtkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/behdashtkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "behdashtkhane.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=behdashtkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'behdashtkhane.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 7,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 69,
+      "fa": "لطیفخانه",
+      "latin": "latifkhane",
+      "domain_com": "latifkhane.com",
+      "domain_ir": "latifkhane.ir",
+      "longueur": 10,
+      "sens": "خانهٔ لطافت",
+      "famille": "آرایش و بهداشت",
+      "note_famille": "همان حوزهٔ رسمی «آرایشی و بهداشتی»؛ مناسب سئو و ثبت علامت.",
+      "score_editorial": 3,
+      "com": {
+        "domaine": "latifkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/latifkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "latifkhane.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=latifkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'latifkhane.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 7,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 11,
+      "fa": "فرمولساز",
+      "latin": "formulsaz",
+      "domain_com": "formulsaz.com",
+      "domain_ir": "formulsaz.ir",
+      "longueur": 9,
+      "sens": "سازندهٔ فرمول",
+      "famille": "فرمول + کنشگر",
+      "note_famille": "ترکیب «فرمول» با پسوندهای کنشگر (ساز، پرداز، پژوه، آموز…) که در فارسی بسیار رایج است.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "formulsaz.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulsaz.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulsaz.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulsaz.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulsaz.ir' domain: formulsaz.ir ascii: formulsaz.ir remarks: The information about this domain is hidden by the doma"
+      },
+      "priorite": 6.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 54,
+      "fa": "پوستآرا",
+      "latin": "poostara",
+      "domain_com": "poostara.com",
+      "domain_ir": "poostara.ir",
+      "longueur": 8,
+      "sens": "آرایندهٔ پوست",
+      "famille": "پوست و زیبایی",
+      "note_famille": "محور مصرف‌کننده نهایی: پوست و زیبایی؛ مناسب برند آموزشی-تجاری.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "poostara.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/poostara.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "poostara.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=poostara.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'poostara.ir' domain: poostara.ir ascii: poostara.ir remarks: The information about this domain is hidden by the domain "
+      },
+      "priorite": 6.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 83,
+      "fa": "درسخانه",
+      "latin": "darskhane",
+      "domain_com": "darskhane.com",
+      "domain_ir": "darskhane.ir",
+      "longueur": 9,
+      "sens": "خانهٔ درس",
+      "famille": "آموزش و مهارت",
+      "note_famille": "بازتاب مدل کسب‌وکار (فروش دوره)؛ الگوی «خانه/بانک دوره».",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "darskhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/darskhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "darskhane.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=darskhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'darskhane.ir' domain: darskhane.ir ascii: darskhane.ir remarks: The information about this domain is hidden by the doma"
+      },
+      "priorite": 6.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 58,
+      "fa": "زیباساز",
+      "latin": "zibasaz",
+      "domain_com": "zibasaz.com",
+      "domain_ir": "zibasaz.ir",
+      "longueur": 7,
+      "sens": "سازندهٔ زیبایی",
+      "famille": "پوست و زیبایی",
+      "note_famille": "محور مصرف‌کننده نهایی: پوست و زیبایی؛ مناسب برند آموزشی-تجاری.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "zibasaz.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/zibasaz.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "zibasaz.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=zibasaz.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'zibasaz.ir' domain: zibasaz.ir ascii: zibasaz.ir remarks: The information about this domain is hidden by the domain hol"
+      },
+      "priorite": 6,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 86,
+      "fa": "دانشخانه",
+      "latin": "daneshkhane",
+      "domain_com": "daneshkhane.com",
+      "domain_ir": "daneshkhane.ir",
+      "longueur": 11,
+      "sens": "خانهٔ دانش",
+      "famille": "آموزش و مهارت",
+      "note_famille": "بازتاب مدل کسب‌وکار (فروش دوره)؛ الگوی «خانه/بانک دوره».",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "daneshkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/daneshkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "daneshkhane.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=daneshkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'daneshkhane.ir' domain: daneshkhane.ir ascii: daneshkhane.ir remarks: The information about this domain is hidden by th"
+      },
+      "priorite": 6,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 4,
+      "fa": "فرمولستان",
+      "latin": "formulestan",
+      "domain_com": "formulestan.com",
+      "domain_ir": "formulestan.ir",
+      "longueur": 11,
+      "sens": "سرزمین فرمول",
+      "famille": "فرمول + مکان",
+      "note_famille": "ترکیب «فرمول» با پسوندهای مکانی فارسی (خانه، سرا، کده، استان…)؛ همان الگوی دیجی‌کالا/داروبانک.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formulestan.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulestan.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulestan.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulestan.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulestan.ir' domain: formulestan.ir ascii: formulestan.ir remarks: The information about this domain is hidden by th"
+      },
+      "priorite": 5.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 28,
+      "fa": "فرمولچی",
+      "latin": "formulchi",
+      "domain_com": "formulchi.com",
+      "domain_ir": "formulchi.ir",
+      "longueur": 9,
+      "sens": "استادکار فرمول",
+      "famille": "فرمول + همراه و صفت",
+      "note_famille": "نام‌های کوتاه، صمیمی و لاتین‌پسند با بار معنایی «همراه، نو، حرفه».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formulchi.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulchi.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "formulchi.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulchi.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulchi.ir' domain: formulchi.ir ascii: formulchi.ir remarks: The information about this domain is hidden by the doma"
+      },
+      "priorite": 5.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 34,
+      "fa": "نسخهنامه",
+      "latin": "noskhenameh",
+      "domain_com": "noskhenameh.com",
+      "domain_ir": "noskhenameh.ir",
+      "longueur": 11,
+      "sens": "دفتر نسخه‌ها",
+      "famille": "نسخه و دستور ساخت",
+      "note_famille": "«نسخه» و «دستور» همان واژه‌هایی هستند که فرمولاتورها برای فرمول به کار می‌برند.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "noskhenameh.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/noskhenameh.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "noskhenameh.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=noskhenameh.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'noskhenameh.ir' domain: noskhenameh.ir ascii: noskhenameh.ir remarks: The information about this domain is hidden by th"
+      },
+      "priorite": 5.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 84,
+      "fa": "درسبانک",
+      "latin": "darsbank",
+      "domain_com": "darsbank.com",
+      "domain_ir": "darsbank.ir",
+      "longueur": 8,
+      "sens": "بانک درس",
+      "famille": "آموزش و مهارت",
+      "note_famille": "بازتاب مدل کسب‌وکار (فروش دوره)؛ الگوی «خانه/بانک دوره».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "darsbank.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/darsbank.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "darsbank.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=darsbank.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'darsbank.ir' domain: darsbank.ir ascii: darsbank.ir remarks: The information about this domain is hidden by the domain "
+      },
+      "priorite": 5.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 89,
+      "fa": "مهارتبانک",
+      "latin": "maharatbank",
+      "domain_com": "maharatbank.com",
+      "domain_ir": "maharatbank.ir",
+      "longueur": 11,
+      "sens": "بانک مهارت",
+      "famille": "آموزش و مهارت",
+      "note_famille": "بازتاب مدل کسب‌وکار (فروش دوره)؛ الگوی «خانه/بانک دوره».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "maharatbank.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/maharatbank.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "maharatbank.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=maharatbank.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'maharatbank.ir' domain: maharatbank.ir ascii: maharatbank.ir remarks: This domain is only available for registration un"
+      },
+      "priorite": 5.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 59,
+      "fa": "زیبابانک",
+      "latin": "zibabank",
+      "domain_com": "zibabank.com",
+      "domain_ir": "zibabank.ir",
+      "longueur": 8,
+      "sens": "بانک زیبایی",
+      "famille": "پوست و زیبایی",
+      "note_famille": "محور مصرف‌کننده نهایی: پوست و زیبایی؛ مناسب برند آموزشی-تجاری.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "zibabank.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/zibabank.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "zibabank.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=zibabank.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'zibabank.ir' domain: zibabank.ir ascii: zibabank.ir remarks: This domain is only available for registration under certa"
+      },
+      "priorite": 5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 63,
+      "fa": "آرایشبانک",
+      "latin": "arayeshbank",
+      "domain_com": "arayeshbank.com",
+      "domain_ir": "arayeshbank.ir",
+      "longueur": 11,
+      "sens": "بانک آرایش",
+      "famille": "آرایش و بهداشت",
+      "note_famille": "همان حوزهٔ رسمی «آرایشی و بهداشتی»؛ مناسب سئو و ثبت علامت.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "arayeshbank.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/arayeshbank.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "arayeshbank.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=arayeshbank.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'arayeshbank.ir' domain: arayeshbank.ir ascii: arayeshbank.ir remarks: The information about this domain is hidden by th"
+      },
+      "priorite": 5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 71,
+      "fa": "گیاهخانه",
+      "latin": "giahkhane",
+      "domain_com": "giahkhane.com",
+      "domain_ir": "giahkhane.ir",
+      "longueur": 9,
+      "sens": "خانهٔ گیاه",
+      "famille": "گیاه و عطر",
+      "note_famille": "مواد اولیه و عطر؛ تداعی فرمولاسیون طبیعی و گیاهی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "giahkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/giahkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "giahkhane.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=giahkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'giahkhane.ir' domain: giahkhane.ir ascii: giahkhane.ir remarks: The information about this domain is hidden by the doma"
+      },
+      "priorite": 5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 72,
+      "fa": "گیاهبانک",
+      "latin": "giahbank",
+      "domain_com": "giahbank.com",
+      "domain_ir": "giahbank.ir",
+      "longueur": 8,
+      "sens": "بانک گیاه",
+      "famille": "گیاه و عطر",
+      "note_famille": "مواد اولیه و عطر؛ تداعی فرمولاسیون طبیعی و گیاهی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "giahbank.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/giahbank.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "giahbank.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=giahbank.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'giahbank.ir' domain: giahbank.ir ascii: giahbank.ir remarks: This domain is only available for registration under certa"
+      },
+      "priorite": 5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 77,
+      "fa": "عطربانک",
+      "latin": "atrbank",
+      "domain_com": "atrbank.com",
+      "domain_ir": "atrbank.ir",
+      "longueur": 7,
+      "sens": "بانک عطر",
+      "famille": "گیاه و عطر",
+      "note_famille": "مواد اولیه و عطر؛ تداعی فرمولاسیون طبیعی و گیاهی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "atrbank.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/atrbank.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "atrbank.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=atrbank.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'atrbank.ir' domain: atrbank.ir ascii: atrbank.ir remarks: This domain is only available for registration under certain "
+      },
+      "priorite": 5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 80,
+      "fa": "صابونساز",
+      "latin": "saboonsaz",
+      "domain_com": "saboonsaz.com",
+      "domain_ir": "saboonsaz.ir",
+      "longueur": 9,
+      "sens": "سازندهٔ صابون",
+      "famille": "گیاه و عطر",
+      "note_famille": "مواد اولیه و عطر؛ تداعی فرمولاسیون طبیعی و گیاهی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "saboonsaz.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/saboonsaz.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "saboonsaz.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=saboonsaz.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'saboonsaz.ir' domain: saboonsaz.ir ascii: saboonsaz.ir remarks: The information about this domain is hidden by the doma"
+      },
+      "priorite": 5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 85,
+      "fa": "کلاسخانه",
+      "latin": "kelaskhane",
+      "domain_com": "kelaskhane.com",
+      "domain_ir": "kelaskhane.ir",
+      "longueur": 10,
+      "sens": "خانهٔ کلاس",
+      "famille": "آموزش و مهارت",
+      "note_famille": "بازتاب مدل کسب‌وکار (فروش دوره)؛ الگوی «خانه/بانک دوره».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "kelaskhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/kelaskhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "kelaskhane.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=kelaskhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'kelaskhane.ir' domain: kelaskhane.ir ascii: kelaskhane.ir remarks: The information about this domain is hidden by the d"
+      },
+      "priorite": 5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 90,
+      "fa": "استادخانه",
+      "latin": "ostadkhane",
+      "domain_com": "ostadkhane.com",
+      "domain_ir": "ostadkhane.ir",
+      "longueur": 10,
+      "sens": "خانهٔ استادان",
+      "famille": "آموزش و مهارت",
+      "note_famille": "بازتاب مدل کسب‌وکار (فروش دوره)؛ الگوی «خانه/بانک دوره».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "ostadkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/ostadkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "ostadkhane.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=ostadkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'ostadkhane.ir' domain: ostadkhane.ir ascii: ostadkhane.ir remarks: The information about this domain is hidden by the d"
+      },
+      "priorite": 5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 92,
+      "fa": "شیمیبانک",
+      "latin": "shimibank",
+      "domain_com": "shimibank.com",
+      "domain_ir": "shimibank.ir",
+      "longueur": 9,
+      "sens": "بانک شیمی",
+      "famille": "علم، آزمایشگاه و نام‌های ساخته",
+      "note_famille": "وجه علمی فرمولاسیون به همراه چند نام کوتاه و ساختگی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "shimibank.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/shimibank.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "shimibank.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=shimibank.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'shimibank.ir' domain: shimibank.ir ascii: shimibank.ir remarks: The information about this domain is hidden by the doma"
+      },
+      "priorite": 5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 94,
+      "fa": "لابخانه",
+      "latin": "labkhane",
+      "domain_com": "labkhane.com",
+      "domain_ir": "labkhane.ir",
+      "longueur": 8,
+      "sens": "خانهٔ آزمایشگاه",
+      "famille": "علم، آزمایشگاه و نام‌های ساخته",
+      "note_famille": "وجه علمی فرمولاسیون به همراه چند نام کوتاه و ساختگی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "labkhane.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/labkhane.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "labkhane.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=labkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'labkhane.ir' domain: labkhane.ir ascii: labkhane.ir remarks: The information about this domain is hidden by the domain "
+      },
+      "priorite": 5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 21,
+      "fa": "فرمولیار",
+      "latin": "formulyar",
+      "domain_com": "formulyar.com",
+      "domain_ir": "formulyar.ir",
+      "longueur": 9,
+      "sens": "یار و دستیار فرمول",
+      "famille": "فرمول + همراه و صفت",
+      "note_famille": "نام‌های کوتاه، صمیمی و لاتین‌پسند با بار معنایی «همراه، نو، حرفه».",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "formulyar.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulyar.com",
+        "http": 200,
+        "registrar": "TurnCommerce, Inc. DBA NameBright.com",
+        "creation": "2019-11-10T08:20:56Z",
+        "expiration": "2026-11-10T08:20:56Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "NSG1.NAMEBRIGHTDNS.COM, NSG2.NAMEBRIGHTDNS.COM",
+        "extrait": "ldhName=FORMULYAR.COM"
+      },
+      "ir": {
+        "domaine": "formulyar.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulyar.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulyar.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 4.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 29,
+      "fa": "فرمولاب",
+      "latin": "formullab",
+      "domain_com": "formullab.com",
+      "domain_ir": "formullab.ir",
+      "longueur": 9,
+      "sens": "فرمول + لابراتوار",
+      "famille": "فرمول + همراه و صفت",
+      "note_famille": "نام‌های کوتاه، صمیمی و لاتین‌پسند با بار معنایی «همراه، نو، حرفه».",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "formullab.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formullab.com",
+        "http": 200,
+        "registrar": "Atak Domain Bilgi Teknolojileri A.S.",
+        "creation": "2011-11-13T14:53:25Z",
+        "expiration": "2027-11-13T14:53:25Z",
+        "statuts_epp": "active",
+        "nameservers": "LIA.NS.CLOUDFLARE.COM, MILES.NS.CLOUDFLARE.COM",
+        "extrait": "ldhName=FORMULLAB.COM"
+      },
+      "ir": {
+        "domaine": "formullab.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formullab.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formullab.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 4.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 73,
+      "fa": "گیاهسرا",
+      "latin": "giahsara",
+      "domain_com": "giahsara.com",
+      "domain_ir": "giahsara.ir",
+      "longueur": 8,
+      "sens": "سرای گیاه",
+      "famille": "گیاه و عطر",
+      "note_famille": "مواد اولیه و عطر؛ تداعی فرمولاسیون طبیعی و گیاهی.",
+      "score_editorial": 3,
+      "com": {
+        "domaine": "giahsara.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/giahsara.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "giahsara.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=giahsara.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'giahsara.ir' domain: giahsara.ir ascii: giahsara.ir remarks: The information about this domain is hidden by the domain "
+      },
+      "priorite": 4,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 96,
+      "fa": "آزمونکده",
+      "latin": "azmoonkadeh",
+      "domain_com": "azmoonkadeh.com",
+      "domain_ir": "azmoonkadeh.ir",
+      "longueur": 11,
+      "sens": "کدهٔ آزمون",
+      "famille": "علم، آزمایشگاه و نام‌های ساخته",
+      "note_famille": "وجه علمی فرمولاسیون به همراه چند نام کوتاه و ساختگی.",
+      "score_editorial": 3,
+      "com": {
+        "domaine": "azmoonkadeh.com",
+        "statut": "آزاد",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/azmoonkadeh.com",
+        "http": 404,
+        "extrait": "(404 — aucun objet RDAP)"
+      },
+      "ir": {
+        "domaine": "azmoonkadeh.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=azmoonkadeh.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'azmoonkadeh.ir' domain: azmoonkadeh.ir ascii: azmoonkadeh.ir remarks: The information about this domain is hidden by th"
+      },
+      "priorite": 4,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 100,
+      "fa": "فرمولیا",
+      "latin": "formolia",
+      "domain_com": "formolia.com",
+      "domain_ir": "formolia.ir",
+      "longueur": 8,
+      "sens": "نام ساختهٔ کوتاه و لاتین پسند",
+      "famille": "علم، آزمایشگاه و نام‌های ساخته",
+      "note_famille": "وجه علمی فرمولاسیون به همراه چند نام کوتاه و ساختگی.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "formolia.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formolia.com",
+        "http": 200,
+        "registrar": "NameCheap, Inc.",
+        "creation": "2026-06-28T13:33:57Z",
+        "expiration": "2027-06-28T13:33:57Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "DNS1.REGISTRAR-SERVERS.COM, DNS2.REGISTRAR-SERVERS.COM",
+        "extrait": "ldhName=FORMOLIA.COM"
+      },
+      "ir": {
+        "domaine": "formolia.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formolia.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formolia.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 4,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 22,
+      "fa": "فرمولآرا",
+      "latin": "formulara",
+      "domain_com": "formulara.com",
+      "domain_ir": "formulara.ir",
+      "longueur": 9,
+      "sens": "آرایندهٔ فرمول",
+      "famille": "فرمول + همراه و صفت",
+      "note_famille": "نام‌های کوتاه، صمیمی و لاتین‌پسند با بار معنایی «همراه، نو، حرفه».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formulara.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulara.com",
+        "http": 200,
+        "registrar": "Squarespace Domains LLC",
+        "creation": "2025-07-18T23:18:12Z",
+        "expiration": "2027-07-18T23:18:12Z",
+        "statuts_epp": "client delete prohibited; client transfer prohibited",
+        "nameservers": "NS-CLOUD-E1.GOOGLEDOMAINS.COM, NS-CLOUD-E2.GOOGLEDOMAINS.COM, NS-CLOUD-E3.GOOGLEDOMAINS.COM, NS-CLOUD-E4.GOOGLEDOMAINS.COM",
+        "extrait": "ldhName=FORMULARA.COM"
+      },
+      "ir": {
+        "domaine": "formulara.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulara.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulara.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 3.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 48,
+      "fa": "کرمیا",
+      "latin": "kremia",
+      "domain_com": "kremia.com",
+      "domain_ir": "kremia.ir",
+      "longueur": 6,
+      "sens": "منسوب به کرم",
+      "famille": "کرم و محصول",
+      "note_famille": "اشاره مستقیم به کرم — پرجستجوترین محصول فرمولاسیون آرایشی. تلفظ لاتین krem برای پرهیز از ابهام «کـَرم = حشره».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "kremia.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/kremia.com",
+        "http": 200,
+        "registrar": "GoDaddy.com, LLC",
+        "creation": "2025-09-28T18:15:39Z",
+        "expiration": "2027-09-28T18:15:39Z",
+        "statuts_epp": "client delete prohibited; client renew prohibited; client transfer prohibited; client update prohibited",
+        "nameservers": "3927.NS1.ABOVEDOMAINS.COM, 3927.NS2.ABOVEDOMAINS.COM",
+        "extrait": "ldhName=KREMIA.COM"
+      },
+      "ir": {
+        "domaine": "kremia.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=kremia.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'kremia.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 3.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 49,
+      "fa": "کرمآرا",
+      "latin": "kremara",
+      "domain_com": "kremara.com",
+      "domain_ir": "kremara.ir",
+      "longueur": 7,
+      "sens": "آرایندهٔ کرم",
+      "famille": "کرم و محصول",
+      "note_famille": "اشاره مستقیم به کرم — پرجستجوترین محصول فرمولاسیون آرایشی. تلفظ لاتین krem برای پرهیز از ابهام «کـَرم = حشره».",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "kremara.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/kremara.com",
+        "http": 200,
+        "registrar": "Turkticaret.net Yazilim Hizmetleri Sanayi ve Ticaret A.S.",
+        "creation": "2019-11-26T16:38:58Z",
+        "expiration": "2030-11-26T16:38:58Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "NS1.TURKTICARET.NET, NS2.TURKTICARET.NET",
+        "extrait": "ldhName=KREMARA.COM"
+      },
+      "ir": {
+        "domaine": "kremara.ir",
+        "statut": "آزاد",
+        "preuve": "https://whois.nic.ir/WHOIS?name=kremara.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "ERROR:101: no entries found",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'kremara.ir' %ERROR:101: no entries found % % No entries found in the selected source(s)."
+      },
+      "priorite": 3.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 52,
+      "fa": "پوستبانک",
+      "latin": "poostbank",
+      "domain_com": "poostbank.com",
+      "domain_ir": "poostbank.ir",
+      "longueur": 9,
+      "sens": "بانک پوست",
+      "famille": "پوست و زیبایی",
+      "note_famille": "محور مصرف‌کننده نهایی: پوست و زیبایی؛ مناسب برند آموزشی-تجاری.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "poostbank.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/poostbank.com",
+        "http": 200,
+        "registrar": "CSC Corporate Domains, Inc.",
+        "creation": "2007-11-28T09:00:04Z",
+        "expiration": "2027-11-28T09:00:04Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "DNS1.CSCDNS.NET, DNS2.CSCDNS.NET",
+        "extrait": "ldhName=POOSTBANK.COM"
+      },
+      "ir": {
+        "domaine": "poostbank.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=poostbank.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'poostbank.ir' domain: poostbank.ir ascii: poostbank.ir remarks: This domain is only available for registration under ce"
+      },
+      "priorite": 2.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 53,
+      "fa": "پوستیار",
+      "latin": "poostyar",
+      "domain_com": "poostyar.com",
+      "domain_ir": "poostyar.ir",
+      "longueur": 8,
+      "sens": "یار پوست",
+      "famille": "پوست و زیبایی",
+      "note_famille": "محور مصرف‌کننده نهایی: پوست و زیبایی؛ مناسب برند آموزشی-تجاری.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "poostyar.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/poostyar.com",
+        "http": 200,
+        "registrar": "Key-Systems GmbH",
+        "creation": "2022-08-29T14:38:59Z",
+        "expiration": "2026-08-29T14:38:59Z",
+        "statuts_epp": "client transfer prohibited; redemption period",
+        "nameservers": "NS3.EXPIRATIONWARNING.NET, NS7.EXPIRATIONWARNING.NET",
+        "extrait": "ldhName=POOSTYAR.COM"
+      },
+      "ir": {
+        "domaine": "poostyar.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=poostyar.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'poostyar.ir' domain: poostyar.ir ascii: poostyar.ir remarks: The information about this domain is hidden by the domain "
+      },
+      "priorite": 2.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 88,
+      "fa": "مهارتخانه",
+      "latin": "maharatkhane",
+      "domain_com": "maharatkhane.com",
+      "domain_ir": "maharatkhane.ir",
+      "longueur": 12,
+      "sens": "خانهٔ مهارت",
+      "famille": "آموزش و مهارت",
+      "note_famille": "بازتاب مدل کسب‌وکار (فروش دوره)؛ الگوی «خانه/بانک دوره».",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "maharatkhane.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/maharatkhane.com",
+        "http": 200,
+        "registrar": "Eranet International Limited",
+        "creation": "2026-01-26T19:38:48Z",
+        "expiration": "2027-01-26T19:38:48Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "DAYANA.NS.CLOUDFLARE.COM, ROMAN.NS.CLOUDFLARE.COM",
+        "extrait": "ldhName=MAHARATKHANE.COM"
+      },
+      "ir": {
+        "domaine": "maharatkhane.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=maharatkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'maharatkhane.ir' domain: maharatkhane.ir ascii: maharatkhane.ir remarks: The information about this domain is hidden by"
+      },
+      "priorite": 2.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 57,
+      "fa": "زیبایار",
+      "latin": "zibayar",
+      "domain_com": "zibayar.com",
+      "domain_ir": "zibayar.ir",
+      "longueur": 7,
+      "sens": "یار زیبایی",
+      "famille": "پوست و زیبایی",
+      "note_famille": "محور مصرف‌کننده نهایی: پوست و زیبایی؛ مناسب برند آموزشی-تجاری.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "zibayar.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/zibayar.com",
+        "http": 200,
+        "registrar": "OnlineNIC, Inc.",
+        "creation": "2024-12-03T06:45:04Z",
+        "expiration": "2026-12-03T06:45:04Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "B.NS.ARVANCDN.IR, X.NS.ARVANCDN.IR",
+        "extrait": "ldhName=ZIBAYAR.COM"
+      },
+      "ir": {
+        "domaine": "zibayar.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=zibayar.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'zibayar.ir' domain: zibayar.ir ascii: zibayar.ir remarks: The information about this domain is hidden by the domain hol"
+      },
+      "priorite": 2,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 62,
+      "fa": "آرایشکده",
+      "latin": "arayeshkadeh",
+      "domain_com": "arayeshkadeh.com",
+      "domain_ir": "arayeshkadeh.ir",
+      "longueur": 12,
+      "sens": "کدهٔ آرایش",
+      "famille": "آرایش و بهداشت",
+      "note_famille": "همان حوزهٔ رسمی «آرایشی و بهداشتی»؛ مناسب سئو و ثبت علامت.",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "arayeshkadeh.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/arayeshkadeh.com",
+        "http": 200,
+        "registrar": "CSL Computer Service Langenbach GmbH d/b/a joker.com",
+        "creation": "2019-10-22T15:46:28Z",
+        "expiration": "2027-10-22T15:46:28Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "IRNS1.NETAFRAZ.COM, IRNS2.NETAFRAZ.COM",
+        "extrait": "ldhName=ARAYESHKADEH.COM"
+      },
+      "ir": {
+        "domaine": "arayeshkadeh.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=arayeshkadeh.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'arayeshkadeh.ir' domain: arayeshkadeh.ir ascii: arayeshkadeh.ir remarks: The information about this domain is hidden by"
+      },
+      "priorite": 2,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 87,
+      "fa": "دانشبانک",
+      "latin": "daneshbank",
+      "domain_com": "daneshbank.com",
+      "domain_ir": "daneshbank.ir",
+      "longueur": 10,
+      "sens": "بانک دانش",
+      "famille": "آموزش و مهارت",
+      "note_famille": "بازتاب مدل کسب‌وکار (فروش دوره)؛ الگوی «خانه/بانک دوره».",
+      "score_editorial": 5,
+      "com": {
+        "domaine": "daneshbank.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/daneshbank.com",
+        "http": 200,
+        "registrar": "CSL Computer Service Langenbach GmbH d/b/a joker.com",
+        "creation": "2008-12-02T09:00:14Z",
+        "expiration": "2026-12-02T09:00:14Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "NS1.ACAMA.IR, NS2.ACAMA.IR",
+        "extrait": "ldhName=DANESHBANK.COM"
+      },
+      "ir": {
+        "domaine": "daneshbank.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=daneshbank.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'daneshbank.ir' domain: daneshbank.ir ascii: daneshbank.ir remarks: The information about this domain is hidden by the d"
+      },
+      "priorite": 2,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 8,
+      "fa": "فرمولبازار",
+      "latin": "formulbazar",
+      "domain_com": "formulbazar.com",
+      "domain_ir": "formulbazar.ir",
+      "longueur": 11,
+      "sens": "بازار فرمول",
+      "famille": "فرمول + مکان",
+      "note_famille": "ترکیب «فرمول» با پسوندهای مکانی فارسی (خانه، سرا، کده، استان…)؛ همان الگوی دیجی‌کالا/داروبانک.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "formulbazar.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/formulbazar.com",
+        "http": 200,
+        "registrar": "CSL Computer Service Langenbach GmbH d/b/a joker.com",
+        "creation": "2026-04-17T19:18:55Z",
+        "expiration": "2027-04-17T19:18:55Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "DIRECTI1.IRANDNS.COM, DIRECTI2.IRANDNS.COM",
+        "extrait": "ldhName=FORMULBAZAR.COM"
+      },
+      "ir": {
+        "domaine": "formulbazar.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=formulbazar.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'formulbazar.ir' domain: formulbazar.ir ascii: formulbazar.ir remarks: The information about this domain is hidden by th"
+      },
+      "priorite": 1.5,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 60,
+      "fa": "زیباکالا",
+      "latin": "zibakala",
+      "domain_com": "zibakala.com",
+      "domain_ir": "zibakala.ir",
+      "longueur": 8,
+      "sens": "کالای زیبایی",
+      "famille": "پوست و زیبایی",
+      "note_famille": "محور مصرف‌کننده نهایی: پوست و زیبایی؛ مناسب برند آموزشی-تجاری.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "zibakala.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/zibakala.com",
+        "http": 200,
+        "registrar": "CSL Computer Service Langenbach GmbH d/b/a joker.com",
+        "creation": "2024-04-20T08:12:44Z",
+        "expiration": "2027-04-20T08:12:44Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "NS629.MIHANWEBHOST.COM, NS630.MIHANWEBHOST.COM",
+        "extrait": "ldhName=ZIBAKALA.COM"
+      },
+      "ir": {
+        "domaine": "zibakala.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=zibakala.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'zibakala.ir' domain: zibakala.ir ascii: zibakala.ir remarks: The information about this domain is hidden by the domain "
+      },
+      "priorite": 1,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 65,
+      "fa": "آرایشیار",
+      "latin": "arayeshyar",
+      "domain_com": "arayeshyar.com",
+      "domain_ir": "arayeshyar.ir",
+      "longueur": 10,
+      "sens": "یار آرایش",
+      "famille": "آرایش و بهداشت",
+      "note_famille": "همان حوزهٔ رسمی «آرایشی و بهداشتی»؛ مناسب سئو و ثبت علامت.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "arayeshyar.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/arayeshyar.com",
+        "http": 200,
+        "registrar": "Key-Systems GmbH",
+        "creation": "2025-08-04T17:44:18Z",
+        "expiration": "2027-08-04T17:44:18Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "B.NS.ARVANCDN.IR, X.NS.ARVANCDN.IR",
+        "extrait": "ldhName=ARAYESHYAR.COM"
+      },
+      "ir": {
+        "domaine": "arayeshyar.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=arayeshyar.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'arayeshyar.ir' domain: arayeshyar.ir ascii: arayeshyar.ir remarks: The information about this domain is hidden by the d"
+      },
+      "priorite": 1,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 67,
+      "fa": "بهداشتیار",
+      "latin": "behdashtyar",
+      "domain_com": "behdashtyar.com",
+      "domain_ir": "behdashtyar.ir",
+      "longueur": 11,
+      "sens": "یار بهداشت",
+      "famille": "آرایش و بهداشت",
+      "note_famille": "همان حوزهٔ رسمی «آرایشی و بهداشتی»؛ مناسب سئو و ثبت علامت.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "behdashtyar.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/behdashtyar.com",
+        "http": 200,
+        "registrar": "CSL Computer Service Langenbach GmbH d/b/a joker.com",
+        "creation": "2023-11-24T10:33:38Z",
+        "expiration": "2026-11-24T10:33:38Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "NS1BOX123.PARSVDS.COM, NS2BOX123.PARSVDS.COM",
+        "extrait": "ldhName=BEHDASHTYAR.COM"
+      },
+      "ir": {
+        "domaine": "behdashtyar.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=behdashtyar.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'behdashtyar.ir' domain: behdashtyar.ir ascii: behdashtyar.ir remarks: (Domain Holder) Mahdi Moeini holder-c: mm282-irni"
+      },
+      "priorite": 1,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 70,
+      "fa": "پاکینه",
+      "latin": "pakine",
+      "domain_com": "pakine.com",
+      "domain_ir": "pakine.ir",
+      "longueur": 6,
+      "sens": "پاکی و خلوص",
+      "famille": "آرایش و بهداشت",
+      "note_famille": "همان حوزهٔ رسمی «آرایشی و بهداشتی»؛ مناسب سئو و ثبت علامت.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "pakine.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/pakine.com",
+        "http": 200,
+        "registrar": "Spaceship, Inc.",
+        "creation": "2020-08-11T02:05:37Z",
+        "expiration": "2027-08-11T02:05:37Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "LAUNCH1.SPACESHIP.NET, LAUNCH2.SPACESHIP.NET",
+        "extrait": "ldhName=PAKINE.COM"
+      },
+      "ir": {
+        "domaine": "pakine.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=pakine.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'pakine.ir' domain: pakine.ir ascii: pakine.ir remarks: The information about this domain is hidden by the domain holder"
+      },
+      "priorite": 1,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 76,
+      "fa": "عطرخانه",
+      "latin": "atrkhane",
+      "domain_com": "atrkhane.com",
+      "domain_ir": "atrkhane.ir",
+      "longueur": 8,
+      "sens": "خانهٔ عطر",
+      "famille": "گیاه و عطر",
+      "note_famille": "مواد اولیه و عطر؛ تداعی فرمولاسیون طبیعی و گیاهی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "atrkhane.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/atrkhane.com",
+        "http": 200,
+        "registrar": "Web Commerce Communications Limited dba WebNic.cc",
+        "creation": "2025-07-18T15:23:14Z",
+        "expiration": "2027-07-18T15:23:14Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "NS1.NOVINWEBSAZ.COM, NS2.NOVINWEBSAZ.COM",
+        "extrait": "ldhName=ATRKHANE.COM"
+      },
+      "ir": {
+        "domaine": "atrkhane.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=atrkhane.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'atrkhane.ir' domain: atrkhane.ir ascii: atrkhane.ir remarks: The information about this domain is hidden by the domain "
+      },
+      "priorite": 1,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 78,
+      "fa": "عطرساز",
+      "latin": "atrsaz",
+      "domain_com": "atrsaz.com",
+      "domain_ir": "atrsaz.ir",
+      "longueur": 6,
+      "sens": "سازندهٔ عطر",
+      "famille": "گیاه و عطر",
+      "note_famille": "مواد اولیه و عطر؛ تداعی فرمولاسیون طبیعی و گیاهی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "atrsaz.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/atrsaz.com",
+        "http": 200,
+        "registrar": "Key-Systems GmbH",
+        "creation": "2022-03-06T09:40:39Z",
+        "expiration": "2027-03-06T09:40:39Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "NS1.PARSPACK.CO, NS2.PARSPACK.CO",
+        "extrait": "ldhName=ATRSAZ.COM"
+      },
+      "ir": {
+        "domaine": "atrsaz.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=atrsaz.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'atrsaz.ir' domain: atrsaz.ir ascii: atrsaz.ir remarks: The information about this domain is hidden by the domain holder"
+      },
+      "priorite": 1,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 93,
+      "fa": "شیمییار",
+      "latin": "shimiyar",
+      "domain_com": "shimiyar.com",
+      "domain_ir": "shimiyar.ir",
+      "longueur": 8,
+      "sens": "یار شیمی",
+      "famille": "علم، آزمایشگاه و نام‌های ساخته",
+      "note_famille": "وجه علمی فرمولاسیون به همراه چند نام کوتاه و ساختگی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "shimiyar.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/shimiyar.com",
+        "http": 200,
+        "registrar": "Key-Systems GmbH",
+        "creation": "2021-10-16T04:24:54Z",
+        "expiration": "2027-10-16T04:24:54Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "NS1.PARSPACK.CO, NS2.PARSPACK.CO, NS3.PARSPACK.CO, NS4.PARSPACK.CO",
+        "extrait": "ldhName=SHIMIYAR.COM"
+      },
+      "ir": {
+        "domaine": "shimiyar.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=shimiyar.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'shimiyar.ir' domain: shimiyar.ir ascii: shimiyar.ir remarks: The information about this domain is hidden by the domain "
+      },
+      "priorite": 1,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 95,
+      "fa": "لاببانک",
+      "latin": "labbank",
+      "domain_com": "labbank.com",
+      "domain_ir": "labbank.ir",
+      "longueur": 7,
+      "sens": "بانک آزمایشگاه",
+      "famille": "علم، آزمایشگاه و نام‌های ساخته",
+      "note_famille": "وجه علمی فرمولاسیون به همراه چند نام کوتاه و ساختگی.",
+      "score_editorial": 4,
+      "com": {
+        "domaine": "labbank.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/labbank.com",
+        "http": 200,
+        "registrar": "GoDaddy.com, LLC",
+        "creation": "2013-05-25T21:55:06Z",
+        "expiration": "2027-05-25T21:55:06Z",
+        "statuts_epp": "client delete prohibited; client renew prohibited; client transfer prohibited; client update prohibited",
+        "nameservers": "NS77.DOMAINCONTROL.COM, NS78.DOMAINCONTROL.COM",
+        "extrait": "ldhName=LABBANK.COM"
+      },
+      "ir": {
+        "domaine": "labbank.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=labbank.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'labbank.ir' domain: labbank.ir ascii: labbank.ir remarks: The information about this domain is hidden by the domain hol"
+      },
+      "priorite": 1,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    },
+    {
+      "id": 68,
+      "fa": "سلامتسرا",
+      "latin": "salamatsara",
+      "domain_com": "salamatsara.com",
+      "domain_ir": "salamatsara.ir",
+      "longueur": 11,
+      "sens": "سرای سلامت",
+      "famille": "آرایش و بهداشت",
+      "note_famille": "همان حوزهٔ رسمی «آرایشی و بهداشتی»؛ مناسب سئو و ثبت علامت.",
+      "score_editorial": 3,
+      "com": {
+        "domaine": "salamatsara.com",
+        "statut": "ثبت‌شده",
+        "preuve": "https://rdap.verisign.com/com/v1/domain/salamatsara.com",
+        "http": 200,
+        "registrar": "CSL Computer Service Langenbach GmbH d/b/a joker.com",
+        "creation": "2024-02-16T19:20:25Z",
+        "expiration": "2027-02-16T19:20:25Z",
+        "statuts_epp": "client transfer prohibited",
+        "nameservers": "DNS1.MRSERVERS.NET, DNS2.MRSERVERS.NET, DNS3.MRSERVERS.NET",
+        "extrait": "ldhName=SALAMATSARA.COM"
+      },
+      "ir": {
+        "domaine": "salamatsara.ir",
+        "statut": "ثبت‌شده",
+        "preuve": "https://whois.nic.ir/WHOIS?name=salamatsara.ir",
+        "source": "WHOIS port 43 whois.nic.ir",
+        "detail": "entrée « domain: » présente dans la base IRNIC",
+        "extrait": "% This is the IRNIC Whois server v2.0.0. % Available on web at http://whois.nic.ir/ % Find the terms and conditions of use on http://www.nic.ir/ % % This server uses UTF-8 as the encoding for requests and responses. % NOTE: This output has been filtered. % Information related to 'salamatsara.ir' domain: salamatsara.ir ascii: salamatsara.ir remarks: The information about this domain is hidden by th"
+      },
+      "priorite": 0,
+      "verifie_le": "2026-10-27T10:13:43.316Z"
+    }
+  ]
+}
