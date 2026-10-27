@@ -1112,7 +1112,7 @@ pH و رسانایی با هم خوانده می‌شوند. یک pH پایدا�
 ## ۴۵. منابع و مراجع
 
 - Griffin WC. Classification of surface-active agents by « HLB ». *J. Soc. Cosmet. Chem.* 1949 ; 1 : 311–326.
-- Griffin WC. Calculation of HLB values of non-ionic surfactants. *J. Soc. Cosmet. Chem.* 1954، جلد ۵ (صفحه‌بندی تأیید نشده).
+- Griffin WC. Calculation of HLB values of non-ionic surfactants. *J. Soc. Cosmet. Chem.* 1954، جلد ۵ ؛ صفحات ۲۴۹–۲۵۶ (صفحه‌بندی تأیید شده).
 - Davies JT. روش محاسبهٔ HLB بر پایهٔ سهم گروه‌ها. ارائه در دومین کنگرهٔ بین‌المللی عامل‌های سطحی، ۱۹۵۷ (صفحه‌بندی تأیید نشده).
 - Bancroft WD. قاعدهٔ بنکروفت دربارهٔ نوع امولسیون. *J. Phys. Chem.* 1913 (مرجع در اینترنت تأیید نشده: پیش از انتشار بررسی شود).
 - Princen HM, Kiss AD. Rheology of foams and highly concentrated emulsions. III. Static shear modulus. *J. Colloid Interface Sci.* 1986 ; 112 : 427–437. DOI 10.1016/0021-9797(86)90111-6.
