@@ -40,8 +40,3 @@ __pycache__/
 # Les PDF sont commités dans le dépôt
 content/books/*/*.zip
 !content/books/.gitkeep
-
-# Paquet de domaines : les fichiers du dossier sont des copies générées ;
-# seul le ZIP final (66 Ko) est publié pour téléchargement.
-docs/domaines/telechargement/*
-!docs/domaines/telechargement/DOMAINES-SERIE-1.zip
