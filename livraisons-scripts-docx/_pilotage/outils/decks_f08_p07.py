@@ -79,7 +79,7 @@ FR = {
    "notes": "Exemple : r = 10 cm, N = 3 000 tr/min donne environ 1 000 g. Toujours noter la RCF, pas seulement les tours."},
   {"type": "table", "title": "Stokes en centrifugeuse : ordre de grandeur",
    "headers": ["Situation", "Vitesse", "Remarque"],
-   "rows": [["Gravité, goutte de 1 µm", "≈ 2,6 × 10⁻⁹ m/s (≈ 0,009 mm/h)", "Δρ = 60 kg/m³, η = 0,05 Pa·s"],
+   "rows": [["Gravité, goutte de rayon 1 µm (Ø 2 µm)", "≈ 2,6 × 10⁻⁹ m/s (≈ 0,009 mm/h)", "Δρ = 60 kg/m³, η = 0,05 Pa·s"],
             ["RCF de 1 000 g", "≈ 1 000 fois plus rapide (≈ 9 mm/h)", "Ordre de grandeur uniquement"],
             ["Décision", "Ne pas prédire la stabilité réelle", "Corréler avec des témoins"]],
    "size": 15, "note": "Sections 12 à 14 de la partie 07 ; exemple pédagogique.",

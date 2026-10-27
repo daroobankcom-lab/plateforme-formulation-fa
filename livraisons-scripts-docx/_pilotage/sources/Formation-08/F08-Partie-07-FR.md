@@ -167,7 +167,7 @@ v = 2 × Δρ × (ω² × r) × R² ÷ (9 × η)
 
 où R est le rayon de la goutte. Cette relation montre que la vitesse varie avec le carré du rayon de goutte et avec la force appliquée.
 
-Exemple pédagogique : pour une goutte de 1 µm, Δρ = 60 kg/m³ et η = 0,05 Pa·s, la vitesse sous gravité est d'environ 2,6 × 10⁻⁹ m/s, soit 0,009 mm/h. Sous une RCF de 1 000 g, l'accélération est mille fois plus grande : la vitesse est environ mille fois plus élevée, soit de l'ordre de 9 mm/h. Ce facteur est une approximation qui suppose les conditions de Stokes respectées ; il ne doit pas être utilisé pour prédire un temps de stabilité réel.
+Exemple pédagogique : pour une goutte de rayon 1 µm (diamètre 2 µm), Δρ = 60 kg/m³ et η = 0,05 Pa·s, la vitesse sous gravité est d'environ 2,6 × 10⁻⁹ m/s, soit 0,009 mm/h. Sous une RCF de 1 000 g, l'accélération est mille fois plus grande : la vitesse est environ mille fois plus élevée, soit de l'ordre de 9 mm/h. Ce facteur est une approximation qui suppose les conditions de Stokes respectées ; il ne doit pas être utilisé pour prédire un temps de stabilité réel.
 
 L'essentiel est de comprendre le sens : la centrifugation accélère les mécanismes, elle ne les change pas. Si un mécanisme n'est pas présent au repos, il n'a pas de raison d'apparaître en centrifugeuse, sauf si la force elle-même le déclenche.
 
@@ -416,7 +416,7 @@ Commentaire : dix gouttes sur cent suffisent à dominer le volume. C'est pourquo
 
 ## 40. Exercice résolu 3 : vitesse de séparation en centrifugeuse
 
-Énoncé : une goutte de 1 µm a une vitesse de séparation de 2,6 × 10⁻⁹ m/s sous gravité (Δρ = 60 kg/m³, η = 0,05 Pa·s). Quelle est sa vitesse sous 1 500 g, en supposant les conditions de Stokes respectées ?
+Énoncé : une goutte de rayon 1 µm (diamètre 2 µm) a une vitesse de séparation de 2,6 × 10⁻⁹ m/s sous gravité (Δρ = 60 kg/m³, η = 0,05 Pa·s). Quelle est sa vitesse sous 1 500 g, en supposant les conditions de Stokes respectées ?
 
 Réponse : sous 1 500 g, l'accélération est multipliée par 1 500. La vitesse est donc multipliée par 1 500 : v ≈ 2,6 × 10⁻⁹ × 1 500 ≈ 3,9 × 10⁻⁶ m/s, soit environ 14 mm/h.
 
