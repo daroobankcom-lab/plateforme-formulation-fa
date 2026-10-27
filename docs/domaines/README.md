@@ -7,11 +7,13 @@
 | پرونده | محتوا |
 | --- | --- |
 | **[RAPPORT-LOT-1-100-DOMAINES.md](RAPPORT-LOT-1-100-DOMAINES.md)** | 📌 **گزارش اصلی (فارسی)**: خلاصه، روش استعلام، ۱۵ گزینهٔ برتر، جدول ۱۰۰ دامنه، نام‌های اشغال‌شده، توصیه‌های ثبت. |
+| **[telechargement/DOMAINES-SERIE-1.zip](telechargement/DOMAINES-SERIE-1.zip)** | ⬇ **بستهٔ دانلود** (۶۶ کیلوبایت): همان گزارش به صورت HTML زیبا و قابل جستجو + Markdown + اکسل XLSX + CSV + لیست ۵۶ دامنهٔ آزاد + داده‌های خام. |
 | `candidats-100.json` | سری ۱: ۱۰۰ نام به همراه معنی، خانواده، نوشتار لاتین و امتیاز اولیه. |
 | `resultats-verification.csv` | نتیجهٔ استعلام ۲۰۰ دامنه (۱۰۰ `.com` + ۱۰۰ `.ir`) با لینک سند، نام registrar و تاریخ ثبت — قابل باز کردن در اکسل. |
 | `resultats-verification.json` | همان داده‌ها + متن خام WHOIS برای پیگیری و ممیزی. |
 | `../../scripts/verifier-domaines.mjs` | اسکریپت استعلام (Node ۲۲، بدون پکیج اضافی). |
 | `../../scripts/generer-rapport-domaines.py` | سازندهٔ گزارش فارسی از روی JSON نتایج. |
+| `../../scripts/generer-telechargement-domaines.py` | سازندهٔ بستهٔ دانلود (HTML + XLSX + ZIP). |
 | `../../.github/workflows/verifier-domaines.yml` | اجرای خودکار روی گیت‌هاب اکشنز (دسترسی کامل شبکه برای پرسیدن مستقیم از Verisign و ایرنیک). |
 
 ## اجرای دوباره
