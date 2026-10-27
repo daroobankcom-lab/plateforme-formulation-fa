@@ -179,6 +179,18 @@
    "notes": "Une fiche d'attributs sans définition ne se compare pas d'un panel à l'autre."
   },
   {
+   "type": "bullets",
+   "title": "Quand le panel ne suffit pas",
+   "bullets": [
+    "Quelques juges donnent une tendance, pas une estimation stable",
+    "Ordre de présentation tiré au hasard ou équilibré, et noté",
+    "Le contexte d'usage est décrit ; une sensation de laboratoire ne prédit pas l'usage"
+   ],
+   "size": 17,
+   "note": "Section 7.5 du texte.",
+   "notes": "Exemple : cinq juges, moyennes 6,0 / 7,4 / 6,8 : la différence B-C n'est pas interprétable."
+  },
+  {
    "type": "section",
    "num": "06",
    "title": "Calculs",
