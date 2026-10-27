@@ -224,6 +224,18 @@ Avant toute notation, chaque attribut est défini par écrit, avec son ancrage. 
 
 ---
 
+### 7.5 Quand le panel ne suffit pas
+
+Un panel sensoriel décrit ce qui est perçu par des juges entraînés, dans des conditions contrôlées. Il ne dit ni si la perception se traduit en tolérance, ni si elle se répète chez un utilisateur ordinaire. Trois limites sont à retenir.
+
+- **Le nombre de juges.** Quelques juges donnent une tendance, pas une estimation stable. Le nombre est noté dans chaque rapport, avec la dispersion.
+- **L'ordre de présentation.** Présenter toujours la même base en premier fausse la comparaison. L'ordre est tiré au hasard ou équilibré, et noté.
+- **Le contexte.** Une sensation de « glissant » dans un laboratoire ne dit rien de la sensation après une douche. Le contexte d'usage est décrit, et la conclusion le reprend.
+
+**Exemple pédagogique.** Cinq juges notent le glissant de A, B et C sur une échelle de 0 à 10. Les moyennes sont 6,0, 7,4 et 6,8. Avec cinq juges et une dispersion de 1,5 point, la différence entre B et C n'est pas interprétable. Elle peut être une tendance, à confirmer avec un panel plus grand et un ordre équilibré.
+
+---
+
 ## 8. Calculs de comparaison
 
 ### 8.1 Écart relatif entre deux bases
