@@ -318,7 +318,7 @@ La fiche technique d'un grade est le premier document à consulter. Elle n'est p
 
 Cette partie pose les bases. Plusieurs sujets sont volontairement renvoyés aux parties suivantes :
 
-- les propriétés spécifiques des trois matières de référence (diméthicone, alcane, HEO) et leur comparaison, traitées dans la partie 02 ;
+- les propriétés spécifiques des trois matières de la partie 02 (PEG/PPG-18/18 Dimethicone, Cetyl Dimethicone, Polyglyceryl-6 Polyhydroxystearate) et leur lecture de dossier fournisseur, traitées dans la partie 02 ;
 - la construction de mélanges sensoriels à partir de ces matières, traitée dans la partie 03 ;
 - l'incorporation dans une émulsion et le choix du système émulsifiant, traités dans les parties 04 et 05 ;
 - les méthodes d'évaluation de la glisse, de la brillance et du résidu, traitées dans la partie 06 ;
@@ -435,7 +435,7 @@ La deuxième est entre **fonction** et **preuve**. Une fonction revendiquée doi
 
 La troisième est entre **résultat** et **conclusion**. Un résultat sur tresse, sur plaque ou sur panel est un résultat. Il devient une conclusion sur la peau seulement si le protocole, le support et le témoin le permettent.
 
-La partie 02 applique ces distinctions aux trois matières de référence du programme : la diméthicone, l'alcane et l'HEO. Elle montre comment comparer des matières sans généraliser à partir d'un seul fournisseur ou d'un seul essai.
+La partie 02 applique ces distinctions à trois matières du programme : PEG/PPG-18/18 Dimethicone, Cetyl Dimethicone et Polyglyceryl-6 Polyhydroxystearate. Elle montre comment lire un dossier fournisseur et comparer des matières sans généraliser à partir d'un seul fournisseur ou d'un seul essai.
 
 ---
 
@@ -531,7 +531,7 @@ Un compte rendu de travail pratique doit permettre à un tiers de comprendre ce 
 
 ## Préparation pour la partie 02
 
-La partie 02 présente les trois matières de référence du programme : une diméthicone, un alcane et l'HEO (olivate d'éthylhexyle hydrogéné). Avant de la suivre, l'apprenant doit être capable de :
+La partie 02 présente trois matières du programme : PEG/PPG-18/18 Dimethicone (silicone polyéther), Cetyl Dimethicone (silicone alkyl-modifié) et Polyglyceryl-6 Polyhydroxystearate (ester, non silicone). Avant de la suivre, l'apprenant doit être capable de :
 
 - distinguer structure, fonction et preuve pour une matière donnée ;
 - lire une fiche fournisseur en six passes ;
