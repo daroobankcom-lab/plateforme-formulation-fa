@@ -1,0 +1,21 @@
+name: Verification domaines serie 4
+
+on:
+  workflow_dispatch:
+    inputs:
+      names:
+        description: 'Noms separes par des virgules'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Echo
+        env:
+          NAMES: ${{ inputs.names }}
+        run: echo "NAMES length = ${#NAMES}"
