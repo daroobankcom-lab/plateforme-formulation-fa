@@ -1,0 +1,484 @@
+{
+ "rtl": false,
+ "formation": "Formation 09 — Mousses galéniques et systèmes moussants",
+ "footer": "Formation 09 · Partie 06 · Douceur, rinçage, sensoriel",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Douceur, rinçage, sensoriel",
+   "subtitle": "Irritation, tolérance, perception : trois questions",
+   "meta": "Partie 06 de 08 · 1 h · données simulées, aucun essai sur personne",
+   "notes": "Annoncer : la mousse n'est pas la douceur. Aucun essai cutané ni sensoriel sur personne dans cette partie."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette heure doit vous donner",
+   "bullets": [
+    "Distinguer irritation, tolérance et perception",
+    "Expliquer l'effet de la concentration, du pH et du temps de contact",
+    "Calculer un résidu après rinçage et un écart relatif",
+    "Rédiger une conclusion qui reste dans les données"
+   ],
+   "size": 18,
+   "note": "Plan : définitions, mécanismes, méthodes, rinçage, sensoriel, calculs, cas, pièges, exercices.",
+   "notes": "Demander : si une base mousse beaucoup, est-elle plus irritante ? Réponse : rien ne l'établit."
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Définir",
+   "subtitle": "Douceur n'est pas un mot unique",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Trois notions, trois questions",
+   "headers": [
+    "Notion",
+    "Question",
+    "Mesure typique"
+   ],
+   "rows": [
+    [
+     "Irritation objective",
+     "Le produit altère-t-il la peau ou un modèle ?",
+     "Modèles in vitro, marqueurs"
+    ],
+    [
+     "Tolérance",
+     "Le produit est-il bien supporté en usage ?",
+     "Essais encadrés, questionnaires"
+    ],
+    [
+     "Perception",
+     "Comment l'utilisateur le ressent-il ?",
+     "Panel formé, échelles"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 2.1 du texte.",
+   "notes": "Une conclusion « doux » précise toujours laquelle des trois notions elle couvre."
+  },
+  {
+   "type": "quote",
+   "text": "Mousse abondante ≠ irritation élevée",
+   "source": "Le foisonnement et l'irritation relèvent de mécanismes différents (section 2.2)",
+   "notes": "Une base peut mousser beaucoup et irriter peu, ou l'inverse."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce qu'une allégation exige",
+   "bullets": [
+    "Règlement (CE) n° 1223/2009 : preuves appropriées et documentées",
+    "Une hauteur de mousse n'est pas une preuve de douceur",
+    "Préciser : notion, méthode, témoin, répétitions, limites"
+   ],
+   "size": 17,
+   "note": "Section 2.3 du texte.",
+   "notes": "Ne jamais écrire « doux » sur un résultat de laboratoire seul."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Mécanismes",
+   "subtitle": "Pourquoi un tensioactif irrite",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Trois voies d'action sur la couche cornée",
+   "bullets": [
+    "Extraction des lipides intercellulaires",
+    "Interaction avec les protéines (dénaturation)",
+    "Gonflement et désorganisation, surtout hors pH neutre"
+   ],
+   "size": 17,
+   "note": "Section 3.1 du texte.",
+   "notes": "Ces mécanismes sont décrits dans la littérature ; leur importance relative n'est pas quantifiée ici."
+  },
+  {
+   "type": "table",
+   "title": "Facteurs qui comptent",
+   "headers": [
+    "Facteur",
+    "Effet attendu",
+    "Pourquoi"
+   ],
+   "rows": [
+    [
+     "Concentration active",
+     "Plus élevée, plus d'effet",
+     "Plus de molécules au contact"
+    ],
+    [
+     "Temps de contact",
+     "Plus long, plus d'effet",
+     "Rinçage incomplet"
+    ],
+    [
+     "pH",
+     "Loin de la neutralité, plus d'effet",
+     "Charges et gonflement"
+    ],
+    [
+     "Adoucissants",
+     "Peuvent réduire l'effet",
+     "Film protecteur, liaisons"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 3.2 du texte.",
+   "notes": "Exemple : deux bases à 6 % d'actif, pH 4,5 et pH 6,5, ne se comportent pas pareil."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Méthodes",
+   "subtitle": "Modèles, protéines, lipides",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Choisir la méthode selon la question",
+   "headers": [
+    "Question",
+    "Méthode",
+    "Ne montre pas"
+   ],
+   "rows": [
+    [
+     "Barrière cellulaire du modèle ?",
+     "Épiderme reconstruit (viabilité)",
+     "Tolérance d'une personne"
+    ],
+    [
+     "Interaction avec protéines ?",
+     "Solubilisation protéine modèle",
+     "Irritation réelle"
+    ],
+    [
+     "Lipides extraits ?",
+     "Perte lipidique sur modèle",
+     "Barrière fonctionnelle in vivo"
+    ],
+    [
+     "Film après rinçage ?",
+     "Pesée différentielle",
+     "Fraction de matière active"
+    ]
+   ],
+   "size": 14,
+   "note": "Section 4.5 du texte.",
+   "notes": "Vérifier que la question posée est celle à laquelle la méthode répond."
+  },
+  {
+   "type": "bullets",
+   "title": "Limites à dire à voix haute",
+   "bullets": [
+    "Modèle in vitro : irritation cellulaire, pas tolérance humaine",
+    "Référence OCDE TG 439 à vérifier avant citation",
+    "Essais sur volontaires : hors de cette formation"
+   ],
+   "size": 17,
+   "note": "Sections 4.1 et 4.4 du texte.",
+   "notes": "Ne jamais transférer un résultat de modèle à la peau sans essai adapté."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Comparer",
+   "subtitle": "Équité et concentration",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Une comparaison équitable",
+   "bullets": [
+    "Même matière active (0,1 %) ou gamme déclarée",
+    "Même eau (25 °f) et même pH (6,5)",
+    "Même témoin et même protocole",
+    "Au moins trois répétitions"
+   ],
+   "size": 17,
+   "note": "Section 5 du texte.",
+   "notes": "Une différence n'est retenue que si elle dépasse la dispersion des répétitions."
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Rinçage",
+   "subtitle": "Ce qui reste après l'eau",
+   "notes": ""
+  },
+  {
+   "type": "quote",
+   "text": "Fraction résiduelle = masse active restante ÷ masse appliquée × 100",
+   "source": "Section 6.2 ; une pesée de film n'est pas une fraction active",
+   "notes": "Une masse de film mesurée par pesée ne se convertit pas en fraction active sans hypothèse déclarée."
+  },
+  {
+   "type": "bullets",
+   "title": "Pesée différentielle et eau",
+   "bullets": [
+    "Surface modèle pesée à 0,001 g, témoin pesé en parallèle",
+    "Eau de rinçage à 25 °f, volume et durée fixes",
+    "Séchage jusqu'à masse constante",
+    "Dureté de l'eau notée à chaque série"
+   ],
+   "size": 16,
+   "note": "Sections 6.3 et 6.5 du texte.",
+   "notes": "Une eau du robinet non contrôlée fausse le film d'une série à l'autre."
+  },
+  {
+   "type": "section",
+   "num": "06",
+   "title": "Sensoriel",
+   "subtitle": "Décrire ce qui est perçu",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Échelles et panel",
+   "bullets": [
+    "Attributs définis par écrit, avec ancrages",
+    "Ordre des échantillons randomisé",
+    "Agrément global noté en dernier",
+    "Deux moyennes proches sans test ne prouvent rien"
+   ],
+   "size": 17,
+   "note": "Sections 7.1 à 7.3 du texte. Aucune réalisation dans cette partie.",
+   "notes": "Une note moyenne se rapporte toujours à un nombre d'évaluateurs, un attribut, une échelle."
+  },
+  {
+   "type": "table",
+   "title": "Fiche d'attributs (modèle pédagogique)",
+   "headers": [
+    "Attribut",
+    "Ancrage 0",
+    "Ancrage 10"
+   ],
+   "rows": [
+    [
+     "Picotement",
+     "Aucune sensation",
+     "Forte et gênante"
+    ],
+    [
+     "Sécheresse après rinçage",
+     "Peau souple",
+     "Peau tendue"
+    ],
+    [
+     "Glissance",
+     "Adhérente",
+     "Très glissante"
+    ],
+    [
+     "Agrément global",
+     "Très désagréable",
+     "Très agréable"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 7.4 du texte. Définitions d'exercice, non issues d'un panel.",
+   "notes": "Pour une étude réelle, le responsable sensoriel valide attributs et ancrages."
+  },
+  {
+   "type": "section",
+   "num": "07",
+   "title": "Calculs",
+   "subtitle": "Écart, viabilité, dispersion",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Trois calculs de base",
+   "headers": [
+    "Grandeur",
+    "Formule",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Écart relatif",
+     "(B − A) ÷ A × 100",
+     "(7 − 16) ÷ 16 = −56 %"
+    ],
+    [
+     "Viabilité relative",
+     "Abs. échantillon ÷ Abs. témoin × 100",
+     "0,62 ÷ 1,00 = 62 %"
+    ],
+    [
+     "Dispersion",
+     "Écart-type sur n − 1 ; CV",
+     "CV 2,6 % (film B)"
+    ]
+   ],
+   "size": 15,
+   "note": "Sections 8.1 à 8.3 du texte.",
+   "notes": "Le sens de la comparaison est choisi avant le calcul."
+  },
+  {
+   "type": "section",
+   "num": "08",
+   "title": "Cas résolu",
+   "subtitle": "A, B et C : quelle base retenir ?",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Données simulées (tableau 2)",
+   "headers": [
+    "Prototype",
+    "Protéine (%)",
+    "Lipides (%)",
+    "Viabilité (%)"
+   ],
+   "rows": [
+    [
+     "A (SCAA)",
+     "18",
+     "16",
+     "62"
+    ],
+    [
+     "B (glucoside)",
+     "6",
+     "7",
+     "88"
+    ],
+    [
+     "C (70 / 30)",
+     "9",
+     "10",
+     "81"
+    ],
+    [
+     "Témoin négatif",
+     "0",
+     "0",
+     "100"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 10.2 du texte. Valeurs fictives.",
+   "notes": "Ne rien transférer à une personne : ce sont des données d'exercice."
+  },
+  {
+   "type": "table",
+   "title": "Film résiduel (tableau 3, mg)",
+   "headers": [
+    "Prototype",
+    "Répétitions",
+    "Moyenne"
+   ],
+   "rows": [
+    [
+     "A",
+     "14,2 ; 13,6 ; 14,4",
+     "14,1"
+    ],
+    [
+     "B",
+     "11,8 ; 12,4 ; 12,0",
+     "12,1"
+    ],
+    [
+     "C",
+     "12,9 ; 13,3 ; 12,7",
+     "13,0"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 10.2 du texte. Une masse, pas une fraction active.",
+   "notes": "B : écart de 2,0 mg avec A, supérieur à la dispersion ; écart B–C à confirmer."
+  },
+  {
+   "type": "bullets",
+   "title": "Décision proposée",
+   "bullets": [
+    "B retenu pour la comparaison de laboratoire",
+    "C alternative si la mousse à la pompe prime (partie 05)",
+    "A écarté sur ces critères",
+    "Aucune allégation « douce » sans évaluation documentée"
+   ],
+   "size": 17,
+   "note": "Sections 10.3 à 10.5 du texte.",
+   "notes": "La décision ne vaut que pour le protocole simulé."
+  },
+  {
+   "type": "section",
+   "num": "09",
+   "title": "Pièges et sécurité",
+   "subtitle": "Ce qu'il ne faut pas faire",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Dix pièges fréquents",
+   "bullets": [
+    "Confondre douceur et mousse",
+    "Parler de douceur sans préciser la notion",
+    "Changer le rinçage entre deux bases",
+    "Lire la viabilité dans le mauvais sens",
+    "Transférer un résultat de modèle à la peau"
+   ],
+   "size": 16,
+   "note": "Section 11 du texte.",
+   "notes": "Choisir un piège et le mettre en situation en binôme."
+  },
+  {
+   "type": "bullets",
+   "title": "Sécurité, règlement, allégations",
+   "bullets": [
+    "Lunettes et gants ; cultures et déchets biologiques selon consigne",
+    "Règlement 1223/2009 : article sur l'animal à vérifier",
+    "Allégation : évaluation documentée adaptée à la notion",
+    "Aucun essai sur personne dans cette partie"
+   ],
+   "size": 15,
+   "note": "Sections 12.1 à 12.4 du texte.",
+   "notes": "Rappeler que le modèle de laboratoire n'autorise aucun usage sur une personne."
+  },
+  {
+   "type": "section",
+   "num": "10",
+   "title": "Activité et synthèse",
+   "subtitle": "Exercices et retenir",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Exercices rapides (corrigé dans le texte)",
+   "bullets": [
+    "Viabilité : absorbance 0,74 pour un témoin à 1,00 : 74 %",
+    "Protéine 12 % → 15 % : écart relatif 25 %",
+    "Film 9,8 / 10,4 / 10,0 mg : moyenne 10,07 mg",
+    "Témoin 10,000 → 10,009 g : film 9 mg"
+   ],
+   "size": 16,
+   "note": "Section 18 du texte.",
+   "notes": "Demander au groupe de lire une réponse à voix haute."
+  },
+  {
+   "type": "bullets",
+   "title": "Retenir",
+   "bullets": [
+    "« Doux » désigne trois notions distinctes",
+    "La mousse ne mesure pas la douceur",
+    "Les modèles donnent des mécanismes, pas une tolérance",
+    "Aucune allégation sans évaluation documentée"
+   ],
+   "size": 18,
+   "note": "Pont vers la partie 07 : travaux pratiques BPL et comparaison.",
+   "notes": "Question finale : quelle évaluation manque avant d'écrire « doux » ?"
+  },
+  {
+   "type": "end",
+   "title": "Trois phrases à retenir",
+   "subtitle": "Nommez la notion. Gardez le protocole fixe. N'écrivez pas « doux » sur un modèle.",
+   "notes": ""
+  }
+ ]
+}
