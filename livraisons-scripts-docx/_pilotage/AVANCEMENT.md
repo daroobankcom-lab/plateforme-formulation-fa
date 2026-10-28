@@ -661,3 +661,10 @@ Ordre : FR de chaque partie, validation, FA, décks et PPTX. Cadre : formulation
 - **Calculs fictifs** : fraction non ionisée (pKa 4,50 fictif) ; forme active ; part libre ; solution mère ; recouvrement ; réduction logarithmique ; comptage après dilution ; remontée après contamination.
 - **Points [À DOCUMENTER] F12 P06** : éditions ISO 22716, ISO 11930 (souches, temps de prélèvement), famille ISO 17516 ; version de l'annexe V du règlement 1223/2009 et statut des substances ; méthode de mesure de l'activité de l'eau ; méthode de mesure de la fraction libre ; protocole de simulation d'usage pour pompe et pot ; plages de comptage ; calendrier de la norme.
 - **Reste F12 : P06 (validation, FA, décks, PPTX) puis P07 et P08.** Trame P07 et P08 à définir.
+
+### F12 P06 FA — en attente de validation
+
+- **F12 P06 FA** (**en attente de validation**) : `sources/Formation-12/F12-Partie-06-Acne-Seboregulation-FA.md`, DOCX `enrichi-21p/Formation-12/FA/F12-Partie-06-Acne-Seboregulation-FA.docx` : **9 499 mots, 21,1 p.** Traduction des sections 1 à 13, calculs 1 à 8, exercices 1 à 8, annexes A à E (E = ه), cas intégré.
+- **Annexes FA-only** (sans donnée nouvelle, parité FR/FA à trancher comme pour P04 et P05) : و (scénarios), ز (questions fréquentes), ح (notes de formateur), ط (liste avant essai), ی (fiche de calculs), ک (lexique), ل (questions ouvertes), م (trois cas de discussion), ن (lecture de protocole), س (quiz), ع (liste de rapport), ف (tableau de mesures), ص (tableau fictif et corrigé), ق (exemples de conclusions), ض (note de langue), ظ (carte de laboratoire), غ (comparaison de deux protocoles), questions de révision finales.
+- **Points [À DOCUMENTER] ajoutés** : pKa 4,50 fictif (à remplacer par les données du fournisseur) ; références de la liste « à documenter » du FA reprises du FR.
+- **Décks et PPTX P06** : non commencés. Ordre : validation FA, puis décks FR/FA, PPTX, commit.
