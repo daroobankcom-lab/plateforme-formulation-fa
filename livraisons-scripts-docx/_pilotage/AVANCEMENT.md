@@ -668,3 +668,10 @@ Ordre : FR de chaque partie, validation, FA, décks et PPTX. Cadre : formulation
 - **Annexes FA-only** (sans donnée nouvelle, parité FR/FA à trancher comme pour P04 et P05) : و (scénarios), ز (questions fréquentes), ح (notes de formateur), ط (liste avant essai), ی (fiche de calculs), ک (lexique), ل (questions ouvertes), م (trois cas de discussion), ن (lecture de protocole), س (quiz), ع (liste de rapport), ف (tableau de mesures), ص (tableau fictif et corrigé), ق (exemples de conclusions), ض (note de langue), ظ (carte de laboratoire), غ (comparaison de deux protocoles), questions de révision finales.
 - **Points [À DOCUMENTER] ajoutés** : pKa 4,50 fictif (à remplacer par les données du fournisseur) ; références de la liste « à documenter » du FA reprises du FR.
 - **Décks et PPTX P06** : non commencés. Ordre : validation FA, puis décks FR/FA, PPTX, commit.
+
+### F12 P06 — validation FA, décks et PPTX
+
+- **F12 P06 FA validé** par l'utilisateur (« valide et continue ») ; parité FR/FA : annexes FA-only conservées, écart de pagination accepté (même décision que P04 et P05).
+- **Décks** : `outils/decks_f12_p06.py` → `sources/Formation-12/F12-Partie-06-deck-{FR,FA}.json` (29 diapositives chacun). Calculs 4 et 5 corrigés pour suivre le texte source (solution mère 0,30 ÷ 0,10 = 3,00 g, véhicule 2,70 g ; recouvrement 0,27 ÷ 0,30 = 90 %).
+- **PPTX** : `presentations/F12-Partie-06-Conservation-Stabilite-Microbienne-{FR,FA}.pptx` (29 diapositives chacun), `check_pptx.py` 0 alerte.
+- **Reste F12 : P07 et P08** (trame à définir).

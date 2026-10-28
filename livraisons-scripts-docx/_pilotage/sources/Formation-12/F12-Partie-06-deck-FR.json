@@ -1,0 +1,361 @@
+{
+ "rtl": false,
+ "formation": "Formation 12 — Formulation anti-acné et séborégulation ciblée",
+ "footer": "Formation 12 · Partie 06 · Conservation et stabilité microbiologique",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Conservation et stabilité microbiologique d'un gel",
+   "subtitle": "Une formule aqueuse est un milieu favorable : la protéger, la mesurer, la décrire",
+   "meta": "Partie 06 de 08 · 1 h 25 · cadre cosmétique ; aucun diagnostic ; données fictives",
+   "notes": "Rappeler le cadre : cours de formulation cosmétique. Les pKa, comptages et pourcentages sont fictifs. Aucun test cutané n'est proposé."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette partie doit vous donner",
+   "bullets": [
+    "Distinguer conservation, stabilité et sécurité",
+    "Calculer une forme active, une réduction logarithmique, un comptage",
+    "Écrire un plan d'essai de défi avec témoin sans conservateur",
+    "Lire un résultat sans dépasser la preuve"
+   ],
+   "size": 18,
+   "note": "Plan : 1 vulnérabilité, 2 conservateurs et pH, 3 calculs, 4 plan d'essai, 5 atelier, 6 approfondissement.",
+   "notes": "Trois idées : l'eau est le principal facteur ; le pH décide de la forme active ; un résultat de défi décrit un essai, il ne garantit rien."
+  },
+  {
+   "type": "bullets",
+   "title": "Plan de la partie",
+   "bullets": [
+    "01 · Une formule aqueuse, milieu favorable",
+    "02 · Nommer et choisir un conservateur sous pH",
+    "03 · Calculs de disponibilité ; 04 · Plan d'essai et lecture",
+    "05 · Atelier ; 06 · Approfondissement : emballage, pompe, temps"
+   ],
+   "size": 18,
+   "note": "Rappel : la partie 05 a traité la compatibilité ; ici, la conservation.",
+   "notes": "Demander : que fait un gel qui n'a pas de conservateur après une semaine ouvert ?"
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Une formule aqueuse",
+   "subtitle": "Vulnérabilité et vocabulaire",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Pourquoi le gel est vulnérable",
+   "bullets": [
+    "Eau, sucres, protéines et pH proche du neutre favorisent la croissance",
+    "Un gel mou se contamine à chaque prélèvement",
+    "Le risque dépend aussi de l'usage et de l'emballage",
+    "Un conservateur ne rattrape pas une fabrication non maîtrisée"
+   ],
+   "size": 18,
+   "note": "Section 1.1 du texte.",
+   "notes": "Demander : quelles sont les sources de contamination pendant l'usage ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Sources de contamination",
+   "bullets": [
+    "Matières premières, eau et environnement de fabrication",
+    "Pompe, nez, bouchon : la contamination remonte",
+    "Mains et utilisation quotidienne",
+    "Une source identifiée oriente l'essai"
+   ],
+   "size": 18,
+   "note": "Section 1.2 du texte.",
+   "notes": "Le plan d'essai doit viser la source réelle, non une source imaginée."
+  },
+  {
+   "type": "table",
+   "title": "Trois mots à ne pas confondre",
+   "headers": [
+    "Mot",
+    "Ce qu'il décrit",
+    "Ce qu'il ne décrit pas"
+   ],
+   "rows": [
+    [
+     "Conservation",
+     "Le maintien contre la croissance microbienne",
+     "L'innocuité"
+    ],
+    [
+     "Stabilité",
+     "La tenue physico-chimique dans le temps",
+     "La protection microbienne"
+    ],
+    [
+     "Sécurité",
+     "L'évaluation globale du produit",
+     "Un seul essai de défi"
+    ]
+   ],
+   "size": 14,
+   "note": "Section 1.3 du texte.",
+   "notes": "Demander : laquelle des trois réponses se trouve dans votre rapport ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Le conservateur n'est pas une garantie",
+   "bullets": [
+    "Il ne remplace ni l'hygiène ni la matière première propre",
+    "Il a un domaine : pH, phase, dose, emballage",
+    "Son efficacité se mesure, elle ne se suppose pas",
+    "Une fiche fournisseur n'est pas un essai"
+   ],
+   "size": 18,
+   "note": "Section 1.5 du texte.",
+   "notes": "Insister : aucune phrase du type « sans risque » ne sort d'un essai de défi."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Conservateurs et pH",
+   "subtitle": "Le pH choisit la forme active",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Forme active et pKa",
+   "bullets": [
+    "Un acide faible est surtout non ionisé quand le pH est sous son pKa",
+    "La forme non ionisée traverse mieux la membrane microbienne",
+    "Même dose totale, activité différente selon le pH",
+    "Le pKa de la matière est une donnée à documenter"
+   ],
+   "size": 18,
+   "note": "Sections 2.1 et 2.2 du texte.",
+   "notes": "Le mécanisme est plausible. La valeur de pKa utilisée dans le calcul est fictive."
+  },
+  {
+   "type": "table",
+   "title": "Familles : ce qu'il faut vérifier",
+   "headers": [
+    "Famille",
+    "Point de vigilance",
+    "Donnée à obtenir"
+   ],
+   "rows": [
+    [
+     "Acides organiques faibles",
+     "Forme active selon le pH",
+     "pKa et grade du fournisseur"
+    ],
+    [
+     "Autres familles",
+     "Compatibilité avec la phase",
+     "Fiche technique et essai"
+    ],
+    [
+     "Toute famille",
+     "Statut réglementaire du marché",
+     "Version consolidée et date"
+    ]
+   ],
+   "size": 14,
+   "note": "Section 2.3 et tableau 2.6 du texte ; pas de classement de performance.",
+   "notes": "Demander : quel élément du tableau bloque une décision aujourd'hui ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Pourquoi le mécanisme ne suffit pas",
+   "bullets": [
+    "La liaison aux tensioactifs et aux polymères réduit la part libre",
+    "L'emballage peut retirer ou introduire des molécules",
+    "Une seule valeur de pKa ne décrit pas toute la formule",
+    "L'essai reste la preuve ; le calcul oriente l'essai"
+   ],
+   "size": 18,
+   "note": "Sections 2.4 et 2.7 du texte.",
+   "notes": "Demander : quelle variable n'a pas été mesurée dans votre essai ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Matières naturelles et charge microbienne",
+   "bullets": [
+    "« Naturel » ne veut pas dire « sans conservateur »",
+    "La charge initiale et les enzymes altèrent la formule",
+    "Mesurer la charge avant d'évaluer la protection",
+    "Les données de source sont à documenter"
+   ],
+   "size": 18,
+   "note": "Section 2.8 du texte.",
+   "notes": "Ne pas employer l'adjectif naturel comme argument de sécurité."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Calculs",
+   "subtitle": "Disponibilité et réduction",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 1 · fraction non ionisée (fictif)",
+   "bullets": [
+    "pKa fictif 4,50 ; formule : 1 ÷ (1 + 10^(pH − pKa))",
+    "pH 4 : 76,0 % non ionisé",
+    "pH 5 : 24,0 % non ionisé",
+    "pH 6 : 3,1 % non ionisé"
+   ],
+   "size": 18,
+   "note": "Section 3.1 du texte.",
+   "notes": "Demander : pourquoi la même dose donne-t-elle une activité différente à pH 4 et à pH 6 ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Calculs 2 et 3 · forme active (fictif)",
+   "bullets": [
+    "Calcul 2 : 0,50 % × 0,240 = 0,12 % de forme active",
+    "Calcul 3 : 0,40 % de part libre à 80 %, soit 0,096 % actif",
+    "Le chiffre dépend d'un pKa et d'une liaison fictifs",
+    "À remplacer par des données documentées avant usage"
+   ],
+   "size": 18,
+   "note": "Sections 3.2 et 3.3 du texte.",
+   "notes": "Distinguer : concentration totale, forme active, part libre."
+  },
+  {
+   "type": "bullets",
+   "title": "Calculs 4 et 5 · préparation et récupération",
+   "bullets": [
+    "Calcul 4 : 0,30 g de conservateur, solution mère à 10 % : 0,30 ÷ 0,10 = 3,00 g",
+    "Véhicule apporté : 3,00 − 0,30 = 2,70 g (fictif)",
+    "Calcul 5 : teneur mesurée 0,27 % pour 0,30 % visée = 90 % (fictif)",
+    "Un écart de bilan se corrige avant l'essai"
+   ],
+   "size": 17,
+   "note": "Sections 3.4 et 3.5 du texte.",
+   "notes": "Demander : quelle étape du bilan a été oubliée dans l'exemple ?"
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Plan d'essai",
+   "subtitle": "Construire et lire un défi",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Plan minimal de défi",
+   "bullets": [
+    "Un témoin sans conservateur, même procédé",
+    "La formule, à pH et emballage réels",
+    "Des souches de référence, avec leur origine",
+    "Un calendrier et des critères écrits avant l'essai"
+   ],
+   "size": 18,
+   "note": "Sections 4.1 et 4.2 du texte.",
+   "notes": "Demander : quel critère manque dans le plan proposé ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Calculs 6, 7 et 8 (fictifs)",
+   "bullets": [
+    "Calcul 6 : réduction de 4 log = 99,99 % d'élimination",
+    "Calcul 7 : 45 colonies à 10⁻² = 4 500 par mL",
+    "Calcul 8 : 30 contaminations × 1 micro-organisme = 30 remontées",
+    "Un comptage hors plage ne se lit pas comme un résultat"
+   ],
+   "size": 18,
+   "note": "Sections 4.3, 4.4 et 3.6 du texte.",
+   "notes": "Demander : quel comptage est exploitable ici, et pourquoi ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Lire le résultat par règles écrites",
+   "bullets": [
+    "« Conforme » : tous les critères sont atteints aux jours prévus",
+    "« Conforme sous condition » : une limite est écrite et testée",
+    "« Non conforme » : aucune conclusion favorable",
+    "Jamais « stable pour toute la durée de vie » dans ce cadre"
+   ],
+   "size": 17,
+   "note": "Sections 4.6 à 4.10 du texte.",
+   "notes": "Demander : quelle phrase de votre conclusion dépasse la preuve ?"
+  },
+  {
+   "type": "quote",
+   "title": "Un témoin qui ne croît pas",
+   "notes": "Demander : que faut-il vérifier avant de tirer une conclusion du témoin ?",
+   "text": "Un témoin sans croissance est un signal d'alarme : il peut signaler des souches devenues non viables. Le résultat d'un essai dont le témoin est invalide n'est pas interprétable.",
+   "author": "Un témoin qui ne croît pas · Section 4.8 du texte"
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Atelier",
+   "subtitle": "Lire un plan, écrire une conclusion",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Consigne de l'atelier",
+   "bullets": [
+    "Relire le plan fictif et repérer les critères manquants",
+    "Calculer la forme active à pH 5,5 avec le pKa fictif",
+    "Rédiger une conclusion permise et une interdite",
+    "Justifier avec le texte : sections 1.5, 4.6 et 4.8"
+   ],
+   "size": 18,
+   "note": "Sections 5.1 à 5.4 du texte ; environ 20 minutes.",
+   "notes": "Pour la conclusion, exiger une phrase qui cite la condition de l'essai."
+  },
+  {
+   "type": "bullets",
+   "title": "Phrases permises et phrases interdites",
+   "bullets": [
+    "Permis : « dans ce défi, avec ces souches, le critère a été atteint »",
+    "Interdit : « ce gel est sans conservateur et donc sûr »",
+    "Interdit : « ce gel est stable toute sa vie »",
+    "Interdit : « le résultat vaut pour tous les emballages »"
+   ],
+   "size": 17,
+   "note": "Sections 5.5 et 5.6 du texte.",
+   "notes": "Chaque phrase interdite doit être réécrite par le groupe."
+  },
+  {
+   "type": "section",
+   "num": "06",
+   "title": "Approfondissement",
+   "subtitle": "Emballage, pompe, temps",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Pompe et zones mortes",
+   "bullets": [
+    "Le liquide qui reste dans le nez devient un lieu de croissance",
+    "La simulation d'usage doit reproduire le geste réel",
+    "Le protocole de simulation est à documenter",
+    "Un résultat en flacon simple ne vaut pas pour une pompe"
+   ],
+   "size": 18,
+   "note": "Sections 6.1 et 6.2 du texte.",
+   "notes": "Demander : quelle partie de la pompe a été observée ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Le temps comme variable",
+   "bullets": [
+    "Un défi à 7 jours ne décrit pas 28 jours",
+    "Les points de mesure doivent être choisis avant l'essai",
+    "Une dérive lente peut passer inaperçue",
+    "La durée de conservation se détermine avec les données de stabilité"
+   ],
+   "size": 18,
+   "note": "Section 6.4 du texte.",
+   "notes": "Insister : le temps est une variable de l'essai, pas un détail."
+  },
+  {
+   "type": "end",
+   "title": "Merci",
+   "subtitle": "Partie 06 : conservation et stabilité microbiologique",
+   "notes": ""
+  }
+ ]
+}
