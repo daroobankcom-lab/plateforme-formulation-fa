@@ -642,4 +642,12 @@ Ordre : FR de chaque partie, validation, FA, décks et PPTX. Cadre : formulation
 - **F12 P04 FA** (validé, avec annexes FA-only) : `sources/Formation-12/F12-Partie-04-Acne-Seboregulation-FA.md`, DOCX `enrichi-21p/Formation-12/FA/F12-Partie-04-Acne-Seboregulation-FA.docx` : **9 920 mots, 21,1 p.** Traduction de l'ensemble du FR, plus **annexes FA-only** (ث à ض). **Parité FR/FA à trancher** (même point que P01 à P03) : FR 27,6 p., FA 21,1 p. ; les annexes ث à ض ne figurent pas dans le FR (ث : valeurs de référence ; ض : références FA à compléter).
 - **F12 P04 décks** : `outils/decks_f12_p04.py` → `sources/Formation-12/F12-Partie-04-deck-{FR,FA}.json` (35 diapositives chacun). PPTX `presentations/F12-Partie-04-Concevoir-un-Gel-{FR,FA}.pptx`, `check_pptx.py` 0 alerte (FA en RTL). Décimales FA conservées avec le point (comme la source FA).
 - **Points [À DOCUMENTER] F12 P04** : fiches de grades réelles (§1.3) ; références réglementaires des annexes (§1.7) ; méthode de mesure du pH (§4.2) ; conditions de stabilité (§4.6) ; chapitres de Barel et coll. (2014) ; version consolidée du règlement 1223/2009 et statut du règlement 655/2013 (§13) ; références FA de l'annexe ض. Données de lot, rapport et calculs fictifs : ne pas les réemployer.
-- **Reste F12 : P05 à P08** (FR, validation, FA, décks, PPTX).
+- **Décision utilisateur (P04)** : FA validé ; parité FR/FA : annexes ث à ض restent **FA-only** (écart accepté : FR 27,6 p., FA 21,1 p.).
+
+### F12 P05 — Compatibilité du Zinc PCA et de la niacinamide dans le système gélifiant
+
+- **F12 P05 FR** (**en attente de validation**) : `sources/Formation-12/F12-Partie-05-Acne-Seboregulation-FR.md`, DOCX `enrichi-21p/Formation-12/FR/F12-Partie-05-Acne-Seboregulation-FR.docx` : **7 700 mots, 22,5 p.** (cible indicative du plan : 28 p. ; écart à décider). Sections 1 à 6 (préparer l'essai, Zinc PCA et gélifiant anionique, niacinamide et association, protocole et décision, atelier, approfondissement), calculs 1 à 6 fictifs, tableaux 1 à 3, dix erreurs, exercices, auto-évaluation, glossaire, déroulé 80 min, limites, sources, annexes A à D.
+- **Cadrage** : trame P05 absente du dépôt ; périmètre tiré du renvoi de la partie 04 (« compatibilité du Zinc PCA et de la niacinamide dans le système gélifiant »), validé par l'utilisateur.
+- **Points [À DOCUMENTER] F12 P05** : masse molaire exacte du Zinc PCA (300 g/mol fictif dans les calculs) ; solubilité et pH de précipitation des sels de zinc dans la matrice ; cinétique d'hydrolyse de la niacinamide ; seuils de tolérance des grades de gélifiant ; méthode de séparation du surnageant ; statut réglementaire de la niacinamide selon le marché.
+- **Reste F12 : P05 (validation, FA, décks, PPTX) puis P06 à P08.**
+
