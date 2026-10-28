@@ -691,3 +691,5 @@ Ordre : FR de chaque partie, validation, FA, décks et PPTX. Cadre : formulation
 - **PPTX** : `presentations/F12-Partie-07-Stabilite-Physique-Rheologie-{FR,FA}.pptx` (34 diapositives chacun), `check_pptx.py` 0 alerte.
 - **Points [À DOCUMENTER] F12 P07 (FA)** : référence du guide de stabilité cosmétique ; pertinence des conditions de pharmacie ; températures et seuils pour un marché réel ; normes de viscosimétrie et colorimétrie ; protocole G′/G″ ; références polymères ioniques ; documents réglementaires et calendrier.
 - **Reste F12 : P08** (trame à définir : dossier, allégations et revue de conformité).
+
+- **F12 P07 FA validé** par l'utilisateur (« valide et continue »). Parité : annexes FA-only conservées. **F12 P07 terminée.** Passage à F12 P08.
