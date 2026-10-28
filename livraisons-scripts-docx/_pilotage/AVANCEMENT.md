@@ -705,3 +705,5 @@ Ordre : FR de chaque partie, validation, FA, décks et PPTX. Cadre : formulation
 
 - **F12 P08 FA** (**en attente de validation**) : `sources/Formation-12/F12-Partie-08-Acne-Seboregulation-FA.md`, DOCX `enrichi-21p/Formation-12/FA/F12-Partie-08-Acne-Seboregulation-FA.docx` : **9 542 mots, 21,2 p.** Sections 1 à 13, cas intégré, annexes A à F, annexes A à F, annexes FA-only (آ, ب, پ, ت, ث, ذ, ج-۲, چ-۲, puis ز à غ déjà présentes), note finale. Décks et PPTX non produits.
 - **Parité FR/FA** (point non tranché, à signaler) : le FA P08 comporte des annexes FA-only (environ 2 300 mots de plus que le FR : 9 542 contre 7 249 mots).
+
+- **F12 P08 FA validé** par l'utilisateur (« valide et continue ») ; 9 542 mots, 21,2 p. Parité FR/FA (annexes FA-only, environ 2 300 mots de plus que le FR) : non tranchée, à signaler. Passage aux décks P08.
