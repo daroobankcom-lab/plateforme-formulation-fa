@@ -1,0 +1,205 @@
+{
+ "rtl": false,
+ "formation": "Formation 13 — Rétinoïdes, bakuchiol et anti-âge",
+ "footer": "Formation 13 · Partie 02 · Famille des rétinoïdes",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Famille des rétinoïdes : noms et différences",
+   "subtitle": "Nommer précisément, lire le grade, séparer bakuchiol et rétinoïdes",
+   "meta": "Partie 02 de 10 · 1 h 24 · cadre cosmétique ; aucun conseil individuel ; données fictives",
+   "notes": "Rappeler le cadre : formulation cosmétique. Les rétinoïdes médicamenteux ne sont pas traités."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette partie doit vous donner",
+   "bullets": [
+    "Situer les composés de la famille et leur chaîne de transformation",
+    "Expliquer pourquoi un précurseur commun ne donne ni même puissance, ni même résultat",
+    "Lire le grade d'une matière, notamment un prémélange",
+    "Distinguer le bakuchiol d'un rétinoïde"
+   ]
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Les rétinoïdes ne forment pas une échelle",
+   "subtitle": "01:24–01:45"
+  },
+  {
+   "type": "bullets",
+   "title": "Une famille, pas une échelle",
+   "bullets": [
+    "Esters de rétinyle, rétinol, rétinal : composés distincts",
+    "Acide rétinoïque et rétinoïdes prescrits : cadre médical, hors sujet ici",
+    "Un précurseur commun ne garantit ni la même puissance, ni la même tolérance"
+   ],
+   "notes": "Ne pas convertir un pourcentage d'un composé en pourcentage d'un autre sans base justifiée."
+  },
+  {
+   "type": "table",
+   "title": "Les composés cités et leur statut",
+   "head": [
+    "Composé",
+    "Place",
+    "Statut ici"
+   ],
+   "rows": [
+    [
+     "Rétinol",
+     "Deux étapes avant l'acide",
+     "Matière cosmétique"
+    ],
+    [
+     "Rétinal",
+     "Une étape avant l'acide",
+     "Données à confirmer"
+    ],
+    [
+     "HPR",
+     "Ester, grade à identifier",
+     "Prémélange possible"
+    ],
+    [
+     "Bakuchiol",
+     "Composé végétal distinct",
+     "Preuves propres"
+    ],
+    [
+     "Ubiquinone (Q10)",
+     "Composé distinct",
+     "Allégations propres"
+    ]
+   ],
+   "size": 13,
+   "note": "Le statut indique le cadre de cette formation, non un usage autorisé partout."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Le cas de l'HPR",
+   "subtitle": "01:45–02:06"
+  },
+  {
+   "type": "bullets",
+   "title": "Identifier le grade",
+   "bullets": [
+    "Identité exacte de la matière (INCI, chimique)",
+    "Teneur en matière active, composition du véhicule",
+    "Stabilité, méthode analytique, domaine d'emploi"
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Le piège du prémélange",
+   "bullets": [
+    "Une formule à 1 % de prémélange à 10 % de HPR contient 0,1 % de HPR",
+    "Le véhicule peut modifier la stabilité",
+    "Écrire la teneur en matière active, et joindre la fiche qui la vérifie"
+   ],
+   "notes": "Exemple fictif. Ne pas reprendre ce calcul comme une recommandation de dose."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Le bakuchiol n'est pas un rétinoïde",
+   "subtitle": "02:06–02:27"
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que le bakuchiol n'est pas",
+   "bullets": [
+    "Pas une forme de vitamine A",
+    "Pas un équivalent du rétinol",
+    "Une matière cosmétique distincte, à évaluer pour chaque grade"
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que dit l'étude comparative (2019)",
+   "bullets": [
+    "Protocole défini, produits et doses précis, durée limitée",
+    "Une hypothèse, pas une équivalence générale",
+    "Lecture détaillée en partie 03 : pagination, critères, limites"
+   ],
+   "notes": "Référence à vérifier : DOI à confirmer avant diffusion."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Autres molécules et règle de lecture",
+   "subtitle": "02:27–02:48"
+  },
+  {
+   "type": "bullets",
+   "title": "La règle de lecture commune",
+   "bullets": [
+    "Quelle matière exacte, quel grade ?",
+    "Quelle dose active ?",
+    "Quel véhicule, quel produit final ?",
+    "Quel critère, quelle durée ?",
+    "Quelle preuve, quelle limite ?"
+   ],
+   "size": 16
+  },
+  {
+   "type": "bullets",
+   "title": "Les adjectifs qui ne se défendent pas seuls",
+   "bullets": [
+    "« Puissant » : quelle mesure d'intensité ?",
+    "« Doux » : quelle tolérance, dans quelle population ?",
+    "« Nouvelle génération » : quelle rupture démontrée ?"
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Atelier modulable (hors des 84 min)",
+   "bullets": [
+    "Classer les cartes par identité et statut, non par puissance",
+    "Une phrase interdite et une phrase acceptable pour chaque carte",
+    "Calculer la teneur réelle d'un prémélange"
+   ],
+   "notes": "12 à 18 min si retenue ; remplaçable par une discussion."
+  },
+  {
+   "type": "quote",
+   "title": "Règle de travail",
+   "text": "Une famille de noms n'est pas une échelle de résultats. Chaque nom a sa preuve.",
+   "author": "Formation 13 · Partie 02"
+  },
+  {
+   "type": "table",
+   "title": "Calcul : teneur réelle en matière active (fictif)",
+   "head": [
+    "Prémélange dans la formule",
+    "Matière active 5 %",
+    "Matière active 10 %"
+   ],
+   "rows": [
+    [
+     "1 %",
+     "0,05 %",
+     "0,1 %"
+    ],
+    [
+     "2 %",
+     "0,1 %",
+     "0,2 %"
+    ],
+    [
+     "3 %",
+     "0,15 %",
+     "0,3 %"
+    ]
+   ],
+   "size": 14,
+   "note": "Exemples fictifs : seule la fiche du fournisseur donne la teneur réelle."
+  },
+  {
+   "type": "end",
+   "title": "Merci",
+   "subtitle": "Partie 02 : prochaine étape, bakuchiol et lecture des preuves (partie 03)",
+   "notes": "Demander : pour votre ingrédient, quelle phrase est établie, et quelle phrase reste à confirmer ?"
+  }
+ ]
+}
