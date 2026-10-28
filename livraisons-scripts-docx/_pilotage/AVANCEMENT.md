@@ -702,3 +702,6 @@ Ordre : FR de chaque partie, validation, FA, décks et PPTX. Cadre : formulation
 - **Points [À DOCUMENTER] F12 P08** : numéros d'articles et versions consolidées du 1223/2009 ; version du 655/2013 et texte exact ; référence INCI et CAS ; règle exacte de l'ordre des ingrédients ; méthode d'évaluation de sécurité ; exigences éthiques et de consentement ; définitions cosmétique/médicament ; cadre hors Union.
 
 - **F12 P08 FR validé** par l'utilisateur (« valide et continue ») ; cible 30 p., écart accepté (21,2 p.). Passage au FA P08.
+
+- **F12 P08 FA** (**en attente de validation**) : `sources/Formation-12/F12-Partie-08-Acne-Seboregulation-FA.md`, DOCX `enrichi-21p/Formation-12/FA/F12-Partie-08-Acne-Seboregulation-FA.docx` : **9 542 mots, 21,2 p.** Sections 1 à 13, cas intégré, annexes A à F, annexes A à F, annexes FA-only (آ, ب, پ, ت, ث, ذ, ج-۲, چ-۲, puis ز à غ déjà présentes), note finale. Décks et PPTX non produits.
+- **Parité FR/FA** (point non tranché, à signaler) : le FA P08 comporte des annexes FA-only (environ 2 300 mots de plus que le FR : 9 542 contre 7 249 mots).
