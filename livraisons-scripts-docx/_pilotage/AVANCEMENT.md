@@ -675,3 +675,10 @@ Ordre : FR de chaque partie, validation, FA, décks et PPTX. Cadre : formulation
 - **Décks** : `outils/decks_f12_p06.py` → `sources/Formation-12/F12-Partie-06-deck-{FR,FA}.json` (29 diapositives chacun). Calculs 4 et 5 corrigés pour suivre le texte source (solution mère 0,30 ÷ 0,10 = 3,00 g, véhicule 2,70 g ; recouvrement 0,27 ÷ 0,30 = 90 %).
 - **PPTX** : `presentations/F12-Partie-06-Conservation-Stabilite-Microbienne-{FR,FA}.pptx` (29 diapositives chacun), `check_pptx.py` 0 alerte.
 - **Reste F12 : P07 et P08** (trame à définir).
+
+### F12 P07 — Stabilité physique et rhéologie
+
+- **Trame définie par l'agent** (aucune trame fournie) : tenue physique d'un gel (séparation, synérèse, viscosité, couleur), rhéologie de base (viscosité, G' et G''), plan de stabilité avec témoin et critères écrits, lecture en trois catégories. Hors périmètre : sensorialité, tolérance, efficacité (renvoi aux parties 02, 06 et 08). P08 : dossier, allégations et revue de conformité.
+- **F12 P07 FR** (**en attente de validation**) : `sources/Formation-12/F12-Partie-07-Acne-Seboregulation-FR.md`, DOCX `enrichi-21p/Formation-12/FR/F12-Partie-07-Acne-Seboregulation-FR.docx` : **7 187 mots, 21,0 p.** (cible du plan : 28 p., écart à décider). Sections 1 à 13, calculs 1 à 8, exercices 1 à 8, cas intégré, annexes A à F.
+- **Calculs fictifs** : variation de viscosité −10,0 % ; écart de pH +0,15 ; séparation 4,0 % ; rapport après cycles 81,7 % ; moyenne 12 067 mPa·s et dispersion 4,1 % ; comparaison au témoin −9,6 % ; marge 2,3 ; ΔE 1,5.
+- **Points [À DOCUMENTER] F12 P07** : guide de stabilité des produits cosmétiques (référence, édition, date) ; pertinence des conditions de stress issues de la pharmacie ; températures et seuils pour un marché réel ; normes de viscosimétrie et de colorimétrie ; protocole de mesure G' et G'' ; références sur polymères ioniques.
