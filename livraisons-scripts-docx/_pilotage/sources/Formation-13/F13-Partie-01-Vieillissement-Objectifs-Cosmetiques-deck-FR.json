@@ -1,0 +1,189 @@
+{
+ "rtl": false,
+ "formation": "Formation 13 — Rétinoïdes, bakuchiol et anti-âge",
+ "footer": "Formation 13 · Partie 01 · Vieillissement cutané et objectifs cosmétiques",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Vieillissement cutané et objectifs cosmétiques",
+   "subtitle": "Des trajectoires multiples, un brief testable",
+   "meta": "Partie 01 de 10 · 1 h 24 · cadre cosmétique ; aucun conseil individuel ; données fictives",
+   "notes": "Rappeler le cadre : formulation cosmétique, sans diagnostic ni traitement. Les chiffres de calcul sont fictifs."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette partie doit vous donner",
+   "bullets": [
+    "Distinguer les trajectoires du vieillissement cutané",
+    "Séparer biologie, produit fini et usage réel",
+    "Définir l'usage et la population",
+    "Écrire un brief précis, avec une méthode et une limite"
+   ],
+   "notes": "Cette partie ne traite pas encore les molécules : elle pose la question avant la réponse."
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Vieillissement cutané : plusieurs trajectoires",
+   "subtitle": "00:00–00:20"
+  },
+  {
+   "type": "bullets",
+   "title": "Deux grandes sources de changement",
+   "bullets": [
+    "Vieillissement intrinsèque : temps et patrimoine génétique",
+    "Vieillissement extrinsèque : expositions cumulées, dont les ultraviolets",
+    "Les deux agissent sur la structure et la fonction de la peau, par des voies différentes"
+   ],
+   "notes": "Ne pas hiérarchiser les causes sans source. Références : [À DOCUMENTER]."
+  },
+  {
+   "type": "table",
+   "title": "Manifestations, méthodes, limites (illustration)",
+   "head": [
+    "Manifestation",
+    "Méthode plausible",
+    "Limite principale"
+   ],
+   "rows": [
+    [
+     "Rugosité de surface",
+     "Mesure instrumentale",
+     "Non directement perceptible"
+    ],
+    [
+     "Hydratation de la couche cornée",
+     "Capacitance",
+     "Sensible à l'humidité"
+    ],
+    [
+     "Apparence des ridules",
+     "Photo standardisée, évaluation en aveugle",
+     "Sensible à l'éclairage"
+    ],
+    [
+     "Confort perçu",
+     "Questionnaire",
+     "Biais d'attente"
+    ]
+   ],
+   "size": 13,
+   "note": "Exemple pédagogique : la méthode doit toujours être choisie en fonction de la manifestation ciblée."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "De la biologie à une question formulatoire",
+   "subtitle": "00:20–00:40"
+  },
+  {
+   "type": "bullets",
+   "title": "Quatre niveaux à ne pas confondre",
+   "bullets": [
+    "Mécanisme (cultures cellulaires, modèles)",
+    "Matière première (identité, grade, teneur)",
+    "Produit fini (formule, stabilité, véhicule)",
+    "Usage réel (population, fréquence, durée)"
+   ],
+   "notes": "Une donnée d'un niveau ne valide pas automatiquement le niveau suivant."
+  },
+  {
+   "type": "bullets",
+   "title": "Relier une hypothèse à un brief",
+   "bullets": [
+    "« Ce produit améliore la peau » : non testable",
+    "« Le produit réduit la rugosité mesurée à 8 semaines, face à un témoin » : testable",
+    "L'hypothèse doit pouvoir être rejetée par les données"
+   ]
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Définir l'usage et la population",
+   "subtitle": "00:40–01:00"
+  },
+  {
+   "type": "bullets",
+   "title": "Décrire l'usage avant la formule",
+   "bullets": [
+    "Zone d'application et format",
+    "Fréquence, moment, quantité approximative",
+    "Usage réel, pas seulement usage prévu"
+   ],
+   "notes": "Le même usage doit apparaître dans le brief et dans le protocole."
+  },
+  {
+   "type": "bullets",
+   "title": "Définir la population sans l'exclure arbitrairement",
+   "bullets": [
+    "Critères de ventilation justifiés et écrits à l'avance",
+    "Critères de sortie : hypersensibilité connue, grossesse, traitements particuliers",
+    "Usages particuliers : question ouverte, à évaluer ou à exclure"
+   ]
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Formuler un brief précis",
+   "subtitle": "01:00–01:24"
+  },
+  {
+   "type": "bullets",
+   "title": "Les éléments d'un brief",
+   "bullets": [
+    "Usage (zone, format, fréquence)",
+    "Population (critères justifiés)",
+    "Bénéfice cosmétique (manifestation)",
+    "Indicateur et méthode",
+    "Délai et durée, témoin, facteurs de confusion",
+    "Limites et mention prévue, avec condition"
+   ],
+   "size": 16
+  },
+  {
+   "type": "bullets",
+   "title": "Cinq questions avant d'accepter une mesure",
+   "bullets": [
+    "Que mesure-t-on exactement ?",
+    "Dans quelles conditions ?",
+    "Par qui ?",
+    "Quel témoin ?",
+    "Quelle répétabilité ?"
+   ],
+   "note": "Si une réponse manque, le protocole n'est pas prêt."
+  },
+  {
+   "type": "bullets",
+   "title": "Atelier modulable (hors des 84 min)",
+   "bullets": [
+    "Transformer « peau plus ferme » en brief testable",
+    "Choisir une méthode, une durée, un témoin",
+    "Réécrire la mention la plus prudente possible"
+   ],
+   "notes": "Durée 12 à 18 min si retenue ; remplaçable par une discussion."
+  },
+  {
+   "type": "quote",
+   "title": "Règle de travail",
+   "text": "Un mot sans méthode n'est pas un critère. Un chiffre sans définition ne se contrôle pas.",
+   "author": "Formation 13 · Partie 01"
+  },
+  {
+   "type": "bullets",
+   "title": "Dix erreurs fréquentes (extrait)",
+   "bullets": [
+    "Utiliser « anti-âge » comme critère de mesure",
+    "Oublier le témoin",
+    "Choisir la méthode après avoir vu les résultats",
+    "Présenter une auto-évaluation comme une mesure instrumentale",
+    "Reprendre une promesse médicale dans un brief cosmétique"
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Merci",
+   "subtitle": "Partie 01 : prochaine étape, la famille des rétinoïdes (partie 02)",
+   "notes": "Demander : quel mot de votre brief vous ne pouvez pas encore mesurer ?"
+  }
+ ]
+}
