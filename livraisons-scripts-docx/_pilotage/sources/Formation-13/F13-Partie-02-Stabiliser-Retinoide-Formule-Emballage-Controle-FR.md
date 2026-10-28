@@ -351,6 +351,50 @@ Une mention de conservation (« conserver à l'abri de la lumière », « à con
 
 Une étude de stabilité réalisée sur une formule antérieure ne couvre pas la formule actuelle. Un changement de fournisseur de matière active, de procédé ou d'emballage peut modifier la stabilité. Chaque changement doit être évalué selon la méthode de la partie 06 de la formation 12 : sécurité, stabilité et étiquetage.
 
+### 8.6 Trois formules fictives comparées
+
+Les trois formules ci-dessous sont fictives. Elles servent à montrer comment lire une comparaison de stabilité sans conclure trop vite. Toutes ont été conservées 8 semaines à 40 °C, à l'abri de la lumière. La teneur initiale est de 0,50 % pour les trois.
+
+| Formule (fictive) | Forme de la matière active | Emballage | Antioxydant | Teneur après 8 semaines | Pourcentage de la valeur initiale |
+|---|---|---|---|---|---|
+| A | Rétinol 0,50 % | Flacon transparent | Aucun | 0,38 % | 76 % |
+| B | Rétinol 0,50 % | Flacon opaque | Présent, teneur **[À DOCUMENTER]** | 0,44 % | 88 % |
+| C | Ester de rétinyle 0,50 % | Tube opaque sans air | Présent, teneur **[À DOCUMENTER]** | 0,47 % | 94 % |
+
+Le calcul est simple : 0,38 ÷ 0,50 = 76 % ; 0,44 ÷ 0,50 = 88 % ; 0,47 ÷ 0,50 = 94 %.
+
+La tentation est de classer C comme la meilleure formule. Ce classement n'est pas justifié, pour trois raisons.
+
+- **Plusieurs variables changent à la fois.** Entre A et B, l'emballage et l'antioxydant changent ; on ne peut pas attribuer l'écart de 12 points à l'un ou à l'autre. Entre B et C, la forme de la matière active, l'emballage et la présence d'air changent.
+- **La stabilité n'est pas l'efficacité.** Un ester n'est pas équivalent à un rétinol en activité sur la peau. Une formule plus stable peut être moins active. La comparaison de stabilité ne dit rien sur l'effet recherché.
+- **Une seule condition est testée.** À 40 °C et à l'obscurité, on n'observe ni l'effet de la lumière ni celui d'une température ambiante prolongée. Le classement peut s'inverser dans une autre condition.
+
+Ce qu'on peut écrire : « Dans cette condition fictive, la formule A perd 24 % de sa teneur en 8 semaines, et la formule B 12 %. Les deux changements (emballage et antioxydant) ne sont pas séparés. » Ce qu'on ne peut pas écrire : « La formule C est plus efficace ». Pour toute comparaison d'efficacité, un essai distinct est nécessaire (partie 01 de cette formation).
+
+### 8.7 Lire une étude accélérée avec prudence
+
+Une étude à température élevée (par exemple 40 °C) donne une indication rapide sur la sensibilité d'une formule. Elle ne prédit pas, à elle seule, le comportement à la température de conservation réelle. Trois précautions s'imposent.
+
+1. **Une seule température ne suffit pas à extrapoler.** Il faut au moins deux températures élevées, pour vérifier que la dégradation suit une tendance cohérente et non un artefact (par exemple la fusion d'un composant, ou une séparation de phase).
+2. **Le mécanisme doit rester le même.** Si la température élevée déclenche une voie de dégradation qui ne se produit pas à 25 °C, l'extrapolation est fausse. Un changement de couleur ou de pH observé à 40 °C doit être comparé aux conditions réelles avant toute conclusion.
+3. **La méthode d'extrapolation doit être documentée.** Les lignes directrices de stabilité décrivent les conditions acceptables et la façon de les justifier. **[À DOCUMENTER : référence exacte des lignes directrices d'extrapolation applicables.]**
+
+Dans un dossier, une étude accélérée doit toujours être présentée avec son statut : résultat préliminaire, à confirmer en temps réel. Une mention de durée de conservation ne peut pas être fondée sur la seule étude accélérée sans justification écrite. C'est une règle de prudence, pas une règle de forme.
+
+### 8.8 Que faire quand un résultat sort de la spécification
+
+Un résultat hors spécification ne se traite pas par un ajustement du chiffre. Il déclenche une procédure écrite, qui doit être prévue avant la première mesure. Une séquence raisonnable comprend cinq étapes.
+
+1. **Vérifier la mesure.** Le résultat est-il valide : étalonnage, témoin, préparation de l'échantillon, incertitude ? Une erreur analytique doit être documentée et corrigée par une nouvelle mesure sur l'échantillon conservé, pas par une moyenne qui efface le résultat.
+2. **Vérifier l'échantillon.** Le flacon a-t-il été conservé dans la condition prévue ? Une interruption de la chaîne du froid, un flacon ouvert plusieurs fois ou un emballage endommagé peuvent expliquer un écart sans que la formule soit en cause.
+3. **Chercher la cause dans le procédé.** Une teneur initiale basse (erreur de pesée, mélange incomplet, température d'ajout trop haute) ne se confond pas avec une dégradation en stockage. Le contrôle de fabrication de la section 8.2 sert ici de référence.
+4. **Décider de la portée.** Le lot concerné est-il isolé, ou la formule entière est-elle en cause ? Quelles conditions, quels emballages, quels lots sont touchés ? La décision doit être écrite, avec son périmètre.
+5. **Corriger et reprendre le suivi.** Une correction de formule ou d'emballage est une nouvelle formule, qui doit faire l'objet d'un nouveau plan de suivi. Il n'est pas acceptable de modifier la formule et de reprendre l'ancien tableau comme si de rien n'était.
+
+Deux erreurs sont fréquentes. La première consiste à retirer le point hors spécification d'un graphique, parce qu'il « ne représente pas la tendance ». La seconde consiste à élargir la spécification pour qu'un résultat passe. Dans les deux cas, le dossier perd sa capacité à prouver ce qui s'est réellement passé. Une spécification se modifie, si nécessaire, par une décision motivée, avec ses données, et non par confort.
+
+Enfin, un résultat hors spécification sur un produit déjà commercialisé pose aussi une question de sécurité et de communication. Il doit être évalué avec le responsable réglementaire, selon les procédures de l'entreprise. **[À DOCUMENTER : procédure interne de rappel ou de retrait, et critères de notification applicables.]**
+
 ---
 
 ## 9. Dix erreurs fréquentes
@@ -471,6 +515,43 @@ Les sources ci-dessous sont celles que le cours mobilise ou que la partie annonc
 | Méthode analytique (incertitude, limite) | | | |
 | Spécification (% de la valeur initiale) | | | |
 | Critère de décision et conclusion | | | |
+
+---
+
+### Annexe B. Gabarit de conclusion de stabilité
+
+Une conclusion de stabilité doit tenir en quelques phrases, et chacune doit pouvoir être reliée à une donnée du dossier. Le gabarit ci-dessous est un modèle à compléter. Les crochets indiquent les champs à remplir ; aucune valeur n'est fournie.
+
+> **Produit :** [nom interne, numéro de formule] ; **matière active :** [forme, teneur initiale].
+> **Emballage étudié :** [matériau, couleur, fermeture, présence ou non d'air] ; **emballage commercial :** [identique / différent, et pourquoi].
+> **Conditions testées :** [température, humidité, lumière] ; **durée :** [semaines] ; **instants de mesure :** [liste].
+> **Méthode :** [référence de la méthode, incertitude, limite de quantification].
+> **Spécification retenue :** [% de la valeur initiale, et source de la spécification].
+> **Résultat :** [teneur à chaque instant, pour chaque condition].
+> **Conclusion :** « Dans les conditions [...], la teneur reste dans la spécification pendant [...] semaines. La durée de conservation proposée est de [...], sous réserve de [condition d'emballage, de conservation ou de suivi]. »
+> **Réserves :** [ce qui n'a pas été testé, par exemple un autre emballage, une autre température, la durée après ouverture].
+> **Responsable et date :** [nom, fonction, date].
+
+Deux points de rédaction. Le mot « stable » seul ne suffit pas : il faut préciser « stable dans quelles conditions, pendant combien de temps, avec quel emballage ». Et la section « Réserves » n'est pas une formalité : c'est elle qui protège le formulateur quand une donnée nouvelle arrive.
+
+### Annexe C. Lecture d'un tableau de suivi fictif
+
+Le tableau ci-dessous est entièrement fictif. Il présente une formule à 0,50 % de rétinol, mesurée à quatre instants et dans trois conditions. Les valeurs sont exprimées en pourcentage de la teneur initiale.
+
+| Condition (fictive) | 0 semaine | 2 semaines | 4 semaines | 8 semaines |
+|---|---|---|---|---|
+| Témoin, 25 °C, obscurité | 100 % | 98 % | 96 % | 93 % |
+| 40 °C, obscurité | 100 % | 94 % | 88 % | 80 % |
+| 25 °C, lumière (emballage transparent) | 100 % | 92 % | 85 % | 74 % |
+
+Questions de lecture :
+
+1. À 8 semaines, quelle condition dégrade le plus la matière active ? **Réponse :** la lumière dans l'emballage transparent (74 %), puis 40 °C (80 %), puis le témoin (93 %).
+2. Le témoin reste-t-il dans une spécification de 90 % à 110 % à 8 semaines ? **Réponse :** oui, avec 93 %, sous réserve de la spécification **[À DOCUMENTER]**.
+3. La condition à 40 °C permet-elle de prédire la condition lumière ? **Réponse :** non. Les deux conditions ne sont pas comparables : elles ne dégradent pas la matière active par le même mécanisme dans cet exemple.
+4. Quelle conclusion écrire ? **Réponse :** la formule est conforme au témoin ; elle ne doit pas être présentée comme stable en emballage transparent, et l'emballage opaque doit être testé avant toute mention de durée.
+
+Ce tableau montre une règle pratique : chaque condition doit avoir son propre témoin et sa propre conclusion. Une seule ligne ne peut pas résumer trois conditions.
 
 ---
 
