@@ -654,3 +654,10 @@ Ordre : FR de chaque partie, validation, FA, décks et PPTX. Cadre : formulation
 - **Points [À DOCUMENTER] F12 P05** : masse molaire exacte du Zinc PCA (300 g/mol fictif dans les calculs) ; solubilité et pH de précipitation des sels de zinc dans la matrice ; cinétique d'hydrolyse de la niacinamide ; seuils de tolérance des grades de gélifiant ; méthode de séparation du surnageant ; statut réglementaire de la niacinamide selon le marché.
 - **Reste F12 : P06 à P08** (FR, validation, FA, décks, PPTX). Trame P06 à P08 à fournir par l'utilisateur (absente du dépôt).
 
+### F12 P06 — Conservation et stabilité microbiologique
+
+- **Trame** : fournie par l'utilisateur (« fais-le toi-même ») ; périmètre choisi par l'agent : conservation et stabilité microbiologique, cadre cosmétique, test de défi, sans résultat réel.
+- **F12 P06 FR** (**en attente de validation**) : `sources/Formation-12/F12-Partie-06-Acne-Seboregulation-FR.md`, DOCX `enrichi-21p/Formation-12/FR/F12-Partie-06-Acne-Seboregulation-FR.docx` : **7 211 mots, 21,1 p.** (cible indicative du plan : 30 p. ; **écart important à décider**). Sections 1 à 13 (vulnérabilité, conservateurs et pH, disponibilité, plan d'essai, atelier, approfondissement, erreurs, exercices 1 à 8, auto-évaluation, glossaire, déroulé 85 min, limites, sources), cas intégré, annexes A à E.
+- **Calculs fictifs** : fraction non ionisée (pKa 4,50 fictif) ; forme active ; part libre ; solution mère ; recouvrement ; réduction logarithmique ; comptage après dilution ; remontée après contamination.
+- **Points [À DOCUMENTER] F12 P06** : éditions ISO 22716, ISO 11930 (souches, temps de prélèvement), famille ISO 17516 ; version de l'annexe V du règlement 1223/2009 et statut des substances ; méthode de mesure de l'activité de l'eau ; méthode de mesure de la fraction libre ; protocole de simulation d'usage pour pompe et pot ; plages de comptage ; calendrier de la norme.
+- **Reste F12 : P06 (validation, FA, décks, PPTX) puis P07 et P08.** Trame P07 et P08 à définir.
