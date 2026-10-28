@@ -1,0 +1,417 @@
+{
+ "rtl": false,
+ "formation": "Formation 12 — Formulation anti-acné et séborégulation ciblée",
+ "footer": "Formation 12 · Partie 05 · Compatibilité Zinc PCA et niacinamide",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Compatibilité du Zinc PCA et de la niacinamide dans un gel",
+   "subtitle": "Poser la question, isoler les variables, lire le témoin",
+   "meta": "Partie 05 de 08 · 1 h 20 · cadre cosmétique ; aucun diagnostic ; données fictives",
+   "notes": "Rappeler le cadre : formulation cosmétique, pas de diagnostic, pas de test cutané. Les masses, pH et viscosités sont fictifs."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette partie doit vous donner",
+   "bullets": [
+    "Écrire une question de compatibilité en une phrase",
+    "Lire un témoin de gélifiant seul avant tout résultat",
+    "Calculer un excès de cation, un écart de viscosité, une dérive de pH",
+    "Décider « compatible », « sous réserve » ou « non compatible »"
+   ],
+   "size": 18,
+   "note": "Plan : 1 préparer l'essai, 2 zinc, 3 niacinamide, 4 protocole, 5 atelier.",
+   "notes": "Trois idées : un témoin sans ingrédient est obligatoire ; la compatibilité dépend du pH, du temps et de la température ; un bon résultat ne prouve ni efficacité ni tolérance."
+  },
+  {
+   "type": "bullets",
+   "title": "Plan de la partie",
+   "bullets": [
+    "01 · Préparer l'essai : question, dossier, témoins, seuils",
+    "02 · Zinc PCA face à un gélifiant anionique",
+    "03 · Niacinamide, stabilité et association",
+    "04 · Protocole, contrôles, décision ; 05 · Atelier A ou B"
+   ],
+   "size": 18,
+   "note": "Rappel : la partie 04 a fixé l'architecture, l'ordre d'ajout et la règle de décision écrite.",
+   "notes": "Demander : quelle décision se prend avant la première pesée ?"
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Préparer l'essai",
+   "subtitle": "Question, dossier, témoins",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Une question, pas trois",
+   "bullets": [
+    "Le système gélifiant reste-t-il conforme avec l'ingrédient testé ?",
+    "Pas de question d'efficacité, de stabilité commerciale ou de tolérance",
+    "Une question trop large produit une conclusion fausse",
+    "Écrire la phrase avant la première pesée"
+   ],
+   "size": 18,
+   "note": "Section 1.1 du texte.",
+   "notes": "Si l'équipe ne peut pas écrire la phrase, elle n'a pas encore décidé ce qu'elle veut savoir."
+  },
+  {
+   "type": "bullets",
+   "title": "Dossier des matières avant l'essai",
+   "bullets": [
+    "Identité : INCI, CAS, lot, date de fabrication",
+    "Teneur et grade, avec la base de calcul",
+    "Fiche technique datée et versionnée",
+    "Incompatibilités connues, et celles qui ne sont pas documentées"
+   ],
+   "size": 18,
+   "note": "Section 1.3 du texte.",
+   "notes": "Une incompatibilité non documentée ne signifie pas qu'il n'y en a pas : il faut la chercher par l'essai."
+  },
+  {
+   "type": "table",
+   "title": "Plan minimal : quatre bras",
+   "headers": [
+    "Bras",
+    "Contenu",
+    "Ce qu'il isole"
+   ],
+   "rows": [
+    [
+     "1 · Témoin",
+     "Gélifiant seul",
+     "Effet du gélifiant, du pH, du temps"
+    ],
+    [
+     "2 · Zinc",
+     "Gélifiant + Zinc PCA",
+     "Effet du zinc"
+    ],
+    [
+     "3 · Niacinamide",
+     "Gélifiant + niacinamide",
+     "Effet de la niacinamide"
+    ],
+    [
+     "4 · Association",
+     "Gélifiant + les deux",
+     "Effet du couplage, après 2 et 3"
+    ]
+   ],
+   "size": 14,
+   "note": "Section 1.6 du texte ; témoin de procédé recommandé si la neutralisation est délicate.",
+   "notes": "Le bras 4 ne se lit qu'après les bras 2 et 3."
+  },
+  {
+   "type": "bullets",
+   "title": "Seuils écrits avant la fabrication",
+   "bullets": [
+    "Aspect : limpidité, opalescence, particules, séparation",
+    "pH : écart maximal au pH initial, à une température donnée",
+    "Viscosité : écart relatif au témoin, méthode de la partie 04",
+    "Règle de décision et action en cas d'écart"
+   ],
+   "size": 18,
+   "note": "Section 1.5 du texte ; seuils fictifs dans les exemples.",
+   "notes": "Demander : que faites-vous si un seuil est dépassé de peu ?"
+  },
+  {
+   "type": "quote",
+   "title": "Compatible n'est pas efficace",
+   "notes": "Demander : quelle phrase de votre rapport dépasse ici la preuve ?",
+   "text": "Un essai de compatibilité décrit le comportement d'un système. Il ne démontre ni l'efficacité, ni la tolérance, ni la stabilité commerciale.",
+   "author": "Compatible n'est pas efficace · Section 1.7 du texte"
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Zinc PCA",
+   "subtitle": "Cation et gélifiant anionique",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Les charges du gélifiant",
+   "bullets": [
+    "Un polymère anionique porte des carboxylates négatifs après neutralisation",
+    "Ces charges répulsives étendent les chaînes et donnent la viscosité",
+    "Un cation divalent peut relier deux charges ou deux chaînes",
+    "Principe de travail : à tester, non à supposer"
+   ],
+   "size": 18,
+   "note": "Sections 2.1 et 2.2 du texte.",
+   "notes": "Le mécanisme est plausible ; il ne prédit pas le résultat d'une formule donnée."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 1 · excès de cation (fictif)",
+   "bullets": [
+    "1,00 g de Zinc PCA, masse molaire fictive 300 g/mol : 3,33 mmol",
+    "Zn²⁺ : 3,33 mmol × 65,4 mg/mmol = 218 mg, soit 0,22 % m/m",
+    "Gélifiant à 0,50 mmol de carboxylates/g, pour 0,40 g : 0,20 mmol",
+    "Rapport cation/anion : 3,33 ÷ 0,20 ≈ 17"
+   ],
+   "size": 17,
+   "note": "Calcul 1 du texte ; à remplacer par la masse molaire du dossier fournisseur.",
+   "notes": "Un excès n'est pas une preuve : il justifie un essai, non une conclusion."
+  },
+  {
+   "type": "bullets",
+   "title": "Force ionique et pH",
+   "bullets": [
+    "Un sel ajouté écrante les charges : la répulsion baisse",
+    "Une baisse de viscosité peut survenir sans précipité",
+    "Les sels du zinc sont sensibles au pH : précipitation possible quand le pH monte",
+    "Mesurer le pH à chaque étape, pas seulement au départ"
+   ],
+   "size": 17,
+   "note": "Sections 2.4 et 2.5 du texte ; seuil de précipitation à documenter.",
+   "notes": "Demander : quelle étape du procédé peut déplacer le pH après neutralisation ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Signes d'une interaction",
+   "bullets": [
+    "Voile ou opalescence après quelques heures",
+    "Précipité fin, vu à la lumière rasante ou au microscope",
+    "Baisse de viscosité sans changement d'aspect",
+    "Dérive de pH, ou séparation de phase après plusieurs jours"
+   ],
+   "size": 18,
+   "note": "Section 2.6 du texte. Aucun de ces signes ne suffit seul.",
+   "notes": "Une impureté ou un mauvais mélange peut produire le même voile : le témoin tranche."
+  },
+  {
+   "type": "table",
+   "title": "Tableau 1 · lire le Zinc PCA",
+   "headers": [
+    "Question",
+    "Documentable",
+    "Non documentable"
+   ],
+   "rows": [
+    [
+     "Le zinc est-il soluble ?",
+     "Oui, à la concentration et au pH mesurés",
+     "« Toujours soluble »"
+    ],
+    [
+     "Interagit-il avec le gélifiant ?",
+     "Oui, si gélifiant seul diffère",
+     "« Pas d'interaction » sans témoin"
+    ],
+    [
+     "Le pH change-t-il ?",
+     "Oui, si l'écart dépasse le critère",
+     "« pH sans effet »"
+    ],
+    [
+     "Le produit est-il stable ?",
+     "Compatible sur la durée observée",
+     "« Stable toute la vie du produit »"
+    ],
+    [
+     "Le zinc est-il efficace ?",
+     "Non mesuré par cet essai",
+     "« Efficace sur le sébum »"
+    ]
+   ],
+   "size": 12,
+   "note": "Section 2.9 du texte.",
+   "notes": "Insister sur la dernière ligne."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Niacinamide",
+   "subtitle": "Stabilité, dosage, association",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Stabilité : pH, chaleur, temps",
+   "bullets": [
+    "Relativement stable, mais pas universellement",
+    "Voie citée : hydrolyse de l'amide en acide nicotinique",
+    "Couleur ou odeur ne suffisent pas : un dosage est nécessaire",
+    "Cinétique et conditions à documenter"
+   ],
+   "size": 18,
+   "note": "Section 3.2 du texte.",
+   "notes": "Demander : quelle donnée manque pour conclure à une dégradation ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 2 · concentration (fictif)",
+   "bullets": [
+    "0,50 g de niacinamide pure dans 50,0 g, soit 1,00 % m/m visé",
+    "Solution mère à 10 % : 0,50 ÷ 0,10 = 5,00 g",
+    "Dosage à 28 jours, 40 °C : 0,465 g, soit 0,93 % m/m",
+    "Recouvrement : 0,93 ÷ 1,00 = 93 % de la cible"
+   ],
+   "size": 18,
+   "note": "Calcul 2 du texte.",
+   "notes": "Le critère (par exemple 95 %) doit être écrit avant l'essai, non après."
+  },
+  {
+   "type": "bullets",
+   "title": "Ordre de test : seul, paire, système complet",
+   "bullets": [
+    "Chaque actif d'abord seul avec le gélifiant",
+    "Puis la paire, avec la première étape comme témoin",
+    "Puis le système complet",
+    "Coûte plus de temps, mais évite une synergie non mesurée"
+   ],
+   "size": 18,
+   "note": "Section 3.5 du texte.",
+   "notes": "Le principe est celui de la partie 02."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 3 · taille du plan (fictif)",
+   "bullets": [
+    "4 bras × 2 pH × 2 répliques = 16 lots",
+    "16 × 50 g = 800 g de matière préparée",
+    "16 lots × 3 temps × 2 températures = 96 observations",
+    "Une réplique unique ne suffit pas pour décider"
+   ],
+   "size": 18,
+   "note": "Calcul 3 du texte ; pH 5,0 et 5,5 fictifs.",
+   "notes": "Décider avant de fabriquer quelles observations sont indispensables."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Protocole et décision",
+   "subtitle": "Contrôles, témoins, critères",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Calcul 4 · écart de viscosité au témoin (fictif)",
+   "headers": [
+    "Bras",
+    "Jour 0",
+    "Jour 7, 40 °C",
+    "Variation"
+   ],
+   "rows": [
+    [
+     "Témoin (gélifiant seul)",
+     "12 000 mPa·s",
+     "11 700 mPa·s",
+     "−2,5 %"
+    ],
+    [
+     "Essai (+ Zinc PCA)",
+     "12 100 mPa·s",
+     "9 300 mPa·s",
+     "−23,1 %"
+    ],
+    [
+     "Écart essai − témoin",
+     "",
+     "",
+     "−20,6 points"
+    ]
+   ],
+   "size": 14,
+   "note": "Calcul 4 du texte ; critère fictif ±10 points.",
+   "notes": "Le témoin montre que le gélifiant n'est pas stable seul à 40 °C ; il n'explique pas la baisse de l'essai."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 5 · dérive de pH (fictif)",
+   "bullets": [
+    "Témoin : 5,50 → 5,46 après 7 jours à 40 °C : −0,04 unité",
+    "Essai (zinc) : 5,50 → 5,22 : −0,28 unité",
+    "Critère fictif : ±0,20 unité",
+    "Témoin conforme, essai non conforme : cause à rechercher"
+   ],
+   "size": 18,
+   "note": "Calcul 5 du texte.",
+   "notes": "Ne pas ajuster le pH à la hâte et conclure que le problème est réglé."
+  },
+  {
+   "type": "table",
+   "title": "Tableau 3 · lire un essai de compatibilité",
+   "headers": [
+    "Observation",
+    "Conclusion permise",
+    "Conclusion interdite"
+   ],
+   "rows": [
+    [
+     "Témoin et essai identiques",
+     "Pas d'interaction détectée ici",
+     "Compatible pour toute formule"
+    ],
+    [
+     "Viscosité en baisse, au-delà du témoin",
+     "Interaction probable à confirmer",
+     "Gélifiant défaillant"
+    ],
+    [
+     "Voile dans l'essai seulement",
+     "Interaction ou impureté à exclure",
+     "Stabilité du zinc"
+    ],
+    [
+     "Témoin lui-même instable",
+     "Essai non interprétable",
+     "Résultat positif"
+    ]
+   ],
+   "size": 12,
+   "note": "Section 4.7 du texte (extrait).",
+   "notes": "Lire ligne par ligne ; la colonne « interdite » est la plus importante."
+  },
+  {
+   "type": "bullets",
+   "title": "Décider : trois issues",
+   "bullets": [
+    "« Compatible » : tous les critères tenus, durée et température complètes",
+    "« Sous réserve » : critères tenus, mais durée ou température limitées ; la réserve est écrite",
+    "« Non compatible » : une option, chacune avec un nouvel essai",
+    "Jamais « stable » ni « efficace » dans la décision"
+   ],
+   "size": 17,
+   "note": "Sections 4.8 et 4.9 du texte.",
+   "notes": "Demander : quelle est la différence entre « sous réserve » et « compatible » ?"
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Atelier",
+   "subtitle": "Matrice A ou matrice B",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Consigne de l'atelier",
+   "bullets": [
+    "Matrice A : zinc ajouté après neutralisation complète",
+    "Matrice B : zinc ajouté dans la phase aqueuse, avant le gélifiant",
+    "Quelle matrice permet de conclure, et pourquoi ?",
+    "Justifier avec les critères de la section 1.5"
+   ],
+   "size": 18,
+   "note": "Sections 5.1 à 5.4 du texte ; 20 minutes environ.",
+   "notes": "Dans la matrice B, plusieurs paramètres changent : la comparaison n'est pas directe."
+  },
+  {
+   "type": "quote",
+   "title": "Conclusion autorisée, phrase interdite",
+   "notes": "Demander : quelle donnée manque pour passer de la première phrase à la seconde ?",
+   "text": "Le Zinc PCA n'a pas modifié les critères pendant sept jours à 25 °C et 40 °C (fictif). Phrase interdite : « compatible avec tous les gélifiants et améliore la peau ».",
+   "author": "Conclusion autorisée, phrase interdite · Section 5.6 du texte (corrigé indicatif)"
+  },
+  {
+   "type": "end",
+   "title": "Merci",
+   "subtitle": "Partie 05 : compatibilité Zinc PCA et niacinamide",
+   "notes": ""
+  }
+ ]
+}
