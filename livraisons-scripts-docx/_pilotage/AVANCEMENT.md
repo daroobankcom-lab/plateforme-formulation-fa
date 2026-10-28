@@ -693,3 +693,10 @@ Ordre : FR de chaque partie, validation, FA, décks et PPTX. Cadre : formulation
 - **Reste F12 : P08** (trame à définir : dossier, allégations et revue de conformité).
 
 - **F12 P07 FA validé** par l'utilisateur (« valide et continue »). Parité : annexes FA-only conservées. **F12 P07 terminée.** Passage à F12 P08.
+
+### F12 P08 — Dossier, allégations et revue de conformité
+
+- **Trame définie par l'agent** (aucune trame fournie) : contenu et responsabilités du dossier d'information produit ; échelle de force des allégations ; mots à risque et frontière cosmétique–médicament ; matrice allégation–preuve ; grille de revue en huit blocs ; étiquetage (ordre des ingrédients, durée après ouverture) ; atelier sur une fiche fictive. Hors périmètre : avis juridique, méthodes d'évaluation de sécurité, protocoles sur personnes, classement d'un produit à la limite.
+- **F12 P08 FR** (**en attente de validation**) : `sources/Formation-12/F12-Partie-08-Acne-Seboregulation-FR.md`, DOCX `enrichi-21p/Formation-12/FR/F12-Partie-08-Acne-Seboregulation-FR.docx` : **7 249 mots, 21,2 p.** (cible du plan : 30 p. ; écart à décider). Sections 1 à 13, calculs 1 à 8, exercices 1 à 8, cas intégré, annexes A à F, fin de la formation.
+- **Calculs fictifs** : couverture 60 % ; teneur 1,42 % (écart −0,08 point) ; intervalle 1,54–1,70 % ; marge 0,4 point (20 %) ; ordre des ingrédients ; date limite ; taux 95 % ; fréquence de revue.
+- **Points [À DOCUMENTER] F12 P08** : numéros d'articles et versions consolidées du 1223/2009 ; version du 655/2013 et texte exact ; référence INCI et CAS ; règle exacte de l'ordre des ingrédients ; méthode d'évaluation de sécurité ; exigences éthiques et de consentement ; définitions cosmétique/médicament ; cadre hors Union.
