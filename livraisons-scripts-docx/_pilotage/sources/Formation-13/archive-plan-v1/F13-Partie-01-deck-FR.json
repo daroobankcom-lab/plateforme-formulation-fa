@@ -1,0 +1,503 @@
+{
+ "rtl": false,
+ "formation": "Formation 13 — Rétinoïdes, bakuchiol et anti-âge",
+ "footer": "Formation 13 · Partie 01 · Rétinoïdes et bakuchiol",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Rétinoïdes et bakuchiol : ce que l'anti-âge peut promettre",
+   "subtitle": "Mécanismes, comparaison, cadre réglementaire, promesses à lire",
+   "meta": "Partie 01 de 10 · 1 h 25 · cadre cosmétique ; aucun conseil individuel ; données fictives",
+   "notes": "Rappeler le cadre : formulation cosmétique. Les rétinoïdes médicamenteux ne sont pas traités. Tous les chiffres de calcul sont fictifs."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette partie doit vous donner",
+   "bullets": [
+    "Distinguer rétinoïde, vitamine A et acide rétinoïque",
+    "Expliquer le rôle de la conversion dans la formule",
+    "Lire un essai comparatif avec méthode",
+    "Situer une formule face aux limites de concentration"
+   ],
+   "size": 18,
+   "note": "Plan : 1 familles, 2 mécanismes, 3 bakuchiol, 4 comparaison, 5 cadre, 6 calculs, 7 atelier.",
+   "notes": "Trois idées : un mécanisme n'est pas un résultat ; « pas de différence significative » n'est pas une équivalence ; une limite est un seuil d'exposition."
+  },
+  {
+   "type": "bullets",
+   "title": "Plan de la partie",
+   "bullets": [
+    "01 · Familles et vocabulaire : formes, conversion",
+    "02 · Mécanismes : récepteurs, matrice, tolérance",
+    "03 · Bakuchiol : origine, hypothèse, limites",
+    "04 · Comparaison : Dhaliwal et coll., 2019",
+    "05 · Cadre réglementaire ; 06 · Calculs ; 07 · Atelier"
+   ],
+   "size": 17,
+   "note": "Sections 8 à 15 : approfondissement, erreurs, exercices, glossaire, limites, sources.",
+   "notes": "Demander : que signifie « rétinoïde » pour vous, avant la partie ?"
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Familles et vocabulaire",
+   "subtitle": "Formes, conversion, frontière",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Trois mots à ne pas confondre",
+   "bullets": [
+    "Rétinoïde : la famille, molécules qui agissent comme l'acide rétinoïque",
+    "Vitamine A : le nutriment, dont le rétinol et ses esters",
+    "Acide rétinoïque : la forme active, qui se lie aux récepteurs",
+    "Un produit peut contenir un rétinoïde sans effet direct de l'acide"
+   ],
+   "size": 18,
+   "note": "Section 1.1 du texte.",
+   "notes": "Demander : quelle forme votre produit contient-il exactement ?"
+  },
+  {
+   "type": "table",
+   "title": "Formes de vitamine A en cosmétique",
+   "headers": [
+    "Forme",
+    "Étapes avant l'acide",
+    "Présence"
+   ],
+   "rows": [
+    [
+     "Esters de rétinyle",
+     "Plusieurs",
+     "Fréquente"
+    ],
+    [
+     "Rétinol",
+     "Deux",
+     "Très fréquente"
+    ],
+    [
+     "Rétinaldéhyde",
+     "Une",
+     "Croissante"
+    ],
+    [
+     "Trétinoïne, adapalène",
+     "Aucune",
+     "Médicaments, sur ordonnance"
+    ]
+   ],
+   "size": 15,
+   "note": "Tableau 1 du texte. Les formes médicamenteuses sont hors cadre.",
+   "notes": "Plus il y a d'étapes, plus l'effet est souvent lent et doux. Ce n'est pas une règle universelle."
+  },
+  {
+   "type": "quote",
+   "title": "La conversion est une question de formule",
+   "notes": "Demander : quelle donnée de stabilité accompagne la forme choisie ?",
+   "text": "La peau doit fabriquer l'acide rétinoïque à partir de la molécule de départ. La vitesse de l'effet dépend de la forme, et la stabilité de la molécule dépend de la formule.",
+   "author": "La conversion est une question de formule · Section 1.3 du texte"
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que la peau reçoit réellement",
+   "bullets": [
+    "Une fraction de la molécule présente, pas une dose fixe",
+    "Facteurs : véhicule, fréquence, quantité, état de la barrière, stockage",
+    "Un chiffre de concentration ne décrit pas seul un produit",
+    "Forme, stabilité, véhicule et mesure doivent être connus"
+   ],
+   "size": 17,
+   "note": "Section 1.4 du texte.",
+   "notes": "Une même concentration, deux véhicules, deux effets possibles."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Mécanismes d'action",
+   "subtitle": "Récepteurs, matrice, tolérance",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Récepteurs et expression génique",
+   "bullets": [
+    "Acide rétinoïque : récepteurs RAR et RXR",
+    "Activation : liaison à l'ADN, modulation de l'expression de gènes",
+    "Un signal moléculaire est une hypothèse de travail",
+    "L'effet clinique se mesure chez une personne"
+   ],
+   "size": 17,
+   "note": "Sections 2.1 et 2.2 du texte. Références à documenter.",
+   "notes": "Demander : quelle étape du mécanisme a été mesurée dans votre dossier ?"
+  },
+  {
+   "type": "table",
+   "title": "Trois niveaux de preuve",
+   "headers": [
+    "Niveau",
+    "Ce qui est observé",
+    "Ce qu'il permet"
+   ],
+   "rows": [
+    [
+     "Moléculaire",
+     "Cellule, gène, protéine",
+     "Une hypothèse plausible"
+    ],
+    [
+     "Tissulaire",
+     "Biopsie, modèle de peau",
+     "Un indice, pas une preuve clinique"
+    ],
+    [
+     "Clinique",
+     "Personne, conditions définies",
+     "Une allégation, si elle est bornée"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 2.2 du texte.",
+   "notes": "Une allégation cosmétique est un énoncé clinique."
+  },
+  {
+   "type": "bullets",
+   "title": "Tolérance et lumière",
+   "bullets": [
+    "Début d'usage : sécheresse, desquamation, picotements, rougeur",
+    "La tolérance explique une part importante des arrêts d'usage",
+    "La sensibilité à la lumière change dans certaines conditions",
+    "Questions de santé : réponse d'un professionnel, pas du produit"
+   ],
+   "size": 17,
+   "note": "Sections 2.3 à 2.4 du texte. Mentions à documenter.",
+   "notes": "Une irritation ne prouve pas l'efficacité ; son absence ne la réfute pas."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois erreurs de raisonnement",
+   "bullets": [
+    "Confondre mécanisme et résultat",
+    "Généraliser une forme à toutes les formes",
+    "Généraliser une concentration à toutes les formules",
+    "Ces erreurs sont la cible principale de la revue des allégations"
+   ],
+   "size": 18,
+   "note": "Section 2.5 du texte.",
+   "notes": "Demander : laquelle de ces trois erreurs figure dans une publicité que vous connaissez ?"
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Le bakuchiol",
+   "subtitle": "Origine, hypothèse, limites",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Origine et structure",
+   "bullets": [
+    "Composé phénolique terpénique de Psoralea corylifolia",
+    "Pas de chaîne polyénique caractéristique des rétinoïdes",
+    "« Non rétinoïde » est un fait chimique, pas un jugement d'effet",
+    "Une origine végétale ne dit rien de la sécurité"
+   ],
+   "size": 17,
+   "note": "Sections 3.1 et 3.3 du texte.",
+   "notes": "Demander : que prouve, à elle seule, l'origine d'une molécule ?"
+  },
+  {
+   "type": "quote",
+   "title": "Une hypothèse n'est pas une allégation",
+   "notes": "Référence de l'étude de 2014 à documenter avant toute diffusion.",
+   "text": "Un mécanisme proposé est une piste de recherche. Pour une allégation, il faut une mesure sur la peau, dans des conditions décrites.",
+   "author": "Une hypothèse n'est pas une allégation · Section 3.2 du texte"
+  },
+  {
+   "type": "bullets",
+   "title": "Stabilité et cadre",
+   "bullets": [
+    "Molécule lipophile, formulée en phase huileuse",
+    "Stabilité : formule, oxygène, lumière, température",
+    "« Naturel » n'est pas synonyme de « stable »",
+    "Allégations : aspect, texture, aspect mesuré, jamais une maladie"
+   ],
+   "size": 17,
+   "note": "Sections 3.4 et 3.5 du texte. Fiche fournisseur à obtenir.",
+   "notes": "Demander : quelle donnée de stabilité existe pour votre matière active ?"
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Comparaison et essais",
+   "subtitle": "Ce que dit l'essai principal",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "L'essai de référence",
+   "bullets": [
+    "Dhaliwal et coll., 2019, British Journal of Dermatology",
+    "44 participants, 12 semaines, randomisé, double aveugle",
+    "0,5 % de bakuchiol deux fois par jour, contre 0,5 % de rétinol une fois",
+    "Critère : photovieillissement du visage (rides, pigmentation)"
+   ],
+   "size": 17,
+   "note": "Section 4.1 du texte. Pagination à documenter.",
+   "notes": "Ces chiffres sont ceux de l'essai ; ils ne s'appliquent pas à une formule."
+  },
+  {
+   "type": "table",
+   "title": "Résultats et limites",
+   "headers": [
+    "Constat",
+    "Résultat rapporté",
+    "Limite"
+   ],
+   "rows": [
+    [
+     "Rides et pigmentation",
+     "Effets significatifs pour les deux ; pas de différence significative",
+     "Petit effectif, 12 semaines"
+    ],
+    [
+     "Tolérance",
+     "Plus de desquamation et de picotements avec le rétinol",
+     "Schémas d'usage différents"
+    ],
+    [
+     "Conclusion des auteurs",
+     "Comparable, mieux toléré",
+     "Un seul essai principal"
+    ]
+   ],
+   "size": 14,
+   "note": "Section 4.1 et tableau 2 du texte.",
+   "notes": "Demander : quelle phrase de la marque cette limite contredit-elle ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Lire un essai avec méthode",
+   "bullets": [
+    "Population : qui a été inclus, avec quelles caractéristiques ?",
+    "Durée : suffisante pour le critère, pas pour tous les effets",
+    "Posologie : deux schémas, donc pas de comparaison simple",
+    "« Pas de différence significative » n'est pas une équivalence"
+   ],
+   "size": 17,
+   "note": "Section 4.2 du texte.",
+   "notes": "Pour chaque point, demander : où est la réponse dans l'article ?"
+  },
+  {
+   "type": "quote",
+   "title": "Retenir la bonne phrase",
+   "notes": "Cette phrase est plus longue et moins flatteuse. Elle peut être vérifiée.",
+   "text": "Essai de 12 semaines, 44 participants : bakuchiol 0,5 % et rétinol 0,5 % comparables sur rides et pigmentation, avec moins de desquamation rapportée.",
+   "author": "Retenir la bonne phrase · Section 4.5 du texte"
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Cadre réglementaire",
+   "subtitle": "Limites en équivalent rétinol",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Limites citées (à vérifier)",
+   "headers": [
+    "Produit",
+    "Limite en équivalent rétinol"
+   ],
+   "rows": [
+    [
+     "Crèmes visage et mains, produits non rincés",
+     "0,3 %"
+    ],
+    [
+     "Produits rincés",
+     "0,3 %"
+    ],
+    [
+     "Laits corporels",
+     "0,05 %"
+    ]
+   ],
+   "size": 16,
+   "note": "Section 5.1 du texte. [À DOCUMENTER : SCCS/1576/16, SCCS/1639/21, Annexe III.]",
+   "notes": "Les sources secondaires ne sont pas toujours à jour. Vérifier le texte officiel."
+  },
+  {
+   "type": "bullets",
+   "title": "Équivalent rétinol et mention",
+   "bullets": [
+    "RE : unité de compte, qui dépend de la forme de vitamine A",
+    "Conversion à faire selon le texte officiel, par les affaires réglementaires",
+    "Mention d'avertissement au-delà d'un seuil : texte et seuil à vérifier",
+    "Un dépassement de limite n'est pas compensé par de bonnes données"
+   ],
+   "size": 17,
+   "note": "Sections 5.2 à 5.5 du texte. [À DOCUMENTER.]",
+   "notes": "Une formule au-dessus de la limite ne peut pas être présentée comme conforme."
+  },
+  {
+   "type": "section",
+   "num": "06",
+   "title": "Calculs",
+   "subtitle": "Données fictives",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Calculs 1 et 2 (fictifs)",
+   "bullets": [
+    "Calcul 1 : flacon 50 g à 0,5 % : 0,25 g de rétinol ; 0,5 % contre 0,3 %",
+    "Dépassement de 0,2 point ; 1,67 fois la limite",
+    "Calcul 2 : lait de 200 g à 0,05 % : 0,10 g maximum",
+    "Une formule de 0,25 g excède de 0,15 g"
+   ],
+   "size": 17,
+   "note": "Sections 6.1 et 6.2 du texte.",
+   "notes": "Demander : changer la taille du flacon règle-t-il le problème ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Calculs 3 à 5 (fictifs)",
+   "bullets": [
+    "Calcul 3 : 0,28 % ± 0,03 : intervalle de 0,25 à 0,31 %",
+    "La borne haute dépasse 0,30 % : conformité non démontrée",
+    "Calcul 4 : 2 × 7 × 12 = 168 applications, contre 84 : rapport 2",
+    "Calcul 5 : 44 participants, soit 22 par groupe : un écart de 10 % peut échapper"
+   ],
+   "size": 16,
+   "note": "Sections 6.3 à 6.5 du texte.",
+   "notes": "Le calcul 5 n'est pas un calcul de puissance statistique."
+  },
+  {
+   "type": "section",
+   "num": "07",
+   "title": "Atelier",
+   "subtitle": "Lire une promesse anti-âge",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Consigne : « crème rétinol 1 % »",
+   "bullets": [
+    "Promesse fictive : efface les rides en 4 semaines, sans irritation, aussi efficace que la trétinoïne",
+    "Pièces fictives : teneur 0,98 %, étude de 8 semaines sur 20 volontaires sans témoin",
+    "Stabilité 4 semaines à 40 °C conforme ; aucune donnée sur la trétinoïne",
+    "Questions : limite, types d'allégations, preuve, réécriture"
+   ],
+   "size": 15,
+   "note": "Section 7.1 du texte. Données fictives.",
+   "notes": "Former des groupes de trois. Chaque groupe lit une allégation en premier."
+  },
+  {
+   "type": "bullets",
+   "title": "Pistes de réponse (1 à 3)",
+   "bullets": [
+    "Non : 0,98 % contre 0,3 % RE, soit environ 3,3 fois la limite",
+    "Composition : « contient du rétinol » ; effet : « efface » non démontré",
+    "Comparaison à la trétinoïne : aucune donnée ; mention à retirer",
+    "Étude sans témoin : décrit une mesure, ne prouve pas l'effacement"
+   ],
+   "size": 15,
+   "note": "Section 7.3 du texte.",
+   "notes": "Ne pas laisser passer une réponse sans référence de preuve."
+  },
+  {
+   "type": "bullets",
+   "title": "Pistes de réponse (4 et 5)",
+   "bullets": [
+    "« Sans irritation » : mesure de tolérance requise ; un ressenti ne suffit pas",
+    "Réécriture : crème à base de rétinol, à teneur conforme, aide à réduire l'aspect des rides dans les conditions de l'étude",
+    "Stabilité 4 semaines à 40 °C : à citer comme telle",
+    "Décision : promesse refusée, fiche renvoyée en reformulation"
+   ],
+   "size": 15,
+   "note": "Section 7.3 du texte (suite).",
+   "notes": "La version corrigée est plus courte. C'est normal."
+  },
+  {
+   "type": "section",
+   "num": "08",
+   "title": "Approfondissement",
+   "subtitle": "Frontières, données, naturel",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Quand une promesse devient médicale",
+   "bullets": [
+    "Frontière fixée par l'intention et le discours, pas seulement par la molécule",
+    "« Traiter », « corriger », « remplacer un traitement » : hors cadre",
+    "Cas limites : avis spécialisé avant mise sur le marché",
+    "Ce cours ne tranche pas ces cas"
+   ],
+   "size": 17,
+   "note": "Sections 8.1 et 8.2 du texte.",
+   "notes": "Ne pas requalifier une promesse médicale en promesse esthétique."
+  },
+  {
+   "type": "bullets",
+   "title": "Données vieillissantes et « naturel »",
+   "bullets": [
+    "Un avis ancien peut ne plus refléter les limites en vigueur",
+    "Une étude de 12 semaines ne dit pas ce que donnerait 12 mois",
+    "« Naturel » est un mot à risque : origine ne vaut ni sécurité ni efficacité",
+    "Toute allégation de naturalité doit être définie et vérifiable"
+   ],
+   "size": 16,
+   "note": "Sections 8.3 et 8.4 du texte.",
+   "notes": "Demander : quelle donnée de votre dossier date de plus de trois ans ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Dix erreurs fréquentes (1 à 5)",
+   "bullets": [
+    "1. Confondre rétinoïde, vitamine A et acide rétinoïque",
+    "2. Croire que tous les rétinoïdes ont le même profil",
+    "3. Déduire un effet clinique d'un mécanisme",
+    "4. Présenter le bakuchiol comme « équivalent » sur un seul essai",
+    "5. Lire « pas de différence significative » comme équivalence"
+   ],
+   "size": 17,
+   "note": "Section 9 du texte.",
+   "notes": "Demander à chaque groupe quelle erreur il a déjà vue."
+  },
+  {
+   "type": "bullets",
+   "title": "Dix erreurs fréquentes (6 à 10)",
+   "bullets": [
+    "6. Oublier que deux schémas d'usage ne se comparent pas directement",
+    "7. Confondre teneur en rétinol et teneur en équivalent rétinol",
+    "8. Afficher une teneur au-dessus de la limite",
+    "9. Écrire « sans irritation » sans mesure",
+    "10. Citer une molécule médicamenteuse comme argument"
+   ],
+   "size": 17,
+   "note": "Section 9 du texte (suite).",
+   "notes": "Conclure : chacune se corrige par une question écrite, pas par la mémoire."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette partie ne couvre pas",
+   "bullets": [
+    "Usage clinique des rétinoïdes médicamenteux",
+    "Conseils individuels : grossesse, allaitement, traitement en cours",
+    "Détail juridique des textes ; réglementation hors Union européenne",
+    "Protocoles sur personnes, éthique et consentement"
+   ],
+   "size": 17,
+   "note": "Section 14 du texte.",
+   "notes": "Ces sujets relèvent de professionnels de santé ou de spécialistes du droit."
+  },
+  {
+   "type": "end",
+   "title": "Merci",
+   "subtitle": "Partie 01 : rétinoïdes et bakuchiol",
+   "notes": ""
+  }
+ ]
+}

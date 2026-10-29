@@ -1,0 +1,429 @@
+{
+ "rtl": false,
+ "formation": "Formation 09 — Mousses galéniques et systèmes moussants",
+ "footer": "Formation 09 · Partie 04 · Fabrication, pH et viscosité",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Fabrication, pH et viscosité",
+   "subtitle": "Ordre d'addition, pH, sel et gestion de la mesure",
+   "meta": "Partie 04 de 08 · 1 h · exemples pédagogiques, données simulées",
+   "notes": "Annoncer : la fabrication fait partie de la mesure. Une même formule peut donner une autre mousse si le procédé change. Tous les chiffres sont des exemples."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette heure doit vous donner",
+   "bullets": [
+    "Écrire et justifier l'ordre d'addition d'un prototype",
+    "Doser un ajusteur de pH par fractions, avec mesure",
+    "Lire une viscosité avec broche, vitesse et température",
+    "Calculer un lot de 250 g et sa fiche de lot"
+   ],
+   "size": 18,
+   "note": "Plan : ordre, préparation, température, pH, viscosité, sel, cas, pièges, exercices.",
+   "notes": "Demander : quelle étape de fabrication peut changer une mesure sans changer la formule ?"
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Ordre et préparation",
+   "subtitle": "Le procédé fait partie de la mesure",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Ordre d'addition de principe",
+   "bullets": [
+    "1. Eau dans le bécher de fabrication",
+    "2. SCAA, ajouté lentement sous agitation modérée",
+    "3. Glucoside, ajouté ensuite",
+    "4. Conservateur, quand la fiche le permet",
+    "5. Ajusteur de pH, par fractions avec mesure",
+    "6. Sel de régulation, en dernier, lentement",
+    "7. Repos, puis contrôles"
+   ],
+   "size": 16,
+   "note": "Section 2.1 du texte. L'ordre est noté dans la feuille de lot.",
+   "notes": "Cet ordre n'est pas universel. Ce qui compte : le noter et l'appliquer identiquement aux trois prototypes."
+  },
+  {
+   "type": "bullets",
+   "title": "Pourquoi les tensioactifs d'abord",
+   "bullets": [
+    "Ce sont les matières les plus concentrées et les plus sensibles au milieu",
+    "Un ingrédient qui change la charge ou la force ionique vient après",
+    "Le glucoside peut créer une mousse de fabrication si l'agitation est forte",
+    "Une mousse de fabrication n'est pas la mousse mesurée en partie 05"
+   ],
+   "size": 17,
+   "note": "Sections 2.2 et 2.3 du texte.",
+   "notes": "Exemple : glucoside versé d'un coup dans une eau mousseuse. Le pH se lit mal."
+  },
+  {
+   "type": "table",
+   "title": "Préparer un lot : documents, pesées, traçabilité",
+   "headers": [
+    "Étape",
+    "Ce qu'il faut faire",
+    "Erreur à éviter"
+   ],
+   "rows": [
+    [
+     "Documents",
+     "Feuille de calcul, fiche de fabrication, feuille de lot",
+     "Démarrer sans fiche"
+    ],
+    [
+     "Pesées",
+     "Dans l'ordre de fabrication, masse réelle notée",
+     "Peser « à la louche »"
+    ],
+    [
+     "Agitation",
+     "Douce et régulière",
+     "Air incorporé en excès"
+    ],
+    [
+     "Traçabilité",
+     "Identifiant unique relié aux matières",
+     "Dérive non attribuable"
+    ]
+   ],
+   "size": 15,
+   "note": "Sections 3.1 à 3.4 du texte.",
+   "notes": "Une pesée hors tolérance est refaite ou justifiée, jamais ignorée."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Température et air",
+   "subtitle": "Homogénéité, dégazage, cisaillement",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Température : fabrication et mesure",
+   "headers": [
+    "Phase",
+    "Règle",
+    "Pourquoi"
+   ],
+   "rows": [
+    [
+     "Fabrication",
+     "Plage de la fiche du grade",
+     "Vitesse de dissolution, mais risque de dégradation"
+    ],
+    [
+     "Refroidissement",
+     "Durée et méthode fixées par le protocole",
+     "Micelles et air dissous dépendent de la vitesse"
+    ],
+    [
+     "Mesure",
+     "25 °C ± 1 °C, température réelle notée",
+     "Viscosité et pH dépendent de la température"
+    ]
+   ],
+   "size": 15,
+   "note": "Sections 4.1 à 4.5 du texte.",
+   "notes": "Exemple : une base faite à 35 °C puis refroidie à 20 °C peut être plus visqueuse qu'une base faite à 20 °C."
+  },
+  {
+   "type": "bullets",
+   "title": "Air incorporé et cisaillement",
+   "bullets": [
+    "Mesurer seulement après disparition de la mousse de fabrication",
+    "Ajout en filet, jamais en chute ; solides lents au centre du tourbillon",
+    "Vitesse d'agitation (tr/min) ≠ vitesse de cisaillement",
+    "Protocole : type d'agitateur, vitesse et durée, pas « jusqu'à homogène »"
+   ],
+   "size": 17,
+   "note": "Sections 5.2 à 5.4 du texte.",
+   "notes": "Deux agitateurs à la même vitesse ne cisaillent pas la base de la même manière."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Mesurer et régler le pH",
+   "subtitle": "Calibration, fractions, cible",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Mesurer le pH correctement",
+   "bullets": [
+    "Étalonner le jour même, avec tampons 4,01 et 7,00 (+ un troisième en zone basique)",
+    "Un pH se rapporte à une concentration et à une matrice",
+    "pH de la base finale : après repos, à température de référence",
+    "Noter pH à la fin, après repos, puis à 24 h"
+   ],
+   "size": 17,
+   "note": "Sections 6.1 à 6.4 du texte.",
+   "notes": "Un pH-mètre non étalonné le jour de la mesure n'est pas utilisé pour une décision."
+  },
+  {
+   "type": "table",
+   "title": "Ajuster par fractions : exemple pédagogique",
+   "headers": [
+    "Addition",
+    "Solution d'acide citrique 10 %",
+    "pH mesuré"
+   ],
+   "rows": [
+    [
+     "Départ",
+     "0 g",
+     "6,8"
+    ],
+    [
+     "Fraction 1",
+     "0,2 g",
+     "6,7"
+    ],
+    [
+     "Fraction 2",
+     "0,2 g",
+     "6,6"
+    ],
+    [
+     "Fraction 3",
+     "0,2 g",
+     "6,5 (cible atteinte)"
+    ]
+   ],
+   "size": 16,
+   "note": "Section 7.3 du texte. Total : 0,6 g, soit 0,06 g d'acide.",
+   "notes": "Le résultat est propre à cette base. Il ne se transpose pas à une autre."
+  },
+  {
+   "type": "bullets",
+   "title": "Ajusteur dilué : calcul et sécurité",
+   "bullets": [
+    "100 g d'acide citrique à 10 % : 10 g d'acide + 90 g d'eau",
+    "100 g de NaOH à 5 % : 5 g + 95 g d'eau, base versée dans l'eau froide",
+    "Un ajusteur concentré n'est jamais versé directement sur la base",
+    "Un pH ne se prédit pas : il se mesure après chaque fraction"
+   ],
+   "size": 17,
+   "note": "Sections 7.2, 7.4 et 7.6 du texte.",
+   "notes": "Rappeler : la dissolution d'une base dans l'eau dégage de la chaleur."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Viscosité et sel",
+   "subtitle": "Mesure, rhéofluidification, courbe",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Lire une viscosité",
+   "bullets": [
+    "1 Pa·s = 1 000 mPa·s = 1 000 cP",
+    "Toujours indiquer broche, vitesse de rotation et température",
+    "Gamme de lecture fiable : souvent 10 à 90 % de la capacité (à vérifier)",
+    "Une base peut être rhéofluidifiante : deux vitesses au minimum"
+   ],
+   "size": 17,
+   "note": "Sections 8.1 à 8.5 du texte.",
+   "notes": "Exemple : 1 200 mPa·s à 60 tr/min, 2 400 mPa·s à 12 tr/min. Les deux sont justes, pas comparables."
+  },
+  {
+   "type": "table",
+   "title": "Série de sel simulée (données fictives)",
+   "headers": [
+    "NaCl (%)",
+    "Viscosité (mPa·s)",
+    "Aspect après 24 h"
+   ],
+   "rows": [
+    [
+     "0,5",
+     "400",
+     "clair"
+    ],
+    [
+     "1,0",
+     "900",
+     "clair"
+    ],
+    [
+     "1,5",
+     "1 400",
+     "légèrement trouble"
+    ],
+    [
+     "2,0",
+     "1 200",
+     "trouble"
+    ]
+   ],
+   "size": 16,
+   "note": "Section 19.2 du texte. Données simulées.",
+   "notes": "La viscosité monte puis baisse. Décision proposée : 1,0 %, à confirmer avec la mousse de la partie 05."
+  },
+  {
+   "type": "bullets",
+   "title": "Le sel : effets multiples",
+   "bullets": [
+    "Effet non monotone : montée, maximum, puis baisse ou séparation",
+    "Le sel peut améliorer la viscosité et dégrader la mousse",
+    "Sel = sodium : il ne retire pas la dureté de l'eau de dilution",
+    "Protocole : six points, pesés, répétés, à 25 °C après repos"
+   ],
+   "size": 17,
+   "note": "Sections 9.1 à 9.5 du texte.",
+   "notes": "Le sel n'est jamais ajouté « à l'œil »."
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Cas du lot de 250 g",
+   "subtitle": "Prototype C",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Bilan du prototype C (lot de 250 g)",
+   "headers": [
+    "Matière",
+    "Masse (g)",
+    "Actif tensioactif (g)"
+   ],
+   "rows": [
+    [
+     "Eau",
+     "201,9",
+     "0"
+    ],
+    [
+     "SCAA (30 %)",
+     "35,0",
+     "10,5"
+    ],
+    [
+     "Glucoside (60 %)",
+     "7,5",
+     "4,5"
+    ],
+    [
+     "Conservateur",
+     "2,5",
+     "0"
+    ],
+    [
+     "Acide citrique 10 % (0,06 g d'acide)",
+     "0,6",
+     "0"
+    ],
+    [
+     "NaCl (1,0 %)",
+     "2,5",
+     "0"
+    ],
+    [
+     "Total",
+     "250,0",
+     "15,0"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 10.2 du texte.",
+   "notes": "Contrôle : la somme doit égaler 250,0 g ; l'actif reste à 15,0 g (6,0 %)."
+  },
+  {
+   "type": "quote",
+   "text": "eau = 250 − 35,0 − 7,5 − 2,5 − 2,5 − 0,6 = 201,9 g",
+   "source": "Calcul par différence après tous les autres constituants, y compris l'ajusteur",
+   "notes": "Si une masse est oubliée, l'eau est surestimée et le bilan paraît fermé à tort."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce qu'il faut mesurer et décider",
+   "bullets": [
+    "pH après chaque fraction, à la fin, puis à 24 h",
+    "Viscosité à 25 °C, avec broche et vitesse notées",
+    "Mousse de fabrication disparue avant mesure",
+    "Décision : pH 6,5 ± 0,1, base homogène, sel au niveau qui garde la mousse"
+   ],
+   "size": 16,
+   "note": "Section 10.3 et 10.4 du texte.",
+   "notes": "Les décisions se prennent sur les mesures de la partie 05, pas sur l'aspect."
+  },
+  {
+   "type": "section",
+   "num": "06",
+   "title": "Pièges et sécurité",
+   "subtitle": "Ce qui fausse une mesure",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Pièges fréquents",
+   "bullets": [
+    "Changer l'ordre sans le noter",
+    "Mesurer le pH sur une base non dégazée",
+    "Ajouter l'ajusteur d'un coup : le pH dépasse la cible",
+    "Viscosité sans broche, vitesse ni température",
+    "Conclure sur le sel à partir d'un seul point",
+    "Peser le sel « à la louche » (0,5 g sur 2,5 g = 20 %)"
+   ],
+   "size": 16,
+   "note": "Section 11 du texte (12 pièges).",
+   "notes": "Demander : lequel de ces pièges a-t-il le plus d'impact sur la mousse ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Sécurité, hygiène, réglementation",
+   "bullets": [
+    "FDS lue avant manipulation ; gants, lunettes, blouse",
+    "Matériel nettoyé entre deux lots ; ISO 22716 (contenu non vérifié)",
+    "Règlement (CE) 1223/2009 : pas de pH unique imposé ; à justifier",
+    "Mesures physiques de laboratoire : aucune donnée de tolérance cutanée"
+   ],
+   "size": 16,
+   "note": "Sections 12.1 à 12.8 du texte.",
+   "notes": "Rappeler : aucun essai cutané n'est proposé dans cette partie."
+  },
+  {
+   "type": "section",
+   "num": "07",
+   "title": "Activité et synthèse",
+   "subtitle": "12 minutes en binôme",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Activité guidée",
+   "bullets": [
+    "Ordre d'addition du prototype C, avec la place du sel",
+    "Eau du lot si l'ajusteur est de 0,6 g à 10 %",
+    "pH 6,8 après 0,2 g : quelle précaution ?",
+    "Quel point de sel retenir parmi 0 à 3 % ?"
+   ],
+   "size": 17,
+   "note": "Section 13 du texte. Réponses attendues dans le texte.",
+   "notes": "Bilan : chaque binôme donne une phrase sur l'étape qui change la mesure sans changer la formule."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce qu'il faut retenir",
+   "bullets": [
+    "La fabrication fait partie de la mesure",
+    "pH sur la base finale, après étalonnage et repos",
+    "Ajusteur par fractions, noté à chaque étape",
+    "Viscosité : broche, vitesse, température ; sel non monotone"
+   ],
+   "size": 18,
+   "note": "Partie 05 : la mousse et ses mesures.",
+   "notes": "Question finale : quelle mesure de mousse décide du point de sel retenu ?"
+  },
+  {
+   "type": "end",
+   "title": "Trois phrases à retenir",
+   "subtitle": "Ordre écrit et suivi. pH mesuré par fractions. Viscosité toujours avec ses trois paramètres.",
+   "notes": ""
+  }
+ ]
+}

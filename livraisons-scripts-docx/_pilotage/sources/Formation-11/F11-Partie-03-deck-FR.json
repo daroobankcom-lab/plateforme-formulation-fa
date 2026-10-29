@@ -1,0 +1,539 @@
+{
+ "rtl": false,
+ "formation": "Formation 11 — Polymères siloxanes modifiés et conditionnement cutané",
+ "footer": "Formation 11 · Partie 03 · Plan comparatif des polymères",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Plan comparatif des polymères",
+   "subtitle": "Une seule question, un témoin, une hypothèse réfutable",
+   "meta": "Partie 03 de 08 · 1 h 15 · données de calcul étiquetées « simulées »",
+   "notes": "Rappeler : la partie 02 a fixé la lecture du dossier. Aujourd'hui, comparer proprement."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette partie doit vous donner",
+   "bullets": [
+    "Formuler une question de comparaison avec un seul changement",
+    "Choisir un témoin et lister les facteurs constants",
+    "Calculer une masse à partir d'une matière active, sans précision fictive",
+    "Compter les fabrications indépendantes, pas les mesures"
+   ],
+   "size": 18,
+   "note": "Plan : 1 question, 2 témoins, 3 calculs, 4 analyse, 5 atelier et cas.",
+   "notes": "Insister : aucun résultat de performance n'est présenté. Les chiffres d'analyse sont simulés."
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Une question, un changement",
+   "subtitle": "Une comparaison ne peut répondre qu'à une question",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Trois familles de question",
+   "bullets": [
+    "Réponse sensorielle : glisse, toucher, étalement",
+    "Réponse physique : viscosité, friction, brillance",
+    "Réponse de stabilité : tenue dans le temps et en cycles",
+    "Une famille par essai : ne pas mélanger deux réponses"
+   ],
+   "size": 18,
+   "note": "Section 1.2 du texte : trois questions types et leur plan.",
+   "notes": "Demander au groupe de nommer la famille avant toute mesure."
+  },
+  {
+   "type": "bullets",
+   "title": "Le piège de la masse identique",
+   "bullets": [
+    "Deux formules à 2,00 g de produit commercial ne contiennent pas la même matière active",
+    "Tout dépend de la teneur active de chaque grade",
+    "Fixer la base : masse commerciale ou masse active",
+    "Le choix de la base est une variable à déclarer"
+   ],
+   "size": 17,
+   "note": "Section 1.3 du texte.",
+   "notes": "Reprendre au cas 2 : même masse, teneurs de 25 % et 60 %."
+  },
+  {
+   "type": "bullets",
+   "title": "Écrire une hypothèse réfutable",
+   "bullets": [
+    "Modèle : « en base X, sur substrat Y, l'ajout de Z modifie la grandeur G, mesurée par M »",
+    "Elle doit pouvoir être fausse",
+    "Un verbe neutre : « modifie », pas « améliore »",
+    "Chaque terme renvoie à une ligne du plan"
+   ],
+   "size": 17,
+   "note": "Section 1.4 du texte : forme à compléter.",
+   "notes": "Montrer un exemple vague et sa réécriture."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Témoins et facteurs constants",
+   "subtitle": "Ce qui ne doit pas changer",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Trois témoins possibles",
+   "bullets": [
+    "Témoin sans candidat : même base, sans polymère",
+    "Témoin de référence : polymère connu, même masse active",
+    "Témoin positif : écart attendu connu, pour vérifier la méthode",
+    "Au moins deux niveaux du candidat"
+   ],
+   "size": 17,
+   "note": "Section 2.1 et 2.2 du texte.",
+   "notes": "Le témoin sans candidat répond à « par rapport à quoi ? »."
+  },
+  {
+   "type": "table",
+   "title": "Tableau 1 · Facteurs constants",
+   "headers": [
+    "Facteur",
+    "Exigence",
+    "Contrôle"
+   ],
+   "rows": [
+    [
+     "Base et ordre d'ajout",
+     "Identique pour tous",
+     "Fiche de fabrication"
+    ],
+    [
+     "Température et durée",
+     "Notées et fixes",
+     "Journal de process"
+    ],
+    [
+     "Système émulsifiant",
+     "Même dosage",
+     "Calcul de la masse active"
+    ],
+    [
+     "Lot de matière",
+     "Même lot ou lot noté",
+     "Numéro de lot"
+    ],
+    [
+     "Mode de mesure",
+     "Même appareil, même réglage",
+     "Fiche de mesure"
+    ]
+   ],
+   "size": 13,
+   "note": "Tableau 1 du texte. Facteurs à fixer avant le premier essai.",
+   "notes": "Un facteur non noté est un facteur qui varie."
+  },
+  {
+   "type": "bullets",
+   "title": "Le système émulsifiant et le point d'ajout",
+   "bullets": [
+    "Un point d'ajout différent est un second changement",
+    "Un émulsifiant différent change la stabilité, pas seulement la sensation",
+    "Déclarer le point d'ajout dans la fiche, même s'il est fixé",
+    "Cas à deux candidats : même point d'ajout pour les deux"
+   ],
+   "size": 17,
+   "note": "Section 2.4 du texte.",
+   "notes": "Question du groupe : pourquoi la phase silicone et non la phase aqueuse ? Réponse : fixer et noter."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Calculer sans précision fictive",
+   "subtitle": "Une base, une unité, un contrôle",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Trois bases de pourcentage",
+   "bullets": [
+    "Produit commercial : masse livrée par rapport à la masse totale",
+    "Matière active : masse de substance pure par rapport à la masse totale",
+    "Prémélange : masse d'un mélange préparé à l'avance",
+    "Un même « 1,0 % » peut donner des masses différentes"
+   ],
+   "size": 17,
+   "note": "Section 3.1 du texte.",
+   "notes": "Insister : écrire la base à côté de chaque pourcentage."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 1 : pourcentage sur un lot théorique",
+   "bullets": [
+    "Lot de 100,0 g",
+    "0,5 % : 100,0 × 0,005 = 0,50 g",
+    "1,0 % : 100,0 × 0,010 = 1,00 g",
+    "Ces masses ne donnent pas de dose recommandée"
+   ],
+   "size": 19,
+   "note": "Section 3.2 du texte.",
+   "notes": "Vérifier la multiplication à voix haute."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 2 : masse commerciale et masse active",
+   "bullets": [
+    "Lot de 250,0 g, cible 0,8 % de produit commercial : 2,00 g",
+    "Produit à 40 % de matière active : 2,00 × 0,40 = 0,80 g",
+    "Si la cible est en matière active : 0,8 % × 250,0 = 2,00 g actif, soit 5,00 g de produit",
+    "Deux définitions, deux masses : choisir et noter"
+   ],
+   "size": 17,
+   "note": "Section 3.3 du texte.",
+   "notes": "Le groupe doit dire quelle base l'énoncé désigne."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 3 : eau « q.s. » en dernier",
+   "bullets": [
+    "Silicone 20,0 + émulsifiant 3,0 + conservateur 0,8 + glycérine 5,0 + autres 2,0 + solution 2,5",
+    "Total hors eau : 33,3 g ; eau : 100,00 − 33,3 = 66,7 g",
+    "Solvant de la solution oublié : total 31,8 g, eau 68,2 g",
+    "Écart de 1,5 g sur la formule : à vérifier avant pesée"
+   ],
+   "size": 16,
+   "note": "Section 3.4 du texte.",
+   "notes": "Le solvant est une masse de la formule, pas un détail."
+  },
+  {
+   "type": "table",
+   "title": "Tableau 2 · Bilan de la formule",
+   "headers": [
+    "Matière",
+    "Masse (g)",
+    "Base",
+    "Matière active (g)"
+   ],
+   "rows": [
+    [
+     "Phase silicone",
+     "20,0",
+     "Produit",
+     "—"
+    ],
+    [
+     "Solution polymère 40 %",
+     "2,50",
+     "Produit",
+     "1,00"
+    ],
+    [
+     "Émulsifiant",
+     "3,0",
+     "Produit",
+     "—"
+    ],
+    [
+     "Conservateur",
+     "0,8",
+     "Produit",
+     "—"
+    ],
+    [
+     "Glycérine",
+     "5,0",
+     "Produit",
+     "—"
+    ],
+    [
+     "Autres",
+     "2,0",
+     "Produit",
+     "—"
+    ],
+    [
+     "Eau q.s.",
+     "66,7",
+     "—",
+     "—"
+    ],
+    [
+     "Total",
+     "100,0",
+     "—",
+     "1,00"
+    ]
+   ],
+   "size": 12,
+   "note": "Tableau 2 du texte. La ligne d'eau est calculée en dernier.",
+   "notes": "Vérifier que la somme fait 100,0."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 4 : deux grades, une même matière active",
+   "bullets": [
+    "Cible : 1,00 g de matière active",
+    "Grade à 25 % : 1,00 ÷ 0,25 = 4,00 g de produit, soit 3,00 g de porteur",
+    "Grade à 100 % : 1,00 ÷ 1,00 = 1,00 g, sans porteur",
+    "La différence de porteur doit figurer dans le plan"
+   ],
+   "size": 17,
+   "note": "Section 3.5 du texte.",
+   "notes": "Si le porteur est actif (solvant, silicone), il change la formule."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Analyse sans résultat fabriqué",
+   "subtitle": "Compter les fabrications, pas les mesures",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "La grille vierge",
+   "bullets": [
+    "Neuf grandeurs : témoin, candidat bas, candidat haut",
+    "Chaque ligne : une grandeur, sa méthode, son unité",
+    "Les cases de résultat restent vides avant l'essai",
+    "Une case remplie d'un chiffre attendu est une prédiction"
+   ],
+   "size": 17,
+   "note": "Section 4.1 du texte : grille vierge.",
+   "notes": "Montrer la grille vierge avant tout chiffre."
+  },
+  {
+   "type": "table",
+   "title": "Tableau 3 · Mesures et fabrications (exemple)",
+   "headers": [
+    "Niveau",
+    "Fabrications indépendantes",
+    "Mesures par fabrication",
+    "Total mesures"
+   ],
+   "rows": [
+    [
+     "Témoin",
+     "3",
+     "3",
+     "9"
+    ],
+    [
+     "Candidat",
+     "3",
+     "3",
+     "9"
+    ],
+    [
+     "Total",
+     "6",
+     "—",
+     "18"
+    ]
+   ],
+   "size": 14,
+   "note": "Tableau 3 du texte. Les unités de comptage sont les fabrications.",
+   "notes": "Les 18 mesures ne sont pas 18 observations indépendantes."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 5 (simulé) : deux moyennes",
+   "bullets": [
+    "Données simulées : témoin 0,41 ; 0,40 ; 0,43 ; candidat 0,36 ; 0,34 ; 0,37",
+    "Moyennes : témoin 0,413 ; candidat 0,357",
+    "Écart-type de chaque groupe : 0,0153",
+    "Erreur-type de la différence : 0,0125 ; t = −4,54 ; ddl 4"
+   ],
+   "size": 16,
+   "note": "Données simulées. Ne jamais les citer comme résultat.",
+   "notes": "Les chiffres sont là pour le calcul, pas pour une conclusion."
+  },
+  {
+   "type": "bullets",
+   "title": "Lire le test du calcul 5",
+   "bullets": [
+    "Seuil bilatéral à 5 % pour 4 ddl : 2,776",
+    "|t| = 4,54 > 2,776 : différence significative dans l'exemple simulé",
+    "Coefficients de variation : 4,3 % (candidat) et 3,7 % (témoin)",
+    "Conclusion limitée à ce substrat et à ce protocole simulé"
+   ],
+   "size": 16,
+   "note": "Seuil de la table de Student, à recontrôler avant diffusion.",
+   "notes": "La signification statistique ne dit pas l'importance pratique."
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Atelier et cas",
+   "subtitle": "Tester le plan sur trois situations",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Atelier : 15 minutes en petits groupes",
+   "bullets": [
+    "Chaque groupe reçoit une question générale",
+    "Transformer la question en hypothèse réfutable",
+    "Compléter : témoin, facteurs, bases, fabrications, règle des données manquantes",
+    "Présenter une hypothèse et une limite"
+   ],
+   "size": 17,
+   "note": "Format : 15 min de travail, 5 min de retour.",
+   "notes": "Vérifier : une seule comparaison, un témoin nommé, des cases vides."
+  },
+  {
+   "type": "bullets",
+   "title": "Cas 1 : polymère hydrosoluble et silicone polyéther",
+   "bullets": [
+    "Le candidat A est ajouté en fin de phase aqueuse ; B en début de phase silicone",
+    "Deux points d'ajout différents : deux changements",
+    "Conclusion trop tôt : « B réduit la friction de 30 % »",
+    "Correction : même point d'ajout, ou plan factoriel"
+   ],
+   "size": 17,
+   "note": "Valeurs de ce cas : fictives.",
+   "notes": "Le groupe doit proposer une réécriture du plan."
+  },
+  {
+   "type": "bullets",
+   "title": "Cas 2 : même masse commerciale, teneurs différentes",
+   "bullets": [
+    "Grade 1 à 25 % : 0,50 g de matière active ; grade 2 à 60 % : 1,20 g",
+    "Mélange 1,00 g + 1,00 g : 0,85 g actif sur 2,00 g, soit 42,5 %",
+    "Mélange 1,00 g + 3,00 g : 2,05 g actif sur 4,00 g, soit 51,25 %",
+    "La moyenne simple des pourcentages (42,5 %) ne donne pas la teneur du mélange"
+   ],
+   "size": 16,
+   "note": "Valeurs de ce cas : fictives. Calcul sur masses, pas sur moyennes de pourcentages.",
+   "notes": "Montrer le piège de la moyenne simple."
+  },
+  {
+   "type": "bullets",
+   "title": "Cas 3 : pseudo-réplication et valeur manquante",
+   "bullets": [
+    "Une seule fabrication par niveau, trois mesures chacune",
+    "Neuf valeurs, mais une seule unité de fabrication : pas de comparaison valide",
+    "Une valeur manquante remplacée par la moyenne du groupe : non",
+    "Plan corrigé : deux fabrications par niveau, règle écrite avant l'essai"
+   ],
+   "size": 16,
+   "note": "Pour deux fabrications par niveau : ddl 2, seuil 4,303.",
+   "notes": "Insister : la règle des données manquantes se fixe avant l'essai."
+  },
+  {
+   "type": "bullets",
+   "title": "Dix erreurs fréquentes",
+   "bullets": [
+    "Question non réfutable ; absence de témoin",
+    "Deux facteurs changés ; formule sans base de pourcentage",
+    "Solvant oublié ; eau calculée avant les autres lignes",
+    "Mesures comptées comme fabrications ; valeur manquante remplacée",
+    "Grille remplie avant l'essai ; généralisation d'un seul substrat"
+   ],
+   "size": 16,
+   "note": "Section 6 du texte : liste détaillée.",
+   "notes": "Demander au groupe d'en choisir deux à éviter absolument."
+  },
+  {
+   "type": "bullets",
+   "title": "Auto-évaluation et exercices",
+   "bullets": [
+    "Dix questions d'auto-évaluation avec réponses justifiées",
+    "Exercice 1 : lire la composition, calculer l'eau q.s.",
+    "Exercice 2 : dérouler la base 1,5 % en produit ou en actif",
+    "Exercice 4 : 36 mesures, 12 fabrications indépendantes"
+   ],
+   "size": 17,
+   "note": "Section 7 et 8 du texte.",
+   "notes": "Corriger l'exercice 4 à partir du tableau 3."
+  },
+  {
+   "type": "table",
+   "title": "Déroulé de la séance (75 min)",
+   "headers": [
+    "Temps",
+    "Activité",
+    "Support"
+   ],
+   "rows": [
+    [
+     "0 à 5 min",
+     "Accueil, rappel partie 02",
+     "Section 02 et grille"
+    ],
+    [
+     "5 à 20 min",
+     "Question et hypothèse",
+     "Section 01"
+    ],
+    [
+     "20 à 35 min",
+     "Témoins et facteurs",
+     "Section 02 et tableau 1"
+    ],
+    [
+     "35 à 50 min",
+     "Calculs 1 à 4 au tableau",
+     "Section 03"
+    ],
+    [
+     "50 à 60 min",
+     "Atelier ou cas 1",
+     "Section 05"
+    ],
+    [
+     "60 à 70 min",
+     "Retour des groupes",
+     "Fiche de groupe"
+    ],
+    [
+     "70 à 75 min",
+     "Question de sortie",
+     "Oral ou écrit"
+    ]
+   ],
+   "size": 13,
+   "note": "Calcul 5 (simulé) pour la partie approfondie, hors minutage.",
+   "notes": "Question de sortie : quelle base avez-vous choisie et pourquoi ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que la partie ne couvre pas",
+   "bullets": [
+    "Aucune performance réelle : les données d'analyse sont simulées",
+    "Pas de niveaux d'usage : ils viennent des fiches de grade",
+    "Méthodes détaillées de friction, brillance et résidu : partie 06",
+    "Formulation et pH : parties 04 et 05"
+   ],
+   "size": 17,
+   "note": "Renvois internes du texte.",
+   "notes": "Rappeler que le plan est une méthode, pas une conclusion."
+  },
+  {
+   "type": "bullets",
+   "title": "Sources et points à documenter",
+   "bullets": [
+    "ISO 22716:2007 : bonnes pratiques de fabrication cosmétique",
+    "ISO 13299:2016 : profil sensoriel, panel de 10 évaluateurs ou plus",
+    "Table de Student bilatérale à 5 %",
+    "[À DOCUMENTER] : méthode de friction ; protocole de rinçage et de résidu"
+   ],
+   "size": 16,
+   "note": "Éditions ISO 8586, ISO 5496, ISO 4121 à confirmer.",
+   "notes": "Les points [À DOCUMENTER] restent ouverts."
+  },
+  {
+   "type": "bullets",
+   "title": "Préparer la partie 04",
+   "bullets": [
+    "Apporter une question réfutable et son témoin",
+    "Refaire le calcul 1 et le calcul 3 sans notes",
+    "Relire le tableau 1 : facteurs constants",
+    "Partie 04 : architecture de la formule et pH"
+   ],
+   "size": 18,
+   "note": "Devoir court : une fiche de plan d'essai en une page.",
+   "notes": "Ramasser les fiches de plan pour le début de la partie 04."
+  },
+  {
+   "type": "end",
+   "title": "Merci",
+   "subtitle": "Partie 03 : plan comparatif des polymères",
+   "notes": ""
+  }
+ ]
+}

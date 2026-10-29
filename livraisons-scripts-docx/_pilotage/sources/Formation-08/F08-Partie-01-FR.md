@@ -1104,7 +1104,7 @@ Un laboratoire compare deux formules par microscopie (formule A plus fine) et pa
 ## 45. Sources et références
 
 - Griffin WC. Classification of surface-active agents by « HLB ». *J. Soc. Cosmet. Chem.* 1949 ; 1 : 311–326.
-- Griffin WC. Calculation of HLB values of non-ionic surfactants. *J. Soc. Cosmet. Chem.* 1954, volume 5 (pagination non vérifiée).
+- Griffin WC. Calculation of HLB values of non-ionic surfactants. *J. Soc. Cosmet. Chem.* 1954 ; 5 : 249–256 (pagination vérifiée par deux références bibliographiques).
 - Davies JT. Méthode de calcul du HLB par contributions de groupes. Communication au 2e congrès international sur les agents de surface, 1957 (pagination non vérifiée).
 - Bancroft WD. Règle de Bancroft sur le type d'émulsion. *J. Phys. Chem.* 1913 (référence non vérifiée en ligne : à contrôler avant diffusion).
 - Princen HM, Kiss AD. Rheology of foams and highly concentrated emulsions. III. Static shear modulus. *J. Colloid Interface Sci.* 1986 ; 112 : 427–437. DOI 10.1016/0021-9797(86)90111-6.

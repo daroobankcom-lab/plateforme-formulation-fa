@@ -1,0 +1,632 @@
+{
+ "rtl": false,
+ "formation": "Formation 11 — Polymères siloxanes modifiés et conditionnement cutané",
+ "footer": "Formation 11 · Partie 07 · pH, stabilité et traçabilité",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "pH, stabilité et traçabilité",
+   "subtitle": "Que devient la formule, et dans quelles conditions reste-t-elle comparable ?",
+   "meta": "Partie 07 de 08 · 1 h 15 · valeurs fictives ou simulées ; travail pratique, non étude BPL",
+   "notes": "Rappeler : une condition de stress n'est pas une durée de conservation. Aucun échantillon n'est appliqué sur peau."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette partie doit vous donner",
+   "bullets": [
+    "Choisir des conditions proportionnées à une question",
+    "Mesurer un pH sans confondre matrice et phase aqueuse",
+    "Lire une perte de masse avec son témoin fermé",
+    "Tenir une fiche qui permet de reproduire l'essai"
+   ],
+   "size": 18,
+   "note": "Plan : 1 conditions, 2 pH, 3 compatibilité, 4 traçabilité, 5 atelier, 6 cas, 7 erreurs.",
+   "notes": "Insister : un signal isolé ne décide presque jamais. Le témoin est indispensable."
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Choisir les conditions",
+   "subtitle": "Question, paramètres, critères",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Tableau 1 · Repères de conditions",
+   "headers": [
+    "Condition",
+    "Repère publié",
+    "Limite"
+   ],
+   "rows": [
+    [
+     "37 à 40 °C",
+     "Cosmetics Europe / CTFA ; ISO/TR 18811",
+     "Pas une durée de conservation"
+    ],
+    [
+     "45 °C",
+     "Cosmetics Europe / CTFA ; IFSCC n° 2",
+     "Mécanismes absents en usage"
+    ],
+    [
+     "30 à 50 °C",
+     "ISO/TR 18811",
+     "Choix de température à justifier"
+    ],
+    [
+     "Gel-dégel (−30 °C à ambiante)",
+     "IFSCC n° 2 ; Cosmetics Europe / CTFA",
+     "Ne couvre pas toute dégradation"
+    ],
+    [
+     "Témoin en condition de référence",
+     "Pratique usuelle",
+     "Traité comme les autres échantillons"
+    ]
+   ],
+   "size": 14,
+   "note": "Tableau 1 du texte.",
+   "notes": "Demander : quelle condition répond à la question posée, et laquelle n'y répond pas ?"
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 1 : durée d'un plan de cycles (fictif)",
+   "bullets": [
+    "Un cycle : 24 h à −30 °C + 24 h à ambiante = 48 h",
+    "Six cycles : 6 × 48 = 288 h",
+    "288 ÷ 24 = 12 jours ; lecture 48 h après = 14 jours",
+    "Un programme de deux semaines ne prouve pas deux ans"
+   ],
+   "size": 17,
+   "note": "Section 1.4 du texte.",
+   "notes": "Le temps de programme se planifie ; il ne décrit pas la stabilité du produit."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce qui se compare",
+   "bullets": [
+    "Même stress, même enceinte, même témoin",
+    "Mêmes moments de lecture",
+    "Position dans l'enceinte notée, gradient mesuré si possible",
+    "Retour à température commune avant toute mesure rhéologique"
+   ],
+   "size": 18,
+   "note": "Sections 1.1 et 1.5 du texte.",
+   "notes": "Un échantillon sorti plus tôt n'est pas comparable, même si son résultat paraît meilleur."
+  },
+  {
+   "type": "bullets",
+   "title": "Critères écrits à l'avance",
+   "bullets": [
+    "« Pas de séparation visible » est un critère ; « aspect acceptable » ne l'est pas",
+    "Seuils de pH, viscosité, perte de masse : [À DOCUMENTER]",
+    "Justification : fiche de la matière, usage, expérience",
+    "Écrire avant le début de l'essai, non après la première lecture"
+   ],
+   "size": 17,
+   "note": "Section 1.6 du texte.",
+   "notes": "Un seuil choisi après avoir vu les résultats n'est plus un seuil."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "pH et émulsions",
+   "subtitle": "Matrice, dilution, correction",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Le pH se mesure dans une phase aqueuse",
+   "bullets": [
+    "Dans une émulsion, la matrice n'est pas l'eau pure",
+    "L'électrode peut voir la phase huileuse, ou s'encrasser",
+    "Décrire : instrument, étalonnage, température, dilution",
+    "Une mesure directe est valide si la méthode est vérifiée"
+   ],
+   "size": 17,
+   "note": "Sections 2.1 et 2.2 du texte.",
+   "notes": "Une dilution change la matrice : elle se note, sans être présentée comme « le produit »."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 2 : une unité de pH (fictif)",
+   "bullets": [
+    "[H⁺] = 10^(−pH) mol/L",
+    "pH 5,0 : 1,0 × 10⁻⁵ mol/L ; pH 3,0 : 1,0 × 10⁻³ mol/L",
+    "Rapport : 1,0 × 10⁻³ ÷ 1,0 × 10⁻⁵ = 100",
+    "Deux unités de pH = facteur 100"
+   ],
+   "size": 18,
+   "note": "Section 2.3 du texte.",
+   "notes": "Une moyenne arithmétique des pH n'est pas une moyenne des concentrations."
+  },
+  {
+   "type": "bullets",
+   "title": "Corriger le pH par aliquotes",
+   "bullets": [
+    "Aliquotes indépendantes du même lot, chacune avec sa correction",
+    "Un témoin au pH de référence",
+    "Correcteur dilué, ajouté par petites étapes",
+    "Chaque étape notée : masse, temps, pH après homogénéisation"
+   ],
+   "size": 18,
+   "note": "Section 2.4 du texte.",
+   "notes": "Une correction rapide et concentrée crée une zone locale de pH : la dérive suivante peut venir de là."
+  },
+  {
+   "type": "quote",
+   "title": "Tolérance acide",
+   "notes": "Le nom d'un polymère ne garantit pas la tenue de pH dans une formule donnée.",
+   "text": "Une tolérance acide attribuée à un polymère doit être prouvée pour le grade et la formule concernés.",
+   "author": "Tolérance acide · Section 2.5 du texte"
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Compatibilité avec le contenant",
+   "subtitle": "Migration, sorption, dégradation",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Trois interactions (repère, hors texte)",
+   "headers": [
+    "Interaction",
+    "Ce qui se passe",
+    "Ce qu'il faut comparer"
+   ],
+   "rows": [
+    [
+     "Migration",
+     "Des constituants passent entre formule et paroi",
+     "Produit en contenant contre témoin inerte"
+    ],
+    [
+     "Sorption",
+     "Un composé se fixe sur la paroi",
+     "Quantité disponible, témoin inerte"
+    ],
+    [
+     "Dégradation",
+     "Le contenant fissure, change de couleur ou de rigidité",
+     "Réaction du contenant, photo datée"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 3.1 du texte.",
+   "notes": "Ces trois phénomènes donnent des signes semblables. L'observation seule ne les distingue pas."
+  },
+  {
+   "type": "bullets",
+   "title": "Observations à consigner",
+   "bullets": [
+    "Aspect, odeur (vocabulaire fixe, témoin présent)",
+    "pH (méthode et dilution notées)",
+    "Viscosité à température commune",
+    "Masse du contenant, réaction de la paroi, fermeture"
+   ],
+   "size": 18,
+   "note": "Sections 3.2 du texte et annexe B.",
+   "notes": "« Un peu plus épais » n'est pas une observation. « 12 % plus haut que le témoin » en est une."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 3 : perte de masse nette (fictif)",
+   "bullets": [
+    "Produit initial 20,000 g ; contenant rempli 45,000 g",
+    "Après 4 semaines à 40 °C : 44,886 g, soit 114 mg brut",
+    "Témoin fermé : 12 mg ; perte nette 114 − 12 = 102 mg",
+    "102 ÷ 20 000 = 0,51 % du produit"
+   ],
+   "size": 17,
+   "note": "Section 3.4 du texte.",
+   "notes": "La perte nette ne dit pas si le produit est acceptable. Le seuil est [À DOCUMENTER]."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 4 : moyenne et variation (fictif)",
+   "bullets": [
+    "Viscosités : 14 200 ; 14 600 ; 13 800 mPa·s",
+    "Moyenne : 42 600 ÷ 3 = 14 200 mPa·s",
+    "Variance : 320 000 ÷ 2 = 160 000 ; écart-type 400 mPa·s",
+    "Coefficient de variation : 400 ÷ 14 200 = 2,8 %"
+   ],
+   "size": 17,
+   "note": "Section 3.6 du texte.",
+   "notes": "Un écart de 12 % face à une mesure à 2,8 % de variation mérite examen."
+  },
+  {
+   "type": "bullets",
+   "title": "Lire plusieurs signaux ensemble",
+   "bullets": [
+    "Viscosité ↑ avec perte de masse : possible concentration",
+    "pH ↓ avec coloration : dégradation ou interaction avec la paroi",
+    "Séparation sans changement de pH : homogénéisation insuffisante",
+    "Un signal isolé ne conclut pas ; la contradiction se note"
+   ],
+   "size": 17,
+   "note": "Section 3.8 du texte.",
+   "notes": "Ces combinaisons indiquent les hypothèses à tester d'abord ; elles ne sont pas des règles."
+  },
+  {
+   "type": "bullets",
+   "title": "Décrire une odeur sans la juger",
+   "bullets": [
+    "Vocabulaire fixé à l'avance, témoin présenté en même temps",
+    "Deux évaluateurs au minimum",
+    "Une odeur nouvelle n'est pas forcément une dégradation",
+    "Évaluation sur bande ou flacon ouvert, jamais sur peau"
+   ],
+   "size": 18,
+   "note": "Section 3.9 du texte.",
+   "notes": "Une odeur nouvelle se consigne, car elle peut être le premier signe d'un changement."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Traçabilité et fiche d'essai",
+   "subtitle": "Reproduire, comprendre, retrouver",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Quatre couches de traçabilité (repère)",
+   "headers": [
+    "Couche",
+    "Contenu",
+    "Exemple fictif"
+   ],
+   "rows": [
+    [
+     "Formule",
+     "Version, matières, grades",
+     "F-07-01, v2"
+    ],
+    [
+     "Lot",
+     "Numéro, date, quantité",
+     "L-0712, 500 g"
+    ],
+    [
+     "Essai",
+     "Conditions, témoin, position",
+     "40 °C, 4 semaines, étagère 2"
+    ],
+    [
+     "Mesures",
+     "Instrument, étalonnage, résultat brut",
+     "Balance 0,001 g ; brut 114 mg"
+    ]
+   ],
+   "size": 15,
+   "note": "Section 4.1 du texte.",
+   "notes": "Une lacune sur une couche rend les autres moins fiables."
+  },
+  {
+   "type": "bullets",
+   "title": "Écarts et corrections",
+   "bullets": [
+    "Un écart : date, cause présumée, effet, décision",
+    "Une valeur fausse est barrée, datée, corrigée",
+    "Effacer sans trace = falsification",
+    "Les lectures intermédiaires restent au dossier"
+   ],
+   "size": 18,
+   "note": "Sections 4.2 et 1.7 du texte.",
+   "notes": "Une tendance ne se reconstitue pas après coup."
+  },
+  {
+   "type": "bullets",
+   "title": "Calcul 5 : arrondi et précision (fictif)",
+   "bullets": [
+    "Balance à 0,001 g : perte brute 0,114 g",
+    "Écriture « 0,1 g » : arrondi à une décimale",
+    "Une différence de 0,1 g entre deux échantillons devient invisible",
+    "Règle : garder la précision dans le dossier, arrondir à la présentation"
+   ],
+   "size": 17,
+   "note": "Section 4.3 du texte.",
+   "notes": "L'arrondi doit correspondre à la décision qu'il sert."
+  },
+  {
+   "type": "bullets",
+   "title": "Traçabilité n'est pas BPL",
+   "bullets": [
+    "BPL : cadre réglementaire d'études de sécurité",
+    "Plan signé, assurance qualité indépendante, archivage",
+    "Un laboratoire de formulation n'y est pas soumis par défaut",
+    "ISO 22716 : fabrication, ni R&D ni distribution"
+   ],
+   "size": 18,
+   "note": "Section 4.4 du texte.",
+   "notes": "Ce cours enseigne à ne pas perdre l'information, pas la conformité BPL."
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Atelier : le défi du pH",
+   "subtitle": "Trois séries, deux méthodes",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Tableau 2 · pH directe et diluée (fictif)",
+   "headers": [
+    "Jour",
+    "A 25 °C directe",
+    "A 25 °C diluée",
+    "B 40 °C directe",
+    "B 40 °C diluée"
+   ],
+   "rows": [
+    [
+     "0",
+     "5,40",
+     "5,38",
+     "5,41",
+     "5,39"
+    ],
+    [
+     "7",
+     "5,39",
+     "5,37",
+     "5,22",
+     "5,30"
+    ],
+    [
+     "14",
+     "5,40",
+     "5,38",
+     "4,98",
+     "5,22"
+    ],
+    [
+     "28",
+     "5,41",
+     "5,37",
+     "4,71",
+     "5,12"
+    ]
+   ],
+   "size": 15,
+   "note": "Tableau 2 du texte (séries A et B ; série C au texte).",
+   "notes": "Demander au groupe la différence directe − diluée à jour 28, série par série."
+  },
+  {
+   "type": "bullets",
+   "title": "Quatre questions de l'atelier",
+   "bullets": [
+    "Quelle série dérive le plus, et sous quelle méthode ?",
+    "Quelle est la différence directe − diluée à jour 28 ?",
+    "Avant de dire « dérive de formule », quelle hypothèse vérifier ?",
+    "Quelle décision est raisonnable à ce stade ?"
+   ],
+   "size": 18,
+   "note": "Section 5.3 du texte.",
+   "notes": "Le corrigé se discute ; il ne se récite pas."
+  },
+  {
+   "type": "bullets",
+   "title": "Corrigé : le plus important",
+   "bullets": [
+    "Série B : 4,71 directe contre 5,12 diluée, soit −0,41",
+    "Méthode directe non fiable pour B et C",
+    "Valider la méthode avant de modifier la formule",
+    "Information manquante : étalonnage, dilution, répétitions"
+   ],
+   "size": 17,
+   "note": "Section 5.4 du texte.",
+   "notes": "Une décision « d'abord valider la méthode » est préférable à une décision rapide sans vérification."
+  },
+  {
+   "type": "section",
+   "num": "06",
+   "title": "Trois cas de stabilité",
+   "subtitle": "Fictifs, à analyser",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Cas 1 : séparation après deux cycles",
+   "bullets": [
+    "Un échantillon sur trois sépare sa phase huileuse",
+    "Témoin à 5 °C sans changement",
+    "Hypothèses : position, fermeture, homogénéité",
+    "Décision : vérifier, refaire un lot témoin, puis conclure"
+   ],
+   "size": 17,
+   "note": "Section 6.1 du texte.",
+   "notes": "Un changement d'émulsifiant sur un échantillon unique n'est pas justifié."
+  },
+  {
+   "type": "bullets",
+   "title": "Cas 2 : viscosité qui monte à 45 °C",
+   "bullets": [
+    "+12 % à quatre semaines, sans séparation",
+    "Hypothèses : évaporation, réticulation, température de mesure",
+    "Mesurer la perte de masse ; ramener à 25 °C ; répéter trois fois",
+    "Seuil de qualification : [À DOCUMENTER]"
+   ],
+   "size": 17,
+   "note": "Section 6.2 du texte.",
+   "notes": "Augmenter n'est pas forcément être instable."
+  },
+  {
+   "type": "bullets",
+   "title": "Cas 3 : pH qui dérive après correction",
+   "bullets": [
+    "W/Si corrigée à pH 6,0 en une seule étape",
+    "Mesure directe : 6,0 à 5,6 en trois semaines",
+    "Proposition : ajouter un tampon",
+    "Décision : mesure diluée, correction par étapes, puis tampon seulement si nécessaire"
+   ],
+   "size": 16,
+   "note": "Section 6.3 du texte.",
+   "notes": "Un tampon ajouté avant d'identifier la cause change la formule sans résoudre le problème."
+  },
+  {
+   "type": "section",
+   "num": "07",
+   "title": "Dix erreurs fréquentes",
+   "subtitle": "Chacune avec sa correction",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Erreurs 1 à 5",
+   "bullets": [
+    "Confondre condition accélérée et durée de conservation",
+    "Mesurer le pH dans une émulsion sans méthode validée",
+    "Croire qu'une tolérance acide est générale",
+    "Corriger le pH en une seule étape concentrée",
+    "Comparer des échantillons sortis à des moments différents"
+   ],
+   "size": 17,
+   "note": "Section 7 du texte.",
+   "notes": "Demander au groupe de repérer une erreur avant lecture."
+  },
+  {
+   "type": "bullets",
+   "title": "Erreurs 6 à 10",
+   "bullets": [
+    "Ne pas avoir de témoin",
+    "Arrondir jusqu'à perdre la décision",
+    "Effacer une valeur fausse au lieu de la corriger",
+    "Parler de « BPL » pour une fiche de laboratoire",
+    "Conclure sur un seul échantillon"
+   ],
+   "size": 18,
+   "note": "Section 7 du texte.",
+   "notes": "Ces cinq erreurs se corrigent par la conception de l'essai et le dossier."
+  },
+  {
+   "type": "section",
+   "num": "08",
+   "title": "Exercices et autoévaluation",
+   "subtitle": "Consolider, puis vérifier",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Exercices de consolidation",
+   "bullets": [
+    "Quatre cycles de 48 h + lecture à 72 h : 11 jours",
+    "pH 5,5 et 4,5 : rapport 10",
+    "Perte nette : 60 − 8 = 52 mg, soit 0,17 %",
+    "Trois viscosités : CV 2,0 % ; critère observable à rédiger"
+   ],
+   "size": 17,
+   "note": "Section 8 du texte, corrigés inclus.",
+   "notes": "Les exercices peuvent être donnés en devoir si le temps manque."
+  },
+  {
+   "type": "quote",
+   "title": "Repère de conclusion",
+   "notes": "Cette phrase résume la logique de la partie.",
+   "text": "Un changement de formule ne se décide pas sur un échantillon unique, ni sur un pH non validé.",
+   "author": "Repère de conclusion · Section 7, erreurs 2 et 10"
+  },
+  {
+   "type": "section",
+   "num": "09",
+   "title": "Synthèse et déroulé",
+   "subtitle": "75 minutes, un fil conducteur",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Déroulé de la séance (75 min)",
+   "headers": [
+    "Temps",
+    "Activité",
+    "Support"
+   ],
+   "rows": [
+    [
+     "0 à 5 min",
+     "Rappel et plan",
+     "Diapositives 1 à 3"
+    ],
+    [
+     "5 à 20 min",
+     "Conditions",
+     "Tableau 1, calcul 1"
+    ],
+    [
+     "20 à 35 min",
+     "pH et émulsions",
+     "Calcul 2, aliquotes"
+    ],
+    [
+     "35 à 45 min",
+     "Compatibilité",
+     "Calculs 3 et 4"
+    ],
+    [
+     "45 à 60 min",
+     "Atelier pH",
+     "Tableau 2, questions"
+    ],
+    [
+     "60 à 70 min",
+     "Cas",
+     "Cas 1 à 3"
+    ],
+    [
+     "70 à 75 min",
+     "Synthèse et erreurs",
+     "Erreurs, partie 08"
+    ]
+   ],
+   "size": 14,
+   "note": "Section 11 du texte.",
+   "notes": "Si le temps manque : section 4 en lecture, atelier réduit à ses questions 1 et 4."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que la partie ne couvre pas",
+   "bullets": [
+    "Seuils numériques d'acceptation : [À DOCUMENTER]",
+    "Durée de conservation : programme complet requis",
+    "Microbiologie et conservation antimicrobienne",
+    "Études réglementaires et BPL complètes"
+   ],
+   "size": 18,
+   "note": "Section « Ce que cette partie ne couvre pas » du texte.",
+   "notes": "Ne pas laisser croire qu'un essai accéléré donne une date de péremption."
+  },
+  {
+   "type": "bullets",
+   "title": "Sources à vérifier",
+   "bullets": [
+    "Cosmetics Europe / CTFA, mars 2004, réf. 03/094-MC",
+    "IFSCC, monographie n° 2 : édition et pages à compléter",
+    "ISO/TR 18811:2018 : édition à confirmer",
+    "ISO 22716:2007 ; OCDE ENV/MC/CHEM(98)17"
+   ],
+   "size": 17,
+   "note": "Section « Sources et points à vérifier » du texte.",
+   "notes": "L'article de 2021 : titre, revue, DOI à vérifier avant citation."
+  },
+  {
+   "type": "bullets",
+   "title": "Préparer la partie 08",
+   "bullets": [
+    "Un cas industriel : lot dévié, client, décision",
+    "Quatre outils : question, méthode validée, fiche, décision proportionnée",
+    "Apporter la liste des données que vous avez pour un lot réel",
+    "Et celle des données qui vous manquent pour décider"
+   ],
+   "size": 18,
+   "note": "Préparation de la partie 08 du texte.",
+   "notes": "Demander aux participants de lister les données manquantes, c'est le travail de la partie 08."
+  },
+  {
+   "type": "end",
+   "title": "Merci",
+   "subtitle": "Partie 07 : pH, stabilité, traçabilité",
+   "notes": ""
+  }
+ ]
+}

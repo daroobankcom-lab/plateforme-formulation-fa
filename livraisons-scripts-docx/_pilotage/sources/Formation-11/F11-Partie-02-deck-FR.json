@@ -1,0 +1,443 @@
+{
+ "rtl": false,
+ "formation": "Formation 11 — Polymères siloxanes modifiés et conditionnement cutané",
+ "footer": "Formation 11 · Partie 02 · Matières premières et dossiers fournisseurs",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Matières premières et dossiers fournisseurs",
+   "subtitle": "« Document indique » ne vaut pas « nous prouvons »",
+   "meta": "Partie 02 de 08 · 1 h 15 · données de fiches étiquetées comme telles",
+   "notes": "Rappeler : structure, fonction, preuve (partie 01). Aujourd'hui, la lecture du dossier."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette partie doit vous donner",
+   "bullets": [
+    "Identifier trois matières : silicone polyéther, silicone alkyl-modifié, ester",
+    "Lire un dossier fournisseur et repérer ce qui manque",
+    "Calculer la matière active et le porteur réellement apportés",
+    "Décider d'un essai : go ou no-go, avec témoin et critère"
+   ],
+   "size": 18,
+   "note": "Plan : 1 à 3 identité, lecture, calculs ; 4 cas ; 5 décision.",
+   "notes": "Insister : aucun résultat de performance n'est présenté ici."
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Trois matières, trois familles",
+   "subtitle": "Le nom décrit une chimie, pas un effet",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Trois matières du programme",
+   "headers": [
+    "Matière (INCI)",
+    "Famille",
+    "Fonction déclarée",
+    "À vérifier"
+   ],
+   "rows": [
+    [
+     "PEG/PPG-18/18 Dimethicone",
+     "Silicone polyéther",
+     "Émulsifiant (CosIng 57121)",
+     "Teneur active, porteur"
+    ],
+    [
+     "Cetyl Dimethicone",
+     "Silicone alkyl-modifié",
+     "Antimousse ; émollient (CIR 2003)",
+     "Fusion, forme physique"
+    ],
+    [
+     "Polyglyceryl-6 Polyhydroxystearate",
+     "Ester, non silicone",
+     "Dispersant pour l'acide (CIR 2023)",
+     "Fonction du grade"
+    ]
+   ],
+   "size": 13,
+   "note": "Tableau 1 du texte. Fonctions déclarées, pas démontrées.",
+   "notes": "Le polyglycéryl n'est pas un siloxane : ses propriétés ne se transfèrent pas."
+  },
+  {
+   "type": "bullets",
+   "title": "PEG/PPG-18/18 Dimethicone : silicone polyéther",
+   "bullets": [
+    "Chaînes PEG et PPG greffées sur le squelette siloxane",
+    "Émulsifiant selon CosIng ; W/Si et dispersant selon fiches",
+    "Vendu souvent en dispersion (exemples : 12,5 % ou 25 % de matière active)",
+    "« Soluble dans l'eau » n'est pas une fonction"
+   ],
+   "size": 17,
+   "note": "Section 1.2 du texte.",
+   "notes": "Demander : grade, porteur, teneur active, phase d'ajout."
+  },
+  {
+   "type": "bullets",
+   "title": "Cetyl Dimethicone : silicone alkyl-modifié",
+   "bullets": [
+    "CAS 191044-49-2 ; chaîne alkyle C16",
+    "CIR 2003 : antimousse ; émollient et occlusif",
+    "Rapport amendé 2022 : données insuffisantes pour l'aérographe",
+    "Forme cireuse ou huileuse selon le grade"
+   ],
+   "size": 17,
+   "note": "Section 1.3 du texte.",
+   "notes": "La réserve sur l'aérographe précise un domaine, elle ne condamne pas la matière."
+  },
+  {
+   "type": "bullets",
+   "title": "Polyglyceryl-6 Polyhydroxystearate : un ester",
+   "bullets": [
+    "Ester polyglycérol et acide polyhydroxystéarique",
+    "CIR 2023 : acide polyhydroxystéarique, dispersant non tensioactif",
+    "CIR 2023 : esters de polyglycéryl sûrs si non irritants",
+    "[À DOCUMENTER] : revue du produit précis et fiche CosIng"
+   ],
+   "size": 17,
+   "note": "Section 1.4 du texte.",
+   "notes": "Ne pas déclarer « dispersant puissant » sans démonstration sur le système."
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Lire un dossier fournisseur",
+   "subtitle": "Dix questions avant tout essai",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Dix questions à poser à chaque dossier",
+   "bullets": [
+    "Nom commercial et code ; INCI complet",
+    "Fabricant, version, date",
+    "Grade, forme physique, teneur active, porteur",
+    "Viscosité et température de mesure",
+    "Plage thermique, phase, ordre d'ajout",
+    "Limites, incompatibilités, précautions, fonction et référence"
+   ],
+   "size": 16,
+   "note": "Tableau 2 du texte : champs obligatoires.",
+   "notes": "Tout champ absent est écrit « non fourni », jamais déduit."
+  },
+  {
+   "type": "bullets",
+   "title": "Quatre types d'information à séparer",
+   "bullets": [
+    "Fait mesuré : valeur, lot, méthode citée",
+    "Conseil fournisseur : recommandation commerciale",
+    "Observation de classe : exercice sur support non conservé",
+    "Hypothèse : idée à tester, sans chiffre inventé"
+   ],
+   "size": 18,
+   "note": "Section 2.2 du texte.",
+   "notes": "La confusion entre ces catégories est la principale source d'erreur."
+  },
+  {
+   "type": "bullets",
+   "title": "Deux phrases par matière",
+   "bullets": [
+    "« Le document indique que… » : citation, valeur, source",
+    "« Nous émettons l'hypothèse que… » : prévision, sans chiffre, avec le test",
+    "La FDS traite des dangers, pas de l'efficacité",
+    "Le nom INCI ne donne ni teneur, ni porteur, ni compatibilité"
+   ],
+   "size": 17,
+   "note": "Section 2.3 du texte.",
+   "notes": "Montrer une phrase d'hypothèse acceptable et une phrase refusée."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Matière active, porteur, masse",
+   "subtitle": "Peser le produit, pas la matière active",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Principe du calcul",
+   "bullets": [
+    "m produit = m actif visé ÷ fraction active du produit",
+    "m porteur = m produit − m actif",
+    "Le porteur entre dans la formule et dans le bilan",
+    "Vérification : fraction × masse produit = masse active"
+   ],
+   "size": 18,
+   "note": "Section 3.1 du texte.",
+   "notes": "Faire vérifier chaque calcul par la réciproque."
+  },
+  {
+   "type": "table",
+   "title": "Calcul 1 : 60,0 g à 2,0 % d'actif, grade à 25 %",
+   "headers": [
+    "Étape",
+    "Calcul",
+    "Résultat"
+   ],
+   "rows": [
+    [
+     "Matière active visée",
+     "60,0 × 0,020",
+     "1,20 g"
+    ],
+    [
+     "Masse de produit",
+     "1,20 ÷ 0,25",
+     "4,80 g"
+    ],
+    [
+     "Porteur apporté",
+     "4,80 − 1,20",
+     "3,60 g"
+    ],
+    [
+     "Vérification",
+     "0,25 × 4,80",
+     "1,20 g"
+    ]
+   ],
+   "size": 15,
+   "note": "Exemple pédagogique, valeurs fictives.",
+   "notes": "Avec 1,20 g de produit, on n'apporte que 0,30 g d'actif : un quart de la cible."
+  },
+  {
+   "type": "bullets",
+   "title": "Calculs 2 et 3 : lot et mélange",
+   "bullets": [
+    "Lot à 20 % : 1,20 ÷ 0,20 = 6,00 g (+25 % par rapport à 4,80 g)",
+    "Mélange 2,00 g à 25 % et 2,00 g à 100 % : 2,50 ÷ 4,00 = 62,5 %",
+    "Mélange 1,00 g à 25 % et 3,00 g à 100 % : 81,25 %",
+    "Une moyenne simple des pourcentages est fausse dès que les masses diffèrent"
+   ],
+   "size": 16,
+   "note": "Sections 3.3 et 3.4 du texte.",
+   "notes": "Le calcul doit être refait avec le certificat du lot réellement utilisé."
+  },
+  {
+   "type": "table",
+   "title": "Masse de porteur selon la teneur active",
+   "headers": [
+    "Teneur active",
+    "Produit (g)",
+    "Porteur (g)",
+    "Produit vs 25 %"
+   ],
+   "rows": [
+    [
+     "100 %",
+     "1,20",
+     "0,00",
+     "−75 %"
+    ],
+    [
+     "50 %",
+     "2,40",
+     "1,20",
+     "−50 %"
+    ],
+    [
+     "25 %",
+     "4,80",
+     "3,60",
+     "référence"
+    ],
+    [
+     "12,5 %",
+     "9,60",
+     "8,40",
+     "+100 %"
+    ]
+   ],
+   "size": 14,
+   "note": "Tableau 3 du texte : 1,20 g de matière active visés.",
+   "notes": "Le grade change la formule, pas seulement la masse à peser."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Atelier et cas pratiques",
+   "subtitle": "Lire, reformuler, décider",
+   "notes": ""
+  },
+  {
+   "type": "bullets",
+   "title": "Atelier : construire une fiche d'identité",
+   "bullets": [
+    "Groupes de trois ou quatre ; 15 minutes",
+    "Transformer un document fournisseur en fiche (tableau 2)",
+    "Champs absents : « non fourni », jamais inférés",
+    "Retour : une phrase « document indique », une hypothèse"
+   ],
+   "size": 17,
+   "note": "Peut remplacer l'activité de fin de séance.",
+   "notes": "Vérifier l'absence de chiffre inventé dans les hypothèses."
+  },
+  {
+   "type": "bullets",
+   "title": "Cas 1 : le silicone « soluble dans l'eau »",
+   "bullets": [
+    "Fiche : émulsifiant, « soluble dans l'eau et les alcools inférieurs »",
+    "Raisonnement erroné : soluble, donc stabilisant",
+    "Solubilité dans un milieu ≠ activité à l'interface",
+    "Décision : demander la fiche complète et reporter l'essai"
+   ],
+   "size": 17,
+   "note": "Section 4.2 du texte.",
+   "notes": "Le mot « soluble » n'est pas une fonction."
+  },
+  {
+   "type": "bullets",
+   "title": "Cas 2 : la cire qui fond trop tard",
+   "bullets": [
+    "Fiche : plage d'emploi 1 à 10 %, forme cireuse ; température non fournie",
+    "Fusion à 90 °C « pour être sûr » : décision fondée sur la crainte",
+    "Broyage à froid : dispersion grossière possible, non justifiée",
+    "Fusion contrôlée sur petite masse seulement, après demande de la plage"
+   ],
+   "size": 16,
+   "note": "Section 4.3 du texte. Valeurs fictives.",
+   "notes": "Pour une matière cireuse, la plage thermique est une donnée bloquante."
+  },
+  {
+   "type": "bullets",
+   "title": "Cas 3 : le dispersant « qui garantit »",
+   "bullets": [
+    "« Puissant », « garantit », « supprime » : allégations sur un système",
+    "Quatre preuves : mouillage, dispersion, stabilité, compatibilité",
+    "Témoin sans l'agent, à pigments et phase identiques",
+    "Formulation défendable : évaluée par granulométrie et stabilité"
+   ],
+   "size": 17,
+   "note": "Section 4.4 du texte. Formules fictives.",
+   "notes": "Ne jamais écrire « garantit l'homogénéité » sans mesure."
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Décision : essai ou report",
+   "subtitle": "Une grille, pas une intuition",
+   "notes": ""
+  },
+  {
+   "type": "table",
+   "title": "Grille go / no-go avant un essai",
+   "headers": [
+    "Critère",
+    "Condition « go »",
+    "Sinon"
+   ],
+   "rows": [
+    [
+     "Dossier",
+     "Fiche complète, datée",
+     "Demander la fiche"
+    ],
+    [
+     "Actif et porteur",
+     "Connus pour le lot",
+     "Pas de calcul"
+    ],
+    [
+     "Plage thermique",
+     "Bornes documentées",
+     "Report"
+    ],
+    [
+     "FDS et procédure",
+     "Lues ; procédure écrite",
+     "Pas de manipulation"
+    ],
+    [
+     "Témoin, critère",
+     "Définis avant l'essai",
+     "Pas de conclusion"
+    ],
+    [
+     "Élimination, usage",
+     "Filière ; aucun test cutané",
+     "No-go"
+    ]
+   ],
+   "size": 13,
+   "note": "Tableau 4 du texte.",
+   "notes": "Un seul « non » bloquant suffit à reporter."
+  },
+  {
+   "type": "bullets",
+   "title": "Lot pilote et critère d'observation",
+   "bullets": [
+    "50,0 g à 2,0 % d'actif, grade à 25 % : 4,00 g de produit, 3,00 g de porteur",
+    "Critère écrit avant : pas d'agglomérats ; pas de séparation après conservation",
+    "Durée et température : protocole validé [À DOCUMENTER]",
+    "Témoin préparé en même temps ; échantillons étiquetés non destinés à l'usage"
+   ],
+   "size": 16,
+   "note": "Section 5 du texte.",
+   "notes": "Le critère est fixé avant ; sinon le résultat est interprété après coup."
+  },
+  {
+   "type": "bullets",
+   "title": "Erreurs fréquentes à éviter",
+   "bullets": [
+    "Confondre fonction et preuve",
+    "Peser le produit comme s'il était pur",
+    "Oublier le porteur ; moyenner des pourcentages",
+    "Choisir une température de fusion par habitude",
+    "Présenter comme témoin ce qui ne l'est pas",
+    "Appliquer un prototype non évalué sur la peau"
+   ],
+   "size": 16,
+   "note": "Section 6 du texte : dix erreurs et dix pièges.",
+   "notes": "Revenir sur le calcul 1 pour l'erreur du porteur."
+  },
+  {
+   "type": "bullets",
+   "title": "Auto-évaluation et exercices",
+   "bullets": [
+    "Dix questions avec réponses justifiées (section 7)",
+    "Exercices 1 à 4 : lire, choisir la mesure, calculer, reformuler",
+    "Seuil : 9 à 10 justes pour la partie 03 ; moins de 7, relire",
+    "Glossaire de la partie 02 (section 8 et annexe)"
+   ],
+   "size": 17,
+   "note": "Corrigés dans le texte.",
+   "notes": "Demander la réponse à l'exercice 3 et vérifier l'unité (grammes)."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que la partie 02 ne couvre pas",
+   "bullets": [
+    "Pas de performance de sensorialité, tenue ou pénétration",
+    "Pas de dose universelle : plages de fiches à vérifier",
+    "Mélanges comparatifs : partie 03",
+    "Émulsion et émulsifiant : parties 04 et 05 ; glisse : 06 ; stabilité : 07 et 08"
+   ],
+   "size": 17,
+   "note": "Renvois vers les parties suivantes.",
+   "notes": "Une question posée ici peut trouver sa réponse plus tard."
+  },
+  {
+   "type": "bullets",
+   "title": "Synthèse et préparation à la partie 03",
+   "bullets": [
+    "Un dossier incomplet est une question à poser",
+    "Faits, conseils, observations et hypothèses séparés",
+    "Masse calculée à partir de la fraction active du lot",
+    "Partie 03 : plan comparatif à variables contrôlées, sans résultat avant essai"
+   ],
+   "size": 18,
+   "note": "Synthèse du texte.",
+   "notes": "Avant la partie 03 : témoin, critère, masse de porteur."
+  },
+  {
+   "type": "end",
+   "title": "Merci",
+   "subtitle": "Partie 02 : matières premières et dossiers fournisseurs",
+   "notes": ""
+  }
+ ]
+}

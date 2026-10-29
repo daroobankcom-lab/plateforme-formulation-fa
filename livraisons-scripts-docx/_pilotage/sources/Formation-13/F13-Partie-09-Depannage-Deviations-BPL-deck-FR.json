@@ -1,0 +1,351 @@
+{
+ "rtl": false,
+ "formation": "Formation 13 — Rétinoïdes, bakuchiol et anti-âge",
+ "footer": "Formation 13 · Partie 09 · Dépannage, déviations et BPL",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Dépannage, déviations et bonnes pratiques de laboratoire",
+   "subtitle": "Symptôme, hypothèse, test, décision",
+   "meta": "Partie 09 de 10 · 1 h 24 · cadre cosmétique ; données fictives ; aucun test cutané",
+   "notes": "Rappeler : les cas et les calculs sont fictifs. Un écart se traite comme une question de données."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette partie doit vous donner",
+   "bullets": [
+    "Décrire un symptôme sans l'expliquer trop vite",
+    "Classer des hypothèses par vraisemblance et testabilité",
+    "Concevoir un test discriminant avec témoin",
+    "Documenter une déviation selon les BPL"
+   ]
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Décrire le symptôme",
+   "subtitle": "Faits avant causes"
+  },
+  {
+   "type": "bullets",
+   "title": "Une description utile",
+   "bullets": [
+    "Quoi, quel échantillon, quand, quel contenant, quelle méthode",
+    "Couleur, odeur, séparation, cristaux, viscosité, pH, analyse",
+    "Comparer au témoin et vérifier l'historique d'exposition"
+   ],
+   "notes": "« Le produit a changé » n'est pas une description."
+  },
+  {
+   "type": "quote",
+   "title": "Règle de départ",
+   "text": "Une photo montre une couleur ; elle ne dit pas la teneur en matière active.",
+   "author": "Formation 13 · Partie 09"
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Rechercher les causes possibles",
+   "subtitle": "Classer, sans conclure"
+  },
+  {
+   "type": "table",
+   "title": "Familles d'hypothèses à examiner",
+   "head": [
+    "Famille",
+    "Exemple de question"
+   ],
+   "rows": [
+    [
+     "Matière et lot",
+     "Le lot et son certificat correspondent-ils ?"
+    ],
+    [
+     "Procédé",
+     "L'ordre d'ajout et la température ont-ils été notés ?"
+    ],
+    [
+     "Exposition",
+     "Lumière, oxygène, durée hors conditions ?"
+    ],
+    [
+     "Contenant",
+     "Le matériau laisse-t-il passer l'air ou la lumière ?"
+    ],
+    [
+     "Méthode",
+     "Étalon, matrice, répétabilité, blanc ?"
+    ]
+   ],
+   "size": 14,
+   "note": "La liste sert à ne rien oublier, pas à tout exécuter."
+  },
+  {
+   "type": "bullets",
+   "title": "Classer les hypothèses",
+   "bullets": [
+    "Vraisemblance : au vu des faits",
+    "Testabilité : possible avec un essai réel",
+    "Une hypothèse testable se teste en premier"
+   ],
+   "notes": "Garder les hypothèses écartées dans le dossier."
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Concevoir le test discriminant",
+   "subtitle": "Un critère avant l'essai"
+  },
+  {
+   "type": "bullets",
+   "title": "Avant de tester",
+   "bullets": [
+    "Modifier une variable à la fois si possible",
+    "Garder un témoin et répliquer les essais importants",
+    "Écrire le résultat qui soutient et celui qui affaiblit"
+   ],
+   "notes": "Sans critère écrit à l'avance, tout résultat peut être interprété dans le sens souhaité."
+  },
+  {
+   "type": "table",
+   "title": "Si l'effet suit…",
+   "head": [
+    "Si l'effet suit…",
+    "Vérifier"
+   ],
+   "rows": [
+    [
+     "le contenant",
+     "Compatibilité du matériau, perméabilité"
+    ],
+    [
+     "une matière première",
+     "Lot, certificat, conservation"
+    ],
+    [
+     "seulement une mesure",
+     "Méthode : préparation, étalon, matrice"
+    ]
+   ],
+   "size": 15,
+   "note": "Une hypothèse n'est pas une conclusion tant qu'elle n'est pas étayée."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Documenter selon les BPL",
+   "subtitle": "Traçabilité et reproductibilité"
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que le dossier enregistre",
+   "bullets": [
+    "Protocole, version de formule, matières et lots",
+    "Appareil, opérateur, date, données brutes, calculs",
+    "Écarts et justification des décisions"
+   ],
+   "notes": "Les BPL soutiennent la traçabilité ; elles ne garantissent pas un résultat favorable."
+  },
+  {
+   "type": "bullets",
+   "title": "Une donnée corrigée n'efface pas l'original",
+   "bullets": [
+    "Nouvelle entrée datée, justifiée et signée",
+    "La valeur d'origine reste visible",
+    "Sinon, le dossier n'est plus vérifiable"
+   ],
+   "notes": "Exigences détaillées : [À VÉRIFIER] selon le cadre applicable."
+  },
+  {
+   "type": "table",
+   "title": "Le dossier de déviation",
+   "head": [
+    "Élément",
+    "Question"
+   ],
+   "rows": [
+    [
+     "Description et gravité",
+     "Que s'est-il passé ?"
+    ],
+    [
+     "Action immédiate",
+     "Comment sécuriser les lots ?"
+    ],
+    [
+     "Hypothèses classées",
+     "Quelles causes, dans quel ordre ?"
+    ],
+    [
+     "Test discriminant",
+     "Quel résultat confirme ou infirme ?"
+    ],
+    [
+     "Conclusion",
+     "Établi, supposé, inconnu"
+    ],
+    [
+     "Actions et efficacité",
+     "Corrective, préventive, vérifiée ?"
+    ]
+   ],
+   "size": 13,
+   "note": "Un bon dossier ne cherche pas un coupable."
+  },
+  {
+   "type": "quote",
+   "title": "Conclusion honnête",
+   "text": "« Cause non déterminée » est plus utile qu'une explication assurée mais invérifiable.",
+   "author": "Formation 13 · Partie 09"
+  },
+  {
+   "type": "table",
+   "title": "Calculs fictifs 6.1 à 6.6",
+   "head": [
+    "Calcul",
+    "Donnée fictive",
+    "Résultat"
+   ],
+   "rows": [
+    [
+     "6.1 Écart relatif",
+     "12 500 contre 9 800 mPa·s",
+     "27,6 % (réf. B) ; 21,6 % (réf. A)"
+    ],
+    [
+     "6.2 Plan",
+     "2 hypothèses × 2 modalités × 3 répétitions",
+     "12 mesures ; 14 avec témoin"
+    ],
+    [
+     "6.3 Teneur",
+     "0,60 % attendu ; 0,50 % mesuré",
+     "−0,10 point ; −16,7 %"
+    ],
+    [
+     "6.4 pH",
+     "Cible 5,5 ; mesuré 5,1",
+     "−0,4 unité pH, sans conversion"
+    ],
+    [
+     "6.5 Rétention",
+     "4 lots × 3 flacons + 1 témoin",
+     "16 flacons au minimum"
+    ],
+    [
+     "6.6 Seuil",
+     "Répétitions 11 % et 9 % ; seuil 10 %",
+     "Non concluant : répéter"
+    ]
+   ],
+   "size": 12,
+   "note": "Tous les chiffres sont fictifs et servent au raisonnement."
+  },
+  {
+   "type": "bullets",
+   "title": "Cas intégré : deux lots, une viscosité différente",
+   "bullets": [
+    "Apparence identique, mesure différente",
+    "Quels faits sont établis, lesquels sont supposés ?",
+    "Quel test discriminant, avec quel témoin ?"
+   ],
+   "notes": "Voir la section 7 du DOCX (cas simulé)."
+  },
+  {
+   "type": "table",
+   "title": "Déroulé pédagogique de 84 minutes",
+   "head": [
+    "Durée",
+    "Séquence"
+   ],
+   "rows": [
+    [
+     "5 min",
+     "Ouverture : rappel de la partie 08"
+    ],
+    [
+     "8 min",
+     "Section 1 : décrire le symptôme"
+    ],
+    [
+     "8 min",
+     "Section 2 : classer les hypothèses"
+    ],
+    [
+     "8 min",
+     "Section 3 : test discriminant"
+    ],
+    [
+     "8 min",
+     "Section 4 : documenter selon les BPL"
+    ],
+    [
+     "10 min",
+     "Calculs 6.1 à 6.6"
+    ],
+    [
+     "6 min",
+     "Transition : pourquoi garder une répétition gênante ?"
+    ],
+    [
+     "20 min",
+     "Cas intégré ou activité"
+    ],
+    [
+     "6 min",
+     "Retour de chaque groupe"
+    ],
+    [
+     "5 min",
+     "Synthèse"
+    ]
+   ],
+   "size": 13,
+   "note": "Total 84 min. L'atelier modulable se place hors de ces 84 minutes."
+  },
+  {
+   "type": "bullets",
+   "title": "Limites de la partie",
+   "bullets": [
+    "Aucun critère de production n'est fixé ici",
+    "Une démarche de dépannage ne prouve ni sécurité, ni efficacité",
+    "Procédures qualité et BPL à documenter : [À DOCUMENTER] / [À VÉRIFIER]"
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Dix erreurs : les trois plus coûteuses",
+   "bullets": [
+    "Attribuer une cause avant d'avoir décrit le symptôme",
+    "Choisir la répétition favorable",
+    "Clore une déviation sans vérifier l'efficacité"
+   ],
+   "notes": "Liste complète : section 9 du DOCX."
+  },
+  {
+   "type": "bullets",
+   "title": "Atelier modulable : enquête de cause racine",
+   "bullets": [
+    "Deux lots, viscosités différentes, apparence identique",
+    "Diagramme de causes possibles",
+    "Un test discriminant et un témoin, sans conclure d'incompatibilité"
+   ],
+   "notes": "12 à 18 minutes, hors des 84 minutes."
+  },
+  {
+   "type": "bullets",
+   "title": "Trois règles à retenir",
+   "bullets": [
+    "Faits avant causes",
+    "Un test, avec témoin et critère écrit d'avance",
+    "« Cause non déterminée » est une conclusion valable"
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Merci",
+   "subtitle": "Partie 09 : suite, partie 10 (évaluation d'un cas industriel)",
+   "notes": "Demander : dans votre dernier écart, quelle hypothèse avez-vous testée en premier, et quel résultat l'aurait infirmée ?"
+  }
+ ]
+}
