@@ -1,0 +1,23 @@
+{
+  "note": "اسامی برتر کتابخانه که در سهمیهبندی ۲۲۰تایی نیفتادند و جداگانه با همان منابع رسمی بررسی شدند.",
+  "verifie_le": "2026-10-27T19:30:00Z",
+  "sources": "dotsweep.com/check (RDAP Verisign برای .com / WHOIS IRNIC برای .ir)، confidence=certain",
+  "extras": [
+    {"latin":"mizankhane","fa":"میزانخانه","sens":"دقت و ترازو + خانه / مکان","famille":"هستهٔ هویت + مکان","style":"fa",
+     "prefix":"mizan","prefix_fa":"میزان","suffix":"khane","suffix_fa":"خانه","longueur":11,"score":17,
+     "com":{"statut":"available","confidence":"certain","source":"rdap","url":"https://dotsweep.com/check/mizankhane.com"},
+     "ir":{"statut":"available","confidence":"certain","source":"whois","url":"https://dotsweep.com/check/mizankhane.ir"}},
+    {"latin":"noghtesara","fa":"نقطهسرا","sens":"نقطههای شبکه ۵×۵ + سرا","famille":"هستهٔ هویت + مکان","style":"fa",
+     "prefix":"noghte","prefix_fa":"نقطه","suffix":"sara","suffix_fa":"سرا","longueur":11,"score":16,
+     "com":{"statut":"available","confidence":"certain","source":"rdap","url":"https://dotsweep.com/check/noghtesara.com"},
+     "ir":{"statut":"available","confidence":"certain","source":"whois","url":"https://dotsweep.com/check/noghtesara.ir"}},
+    {"latin":"tarazkhane","fa":"ترازخانه","sens":"ترازو / تعادل + خانه / مکان","famille":"هستهٔ هویت + مکان","style":"fa",
+     "prefix":"taraz","prefix_fa":"تراز","suffix":"khane","suffix_fa":"خانه","longueur":11,"score":15,
+     "com":{"statut":"available","confidence":"certain","source":"rdap","url":"https://dotsweep.com/check/tarazkhane.com"},
+     "ir":{"statut":"available","confidence":"certain","source":"whois","url":"https://dotsweep.com/check/tarazkhane.ir"}},
+    {"latin":"pariumia","fa":"پاریومیا","sens":"سرزمین پارس + نام / سرزمین","famille":"لاتین برندابل","style":"latin",
+     "prefix":"parium","prefix_fa":"پاریوم","suffix":"ia","suffix_fa":"یا","longueur":9,"score":14,
+     "com":{"statut":"available","confidence":"certain","source":"rdap","url":"https://dotsweep.com/check/pariumia.com"},
+     "ir":{"statut":"available","confidence":"certain","source":"whois","url":"https://dotsweep.com/check/pariumia.ir"}}
+  ]
+}
