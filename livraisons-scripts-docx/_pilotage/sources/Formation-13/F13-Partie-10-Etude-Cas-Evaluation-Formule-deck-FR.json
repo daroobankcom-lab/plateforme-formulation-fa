@@ -1,0 +1,289 @@
+{
+ "rtl": false,
+ "formation": "Formation 13 — Rétinoïdes, bakuchiol et anti-âge",
+ "footer": "Formation 13 · Partie 10 · Étude de cas et évaluation d'une formule industrielle",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Étude de cas et évaluation d'une formule industrielle",
+   "subtitle": "Lire un dossier, calculer, décider avec ses limites",
+   "meta": "Partie 10 de 10 · 1 h 24 · cas simulé E-FICT-10 ; données fictives ; aucun test cutané",
+   "notes": "Rappeler : le cas est fictif. Aucune valeur n'est un résultat d'essai réel."
+  },
+  {
+   "type": "bullets",
+   "title": "Ce que cette partie doit vous donner",
+   "bullets": [
+    "Lire un dossier comme un ensemble, avec le statut de chaque pièce",
+    "Recalculer le bilan à 100 % et la matière active",
+    "Proportionner une allégation à sa preuve",
+    "Rédiger une décision provisoire avec ses limites"
+   ]
+  },
+  {
+   "type": "section",
+   "num": "01",
+   "title": "Lire le dossier",
+   "subtitle": "Pièces, statuts, cohérence"
+  },
+  {
+   "type": "bullets",
+   "title": "Quatre statuts pour chaque élément",
+   "bullets": [
+    "Vérifié : preuve traçable examinée",
+    "Déclaration fournisseur : affirmation non vérifiée par l'équipe",
+    "Donnée manquante : pièce nécessaire absente du dossier",
+    "Hypothèse de simulation : valeur fixée pour l'exercice"
+   ],
+   "notes": "Un document d'un autre lot ne décrit pas le lot évalué."
+  },
+  {
+   "type": "quote",
+   "title": "Règle de départ",
+   "text": "Une spécification n'est pas un résultat : elle dit ce que le lot doit respecter, pas ce qu'il respecte.",
+   "author": "Formation 13 · Partie 10"
+  },
+  {
+   "type": "section",
+   "num": "02",
+   "title": "Vérifier la formule",
+   "subtitle": "Bilan, matière active, quantités"
+  },
+  {
+   "type": "table",
+   "title": "Calculs fictifs du cas E-FICT-10",
+   "head": [
+    "Calcul",
+    "Données",
+    "Résultat"
+   ],
+   "rows": [
+    [
+     "Bilan (9 lignes)",
+     "73,40 + 5,00 + 12,00 + 1,00 + 0,80 + 0,20 + 6,00 + 0,80 + 0,80",
+     "100,00 %"
+    ],
+    [
+     "Matière active bakuchiol",
+     "1,00 % × 0,98",
+     "0,98 %"
+    ],
+    [
+     "Matière active HPR",
+     "0,80 % × 0,95",
+     "0,76 %"
+    ],
+    [
+     "Matière active ubiquinone",
+     "0,20 % × 0,97",
+     "0,19 %"
+    ],
+    [
+     "Quantité de bakuchiol, lot 500 g",
+     "500 g × 1,00 %",
+     "5,00 g (4,90 g actif)"
+    ],
+    [
+     "Taux de recouvrement",
+     "0,93 ÷ 0,98",
+     "94,9 % (à confirmer)"
+    ]
+   ],
+   "notes": "Tous les chiffres sont fictifs et servent à l'exercice de calcul."
+  },
+  {
+   "type": "bullets",
+   "title": "Un écart de bilan se documente",
+   "bullets": [
+    "Si l'eau est saisie à 73,00 %, le total tombe à 99,60 %",
+    "L'écart de −0,40 point est signalé et corrigé par écriture documentée",
+    "Ajuster l'eau sans trace masque l'erreur"
+   ]
+  },
+  {
+   "type": "section",
+   "num": "03",
+   "title": "Évaluer l'allégation",
+   "subtitle": "Niveau de preuve"
+  },
+  {
+   "type": "table",
+   "title": "Échelle des allégations",
+   "head": [
+    "Niveau",
+    "Exemple",
+    "Preuve requise"
+   ],
+   "rows": [
+    [
+     "Description",
+     "« Émulsion contenant du bakuchiol »",
+     "Fiche de formule vérifiée"
+    ],
+    [
+     "Mesure",
+     "« Teneur dosée à 0,93 % »",
+     "Méthode validée, lot identifié"
+    ],
+    [
+     "Matière",
+     "« Matière de grade X selon fournisseur »",
+     "Certificat de lot, marqué déclaration"
+    ],
+    [
+     "Effet",
+     "« Effet sur la peau »",
+     "Étude appropriée (non disponible ici)"
+    ]
+   ],
+   "notes": "Une allégation ne monte pas d'un niveau sans nouvelle preuve."
+  },
+  {
+   "type": "bullets",
+   "title": "Mots à risque dans un dossier",
+   "bullets": [
+    "« Garanti », « prouvé », « sans risque »",
+    "« Stable » sans durée d'étude ni condition",
+    "« Cliniquement testé » sans étude correspondante"
+   ],
+   "notes": "Remplacer par une formulation précise ou citer la preuve."
+  },
+  {
+   "type": "section",
+   "num": "04",
+   "title": "Décider avec ses limites",
+   "subtitle": "Décision provisoire"
+  },
+  {
+   "type": "table",
+   "title": "Pièces du dossier E-FICT-10 (3 manquantes sur 8)",
+   "head": [
+    "Pièce",
+    "Statut",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Fiche de formule",
+     "Vérifiée",
+     "Aucune"
+    ],
+    [
+     "Certificat ubiquinone",
+     "Manquante",
+     "Demander au fournisseur"
+    ],
+    [
+     "Procédé validé",
+     "Manquante",
+     "Demander la fiche validée"
+    ],
+    [
+     "Évaluation de conservation",
+     "Manquante",
+     "Réaliser ou demander"
+    ],
+    [
+     "Validation de matrice (bakuchiol)",
+     "Non documentée",
+     "Documenter"
+    ]
+   ],
+   "notes": "Taux de pièces manquantes : 3 sur 8, soit 37,5 %."
+  },
+  {
+   "type": "bullets",
+   "title": "Décision de référence",
+   "bullets": [
+    "« Dossier insuffisant pour conclure »",
+    "Ce qui est soutenu : description et teneur calculée",
+    "Ce qui reste à confirmer : dosage, validation, pièces",
+    "Prochaine expérience : validation de méthode, puis dosage du même lot"
+   ]
+  },
+  {
+   "type": "section",
+   "num": "05",
+   "title": "Méthode et matrice",
+   "subtitle": "Valider pour la matrice réelle"
+  },
+  {
+   "type": "bullets",
+   "title": "Quatre critères à vérifier",
+   "bullets": [
+    "Sélectivité : distinguer le composé de ses voisins",
+    "Justesse : bien mesurer, par recouvrement ou matière de référence",
+    "Répétabilité : dispersion des répétitions",
+    "Limite de quantification : « inférieur à la limite », non zéro"
+   ],
+   "notes": "Une méthode validée sur crème n'est pas validée sur gel."
+  },
+  {
+   "type": "section",
+   "num": "06",
+   "title": "Étude de cas E-FICT-10",
+   "subtitle": "Vingt minutes de travail en équipe"
+  },
+  {
+   "type": "bullets",
+   "title": "Consignes de l'équipe",
+   "bullets": [
+    "Nommer les rôles : formulation, qualité, analyse, sécurité, réglementaire",
+    "Recalculer le bilan et les matières actives",
+    "Dresser la liste des pièces avec leur statut",
+    "Rédiger une décision provisoire, une limite majeure et une expérience suivante"
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Grille de lecture de la décision",
+   "bullets": [
+    "Décision provisoire et datée",
+    "Données citées avec leur statut",
+    "Revendication au niveau de la preuve",
+    "Lacunes conservées dans la conclusion"
+   ]
+  },
+  {
+   "type": "section",
+   "num": "07",
+   "title": "Erreurs fréquentes",
+   "subtitle": "Dix pièges, une règle"
+  },
+  {
+   "type": "bullets",
+   "title": "Cinq erreurs à éviter",
+   "bullets": [
+    "Confondre quantité de grade et matière active",
+    "Prendre une spécification pour un résultat",
+    "Utiliser le certificat d'un autre lot",
+    "Régler l'eau pour fermer le bilan",
+    "Écrire zéro pour « non mesuré »"
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Trois règles de fin de partie",
+   "bullets": [
+    "Aucun ingrédient ne compense un dossier incomplet",
+    "Chaque donnée porte son statut",
+    "La preuve est proportionnée à la revendication"
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Limites à rappeler",
+   "bullets": [
+    "Cas simulé : aucune valeur n'est une donnée réelle",
+    "Réglementation et sécurité : à vérifier à la source [À VÉRIFIER]",
+    "Une décision réelle s'appuie sur le dossier réel de l'entreprise"
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Merci",
+   "subtitle": "Partie 10 · fin de la formation 13",
+   "notes": "Demander : quelle pièce, si elle manquait, changerait votre décision ?"
+  }
+ ]
+}
