@@ -155,7 +155,7 @@ export default function DistanceLearningPage() {
               <p>برای دوره‌های ویدیویی، کاتالوگ دوره‌ها را ببینید؛ برای آگاهی از امکان کلاس آنلاین یا کارگاه حضوری، درخواست اطلاعات بفرستید.</p>
             </div>
             <div className="cta-actions">
-              <Link href="/in-person" className="btn btn--gold">اطلاع از کارگاه حضوری</Link>
+              <Link href="/in-person-cosmetic-formulation-workshops" className="btn btn--gold">اطلاع از کارگاه حضوری</Link>
               <Link href="/courses" className="btn--outline-light">۳۱ دوره ویدیویی</Link>
             </div>
           </div>

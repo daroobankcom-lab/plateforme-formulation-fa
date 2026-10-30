@@ -78,7 +78,7 @@ export default function HomePage() {
                 <Icon name="circle-play" size={19} />
                 {num(tousLesCours.length)} دوره ویدیویی
               </Link>
-              <Link href="/in-person" className="btn--outline-light">اطلاع از کارگاه حضوری</Link>
+              <Link href="/in-person-cosmetic-formulation-workshops" className="btn--outline-light">اطلاع از کارگاه حضوری</Link>
               <Link href="/distance-learning" className="btn--outline-light">درخواست برنامه کلاس آنلاین</Link>
             </div>
           </div>

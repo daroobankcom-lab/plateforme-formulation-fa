@@ -543,7 +543,8 @@ console.log("\n[7] Disponibilité");
 await test("Toutes les pages publiques répondent 200", async () => {
   const pages = [
     "/", "/courses", "/books", "/blog", "/faq", "/about", "/contact",
-    "/login", "/register", "/cart", "/account", "/in-person",
+    "/login", "/register", "/cart", "/account",
+    "/in-person-cosmetic-formulation-workshops",
     "/distance-learning", "/terms", "/privacy", "/sitemap.xml", "/robots.txt",
   ];
   const mauvaises = [];

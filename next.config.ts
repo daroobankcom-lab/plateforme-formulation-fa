@@ -52,6 +52,15 @@ const redirectionsStatiques = [
     destination: "/blog/cosmetic-sensory-evaluation-panel-quantitative-descriptive-analysis",
     permanent: true,
   },
+  // Ancienne adresse de la page des ateliers présentiels : la page a été
+  // renommée avec une URL anglaise plus descriptive (SEO). Redirection
+  // permanente (`permanent: true` → 308, équivalent SEO d'un 301) pour
+  // conserver le référencement et les liens externes existants.
+  {
+    source: "/in-person",
+    destination: "/in-person-cosmetic-formulation-workshops",
+    permanent: true,
+  },
 ];
 
 /* --------------------------------------------------------------------------

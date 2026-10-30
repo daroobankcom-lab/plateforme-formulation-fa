@@ -15,7 +15,7 @@ const COLS = [
     liens: [
       { href: "/", label: "صفحه اصلی" },
       { href: "/courses", label: "۳۱ دوره ویدیویی" },
-      { href: "/in-person", label: "آموزش حضوری" },
+      { href: "/in-person-cosmetic-formulation-workshops", label: "آموزش حضوری" },
       { href: "/distance-learning", label: "آموزش آنلاین زنده" },
       { href: "/books", label: "کتاب‌های دیجیتال" },
     ],

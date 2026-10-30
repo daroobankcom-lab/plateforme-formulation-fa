@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/contact`, lastModified: auj, changeFrequency: "monthly", priority: 0.5 },
     { url: `${SITE_URL}/faq`, lastModified: auj, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/distance-learning`, lastModified: auj, changeFrequency: "monthly", priority: 0.5 },
-    { url: `${SITE_URL}/in-person`, lastModified: auj, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${SITE_URL}/in-person-cosmetic-formulation-workshops`, lastModified: auj, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/privacy`, lastModified: auj, changeFrequency: "yearly", priority: 0.2 },
     { url: `${SITE_URL}/terms`, lastModified: auj, changeFrequency: "yearly", priority: 0.2 },
   ];

@@ -47,7 +47,7 @@ const routes = [
   "/contact",
   "/faq",
   "/distance-learning",
-  "/in-person",
+  "/in-person-cosmetic-formulation-workshops",
   "/privacy",
   "/terms",
   "/login",
@@ -61,6 +61,8 @@ const routesLegacy = [
   ...cours.filter((c) => c.slug !== (c.urlSlug || c.slug)).map((c) => `/courses/${c.slug}`),
   ...livres.filter((l) => l.slug !== (l.urlSlug || l.slug)).map((l) => `/books/${l.slug}`),
   "/blog/sensory-evaluation-panel-Quantitative-Descriptive-Analysis-QDA-cosmetics",
+  // Ancienne adresse de la page « ateliers présentiels » (redirection 308 vers la nouvelle URL).
+  "/in-person",
 ];
 
 const resultats = [];

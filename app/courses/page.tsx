@@ -60,7 +60,7 @@ export default function CoursesPage() {
           <div className="hero-actions" style={{ marginTop: "28px" }}>
             <a href="#catalogue" className="btn btn--gold btn--lg">مشاهده کاتالوگ</a>
             <Link href="/distance-learning" className="btn--outline-light">کلاس آنلاین زنده</Link>
-            <Link href="/in-person" className="btn--outline-light">دوره حضوری</Link>
+            <Link href="/in-person-cosmetic-formulation-workshops" className="btn--outline-light">دوره حضوری</Link>
           </div>
         </div>
       </section>
@@ -85,7 +85,7 @@ export default function CoursesPage() {
           <div className="grid grid--3 grid--loose">
             <Mode icon="video" title="ویدیوی پیش‌ضبط‌شده" text="شروع فوری، تماشای نامحدود و یادگیری با برنامه شخصی شما." href="#catalogue" cta="انتخاب از ۳۱ دوره" />
             <Mode icon="broadcast" title="کلاس آنلاین زنده" text="جلسه تعاملی از هر شهر ایران، بازخورد مدرس و تمرین هدایت‌شده." href="/distance-learning" cta="مشاهده آموزش آنلاین" />
-            <Mode icon="flask" title="کارگاه حضوری" text="ساخت محصول در کارگاه، کار با تجهیزات و اصلاح فرمول کنار مدرس." href="/in-person" cta="مشاهده آموزش حضوری" />
+            <Mode icon="flask" title="کارگاه حضوری" text="ساخت محصول در کارگاه، کار با تجهیزات و اصلاح فرمول کنار مدرس." href="/in-person-cosmetic-formulation-workshops" cta="مشاهده آموزش حضوری" />
           </div>
         </div>
       </section>
