@@ -3,14 +3,13 @@
 /**
  * Portrait du formateur — Dr Aria Moradkhani.
  *
- * La photographie réelle n'est pas encore fournie : le composant tente de
- * charger `/public/images/trainer/dr-aria-moradkhani.jpg` et, tant que le
- * fichier est absent, affiche un cartouche typographique (initiales) qui
- * tient le rôle de la photo sans jamais utiliser l'image d'une autre personne.
+ * Photographie réelle fournie par le formateur, recadrée en 4:5 (960 × 1200,
+ * JPEG progressif optimisé) : `/public/images/trainer/dr-aria-moradkhani.jpg`.
  *
- * Dès que le fichier est déposé (jpg/jpeg/png/webp → convertir en .jpg),
- * l'image apparaît sans toucher au code : `onError` bascule simplement en
- * repli quand la requête échoue.
+ * Le repli typographique (initiales) est conservé : si le fichier venait à
+ * manquer ou à être remplacé par un format non pris en charge, `onError`
+ * bascule dessus au lieu d'afficher une image cassée — et aucune photo
+ * d'une autre personne n'est jamais utilisée.
  */
 
 import { useState } from "react";
@@ -42,8 +41,8 @@ export default function TrainerPortrait() {
           <img
             src={PHOTO}
             alt="دکتر آریا مرادخانی، داروساز و مدرس کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی"
-            width={720}
-            height={900}
+            width={960}
+            height={1200}
             loading="lazy"
             decoding="async"
             onError={() => setAbsente(true)}

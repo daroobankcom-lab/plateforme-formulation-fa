@@ -39,13 +39,20 @@ export const metadata: Metadata = {
     title: "کارگاه حضوری فرمولاسیون آرایشی و بهداشتی | کاسمتیک‌پرو",
     description:
       "کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی در تهران؛ محورهای تخصصی، آموزش عملی در آزمایشگاه، مکان و شرایط ثبت‌نام.",
-    images: [{ url: "/images/hero-lab.jpg", width: 1200, height: 630, alt: "کارگاه حضوری فرمولاسیون آرایشی و بهداشتی" }],
+    images: [
+      {
+        url: "/images/trainer/dr-aria-moradkhani-og.jpg",
+        width: 1200,
+        height: 628,
+        alt: "دکتر آریا مرادخانی، مدرس کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "کارگاه حضوری فرمولاسیون آرایشی و بهداشتی | کاسمتیک‌پرو",
     description: "سیزده محور تخصصی در کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی؛ تهران، کوی نصر (گیشا).",
-    images: ["/images/hero-lab.jpg"],
+    images: ["/images/trainer/dr-aria-moradkhani-og.jpg"],
   },
 };
 
@@ -310,6 +317,12 @@ const DONNEES_STRUCTUREES = {
       inLanguage: "fa-IR",
       isPartOf: { "@type": "WebSite", name: "کاسمتیک‌پرو", url: SITE_URL },
       provider: ORGANISATION,
+      primaryImageOfPage: {
+        "@type": "ImageObject",
+        url: new URL("/images/trainer/dr-aria-moradkhani-og.jpg", SITE_URL).toString(),
+        width: 1200,
+        height: 628,
+      },
     },
     {
       "@type": "BreadcrumbList",
@@ -329,6 +342,7 @@ const DONNEES_STRUCTUREES = {
       jobTitle: "مدرس و مسئول آموزشی کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی",
       description:
         "داروساز و متخصص فرمولاسیون آرایشی و بهداشتی، دارای دکترای حرفه‌ای داروسازی (PharmD) از دانشگاه تهران.",
+      image: new URL("/images/trainer/dr-aria-moradkhani.jpg", SITE_URL).toString(),
       alumniOf: { "@type": "CollegeOrUniversity", name: "دانشگاه تهران" },
       hasCredential: {
         "@type": "EducationalOccupationalCredential",

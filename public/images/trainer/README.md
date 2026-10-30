@@ -1,18 +1,17 @@
 # عکس مدرس — Portrait du formateur
 
-Pour afficher la photographie de **Dr Aria Moradkhani** dans la section
+Photographie réelle de **Dr Aria Moradkhani**, intégrée à la section
 « مدرس » de la page des ateliers présentiels
-(`/in-person-cosmetic-formulation-workshops`), déposer simplement le fichier ici :
+(`/in-person-cosmetic-formulation-workshops`).
 
-```
-public/images/trainer/dr-aria-moradkhani.jpg
-```
+| Fichier | Usage |
+| --- | --- |
+| `dr-aria-moradkhani.jpg` | Portrait de la page — **960 × 1200 px** (ratio 4:5), JPEG progressif, ~150 Ko |
+| `dr-aria-moradkhani-og.jpg` | Image de partage (Open Graph / Twitter) — **1200 × 628 px**, ~105 Ko |
 
-- Format attendu : JPG (convertir PNG/WebP en JPG), orientation portrait,
-  ratio conseillé **4:5** (ex. 1200 × 1500 px), poids < 400 Ko.
-- Aucun code à modifier : `components/TrainerPortrait.tsx` charge cette image
-  et bascule automatiquement sur un cartouche typographique (initiales) tant
-  que le fichier est absent.
+Le composant `components/TrainerPortrait.tsx` charge le portrait et bascule
+automatiquement sur un cartouche typographique (initiales) si le fichier est
+absent ou illisible. Aucune photo de substitution n'est utilisée.
 
-Aucune photo de substitution (personne réelle ou image générée) n'est utilisée
-pour représenter le formateur.
+Pour remplacer la photo plus tard : conserver le même nom de fichier
+(portrait 4:5, largeur ≥ 960 px, poids < 400 Ko) — aucun code à modifier.
