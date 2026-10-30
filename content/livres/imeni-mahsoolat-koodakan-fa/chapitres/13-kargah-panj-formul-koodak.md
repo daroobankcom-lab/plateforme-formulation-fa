@@ -47,7 +47,7 @@
 |---|---|---|---|
 | A | Aqua | تا ۱۰۰ | حامل |
 | A | Glycerin | ۳٫۰ | هیومکتانت، بازچرب |
-| A | Sodium Phytate | ۰٫۰۵ | کیلیت |
+| A | Sodium Phytate | ۰٫۰۵ | شلات |
 | B | Coco-Glucoside (≈۵۰٪ فعال) | ۸٫۰ (۴٫۰ فعال) | سورفکتانت اصلی |
 | B | Cocamidopropyl Betaine (≈۳۰٪ فعال، کم‌آمیدوآمین) | ۶٫۰ (۱٫۸ فعال) | هم‌سورفکتانت، ملایمت چشم |
 | B | Disodium Cocoyl Glutamate (≈۳۰٪) | ۴٫۰ (۱٫۲ فعال) | آمینواسیدی |
@@ -96,7 +96,7 @@ pH ۵٫۳ تا ۵٫۵، پایداری ۴۰ درجه و چرخه، ISO 17516 ≤
 | A | Glycerin | ۴٫۰ | هیومکتانت |
 | A | Panthenol | ۰٫۷۵ | هیومکتانت |
 | A | Xanthan Gum | ۰٫۲۵ | پایداری |
-| A | Sodium Phytate | ۰٫۰۵ | کیلیت |
+| A | Sodium Phytate | ۰٫۰۵ | شلات |
 | B | Caprylic/Capric Triglyceride | ۶٫۰ | امولینت |
 | B | Helianthus Annuus Seed Oil (تصفیه‌شده، پرلینولئیک) | ۴٫۰ | لیپید سد |
 | B | Butyrospermum Parkii Butter | ۲٫۰ | کره |
