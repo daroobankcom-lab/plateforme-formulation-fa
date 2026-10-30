@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="titre-svg">
+  <title id="titre-svg">کارگاه فرمولاسیون و کلاس آنلاین: بشر کرم، بطری قطره‌چکان، کارت فرمول و پنجرهٔ جلسهٔ زنده</title>
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102f28"/>
+      <stop offset="0.55" stop-color="#0b1f1a"/>
+      <stop offset="1" stop-color="#071512"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.28" cy="0.18" r="0.75">
+      <stop offset="0" stop-color="#e3b164" stop-opacity="0.20"/>
+      <stop offset="0.55" stop-color="#e3b164" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#e3b164" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="creme" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdfcf9"/>
+      <stop offset="0.6" stop-color="#f4efe2"/>
+      <stop offset="1" stop-color="#e6dcc6"/>
+    </linearGradient>
+    <linearGradient id="verre" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fdfcf9" stop-opacity="0.30"/>
+      <stop offset="0.45" stop-color="#fdfcf9" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#fdfcf9" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="ambre" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8a5a20"/>
+      <stop offset="0.5" stop-color="#5e3a12"/>
+      <stop offset="1" stop-color="#3a240a"/>
+    </linearGradient>
+    <linearGradient id="bois" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f2e7"/>
+      <stop offset="0.35" stop-color="#efe9da"/>
+      <stop offset="1" stop-color="#ddd4be"/>
+    </linearGradient>
+    <linearGradient id="traitOr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e3b164" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#d99a2b" stop-opacity="0.65"/>
+    </linearGradient>
+    <filter id="ombre" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#03100c" flood-opacity="0.45"/>
+    </filter>
+    <filter id="ombreDouce" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#03100c" flood-opacity="0.35"/>
+    </filter>
+    <pattern id="grille" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="1.4" fill="#fdfcf9" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="1200" height="760" rx="30" fill="url(#fond)"/>
+  <rect width="1200" height="760" rx="30" fill="url(#halo)"/>
+  <rect x="26" y="26" width="1148" height="708" rx="20" fill="url(#grille)" opacity="0.75"/>
+  <circle cx="330" cy="405" r="235" fill="none" stroke="#e3b164" stroke-opacity="0.12" stroke-width="1.4"/>
+  <circle cx="330" cy="405" r="188" fill="none" stroke="#fdfcf9" stroke-opacity="0.06" stroke-width="1.2" stroke-dasharray="3 9"/>
+
+  <!-- Plan de travail -->
+  <rect x="0" y="614" width="1200" height="146" fill="url(#bois)"/>
+  <rect x="0" y="614" width="1200" height="3" fill="#fdfcf9" opacity="0.85"/>
+  <rect x="0" y="617" width="1200" height="16" fill="#0b1f1a" opacity="0.10"/>
+  <g opacity="0.5">
+    <line x1="120" y1="672" x2="1080" y2="672" stroke="#c9bfa6" stroke-width="1"/>
+    <line x1="120" y1="704" x2="1080" y2="704" stroke="#c9bfa6" stroke-width="1" opacity="0.55"/>
+  </g>
+
+
+  <!-- Carnet de notes et feuille de formule sur le plan de travail -->
+  <g transform="rotate(-4 200 690)" filter="url(#ombreDouce)">
+    <rect x="88" y="636" width="226" height="118" rx="10" fill="#102f28"/>
+    <rect x="88" y="636" width="226" height="118" rx="10" fill="none" stroke="#fdfcf9" stroke-opacity="0.14"/>
+    <rect x="104" y="650" width="194" height="90" rx="6" fill="#fdfcf9" opacity="0.94"/>
+    <g stroke="#0b1f1a" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round">
+      <line x1="118" y1="668" x2="248" y2="668"/>
+      <line x1="118" y1="684" x2="272" y2="684"/>
+      <line x1="118" y1="700" x2="230" y2="700"/>
+      <line x1="118" y1="716" x2="260" y2="716"/>
+    </g>
+    <rect x="118" y="728" width="52" height="5" rx="2.5" fill="#e3b164"/>
+    <rect x="236" y="636" width="8" height="118" fill="#e3b164" opacity="0.85"/>
+  </g>
+
+  <g transform="rotate(3 1000 690)" filter="url(#ombreDouce)">
+    <rect x="884" y="642" width="242" height="104" rx="8" fill="#fdfcf9"/>
+    <rect x="884" y="642" width="242" height="104" rx="8" fill="none" stroke="#0b1f1a" stroke-opacity="0.08"/>
+    <rect x="904" y="658" width="86" height="7" rx="3.5" fill="#0b1f1a" opacity="0.62"/>
+    <g stroke="#0b1f1a" stroke-opacity="0.18" stroke-width="2" stroke-linecap="round">
+      <line x1="904" y1="680" x2="1104" y2="680"/>
+      <line x1="904" y1="696" x2="1064" y2="696"/>
+      <line x1="904" y1="712" x2="1096" y2="712"/>
+    </g>
+    <circle cx="1096" cy="662" r="7" fill="#e3b164"/>
+  </g>
+
+  <!-- Carte « formule » flottante -->
+  <g transform="rotate(-3 260 196)" filter="url(#ombre)">
+    <rect x="88" y="90" width="344" height="214" rx="16" fill="#fdfcf9"/>
+    <rect x="88" y="90" width="344" height="214" rx="16" fill="none" stroke="#0b1f1a" stroke-opacity="0.06"/>
+    <rect x="114" y="118" width="42" height="42" rx="11" fill="#0b1f1a"/>
+    <path d="M131 132v14l11-7z" fill="#e3b164"/>
+    <rect x="170" y="121" width="150" height="9" rx="4.5" fill="#0b1f1a" opacity="0.78"/>
+    <rect x="170" y="140" width="96" height="7" rx="3.5" fill="#0b1f1a" opacity="0.28"/>
+    <g>
+      <rect x="114" y="180" width="104" height="6.5" rx="3.2" fill="#0b1f1a" opacity="0.32"/>
+      <rect x="236" y="178" width="170" height="10" rx="5" fill="#f2efe6"/>
+      <rect x="236" y="178" width="128" height="10" rx="5" fill="url(#traitOr)"/>
+    </g>
+    <g>
+      <rect x="114" y="206" width="84" height="6.5" rx="3.2" fill="#0b1f1a" opacity="0.32"/>
+      <rect x="236" y="204" width="170" height="10" rx="5" fill="#f2efe6"/>
+      <rect x="236" y="204" width="92" height="10" rx="5" fill="url(#traitOr)"/>
+    </g>
+    <g>
+      <rect x="114" y="232" width="118" height="6.5" rx="3.2" fill="#0b1f1a" opacity="0.32"/>
+      <rect x="236" y="230" width="170" height="10" rx="5" fill="#f2efe6"/>
+      <rect x="236" y="230" width="54" height="10" rx="5" fill="url(#traitOr)"/>
+    </g>
+    <g>
+      <rect x="114" y="258" width="72" height="6.5" rx="3.2" fill="#0b1f1a" opacity="0.32"/>
+      <rect x="236" y="256" width="170" height="10" rx="5" fill="#f2efe6"/>
+      <rect x="236" y="256" width="140" height="10" rx="5" fill="url(#traitOr)"/>
+    </g>
+    <rect x="114" y="282" width="60" height="5" rx="2.5" fill="#0b1f1a" opacity="0.16"/>
+  </g>
+
+  <!-- Carte « jلسه زنده » -->
+  <g transform="rotate(2 912 206)" filter="url(#ombre)">
+    <rect x="718" y="80" width="392" height="252" rx="18" fill="#102f28"/>
+    <rect x="718" y="80" width="392" height="252" rx="18" fill="none" stroke="#fdfcf9" stroke-opacity="0.12"/>
+    <circle cx="748" cy="106" r="4.5" fill="#e3b164"/>
+    <circle cx="764" cy="106" r="4.5" fill="#fdfcf9" opacity="0.35"/>
+    <circle cx="780" cy="106" r="4.5" fill="#fdfcf9" opacity="0.2"/>
+    <rect x="742" y="124" width="344" height="146" rx="12" fill="#0b1f1a"/>
+    <rect x="742" y="124" width="344" height="146" rx="12" fill="url(#creme)" opacity="0.10"/>
+    <!-- pیلکت نمایش: بشر انتزاعی -->
+    <g opacity="0.92">
+      <path d="M872 176h44l-8 54a12 12 0 0 1-12 10h-4a12 12 0 0 1-12-10z" fill="#fdfcf9" opacity="0.16" stroke="#e3b164" stroke-opacity="0.75" stroke-width="2"/>
+      <path d="M879 206h30l-4 24a8 8 0 0 1-8 7h-6a8 8 0 0 1-8-7z" fill="#e3b164" opacity="0.55"/>
+      <line x1="866" y1="176" x2="922" y2="176" stroke="#e3b164" stroke-opacity="0.75" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <circle cx="914" cy="196" r="30" fill="#fdfcf9" opacity="0.94"/>
+    <path d="M905 182v28l24-14z" fill="#102f28"/>
+    <rect x="742" y="286" width="150" height="9" rx="4.5" fill="#fdfcf9" opacity="0.26"/>
+    <g>
+      <circle cx="932" cy="291" r="12" fill="#e3b164" opacity="0.9"/>
+      <circle cx="932" cy="291" r="12" fill="none" stroke="#102f28" stroke-width="2"/>
+      <circle cx="958" cy="291" r="12" fill="#fdfcf9" opacity="0.55"/>
+      <circle cx="958" cy="291" r="12" fill="none" stroke="#102f28" stroke-width="2"/>
+      <circle cx="984" cy="291" r="12" fill="#7d9b83"/>
+      <circle cx="984" cy="291" r="12" fill="none" stroke="#102f28" stroke-width="2"/>
+      <circle cx="1010" cy="291" r="12" fill="#fdfcf9" opacity="0.22"/>
+      <circle cx="1010" cy="291" r="12" fill="none" stroke="#102f28" stroke-width="2"/>
+    </g>
+    <rect x="1036" y="286" width="50" height="9" rx="4.5" fill="#fdfcf9" opacity="0.18"/>
+  </g>
+
+  <!-- Carte « courbe de stabilité » -->
+  <g transform="rotate(-2 955 506)" filter="url(#ombreDouce)">
+    <rect x="790" y="428" width="330" height="158" rx="15" fill="#fdfcf9"/>
+    <rect x="818" y="452" width="86" height="7.5" rx="3.7" fill="#0b1f1a" opacity="0.5"/>
+    <rect x="818" y="468" width="52" height="6" rx="3" fill="#0b1f1a" opacity="0.22"/>
+    <g stroke="#0b1f1a" stroke-opacity="0.10" stroke-width="1">
+      <line x1="818" y1="500" x2="1094" y2="500"/>
+      <line x1="818" y1="530" x2="1094" y2="530"/>
+      <line x1="818" y1="560" x2="1094" y2="560"/>
+    </g>
+    <polyline points="818,558 866,545 914,532 962,516 1010,506 1058,492 1094,486"
+      fill="none" stroke="#17453a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#e3b164" stroke="#fdfcf9" stroke-width="2">
+      <circle cx="866" cy="545" r="4.5"/>
+      <circle cx="962" cy="516" r="4.5"/>
+      <circle cx="1058" cy="492" r="4.5"/>
+    </g>
+    <line x1="818" y1="476" x2="818" y2="562" stroke="#0b1f1a" stroke-opacity="0.25" stroke-width="1.4"/>
+  </g>
+
+  <!-- Bêcher de crème -->
+  <g filter="url(#ombre)">
+    <path d="M292 352h146l-16 232a22 22 0 0 1-22 20h-70a22 22 0 0 1-22-20z" fill="url(#verre)" stroke="#fdfcf9" stroke-opacity="0.55" stroke-width="2.5"/>
+    <path d="M303 418h124l-12 166a20 20 0 0 1-20 18h-60a20 20 0 0 1-20-18z" fill="url(#creme)"/>
+    <path d="M303 418h124l-12 166a20 20 0 0 1-20 18h-60a20 20 0 0 1-20-18z" fill="#0b1f1a" opacity="0.05"/>
+    <ellipse cx="365" cy="420" rx="60" ry="12" fill="#fdfcf9"/>
+    <ellipse cx="365" cy="420" rx="60" ry="12" fill="none" stroke="#d8cdb4" stroke-opacity="0.7" stroke-width="1.4"/>
+    <path d="M352 408c10-7 24-8 34-2" fill="none" stroke="#fdfcf9" stroke-opacity="0.9" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="365" cy="352" rx="73" ry="14" fill="none" stroke="#fdfcf9" stroke-opacity="0.55" stroke-width="2.5"/>
+    <g stroke="#fdfcf9" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round">
+      <line x1="424" y1="470" x2="408" y2="470"/>
+      <line x1="422" y1="502" x2="406" y2="502"/>
+      <line x1="420" y1="534" x2="404" y2="534"/>
+      <line x1="418" y1="566" x2="402" y2="566"/>
+    </g>
+    <path d="M312 390c-4 60-2 130 8 180" fill="none" stroke="#fdfcf9" stroke-opacity="0.35" stroke-width="6" stroke-linecap="round"/>
+    <!-- tige de verre -->
+    <line x1="356" y1="340" x2="406" y2="462" stroke="#fdfcf9" stroke-opacity="0.6" stroke-width="6" stroke-linecap="round"/>
+    <line x1="356" y1="340" x2="370" y2="378" stroke="#fdfcf9" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Flacon compte-gouttes -->
+  <g filter="url(#ombreDouce)">
+    <rect x="476" y="430" width="74" height="170" rx="12" fill="url(#ambre)"/>
+    <rect x="476" y="430" width="74" height="170" rx="12" fill="none" stroke="#fdfcf9" stroke-opacity="0.18"/>
+    <rect x="486" y="404" width="54" height="30" rx="7" fill="#102f28"/>
+    <rect x="486" y="404" width="54" height="30" rx="7" fill="none" stroke="#fdfcf9" stroke-opacity="0.16"/>
+    <rect x="492" y="386" width="42" height="20" rx="8" fill="#071512"/>
+    <rect x="490" y="500" width="46" height="58" rx="5" fill="#fdfcf9" opacity="0.9"/>
+    <rect x="498" y="512" width="30" height="5" rx="2.5" fill="#102f28" opacity="0.55"/>
+    <rect x="498" y="524" width="22" height="4" rx="2" fill="#102f28" opacity="0.28"/>
+    <rect x="498" y="536" width="26" height="4" rx="2" fill="#102f28" opacity="0.2"/>
+    <rect x="484" y="444" width="10" height="130" rx="5" fill="#fdfcf9" opacity="0.16"/>
+  </g>
+
+  <!-- Boîte de Pétri + échantillon -->
+  <g filter="url(#ombreDouce)">
+    <ellipse cx="650" cy="592" rx="78" ry="24" fill="#fdfcf9" opacity="0.16"/>
+    <ellipse cx="650" cy="586" rx="78" ry="24" fill="none" stroke="#fdfcf9" stroke-opacity="0.5" stroke-width="2.2"/>
+    <ellipse cx="650" cy="582" rx="52" ry="15" fill="url(#creme)"/>
+    <ellipse cx="650" cy="582" rx="52" ry="15" fill="none" stroke="#d8cdb4" stroke-opacity="0.55"/>
+    <path d="M638 576c8-5 18-6 26-2" fill="none" stroke="#fdfcf9" stroke-width="2.6" stroke-linecap="round" opacity="0.9"/>
+    <!-- pH-mètre -->
+    <g transform="rotate(-8 745 552)">
+      <rect x="722" y="512" width="46" height="88" rx="9" fill="#102f28"/>
+      <rect x="729" y="521" width="32" height="30" rx="5" fill="#e3b164" opacity="0.92"/>
+      <rect x="735" y="530" width="20" height="4" rx="2" fill="#071512" opacity="0.55"/>
+      <rect x="735" y="539" width="12" height="4" rx="2" fill="#071512" opacity="0.35"/>
+      <rect x="739" y="558" width="10" height="32" rx="5" fill="#fdfcf9" opacity="0.18"/>
+    </g>
+  </g>
+
+  <!-- Feuillages -->
+  <g opacity="0.85">
+    <path d="M96 612c-30-26-46-58-44-96 30 6 52 22 64 46 10 21 8 34 4 50z" fill="#17453a"/>
+    <path d="M110 610c-8-34-4-64 14-88 18 22 24 48 18 74-3 12-14 16-32 14z" fill="#1d5a49"/>
+    <path d="M1120 612c26-22 40-50 40-84-28 6-48 20-58 42-7 17-4 30 18 42z" fill="#17453a"/>
+  </g>
+
+  <!-- Liseré saffran -->
+  <path d="M300 700h600" stroke="url(#traitOr)" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+</svg>

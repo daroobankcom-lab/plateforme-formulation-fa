@@ -31,6 +31,18 @@ const lireJson = (f) => {
 };
 
 const cours = lireJson("courses.json");
+
+/**
+ * Slugs des vingt formations en ligne. Le contenu éditorial vit dans
+ * `lib/formations-en-ligne/data-*.ts` (source unique de vérité côté app) :
+ * l'audit lit les slugs directement à la source pour ne jamais diverger.
+ */
+const slugsFormationsEnLigne = ["data-1", "data-2", "data-3", "data-4"]
+  .flatMap((fichier) => {
+    const chemin = path.join(process.cwd(), "lib", "formations-en-ligne", `${fichier}.ts`);
+    const source = readFileSync(chemin, "utf8");
+    return [...source.matchAll(/slug:\s*"([^"]+)"/g)].map((m) => m[1]);
+  });
 const livres = lireJson("books.json");
 const articles = lireJson("articles.json");
 
@@ -46,7 +58,8 @@ const routes = [
   "/blog",
   "/contact",
   "/faq",
-  "/distance-learning",
+  "/online-cosmetic-formulation-courses",
+  ...slugsFormationsEnLigne.map((slug) => `/online-cosmetic-formulation-courses/${slug}`),
   "/in-person-cosmetic-formulation-workshops",
   "/privacy",
   "/terms",
@@ -61,8 +74,10 @@ const routesLegacy = [
   ...cours.filter((c) => c.slug !== (c.urlSlug || c.slug)).map((c) => `/courses/${c.slug}`),
   ...livres.filter((l) => l.slug !== (l.urlSlug || l.slug)).map((l) => `/books/${l.slug}`),
   "/blog/sensory-evaluation-panel-Quantitative-Descriptive-Analysis-QDA-cosmetics",
-  // Ancienne adresse de la page « ateliers présentiels » (redirection 308 vers la nouvelle URL).
+  // Anciennes adresses des pages « ateliers présentiels » et « formations en
+  // ligne » (redirections 308 vers les nouvelles URL anglaises).
   "/in-person",
+  "/distance-learning",
 ];
 
 const resultats = [];

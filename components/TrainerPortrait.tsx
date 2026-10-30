@@ -16,7 +16,14 @@ import { useState } from "react";
 
 const PHOTO = "/images/trainer/dr-aria-moradkhani.jpg";
 
-export default function TrainerPortrait() {
+type Props = {
+  /** Photo à afficher ; par défaut le portrait du formateur pour les ateliers. */
+  photo?: string;
+  /** Texte alternatif ; décrit toujours la même personne réelle. */
+  alt?: string;
+};
+
+export default function TrainerPortrait({ photo = PHOTO, alt }: Props = {}) {
   const [absente, setAbsente] = useState(false);
 
   return (
@@ -39,8 +46,8 @@ export default function TrainerPortrait() {
         ) : (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={PHOTO}
-            alt="دکتر آریا مرادخانی، داروساز و مدرس کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی"
+            src={photo}
+            alt={alt ?? "دکتر آریا مرادخانی، داروساز و مدرس کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی"}
             width={960}
             height={1200}
             loading="lazy"

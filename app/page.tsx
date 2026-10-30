@@ -79,7 +79,7 @@ export default function HomePage() {
                 {num(tousLesCours.length)} دوره ویدیویی
               </Link>
               <Link href="/in-person-cosmetic-formulation-workshops" className="btn--outline-light">اطلاع از کارگاه حضوری</Link>
-              <Link href="/distance-learning" className="btn--outline-light">درخواست برنامه کلاس آنلاین</Link>
+              <Link href="/online-cosmetic-formulation-courses" className="btn--outline-light">دوره‌های آنلاین فرمولاسیون</Link>
             </div>
           </div>
 

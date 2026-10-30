@@ -431,7 +431,7 @@ export default async function BookDetailPage({ params }: Props) {
                   <span className="meta">تمرین ساخت نمونه در آزمایشگاه، تهران — کوی نصر (گیشا)</span>
                 </span>
               </Link>
-              <Link href="/distance-learning" className="book-complement__item">
+              <Link href="/online-cosmetic-formulation-courses" className="book-complement__item">
                 <span className="feature-icon" aria-hidden="true">
                   <Icon name="broadcast" size={20} />
                 </span>

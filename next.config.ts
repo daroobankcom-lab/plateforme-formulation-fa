@@ -61,6 +61,14 @@ const redirectionsStatiques = [
     destination: "/in-person-cosmetic-formulation-workshops",
     permanent: true,
   },
+  // Ancienne adresse de la page des formations en ligne : URL anglaise et
+  // descriptive désormais, pour le référencement et la lisibilité. 308
+  // (permanent) afin de conserver l'acquis SEO et d'éviter tout 404.
+  {
+    source: "/distance-learning",
+    destination: "/online-cosmetic-formulation-courses",
+    permanent: true,
+  },
 ];
 
 /* --------------------------------------------------------------------------
