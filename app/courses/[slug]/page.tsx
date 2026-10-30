@@ -1,6 +1,14 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { lireCours, lireCoursParSlug, urlSlugCours } from "@/lib/catalog";
+import {
+  categorieDeLivre,
+  lireCours,
+  lireCoursParSlug,
+  lireLivresPublies,
+  livresDuCours,
+  urlSlugCours,
+  urlSlugLivre,
+} from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
 import Acheter from "@/components/Acheter";
 import DejaInscrit from "@/components/DejaInscrit";
@@ -8,6 +16,7 @@ import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
 import { alternates, SITE_URL, titreSeoMarque, descriptionSeo, resumeComplet, offreCatalogue } from "@/lib/seo";
 import { sectionsCours } from "@/lib/cours-contenu";
+import BookCover from "@/components/BookCover";
 
 export const dynamic = "force-dynamic";
 
@@ -42,6 +51,8 @@ export default async function CourseDetailPage({ params }: Props) {
   const lies = lireCours()
     .filter((c) => c.slug !== cours.slug && c.pole === cours.pole)
     .slice(0, 3);
+  // Maillage inverse : livres dont la fiche recommande ce cours.
+  const livresLies = livresDuCours(cours, lireLivresPublies());
 
   return (
     <main>
@@ -156,6 +167,70 @@ export default async function CourseDetailPage({ params }: Props) {
                       </Link>
                     ))}
                   </div>
+                </section>
+              )}
+              {livresLies.length > 0 && (
+                <section style={{ marginTop: "48px" }} aria-labelledby="cours-livres-titre">
+                  <h2 id="cours-livres-titre" style={{ fontSize: "1.35rem", marginBlockEnd: 8 }}>
+                    کتاب‌های مرتبط با این دوره
+                  </h2>
+                  <p className="meta" style={{ marginBlockEnd: 16, lineHeight: 1.9 }}>
+                    این عنوان‌ها در کتابخانهٔ ما، همین دوره را به‌عنوان آموزش مکمل پیشنهاد می‌کنند.
+                  </p>
+                  <div className="cours-livres">
+                    {livresLies.map((l) => (
+                      <Link key={l.slug} href={`/books/${urlSlugLivre(l)}`} className="cours-livre">
+                        <span className="cours-livre__cover">
+                          <BookCover titre={l.titre} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
+                        </span>
+                        <span className="cours-livre__body">
+                          <span className="meta">{categorieDeLivre(l).titre}</span>
+                          <strong>{l.titre}</strong>
+                          <span className="price">{toman(l.prix)}</span>
+                        </span>
+                      </Link>
+                    ))}
+                  </div>
+                  <style>{`
+                    .cours-livres {
+                      display: grid;
+                      grid-template-columns: repeat(3, minmax(0, 1fr));
+                      gap: 16px;
+                    }
+                    .cours-livre {
+                      display: flex;
+                      flex-direction: column;
+                      background: var(--surface);
+                      border: 1px solid var(--border);
+                      border-radius: var(--radius);
+                      overflow: hidden;
+                      color: inherit;
+                      text-decoration: none;
+                      transition: border-color 0.18s var(--ease-standard), box-shadow 0.2s var(--ease-out-quint),
+                        transform 0.18s var(--ease-out-quint);
+                    }
+                    .cours-livre:hover {
+                      border-color: var(--forest-300);
+                      box-shadow: var(--shadow);
+                      transform: translateY(-2px);
+                    }
+                    .cours-livre__cover { display: block; background: var(--espresso); }
+                    .cours-livre__body {
+                      display: grid;
+                      gap: 3px;
+                      padding: 13px 14px 15px;
+                      align-content: start;
+                    }
+                    .cours-livre__body strong { font-size: 0.9rem; line-height: 1.7; color: var(--heading); }
+                    .cours-livre__body .meta { font-size: 0.72rem; }
+                    .cours-livre__body .price { font-size: 0.95rem; margin-block-start: 2px; }
+                    @media (max-width: 860px) {
+                      .cours-livres { grid-template-columns: 1fr 1fr; }
+                    }
+                    @media (max-width: 520px) {
+                      .cours-livres { grid-template-columns: 1fr; }
+                    }
+                  `}</style>
                 </section>
               )}
             </article>
