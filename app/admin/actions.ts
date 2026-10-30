@@ -349,7 +349,7 @@ export async function enregistrerVideoAdmin(fd: FormData): Promise<void> {
   const res = definirVideo(cours, lecon, texte(fd, "video"), duree > 0 ? duree : undefined);
   if (!res.ok) retourner(retour, "ko", res.message);
   const coursPublic = lireCoursParSlug(cours);
-  if (coursPublic) revalidatePath(`/courses/${urlSlugCours(coursPublic)}/learn`);
+  if (coursPublic) revalidatePath(`/video-cosmetic-formulation-courses/${urlSlugCours(coursPublic)}/learn`);
   retourner(retour, "ok", `ویدیوی درس ${num(lecon)} ذخیره شد.`);
 }
 
@@ -363,7 +363,7 @@ export async function retirerVideoAdmin(fd: FormData): Promise<void> {
   }
   retirerVideo(cours, lecon);
   const coursPublic = lireCoursParSlug(cours);
-  if (coursPublic) revalidatePath(`/courses/${urlSlugCours(coursPublic)}/learn`);
+  if (coursPublic) revalidatePath(`/video-cosmetic-formulation-courses/${urlSlugCours(coursPublic)}/learn`);
   retourner(retour, "ok", `ویدیوی درس ${num(lecon)} حذف شد.`);
 }
 

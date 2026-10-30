@@ -37,7 +37,7 @@ export default function Acheter(props: {
       window.location.href =
         props.type === "book"
           ? "/books/confirmation/" + props.urlSlug
-          : "/courses/" + props.urlSlug + "/learn";
+          : "/video-cosmetic-formulation-courses/" + props.urlSlug + "/learn";
     } catch (e: any) {
       setErreur(e.message || "خطایی رخ داد.");
       setEnCours(false);

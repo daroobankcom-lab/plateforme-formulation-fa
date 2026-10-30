@@ -118,7 +118,7 @@ export default function AccountPage() {
               </div>
             </div>
             <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
-              <Link href="/courses" className="btn btn--light btn--sm">
+              <Link href="/video-cosmetic-formulation-courses" className="btn btn--light btn--sm">
                 مرور دوره‌ها
               </Link>
               <button type="button" onClick={deconnexion} className="btn btn--sm account-logout">
@@ -174,7 +174,7 @@ export default function AccountPage() {
                 <p className="muted" style={{ margin: "0 0 14px" }}>
                   هنوز در دوره‌ای ثبت‌نام نکرده‌اید. از دوره مبانی شروع کنید!
                 </p>
-                <Link href="/courses" className="btn btn--primary btn--sm">
+                <Link href="/video-cosmetic-formulation-courses" className="btn btn--primary btn--sm">
                   مشاهده دوره‌ها ←
                 </Link>
               </div>
@@ -183,7 +183,7 @@ export default function AccountPage() {
                 {compte.courses.map((c) => (
                   <Link
                     key={c.ref}
-                    href={"/courses/" + c.urlSlug + "/learn"}
+                    href={"/video-cosmetic-formulation-courses/" + c.urlSlug + "/learn"}
                     className="card row-card"
                     style={{ textDecoration: "none", color: "inherit" }}
                   >

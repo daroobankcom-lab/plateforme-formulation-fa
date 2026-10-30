@@ -47,7 +47,7 @@ try {
     ["Accueil", "/"],
     ["Catalogue livres", "/books"],
     ["Blog", "/blog"],
-    ["Cours", "/courses"],
+    ["Cours", "/video-cosmetic-formulation-courses"],
     ["FAQ", "/faq"],
     ["Contact", "/contact"],
     ["À propos", "/about"],

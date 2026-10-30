@@ -13,12 +13,20 @@ const add = (oldPath, newPath) => {
   if (oldPath !== newPath) checks.push({ oldPath, newPath });
 };
 
+// Le catalogue a changé de préfixe (/courses → /video-cosmetic-formulation-courses) :
+// on vérifie les deux préfixes, et surtout que l'ancien saute en UNE redirection
+// vers l'URL publique définitive (pas de chaîne de 308).
 for (const course of read("courses.json")) {
   const publicSlug = course.urlSlug || course.slug;
-  add(`/courses/${course.slug}`, `/courses/${publicSlug}`);
-  add(`/courses/${course.slug}/espace`, `/courses/${publicSlug}/learn`);
-  add(`/courses/${course.slug}/espace/1`, `/courses/${publicSlug}/learn/1`);
+  const nouveau = `/video-cosmetic-formulation-courses/${publicSlug}`;
+  for (const prefixe of ["/video-cosmetic-formulation-courses", "/courses"]) {
+    add(`${prefixe}/${course.slug}`, nouveau);
+    add(`${prefixe}/${course.slug}/espace`, `${nouveau}/learn`);
+    add(`${prefixe}/${course.slug}/espace/1`, `${nouveau}/learn/1`);
+  }
 }
+
+add("/courses", "/video-cosmetic-formulation-courses");
 
 for (const book of read("books.json")) {
   const publicSlug = book.urlSlug || book.slug;

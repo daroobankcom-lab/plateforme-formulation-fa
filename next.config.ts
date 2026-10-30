@@ -8,6 +8,9 @@ function lireSlugsRoute(fichier: string): RouteSlug[] {
   return JSON.parse(readFileSync(path.join(process.cwd(), "data", fichier), "utf8")) as RouteSlug[];
 }
 
+/** Nouvelle URL publique du catalogue des 31 formations vidéo. */
+const BASE_COURS_VIDEO = "/video-cosmetic-formulation-courses";
+
 const redirectionsCatalogue = [
   ...lireSlugsRoute("books.json").flatMap((book) => {
     const publicSlug = book.urlSlug || book.slug;
@@ -21,21 +24,26 @@ const redirectionsCatalogue = [
       },
     ];
   }),
+  // Ancien slug interne → slug public anglais, sous les deux préfixes :
+  // l'ancien (/courses, conservé pour les liens externes et les achats en
+  // cours) et le nouveau (/video-cosmetic-formulation-courses).
   ...lireSlugsRoute("courses.json").flatMap((course) => {
     const publicSlug = course.urlSlug || course.slug;
     if (publicSlug === course.slug) return [];
     return [
-      { source: `/courses/${course.slug}`, destination: `/courses/${publicSlug}`, permanent: true },
-      {
-        source: `/courses/${course.slug}/espace`,
-        destination: `/courses/${publicSlug}/learn`,
-        permanent: true,
-      },
-      {
-        source: `/courses/${course.slug}/espace/:lecon`,
-        destination: `/courses/${publicSlug}/learn/:lecon`,
-        permanent: true,
-      },
+      ...["/courses", BASE_COURS_VIDEO].flatMap((base) => [
+        { source: `${base}/${course.slug}`, destination: `${BASE_COURS_VIDEO}/${publicSlug}`, permanent: true },
+        {
+          source: `${base}/${course.slug}/espace`,
+          destination: `${BASE_COURS_VIDEO}/${publicSlug}/learn`,
+          permanent: true,
+        },
+        {
+          source: `${base}/${course.slug}/espace/:lecon`,
+          destination: `${BASE_COURS_VIDEO}/${publicSlug}/learn/:lecon`,
+          permanent: true,
+        },
+      ]),
     ];
   }),
 ];
@@ -67,6 +75,32 @@ const redirectionsStatiques = [
   {
     source: "/distance-learning",
     destination: "/online-cosmetic-formulation-courses",
+    permanent: true,
+  },
+  // Ancienne adresse du catalogue des formations vidéo : le préfixe /courses
+  // est trop générique pour le référencement et prêtait à confusion avec les
+  // deux autres formats (présentiel, distanciel). Les règles par slug, plus
+  // haut, restent prioritaires ; celles-ci couvrent le reste de l'arborescence
+  // (leçons achetées, liens externes) sans casser un seul lien entrant. 308.
+  {
+    source: "/courses/:slug/espace",
+    destination: `${BASE_COURS_VIDEO}/:slug/learn`,
+    permanent: true,
+  },
+  {
+    source: "/courses/:slug/espace/:lecon",
+    destination: `${BASE_COURS_VIDEO}/:slug/learn/:lecon`,
+    permanent: true,
+  },
+  { source: "/courses", destination: BASE_COURS_VIDEO, permanent: true },
+  {
+    source: "/courses/:slug/:suite*",
+    destination: `${BASE_COURS_VIDEO}/:slug/:suite*`,
+    permanent: true,
+  },
+  {
+    source: "/courses/:slug",
+    destination: `${BASE_COURS_VIDEO}/:slug`,
     permanent: true,
   },
 ];
@@ -140,7 +174,10 @@ const nextConfig: NextConfig = {
 
   // Redirections permanentes vers les URL publiques en anglais.
   async redirects() {
-    return [...redirectionsStatiques, ...redirectionsCatalogue];
+    // Les règles par slug du catalogue passent avant les règles génériques :
+    // un ancien slug interne saute directement vers l'URL publique définitive,
+    // sans redirection intermédiaire.
+    return [...redirectionsCatalogue, ...redirectionsStatiques];
   },
 
   async headers() {

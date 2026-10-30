@@ -14,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const statiques: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/`, lastModified: auj, changeFrequency: "weekly", priority: 1 },
-    { url: `${SITE_URL}/courses`, lastModified: auj, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/video-cosmetic-formulation-courses`, lastModified: auj, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE_URL}/books`, lastModified: auj, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE_URL}/blog`, lastModified: auj, changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/about`, lastModified: auj, changeFrequency: "monthly", priority: 0.6 },
@@ -27,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const cours: MetadataRoute.Sitemap = lireCours().map((c) => ({
-    url: `${SITE_URL}/courses/${urlSlugCours(c)}`,
+    url: `${SITE_URL}/video-cosmetic-formulation-courses/${urlSlugCours(c)}`,
     lastModified: auj,
     changeFrequency: "monthly" as const,
     priority: 0.8,

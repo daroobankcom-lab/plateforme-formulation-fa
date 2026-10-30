@@ -1015,7 +1015,7 @@ export default function InPersonWorkshopsPage() {
               <Link href="/contact" className="btn btn--gold">
                 درخواست اطلاعات کارگاه
               </Link>
-              <Link href="/courses" className="btn--outline-light">
+              <Link href="/video-cosmetic-formulation-courses" className="btn--outline-light">
                 دوره‌های ویدیویی
               </Link>
             </div>

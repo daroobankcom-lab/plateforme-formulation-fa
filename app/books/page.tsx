@@ -328,7 +328,7 @@ export default async function BooksPage({
               </p>
             </div>
             <div className="cta-actions">
-              <Link href="/courses" className="btn btn--gold">
+              <Link href="/video-cosmetic-formulation-courses" className="btn btn--gold">
                 ۳۱ دورهٔ ویدیویی
               </Link>
               <Link href="/in-person-cosmetic-formulation-workshops" className="btn--outline-light">

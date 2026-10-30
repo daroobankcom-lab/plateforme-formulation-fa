@@ -489,7 +489,7 @@ export default function OnlineFormationCoursesPage() {
             <Link href="/in-person-cosmetic-formulation-workshops" className="btn btn--primary">
               کارگاه‌های حضوری تهران
             </Link>
-            <Link href="/courses" className="btn btn--ghost">
+            <Link href="/video-cosmetic-formulation-courses" className="btn btn--ghost">
               دوره‌های ویدیویی
             </Link>
           </div>

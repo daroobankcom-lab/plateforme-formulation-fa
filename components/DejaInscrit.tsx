@@ -30,7 +30,7 @@ export default function DejaInscrit({ slug, urlSlug }: { slug: string; urlSlug: 
   return (
     <div className="espace-cta" role="status">
       <p style={{ margin: "0 0 10px", fontWeight: 700 }}>✓ شما در این دوره ثبت‌نام کرده‌اید</p>
-      <Link className="btn btn--primary btn--block" href={`/courses/${urlSlug}/learn`}>
+      <Link className="btn btn--primary btn--block" href={`/video-cosmetic-formulation-courses/${urlSlug}/learn`}>
         ورود به فضای آموزشی ←
       </Link>
     </div>

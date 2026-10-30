@@ -14,7 +14,7 @@ export const metadata = {
 
 const nombre = (n: number) => new Intl.NumberFormat("fa-IR").format(n);
 
-/* /courses/[slug]/learn/[lesson] — une leçon : contenu, points à retenir,
+/* /video-cosmetic-formulation-courses/[slug]/learn/[lesson] — une leçon : contenu, points à retenir,
    auto-évaluation (questions/réponses), navigation et bouton « fait ». */
 export default async function EspaceLeconPage({
   params,
@@ -31,13 +31,13 @@ export default async function EspaceLeconPage({
   if (!acces) {
     // Connecté sans achat -> vers la fiche (page d'achat) ; anonyme -> login avec retour.
     const email = await sessionActuelle();
-    if (email) redirect(`/courses/${slugPublic}`);
-    redirect(`/login?next=${encodeURIComponent(`/courses/${slugPublic}/learn/${lesson}`)}`);
+    if (email) redirect(`/video-cosmetic-formulation-courses/${slugPublic}`);
+    redirect(`/login?next=${encodeURIComponent(`/video-cosmetic-formulation-courses/${slugPublic}/learn/${lesson}`)}`);
   }
 
   const { lecons, sources } = leconsDuCours(cours);
   const id = Number(lesson);
-  if (!Number.isInteger(id) || id < 1 || id > lecons.length) redirect(`/courses/${slugPublic}/learn`);
+  if (!Number.isInteger(id) || id < 1 || id > lecons.length) redirect(`/video-cosmetic-formulation-courses/${slugPublic}/learn`);
 
   const l = lecons[id - 1];
   const fait = new Set(acces.eleve ? progressionDe(acces.email, coursId) : []);
@@ -53,7 +53,7 @@ export default async function EspaceLeconPage({
       <section className="section section--tight">
         <div className="container lecon lecon--with-media">
           <nav className="lecon__fil" aria-label="مسیر صفحه">
-            <Link href={`/courses/${slugPublic}/learn`}>فضای دوره</Link>
+            <Link href={`/video-cosmetic-formulation-courses/${slugPublic}/learn`}>فضای دوره</Link>
             <span aria-hidden="true">←</span>
             <span>{l.module}</span>
             <span aria-hidden="true">←</span>
@@ -173,18 +173,18 @@ export default async function EspaceLeconPage({
 
           <nav className="lecon__nav" aria-label="درس بعدی و قبلی">
             {prec ? (
-              <Link className="btn btn--ghost btn--sm" href={`/courses/${slugPublic}/learn/${prec.id}`}>
+              <Link className="btn btn--ghost btn--sm" href={`/video-cosmetic-formulation-courses/${slugPublic}/learn/${prec.id}`}>
                 → درس {nombre(prec.id)}: {prec.titre}
               </Link>
             ) : (
               <span />
             )}
             {suiv ? (
-              <Link className="btn btn--ghost btn--sm" href={`/courses/${slugPublic}/learn/${suiv.id}`}>
+              <Link className="btn btn--ghost btn--sm" href={`/video-cosmetic-formulation-courses/${slugPublic}/learn/${suiv.id}`}>
                 درس {nombre(suiv.id)}: {suiv.titre} ←
               </Link>
             ) : (
-              <Link className="btn btn--ghost btn--sm" href={`/courses/${slugPublic}/learn`}>
+              <Link className="btn btn--ghost btn--sm" href={`/video-cosmetic-formulation-courses/${slugPublic}/learn`}>
                 بازگشت به فضای دوره ←
               </Link>
             )}

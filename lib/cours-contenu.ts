@@ -17,6 +17,8 @@ import contenu from "@/data/cours-contenu.json";
  */
 
 type ContenuCours = {
+  /** Pourquoi le sujet compte professionnellement (propre à ce cours). */
+  pourquoi: string;
   pourQui: string;
   points: string[];
   pratique: string;
@@ -79,6 +81,10 @@ export function sectionsCours(cours: Cours): SectionCours[] {
   const modules = [...new Set(cours.programme)];
 
   return [
+    {
+      titre: "چرا این موضوع در فرمولاسیون اهمیت دارد؟",
+      paragraphes: [c.pourquoi],
+    },
     {
       titre: "این دوره برای چه کسی است؟",
       paragraphes: [c.pourQui],

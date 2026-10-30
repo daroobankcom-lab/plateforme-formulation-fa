@@ -148,11 +148,11 @@ export default async function ArticlePage({ params }: Props) {
           </div>
           <div className="cta-actions">
             {coursLie && (
-              <Link href={`/courses/${urlSlugCours(coursLie)}`} className="btn btn--primary">
+              <Link href={`/video-cosmetic-formulation-courses/${urlSlugCours(coursLie)}`} className="btn btn--primary">
                 مشاهده دوره تخصصی ←
               </Link>
             )}
-            <Link href="/courses" className={coursLie ? "btn btn--ghost" : "btn btn--primary"}>
+            <Link href="/video-cosmetic-formulation-courses" className={coursLie ? "btn btn--ghost" : "btn btn--primary"}>
               همه دوره‌های فرمولاسیون
             </Link>
             <Link href="/books" className="btn btn--ghost">

@@ -109,7 +109,7 @@ export default function CartPage() {
                 <Link href="/books" className="btn btn--primary">
                   فروشگاه کتاب ←
                 </Link>
-                <Link href="/courses" className="btn btn--light">
+                <Link href="/video-cosmetic-formulation-courses" className="btn btn--light">
                   دوره‌های آموزشی ←
                 </Link>
               </div>

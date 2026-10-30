@@ -16,7 +16,7 @@ import Icon from "./Icon";
 
 const LIENS = [
   { href: "/", label: "خانه" },
-  { href: "/courses", label: "ویدیویی" },
+  { href: "/video-cosmetic-formulation-courses", label: "ویدیویی" },
   { href: "/in-person-cosmetic-formulation-workshops", label: "حضوری" },
   { href: "/online-cosmetic-formulation-courses", label: "آنلاین" },
   { href: "/books", label: "کتاب‌ها" },

@@ -53,7 +53,7 @@ const articles = lireJson("articles.json");
 const routes = [
   "/",
   "/about",
-  "/courses",
+  "/video-cosmetic-formulation-courses",
   "/books",
   "/blog",
   "/contact",
@@ -65,13 +65,13 @@ const routes = [
   "/terms",
   "/login",
   "/register",
-  ...cours.map((c) => `/courses/${c.urlSlug || c.slug}`),
+  ...cours.map((c) => `/video-cosmetic-formulation-courses/${c.urlSlug || c.slug}`),
   ...livres.map((l) => `/books/${l.urlSlug || l.slug}`),
   ...articles.map((a) => `/blog/${a.slug}`),
 ];
 
 const routesLegacy = [
-  ...cours.filter((c) => c.slug !== (c.urlSlug || c.slug)).map((c) => `/courses/${c.slug}`),
+  ...cours.filter((c) => c.slug !== (c.urlSlug || c.slug)).map((c) => `/video-cosmetic-formulation-courses/${c.slug}`),
   ...livres.filter((l) => l.slug !== (l.urlSlug || l.slug)).map((l) => `/books/${l.slug}`),
   "/blog/sensory-evaluation-panel-Quantitative-Descriptive-Analysis-QDA-cosmetics",
   // Anciennes adresses des pages « ateliers présentiels » et « formations en

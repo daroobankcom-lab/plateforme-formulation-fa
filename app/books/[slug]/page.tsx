@@ -392,7 +392,7 @@ export default async function BookDetailPage({ params }: Props) {
           <div className="book-block">
             <div className="book-block__head">
               <h2>دوره‌ها و کارگاه‌های مرتبط</h2>
-              <Link href="/courses" className="link-more">
+              <Link href="/video-cosmetic-formulation-courses" className="link-more">
                 همهٔ دوره‌ها <span aria-hidden="true">←</span>
               </Link>
             </div>
@@ -406,7 +406,7 @@ export default async function BookDetailPage({ params }: Props) {
               <ul className="book-courses">
                 {coursLies.map((c) => (
                   <li key={c.slug}>
-                    <Link href={`/courses/${urlSlugCours(c)}`} className="book-course">
+                    <Link href={`/video-cosmetic-formulation-courses/${urlSlugCours(c)}`} className="book-course">
                       <span className="book-course__type">دورهٔ ویدیویی</span>
                       <strong>{c.titre}</strong>
                       <span className="book-course__sub">{c.sousTitre}</span>

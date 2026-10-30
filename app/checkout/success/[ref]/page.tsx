@@ -188,7 +188,7 @@ export default function SuccessPage({ params }: { params: Promise<{ ref: string 
                       <span className="meta" style={{ display: "block", marginBottom: 12 }}>
                         {line.sousTitre}
                       </span>
-                      <Link href={`/courses/${line.urlSlug}`} className="btn btn--primary btn--sm" style={{ alignSelf: "flex-start" }}>
+                      <Link href={`/video-cosmetic-formulation-courses/${line.urlSlug}`} className="btn btn--primary btn--sm" style={{ alignSelf: "flex-start" }}>
                         شروع دوره ←
                       </Link>
                     </div>

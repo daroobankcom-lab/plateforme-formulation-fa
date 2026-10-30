@@ -14,7 +14,7 @@ export const metadata = {
 
 const nombre = (n: number) => new Intl.NumberFormat("fa-IR").format(n);
 
-/* /courses/[slug]/learn — tableau de bord du cours pour l'inscrit :
+/* /video-cosmetic-formulation-courses/[slug]/learn — tableau de bord du cours pour l'inscrit :
    progression, liste séquencée des leçons par module, sources. */
 export default async function EspaceCoursPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -27,8 +27,8 @@ export default async function EspaceCoursPage({ params }: { params: Promise<{ sl
   if (!acces) {
     // Connecté sans achat -> vers la fiche (page d'achat) ; anonyme -> login avec retour.
     const email = await sessionActuelle();
-    if (email) redirect(`/courses/${slugPublic}`);
-    redirect(`/login?next=${encodeURIComponent(`/courses/${slugPublic}/learn`)}`);
+    if (email) redirect(`/video-cosmetic-formulation-courses/${slugPublic}`);
+    redirect(`/login?next=${encodeURIComponent(`/video-cosmetic-formulation-courses/${slugPublic}/learn`)}`);
   }
 
   const { lecons, sources } = leconsDuCours(cours);
@@ -57,7 +57,7 @@ export default async function EspaceCoursPage({ params }: { params: Promise<{ sl
               <p className="muted" style={{ margin: 0 }}>{cours.sousTitre}</p>
             </div>
             <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
-              <Link href={`/courses/${slugPublic}`} className="btn btn--ghost btn--sm">صفحهٔ دوره</Link>
+              <Link href={`/video-cosmetic-formulation-courses/${slugPublic}`} className="btn btn--ghost btn--sm">صفحهٔ دوره</Link>
               <Link href="/account" className="btn btn--ghost btn--sm">حساب کاربری</Link>
             </div>
           </div>
@@ -85,7 +85,7 @@ export default async function EspaceCoursPage({ params }: { params: Promise<{ sl
 
           {prochaine ? (
             <p style={{ margin: "18px 0 26px" }}>
-              <Link className="btn btn--primary" href={`/courses/${slugPublic}/learn/${prochaine.id}`}>
+              <Link className="btn btn--primary" href={`/video-cosmetic-formulation-courses/${slugPublic}/learn/${prochaine.id}`}>
                 {fait.size ? "ادامهٔ دوره از درس" : "شروع دوره"} {nombre(prochaine.id)} ←
               </Link>
             </p>
@@ -105,7 +105,7 @@ export default async function EspaceCoursPage({ params }: { params: Promise<{ sl
                 <ol>
                   {m.lecons.map((l) => (
                     <li key={l.id}>
-                      <Link href={`/courses/${slugPublic}/learn/${l.id}`}>
+                      <Link href={`/video-cosmetic-formulation-courses/${slugPublic}/learn/${l.id}`}>
                         <span className={"espace__dot" + (fait.has(l.id) ? " is-fait" : "")} aria-hidden="true">
                           {fait.has(l.id) ? <Icon name="check" size={14} /> : nombre(l.id)}
                         </span>
