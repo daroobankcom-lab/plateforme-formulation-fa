@@ -5,6 +5,8 @@ import Icon from "@/components/Icon";
 import { lireArticle, lireArticles, lireCoursParSlug, urlSlugCours } from "@/lib/catalog";
 import { dateFa, num } from "@/lib/store";
 import { alternates, SITE_URL, titreSeoMarque, descriptionSeo, resumeComplet } from "@/lib/seo";
+import ArticleFormations from "@/components/ArticleFormations";
+import ArticleOwner from "@/components/ArticleOwner";
 
 export const dynamic = "force-dynamic";
 
@@ -54,8 +56,10 @@ export default async function ArticlePage({ params }: Props) {
     dateModified: article.date,
     inLanguage: "fa-IR",
     author: {
-      "@type": "Organization",
-      name: article.auteur,
+      "@type": "Person",
+      name: "دکتر آریا مرادخانی",
+      jobTitle: "داروساز و متخصص فرمولاسیون آرایشی و بهداشتی",
+      url: new URL("/about", SITE_URL).toString(),
     },
     publisher: {
       "@type": "Organization",
@@ -101,6 +105,11 @@ export default async function ArticlePage({ params }: Props) {
             <img
               src={article.image}
               alt={article.titre}
+              width={880}
+              height={495}
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
             />
           </figure>
         )}
@@ -114,7 +123,14 @@ export default async function ArticlePage({ params }: Props) {
             if (b.t === "img")
               return (
                 <figure key={i} className="article-figure">
-                  <img src={b.src} alt={b.alt} loading="lazy" />
+                  <img
+                    src={b.src}
+                    alt={b.alt}
+                    width={880}
+                    height={495}
+                    loading="lazy"
+                    decoding="async"
+                  />
                   {b.legende && <figcaption>{b.legende}</figcaption>}
                 </figure>
               );
@@ -131,6 +147,8 @@ export default async function ArticlePage({ params }: Props) {
             return <p key={i}>{b.c}</p>;
           })}
         </div>
+
+        <ArticleFormations categorie={article.categorie} coursLie={article.coursLie} titre={article.titre} />
 
         <hr className="divider" />
 
@@ -187,6 +205,8 @@ export default async function ArticlePage({ params }: Props) {
             </div>
           </section>
         )}
+
+        <ArticleOwner />
       </article>
     </main>
   );
