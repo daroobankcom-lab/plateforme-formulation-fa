@@ -10,6 +10,7 @@ export const FORMATIONS_6_10: FormationEnLigne[] = [
     niveau: "متوسط",
     dureeHeures: 14,
     seances: 5,
+    prix: 2100000,
     resume:
       "ساخت نرم‌کننده و ماسک مو با سورفکتانت کاتیونی، ترمیم کوتیکول و پایداری در بستهٔ تیوب و شیشه.",
     axes: [
@@ -95,6 +96,7 @@ export const FORMATIONS_6_10: FormationEnLigne[] = [
     niveau: "پیشرفته",
     dureeHeures: 16,
     seances: 6,
+    prix: 2800000,
     resume:
       "طراحی محصول ضدپیری با رتینوئید، پپتید و آنتی‌اکسیدان؛ با کنترل پایداری، تحمل پوست و ادعای مستند.",
     axes: [
@@ -181,6 +183,7 @@ export const FORMATIONS_6_10: FormationEnLigne[] = [
     niveau: "پیشرفته",
     dureeHeures: 16,
     seances: 6,
+    prix: 2800000,
     resume:
       "طراحی محصول روشن‌کننده با فعال‌های مستند، کنترل تحریک و ادعای مسئولانه دربارهٔ لک و تیرگی.",
     axes: [
@@ -267,6 +270,7 @@ export const FORMATIONS_6_10: FormationEnLigne[] = [
     niveau: "متوسط",
     dureeHeures: 12,
     seances: 5,
+    prix: 1800000,
     resume:
       "ساخت ژل شفاف و پایدار: انتخاب ژل‌ساز، کنترل رئولوژی و شفافیت، و طراحی ژل الکلی و اولئوژل.",
     axes: [
@@ -352,6 +356,7 @@ export const FORMATIONS_6_10: FormationEnLigne[] = [
     niveau: "متوسط",
     dureeHeures: 12,
     seances: 5,
+    prix: 1800000,
     resume:
       "طراحی پاک‌کنندهٔ صورت و میسلار واتر: پاک‌کنندگی مؤثر با کمترین آسیب به سد پوستی.",
     axes: [

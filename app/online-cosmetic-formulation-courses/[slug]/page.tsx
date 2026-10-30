@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import Icon from "@/components/Icon";
 import BookCover from "@/components/BookCover";
+import AjouterPanier from "@/components/AjouterPanier";
 import TrainerProfile from "@/components/TrainerProfile";
 import { alternates, descriptionSeo, SITE_URL, titreSeoMarque } from "@/lib/seo";
 import { lireArticles, lireLivresPublies, urlSlugLivre } from "@/lib/catalog";
@@ -148,6 +149,15 @@ export default async function FormationPage({ params }: { params: Promise<Params
           courseMode: "online",
           courseWorkLoad: `PT${formation.dureeHeures}H`,
         },
+        // Prix affiché = prix ajouté au panier (source unique : data formation).
+        // La devise officielle est le rial : 1 toman = 10 rials.
+        offers: {
+          "@type": "Offer",
+          price: formation.prix * 10,
+          priceCurrency: "IRR",
+          availability: "https://schema.org/InStock",
+          url: new URL(cheminFormation(formation.slug), SITE_URL).toString(),
+        },
       },
     ],
   };
@@ -192,12 +202,23 @@ export default async function FormationPage({ params }: { params: Promise<Params
             </li>
           </ul>
 
-          <div className="hero-actions">
-            <Link href="/contact" className="btn btn--gold btn--lg">
-              درخواست برنامه و ثبت‌نام
-            </Link>
-            <Link href={`${BASE_FORMATIONS_EN_LIGNE}#formations`} className="btn--outline-light">
-              فهرست ۲۰ دوره
+          <p className="ol-course-hero__prix">
+            <span>شهریهٔ دوره</span>
+            <strong>{toman(formation.prix)}</strong>
+          </p>
+
+          <div className="hero-actions ol-course-hero__actions">
+            <AjouterPanier
+              type="formation"
+              slug={formation.slug}
+              titre={formation.titre}
+              libelle="افزودن دوره به سبد خرید"
+              messageSucces="دوره به سبد خرید افزوده شد"
+              lienPanier
+              classeBouton="btn btn--gold btn--lg"
+            />
+            <Link href="/contact" className="btn--outline-light">
+              درخواست اطلاعات
             </Link>
           </div>
         </div>
@@ -494,6 +515,10 @@ export default async function FormationPage({ params }: { params: Promise<Params
                   <dd>آنلاین و زنده</dd>
                 </div>
                 <div>
+                  <dt>شهریه</dt>
+                  <dd className="ol-aside-facts__prix">{toman(formation.prix)}</dd>
+                </div>
+                <div>
                   <dt>مدرس</dt>
                   <dd>دکتر آریا مرادخانی</dd>
                 </div>
@@ -502,11 +527,12 @@ export default async function FormationPage({ params }: { params: Promise<Params
                   <dd>{formation.famille}</dd>
                 </div>
               </dl>
-              <Link href="/contact" className="btn btn--primary btn--block">
-                درخواست اطلاعات این دوره
+              <Link href="/contact" className="btn btn--ghost btn--block">
+                پرسش دربارهٔ این دوره
               </Link>
               <p className="ol-aside-card__hint">
-                زمان‌بندی و شرایط ثبت‌نام هر نوبت پیش از شروع دوره اعلام می‌شود.
+                با افزودن دوره به سبد، همین مبلغ در سبد خرید ثبت می‌شود. زمان‌بندی نوبت‌ها پیش از
+                شروع دوره اعلام می‌شود.
               </p>
             </div>
 
@@ -536,7 +562,7 @@ export default async function FormationPage({ params }: { params: Promise<Params
       {/* ------------------------------------------------------------------ */}
       {/* Formateur — bloc identique sur les vingt pages                      */}
       {/* ------------------------------------------------------------------ */}
-      <TrainerProfile />
+      <TrainerProfile variant="formation" />
 
       <section className="section">
         <div className="container ol-band">
@@ -580,7 +606,7 @@ export default async function FormationPage({ params }: { params: Promise<Params
         }
         .ol-course-hero__meta {
           list-style: none;
-          margin: 22px 0 26px;
+          margin: 22px 0 18px;
           padding: 0;
           display: flex;
           flex-wrap: wrap;
@@ -594,6 +620,25 @@ export default async function FormationPage({ params }: { params: Promise<Params
           color: var(--inverse-muted);
         }
         .ol-course-hero__meta svg { color: var(--saffron-300); flex: none; }
+
+        .ol-course-hero__prix {
+          display: flex;
+          align-items: baseline;
+          gap: 10px;
+          margin: 0 0 16px;
+        }
+        .ol-course-hero__prix span {
+          font-size: 0.78rem;
+          color: var(--inverse-muted);
+        }
+        .ol-course-hero__prix strong {
+          font-size: clamp(1.3rem, 2.4vw, 1.6rem);
+          font-weight: 800;
+          color: var(--saffron-200);
+          letter-spacing: 0.01em;
+        }
+        .ol-course-hero__actions { align-items: center; }
+        .ol-course-hero__actions > div { flex: 0 0 auto; }
 
         .ol-course-body { background: var(--porcelain-0); }
         .ol-course-layout {
@@ -909,6 +954,7 @@ export default async function FormationPage({ params }: { params: Promise<Params
         .ol-aside-facts > div:last-child { border-block-end: 0; padding-block-end: 0; }
         .ol-aside-facts dt { font-size: 0.78rem; color: var(--text-muted); }
         .ol-aside-facts dd { margin: 0; font-size: 0.85rem; font-weight: 600; color: var(--forest-900); }
+        .ol-aside-facts .ol-aside-facts__prix { color: var(--accent-text); font-weight: 800; }
         .ol-aside-card__hint {
           margin: 12px 0 0;
           font-size: 0.76rem;
@@ -963,6 +1009,102 @@ export default async function FormationPage({ params }: { params: Promise<Params
           max-inline-size: 62ch;
         }
         .ol-band__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+
+        /* ---------------------------------------------------------------- */
+        /* Formateur — version compacte des pages de formation               */
+        /* ---------------------------------------------------------------- */
+        .ol-trainer__role {
+          color: var(--accent-text);
+          font-weight: 700;
+          font-size: 0.97rem;
+          margin: 0 0 18px;
+          line-height: 1.9;
+        }
+        .ol-trainer__bio { max-inline-size: none; }
+        .ol-trainer__bio p { color: var(--text-muted); }
+        .ol-credentials {
+          list-style: none;
+          margin: 24px 0 0;
+          padding: 22px 0 0;
+          border-block-start: 1px solid var(--border);
+          display: grid;
+          gap: 12px;
+        }
+        .ol-credentials li {
+          display: flex;
+          gap: 10px;
+          align-items: flex-start;
+          font-size: 0.92rem;
+          line-height: 1.9;
+          color: var(--text-muted);
+        }
+        .ol-credentials svg { flex: none; margin-block-start: 4px; color: var(--forest-500); }
+
+        .ol-trainer.ol-trainer--compact {
+          display: grid;
+          grid-template-columns: minmax(0, 210px) minmax(0, 1fr);
+          gap: clamp(20px, 3vw, 34px);
+          align-items: start;
+          background: var(--surface);
+          border: 1px solid var(--border);
+          border-radius: var(--radius-l);
+          padding: clamp(20px, 3vw, 32px);
+          box-shadow: var(--shadow);
+        }
+        .ol-trainer--compact .ip-portrait {
+          margin: 0;
+          max-inline-size: 210px;
+        }
+        .ol-trainer--compact .ip-portrait__frame {
+          position: relative;
+          aspect-ratio: 4 / 5;
+          border-radius: var(--radius);
+          overflow: hidden;
+          border: 1px solid var(--border-strong);
+          background: var(--forest-900);
+          box-shadow: var(--shadow);
+        }
+        .ol-trainer--compact .ip-portrait__frame img {
+          inline-size: 100%;
+          block-size: 100%;
+          object-fit: cover;
+          display: block;
+        }
+        .ol-trainer--compact .ip-portrait__fallback {
+          position: absolute;
+          inset: 0;
+          display: grid;
+          place-content: center;
+          justify-items: center;
+          gap: 10px;
+          color: var(--inverse-text);
+          background: var(--forest-900);
+        }
+        .ol-trainer--compact .ip-portrait__mono { font-size: 1.4rem; font-weight: 800; color: var(--inverse-fg-strong); }
+        .ol-trainer--compact .ip-portrait__rule { inline-size: 34px; block-size: 2px; background: var(--accent-on-dark); }
+        .ol-trainer--compact .ip-portrait__name { font-size: 0.72rem; color: var(--inverse-muted); }
+        .ol-trainer--compact .ip-portrait__caption {
+          margin-block-start: 8px;
+          font-size: 0.72rem;
+          line-height: 1.75;
+          color: var(--text-muted);
+          text-align: center;
+        }
+        .ol-trainer--compact h2 { font-size: 1.3rem; }
+        .ol-trainer--compact .ol-trainer__role { font-size: 0.88rem; margin-block-end: 12px; }
+        .ol-trainer--compact .ol-trainer__bio { font-size: 0.94rem; line-height: 2.05; }
+        .ol-trainer--compact .ol-trainer__bio p:last-child { margin-block-end: 0; }
+        .ol-trainer--compact .ol-credentials {
+          margin-block-start: 16px;
+          padding-block-start: 16px;
+          gap: 9px;
+        }
+        .ol-trainer--compact .ol-credentials li { font-size: 0.85rem; line-height: 1.85; }
+        @media (max-width: 860px) {
+          .ol-trainer.ol-trainer--compact { grid-template-columns: 1fr; }
+          .ol-trainer--compact .ip-portrait { max-inline-size: 170px; }
+        }
 
         @media (max-width: 1024px) {
           .ol-course-layout { grid-template-columns: 1fr; }

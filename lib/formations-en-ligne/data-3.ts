@@ -10,6 +10,7 @@ export const FORMATIONS_11_15: FormationEnLigne[] = [
     niveau: "پیشرفته",
     dureeHeures: 18,
     seances: 7,
+    prix: 2900000,
     resume:
       "ساخت محصول رنگی با کنترل پیگمنت، پخش‌شدگی، پوشش و پایداری رنگ بدون افت حس و کیک‌شدگی.",
     axes: [
@@ -95,6 +96,7 @@ export const FORMATIONS_11_15: FormationEnLigne[] = [
     niveau: "متوسط",
     dureeHeures: 12,
     seances: 5,
+    prix: 1900000,
     resume:
       "طراحی سرم و کرم بدون آبکشی مو با کنترل نفوذ، فیلم‌ساز، محافظت حرارتی و مقاومت به رطوبت.",
     axes: [
@@ -180,6 +182,7 @@ export const FORMATIONS_11_15: FormationEnLigne[] = [
     niveau: "متوسط",
     dureeHeures: 14,
     seances: 5,
+    prix: 2200000,
     resume:
       "طراحی محصول برای پوست حساس: بازسازی سد، حذف مواد محرک و آزمون تحمل با معیارهای روشن.",
     axes: [
@@ -265,6 +268,7 @@ export const FORMATIONS_11_15: FormationEnLigne[] = [
     niveau: "پیشرفته",
     dureeHeures: 14,
     seances: 5,
+    prix: 2600000,
     resume:
       "طراحی لایه‌بردار مؤثر و ایمن: انتخاب اسید، محاسبهٔ اسید آزاد، تنظیم pH و آموزش مصرف.",
     axes: [
@@ -350,6 +354,7 @@ export const FORMATIONS_11_15: FormationEnLigne[] = [
     niveau: "متوسط",
     dureeHeures: 12,
     seances: 4,
+    prix: 1800000,
     resume:
       "طراحی دئودورانت و ضدعرق مؤثر: کنترل میکروبی بو، نمک‌های آلومینیوم و پایداری فرم استیک.",
     axes: [

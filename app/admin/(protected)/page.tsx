@@ -77,7 +77,7 @@ export default async function AdminDashboard({
                   <td>{dateCourtFa(a.createdAt)}</td>
                   <td>{a.titre}</td>
                   <td>
-                    <span className="pill">{a.type === "book" ? "کتاب" : "دوره"}</span>
+                    <span className="pill">{a.type === "book" ? "کتاب" : a.type === "formation" ? "دورهٔ آنلاین" : "دوره"}</span>
                   </td>
                   <td>{toman(a.montant)}</td>
                 </tr>

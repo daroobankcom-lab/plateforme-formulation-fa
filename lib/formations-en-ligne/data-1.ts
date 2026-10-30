@@ -10,6 +10,7 @@ export const FORMATIONS_1_5: FormationEnLigne[] = [
     niveau: "متوسط",
     dureeHeures: 16,
     seances: 6,
+    prix: 2400000,
     resume:
       "ساخت کرم و لوسیون پایدار با انتخاب درست امولسیفایر، کنترل رئولوژی و عیب‌یابی جدایش فاز در آزمایشگاه.",
     axes: [
@@ -92,6 +93,7 @@ export const FORMATIONS_1_5: FormationEnLigne[] = [
     niveau: "پیشرفته",
     dureeHeures: 18,
     seances: 7,
+    prix: 3000000,
     resume:
       "طراحی ضدآفتاب با SPF و UVA مستند: انتخاب فیلتر، پخش‌شدگی فیلتر معدنی، پایداری نوری و آزمون کارایی.",
     axes: [
@@ -178,6 +180,7 @@ export const FORMATIONS_1_5: FormationEnLigne[] = [
     niveau: "متوسط",
     dureeHeures: 12,
     seances: 5,
+    prix: 1900000,
     resume:
       "ساخت لوسیون سبک و پایدار: کنترل ویسکوزیتهٔ پایین، جلوگیری از رسوب و طراحی حسی متناسب با پوست و اقلیم.",
     axes: [
@@ -263,6 +266,7 @@ export const FORMATIONS_1_5: FormationEnLigne[] = [
     niveau: "متوسط",
     dureeHeures: 14,
     seances: 5,
+    prix: 2300000,
     resume:
       "طراحی سرم مؤثر و پایدار: انتخاب پایه، حل‌کردن فعال‌ها، کنترل pH و پایداری، و بسته‌بندی درست.",
     axes: [
@@ -348,6 +352,7 @@ export const FORMATIONS_1_5: FormationEnLigne[] = [
     niveau: "متوسط",
     dureeHeures: 14,
     seances: 6,
+    prix: 2200000,
     resume:
       "طراحی شامپو با سورفکتانت‌های مناسب: تعادل کف، ویسکوزیته، pH و ملایمت برای پوست سر و موی رنگ‌شده.",
     axes: [

@@ -8,7 +8,7 @@ import BookCover from "@/components/BookCover";
 import Icon from "@/components/Icon";
 
 type OrderLine = {
-  type: "book" | "course";
+  type: "book" | "course" | "formation";
   /** Stable product ID used by download and purchase APIs. */
   slug: string;
   /** Public English slug used by public links. */
@@ -94,6 +94,7 @@ export default function SuccessPage({ params }: { params: Promise<{ ref: string 
 
   const books = order.lines.filter((l) => l.type === "book");
   const courses = order.lines.filter((l) => l.type === "course");
+  const formations = order.lines.filter((l) => l.type === "formation");
 
   return (
     <main>
@@ -189,6 +190,41 @@ export default function SuccessPage({ params }: { params: Promise<{ ref: string 
                       </span>
                       <Link href={`/courses/${line.urlSlug}`} className="btn btn--primary btn--sm" style={{ alignSelf: "flex-start" }}>
                         شروع دوره ←
+                      </Link>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {/* Formations en ligne achetées */}
+          {formations.length > 0 && (
+            <div style={{ marginBottom: 34 }}>
+              <h2 style={{ fontSize: "1.35rem", marginBottom: 16 }}>
+                دوره‌های آنلاین خریداری‌شده ({nombre(formations.length)})
+              </h2>
+              <div style={{ display: "grid", gap: 14 }}>
+                {formations.map((line) => (
+                  <div key={line.slug} className="card row-card">
+                    <div className="row-card__media">
+                      <div className="row-card__course">
+                        <Icon name="broadcast" size={28} />
+                      </div>
+                    </div>
+                    <div className="card-body">
+                      <strong style={{ fontSize: "1.05rem", display: "block", marginBottom: 4, lineHeight: 1.7 }}>
+                        {line.titre}
+                      </strong>
+                      <span className="meta" style={{ display: "block", marginBottom: 12 }}>
+                        {line.sousTitre}
+                      </span>
+                      <Link
+                        href={`/online-cosmetic-formulation-courses/${line.slug}`}
+                        className="btn btn--primary btn--sm"
+                        style={{ alignSelf: "flex-start" }}
+                      >
+                        برنامهٔ دوره ←
                       </Link>
                     </div>
                   </div>

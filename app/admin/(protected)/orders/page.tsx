@@ -69,7 +69,7 @@ export default async function AdminOrdersPage({
                     <td dir="ltr" style={{ textAlign: "right" }}>{a.email}</td>
                     <td>{a.titre}</td>
                     <td>
-                      <span className="pill">{a.type === "book" ? "کتاب" : "دوره"}</span>
+                      <span className="pill">{a.type === "book" ? "کتاب" : a.type === "formation" ? "دورهٔ آنلاین" : "دوره"}</span>
                     </td>
                     <td>{toman(a.montant)}</td>
                     <td>

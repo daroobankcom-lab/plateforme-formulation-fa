@@ -10,6 +10,7 @@ export const FORMATIONS_16_20: FormationEnLigne[] = [
     niveau: "پیشرفته",
     dureeHeures: 12,
     seances: 5,
+    prix: 2300000,
     resume:
       "طراحی ژل و کرم دور چشم با ایمنی چشمی، بافت سبک و فعال‌های مؤثر بر تیرگی و پف.",
     axes: [
@@ -95,6 +96,7 @@ export const FORMATIONS_16_20: FormationEnLigne[] = [
     niveau: "پیشرفته",
     dureeHeures: 18,
     seances: 6,
+    prix: 3000000,
     resume:
       "کار با فعال‌های نوآور و سامانه‌های حامل: انتخاب سامانه، پایداری، نفوذ و ادعای مستند.",
     axes: [
@@ -181,6 +183,7 @@ export const FORMATIONS_16_20: FormationEnLigne[] = [
     niveau: "متوسط",
     dureeHeures: 14,
     seances: 5,
+    prix: 2000000,
     resume:
       "طراحی سیستم نگه‌دارندهٔ مؤثر و کم‌ریسک: انتخاب طیف، سازگاری، آزمون چالش و مستندسازی.",
     axes: [
@@ -266,6 +269,7 @@ export const FORMATIONS_16_20: FormationEnLigne[] = [
     niveau: "پیشرفته",
     dureeHeures: 16,
     seances: 6,
+    prix: 2700000,
     resume:
       "طراحی برنامهٔ پایداری، تفسیر نتایج و بهینه‌سازی فرمول با روش‌های علمی و قابل تکرار.",
     axes: [
@@ -352,6 +356,7 @@ export const FORMATIONS_16_20: FormationEnLigne[] = [
     niveau: "متوسط",
     dureeHeures: 16,
     seances: 6,
+    prix: 2100000,
     resume:
       "ساخت سیستم کنترل کیفیت: روش‌های آزمون، معیار پذیرش، ارزیابی حسی و پایش تولید.",
     axes: [

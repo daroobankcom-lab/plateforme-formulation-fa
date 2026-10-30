@@ -1,15 +1,26 @@
 "use client";
 
-/* دکمه افزودن به سبد خرید */
+/* دکمه افزودن به سبد خرید
+ *
+ * `formation` ajouté pour les vingt formations en ligne : même panier, même
+ * API que les livres et les cours vidéo (le prix est résolu côté serveur).
+ */
 
 import { useState } from "react";
+import Link from "next/link";
 import Icon from "./Icon";
 
 export default function AjouterPanier(props: {
-  type: "book" | "course";
+  type: "book" | "course" | "formation";
   slug: string;
   titre: string;
   libelle?: string;
+  /** Affiche un lien « voir le panier » après l'ajout. */
+  lienPanier?: boolean;
+  /** Classe du bouton (le style par défaut reste `btn--gold btn--block`). */
+  classeBouton?: string;
+  /** Message de confirmation personnalisé. */
+  messageSucces?: string;
 }) {
   const [enCours, setEnCours] = useState(false);
   const [ok, setOk] = useState(false);
@@ -39,9 +50,14 @@ export default function AjouterPanier(props: {
     return (
       <div
         className="alert alert--ok"
-        style={{ margin: 0, display: "flex", alignItems: "center", gap: 10, fontSize: "0.88rem" }}
+        style={{ margin: 0, display: "flex", alignItems: "center", gap: 10, fontSize: "0.88rem", flexWrap: "wrap" }}
       >
-        ✓ افزودن به سبد خرید
+        <span>{props.messageSucces || "✓ به سبد خرید افزوده شد"}</span>
+        {props.lienPanier && (
+          <Link href="/cart" style={{ fontWeight: 700, textDecoration: "underline" }}>
+            مشاهدهٔ سبد خرید
+          </Link>
+        )}
       </div>
     );
   }
@@ -50,7 +66,7 @@ export default function AjouterPanier(props: {
     <div>
       <button
         type="button"
-        className="btn btn--gold btn--block"
+        className={props.classeBouton || "btn btn--gold btn--block"}
         disabled={enCours}
         onClick={ajouter}
         style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 8 }}

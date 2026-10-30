@@ -31,6 +31,8 @@ export type FormationEnLigne = {
   niveau: NiveauFormation;
   dureeHeures: number;
   seances: number;
+  /** Tarif de la formation en tomans (prix affiché = prix ajouté au panier). */
+  prix: number;
   /** Une phrase : ce que le visiteur comprend immédiatement (carte). */
   resume: string;
   /** 4 axes principaux affichés sur la carte. */

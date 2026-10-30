@@ -21,11 +21,22 @@ const CREDENTIALS = [
   { icone: "message-circle" as const, texte: "پاسخ به پرسش‌های فنی شرکت‌کنندگان در طول هر دوره" },
 ];
 
-export default function TrainerProfile({ compact = false }: { compact?: boolean }) {
+export default function TrainerProfile({
+  variant = "page",
+}: {
+  /**
+   * `page`      : bloc de la page programme (mise en page large, inchangée).
+   * `formation` : bloc des pages de formation — portrait plus petit, encadré,
+   *               texte à côté. Contenu identique, seule la présentation change.
+   */
+  variant?: "page" | "formation";
+}) {
+  const variante = variant === "formation" ? " ol-trainer--compact" : "";
+
   return (
     <section id="formateur" className="section section--cream ol-trainer-section" style={{ scrollMarginTop: 90 }}>
       <div className="container">
-        <div className={`ol-trainer${compact ? " ol-trainer--compact" : ""}`}>
+        <div className={`ol-trainer${variante}`}>
           <TrainerPortrait
             photo={PHOTO}
             alt="دکتر آریا مرادخانی، داروساز و مدرس دوره‌های آنلاین فرمولاسیون آرایشی و بهداشتی"
@@ -52,14 +63,12 @@ export default function TrainerProfile({ compact = false }: { compact?: boolean 
                 امولسیفایر انتخاب می‌شود، pH چگونه تعیین می‌گردد و یک فرمول شکست‌خورده از کجا باید
                 اصلاح شود.
               </p>
-              {!compact && (
-                <p>
-                  شیوهٔ تدریس بر حل مسئله استوار است: هر جلسه یک پرسش فرمولی واقعی را باز می‌کند و
-                  با محاسبه، انتخاب مواد و معیار ارزیابی به پاسخ می‌رسد. شرکت‌کننده در پایان دوره
-                  باید بتواند فرمول را بخواند، دربارهٔ اجزای آن استدلال کند و نتیجهٔ ساخت را با
-                  اندازه‌گیری بسنجد.
-                </p>
-              )}
+              <p>
+                شیوهٔ تدریس بر حل مسئله استوار است: هر جلسه یک پرسش فرمولی واقعی را باز می‌کند و
+                با محاسبه، انتخاب مواد و معیار ارزیابی به پاسخ می‌رسد. شرکت‌کننده در پایان دوره
+                باید بتواند فرمول را بخواند، دربارهٔ اجزای آن استدلال کند و نتیجهٔ ساخت را با
+                اندازه‌گیری بسنجد.
+              </p>
             </div>
 
             <ul className="ol-credentials">

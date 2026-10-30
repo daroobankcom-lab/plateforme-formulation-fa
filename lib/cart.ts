@@ -8,9 +8,18 @@
 import crypto from "node:crypto";
 import { lireJson, modifierJson } from "./store";
 import { lireLivre, lireCoursParSlug, type Livre, type Cours } from "./catalog";
+import { trouverFormation } from "./formations-en-ligne";
+
+/**
+ * Types de produits vendables.
+ * `formation` = les vingt formations en ligne (§ /online-cosmetic-formulation-courses),
+ * vendues comme n'importe quel produit : le prix vient de la même source que la
+ * page, jamais du navigateur.
+ */
+export type TypeProduit = "book" | "course" | "formation";
 
 export type CartItem = {
-  type: "book" | "course";
+  type: TypeProduit;
   slug: string;
   quantity: number;
 };
@@ -84,7 +93,7 @@ export function createCart(): Cart {
   return cart;
 }
 
-export function addToCart(cartId: string, type: "book" | "course", slug: string): Cart | null {
+export function addToCart(cartId: string, type: TypeProduit, slug: string): Cart | null {
   const id = verifierCartId(cartId);
   if (!id) return null;
 
@@ -92,6 +101,8 @@ export function addToCart(cartId: string, type: "book" | "course", slug: string)
   if (type === "book") {
     const livre = lireLivre(slug);
     if (!livre || !livre.publie) return null;
+  } else if (type === "formation") {
+    if (!trouverFormation(slug)) return null;
   } else {
     const cours = lireCoursParSlug(slug);
     if (!cours) return null;
@@ -117,7 +128,7 @@ export function addToCart(cartId: string, type: "book" | "course", slug: string)
   return misAJour;
 }
 
-export function removeFromCart(cartId: string, type: "book" | "course", slug: string): Cart | null {
+export function removeFromCart(cartId: string, type: TypeProduit, slug: string): Cart | null {
   const id = verifierCartId(cartId);
   if (!id) return null;
 
@@ -156,7 +167,7 @@ export function clearCart(cartId: string): Cart | null {
 }
 
 export type CartLine = {
-  type: "book" | "course";
+  type: TypeProduit;
   slug: string;
   quantity: number;
   titre: string;
@@ -181,6 +192,18 @@ export function computeCartLines(cart: Cart): { lines: CartLine[]; total: number
         prix: livre.prix,
         couleur: livre.couleur,
         image: livre.couverture,
+      });
+    } else if (item.type === "formation") {
+      const formation = trouverFormation(item.slug);
+      if (!formation) continue;
+      lines.push({
+        type: "formation",
+        slug: formation.slug,
+        quantity: item.quantity,
+        titre: formation.titre,
+        sousTitre: formation.sousTitre,
+        prix: formation.prix,
+        couleur: "pin",
       });
     } else {
       const cours = lireCoursParSlug(item.slug);
