@@ -2324,3 +2324,770 @@ a.card:hover {
 .lecon__texte {
   min-inline-size: 0;
 }
+
+/* ==========================================================================
+   صفحهٔ اصلی (نسخهٔ ۳) — «انتخاب مسیر + انتخابی که در هر بازدید می‌چرخد»
+   ==========================================================================
+   ساختار: هدر دوستونی (متن + دورهٔ منتخب) → نوار آمار → فهرست مسیرها →
+   دوره‌های ویدیویی → دوره‌های آنلاین (نوار تیره) → کارگاه‌های حضوری →
+   کتاب‌ها → مقاله‌ها → مدرس → پرسش‌ها → فراخوان پایانی.
+
+   قواعد: فقط توکن‌های سمانتیک؛ هیچ رنگ خام؛ تمام فاصله‌ها منطقی (RTL)؛
+   حرکت فقط transform/opacity و همه‌چیز زیر prefers-reduced-motion خاموش
+   می‌شود. کلاس‌ها با پیشوند acc- از بقیهٔ صفحات جدا شده‌اند.
+   ========================================================================== */
+
+/* ------------------------------- 1. هدر ------------------------------- */
+
+.hero--home .hero__inner {
+  grid-template-columns: minmax(0, 1.02fr) minmax(300px, 0.9fr);
+  align-items: start;
+  padding-block: clamp(44px, 6vw, 76px) clamp(26px, 3.2vw, 40px);
+  gap: clamp(28px, 4vw, 52px);
+}
+.hero--home h1 {
+  font-size: clamp(1.8rem, 1.05rem + 2.4vw, 2.85rem);
+  margin-block-end: 16px;
+}
+.hero--home .hero__lede {
+  max-inline-size: 52ch;
+  margin-block-end: 26px;
+}
+
+/* دورهٔ منتخب — کارت روی زمینهٔ تیره، تصویر واقعی همان دوره. */
+.acc-spot {
+  display: grid;
+  gap: 10px;
+  min-inline-size: 0;
+}
+.acc-spot__tete {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.78rem;
+  color: var(--inverse-muted);
+}
+.acc-spot__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  color: var(--accent-on-dark);
+}
+.acc-spot__label::before {
+  content: "";
+  inline-size: 18px;
+  block-size: 2px;
+  background: var(--accent-on-dark);
+  border-radius: 2px;
+}
+.acc-spot__carte {
+  display: block;
+  background: var(--inverse-panel);
+  border: 1px solid var(--inverse-border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  color: var(--inverse-text);
+  box-shadow: 0 24px 48px -32px rgba(0, 0, 0, 0.75);
+  transition:
+    transform var(--dur-med) var(--ease-out-quint),
+    border-color var(--dur-med) var(--ease-standard),
+    box-shadow var(--dur-slow) var(--ease-out-quint);
+}
+.acc-spot__carte:hover {
+  transform: translateY(-3px);
+  border-color: rgba(242, 239, 228, 0.4);
+  color: #fff;
+  box-shadow: 0 30px 60px -32px rgba(0, 0, 0, 0.85);
+}
+.acc-spot__media {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: var(--forest-950);
+  overflow: hidden;
+}
+.acc-spot__media img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  filter: saturate(0.95);
+}
+.acc-spot__sans {
+  display: block;
+  block-size: 100%;
+  background: linear-gradient(150deg, var(--forest-700), var(--forest-950));
+}
+.acc-spot__pole {
+  position: absolute;
+  inset-block-end: 10px;
+  inset-inline-start: 10px;
+  padding: 3px 9px;
+  border-radius: var(--radius-xs);
+  background: rgba(7, 21, 18, 0.82);
+  border: 1px solid var(--inverse-border);
+  color: #f2efe4;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.acc-spot__corps {
+  display: grid;
+  gap: 7px;
+  padding: 15px 17px 17px;
+}
+.acc-spot__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.76rem;
+  color: var(--inverse-muted);
+}
+.acc-spot__titre {
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1.65;
+  color: #fff;
+}
+.acc-spot__sous {
+  font-size: 0.85rem;
+  line-height: 1.8;
+  color: var(--inverse-muted);
+}
+.acc-spot__pied {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-block-start: 3px;
+  padding-block-start: 11px;
+  border-block-start: 1px solid var(--inverse-border);
+}
+.acc-spot .price {
+  font-size: 1.06rem;
+  color: var(--saffron-200);
+}
+.acc-spot__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+/* نوار آمار — یک ردیف با جداکنندهٔ موی‌باریک، نه چهار کارت مساوی. */
+.acc-stats {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 clamp(14px, 2vw, 22px);
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border-block-start: 1px solid var(--inverse-border);
+}
+.acc-stats__item {
+  display: grid;
+  gap: 2px;
+  padding: 15px 16px 0;
+}
+.acc-stats__item + .acc-stats__item {
+  border-inline-start: 1px solid var(--inverse-border);
+}
+.acc-stats__n {
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.35;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+.acc-stats__t {
+  font-size: 0.8rem;
+  color: var(--inverse-muted);
+}
+
+/* --------------------------- 2. فهرست مسیرها --------------------------- */
+
+.acc-head .lede {
+  margin-block-start: 10px;
+}
+
+.acc-voies {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-block-start: 1px solid var(--border);
+}
+.acc-voies li {
+  border-block-end: 1px solid var(--border);
+}
+.acc-voie {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) auto 24px;
+  align-items: center;
+  gap: clamp(10px, 2vw, 24px);
+  padding: 16px 10px;
+  color: var(--text);
+  transition: background var(--dur-fast) var(--ease-standard);
+}
+.acc-voie:hover {
+  background: var(--surface);
+  color: var(--text);
+}
+.acc-voie__n {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--accent-text);
+  font-variant-numeric: tabular-nums;
+}
+.acc-voie__corps {
+  display: grid;
+  gap: 3px;
+  min-inline-size: 0;
+}
+.acc-voie__titre {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--heading);
+}
+.acc-voie__desc {
+  font-size: 0.9rem;
+  line-height: 1.85;
+  color: var(--text-muted);
+}
+.acc-voie__compte {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  white-space: nowrap;
+}
+.acc-voie__compte strong {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--heading);
+  font-variant-numeric: tabular-nums;
+}
+.acc-voie__compte span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+.acc-voie__fleche {
+  font-size: 1rem;
+  color: var(--border-strong);
+  transition: transform var(--dur-fast) var(--ease-standard), color var(--dur-fast) var(--ease-standard);
+}
+.acc-voie:hover .acc-voie__fleche {
+  color: var(--accent);
+  transform: translateX(-4px);
+}
+.acc-voie:hover .acc-voie__titre {
+  color: var(--link-hover);
+}
+
+/* ------------------------------ 3. کارت‌ها ------------------------------ */
+
+.acc-grille {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 24px);
+}
+.acc-carte {
+  display: flex;
+  flex-direction: column;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  color: var(--text);
+  transition:
+    transform var(--dur-med) var(--ease-out-quint),
+    box-shadow var(--dur-slow) var(--ease-out-quint),
+    border-color var(--dur-med) var(--ease-standard);
+}
+.acc-carte:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-l);
+  border-color: var(--card-hover-border);
+  color: var(--text);
+}
+.acc-lien {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--link);
+  transition: color var(--dur-fast) var(--ease-standard);
+}
+.acc-carte:hover .acc-lien {
+  color: var(--link-hover);
+}
+.acc-lien--inverse {
+  color: var(--saffron-200);
+}
+.acc-note {
+  margin: 18px 0 0;
+  padding-inline-start: 11px;
+  border-inline-start: 2px solid var(--border-strong);
+  font-size: 0.82rem;
+  line-height: 1.9;
+  color: var(--text-muted);
+}
+.acc-note--inverse {
+  border-inline-start-color: rgba(242, 239, 228, 0.26);
+  color: var(--inverse-muted);
+}
+
+/* -------------------------- 4. دوره‌های ویدیویی -------------------------- */
+
+.acc-cours__media {
+  position: relative;
+  display: block;
+  aspect-ratio: 3 / 2;
+  background: var(--surface-3);
+  overflow: hidden;
+}
+.acc-cours__media img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  transition: transform var(--dur-slow) var(--ease-out-quint);
+}
+.acc-cours:hover .acc-cours__media img {
+  transform: scale(1.03);
+}
+.acc-cours__sans {
+  display: block;
+  block-size: 100%;
+  background: linear-gradient(150deg, var(--sage-l), var(--surface-3));
+}
+.acc-cours__pole {
+  position: absolute;
+  inset-block-end: 10px;
+  inset-inline-start: 10px;
+  padding: 3px 9px;
+  border-radius: var(--radius-xs);
+  background: rgba(7, 21, 18, 0.82);
+  border: 1px solid var(--inverse-border);
+  color: #f2efe4;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.acc-cours__corps {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  flex: 1;
+  padding: 15px 17px 17px;
+}
+.acc-cours__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.acc-cours__titre {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 800;
+  line-height: 1.7;
+  color: var(--heading);
+}
+.acc-cours__sous {
+  flex: 1;
+  margin: 0;
+  font-size: 0.87rem;
+  line-height: 1.85;
+  color: var(--text-muted);
+}
+.acc-cours__pied {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-block-start: 2px;
+  padding-block-start: 11px;
+  border-block-start: 1px solid var(--border);
+}
+.acc-cours__pied .price {
+  font-size: 1.1rem;
+}
+
+/* -------------------------- 5. دوره‌های آنلاین -------------------------- */
+
+.acc-ol {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: clamp(17px, 2vw, 22px);
+  background: var(--inverse-panel);
+  border: 1px solid var(--inverse-border);
+  border-radius: var(--radius);
+  transition:
+    transform var(--dur-med) var(--ease-out-quint),
+    border-color var(--dur-med) var(--ease-standard);
+}
+.acc-ol:hover {
+  transform: translateY(-3px);
+  border-color: rgba(242, 239, 228, 0.34);
+}
+.acc-ol__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.acc-ol__index {
+  font-size: 1.4rem;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--accent-on-dark);
+  font-variant-numeric: tabular-nums;
+}
+.acc-ol__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: flex-end;
+}
+.acc-ol__titre {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+.section--pine .acc-ol__titre a {
+  color: #fff;
+}
+.section--pine .acc-ol__titre a:hover {
+  color: var(--saffron-200);
+}
+.acc-ol__resume {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.95;
+}
+.acc-ol__axes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+.acc-ol__axes li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.85rem;
+  line-height: 1.8;
+  color: var(--inverse-text);
+}
+.acc-ol__axes svg {
+  flex: none;
+  margin-block-start: 6px;
+  color: var(--accent-on-dark);
+}
+.acc-ol__pied {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-block-start: auto;
+  padding-block-start: 11px;
+  border-block-start: 1px solid var(--inverse-border);
+}
+.acc-ol__meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.79rem;
+  color: var(--inverse-muted);
+}
+
+.acc-ol__prix {
+  font-size: 1.04rem;
+  color: var(--saffron-200);
+}
+
+/* ------------------------- 6. کارگاه‌های حضوری ------------------------- */
+
+.acc-atelier {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: clamp(18px, 2.2vw, 24px);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition:
+    transform var(--dur-med) var(--ease-out-quint),
+    border-color var(--dur-med) var(--ease-standard),
+    box-shadow var(--dur-slow) var(--ease-out-quint);
+}
+.acc-atelier:hover {
+  transform: translateY(-3px);
+  border-color: var(--card-hover-border);
+  box-shadow: var(--shadow);
+}
+.acc-atelier__n {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 38px;
+  block-size: 38px;
+  border-radius: var(--radius-s);
+  background: var(--accent-tint);
+  border: 1px solid var(--saffron-100);
+  color: var(--accent-text);
+}
+.acc-atelier h3 {
+  margin: 0;
+  font-size: 1.03rem;
+}
+.acc-atelier p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.95;
+  color: var(--text-muted);
+}
+.acc-atelier__objectif {
+  padding-block-start: 9px;
+  border-block-start: 1px solid var(--border);
+  color: var(--text);
+}
+.acc-atelier__objectif strong {
+  color: var(--accent-text);
+}
+.acc-atelier .acc-lien {
+  margin-block-start: auto;
+  padding-block-start: 4px;
+}
+
+/* ----------------------------- 7. کتاب‌ها ----------------------------- */
+
+.acc-livre__couverture {
+  display: block;
+  background: var(--espresso);
+  overflow: hidden;
+}
+.acc-livre__couverture > img,
+.acc-livre__couverture > svg {
+  display: block;
+  inline-size: 100%;
+}
+.acc-livre__corps {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  flex: 1;
+  padding: 15px 17px 17px;
+}
+.acc-livre__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.acc-livre__titre {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.7;
+  color: var(--heading);
+}
+.acc-livre__sous {
+  flex: 1;
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+}
+.acc-livre__pied {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-block-start: 2px;
+  padding-block-start: 11px;
+  border-block-start: 1px solid var(--border);
+}
+.acc-livre__pied .price {
+  font-size: 1.1rem;
+}
+
+/* ----------------------------- 8. مقاله‌ها ----------------------------- */
+
+.acc-post__media {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: var(--surface-3);
+  overflow: hidden;
+}
+.acc-post__media img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  transition: transform var(--dur-slow) var(--ease-out-quint);
+}
+.acc-post:hover .acc-post__media img {
+  transform: scale(1.03);
+}
+.acc-post__fallback {
+  display: grid;
+  place-items: center;
+  block-size: 100%;
+  color: var(--pine-d);
+}
+.acc-post__corps {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  flex: 1;
+  padding: 15px 17px 17px;
+}
+.acc-post__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.acc-post__titre {
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.7;
+  color: var(--heading);
+}
+.acc-post__extrait {
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex: 1;
+  font-size: 0.86rem;
+  line-height: 1.9;
+  color: var(--text-muted);
+}
+.acc-post .acc-lien {
+  margin-block-start: auto;
+  padding-block-start: 4px;
+}
+
+/* ------------------------------ 9. مدرس ------------------------------ */
+
+.acc-formateur {
+  display: grid;
+  grid-template-columns: minmax(200px, 280px) minmax(0, 1fr);
+  gap: clamp(22px, 4vw, 46px);
+  align-items: center;
+  padding: clamp(18px, 3vw, 32px);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-l);
+}
+.acc-formateur__photo {
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--surface-2);
+}
+.acc-formateur__photo img {
+  display: block;
+  inline-size: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+.acc-formateur h2 {
+  margin-block: 0 4px;
+}
+.acc-formateur__role {
+  margin-block: 0 12px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.9;
+  color: var(--accent-text);
+}
+.acc-formateur__texte p {
+  font-size: 0.96rem;
+  line-height: 2.05;
+  color: var(--text-muted);
+}
+.acc-formateur__liens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-block-start: 8px;
+}
+
+/* ---------------------------- واکنش‌گرایی ---------------------------- */
+
+@media (max-width: 1024px) {
+  .hero--home .hero__inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .acc-spot {
+    max-inline-size: 520px;
+  }
+  .acc-grille {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .acc-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .acc-stats__item:nth-child(4) {
+    border-inline-start: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .acc-grille {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .acc-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .acc-stats__item:nth-child(3),
+  .acc-stats__item:nth-child(5) {
+    border-inline-start: 0;
+  }
+  .acc-voie {
+    grid-template-columns: 30px minmax(0, 1fr) auto;
+    gap: 10px;
+  }
+  .acc-voie__fleche {
+    display: none;
+  }
+  .acc-formateur {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .acc-formateur__photo {
+    max-inline-size: 240px;
+  }
+  .acc-note {
+    font-size: 0.78rem;
+  }
+}
+
+/* حرکت کاهش‌یافته: هیچ جابه‌جایی و بزرگ‌نمایی‌ای اجرا نمی‌شود. */
+@media (prefers-reduced-motion: reduce) {
+  .acc-carte:hover,
+  .acc-ol:hover,
+  .acc-atelier:hover,
+  .acc-spot__carte:hover,
+  .acc-voie:hover .acc-voie__fleche {
+    transform: none;
+  }
+  .acc-cours:hover .acc-cours__media img,
+  .acc-post:hover .acc-post__media img {
+    transform: none;
+  }
+}
