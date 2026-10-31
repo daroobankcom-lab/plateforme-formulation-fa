@@ -59,7 +59,7 @@
 
 دربارهٔ نشانه در نام «*Citric/Lactic Acid, Sodium Hydroxide, TEA, AMP, Citrate* (انتها)»، **خانواده:** تنظیم pH؛ **نمونه:** —.
 
-دربارهٔ نشانه در نام «*EDTA, GLDA, Phytate, Gluconate*»، **خانواده:** کیلیت؛ **نمونه:** —.
+دربارهٔ نشانه در نام «*EDTA, GLDA, Phytate, Gluconate*»، **خانواده:** شلات؛ **نمونه:** —.
 
 دربارهٔ نشانه در نام «*Tocopherol, BHT, Ascorbyl Palmitate* (انتها)»، **خانواده:** آنتی‌اکسیدان فرمول؛ **نمونه:** —.
 

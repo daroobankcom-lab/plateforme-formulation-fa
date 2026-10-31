@@ -8,7 +8,7 @@ import BookCover from "@/components/BookCover";
 import Icon from "@/components/Icon";
 
 type CartLine = {
-  type: "book" | "course";
+  type: "book" | "course" | "formation";
   slug: string;
   quantity: number;
   titre: string;
@@ -109,7 +109,7 @@ export default function CartPage() {
                 <Link href="/books" className="btn btn--primary">
                   فروشگاه کتاب ←
                 </Link>
-                <Link href="/courses" className="btn btn--light">
+                <Link href="/video-cosmetic-formulation-courses" className="btn btn--light">
                   دوره‌های آموزشی ←
                 </Link>
               </div>
@@ -125,13 +125,13 @@ export default function CartPage() {
                         <BookCover titre={line.titre} auteur="" couleur={line.couleur} image={line.image} ratio="bandeau" />
                       ) : (
                         <div className="row-card__course">
-                          <Icon name="flask" size={30} />
+                          <Icon name={line.type === "formation" ? "broadcast" : "flask"} size={30} />
                         </div>
                       )}
                     </div>
                     <div className="card-body">
                       <span className="badge" style={{ alignSelf: "flex-start", marginBottom: 6 }}>
-                        {line.type === "book" ? "کتاب دیجیتال" : "دوره آموزشی"}
+                        {line.type === "book" ? "کتاب دیجیتال" : line.type === "formation" ? "دورهٔ آنلاین" : "دوره آموزشی"}
                       </span>
                       <strong style={{ fontSize: "1.05rem", display: "block", marginBottom: 4, lineHeight: 1.7 }}>{line.titre}</strong>
                       <span className="meta" style={{ display: "block", marginBottom: 10 }}>{line.sousTitre}</span>

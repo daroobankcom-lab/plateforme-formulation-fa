@@ -1,5 +1,12 @@
 // lib/catalog.ts — کاتالوگ دوره‌ها، کتاب‌ها، مقالات و پرسش‌ها
 import { ecrireJson, lireJson, slugifier } from "./store";
+import type { CategorieLivreId, NiveauLivre } from "./librairie";
+import { urlSlugLivre } from "./librairie";
+
+// Taxonomie, projections et recommandations vivent dans `lib/librairie.ts`
+// (module pur, importable côté client). On les ré-exporte ici pour que les
+// imports historiques `@/lib/catalog` continuent de fonctionner.
+export * from "./librairie";
 
 export type Cours = {
   /** Stable internal identifier used by purchases, videos and progress storage. */
@@ -41,6 +48,19 @@ export type Livre = {
   couverture: string | null;
   publie: boolean;
   maj: string;
+  /* --- Enrichissements éditoriaux (facultatifs : les anciens JSON restent valides) --- */
+  categorie?: CategorieLivreId;
+  niveau?: NiveauLivre;
+  /** Objectif pédagogique en une phrase. */
+  objectif?: string;
+  /** À qui l'ouvrage s'adresse (une à deux phrases). */
+  publicCible?: string;
+  /** Compétences acquises (3 à 5 puces courtes). */
+  competences?: string[];
+  /** Applications pratiques (2 à 3 puces courtes). */
+  applications?: string[];
+  /** Slugs de cours vidéo réellement présents dans courses.json. */
+  coursAssocies?: string[];
 };
 
 export type BlocArticle =
@@ -106,9 +126,6 @@ export function urlSlugCours(cours: Pick<Cours, "slug" | "urlSlug">): string {
   return cours.urlSlug || cours.slug;
 }
 
-export function urlSlugLivre(livre: Pick<Livre, "slug" | "urlSlug">): string {
-  return livre.urlSlug || livre.slug;
-}
 
 /** Résout le cours par son identifiant historique ou son slug public. */
 export function lireCoursParSlug(slug: string): Cours | null {

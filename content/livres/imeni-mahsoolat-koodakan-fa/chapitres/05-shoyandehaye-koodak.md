@@ -82,7 +82,7 @@ NMF را می‌برد و pH را بالا می‌برد. راهنمای ارو�
 | قوام‌دهنده | ویسکوزیته بدون نمک زیاد | Xanthan Gum، PEG-120 Methyl Glucose Dioleate، Sodium Chloride کم | ۰٫۲ تا ۲ |
 | تنظیم pH | ۵٫۵ تا ۶٫۵ | Citric Acid / Sodium Hydroxide | q.s. |
 | نگه‌دارنده | ISO 11930 | Sodium Benzoate ۰٫۳ + Potassium Sorbate ۰٫۱ (pH ≤ ۵٫۵) یا Benzyl Alcohol ۰٫۵ + Dehydroacetic Acid ۰٫۲ | ۰٫۴ تا ۰٫۸ |
-| کیلیت | پایداری، کف در آب سخت | Sodium Phytate یا Disodium EDTA | ۰٫۰۵ تا ۰٫۱ |
+| شلات | پایداری، کف در آب سخت | Sodium Phytate یا Disodium EDTA | ۰٫۰۵ تا ۰٫۱ |
 | **حذف‌شده‌ها** | — | عطر، رنگ، اسانس، SLS/SLES، MI، فرمالدئید، پروتئین‌های غذایی | ۰ |
 
 **غلظت کل سورفکتانت فعال ۶ تا ۱۲٪** (در برابر ۱۲ تا ۱۸٪ شامپوی بزرگ‌سال) و «سورفکتانت

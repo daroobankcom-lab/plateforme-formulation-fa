@@ -14,19 +14,19 @@ const COLS = [
     titre: "آموزش",
     liens: [
       { href: "/", label: "صفحه اصلی" },
-      { href: "/courses", label: "۳۱ دوره ویدیویی" },
-      { href: "/in-person", label: "آموزش حضوری" },
-      { href: "/distance-learning", label: "آموزش آنلاین زنده" },
+      { href: "/video-cosmetic-formulation-courses", label: "۳۱ دوره ویدیویی" },
+      { href: "/in-person-cosmetic-formulation-workshops", label: "آموزش حضوری" },
+      { href: "/online-cosmetic-formulation-courses", label: "دوره‌های آنلاین" },
       { href: "/books", label: "کتاب‌های دیجیتال" },
     ],
   },
   {
     titre: "دوره‌های پرطرفدار",
     liens: [
-      { href: "/courses/pre-formulation-and-product-design", label: "پیش‌فرمولاسیون و طراحی محصول" },
-      { href: "/courses/emulsion-formulation-and-texture", label: "امولسیون‌های O/W و W/O" },
-      { href: "/courses/humectants-and-skin-hydration", label: "هومکتانت‌ها و آبرسانی پوست" },
-      { href: "/courses/emollients-esters-and-spreadability", label: "امولینت‌ها و روغن‌های گیاهی" },
+      { href: "/video-cosmetic-formulation-courses/pre-formulation-and-product-design", label: "پیش‌فرمولاسیون و طراحی محصول" },
+      { href: "/video-cosmetic-formulation-courses/emulsion-formulation-and-texture", label: "امولسیون‌های O/W و W/O" },
+      { href: "/video-cosmetic-formulation-courses/humectants-and-skin-hydration", label: "هومکتانت‌ها و آبرسانی پوست" },
+      { href: "/video-cosmetic-formulation-courses/emollients-esters-and-spreadability", label: "امولینت‌ها و روغن‌های گیاهی" },
     ],
   },
   {

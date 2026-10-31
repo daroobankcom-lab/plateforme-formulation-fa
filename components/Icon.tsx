@@ -69,6 +69,12 @@ const ICONS: Record<string, React.ReactNode> = {
   "message-circle": (
     <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
   ),
+  search: (
+    <>
+      <circle cx="11" cy="11" r="7" />
+      <path d="m20 20-3.5-3.5" />
+    </>
+  ),
   cart: (
     <>
       <circle cx="8" cy="21" r="1" />

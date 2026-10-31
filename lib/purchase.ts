@@ -2,12 +2,14 @@
 // قیمت همیشه سمت سرور از کاتالوگ خوانده می‌شود — هرگز از مرورگر.
 import { lireJson, modifierJson } from "./store";
 import { lireCoursParSlug, lireLivre, type Cours, type Livre } from "./catalog";
+import { trouverFormation } from "./formations-en-ligne";
+import type { TypeProduit } from "./cart";
 
 export type Achat = {
   id: string;
   ref: string;
   email: string;
-  type: "book" | "course";
+  type: TypeProduit;
   slug: string;
   titre: string;
   montant: number;
@@ -29,12 +31,12 @@ export function achatsDe(email: string): Achat[] {
     .sort((a, b) => (a.createdAt < b.createdAt ? 1 : -1));
 }
 
-export function possede(email: string, type: "book" | "course", slug: string): boolean {
+export function possede(email: string, type: TypeProduit, slug: string): boolean {
   return achatsDe(email).some((a) => a.type === type && a.slug === slug);
 }
 
 /** خرید را ثبت می‌کند؛ اگر قبلاً خریداری شده باشد همان رکورد قبلی برمی‌گردد. */
-export function enregistrerAchat(email: string, type: "book" | "course", slug: string): Achat | null {
+export function enregistrerAchat(email: string, type: TypeProduit, slug: string): Achat | null {
   const cible = email.trim().toLowerCase();
 
   // Prix et titre sont résolus AVANT l'écriture, depuis le catalogue :
@@ -46,6 +48,11 @@ export function enregistrerAchat(email: string, type: "book" | "course", slug: s
     if (!livre || !livre.publie) return null;
     titre = livre.titre;
     montant = livre.prix;
+  } else if (type === "formation") {
+    const formation = trouverFormation(slug);
+    if (!formation) return null;
+    titre = formation.titre;
+    montant = formation.prix;
   } else {
     const cours = lireCoursParSlug(slug);
     if (!cours) return null;
@@ -94,10 +101,11 @@ export function statistiques() {
     ca: payes.reduce((s, a) => s + (a.montant || 0), 0),
     livres: payes.filter((a) => a.type === "book").length,
     cours: payes.filter((a) => a.type === "course").length,
+    formations: payes.filter((a) => a.type === "formation").length,
   };
 }
 
-export function ventesParSlug(type: "book" | "course"): Record<string, number> {
+export function ventesParSlug(type: TypeProduit): Record<string, number> {
   const comptes: Record<string, number> = {};
   for (const a of lireAchats()) {
     if (a.statut !== "paye" || a.type !== type) continue;

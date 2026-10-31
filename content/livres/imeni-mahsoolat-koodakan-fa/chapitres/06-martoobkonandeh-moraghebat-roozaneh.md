@@ -71,7 +71,7 @@ Salam 2015). اما:
 | | Glycerin | ۳ تا ۵ | هیومکتانت |
 | | Panthenol | ۰٫۵ تا ۱ | هیومکتانت، آرام‌بخش حسی |
 | | Xanthan Gum یا Sclerotium Gum | ۰٫۲ تا ۰٫۳ | پایدارکننده |
-| | Sodium Phytate | ۰٫۰۵ | کیلیت |
+| | Sodium Phytate | ۰٫۰۵ | شلات |
 | روغنی | Caprylic/Capric Triglyceride | ۵ تا ۸ | امولینت سبک |
 | | Helianthus Annuus Seed Oil | ۳ تا ۵ | لینولئیک |
 | | Butyrospermum Parkii Butter | ۲ تا ۳ | کره |

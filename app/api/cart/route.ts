@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getCart, addToCart, removeFromCart, clearCart, computeCartLines, createCart } from "@/lib/cart";
+import { getCart, addToCart, removeFromCart, clearCart, computeCartLines, createCart, type TypeProduit } from "@/lib/cart";
 import { appliquerLimiteGlobale, lireCorpsJson, enTetesPrives } from "@/lib/http";
 import { ipClient, tentative } from "@/lib/rate-limit";
 
@@ -41,7 +41,10 @@ export async function POST(req: NextRequest) {
   if (!corps.ok) return corps.reponse;
   const body = (corps.valeur ?? {}) as Record<string, unknown>;
 
-  const type = body?.type === "book" || body?.type === "course" ? body.type : null;
+  const type: TypeProduit | null =
+    body?.type === "book" || body?.type === "course" || body?.type === "formation"
+      ? body.type
+      : null;
   const slug = typeof body?.slug === "string" ? body.slug.trim() : "";
 
   if (!type || !slug) {
@@ -94,7 +97,10 @@ export async function DELETE(req: NextRequest) {
   if (!corps.ok) return corps.reponse;
   const body = (corps.valeur ?? {}) as Record<string, unknown>;
 
-  const type = body?.type === "book" || body?.type === "course" ? body.type : null;
+  const type: TypeProduit | null =
+    body?.type === "book" || body?.type === "course" || body?.type === "formation"
+      ? body.type
+      : null;
   const slug = typeof body?.slug === "string" ? body.slug.trim() : "";
 
   const updated = type && slug ? removeFromCart(cartId, type, slug) : clearCart(cartId);

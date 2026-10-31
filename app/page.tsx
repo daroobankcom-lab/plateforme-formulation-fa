@@ -74,12 +74,12 @@ export default function HomePage() {
               برای کلاس آنلاین زنده یا کارگاه حضوری، زمان و شرایط هر نوبت را پیش از ثبت‌نام تأیید کنید.
             </p>
             <div className="hero-actions">
-              <Link href="/courses" className="btn btn--gold btn--lg">
+              <Link href="/video-cosmetic-formulation-courses" className="btn btn--gold btn--lg">
                 <Icon name="circle-play" size={19} />
                 {num(tousLesCours.length)} دوره ویدیویی
               </Link>
-              <Link href="/in-person" className="btn--outline-light">اطلاع از کارگاه حضوری</Link>
-              <Link href="/distance-learning" className="btn--outline-light">درخواست برنامه کلاس آنلاین</Link>
+              <Link href="/in-person-cosmetic-formulation-workshops" className="btn--outline-light">اطلاع از کارگاه حضوری</Link>
+              <Link href="/online-cosmetic-formulation-courses" className="btn--outline-light">دوره‌های آنلاین فرمولاسیون</Link>
             </div>
           </div>
 
@@ -132,7 +132,7 @@ export default function HomePage() {
                 دوره‌های ویدیویی را بر اساس موضوع، سطح، سرفصل و مدتِ درج‌شده در صفحه هر دوره مقایسه کنید.
               </p>
             </div>
-            <Link href="/courses" className="link-more">
+            <Link href="/video-cosmetic-formulation-courses" className="link-more">
               مشاهده همه ۳۱ دوره
               <span aria-hidden="true">←</span>
             </Link>
@@ -140,7 +140,7 @@ export default function HomePage() {
 
           <div className="grid grid--3 grid--loose">
             {cours.map((c) => (
-              <Link key={c.slug} href={"/courses/" + urlSlugCours(c)} className="card" style={{ textDecoration: "none", color: "inherit" }}>
+              <Link key={c.slug} href={"/video-cosmetic-formulation-courses/" + urlSlugCours(c)} className="card" style={{ textDecoration: "none", color: "inherit" }}>
                 <div className="card-media" style={{ height: 148, background: teinteFond(c.couleur) }}>
                   <span className="card-media__icon" aria-hidden="true">
                     <Icon name="flask" size={34} />
@@ -309,7 +309,7 @@ export default function HomePage() {
               <p>دوره‌های موجود و اطلاعات هرکدام را بررسی کنید؛ برای پرسش درباره انتخاب دوره با ما تماس بگیرید.</p>
             </div>
             <div className="cta-actions">
-              <Link href="/courses" className="btn btn--gold btn--lg">
+              <Link href="/video-cosmetic-formulation-courses" className="btn btn--gold btn--lg">
                 مشاهده دوره‌ها
               </Link>
               <Link href="/contact" className="btn--outline-light">

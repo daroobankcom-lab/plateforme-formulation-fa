@@ -36,7 +36,7 @@ export default function NotFound() {
             <Link href="/" className="btn btn--gold">
               بازگشت به صفحه اصلی
             </Link>
-            <Link href="/courses" className="btn--outline-light">
+            <Link href="/video-cosmetic-formulation-courses" className="btn--outline-light">
               مشاهده دوره‌ها
             </Link>
             <Link href="/blog" className="btn--outline-light">

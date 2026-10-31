@@ -449,7 +449,7 @@ await test("JSON-LD : échappement anti-XSS (skill dompurify)", async () => {
   // « </script> », la balise serait fermée prématurément : XSS persistante.
   // On vérifie sur les pages réellement servies que le bloc ne contient
   // aucun « < » littéral et qu'il reste un JSON valide.
-  const pages = ["/", "/blog/why-cream-separates", "/books/aloe-vera-in-cosmetics", "/books", "/courses", "/blog"];
+  const pages = ["/", "/blog/why-cream-separates", "/books/aloe-vera-in-cosmetics", "/books", "/video-cosmetic-formulation-courses", "/blog"];
   let verifiees = 0;
 
   for (const chemin of pages) {
@@ -542,9 +542,10 @@ console.log("\n[7] Disponibilité");
 
 await test("Toutes les pages publiques répondent 200", async () => {
   const pages = [
-    "/", "/courses", "/books", "/blog", "/faq", "/about", "/contact",
-    "/login", "/register", "/cart", "/account", "/in-person",
-    "/distance-learning", "/terms", "/privacy", "/sitemap.xml", "/robots.txt",
+    "/", "/video-cosmetic-formulation-courses", "/books", "/blog", "/faq", "/about", "/contact",
+    "/login", "/register", "/cart", "/account",
+    "/in-person-cosmetic-formulation-workshops",
+    "/online-cosmetic-formulation-courses", "/terms", "/privacy", "/sitemap.xml", "/robots.txt",
   ];
   const mauvaises = [];
   for (const p of pages) {

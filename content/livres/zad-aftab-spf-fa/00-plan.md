@@ -210,7 +210,7 @@ supérieur à ۱۰ % sera documenté dans `NOTES.md`.
   réactions avec d'autres filtres, perte de densité optique, décoloration et odeur.
 - ۵-۲ محافظت متقابل فیلترها : mécanismes de désactivation (transfert d'énergie, piégeage de
   radicaux), exemples documentés, contre-exemples.
-- ۵-۳ آنتی‌اکسیدان‌ها و کیلیت‌کننده‌ها : ce qu'ils font réellement dans une formule solaire,
+- ۵-۳ آنتی‌اکسیدان‌ها و شلات‌کننده‌ها : ce qu'ils font réellement dans une formule solaire,
   ce qu'ils ne remplacent pas (un filtre).
 - ۵-۴ راهکارهای تقویت : polymères filmogènes, sphères, silice, amidon modifié, poudres ;
   distinction entre effet mesuré et argument commercial ; cas d'un booster revendiqué par un

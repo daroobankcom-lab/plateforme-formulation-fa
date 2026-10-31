@@ -4,6 +4,7 @@ import { sansSecret, trouverCompte } from "@/lib/users";
 import { achatsDe } from "@/lib/purchase";
 import { lireCoursParSlug, lireLivre, urlSlugCours, urlSlugLivre } from "@/lib/catalog";
 import { toman, dateFa } from "@/lib/store";
+import { trouverFormation } from "@/lib/formations-en-ligne";
 import { enTetesPrives } from "@/lib/http";
 
 export const dynamic = "force-dynamic";
@@ -19,6 +20,7 @@ export async function GET(req: NextRequest) {
   const achats = achatsDe(email);
   const books = [];
   const courses = [];
+  const formations = [];
   for (const a of achats) {
     if (a.type === "book") {
       const livre = lireLivre(a.slug);
@@ -36,6 +38,20 @@ export async function GET(req: NextRequest) {
         couleur: livre.couleur,
         couverture: livre.couverture,
         telechargeable: Boolean(livre.fichier),
+      });
+    } else if (a.type === "formation") {
+      const formation = trouverFormation(a.slug);
+      if (!formation) continue;
+      formations.push({
+        ref: a.ref,
+        date: dateFa(a.createdAt),
+        titre: formation.titre,
+        sousTitre: formation.sousTitre,
+        slug: formation.slug,
+        niveau: formation.niveau,
+        seances: formation.seances,
+        dureeHeures: formation.dureeHeures,
+        montant: toman(a.montant),
       });
     } else {
       const cours = lireCoursParSlug(a.slug);
@@ -56,5 +72,5 @@ export async function GET(req: NextRequest) {
     }
   }
 
-  return NextResponse.json({ user: sansSecret(compte), books, courses }, { headers: enTetesPrives() });
+  return NextResponse.json({ user: sansSecret(compte), books, courses, formations }, { headers: enTetesPrives() });
 }

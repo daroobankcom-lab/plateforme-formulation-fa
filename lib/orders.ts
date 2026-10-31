@@ -9,10 +9,10 @@
 //    commande ne peut plus produire deux références identiques.
 import crypto from "node:crypto";
 import { lireJson, modifierJson } from "./store";
-import type { CartLine } from "./cart";
+import type { CartLine, TypeProduit } from "./cart";
 
 export type OrderLine = {
-  type: "book" | "course";
+  type: TypeProduit;
   slug: string;
   titre: string;
   sousTitre: string;

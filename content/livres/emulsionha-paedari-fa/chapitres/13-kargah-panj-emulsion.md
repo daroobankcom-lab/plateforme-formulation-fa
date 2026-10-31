@@ -39,7 +39,7 @@ pH هدف، نگه‌دارنده و برنامهٔ پایداری. درصدها
 |---|---|---|---|
 | آبی | *Aqua* | تا ۱۰۰ | |
 | آبی | *Glycerin* | ۴ | هومکتانت |
-| آبی | *Disodium EDTA* | ۰٫۱ | کیلیت‌کننده |
+| آبی | *Disodium EDTA* | ۰٫۱ | شلات‌کننده |
 | آبی | *Acrylates/C10-30 Alkyl Acrylate Crosspolymer* | ۰٫۳ | امولسیفایر-قوام‌دهندهٔ پلیمری |
 | روغنی | *Caprylic/Capric Triglyceride* | ۵ | HLB مورد نیاز ≈ ۵ |
 | روغنی | *Isopropyl Myristate* | ۳ | HLB مورد نیاز ≈ ۱۱٫۵ |
