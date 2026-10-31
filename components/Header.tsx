@@ -14,8 +14,10 @@ import { usePathname } from "next/navigation";
 import CartIcon from "./CartIcon";
 import Icon from "./Icon";
 
+/* «خانه» از فهرست برداشته شده است: نشان (لوگو) تنها راه بازگشت به صفحهٔ
+   اصلی است. همین آرایه در منوی دسکتاپ و منوی موبایل رندر می‌شود، پس هر دو
+   فهرست با هم هم‌خوان می‌مانند. */
 const LIENS = [
-  { href: "/", label: "خانه" },
   { href: "/video-cosmetic-formulation-courses", label: "ویدیویی" },
   { href: "/in-person-cosmetic-formulation-workshops", label: "حضوری" },
   { href: "/online-cosmetic-formulation-courses", label: "آنلاین" },
