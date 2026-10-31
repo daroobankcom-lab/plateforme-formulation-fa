@@ -708,7 +708,44 @@ a.card:hover {
   display: block;
 }
 .article-figure img[src$=".svg"] { object-fit: contain; background: var(--bg-raised); }
-.article-figure--cover { margin-block: -34px 34px; border-radius: var(--radius-l); }
+
+/* ------------------- Visuel principal de l'article (en-tête) -------------------
+   Placé dans l'en-tête sombre, juste sous le bloc de titre : grand cadre arrondi,
+   léger flou (2 px) qui garde l'image reconnaissable, et dégradé bas très discret
+   pour rattacher le visuel au fond de l'en-tête. */
+.article-hero {
+  position: relative;
+  margin: clamp(24px, 3.4vw, 34px) 0 0;
+  border-radius: var(--radius-l);
+  overflow: hidden;
+  background: var(--forest-800);
+  border: 1px solid rgba(242, 239, 228, 0.14);
+  box-shadow: 0 22px 50px -32px rgba(0, 0, 0, 0.72);
+  isolation: isolate;
+}
+.article-hero img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 16 / 8.2;
+  max-block-size: clamp(220px, 46vw, 430px);
+  object-fit: cover;
+  /* Flou doux + très léger agrandissement pour éviter les bords délavés. */
+  filter: blur(3px) saturate(1.04);
+  transform: scale(1.025);
+}
+.article-hero::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  block-size: 42%;
+  background: linear-gradient(to top, rgba(7, 21, 18, 0.3), rgba(7, 21, 18, 0));
+  pointer-events: none;
+}
+@media (max-width: 640px) {
+  .article-hero { margin-block-start: 20px; border-radius: var(--radius); }
+  .article-hero img { aspect-ratio: 16 / 10; filter: blur(2px) saturate(1.04); }
+}
 .article-figure figcaption {
   padding: 12px 18px;
   font-size: 0.87rem;
