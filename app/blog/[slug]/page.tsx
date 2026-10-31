@@ -96,24 +96,26 @@ export default async function ArticlePage({ params }: Props) {
           <p className="article-byline">
             {article.auteur} <span aria-hidden="true">·</span> {dateFa(article.date)}
           </p>
+
+          {/* Visuel principal : dans l'en-tête, immédiatement sous le titre H1,
+              avec un flou léger qui conserve la lisibilité de l'image. */}
+          {article.image && (
+            <figure className="article-hero">
+              <img
+                src={article.image}
+                alt={article.titre}
+                width={1100}
+                height={619}
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
+              />
+            </figure>
+          )}
         </div>
       </header>
 
       <article className="container article-content">
-        {article.image && (
-          <figure className="article-figure article-figure--cover">
-            <img
-              src={article.image}
-              alt={article.titre}
-              width={880}
-              height={495}
-              loading="eager"
-              fetchPriority="high"
-              decoding="async"
-            />
-          </figure>
-        )}
-
         <div className="prose" style={{ maxWidth: "none", marginInline: "auto" }}>
           {article.blocs.map((b, i) => {
             if (b.t === "h2")
