@@ -205,6 +205,20 @@ html {
   scroll-behavior: smooth;
   /* Les ancres ne se cachent pas sous l'en-tête collant. */
   scroll-padding-block-start: calc(var(--header-h) + 16px);
+
+  /* Garantie : la page ne peut jamais défiler horizontalement, quel que soit
+     l'appareil. `clip` (et non `hidden`) ne crée pas de conteneur de
+     défilement : l'en-tête collant, `scroll-behavior` et les zones à
+     défilement interne (`.table-wrap`, `.adm-nav`) continuent de marcher. */
+  overflow-x: clip;
+  /* iOS : empêche l'inflation de texte (paysage) qui élargit le contenu. */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Navigateurs sans `overflow: clip` : repli classique. */
+@supports not (overflow: clip) {
+  html { overflow-x: hidden; }
 }
 
 html, body {
@@ -251,6 +265,7 @@ a {
 a:hover { color: var(--link-hover); }
 
 img { max-width: 100%; height: auto; }
+iframe, video, canvas { max-inline-size: 100%; }
 
 ::selection { background: var(--saffron-200); color: var(--text); }
 
@@ -1286,7 +1301,15 @@ a.card:hover {
   align-items: flex-end;
   gap: 24px;
   flex-wrap: wrap;
+  /* Un enfant flex refuse par défaut de descendre sous sa largeur mini. */
+  min-inline-size: 0;
 }
+.page-hero__row > *,
+.section-head > *,
+.ct-echange__grille > *,
+.ct-form__pied > *,
+.ct-carte__pied > *,
+.ct-canal__lignes li > * { min-inline-size: 0; }
 
 /* Titre de section avec lien latéral. */
 .section-head {
@@ -1951,9 +1974,15 @@ a.card:hover {
   .nav-actions { gap: 6px; }
 }
 
+/* 320 px (iPhone SE 1re génération) : en-tête mesuré à 323 px pour 292 px
+   utiles — on resserre boutons, pastille et gouttières (271 px requis). */
 @media (max-width: 360px) {
   .container { padding-inline: 14px; }
   .btn--sm { padding-inline: 10px; }
+  .nav-actions { gap: 4px; }
+  .nav-actions .btn--sm { padding-inline: 8px; font-size: 0.8rem; }
+  .header-row { gap: 8px; }
+  .brand__mark { inline-size: 38px; block-size: 38px; font-size: 1.1rem; }
 }
 
 /* Très petit écran : rien ne déborde à 320 px (better-interface). */
