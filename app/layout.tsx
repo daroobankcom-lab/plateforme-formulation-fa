@@ -56,7 +56,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           رفتن به محتوای اصلی
         </a>
         <Header />
-        <div id="main">{children}</div>
+        {/* tabIndex={-1} : le lien d'évitement déplace réellement le focus ici,
+            au lieu de le laisser sur le lien (qui restait alors affiché). */}
+        <div id="main" tabIndex={-1}>
+          {children}
+        </div>
         <Footer />
       </body>
     </html>

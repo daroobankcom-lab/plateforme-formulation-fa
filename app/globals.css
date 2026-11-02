@@ -364,15 +364,26 @@ img { max-width: 100%; height: auto; }
   align-items: center;
   gap: 18px;
   min-block-size: var(--header-h);
+  /* Sans cela, la rangée imposait sa largeur mini au document : en RTL le
+     débordement part vers la gauche et crée une barre horizontale. */
+  min-inline-size: 0;
 }
 
+/*
+  Marque et actions : la marque est le seul élément compressible (elle se
+  tronque proprement), les actions gardent leur taille. C'est ce qui garantit
+  l'absence de débordement de 320 px à 1120 px, quel que soit le texte.
+*/
 .brand {
   display: flex;
   align-items: center;
   gap: 11px;
   text-decoration: none;
-  flex: none;
+  flex: 0 1 auto;
+  min-inline-size: 0;
+  overflow: hidden;
 }
+.brand > span:last-child { min-inline-size: 0; }
 .brand__mark {
   inline-size: 42px;
   block-size: 42px;
@@ -391,6 +402,9 @@ img { max-width: 100%; height: auto; }
   font-size: 1.08rem;
   font-weight: 800;
   line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .brand__tag {
   display: block;
@@ -398,6 +412,9 @@ img { max-width: 100%; height: auto; }
   font-size: 0.7rem;
   font-weight: 500;
   line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .nav-desktop {
@@ -405,6 +422,7 @@ img { max-width: 100%; height: auto; }
   align-items: center;
   gap: 3px;
   margin-inline-start: 10px;
+  min-inline-size: 0;
 }
 .nav-link {
   position: relative;
@@ -766,6 +784,8 @@ a.card:hover {
 }
 .article-cta {
   display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
   justify-content: space-between;
   align-items: flex-start;
   gap: 26px;
@@ -1808,6 +1828,10 @@ a.card:hover {
   transform: translateY(0);
 }
 
+/* Le lien d'évitement déplace le focus sur <div id="main"> : pas de contour
+   autour de toute la page (le focus reste annoncé aux lecteurs d'écran). */
+#main:focus { outline: none; }
+
 /* Focus visible global (WCAG 2.4.7). */
 :focus-visible {
   outline: 2px solid var(--focus-ring);
@@ -1847,9 +1871,15 @@ a.card:hover {
 
 /* ----------------------------- Responsive ----------------------------- */
 
-@media (max-width: 1040px) {
+/* 1120 px : en dessous, marque + 7 liens + actions + burger dépassaient la
+   largeur disponible (~1047 px de contenu pour ~989 px utiles) — c'était la
+   cause de la barre horizontale sur tablette. */
+@media (max-width: 1120px) {
   .nav-desktop { display: none; }
   .nav-burger { display: inline-grid; place-items: center; }
+}
+
+@media (max-width: 1040px) {
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .hero__inner { grid-template-columns: 1fr; }
   .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1893,6 +1923,10 @@ a.card:hover {
   .admin-inline-form { align-items: stretch; flex-direction: column; }
   .container { padding-inline: 18px; }
   .footer-grid { grid-template-columns: 1fr; gap: 30px; padding-block: 44px 30px; }
+  /* `span 2` dans une grille à une colonne créait une colonne implicite. */
+  .footer-brand { grid-column: 1 / -1; }
+  /* Accolade de marque : allégée sur téléphone (la marque reste lisible). */
+  .brand__tag { display: none; }
   .hero-stats { grid-template-columns: 1fr 1fr; }
   .strip__grid { grid-template-columns: 1fr; }
   .strip__cell { border-inline-start: 0; border-block-end: 1px solid var(--border); }
@@ -1904,6 +1938,23 @@ a.card:hover {
   .btn { max-inline-size: 100%; }
   .price--lg { font-size: 1.6rem; }
   .spec-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* Téléphones : la marque passe en pastille seule (le nom complet reste dans
+   le pied de page), puis les interlignes se resserrent — de sorte que marque +
+   panier + deux boutons + burger tiennent dès 320 px. */
+@media (max-width: 520px) {
+  .brand__name { display: none; }
+}
+
+@media (max-width: 420px) {
+  .header-row { gap: 10px; }
+  .nav-actions { gap: 6px; }
+}
+
+@media (max-width: 360px) {
+  .container { padding-inline: 14px; }
+  .btn--sm { padding-inline: 10px; }
 }
 
 /* Très petit écran : rien ne déborde à 320 px (better-interface). */
@@ -3108,7 +3159,7 @@ a.card:hover {
 
 .ct-canaux {
   display: grid;
-  grid-template-columns: 1.15fr 1fr 1fr;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) minmax(0, 1fr);
   gap: clamp(14px, 2vw, 20px);
 }
 .ct-canal {
