@@ -23,6 +23,13 @@ export const metadata = {
 /** Retire le préfixe « قطب ۱ — » : on n'affiche que le domaine. */
 const domaine = (pole: string) => pole.replace(/^قطب [۰-۹0-9]+ — /, "");
 
+/** Numéro d'ordre du pôle, utilisé pour trier l'index du bandeau d'accueil. */
+const rangPole = (pole: string) => {
+  const trouve = pole.match(/^قطب ([۰-۹0-9]+)/);
+  if (!trouve) return 99;
+  return Number(trouve[1].replace(/[۰-۹]/g, (chiffre) => String("۰۱۲۳۴۵۶۷۸۹".indexOf(chiffre))));
+};
+
 export default function HomePage() {
   /* ---------------------------------------------------------------------- */
   /* Source unique : les mêmes fichiers que les pages de section.            */
@@ -35,17 +42,19 @@ export default function HomePage() {
   const formations = FORMATIONS_EN_LIGNE;
   const faq = lireFaq().slice(0, 4);
 
+  /* Index des pôles pédagogiques : dérivé de `courses.json`, jamais saisi ici.
+     Aucun cours n'est mis en avant — seulement la répartition par domaine, qui
+     se met à jour dès qu'une formation est ajoutée ou change de pôle. */
+  const poles = Array.from(
+    cours.reduce((compte, c) => compte.set(c.pole, (compte.get(c.pole) ?? 0) + 1), new Map<string, number>())
+  )
+    .map(([nom, compte]) => ({ nom: domaine(nom), rang: rangPole(nom), compte }))
+    .sort((a, b) => a.rang - b.rang);
+
   /* Rotation : une graine par requête, puis un décalage par section pour que
      deux blocs ne tirent pas les mêmes éléments. */
   const graine = graineRequete();
-  const vedette = selection(cours, 1, graine + 1)[0] as (typeof cours)[number] | undefined;
-  const visuelVedette = vedette ? visuelCours(urlSlugCours(vedette)) : null;
-  const coursChoisis = selection(
-    cours.filter((c) => c.slug !== vedette?.slug),
-    3,
-    graine + 2,
-    (c) => c.pole
-  );
+  const coursChoisis = selection(cours, 3, graine + 2, (c) => c.pole);
   const formationsChoisies = selection(formations, 3, graine + 3, (f) => f.famille);
   const ateliersChoisis = selection(ATELIERS, 3, graine + 4);
   const livresChoisis = selection(livres, 3, graine + 5, (l) => l.categorie ?? "—");
@@ -165,57 +174,33 @@ export default function HomePage() {
             </div>
           </div>
 
-          {vedette ? (
-            <aside className="acc-spot">
-              <div className="acc-spot__tete">
-                <span className="acc-spot__label">دورهٔ منتخب</span>
-                <span className="acc-spot__hint">در هر بازدید، یک دوره از میان {num(cours.length)} دوره</span>
-              </div>
+          <aside className="acc-poles" aria-labelledby="acc-poles-titre">
+            <div className="acc-poles__tete">
+              <p className="acc-poles__label" id="acc-poles-titre">
+                قطب‌های آموزشی
+              </p>
+              <span className="acc-poles__total">
+                {num(poles.length)} قطب · {num(cours.length)} دوره
+              </span>
+            </div>
 
-              <Link
-                href={`/video-cosmetic-formulation-courses/${urlSlugCours(vedette)}`}
-                className="acc-spot__carte"
-              >
-                <span className="acc-spot__media">
-                  {visuelVedette ? (
-                    <picture>
-                      <source srcSet={visuelVedette.src} type="image/webp" />
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        src={srcRepli(visuelVedette.src)}
-                        alt={visuelVedette.alt}
-                        width={1200}
-                        height={800}
-                        loading="eager"
-                        decoding="async"
-                      />
-                    </picture>
-                  ) : (
-                    <span className="acc-spot__sans" aria-hidden="true" />
-                  )}
-                  <span className="acc-spot__pole">{domaine(vedette.pole)}</span>
-                </span>
+            <ol className="acc-poles__liste">
+              {poles.map((pole) => (
+                <li className="acc-poles__ligne" key={pole.nom}>
+                  <span className="acc-poles__n" aria-hidden="true">
+                    {num(pole.rang).padStart(2, "۰")}
+                  </span>
+                  <span className="acc-poles__nom">{pole.nom}</span>
+                  <span className="acc-poles__compte">{num(pole.compte)} دوره</span>
+                </li>
+              ))}
+            </ol>
 
-                <span className="acc-spot__corps">
-                  <span className="acc-spot__meta">
-                    <span className="badge badge--inverse">{vedette.niveau}</span>
-                    <span>
-                      {num(vedette.seances)} بخش · {num(vedette.dureeHeures)} ساعت
-                    </span>
-                  </span>
-                  <span className="acc-spot__titre">{vedette.titre}</span>
-                  <span className="acc-spot__sous">{vedette.sousTitre}</span>
-                  <span className="acc-spot__pied">
-                    <span className="price">{toman(vedette.prix)}</span>
-                    <span className="acc-spot__cta">
-                      برنامه و سرفصل
-                      <span aria-hidden="true">←</span>
-                    </span>
-                  </span>
-                </span>
-              </Link>
-            </aside>
-          ) : null}
+            <Link href="/video-cosmetic-formulation-courses#vc-poles" className="acc-poles__lien">
+              چرا این تقسیم‌بندی؟
+              <span aria-hidden="true">←</span>
+            </Link>
+          </aside>
         </div>
 
         <div className="container">

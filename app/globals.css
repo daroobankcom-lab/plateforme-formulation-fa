@@ -2354,129 +2354,96 @@ a.card:hover {
   margin-block-end: 26px;
 }
 
-/* دورهٔ منتخب — کارت روی زمینهٔ تیره، تصویر واقعی همان دوره. */
-.acc-spot {
-  display: grid;
-  gap: 10px;
+/* ایندکس قطب‌ها — پنل تحریریه‌ای ستون راست هدر.
+   فقط تقسیم‌بندی آموزشی را نشان می‌دهد؛ هیچ دوره، تصویر یا قیمتی در آن نیست. */
+.acc-poles {
+  display: flex;
+  flex-direction: column;
   min-inline-size: 0;
+  background: var(--inverse-panel);
+  border: 1px solid var(--inverse-border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 24px 48px -32px rgba(0, 0, 0, 0.75);
 }
-.acc-spot__tete {
+.acc-poles__tete {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: baseline;
   gap: 8px;
-  font-size: 0.78rem;
-  color: var(--inverse-muted);
+  padding: 15px 18px 13px;
+  border-block-end: 1px solid var(--inverse-border);
 }
-.acc-spot__label {
+.acc-poles__label {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  margin: 0;
+  font-size: 0.8rem;
   font-weight: 800;
   color: var(--accent-on-dark);
 }
-.acc-spot__label::before {
+.acc-poles__label::before {
   content: "";
   inline-size: 18px;
   block-size: 2px;
   background: var(--accent-on-dark);
   border-radius: 2px;
 }
-.acc-spot__carte {
-  display: block;
-  background: var(--inverse-panel);
-  border: 1px solid var(--inverse-border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  color: var(--inverse-text);
-  box-shadow: 0 24px 48px -32px rgba(0, 0, 0, 0.75);
-  transition:
-    transform var(--dur-med) var(--ease-out-quint),
-    border-color var(--dur-med) var(--ease-standard),
-    box-shadow var(--dur-slow) var(--ease-out-quint);
-}
-.acc-spot__carte:hover {
-  transform: translateY(-3px);
-  border-color: rgba(242, 239, 228, 0.4);
-  color: #fff;
-  box-shadow: 0 30px 60px -32px rgba(0, 0, 0, 0.85);
-}
-.acc-spot__media {
-  position: relative;
-  display: block;
-  aspect-ratio: 16 / 9;
-  background: var(--forest-950);
-  overflow: hidden;
-}
-.acc-spot__media img {
-  display: block;
-  inline-size: 100%;
-  block-size: 100%;
-  object-fit: cover;
-  filter: saturate(0.95);
-}
-.acc-spot__sans {
-  display: block;
-  block-size: 100%;
-  background: linear-gradient(150deg, var(--forest-700), var(--forest-950));
-}
-.acc-spot__pole {
-  position: absolute;
-  inset-block-end: 10px;
-  inset-inline-start: 10px;
-  padding: 3px 9px;
-  border-radius: var(--radius-xs);
-  background: rgba(7, 21, 18, 0.82);
-  border: 1px solid var(--inverse-border);
-  color: #f2efe4;
-  font-size: 0.72rem;
-  font-weight: 700;
-}
-.acc-spot__corps {
-  display: grid;
-  gap: 7px;
-  padding: 15px 17px 17px;
-}
-.acc-spot__meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
+.acc-poles__total {
   font-size: 0.76rem;
   color: var(--inverse-muted);
+  font-variant-numeric: tabular-nums;
 }
-.acc-spot__titre {
-  font-size: 1.05rem;
-  font-weight: 800;
-  line-height: 1.65;
-  color: #fff;
+.acc-poles__liste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
-.acc-spot__sous {
-  font-size: 0.85rem;
-  line-height: 1.8;
-  color: var(--inverse-muted);
-}
-.acc-spot__pied {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
+.acc-poles__ligne {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr) auto;
   align-items: center;
   gap: 10px;
-  margin-block-start: 3px;
-  padding-block-start: 11px;
-  border-block-start: 1px solid var(--inverse-border);
+  padding: 10px 18px;
+  border-block-end: 1px solid rgba(242, 239, 228, 0.07);
 }
-.acc-spot .price {
-  font-size: 1.06rem;
-  color: var(--saffron-200);
+.acc-poles__ligne:last-child {
+  border-block-end: 0;
 }
-.acc-spot__cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.84rem;
+.acc-poles__n {
+  font-size: 0.76rem;
   font-weight: 800;
+  color: var(--accent-on-dark);
+  font-variant-numeric: tabular-nums;
+}
+.acc-poles__nom {
+  font-size: 0.93rem;
+  line-height: 1.65;
+  color: var(--inverse-text);
+}
+.acc-poles__compte {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--inverse-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.acc-poles__lien {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 18px 13px;
+  border-block-start: 1px solid var(--inverse-border);
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--saffron-200);
+  transition: background var(--dur-fast) var(--ease-standard), color var(--dur-fast) var(--ease-standard);
+}
+.acc-poles__lien:hover {
+  background: rgba(242, 239, 228, 0.06);
   color: #fff;
 }
 
@@ -3034,7 +3001,7 @@ a.card:hover {
   .hero--home .hero__inner {
     grid-template-columns: minmax(0, 1fr);
   }
-  .acc-spot {
+  .acc-poles {
     max-inline-size: 520px;
   }
   .acc-grille {
@@ -3082,7 +3049,6 @@ a.card:hover {
   .acc-carte:hover,
   .acc-ol:hover,
   .acc-atelier:hover,
-  .acc-spot__carte:hover,
   .acc-voie:hover .acc-voie__fleche {
     transform: none;
   }
