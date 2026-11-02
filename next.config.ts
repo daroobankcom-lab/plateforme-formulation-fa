@@ -135,9 +135,10 @@ const CSP = [
   "img-src 'self' data: blob:",
   "font-src 'self' data:",
   "connect-src 'self'",
-  // Lecteur vidéo : seules les intégrations Bunny Stream/Videa sont admises en
-  // iframe ; l'hôte est re-validé à l'enregistrement (lib/videos.ts).
-  "frame-src 'self' https://iframe.mediadelivery.net https://player.bunny.net https://iframe.videa.hu https://*.bunnycdn.net https://*.mediadelivery.net",
+  // Iframes admises : lecteur vidéo (Bunny Stream / Videa, hôte re-validé à
+  // l'enregistrement dans lib/videos.ts) et carte Google Maps de la page
+  // « تماس با ما » (embed public, sans clé API — cf. lib/contact-info.ts).
+  "frame-src 'self' https://iframe.mediadelivery.net https://player.bunny.net https://iframe.videa.hu https://*.bunnycdn.net https://*.mediadelivery.net https://www.google.com https://maps.google.com",
   "media-src 'self' blob: https://*.bunnycdn.net https://*.mediadelivery.net",
   "frame-ancestors 'none'",
   "form-action 'self'",

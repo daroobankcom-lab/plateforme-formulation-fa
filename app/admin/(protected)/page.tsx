@@ -43,14 +43,27 @@ export default async function AdminDashboard({
           { t: "فروش کتاب", v: num(stats.livres), d: "نسخه دیجیتال" },
           { t: "ثبت‌نام دوره", v: num(stats.cours), d: "هنرجوی فعال" },
           { t: "کاتالوگ", v: num(livres.length) + " کتاب · " + num(cours.length) + " دوره", d: "عناوین فعال" },
-          { t: "پیام‌های جدید", v: num(messages.length), d: "پاسخ‌داده‌نشده" },
-        ].map((k) => (
-          <div key={k.t} className="kpi">
-            <div className="kpi-t">{k.t}</div>
-            <strong>{k.v}</strong>
-            <div className="kpi-d">{k.d}</div>
-          </div>
-        ))}
+          {
+            t: "پیام‌های جدید",
+            v: num(messages.length),
+            d: "پاسخ‌داده‌نشده — مشاهدهٔ صندوق",
+            href: "/admin/messages",
+          },
+        ].map((k) =>
+          k.href ? (
+            <Link key={k.t} href={k.href} className="kpi kpi--lien">
+              <span className="kpi-t">{k.t}</span>
+              <strong>{k.v}</strong>
+              <span className="kpi-d">{k.d}</span>
+            </Link>
+          ) : (
+            <div key={k.t} className="kpi">
+              <div className="kpi-t">{k.t}</div>
+              <strong>{k.v}</strong>
+              <div className="kpi-d">{k.d}</div>
+            </div>
+          )
+        )}
       </div>
 
       <div className="adm-panel">

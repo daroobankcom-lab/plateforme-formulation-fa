@@ -2,6 +2,7 @@ import Link from "next/link";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { verifierJetonAdmin, NOM_COOKIE_ADMIN } from "@/lib/auth";
+import { lireJson, num } from "@/lib/store";
 import { deconnexionAdmin } from "../actions";
 
 export const dynamic = "force-dynamic";
@@ -15,7 +16,8 @@ const SECTIONS = [
   { href: "/admin/books", label: "کتاب‌ها و کتابخانه" },
   { href: "/admin/videos", label: "ویدیوهای دوره‌ها" },
   { href: "/admin/distribution", label: "مقالات و انتشار چندکاناله" },
-  { href: "/admin/orders", label: "سفارش‌ها و پیام‌ها" },
+  { href: "/admin/orders", label: "سفارش‌ها" },
+  { href: "/admin/messages", label: "پیام‌های تماس" },
   { href: "/admin/users", label: "کاربران" },
 ];
 
@@ -26,6 +28,10 @@ export default async function LayoutAdmin({ children }: { children: React.ReactN
   const jar = await cookies();
   const utilisateur = verifierJetonAdmin(jar.get(NOM_COOKIE_ADMIN)?.value);
   if (!utilisateur) redirect("/admin/login");
+
+  /* Nombre de messages non lus : affiché en pastille dans le menu, pour que
+     la boîte de réception ne passe pas inaperçue. */
+  const nonLus = lireJson<{ lu?: boolean }[]>("messages.json", []).filter((m) => !m.lu).length;
 
   return (
     <div className="adm-grille">
@@ -39,6 +45,11 @@ export default async function LayoutAdmin({ children }: { children: React.ReactN
           {SECTIONS.map((s) => (
             <Link key={s.href} href={s.href} className="adm-link">
               {s.label}
+              {s.href === "/admin/messages" && nonLus > 0 && (
+                <span className="adm-badge" aria-label={`${nonLus} پیام خوانده‌نشده`}>
+                  {num(nonLus)}
+                </span>
+              )}
             </Link>
           ))}
         </nav>

@@ -1652,7 +1652,10 @@ a.card:hover {
 }
 .adm-nav { display: grid; gap: 4px; margin-block-end: 22px; }
 .adm-link {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
   padding: 10px 13px;
   border-radius: var(--radius-s);
   color: #cfdcd2;
@@ -3056,4 +3059,563 @@ a.card:hover {
   .acc-post:hover .acc-post__media img {
     transform: none;
   }
+}
+
+/* ==========================================================================
+   صفحهٔ تماس (نسخهٔ ۲) — کانال‌های تماس، فرم، نشانی و نقشه
+   ==========================================================================
+   ساختار: سربرگ با سه دکمهٔ تماس فوری → کارت‌های کانال (تلفن، تلگرام،
+   واتساپ) → فرم + نشانی/نقشه (دو ستون، نقشه چسبان) → «چه بنویسیم».
+
+   قواعد: فقط توکن سمانتیک، RTL منطقی، فوکوس دیدنی، حرکت محدود به
+   transform/opacity و خاموش‌شدن کامل زیر prefers-reduced-motion.
+   ========================================================================== */
+
+/* --------------------------------- سربرگ --------------------------------- */
+
+.ct-hero .page-hero__row {
+  align-items: flex-end;
+}
+.ct-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ------------------------------ کانال‌ها ------------------------------ */
+
+.ct-canaux-section {
+  border-block-end: 1px solid var(--border);
+}
+.ct-head .lede {
+  margin-block-start: 10px;
+}
+
+.ct-canaux {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr;
+  gap: clamp(14px, 2vw, 20px);
+}
+.ct-canal {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: clamp(18px, 2.2vw, 24px);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition:
+    transform var(--dur-med) var(--ease-out-quint),
+    border-color var(--dur-med) var(--ease-standard),
+    box-shadow var(--dur-slow) var(--ease-out-quint);
+}
+.ct-canal:hover {
+  transform: translateY(-2px);
+  border-color: var(--card-hover-border);
+  box-shadow: var(--shadow);
+}
+.ct-canal__icone {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 38px;
+  block-size: 38px;
+  border-radius: var(--radius-s);
+  background: var(--accent-tint);
+  border: 1px solid var(--saffron-100);
+  color: var(--accent-text);
+}
+.ct-canal h3 {
+  margin: 0;
+  font-size: 1.02rem;
+}
+.ct-canal__texte {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.9;
+  color: var(--text-muted);
+}
+.ct-canal__lignes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0;
+}
+.ct-canal__lignes li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding-block: 9px;
+  border-block-start: 1px solid var(--border);
+}
+.ct-canal__lignes li:first-child {
+  border-block-start: 0;
+  padding-block-start: 0;
+}
+.ct-canal__role {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  flex: none;
+}
+.ct-num {
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: var(--heading);
+  font-variant-numeric: tabular-nums;
+  unicode-bidi: plaintext;
+  transition: color var(--dur-fast) var(--ease-standard);
+}
+.ct-num:hover {
+  color: var(--link-hover);
+}
+.ct-canal__handle {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent-text);
+  unicode-bidi: plaintext;
+}
+.ct-canal__btn {
+  margin-block-start: auto;
+}
+
+/* --------------------------- فرم + نشانی و نقشه --------------------------- */
+
+.ct-echange {
+  background: var(--surface-2);
+  border-block: 1px solid var(--border);
+}
+.ct-echange__grille {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(20px, 3vw, 36px);
+  align-items: start;
+}
+
+.ct-formulaire {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-l);
+  padding: clamp(20px, 3vw, 32px);
+  box-shadow: var(--shadow);
+}
+.ct-sous-titre {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 18px;
+  font-size: 1.1rem;
+}
+.ct-sous-titre svg {
+  color: var(--accent-text);
+  flex: none;
+}
+
+.ct-form {
+  position: relative;
+  display: grid;
+}
+.ct-form__paire {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.ct-form .field {
+  margin-block-end: 14px;
+}
+.ct-form .field textarea {
+  min-block-size: 158px;
+}
+.ct-form__pied {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-block-start: 6px;
+}
+.ct-form__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin: 0;
+  max-inline-size: 44ch;
+  font-size: 0.79rem;
+  line-height: 1.75;
+  color: var(--text-muted);
+}
+.ct-form__note svg {
+  margin-block-start: 3px;
+}
+
+/* Champ leurre : hors écran, jamais focusable. */
+.ct-piege {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.ct-alerte {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border-radius: var(--radius-s);
+  background: var(--danger-tint);
+  border: 1px solid var(--danger-border);
+  color: var(--danger);
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.75;
+}
+.ct-alerte svg {
+  flex: none;
+  margin-block-start: 2px;
+}
+
+.ct-succes {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  padding: clamp(20px, 2.6vw, 28px);
+  background: var(--ok-tint);
+  border: 1px solid var(--ok-border);
+  border-radius: var(--radius);
+}
+.ct-succes__icone {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 40px;
+  block-size: 40px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--on-primary);
+}
+.ct-succes h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+.ct-succes p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.95;
+  color: var(--text);
+}
+
+.ct-adresse {
+  position: sticky;
+  top: calc(var(--header-h) + 18px);
+  display: grid;
+  gap: 12px;
+  padding: clamp(18px, 2.4vw, 26px);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-l);
+}
+.ct-adresse__texte {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 2;
+  color: var(--text);
+}
+.ct-adresse__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.85;
+  color: var(--text-muted);
+}
+.ct-adresse__note svg {
+  flex: none;
+  margin-block-start: 3px;
+  color: var(--accent-text);
+}
+
+.ct-carte {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface-3);
+}
+.ct-carte iframe {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  border: 0;
+}
+.ct-carte__pied {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.ct-carte__code {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  unicode-bidi: plaintext;
+}
+
+/* ----------------------------- چه بنویسیم ----------------------------- */
+
+.ct-conseils__liste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 24px);
+}
+.ct-conseils__liste li {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 10px;
+  padding: clamp(18px, 2.2vw, 24px);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.ct-conseils__n {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--accent-text);
+  font-variant-numeric: tabular-nums;
+}
+.ct-conseils__liste strong {
+  display: block;
+  margin-block-end: 6px;
+  font-size: 0.98rem;
+  color: var(--heading);
+}
+.ct-conseils__liste p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.95;
+  color: var(--text-muted);
+}
+
+/* ---------------------------- واکنش‌گرایی ---------------------------- */
+
+@media (max-width: 1024px) {
+  .ct-canaux {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ct-echange__grille {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ct-adresse {
+    position: static;
+  }
+}
+
+@media (max-width: 720px) {
+  .ct-canaux,
+  .ct-conseils__liste {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ct-form__paire {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .ct-hero__actions {
+    inline-size: 100%;
+  }
+  .ct-hero__actions .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+  .ct-form__pied .btn {
+    inline-size: 100%;
+    justify-content: center;
+  }
+  .ct-carte {
+    aspect-ratio: 3 / 2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ct-canal:hover {
+    transform: none;
+  }
+}
+
+/* ------------------------- صندوق پیام‌ها (مدیریت) ------------------------- */
+
+.adm-visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.adm-badge {
+  display: inline-grid;
+  place-items: center;
+  min-inline-size: 22px;
+  block-size: 22px;
+  padding-inline: 6px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 0.72rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.adm-msg-barre {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-block-end: 18px;
+}
+.adm-msg-filtres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.adm-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: border-color var(--dur-fast) var(--ease-standard), color var(--dur-fast);
+}
+.adm-chip:hover {
+  border-color: var(--card-hover-border);
+  color: var(--text);
+}
+.adm-chip.is-active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--on-primary);
+}
+.adm-msg-recherche {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.adm-msg-recherche input {
+  min-inline-size: 260px;
+  min-block-size: 42px;
+  padding: 9px 14px;
+  border: 1px solid var(--input-border);
+  border-radius: var(--radius-s);
+  background: var(--input-bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 0.92rem;
+}
+
+.adm-msg-liste {
+  display: grid;
+  gap: 12px;
+}
+.adm-msg {
+  display: grid;
+  gap: 8px;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-inline-start: 3px solid transparent;
+  border-radius: var(--radius);
+}
+.adm-msg--non-lu {
+  border-inline-start-color: var(--accent);
+  background: var(--accent-tint);
+}
+.adm-msg__tete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.adm-msg__identite {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.adm-msg__pastille {
+  padding: 1px 8px;
+  border-radius: var(--radius-xs);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+.adm-msg__coords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  inline-size: 100%;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+.adm-msg__coords a {
+  color: var(--text-muted);
+}
+.adm-msg__coords a:hover {
+  color: var(--link);
+}
+.adm-msg__date {
+  font-size: 0.78rem;
+  color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+}
+.adm-msg__sujet {
+  margin: 0;
+  font-size: 0.98rem;
+}
+.adm-msg__texte {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 2;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.adm-msg__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-block-start: 10px;
+  border-block-start: 1px solid var(--border);
+}
+
+@media (max-width: 640px) {
+  .adm-msg-recherche {
+    inline-size: 100%;
+  }
+  .adm-msg-recherche input {
+    min-inline-size: 0;
+    inline-size: 100%;
+  }
+}
+
+/* KPI cliquable (accès direct à la boîte de réception). */
+.kpi--lien {
+  display: block;
+  color: inherit;
+  transition: border-color var(--dur-fast) var(--ease-standard), box-shadow var(--dur-med) var(--ease-out-quint);
+}
+.kpi--lien:hover {
+  border-color: var(--card-hover-border);
+  box-shadow: var(--shadow);
+  color: inherit;
 }

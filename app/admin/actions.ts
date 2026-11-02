@@ -324,14 +324,29 @@ export async function enregistrerPublicationManuelleAdmin(fd: FormData): Promise
 
 /* --------------------------------- پیام‌ها --------------------------------- */
 
+/** Marque un message de contact comme lu (ou non lu) depuis la boîte de réception. */
 export async function marquerMessageLu(fd: FormData): Promise<void> {
   await exigerAdmin();
   const id = texte(fd, "id");
+  /* `lu=1` → marquer comme lu ; `lu=0` → remettre en non lu. */
+  const valeur = texte(fd, "lu") === "1";
   modifierJson<{ id: string; lu: boolean }[]>("messages.json", [], (liste) =>
-    liste.map((m) => (m.id === id ? { ...m, lu: true } : m)),
+    liste.map((m) => (m.id === id ? { ...m, lu: valeur } : m)),
   );
-  revalidatePath("/admin/orders");
-  retourner("/admin/orders", "ok", "پیام خوانده‌شده علامت خورد.");
+  revalidatePath("/admin/messages");
+  revalidatePath("/admin");
+  retourner("/admin/messages", "ok", valeur ? "پیام خوانده‌شده علامت خورد." : "پیام به «خوانده‌نشده» بازگشت.");
+}
+
+/** Supprime définitivement un message de contact. */
+export async function supprimerMessage(fd: FormData): Promise<void> {
+  await exigerAdmin();
+  const id = texte(fd, "id");
+  if (!id) retourner("/admin/messages", "ko", "شناسهٔ پیام نامعتبر است.");
+  modifierJson<{ id: string }[]>("messages.json", [], (liste) => liste.filter((m) => m.id !== id));
+  revalidatePath("/admin/messages");
+  revalidatePath("/admin");
+  retourner("/admin/messages", "ok", "پیام حذف شد.");
 }
 
 

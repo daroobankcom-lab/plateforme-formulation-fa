@@ -1,93 +1,310 @@
-import { envoyerMessage } from "./actions";
 import JsonLd from "@/components/JsonLd";
 import Icon from "@/components/Icon";
+import FormulaireContact from "@/components/FormulaireContact";
+import { CONTACT } from "@/lib/contact-info";
 import { alternates, SITE_URL } from "@/lib/seo";
 
 export const metadata = {
   ...alternates("/contact"),
   title: "تماس و مشاوره دوره فرمولاسیون | کاسمتیک‌پرو",
   description:
-    "برای پرسش درباره دوره‌های فرمولاسیون آرایشی و بهداشتی، کتاب‌های دیجیتال یا همکاری آموزشی، پیام خود را از طریق فرم تماس ارسال کنید.",
+    "شمارهٔ تماس دفتر و همراه، تلگرام و واتساپ کاسمتیک‌پرو، نشانی دفتر روی نقشه و فرم تماس برای پرسش دربارهٔ دوره‌ها، کتاب‌ها و کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی.",
 };
 
 export default function ContactPage() {
+  const siteUrl = SITE_URL;
+  const adresseTexte = `${CONTACT.adresse.ligne1}، ${CONTACT.adresse.ligne2}`;
+
   return (
     <main>
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "ContactPage",
-          name: "تماس و مشاوره کاسمتیک‌پرو",
-          description: "برای پرسش درباره دوره‌ها، کتاب‌های دیجیتال یا همکاری آموزشی، از فرم تماس استفاده کنید.",
-          url: new URL("/contact", SITE_URL).toString(),
-          inLanguage: "fa-IR",
-          publisher: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
+          "@graph": [
+            {
+              "@type": "ContactPage",
+              "@id": `${siteUrl}/contact#page`,
+              name: "تماس و مشاوره کاسمتیک‌پرو",
+              url: new URL("/contact", SITE_URL).toString(),
+              inLanguage: "fa-IR",
+              description:
+                "راه‌های تماس با کاسمتیک‌پرو: تلفن دفتر، همراه، تلگرام، واتساپ، نشانی و فرم تماس.",
+              about: { "@id": `${siteUrl}/#organization` },
+            },
+            {
+              "@type": "Organization",
+              "@id": `${siteUrl}/#organization`,
+              name: "کاسمتیک‌پرو",
+              url: siteUrl,
+              telephone: CONTACT.bureau.tel,
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: adresseTexte,
+                addressLocality: CONTACT.adresse.ville,
+                addressCountry: CONTACT.adresse.pays,
+              },
+              geo: {
+                "@type": "GeoCoordinates",
+                latitude: CONTACT.geo.lat,
+                longitude: CONTACT.geo.lng,
+              },
+              sameAs: [CONTACT.telegram.url, CONTACT.whatsapp.url],
+              contactPoint: [
+                {
+                  "@type": "ContactPoint",
+                  telephone: CONTACT.bureau.tel,
+                  contactType: "پشتیبانی دفتر",
+                  areaServed: "IR",
+                  availableLanguage: ["fa"],
+                },
+                ...CONTACT.mobiles.map((m) => ({
+                  "@type": "ContactPoint",
+                  telephone: m.tel,
+                  contactType: "پشتیبانی آموزشی",
+                  areaServed: "IR",
+                  availableLanguage: ["fa"],
+                })),
+              ],
+            },
+          ],
         }}
       />
-      <section className="page-hero">
-        <div className="container" style={{ maxWidth: 760 }}>
-          <p className="eyebrow">تماس با ما</p>
-          <h1 style={{ marginBottom: 10 }}>مشاوره و تماس درباره دوره‌های فرمولاسیون</h1>
-          <p className="lede">
-            برای انتخاب دوره، پرسش درباره کتاب‌های آموزشی یا درخواست همکاری، موضوع و پیام خود را
-            از طریق فرم زیر بفرستید.
-          </p>
+
+      {/* ------------------------------------------------------------------ */}
+      {/* سربرگ — سه دکمهٔ تماس فوری                                         */}
+      {/* ------------------------------------------------------------------ */}
+      <section className="page-hero ct-hero">
+        <div className="container page-hero__row">
+          <div>
+            <p className="eyebrow">تماس با ما</p>
+            <h1>مشاوره و تماس دربارهٔ دوره‌های فرمولاسیون</h1>
+            <p className="lede">
+              برای انتخاب دوره، خرید کتاب، هماهنگی کارگاه حضوری یا همکاری آموزشی، از هر کدام از
+              راه‌های زیر پیام بدهید. فرم تماس هم پیام شما را مستقیم در پنل مدیریت ثبت می‌کند.
+            </p>
+          </div>
+
+          <div className="ct-hero__actions">
+            <a className="btn btn--primary" href={`tel:${CONTACT.bureau.tel}`}>
+              <Icon name="phone" size={17} />
+              {CONTACT.bureau.affichage}
+            </a>
+            <a
+              className="btn btn--ghost"
+              href={CONTACT.telegram.url}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Icon name="telegram" size={17} />
+              تلگرام
+            </a>
+            <a
+              className="btn btn--ghost"
+              href={CONTACT.whatsapp.url}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Icon name="whatsapp" size={17} />
+              واتساپ
+            </a>
+          </div>
         </div>
       </section>
 
-      <section className="section section--tight" style={{ paddingTop: "clamp(28px,4vw,44px)" }}>
-        <div className="container" style={{ maxWidth: 760 }}>
-          <form
-            action={async (fd: FormData) => {
-              "use server";
-              await envoyerMessage(fd);
-            }}
-            className="panel panel--l"
-          >
-            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16 }} className="contact-grid">
-              <label className="field">
-                <span>نام و نام خانوادگی *</span>
-                <input type="text" name="name" required placeholder="مثال: سارا محمدی" />
-              </label>
-              <label className="field">
-                <span>ایمیل *</span>
-                <input type="email" name="email" required placeholder="you@example.com" dir="ltr" />
-              </label>
+      {/* ------------------------------------------------------------------ */}
+      {/* ۰۱ — کانال‌های تماس                                                */}
+      {/* ------------------------------------------------------------------ */}
+      <section className="section section--tight ct-canaux-section" aria-labelledby="ct-canaux-titre">
+        <div className="container">
+          <div className="section-head ct-head">
+            <div>
+              <p className="eyebrow">۰۱ — راه‌های ارتباطی</p>
+              <h2 id="ct-canaux-titre">سریع‌ترین راه تماس</h2>
             </div>
-            <label className="field">
-              <span>موضوع</span>
-              <input type="text" name="sujet" placeholder="مثلاً: مشاوره انتخاب دوره" />
-            </label>
-            <label className="field">
-              <span>پیام شما *</span>
-              <textarea name="texte" required placeholder="پیام خود را بنویسید…" style={{ minHeight: 150 }} />
-            </label>
-            <button className="btn btn--primary btn--lg" type="submit">
-              <Icon name="message-circle" size={18} />
-              ارسال پیام
-            </button>
-            <p className="meta" style={{ margin: "12px 0 0", display: "flex", alignItems: "center", gap: 7 }}>
-              <Icon name="lock" size={14} style={{ color: "var(--accent-text)", flex: "none" }} />
-              اطلاعات شما محرمانه می‌ماند و فقط برای پاسخ‌گویی استفاده می‌شود.
-            </p>
-          </form>
-
-          <div className="grid grid--3" style={{ marginTop: "clamp(24px,3vw,32px)" }}>
-            {[
-              { t: "مشاوره آموزشی", d: "برای انتخاب دوره یا کتاب، موضوع را در فرم بنویسید.", i: "book" as const },
-              { t: "ثبت‌نام گروهی", d: "درخواست خود و تعداد افراد را در پیام ذکر کنید.", i: "users" as const },
-              { t: "ارسال درخواست", d: "فرم برای ثبت پرسش شماست؛ زمان پاسخ‌گویی عمومی اعلام نشده است.", i: "message-circle" as const },
-            ].map((x) => (
-              <div key={x.t} className="feature-card" style={{ padding: 22 }}>
-                <span className="feature-icon" aria-hidden="true" style={{ marginBlockEnd: 10 }}>
-                  <Icon name={x.i} size={20} />
-                </span>
-                <strong style={{ display: "block", marginBottom: 3, fontSize: "0.98rem" }}>{x.t}</strong>
-                <span className="meta">{x.d}</span>
-              </div>
-            ))}
           </div>
-          <style>{`@media (max-width: 640px){ .contact-grid { grid-template-columns: 1fr !important } }`}</style>
+
+          <div className="ct-canaux">
+            {/* تلفن */}
+            <article className="ct-canal">
+              <span className="ct-canal__icone" aria-hidden="true">
+                <Icon name="phone" size={20} />
+              </span>
+              <h3>تلفن</h3>
+              <ul className="ct-canal__lignes">
+                <li>
+                  <span className="ct-canal__role">{CONTACT.bureau.etiquette}</span>
+                  <a href={`tel:${CONTACT.bureau.tel}`} className="ct-num" dir="ltr">
+                    {CONTACT.bureau.affichage}
+                  </a>
+                </li>
+                {CONTACT.mobiles.map((m) => (
+                  <li key={m.tel}>
+                    <span className="ct-canal__role">همراه</span>
+                    <a href={`tel:${m.tel}`} className="ct-num" dir="ltr">
+                      {m.affichage}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </article>
+
+            {/* تلگرام */}
+            <article className="ct-canal ct-canal--messagerie">
+              <span className="ct-canal__icone" aria-hidden="true">
+                <Icon name="telegram" size={20} />
+              </span>
+              <h3>تلگرام</h3>
+              <p className="ct-canal__texte">
+                پرسش‌های کوتاه، هماهنگی زمان تماس و پیگیری سریع؛ با همان حساب تلگرام در دسترس است.
+              </p>
+              <span className="ct-canal__handle" dir="ltr">
+                {CONTACT.telegram.handle}
+              </span>
+              <a
+                className="btn btn--primary btn--block ct-canal__btn"
+                href={CONTACT.telegram.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Icon name="telegram" size={17} />
+                گفت‌وگو در تلگرام
+              </a>
+            </article>
+
+            {/* واتساپ */}
+            <article className="ct-canal ct-canal--messagerie">
+              <span className="ct-canal__icone" aria-hidden="true">
+                <Icon name="whatsapp" size={20} />
+              </span>
+              <h3>واتساپ</h3>
+              <p className="ct-canal__texte">
+                ارسال پیام، عکس فرمول یا فایل؛ مناسب پرسش‌های فنی کوتاه و ارسال مستندات سفارش.
+              </p>
+              <span className="ct-canal__handle">بدون نیاز به ذخیرهٔ شماره</span>
+              <a
+                className="btn btn--gold btn--block ct-canal__btn"
+                href={CONTACT.whatsapp.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Icon name="whatsapp" size={17} />
+                گفت‌وگو در واتساپ
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      {/* ------------------------------------------------------------------ */}
+      {/* ۰۲ — فرم + نشانی و نقشه                                            */}
+      {/* ------------------------------------------------------------------ */}
+      <section className="section ct-echange" aria-labelledby="ct-echange-titre">
+        <div className="container">
+          <div className="section-head ct-head">
+            <div>
+              <p className="eyebrow">۰۲ — پیام یا حضور</p>
+              <h2 id="ct-echange-titre">پیام بفرستید یا به دفتر بیایید</h2>
+              <p className="lede">
+                فرم را پر کنید تا پیام در پنل مدیریت ثبت شود، یا نشانی دفتر را برای مراجعهٔ حضوری
+                ببینید.
+              </p>
+            </div>
+          </div>
+
+          <div className="ct-echange__grille">
+            <div className="ct-formulaire">
+              <h3 className="ct-sous-titre">
+                <Icon name="message-circle" size={18} />
+                فرم تماس
+              </h3>
+              <FormulaireContact />
+            </div>
+
+            <aside className="ct-adresse" aria-labelledby="ct-adresse-titre">
+              <h3 className="ct-sous-titre" id="ct-adresse-titre">
+                <Icon name="map-pin" size={18} />
+                نشانی و نقشه
+              </h3>
+
+              <p className="ct-adresse__texte">
+                {CONTACT.adresse.ligne1}
+                <br />
+                {CONTACT.adresse.ligne2}
+              </p>
+
+              <div className="ct-carte">
+                <iframe
+                  src={CONTACT.mapEmbedUrl}
+                  title="نقشهٔ موقعیت دفتر کاسمتیک‌پرو روی گوگل مپ"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  allowFullScreen
+                />
+              </div>
+
+              <div className="ct-carte__pied">
+                <span className="ct-carte__code" dir="ltr">
+                  {CONTACT.adresse.code}
+                </span>
+                <a
+                  className="btn btn--ghost btn--sm"
+                  href={CONTACT.itineraireUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <Icon name="navigation" size={15} />
+                  مسیریابی
+                </a>
+              </div>
+
+              <p className="ct-adresse__note">
+                <Icon name="telegram" size={15} />
+                اگر پیش از مراجعه می‌خواهید زمان حضور را هماهنگ کنید، در تلگرام یا واتساپ پیام
+                بدهید.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      {/* ------------------------------------------------------------------ */}
+      {/* ۰۳ — چه بنویسیم                                                    */}
+      {/* ------------------------------------------------------------------ */}
+      <section className="section section--cream ct-conseils" aria-labelledby="ct-conseils-titre">
+        <div className="container">
+          <div className="section-head ct-head">
+            <div>
+              <p className="eyebrow">۰۳ — پیش از ارسال</p>
+              <h2 id="ct-conseils-titre">چه بنویسیم تا پاسخ دقیق بگیریم؟</h2>
+            </div>
+          </div>
+
+          <ol className="ct-conseils__liste">
+            {[
+              {
+                t: "دوره یا کتاب موردنظر",
+                d: "نام دوره یا کتاب، سطح اعلام‌شده و هدفی که دنبال می‌کنید را بنویسید تا پیشنهاد دقیق‌تری بگیرید.",
+              },
+              {
+                t: "وضعیت فعلی شما",
+                d: "دانشجو، فرمولاتور تازه‌کار یا فعال در تولید؛ همین یک جمله مسیر پاسخ را مشخص می‌کند.",
+              },
+              {
+                t: "پیگیری سفارش",
+                d: "شمارهٔ سفارش یا نام محصول را ذکر کنید تا بررسی سریع‌تر انجام شود.",
+              },
+            ].map((item, index) => (
+              <li key={item.t}>
+                <span className="ct-conseils__n" aria-hidden="true">
+                  {new Intl.NumberFormat("fa-IR").format(index + 1)}
+                </span>
+                <div>
+                  <strong>{item.t}</strong>
+                  <p>{item.d}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
     </main>
