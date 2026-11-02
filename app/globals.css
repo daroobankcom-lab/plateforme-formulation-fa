@@ -1780,18 +1780,33 @@ a.card:hover {
 
 /* --------------------------------- Divers --------------------------------- */
 
+/*
+  Lien d'évitement (WCAG 2.4.1).
+  Masquage par translation, et non par décalage hors-cadre : l'ancien
+  `inset-inline-end: -999px` (position: absolute) élargissait la zone de
+  défilement d'environ 1000 px. En RTL, ce décalage part vers la gauche —
+  direction dans laquelle la page défile — d'où la barre de défilement
+  horizontale sur toutes les pages, et le lien qui réapparaissait en défilant
+  vers le haut. `position: fixed` + `transform` ne créent aucun débordement :
+  le lien reste hors écran, puis descend au premier Tab.
+*/
 .skip-link {
-  position: absolute;
-  inset-inline-end: -999px;
-  top: 0;
+  position: fixed;
+  inset-block-start: 10px;
+  inset-inline-end: 10px;
+  transform: translateY(-250%);
   background: var(--accent);
   color: var(--on-accent);
   padding: 12px 20px;
   z-index: 200;
-  border-radius: 0 0 10px 10px;
+  border-radius: 10px;
   font-weight: 800;
+  transition: transform var(--dur-fast) var(--ease-standard);
 }
-.skip-link:focus { inset-inline-end: 0; }
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
 
 /* Focus visible global (WCAG 2.4.7). */
 :focus-visible {
