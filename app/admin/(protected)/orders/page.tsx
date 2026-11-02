@@ -1,19 +1,8 @@
-import { marquerMessageLu } from "../../actions";
 import { lireAchats, statistiques } from "@/lib/purchase";
-import { lireJson, num, toman, dateCourtFa, dateFa } from "@/lib/store";
+import { num, toman, dateCourtFa } from "@/lib/store";
 import { exigerAdminPage } from "@/lib/admin-page";
 
 export const dynamic = "force-dynamic";
-
-type Message = {
-  id: string;
-  name: string;
-  email: string;
-  sujet: string;
-  texte: string;
-  createdAt: string;
-  lu: boolean;
-};
 
 export default async function AdminOrdersPage({
   searchParams,
@@ -23,9 +12,6 @@ export default async function AdminOrdersPage({
   await exigerAdminPage();
   const params = await searchParams;
   const achats = lireAchats().sort((a, b) => (a.createdAt < b.createdAt ? 1 : -1));
-  const messages = lireJson<Message[]>("messages.json", []).sort((a, b) =>
-    a.createdAt < b.createdAt ? 1 : -1
-  );
   const stats = statistiques();
 
   return (
@@ -87,45 +73,6 @@ export default async function AdminOrdersPage({
         )}
       </div>
 
-      <div className="adm-panel" style={{ marginBlockEnd: 0 }}>
-        <h3>
-          پیام‌های تماس ({num(messages.length)})
-        </h3>
-        {messages.length === 0 ? (
-          <p className="muted">پیامی دریافت نشده است.</p>
-        ) : (
-          <div style={{ display: "grid", gap: 12 }}>
-            {messages.map((m) => (
-              <div
-                key={m.id}
-                style={{
-                  border: "1px solid var(--line)",
-                  borderRadius: 12,
-                  padding: "16px 18px",
-                  background: m.lu ? "var(--paper)" : "var(--brass-l)",
-                }}
-              >
-                <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 10, marginBottom: 6 }}>
-                  <strong>
-                    {m.name} <span className="muted" dir="ltr">({m.email})</span>
-                  </strong>
-                  <span className="meta">{dateFa(m.createdAt)}</span>
-                </div>
-                <div style={{ fontWeight: 700, marginBottom: 6 }}>{m.sujet}</div>
-                <p style={{ margin: "0 0 10px", lineHeight: 2, fontSize: "0.93rem" }}>{m.texte}</p>
-                {!m.lu && (
-                  <form action={marquerMessageLu}>
-                    <input type="hidden" name="id" value={m.id} />
-                    <button className="btn btn--ghost btn--sm" type="submit">
-                      علامت‌گذاری به‌عنوان خوانده‌شده
-                    </button>
-                  </form>
-                )}
-              </div>
-            ))}
-          </div>
-        )}
-      </div>
     </>
   );
 }
