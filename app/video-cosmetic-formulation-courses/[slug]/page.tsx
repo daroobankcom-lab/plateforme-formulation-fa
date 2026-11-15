@@ -11,6 +11,7 @@ import {
 } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
 import Acheter from "@/components/Acheter";
+import BoutonDossierPedagogique from "@/components/BoutonDossierPedagogique";
 import CourseTrainer from "@/components/CourseTrainer";
 import DejaInscrit from "@/components/DejaInscrit";
 import Icon from "@/components/Icon";
@@ -18,6 +19,7 @@ import JsonLd from "@/components/JsonLd";
 import { alternates, SITE_URL, titreSeoMarque, descriptionSeo, resumeComplet, offreCatalogue } from "@/lib/seo";
 import { sectionsCours } from "@/lib/cours-contenu";
 import { visuelCours, srcRepli } from "@/lib/cours-images";
+import { trouverRessource } from "@/lib/ressources-gratuites";
 import BookCover from "@/components/BookCover";
 
 export const dynamic = "force-dynamic";
@@ -55,6 +57,10 @@ export default async function VideoCourseDetailPage({ params }: Props) {
   const { slug } = await params;
   const cours = lireCoursParSlug(slug);
   if (!cours) notFound();
+
+  /* دفترچهٔ آموزشی PDF این دورهٔ ویدیویی — فقط اگر تولید و منتشر شده باشد
+     (data/ressources-gratuites.json، تولید با scripts/generer-pdf-formations.mjs). */
+  const dossier = trouverRessource(`dossier-video-${cours.slug}`);
 
   const coursSlugPublic = urlSlugCours(cours);
   const urlCours = `${SITE_URL}${BASE}/${coursSlugPublic}`;
@@ -162,6 +168,7 @@ export default async function VideoCourseDetailPage({ params }: Props) {
                 <a href="#inscription" className="btn btn--gold btn--lg">
                   ثبت‌نام در این دوره
                 </a>
+                {dossier?.publie && <BoutonDossierPedagogique slugRessource={dossier.slug} />}
               </div>
             </div>
 

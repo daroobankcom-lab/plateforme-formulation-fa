@@ -52,8 +52,7 @@ function compilerTs() {
     "lib/ateliers.ts",
     "lib/contact-info.ts",
     "lib/cours-images.ts",
-  ];
-  for (const rel of fichiers) {
+  ];  for (const rel of fichiers) {
     const source = fs.readFileSync(path.join(ROOT, rel), "utf8");
     const { outputText } = ts.transpileModule(source, {
       compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
@@ -76,6 +75,25 @@ const { visuelCours } = require(path.join(TMP, "lib/cours-images.js"));
 const LIVRES = JSON.parse(fs.readFileSync(path.join(ROOT, "data/books.json"), "utf8"));
 const ARTICLES = JSON.parse(fs.readFileSync(path.join(ROOT, "data/articles.json"), "utf8"));
 const COURS = JSON.parse(fs.readFileSync(path.join(ROOT, "data/courses.json"), "utf8"));
+/* Contenu éditorial détaillé par cours vidéo (data/cours-contenu.json) :
+   pourquoi, pourQui, points, pratique, resultat, modules, erreurs, faq… */
+const CONTENUS_VIDEO = JSON.parse(fs.readFileSync(path.join(ROOT, "data/cours-contenu.json"), "utf8"));
+
+/* Équipement de laboratoire attendu, par pôle — recopié de lib/cours-contenu.ts
+   (EQUIPEMENT) pour éviter d'importer le module TS avec ses alias «@/». */
+const EQUIPEMENT_POLE = {
+  "قطب ۱": "ترازوی ۰٫۰۱ گرم، بشر و همزن مغناطیسی، pH متر کالیبره و دفتر ثبت آزمون‌ها",
+  "قطب ۲": "همزن برشی یا هوموژنایزر آزمایشگاهی، ترازوی ۰٫۰۱ گرم، دماسنج و ظرف‌های جداگانهٔ فاز آبی و روغنی",
+  "قطب ۳": "pH متر با دقت ۰٫۰۱، ترازوی ۰٫۰۰۱ گرم برای مواد فعال، حمام آب و پوشش محافظ برای مواد حساس به نور",
+  "قطب ۴": "ویسکوزیمتر یا روش جایگزین سنجش ویسکوزیته، ترازوی ۰٫۰۱ گرم، pH متر، شانهٔ استاندارد و تار موی مرجع",
+  "قطب ۵": "ترازوی ۰٫۱ گرم، دماسنج، قالب سیلیکونی، دستکش و عینک محافظ و pH متر برای آزمون محصول نهایی",
+  "قطب ۶": "کرنئومتر یا پروتکل جایگزین سنجش رطوبت، ترازوی دقیق، فرم‌های ارزیابی حسی و پرسشنامهٔ مصرف‌کننده",
+};
+function equipementDuCours(cours, contenu) {
+  if (contenu?.equipement) return contenu.equipement;
+  const cle = Object.keys(EQUIPEMENT_POLE).find((k) => cours.pole.startsWith(k));
+  return cle ? EQUIPEMENT_POLE[cle] : "ترازوی آزمایشگاهی، بشر و همزن، pH متر کالیبره و دفتر ثبت آزمون‌ها";
+}
 
 /* دوره‌های ویدیویی و کارگاه‌های حضوری مکملِ هر دوره — انتخاب دستی بر اساس
    ارتباط واقعی موضوعی (کتاب‌ها و مقالات هر دوره از خود دادهٔ دوره می‌آیند). */
@@ -161,6 +179,16 @@ const COMPLEMENTS = {
     ateliers: ["کنترل کیفیت و ارزیابی محصولات آرایشی و بهداشتی"],
   },
 };
+
+/* Mapping inverse : slug de cours vidéo → formations EN LIGNE qui le référencent
+   (les dossiers en ligne déjà publiés citent ces cours vidéo comme compléments). */
+const EN_LIGNE_LIEES = {};
+for (const [slugEnLigne, c] of Object.entries(COMPLEMENTS)) {
+  for (const cv of c.cours || []) {
+    (EN_LIGNE_LIEES[cv] ||= []).push(slugEnLigne);
+  }
+}
+
 
 /* ------------------------------- ابزارها ------------------------------- */
 
@@ -272,65 +300,7 @@ const TEINTES = {
   encre: { moyen: "#24312c", fonce: "#131d19" },
 };
 
-/* ------------------------------ قالب HTML ------------------------------ */
-
-/** کارت منبع مکمل — تصویر (یا جلد طرح‌دار کتاب) + نشان نوع + عنوان + متا. */
-function carteRessource(r) {
-  // r = { url, type, titre, meta?, image? (dataURI), variante: "livre"|"visuel"|"texte", couleurLivre? }
-  let visuel = "";
-  if (r.variante === "livre") {
-    visuel = r.image
-      ? `<img src="${r.image}" alt="${echapper(r.titre)}" />`
-      : `<div class="couverture-fantome" style="background:linear-gradient(160deg,${TEINTES[r.couleurLivre]?.moyen || TEINTES.laiton.moyen},${TEINTES[r.couleurLivre]?.fonce || TEINTES.laiton.fonce})"><span class="couverture-fantome__filet"></span><span class="couverture-fantome__titre">${echapper(r.titre)}</span><span class="couverture-fantome__marque">کاسمتیک‌پرو</span></div>`;
-  } else if (r.variante === "visuel") {
-    visuel = r.image
-      ? `<img src="${r.image}" alt="${echapper(r.titre)}" />`
-      : `<div class="tuile-icone">✦</div>`;
-  } else {
-    visuel = `<div class="tuile-icone tuile-icone--texte">${echapper(r.icone || "✦")}</div>`;
-  }
-  return `<a class="carte-r carte-r--${r.variante}" href="${echapper(r.url)}">
-    ${visuel}
-    <span class="carte-r__txt">
-      <span class="carte-r__type">${echapper(r.type)}</span>
-      <span class="carte-r__titre">${echapper(r.titre)}</span>
-      ${r.meta ? `<span class="carte-r__meta">${echapper(r.meta)}</span>` : ""}
-      <span class="carte-r__lien">مشاهده ↗</span>
-    </span>
-  </a>`;
-}
-
-async function htmlFormation(f) {
-  const complements = COMPLEMENTS[f.slug] || {};
-  const [livres, articles, cours, ateliers] = await Promise.all([
-    Promise.all((f.livres || []).map(lireLivre)).then((l) => l.filter(Boolean)),
-    Promise.all((f.articles || []).map(lireArticle)).then((l) => l.filter(Boolean)),
-    Promise.all((complements.cours || []).map(lireCours)).then((l) => l.filter(Boolean)),
-    Promise.all((complements.ateliers || []).map(lireAtelier)).then((l) => l.filter(Boolean)),
-  ]);
-  const similaires = formationsSimilaires(f.slug, 2).map((s) => ({
-    titre: s.titre,
-    url: `${SITE_URL}${BASE_FORMATIONS_EN_LIGNE}/${s.slug}`,
-    niveau: s.niveau,
-    dureeHeures: s.dureeHeures,
-  }));
-  const urlFormation = `${SITE_URL}${BASE_FORMATIONS_EN_LIGNE}/${f.slug}`;
-
-  const section = (num, titre, contenu) => `
-    <section class="bloc">
-      <h2><span class="bloc__num">${fa(num)}</span>${echapper(titre)}</h2>
-      ${contenu}
-    </section>`;
-
-  const para = (t) => `<p>${echapper(t)}</p>`;
-  const puces = (items) => `<ul class="puces">${items.map((i) => `<li>${echapper(i)}</li>`).join("")}</ul>`;
-  const groupeCartes = (titre, cartes) =>
-    cartes.length ? `<h3 class="groupe-titre">${echapper(titre)}</h3><div class="cartes">${cartes.join("")}</div>` : "";
-
-  return `<!doctype html>
-<html lang="fa" dir="rtl"><head><meta charset="utf-8">
-<title>${echapper(f.titre)}</title>
-<style>
+const CSS_DOCUMENT = `
 ${FONTS_CSS}
 @page { size: A4; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -416,7 +386,80 @@ tr:nth-child(even) td { background: #f9f7f2; }
 .contact-grid p { margin: 0; font-size: 0.92rem; }
 
 .pied-page { margin-top: 30px; border-top: 2px solid #e4dece; padding-top: 12px; color: #7c8a82; font-size: 0.78rem; display: flex; justify-content: space-between; }
-</style></head>
+`;
+
+const CSS_VIDEO = `
+/* ---------- spécifique dossiers vidéo ---------- */
+.couverture__visuel { margin-top: 22px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(242,239,228,.22); box-shadow: 0 14px 30px rgba(0,0,0,.35); }
+.couverture__visuel img { display: block; width: 100%; max-height: 118mm; object-fit: cover; }
+.faq-item { background: #fff; border: 1px solid #e4dece; border-radius: 12px; padding: 10px 16px; margin-bottom: 8px; break-inside: avoid; }
+.faq-item h3 { font-size: 0.93rem; color: #17453a; margin-bottom: 2px; }
+.faq-item p { margin: 0; font-size: 0.88rem; color: #56655d; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.chips span { background: #e9f0ec; border: 1px solid #93ae9f; color: #17453a; border-radius: 999px; padding: 4px 14px; font-size: 0.82rem; font-weight: 700; }
+.module { margin-bottom: 12px; break-inside: avoid; }
+.module h3 { font-size: 0.98rem; color: #0b1f1a; margin-bottom: 2px; }
+`;
+
+/* ------------------------------ قالب HTML ------------------------------ */
+
+/** کارت منبع مکمل — تصویر (یا جلد طرح‌دار کتاب) + نشان نوع + عنوان + متا. */
+function carteRessource(r) {
+  // r = { url, type, titre, meta?, image? (dataURI), variante: "livre"|"visuel"|"texte", couleurLivre? }
+  let visuel = "";
+  if (r.variante === "livre") {
+    visuel = r.image
+      ? `<img src="${r.image}" alt="${echapper(r.titre)}" />`
+      : `<div class="couverture-fantome" style="background:linear-gradient(160deg,${TEINTES[r.couleurLivre]?.moyen || TEINTES.laiton.moyen},${TEINTES[r.couleurLivre]?.fonce || TEINTES.laiton.fonce})"><span class="couverture-fantome__filet"></span><span class="couverture-fantome__titre">${echapper(r.titre)}</span><span class="couverture-fantome__marque">کاسمتیک‌پرو</span></div>`;
+  } else if (r.variante === "visuel") {
+    visuel = r.image
+      ? `<img src="${r.image}" alt="${echapper(r.titre)}" />`
+      : `<div class="tuile-icone">✦</div>`;
+  } else {
+    visuel = `<div class="tuile-icone tuile-icone--texte">${echapper(r.icone || "✦")}</div>`;
+  }
+  return `<a class="carte-r carte-r--${r.variante}" href="${echapper(r.url)}">
+    ${visuel}
+    <span class="carte-r__txt">
+      <span class="carte-r__type">${echapper(r.type)}</span>
+      <span class="carte-r__titre">${echapper(r.titre)}</span>
+      ${r.meta ? `<span class="carte-r__meta">${echapper(r.meta)}</span>` : ""}
+      <span class="carte-r__lien">مشاهده ↗</span>
+    </span>
+  </a>`;
+}
+
+async function htmlFormation(f) {
+  const complements = COMPLEMENTS[f.slug] || {};
+  const [livres, articles, cours, ateliers] = await Promise.all([
+    Promise.all((f.livres || []).map(lireLivre)).then((l) => l.filter(Boolean)),
+    Promise.all((f.articles || []).map(lireArticle)).then((l) => l.filter(Boolean)),
+    Promise.all((complements.cours || []).map(lireCours)).then((l) => l.filter(Boolean)),
+    Promise.all((complements.ateliers || []).map(lireAtelier)).then((l) => l.filter(Boolean)),
+  ]);
+  const similaires = formationsSimilaires(f.slug, 2).map((s) => ({
+    titre: s.titre,
+    url: `${SITE_URL}${BASE_FORMATIONS_EN_LIGNE}/${s.slug}`,
+    niveau: s.niveau,
+    dureeHeures: s.dureeHeures,
+  }));
+  const urlFormation = `${SITE_URL}${BASE_FORMATIONS_EN_LIGNE}/${f.slug}`;
+
+  const section = (num, titre, contenu) => `
+    <section class="bloc">
+      <h2><span class="bloc__num">${fa(num)}</span>${echapper(titre)}</h2>
+      ${contenu}
+    </section>`;
+
+  const para = (t) => `<p>${echapper(t)}</p>`;
+  const puces = (items) => `<ul class="puces">${items.map((i) => `<li>${echapper(i)}</li>`).join("")}</ul>`;
+  const groupeCartes = (titre, cartes) =>
+    cartes.length ? `<h3 class="groupe-titre">${echapper(titre)}</h3><div class="cartes">${cartes.join("")}</div>` : "";
+
+  return `<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<title>${echapper(f.titre)}</title>
+<style>${CSS_DOCUMENT}${CSS_VIDEO}</style></head>
 <body>
 
 <!-- جلد -->
@@ -565,19 +608,197 @@ ${section(11, "تماس و مشاوره", `
 </body></html>`;
 }
 
+
+/* ---------------------- دفترچهٔ دورهٔ ویدیویی ---------------------- */
+
+/** Dossier PDF d'un cours VIDÉO — même gabarit graphique que les formations
+ *  en ligne, contenu propre aux fiches vidéo : contenu éditorial détaillé
+ *  (data/cours-contenu.json), programme modulaire, matières clés, FAQ,
+ *  livres/articles liés (coursAssocies / coursLie), cours du même pôle et
+ *  formations en ligne qui citent ce cours. */
+async function htmlCoursVideo(c) {
+  const contenu = CONTENUS_VIDEO[c.slug] || {};
+  const urlCours = `${SITE_URL}/video-cosmetic-formulation-courses/${c.urlSlug || c.slug}`;
+  const visuel = await imageCoursVideo(c);
+
+  /* ressources liées réelles */
+  const livres = (LIVRES.filter((l) => (l.coursAssocies || []).includes(c.slug) && l.publie !== false)).slice(0, 6);
+  const livresRestants = Math.max(0, LIVRES.filter((l) => (l.coursAssocies || []).includes(c.slug) && l.publie !== false).length - 6);
+  const tousArticles = ARTICLES.filter((a) => a.coursLie === c.slug && a.publie !== false);
+  const articles = tousArticles.slice(0, 8);
+  const articlesRestants = Math.max(0, tousArticles.length - 8);
+  const memePole = COURS.filter((x) => x.pole === c.pole && x.slug !== c.slug).slice(0, 4);
+  const memePoleRestant = Math.max(0, COURS.filter((x) => x.pole === c.pole && x.slug !== c.slug).length - 4);
+  const enLigne = (EN_LIGNE_LIEES[c.slug] || [])
+    .map((slug) => FORMATIONS_EN_LIGNE.find((f) => f.slug === slug))
+    .filter(Boolean)
+    .slice(0, 2);
+
+  const section = (num, titre, contenuHtml) => `
+    <section class="bloc">
+      <h2><span class="bloc__num">${fa(num)}</span>${echapper(titre)}</h2>
+      ${contenuHtml}
+    </section>`;
+  const para = (t) => `<p>${echapper(t)}</p>`;
+  const puces = (items) => `<ul class="puces">${items.map((i) => `<li>${echapper(i)}</li>`).join("")}</ul>`;
+  const groupeCartes = (titre, cartes, reste, noteReste) =>
+    cartes.length ? `<h3 class="groupe-titre">${echapper(titre)}</h3><div class="cartes">${cartes.join("")}</div>${reste > 0 ? `<p style="font-size:0.78rem;color:#56655d;margin:4px 2px 0;">…${echapper(noteReste)}</p>` : ""}` : "";
+
+  /* programme : titres réécrits (contenu.titres) ou programme officiel,
+     un paragraphe éditorial par module (contenu.modules). */
+  const nbModules = Math.max(c.programme?.length || 0, contenu.modules?.length || 0);
+  const modulesHtml = [];
+  for (let i = 0; i < nbModules; i++) {
+    const titre = contenu.titres?.[i] || c.programme?.[i] || `ماژول ${fa(i + 1)}`;
+    const texte = contenu.modules?.[i];
+    modulesHtml.push(`<div class="module"><h3>${echapper(titre)}</h3>${texte ? para(texte) : ""}</div>`);
+  }
+
+  return `<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<title>${echapper(c.titre)}</title>
+<style>${CSS_DOCUMENT}${CSS_VIDEO}</style></head>
+<body>
+
+<!-- جلد -->
+<div class="couverture">
+  <div class="couverture__marque">
+    <span class="couverture__mark">ک</span>
+    <div>
+      <div class="couverture__site">کاسمتیک‌پرو</div>
+      <div class="couverture__tag">آموزش فرمولاسیون آرایشی و بهداشتی</div>
+    </div>
+  </div>
+  <span class="couverture__badge">${echapper(c.pole.replace(/^قطب [۰-۹0-9]+ — /, ""))} · دورهٔ ویدیویی</span>
+  <h1>${echapper(c.titre)}</h1>
+  <p class="couverture__sous">${echapper(c.sousTitre)}</p>
+  <div class="couverture__meta">
+    <span>سطح: ${echapper(c.niveau)}</span>
+    <span>${fa(c.seances)} بخش ویدیویی</span>
+    <span>${fa(c.dureeHeures)} ساعت آموزش</span>
+    <span>دسترسی دائمی</span>
+  </div>
+  ${visuel ? `<div class="couverture__visuel"><img src="${visuel}" alt="${echapper(c.titre)}" /></div>` : ""}
+  <div class="couverture__pied">
+    <span>دفترچهٔ آموزشی دوره — برنامهٔ کامل</span>
+    <a href="${echapper(urlCours)}">${echapper(SITE_URL.replace(/^https?:\/\//, ""))}</a>
+  </div>
+</div>
+
+${section(1, "معرفی دوره", `
+  ${para(contenu.pourquoi || c.description)}
+  ${contenu.pourQui ? para(contenu.pourQui) : ""}
+  <div class="encadre"><strong>خلاصه:</strong> ${echapper(c.resume)}</div>
+`)}
+
+${section(2, "اهداف آموزشی و نتیجهٔ پایانی", `
+  <h3 style="margin-bottom:6px;font-size:1rem;color:#17453a;">در این دوره می‌آموزید:</h3>
+  ${puces(contenu.points || [])}
+  ${contenu.resultat ? `<div class="encadre"><strong>نتیجهٔ پایانی:</strong> ${echapper(contenu.resultat)}</div>` : ""}
+`)}
+
+${section(3, "برنامهٔ کامل دوره", `
+  ${modulesHtml.join("")}
+  ${contenu.complement ? `<div class="encadre">${echapper(contenu.complement)}</div>` : ""}
+`)}
+
+${section(4, "کار عملی، تجهیزات و مواد اولیه", `
+  ${contenu.pratique ? para(contenu.pratique) : ""}
+  <h3 style="margin:10px 0 4px;font-size:1rem;color:#17453a;">تجهیزات مورد نیاز</h3>
+  ${para(equipementDuCours(c, contenu))}
+  ${c.matieres?.length ? `<h3 style="margin:10px 0 0;font-size:1rem;color:#17453a;">مواد اولیهٔ کلیدی بررسی‌شده</h3><div class="chips">${c.matieres.map((m) => `<span>${echapper(m)}</span>`).join("")}</div>` : ""}
+`)}
+
+${section(5, "عیب‌یابی و پرسش‌های متداول", `
+  ${contenu.erreurs ? para(contenu.erreurs) : ""}
+  ${(contenu.faq || []).map((f) => `<div class="faq-item"><h3>؟ ${echapper(f.q)}</h3><p>${echapper(f.a)}</p></div>`).join("")}
+`)}
+
+${section(6, "اطلاعات عملی دوره", `
+  <table>
+    <tbody>
+      <tr><td style="width:32%"><strong>قطب آموزشی</strong></td><td>${echapper(c.pole)}</td></tr>
+      <tr><td><strong>سطح</strong></td><td>${echapper(c.niveau)}</td></tr>
+      <tr><td><strong>حجم دوره</strong></td><td>${fa(c.seances)} بخش ویدیویی — ${fa(c.dureeHeures)} ساعت آموزش</td></tr>
+      <tr><td><strong>دسترسی</strong></td><td>دائمی، با به‌روزرسانی‌های همان دوره</td></tr>
+      <tr><td><strong>شهریه</strong></td><td>${fa(c.prix)} تومان</td></tr>
+      <tr><td><strong>صفحهٔ ثبت‌نام</strong></td><td><a href="${echapper(urlCours)}">${echapper(urlCours)}</a></td></tr>
+    </tbody>
+  </table>
+`)}
+
+${section(7, "مدرس دوره", `
+  <div class="formateur">
+    ${PHOTO_FORMATEUR ? `<img class="formateur__photo" src="${PHOTO_FORMATEUR}" alt="دکتر آریا مرادخانی — مدرس دوره" />` : ""}
+    <div class="formateur__corps">
+      <h3>دکتر آریا مرادخانی</h3>
+      <p class="formateur__role">داروساز · متخصص فرمولاسیون آرایشی و بهداشتی · مدرس این دوره</p>
+      <p>مسیر حرفه‌ای او از داروسازی آغاز شد و به فرمولاسیون محصولات آرایشی و بهداشتی رسید؛ همین پیشینه باعث می‌شود آموزش او بر پایهٔ داده، محاسبه و اندازه‌گیری بنا شود، نه بر توصیه‌های عمومی. تمرکز او طراحی، توسعه و بهینه‌سازی فرمولاسیون‌های پوست، مو و شوینده است — از امولسیون‌ها و سرم‌ها تا ضدآفتاب‌ها و سامانه‌های نگهدارنده.</p>
+      <p>او طراحی و تدریس دوره‌های ویدیویی و آنلاین فرمولاسیون و کنترل کیفیت را بر عهده دارد و به پرسش‌های فنی شرکت‌کنندگان پاسخ می‌دهد.</p>
+    </div>
+  </div>
+  ${puces([
+    "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران",
+    "تخصص در فرمولاسیون محصولات آرایشی و بهداشتی",
+    "تجربه در توسعه و بهینه‌سازی فرمولاسیون پوست، مو و شوینده",
+    "طراحی و تدریس دوره‌های آنلاین فرمولاسیون و کنترل کیفیت",
+    "پاسخ به پرسش‌های فنی شرکت‌کنندگان در طول هر دوره",
+  ])}
+`)}
+
+${section(8, "منابع و مطالعات تکمیلی", `
+  ${groupeCartes("کتاب‌های مرتبط با این دوره", await Promise.all(livres.map(async (l) => carteRessource({
+    url: `${SITE_URL}/books/${l.urlSlug || l.slug}`, type: "کتاب PDF", titre: l.titre, variante: "livre",
+    image: await imgDataUri(couvertureLivre(l.slug), 240), couleurLivre: l.couleur,
+    meta: l.pages ? `${fa(l.pages)} صفحه` : undefined,
+  }))), livresRestants, `و ${fa(livresRestants)} کتاب دیگر مرتبط در صفحهٔ کتاب‌های سایت`)}
+  ${groupeCartes("مقالات مرتبط با این دوره", await Promise.all(articles.map(async (a) => carteRessource({
+    url: `${SITE_URL}/blog/${a.slug}`, type: "مقالهٔ آموزشی", titre: a.titre, variante: "visuel",
+    image: await imgDataUri(a.image, 400), meta: a.tempsLecture ? `${fa(a.tempsLecture)} دقیقه مطالعه` : undefined,
+  }))), articlesRestants, `و ${fa(articlesRestants)} مقالهٔ دیگر در وبلاگ`)}
+  ${groupeCartes("دوره‌های ویدیویی دیگر در همین قطب", await Promise.all(memePole.map(async (x) => carteRessource({
+    url: `${SITE_URL}/video-cosmetic-formulation-courses/${x.urlSlug || x.slug}`, type: "دورهٔ ویدیویی", titre: x.titre, variante: "visuel",
+    image: await imageCoursVideo(x), meta: `${fa(x.dureeHeures)} ساعت · ${fa(x.seances)} بخش`,
+  }))), memePoleRestant, `و ${fa(memePoleRestant)} دورهٔ دیگر در همین قطب`)}
+  ${groupeCartes("دوره‌های آنلاین زندهٔ مرتبط", await Promise.all(enLigne.map(async (f) => carteRessource({
+    url: `${SITE_URL}${BASE_FORMATIONS_EN_LIGNE}/${f.slug}`, type: "دورهٔ آنلاین", titre: f.titre, variante: "visuel",
+    image: VISUEL_FORMATION_EN_LIGNE, meta: `${echapper(f.niveau)} · ${fa(f.dureeHeures)} ساعت`,
+  }))), 0, "")}
+  ${carteRessource({ url: `${SITE_URL}/in-person-cosmetic-formulation-workshops`, type: "کارگاه حضوری", titre: "کارگاه‌های حضوری فرمولاسیون — ساخت محصول در آزمایشگاه، کنار مدرس", variante: "texte", icone: "حضوری" })}
+`)}
+
+${section(9, "تماس و مشاوره", `
+  <p>برای مشاورهٔ انتخاب دوره، پرسش‌های فنی یا همکاری آموزشی، از راه‌های زیر با ما در ارتباط باشید:</p>
+  <div class="contact-grid">
+    <p>☎ دفتر: <a href="tel:${echapper(CONTACT.bureau.tel)}">${echapper(CONTACT.bureau.affichage)}</a></p>
+    <p>📱 موبایل: <a href="tel:${echapper(CONTACT.mobiles[0].tel)}">${echapper(CONTACT.mobiles[0].affichage)}</a></p>
+    <p>💬 واتس‌اپ: <a href="${echapper(CONTACT.whatsapp.url)}">گفتگو در واتس‌اپ</a></p>
+    <p>✈ تلگرام: <a href="${echapper(CONTACT.telegram.url)}">${echapper(CONTACT.telegram.handle)}</a></p>
+    <p>🌐 فرم تماس: <a href="${SITE_URL}/contact">${echapper(SITE_URL)}/contact</a></p>
+    <p>📍 ${echapper(CONTACT.adresse.ligne1)}، ${echapper(CONTACT.adresse.ligne2)}</p>
+  </div>
+`)}
+
+<div class="pied-page">
+  <span>کاسمتیک‌پرو — آموزش فرمولاسیون آرایشی و بهداشتی</span>
+  <a href="${echapper(SITE_URL)}">${echapper(SITE_URL)}</a>
+</div>
+
+</body></html>`;
+}
+
 /* ------------------------- ثبت مدخل منبع رایگان ------------------------- */
 
-function enregistrerRessource(f, fichierRelatif) {
+function enregistrerRessource(slug, titre, description, fichierRelatif) {
   let liste = [];
   try {
     liste = JSON.parse(fs.readFileSync(RESSOURCES_JSON, "utf8"));
     if (!Array.isArray(liste)) liste = [];
   } catch { liste = []; }
-  const slug = `dossier-${f.slug}`;
   const entree = {
     slug,
-    titre: `دفترچهٔ آموزشی دوره: ${f.titre}`,
-    description: f.resume,
+    titre,
+    description,
     fichier: fichierRelatif,
     publie: true,
   };
@@ -613,8 +834,40 @@ async function generer(browser, f) {
     });
     const octets = fs.statSync(sortie).size;
     const nbPages = (fs.readFileSync(sortie).toString("latin1").match(/\/Type[\s]*\/Page[^s]/g) || []).length;
-    enregistrerRessource(f, fichier);
+    enregistrerRessource(`dossier-${f.slug}`, `دفترچهٔ آموزشی دوره: ${f.titre}`, f.resume, fichier);
     return { slug: f.slug, ok: true, pages: nbPages, octets };
+  } finally {
+    await page.close();
+  }
+}
+
+/* -------------------- تولید PDF دورهٔ ویدیویی -------------------- */
+
+async function genererVideo(browser, c) {
+  const html = await htmlCoursVideo(c);
+  if (process.env.GARDER_HTML) {
+    fs.mkdirSync(SORTIE_DIR, { recursive: true });
+    fs.writeFileSync(path.join(SORTIE_DIR, `dossier-video-${c.slug}.html`), html, "utf8");
+  }
+  const page = await browser.newPage();
+  try {
+    await page.setContent(html, { waitUntil: "load" });
+    const fichier = `dossier-video-${c.slug}.pdf`;
+    const sortie = path.join(SORTIE_DIR, fichier);
+    fs.mkdirSync(SORTIE_DIR, { recursive: true });
+    await page.pdf({
+      path: sortie,
+      format: "A4",
+      printBackground: true,
+      displayHeaderFooter: true,
+      headerTemplate: "<div></div>",
+      footerTemplate: `<div style="font-size:7.5px;width:100%;text-align:center;color:#7c8a82;font-family:Tahoma,sans-serif;">${echapper(SITE_URL)} · <span class="pageNumber"></span>/<span class="totalPages"></span></div>`,
+      margin: { top: "11mm", bottom: "15mm", left: "11mm", right: "11mm" },
+    });
+    const octets = fs.statSync(sortie).size;
+    const nbPages = (fs.readFileSync(sortie).toString("latin1").match(/\/Type[\s]*\/Page[^s]/g) || []).length;
+    enregistrerRessource(`dossier-video-${c.slug}`, `دفترچهٔ آموزشی دورهٔ ویدیویی: ${c.titre}`, c.resume, fichier);
+    return { slug: c.slug, ok: true, pages: nbPages, octets };
   } finally {
     await page.close();
   }
@@ -624,14 +877,23 @@ async function generer(browser, f) {
 
 const args = process.argv.slice(2);
 const tous = args.includes("--tous");
+const videoTous = args.includes("--video-tous");
+const modeVideo = videoTous || args.includes("--video");
 const slugsDemandes = args.filter((a) => !a.startsWith("--"));
-const cibles = tous
-  ? FORMATIONS_EN_LIGNE
-  : FORMATIONS_EN_LIGNE.filter((f) => slugsDemandes.includes(f.slug));
+const cibles = modeVideo
+  ? videoTous
+    ? COURS
+    : COURS.filter((c) => slugsDemandes.includes(c.slug))
+  : tous
+    ? FORMATIONS_EN_LIGNE
+    : FORMATIONS_EN_LIGNE.filter((f) => slugsDemandes.includes(f.slug));
 
 if (cibles.length === 0) {
-  console.error("استفاده: node scripts/generer-pdf-formations.mjs <slug…> | --tous");
-  console.error("دوره‌های موجود:\n" + FORMATIONS_EN_LIGNE.map((f) => `  ${f.slug}`).join("\n"));
+  console.error("استفاده:");
+  console.error("  node scripts/generer-pdf-formations.mjs <slug-دورهٔ آنلاین…> | --tous");
+  console.error("  node scripts/generer-pdf-formations.mjs --video <slug-دورهٔ ویدیویی…> | --video-tous");
+  if (modeVideo) console.error("دوره‌های ویدیویی:\n" + COURS.map((c) => `  ${c.slug}`).join("\n"));
+  else console.error("دوره‌های آنلاین:\n" + FORMATIONS_EN_LIGNE.map((f) => `  ${f.slug}`).join("\n"));
   process.exit(1);
 }
 
@@ -651,10 +913,10 @@ const browser = await puppeteer.launch({
 
 let echecs = 0;
 try {
-  for (const f of cibles) {
-    process.stdout.write(`• ${f.slug} … `);
+  for (const c of cibles) {
+    process.stdout.write(`• ${modeVideo ? "ویدیویی" : "آنلاین"} ${c.slug} … `);
     try {
-      const r = await generer(browser, f);
+      const r = modeVideo ? await genererVideo(browser, c) : await generer(browser, c);
       console.log(`✅ ${r.pages} صفحه، ${(r.octets / 1024).toFixed(0)} کیلوبایت`);
     } catch (e) {
       echecs += 1;
