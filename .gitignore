@@ -30,6 +30,8 @@ data/*.tmp
 # OTP : codes en cours et numeros verifies (donnees personnelles)
 data/otp-codes.json
 data/phones.json
+# OTP : demandes de telechargement des ressources protegees (donnees personnelles)
+data/demandes-gratuites.json
 
 # Systeme
 .DS_Store

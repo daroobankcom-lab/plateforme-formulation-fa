@@ -1,4 +1,5 @@
 import { lireTelephonesVerifies, statistiquesTelephones } from "@/lib/otp";
+import { lireDemandes } from "@/lib/ressources-gratuites";
 import { num, dateCourtFa } from "@/lib/store";
 import { exigerAdminPage } from "@/lib/admin-page";
 
@@ -11,6 +12,7 @@ export default async function AdminPhonesPage() {
   await exigerAdminPage();
   const telephones = lireTelephonesVerifies();
   const stats = statistiquesTelephones();
+  const demandes = lireDemandes();
 
   return (
     <>
@@ -61,6 +63,47 @@ export default async function AdminPhonesPage() {
                     <td>
                       <strong>{num(t.verifications)}</strong>
                     </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </div>
+
+      <div className="adm-head" style={{ marginTop: 34 }}>
+        <div>
+          <h2>درخواست‌های دانلود اخیر</h2>
+          <p className="muted" style={{ margin: 0, fontSize: "0.9rem" }}>
+            {num(demandes.length)} درخواست ثبت‌شده — شمارهٔ تأییدشده و منبع دانلودشده
+          </p>
+        </div>
+      </div>
+
+      <div className="adm-panel" style={{ marginBlockEnd: 0 }}>
+        {demandes.length === 0 ? (
+          <p className="muted" style={{ margin: 0, fontSize: "0.9rem" }}>
+            هنوز درخواستی ثبت نشده است. هر دانلود موفقِ منبع محافظت‌شده (دفترچهٔ آموزشی دوره یا فرمول رایگان) اینجا
+            ثبت می‌شود.
+          </p>
+        ) : (
+          <div className="table-scroll">
+            <table className="table">
+              <thead>
+                <tr>
+                  <th>شماره موبایل</th>
+                  <th>منبع دانلودشده</th>
+                  <th>تاریخ</th>
+                </tr>
+              </thead>
+              <tbody>
+                {demandes.slice(0, 100).map((d, i) => (
+                  <tr key={`${d.telephone}-${d.ressource}-${d.date}-${i}`}>
+                    <td dir="ltr" style={{ fontFamily: "monospace", fontSize: "0.85rem" }}>
+                      {d.telephone}
+                    </td>
+                    <td>{d.titre}</td>
+                    <td style={{ fontSize: "0.85rem" }}>{dateCourtFa(d.date)}</td>
                   </tr>
                 ))}
               </tbody>

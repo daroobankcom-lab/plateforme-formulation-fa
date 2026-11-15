@@ -5,5 +5,26 @@
     "description": "نمونهٔ ثبت منبع رایگان. برای فعال‌سازی: فایل PDF را در content/gratuit/ بگذارید، نام آن را در «fichier» بنویسید و «publie» را true کنید.",
     "fichier": "exemple-formule.pdf",
     "publie": false
+  },
+  {
+    "slug": "dossier-online-cream-and-emulsion-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون کرم‌های آرایشی و امولسیون‌های پایدار",
+    "description": "ساخت کرم و لوسیون پایدار با انتخاب درست امولسیفایر، کنترل رئولوژی و عیب‌یابی جدایش فاز در آزمایشگاه.",
+    "fichier": "dossier-online-cream-and-emulsion-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-sunscreen-spf-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون ضدآفتاب‌ها: SPF، UVA و محصولات محافظت در برابر نور",
+    "description": "طراحی ضدآفتاب با SPF و UVA مستند: انتخاب فیلتر، پخش‌شدگی فیلتر معدنی، پایداری نوری و آزمون کارایی.",
+    "fichier": "dossier-online-sunscreen-spf-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-lotion-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون لوسیون‌های آرایشی و بهداشتی",
+    "description": "ساخت لوسیون سبک و پایدار: کنترل ویسکوزیتهٔ پایین، جلوگیری از رسوب و طراحی حسی متناسب با پوست و اقلیم.",
+    "fichier": "dossier-online-lotion-formulation.pdf",
+    "publie": true
   }
 ]

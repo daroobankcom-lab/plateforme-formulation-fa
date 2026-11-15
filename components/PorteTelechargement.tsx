@@ -12,7 +12,7 @@ import { useEffect, useState } from "react";
 
 const fa = (n: number) => new Intl.NumberFormat("fa-IR").format(n);
 
-export default function PorteTelechargement(props: { slug: string; libelle?: string }) {
+export default function PorteTelechargement(props: { slug: string; libelle?: string; intro?: string }) {
   const [etape, setEtape] = useState<"tel" | "code" | "ok">("tel");
   const [telephone, setTelephone] = useState("");
   const [code, setCode] = useState("");
@@ -99,6 +99,10 @@ export default function PorteTelechargement(props: { slug: string; libelle?: str
         <div className="alert alert--ko" role="alert" style={{ marginBottom: 12 }}>
           {erreur}
         </div>
+      )}
+
+      {props.intro && (
+        <p style={{ margin: "0 0 12px", fontSize: "0.88rem", lineHeight: 1.9 }}>{props.intro}</p>
       )}
 
       {etape === "tel" ? (

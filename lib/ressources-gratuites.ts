@@ -9,7 +9,7 @@
 // دانلودشان باید پشت دروازهٔ OTP بماند.
 
 import path from "node:path";
-import { lireJson } from "./store";
+import { lireJson, modifierJson } from "./store";
 
 export type RessourceGratuite = {
   /** شناسهٔ URL (انگلیسی، پایدار). */
@@ -49,4 +49,31 @@ export function lireRessourcesPubliees(): RessourceGratuite[] {
 
 export function trouverRessource(slug: string): RessourceGratuite | null {
   return lireRessources().find((r) => r.slug === slug) || null;
+}
+
+/* ---------------- ثبت درخواست‌های دانلود (پنل مدیریت) ---------------- */
+
+/**یک درخواست دانلود موفق: شمارهٔ تأییدشده + منبع + تاریخ. */
+export type DemandeTelechargement = {
+  telephone: string;
+  /** شناسهٔ منبع (مثلاً dossier-online-cream-and-emulsion-formulation). */
+  ressource: string;
+  titre: string;
+  date: string;
+};
+
+const FICHIER_DEMANDES = "demandes-gratuites.json";
+const MAX_DEMANDES = 500;
+
+export function lireDemandes(): DemandeTelechargement[] {
+  const l = lireJson<DemandeTelechargement[]>(FICHIER_DEMANDES, []);
+  return Array.isArray(l) ? l : [];
+}
+
+/**ثبت یک درخواست دانلود موفق (تازه‌ها در ابتدای فهرست، سقف ۵۰۰ رکورد). */
+export function enregistrerDemande(telephone: string, ressource: string, titre: string): void {
+  modifierJson<DemandeTelechargement[]>(FICHIER_DEMANDES, [], (liste) => {
+    const actuel = Array.isArray(liste) ? liste : [];
+    return [{ telephone, ressource, titre, date: new Date().toISOString() }, ...actuel].slice(0, MAX_DEMANDES);
+  });
 }

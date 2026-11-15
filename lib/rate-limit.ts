@@ -55,6 +55,8 @@ const REGLES: Record<string, Regle> = {
   "otp-send-ip": { fenetreMs: 10 * 60_000, max: 10, blocageMs: 10 * 60_000 },
   // OTP : 20 vérifications / 10 min pour un même numéro (anti force-brute).
   "otp-verify": { fenetreMs: 10 * 60_000, max: 20, blocageMs: 10 * 60_000 },
+  // Téléchargements de ressources protégées : 30 / 10 min par numéro vérifié.
+  "free-download": { fenetreMs: 10 * 60_000, max: 30, blocageMs: 10 * 60_000 },
 };
 
 /** Nettoyage périodique pour éviter que la Map ne grossisse sans fin. */

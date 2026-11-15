@@ -5,9 +5,11 @@ import JsonLd from "@/components/JsonLd";
 import Icon from "@/components/Icon";
 import BookCover from "@/components/BookCover";
 import AjouterPanier from "@/components/AjouterPanier";
+import BoutonDossierPedagogique from "@/components/BoutonDossierPedagogique";
 import TrainerProfile from "@/components/TrainerProfile";
 import { alternates, descriptionSeo, SITE_URL, titreSeoMarque } from "@/lib/seo";
 import { lireArticles, lireLivresPublies, urlSlugLivre } from "@/lib/catalog";
+import { trouverRessource } from "@/lib/ressources-gratuites";
 import { dateFa, toman } from "@/lib/store";
 import {
   BASE_FORMATIONS_EN_LIGNE,
@@ -95,6 +97,10 @@ export default async function FormationPage({ params }: { params: Promise<Params
   const { slug } = await params;
   const formation = trouverFormation(slug);
   if (!formation) notFound();
+
+  /* دفترچهٔ آموزشی PDF این دوره — فقط اگر تولید و منتشر شده باشد
+     (data/ressources-gratuites.json، تولید با scripts/generer-pdf-formations.mjs). */
+  const dossier = trouverRessource(`dossier-${formation.slug}`);
 
   const articles = lireArticles();
   const livres = lireLivresPublies();
@@ -217,6 +223,7 @@ export default async function FormationPage({ params }: { params: Promise<Params
               lienPanier
               classeBouton="btn btn--gold btn--lg"
             />
+            {dossier?.publie && <BoutonDossierPedagogique slugRessource={dossier.slug} />}
             <Link href="/contact" className="btn--outline-light">
               درخواست اطلاعات
             </Link>
