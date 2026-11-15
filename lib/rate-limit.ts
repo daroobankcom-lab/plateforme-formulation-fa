@@ -49,6 +49,12 @@ const REGLES: Record<string, Regle> = {
   // Filet global toutes routes confondues : ralentit même un attaquant
   // qui falsifierait son adresse IP.
   global: { fenetreMs: 60_000, max: 300, blocageMs: 60_000 },
+  // OTP : 3 envois / 10 min pour un même numéro (coût SMS), puis blocage.
+  "otp-send": { fenetreMs: 10 * 60_000, max: 3, blocageMs: 10 * 60_000 },
+  // OTP : 10 envois / 10 min par IP, tous destinataires confondus.
+  "otp-send-ip": { fenetreMs: 10 * 60_000, max: 10, blocageMs: 10 * 60_000 },
+  // OTP : 20 vérifications / 10 min pour un même numéro (anti force-brute).
+  "otp-verify": { fenetreMs: 10 * 60_000, max: 20, blocageMs: 10 * 60_000 },
 };
 
 /** Nettoyage périodique pour éviter que la Map ne grossisse sans fin. */

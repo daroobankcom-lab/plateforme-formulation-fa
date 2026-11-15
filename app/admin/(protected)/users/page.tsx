@@ -43,6 +43,7 @@ export default async function AdminUsersPage() {
                 <tr>
                   <th>Nom</th>
                   <th>Email</th>
+                  <th>موبایل</th>
                   <th>Rôle</th>
                   <th>Inscription</th>
                   <th>Achats</th>
@@ -52,9 +53,12 @@ export default async function AdminUsersPage() {
                 {comptes.map((compte) => (
                   <tr key={compte.id}>
                     <td>
-                      <strong>{compte.name}</strong>
+                      <strong>{compte.name || "—"}</strong>
                     </td>
                     <td style={{ fontFamily: "monospace", fontSize: "0.85rem" }}>{compte.email}</td>
+                    <td dir="ltr" style={{ fontFamily: "monospace", fontSize: "0.85rem" }}>
+                      {compte.telephone || "—"}
+                    </td>
                     <td>
                       <span className={compte.role === "admin" ? "pill pill--admin" : "pill"}>
                         {compte.role === "admin" ? "Administrateur" : "Étudiant"}

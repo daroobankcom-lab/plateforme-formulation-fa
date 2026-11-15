@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "exemple-formule-gratuite",
+    "titre": "نمونهٔ فرمول رایگان",
+    "description": "نمونهٔ ثبت منبع رایگان. برای فعال‌سازی: فایل PDF را در content/gratuit/ بگذارید، نام آن را در «fichier» بنویسید و «publie» را true کنید.",
+    "fichier": "exemple-formule.pdf",
+    "publie": false
+  }
+]

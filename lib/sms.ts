@@ -1,0 +1,354 @@
+// lib/sms.ts — درگاه ملی پیامک (Melli Payamak) : کد تأیید + دفترچه تلفن
+//
+// بدون هیچ وابستگی خارجی : فقط fetch بومی Node (≥ 18) — مطابق فلسفهٔ پروژه.
+//
+// دو مسیر ارسال کد تأیید (OTP) :
+//  1) الگو / Pattern (SendByBaseNumber2) — از خط خدماتی اشتراکی؛ متن تأییدشدهٔ
+//     اختصاصی برند در پنل (MELLI_PATTERN_BODY_ID). بهترین نرخ تحویل.
+//  2) SendOtp — متن ثابت سامانه (« کد تایید شما / Code: … ») از خط اختصاصی
+//     (MELLI_FROM). وقتی bodyId تنظیم نشده باشد یا ارسال با الگو به دلیلی
+//     مربوط به خودِ الگو شکست بخورد، به‌طور خودکار استفاده می‌شود.
+//
+// دفترچه تلفن (Contacts.asmx با SOAP) : AddGroup / AddContact /
+// CheckMobileExistInContact. پاکت SOAP دستی ساخته می‌شود — باز هم بدون وابستگی.
+//
+// حالت dev (SMS_MODE=dev یا نبود شناسه‌ها) : هیچ پیامکی ارسال نمی‌شود و کد فقط
+// در لاگ سرور ثبت می‌گردد — امکان توسعه و تست بدون اعتبار و بدون اتصال.
+
+/* --------------------------------- Points d'accès --------------------------------- */
+
+const REST_ENVOI = "https://rest.payamak-panel.com/api/SendSMS";
+const SOAP_ENVOI = "http://api.payamak-panel.com/post/Send.asmx";
+const SOAP_CONTACTS = "http://api.payamak-panel.com/post/Contacts.asmx";
+const TIMEOUT_MS = 10_000;
+
+/* --------------------------------- Configuration --------------------------------- */
+
+export type ModeSms = "dev" | "live";
+
+type Identifiants = {
+  username: string;
+  password: string;
+  from: string;
+  bodyId: string;
+  variable: string;
+  groupeLogin: string;
+  groupeLeads: string;
+};
+
+/**شناسه‌های پنل از متغیرهای محیطی خوانده می‌شوند — هرگز در کد ذخیره نمی‌شوند. */
+function identifiants(): Identifiants {
+  return {
+    username: (process.env.MELLI_USERNAME || "").trim(),
+    password: (process.env.MELLI_PASSWORD || "").trim(),
+    from: (process.env.MELLI_FROM || "").trim(),
+    bodyId: (process.env.MELLI_PATTERN_BODY_ID || "").trim(),
+    variable: (process.env.MELLI_PATTERN_VARIABLE || "Code").trim(),
+    groupeLogin: (process.env.MELLI_GROUP_LOGIN || "").trim(),
+    groupeLeads: (process.env.MELLI_GROUP_LEADS || "").trim(),
+  };
+}
+
+/**
+ * حالت کاری پیامک :
+ *  • SMS_MODE=live → ارسال واقعی (نیازمند شناسه‌ها) ;
+ *  • SMS_MODE=dev  → فقط ثبت در لاگ سرور، بدون ارسال ;
+ *  • خالی → «live» به‌محض وجود شناسه‌ها، وگرنه «dev».
+ */
+export function modeSms(): ModeSms {
+  const explicite = (process.env.SMS_MODE || "").trim().toLowerCase();
+  if (explicite === "live") return "live";
+  if (explicite === "dev") return "dev";
+  const { username, password } = identifiants();
+  return username && password ? "live" : "dev";
+}
+
+/**شناسهٔ گروه‌های دفترچه تلفن پنل (برای همگام‌سازی شماره‌های تأییدشده). */
+export function groupesConfigures(): { login: string; leads: string } {
+  const { groupeLogin, groupeLeads } = identifiants();
+  return { login: groupeLogin, leads: groupeLeads };
+}
+
+/* --------------------------------- Codes d'erreur --------------------------------- */
+
+/* جدول کدهای بازگشتی وب‌سرویس (از مستندات رسمی ملی پیامک) — پیام فارسی برای کاربر. */
+const ERREURS: Record<string, string> = {
+  "reseau": "ارتباط با سامانهٔ ملی پیامک برقرار نشد؛ چند لحظه بعد دوباره تلاش کنید.",
+  "0": "نام کاربری یا رمز عبور وب‌سرویس صحیح نیست.",
+  "2": "اعتبار پنل پیامک کافی نیست.",
+  "3": "محدودیت ارسال روزانه؛ فردا دوباره تلاش کنید.",
+  "4": "محدودیت در حجم ارسال.",
+  "5": "شمارهٔ فرستنده معتبر نیست.",
+  "6": "سامانهٔ ملی پیامک در حال به‌روزرسانی است؛ بعداً تلاش کنید.",
+  "7": "متن پیامک حاوی کلمهٔ فیلترشده است.",
+  "9": "ارسال از خطوط عمومی از طریق وب‌سرویس امکان‌پذیر نیست.",
+  "10": "کاربر وب‌سرویس فعال نیست.",
+  "11": "پیامک ارسال نشد؛ دوباره تلاش کنید.",
+  "12": "مدارک کاربر در پنل ملی پیامک کامل نیست.",
+  "14": "متن حاوی لینک است.",
+  "16": "شمارهٔ گیرنده یافت نشد.",
+  "17": "متن پیامک خالی است.",
+  "18": "شمارهٔ گیرنده نامعتبر است.",
+  "19": "از محدودیت ساعتی ارسال فراتر رفته‌اید.",
+  "35": "شمارهٔ گیرنده در لیست سیاه مخابرات است.",
+  "-1": "دسترسی وب‌سرویس غیرفعال است؛ با پشتیبانی ملی پیامک تماس بگیرید.",
+  "-2": "محدودیت تعداد شماره‌ها در هر ارسال.",
+  "-3": "خط ارسالی در سامانه تعریف نشده است؛ با پشتیبانی تماس بگیرید.",
+  "-4": "کد الگوی پیامک (bodyId) صحیح نیست یا هنوز تأیید نشده است.",
+  "-5": "متن ارسالی با متغیرهای الگو همخوانی ندارد.",
+  "-6": "خطای داخلی سامانه؛ با پشتیبانی تماس بگیرید.",
+  "-7": "خطای خط فرستنده؛ با پشتیبانی تماس بگیرید.",
+  "-10": "متن حاوی لینک است و از طریق الگو مجاز نیست.",
+  "-108": "آی‌پی سرور به دلیل تلاش‌های ناموفق مسدود شده است.",
+  "-109": "باید آی‌پی مجاز برای وب‌سرویس در پنل تنظیم شود.",
+  "-110": "پنل شما ملزم به استفاده از ApiKey به‌جای رمز عبور است.",
+  "-111": "آی‌پی درخواست‌کننده مجاز نیست؛ در پنل آی‌پی سرور را ثبت کنید.",
+};
+
+function messageErreur(code: string | undefined): string {
+  if (!code) return "ارسال پیامک با خطا روبه‌رو شد.";
+  return ERREURS[code] || `خطای وب‌سرویس ملی پیامک (کد ${code}).`;
+}
+
+/* --------------------------------- Appels REST --------------------------------- */
+
+/**پاسخ REST ملی پیامک : JSON با Value/StrRetStatus یا یک عدد خام. */
+function interpreterReponseEnvoi(brut: string): { recId?: string; codeErreur?: string } {
+  const t = (brut || "").trim();
+  try {
+    const j = JSON.parse(t) as { Value?: unknown; value?: unknown; StrRetStatus?: unknown };
+    const valeur = j.Value !== undefined ? j.Value : j.value;
+    if (valeur !== undefined) {
+      const v = String(valeur);
+      if (typeof j.StrRetStatus === "string" && j.StrRetStatus.toLowerCase() === "ok") {
+        return { recId: v };
+      }
+      return classerNombre(v);
+    }
+    return { codeErreur: t.slice(0, 100) };
+  } catch {
+    return classerNombre(t);
+  }
+}
+
+/** recId موفق عددی بلند است؛ کدهای خطا کوتاه‌اند. */
+function classerNombre(t: string): { recId?: string; codeErreur?: string } {
+  const v = t.replace(/["'\s]/g, "");
+  if (/^-?\d+$/.test(v)) {
+    if (v.length >= 10 && !v.startsWith("-")) return { recId: v };
+    return { codeErreur: v };
+  }
+  return { codeErreur: v ? v.slice(0, 100) : "پاسخ خالی از سامانهٔ پیامک." };
+}
+
+async function restEnvoi(methode: string, params: Record<string, string>): Promise<{ recId?: string; codeErreur?: string }> {
+  const controleur = new AbortController();
+  const minuteur = setTimeout(() => controleur.abort(), TIMEOUT_MS);
+  try {
+    const rep = await fetch(`${REST_ENVOI}/${methode}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded; charset=utf-8" },
+      body: new URLSearchParams(params).toString(),
+      signal: controleur.signal,
+      cache: "no-store",
+    });
+    return interpreterReponseEnvoi(await rep.text());
+  } catch (e) {
+    console.error("[sms] خطای شبکه در فراخوانی REST", methode, ":", e instanceof Error ? e.message : e);
+    return { codeErreur: "reseau" };
+  } finally {
+    clearTimeout(minuteur);
+  }
+}
+
+/* --------------------------------- Appels SOAP --------------------------------- */
+
+function echapperXml(v: string): string {
+  return v
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
+
+function construireEnveloppe(action: string, params: Record<string, string>): string {
+  const corps = Object.entries(params)
+    .map(([nom, valeur]) => `<${nom}>${echapperXml(valeur)}</${nom}>`)
+    .join("");
+  return (
+    `<?xml version="1.0" encoding="utf-8"?>` +
+    `<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" ` +
+    `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">` +
+    `<soap:Body><${action} xmlns="http://tempuri.org/">${corps}</${action}></soap:Body></soap:Envelope>`
+  );
+}
+
+/**فراخوانی SOAP دستی — متن داخل <Action>Result را برمی‌گرداند (یا null در خطا). */
+async function soap(url: string, action: string, params: Record<string, string>): Promise<string | null> {
+  const controleur = new AbortController();
+  const minuteur = setTimeout(() => controleur.abort(), TIMEOUT_MS);
+  try {
+    const rep = await fetch(url, {
+      method: "POST",
+      headers: {
+        "Content-Type": "text/xml; charset=utf-8",
+        SOAPAction: `http://tempuri.org/${action}`,
+      },
+      body: construireEnveloppe(action, params),
+      signal: controleur.signal,
+      cache: "no-store",
+    });
+    const texte = await rep.text();
+    const m = texte.match(new RegExp(`<${action}Result>([\\s\\S]*?)</${action}Result>`));
+    return m ? m[1].trim() : null;
+  } catch (e) {
+    console.error("[sms] خطای شبکه در فراخوانی SOAP", action, ":", e instanceof Error ? e.message : e);
+    return null;
+  } finally {
+    clearTimeout(minuteur);
+  }
+}
+
+/* --------------------------------- Envoi OTP --------------------------------- */
+
+export type ResultatEnvoi = {
+  ok: boolean;
+  /** کدام مسیر ارسال استفاده شد. */
+  via: "pattern" | "otp" | "dev";
+  recId?: string;
+  erreur?: string;
+};
+
+/* کدهایی که به خودِ الگو مربوط‌اند → تلاش مجدد با SendOtp منطقی است.
+   بقیهٔ خطاها (اعتبار، حساب، گیرنده…) در هر دو مسیر یکسان‌اند → توقف. */
+const CODES_REPLI_PATTERN = new Set(["-2", "-3", "-4", "-5", "-7", "-10"]);
+
+/**
+ * ارسال کد تأیید با پیامک.
+ *
+ * اولویت با الگوی تأییدشده است (اگر MELLI_PATTERN_BODY_ID تنظیم شده باشد)؛
+ * در صورت شکستِ مربوط به الگو، به‌طور خودکار با SendOtp از خط اختصاصی
+ * تلاش می‌شود. در حالت dev هیچ درخواستی ارسال نمی‌شود.
+ */
+export async function envoyerOtpSms(to: string, code: string): Promise<ResultatEnvoi> {
+  if (modeSms() === "dev") {
+    // حالت توسعه: کد هرگز به کلاینت برنمی‌گردد؛ فقط در لاگ سرور دیده می‌شود.
+    console.info(`[sms:dev] کد تأیید ${code} برای ${to} ارسال نشد (SMS_MODE=dev — فقط لاگ).`);
+    return { ok: true, via: "dev" };
+  }
+
+  const { username, password, from, bodyId } = identifiants();
+  if (!username || !password) {
+    return { ok: false, via: "otp", erreur: "پیکربندی پیامک ناقص است (MELLI_USERNAME / MELLI_PASSWORD)." };
+  }
+
+  // 1) الگوی تأییدشده — خط خدماتی اشتراکی، متن اختصاصی برند.
+  if (bodyId) {
+    const r = await restEnvoi("BaseServiceNumber", { username, password, text: code, to, bodyId });
+    if (r.recId) return { ok: true, via: "pattern", recId: r.recId };
+    if (r.codeErreur && CODES_REPLI_PATTERN.has(r.codeErreur)) {
+      console.error(`[sms] ارسال با الگو شکست خورد (کد ${r.codeErreur}) — تلاش مجدد با SendOtp…`);
+    } else {
+      return { ok: false, via: "pattern", erreur: messageErreur(r.codeErreur) };
+    }
+  }
+
+  // 2) SendOtp — متن ثابت سامانه، از خط اختصاصی.
+  if (!from) {
+    return { ok: false, via: "otp", erreur: "شمارهٔ خط فرستنده تنظیم نشده است (MELLI_FROM) یا کد الگو (MELLI_PATTERN_BODY_ID) خالی است." };
+  }
+  const r2 = await restEnvoi("SendOtp", { username, password, to, from, code });
+  if (r2.recId) return { ok: true, via: "otp", recId: r2.recId };
+  return { ok: false, via: "otp", erreur: messageErreur(r2.codeErreur) };
+}
+
+/* --------------------------------- دفترچه تلفن --------------------------------- */
+
+/**اعتبار باقی‌ماندهٔ پنل (تومان) — از متد GetCredit وب‌سرویس ارسال. */
+export async function creditPanel(): Promise<{ ok: boolean; credit?: number; erreur?: string }> {
+  const { username, password } = identifiants();
+  if (!username || !password) return { ok: false, erreur: "شناسه‌های پنل تنظیم نشده است." };
+  if (modeSms() === "dev") {
+    console.info("[sms:dev] بررسی اعتبار در حالت توسعه انجام نمی‌شود.");
+    return { ok: true, credit: 0 };
+  }
+  const brut = await soap(SOAP_ENVOI, "GetCredit", { username, password });
+  const credit = Number(brut);
+  if (Number.isFinite(credit) && brut !== null && brut !== "") return { ok: true, credit };
+  return { ok: false, erreur: messageErreur(brut === null ? "reseau" : brut) };
+}
+
+/**آیا شماره از قبل در دفترچه تلفن پنل ثبت شده است؟ (null = پاسخ نامشخص) */
+export async function numeroExisteRepertoire(mobile: string): Promise<boolean | null> {
+  const { username, password } = identifiants();
+  const brut = await soap(SOAP_CONTACTS, "CheckMobileExistInContact", { username, password, mobileNumber: mobile });
+  if (brut === null) return null;
+  if (brut === "1") return true;
+  if (brut === "0") return false;
+  console.error("[sms] CheckMobileExistInContact →", brut);
+  return null;
+}
+
+/**ساخت گروه جدید در دفترچه تلفن پنل (شناسهٔ گروه در خود پنل نمایش داده می‌شود). */
+export async function creerGroupeRepertoire(nomGroupe: string, description = ""): Promise<{ ok: boolean; erreur?: string }> {
+  const { username, password } = identifiants();
+  if (!username || !password) return { ok: false, erreur: "شناسه‌های پنل تنظیم نشده است." };
+  if (modeSms() === "dev") {
+    console.info(`[sms:dev] ساخت گروه «${nomGroupe}» در حالت توسعه انجام نمی‌شود.`);
+    return { ok: true };
+  }
+  const brut = await soap(SOAP_CONTACTS, "AddGroup", {
+    Username: username,
+    Password: password,
+    GroupName: nomGroupe,
+    Descriptions: description,
+    Showtochilds: "false",
+  });
+  if (brut === "1") return { ok: true };
+  return { ok: false, erreur: brut === "0" ? "نام کاربری یا رمز عبور صحیح نیست." : messageErreur(brut ?? "reseau") };
+}
+
+export type ResultatContact = { ok: boolean; dejaPresent?: boolean; erreur?: string };
+
+/**
+ * افزودن شمارهٔ تأییدشده به دفترچه تلفن پنل ملی پیامک.
+ * اگر شماره از قبل موجود باشد کاری نمی‌کند (dejaPresent=true).
+ */
+export async function ajouterContactRepertoire(options: { mobile: string; nom?: string; groupId: string }): Promise<ResultatContact> {
+  const { username, password } = identifiants();
+  if (!username || !password) return { ok: false, erreur: "شناسه‌های پنل تنظیم نشده است." };
+  if (modeSms() === "dev") {
+    console.info(`[sms:dev] افزودن ${options.mobile} به گروه ${options.groupId} در حالت توسعه انجام نمی‌شود.`);
+    return { ok: true };
+  }
+
+  const existe = await numeroExisteRepertoire(options.mobile);
+  if (existe === true) return { ok: true, dejaPresent: true };
+
+  // ساختار فیلدها دقیقاً مطابق مستند متد AddContact (Contacts.asmx).
+  const brut = await soap(SOAP_CONTACTS, "AddContact", {
+    username,
+    password,
+    groupIds: options.groupId,
+    firstname: options.nom || "",
+    lastname: "",
+    nickname: "",
+    corporation: "",
+    mobilenumber: options.mobile,
+    phone: "",
+    fax: "",
+    birthdate: "0001-01-01T00:00:00",
+    email: "",
+    gender: "0",
+    province: "0",
+    city: "0",
+    address: "",
+    postalCode: "",
+    additionaldate: "0001-01-01T00:00:00",
+    additionaltext: "",
+    descriptions: "کاسمتیک‌پرو — تأیید شمارهٔ موبایل با کد یک‌بارمصرف",
+  });
+  if (brut === "1") return { ok: true };
+  return { ok: false, erreur: brut === "0" ? "ثبت مخاطب در دفترچه تلفن انجام نشد." : messageErreur(brut ?? "reseau") };
+}
