@@ -3,11 +3,16 @@
 //
 // برای هر دورهٔ آنلاین یک PDF حرفه‌ای فارسی (RTL) می‌سازد:
 //   جلد + معرفی + اهداف + مبانی علمی + مواد اولیه + مسیر ساخت +
-//   عیب‌یابی + کنترل کیفیت + اطلاعات عملی + مدرس + منابع مکمل + تماس
+//   عیب‌یابی + کنترل کیفیت + اطلاعات عملی + مدرس (با عکس) +
+//   منابع مکمل (کارت‌های تصویری با جلد واقعی کتاب‌ها و تصویر دوره‌ها) + تماس
 //
 // همهٔ محتوا از دادهٔ واقعی دوره (lib/formations-en-ligne) و کتابخانه‌های
-// سایت (books.json / articles.json / courses.json / lib/ateliers.ts /
-// lib/contact-info.ts) خوانده می‌شود — هیچ اطلاعاتی ساخته نمی‌شود.
+// سایت خوانده می‌شود — هیچ اطلاعاتی ساخته نمی‌شود:
+//   - عکس مدرس: public/images/formations-en-ligne/dr-aria-moradkhani.jpg
+//   - جلد واقعی کتاب‌ها: content/livres/<slug>/images/couverture/
+//     (کتاب‌های بدون فایل جلد، کارت جلد طرح‌دار به سبک سایت می‌گیرند)
+//   - تصویر دوره‌های ویدیویی: lib/cours-images.ts (وب‌پی + جایگزین jpg)
+//   - تصویر مقالات: data/articles.json → public/images/blog/posts/
 //
 // اجرا:
 //   node scripts/generer-pdf-formations.mjs <slug1> <slug2> …   # دوره‌های مشخص
@@ -21,7 +26,6 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import crypto from "node:crypto";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 
@@ -47,6 +51,7 @@ function compilerTs() {
     "lib/formations-en-ligne/index.ts",
     "lib/ateliers.ts",
     "lib/contact-info.ts",
+    "lib/cours-images.ts",
   ];
   for (const rel of fichiers) {
     const source = fs.readFileSync(path.join(ROOT, rel), "utf8");
@@ -67,12 +72,13 @@ const TMP = compilerTs();
 const { FORMATIONS_EN_LIGNE, BASE_FORMATIONS_EN_LIGNE, formationsSimilaires } = require(path.join(TMP, "lib/formations-en-ligne/index.js"));
 const { ATELIERS } = require(path.join(TMP, "lib/ateliers.js"));
 const { CONTACT } = require(path.join(TMP, "lib/contact-info.js"));
+const { visuelCours } = require(path.join(TMP, "lib/cours-images.js"));
 const LIVRES = JSON.parse(fs.readFileSync(path.join(ROOT, "data/books.json"), "utf8"));
 const ARTICLES = JSON.parse(fs.readFileSync(path.join(ROOT, "data/articles.json"), "utf8"));
 const COURS = JSON.parse(fs.readFileSync(path.join(ROOT, "data/courses.json"), "utf8"));
 
-/* کتاب‌ها/مقالات/دوره‌های ویدیویی مکملِ انتخاب‌شده برای هر دوره (دستی، بر اساس
-   ارتباط واقعی موضوعی). کتاب‌ها و مقالاتِ هر دوره از خود دادهٔ دوره می‌آیند. */
+/* دوره‌های ویدیویی و کارگاه‌های حضوری مکملِ هر دوره — انتخاب دستی بر اساس
+   ارتباط واقعی موضوعی (کتاب‌ها و مقالات هر دوره از خود دادهٔ دوره می‌آیند). */
 const COMPLEMENTS = {
   "online-cream-and-emulsion-formulation": {
     cours: ["emulsions-fondamentales-hipe-texture", "epaississants-gommes-rheologie", "emollients-esters-huiles-etalement"],
@@ -86,6 +92,74 @@ const COMPLEMENTS = {
     cours: ["emulsions-fondamentales-hipe-texture", "epaississants-gommes-rheologie", "astringents-lotions-toniques-reequilibrantes"],
     ateliers: ["فرمولاسیون کرم و امولسیون"],
   },
+  "online-serum-formulation": {
+    cours: ["humectants-hydratation-cutanee", "proteines-peptides-soin-cutane-capillaire", "silicones-soins-peau-strategies"],
+    ateliers: ["فرمولاسیون سرم و محصولات مراقبت صورت"],
+  },
+  "online-shampoo-formulation": {
+    cours: ["shampoings-liquides-tensioactifs-mousse", "mousses-galeniques-systemes-moussants", "biologie-structure-fibre-capillaire"],
+    ateliers: ["فرمولاسیون شامپو و محصولات شوینده"],
+  },
+  "online-conditioner-and-hair-mask-formulation": {
+    cours: ["conditionneurs-cationiques-apres-shampoings", "biologie-structure-fibre-capillaire", "evaluation-performance-soins-capillaires"],
+    ateliers: ["فرمولاسیون نرم‌کننده و ماسک مو"],
+  },
+  "online-anti-aging-formulation": {
+    cours: ["retinoides-bakuchiol-anti-age", "hydroxy-acides-aha-bha-pha", "proteines-peptides-soin-cutane-capillaire"],
+    ateliers: ["فرمولاسیون سرم و محصولات مراقبت صورت"],
+  },
+  "online-skin-brightening-formulation": {
+    cours: ["depigmentation-eclaircissant-anti-taches", "hydroxy-acides-aha-bha-pha", "peeling-chimique-exfoliation-regenerante"],
+    ateliers: ["فرمولاسیون سرم و محصولات مراقبت صورت"],
+  },
+  "online-gel-formulation": {
+    cours: ["epaississants-gommes-rheologie", "masques-visage-argiles-gels-actifs", "astringents-lotions-toniques-reequilibrantes"],
+    ateliers: ["فرمولاسیون ژل و محصولات پلیمری"],
+  },
+  "online-facial-cleanser-formulation": {
+    cours: ["nettoyants-cutanes-emulsions-demaquillantes", "shampoings-liquides-tensioactifs-mousse", "mousses-galeniques-systemes-moussants"],
+    ateliers: ["فرمولاسیون شامپو و محصولات شوینده"],
+  },
+  "online-color-cosmetics-formulation": {
+    cours: ["emollients-esters-huiles-etalement", "nettoyants-cutanes-emulsions-demaquillantes"],
+    ateliers: ["فرمولاسیون محصولات آرایشی رنگی (میکاپ)"],
+  },
+  "online-leave-in-hair-care-formulation": {
+    cours: ["conditionneurs-cationiques-apres-shampoings", "polymeres-siloxanes-conditionnement-peau", "evaluation-performance-soins-capillaires"],
+    ateliers: ["فرمولاسیون نرم‌کننده و ماسک مو"],
+  },
+  "online-sensitive-skin-formulation": {
+    cours: ["peaux-reactives-dermatite-apaisement", "dermatite-inflammation-microcirculation-cutanee", "lipides-biologiques-barriere-stratum-corneum"],
+    ateliers: ["فرمولاسیون برای پوست حساس و محصولات کودکان"],
+  },
+  "online-exfoliating-peel-formulation": {
+    cours: ["hydroxy-acides-aha-bha-pha", "peeling-chimique-exfoliation-regenerante", "depigmentation-eclaircissant-anti-taches"],
+    ateliers: ["فرمولاسیون سرم و محصولات مراقبت صورت"],
+  },
+  "online-deodorant-antiperspirant-formulation": {
+    cours: [],
+    ateliers: ["فرمولاسیون محصولات بهداشتی بدن", "نگهداری و پایداری محصولات آرایشی و بهداشتی"],
+  },
+  "online-eye-contour-formulation": {
+    cours: ["dermatite-inflammation-microcirculation-cutanee", "humectants-hydratation-cutanee", "retinoides-bakuchiol-anti-age"],
+    ateliers: ["فرمولاسیون سرم و محصولات مراقبت صورت"],
+  },
+  "online-innovative-actives-and-delivery-systems": {
+    cours: ["proteines-peptides-soin-cutane-capillaire", "retinoides-bakuchiol-anti-age", "lipides-biologiques-barriere-stratum-corneum"],
+    ateliers: ["توسعه و بهینه‌سازی فرمولاسیون"],
+  },
+  "online-preservative-system-selection": {
+    cours: ["evaluation-performance-soins-peau-humaine"],
+    ateliers: ["نگهداری و پایداری محصولات آرایشی و بهداشتی", "کنترل کیفیت و ارزیابی محصولات آرایشی و بهداشتی"],
+  },
+  "online-stability-and-formulation-optimization": {
+    cours: ["emulsions-fondamentales-hipe-texture", "epaississants-gommes-rheologie", "evaluation-performance-soins-peau-humaine"],
+    ateliers: ["نگهداری و پایداری محصولات آرایشی و بهداشتی", "توسعه و بهینه‌سازی فرمولاسیون"],
+  },
+  "online-quality-control-and-performance-testing": {
+    cours: ["evaluation-performance-soins-peau-humaine", "evaluation-performance-soins-capillaires"],
+    ateliers: ["کنترل کیفیت و ارزیابی محصولات آرایشی و بهداشتی"],
+  },
 };
 
 /* ------------------------------- ابزارها ------------------------------- */
@@ -93,17 +167,80 @@ const COMPLEMENTS = {
 const fa = (n) => new Intl.NumberFormat("fa-IR").format(n);
 const echapper = (v) => String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
-function lireLivre(slug) {
+/* کاهش حجم تصویرها پیش از جاسازی (وگرنه PDF چند مگابایتی می‌شود).
+   sharp یکی از وابستگی‌های انتقالی next است؛ اگر نبود، از فایل اصلی استفاده
+   می‌کنیم (بدون افزودن وابستگی جدید به پروژه). فقط تصاویر شطرنجی کوچک
+   می‌شوند — SVG برداری دست‌نخورده می‌ماند. */
+let sharp = null;
+try { sharp = require("sharp"); } catch { sharp = null; }
+
+async function imgDataUri(relOuAbs, largeurCible) {
+  if (!relOuAbs) return null;
+  // دو نوع ورودی: مسیر مطلق فایل‌سیستم (مثل جلد کتاب‌ها از content/livres)
+  // یا مسیر وب نسبت به public/ (مثل /images/…). ابتدا فایل، سپس public.
+  const p = fs.existsSync(relOuAbs) ? relOuAbs : path.join(ROOT, "public", relOuAbs);
+  if (!fs.existsSync(p)) return null;
+  const ext = path.extname(p).toLowerCase();
+  if (ext === ".svg") {
+    return `data:image/svg+xml;base64,${fs.readFileSync(p).toString("base64")}`;
+  }
+  if (sharp && largeurCible) {
+    try {
+      const buf = await sharp(p).resize({ width: largeurCible }).jpeg({ quality: 82 }).toBuffer();
+      return `data:image/jpeg;base64,${buf.toString("base64")}`;
+    } catch { /* افت → فایل اصلی */ }
+  }
+  const mime = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" }[ext];
+  return mime ? `data:${mime};base64,${fs.readFileSync(p).toString("base64")}` : null;
+}
+
+/* جلد واقعی کتاب — همان منطق فقط-خواندنیِ app/api/covers/[slug]/route.ts :
+   content/livres/<slug>/images/couverture/couverture-<slug>.{jpg,png,webp} یا couverture.* */
+function couvertureLivre(slug) {
+  const base = path.join(ROOT, "content", "livres", slug, "images", "couverture");
+  if (!fs.existsSync(base)) return null;
+  const noms = [`couverture-${slug}.jpg`, `couverture-${slug}.png`, `couverture-${slug}.webp`, "couverture.jpg", "couverture.png", "couverture.webp"];
+  for (const n of noms) {
+    if (fs.existsSync(path.join(base, n))) return path.join(base, n);
+  }
+  const autre = fs.readdirSync(base).find((f) => /\.(jpg|jpeg|png|webp)$/i.test(f));
+  return autre ? path.join(base, autre) : null;
+}
+
+/* تصویر دورهٔ ویدیویی — lib/cours-images.ts بر اساس urlSlug (وب‌پی، جایگزین jpg). */
+async function imageCoursVideo(cours) {
+  const v = visuelCours(cours.urlSlug || cours.slug);
+  if (!v) return null;
+  const webp = await imgDataUri(v.src, 400);
+  return webp || (await imgDataUri(v.src.replace(/\.webp$/, ".jpg"), 400));
+}
+
+async function lireLivre(slug) {
   const l = LIVRES.find((x) => x.slug === slug);
-  return l ? { titre: l.titre, url: `${SITE_URL}/books/${l.urlSlug || l.slug}` } : null;
+  if (!l) return null;
+  return {
+    titre: l.titre,
+    url: `${SITE_URL}/books/${l.urlSlug || l.slug}`,
+    couverture: await imgDataUri(couvertureLivre(slug), 240),
+    couleur: l.couleur,
+    pages: l.pages,
+  };
 }
-function lireArticle(slug) {
+async function lireArticle(slug) {
   const a = ARTICLES.find((x) => x.slug === slug && x.publie !== false);
-  return a ? { titre: a.titre, url: `${SITE_URL}/blog/${a.slug}` } : null;
+  if (!a) return null;
+  return { titre: a.titre, url: `${SITE_URL}/blog/${a.slug}`, image: await imgDataUri(a.image, 400), tempsLecture: a.tempsLecture };
 }
-function lireCours(slug) {
+async function lireCours(slug) {
   const c = COURS.find((x) => x.slug === slug);
-  return c ? { titre: c.titre, url: `${SITE_URL}/video-cosmetic-formulation-courses/${c.urlSlug || c.slug}` } : null;
+  if (!c) return null;
+  return {
+    titre: c.titre,
+    url: `${SITE_URL}/video-cosmetic-formulation-courses/${c.urlSlug || c.slug}`,
+    image: await imageCoursVideo(c),
+    dureeHeures: c.dureeHeures,
+    seances: c.seances,
+  };
 }
 function lireAtelier(titre) {
   const i = ATELIERS.findIndex((a) => a.titre === titre);
@@ -120,21 +257,62 @@ function loadFontFace(weight) {
 }
 const FONTS_CSS = [400, 500, 700, 900].map(loadFontFace).filter(Boolean).join("\n");
 
+/* ---------------------- دارایی‌های تصویری مشترک ---------------------- */
+
+const PHOTO_FORMATEUR = await imgDataUri("/images/formations-en-ligne/dr-aria-moradkhani.jpg", 480);
+const VISUEL_FORMATION_EN_LIGNE = await imgDataUri("/images/formations-en-ligne/programme-formulation-en-ligne.svg");
+
+/* پالت جلد طرح‌دار کتاب‌های بدون فایل جلد — همان TEINTES کامپوننت BookCover. */
+const TEINTES = {
+  pin: { moyen: "#2a6b57", fonce: "#123328" },
+  laiton: { moyen: "#b98026", fonce: "#74500f" },
+  argile: { moyen: "#b5644a", fonce: "#77381f" },
+  prune: { moyen: "#5b3b57", fonce: "#372234" },
+  sauge: { moyen: "#7d9b83", fonce: "#4d6a55" },
+  encre: { moyen: "#24312c", fonce: "#131d19" },
+};
+
 /* ------------------------------ قالب HTML ------------------------------ */
 
-function lien(label, url, note) {
-  return `<p class="lien"><a href="${echapper(url)}">${echapper(label)}</a>${note ? `<span class="lien__note"> — ${echapper(note)}</span>` : ""}</p>`;
+/** کارت منبع مکمل — تصویر (یا جلد طرح‌دار کتاب) + نشان نوع + عنوان + متا. */
+function carteRessource(r) {
+  // r = { url, type, titre, meta?, image? (dataURI), variante: "livre"|"visuel"|"texte", couleurLivre? }
+  let visuel = "";
+  if (r.variante === "livre") {
+    visuel = r.image
+      ? `<img src="${r.image}" alt="${echapper(r.titre)}" />`
+      : `<div class="couverture-fantome" style="background:linear-gradient(160deg,${TEINTES[r.couleurLivre]?.moyen || TEINTES.laiton.moyen},${TEINTES[r.couleurLivre]?.fonce || TEINTES.laiton.fonce})"><span class="couverture-fantome__filet"></span><span class="couverture-fantome__titre">${echapper(r.titre)}</span><span class="couverture-fantome__marque">کاسمتیک‌پرو</span></div>`;
+  } else if (r.variante === "visuel") {
+    visuel = r.image
+      ? `<img src="${r.image}" alt="${echapper(r.titre)}" />`
+      : `<div class="tuile-icone">✦</div>`;
+  } else {
+    visuel = `<div class="tuile-icone tuile-icone--texte">${echapper(r.icone || "✦")}</div>`;
+  }
+  return `<a class="carte-r carte-r--${r.variante}" href="${echapper(r.url)}">
+    ${visuel}
+    <span class="carte-r__txt">
+      <span class="carte-r__type">${echapper(r.type)}</span>
+      <span class="carte-r__titre">${echapper(r.titre)}</span>
+      ${r.meta ? `<span class="carte-r__meta">${echapper(r.meta)}</span>` : ""}
+      <span class="carte-r__lien">مشاهده ↗</span>
+    </span>
+  </a>`;
 }
 
-function htmlFormation(f) {
+async function htmlFormation(f) {
   const complements = COMPLEMENTS[f.slug] || {};
-  const livres = (f.livres || []).map(lireLivre).filter(Boolean);
-  const articles = (f.articles || []).map(lireArticle).filter(Boolean);
-  const cours = (complements.cours || []).map(lireCours).filter(Boolean);
-  const ateliers = (complements.ateliers || []).map(lireAtelier).filter(Boolean);
+  const [livres, articles, cours, ateliers] = await Promise.all([
+    Promise.all((f.livres || []).map(lireLivre)).then((l) => l.filter(Boolean)),
+    Promise.all((f.articles || []).map(lireArticle)).then((l) => l.filter(Boolean)),
+    Promise.all((complements.cours || []).map(lireCours)).then((l) => l.filter(Boolean)),
+    Promise.all((complements.ateliers || []).map(lireAtelier)).then((l) => l.filter(Boolean)),
+  ]);
   const similaires = formationsSimilaires(f.slug, 2).map((s) => ({
     titre: s.titre,
     url: `${SITE_URL}${BASE_FORMATIONS_EN_LIGNE}/${s.slug}`,
+    niveau: s.niveau,
+    dureeHeures: s.dureeHeures,
   }));
   const urlFormation = `${SITE_URL}${BASE_FORMATIONS_EN_LIGNE}/${f.slug}`;
 
@@ -146,6 +324,8 @@ function htmlFormation(f) {
 
   const para = (t) => `<p>${echapper(t)}</p>`;
   const puces = (items) => `<ul class="puces">${items.map((i) => `<li>${echapper(i)}</li>`).join("")}</ul>`;
+  const groupeCartes = (titre, cartes) =>
+    cartes.length ? `<h3 class="groupe-titre">${echapper(titre)}</h3><div class="cartes">${cartes.join("")}</div>` : "";
 
   return `<!doctype html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8">
@@ -196,7 +376,7 @@ tr:nth-child(even) td { background: #f9f7f2; }
 .encadre { background: #faf0da; border: 1px solid #ecd19b; border-radius: 12px; padding: 12px 18px; margin-top: 10px; }
 .encadre strong { color: #8a5a12; }
 
-.etape { display: flex; gap: 12px; margin-bottom: 10px; }
+.etape { display: flex; gap: 12px; margin-bottom: 10px; break-inside: avoid; }
 .etape__n { flex: none; width: 30px; height: 30px; border-radius: 50%; background: #e9f0ec; color: #17453a; border: 1px solid #93ae9f; display: grid; place-items: center; font-weight: 800; font-size: 0.85rem; margin-top: 4px; }
 .etape div h3 { font-size: 0.98rem; color: #0b1f1a; }
 .etape div p { margin: 2px 0 0; font-size: 0.9rem; color: #56655d; }
@@ -204,10 +384,33 @@ tr:nth-child(even) td { background: #f9f7f2; }
 .probleme { border-inline-start: 4px solid #a03024; }
 .solution { border-inline-start: 4px solid #2a6b57; }
 
-.liens { margin-top: 6px; }
-.lien { margin-bottom: 4px; font-size: 0.92rem; }
-.lien a { font-weight: 700; }
-.lien__note { color: #56655d; font-size: 0.82rem; }
+/* ---------- مدرس ---------- */
+.formateur { display: flex; gap: 20px; align-items: flex-start; background: #fff; border: 1px solid #e4dece; border-radius: 14px; padding: 18px; break-inside: avoid; }
+.formateur__photo { flex: none; width: 108px; height: 135px; object-fit: cover; border-radius: 10px; border: 1px solid #e4dece; box-shadow: 0 2px 8px rgba(7,21,18,.08); }
+.formateur__corps { min-width: 0; }
+.formateur__corps h3 { font-size: 1.12rem; color: #0b1f1a; margin-bottom: 2px; }
+.formateur__role { color: #b97f1a !important; font-weight: 700; font-size: 0.85rem !important; margin-bottom: 8px !important; }
+.formateur__corps p { font-size: 0.9rem; }
+
+/* ---------- کارت‌های منابع مکمل ---------- */
+.groupe-titre { margin: 14px 0 6px; font-size: 1rem; color: #17453a; }
+.cartes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.carte-r { display: flex; gap: 12px; align-items: flex-start; border: 1px solid #e4dece; border-radius: 12px; padding: 10px 12px; background: #fff; text-decoration: none; color: inherit; border-bottom: 1px solid #e4dece; break-inside: avoid; }
+.carte-r:hover { border-color: #d99a2b; }
+.carte-r > img, .carte-r .couverture-fantome { flex: none; border-radius: 8px; border: 1px solid #eee8d8; object-fit: cover; }
+.carte-r--livre > img, .carte-r--livre .couverture-fantome { width: 54px; height: 76px; }
+.carte-r--visuel > img { width: 86px; height: 57px; }
+.tuile-icone { flex: none; width: 46px; height: 46px; border-radius: 10px; background: linear-gradient(160deg, #17453a, #0b1f1a); color: #e3b164; display: grid; place-items: center; font-size: 1.05rem; font-weight: 800; }
+.tuile-icone--texte { font-size: 0.6rem; line-height: 1.5; }
+.couverture-fantome { display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 7px 5px; text-align: center; overflow: hidden; }
+.couverture-fantome__filet { width: 100%; height: 3px; background: #e3b164; border-radius: 2px; }
+.couverture-fantome__titre { color: #f2efe4; font-size: 7px; font-weight: 700; line-height: 1.6; overflow: hidden; max-height: 44px; }
+.couverture-fantome__marque { color: #ecd19b; font-size: 5.5px; letter-spacing: 0.5px; }
+.carte-r__txt { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.carte-r__type { font-size: 0.66rem; font-weight: 800; color: #b97f1a; letter-spacing: 0.2px; }
+.carte-r__titre { font-size: 0.84rem; font-weight: 700; color: #0b1f1a; line-height: 1.75; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.carte-r__meta { font-size: 0.72rem; color: #56655d; }
+.carte-r__lien { font-size: 0.72rem; font-weight: 700; color: #1d5648; margin-top: auto; }
 
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; margin-top: 6px; }
 .contact-grid p { margin: 0; font-size: 0.92rem; }
@@ -301,10 +504,15 @@ ${section(8, "اطلاعات عملی دوره", `
 `)}
 
 ${section(9, "مدرس دوره", `
-  <h3 style="margin-bottom:4px;font-size:1.05rem;color:#0b1f1a;">دکتر آریا مرادخانی</h3>
-  <p style="color:#56655d;">داروساز، متخصص فرمولاسیون آرایشی و بهداشتی — مدرس تمام دوره‌های آنلاین این بخش</p>
-  <p>تمام دوره‌های آنلاین فرمولاسیون آرایشی و بهداشتی این بخش توسط دکتر آریا مرادخانی تدریس می‌شود؛ داروسازی که مسیر حرفه‌ای خود را از داروسازی آغاز کرد و به فرمولاسیون محصولات مراقبتی رسید. همین پیشینه باعث می‌شود آموزش او بر پایهٔ داده، محاسبه و اندازه‌گیری بنا شود، نه بر توصیه‌های عمومی.</p>
-  <p>تمرکز حرفه‌ای او طراحی، توسعه و بهینه‌سازی فرمولاسیون‌های آرایشی و بهداشتی است؛ از امولسیون‌ها و محصولات شوینده تا سرم‌ها، ضدآفتاب‌ها، محصولات مو و سامانه‌های نگهدارنده.</p>
+  <div class="formateur">
+    ${PHOTO_FORMATEUR ? `<img class="formateur__photo" src="${PHOTO_FORMATEUR}" alt="دکتر آریا مرادخانی — مدرس دوره" />` : ""}
+    <div class="formateur__corps">
+      <h3>دکتر آریا مرادخانی</h3>
+      <p class="formateur__role">داروساز · متخصص فرمولاسیون آرایشی و بهداشتی · مدرس این دوره</p>
+      <p>مسیر حرفه‌ای او از داروسازی آغاز شد و به فرمولاسیون محصولات آرایشی و بهداشتی رسید؛ همین پیشینه باعث می‌شود آموزش او بر پایهٔ داده، محاسبه و اندازه‌گیری بنا شود، نه بر توصیه‌های عمومی. تمرکز او طراحی، توسعه و بهینه‌سازی فرمولاسیون‌های پوست، مو و شوینده است — از امولسیون‌ها و سرم‌ها تا ضدآفتاب‌ها و سامانه‌های نگهدارنده.</p>
+      <p>او طراحی و تدریس دوره‌های آنلاین فرمولاسیون و کنترل کیفیت را بر عهده دارد و در طول هر دوره به پرسش‌های فنی شرکت‌کنندگان پاسخ می‌دهد.</p>
+    </div>
+  </div>
   ${puces([
     "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران",
     "تخصص در فرمولاسیون محصولات آرایشی و بهداشتی",
@@ -315,11 +523,26 @@ ${section(9, "مدرس دوره", `
 `)}
 
 ${section(10, "منابع و دوره‌های مکمل", `
-  ${livres.length ? `<h3 style="margin-bottom:6px;font-size:1rem;color:#17453a;">کتاب‌های مرتبط</h3><div class="liens">${livres.map((l) => lien(l.titre, l.url, "کتاب PDF")).join("")}</div>` : ""}
-  ${articles.length ? `<h3 style="margin:12px 0 6px;font-size:1rem;color:#17453a;">مقالات پیشنهادی</h3><div class="liens">${articles.map((a) => lien(a.titre, a.url, "وبلاگ")).join("")}</div>` : ""}
-  ${cours.length ? `<h3 style="margin:12px 0 6px;font-size:1rem;color:#17453a;">دوره‌های ویدیویی مرتبط</h3><div class="liens">${cours.map((c) => lien(c.titre, c.url, "دورهٔ ویدیویی")).join("")}</div>` : ""}
-  ${ateliers.length ? `<h3 style="margin:12px 0 6px;font-size:1rem;color:#17453a;">کارگاه‌های حضوری مرتبط</h3><div class="liens">${ateliers.map((a) => lien(a.titre, a.url, "کارگاه حضوری")).join("")}</div>` : ""}
-  ${similaires.length ? `<h3 style="margin:12px 0 6px;font-size:1rem;color:#17453a;">دوره‌های آنلاین مشابه</h3><div class="liens">${similaires.map((s) => lien(s.titre, s.url, "دورهٔ آنلاین")).join("")}</div>` : ""}
+  ${groupeCartes("کتاب‌های مرتبط", livres.map((l) => carteRessource({
+    url: l.url, type: "کتاب PDF", titre: l.titre, variante: "livre",
+    image: l.couverture, couleurLivre: l.couleur,
+    meta: l.pages ? `${fa(l.pages)} صفحه` : undefined,
+  })))}
+  ${groupeCartes("مقالات پیشنهادی", articles.map((a) => carteRessource({
+    url: a.url, type: "مقالهٔ آموزشی", titre: a.titre, variante: "visuel",
+    image: a.image, meta: a.tempsLecture ? `${fa(a.tempsLecture)} دقیقه مطالعه` : undefined,
+  })))}
+  ${groupeCartes("دوره‌های ویدیویی مرتبط", cours.map((c) => carteRessource({
+    url: c.url, type: "دورهٔ ویدیویی", titre: c.titre, variante: "visuel",
+    image: c.image, meta: `${fa(c.dureeHeures)} ساعت · ${fa(c.seances)} جلسه`,
+  })))}
+  ${groupeCartes("کارگاه‌های حضوری مرتبط", ateliers.map((a) => carteRessource({
+    url: a.url, type: "کارگاه حضوری", titre: a.titre, variante: "texte", icone: "حضوری",
+  })))}
+  ${groupeCartes("دوره‌های آنلاین مشابه", similaires.map((s) => carteRessource({
+    url: s.url, type: "دورهٔ آنلاین", titre: s.titre, variante: "visuel",
+    image: VISUEL_FORMATION_EN_LIGNE, meta: `${echapper(s.niveau)} · ${fa(s.dureeHeures)} ساعت`,
+  })))}
 `)}
 
 ${section(11, "تماس و مشاوره", `
@@ -367,7 +590,12 @@ function enregistrerRessource(f, fichierRelatif) {
 /* ------------------------------ تولید PDF ------------------------------ */
 
 async function generer(browser, f) {
-  const html = htmlFormation(f);
+  const html = await htmlFormation(f);
+  // GARDER_HTML=1 → نگهداری HTML کنار PDF (بررسی بصری/اشکال‌زدایی)
+  if (process.env.GARDER_HTML) {
+    fs.mkdirSync(SORTIE_DIR, { recursive: true });
+    fs.writeFileSync(path.join(SORTIE_DIR, `dossier-${f.slug}.html`), html, "utf8");
+  }
   const page = await browser.newPage();
   try {
     await page.setContent(html, { waitUntil: "load" });
@@ -405,6 +633,12 @@ if (cibles.length === 0) {
   console.error("استفاده: node scripts/generer-pdf-formations.mjs <slug…> | --tous");
   console.error("دوره‌های موجود:\n" + FORMATIONS_EN_LIGNE.map((f) => `  ${f.slug}`).join("\n"));
   process.exit(1);
+}
+
+/* هشدار دربارهٔ کامپلمان‌های تعریف‌شده که در داده پیدا نمی‌شوند (غلط تایپی و…). */
+for (const [slug, c] of Object.entries(COMPLEMENTS)) {
+  for (const cs of c.cours) if (!COURS.some((x) => x.slug === cs)) console.warn(`⚠ دورهٔ ویدیویی «${cs}» (${slug}) یافت نشد`);
+  for (const at of c.ateliers) if (!ATELIERS.some((a) => a.titre === at)) console.warn(`⚠ کارگاه «${at}» (${slug}) یافت نشد`);
 }
 
 const executablePath = process.env.CHROME_EXECUTABLE_PATH || undefined;
