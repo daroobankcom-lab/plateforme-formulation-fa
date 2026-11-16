@@ -45,7 +45,7 @@ async function genererPDF(browser, slug) {
 
   const meta = fs.existsSync(metaPath)
     ? JSON.parse(fs.readFileSync(metaPath, "utf8").replace(/^\uFEFF/, ""))
-    : { titre: slug, auteur: "گروه آموزشی کاسمتیک‌پرو", langue: "fa" };
+    : { titre: slug, auteur: "گروه آموزشی زیبولوژی", langue: "fa" };
 
   const isRtl = (meta.langue || "fa") !== "fr";
   const footerRule = isRtl
@@ -191,6 +191,7 @@ async function main() {
   }
 
   const browser = await puppeteer.launch({
+    executablePath: process.env.CHROME_EXECUTABLE_PATH || process.env.PUPPETEER_EXECUTABLE_PATH || undefined,
     headless: "new",
     args: ["--no-sandbox", "--disable-setuid-sandbox", "--allow-file-access-from-files", "--enable-local-file-accesses"],
   });

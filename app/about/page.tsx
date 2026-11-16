@@ -4,8 +4,8 @@ import { num } from "@/lib/store";
 import { alternates, SITE_URL } from "@/lib/seo";
 export const metadata = {
   ...alternates("/about"),
-  title: "درباره کاسمتیک‌پرو | آموزش فرمولاسیون آرایشی",
-  description: "با ساختار آموزشی کاسمتیک‌پرو آشنا شوید: دوره‌های فرمولاسیون آرایشی، کتاب‌های دیجیتال و مقالات تخصصی درباره محصولات پوست و مو.",
+  title: "درباره زیبولوژی | آموزش فرمولاسیون آرایشی",
+  description: "با ساختار آموزشی زیبولوژی آشنا شوید: دوره‌های فرمولاسیون آرایشی، کتاب‌های دیجیتال و مقالات تخصصی درباره محصولات پوست و مو.",
 };
 
 export default function AboutPage() {
@@ -19,11 +19,11 @@ export default function AboutPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "AboutPage",
-          name: "درباره کاسمتیک‌پرو",
+          name: "درباره زیبولوژی",
           description: "مجموعه‌ای فارسی از دوره‌ها، کتاب‌های دیجیتال و مقاله‌های تخصصی درباره فرمولاسیون آرایشی و بهداشتی.",
           url: new URL("/about", SITE_URL).toString(),
           inLanguage: "fa-IR",
-          mainEntity: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
+          mainEntity: { "@type": "Organization", name: "زیبولوژی", url: SITE_URL },
         }}
       />
       <section className="page-hero">
@@ -31,7 +31,7 @@ export default function AboutPage() {
           <p className="eyebrow">درباره ما</p>
           <h1 style={{ marginBottom: 10 }}>آموزش فرمولاسیون آرایشی و بهداشتی؛ ساختار و محتوا</h1>
           <p className="lede">
-            کاسمتیک‌پرو مجموعه‌ای فارسی از دوره‌ها، کتاب‌های دیجیتال و مقاله‌های تخصصی درباره طراحی
+            زیبولوژی مجموعه‌ای فارسی از دوره‌ها، کتاب‌های دیجیتال و مقاله‌های تخصصی درباره طراحی
             محصولات آرایشی و بهداشتی است؛ از شناخت مواد اولیه و فرایند ساخت تا پایداری و کنترل کیفیت.
           </p>
         </div>

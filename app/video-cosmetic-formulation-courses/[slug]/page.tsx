@@ -11,6 +11,7 @@ import {
 } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
 import Acheter from "@/components/Acheter";
+import BoutonDossierPedagogique from "@/components/BoutonDossierPedagogique";
 import CourseTrainer from "@/components/CourseTrainer";
 import DejaInscrit from "@/components/DejaInscrit";
 import Icon from "@/components/Icon";
@@ -18,6 +19,7 @@ import JsonLd from "@/components/JsonLd";
 import { alternates, SITE_URL, titreSeoMarque, descriptionSeo, resumeComplet, offreCatalogue } from "@/lib/seo";
 import { sectionsCours } from "@/lib/cours-contenu";
 import { visuelCours, srcRepli } from "@/lib/cours-images";
+import { trouverRessource } from "@/lib/ressources-gratuites";
 import BookCover from "@/components/BookCover";
 
 export const dynamic = "force-dynamic";
@@ -35,14 +37,14 @@ export async function generateMetadata({ params }: Props) {
   const cours = lireCoursParSlug(slug);
   const visuel = visuelCours(cours ? urlSlugCours(cours) : slug);
   return {
-    title: titreSeoMarque(cours?.titre, "کاسمتیک‌پرو"),
+    title: titreSeoMarque(cours?.titre, "زیبولوژی"),
     // La description éditoriale est complète ; le résumé, lui, était coupé
     // par un « … » dans 20 fiches sur 31.
     description: descriptionSeo(cours?.description || cours?.resume),
     ...alternates(`${BASE}/${cours ? urlSlugCours(cours) : slug}`),
     openGraph: {
     locale: "fa_IR",
-    siteName: "کاسمتیک‌پرو",
+    siteName: "زیبولوژی",
       title: cours?.titre,
       description: descriptionSeo(cours?.description || cours?.resume),
       type: "article",
@@ -55,6 +57,10 @@ export default async function VideoCourseDetailPage({ params }: Props) {
   const { slug } = await params;
   const cours = lireCoursParSlug(slug);
   if (!cours) notFound();
+
+  /* دفترچهٔ آموزشی PDF این دورهٔ ویدیویی — فقط اگر تولید و منتشر شده باشد
+     (data/ressources-gratuites.json، تولید با scripts/generer-pdf-formations.mjs). */
+  const dossier = trouverRessource(`dossier-video-${cours.slug}`);
 
   const coursSlugPublic = urlSlugCours(cours);
   const urlCours = `${SITE_URL}${BASE}/${coursSlugPublic}`;
@@ -92,7 +98,7 @@ export default async function VideoCourseDetailPage({ params }: Props) {
           timeRequired: `PT${cours.dureeHeures}H`,
           teaches: cours.programme.slice(0, 6),
           ...(visuel ? { image: new URL(visuel.src, SITE_URL).toString() } : {}),
-          provider: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
+          provider: { "@type": "Organization", name: "زیبولوژی", url: SITE_URL },
           coursePrerequisites:
             cours.niveau === "پیشرفته" ? "آشنایی با دوره‌های مقدماتی فرمولاسیون" : undefined,
           hasCourseInstance: {
@@ -162,6 +168,7 @@ export default async function VideoCourseDetailPage({ params }: Props) {
                 <a href="#inscription" className="btn btn--gold btn--lg">
                   ثبت‌نام در این دوره
                 </a>
+                {dossier?.publie && <BoutonDossierPedagogique slugRessource={dossier.slug} />}
               </div>
             </div>
 

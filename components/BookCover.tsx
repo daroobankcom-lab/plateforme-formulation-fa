@@ -100,9 +100,9 @@ export default function BookCover(props: Props) {
       />
       <rect x="44" y={hauteur - 118} width="236" height="66" fill={t.fonce} opacity="0.88" />
       <text x="162" y={hauteur - 78} textAnchor="middle" fill="#f2efe4" fontFamily="Vazirmatn, sans-serif" fontSize="13">
-        {(props.auteur || "کاسمتیک‌پرو").length > 30
-          ? (props.auteur || "کاسمتیک‌پرو").slice(0, 29) + "…"
-          : props.auteur || "کاسمتیک‌پرو"}
+        {(props.auteur || "زیبولوژی").length > 30
+          ? (props.auteur || "زیبولوژی").slice(0, 29) + "…"
+          : props.auteur || "زیبولوژی"}
       </text>
       <text x="162" y={hauteur - 54} textAnchor="middle" fill="var(--saffron-300)" fontFamily="Vazirmatn, sans-serif" fontSize="10" letterSpacing="1">
         COSMETIQUE PRO

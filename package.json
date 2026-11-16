@@ -15,6 +15,7 @@
     "test:security": "node scripts/tests-securite.mjs",
     "test:auth": "node scripts/tests-auth.mjs",
     "test:unit": "node scripts/tests-auth.mjs",
+    "test:sms": "node scripts/test-sms.mjs",
     "test:visual": "node scripts/verification-visuelle.mjs",
     "hash:admin": "node scripts/hasher-mot-de-passe-admin.mjs"
   },

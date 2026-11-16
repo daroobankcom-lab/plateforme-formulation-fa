@@ -72,8 +72,14 @@ export default function Footer() {
         <div className="footer-brand">
           {/* Le bloc de marque renvoie à l'accueil (choix SEO, conservé). */}
           <Link href="/" className="footer-brand__row">
-            <span className="brand__mark" aria-hidden="true">ک</span>
-            <strong style={{ color: "var(--inverse-fg-strong)", fontSize: "1.12rem" }}>کاسمتیک‌پرو</strong>
+            {/* Logotype « زیبولوژی » — même fichier que l'en-tête (réf. 9). */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              className="footer-logo"
+              src="/images/brand/zibology-logo-header.png"
+              alt="زیبولوژی (Zibology)"
+              height={30}
+            />
           </Link>
           <p>
             آموزش حرفه‌ای فرمولاسیون آرایشی و بهداشتی؛ از مبانی تا فرمولاسیون پیشرفته،
@@ -99,7 +105,7 @@ export default function Footer() {
       </div>
 
       <div className="container footer-bottom">
-        <span>© {new Date().getFullYear()} کاسمتیک‌پرو — تمام حقوق محفوظ است.</span>
+        <span>© {new Date().getFullYear()} زیبولوژی — تمام حقوق محفوظ است.</span>
         <span>
           ساخته‌شده با <span className="footer-heart">♥</span> برای فرمولیست‌های فارسی‌زبان
         </span>

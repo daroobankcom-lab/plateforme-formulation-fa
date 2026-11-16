@@ -23,7 +23,7 @@ import { CATEGORIES_LIVRES } from "@/lib/catalog";
 
 export const dynamic = "force-dynamic";
 
-const TITRE = titreSeo("کتاب فرمولاسیون آرایشی و بهداشتی | خرید PDF | کاسمتیک‌پرو");
+const TITRE = titreSeo("کتاب فرمولاسیون آرایشی و بهداشتی | خرید PDF | زیبولوژی");
 const DESCRIPTION = descriptionSeo(
   "۵۵ کتاب تخصصی دربارهٔ فرمولاسیون آرایشی و بهداشتی: امولسیون، مراقبت پوست و مو، صابون و شوینده، مواد اولیه، پایداری و کنترل کیفیت؛ خرید و دانلود فوری PDF.",
 );
@@ -36,7 +36,7 @@ export const metadata = {
     type: "website",
     locale: "fa_IR",
     url: "/books",
-    siteName: "کاسمتیک‌پرو",
+    siteName: "زیبولوژی",
     title: TITRE,
     description: DESCRIPTION,
     images: [{ url: "/images/hero-lab.jpg", width: 1200, height: 630, alt: "کتاب‌های فرمولاسیون آرایشی و بهداشتی" }],
@@ -95,7 +95,7 @@ export default async function BooksPage({
         name: "کتاب‌های فرمولاسیون آرایشی و بهداشتی",
         description: DESCRIPTION,
         inLanguage: "fa-IR",
-        provider: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
+        provider: { "@type": "Organization", name: "زیبولوژی", url: SITE_URL },
         mainEntity: {
           "@type": "ItemList",
           numberOfItems: livres.length,

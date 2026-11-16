@@ -62,7 +62,7 @@ export default async function DistributionPage({ searchParams }: {
           <label className="field"><span>نامک لاتین (فقط هنگام ایجاد)</span><input name="slugSouhaite" dir="ltr" placeholder="how-to-formulate" disabled={Boolean(enEdition)} /></label>
           <label className="field"><span>دسته‌بندی</span><input name="categorie" defaultValue={enEdition?.categorie || "آموزش"} /></label>
           <label className="field"><span>تاریخ</span><input type="date" name="date" defaultValue={enEdition?.date || new Date().toISOString().slice(0, 10)} /></label>
-          <label className="field"><span>نویسنده</span><input name="auteur" defaultValue={enEdition?.auteur || "گروه آموزشی کاسمتیک‌پرو"} /></label>
+          <label className="field"><span>نویسنده</span><input name="auteur" defaultValue={enEdition?.auteur || "گروه آموزشی زیبولوژی"} /></label>
         </div>
         <label className="field"><span>خلاصه</span><textarea name="extrait" required style={{ minHeight: 80 }} defaultValue={enEdition?.extrait || ""} /></label>
         <label className="field"><span>متن مقاله *</span><textarea name="contenu" required style={{ minHeight: 260 }} defaultValue={contenuArticle(enEdition)} /><small>برای تیتر از ##، برای نقل‌قول از &gt; و برای فهرست از - استفاده کنید. پاراگراف‌ها را با یک خط خالی جدا کنید.</small></label>

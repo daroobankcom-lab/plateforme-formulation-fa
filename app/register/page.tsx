@@ -65,6 +65,10 @@ export default function RegisterPage() {
             </form>
 
             <p className="auth-alt">
+              ثبت‌نام سریع‌تر با شمارهٔ موبایل و کد پیامکی؟{" "}
+              <Link href="/login">از صفحهٔ ورود استفاده کنید</Link>
+            </p>
+            <p className="auth-alt">
               قبلاً ثبت‌نام کرده‌اید؟ <Link href="/login">ورود</Link>
             </p>
         </div>

@@ -8,7 +8,7 @@ export function alternates(path: string) {
 }
 
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://zibology.ir";
 
 /* -------------------------------------------------------------------------- */
 /* Longueurs des balises                                                       */

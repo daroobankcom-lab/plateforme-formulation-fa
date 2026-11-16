@@ -1,0 +1,366 @@
+[
+  {
+    "slug": "exemple-formule-gratuite",
+    "titre": "نمونهٔ فرمول رایگان",
+    "description": "نمونهٔ ثبت منبع رایگان. برای فعال‌سازی: فایل PDF را در content/gratuit/ بگذارید، نام آن را در «fichier» بنویسید و «publie» را true کنید.",
+    "fichier": "exemple-formule.pdf",
+    "publie": false
+  },
+  {
+    "slug": "dossier-online-cream-and-emulsion-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون کرم‌های آرایشی و امولسیون‌های پایدار",
+    "description": "ساخت کرم و لوسیون پایدار با انتخاب درست امولسیفایر، کنترل رئولوژی و عیب‌یابی جدایش فاز در آزمایشگاه.",
+    "fichier": "dossier-online-cream-and-emulsion-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-sunscreen-spf-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون ضدآفتاب‌ها: SPF، UVA و محصولات محافظت در برابر نور",
+    "description": "طراحی ضدآفتاب با SPF و UVA مستند: انتخاب فیلتر، پخش‌شدگی فیلتر معدنی، پایداری نوری و آزمون کارایی.",
+    "fichier": "dossier-online-sunscreen-spf-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-lotion-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون لوسیون‌های آرایشی و بهداشتی",
+    "description": "ساخت لوسیون سبک و پایدار: کنترل ویسکوزیتهٔ پایین، جلوگیری از رسوب و طراحی حسی متناسب با پوست و اقلیم.",
+    "fichier": "dossier-online-lotion-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-serum-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون سرم‌ها و محصولات مراقبت غلیظ",
+    "description": "طراحی سرم مؤثر و پایدار: انتخاب پایه، حل‌کردن فعال‌ها، کنترل pH و پایداری، و بسته‌بندی درست.",
+    "fichier": "dossier-online-serum-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-shampoo-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون شامپو: سورفکتانت، کف و پوست سر",
+    "description": "طراحی شامپو با سورفکتانت‌های مناسب: تعادل کف، ویسکوزیته، pH و ملایمت برای پوست سر و موی رنگ‌شده.",
+    "fichier": "dossier-online-shampoo-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-conditioner-and-hair-mask-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون نرم‌کننده‌ها و ماسک‌های مو",
+    "description": "ساخت نرم‌کننده و ماسک مو با سورفکتانت کاتیونی، ترمیم کوتیکول و پایداری در بستهٔ تیوب و شیشه.",
+    "fichier": "dossier-online-conditioner-and-hair-mask-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-anti-aging-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون محصولات مراقبت ضدپیری",
+    "description": "طراحی محصول ضدپیری با رتینوئید، پپتید و آنتی‌اکسیدان؛ با کنترل پایداری، تحمل پوست و ادعای مستند.",
+    "fichier": "dossier-online-anti-aging-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-skin-brightening-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون محصولات روشن‌کننده و یکدست‌کنندهٔ پوست",
+    "description": "طراحی محصول روشن‌کننده با فعال‌های مستند، کنترل تحریک و ادعای مسئولانه دربارهٔ لک و تیرگی.",
+    "fichier": "dossier-online-skin-brightening-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-gel-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون ژل‌ها و سامانه‌های ژلی آرایشی",
+    "description": "ساخت ژل شفاف و پایدار: انتخاب ژل‌ساز، کنترل رئولوژی و شفافیت، و طراحی ژل الکلی و اولئوژل.",
+    "fichier": "dossier-online-gel-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-facial-cleanser-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون پاک‌کننده‌های صورت و محلول‌های میسلار",
+    "description": "طراحی پاک‌کنندهٔ صورت و میسلار واتر: پاک‌کنندگی مؤثر با کمترین آسیب به سد پوستی.",
+    "fichier": "dossier-online-facial-cleanser-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-color-cosmetics-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون محصولات آرایشی رنگی (میکاپ)",
+    "description": "ساخت محصول رنگی با کنترل پیگمنت، پخش‌شدگی، پوشش و پایداری رنگ بدون افت حس و کیک‌شدگی.",
+    "fichier": "dossier-online-color-cosmetics-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-leave-in-hair-care-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون محصولات مراقبت بدون آبکشی مو",
+    "description": "طراحی سرم و کرم بدون آبکشی مو با کنترل نفوذ، فیلم‌ساز، محافظت حرارتی و مقاومت به رطوبت.",
+    "fichier": "dossier-online-leave-in-hair-care-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-sensitive-skin-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون محصولات پوست حساس و واکنش‌پذیر",
+    "description": "طراحی محصول برای پوست حساس: بازسازی سد، حذف مواد محرک و آزمون تحمل با معیارهای روشن.",
+    "fichier": "dossier-online-sensitive-skin-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-exfoliating-peel-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون لایه‌بردارها و پیلینگ‌های آرایشی",
+    "description": "طراحی لایه‌بردار مؤثر و ایمن: انتخاب اسید، محاسبهٔ اسید آزاد، تنظیم pH و آموزش مصرف.",
+    "fichier": "dossier-online-exfoliating-peel-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-deodorant-antiperspirant-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون دئودورانت‌ها و ضدعرق‌ها",
+    "description": "طراحی دئودورانت و ضدعرق مؤثر: کنترل میکروبی بو، نمک‌های آلومینیوم و پایداری فرم استیک.",
+    "fichier": "dossier-online-deodorant-antiperspirant-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-eye-contour-formulation",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون محصولات مراقبت از دور چشم",
+    "description": "طراحی ژل و کرم دور چشم با ایمنی چشمی، بافت سبک و فعال‌های مؤثر بر تیرگی و پف.",
+    "fichier": "dossier-online-eye-contour-formulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-innovative-actives-and-delivery-systems",
+    "titre": "دفترچهٔ آموزشی دوره: فرمولاسیون با مواد مؤثر نوآور و سامانه‌های رهایش",
+    "description": "کار با فعال‌های نوآور و سامانه‌های حامل: انتخاب سامانه، پایداری، نفوذ و ادعای مستند.",
+    "fichier": "dossier-online-innovative-actives-and-delivery-systems.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-preservative-system-selection",
+    "titre": "دفترچهٔ آموزشی دوره: انتخاب و ترکیب نگه‌دارنده‌ها در محصولات آرایشی",
+    "description": "طراحی سیستم نگه‌دارندهٔ مؤثر و کم‌ریسک: انتخاب طیف، سازگاری، آزمون چالش و مستندسازی.",
+    "fichier": "dossier-online-preservative-system-selection.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-stability-and-formulation-optimization",
+    "titre": "دفترچهٔ آموزشی دوره: پایداری، سازگاری و بهینه‌سازی فرمولاسیون",
+    "description": "طراحی برنامهٔ پایداری، تفسیر نتایج و بهینه‌سازی فرمول با روش‌های علمی و قابل تکرار.",
+    "fichier": "dossier-online-stability-and-formulation-optimization.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-online-quality-control-and-performance-testing",
+    "titre": "دفترچهٔ آموزشی دوره: کنترل کیفیت و ارزیابی عملکرد محصولات آرایشی",
+    "description": "ساخت سیستم کنترل کیفیت: روش‌های آزمون، معیار پذیرش، ارزیابی حسی و پایش تولید.",
+    "fichier": "dossier-online-quality-control-and-performance-testing.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-pre-formulation-design-strategie",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: پیش‌فرمولاسیون گالنیک و راهبرد طراحی محصول",
+    "description": "در این دوره ۱۰ ساعت در ۴ جلسه، از بریف فنی و سازگاری فازها تا پیش‌بینی پایداری محصول را از مفهوم تا اجرا پیش می‌برید و خروجی را به فرمولی قابل اجرا تبدیل…",
+    "fichier": "dossier-video-pre-formulation-design-strategie.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-shampoings-liquides-tensioactifs-mousse",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: شامپوهای مایع؛ شیمی سورفکتانت و کف",
+    "description": "در این دوره (متوسط) ۱۰ ساعت در ۴ جلسه، انتخاب سورفکتانت، تنظیم ویسکوزیته و کیفیت کف را با داده‌های آزمایشگاهی یاد می‌گیرید و خروجی را به فرمولی قابل اجرا…",
+    "fichier": "dossier-video-shampoings-liquides-tensioactifs-mousse.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-savonnerie-a-froid-cold-process-cure",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: صابون‌سازی سرد؛ تریس، فرمولاسیون و دوره رسیدن",
+    "description": "در این دوره ۱۰ ساعت در ۴ جلسه، از انتخاب روغن و سود تا قالب‌گیری و کنترل دوره رسیدن را از مفهوم تا اجرا پیش می‌برید و خروجی را به فرمولی قابل اجرا تبدیل…",
+    "fichier": "dossier-video-savonnerie-a-froid-cold-process-cure.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-humectants-hydratation-cutanee",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: هومکتانت‌ها و آبرسانی پوست؛ از گلیسیرین تا NMF",
+    "description": "در این دوره (مبتدی) ۸ ساعت در ۴ جلسه، کنترل آب پوست، TEWL و آبرسانی مؤثر بدون حس چسبندگی را گام‌به‌گام می‌آموزید و خروجی را به فرمولی قابل اجرا تبدیل می‌کنید.",
+    "fichier": "dossier-video-humectants-hydratation-cutanee.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-emollients-esters-huiles-etalement",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: امولینت‌ها، استرها و روغن‌های گیاهی؛ الگوی پخش‌شوندگی",
+    "description": "در این دوره (مبتدی) ۸ ساعت در ۴ جلسه، طراحی آبشار چربی برای پخش بهتر، جذب سریع و حس ابریشمی را با داده‌های آزمایشگاهی یاد می‌گیرید و خروجی را به فرمولی قابل…",
+    "fichier": "dossier-video-emollients-esters-huiles-etalement.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-lipides-biologiques-barriere-stratum-corneum",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: لیپیدهای زیستی و بازسازی سد اپیدرمی",
+    "description": "در این دوره (پیشرفته) ۱۲ ساعت در ۴ جلسه، بازآفرینی نسبت سرامید، کلسترول و اسید چرب در سد پوستی را روی یک فرمول واقعی تمرین می‌کنید و خروجی را به فرمولی قابل…",
+    "fichier": "dossier-video-lipides-biologiques-barriere-stratum-corneum.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-occlusion-cires-alternatives-vegetales",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: انسداد و عوامل محافظ؛ موم‌ها و جایگزین‌های گیاهی",
+    "description": "در این دوره (مبتدی) ۷ ساعت در ۳ جلسه، ساخت فیلم محافظ و کنترل نفوذپذیری با مواد گیاهی را گام‌به‌گام می‌آموزید و خروجی را به فرمولی قابل اجرا تبدیل می‌کنید.",
+    "fichier": "dossier-video-occlusion-cires-alternatives-vegetales.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-epaississants-gommes-rheologie",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: غلظت‌دهنده‌ها، صمغ‌ها و اصلاح‌کننده‌های رئولوژی",
+    "description": "در این دوره (متوسط) ۹ ساعت در ۴ جلسه، کنترل ویسکوزیته، تیکسوتروپی و پایداری سوسپانسیون‌ها را گام‌به‌گام می‌آموزید و خروجی را به فرمولی قابل اجرا تبدیل می‌کنید.",
+    "fichier": "dossier-video-epaississants-gommes-rheologie.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-proteines-peptides-soin-cutane-capillaire",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: پروتئین‌ها و پپتیدها برای پوست و فیبر مو",
+    "description": "در این دوره (پیشرفته) ۱۱ ساعت در ۴ جلسه، انتخاب وزن مولکولی و کاربرد ایمن در پوست و مو را با داده‌های آزمایشگاهی یاد می‌گیرید و خروجی را به فرمولی قابل اجرا…",
+    "fichier": "dossier-video-proteines-peptides-soin-cutane-capillaire.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-emulsions-fondamentales-hipe-texture",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: امولسیون‌های کامل؛ O/W، W/O، سامانه‌های HIPE و بافت",
+    "description": "در این دوره ۱۶ ساعت در ۶ جلسه، تعادل HLB، برش مکانیکی و طراحی بافت حرفه‌ای را در قالب تمرین‌های مرحله‌به‌مرحله تثبیت می‌کنید و خروجی را به فرمولی قابل اجرا…",
+    "fichier": "dossier-video-emulsions-fondamentales-hipe-texture.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-mousses-galeniques-systemes-moussants",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: فوم‌های گالنیک و سامانه‌های خودکف‌شونده",
+    "description": "در این دوره (متوسط) ۸ ساعت در ۴ جلسه، کنترل حباب، پایداری کف و انتخاب بسته‌بندی مناسب را با داده‌های آزمایشگاهی یاد می‌گیرید و خروجی را به فرمولی قابل اجرا…",
+    "fichier": "dossier-video-mousses-galeniques-systemes-moussants.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-silicones-soins-peau-strategies",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: فرمولاسیون مراقبت پوست با سیلیکون‌ها و امولینت‌های فرّار",
+    "description": "در این دوره (متوسط) ۱۰ ساعت در ۴ جلسه، انتخاب سیلیکون برای لغزش و حس نهایی کنترل‌شده را روی یک فرمول واقعی تمرین می‌کنید و خروجی را به فرمولی قابل اجرا تبدیل…",
+    "fichier": "dossier-video-silicones-soins-peau-strategies.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-polymeres-siloxanes-conditionnement-peau",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: پلیمرهای سیلوکسان اصلاح‌شده و کاندیشنینگ پوست",
+    "description": "در این دوره (پیشرفته) ۱۰ ساعت در ۴ جلسه، شناخت شبکه‌های سیلوکسانی و اثر آن‌ها بر لمس پوست را از مفهوم تا اجرا پیش می‌برید و خروجی را به فرمولی قابل اجرا تبدیل…",
+    "fichier": "dossier-video-polymeres-siloxanes-conditionnement-peau.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-formulation-anti-acne-seboregulation",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: فرمولاسیون ضدآکنه و تنظیم هدفمند سبوم",
+    "description": "در این دوره (متوسط) ۱۱ ساعت در ۴ جلسه، کنترل چربی، کومدون و التهاب با مواد فعال سازگار را از مفهوم تا اجرا پیش می‌برید و خروجی را به فرمولی قابل اجرا تبدیل…",
+    "fichier": "dossier-video-formulation-anti-acne-seboregulation.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-retinoides-bakuchiol-anti-age",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: رتینوئیدها، باکوچیول و مولکول‌های ضدپیری",
+    "description": "در این دوره (پیشرفته) ۱۴ ساعت در ۵ جلسه، پایداری و دوز مؤثر مواد جوان‌ساز در فرمول واقعی را در قالب تمرین‌های مرحله‌به‌مرحله تثبیت می‌کنید و خروجی را…",
+    "fichier": "dossier-video-retinoides-bakuchiol-anti-age.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-hydroxy-acides-aha-bha-pha",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: هیدروکسی‌اسیدها؛ فرمولاسیون AHA، BHA و PHA",
+    "description": "در این دوره (متوسط) ۹ ساعت در ۴ جلسه، کنترل pH، حلالیت و تحریک‌پذیری اسیدهای لایه‌بردار را با داده‌های آزمایشگاهی یاد می‌گیرید و خروجی را به فرمولی قابل اجرا…",
+    "fichier": "dossier-video-hydroxy-acides-aha-bha-pha.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-peeling-chimique-exfoliation-regenerante",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: پیلینگ شیمیایی و لایه‌برداری بازسازنده",
+    "description": "در این دوره (پیشرفته) ۱۰ ساعت در ۴ جلسه، طراحی حرفه‌ای لایه‌بردار با تمرکز بر ایمنی و بازسازی را از مفهوم تا اجرا پیش می‌برید و خروجی را به فرمولی قابل اجرا…",
+    "fichier": "dossier-video-peeling-chimique-exfoliation-regenerante.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-depigmentation-eclaircissant-anti-taches",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: رفع لک و فرمولاسیون محصولات روشن‌کننده پوست",
+    "description": "در این دوره (پیشرفته) ۱۲ ساعت در ۴ جلسه، مهار مسیرهای ملانین و طراحی مراقبت هدفمند ضدلک را از مفهوم تا اجرا پیش می‌برید و خروجی را به فرمولی قابل اجرا تبدیل…",
+    "fichier": "dossier-video-depigmentation-eclaircissant-anti-taches.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-peaux-reactives-dermatite-apaisement",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: مراقبت از پوست واکنش‌پذیر، درماتیت و تسکین پوست",
+    "description": "در این دوره (متوسط) ۱۰ ساعت در ۴ جلسه، فرمول‌های مینیمال و آرام‌بخش برای پوست حساس را از مفهوم تا اجرا پیش می‌برید و خروجی را به فرمولی قابل اجرا تبدیل می‌کنید.",
+    "fichier": "dossier-video-peaux-reactives-dermatite-apaisement.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-dermatite-inflammation-microcirculation-cutanee",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: التهاب پوستی، درماتیت و ترمیم پوست آسیب‌دیده",
+    "description": "در این دوره (پیشرفته) ۱۲ ساعت در ۴ جلسه، درک التهاب و طراحی محصولات ترمیم‌کننده تخصصی را از مفهوم تا اجرا پیش می‌برید و خروجی را به فرمولی قابل اجرا تبدیل…",
+    "fichier": "dossier-video-dermatite-inflammation-microcirculation-cutanee.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-photoprotection-minerale-solaire-spf",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: فتوپروتکشن معدنی و فرمولاسیون ضدآفتاب SPF/UVA",
+    "description": "در این دوره (پیشرفته) ۱۴ ساعت در ۵ جلسه، پخش فیلتر معدنی و تفسیر مسئولانه ادعای SPF را در قالب تمرین‌های مرحله‌به‌مرحله تثبیت می‌کنید و خروجی را…",
+    "fichier": "dossier-video-photoprotection-minerale-solaire-spf.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-nettoyants-cutanes-emulsions-demaquillantes",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: پاک‌کننده‌های پوستی و امولسیون‌های روان آرایش‌پاک‌کن",
+    "description": "در این دوره (مبتدی) ۸ ساعت در ۴ جلسه، پاک‌کنندگی مؤثر همراه با حفظ سد دفاعی پوست را با داده‌های آزمایشگاهی یاد می‌گیرید و خروجی را به فرمولی قابل اجرا تبدیل…",
+    "fichier": "dossier-video-nettoyants-cutanes-emulsions-demaquillantes.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-masques-visage-argiles-gels-actifs",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: ماسک‌های صورت؛ خمیرهای رسی و ژل‌های فعال",
+    "description": "در این دوره (مبتدی) ۷ ساعت در ۳ جلسه، تعادل جذب چربی، رطوبت و انتقال مواد فعال را با داده‌های آزمایشگاهی یاد می‌گیرید و خروجی را به فرمولی قابل اجرا تبدیل…",
+    "fichier": "dossier-video-masques-visage-argiles-gels-actifs.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-astringents-lotions-toniques-reequilibrantes",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: قابض‌ها و تونرهای متعادل‌کننده پوست",
+    "description": "در این دوره (مبتدی) ۶ ساعت در ۳ جلسه، تنظیم pH و جمع‌کنندگی ظاهری بدون خشکی پوست را گام‌به‌گام می‌آموزید و خروجی را به فرمولی قابل اجرا تبدیل می‌کنید.",
+    "fichier": "dossier-video-astringents-lotions-toniques-reequilibrantes.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-biologie-structure-fibre-capillaire",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: زیست‌شناسی، ساختار و فیزیولوژی فیبر مو",
+    "description": "در این دوره ۸ ساعت در ۴ جلسه، پایه علمی طراحی محصولات حرفه‌ای مو را با داده‌های آزمایشگاهی یاد می‌گیرید و خروجی را به فرمولی قابل اجرا تبدیل می‌کنید.",
+    "fichier": "dossier-video-biologie-structure-fibre-capillaire.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-conditionneurs-cationiques-apres-shampoings",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: نرم‌کننده‌های کاتیونی و محصولات گره‌بازکن مو",
+    "description": "در این دوره (متوسط) ۹ ساعت در ۴ جلسه، بار سطحی مو، بازشدن گره و نرمی پایدار را با داده‌های آزمایشگاهی یاد می‌گیرید و خروجی را به فرمولی قابل اجرا تبدیل می‌کنید.",
+    "fichier": "dossier-video-conditionneurs-cationiques-apres-shampoings.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-evaluation-performance-soins-capillaires",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: ارزیابی عملکرد و اثربخشی محصولات مراقبت مو",
+    "description": "در این دوره (پیشرفته) ۱۰ ساعت در ۴ جلسه، طراحی آزمون‌های استاندارد روی تار مو را از مفهوم تا اجرا پیش می‌برید و خروجی را به فرمولی قابل اجرا تبدیل می‌کنید.",
+    "fichier": "dossier-video-evaluation-performance-soins-capillaires.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-chimie-fondamentale-saponification-materiel",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: شیمی پایه صابونی‌شدن و تجهیزات آزمایشگاه",
+    "description": "در این دوره ۸ ساعت در ۴ جلسه، محاسبات دقیق، ایمنی کار و شناخت واکنش صابونی‌شدن را از مفهوم تا اجرا پیش می‌برید و خروجی را به فرمولی قابل اجرا تبدیل می‌کنید.",
+    "fichier": "dossier-video-chimie-fondamentale-saponification-materiel.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-savonnerie-a-chaud-hot-process-gel",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: صابون‌سازی گرم؛ پخت و فاز کامل ژل",
+    "description": "در این دوره (متوسط) ۸ ساعت در ۴ جلسه، کنترل پخت، فاز ژل و رسیدن سریع‌تر صابون را گام‌به‌گام می‌آموزید و خروجی را به فرمولی قابل اجرا تبدیل می‌کنید.",
+    "fichier": "dossier-video-savonnerie-a-chaud-hot-process-gel.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-aromatisation-huiles-essentielles-savon",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: عطردهی و اسانس‌های روغنی در محیط صابونی",
+    "description": "در این دوره (متوسط) ۷ ساعت در ۳ جلسه، پایداری رایحه و رفتار اسانس در محیط قلیایی را گام‌به‌گام می‌آموزید و خروجی را به فرمولی قابل اجرا تبدیل می‌کنید.",
+    "fichier": "dossier-video-aromatisation-huiles-essentielles-savon.pdf",
+    "publie": true
+  },
+  {
+    "slug": "dossier-video-evaluation-performance-soins-peau-humaine",
+    "titre": "دفترچهٔ آموزشی دورهٔ ویدیویی: ارزیابی بالینی و عملکرد فرمول‌ها روی پوست انسان",
+    "description": "در این دوره (پیشرفته) ۱۲ ساعت در ۴ جلسه، طراحی مطالعه، ابزار سنجش و تفسیر داده‌های پوست را با داده‌های آزمایشگاهی یاد می‌گیرید و خروجی را به فرمولی قابل اجرا…",
+    "fichier": "dossier-video-evaluation-performance-soins-peau-humaine.pdf",
+    "publie": true
+  }
+]

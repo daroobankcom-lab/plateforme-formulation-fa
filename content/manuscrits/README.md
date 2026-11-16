@@ -36,7 +36,7 @@ content/manuscrits/
 {
   "slug": "nom-du-livre",
   "titre": "عنوان کتاب",
-  "auteur": "گروه آموزشی کاسمتیک‌پرو",
+  "auteur": "گروه آموزشی زیبولوژی",
   "description": "خلاصه‌ای کوتاه برای فهرست کتاب‌ها.",
   "langue": "fa",
   "statut": "brouillon",

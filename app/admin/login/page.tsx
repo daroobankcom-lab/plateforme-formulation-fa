@@ -1,6 +1,6 @@
 import { connexionAdmin } from "../actions";
 
-export const metadata = { title: "ورود مدیران — کاسمتیک‌پرو", robots: { index: false } };
+export const metadata = { title: "ورود مدیران — زیبولوژی", robots: { index: false } };
 
 export default async function AdminLoginPage({
   searchParams,

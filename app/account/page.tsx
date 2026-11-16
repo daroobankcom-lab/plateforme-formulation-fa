@@ -9,7 +9,7 @@ import BookCover from "@/components/BookCover";
 import Icon from "@/components/Icon";
 
 type Compte = {
-  user: { name: string; email: string } | null;
+  user: { name: string; email: string; telephone?: string } | null;
   books: {
     ref: string;
     date: string;
@@ -99,7 +99,9 @@ export default function AccountPage() {
     );
   }
 
-  const initiale = (compte.user?.name || compte.user?.email || "ک").trim().charAt(0).toUpperCase();
+  // حساب‌های پیامکی: به‌جای ایمیل داخلی، شمارهٔ موبایل نمایش داده می‌شود.
+  const identifiantAffiche = compte.user?.telephone || compte.user?.email;
+  const initiale = (compte.user?.name || identifiantAffiche || "ک").trim().charAt(0).toUpperCase();
 
   return (
     <main>
@@ -113,7 +115,7 @@ export default function AccountPage() {
                 <span className="eyebrow" style={{ margin: 0 }}>حساب کاربری</span>
                 <h1 style={{ fontSize: "1.55rem", margin: "2px 0" }}>سلام، {compte.user?.name || "کاربر گرامی"}</h1>
                 <p className="meta" style={{ margin: 0 }} dir="ltr">
-                  {compte.user?.email}
+                  {identifiantAffiche}
                 </p>
               </div>
             </div>

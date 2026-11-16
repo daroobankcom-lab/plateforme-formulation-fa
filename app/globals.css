@@ -1,5 +1,5 @@
 /* ==========================================================================
-   کاسمتیک‌پرو — سیستم طراحی نسخه ۲ «آتلیه‌ی آزمایشگاهی»
+   زیبولوژی — سیستم طراحی نسخه ۲ «آتلیه‌ی آزمایشگاهی»
    ==========================================================================
    Refonte complète (oct. 2026) — direction : « publication scientifique
    persane » : porcelaine chaude, vert-forêt quasi noir, un seul accent
@@ -432,6 +432,36 @@ iframe, video, canvas { max-inline-size: 100%; }
   text-overflow: ellipsis;
 }
 
+/* Logotype « Zibology » (réf. 1) : image réelle à la place du monogramme
+   textuel. Le fichier est détouré ivoire sur transparent — prévu pour les
+   fonds sombres de l'en-tête et du pied de page. */
+.brand--logo {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+}
+.brand-logo {
+  display: block;
+  block-size: 38px;
+  inline-size: auto;
+}
+.brand-logo__tag {
+  font-size: 0.6rem;
+  letter-spacing: 0.2px;
+}
+.footer-logo {
+  display: block;
+  block-size: 36px;
+  inline-size: auto;
+}
+@media (max-width: 520px) {
+  .brand-logo { block-size: 25px; }
+  .brand-logo__tag { display: none; }
+}
+@media (max-width: 360px) {
+  .brand-logo { block-size: 22px; }
+}
+
 .nav-desktop {
   display: flex;
   align-items: center;
@@ -498,6 +528,15 @@ iframe, video, canvas { max-inline-size: 100%; }
   font-weight: 700;
   font-size: 1rem;
   color: #e8e4d5;
+}
+/* Marque en tête du menu mobile déroulant. */
+.nav-mobile__brand {
+  display: block;
+  padding-block: 6px 12px !important;
+  border-block-end: 1px solid rgba(242, 239, 228, 0.14) !important;
+}
+.nav-mobile__brand .brand-logo {
+  block-size: 30px;
 }
 .nav-mobile a:last-child { border-block-end: 0; }
 .nav-mobile a:hover { color: var(--saffron-300); }
@@ -3712,4 +3751,80 @@ a.card:hover {
   border-color: var(--card-hover-border);
   box-shadow: var(--shadow);
   color: inherit;
+}
+
+/* ===== سربرگ موبایل: همبرگر چپ، لوگو دقیقاً وسط، دکمهٔ ورود راست =====
+   زیر ۱۱۲۰px (جایی که همبرگر ظاهر می‌شود) ردیف سربرگ یک شبکهٔ سه‌ستونه
+   با direction:ltr است تا ستون ۱ همیشه فیزیکی چپ باشد. سبد خرید و دکمهٔ
+   ثبت‌نام فقط در دسکتاپ دیده می‌شوند. */
+@media (max-width: 1120px) {
+  .header-row {
+    direction: ltr;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+  }
+  .nav-burger { grid-area: 1 / 1; justify-self: start; }
+  .brand {
+    grid-area: 1 / 2;
+    justify-self: center;
+    direction: rtl; /* نشان در سمت راست متن، مثل دسکتاپ */
+  }
+  .nav-actions {
+    grid-area: 1 / 3;
+    justify-self: end;
+    direction: rtl;
+    margin-inline-start: 0;
+  }
+  .nav-actions .cart-icon,
+  .nav-actions .header-register { display: none; }
+}
+
+/* ===== پنجرهٔ ورود/ثبت‌نام (مودال کد پیامکی) ===== */
+.otp-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(7, 21, 18, 0.62);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  animation: otp-fondu 0.18s ease both;
+}
+.otp-modal {
+  position: relative;
+  inline-size: min(430px, 100%);
+  max-block-size: calc(100dvh - 36px);
+  overflow: auto;
+  background: var(--bg-raised);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 26px 70px rgba(7, 21, 18, 0.4);
+  padding: 26px 24px 22px;
+  animation: otp-apparition 0.28s var(--ease-out-quint) both;
+}
+.otp-modal__close {
+  position: absolute;
+  inset-inline-end: 12px;
+  inset-block-start: 12px;
+  inline-size: 36px;
+  block-size: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+.otp-modal__close:hover { background: var(--surface-2); color: var(--text); }
+.otp-modal .field input { inline-size: 100%; }
+@keyframes otp-fondu { from { opacity: 0; } }
+@keyframes otp-apparition { from { opacity: 0; transform: translateY(14px) scale(0.97); } }
+@media (prefers-reduced-motion: reduce) {
+  .otp-modal-backdrop, .otp-modal { animation: none; }
 }

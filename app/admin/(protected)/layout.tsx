@@ -19,6 +19,7 @@ const SECTIONS = [
   { href: "/admin/orders", label: "سفارش‌ها" },
   { href: "/admin/messages", label: "پیام‌های تماس" },
   { href: "/admin/users", label: "کاربران" },
+  { href: "/admin/phones", label: "شماره‌های موبایل" },
 ];
 
 /* Refonte v2 : la logique d'authentification (cookie + verifierJetonAdmin +
@@ -38,7 +39,7 @@ export default async function LayoutAdmin({ children }: { children: React.ReactN
       <aside className="adm-sidebar">
         <div className="adm-brand">
           <span className="brand__mark" aria-hidden="true">ک</span>
-          <strong>کاسمتیک‌پرو</strong>
+          <strong>زیبولوژی</strong>
         </div>
         <div className="adm-kicker">پنل مدیریت</div>
         <nav className="adm-nav" aria-label="ناوبری مدیریت">

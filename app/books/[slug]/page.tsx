@@ -50,9 +50,9 @@ export async function generateMetadata({ params }: Props) {
   const description =
     base.length >= 120
       ? base
-      : descriptionSeo(`${base.replace(/\.$/, "")}؛ خرید و دانلود فوری PDF از کاسمتیک‌پرو.`);
+      : descriptionSeo(`${base.replace(/\.$/, "")}؛ خرید و دانلود فوری PDF از زیبولوژی.`);
   return {
-    title: titreSeoMarque(livre?.titre, "کاسمتیک‌پرو"),
+    title: titreSeoMarque(livre?.titre, "زیبولوژی"),
     description,
     ...alternates(`/books/${livre ? urlSlugLivre(livre) : slug}`),
     openGraph: livre
@@ -60,8 +60,8 @@ export async function generateMetadata({ params }: Props) {
           type: "article",
           locale: "fa_IR",
           url: `/books/${urlSlugLivre(livre)}`,
-          siteName: "کاسمتیک‌پرو",
-          title: `${livre.titre} | کاسمتیک‌پرو`,
+          siteName: "زیبولوژی",
+          title: `${livre.titre} | زیبولوژی`,
           description,
           images: [{ url: "/images/hero-lab.jpg", width: 1200, height: 630, alt: livre.titre }],
         }
@@ -69,7 +69,7 @@ export async function generateMetadata({ params }: Props) {
     twitter: livre
       ? {
           card: "summary_large_image",
-          title: `${livre.titre} | کاسمتیک‌پرو`,
+          title: `${livre.titre} | زیبولوژی`,
           description,
           images: ["/images/hero-lab.jpg"],
         }
@@ -150,7 +150,7 @@ export default async function BookDetailPage({ params }: Props) {
           jobTitle: "داروساز و متخصص فرمولاسیون آرایشی و بهداشتی",
           alumniOf: { "@type": "CollegeOrUniversity", name: "دانشگاه تهران" },
         },
-        publisher: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
+        publisher: { "@type": "Organization", name: "زیبولوژی", url: SITE_URL },
         offers: offreCatalogue(livre.prix, urlLivre),
       },
       {

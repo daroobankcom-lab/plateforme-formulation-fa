@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export const metadata = {
   ...alternates("/privacy"),
-  title: "سیاست حریم خصوصی — کاسمتیک‌پرو",
+  title: "سیاست حریم خصوصی — زیبولوژی",
   description:
     "چه داده‌هایی هنگام ثبت‌نام و خرید دریافت می‌کنیم، کوکی‌ها، مدت نگهداری، امنیت اطلاعات و حقوق شما نسبت به داده‌های حساب.",
 };
@@ -18,10 +18,10 @@ export default function PrivacyPage() {
           "@type": "WebPage",
           name: "سیاست حریم خصوصی",
           description:
-            "داده‌های حساب کاربری، کوکی‌ها، پرداخت، مدت نگهداری و حقوق کاربران در پلتفرم کاسمتیک‌پرو.",
+            "داده‌های حساب کاربری، کوکی‌ها، پرداخت، مدت نگهداری و حقوق کاربران در پلتفرم زیبولوژی.",
           url: new URL("/privacy", SITE_URL).toString(),
           inLanguage: "fa-IR",
-          publisher: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
+          publisher: { "@type": "Organization", name: "زیبولوژی", url: SITE_URL },
         }}
       />
       <section className="section section--tight">

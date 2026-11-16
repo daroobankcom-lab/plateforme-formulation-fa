@@ -1,18 +1,19 @@
 "use client";
 
-/* سربرگ سایت — نسخه ۲ (RTL)
+/* سربرگ سایت — نسخه ۳ (RTL)
  *
- * Refonte visuelle complète : en-tête encre (vert forêt quasi noir) avec
- * filet safran, navigation à soulignement actif, panneau mobile plein
- * large. La logique est identique à la version précédente : mêmes liens,
- * détection de session via /api/auth/me, état du menu, aria-*.
- */
+ * چیدمان موبایل (≤۱۱۲۰px): همبرگر در سمت چپ، نشان (لوگو) دقیقاً در مرکز،
+ * دکمهٔ ورود در سمت راست — سبد خرید و سایر دکمه‌ها فقط در دسکتاپ دیده
+ * می‌شوند. دسکتاپ همان چیدمان قبلی را دارد (نشان راست، ناوبری وسط،
+ * اقدامات چپ). دکمهٔ «ورود» به‌جای رفتن به صفحهٔ /login، پنجرهٔ ورود
+ * پیامکی (مودال) را همان‌جا باز می‌کند. */
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import CartIcon from "./CartIcon";
 import Icon from "./Icon";
+import ModaleConnexion from "./ModaleConnexion";
 
 /* «خانه» از فهرست برداشته شده است: نشان (لوگو) تنها راه بازگشت به صفحهٔ
    اصلی است. همین آرایه در منوی دسکتاپ و منوی موبایل رندر می‌شود، پس هر دو
@@ -31,6 +32,7 @@ export default function Header() {
   const chemin = usePathname();
   const [ouvert, setOuvert] = useState(false);
   const [connecte, setConnecte] = useState(false);
+  const [modaleOuverte, setModaleOuverte] = useState(false);
 
   useEffect(() => {
     fetch("/api/auth/me")
@@ -46,12 +48,12 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="container header-row">
-        <Link href="/" className="brand">
-          <span className="brand__mark" aria-hidden="true">ک</span>
-          <span>
-            <strong className="brand__name">کاسمتیک‌پرو</strong>
-            <small className="brand__tag">آموزش فرمولاسیون آرایشی</small>
-          </span>
+        <Link href="/" className="brand brand--logo" aria-label="زیبولوژی — صفحهٔ اصلی">
+          {/* Logotype « زیبولوژی » — mot central du logo référence 9,
+              fichier graphique réel détouré ivoire (fond sombre de l'en-tête). */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="brand-logo" src="/images/brand/zibology-logo-header.png" alt="زیبولوژی (Zibology) — آموزش فرمولاسیون آرایشی و بهداشتی" />
+          <small className="brand__tag brand-logo__tag">آموزش فرمولاسیون آرایشی</small>
         </Link>
 
         <nav className="nav-desktop" aria-label="ناوبری اصلی">
@@ -75,25 +77,35 @@ export default function Header() {
             </Link>
           ) : (
             <>
-              <Link href="/login" className="btn btn--sm header-login">
+              <button
+                type="button"
+                className="btn btn--sm header-login"
+                onClick={() => setModaleOuverte(true)}
+              >
                 ورود
-              </Link>
-              <Link href="/register" className="btn btn--gold btn--sm">
+              </button>
+              <Link href="/register" className="btn btn--gold btn--sm header-register">
                 ثبت‌نام
               </Link>
             </>
           )}
-          <button
-            type="button"
-            onClick={() => setOuvert(!ouvert)}
-            aria-label={ouvert ? "بستن منو" : "باز کردن منو"}
-            aria-expanded={ouvert}
-            aria-controls="main-navigation-mobile"
-            className="nav-burger"
-          >
-            <Icon name={ouvert ? "close" : "menu"} size={20} />
-          </button>
         </div>
+
+        {/*
+          همبرگر آخرین فرزند ردیف است: در دسکتاپ (RTL) دورترین لبهٔ چپ را
+          می‌گیرد — دقیقاً مثل چیدمان قبلی. در موبایل، شبکهٔ سه‌ستونه با
+          direction:ltr آن را به ستون چپ منتقل می‌کند (globals.css).
+        */}
+        <button
+          type="button"
+          onClick={() => setOuvert(!ouvert)}
+          aria-label={ouvert ? "بستن منو" : "باز کردن منو"}
+          aria-expanded={ouvert}
+          aria-controls="main-navigation-mobile"
+          className="nav-burger"
+        >
+          <Icon name={ouvert ? "close" : "menu"} size={20} />
+        </button>
       </div>
 
       <nav
@@ -102,12 +114,20 @@ export default function Header() {
         hidden={!ouvert}
         aria-label="ناوبری موبایل"
       >
+        {/* Marque en tête du menu mobile — même logotype que la barre. */}
+        <Link href="/" onClick={() => setOuvert(false)} className="nav-mobile__brand">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="brand-logo" src="/images/brand/zibology-logo-header.png" alt="زیبولوژی (Zibology)" />
+        </Link>
         {LIENS.map((l) => (
           <Link key={l.href} href={l.href} onClick={() => setOuvert(false)}>
             {l.label}
           </Link>
         ))}
       </nav>
+
+      {/* پنجرهٔ ورود/ثبت‌نام با کد پیامکی — روی همین صفحه باز می‌شود */}
+      <ModaleConnexion ouvert={modaleOuverte} onFermer={() => setModaleOuverte(false)} />
 
       <style>{`
         .header-login { background: transparent; color: var(--inverse-fg); border-color: var(--inverse-border); }

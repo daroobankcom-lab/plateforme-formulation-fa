@@ -93,7 +93,7 @@ export function texteArticle(article: Article): string {
 }
 
 export function urlArticle(slug: string): string {
-  const base = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
+  const base = (process.env.NEXT_PUBLIC_SITE_URL || "https://zibology.ir").replace(/\/$/, "");
   return `${base}/blog/${encodeURIComponent(slug)}`;
 }
 

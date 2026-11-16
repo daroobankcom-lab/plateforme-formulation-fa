@@ -13,7 +13,7 @@ import Icon from "@/components/Icon";
  * et cette page porte enfin son propre titre et sa propre description.
  */
 export const metadata: Metadata = {
-  title: "صفحه پیدا نشد — کاسمتیک‌پرو",
+  title: "صفحه پیدا نشد — زیبولوژی",
   description:
     "نشانی درخواستی وجود ندارد یا جابه‌جا شده است؛ از فهرست دوره‌ها، کتاب‌ها و وبلاگ مسیر خود را ادامه دهید.",
 };

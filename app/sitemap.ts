@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { lireCours, lireLivresPublies, lireArticlesResumes, urlSlugCours, urlSlugLivre } from "@/lib/catalog";
 import { BASE_FORMATIONS_EN_LIGNE, FORMATIONS_EN_LIGNE } from "@/lib/formations-en-ligne";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://zibology.ir";
 
 /**
  * Sitemap dynamique : routes publiques + contenu du catalogue
@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/faq`, lastModified: auj, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}${BASE_FORMATIONS_EN_LIGNE}`, lastModified: auj, changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/in-person-cosmetic-formulation-workshops`, lastModified: auj, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/free-cosmetic-formulations`, lastModified: auj, changeFrequency: "weekly", priority: 0.7 },
     { url: `${SITE_URL}/privacy`, lastModified: auj, changeFrequency: "yearly", priority: 0.2 },
     { url: `${SITE_URL}/terms`, lastModified: auj, changeFrequency: "yearly", priority: 0.2 },
   ];

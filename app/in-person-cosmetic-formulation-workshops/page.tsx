@@ -29,15 +29,15 @@ const CHEMIN = "/in-person-cosmetic-formulation-workshops";
 
 export const metadata: Metadata = {
   ...alternates(CHEMIN),
-  title: "کارگاه حضوری فرمولاسیون آرایشی و بهداشتی | کاسمتیک‌پرو",
+  title: "کارگاه حضوری فرمولاسیون آرایشی و بهداشتی | زیبولوژی",
   description:
     "کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی در تهران با سیزده محور تخصصی؛ آموزش عملی آزمایشگاهی، مکان، شهریه و شرایط ثبت‌نام.",
   openGraph: {
     type: "website",
     locale: "fa_IR",
     url: CHEMIN,
-    siteName: "کاسمتیک‌پرو",
-    title: "کارگاه حضوری فرمولاسیون آرایشی و بهداشتی | کاسمتیک‌پرو",
+    siteName: "زیبولوژی",
+    title: "کارگاه حضوری فرمولاسیون آرایشی و بهداشتی | زیبولوژی",
     description:
       "کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی در تهران؛ محورهای تخصصی، آموزش عملی در آزمایشگاه، مکان و شرایط ثبت‌نام.",
     images: [
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "کارگاه حضوری فرمولاسیون آرایشی و بهداشتی | کاسمتیک‌پرو",
+    title: "کارگاه حضوری فرمولاسیون آرایشی و بهداشتی | زیبولوژی",
     description: "سیزده محور تخصصی در کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی؛ تهران، کوی نصر (گیشا).",
     images: ["/images/trainer/dr-aria-moradkhani-og.jpg"],
   },
@@ -164,7 +164,7 @@ const FAQ = [
 /* Données structurées                                                        */
 /* -------------------------------------------------------------------------- */
 
-const ORGANISATION = { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL };
+const ORGANISATION = { "@type": "Organization", name: "زیبولوژی", url: SITE_URL };
 
 const DONNEES_STRUCTUREES = {
   "@context": "https://schema.org",
@@ -177,7 +177,7 @@ const DONNEES_STRUCTUREES = {
       description:
         "سیزده محور تخصصی در کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی در تهران؛ آموزش عملی آزمایشگاهی، شرایط ثبت‌نام، مخاطبان و آموزش گروهی.",
       inLanguage: "fa-IR",
-      isPartOf: { "@type": "WebSite", name: "کاسمتیک‌پرو", url: SITE_URL },
+      isPartOf: { "@type": "WebSite", name: "زیبولوژی", url: SITE_URL },
       provider: ORGANISATION,
       primaryImageOfPage: {
         "@type": "ImageObject",
@@ -240,7 +240,7 @@ const DONNEES_STRUCTUREES = {
             courseMode: "onsite",
             location: {
               "@type": "Place",
-              name: "کاسمتیک‌پرو — دفتر مرکزی",
+              name: "زیبولوژی — دفتر مرکزی",
               address: {
                 "@type": "PostalAddress",
                 addressLocality: "تهران",

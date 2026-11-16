@@ -128,7 +128,7 @@ export async function enregistrerLivreAdmin(fd: FormData): Promise<void> {
     urlSlug,
     titre,
     sousTitre: texte(fd, "sousTitre"),
-    auteur: texte(fd, "auteur") || "گروه آموزشی کاسمتیک‌پرو",
+    auteur: texte(fd, "auteur") || "گروه آموزشی زیبولوژی",
     resume: texte(fd, "resume"),
     description: texte(fd, "description"),
     sommaire: texte(fd, "sommaire")
@@ -226,7 +226,7 @@ export async function enregistrerArticleAdmin(fd: FormData): Promise<void> {
     slug, titre,
     categorie: texte(fd, "categorie") || "آموزش",
     date: texte(fd, "date") || new Date().toISOString().slice(0, 10),
-    auteur: texte(fd, "auteur") || "گروه آموزشی کاسمتیک‌پرو",
+    auteur: texte(fd, "auteur") || "گروه آموزشی زیبولوژی",
     extrait: texte(fd, "extrait"), image: null,
     blocs: blocsDepuisTexte(contenu), publie: texte(fd, "publie") === "on",
   };
