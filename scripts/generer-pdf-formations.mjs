@@ -34,7 +34,10 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
 const SORTIE_DIR = path.join(ROOT, "content", "gratuit");
 const RESSOURCES_JSON = path.join(ROOT, "data", "ressources-gratuites.json");
-const SITE_URL = (process.env.SITE_URL || process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
+const SITE_URL = (process.env.SITE_URL || process.env.NEXT_PUBLIC_SITE_URL || "https://zibology.ir").replace(/\/$/, "");
+/* Logotype « زیبولوژی » — mot central du logo référence 9 (ivoire/alpha). */
+const LOGO_BRAND = fs.readFileSync(path.join(ROOT, "public", "images", "brand", "zibology-logo-header.png")).toString("base64");
+const LOGO_IMG = `data:image/png;base64,${LOGO_BRAND}`;
 
 /* ------------------------- کامپایل دادهٔ TS در حافظه ------------------------- */
 /* الگوی scripts/tests-auth.mjs: دادهٔ دوره‌ها TS است؛ با transpileModule به CJS
@@ -313,7 +316,8 @@ a:hover { color: #b97f1a; }
 .couverture { background: linear-gradient(160deg, #102f28, #071512); color: #fff; border-radius: 18px; padding: 46px 42px 38px; position: relative; overflow: hidden; }
 .couverture::after { content: ""; position: absolute; inset-inline: 0; top: 0; height: 6px; background: linear-gradient(90deg, #e3b164, #d99a2b, #e3b164); }
 .couverture__marque { display: flex; align-items: center; gap: 12px; }
-.couverture__mark { width: 52px; height: 52px; border-radius: 14px; background: linear-gradient(160deg, #e3b164, #b97f1a); color: #071512; display: grid; place-items: center; font-weight: 900; font-size: 1.7rem; }
+.couverture__marque--logo { flex-direction: column; align-items: flex-start; gap: 6px; }
+.couverture__logo { height: 46px; width: auto; display: block; }
 .couverture__site { font-weight: 800; font-size: 1.15rem; }
 .couverture__tag { color: #9db3a7; font-size: 0.72rem; }
 .couverture__badge { display: inline-block; margin-top: 34px; background: rgba(227,177,100,.16); border: 1px solid rgba(227,177,100,.5); color: #ecd19b; border-radius: 999px; padding: 3px 14px; font-size: 0.8rem; font-weight: 700; }
@@ -410,7 +414,7 @@ function carteRessource(r) {
   if (r.variante === "livre") {
     visuel = r.image
       ? `<img src="${r.image}" alt="${echapper(r.titre)}" />`
-      : `<div class="couverture-fantome" style="background:linear-gradient(160deg,${TEINTES[r.couleurLivre]?.moyen || TEINTES.laiton.moyen},${TEINTES[r.couleurLivre]?.fonce || TEINTES.laiton.fonce})"><span class="couverture-fantome__filet"></span><span class="couverture-fantome__titre">${echapper(r.titre)}</span><span class="couverture-fantome__marque">کاسمتیک‌پرو</span></div>`;
+      : `<div class="couverture-fantome" style="background:linear-gradient(160deg,${TEINTES[r.couleurLivre]?.moyen || TEINTES.laiton.moyen},${TEINTES[r.couleurLivre]?.fonce || TEINTES.laiton.fonce})"><span class="couverture-fantome__filet"></span><span class="couverture-fantome__titre">${echapper(r.titre)}</span><span class="couverture-fantome__marque">زیبولوژی</span></div>`;
   } else if (r.variante === "visuel") {
     visuel = r.image
       ? `<img src="${r.image}" alt="${echapper(r.titre)}" />`
@@ -464,12 +468,9 @@ async function htmlFormation(f) {
 
 <!-- جلد -->
 <div class="couverture">
-  <div class="couverture__marque">
-    <span class="couverture__mark">ک</span>
-    <div>
-      <div class="couverture__site">کاسمتیک‌پرو</div>
-      <div class="couverture__tag">آموزش فرمولاسیون آرایشی و بهداشتی</div>
-    </div>
+  <div class="couverture__marque couverture__marque--logo">
+    <img class="couverture__logo" src="${LOGO_IMG}" alt="زیبولوژی" />
+    <div class="couverture__tag">آموزش فرمولاسیون آرایشی و بهداشتی</div>
   </div>
   <span class="couverture__badge">${echapper(f.famille)} · دورهٔ آنلاین</span>
   <h1>${echapper(f.titre)}</h1>
@@ -601,7 +602,7 @@ ${section(11, "تماس و مشاوره", `
 `)}
 
 <div class="pied-page">
-  <span>کاسمتیک‌پرو — آموزش فرمولاسیون آرایشی و بهداشتی</span>
+  <span>زیبولوژی — آموزش فرمولاسیون آرایشی و بهداشتی</span>
   <a href="${echapper(SITE_URL)}">${echapper(SITE_URL)}</a>
 </div>
 
@@ -662,12 +663,9 @@ async function htmlCoursVideo(c) {
 
 <!-- جلد -->
 <div class="couverture">
-  <div class="couverture__marque">
-    <span class="couverture__mark">ک</span>
-    <div>
-      <div class="couverture__site">کاسمتیک‌پرو</div>
-      <div class="couverture__tag">آموزش فرمولاسیون آرایشی و بهداشتی</div>
-    </div>
+  <div class="couverture__marque couverture__marque--logo">
+    <img class="couverture__logo" src="${LOGO_IMG}" alt="زیبولوژی" />
+    <div class="couverture__tag">آموزش فرمولاسیون آرایشی و بهداشتی</div>
   </div>
   <span class="couverture__badge">${echapper(c.pole.replace(/^قطب [۰-۹0-9]+ — /, ""))} · دورهٔ ویدیویی</span>
   <h1>${echapper(c.titre)}</h1>
@@ -780,7 +778,7 @@ ${section(9, "تماس و مشاوره", `
 `)}
 
 <div class="pied-page">
-  <span>کاسمتیک‌پرو — آموزش فرمولاسیون آرایشی و بهداشتی</span>
+  <span>زیبولوژی — آموزش فرمولاسیون آرایشی و بهداشتی</span>
   <a href="${echapper(SITE_URL)}">${echapper(SITE_URL)}</a>
 </div>
 

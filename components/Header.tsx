@@ -48,12 +48,12 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="container header-row">
-        <Link href="/" className="brand" aria-label="کاسمتیک‌پرو — صفحهٔ اصلی">
-          <span className="brand__mark" aria-hidden="true">ک</span>
-          <span>
-            <strong className="brand__name">کاسمتیک‌پرو</strong>
-            <small className="brand__tag">آموزش فرمولاسیون آرایشی</small>
-          </span>
+        <Link href="/" className="brand brand--logo" aria-label="زیبولوژی — صفحهٔ اصلی">
+          {/* Logotype « زیبولوژی » — mot central du logo référence 9,
+              fichier graphique réel détouré ivoire (fond sombre de l'en-tête). */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="brand-logo" src="/images/brand/zibology-logo-header.png" alt="زیبولوژی (Zibology) — آموزش فرمولاسیون آرایشی و بهداشتی" />
+          <small className="brand__tag brand-logo__tag">آموزش فرمولاسیون آرایشی</small>
         </Link>
 
         <nav className="nav-desktop" aria-label="ناوبری اصلی">
@@ -114,6 +114,11 @@ export default function Header() {
         hidden={!ouvert}
         aria-label="ناوبری موبایل"
       >
+        {/* Marque en tête du menu mobile — même logotype que la barre. */}
+        <Link href="/" onClick={() => setOuvert(false)} className="nav-mobile__brand">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="brand-logo" src="/images/brand/zibology-logo-header.png" alt="زیبولوژی (Zibology)" />
+        </Link>
         {LIENS.map((l) => (
           <Link key={l.href} href={l.href} onClick={() => setOuvert(false)}>
             {l.label}

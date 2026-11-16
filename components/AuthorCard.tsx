@@ -70,7 +70,7 @@ export default function AuthorCard() {
             کارگاه‌های حضوری فرمولاسیون <span aria-hidden="true">←</span>
           </Link>
           <Link href="/about" className="author-card__lien-secondaire">
-            دربارهٔ کاسمتیک‌پرو
+            دربارهٔ زیبولوژی
           </Link>
         </div>
       </div>

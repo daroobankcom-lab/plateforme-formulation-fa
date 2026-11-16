@@ -5,7 +5,7 @@
  * pour /login et /register.
  */
 export const metadata = {
-  title: "سبد خرید — کاسمتیک‌پرو",
+  title: "سبد خرید — زیبولوژی",
   robots: { index: false, follow: false },
 };
 

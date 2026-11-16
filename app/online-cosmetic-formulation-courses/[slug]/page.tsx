@@ -40,10 +40,10 @@ export const dynamicParams = false;
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const { slug } = await params;
   const formation = trouverFormation(slug);
-  if (!formation) return { title: "دوره یافت نشد | کاسمتیک‌پرو" };
+  if (!formation) return { title: "دوره یافت نشد | زیبولوژی" };
 
   const chemin = cheminFormation(formation.slug);
-  const titre = titreSeoMarque(formation.titre, "کاسمتیک‌پرو");
+  const titre = titreSeoMarque(formation.titre, "زیبولوژی");
   const description = descriptionSeo(
     `${formation.sousTitre} دورهٔ آنلاین ${formation.niveau}، ${formation.dureeHeures} ساعت در ${formation.seances} جلسه، با برنامهٔ کامل و مدرس دکتر آریا مرادخانی.`,
   );
@@ -56,7 +56,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       type: "article",
       locale: "fa_IR",
       url: chemin,
-      siteName: "کاسمتیک‌پرو",
+      siteName: "زیبولوژی",
       title: titre,
       description,
       images: [
@@ -146,7 +146,7 @@ export default async function FormationPage({ params }: { params: Promise<Params
         teaches: formation.objectifs,
         provider: {
           "@type": "Organization",
-          name: "کاسمتیک‌پرو",
+          name: "زیبولوژی",
           url: SITE_URL,
           employee: { "@type": "Person", name: "دکتر آریا مرادخانی", jobTitle: "داروساز و متخصص فرمولاسیون" },
         },

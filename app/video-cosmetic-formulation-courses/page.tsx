@@ -12,12 +12,12 @@ export const dynamic = "force-dynamic";
 
 export const metadata = {
   ...alternates("/video-cosmetic-formulation-courses"),
-  title: "دوره‌های ویدیویی فرمولاسیون آرایشی و بهداشتی | کاسمتیک‌پرو",
+  title: "دوره‌های ویدیویی فرمولاسیون آرایشی و بهداشتی | زیبولوژی",
   description:
     "۳۱ دورهٔ ویدیویی فرمولاسیون آرایشی و بهداشتی در شش قطب: پیش‌فرمولاسیون، گالنیک، پوست، مو، صابون و ارزیابی. برنامه، سطح و قیمت هر دوره را ببینید.",
   openGraph: {
     locale: "fa_IR",
-    siteName: "کاسمتیک‌پرو",
+    siteName: "زیبولوژی",
     title: "۳۱ دورهٔ ویدیویی فرمولاسیون آرایشی و بهداشتی",
     description:
       "از پیش‌فرمولاسیون و مواد اولیه تا امولسیون، محصولات پوست و مو، صابون‌سازی و کنترل کیفیت — ۳۱ دوره با برنامهٔ مشخص.",
@@ -91,7 +91,7 @@ export default function VideoCoursesPage() {
             url: new URL(`/video-cosmetic-formulation-courses/${urlSlugCours(c)}`, SITE_URL).toString(),
             description: descriptionSeo(c.description || c.resume),
             ...(visuel ? { image: new URL(visuel.src, SITE_URL).toString() } : {}),
-            provider: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
+            provider: { "@type": "Organization", name: "زیبولوژی", url: SITE_URL },
           },
         };
       }),

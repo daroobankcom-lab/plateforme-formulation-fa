@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "حساب کاربری — کاسمتیک‌پرو",
+  title: "حساب کاربری — زیبولوژی",
   robots: { index: false, follow: true },
 };
 

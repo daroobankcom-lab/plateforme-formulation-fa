@@ -347,7 +347,7 @@ export async function ajouterContactRepertoire(options: { mobile: string; nom?: 
     postalCode: "",
     additionaldate: "0001-01-01T00:00:00",
     additionaltext: "",
-    descriptions: "کاسمتیک‌پرو — تأیید شمارهٔ موبایل با کد یک‌بارمصرف",
+    descriptions: "زیبولوژی — تأیید شمارهٔ موبایل با کد یک‌بارمصرف",
   });
   if (brut === "1") return { ok: true };
   return { ok: false, erreur: brut === "0" ? "ثبت مخاطب در دفترچه تلفن انجام نشد." : messageErreur(brut ?? "reseau") };

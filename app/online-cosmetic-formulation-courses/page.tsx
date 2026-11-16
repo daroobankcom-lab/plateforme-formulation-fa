@@ -34,15 +34,15 @@ const CHEMIN = BASE_FORMATIONS_EN_LIGNE;
 
 export const metadata: Metadata = {
   ...alternates(CHEMIN),
-  title: "دوره‌های آنلاین فرمولاسیون آرایشی و بهداشتی | کاسمتیک‌پرو",
+  title: "دوره‌های آنلاین فرمولاسیون آرایشی و بهداشتی | زیبولوژی",
   description:
     "بیست دورهٔ آنلاین فرمولاسیون آرایشی و بهداشتی: کرم و امولسیون، ضدآفتاب، سرم، شامپو، ضدپیری، لایه‌بردار، نگه‌دارنده، پایداری و کنترل کیفیت؛ با برنامهٔ کامل هر دوره.",
   openGraph: {
     type: "website",
     locale: "fa_IR",
     url: CHEMIN,
-    siteName: "کاسمتیک‌پرو",
-    title: "دوره‌های آنلاین فرمولاسیون آرایشی و بهداشتی | کاسمتیک‌پرو",
+    siteName: "زیبولوژی",
+    title: "دوره‌های آنلاین فرمولاسیون آرایشی و بهداشتی | زیبولوژی",
     description:
       "بیست دورهٔ تخصصی و کاملاً آنلاین در فرمولاسیون محصولات آرایشی و بهداشتی؛ هر دوره یک صفحهٔ مستقل با اهداف، مواد اولیه، مراحل ساخت و کنترل کیفیت.",
     images: [
@@ -74,7 +74,7 @@ const JSON_LD = {
         "بیست دورهٔ آنلاین فرمولاسیون آرایشی و بهداشتی با برنامهٔ آموزشی کامل و صفحهٔ مستقل برای هر دوره.",
       url: new URL(CHEMIN, SITE_URL).toString(),
       inLanguage: "fa-IR",
-      provider: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
+      provider: { "@type": "Organization", name: "زیبولوژی", url: SITE_URL },
     },
     {
       "@type": "ItemList",

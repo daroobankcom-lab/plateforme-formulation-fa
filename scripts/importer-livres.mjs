@@ -181,7 +181,7 @@ function main() {
       slug: meta.slug || slug,
       titre: meta.titre,
       sousTitre: meta.sousTitre || "",
-      auteur: meta.auteur || "گروه آموزشی کاسمتیک‌پرو",
+      auteur: meta.auteur || "گروه آموزشی زیبولوژی",
       resume: genererResume(meta),
       description: `${meta.titre}\n\n${meta.sousTitre}\n\n${meta.cible || ""}`,
       sommaire: genererSommaire(meta, slug),

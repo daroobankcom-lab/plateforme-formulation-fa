@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "ورود به حساب — کاسمتیک‌پرو",
+  title: "ورود به حساب — زیبولوژی",
   description:
     "به حساب کاربری خود وارد شوید تا دوره‌های خریداری‌شده و کتابخانه دیجیتال خود را مدیریت کنید.",
   robots: { index: false, follow: true },

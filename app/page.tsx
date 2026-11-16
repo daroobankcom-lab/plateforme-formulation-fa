@@ -15,7 +15,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata = {
   ...alternates("/"),
-  title: "آموزش فرمولاسیون آرایشی و بهداشتی | کاسمتیک‌پرو",
+  title: "آموزش فرمولاسیون آرایشی و بهداشتی | زیبولوژی",
   description:
     "دوره‌های ویدیویی، دوره‌های آنلاین و کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی، همراه با کتاب‌های تخصصی و مقاله‌های مواد اولیه، پوست، مو و کنترل کیفیت.",
 };
@@ -109,7 +109,7 @@ export default function HomePage() {
             {
               "@type": "Organization",
               "@id": `${siteUrl}/#organization`,
-              name: "کاسمتیک‌پرو",
+              name: "زیبولوژی",
               url: siteUrl,
               logo: `${siteUrl}/icon.svg`,
               description:
@@ -119,14 +119,14 @@ export default function HomePage() {
               "@type": "WebSite",
               "@id": `${siteUrl}/#website`,
               url: siteUrl,
-              name: "کاسمتیک‌پرو",
+              name: "زیبولوژی",
               inLanguage: "fa",
               publisher: { "@id": `${siteUrl}/#organization` },
             },
             {
               "@type": "EducationalOrganization",
               "@id": `${siteUrl}/#academie`,
-              name: "آکادمی کاسمتیک‌پرو",
+              name: "آکادمی زیبولوژی",
               url: siteUrl,
               parentOrganization: { "@id": `${siteUrl}/#organization` },
               hasOfferCatalog: {

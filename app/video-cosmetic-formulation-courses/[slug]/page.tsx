@@ -37,14 +37,14 @@ export async function generateMetadata({ params }: Props) {
   const cours = lireCoursParSlug(slug);
   const visuel = visuelCours(cours ? urlSlugCours(cours) : slug);
   return {
-    title: titreSeoMarque(cours?.titre, "کاسمتیک‌پرو"),
+    title: titreSeoMarque(cours?.titre, "زیبولوژی"),
     // La description éditoriale est complète ; le résumé, lui, était coupé
     // par un « … » dans 20 fiches sur 31.
     description: descriptionSeo(cours?.description || cours?.resume),
     ...alternates(`${BASE}/${cours ? urlSlugCours(cours) : slug}`),
     openGraph: {
     locale: "fa_IR",
-    siteName: "کاسمتیک‌پرو",
+    siteName: "زیبولوژی",
       title: cours?.titre,
       description: descriptionSeo(cours?.description || cours?.resume),
       type: "article",
@@ -98,7 +98,7 @@ export default async function VideoCourseDetailPage({ params }: Props) {
           timeRequired: `PT${cours.dureeHeures}H`,
           teaches: cours.programme.slice(0, 6),
           ...(visuel ? { image: new URL(visuel.src, SITE_URL).toString() } : {}),
-          provider: { "@type": "Organization", name: "کاسمتیک‌پرو", url: SITE_URL },
+          provider: { "@type": "Organization", name: "زیبولوژی", url: SITE_URL },
           coursePrerequisites:
             cours.niveau === "پیشرفته" ? "آشنایی با دوره‌های مقدماتی فرمولاسیون" : undefined,
           hasCourseInstance: {

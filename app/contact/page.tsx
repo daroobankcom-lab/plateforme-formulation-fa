@@ -6,9 +6,9 @@ import { alternates, SITE_URL } from "@/lib/seo";
 
 export const metadata = {
   ...alternates("/contact"),
-  title: "تماس و مشاوره دوره فرمولاسیون | کاسمتیک‌پرو",
+  title: "تماس و مشاوره دوره فرمولاسیون | زیبولوژی",
   description:
-    "شمارهٔ تماس دفتر و همراه، تلگرام و واتساپ کاسمتیک‌پرو، نشانی دفتر روی نقشه و فرم تماس برای پرسش دربارهٔ دوره‌ها، کتاب‌ها و کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی.",
+    "شمارهٔ تماس دفتر و همراه، تلگرام و واتساپ زیبولوژی، نشانی دفتر روی نقشه و فرم تماس برای پرسش دربارهٔ دوره‌ها، کتاب‌ها و کارگاه‌های حضوری فرمولاسیون آرایشی و بهداشتی.",
 };
 
 export default function ContactPage() {
@@ -24,17 +24,17 @@ export default function ContactPage() {
             {
               "@type": "ContactPage",
               "@id": `${siteUrl}/contact#page`,
-              name: "تماس و مشاوره کاسمتیک‌پرو",
+              name: "تماس و مشاوره زیبولوژی",
               url: new URL("/contact", SITE_URL).toString(),
               inLanguage: "fa-IR",
               description:
-                "راه‌های تماس با کاسمتیک‌پرو: تلفن دفتر، همراه، تلگرام، واتساپ، نشانی و فرم تماس.",
+                "راه‌های تماس با زیبولوژی: تلفن دفتر، همراه، تلگرام، واتساپ، نشانی و فرم تماس.",
               about: { "@id": `${siteUrl}/#organization` },
             },
             {
               "@type": "Organization",
               "@id": `${siteUrl}/#organization`,
-              name: "کاسمتیک‌پرو",
+              name: "زیبولوژی",
               url: siteUrl,
               telephone: CONTACT.bureau.tel,
               address: {
@@ -235,7 +235,7 @@ export default function ContactPage() {
               <div className="ct-carte">
                 <iframe
                   src={CONTACT.mapEmbedUrl}
-                  title="نقشهٔ موقعیت دفتر کاسمتیک‌پرو روی گوگل مپ"
+                  title="نقشهٔ موقعیت دفتر زیبولوژی روی گوگل مپ"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                   allowFullScreen

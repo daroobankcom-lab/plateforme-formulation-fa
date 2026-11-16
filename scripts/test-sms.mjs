@@ -171,7 +171,7 @@ async function commandeContact(to, groupId, nom) {
     mobilenumber: to, phone: "", fax: "", birthdate: "0001-01-01T00:00:00",
     email: "", gender: "0", province: "0", city: "0", address: "", postalCode: "",
     additionaldate: "0001-01-01T00:00:00", additionaltext: "",
-    descriptions: "کاسمتیک‌پرو — تست اسکریپت",
+    descriptions: "زیبولوژی — تست اسکریپت",
   });
   if (brut === "1") console.log("✅ مخاطب در دفترچه تلفن ثبت شد.");
   else console.log(`❌ ثبت مخاطب ناموفق — پاسخ: ${brut}`);
@@ -183,7 +183,7 @@ async function commandeGroups(nomGroupe) {
   console.log(`• ساخت گروه «${nomGroupe}» در دفترچه تلفن …`);
   const brut = await soap(SOAP_CONTACTS, "AddGroup", {
     Username: USERNAME, Password: PASSWORD, GroupName: nomGroupe,
-    Descriptions: "کاسمتیک‌پرو", Showtochilds: "false",
+    Descriptions: "زیبولوژی", Showtochilds: "false",
   });
   if (brut === "1") console.log("✅ گروه ساخته شد — شناسهٔ آن را از پنل (گروه‌های دفترچه تلفن) بردارید.");
   else console.log(`❌ ساخت گروه ناموفق — پاسخ: ${brut}`);

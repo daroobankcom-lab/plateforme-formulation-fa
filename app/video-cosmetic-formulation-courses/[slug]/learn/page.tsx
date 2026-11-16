@@ -8,7 +8,7 @@ import Icon from "@/components/Icon";
 
 export const dynamic = "force-dynamic";
 export const metadata = {
-  title: "فضای دوره | کاسمتیک‌پرو",
+  title: "فضای دوره | زیبولوژی",
   robots: { index: false, follow: false },
 };
 

@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { lireCours, lireLivresPublies, lireArticlesResumes, urlSlugCours, urlSlugLivre } from "@/lib/catalog";
 import { BASE_FORMATIONS_EN_LIGNE, FORMATIONS_EN_LIGNE } from "@/lib/formations-en-ligne";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://zibology.ir";
 
 /**
  * Sitemap dynamique : routes publiques + contenu du catalogue

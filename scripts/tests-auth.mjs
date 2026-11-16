@@ -190,8 +190,8 @@ try {
   );
   t(
     "la marque n'est ajoutée que si elle tient dans la limite",
-    seo.titreSeoMarque("ت", "کاسمتیک‌پرو").includes("کاسمتیک‌پرو") &&
-      seo.titreSeoMarque("ب ".repeat(200), "کاسمتیک‌پرو").length <= 65,
+    seo.titreSeoMarque("ت", "زیبولوژی").includes("زیبولوژی") &&
+      seo.titreSeoMarque("ب ".repeat(200), "زیبولوژی").length <= 65,
   );
 
   /* ------------------------------------------------------------------ */

@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const a = lireArticle(slug);
   return {
-    title: titreSeoMarque(a?.titre, "کاسمتیک‌پرو"),
+    title: titreSeoMarque(a?.titre, "زیبولوژی"),
     description: descriptionSeo(a?.extrait),
     robots: a?.noindex ? { index: false, follow: true } : undefined,
     ...alternates(`/blog/${a?.slug || slug}`),
@@ -63,7 +63,7 @@ export default async function ArticlePage({ params }: Props) {
     },
     publisher: {
       "@type": "Organization",
-      name: "کاسمتیک‌پرو",
+      name: "زیبولوژی",
       url: SITE_URL,
       logo: { "@type": "ImageObject", url: new URL("/icon.svg", SITE_URL).toString() },
     },

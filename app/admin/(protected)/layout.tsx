@@ -39,7 +39,7 @@ export default async function LayoutAdmin({ children }: { children: React.ReactN
       <aside className="adm-sidebar">
         <div className="adm-brand">
           <span className="brand__mark" aria-hidden="true">ک</span>
-          <strong>کاسمتیک‌پرو</strong>
+          <strong>زیبولوژی</strong>
         </div>
         <div className="adm-kicker">پنل مدیریت</div>
         <nav className="adm-nav" aria-label="ناوبری مدیریت">
