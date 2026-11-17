@@ -129,7 +129,7 @@ export default function ModaleConnexion(props: { ouvert: boolean; onFermer: () =
         <p className="muted" style={{ margin: "0 0 18px", fontSize: "0.88rem" }}>
           {etape === "formulaire"
             ? "با شمارهٔ موبایل خود وارد شوید — حساب ندارید؟ همین‌جا ساخته می‌شود."
-            : `کد ۶ رقمی ارسال‌شده به ${telephone} را وارد کنید.`}
+            : `کد ۵ رقمی ارسال‌شده به ${telephone} را وارد کنید.`}
         </p>
 
         {erreur && (
@@ -198,17 +198,17 @@ export default function ModaleConnexion(props: { ouvert: boolean; onFermer: () =
               <label className="field">
                 <span style={styleLibelle}>
                   <Icon name="lock" size={16} />
-                  کد تأیید ۶ رقمی
+                  کد تأیید ۵ رقمی
                 </span>
                 <input
                   dir="ltr"
                   required
                   inputMode="numeric"
                   autoComplete="one-time-code"
-                  maxLength={6}
+                  maxLength={5}
                   value={code}
-                  onChange={(e) => setCode(e.target.value.replace(/\D/g, "").slice(0, 6))}
-                  placeholder="۱۲۳۴۵۶"
+                  onChange={(e) => setCode(e.target.value.replace(/\D/g, "").slice(0, 5))}
+                  placeholder="۱۲۳۴۵"
                   autoFocus
                   style={{ letterSpacing: 6, textAlign: "center", fontSize: "1.1rem" }}
                 />

@@ -8,7 +8,7 @@ import Icon from "@/components/Icon";
  *
  * ورود و ساخت حساب در همین یک صفحه و با همان سیستم کد پیامکی (OTP)
  * انجام می‌شوند: کاربر شمارهٔ موبایل (الزامی)، نام (الزامی — برای
- * گواهینامهٔ دوره‌ها) و ایمیل (اختیاری) را وارد می‌کند، کد ۶ رقمی
+ * گواهینامهٔ دوره‌ها) و ایمیل (اختیاری) را وارد می‌کند، کد ۵ رقمی
  * دریافت می‌کند و اگر حساب نداشته باشد به‌طور خودکار و رایگان ساخته
  * می‌شود. کاربران قدیمی هم با همان شماره وارد می‌شوند.
  *
@@ -196,7 +196,7 @@ export default function LoginPage() {
             ) : (
               <div>
                 <p style={{ margin: "0 0 14px", fontSize: "0.92rem" }}>
-                  کد ۶ رقمی به <strong dir="ltr">{telephone}</strong> ارسال شد.{" "}
+                  کد ۵ رقمی به <strong dir="ltr">{telephone}</strong> ارسال شد.{" "}
                   <button
                     type="button"
                     style={lienBascule}
@@ -217,10 +217,10 @@ export default function LoginPage() {
                       required
                       inputMode="numeric"
                       autoComplete="one-time-code"
-                      maxLength={6}
+                      maxLength={5}
                       value={code}
-                      onChange={(e) => setCode(e.target.value.replace(/\D/g, "").slice(0, 6))}
-                      placeholder="۱۲۳۴۵۶"
+                      onChange={(e) => setCode(e.target.value.replace(/\D/g, "").slice(0, 5))}
+                      placeholder="۱۲۳۴۵"
                       style={{ letterSpacing: 6, textAlign: "center", fontSize: "1.1rem" }}
                     />
                   </label>

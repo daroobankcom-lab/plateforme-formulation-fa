@@ -2,7 +2,7 @@
 
 /* دروازهٔ OTP برای دانلود منابع رایگان.
  *
- * جریان: شمارهٔ موبایل (الزامی) → کد ۶ رقمی پیامکی → تأیید → دانلود PDF.
+ * جریان: شمارهٔ موبایل (الزامی) → کد ۵ رقمی پیامکی → تأیید → دانلود PDF.
  * شمارهٔ تأییدشده در پنل مدیریت (بخش «شماره‌های موبایل») ثبت و به‌طور
  * خودکار به دفترچه تلفن ملی پیامک همگام می‌شود (اگر گروه تنظیم شده باشد).
  * این کامپوننت حساب کاربری نمی‌سازد — فقط شماره را تأیید و نشست کوتاه
@@ -125,7 +125,7 @@ export default function PorteTelechargement(props: { slug: string; libelle?: str
       ) : (
         <div>
           <p style={{ margin: "0 0 12px", fontSize: "0.9rem" }}>
-            کد ۶ رقمی به <strong dir="ltr">{telephone}</strong> ارسال شد.{" "}
+            کد ۵ رقمی به <strong dir="ltr">{telephone}</strong> ارسال شد.{" "}
             <button
               type="button"
               style={{ background: "none", border: "none", padding: 0, cursor: "pointer", font: "inherit", textDecoration: "underline", fontWeight: 700 }}
@@ -145,10 +145,11 @@ export default function PorteTelechargement(props: { slug: string; libelle?: str
                 dir="ltr"
                 required
                 inputMode="numeric"
-                maxLength={6}
+                autoComplete="one-time-code"
+                maxLength={5}
                 value={code}
-                onChange={(e) => setCode(e.target.value.replace(/\D/g, "").slice(0, 6))}
-                placeholder="۱۲۳۴۵۶"
+                onChange={(e) => setCode(e.target.value.replace(/\D/g, "").slice(0, 5))}
+                placeholder="۱۲۳۴۵"
                 style={{ letterSpacing: 6, textAlign: "center", fontSize: "1.1rem" }}
               />
             </label>

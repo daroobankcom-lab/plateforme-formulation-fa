@@ -2,10 +2,10 @@
 //
 // وظایف این ماژول (بدون وابستگی خارجی) :
 //  • نرمال‌سازی شمارهٔ موبایل ایران (۰۹…، +989…، 00989…، ارقام فارسی/عربی) ;
-//  • تولید کد ۶ رقمی با مولد رمزنگاری‌امن (crypto.randomInt) ;
+//  • تولید کد ۵ رقمی با مولد رمزنگاری‌امن (crypto.randomInt) ;
 //  • ذخیرهٔ «اثر انگشتِ» کد با HMAC-SHA256 — کد خام هرگز روی دیسک نمی‌ماند ;
-//  • اعتبار ۱۰ دقیقه (مطابق متن الگوی تأییدشدهٔ پنل)، فاصلهٔ ۹۰ ثانیه‌ای بین
-//    دو ارسال، حداکثر ۵ تلاش برای هر کد ;
+//  • اعتبار ۱۰ دقیقه، فاصلهٔ ۹۰ ثانیه‌ای بین دو ارسال، حداکثر ۵ تلاش برای
+//    هر کد و سقف ۲ ارسال موفق در هر ۳ دقیقه برای هر شماره ;
 //  • ثبت شماره‌های تأییدشده در data/phones.json (نمایش در پنل مدیریت) و
 //    همگام‌سازی اختیاری و غیرمسدودکننده با دفترچه تلفن ملی پیامک.
 //
@@ -18,12 +18,17 @@ import { envoyerOtpSms, ajouterContactRepertoire, modeSms, groupesConfigures } f
 
 /* --------------------------------- ثابت‌ها --------------------------------- */
 
-export const DUREE_VALIDITE_S = 600; // ۱۰ دقیقه — مطابق متن الگوی پیامک
+export const DUREE_VALIDITE_S = 600; // ۱۰ دقیقه — اعتبار هر کد از لحظهٔ صدور
 export const DELAI_RENVOI_S = 90; // فاصلهٔ حداقلی بین دو ارسال برای یک شماره
 export const MAX_TENTATIVES = 5; // حداکثر تلاش برای وارد کردن هر کد
+/** سقف ارسال برای هر شماره : حداکثر ۲ کد در هر پنجرهٔ ۳ دقیقه‌ای. */
+export const MAX_ENVOIS_FENETRE = 2;
+export const FENETRE_LIMITE_ENVOIS_S = 180; // ۳ دقیقه
 
 const FICHIER_CODES = "otp-codes.json";
 const FICHIER_TELEPHONES = "phones.json";
+/** تاریخچهٔ ارسال‌های موفق (به میلی‌ثانیه) — برای سقف ۲ کد / ۳ دقیقه. */
+const FICHIER_ENVOIS = "otp-envois.json";
 
 /* --------------------------------- انواع داده --------------------------------- */
 
@@ -94,7 +99,38 @@ function empreinteCode(but: OtpBut, telephone: string, code: string): string {
 }
 
 function genererCode(): string {
-  return crypto.randomInt(100000, 1000000).toString();
+  // کد ۵ رقمی — مطابق قالب پیامک «کد ورود : xxxxx».
+  return crypto.randomInt(10000, 100000).toString();
+}
+
+/* ---------------------- سقف ارسال : ۲ کد در هر ۳ دقیقه ---------------------- */
+
+/**لایهٔ ناز خواندن/نوشتن تاریخچهٔ ارسال‌ها (فقط ارسال‌های موفق شمرده می‌شوند). */
+function lireEnvois(): Record<string, number[]> {
+  const l = lireJson<Record<string, number[]>>(FICHIER_ENVOIS, {});
+  return l && typeof l === "object" ? l : {};
+}
+
+function enregistrerEnvoi(telephone: string, instant: number): void {
+  modifierJson<Record<string, number[]>>(FICHIER_ENVOIS, {}, (actuel) => {
+    const limites = instant - FENETRE_LIMITE_ENVOIS_S * 1000;
+    const copie: Record<string, number[]> = {};
+    for (const [tel, instants] of Object.entries(actuel)) {
+      if (!Array.isArray(instants)) continue;
+      const propres = instants.filter((t) => typeof t === "number" && t > limites);
+      if (propres.length) copie[tel] = propres;
+    }
+    copie[telephone] = [...(copie[telephone] || []), instant];
+    return copie;
+  });
+}
+
+/**باقی‌ماندهٔ انتظار را به فارسی توصیف می‌کند («۴۵ ثانیه»، «حدود ۲ دقیقه»). */
+function decrireAttente(secondes: number): string {
+  const fa = (n: number) => new Intl.NumberFormat("fa-IR").format(n);
+  if (secondes >= 90) return `حدود ${fa(Math.ceil(secondes / 60))} دقیقه`;
+  if (secondes >= 60) return "یک دقیقه";
+  return `${fa(secondes)} ثانیه`;
 }
 
 function lireCodes(): Record<string, CodeEnCours> {
@@ -119,17 +155,41 @@ export type ResultatDemande =
 /**
  * درخواست ارسال کد تأیید برای یک شماره.
  *
- * جریان: نرمال‌سازی → بررسی فاصلهٔ ارسال → تولید کد → ارسال پیامک →
- * ذخیرهٔ اثر انگشت با انقضای ۱۰ دقیقه. اگر ارسال پیامک شکست بخورد،
- * کدِ قبلی معتبر باقی می‌ماند (کاربر قفل نمی‌شود).
+ * جریان: نرمال‌سازی → بررسی سقف (۲ ارسال موفق در ۳ دقیقه) → بررسی فاصلهٔ
+ * ۹۰ ثانیه‌ای → تولید کد ۵ رقمی → ارسال پیامک با متن ثابت برند
+ * («زیبولوژی / کد ورود : …») → ذخیرهٔ اثر انگشت با انقضای ۱۰ دقیقه.
+ * اگر ارسال پیامک شکست بخورد، کدِ قبلی معتبر باقی می‌ماند و ارسال ناموفق
+ * در سقف سه‌دقیقه‌ای شمرده نمی‌شود.
  */
 export async function demanderCode(telephoneBrut: string, but: OtpBut): Promise<ResultatDemande> {
   const telephone = normaliserTelephone(telephoneBrut);
   if (!telephone) return { ok: false, statut: 400, erreur: "شمارهٔ موبایل معتبر نیست. نمونه: 09123456789" };
 
+  const maintenant = Date.now();
+
+  // ۱) سقف ارسال: حداکثر ۲ کد در هر پنجرهٔ ۳ دقیقه‌ای برای این شماره
+  //    (فقط ارسال‌های موفق — در همهٔ مقصدها: ورود و دانلود).
+  const fenetre = (lireEnvois()[telephone] || []).filter(
+    (t) => typeof t === "number" && t > maintenant - FENETRE_LIMITE_ENVOIS_S * 1000,
+  );
+  if (fenetre.length >= MAX_ENVOIS_FENETRE) {
+    const attenteS = Math.max(
+      1,
+      Math.ceil((fenetre[0] + FENETRE_LIMITE_ENVOIS_S * 1000 - maintenant) / 1000),
+    );
+    return {
+      ok: false,
+      statut: 429,
+      erreur:
+        `شما از حد مجاز درخواست کد گذشته‌اید: در سه دقیقهٔ گذشته دو کد برای این شماره ارسال شده است. ` +
+        `لطفاً ${decrireAttente(attenteS)} صبر کنید و بعد کد جدید درخواست دهید.`,
+      attenteS,
+    };
+  }
+
+  // ۲) فاصلهٔ حداقلی ۹۰ ثانیه‌ای بین دو ارسال برای یک شماره.
   const cle = `${but}:${telephone}`;
   const existant = lireCodes()[cle];
-  const maintenant = Date.now();
   if (existant && maintenant - existant.envoyeLe < DELAI_RENVOI_S * 1000) {
     return {
       ok: false,
@@ -151,7 +211,7 @@ export async function demanderCode(telephoneBrut: string, but: OtpBut): Promise<
   }
 
   const code = genererCode();
-  const envoi = await envoyerOtpSms(telephone, code);
+  const envoi = await envoyerOtpSms(telephone, code, but === "login" ? "کد ورود" : "کد تأیید");
   if (!envoi.ok) {
     return { ok: false, statut: 502, erreur: envoi.erreur || "ارسال پیامک ممکن نشد؛ دوباره تلاش کنید." };
   }
@@ -173,7 +233,21 @@ export async function demanderCode(telephoneBrut: string, but: OtpBut): Promise<
     return propres;
   });
 
-  return { ok: true, expireEnS: DUREE_VALIDITE_S, renvoiApresS: DELAI_RENVOI_S };
+  // ارسال موفق در سقف سه‌دقیقه‌ای ثبت می‌شود.
+  enregistrerEnvoi(telephone, maintenant);
+
+  // زمان واقعی تا مجاز شدن درخواست بعدی: بزرگ‌ترینِ فاصلهٔ ۹۰ ثانیه‌ای و
+  // لحظهٔ آزاد شدن پنجرهٔ سقف (اگر همین ارسال، دومین کدِ پنجره بود).
+  const apres = [...fenetre, maintenant];
+  const attenteCap =
+    apres.length >= MAX_ENVOIS_FENETRE
+      ? Math.ceil((apres[0] + FENETRE_LIMITE_ENVOIS_S * 1000 - maintenant) / 1000)
+      : 0;
+  return {
+    ok: true,
+    expireEnS: DUREE_VALIDITE_S,
+    renvoiApresS: Math.max(DELAI_RENVOI_S, attenteCap, 1),
+  };
 }
 
 /* --------------------------------- تأیید کد --------------------------------- */
@@ -191,7 +265,7 @@ export function verifierCode(telephoneBrut: string, codeBrut: string, but: OtpBu
   if (!telephone) return { ok: false, statut: 400, erreur: "شمارهٔ موبایل معتبر نیست." };
 
   const code = (typeof codeBrut === "string" ? codeBrut : "").replace(/\D/g, "");
-  if (code.length !== 6) return { ok: false, statut: 400, erreur: "کد تأیید باید ۶ رقم باشد." };
+  if (code.length !== 5) return { ok: false, statut: 400, erreur: "کد تأیید باید ۵ رقم باشد." };
 
   const cle = `${but}:${telephone}`;
   const enCours = lireCodes()[cle];
