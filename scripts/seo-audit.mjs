@@ -64,7 +64,6 @@ const routes = [
   "/privacy",
   "/terms",
   "/login",
-  "/register",
   ...cours.map((c) => `/video-cosmetic-formulation-courses/${c.urlSlug || c.slug}`),
   ...livres.map((l) => `/books/${l.urlSlug || l.slug}`),
   ...articles.map((a) => `/blog/${a.slug}`),
@@ -78,6 +77,9 @@ const routesLegacy = [
   // ligne » (redirections 308 vers les nouvelles URL anglaises).
   "/in-person",
   "/distance-learning",
+  // Inscription et connexion sont fusionnées : /register renvoie
+  // définitivement (308) vers la page unifiée /login.
+  "/register",
 ];
 
 const resultats = [];

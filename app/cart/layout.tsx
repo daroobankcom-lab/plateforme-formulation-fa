@@ -2,7 +2,7 @@
  * Le panier est une page privée : on empêche son indexation.
  * Les métadonnées ne peuvent pas être exportées depuis un composant client
  * (la page est en « use client »), d'où ce layout serveur — même motif que
- * pour /login et /register.
+ * pour /login.
  */
 export const metadata = {
   title: "سبد خرید — زیبولوژی",

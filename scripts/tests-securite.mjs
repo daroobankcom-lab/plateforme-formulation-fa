@@ -19,6 +19,7 @@
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 
 const BASE = process.argv[2] || process.env.BASE_URL || "http://127.0.0.1:3000";
 const MOT_DE_PASSE = "Motdepasse123!";
@@ -103,17 +104,47 @@ function emailUnique() {
   return `secu${Date.now()}_${compteurEmail}@test.local`;
 }
 
-/** Crée un compte utilisateur avec sa propre adresse IP. */
+/**
+ * Crée un compte utilisateur avec sa propre adresse IP.
+ *
+ * L'API d'inscription par mot de passe (/api/auth/register) a été retirée :
+ * l'inscription publique passe désormais exclusivement par l'OTP. Le compte
+ * de test est donc écrit directement dans data/users.json (même format
+ * scrypt$sel$empreinte que lib/auth.ts — cf. scripts/creer-utilisateur-test.mjs)
+ * puis la session est ouverte via /api/auth/login, la voie conservée pour
+ * les comptes anciens.
+ */
 async function creerCompte(nom) {
   const email = emailUnique();
   const ip = ipUnique();
-  const r = await requete("/api/auth/register", {
+  const fichier = path.join(process.cwd(), "data", "users.json");
+  const sel = crypto.randomBytes(16);
+  const empreinte = crypto.scryptSync(MOT_DE_PASSE.normalize("NFKC"), sel, 64);
+  const hache = `scrypt$${sel.toString("hex")}$${empreinte.toString("hex")}`;
+  let tous = [];
+  if (fs.existsSync(fichier)) {
+    try {
+      tous = JSON.parse(fs.readFileSync(fichier, "utf8"));
+    } catch {
+      tous = [];
+    }
+  }
+  tous.push({
+    id: "usr_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
+    name: nom,
+    email,
+    password: hache,
+    role: "student",
+    createdAt: new Date().toISOString(),
+  });
+  fs.writeFileSync(fichier, JSON.stringify(tous, null, 2), "utf8");
+  const r = await requete("/api/auth/login", {
     method: "POST",
-    body: { name: nom, email, password: MOT_DE_PASSE },
+    body: { email, password: MOT_DE_PASSE },
     headers: { "x-forwarded-for": ip },
   });
   if (r.statut !== 200) {
-    throw new Error(`création du compte « ${nom} » refusée (${r.statut}) : ${r.texte.slice(0, 140)}`);
+    throw new Error(`connexion du compte de test « ${nom} » refusée (${r.statut}) : ${r.texte.slice(0, 140)}`);
   }
   const compte = { nom, email, ip, auth: cookieDe(r, "auth_token") };
   comptesCrees.push(compte);
@@ -284,47 +315,54 @@ await test("Le jeton de session reste dans un cookie HttpOnly", async () => {
 });
 
 /* -------------------------------------------------------------------------- */
-console.log("\n[3] Inscription — politique de mot de passe et validation");
+console.log("\n[3] Parcours unique OTP — inscription et connexion fusionnées");
 
-await test("Mot de passe < 10 caractères refusé", async () => {
+await test("L'API d'inscription par mot de passe est retirée (404)", async () => {
   const r = await requete("/api/auth/register", {
     method: "POST",
-    body: { name: "t", email: emailUnique(), password: "Abc12345" },
+    body: { name: "t", email: emailUnique(), password: MOT_DE_PASSE },
+    headers: { "x-forwarded-for": ipUnique() },
+  });
+  assert(r.statut === 404, `attendu 404, obtenu ${r.statut}`);
+  return "404 — création de compte uniquement via OTP";
+});
+
+await test("/register redirige définitivement vers /login (308)", async () => {
+  const r = await requete("/register", { headers: { "x-forwarded-for": ipUnique() } });
+  assert(r.statut === 308, `attendu 308, obtenu ${r.statut}`);
+  const loc = String(r.entetes["location"] || "");
+  assert(loc.endsWith("/login"), "destination inattendue : " + loc);
+  return "308 → /login";
+});
+
+await test("OTP : numéro de mobile invalide rejeté", async () => {
+  const r = await requete("/api/otp/send", {
+    method: "POST",
+    body: { telephone: "12345", but: "login" },
     headers: { "x-forwarded-for": ipUnique() },
   });
   assert(r.statut === 400, `attendu 400, obtenu ${r.statut}`);
   return "400";
 });
 
-await test("Mot de passe sans chiffre refusé", async () => {
-  const r = await requete("/api/auth/register", {
+await test("OTP : « but » invalide rejeté", async () => {
+  const r = await requete("/api/otp/send", {
     method: "POST",
-    body: { name: "t", email: emailUnique(), password: "Motdepassesanschiffre" },
+    body: { telephone: "09123456789", but: "autre" },
     headers: { "x-forwarded-for": ipUnique() },
   });
   assert(r.statut === 400, `attendu 400, obtenu ${r.statut}`);
   return "400";
 });
 
-await test("E-mail invalide refusé", async () => {
-  const r = await requete("/api/auth/register", {
+await test("OTP : code manquant ou mal formé rejeté", async () => {
+  const r = await requete("/api/auth/otp", {
     method: "POST",
-    body: { name: "t", email: "pas-un-email", password: MOT_DE_PASSE },
+    body: { telephone: "09123456789", code: "" },
     headers: { "x-forwarded-for": ipUnique() },
   });
   assert(r.statut === 400, `attendu 400, obtenu ${r.statut}`);
   return "400";
-});
-
-await test("Le rôle reste « student » (pas d'élévation de privilège)", async () => {
-  const r = await requete("/api/auth/register", {
-    method: "POST",
-    body: { name: "t", email: emailUnique(), password: MOT_DE_PASSE, role: "admin" },
-    headers: { "x-forwarded-for": ipUnique() },
-  });
-  assert(r.statut === 200, "inscription refusée : " + r.texte.slice(0, 120));
-  assert(r.json()?.user?.role === "student", "rôle inattendu : " + r.json()?.user?.role);
-  return "role=student malgré role=admin envoyé";
 });
 
 /* -------------------------------------------------------------------------- */
@@ -547,7 +585,7 @@ console.log("\n[7] Disponibilité");
 await test("Toutes les pages publiques répondent 200", async () => {
   const pages = [
     "/", "/video-cosmetic-formulation-courses", "/books", "/blog", "/faq", "/about", "/contact",
-    "/login", "/register", "/cart", "/account",
+    "/login", "/cart", "/account",
     "/in-person-cosmetic-formulation-workshops",
     "/online-cosmetic-formulation-courses", "/terms", "/privacy", "/sitemap.xml", "/robots.txt",
   ];

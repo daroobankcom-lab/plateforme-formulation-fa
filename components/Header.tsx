@@ -5,8 +5,9 @@
  * چیدمان موبایل (≤۱۱۲۰px): همبرگر در سمت چپ، نشان (لوگو) دقیقاً در مرکز،
  * دکمهٔ ورود در سمت راست — سبد خرید و سایر دکمه‌ها فقط در دسکتاپ دیده
  * می‌شوند. دسکتاپ همان چیدمان قبلی را دارد (نشان راست، ناوبری وسط،
- * اقدامات چپ). دکمهٔ «ورود» به‌جای رفتن به صفحهٔ /login، پنجرهٔ ورود
- * پیامکی (مودال) را همان‌جا باز می‌کند. */
+ * اقدامات چپ). دکمهٔ «ورود / ثبت‌نام» (مسیر واحد سایت) به‌جای رفتن به
+ * صفحهٔ /login، پنجرهٔ ورود/ثبت‌نام پیامکی (مودال) را همان‌جا باز
+ * می‌کند. */
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
@@ -76,18 +77,14 @@ export default function Header() {
               حساب کاربری
             </Link>
           ) : (
-            <>
-              <button
-                type="button"
-                className="btn btn--sm header-login"
-                onClick={() => setModaleOuverte(true)}
-              >
-                ورود
-              </button>
-              <Link href="/register" className="btn btn--gold btn--sm header-register">
-                ثبت‌نام
-              </Link>
-            </>
+            <button
+              type="button"
+              className="btn btn--gold btn--sm header-auth"
+              onClick={() => setModaleOuverte(true)}
+            >
+              <span className="header-auth__complet">ورود / ثبت‌نام</span>
+              <span className="header-auth__court">ورود</span>
+            </button>
           )}
         </div>
 
@@ -130,8 +127,11 @@ export default function Header() {
       <ModaleConnexion ouvert={modaleOuverte} onFermer={() => setModaleOuverte(false)} />
 
       <style>{`
-        .header-login { background: transparent; color: var(--inverse-fg); border-color: var(--inverse-border); }
-        .header-login:hover { background: rgba(242,239,228,.12); color: var(--inverse-fg-strong); }
+        .header-auth__court { display: none; }
+        @media (max-width: 1120px) {
+          .header-auth__complet { display: none; }
+          .header-auth__court { display: inline; }
+        }
       `}</style>
     </header>
   );
