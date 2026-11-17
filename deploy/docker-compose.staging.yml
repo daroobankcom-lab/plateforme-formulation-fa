@@ -1,0 +1,34 @@
+# Environnement de STAGING — prévisualisation en ligne, données isolées.
+# Usage (VPS nu) :
+#   cp deploy/env/staging.env.example .env.staging && nano .env.staging
+#   docker compose -f deploy/docker-compose.staging.yml up -d --build
+# Port hôte 3100 pour cohabiter avec la production (3000) sur le même serveur.
+services:
+  web:
+    build: .
+    image: zibology-staging
+    container_name: zibology-staging
+    restart: unless-stopped
+    ports:
+      - "3100:3000"
+    env_file:
+      - .env.staging
+    volumes:
+      # Comptes/achats/paniers (staging) et PDF : persistés sur l'hôte,
+      # dans des dossiers distincts de la production.
+      - ./data:/app/data
+      - ./content:/app/content
+    healthcheck:
+      # Pas de route /api/sante : on sonde la racine (légère en production).
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:3000/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    # L'image tourne en utilisateur non-root (10001) : les dossiers montés
+    # doivent lui appartenir — voir docs/guide-staging-coolify.md.
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
