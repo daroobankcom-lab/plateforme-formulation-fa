@@ -1,0 +1,55 @@
+# Déploiement STAGING — après chaque push sur main (chemin « VPS nu »).
+#
+# Ce workflow est OPTIONAL : si le staging est géré par Coolify (auto-déploiement
+# natif par webhook), il n'est pas nécessaire. Il déploie par SSH sur un serveur
+# où le dépôt est cloné et tourne via deploy/docker-compose.staging.yml.
+#
+# Prérequis (une seule fois, voir docs/guide-deploiement-production.md §3) :
+#   Secrets   : STAGING_HOST, STAGING_USER, STAGING_SSH_KEY
+#   Variable  : STAGING_ENABLED = true   (garde-fou : sinon le job est sauté)
+name: Deploy staging
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-staging
+  cancel-in-progress: false
+
+jobs:
+  staging:
+    runs-on: ubuntu-latest
+    # Ne tourne que si le déploiement SSH a été explicitement activé.
+    if: vars.STAGING_ENABLED == 'true'
+    steps:
+      - name: Déployer sur le serveur de staging
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.STAGING_HOST }}
+          username: ${{ secrets.STAGING_USER }}
+          key: ${{ secrets.STAGING_SSH_KEY }}
+          script_stop: true
+          script: |
+            set -e
+            cd $HOME/zibology-staging
+            git fetch origin main
+            git reset --hard origin/main
+            docker compose -f deploy/docker-compose.staging.yml up -d --build
+            docker image prune -f --filter "until=168h" >/dev/null 2>&1 || true
+
+      - name: Vérifier que le service répond
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.STAGING_HOST }}
+          username: ${{ secrets.STAGING_USER }}
+          key: ${{ secrets.STAGING_SSH_KEY }}
+          script: |
+            for i in 1 2 3 4 5 6; do
+              if curl -fsS http://127.0.0.1:3100/ >/dev/null; then
+                echo "Staging OK"; exit 0
+              fi
+              sleep 10
+            done
+            echo "Le staging ne répond pas sur le port 3100"; exit 1

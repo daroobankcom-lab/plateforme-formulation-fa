@@ -11,6 +11,15 @@
 //    production (fail-fast) au lieu de signer les sessions avec un secret
 //    prévisible.
 import crypto from "node:crypto";
+
+/**
+ * Chemin d'accès à la connexion administrateur — volontairement discret
+ * (chaîne aléatoire, non devinable, non listée dans le pied de page ni dans
+ * robots.txt). Cette mesure ne remplace AUCUN mécanisme de sécurité : elle
+ * s'ajoute à l'authentification, au hachage scrypt, à la révocation de
+ * jetons et à la limitation de débit (5 essais / 10 min puis blocage).
+ */
+export const CHEMIN_CONNEXION_ADMIN = "/flxvwkpduppl";
 import fs from "node:fs";
 import path from "node:path";
 

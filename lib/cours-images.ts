@@ -10,7 +10,7 @@
  *
  * Photographies : banques libres (Pexels / Unsplash), recadrées puis
  * optimisées localement ; les pages sources sont listées dans
- * `public/images/courses/CREDITS.md`. Aucune marque tierce n'est identifiable
+ * (crédits image : historique git). Aucune marque tierce n'est identifiable
  * sur les visuels retenus.
  */
 

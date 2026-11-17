@@ -10,8 +10,10 @@ export const dynamic = "force-dynamic";
    پاسخ موفق    : { "ok": true, "expireEnS": 600, "renvoiApresS": 90 }
 
    محدودیت‌ها (پیش از هر ارسال — هزینهٔ پیامک) :
-     • ۳ ارسال / ۱۰ دقیقه برای هر شماره،
-     • ۱۰ ارسال / ۱۰ دقیقه برای هر IP،
+     • حداکثر ۲ ارسال موفق در هر ۳ دقیقه برای هر شماره — در هستهٔ OTP
+       (lib/otp.ts) با شمارش ارسال‌های موفق (نه تلاش‌ها) اعمال می‌شود؛
+     • ۱۰ درخواست / ۱۰ دقیقه برای هر IP — ضد ارسال انبوه به شماره‌های
+       مختلف ;
      • فاصلهٔ حداقلی ۹۰ ثانیه‌ای بین دو ارسال برای یک شماره. */
 export async function POST(req: NextRequest) {
   const refusGlobal = appliquerLimiteGlobale(req);
@@ -34,16 +36,8 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  // محدودیت هر شماره — پیش از ارسال پیامک.
-  const parTel = tentative("otp-send", "tel:" + telephone);
-  if (!parTel.ok) {
-    return NextResponse.json(
-      { error: "درخواست‌های زیادی برای این شماره ارسال شده است؛ کمی بعد دوباره تلاش کنید." },
-      { status: 429, headers: { "Retry-After": String(Math.max(1, parTel.reessayerDans)), ...enTetesPrives() } },
-    );
-  }
-
-  // محدودیت هر IP — ضد ارسال انبوه به شماره‌های مختلف.
+  // محدودیت هر IP — ضد ارسال انبوه به شماره‌های مختلف. سقف هر شماره
+  // (۲ کد / ۳ دقیقه) در lib/otp.ts و فقط روی ارسال‌های موفق اعمال می‌شود.
   const parIp = tentative("otp-send-ip", ipClient(req.headers));
   if (!parIp.ok) {
     return NextResponse.json(

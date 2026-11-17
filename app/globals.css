@@ -3777,8 +3777,7 @@ a.card:hover {
     direction: rtl;
     margin-inline-start: 0;
   }
-  .nav-actions .cart-icon,
-  .nav-actions .header-register { display: none; }
+  .nav-actions .cart-icon { display: none; }
 }
 
 /* ===== پنجرهٔ ورود/ثبت‌نام (مودال کد پیامکی) ===== */

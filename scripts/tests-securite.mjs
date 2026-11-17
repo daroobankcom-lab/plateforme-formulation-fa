@@ -19,6 +19,7 @@
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 
 const BASE = process.argv[2] || process.env.BASE_URL || "http://127.0.0.1:3000";
 const MOT_DE_PASSE = "Motdepasse123!";
@@ -103,17 +104,55 @@ function emailUnique() {
   return `secu${Date.now()}_${compteurEmail}@test.local`;
 }
 
-/** Crée un compte utilisateur avec sa propre adresse IP. */
+let compteurTel = 0;
+const telephonesOtpTest = [];
+/** Numéro de mobile iranien valide, unique par exécution. */
+function telUnique() {
+  compteurTel += 1;
+  return "0912" + String(Date.now()).slice(-5) + String(compteurTel).padStart(2, "0");
+}
+
+/**
+ * Crée un compte utilisateur avec sa propre adresse IP.
+ *
+ * L'API d'inscription par mot de passe (/api/auth/register) a été retirée :
+ * l'inscription publique passe désormais exclusivement par l'OTP. Le compte
+ * de test est donc écrit directement dans data/users.json (même format
+ * scrypt$sel$empreinte que lib/auth.ts — cf. scripts/creer-utilisateur-test.mjs)
+ * puis la session est ouverte via /api/auth/login, la voie conservée pour
+ * les comptes anciens.
+ */
 async function creerCompte(nom) {
   const email = emailUnique();
   const ip = ipUnique();
-  const r = await requete("/api/auth/register", {
+  const fichier = path.join(process.cwd(), "data", "users.json");
+  const sel = crypto.randomBytes(16);
+  const empreinte = crypto.scryptSync(MOT_DE_PASSE.normalize("NFKC"), sel, 64);
+  const hache = `scrypt$${sel.toString("hex")}$${empreinte.toString("hex")}`;
+  let tous = [];
+  if (fs.existsSync(fichier)) {
+    try {
+      tous = JSON.parse(fs.readFileSync(fichier, "utf8"));
+    } catch {
+      tous = [];
+    }
+  }
+  tous.push({
+    id: "usr_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
+    name: nom,
+    email,
+    password: hache,
+    role: "student",
+    createdAt: new Date().toISOString(),
+  });
+  fs.writeFileSync(fichier, JSON.stringify(tous, null, 2), "utf8");
+  const r = await requete("/api/auth/login", {
     method: "POST",
-    body: { name: nom, email, password: MOT_DE_PASSE },
+    body: { email, password: MOT_DE_PASSE },
     headers: { "x-forwarded-for": ip },
   });
   if (r.statut !== 200) {
-    throw new Error(`création du compte « ${nom} » refusée (${r.statut}) : ${r.texte.slice(0, 140)}`);
+    throw new Error(`connexion du compte de test « ${nom} » refusée (${r.statut}) : ${r.texte.slice(0, 140)}`);
   }
   const compte = { nom, email, ip, auth: cookieDe(r, "auth_token") };
   comptesCrees.push(compte);
@@ -284,47 +323,143 @@ await test("Le jeton de session reste dans un cookie HttpOnly", async () => {
 });
 
 /* -------------------------------------------------------------------------- */
-console.log("\n[3] Inscription — politique de mot de passe et validation");
+console.log("\n[3] Parcours unique OTP — inscription et connexion fusionnées");
 
-await test("Mot de passe < 10 caractères refusé", async () => {
+await test("L'API d'inscription par mot de passe est retirée (404)", async () => {
   const r = await requete("/api/auth/register", {
     method: "POST",
-    body: { name: "t", email: emailUnique(), password: "Abc12345" },
+    body: { name: "t", email: emailUnique(), password: MOT_DE_PASSE },
+    headers: { "x-forwarded-for": ipUnique() },
+  });
+  assert(r.statut === 404, `attendu 404, obtenu ${r.statut}`);
+  return "404 — création de compte uniquement via OTP";
+});
+
+await test("/register redirige définitivement vers /login (308)", async () => {
+  const r = await requete("/register", { headers: { "x-forwarded-for": ipUnique() } });
+  assert(r.statut === 308, `attendu 308, obtenu ${r.statut}`);
+  const loc = String(r.entetes["location"] || "");
+  assert(loc.endsWith("/login"), "destination inattendue : " + loc);
+  return "308 → /login";
+});
+
+await test("OTP : numéro de mobile invalide rejeté", async () => {
+  const r = await requete("/api/otp/send", {
+    method: "POST",
+    body: { telephone: "12345", but: "login" },
     headers: { "x-forwarded-for": ipUnique() },
   });
   assert(r.statut === 400, `attendu 400, obtenu ${r.statut}`);
   return "400";
 });
 
-await test("Mot de passe sans chiffre refusé", async () => {
-  const r = await requete("/api/auth/register", {
+await test("OTP : « but » invalide rejeté", async () => {
+  const r = await requete("/api/otp/send", {
     method: "POST",
-    body: { name: "t", email: emailUnique(), password: "Motdepassesanschiffre" },
+    body: { telephone: "09123456789", but: "autre" },
     headers: { "x-forwarded-for": ipUnique() },
   });
   assert(r.statut === 400, `attendu 400, obtenu ${r.statut}`);
   return "400";
 });
 
-await test("E-mail invalide refusé", async () => {
-  const r = await requete("/api/auth/register", {
+await test("OTP : code manquant ou mal formé rejeté", async () => {
+  const r = await requete("/api/auth/otp", {
     method: "POST",
-    body: { name: "t", email: "pas-un-email", password: MOT_DE_PASSE },
+    body: { telephone: "09123456789", code: "" },
     headers: { "x-forwarded-for": ipUnique() },
   });
   assert(r.statut === 400, `attendu 400, obtenu ${r.statut}`);
   return "400";
 });
 
-await test("Le rôle reste « student » (pas d'élévation de privilège)", async () => {
-  const r = await requete("/api/auth/register", {
+await test("OTP : code à 6 chiffres refusé (format à 5 chiffres)", async () => {
+  const r = await requete("/api/auth/otp", {
     method: "POST",
-    body: { name: "t", email: emailUnique(), password: MOT_DE_PASSE, role: "admin" },
+    body: { telephone: "09123456789", code: "123456" },
     headers: { "x-forwarded-for": ipUnique() },
   });
-  assert(r.statut === 200, "inscription refusée : " + r.texte.slice(0, 120));
-  assert(r.json()?.user?.role === "student", "rôle inattendu : " + r.json()?.user?.role);
-  return "role=student malgré role=admin envoyé";
+  assert(r.statut === 400, `attendu 400, obtenu ${r.statut}`);
+  assert((r.json()?.error || "").includes("۵ رقم"), "message inattendu : " + r.texte.slice(0, 90));
+  return "400 — «کد تأیید باید ۵ رقم باشد»";
+});
+
+await test("OTP : code expiré refusé (validité 10 minutes)", async () => {
+  // Entrée périmée écrite directement dans le dépôt de codes : la
+  // vérification doit la rejeter (et la purger) avant même de comparer
+  // l'empreinte — c'est la logique d'expiration des 10 minutes.
+  const tel = telUnique();
+  telephonesOtpTest.push(tel);
+  const fichier = path.join(process.cwd(), "data", "otp-codes.json");
+  let tous = {};
+  if (fs.existsSync(fichier)) {
+    try {
+      tous = JSON.parse(fs.readFileSync(fichier, "utf8"));
+    } catch {}
+  }
+  tous[`login:${tel}`] = {
+    telephone: tel,
+    but: "login",
+    empreinte: "essai",
+    expireLe: Date.now() - 1000,
+    envoyeLe: Date.now() - 601_000,
+    tentatives: 0,
+  };
+  fs.writeFileSync(fichier, JSON.stringify(tous, null, 2), "utf8");
+  const r = await requete("/api/auth/otp", {
+    method: "POST",
+    body: { telephone: tel, code: "12345" },
+    headers: { "x-forwarded-for": ipUnique() },
+  });
+  assert(r.statut === 400, `attendu 400, obtenu ${r.statut}`);
+  assert((r.json()?.error || "").includes("منقضی"), "message inattendu : " + r.texte.slice(0, 90));
+  return "400 — «منقضی شده»";
+});
+
+await test("OTP : deux demandes rapprochées bloquées (espacement 90 s)", async () => {
+  const tel = telUnique();
+  telephonesOtpTest.push(tel);
+  const r1 = await requete("/api/otp/send", {
+    method: "POST",
+    body: { telephone: tel, but: "login" },
+    headers: { "x-forwarded-for": ipUnique() },
+  });
+  assert(r1.statut === 200, `premier envoi refusé (${r1.statut}) : ` + r1.texte.slice(0, 100));
+  assert(r1.json()?.expireEnS === 600, "validité attendue : 600 s (10 minutes)");
+  const r2 = await requete("/api/otp/send", {
+    method: "POST",
+    body: { telephone: tel, but: "login" },
+    headers: { "x-forwarded-for": ipUnique() },
+  });
+  assert(r2.statut === 429, `attendu 429, obtenu ${r2.statut}`);
+  return "200 (code valable 600 s) puis 429";
+});
+
+await test("OTP : plafond de 2 codes / 3 minutes — message clair + Retry-After", async () => {
+  // Deux envois réussis simulés dans la fenêtre de 3 minutes (écrits
+  // directement dans l'historique) : la troisième demande doit être
+  // bloquée avec le message de dépassement de limite.
+  const tel = telUnique();
+  telephonesOtpTest.push(tel);
+  const fichier = path.join(process.cwd(), "data", "otp-envois.json");
+  let tous = {};
+  if (fs.existsSync(fichier)) {
+    try {
+      tous = JSON.parse(fs.readFileSync(fichier, "utf8"));
+    } catch {}
+  }
+  const maintenant = Date.now();
+  tous[tel] = [maintenant - 5000, maintenant - 2000];
+  fs.writeFileSync(fichier, JSON.stringify(tous, null, 2), "utf8");
+  const r = await requete("/api/otp/send", {
+    method: "POST",
+    body: { telephone: tel, but: "login" },
+    headers: { "x-forwarded-for": ipUnique() },
+  });
+  assert(r.statut === 429, `attendu 429, obtenu ${r.statut}`);
+  assert((r.json()?.error || "").includes("حد مجاز"), "message inattendu : " + r.texte.slice(0, 120));
+  assert(Number(r.entetes["retry-after"]) >= 1, "Retry-After absent ou nul");
+  return "429 — «از حد مجاز گذشته‌اید» + Retry-After";
 });
 
 /* -------------------------------------------------------------------------- */
@@ -411,10 +546,14 @@ await test("Téléchargement sans session refusé", async () => {
 
 await test("/admin inaccessible sans session admin", async () => {
   const r = await requete("/admin", { headers: { Cookie: acheteur.auth } });
-  assert([302, 307].includes(r.statut), `attendu une redirection, obtenu ${r.statut}`);
-  const loc = r.entetes.location || "";
-  assert(loc.includes("/admin/login"), "redirection inattendue : " + loc);
-  return "redirigé vers /admin/login";
+  assert(r.statut === 404, `attendu 404 (URL de connexion discrète), obtenu ${r.statut}`);
+  return "404";
+});
+
+await test("/admin/login n'existe plus (URL retirée)", async () => {
+  const r = await requete("/admin/login", { headers: { "x-forwarded-for": ipUnique() } });
+  assert(r.statut === 404, `attendu 404, obtenu ${r.statut}`);
+  return "404";
 });
 
 /* -------------------------------------------------------------------------- */
@@ -543,7 +682,7 @@ console.log("\n[7] Disponibilité");
 await test("Toutes les pages publiques répondent 200", async () => {
   const pages = [
     "/", "/video-cosmetic-formulation-courses", "/books", "/blog", "/faq", "/about", "/contact",
-    "/login", "/register", "/cart", "/account",
+    "/login", "/cart", "/account",
     "/in-person-cosmetic-formulation-workshops",
     "/online-cosmetic-formulation-courses", "/terms", "/privacy", "/sitemap.xml", "/robots.txt",
   ];
@@ -580,6 +719,38 @@ await test("Suppression des comptes de test créés", async () => {
   const restants = tous.filter((u) => !emails.has(u.email));
   fs.writeFileSync(fichier, JSON.stringify(restants, null, 2), "utf8");
   return `${tous.length - restants.length} compte(s) de test supprimé(s)`;
+});
+
+await test("Purge des données OTP de test (codes et historique d'envois)", async () => {
+  let supprimes = 0;
+  // Codes en attente : les numéros de test (l'entrée périmée est déjà
+  // supprimée par la vérification elle-même).
+  const fichierCodes = path.join(process.cwd(), "data", "otp-codes.json");
+  if (fs.existsSync(fichierCodes)) {
+    const codes = JSON.parse(fs.readFileSync(fichierCodes, "utf8"));
+    for (const tel of telephonesOtpTest) {
+      if (`login:${tel}` in codes) {
+        delete codes[`login:${tel}`];
+        supprimes += 1;
+      }
+    }
+    fs.writeFileSync(fichierCodes, JSON.stringify(codes, null, 2), "utf8");
+  }
+  // Historique des envois (plafond 2 / 3 min).
+  const fichierEnvois = path.join(process.cwd(), "data", "otp-envois.json");
+  if (fs.existsSync(fichierEnvois)) {
+    const envois = JSON.parse(fs.readFileSync(fichierEnvois, "utf8"));
+    for (const tel of telephonesOtpTest) {
+      if (tel in envois) {
+        delete envois[tel];
+        supprimes += 1;
+      }
+    }
+    fs.writeFileSync(fichierEnvois, JSON.stringify(envois, null, 2), "utf8");
+  }
+  return telephonesOtpTest.length
+    ? `${telephonesOtpTest.length} numéro(s) traité(s), ${supprimes} entrée(s) supprimée(s)`
+    : "aucun numéro de test";
 });
 
 /* ================================== BILAN ================================== */

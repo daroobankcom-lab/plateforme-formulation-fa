@@ -1,18 +1,21 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
 import Icon from "@/components/Icon";
 
 /**
- * صفحهٔ ورود — ورود/ثبت‌نام با شمارهٔ موبایل و کد پیامکی (روش اصلی).
+ * صفحهٔ یکپارچهٔ «ورود / ثبت‌نام» — تنها مسیر دسترسی به حساب کاربری.
  *
- * فقط دو فیلد اصلی: شمارهٔ موبایل (الزامی) و نام (اختیاری — شرط ثبت‌نام
- * نیست). کاربر کد ۶ رقمی را دریافت و وارد می‌کند؛ اگر حساب نداشته باشد
- * به‌طور خودکار ساخته می‌شود.
+ * ورود و ساخت حساب در همین یک صفحه و با همان سیستم کد پیامکی (OTP)
+ * انجام می‌شوند: کاربر شمارهٔ موبایل (الزامی)، نام (الزامی — برای
+ * گواهینامهٔ دوره‌ها) و ایمیل (اختیاری) را وارد می‌کند، کد ۵ رقمی
+ * دریافت می‌کند و اگر حساب نداشته باشد به‌طور خودکار و رایگان ساخته
+ * می‌شود. کاربران قدیمی هم با همان شماره وارد می‌شوند.
  *
- * ورود کلاسیک با ایمیل/رمز عبور به‌عنوان روش جایگزین (برای حساب‌های
- * قدیمی) پنهان نگه داشته شده و با پیوند پایین صفحه قابل دسترسی است.
+ * ورود کلاسیک با ایمیل/رمز عبور فقط یک راه‌ جایگزینِ پنهان برای
+ * حساب‌های قدیمیِ پیش از یکپارچه‌سازی است (ثبت‌نام جدید با رمز عبور
+ * وجود ندارد — صفحهٔ /register برای همیشه به همین صفحه بازگردانی
+ * می‌شود).
  */
 
 function destinationSure(next: string, defaut = "/account"): string {
@@ -129,11 +132,11 @@ export default function LoginPage() {
       <section className="auth-shell">
         <div className="auth-card" style={{ marginInline: "auto" }}>
           <p className="eyebrow">خوش آمدید</p>
-          <h1>ورود به حساب کاربری</h1>
+          <h1>ورود یا ثبت‌نام</h1>
           <p className="muted" style={{ margin: "0 0 24px", fontSize: "0.95rem" }}>
             {mode === "otp"
-              ? "شمارهٔ موبایل خود را وارد کنید — اگر حساب نداشته باشید، همین‌جا با کد پیامکی ساخته می‌شود."
-              : "ورود با ایمیل و رمز عبور (حساب‌های قدیمی)."}
+              ? "شمارهٔ موبایل خود را وارد کنید تا کد تأیید پیامکی بگیرید — اگر حساب نداشته باشید، همین‌جا و رایگان ساخته می‌شود."
+              : "ورود با ایمیل و رمز عبور (ویژهٔ حساب‌های قدیمی)."}
           </p>
 
           {erreur && <div className="alert alert--ko">{erreur}</div>}
@@ -193,7 +196,7 @@ export default function LoginPage() {
             ) : (
               <div>
                 <p style={{ margin: "0 0 14px", fontSize: "0.92rem" }}>
-                  کد ۶ رقمی به <strong dir="ltr">{telephone}</strong> ارسال شد.{" "}
+                  کد ۵ رقمی به <strong dir="ltr">{telephone}</strong> ارسال شد.{" "}
                   <button
                     type="button"
                     style={lienBascule}
@@ -214,10 +217,10 @@ export default function LoginPage() {
                       required
                       inputMode="numeric"
                       autoComplete="one-time-code"
-                      maxLength={6}
+                      maxLength={5}
                       value={code}
-                      onChange={(e) => setCode(e.target.value.replace(/\D/g, "").slice(0, 6))}
-                      placeholder="۱۲۳۴۵۶"
+                      onChange={(e) => setCode(e.target.value.replace(/\D/g, "").slice(0, 5))}
+                      placeholder="۱۲۳۴۵"
                       style={{ letterSpacing: 6, textAlign: "center", fontSize: "1.1rem" }}
                     />
                   </label>
@@ -269,26 +272,20 @@ export default function LoginPage() {
           <p className="auth-alt">
             {mode === "otp" ? (
               <>
-                ورود با ایمیل و رمز عبور؟{" "}
+                حساب قدیمی با ایمیل و رمز عبور دارید؟{" "}
                 <button type="button" style={lienBascule} onClick={() => setMode("email")}>
                   کلیک کنید
                 </button>
               </>
             ) : (
               <>
-                ورود با شمارهٔ موبایل و کد پیامکی؟{" "}
+                ورود یا ثبت‌نام با کد پیامکی؟{" "}
                 <button type="button" style={lienBascule} onClick={() => setMode("otp")}>
                   کلیک کنید
                 </button>
               </>
             )}
           </p>
-
-          {mode === "email" && (
-            <p className="auth-alt">
-              حساب ندارید؟ <Link href="/register">ثبت‌نام رایگان</Link>
-            </p>
-          )}
         </div>
       </section>
     </main>

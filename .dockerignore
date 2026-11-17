@@ -10,5 +10,19 @@ data/messages.json
 data/distribution.json
 data/carts.json
 data/orders.json
+data/progress.json
+data/course-videos.json
+data/cours-lecons.local.json
+data/revoked.json
+data/otp*.json
+data/corrompus/
+data/*.tmp
+# Documents et déploiement : inutiles dans l'image (allègent le contexte).
+docs/
+deploy/
 *.log
 .DS_Store
+
+# (Audit production 2026-11) les dossiers de travail hors site (skills,
+# livraisons DOCX, tools, docs, vidéos de marque) ont été retirés du dépôt :
+# le contexte de build ne contient plus que l'application et ses données.

@@ -7,14 +7,12 @@
 //
 // فرمان‌ها:
 //   node scripts/test-sms.mjs credit                 # اعتبار باقی‌ماندهٔ پنل
-//   node scripts/test-sms.mjs send 09123456789       # ارسال آزمایشی SendOtp
-//   node scripts/test-sms.mjs pattern 09123456789    # ارسال آزمایشی با الگو
+//   node scripts/test-sms.mjs send 09123456789       # ارسال آزمایشی با متن ثابت برند
 //   node scripts/test-sms.mjs contact 09123456799 12345 "نام"   # دفترچه تلفن
 //   node scripts/test-sms.mjs groups "نام گروه"      # ساخت گروه در دفترچه تلفن
 //
 // تنظیمات از فایل .env پروژه (یا متغیرهای محیطی) خوانده می‌شود:
 //   MELLI_USERNAME، MELLI_PASSWORD، MELLI_FROM،
-//   MELLI_PATTERN_BODY_ID، MELLI_PATTERN_VARIABLE (پیش‌فرض: Code)
 
 import fs from "node:fs";
 import path from "node:path";
@@ -45,7 +43,6 @@ chargerEnv();
 const USERNAME = (process.env.MELLI_USERNAME || "").trim();
 const PASSWORD = (process.env.MELLI_PASSWORD || "").trim();
 const FROM = (process.env.MELLI_FROM || "").trim();
-const BODY_ID = (process.env.MELLI_PATTERN_BODY_ID || "").trim();
 
 /* ------------------------------ پیام‌های خطا ------------------------------ */
 
@@ -142,19 +139,11 @@ async function commandeCredit() {
 async function commandeSend(to) {
   verifierIdentifiants();
   if (!FROM) { console.error("❌ MELLI_FROM (شمارهٔ خط فرستنده) تنظیم نشده است."); process.exit(1); }
-  const code = crypto.randomInt(100000, 1000000).toString();
-  console.log(`• ارسال کد آزمایشی ${code} با SendOtp از خط ${FROM} به ${to} …`);
-  const valeur = await restEnvoi("SendOtp", { username: USERNAME, password: PASSWORD, to, from: FROM, code });
-  console.log(expliquer(valeur));
-}
-
-async function commandePattern(to) {
-  verifierIdentifiants();
-  if (!BODY_ID) { console.error("❌ MELLI_PATTERN_BODY_ID (کد الگوی تأییدشده) تنظیم نشده است."); process.exit(1); }
-  const code = crypto.randomInt(100000, 1000000).toString();
-  const variable = (process.env.MELLI_PATTERN_VARIABLE || "Code").trim();
-  console.log(`• ارسال کد آزمایشی ${code} با الگو (bodyId=${BODY_ID}، متغیر ${variable}) به ${to} …`);
-  const valeur = await restEnvoi("BaseServiceNumber", { username: USERNAME, password: PASSWORD, text: code, to, bodyId: BODY_ID });
+  // همان متن ثابتی که سایت ارسال می‌کند — دو خط، کد ۵ رقمی در انتها.
+  const code = crypto.randomInt(10000, 100000).toString();
+  const texte = `زیبولوژی\nکد ورود : ${code}`;
+  console.log(`• ارسال پیامک آزمایشی از خط ${FROM} به ${to} — متن:\n${texte}\n`);
+  const valeur = await restEnvoi("SendSMS", { username: USERNAME, password: PASSWORD, to, from: FROM, text: texte });
   console.log(expliquer(valeur));
 }
 
@@ -195,14 +184,12 @@ const [cmd, ...args] = process.argv.slice(2);
 try {
   if (cmd === "credit") await commandeCredit();
   else if (cmd === "send") await commandeSend(args[0]);
-  else if (cmd === "pattern") await commandePattern(args[0]);
   else if (cmd === "contact") await commandeContact(args[0], args[1], args[2]);
   else if (cmd === "groups") await commandeGroups(args[0]);
   else {
-    console.log("استفاده: node scripts/test-sms.mjs <credit|send|pattern|contact|groups> [آرگومان‌ها]");
+    console.log("استفاده: node scripts/test-sms.mjs <credit|send|contact|groups> [آرگومان‌ها]");
     console.log("  credit                — اعتبار باقی‌ماندهٔ پنل");
-    console.log("  send <موبایل>         — ارسال آزمایشی با SendOtp");
-    console.log("  pattern <موبایل>      — ارسال آزمایشی با الگوی تأییدشده");
+    console.log("  send <موبایل>         — ارسال آزمایشی با متن ثابت برند (SendSMS)");
     console.log('  contact <موبایل> <groupId> ["نام"] — افزودن به دفترچه تلفن');
     console.log('  groups ["نام گروه"]   — ساخت گروه در دفترچه تلفن');
   }

@@ -1,6 +1,7 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { notFound } from "next/navigation";
 import { redirect } from "next/navigation";
 import { cookies, headers } from "next/headers";
 import {
@@ -11,6 +12,7 @@ import {
   NOM_COOKIE_ADMIN,
   DUREE_COOKIE_ADMIN,
 } from "@/lib/auth";
+import { CHEMIN_CONNEXION_ADMIN } from "@/lib/auth";
 import { modifierJson, num, slugifier } from "@/lib/store";
 import { ipClient, tentative, reinitialiser } from "@/lib/rate-limit";
 import { lireArticle, lireCoursParSlug, lireLivre, lireLivres, lireTousArticles, slugLibreLivre, urlSlugCours, type Article, type BlocArticle, type Livre } from "@/lib/catalog";
@@ -23,7 +25,7 @@ import { empreinteArticle, genererVariante, lireVariantes, modifierVariante, pla
 async function exigerAdmin(): Promise<string> {
   const jar = await cookies();
   const u = verifierJetonAdmin(jar.get(NOM_COOKIE_ADMIN)?.value);
-  if (!u) redirect("/admin/login");
+  if (!u) notFound(); // pas de redirection : l'URL de connexion reste discrète
   return u;
 }
 
@@ -65,7 +67,7 @@ export async function connexionAdmin(fd: FormData): Promise<void> {
       `[securite] Connexion admin bloquée (ip=${ip}, utilisateur="${utilisateur}") — réessai dans ${attente}s`,
     );
     retourner(
-      "/admin/login",
+      CHEMIN_CONNEXION_ADMIN,
       "ko",
       `تلاش‌های زیادی انجام شد. لطفاً ${Math.ceil(attente / 60)} دقیقه دیگر امتحان کنید.`,
     );
@@ -75,7 +77,7 @@ export async function connexionAdmin(fd: FormData): Promise<void> {
     console.warn(
       `[securite] Échec de connexion admin (ip=${ip}, utilisateur="${utilisateur}")`,
     );
-    retourner("/admin/login", "ko", "نام کاربری یا رمز عبور نادرست است.");
+    retourner(CHEMIN_CONNEXION_ADMIN, "ko", "نام کاربری یا رمز عبور نادرست است.");
   }
 
   // Réussite : on remet les compteurs à zéro.
@@ -97,7 +99,7 @@ export async function deconnexionAdmin(): Promise<void> {
   // Révocation serveur : le jeton ne reste pas valide 8 h après la sortie.
   revoquerJetonAdmin(jar.get(NOM_COOKIE_ADMIN)?.value);
   jar.delete(NOM_COOKIE_ADMIN);
-  redirect("/admin/login");
+  redirect("/");
 }
 
 /* --------------------------------- کتاب‌ها --------------------------------- */

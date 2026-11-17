@@ -51,8 +51,7 @@ const COLS = [
     titre: "حساب کاربری",
     liens: [
       { href: "/account", label: "دوره‌ها و کتابخانه من" },
-      { href: "/login", label: "ورود" },
-      { href: "/register", label: "ثبت‌نام رایگان" },
+      { href: "/login", label: "ورود / ثبت‌نام" },
     ],
   },
   {
@@ -60,7 +59,6 @@ const COLS = [
     liens: [
       { href: "/terms", label: "شرایط استفاده" },
       { href: "/privacy", label: "سیاست حریم خصوصی" },
-      { href: "/admin/login", label: "ورود مدیران" },
     ],
   },
 ];

@@ -2,12 +2,13 @@
 //
 // بدون هیچ وابستگی خارجی : فقط fetch بومی Node (≥ 18) — مطابق فلسفهٔ پروژه.
 //
-// دو مسیر ارسال کد تأیید (OTP) :
-//  1) الگو / Pattern (SendByBaseNumber2) — از خط خدماتی اشتراکی؛ متن تأییدشدهٔ
-//     اختصاصی برند در پنل (MELLI_PATTERN_BODY_ID). بهترین نرخ تحویل.
-//  2) SendOtp — متن ثابت سامانه (« کد تایید شما / Code: … ») از خط اختصاصی
-//     (MELLI_FROM). وقتی bodyId تنظیم نشده باشد یا ارسال با الگو به دلیلی
-//     مربوط به خودِ الگو شکست بخورد، به‌طور خودکار استفاده می‌شود.
+// ارسال کد تأیید (OTP) : متن ثابت برند، دقیقاً به این شکل (دو خط) :
+//   زیبولوژی
+//   کد ورود : 12345
+// پیامک از خط اختصاصی (MELLI_FROM) با متد SendSMS ارسال می‌شود تا متن و
+// قالب پیام همیشه همین باشد. کد در انتهای پیام می‌آید تا گوشی‌ها
+// (iOS/Android) بتوانند آن را به‌طور خودکار تشخیص دهند و بالای صفحه‌کلید
+// پیشنهاد دهند (قابلیت one-time-code با ویژگی autocomplete مرورگر).
 //
 // دفترچه تلفن (Contacts.asmx با SOAP) : AddGroup / AddContact /
 // CheckMobileExistInContact. پاکت SOAP دستی ساخته می‌شود — باز هم بدون وابستگی.
@@ -30,8 +31,6 @@ type Identifiants = {
   username: string;
   password: string;
   from: string;
-  bodyId: string;
-  variable: string;
   groupeLogin: string;
   groupeLeads: string;
 };
@@ -42,8 +41,6 @@ function identifiants(): Identifiants {
     username: (process.env.MELLI_USERNAME || "").trim(),
     password: (process.env.MELLI_PASSWORD || "").trim(),
     from: (process.env.MELLI_FROM || "").trim(),
-    bodyId: (process.env.MELLI_PATTERN_BODY_ID || "").trim(),
-    variable: (process.env.MELLI_PATTERN_VARIABLE || "Code").trim(),
     groupeLogin: (process.env.MELLI_GROUP_LOGIN || "").trim(),
     groupeLeads: (process.env.MELLI_GROUP_LEADS || "").trim(),
   };
@@ -215,52 +212,51 @@ async function soap(url: string, action: string, params: Record<string, string>)
 export type ResultatEnvoi = {
   ok: boolean;
   /** کدام مسیر ارسال استفاده شد. */
-  via: "pattern" | "otp" | "dev";
+  via: "texte" | "dev";
   recId?: string;
   erreur?: string;
 };
 
-/* کدهایی که به خودِ الگو مربوط‌اند → تلاش مجدد با SendOtp منطقی است.
-   بقیهٔ خطاها (اعتبار، حساب، گیرنده…) در هر دو مسیر یکسان‌اند → توقف. */
-const CODES_REPLI_PATTERN = new Set(["-2", "-3", "-4", "-5", "-7", "-10"]);
+/**برند ثابت پیامک کد تأیید — خط اول پیام. */
+const MARQUE_SMS = "زیبولوژی";
 
 /**
- * ارسال کد تأیید با پیامک.
+ * ارسال کد تأیید با پیامک — متن ثابت برند، دو خط :
+ *   زیبولوژی
+ *   کد ورود : 12345
  *
- * اولویت با الگوی تأییدشده است (اگر MELLI_PATTERN_BODY_ID تنظیم شده باشد)؛
- * در صورت شکستِ مربوط به الگو، به‌طور خودکار با SendOtp از خط اختصاصی
- * تلاش می‌شود. در حالت dev هیچ درخواستی ارسال نمی‌شود.
+ * متن از خط اختصاصی (MELLI_FROM) با متد SendSMS ارسال می‌شود تا قالب پیام
+ * همیشه دقیقاً همین باشد. برچسب («کد ورود» برای ورود/ثبت‌نام، «کد تأیید»
+ * برای سایر مقصدها) از هستهٔ OTP تعیین می‌شود. کد در انتهای پیام است تا
+ * قابلیت تشخیص خودکار کد در گوشی‌ها (iOS/Android) کار کند. در حالت dev
+ * هیچ درخواستی ارسال نمی‌شود.
  */
-export async function envoyerOtpSms(to: string, code: string): Promise<ResultatEnvoi> {
+export async function envoyerOtpSms(
+  to: string,
+  code: string,
+  libelle: string = "کد ورود",
+): Promise<ResultatEnvoi> {
+  const texte = `${MARQUE_SMS}\n${libelle} : ${code}`;
   if (modeSms() === "dev") {
     // حالت توسعه: کد هرگز به کلاینت برنمی‌گردد؛ فقط در لاگ سرور دیده می‌شود.
-    console.info(`[sms:dev] کد تأیید ${code} برای ${to} ارسال نشد (SMS_MODE=dev — فقط لاگ).`);
+    console.info(
+      `[sms:dev] پیامک برای ${to} ارسال نشد (SMS_MODE=dev — فقط لاگ) — متن: «${texte.replace(/\n/g, " | ")}»`,
+    );
     return { ok: true, via: "dev" };
   }
 
-  const { username, password, from, bodyId } = identifiants();
+  const { username, password, from } = identifiants();
   if (!username || !password) {
-    return { ok: false, via: "otp", erreur: "پیکربندی پیامک ناقص است (MELLI_USERNAME / MELLI_PASSWORD)." };
+    return { ok: false, via: "texte", erreur: "پیکربندی پیامک ناقص است (MELLI_USERNAME / MELLI_PASSWORD)." };
   }
-
-  // 1) الگوی تأییدشده — خط خدماتی اشتراکی، متن اختصاصی برند.
-  if (bodyId) {
-    const r = await restEnvoi("BaseServiceNumber", { username, password, text: code, to, bodyId });
-    if (r.recId) return { ok: true, via: "pattern", recId: r.recId };
-    if (r.codeErreur && CODES_REPLI_PATTERN.has(r.codeErreur)) {
-      console.error(`[sms] ارسال با الگو شکست خورد (کد ${r.codeErreur}) — تلاش مجدد با SendOtp…`);
-    } else {
-      return { ok: false, via: "pattern", erreur: messageErreur(r.codeErreur) };
-    }
-  }
-
-  // 2) SendOtp — متن ثابت سامانه، از خط اختصاصی.
   if (!from) {
-    return { ok: false, via: "otp", erreur: "شمارهٔ خط فرستنده تنظیم نشده است (MELLI_FROM) یا کد الگو (MELLI_PATTERN_BODY_ID) خالی است." };
+    return { ok: false, via: "texte", erreur: "شمارهٔ خط فرستنده تنظیم نشده است (MELLI_FROM)." };
   }
-  const r2 = await restEnvoi("SendOtp", { username, password, to, from, code });
-  if (r2.recId) return { ok: true, via: "otp", recId: r2.recId };
-  return { ok: false, via: "otp", erreur: messageErreur(r2.codeErreur) };
+
+  // متون فارسی باید URL-encode شوند — URLSearchParams این کار را انجام می‌دهد.
+  const r = await restEnvoi("SendSMS", { username, password, to, from, text: texte });
+  if (r.recId) return { ok: true, via: "texte", recId: r.recId };
+  return { ok: false, via: "texte", erreur: messageErreur(r.codeErreur) };
 }
 
 /* --------------------------------- دفترچه تلفن --------------------------------- */

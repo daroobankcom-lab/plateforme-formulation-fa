@@ -8,6 +8,7 @@
 import puppeteer from "puppeteer";
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 
 const BASE = process.env.BASE_URL || "http://127.0.0.1:3000";
 const SORTIE = path.join(process.cwd(), "rapport-verif");
@@ -61,18 +62,41 @@ try {
     });
   }
 
-  /* ---------- 2. Inscription + connexion + achat ---------- */
+  /* ---------- 2. Connexion (compte de test) + achat ---------- */
   console.log("\n[2] Parcours d'achat complet");
   const email = `verif${Date.now()}@example.com`;
   const motDePasse = "Motdepasse123!";
 
-  await verifier("Inscription", async () => {
+  await verifier("Préparation du compte + connexion (/api/auth/login)", async () => {
+    // L'inscription publique passe désormais exclusivement par l'OTP ; le
+    // compte de test est donc créé directement dans data/users.json (même
+    // format scrypt que lib/auth.ts) puis la session ouverte via l'API de
+    // connexion conservée pour les comptes anciens.
+    const fichier = path.join(process.cwd(), "data", "users.json");
+    const sel = crypto.randomBytes(16);
+    const empreinte = crypto.scryptSync(motDePasse.normalize("NFKC"), sel, 64);
+    const hache = `scrypt$${sel.toString("hex")}$${empreinte.toString("hex")}`;
+    let tous = [];
+    if (fs.existsSync(fichier)) {
+      try {
+        tous = JSON.parse(fs.readFileSync(fichier, "utf8"));
+      } catch {}
+    }
+    tous.push({
+      id: "usr_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
+      name: "بازرسی",
+      email,
+      password: hache,
+      role: "student",
+      createdAt: new Date().toISOString(),
+    });
+    fs.writeFileSync(fichier, JSON.stringify(tous, null, 2), "utf8");
     const r = await page.evaluate(
       async (email, mdp) => {
-        const rep = await fetch("/api/auth/register", {
+        const rep = await fetch("/api/auth/login", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ name: "بازرسی", email, password: mdp }),
+          body: JSON.stringify({ email, password: mdp }),
         });
         return { statut: rep.status, corps: await rep.text() };
       },
@@ -81,7 +105,7 @@ try {
     );
     if (r.statut !== 200) throw new Error("HTTP " + r.statut + " " + r.corps.slice(0, 120));
     if (r.corps.includes('"token"')) throw new Error("le jeton ne doit pas apparaître dans la réponse");
-    return "compte créé, jeton non exposé";
+    return "session ouverte, jeton non exposé";
   });
 
   let refCommande = null;
@@ -174,10 +198,11 @@ try {
 
   /* ---------- 6. Admin : accès refusé sans session ---------- */
   console.log("\n[6] Espace d'administration");
-  await verifier("/admin redirige vers /admin/login sans session", async () => {
-    await page.goto(BASE + "/admin", { waitUntil: "domcontentloaded", timeout: 30000 });
-    if (!page.url().includes("/admin/login")) throw new Error("pas de redirection : " + page.url());
-    return page.url().replace(BASE, "");
+  await verifier("/admin renvoie 404 sans session (connexion à URL discrète)", async () => {
+    const reponse = await page.goto(BASE + "/admin", { waitUntil: "domcontentloaded", timeout: 30000 });
+    const statut = reponse ? reponse.status() : 0;
+    if (statut !== 404) throw new Error("attendu 404, obtenu " + statut);
+    return "404";
   });
 
   /* ---------- 7. Récapitulatif des erreurs JS ---------- */

@@ -4,7 +4,6 @@
 // dans le processus Node. Il protège :
 //   • la connexion utilisateur  → empêche le force brute de mot de passe ;
 //   • la connexion ADMIN        → la cible la plus sensible (durcie) ;
-//   • l'inscription             → empêche la création massive de comptes ;
 //   • le formulaire de contact  → anti-spam ;
 //   • l'achat / le paiement     → anti-abus.
 //
@@ -34,8 +33,6 @@ const horloges = new Map<string, Chrono>();
 const REGLES: Record<string, Regle> = {
   // Connexion utilisateur : 8 essais / 10 min, puis blocage 15 min.
   login: { fenetreMs: 10 * 60_000, max: 8, blocageMs: 15 * 60_000 },
-  // Inscription : 5 comptes / heure, puis blocage 1 h.
-  register: { fenetreMs: 60 * 60_000, max: 5, blocageMs: 60 * 60_000 },
   // ADMIN : 5 essais / 10 min, puis blocage 30 min (cible prioritaire).
   "admin-login": { fenetreMs: 10 * 60_000, max: 5, blocageMs: 30 * 60_000 },
   // Contact : 5 messages / 10 min.
@@ -49,8 +46,6 @@ const REGLES: Record<string, Regle> = {
   // Filet global toutes routes confondues : ralentit même un attaquant
   // qui falsifierait son adresse IP.
   global: { fenetreMs: 60_000, max: 300, blocageMs: 60_000 },
-  // OTP : 3 envois / 10 min pour un même numéro (coût SMS), puis blocage.
-  "otp-send": { fenetreMs: 10 * 60_000, max: 3, blocageMs: 10 * 60_000 },
   // OTP : 10 envois / 10 min par IP, tous destinataires confondus.
   "otp-send-ip": { fenetreMs: 10 * 60_000, max: 10, blocageMs: 10 * 60_000 },
   // OTP : 20 vérifications / 10 min pour un même numéro (anti force-brute).

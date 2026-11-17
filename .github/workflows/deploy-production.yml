@@ -1,0 +1,52 @@
+# Déploiement PRODUCTION — STRICTEMENT MANUEL.
+#
+# Jamais déclenché par un push : la mise en production est une opération
+# volontaire (bouton « Run workflow » dans l'onglet Actions), après
+# validation de la version sur le staging.
+#
+# Prérequis (une seule fois) :
+#   Secrets   : PRODUCTION_HOST, PRODUCTION_USER, PRODUCTION_SSH_KEY
+#   Variable  : PRODUCTION_ENABLED = true
+name: Deploy production
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: "Taper OUI pour confirmer la mise en production"
+        required: true
+        default: "NON"
+
+jobs:
+  production:
+    runs-on: ubuntu-latest
+    if: vars.PRODUCTION_ENABLED == 'true' && github.event.inputs.confirmation == 'OUI'
+    steps:
+      - name: Déployer sur le serveur de production
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.PRODUCTION_HOST }}
+          username: ${{ secrets.PRODUCTION_USER }}
+          key: ${{ secrets.PRODUCTION_SSH_KEY }}
+          script_stop: true
+          script: |
+            set -e
+            cd $HOME/zibology
+            git fetch origin main
+            git reset --hard origin/main
+            docker compose -f deploy/docker-compose.production.yml up -d --build
+
+      - name: Vérifier que le service répond
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.PRODUCTION_HOST }}
+          username: ${{ secrets.PRODUCTION_USER }}
+          key: ${{ secrets.PRODUCTION_SSH_KEY }}
+          script: |
+            for i in 1 2 3 4 5 6; do
+              if curl -fsS http://127.0.0.1:3000/ >/dev/null; then
+                echo "Production OK"; exit 0
+              fi
+              sleep 10
+            done
+            echo "La production ne répond pas sur le port 3000"; exit 1
