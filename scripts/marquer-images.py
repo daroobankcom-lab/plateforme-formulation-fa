@@ -284,9 +284,7 @@ def main():
         for b in art.get("blocs", []):
             if b.get("t") == "img" and b.get("src", "").endswith(".svg"):
                 alt_svg[b["src"].rsplit("/", 1)[1]] = b.get("alt", "")
-    for c in sorted(glob.glob(os.path.join(RACINE, "public/images/blog/diagrams/*.svg"))) + [
-        os.path.join(RACINE, "public/images/formations-en-ligne/programme-formulation-en-ligne.svg")
-    ]:
+    for c in sorted(glob.glob(os.path.join(RACINE, "public/images/**/*.svg"), recursive=True)):
         nom = os.path.basename(c)
         d = alt_svg.get(nom, "نمودار آموزشی فرمولاسیون — Zibology | zibology.ir")
         r = marquer_svg(c, b64_marque, d)
@@ -302,7 +300,7 @@ def main():
             "description": d or "Zibology — آموزش فرمولاسیون آرایشی و بهداشتی",
             "marque": "Zibology | zibology.ir",
         }
-    for c in sorted(glob.glob(os.path.join(RACINE, "public/images/blog/diagrams/*.svg"))):
+    for c in sorted(glob.glob(os.path.join(RACINE, "public/images/**/*.svg"), recursive=True)):
         rel = os.path.relpath(c, RACINE).replace(os.sep, "/")
         manifeste["/" + rel.replace("public/", "", 1)] = {
             "description": alt_svg.get(os.path.basename(c), "نمودار آموزشی فرمولاسیون"),
