@@ -174,10 +174,11 @@ try {
 
   /* ---------- 6. Admin : accès refusé sans session ---------- */
   console.log("\n[6] Espace d'administration");
-  await verifier("/admin redirige vers /admin/login sans session", async () => {
-    await page.goto(BASE + "/admin", { waitUntil: "domcontentloaded", timeout: 30000 });
-    if (!page.url().includes("/admin/login")) throw new Error("pas de redirection : " + page.url());
-    return page.url().replace(BASE, "");
+  await verifier("/admin renvoie 404 sans session (connexion à URL discrète)", async () => {
+    const reponse = await page.goto(BASE + "/admin", { waitUntil: "domcontentloaded", timeout: 30000 });
+    const statut = reponse ? reponse.status() : 0;
+    if (statut !== 404) throw new Error("attendu 404, obtenu " + statut);
+    return "404";
   });
 
   /* ---------- 7. Récapitulatif des erreurs JS ---------- */

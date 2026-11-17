@@ -411,10 +411,14 @@ await test("Téléchargement sans session refusé", async () => {
 
 await test("/admin inaccessible sans session admin", async () => {
   const r = await requete("/admin", { headers: { Cookie: acheteur.auth } });
-  assert([302, 307].includes(r.statut), `attendu une redirection, obtenu ${r.statut}`);
-  const loc = r.entetes.location || "";
-  assert(loc.includes("/admin/login"), "redirection inattendue : " + loc);
-  return "redirigé vers /admin/login";
+  assert(r.statut === 404, `attendu 404 (URL de connexion discrète), obtenu ${r.statut}`);
+  return "404";
+});
+
+await test("/admin/login n'existe plus (URL retirée)", async () => {
+  const r = await requete("/admin/login", { headers: { "x-forwarded-for": ipUnique() } });
+  assert(r.statut === 404, `attendu 404, obtenu ${r.statut}`);
+  return "404";
 });
 
 /* -------------------------------------------------------------------------- */

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { cookies } from "next/headers";
-import { redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import { verifierJetonAdmin, NOM_COOKIE_ADMIN } from "@/lib/auth";
 import { lireJson, num } from "@/lib/store";
 import { deconnexionAdmin } from "../actions";
@@ -28,7 +28,8 @@ const SECTIONS = [
 export default async function LayoutAdmin({ children }: { children: React.ReactNode }) {
   const jar = await cookies();
   const utilisateur = verifierJetonAdmin(jar.get(NOM_COOKIE_ADMIN)?.value);
-  if (!utilisateur) redirect("/admin/login");
+  // 404 sans session : ne jamais révéler l'existence ni l'URL de connexion.
+  if (!utilisateur) notFound();
 
   /* Nombre de messages non lus : affiché en pastille dans le menu, pour que
      la boîte de réception ne passe pas inaperçue. */

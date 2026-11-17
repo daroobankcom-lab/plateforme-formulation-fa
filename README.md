@@ -25,7 +25,7 @@ start http://localhost:3000
 ```
 
 - **سایت اصلی:** http://localhost:3000
-- **مدیریت:** http://localhost:3000/admin/login (در فایل `.env` تعریف شده)
+- **مدیریت:** نشانی اتصال مدیران عمداً نامشخص و تصادفی است — ثابت `CHEMIN_CONNEXION_ADMIN` در `lib/auth.ts` (پس از ورود، پنل در `/admin` است)
 
 ## 🔄 به‌روزرسانی از GitHub روی لپ‌تاپ (ویندوز)
 

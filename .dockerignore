@@ -22,3 +22,14 @@ docs/
 deploy/
 *.log
 .DS_Store
+
+# Dossiers de travail hors site (audit production 2026-11) : compétences des
+# agents IA, livraisons DOCX/PPTX des formations, outils de génération de
+# figures — aucun n'est lu par l'application. Leur exclusion divise le
+# contexte de build par ~2 (463 Mo → ~250 Mo).
+skills/
+livraisons-scripts-docx/
+tools/
+AGENTS.md
+# Animation de marque non référencée par les pages du site.
+public/videos/

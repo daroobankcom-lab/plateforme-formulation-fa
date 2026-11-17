@@ -1,4 +1,5 @@
-import { connexionAdmin } from "../actions";
+// Server action inchangée — seule l'URL de la page devient discrète.
+import { connexionAdmin } from "@/app/admin/actions";
 
 export const metadata = { title: "ورود مدیران — زیبولوژی", robots: { index: false } };
 

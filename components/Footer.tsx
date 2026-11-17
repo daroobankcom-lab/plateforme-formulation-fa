@@ -60,7 +60,6 @@ const COLS = [
     liens: [
       { href: "/terms", label: "شرایط استفاده" },
       { href: "/privacy", label: "سیاست حریم خصوصی" },
-      { href: "/admin/login", label: "ورود مدیران" },
     ],
   },
 ];
