@@ -51,7 +51,12 @@ export async function POST(req: NextRequest) {
     if (!resultat.ok) {
       const enTetes: Record<string, string> = enTetesPrives();
       if (resultat.statut === 429 && resultat.attenteS) enTetes["Retry-After"] = String(resultat.attenteS);
-      return NextResponse.json({ error: resultat.erreur }, { status: resultat.statut, headers: enTetes });
+      // «code» (مثل SMS_NON_CONFIGURE) به کلاینت می‌رسد تا رابط کاربری
+      // پیام مناسب و دقیق نشان دهد — نه خطای کلی «سرور».
+      return NextResponse.json(
+        resultat.code ? { error: resultat.erreur, code: resultat.code } : { error: resultat.erreur },
+        { status: resultat.statut, headers: enTetes },
+      );
     }
     return NextResponse.json(
       { ok: true, expireEnS: resultat.expireEnS, renvoiApresS: resultat.renvoiApresS },

@@ -15,6 +15,8 @@
     "test:security": "node scripts/tests-securite.mjs",
     "test:auth": "node scripts/tests-auth.mjs",
     "test:unit": "node scripts/tests-auth.mjs",
+    "test:modale": "node scripts/tests-modale.mjs",
+    "test:otp-prod": "node scripts/tests-otp-production.mjs",
     "test:sms": "node scripts/test-sms.mjs",
     "test:visual": "node scripts/verification-visuelle.mjs",
     "hash:admin": "node scripts/hasher-mot-de-passe-admin.mjs"
@@ -31,6 +33,7 @@
     "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "jsdom": "^31.0.1",
     "puppeteer": "^25.14.0",
     "typescript": "^5"
   }

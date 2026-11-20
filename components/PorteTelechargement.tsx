@@ -52,7 +52,17 @@ export default function PorteTelechargement(props: { slug: string; libelle?: str
         body: JSON.stringify({ telephone, but: "download" }),
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(data.error || "ارسال کد ممکن نشد؛ دوباره تلاش کنید.");
+      if (!res.ok) {
+        // سرویس پیامک فعال نیست (خطای پیکربندی سرور) — پیام روشن به کاربر،
+        // نه «خطای سرور» ترسناک. علت فنی در لاگ سرور ثبت می‌شود.
+        if (data.code === "SMS_NON_CONFIGURE") {
+          throw new Error(
+            "ارسال کد پیامکی در حال حاضر فعال نیست؛ این مشکل به ورودی شما مربوط نیست. " +
+              "لطفاً بعداً دوباره تلاش کنید یا با پشتیبانی تماس بگیرید.",
+          );
+        }
+        throw new Error(data.error || "ارسال کد ممکن نشد؛ دوباره تلاش کنید.");
+      }
       setEtape("code");
       setRenvoiDans(typeof data.renvoiApresS === "number" ? data.renvoiApresS : 90);
     } catch (e: any) {

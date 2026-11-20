@@ -1,115 +1,88 @@
 "use client";
 
-/* پنجرهٔ ورود/ثبت‌نام (مودال) با کد پیامکی — بدون ترک صفحه.
+/* پنجرهٔ ورود/ثبت‌نام (مودال) — دقیقاً در مرکز ناحیهٔ قابل مشاهدهٔ صفحه.
  *
- * فیلدها: شمارهٔ موبایل (الزامی)، نام و نام خانوادگی (الزامی — برای صدور
- * گواهینامهٔ دوره‌ها)، ایمیل (اختیاری). هر فیلد آیکون خود را دارد.
- * جریان: فرم → ارسال کد (/api/otp/send با but="login") → وارد کردن کد →
- * تأیید (/api/auth/otp) → هدایت خودکار به حساب کاربری (/account).
+ * جایگذاری و رفتار (CSS در globals.css — کلاس‌های otp-modal*) :
+ *  • پشتیبانِ مودال position: fixed + inset: 0 است → با اسکرول صفحه جابه‌جا
+ *    نمی‌شود و همیشه روی مرکز viewport می‌نشیند (flex + margin:auto —
+ *    سازگار با همهٔ مرورگرها؛ در صفحه‌های بسیار کوتاه، اسکرول داخل خود
+ *    مودال انجام می‌شود و هیچ بخشی از فرم بیرون از دسترس نمی‌ماند).
+ *  • بستن: کلیک/لمس روی فضای بیرونی (mousedown روی پشتیبان)، دکمهٔ ×،
+ *    یا کلید Escape. کلیک داخل مودال هرگز نمی‌بندد.
+ *  • هنگام باز بودن، اسکرول بدنهٔ صفحه قفل می‌شود و پس از بستن، وضعیت
+ *    اسکرول به همان حالت قبلی برمی‌گردد (فقط overflow عوض می‌شود).
+ *  • درخواستِ در حال پردازش هنگام بستن سمت کارگر لغو می‌شود (Abort)
+ *    و باز شدن مجدد پنجره = فرم کاملاً تازه؛ هیچ وضعیت یتیمی باقی
+ *    نمی‌ماند و درخواست تکراری ایجاد نمی‌شود.
  *
- * دسترس‌پذیری: role="dialog" + aria-modal، بستن با Esc یا کلیک روی پس‌زمینه،
- * قفل اسکرول بدنه هنگام باز بودن. */
+ * دسترس‌پذیری: role="dialog" + aria-modal، برچسب عنوان، فوکوس اولیه روی
+ * فرم، و چرخهٔ Tab درون مودال محبوس می‌شود (focus trap). */
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef } from "react";
 import Icon from "./Icon";
-
-const fa = (n: number) => new Intl.NumberFormat("fa-IR").format(n);
-
-const styleLibelle: React.CSSProperties = {
-  display: "inline-flex",
-  alignItems: "center",
-  gap: 7,
-};
+import FormulaireAuth from "./FormulaireAuth";
 
 export default function ModaleConnexion(props: { ouvert: boolean; onFermer: () => void }) {
-  const [etape, setEtape] = useState<"formulaire" | "code">("formulaire");
-  const [telephone, setTelephone] = useState("");
-  const [nom, setNom] = useState("");
-  const [email, setEmail] = useState("");
-  const [code, setCode] = useState("");
-  const [renvoiDans, setRenvoiDans] = useState(0);
-  const [erreur, setErreur] = useState<string | null>(null);
-  const [enCours, setEnCours] = useState(false);
+  const refDialogue = useRef<HTMLDivElement>(null);
 
-  /* Esc = بستن؛ قفل اسکرول بدنه هنگام باز بودن پنجره */
+  /* Esc = بستن؛ قفل اسکرول بدنه هنگام باز بودن پنجره؛ فوکوس اولیه. */
   useEffect(() => {
     if (!props.ouvert) return;
+
     const surTouche = (e: KeyboardEvent) => {
       if (e.key === "Escape") props.onFermer();
     };
     window.addEventListener("keydown", surTouche);
+
     const debitAvant = document.body.style.overflow;
     document.body.style.overflow = "hidden";
+
+    /* فوکوس اولیه روی خودِ پنجرهٔ گفت‌وگو (فیلدها از اینجا با Tab در
+       دسترس‌اند؛ فرم تازه هر بار از ابتدا پر می‌شود). */
+    refDialogue.current?.focus();
+
     return () => {
       window.removeEventListener("keydown", surTouche);
       document.body.style.overflow = debitAvant;
     };
   }, [props.ouvert, props.onFermer]);
 
-  /* ریست کامل هنگام بستن */
+  /* محبوس کردن Tab درون مودال (آخرین عنصر → اولین عنصر و برعکس). */
   useEffect(() => {
-    if (props.ouvert) return;
-    setEtape("formulaire");
-    setCode("");
-    setRenvoiDans(0);
-    setErreur(null);
-    setEnCours(false);
+    if (!props.ouvert) return;
+    const surTab = (e: KeyboardEvent) => {
+      if (e.key !== "Tab") return;
+      const racine = refDialogue.current;
+      if (!racine) return;
+      const focusables = racine.querySelectorAll<HTMLElement>(
+        'a[href], button:not([disabled]), input:not([disabled]), select, textarea, [tabindex]:not([tabindex="-1"])',
+      );
+      if (!focusables.length) return;
+      const premier = focusables[0];
+      const dernier = focusables[focusables.length - 1];
+      const actif = document.activeElement;
+      if (e.shiftKey && (actif === premier || actif === racine)) {
+        e.preventDefault();
+        dernier.focus();
+      } else if (!e.shiftKey && actif === dernier) {
+        e.preventDefault();
+        premier.focus();
+      }
+    };
+    window.addEventListener("keydown", surTab);
+    return () => window.removeEventListener("keydown", surTab);
   }, [props.ouvert]);
 
-  /* شمارش معکوس ارسال مجدد کد */
-  useEffect(() => {
-    if (renvoiDans <= 0) return;
-    const t = setTimeout(() => setRenvoiDans((v) => v - 1), 1000);
-    return () => clearTimeout(t);
-  }, [renvoiDans]);
-
   if (!props.ouvert) return null;
-
-  async function envoyerCode(e: React.FormEvent) {
-    e.preventDefault();
-    setErreur(null);
-    setEnCours(true);
-    try {
-      const res = await fetch("/api/otp/send", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ telephone, but: "login" }),
-      });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(data.error || "ارسال کد ممکن نشد؛ دوباره تلاش کنید.");
-      setEtape("code");
-      setRenvoiDans(typeof data.renvoiApresS === "number" ? data.renvoiApresS : 90);
-    } catch (e: any) {
-      setErreur(e.message || "خطایی رخ داد.");
-    } finally {
-      setEnCours(false);
-    }
-  }
-
-  async function verifierEtEntrer(e: React.FormEvent) {
-    e.preventDefault();
-    setErreur(null);
-    setEnCours(true);
-    try {
-      const res = await fetch("/api/auth/otp", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ telephone, code, nom, email }),
-      });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(data.error || "ورود ناموفق بود.");
-      /* اتصال موفق → هدایت مستقیم به فضای شخصی کاربر */
-      window.location.href = "/account";
-    } catch (e: any) {
-      setErreur(e.message || "خطایی رخ داد.");
-      setEnCours(false);
-    }
-  }
 
   return (
     <div
       className="otp-modal-backdrop"
-      onClick={props.onFermer}
+      onMouseDown={(e) => {
+        /* فقط کلیک روی خودِ پشتیبان می‌بندد — نه درگ/کلیکی که از داخل
+           مودال شروع شده یا داخل آن رخ داده است. */
+        if (e.target === e.currentTarget) props.onFermer();
+      }}
       role="presentation"
     >
       <div
@@ -117,7 +90,9 @@ export default function ModaleConnexion(props: { ouvert: boolean; onFermer: () =
         role="dialog"
         aria-modal="true"
         aria-labelledby="otp-modal-titre"
-        onClick={(e) => e.stopPropagation()}
+        ref={refDialogue}
+        tabIndex={-1}
+        onMouseDown={(e) => e.stopPropagation()}
       >
         <button type="button" className="otp-modal__close" onClick={props.onFermer} aria-label="بستن">
           <Icon name="close" size={18} />
@@ -127,120 +102,10 @@ export default function ModaleConnexion(props: { ouvert: boolean; onFermer: () =
           ورود یا ثبت‌نام
         </h2>
         <p className="muted" style={{ margin: "0 0 18px", fontSize: "0.88rem" }}>
-          {etape === "formulaire"
-            ? "با شمارهٔ موبایل خود وارد شوید — حساب ندارید؟ همین‌جا ساخته می‌شود."
-            : `کد ۵ رقمی ارسال‌شده به ${telephone} را وارد کنید.`}
+          با شمارهٔ موبایل خود وارد شوید — حساب ندارید؟ همین‌جا ساخته می‌شود.
         </p>
 
-        {erreur && (
-          <div className="alert alert--ko" role="alert" style={{ marginBottom: 14 }}>
-            {erreur}
-          </div>
-        )}
-
-        {etape === "formulaire" ? (
-          <form onSubmit={envoyerCode}>
-            <label className="field">
-              <span style={styleLibelle}>
-                <Icon name="phone" size={16} />
-                شمارهٔ موبایل <strong style={{ color: "var(--clay-500)" }}>(الزامی)</strong>
-              </span>
-              <input
-                dir="ltr"
-                required
-                inputMode="tel"
-                autoComplete="tel"
-                value={telephone}
-                onChange={(e) => setTelephone(e.target.value)}
-                placeholder="09123456789"
-              />
-            </label>
-
-            <label className="field">
-              <span style={styleLibelle}>
-                <Icon name="user" size={16} />
-                نام و نام خانوادگی <strong style={{ color: "var(--clay-500)" }}>(الزامی)</strong>
-              </span>
-              <input
-                required
-                autoComplete="name"
-                value={nom}
-                onChange={(e) => setNom(e.target.value)}
-                placeholder="مثال: سارا محمدی"
-              />
-              <small className="muted" style={{ display: "block", marginBlockStart: 5, fontSize: "0.76rem" }}>
-                این نام روی گواهینامهٔ دوره‌های شما درج می‌شود.
-              </small>
-            </label>
-
-            <label className="field">
-              <span style={styleLibelle}>
-                <Icon name="mail" size={16} />
-                ایمیل <span className="muted">(اختیاری)</span>
-              </span>
-              <input
-                type="email"
-                dir="ltr"
-                autoComplete="email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                placeholder="you@example.com"
-              />
-            </label>
-
-            <button type="submit" className="btn btn--primary btn--block" disabled={enCours}>
-              {enCours ? "در حال ارسال کد…" : "دریافت کد تأیید"}
-            </button>
-          </form>
-        ) : (
-          <div>
-            <form onSubmit={verifierEtEntrer}>
-              <label className="field">
-                <span style={styleLibelle}>
-                  <Icon name="lock" size={16} />
-                  کد تأیید ۵ رقمی
-                </span>
-                <input
-                  dir="ltr"
-                  required
-                  inputMode="numeric"
-                  autoComplete="one-time-code"
-                  maxLength={5}
-                  value={code}
-                  onChange={(e) => setCode(e.target.value.replace(/\D/g, "").slice(0, 5))}
-                  placeholder="۱۲۳۴۵"
-                  autoFocus
-                  style={{ letterSpacing: 6, textAlign: "center", fontSize: "1.1rem" }}
-                />
-              </label>
-              <button type="submit" className="btn btn--primary btn--block" disabled={enCours}>
-                {enCours ? "در حال بررسی…" : "ورود به حساب کاربری"}
-              </button>
-            </form>
-            <button
-              type="button"
-              className="btn btn--ghost btn--block"
-              style={{ marginTop: 10 }}
-              disabled={renvoiDans > 0 || enCours}
-              onClick={envoyerCode}
-            >
-              {renvoiDans > 0 ? `ارسال مجدد کد تا ${fa(renvoiDans)} ثانیه دیگر` : "ارسال مجدد کد"}
-            </button>
-            <button
-              type="button"
-              className="btn btn--ghost btn--block"
-              style={{ marginTop: 6 }}
-              disabled={enCours}
-              onClick={() => {
-                setEtape("formulaire");
-                setCode("");
-                setRenvoiDans(0);
-              }}
-            >
-              ویرایش شماره یا مشخصات
-            </button>
-          </div>
-        )}
+        <FormulaireAuth />
       </div>
     </div>
   );

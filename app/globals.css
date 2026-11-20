@@ -3781,6 +3781,12 @@ a.card:hover {
 }
 
 /* ===== پنجرهٔ ورود/ثبت‌نام (مودال کد پیامکی) ===== */
+/* پنجرهٔ ورود/ثبت‌نام — مرکز ناحیهٔ قابل مشاهده، در همهٔ ابعاد نمایشگر.
+   الگو: پشتیبانِ fixed تمام‌صفحه + flex؛ خودِ مودال margin:auto.
+   این ترکیب در همهٔ مرورگرها مرکز می‌کند و اگر مودال از صفحه بلندتر
+   شود (صفحه‌های بسیار کوتاه/گوشی افقی) از ابتدای اسکرول قابل دسترس
+   است — هیچ بخشی از فرم بیرون از viewport گم نمی‌شود. max-height با
+   vh به‌عنوان پشتیبانِ مرورگرهای بدون dvh. */
 .otp-modal-backdrop {
   position: fixed;
   inset: 0;
@@ -3788,16 +3794,21 @@ a.card:hover {
   background: rgba(7, 21, 18, 0.62);
   -webkit-backdrop-filter: blur(3px);
   backdrop-filter: blur(3px);
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   padding: 18px;
+  overflow-y: auto;
   animation: otp-fondu 0.18s ease both;
 }
 .otp-modal {
   position: relative;
   inline-size: min(430px, 100%);
+  margin: auto;
+  max-height: calc(100vh - 36px);
   max-block-size: calc(100dvh - 36px);
-  overflow: auto;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   background: var(--bg-raised);
   color: var(--text);
   border: 1px solid var(--border);
