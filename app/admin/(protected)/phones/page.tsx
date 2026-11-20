@@ -12,7 +12,7 @@ export default async function AdminPhonesPage() {
   await exigerAdminPage();
   const telephones = await lireTelephonesVerifies();
   const stats = await statistiquesTelephones();
-  const demandes = lireDemandes();
+  const demandes = await lireDemandes();
 
   return (
     <>

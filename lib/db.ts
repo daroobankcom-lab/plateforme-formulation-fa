@@ -127,6 +127,15 @@ CREATE TABLE IF NOT EXISTS jetons_revoques (
   jti text PRIMARY KEY,
   exp bigint NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS demandes_gratuites (
+  id        text PRIMARY KEY,
+  telephone text NOT NULL,
+  ressource text NOT NULL,
+  instant   bigint NOT NULL,
+  doc       jsonb NOT NULL
+);
+CREATE INDEX IF NOT EXISTS demandes_telephone ON demandes_gratuites (telephone);
 `;
 
 async function initialiserSchema(): Promise<void> {

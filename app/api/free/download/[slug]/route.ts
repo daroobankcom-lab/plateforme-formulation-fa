@@ -47,7 +47,15 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ slug: strin
   }
 
   // ثبت درخواست (پس از همهٔ بررسی‌ها — فقط دانلودهای واقعاً ممکن).
-  enregistrerDemande(telephone, ressource.slug, ressource.titre);
+  // ثبت در PostgreSQL — و هرگز نباید دانلودِ موفق را بشکند (خطا فقط لاگ).
+  try {
+    await enregistrerDemande(telephone, ressource.slug, ressource.titre);
+  } catch (e) {
+    console.error(
+      "[api/free/download] ثبت درخواست دانلود ناموفق (دانلود ادامه یافت) :",
+      e instanceof Error ? e.message : e,
+    );
+  }
 
   const contenu = fs.readFileSync(chemin);
   return new NextResponse(new Uint8Array(contenu), {

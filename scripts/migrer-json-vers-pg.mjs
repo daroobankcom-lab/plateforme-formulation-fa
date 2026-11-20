@@ -96,6 +96,15 @@ CREATE TABLE IF NOT EXISTS jetons_revoques (
   jti text PRIMARY KEY,
   exp bigint NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS demandes_gratuites (
+  id        text PRIMARY KEY,
+  telephone text NOT NULL,
+  ressource text NOT NULL,
+  instant   bigint NOT NULL,
+  doc       jsonb NOT NULL
+);
+CREATE INDEX IF NOT EXISTS demandes_telephone ON demandes_gratuites (telephone);
 `;
 
 /* --------------------------------- utilitaires -------------------------------- */
@@ -298,7 +307,30 @@ async function main() {
     total += n;
   }
 
-  // 10) Codes OTP en attente — volontairement IGNORÉS : leur durée de vie
+  // 10) Demandes de téléchargement des ressources gratuites —
+  // demandes-gratuites.json : DemandeTelechargement[] (archive si le fichier
+  // existe ; en production il n'a jamais pu être écrit — EACCES — d'où le
+  // passage de ce registre à PostgreSQL).
+  {
+    const liste = lireJson("demandes-gratuites.json", []).filter(
+      (d) => d && typeof d.telephone === "string" && typeof d.ressource === "string",
+    );
+    let n = 0;
+    for (const d of liste) {
+      const instant = Date.parse(d.date);
+      const id = `dem_mig_${d.telephone}_${d.ressource}_${d.date}`;
+      const res = await c.query(
+        "INSERT INTO demandes_gratuites (id, telephone, ressource, instant, doc) VALUES ($1, $2, $3, $4, $5) " +
+          "ON CONFLICT (id) DO NOTHING",
+        [id, d.telephone, d.ressource, Number.isFinite(instant) ? instant : Date.now(), d],
+      );
+      n += res.rowCount;
+    }
+    console.log(`  demandes_gratuites: ${liste.length} lus, ${n} insérés`);
+    total += n;
+  }
+
+  // 11) Codes OTP en attente — volontairement IGNORÉS : leur durée de vie
   // est de 10 minutes ; les clients peuvent redemander un code.
   console.log("  otp_codes        : ignorés (durée de vie 10 min — redemande possible)");
 
