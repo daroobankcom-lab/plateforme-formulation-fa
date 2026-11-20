@@ -1,6 +1,11 @@
 // lib/purchase.ts — ثبت خرید (حالت نمایشی : تأیید فوری، بدون پرداخت واقعی)
 // قیمت همیشه سمت سرور از کاتالوگ خوانده می‌شود — هرگز از مرورگر.
-import { lireJson, modifierJson } from "./store";
+//
+// مهاجرت 2026-11 : data/purchases.json → جدول achats. یکتاییِ «یک خرید
+// پرداخت‌شده به‌ازای (ایمیل، نوع، اسلاگ)» حالا با ایندکس یکتای جزئی
+// (partial unique index) تضمین می‌شود — دو کلیک یا دو درخواست هم‌زمان
+// فقط یک ردیف می‌سازند.
+import { query, avecTransaction } from "./db";
 import { lireCoursParSlug, lireLivre, type Cours, type Livre } from "./catalog";
 import { trouverFormation } from "./formations-en-ligne";
 import type { TypeProduit } from "./cart";
@@ -17,26 +22,40 @@ export type Achat = {
   createdAt: string;
 };
 
-export function lireAchats(): Achat[] {
-  const l = lireJson<Achat[]>("purchases.json", []);
-  return Array.isArray(l) ? l : [];
+function enAchat(ligne: { doc: unknown }): Achat | null {
+  const a = ligne.doc;
+  return a && typeof a === "object" && typeof (a as Achat).id === "string" ? (a as Achat) : null;
 }
 
-const FICHIER = "purchases.json";
+export async function lireAchats(): Promise<Achat[]> {
+  const lignes = await query<{ doc: unknown }>("SELECT doc FROM achats");
+  return lignes.map(enAchat).filter((a): a is Achat => a !== null);
+}
 
-export function achatsDe(email: string): Achat[] {
+export async function achatsDe(email: string): Promise<Achat[]> {
   const cible = (email || "").trim().toLowerCase();
-  return lireAchats()
-    .filter((a) => a.email === cible && a.statut === "paye")
-    .sort((a, b) => (a.createdAt < b.createdAt ? 1 : -1));
+  const lignes = await query<{ doc: unknown }>(
+    "SELECT doc FROM achats WHERE email = $1 AND statut = 'paye' ORDER BY doc->>'createdAt' DESC",
+    [cible],
+  );
+  return lignes.map(enAchat).filter((a): a is Achat => a !== null);
 }
 
-export function possede(email: string, type: TypeProduit, slug: string): boolean {
-  return achatsDe(email).some((a) => a.type === type && a.slug === slug);
+export async function possede(email: string, type: TypeProduit, slug: string): Promise<boolean> {
+  const cible = (email || "").trim().toLowerCase();
+  const lignes = await query(
+    "SELECT 1 FROM achats WHERE email = $1 AND type = $2 AND slug = $3 AND statut = 'paye' LIMIT 1",
+    [cible, type, slug],
+  );
+  return lignes.length > 0;
 }
 
 /** خرید را ثبت می‌کند؛ اگر قبلاً خریداری شده باشد همان رکورد قبلی برمی‌گردد. */
-export function enregistrerAchat(email: string, type: TypeProduit, slug: string): Achat | null {
+export async function enregistrerAchat(
+  email: string,
+  type: TypeProduit,
+  slug: string,
+): Promise<Achat | null> {
   const cible = email.trim().toLowerCase();
 
   // Prix et titre sont résolus AVANT l'écriture, depuis le catalogue :
@@ -60,23 +79,19 @@ export function enregistrerAchat(email: string, type: TypeProduit, slug: string)
     montant = cours.prix;
   }
 
-  let resultat: Achat | null = null;
-
-  // Cycle « lire → vérifier → écrire » réalisé en une seule opération
-  // atomique : un double clic ou deux requêtes simultanées ne créent plus
-  // qu'un seul achat.
-  modifierJson<Achat[]>(FICHIER, [], (liste) => {
-    const deja = liste.find(
-      (a) => a.email === cible && a.type === type && a.slug === slug && a.statut === "paye",
+  // Cycle « lire → vérifier → écrire » en une seule transaction : un double
+  // clic ou deux requêtes simultanées ne créent plus qu'un seul achat
+  // (l'index unique partiel achats_uniques_payes en est le garde-fou final).
+  return avecTransaction(async (client) => {
+    const existant = await client.query(
+      "SELECT doc FROM achats WHERE email = $1 AND type = $2 AND slug = $3 AND statut = 'paye' FOR UPDATE",
+      [cible, type, slug],
     );
-    if (deja) {
-      resultat = deja;
-      return liste;
-    }
+    if (existant.rows.length) return existant.rows[0].doc as Achat;
 
     const achat: Achat = {
       id: "ach_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
-      // Les achats utilisent le préfixe ACH- : ils ne peuvent plus être
+      // Les achats utilisent le préfixe ACH- : ils ne peuvent pas être
       // confondus avec les références de commande ORD-.
       ref: "ACH-" + new Date().getFullYear() + "-" + Date.now().toString(36).toUpperCase(),
       email: cible,
@@ -87,15 +102,26 @@ export function enregistrerAchat(email: string, type: TypeProduit, slug: string)
       statut: "paye",
       createdAt: new Date().toISOString(),
     };
-    resultat = achat;
-    return [...liste, achat];
+    const achatInserte = await client.query(
+      "INSERT INTO achats (id, email, type, slug, statut, doc) VALUES ($1, $2, $3, $4, $5, $6) " +
+        "ON CONFLICT DO NOTHING RETURNING doc",
+      [achat.id, achat.email, achat.type, achat.slug, achat.statut, achat],
+    );
+    // دو درخواست هم‌زمان: یکی درج می‌کند، دیگری به ایندکس یکتا می‌خورد و
+    // هیچ ردیفی تحویل نمی‌گیرد — در آن صورت ردیفِ برنده را می‌خوانیم تا
+    // هر دو پاسخ «همان» مرجع واقعی را برگردانند (نه مرجع محلیِ خودشان).
+    if (achatInserte.rows.length) return achatInserte.rows[0].doc as Achat;
+    const relitu = await client.query(
+      "SELECT doc FROM achats WHERE email = $1 AND type = $2 AND slug = $3 AND statut = 'paye'",
+      [cible, type, slug],
+    );
+    if (relitu.rows.length) return relitu.rows[0].doc as Achat;
+    return achat;
   });
-
-  return resultat;
 }
 
-export function statistiques() {
-  const payes = lireAchats().filter((a) => a.statut === "paye");
+export async function statistiques() {
+  const payes = (await lireAchats()).filter((a) => a.statut === "paye");
   return {
     nombre: payes.length,
     ca: payes.reduce((s, a) => s + (a.montant || 0), 0),
@@ -105,10 +131,12 @@ export function statistiques() {
   };
 }
 
-export function ventesParSlug(type: TypeProduit): Record<string, number> {
+export async function ventesParSlug(type: TypeProduit): Promise<Record<string, number>> {
   const comptes: Record<string, number> = {};
-  for (const a of lireAchats()) {
-    if (a.statut !== "paye" || a.type !== type) continue;
+  const lignes = await query<{ doc: unknown }>("SELECT doc FROM achats WHERE type = $1", [type]);
+  for (const ligne of lignes) {
+    const a = enAchat(ligne);
+    if (!a || a.statut !== "paye") continue;
     comptes[a.slug] = (comptes[a.slug] || 0) + 1;
   }
   return comptes;

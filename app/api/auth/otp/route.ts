@@ -48,7 +48,7 @@ export async function POST(req: NextRequest) {
       { status: 400, headers: enTetesPrives() },
     );
   }
-  const resultat = verifierCode(telephone, typeof body.code === "string" ? body.code : "", "login", nom || undefined);
+  const resultat = await verifierCode(telephone, typeof body.code === "string" ? body.code : "", "login", nom || undefined);
   if (!resultat.ok) {
     return NextResponse.json(
       resultat.tentativesRestantes !== undefined
@@ -62,7 +62,7 @@ export async function POST(req: NextRequest) {
   reinitialiser("otp-verify", "tel:" + telephone);
 
   try {
-    const { compte, nouveau } = connecterOuCreerParTelephone(telephone, nom, emailContact || undefined);
+    const { compte, nouveau } = await connecterOuCreerParTelephone(telephone, nom, emailContact || undefined);
     const token = creerJeton(compte.email);
     const res = NextResponse.json(
       { success: true, user: sansSecret(compte), nouveau },

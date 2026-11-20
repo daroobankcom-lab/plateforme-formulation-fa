@@ -20,7 +20,8 @@ export default async function ConfirmationPage({ params }: Props) {
 
   const jar = await cookies();
   const email = verifierJeton(jar.get("auth_token")?.value);
-  const achat = email ? achatsDe(email).find((a) => a.type === "book" && a.slug === livre.slug) : undefined;
+  const achats = email ? await achatsDe(email) : [];
+  const achat = achats.find((a) => a.type === "book" && a.slug === livre.slug);
   if (!achat) redirect("/books/" + urlSlugLivre(livre));
 
   return (

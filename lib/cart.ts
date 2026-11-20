@@ -1,12 +1,12 @@
-// lib/cart.ts — سبد خرید سمت سرور با کوکی امضاشده
+// lib/cart.ts — سبد خرید سمت سرور با کوکی امضاشده (PostgreSQL — جدول paniers)
 // قیمت همیشه از کاتالوگ خوانده می‌شود، هرگز از مرورگر.
 //
-// Audit 2026-10 : toutes les mutations passent par `modifierJson`, qui lit
-// une copie fraîche puis écrit de façon ATOMIQUE (fichier temporaire +
-// renommage). Auparavant un arrêt brutal pendant `writeFileSync` laissait
-// un carts.json tronqué et le panier était perdu.
+// مهاجرت 2026-11 : data/carts.json → جدول paniers. کلید ردیف همان شناسهٔ
+// بدون امضای سبد است؛ شیء کامل در jsonb «doc» می‌ماند. تغییرات هر سبد در
+// تراکنش با SELECT ... FOR UPDATE انجام می‌شود — معادل اتمیکِ «modifierJson»
+// قدیمی، ولی بین چند فرایند هم درست کار می‌کند.
 import crypto from "node:crypto";
-import { lireJson, modifierJson } from "./store";
+import { query, avecTransaction } from "./db";
 import { lireLivre, lireCoursParSlug, type Livre, type Cours } from "./catalog";
 import { trouverFormation } from "./formations-en-ligne";
 
@@ -30,8 +30,6 @@ export type Cart = {
   createdAt: string;
   updatedAt: string;
 };
-
-const FICHIER = "carts.json";
 
 function secret(): string {
   const s = process.env.AUTH_SECRET;
@@ -62,18 +60,14 @@ function verifierCartId(cartId: string | undefined | null): string | null {
   return id;
 }
 
-function lireCarts(): Record<string, Cart> {
-  return lireJson<Record<string, Cart>>(FICHIER, {});
-}
-
-export function getCart(cartId: string | undefined | null): Cart | null {
+export async function getCart(cartId: string | undefined | null): Promise<Cart | null> {
   const id = verifierCartId(cartId);
   if (!id) return null;
-  const carts = lireCarts();
-  return carts[id] || null;
+  const lignes = await query<{ doc: Cart }>("SELECT doc FROM paniers WHERE id = $1", [id]);
+  return lignes.length ? lignes[0].doc : null;
 }
 
-export function createCart(): Cart {
+export async function createCart(): Promise<Cart> {
   const fullId = genererCartId();
   const id = verifierCartId(fullId); // Extraire l'ID sans signature
   if (!id) throw new Error("Impossible de créer un cart ID valide");
@@ -85,15 +79,15 @@ export function createCart(): Cart {
     updatedAt: new Date().toISOString(),
   };
 
-  modifierJson<Record<string, Cart>>(FICHIER, {}, (carts) => {
-    carts[id] = cart; // Utiliser l'ID sans signature comme clé
-    return carts;
-  });
-
+  await query("INSERT INTO paniers (id, doc) VALUES ($1, $2)", [id, cart]);
   return cart;
 }
 
-export function addToCart(cartId: string, type: TypeProduit, slug: string): Cart | null {
+export async function addToCart(
+  cartId: string,
+  type: TypeProduit,
+  slug: string,
+): Promise<Cart | null> {
   const id = verifierCartId(cartId);
   if (!id) return null;
 
@@ -108,11 +102,10 @@ export function addToCart(cartId: string, type: TypeProduit, slug: string): Cart
     if (!cours) return null;
   }
 
-  let misAJour: Cart | null = null;
-
-  modifierJson<Record<string, Cart>>(FICHIER, {}, (carts) => {
-    const cart = carts[id];
-    if (!cart) return carts;
+  return avecTransaction(async (client) => {
+    const r = await client.query("SELECT doc FROM paniers WHERE id = $1 FOR UPDATE", [id]);
+    if (!r.rows.length) return null;
+    const cart = r.rows[0].doc as Cart;
     const existing = cart.items.find((i) => i.type === type && i.slug === slug);
     if (existing) {
       existing.quantity += 1;
@@ -120,50 +113,43 @@ export function addToCart(cartId: string, type: TypeProduit, slug: string): Cart
       cart.items.push({ type, slug, quantity: 1 });
     }
     cart.updatedAt = new Date().toISOString();
-    carts[id] = cart;
-    misAJour = cart;
-    return carts;
+    await client.query("UPDATE paniers SET doc = $2 WHERE id = $1", [id, cart]);
+    return cart;
   });
-
-  return misAJour;
 }
 
-export function removeFromCart(cartId: string, type: TypeProduit, slug: string): Cart | null {
+export async function removeFromCart(
+  cartId: string,
+  type: TypeProduit,
+  slug: string,
+): Promise<Cart | null> {
   const id = verifierCartId(cartId);
   if (!id) return null;
 
-  let misAJour: Cart | null = null;
-
-  modifierJson<Record<string, Cart>>(FICHIER, {}, (carts) => {
-    const cart = carts[id];
-    if (!cart) return carts;
+  return avecTransaction(async (client) => {
+    const r = await client.query("SELECT doc FROM paniers WHERE id = $1 FOR UPDATE", [id]);
+    if (!r.rows.length) return null;
+    const cart = r.rows[0].doc as Cart;
     cart.items = cart.items.filter((i) => !(i.type === type && i.slug === slug));
     cart.updatedAt = new Date().toISOString();
-    carts[id] = cart;
-    misAJour = cart;
-    return carts;
+    await client.query("UPDATE paniers SET doc = $2 WHERE id = $1", [id, cart]);
+    return cart;
   });
-
-  return misAJour;
 }
 
-export function clearCart(cartId: string): Cart | null {
+export async function clearCart(cartId: string): Promise<Cart | null> {
   const id = verifierCartId(cartId);
   if (!id) return null;
 
-  let misAJour: Cart | null = null;
-
-  modifierJson<Record<string, Cart>>(FICHIER, {}, (carts) => {
-    const cart = carts[id];
-    if (!cart) return carts;
+  return avecTransaction(async (client) => {
+    const r = await client.query("SELECT doc FROM paniers WHERE id = $1 FOR UPDATE", [id]);
+    if (!r.rows.length) return null;
+    const cart = r.rows[0].doc as Cart;
     cart.items = [];
     cart.updatedAt = new Date().toISOString();
-    carts[id] = cart;
-    misAJour = cart;
-    return carts;
+    await client.query("UPDATE paniers SET doc = $2 WHERE id = $1", [id, cart]);
+    return cart;
   });
-
-  return misAJour;
 }
 
 export type CartLine = {

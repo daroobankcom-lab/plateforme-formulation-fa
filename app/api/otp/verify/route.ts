@@ -20,7 +20,7 @@ export const dynamic = "force-dynamic";
    نکته‌ها :
      • هر کد فقط ۵ بار قابل تلاش است؛ سپس باید کد جدید درخواست شود ;
      • کدِ مقصدِ «دانلود» برای «ورود» پذیرفته نمی‌شود (و برعکس) ;
-     • پس از تأیید، شماره در data/phones.json ثبت و در پنل مدیریت
+     • پس از تأیید، شماره در جدول telephones_verifies ثبت و در پنل مدیریت
        (بخش «شماره‌های موبایل») نمایش داده می‌شود ;
      • این مسیر نشست نمی‌سازد — ساخت نشست ورود در فاز بعدی به این
        زیرساخت متصل می‌شود. */
@@ -56,7 +56,7 @@ export async function POST(req: NextRequest) {
 
   try {
     const nom = typeof body.nom === "string" ? body.nom.trim().slice(0, 80) : undefined;
-    const resultat = verifierCode(
+    const resultat = await verifierCode(
       telephone,
       typeof body.code === "string" ? body.code : "",
       but,

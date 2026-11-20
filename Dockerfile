@@ -29,8 +29,11 @@ COPY --from=build /app/public ./public
 COPY --from=build /app/data ./data-seed
 COPY --from=build /app/content ./content-seed
 COPY docker/entrypoint.sh /entrypoint.sh
+# Outil de migration data/*.json → PostgreSQL (à usage unique, voir le script).
+COPY --from=build /app/scripts/migrer-json-vers-pg.mjs /app/scripts/migrer-json-vers-pg.mjs
 # Git sous Windows peut convertir le script en CRLF : Alpine attend un shebang LF.
 RUN sed -i 's/\r$//' /entrypoint.sh \
+    && sed -i 's/\r$//' /app/scripts/migrer-json-vers-pg.mjs \
     && chmod +x /entrypoint.sh \
     && mkdir -p /app/data /app/content
 

@@ -112,7 +112,7 @@ export default async function BookDetailPage({ params }: Props) {
 
   const jar = await cookies();
   const email = verifierJeton(jar.get("auth_token")?.value);
-  const dejaAchete = email ? possede(email, "book", livre.slug) : false;
+  const dejaAchete = email ? await possede(email, "book", livre.slug) : false;
 
   const tous = lireLivresPublies();
   const associes = livresAssocies(livre, tous, 4);

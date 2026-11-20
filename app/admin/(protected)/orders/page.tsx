@@ -11,8 +11,8 @@ export default async function AdminOrdersPage({
 }) {
   await exigerAdminPage();
   const params = await searchParams;
-  const achats = lireAchats().sort((a, b) => (a.createdAt < b.createdAt ? 1 : -1));
-  const stats = statistiques();
+  const achats = (await lireAchats()).sort((a, b) => (a.createdAt < b.createdAt ? 1 : -1));
+  const stats = await statistiques();
 
   return (
     <>

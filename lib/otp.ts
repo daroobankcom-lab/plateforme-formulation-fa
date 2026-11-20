@@ -1,19 +1,23 @@
 // lib/otp.ts — هستهٔ سیستم کد یک‌بارمصرف (OTP)
 //
-// وظایف این ماژول (بدون وابستگی خارجی) :
+// وظایف این ماژول :
 //  • نرمال‌سازی شمارهٔ موبایل ایران (۰۹…، +989…، 00989…، ارقام فارسی/عربی) ;
 //  • تولید کد ۵ رقمی با مولد رمزنگاری‌امن (crypto.randomInt) ;
-//  • ذخیرهٔ «اثر انگشتِ» کد با HMAC-SHA256 — کد خام هرگز روی دیسک نمی‌ماند ;
+//  • ذخیرهٔ «اثر انگشتِ» کد با HMAC-SHA256 — کد خام هرگز ذخیره نمی‌شود ;
 //  • اعتبار ۱۰ دقیقه، فاصلهٔ ۹۰ ثانیه‌ای بین دو ارسال، حداکثر ۵ تلاش برای
 //    هر کد و سقف ۲ ارسال موفق در هر ۳ دقیقه برای هر شماره ;
-//  • ثبت شماره‌های تأییدشده در data/phones.json (نمایش در پنل مدیریت) و
-//    همگام‌سازی اختیاری و غیرمسدودکننده با دفترچه تلفن ملی پیامک.
+//  • ثبت شماره‌های تأییدشده در جدول telephones_verifies (نمایش در پنل
+//    مدیریت) و همگام‌سازی اختیاری و غیرمسدودکننده با دفترچه تلفن ملی پیامک.
+//
+// مهاجرت 2026-11 : otp-codes.json / otp-envois.json / phones.json →
+// جداول otp_codes / otp_envois / telephones_verifies. چرخهٔ «بررسی →
+// نوشتن» هر کد در تراکنش با SELECT ... FOR UPDATE انجام می‌شود.
 //
 // مقصدهای (but) کد : "login" (ورود/ثبت‌نام) و "download" (دریافت منابع رایگان).
 // کدِ مقصدِ «دانلود» هرگز برای «ورود» پذیرفته نمی‌شود (و برعکس).
 
 import crypto from "node:crypto";
-import { lireJson, modifierJson } from "./store";
+import { query, avecTransaction } from "./db";
 import { envoyerOtpSms, ajouterContactRepertoire, modeSms, groupesConfigures } from "./sms";
 
 /* --------------------------------- ثابت‌ها --------------------------------- */
@@ -24,11 +28,6 @@ export const MAX_TENTATIVES = 5; // حداکثر تلاش برای وارد کر
 /** سقف ارسال برای هر شماره : حداکثر ۲ کد در هر پنجرهٔ ۳ دقیقه‌ای. */
 export const MAX_ENVOIS_FENETRE = 2;
 export const FENETRE_LIMITE_ENVOIS_S = 180; // ۳ دقیقه
-
-const FICHIER_CODES = "otp-codes.json";
-const FICHIER_TELEPHONES = "phones.json";
-/** تاریخچهٔ ارسال‌های موفق (به میلی‌ثانیه) — برای سقف ۲ کد / ۳ دقیقه. */
-const FICHIER_ENVOIS = "otp-envois.json";
 
 /* --------------------------------- انواع داده --------------------------------- */
 
@@ -106,23 +105,24 @@ function genererCode(): string {
 /* ---------------------- سقف ارسال : ۲ کد در هر ۳ دقیقه ---------------------- */
 
 /**لایهٔ ناز خواندن/نوشتن تاریخچهٔ ارسال‌ها (فقط ارسال‌های موفق شمرده می‌شوند). */
-function lireEnvois(): Record<string, number[]> {
-  const l = lireJson<Record<string, number[]>>(FICHIER_ENVOIS, {});
-  return l && typeof l === "object" ? l : {};
+async function lireEnvois(telephone: string): Promise<number[]> {
+  const lignes = await query<{ instants: string[] | number[] }>(
+    "SELECT instants FROM otp_envois WHERE telephone = $1",
+    [telephone],
+  );
+  if (!lignes.length) return [];
+  return (lignes[0].instants || []).map(Number).filter((t) => Number.isFinite(t));
 }
 
-function enregistrerEnvoi(telephone: string, instant: number): void {
-  modifierJson<Record<string, number[]>>(FICHIER_ENVOIS, {}, (actuel) => {
-    const limites = instant - FENETRE_LIMITE_ENVOIS_S * 1000;
-    const copie: Record<string, number[]> = {};
-    for (const [tel, instants] of Object.entries(actuel)) {
-      if (!Array.isArray(instants)) continue;
-      const propres = instants.filter((t) => typeof t === "number" && t > limites);
-      if (propres.length) copie[tel] = propres;
-    }
-    copie[telephone] = [...(copie[telephone] || []), instant];
-    return copie;
-  });
+function enregistrerEnvoi(telephone: string, instant: number): Promise<void> {
+  // نوشتن، ورودی‌های قدیمی‌تر از پنجره را هم می‌زُد تا جدول کوچک بماند.
+  const limite = instant - FENETRE_LIMITE_ENVOIS_S * 1000;
+  return query(
+    "INSERT INTO otp_envois (telephone, instants) VALUES ($1, ARRAY[$2::bigint]) " +
+      "ON CONFLICT (telephone) DO UPDATE SET instants = " +
+      "(SELECT COALESCE(array_agg(t), ARRAY[]::bigint[]) FROM unnest(otp_envois.instants || EXCLUDED.instants) AS t WHERE t > $3)",
+    [telephone, instant, limite],
+  ).then(() => undefined);
 }
 
 /**باقی‌ماندهٔ انتظار را به فارسی توصیف می‌کند («۴۵ ثانیه»، «حدود ۲ دقیقه»). */
@@ -131,19 +131,6 @@ function decrireAttente(secondes: number): string {
   if (secondes >= 90) return `حدود ${fa(Math.ceil(secondes / 60))} دقیقه`;
   if (secondes >= 60) return "یک دقیقه";
   return `${fa(secondes)} ثانیه`;
-}
-
-function lireCodes(): Record<string, CodeEnCours> {
-  const l = lireJson<Record<string, CodeEnCours>>(FICHIER_CODES, {});
-  return l && typeof l === "object" ? l : {};
-}
-
-function supprimerCode(cle: string): void {
-  modifierJson<Record<string, CodeEnCours>>(FICHIER_CODES, {}, (actuel) => {
-    const copie = { ...actuel };
-    delete copie[cle];
-    return copie;
-  });
 }
 
 /* --------------------------------- ارسال کد --------------------------------- */
@@ -169,7 +156,7 @@ export async function demanderCode(telephoneBrut: string, but: OtpBut): Promise<
 
   // ۱) سقف ارسال: حداکثر ۲ کد در هر پنجرهٔ ۳ دقیقه‌ای برای این شماره
   //    (فقط ارسال‌های موفق — در همهٔ مقصدها: ورود و دانلود).
-  const fenetre = (lireEnvois()[telephone] || []).filter(
+  const fenetre = (await lireEnvois(telephone)).filter(
     (t) => typeof t === "number" && t > maintenant - FENETRE_LIMITE_ENVOIS_S * 1000,
   );
   if (fenetre.length >= MAX_ENVOIS_FENETRE) {
@@ -189,7 +176,11 @@ export async function demanderCode(telephoneBrut: string, but: OtpBut): Promise<
 
   // ۲) فاصلهٔ حداقلی ۹۰ ثانیه‌ای بین دو ارسال برای یک شماره.
   const cle = `${but}:${telephone}`;
-  const existant = lireCodes()[cle];
+  const lignesCode = await query<{ doc: CodeEnCours }>(
+    "SELECT doc FROM otp_codes WHERE cle = $1",
+    [cle],
+  );
+  const existant = lignesCode.length ? lignesCode[0].doc : null;
   if (existant && maintenant - existant.envoyeLe < DELAI_RENVOI_S * 1000) {
     return {
       ok: false,
@@ -216,25 +207,28 @@ export async function demanderCode(telephoneBrut: string, but: OtpBut): Promise<
     return { ok: false, statut: 502, erreur: envoi.erreur || "ارسال پیامک ممکن نشد؛ دوباره تلاش کنید." };
   }
 
-  modifierJson<Record<string, CodeEnCours>>(FICHIER_CODES, {}, (actuel) => {
-    // کدهای منقضی در همان نوشتن پاک می‌شوند تا فایل کوچک بماند.
-    const propres: Record<string, CodeEnCours> = {};
-    for (const [k, v] of Object.entries(actuel)) {
-      if (v && v.expireLe > maintenant) propres[k] = v;
-    }
-    propres[cle] = {
-      telephone,
-      but,
-      empreinte: empreinteCode(but, telephone, code),
-      expireLe: maintenant + DUREE_VALIDITE_S * 1000,
-      envoyeLe: maintenant,
-      tentatives: 0,
-    };
-    return propres;
-  });
+  const expireLe = maintenant + DUREE_VALIDITE_S * 1000;
+  const codeEnCours: CodeEnCours = {
+    telephone,
+    but,
+    empreinte: empreinteCode(but, telephone, code),
+    expireLe,
+    envoyeLe: maintenant,
+    tentatives: 0,
+  };
+  // کدهای منقضی در همان نوشتن پاک می‌شوند تا جدول کوچک بماند.
+  await query(
+    "DELETE FROM otp_codes WHERE expire_le <= $1",
+    [maintenant],
+  );
+  await query(
+    "INSERT INTO otp_codes (cle, expire_le, envoye_le, tentatives, doc) VALUES ($1, $2, $3, 0, $4) " +
+      "ON CONFLICT (cle) DO UPDATE SET expire_le = $2, envoye_le = $3, tentatives = 0, doc = $4",
+    [cle, expireLe, maintenant, codeEnCours],
+  );
 
   // ارسال موفق در سقف سه‌دقیقه‌ای ثبت می‌شود.
-  enregistrerEnvoi(telephone, maintenant);
+  await enregistrerEnvoi(telephone, maintenant);
 
   // زمان واقعی تا مجاز شدن درخواست بعدی: بزرگ‌ترینِ فاصلهٔ ۹۰ ثانیه‌ای و
   // لحظهٔ آزاد شدن پنجرهٔ سقف (اگر همین ارسال، دومین کدِ پنجره بود).
@@ -259,8 +253,14 @@ export type ResultatVerification =
 /**
  * تأیید کد واردشده. در صورت موفقیت: کد حذف و شماره در فهرست شماره‌های
  * تأییدشده ثبت می‌شود (نمایش در پنل مدیریت + همگام‌سازی دفترچه تلفن پنل).
+ * کل چرخه در یک تراکنش با قفل ردیف — دو تأیید هم‌زمان روی یک کد ممکن نیست.
  */
-export function verifierCode(telephoneBrut: string, codeBrut: string, but: OtpBut, nom?: string): ResultatVerification {
+export async function verifierCode(
+  telephoneBrut: string,
+  codeBrut: string,
+  but: OtpBut,
+  nom?: string,
+): Promise<ResultatVerification> {
   const telephone = normaliserTelephone(telephoneBrut);
   if (!telephone) return { ok: false, statut: 400, erreur: "شمارهٔ موبایل معتبر نیست." };
 
@@ -268,68 +268,92 @@ export function verifierCode(telephoneBrut: string, codeBrut: string, but: OtpBu
   if (code.length !== 5) return { ok: false, statut: 400, erreur: "کد تأیید باید ۵ رقم باشد." };
 
   const cle = `${but}:${telephone}`;
-  const enCours = lireCodes()[cle];
   const maintenant = Date.now();
-  if (!enCours || enCours.expireLe <= maintenant) {
-    if (enCours) supprimerCode(cle);
-    return { ok: false, statut: 400, erreur: "کدی برای این شماره یافت نشد یا منقضی شده است؛ دوباره درخواست کنید." };
-  }
-  if (enCours.tentatives >= MAX_TENTATIVES) {
-    supprimerCode(cle);
-    return { ok: false, statut: 429, erreur: "تلاش‌های ناموفق بیش از حد مجاز است؛ کد جدید درخواست کنید." };
-  }
 
-  const calculee = Buffer.from(empreinteCode(but, telephone, code));
-  const attendue = Buffer.from(enCours.empreinte);
-  const bon = calculee.length === attendue.length && crypto.timingSafeEqual(calculee, attendue);
+  const resultat = await avecTransaction(async (client) => {
+    const r = await client.query(
+      "SELECT doc, tentatives, expire_le FROM otp_codes WHERE cle = $1 FOR UPDATE",
+      [cle],
+    );
+    if (!r.rows.length) {
+      return { ok: false as const, statut: 400, erreur: "کدی برای این شماره یافت نشد یا منقضی شده است؛ دوباره درخواست کنید." };
+    }
+    const enCours = r.rows[0].doc as CodeEnCours;
+    const expireLe = Number(r.rows[0].expire_le);
+    const tentativesActuelles = Number(r.rows[0].tentatives);
 
-  if (!bon) {
-    const tentatives = enCours.tentatives + 1;
-    modifierJson<Record<string, CodeEnCours>>(FICHIER_CODES, {}, (actuel) => {
-      if (actuel[cle] && actuel[cle].expireLe > maintenant) {
-        return { ...actuel, [cle]: { ...actuel[cle], tentatives } };
+    if (expireLe <= maintenant) {
+      await client.query("DELETE FROM otp_codes WHERE cle = $1", [cle]);
+      return { ok: false as const, statut: 400, erreur: "کدی برای این شماره یافت نشد یا منقضی شده است؛ دوباره درخواست کنید." };
+    }
+    if (tentativesActuelles >= MAX_TENTATIVES) {
+      await client.query("DELETE FROM otp_codes WHERE cle = $1", [cle]);
+      return { ok: false as const, statut: 429, erreur: "تلاش‌های ناموفق بیش از حد مجاز است؛ کد جدید درخواست کنید." };
+    }
+
+    const calculee = Buffer.from(empreinteCode(but, telephone, code));
+    const attendue = Buffer.from(enCours.empreinte);
+    const bon = calculee.length === attendue.length && crypto.timingSafeEqual(calculee, attendue);
+
+    if (!bon) {
+      const tentatives = tentativesActuelles + 1;
+      if (tentatives >= MAX_TENTATIVES) {
+        await client.query("DELETE FROM otp_codes WHERE cle = $1", [cle]);
+      } else {
+        await client.query("UPDATE otp_codes SET tentatives = $2 WHERE cle = $1", [cle, tentatives]);
       }
-      return actuel;
-    });
-    if (tentatives >= MAX_TENTATIVES) supprimerCode(cle);
-    return {
-      ok: false,
-      statut: 400,
-      erreur: "کد واردشده صحیح نیست.",
-      tentativesRestantes: Math.max(0, MAX_TENTATIVES - tentatives),
-    };
-  }
+      return {
+        ok: false as const,
+        statut: 400,
+        erreur: "کد واردشده صحیح نیست.",
+        tentativesRestantes: Math.max(0, MAX_TENTATIVES - tentatives),
+      };
+    }
 
-  // موفق: کد مصرف می‌شود (یک‌بارمصرف) و شماره ثبت می‌گردد.
-  supprimerCode(cle);
-  enregistrerTelephoneVerifie(telephone, but, nom);
-  return { ok: true, telephone };
+    // موفق: کد مصرف می‌شود (یک‌بارمصرف).
+    await client.query("DELETE FROM otp_codes WHERE cle = $1", [cle]);
+    return { ok: true as const, telephone };
+  });
+
+  if (resultat.ok) {
+    await enregistrerTelephoneVerifie(telephone, but, nom);
+  }
+  return resultat;
 }
 
 /* --------------------------------- شماره‌های تأییدشده --------------------------------- */
 
-function enregistrerTelephoneVerifie(telephone: string, but: OtpBut, nom?: string): void {
-  modifierJson<TelephoneVerifie[]>(FICHIER_TELEPHONES, [], (liste) => {
+async function enregistrerTelephoneVerifie(telephone: string, but: OtpBut, nom?: string): Promise<void> {
+  await avecTransaction(async (client) => {
+    const r = await client.query(
+      "SELECT doc FROM telephones_verifies WHERE telephone = $1 FOR UPDATE",
+      [telephone],
+    );
     const maintenant = new Date().toISOString();
-    const i = liste.findIndex((t) => t.telephone === telephone);
-    if (i >= 0) {
-      const t = liste[i];
+    if (r.rows.length) {
+      const t = r.rows[0].doc as TelephoneVerifie;
       t.derniereAcces = maintenant;
       t.verifications += 1;
       if (nom && !t.nom) t.nom = nom;
       if (!t.sources.includes(but)) t.sources.push(but);
-      liste[i] = t;
+      await client.query("UPDATE telephones_verifies SET doc = $2 WHERE telephone = $1", [
+        telephone,
+        t,
+      ]);
     } else {
-      liste.unshift({
+      const t: TelephoneVerifie = {
         telephone,
         nom: nom || undefined,
         sources: [but],
         premierAcces: maintenant,
         derniereAcces: maintenant,
         verifications: 1,
-      });
+      };
+      await client.query("INSERT INTO telephones_verifies (telephone, doc) VALUES ($1, $2)", [
+        telephone,
+        t,
+      ]);
     }
-    return liste;
   });
 
   // همگام‌سازی دفترچه تلفن پنل — اختیاری و غیرمسدودکننده (خطایش فقط لاگ می‌شود).
@@ -343,14 +367,18 @@ function enregistrerTelephoneVerifie(telephone: string, but: OtpBut, nom?: strin
 }
 
 /**فهرست شماره‌های تأییدشده — برای پنل مدیریت. */
-export function lireTelephonesVerifies(): TelephoneVerifie[] {
-  const l = lireJson<TelephoneVerifie[]>(FICHIER_TELEPHONES, []);
-  return Array.isArray(l) ? l : [];
+export async function lireTelephonesVerifies(): Promise<TelephoneVerifie[]> {
+  const lignes = await query<{ doc: TelephoneVerifie }>(
+    "SELECT doc FROM telephones_verifies ORDER BY doc->>'derniereAcces' DESC",
+  );
+  return lignes
+    .map((l) => l.doc)
+    .filter((t) => t && typeof t === "object" && typeof t.telephone === "string");
 }
 
 /**آمار کوتاه برای سربرگ صفحهٔ مدیریت. */
-export function statistiquesTelephones(): { total: number; login: number; download: number } {
-  const liste = lireTelephonesVerifies();
+export async function statistiquesTelephones(): Promise<{ total: number; login: number; download: number }> {
+  const liste = await lireTelephonesVerifies();
   return {
     total: liste.length,
     login: liste.filter((t) => t.sources.includes("login")).length,

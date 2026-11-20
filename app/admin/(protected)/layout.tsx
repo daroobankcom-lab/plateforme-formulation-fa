@@ -2,7 +2,8 @@ import Link from "next/link";
 import { cookies } from "next/headers";
 import { notFound } from "next/navigation";
 import { verifierJetonAdmin, NOM_COOKIE_ADMIN } from "@/lib/auth";
-import { lireJson, num } from "@/lib/store";
+import { compterNonLus } from "@/lib/messages";
+import { num } from "@/lib/store";
 import { deconnexionAdmin } from "../actions";
 
 export const dynamic = "force-dynamic";
@@ -33,7 +34,7 @@ export default async function LayoutAdmin({ children }: { children: React.ReactN
 
   /* Nombre de messages non lus : affiché en pastille dans le menu, pour que
      la boîte de réception ne passe pas inaperçue. */
-  const nonLus = lireJson<{ lu?: boolean }[]>("messages.json", []).filter((m) => !m.lu).length;
+  const nonLus = await compterNonLus();
 
   return (
     <div className="adm-grille">

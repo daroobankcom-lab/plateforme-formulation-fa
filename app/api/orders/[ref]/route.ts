@@ -16,7 +16,7 @@ export async function GET(req: NextRequest, { params }: Props) {
     return NextResponse.json({ error: "غیرمجاز" }, { status: 401 });
   }
 
-  const order = lireOrder(ref);
+  const order = await lireOrder(ref);
   if (!order || order.email !== email.trim().toLowerCase()) {
     return NextResponse.json({ error: "سفارش یافت نشد." }, { status: 404 });
   }

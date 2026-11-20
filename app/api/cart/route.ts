@@ -21,7 +21,7 @@ export async function GET(req: NextRequest) {
   if (!limite.ok) return refusLimite(limite.reessayerDans);
 
   const cartId = req.cookies.get("cart_id")?.value;
-  const cart = getCart(cartId);
+  const cart = await getCart(cartId);
   if (!cart) {
     return NextResponse.json({ lines: [], total: 0, count: 0 }, { headers: enTetesPrives() });
   }
@@ -52,16 +52,16 @@ export async function POST(req: NextRequest) {
   }
 
   let cartId = req.cookies.get("cart_id")?.value;
-  let cart = cartId ? getCart(cartId) : null;
+  let cart = cartId ? await getCart(cartId) : null;
 
   if (!cartId || !cart) {
-    cart = createCart();
+    cart = await createCart();
     cartId = cart.id;
   }
 
   // `cartId` est une chaîne définie à ce stade (soit relue du cookie, soit
   // tout juste créée) : plus besoin de forcer le type avec `!`.
-  const updated = addToCart(cartId, type, slug);
+  const updated = await addToCart(cartId, type, slug);
 
   if (!updated) {
     return NextResponse.json({ error: "این محصول در دسترس نیست." }, { status: 404, headers: enTetesPrives() });
@@ -88,7 +88,7 @@ export async function DELETE(req: NextRequest) {
   if (!limite.ok) return refusLimite(limite.reessayerDans);
 
   const cartId = req.cookies.get("cart_id")?.value;
-  const cart = getCart(cartId);
+  const cart = await getCart(cartId);
   if (!cart || !cartId) {
     return NextResponse.json({ error: "سبد خالی است." }, { status: 404, headers: enTetesPrives() });
   }
@@ -103,7 +103,7 @@ export async function DELETE(req: NextRequest) {
       : null;
   const slug = typeof body?.slug === "string" ? body.slug.trim() : "";
 
-  const updated = type && slug ? removeFromCart(cartId, type, slug) : clearCart(cartId);
+  const updated = type && slug ? await removeFromCart(cartId, type, slug) : await clearCart(cartId);
 
   if (!updated) {
     return NextResponse.json({ error: "سبد یافت نشد." }, { status: 404, headers: enTetesPrives() });

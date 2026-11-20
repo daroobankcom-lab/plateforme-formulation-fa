@@ -25,7 +25,7 @@ export async function GET(req: NextRequest) {
   const c = await ctx(req, req.nextUrl.searchParams.get("cours"));
   if (c.err) return c.err;
   return NextResponse.json(
-    { cours: c.slug, total: c.total, fait: progressionDe(c.email!, c.slug!) },
+    { cours: c.slug, total: c.total, fait: await progressionDe(c.email!, c.slug!) },
     { headers: { "Cache-Control": "private, no-store" } },
   );
 }
@@ -43,6 +43,6 @@ export async function POST(req: NextRequest) {
   if (!Number.isInteger(id) || id < 1 || id > (c.total ?? 0)) {
     return NextResponse.json({ error: "شمارهٔ درس نامعتبر است." }, { status: 400 });
   }
-  const fait = marquerLecon(c.email!, c.slug!, id, body?.fait !== false);
+  const fait = await marquerLecon(c.email!, c.slug!, id, body?.fait !== false);
   return NextResponse.json({ ok: true, fait, total: c.total });
 }

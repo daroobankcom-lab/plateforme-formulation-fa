@@ -20,8 +20,6 @@ import crypto from "node:crypto";
  * jetons et à la limitation de débit (5 essais / 10 min puis blocage).
  */
 export const CHEMIN_CONNEXION_ADMIN = "/flxvwkpduppl";
-import fs from "node:fs";
-import path from "node:path";
 
 const DUREE_JOURS = 30;
 
@@ -54,56 +52,65 @@ function deB64url(s: string): Buffer {
 
 /* --------------------------- Révocation des jetons --------------------------- */
 
-const FICHIER_REVOQUES = "revoked.json";
-
+// مهاجرت 2026-11 : data/revoked.json → جدول jetons_revoques.
+//
+// طراحی : فهرست ابطال در حافظهٔ فرایند نگه داشته می‌شود تا بررسیِ هر درخواست
+// بدون رفت‌وبرگشت دیتابیس و بدون async کردنِ «verifierJeton» (که در مسیر داغ
+// تقریباً همهٔ صفحه‌هاست) بماند. پایداری بین راه‌اندازی مجدد با PostgreSQL
+// تضمین می‌شود :
+//  • در اولین استفاده، فهرست از دیتابیس در پس‌زمینه بار می‌شود ;
+//  • هر ابطال، بلافاصله در دیتابیس هم درج می‌شود (غیرمسدودکننده).
+// توضیح صادقانه : بین بوت فرایند و پایان بارگذاری پس‌زمینه (میلی‌ثانیه‌ها،
+// دیتابیس محلی) پنجرهٔ بسیار کوتاهی هست که ابطال‌های قدیمی دیده نمی‌شوند؛
+// امضای توکن و انقضای آن همیشه بررسی می‌شوند — ابطال لایهٔ دفاعی اضافه است.
 type Revocation = { jti: string; exp: number };
 
-let revocations: Map<string, number> | null = null;
+const revocations = new Map<string, number>();
+let hydratationLancee = false;
 
-function cheminRevocations(): string {
-  return path.join(process.cwd(), "data", FICHIER_REVOQUES);
-}
-
-function chargerRevocations(): Map<string, number> {
-  if (revocations) return revocations;
-  const map = new Map<string, number>();
-  try {
-    const p = cheminRevocations();
-    if (fs.existsSync(/*turbopackIgnore: true*/ p)) {
-      const brut = fs.readFileSync(/*turbopackIgnore: true*/ p, "utf8").trim();
-      if (brut) {
-        const liste = JSON.parse(brut) as Revocation[];
-        const maintenant = Date.now();
-        for (const r of liste) {
-          if (r && typeof r.jti === "string" && typeof r.exp === "number" && r.exp > maintenant) {
-            map.set(r.jti, r.exp);
-          }
-        }
+/** بارگذاری پس‌زمینهٔ ابطال‌های ذخیره‌شده — فقط با وجود DATABASE_URL. */
+function hydraterDepuisPostgres(): void {
+  if (hydratationLancee || !process.env.DATABASE_URL) return;
+  hydratationLancee = true;
+  void import("./db")
+    .then(({ query }) =>
+      query<{ jti: string; exp: string | number }>(
+        "SELECT jti, exp FROM jetons_revoques WHERE exp > $1",
+        [Date.now()],
+      ),
+    )
+    .then((lignes) => {
+      for (const r of lignes) {
+        const exp = Number(r.exp);
+        if (exp > Date.now() && !revocations.has(r.jti)) revocations.set(r.jti, exp);
       }
-    }
-  } catch {
-    // Fichier absent ou illisible : on repart d'une liste vide.
-  }
-  revocations = map;
-  return map;
+    })
+    .catch((e) => {
+      console.error(
+        "[auth] بارگذاری فهرست ابطال از PostgreSQL نشد :",
+        e instanceof Error ? e.message : e,
+      );
+    });
 }
 
-function enregistrerRevocations(): void {
-  try {
-    const dossier = path.join(process.cwd(), "data");
-    if (!fs.existsSync(/*turbopackIgnore: true*/ dossier)) fs.mkdirSync(dossier, { recursive: true });
-    const maintenant = Date.now();
-    const liste: Revocation[] = [];
-    for (const [jti, exp] of chargerRevocations()) {
-      if (exp > maintenant) liste.push({ jti, exp });
-    }
-    const p = cheminRevocations();
-    const tmp = `${p}.${process.pid}.tmp`;
-    fs.writeFileSync(tmp, JSON.stringify(liste, null, 2), "utf8");
-    fs.renameSync(tmp, p);
-  } catch (e) {
-    console.error("[auth] Impossible d'enregistrer la liste de révocation", e);
-  }
+/** درج ابطال در دیتابیس — غیرمسدودکننده، خطایش فقط لاگ می‌شود. */
+function enregistrerRevocation(jti: string, exp: number): void {
+  if (!process.env.DATABASE_URL) return; // حالت تست/بدون دیتابیس : فقط حافظه.
+  void import("./db")
+    .then(async ({ query }) => {
+      // Les entrées expirées sont purgées au passage : la table reste minuscule.
+      await query("DELETE FROM jetons_revoques WHERE exp <= $1", [Date.now()]);
+      await query(
+        "INSERT INTO jetons_revoques (jti, exp) VALUES ($1, $2) ON CONFLICT (jti) DO NOTHING",
+        [jti, exp],
+      );
+    })
+    .catch((e) => {
+      console.error(
+        "[auth] ثبت ابطال در PostgreSQL نشد :",
+        e instanceof Error ? e.message : e,
+      );
+    });
 }
 
 /** Invalide un jeton (déconnexion, compromission). */
@@ -111,10 +118,10 @@ export function revoquerJeton(jeton: string | undefined | null): void {
   if (!jeton) return;
   const jti = lireJti(jeton);
   if (!jti) return;
-  const map = chargerRevocations();
   // On conserve l'entrée jusqu'à l'expiration théorique du jeton (30 j).
-  map.set(jti, Date.now() + DUREE_JOURS * 24 * 60 * 60 * 1000);
-  enregistrerRevocations();
+  const exp = Date.now() + DUREE_JOURS * 24 * 60 * 60 * 1000;
+  revocations.set(jti, exp);
+  enregistrerRevocation(jti, exp);
 }
 
 function lireJti(jeton: string): string | null {
@@ -129,8 +136,9 @@ function lireJti(jeton: string): string | null {
 }
 
 function estRevoque(jti: string | null): boolean {
+  hydraterDepuisPostgres();
   if (!jti) return false;
-  return chargerRevocations().has(jti);
+  return revocations.has(jti);
 }
 
 /* --------------------------------- Jetons --------------------------------- */

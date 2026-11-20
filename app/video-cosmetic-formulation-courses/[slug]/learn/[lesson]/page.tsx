@@ -40,7 +40,7 @@ export default async function EspaceLeconPage({
   if (!Number.isInteger(id) || id < 1 || id > lecons.length) redirect(`/video-cosmetic-formulation-courses/${slugPublic}/learn`);
 
   const l = lecons[id - 1];
-  const fait = new Set(acces.eleve ? progressionDe(acces.email, coursId) : []);
+  const fait = new Set<number>(acces.eleve ? await progressionDe(acces.email, coursId) : []);
   const estFait = fait.has(id);
   // lecteur vidéo à côté du texte
   const video = videoDeLecon(coursId, id);

@@ -17,7 +17,7 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ slug: strin
 
   const email = verifierJeton(req.cookies.get("auth_token")?.value);
   const admin = verifierJetonAdmin(req.cookies.get("adm_session")?.value);
-  const proprietaire = email ? possede(email, "book", slug) : false;
+  const proprietaire = email ? await possede(email, "book", slug) : false;
   if (!proprietaire && !admin) {
     return NextResponse.json({ error: "این کتاب در کتابخانه شما نیست." }, { status: 403 });
   }
