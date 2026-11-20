@@ -137,7 +137,7 @@ function decrireAttente(secondes: number): string {
 
 export type ResultatDemande =
   | { ok: true; expireEnS: number; renvoiApresS: number }
-  | { ok: false; statut: number; erreur: string; attenteS?: number };
+  | { ok: false; statut: number; erreur: string; attenteS?: number; code?: "SMS_NON_CONFIGURE" };
 
 /**
  * درخواست ارسال کد تأیید برای یک شماره.
@@ -194,10 +194,19 @@ export async function demanderCode(telephoneBrut: string, but: OtpBut): Promise<
   // (مانند حالت نمایشی پرداخت — بهتر است خطا ببینیم تا ورود ناامن).
   const devExplicite = (process.env.SMS_MODE || "").trim().toLowerCase() === "dev";
   if (modeSms() === "dev" && process.env.NODE_ENV === "production" && !devExplicite) {
+    // علت دقیق برای ادمین در لاگ سرور (docker logs) — پیام کاربر عمومی است.
+    console.error(
+      "[otp] ارسال کد در production بدون پیکربندی پیامک رد شد — " +
+        "SMS_MODE=live + MELLI_USERNAME/MELLI_PASSWORD/MELLI_FROM لازم است " +
+        "(یا موقتاً SMS_MODE=dev برای تست؛ کد فقط در لاگ سرور دیده می‌شود).",
+    );
     return {
       ok: false,
-      statut: 500,
-      erreur: "پیکربندی پیامک ناقص است: در production باید SMS_MODE=live و شناسه‌های ملی پیامک تنظیم شوند.",
+      statut: 503,
+      code: "SMS_NON_CONFIGURE",
+      erreur:
+        "ارسال کد پیامکی در حال حاضر فعال نیست؛ این مشکل به ورودی شما مربوط نیست. " +
+        "لطفاً بعداً دوباره تلاش کنید یا با پشتیبانی تماس بگیرید.",
     };
   }
 
