@@ -2,6 +2,11 @@
 
 /* پنجرهٔ ورود/ثبت‌نام (مودال) — دقیقاً در مرکز ناحیهٔ قابل مشاهدهٔ صفحه.
  *
+ * رندر از طریق پورتال روی document.body (نه داخل <header>): سربرگ سایت
+ * backdrop-filter دارد و والدی با backdrop-filter/transform طبق استاندارد
+ * CSS بلوک مهارکنندهٔ position:fixed فرزندانش می‌شود — بدون پورتال،
+ * پشتیبانِ تمام‌صفحه در نوار ۷۴ پیکسلی هدر زندانی می‌شد.
+ *
  * جایگذاری و رفتار (CSS در globals.css — کلاس‌های otp-modal*) :
  *  • پشتیبانِ مودال position: fixed + inset: 0 است → با اسکرول صفحه جابه‌جا
  *    نمی‌شود و همیشه روی مرکز viewport می‌نشیند (flex + margin:auto —
@@ -19,6 +24,7 @@
  * فرم، و چرخهٔ Tab درون مودال محبوس می‌شود (focus trap). */
 
 import { useEffect, useRef } from "react";
+import { createPortal } from "react-dom";
 import Icon from "./Icon";
 import FormulaireAuth from "./FormulaireAuth";
 
@@ -75,7 +81,14 @@ export default function ModaleConnexion(props: { ouvert: boolean; onFermer: () =
 
   if (!props.ouvert) return null;
 
-  return (
+  /* پورتال به body — ریشه‌ی «چسبیدن فرم به بالای صفحه»:
+     site-header دارای backdrop-filter: blur(10px) است و طبق استاندارد CSS
+     چنین والدی «بلوک مهارکنندهٔ» position:fixed فرزندانش می‌شود؛ یعنی
+     پشتیبانِ تمام‌صفحهٔ مودال به‌جای کل viewport، در نوار ۷۴ پیکسلی هدر
+     زندانی می‌شد (فرم له‌شده در بالا + اسکرول‌بار کوچک در همان ناحیه).
+     رندر روی document.body هم از این تله، هم از زمینهٔ چینش (z-index)
+     هدر خارج می‌کند — بدون هیچ تغییری در ظاهر هدر. */
+  return createPortal(
     <div
       className="otp-modal-backdrop"
       onMouseDown={(e) => {
@@ -107,6 +120,7 @@ export default function ModaleConnexion(props: { ouvert: boolean; onFermer: () =
 
         <FormulaireAuth />
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
