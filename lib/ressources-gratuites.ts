@@ -9,7 +9,8 @@
 // دانلودشان باید پشت دروازهٔ OTP بماند.
 
 import path from "node:path";
-import { lireJson, modifierJson } from "./store";
+import { lireJson } from "./store";
+import { query } from "./db";
 
 export type RessourceGratuite = {
   /** شناسهٔ URL (انگلیسی، پایدار). */
@@ -62,18 +63,35 @@ export type DemandeTelechargement = {
   date: string;
 };
 
-const FICHIER_DEMANDES = "demandes-gratuites.json";
 const MAX_DEMANDES = 500;
 
-export function lireDemandes(): DemandeTelechargement[] {
-  const l = lireJson<DemandeTelechargement[]>(FICHIER_DEMANDES, []);
-  return Array.isArray(l) ? l : [];
+/**فهرست درخواست‌های دانلود (تازه‌ها اول، سقف ۵۰۰) — از PostgreSQL. */
+export async function lireDemandes(): Promise<DemandeTelechargement[]> {
+  const lignes = await query<{ doc: DemandeTelechargement }>(
+    "SELECT doc FROM demandes_gratuites ORDER BY instant DESC LIMIT $1",
+    [MAX_DEMANDES],
+  );
+  return lignes.map((l) => l.doc).filter((d) => d && typeof d.telephone === "string");
 }
 
-/**ثبت یک درخواست دانلود موفق (تازه‌ها در ابتدای فهرست، سقف ۵۰۰ رکورد). */
-export function enregistrerDemande(telephone: string, ressource: string, titre: string): void {
-  modifierJson<DemandeTelechargement[]>(FICHIER_DEMANDES, [], (liste) => {
-    const actuel = Array.isArray(liste) ? liste : [];
-    return [{ telephone, ressource, titre, date: new Date().toISOString() }, ...actuel].slice(0, MAX_DEMANDES);
-  });
+/**
+ * ثبت یک درخواست دانلود موفق در PostgreSQL. چرا DB و نه فایل JSON؟
+ * در تولید، کانتینر با کاربر غیر root اجرا می‌شود ولی data/ روی میزبان
+ * متعلق به root است — نوشتن فایل با EACCES رد می‌شد و خودِ دانلودِ موفق
+ * را با خطای ۵۰۰ می‌شکست (رفع 2026-11). ثبت درخواست هرگز نباید دانلود
+ * را بشکند: فراخواننده آن را در try/catch صدا می‌زند.
+ */
+export async function enregistrerDemande(telephone: string, ressource: string, titre: string): Promise<void> {
+  const doc: DemandeTelechargement = { telephone, ressource, titre, date: new Date().toISOString() };
+  await query(
+    "INSERT INTO demandes_gratuites (id, telephone, ressource, instant, doc) VALUES ($1, $2, $3, $4, $5) " +
+      "ON CONFLICT (id) DO NOTHING",
+    [
+      "dem_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
+      telephone,
+      ressource,
+      Date.now(),
+      doc,
+    ],
+  );
 }
