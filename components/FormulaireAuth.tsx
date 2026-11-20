@@ -3,10 +3,12 @@
 /* فرم یکپارچهٔ ورود/ثبت‌نام با کد پیامکی (OTP) — مشترک بین پنجرهٔ سربرگ
  * (ModaleConnexion) و صفحهٔ /login تا هر دو مسیر همیشه یکدست باشند.
  *
- * فیلدها: شمارهٔ موبایل (الزامی)، نام (الزامی)، نام خانوادگی (الزامی)،
- * ایمیل (الزامی). جریان: فرم → /api/otp/send (but="login") → کد ۵ رقمی →
- * /api/auth/otp → هدایت به مقصد (پارامتر ?next= اگر مسیر داخلی معتبر باشد،
- * وگرنه /account).
+ * فیلدها: شمارهٔ موبایل (الزامی) و نام و نام خانوادگی در یک فیلد واحد
+ * (الزامی — برای صدور گواهینامهٔ دوره‌ها). ایمیل حذف شده است.
+ *
+ * جریان: فرم → /api/otp/send (but="login") → کد ۵ رقمی → /api/auth/otp
+ * → هدایت به مقصد (پارامتر ?next= اگر مسیر داخلی معتبر باشد، وگرنه
+ * /account).
  *
  * اعتبارسنجی سمت کاربر پیش از هر درخواست: نرمال‌سازی شمارهٔ ایران
  * (۰۹…، +۹۸۹…، ۰۰۹۸۹…، ارقام فارسی/عربی) با همان قواعد lib/otp.ts و
@@ -14,8 +16,8 @@
  * (کد SMS_NON_CONFIGURE از سرور) پیام اختصاصی می‌گیرد تا کاربر بداند
  * مشکل از ورودیِ او نیست.
  *
- * نام و نام خانوادگی در دو فیلد جدا جمع‌آوری و هنگام فراخوانی API با یک
- * فاصله به یک رشتهٔ «nom» تبدیل می‌شوند — قرارداد Backend بدون تغییر. */
+ * قرارداد Backend بدون تغییر: «nom» همان نام کامل است و email ارسال
+ * نمی‌شود (فیلد اختیاری سمت سرور است). */
 
 import { useEffect, useRef, useState } from "react";
 import Icon from "./Icon";
@@ -24,7 +26,6 @@ const fa = (n: number) => new Intl.NumberFormat("fa-IR").format(n);
 
 const CHIFFRES_FA = "۰۱۲۳۴۵۶۷۸۹";
 const CHIFFRES_AR = "٠١٢٣٤٥٦٧٨٩";
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 /** نرمال‌سازی شمارهٔ موبایل ایران به 09xxxxxxxxx — همان منطق lib/otp.ts
  *  (رونویسی سمت کاربر فقط برای بازخورد فوری؛ سرور همیشه دوباره بررسی می‌کند). */
@@ -55,7 +56,7 @@ export function destinationSure(next: string | null | undefined, defaut = "/acco
   return next;
 }
 
-type ErreursChamps = { telephone?: string; prenom?: string; nomFamille?: string; email?: string };
+type ErreursChamps = { telephone?: string; nom?: string };
 
 const MESSAGE_SMS_INACTIF =
   "ارسال کد پیامکی در حال حاضر فعال نیست؛ این مشکل به ورودی شما مربوط نیست. لطفاً بعداً دوباره تلاش کنید یا از صفحهٔ تماس با ما با پشتیبانی در ارتباط باشید.";
@@ -63,9 +64,7 @@ const MESSAGE_SMS_INACTIF =
 export default function FormulaireAuth() {
   const [etape, setEtape] = useState<"formulaire" | "code">("formulaire");
   const [telephone, setTelephone] = useState("");
-  const [prenom, setPrenom] = useState("");
-  const [nomFamille, setNomFamille] = useState("");
-  const [email, setEmail] = useState("");
+  const [nom, setNom] = useState("");
   const [code, setCode] = useState("");
   const [renvoiDans, setRenvoiDans] = useState(0);
   const [erreur, setErreur] = useState<string | null>(null);
@@ -91,13 +90,7 @@ export default function FormulaireAuth() {
     const erreurs: ErreursChamps = {};
     const tel = normaliserTelephone(telephone);
     if (!tel) erreurs.telephone = "شمارهٔ موبایل معتبر نیست. نمونهٔ صحیح: 09123456789";
-    const p = prenom.trim();
-    if (p.length < 2) erreurs.prenom = "نام را وارد کنید (حداقل ۲ حرف).";
-    const n = nomFamille.trim();
-    if (n.length < 2) erreurs.nomFamille = "نام خانوادگی را وارد کنید (حداقل ۲ حرف).";
-    const e = email.trim();
-    if (!e) erreurs.email = "ایمیل را وارد کنید.";
-    else if (!EMAIL_RE.test(e)) erreurs.email = "ایمیل واردشده معتبر نیست. نمونه: name@example.com";
+    if (nom.trim().length < 3) erreurs.nom = "نام و نام خانوادگی را وارد کنید.";
     return { tel, erreurs };
   }
 
@@ -109,7 +102,7 @@ export default function FormulaireAuth() {
     setErreursChamps(erreurs);
     if (!tel || Object.keys(erreurs).length) {
       // فوکوس روی نخستین فیلد دارای خطا — بازخورد فوری و قابل فهم.
-      const premier = (["telephone", "prenom", "nomFamille", "email"] as const).find((c) => erreurs[c]);
+      const premier = (["telephone", "nom"] as const).find((c) => erreurs[c]);
       if (premier) document.getElementById("auth-champ-" + premier)?.focus();
       return;
     }
@@ -156,8 +149,7 @@ export default function FormulaireAuth() {
         body: JSON.stringify({
           telephone: normaliserTelephone(telephone),
           code,
-          nom: `${prenom.trim()} ${nomFamille.trim()}`.trim(),
-          email: email.trim(),
+          nom: nom.trim(),
         }),
         signal: abort.signal,
       });
@@ -210,51 +202,17 @@ export default function FormulaireAuth() {
           <label className="field">
             <span style={styleLibelle}>
               <Icon name="user" size={16} />
-              نام <strong style={{ color: "var(--clay-500)" }}>(الزامی)</strong>
+              نام و نام خانوادگی <strong style={{ color: "var(--clay-500)" }}>(الزامی)</strong>
             </span>
             <input
-              id="auth-champ-prenom"
-              autoComplete="given-name"
-              value={prenom}
-              onChange={(e) => setPrenom(e.target.value)}
-              placeholder="مثال: سارا"
-              aria-invalid={Boolean(erreursChamps.prenom)}
+              id="auth-champ-nom"
+              autoComplete="name"
+              value={nom}
+              onChange={(e) => setNom(e.target.value)}
+              placeholder="مثال: سارا محمدی"
+              aria-invalid={Boolean(erreursChamps.nom)}
             />
-            {erreursChamps.prenom && <small style={styleErreur}>{erreursChamps.prenom}</small>}
-          </label>
-
-          <label className="field">
-            <span style={styleLibelle}>
-              <Icon name="users" size={16} />
-              نام خانوادگی <strong style={{ color: "var(--clay-500)" }}>(الزامی)</strong>
-            </span>
-            <input
-              id="auth-champ-nomFamille"
-              autoComplete="family-name"
-              value={nomFamille}
-              onChange={(e) => setNomFamille(e.target.value)}
-              placeholder="مثال: محمدی"
-              aria-invalid={Boolean(erreursChamps.nomFamille)}
-            />
-            {erreursChamps.nomFamille && <small style={styleErreur}>{erreursChamps.nomFamille}</small>}
-          </label>
-
-          <label className="field">
-            <span style={styleLibelle}>
-              <Icon name="mail" size={16} />
-              ایمیل <strong style={{ color: "var(--clay-500)" }}>(الزامی)</strong>
-            </span>
-            <input
-              id="auth-champ-email"
-              type="email"
-              dir="ltr"
-              autoComplete="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              placeholder="name@example.com"
-              aria-invalid={Boolean(erreursChamps.email)}
-            />
-            {erreursChamps.email && <small style={styleErreur}>{erreursChamps.email}</small>}
+            {erreursChamps.nom && <small style={styleErreur}>{erreursChamps.nom}</small>}
           </label>
 
           <small

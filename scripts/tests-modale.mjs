@@ -148,8 +148,8 @@ t("پنجرهٔ گفت‌وگو رندر می‌شود (role=dialog)", Boolean($
 t("پشتیبان تمام‌صفحه موجود است", Boolean($(".otp-modal-backdrop")));
 t("مودال با پورتال مستقیم روی body سوار می‌شود (نه داخل header — ریشهٔ چسبیدن به بالا)", $(".otp-modal-backdrop")?.parentElement === document.body);
 t("اسکرول بدنه هنگام باز بودن قفل است", document.body.style.overflow === "hidden");
-t("چهار فیلد ثبت‌نام موجود است", document.querySelectorAll(".otp-modal .field input").length === 4);
-t("فیلد ایمیل از نوع email است", Boolean($('.otp-modal input[type="email"]')));
+t("چهار فیلد حذف شد — فقط دو فیلد (موبایل + نام و نام خانوادگی)", document.querySelectorAll(".otp-modal .field input").length === 2);
+t("فیلد ایمیل به‌کلی حذف شده است", !$('.otp-modal input[type="email"]'));
 
 /* ---------- ۲) بستن با Esc + بازگشت اسکرول ---------- */
 console.log("[2] بستن با Escape");
@@ -187,25 +187,21 @@ fermetures = 0;
 appels = [];
 rendre(true);
 soumettreFormulaire();
-t("فرم خالی → ۴ خطای فیلد نمایش داده می‌شود", document.querySelectorAll(".otp-modal small[style]").length >= 4);
+t("فرم خالی → ۲ خطای فیلد نمایش داده می‌شود", document.body.textContent.includes("شمارهٔ موبایل معتبر نیست") && document.body.textContent.includes("نام و نام خانوادگی را وارد کنید"));
 t("هیچ درخواستی ارسال نمی‌شود", appels.length === 0);
 
 const champs = document.querySelectorAll(".otp-modal .field input");
 ecrire(champs[0], "12345"); /* شمارهٔ نامعتبر */
 ecrire(champs[1], "س"); /* نام خیلی کوتاه */
-ecrire(champs[2], "محمدی");
-ecrire(champs[3], "nan-imail");
 soumettreFormulaire();
 t("ورودی‌های نامعتبر → خطا زیر فیلدها", Boolean(document.body.textContent.includes("شمارهٔ موبایل معتبر نیست")));
-t("خطای ایمیل نامعتبر", Boolean(document.body.textContent.includes("ایمیل واردشده معتبر نیست")));
+t("خطای نام و نام خانوادگی کوتاه", Boolean(document.body.textContent.includes("نام و نام خانوادگی را وارد کنید")));
 t("هنوز هیچ درخواستی ارسال نشده", appels.length === 0);
 
 /* ---------- ۵) ورودی معتبر → درخواست با شمارهٔ نرمال‌شده ---------- */
 console.log("[5] ارسال کد با ورودی معتبر");
 ecrire(champs[0], "+98 912 345 6789");
-ecrire(champs[1], "سارا");
-ecrire(champs[2], "محمدی");
-ecrire(champs[3], "sara@example.com");
+ecrire(champs[1], "سارا محمدی");
 soumettreFormulaire();
 await act(async () => {});
 t("یک درخواست به /api/otp/send", appels.length === 1 && appels[0].url === "/api/otp/send");
@@ -221,9 +217,7 @@ rendre(false);
 rendre(true);
 const champs2 = document.querySelectorAll(".otp-modal .field input");
 ecrire(champs2[0], "09123456789");
-ecrire(champs2[1], "سارا");
-ecrire(champs2[2], "محمدی");
-ecrire(champs2[3], "sara@example.com");
+ecrire(champs2[1], "سارا محمدی");
 soumettreFormulaire();
 await act(async () => {});
 t("پیام «فعال نیست» نمایش داده می‌شود", Boolean(document.body.textContent.includes("فعال نیست")));
@@ -237,9 +231,7 @@ rendre(false);
 rendre(true);
 const champs3 = document.querySelectorAll(".otp-modal .field input");
 ecrire(champs3[0], "09123456789");
-ecrire(champs3[1], "سارا");
-ecrire(champs3[2], "محمدی");
-ecrire(champs3[3], "sara@example.com");
+ecrire(champs3[1], "سارا محمدی");
 soumettreFormulaire();
 await act(async () => {});
 t("رسیدن به مرحلهٔ کد", Boolean($('.otp-modal input[autocomplete="one-time-code"]')));
@@ -253,8 +245,8 @@ act(() => {
 });
 await act(async () => {});
 t("درخواست به /api/auth/otp", appels.length === 1 && appels[0].url === "/api/auth/otp");
-t("nom = نام + فاصله + نام خانوادگی", appels[0]?.body?.nom === "سارا محمدی");
-t("email همراه است", appels[0]?.body?.email === "sara@example.com");
+t("nom = نام کامل در یک فیلد", appels[0]?.body?.nom === "سارا محمدی");
+t("هیچ ایمیلی در درخواست ارسال نمی‌شود", appels[0]?.body?.email === undefined);
 t("خطای کد نمایش داده می‌شود", Boolean(document.body.textContent.includes("کد واردشده صحیح نیست")));
 
 /* ---------- ۸) باز شدن مجدد = فرم تازه ---------- */
