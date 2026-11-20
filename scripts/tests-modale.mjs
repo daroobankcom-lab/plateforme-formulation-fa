@@ -146,6 +146,7 @@ fermetures = 0;
 rendre(true);
 t("پنجرهٔ گفت‌وگو رندر می‌شود (role=dialog)", Boolean($(".otp-modal[role='dialog']")));
 t("پشتیبان تمام‌صفحه موجود است", Boolean($(".otp-modal-backdrop")));
+t("مودال با پورتال مستقیم روی body سوار می‌شود (نه داخل header — ریشهٔ چسبیدن به بالا)", $(".otp-modal-backdrop")?.parentElement === document.body);
 t("اسکرول بدنه هنگام باز بودن قفل است", document.body.style.overflow === "hidden");
 t("چهار فیلد ثبت‌نام موجود است", document.querySelectorAll(".otp-modal .field input").length === 4);
 t("فیلد ایمیل از نوع email است", Boolean($('.otp-modal input[type="email"]')));
