@@ -42,7 +42,7 @@ export async function POST(req: NextRequest) {
     });
   }
 
-  const compte = verifierCompte(email, password);
+  const compte = await verifierCompte(email, password);
   if (!compte) return NextResponse.json(REFUS, { status: 401, headers: enTetesPrives() });
 
   // Succès : remise à zéro des compteurs pour ne pas pénaliser l'utilisateur.

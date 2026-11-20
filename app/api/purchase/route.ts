@@ -40,7 +40,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "درخواست نامعتبر است." }, { status: 400, headers: enTetesPrives() });
   }
 
-  const achat = enregistrerAchat(email, type, slug);
+  const achat = await enregistrerAchat(email, type, slug);
   if (!achat) {
     return NextResponse.json(
       { error: "این محصول در دسترس نیست." },

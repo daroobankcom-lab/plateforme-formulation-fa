@@ -15,11 +15,12 @@
 //    Résultat : les 31 cours du catalogue ont TOUS un espace séquencé,
 //    sans page vide, et l'enrichissement module par module peut continuer.
 //
-// Progression : `data/progress.json`, email → slug du cours → leçons faites.
+// Progression : PostgreSQL (جدول progres) — email → slug du cours → leçons faites.
 import { cookies } from "next/headers";
 import { verifierJeton, verifierJetonAdmin } from "./auth";
 import { possede } from "./purchase";
-import { lireJson, modifierJson } from "./store";
+import { lireJson } from "./store";
+import { query, avecTransaction } from "./db";
 import { sectionsCours } from "./cours-contenu";
 import type { Cours } from "./catalog";
 
@@ -72,7 +73,7 @@ export async function accesEspace(slug: string): Promise<Acces | null> {
   const admin = Boolean(verifierJetonAdmin(jar.get("adm_session")?.value));
   if (admin) return { email: email ?? "", admin: true, eleve: false };
   if (!email) return null;
-  if (!possede(email, "course", slug)) return null;
+  if (!(await possede(email, "course", slug))) return null;
   return { email, admin: false, eleve: true };
 }
 
@@ -176,30 +177,43 @@ export function leconsDuCours(cours: Cours): { lecons: Lecon[]; sources: string[
 
 /* ---------------------------- Progression ---------------------------- */
 
-/** progress.json — { [email]: { [slug du cours]: [numéros de leçons faites] } } */
-type Progression = Record<string, Record<string, number[]>>;
+// مهاجرت 2026-11 : data/progress.json → جدول progres.
+// کلید ردیف = ایمیل؛ doc = { [slug du cours]: [numéros de leçons faites] }.
+type Progression = Record<string, number[]>;
 
 function propre(v: unknown): number[] {
   return Array.isArray(v) ? v.filter((n): n is number => Number.isInteger(n) && (n as number) > 0) : [];
 }
 
-export function progressionDe(email: string, slug: string): number[] {
+export async function progressionDe(email: string, slug: string): Promise<number[]> {
   if (!email) return [];
-  const p = lireJson<Progression>("progress.json", {});
-  return propre(p?.[email]?.[slug]);
+  const lignes = await query<{ doc: Progression }>("SELECT doc FROM progres WHERE cle = $1", [
+    email,
+  ]);
+  if (!lignes.length) return [];
+  return propre(lignes[0].doc?.[slug]);
 }
 
-export function marquerLecon(email: string, slug: string, id: number, fait: boolean): number[] {
-  let res: number[] = [];
-  modifierJson<Progression>("progress.json", {}, (cur) => {
-    const p = cur && typeof cur === "object" ? cur : {};
-    const parCours = { ...(p[email] || {}) };
-    const set = new Set(propre(parCours[slug]));
+export async function marquerLecon(
+  email: string,
+  slug: string,
+  id: number,
+  fait: boolean,
+): Promise<number[]> {
+  return avecTransaction(async (client) => {
+    // Créer la ligne si absente, puis la verrouiller : deux clics simultanés
+    // sur deux leçons différentes ne s'écrasent plus mutuellement.
+    await client.query(
+      "INSERT INTO progres (cle, doc) VALUES ($1, '{}'::jsonb) ON CONFLICT (cle) DO NOTHING",
+      [email],
+    );
+    const r = await client.query("SELECT doc FROM progres WHERE cle = $1 FOR UPDATE", [email]);
+    const p: Progression = (r.rows[0]?.doc as Progression) || {};
+    const set = new Set(propre(p[slug]));
     if (fait) set.add(id);
     else set.delete(id);
-    parCours[slug] = [...set].sort((a, b) => a - b);
-    res = parCours[slug];
-    return { ...p, [email]: parCours };
+    p[slug] = [...set].sort((a, b) => a - b);
+    await client.query("UPDATE progres SET doc = $2 WHERE cle = $1", [email, p]);
+    return p[slug];
   });
-  return res;
 }

@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { lireJson, num } from "@/lib/store";
+import { lireMessages } from "@/lib/messages";
+import { num } from "@/lib/store";
 import { exigerAdminPage } from "@/lib/admin-page";
 import { marquerMessageLu } from "@/app/admin/actions";
 import BoutonSupprimerMessage from "@/components/BoutonSupprimerMessage";
@@ -33,7 +34,7 @@ export default async function AdminMessagesPage({
   await exigerAdminPage();
   const params = await searchParams;
 
-  const tous = lireJson<MessageContact[]>("messages.json", []).sort((a, b) =>
+  const tous = (await lireMessages()).sort((a, b) =>
     a.createdAt < b.createdAt ? 1 : -1
   );
   const nonLus = tous.filter((m) => !m.lu).length;

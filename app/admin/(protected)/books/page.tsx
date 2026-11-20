@@ -31,7 +31,7 @@ export default async function AdminBooksPage({
   await exigerAdminPage();
   const params = await searchParams;
   const livres = lireLivres();
-  const ventes = ventesParSlug("book");
+  const ventes = await ventesParSlug("book");
   const enEdition = params.edition ? lireLivre(params.edition) : null;
 
   return (

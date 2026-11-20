@@ -8,8 +8,8 @@ export const dynamic = "force-dynamic";
 
 export default async function AdminUsersPage() {
   await exigerAdminPage();
-  const comptes = lireComptes();
-  const achats = lireAchats();
+  const comptes = await lireComptes();
+  const achats = await lireAchats();
 
   // Compter les achats par utilisateur
   const achatsParUser = achats.reduce((acc, achat) => {

@@ -1,7 +1,7 @@
 "use server";
 
 import { headers } from "next/headers";
-import { modifierJson } from "@/lib/store";
+import { ajouterMessage } from "@/lib/messages";
 import { ipClient, tentative } from "@/lib/rate-limit";
 import {
   SUJETS_CONTACT,
@@ -17,8 +17,6 @@ import {
  * Aucune dépendance externe (pas de SMTP, pas de service tiers) : le message
  * est conservé sur le serveur et reste lisible depuis l'administration.
  */
-
-const FICHIER = "messages.json";
 
 /* Bornes strictes : sans elles, un formulaire automatisé pouvait écrire des
    mégaoctets de texte dans data/messages.json. */
@@ -98,21 +96,17 @@ export async function envoyerMessage(
       : "موضوع دیگر";
 
   try {
-    // Écriture ATOMIQUE (fichier temporaire + renommage) : deux messages
-    // envoyés en même temps ne se perdent pas.
-    modifierJson<MessageContact[]>(FICHIER, [], (liste) => [
-      ...liste,
-      {
-        id: "msg_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
-        name,
-        email,
-        phone: phone || "",
-        sujet: sujetFinal,
-        texte,
-        createdAt: new Date().toISOString(),
-        lu: false,
-      },
-    ]);
+    // INSERT — دو پیام هم‌زمان هرگز روی هم نمی‌نویسند (کلید ردیف یکتا).
+    await ajouterMessage({
+      id: "msg_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+      name,
+      email,
+      phone: phone || "",
+      sujet: sujetFinal,
+      texte,
+      createdAt: new Date().toISOString(),
+      lu: false,
+    });
   } catch (e) {
     console.error("[contact] Échec de l'enregistrement du message", e);
     return {

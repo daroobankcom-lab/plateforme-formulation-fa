@@ -14,6 +14,10 @@ import {
 } from "@/lib/auth";
 import { CHEMIN_CONNEXION_ADMIN } from "@/lib/auth";
 import { modifierJson, num, slugifier } from "@/lib/store";
+import {
+  marquerMessageLu as marquerMessageLuBdd,
+  supprimerMessage as supprimerMessageBdd,
+} from "@/lib/messages";
 import { ipClient, tentative, reinitialiser } from "@/lib/rate-limit";
 import { lireArticle, lireCoursParSlug, lireLivre, lireLivres, lireTousArticles, slugLibreLivre, urlSlugCours, type Article, type BlocArticle, type Livre } from "@/lib/catalog";
 import { enregistrerFichier } from "@/lib/files";
@@ -332,9 +336,7 @@ export async function marquerMessageLu(fd: FormData): Promise<void> {
   const id = texte(fd, "id");
   /* `lu=1` → marquer comme lu ; `lu=0` → remettre en non lu. */
   const valeur = texte(fd, "lu") === "1";
-  modifierJson<{ id: string; lu: boolean }[]>("messages.json", [], (liste) =>
-    liste.map((m) => (m.id === id ? { ...m, lu: valeur } : m)),
-  );
+  await marquerMessageLuBdd(id, valeur);
   revalidatePath("/admin/messages");
   revalidatePath("/admin");
   retourner("/admin/messages", "ok", valeur ? "پیام خوانده‌شده علامت خورد." : "پیام به «خوانده‌نشده» بازگشت.");
@@ -345,7 +347,7 @@ export async function supprimerMessage(fd: FormData): Promise<void> {
   await exigerAdmin();
   const id = texte(fd, "id");
   if (!id) retourner("/admin/messages", "ko", "شناسهٔ پیام نامعتبر است.");
-  modifierJson<{ id: string }[]>("messages.json", [], (liste) => liste.filter((m) => m.id !== id));
+  await supprimerMessageBdd(id);
   revalidatePath("/admin/messages");
   revalidatePath("/admin");
   retourner("/admin/messages", "ok", "پیام حذف شد.");

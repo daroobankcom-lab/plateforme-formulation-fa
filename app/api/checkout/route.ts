@@ -31,7 +31,7 @@ export async function POST(req: NextRequest) {
   }
 
   const cartId = req.cookies.get("cart_id")?.value;
-  const cart = getCart(cartId);
+  const cart = await getCart(cartId);
   if (!cart || cart.items.length === 0) {
     return NextResponse.json(
       { error: "سبد خرید شما خالی است." },
@@ -48,7 +48,7 @@ export async function POST(req: NextRequest) {
   }
 
   // Créer la commande
-  const order = creerOrder(email, lines, total);
+  const order = await creerOrder(email, lines, total);
 
   // Initier le paiement
   const payment = initierPaiement(order);
@@ -63,15 +63,15 @@ export async function POST(req: NextRequest) {
   // Mode démo : marquer comme payé immédiatement et enregistrer les achats
   if (payment.provider === "demo") {
     const { marquerPaye } = await import("@/lib/orders");
-    marquerPaye(order.ref, payment.provider, payment.paymentRef);
+    await marquerPaye(order.ref, payment.provider, payment.paymentRef);
 
     // Enregistrer chaque article comme achat (pour compatibilité avec l'ancien système)
     for (const line of lines) {
-      enregistrerAchat(email, line.type, line.slug);
+      await enregistrerAchat(email, line.type, line.slug);
     }
 
     // Vider le panier (cartId est vérifié non nul ci-dessus)
-    if (cartId) clearCart(cartId);
+    if (cartId) await clearCart(cartId);
 
     // Rediriger vers la page de succès
     return NextResponse.json(

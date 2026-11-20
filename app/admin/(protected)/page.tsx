@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { lireLivres, lireCours } from "@/lib/catalog";
 import { statistiques, lireAchats } from "@/lib/purchase";
-import { lireJson, num, toman, dateCourtFa } from "@/lib/store";
+import { lireMessages } from "@/lib/messages";
+import { num, toman, dateCourtFa } from "@/lib/store";
 import { exigerAdminPage } from "@/lib/admin-page";
 
 export const dynamic = "force-dynamic";
@@ -15,9 +16,9 @@ export default async function AdminDashboard({
   const params = await searchParams;
   const livres = lireLivres();
   const cours = lireCours();
-  const stats = statistiques();
-  const achats = lireAchats().slice(0, 6);
-  const messages = lireJson<any[]>("messages.json", []).filter((m) => !m.lu);
+  const stats = await statistiques();
+  const achats = (await lireAchats()).slice(0, 6);
+  const messages = (await lireMessages()).filter((m) => !m.lu);
 
   return (
     <>

@@ -35,7 +35,7 @@ export default async function EspaceCoursPage({ params }: { params: Promise<{ sl
   const reglage = videosValides(coursId);
   const nVideos = nbVideos(coursId);
   const minutes = minutesTotal(coursId);
-  const fait = new Set(acces.eleve ? progressionDe(acces.email, coursId) : []);
+  const fait = new Set<number>(acces.eleve ? await progressionDe(acces.email, coursId) : []);
   const pct = lecons.length ? Math.round((fait.size / lecons.length) * 100) : 0;
   const prochaine = lecons.find((l) => !fait.has(l.id));
 

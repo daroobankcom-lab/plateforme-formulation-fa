@@ -8,18 +8,37 @@
  *      puisse annoncer sa propre adresse (en-tête x-forwarded-for).
  *      Sans cela, tous les appels partageraient un unique compartiment de
  *      limitation et la règle « 5 inscriptions / heure » ferait sauter les
- *      tests suivants.
+ *      tests suivants ;
+ *   3. variable DATABASE_URL pointant vers la même base que le serveur
+ *      (comptes et OTP vivent dans PostgreSQL depuis la migration 2026-11).
  *
  * Usage :
  *   node scripts/tests-securite.mjs [http://127.0.0.1:3000]
+ *   Dans le compose dev : docker compose exec web node scripts/tests-securite.mjs http://127.0.0.1:3000
  *
  * Sortie : ✔ / ✘ par test ; code de sortie 1 si un test échoue (compatible CI).
- * Les tests créent des comptes de démonstration dans data/ et les nettoient.
+ * Les tests créent des comptes de démonstration dans PostgreSQL et les nettoient.
  */
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
+import pgModule from "pg";
+
+const { Client } = pgModule;
+
+/** Client PostgreSQL paresseux — même base que le serveur testé. */
+let clientPg = null;
+async function bdd() {
+  if (!clientPg) {
+    if (!process.env.DATABASE_URL) {
+      throw new Error("DATABASE_URL n'est pas défini — les comptes/OTP de test vivent dans PostgreSQL (voir l'en-tête de ce script).");
+    }
+    clientPg = new Client({ connectionString: process.env.DATABASE_URL });
+    await clientPg.connect();
+  }
+  return clientPg;
+}
 
 const BASE = process.argv[2] || process.env.BASE_URL || "http://127.0.0.1:3000";
 const MOT_DE_PASSE = "Motdepasse123!";
@@ -117,7 +136,7 @@ function telUnique() {
  *
  * L'API d'inscription par mot de passe (/api/auth/register) a été retirée :
  * l'inscription publique passe désormais exclusivement par l'OTP. Le compte
- * de test est donc écrit directement dans data/users.json (même format
+ * de test est donc écrit directement dans la table `comptes` (même format
  * scrypt$sel$empreinte que lib/auth.ts — cf. scripts/creer-utilisateur-test.mjs)
  * puis la session est ouverte via /api/auth/login, la voie conservée pour
  * les comptes anciens.
@@ -125,27 +144,22 @@ function telUnique() {
 async function creerCompte(nom) {
   const email = emailUnique();
   const ip = ipUnique();
-  const fichier = path.join(process.cwd(), "data", "users.json");
   const sel = crypto.randomBytes(16);
   const empreinte = crypto.scryptSync(MOT_DE_PASSE.normalize("NFKC"), sel, 64);
   const hache = `scrypt$${sel.toString("hex")}$${empreinte.toString("hex")}`;
-  let tous = [];
-  if (fs.existsSync(fichier)) {
-    try {
-      tous = JSON.parse(fs.readFileSync(fichier, "utf8"));
-    } catch {
-      tous = [];
-    }
-  }
-  tous.push({
+  const nouveauCompte = {
     id: "usr_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
     name: nom,
     email,
     password: hache,
     role: "student",
     createdAt: new Date().toISOString(),
-  });
-  fs.writeFileSync(fichier, JSON.stringify(tous, null, 2), "utf8");
+  };
+  const b = await bdd();
+  await b.query(
+    "INSERT INTO comptes (email, telephone, doc) VALUES ($1, NULL, $2) ON CONFLICT (email) DO NOTHING",
+    [email, nouveauCompte],
+  );
   const r = await requete("/api/auth/login", {
     method: "POST",
     body: { email, password: MOT_DE_PASSE },
@@ -390,22 +404,19 @@ await test("OTP : code expiré refusé (validité 10 minutes)", async () => {
   // l'empreinte — c'est la logique d'expiration des 10 minutes.
   const tel = telUnique();
   telephonesOtpTest.push(tel);
-  const fichier = path.join(process.cwd(), "data", "otp-codes.json");
-  let tous = {};
-  if (fs.existsSync(fichier)) {
-    try {
-      tous = JSON.parse(fs.readFileSync(fichier, "utf8"));
-    } catch {}
-  }
-  tous[`login:${tel}`] = {
-    telephone: tel,
-    but: "login",
-    empreinte: "essai",
-    expireLe: Date.now() - 1000,
-    envoyeLe: Date.now() - 601_000,
-    tentatives: 0,
-  };
-  fs.writeFileSync(fichier, JSON.stringify(tous, null, 2), "utf8");
+  const expireLe = Date.now() - 1000;
+  const envoyeLe = Date.now() - 601_000;
+  const b = await bdd();
+  await b.query(
+    "INSERT INTO otp_codes (cle, expire_le, envoye_le, tentatives, doc) VALUES ($1, $2, $3, 0, $4) " +
+      "ON CONFLICT (cle) DO UPDATE SET expire_le = $2, envoye_le = $3, tentatives = 0, doc = $4",
+    [
+      `login:${tel}`,
+      expireLe,
+      envoyeLe,
+      { telephone: tel, but: "login", empreinte: "essai", expireLe, envoyeLe, tentatives: 0 },
+    ],
+  );
   const r = await requete("/api/auth/otp", {
     method: "POST",
     body: { telephone: tel, code: "12345" },
@@ -441,16 +452,13 @@ await test("OTP : plafond de 2 codes / 3 minutes — message clair + Retry-After
   // bloquée avec le message de dépassement de limite.
   const tel = telUnique();
   telephonesOtpTest.push(tel);
-  const fichier = path.join(process.cwd(), "data", "otp-envois.json");
-  let tous = {};
-  if (fs.existsSync(fichier)) {
-    try {
-      tous = JSON.parse(fs.readFileSync(fichier, "utf8"));
-    } catch {}
-  }
   const maintenant = Date.now();
-  tous[tel] = [maintenant - 5000, maintenant - 2000];
-  fs.writeFileSync(fichier, JSON.stringify(tous, null, 2), "utf8");
+  const b = await bdd();
+  await b.query(
+    "INSERT INTO otp_envois (telephone, instants) VALUES ($1, ARRAY[$2, $3]::bigint[]) " +
+      "ON CONFLICT (telephone) DO UPDATE SET instants = ARRAY[$2, $3]::bigint[]",
+    [tel, maintenant - 5000, maintenant - 2000],
+  );
   const r = await requete("/api/otp/send", {
     method: "POST",
     body: { telephone: tel, but: "login" },
@@ -712,46 +720,38 @@ await test("robots.txt exclut l'administration", async () => {
 /* -------------------------------------------------------------------------- */
 console.log("\n[8] Nettoyage");
 await test("Suppression des comptes de test créés", async () => {
-  const fichier = path.join(process.cwd(), "data", "users.json");
-  if (!fs.existsSync(fichier)) return "aucun fichier d'utilisateurs";
-  const tous = JSON.parse(fs.readFileSync(fichier, "utf8"));
-  const emails = new Set(comptesCrees.map((c) => c.email));
-  const restants = tous.filter((u) => !emails.has(u.email));
-  fs.writeFileSync(fichier, JSON.stringify(restants, null, 2), "utf8");
-  return `${tous.length - restants.length} compte(s) de test supprimé(s)`;
+  if (!comptesCrees.length) return "aucun compte de test";
+  const b = await bdd();
+  const emails = comptesCrees.map((c) => c.email);
+  // Achats/commandes de test d'abord (clé étrangère logique : email).
+  await b.query("DELETE FROM achats WHERE email = ANY($1::text[])", [emails]);
+  await b.query("DELETE FROM commandes WHERE email = ANY($1::text[])", [emails]);
+  await b.query("DELETE FROM progres WHERE cle = ANY($1::text[])", [emails]);
+  const r = await b.query("DELETE FROM comptes WHERE email = ANY($1::text[])", [emails]);
+  return `${r.rowCount} compte(s) de test supprimé(s)`;
 });
 
 await test("Purge des données OTP de test (codes et historique d'envois)", async () => {
+  if (!telephonesOtpTest.length) return "aucun numéro de test";
+  const b = await bdd();
   let supprimes = 0;
   // Codes en attente : les numéros de test (l'entrée périmée est déjà
   // supprimée par la vérification elle-même).
-  const fichierCodes = path.join(process.cwd(), "data", "otp-codes.json");
-  if (fs.existsSync(fichierCodes)) {
-    const codes = JSON.parse(fs.readFileSync(fichierCodes, "utf8"));
-    for (const tel of telephonesOtpTest) {
-      if (`login:${tel}` in codes) {
-        delete codes[`login:${tel}`];
-        supprimes += 1;
-      }
-    }
-    fs.writeFileSync(fichierCodes, JSON.stringify(codes, null, 2), "utf8");
-  }
-  // Historique des envois (plafond 2 / 3 min).
-  const fichierEnvois = path.join(process.cwd(), "data", "otp-envois.json");
-  if (fs.existsSync(fichierEnvois)) {
-    const envois = JSON.parse(fs.readFileSync(fichierEnvois, "utf8"));
-    for (const tel of telephonesOtpTest) {
-      if (tel in envois) {
-        delete envois[tel];
-        supprimes += 1;
-      }
-    }
-    fs.writeFileSync(fichierEnvois, JSON.stringify(envois, null, 2), "utf8");
-  }
-  return telephonesOtpTest.length
-    ? `${telephonesOtpTest.length} numéro(s) traité(s), ${supprimes} entrée(s) supprimée(s)`
-    : "aucun numéro de test";
+  const r1 = await b.query(
+    "DELETE FROM otp_codes WHERE cle = ANY($1::text[])",
+    [telephonesOtpTest.map((t) => `login:${t}`)],
+  );
+  supprimes += r1.rowCount;
+  // Historique des envois (plafond 2 / 3 min) + numéros vérifiés.
+  const r2 = await b.query("DELETE FROM otp_envois WHERE telephone = ANY($1::text[])", [telephonesOtpTest]);
+  const r3 = await b.query("DELETE FROM telephones_verifies WHERE telephone = ANY($1::text[])", [telephonesOtpTest]);
+  supprimes += r2.rowCount + r3.rowCount;
+  return `${telephonesOtpTest.length} numéro(s) traité(s), ${supprimes} entrée(s) supprimée(s)`;
 });
+
+// Fermeture explicite de la connexion PostgreSQL : sans cela, le socket
+// ouvert maintient la boucle d'événements vivante et le script ne rend
+// jamais la main (CI qui « pend » sans raison apparente).
 
 /* ================================== BILAN ================================== */
 
@@ -763,6 +763,9 @@ console.log(
     (ignores.length ? ` (${ignores.length} ignorés)` : ""),
 );
 console.log("=".repeat(66));
+if (clientPg) {
+  try { await clientPg.end(); } catch {}
+}
 if (echecs.length) {
   console.log("\nÉchecs :");
   for (const e of echecs) console.log("  ✘ " + e.nom + " — " + e.detail);

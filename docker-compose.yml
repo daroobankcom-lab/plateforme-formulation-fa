@@ -1,4 +1,4 @@
-# Plateforme formulation FA — un seul service web, donnees persistantes.
+# Plateforme formulation FA — web + PostgreSQL, donnees persistantes.
 # Utilisation : copier .env.example vers .env , puis : docker compose up -d --build
 services:
   web:
@@ -9,8 +9,31 @@ services:
       - "3000:3000"
     env_file:
       - .env
+    environment:
+      # Connexion a la base du compose (mot de passe commun avec db ci-dessous).
+      DATABASE_URL: postgresql://zibology:${DB_PASSWORD:-dev-local-only}@db:5432/zibology
+    depends_on:
+      db:
+        condition: service_healthy
     volumes:
-      # Comptes, achats, messages, catalogue : persistes sur ton PC
+      # Catalogue (books/courses/...) lus au build + PDF des livres
       - ./data:/app/data
-      # Fichiers des livres (PDF/ePub) : persistes sur ton PC
       - ./content:/app/content
+  db:
+    image: postgres:17-alpine
+    container_name: formulation-fa-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: zibology
+      POSTGRES_USER: zibology
+      # En dev uniquement : valeur par defaut locale, sans risque.
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-dev-local-only}
+    volumes:
+      - pgdata-dev:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U zibology -d zibology"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+volumes:
+  pgdata-dev:

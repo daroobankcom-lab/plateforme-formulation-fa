@@ -196,12 +196,20 @@ try {
 
   /* ------------------------------------------------------------------ */
   console.log("\n[8] Persistance de la liste de révocation");
-  const fichierRevocation = path.join(temporaire, "data", "revoked.json");
+  // Depuis la migration PostgreSQL : la révocation vit en mémoire (Map) et,
+  // en production, est répliquée dans la table jetons_revoques de façon
+  // non bloquante. Sans DATABASE_URL (tests unitaires), seule la Map est
+  // observable — on vérifie donc sa rétention et l'idempotence.
   t(
-    "les jetons révoqués sont enregistrés sur disque",
-    fs.existsSync(fichierRevocation),
-    "data/revoked.json",
+    "un jeton révoqué reste refusé (liste conservée en mémoire)",
+    auth.verifierJeton(jeton) === null,
   );
+  let doubleRevocation = false;
+  try {
+    auth.revoquerJeton(jeton); // idempotent : ne doit pas lever
+    doubleRevocation = true;
+  } catch {}
+  t("révoquer deux fois le même jeton ne lève pas d'erreur", doubleRevocation);
 } finally {
   process.chdir(cwdInitial);
   fs.rmSync(temporaire, { recursive: true, force: true });

@@ -1,5 +1,9 @@
-// lib/users.ts — حساب‌های کاربری (data/users.json — هرگز روی گیت نمی‌رود)
-import { lireJson, modifierJson } from "./store";
+// lib/users.ts — حساب‌های کاربری (PostgreSQL — جدول comptes ; هرگز روی گیت نمی‌رود)
+//
+// مهاجرت 2026-11 : data/users.json → جدول comptes. ساختار شیء «Compte»
+// دست‌نخورده مانده (در ستون jsonb «doc») تا هیچ بخش دیگری از سیستم تغییر
+// نکند؛ ستون‌های email/telephone برای جستجوهای ایندکس‌دار بالاتر آمده‌اند.
+import { query, avecTransaction } from "./db";
 import { hacherMotDePasse, verifierMotDePasse } from "./auth";
 
 export type Compte = {
@@ -15,53 +19,62 @@ export type Compte = {
   emailContact?: string;
 };
 
-export function lireComptes(): Compte[] {
-  const l = lireJson<Compte[]>("users.json", []);
-  return Array.isArray(l) ? l : [];
+type LigneDoc = { doc: Compte };
+
+/** ردیف پرس‌وجو → شیء حساب (pg خودش jsonb را تجزیه می‌کند). */
+function enCompte(ligne: { doc: unknown }): Compte | null {
+  const c = ligne.doc;
+  return c && typeof c === "object" && typeof (c as Compte).email === "string"
+    ? (c as Compte)
+    : null;
 }
 
-export function trouverCompte(email: string): Compte | null {
+export async function lireComptes(): Promise<Compte[]> {
+  const lignes = await query<{ doc: unknown }>(
+    "SELECT doc FROM comptes ORDER BY doc->>'createdAt' ASC",
+  );
+  return lignes.map(enCompte).filter((c): c is Compte => c !== null);
+}
+
+export async function trouverCompte(email: string): Promise<Compte | null> {
   const cible = (email || "").trim().toLowerCase();
-  return lireComptes().find((u) => u.email === cible) || null;
+  if (!cible) return null;
+  const lignes = await query<{ doc: unknown }>("SELECT doc FROM comptes WHERE email = $1", [cible]);
+  return lignes.length ? enCompte(lignes[0]) : null;
 }
-
-const FICHIER = "users.json";
 
 /**
  * Crée un compte.
  *
  * Le rôle est TOUJOURS « student » : aucune valeur venant de l'appelant ne
- * peut élever les privilèges. La vérification « e-mail déjà pris » et
- * l'ajout sont faits dans la même opération atomique, sinon deux
- * inscriptions simultanées créaient deux comptes pour le même e-mail.
+ * peut élever les privilèges. L'unicité est garantie par la clé primaire
+ * (email) — l'INSERT ... ON CONFLICT DO NOTHING remplace le cycle
+ * « vérifier puis ajouter » d'autrefois : deux inscriptions simultanées ne
+ * peuvent plus créer deux comptes pour le même e-mail.
  */
-export function creerCompte(name: string, email: string, motDePasse: string): Compte {
+export async function creerCompte(name: string, email: string, motDePasse: string): Promise<Compte> {
   const cible = email.trim().toLowerCase();
-  let cree: Compte | null = null;
+  const compte: Compte = {
+    id: "usr_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
+    name: name.trim().slice(0, 120) || cible.split("@")[0],
+    email: cible,
+    password: hacherMotDePasse(motDePasse),
+    role: "student",
+    createdAt: new Date().toISOString(),
+  };
 
-  modifierJson<Compte[]>(FICHIER, [], (tous) => {
-    const existe = tous.some((u) => u.email === cible);
-    if (existe) {
-      // On ne crée rien ; l'appelant reçoit null doit gérer ce cas.
-      return tous;
-    }
-    cree = {
-      id: "usr_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
-      name: name.trim().slice(0, 120) || cible.split("@")[0],
-      email: cible,
-      password: hacherMotDePasse(motDePasse),
-      role: "student",
-      createdAt: new Date().toISOString(),
-    };
-    return [...tous, cree];
-  });
+  const lignes = await query<{ doc: unknown }>(
+    "INSERT INTO comptes (email, telephone, doc) VALUES ($1, NULL, $2) " +
+      "ON CONFLICT (email) DO NOTHING RETURNING doc",
+    [cible, compte],
+  );
 
-  if (!cree) throw new Error("Ce compte existe déjà.");
-  return cree;
+  if (!lignes.length) throw new Error("Ce compte existe déjà.");
+  return enCompte(lignes[0])!;
 }
 
-export function verifierCompte(email: string, motDePasse: string): Compte | null {
-  const compte = trouverCompte(email);
+export async function verifierCompte(email: string, motDePasse: string): Promise<Compte | null> {
+  const compte = await trouverCompte(email);
   if (!compte) return null;
   return verifierMotDePasse(motDePasse, compte.password) ? compte : null;
 }
@@ -88,9 +101,13 @@ export function emailPourTelephone(telephone: string): string {
 }
 
 /** حسابِ متصل به یک شمارهٔ موبایل (ایمیل داخلی یا فیلد telephone). */
-export function trouverCompteParTelephone(telephone: string): Compte | null {
+export async function trouverCompteParTelephone(telephone: string): Promise<Compte | null> {
   const email = emailPourTelephone(telephone);
-  return lireComptes().find((u) => u.telephone === telephone || u.email === email) || null;
+  const lignes = await query<{ doc: unknown }>(
+    "SELECT doc FROM comptes WHERE email = $1 OR telephone = $2 LIMIT 1",
+    [email, telephone],
+  );
+  return lignes.length ? enCompte(lignes[0]) : null;
 }
 
 /**
@@ -98,32 +115,35 @@ export function trouverCompteParTelephone(telephone: string): Compte | null {
  *
  * نام اختیاری است (شرط ثبت‌نام نیست) و بار بعدی هم قابل تکمیل است.
  * رمز عبوری تنظیم نمی‌شود: ورود به این حساب‌ها فقط با کد یک‌بارمصرف ممکن است
- * (verifierMotDePasse هش خالی را رد می‌کند). ساخت حساب اتمی است تا دو
- * درخواست هم‌زمان دو حساب نسازند.
+ * (verifierMotDePasse هش خالی را رد می‌کند). کل چرخه در یک تراکنش با
+ * SELECT ... FOR UPDATE انجام می‌شود تا دو درخواست هم‌زمان روی هم نیفتند.
  */
-export function connecterOuCreerParTelephone(
+export async function connecterOuCreerParTelephone(
   telephone: string,
   nom?: string,
   emailContact?: string,
-): { compte: Compte; nouveau: boolean } {
+): Promise<{ compte: Compte; nouveau: boolean }> {
   const email = emailPourTelephone(telephone);
   const nomPropre = (nom || "").trim().slice(0, 120);
   const emailPropre = (emailContact || "").trim().slice(0, 120);
-  let resultat: { compte: Compte; nouveau: boolean } | null = null;
 
-  modifierJson<Compte[]>(FICHIER, [], (tous) => {
-    const i = tous.findIndex((u) => u.email === email);
-    if (i >= 0) {
-      const u = tous[i];
+  return avecTransaction(async (client) => {
+    const r = await client.query("SELECT doc FROM comptes WHERE email = $1 FOR UPDATE", [email]);
+    if (r.rows.length) {
+      const u = r.rows[0].doc as Compte;
       u.telephone = telephone;
       // نام فقط اگر قبلاً نداشته باشد پر می‌شود (تکمیل تدریجی پروفایل).
       if (nomPropre && !u.name) u.name = nomPropre;
       // ایمیل تماس اختیاری: هر بار که کاربر وارد کند به‌روز می‌شود.
       if (emailPropre) u.emailContact = emailPropre;
-      tous[i] = u;
-      resultat = { compte: u, nouveau: false };
-      return tous;
+      await client.query("UPDATE comptes SET telephone = $2, doc = $3 WHERE email = $1", [
+        email,
+        telephone,
+        u,
+      ]);
+      return { compte: u, nouveau: false };
     }
+
     const nouveauCompte: Compte = {
       id: "usr_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
       name: nomPropre,
@@ -134,10 +154,11 @@ export function connecterOuCreerParTelephone(
       telephone,
       ...(emailPropre ? { emailContact: emailPropre } : {}),
     };
-    resultat = { compte: nouveauCompte, nouveau: true };
-    return [...tous, nouveauCompte];
+    await client.query(
+      "INSERT INTO comptes (email, telephone, doc) VALUES ($1, $2, $3) " +
+        "ON CONFLICT (email) DO UPDATE SET telephone = $2, doc = $3 RETURNING doc",
+      [email, telephone, nouveauCompte],
+    );
+    return { compte: nouveauCompte, nouveau: true };
   });
-
-  if (!resultat) throw new Error("خطا در ایجاد حساب کاربری.");
-  return resultat;
 }

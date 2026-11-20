@@ -10,8 +10,8 @@ export const dynamic = "force-dynamic";
    منبع رایگان) اینجا ثبت می‌شود: منبع، تاریخ‌ها و تعداد تأییدها. */
 export default async function AdminPhonesPage() {
   await exigerAdminPage();
-  const telephones = lireTelephonesVerifies();
-  const stats = statistiquesTelephones();
+  const telephones = await lireTelephonesVerifies();
+  const stats = await statistiquesTelephones();
   const demandes = lireDemandes();
 
   return (

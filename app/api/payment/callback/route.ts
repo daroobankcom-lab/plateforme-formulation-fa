@@ -46,7 +46,7 @@ export async function GET(req: NextRequest) {
     );
   }
 
-  const order = lireOrder(verification.orderRef);
+  const order = await lireOrder(verification.orderRef);
   if (!order) {
     return NextResponse.redirect(new URL("/checkout/failure?error=Commande+introuvable", req.url));
   }
@@ -64,16 +64,16 @@ export async function GET(req: NextRequest) {
   }
 
   // Marquer comme payé
-  marquerPaye(order.ref, verification.paymentRef ? "gateway" : undefined, verification.paymentRef);
+  await marquerPaye(order.ref, verification.paymentRef ? "gateway" : undefined, verification.paymentRef);
 
   // Enregistrer les achats
   for (const line of order.lines) {
-    enregistrerAchat(order.email, line.type, line.slug);
+    await enregistrerAchat(order.email, line.type, line.slug);
   }
 
   // Vider le panier
   const cartId = req.cookies.get("cart_id")?.value;
-  if (cartId) clearCart(cartId);
+  if (cartId) await clearCart(cartId);
 
   // Rediriger vers la page de succès
   return NextResponse.redirect(new URL(`/checkout/success/${order.ref}`, req.url));

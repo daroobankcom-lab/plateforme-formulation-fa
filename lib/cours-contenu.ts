@@ -1,5 +1,5 @@
 import type { Cours } from "./catalog";
-import contenu from "@/data/cours-contenu.json";
+import contenu from "../data/cours-contenu.json";
 
 /**
  * Contenu détaillé d'une fiche de cours.

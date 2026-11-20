@@ -167,6 +167,10 @@ const nextConfig: NextConfig = {
   output: process.env.DOCKER_BUILD === "1" ? "standalone" : undefined,
   images: { unoptimized: true },
 
+  // درایور PostgreSQL نباید باندل شود — در زمان اجرا از node_modules بار
+  // می‌شود (مهاجرت 2026-11 : lib/db.ts).
+  serverExternalPackages: ["pg"],
+
   // Ne pas annoncer la technologie utilisée.
   poweredByHeader: false,
 

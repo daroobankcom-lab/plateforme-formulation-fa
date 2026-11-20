@@ -1,14 +1,14 @@
-// lib/orders.ts — مدیریت سفارشات
+// lib/orders.ts — مدیریت سفارشات (PostgreSQL — جدول commandes + compteurs)
 //
-// Audit 2026-10 :
-//  • écritures ATOMIQUES via `modifierJson` (plus de fichier tronqué) ;
-//  • références de commande non devinables : avant, `ORD-2026-00001`…,
-//    `ORD-2026-00002`… permettaient d'énumérer les commandes d'un simple
-//    coup de boucle. Un suffixe aléatoire est ajouté ;
-//  • le compteur est dérivé du plus grand numéro existant : supprimer une
-//    commande ne peut plus produire deux références identiques.
+// مهاجرت 2026-11 : data/orders.json → جدول commandes. بهبودهای audit 2026-10
+// حفظ شده‌اند :
+//  • نوشتن اتمیک — حالا با تراکنش واقعی ACID (به‌جای قفل فایل) ;
+//  • مرجع سفارش غیرقابل حدس : پسوند تصادفی حفظ شده است ;
+//  • شمارهٔ ترتیبی از جدول «compteurs» با افزایش اتمیک می‌آید — دیگر
+//    «بیشینهٔ موجود + ۱» اسکن نمی‌شود و دو درخواست هم‌زمان هرگز شمارهٔ
+//    یکسان نمی‌گیرند.
 import crypto from "node:crypto";
-import { lireJson, modifierJson } from "./store";
+import { query, avecTransaction } from "./db";
 import type { CartLine, TypeProduit } from "./cart";
 
 export type OrderLine = {
@@ -33,49 +33,50 @@ export type Order = {
   paidAt?: string;
 };
 
-const FICHIER = "orders.json";
+type LigneDoc = { doc: Order };
 
-function lireOrders(): Order[] {
-  return lireJson<Order[]>(FICHIER, []);
+function enOrder(ligne: { doc: unknown }): Order | null {
+  const o = ligne.doc;
+  return o && typeof o === "object" && typeof (o as Order).ref === "string" ? (o as Order) : null;
 }
 
-export function lireOrder(ref: string): Order | null {
-  return lireOrders().find((o) => o.ref === ref) || null;
+async function lireOrders(): Promise<Order[]> {
+  const lignes = await query<{ doc: unknown }>("SELECT doc FROM commandes");
+  return lignes.map(enOrder).filter((o): o is Order => o !== null);
 }
 
-export function ordersDe(email: string): Order[] {
+export async function lireOrder(ref: string): Promise<Order | null> {
+  const lignes = await query<{ doc: unknown }>("SELECT doc FROM commandes WHERE ref = $1", [ref]);
+  return lignes.length ? enOrder(lignes[0]) : null;
+}
+
+export async function ordersDe(email: string): Promise<Order[]> {
   const cible = (email || "").trim().toLowerCase();
-  return lireOrders()
-    .filter((o) => o.email === cible)
-    .sort((a, b) => (a.createdAt < b.createdAt ? 1 : -1));
+  const lignes = await query<{ doc: unknown }>(
+    "SELECT doc FROM commandes WHERE email = $1 ORDER BY doc->>'createdAt' DESC",
+    [cible],
+  );
+  return lignes.map(enOrder).filter((o): o is Order => o !== null);
 }
 
-/** Prochain numéro de commande, dérivé du plus grand déjà utilisé. */
-function prochainNumero(liste: Order[], annee: number): number {
-  const prefixe = `ORD-${annee}-`;
-  let max = 0;
-  for (const o of liste) {
-    const m = /^ORD-(\d{4})-(\d+)/.exec(o.ref || "");
-    if (!m) continue;
-    if (Number(m[1]) !== annee) continue;
-    const n = Number(m[2]);
-    if (Number.isFinite(n) && n > max) max = n;
-  }
-  return max + 1;
-}
-
-export function creerOrder(email: string, lines: CartLine[], total: number): Order {
+export async function creerOrder(email: string, lines: CartLine[], total: number): Promise<Order> {
   const annee = new Date().getFullYear();
-  let order: Order | null = null;
 
-  modifierJson<Order[]>(FICHIER, [], (liste) => {
-    const numero = prochainNumero(liste, annee);
-    // Suffixe aléatoire : la référence n'est plus énumérable.
+  return avecTransaction(async (client) => {
+    // شمارهٔ ترتیبی سال — افزایش اتمیک (به‌جای اسکن بیشینه).
+    const compteur = await client.query(
+      "INSERT INTO compteurs (annee, numero) VALUES ($1, 1) " +
+        "ON CONFLICT (annee) DO UPDATE SET numero = compteurs.numero + 1 RETURNING numero",
+      [annee],
+    );
+    const numero = Number(compteur.rows[0].numero);
+    // Suffixe aléatoire : la référence n'est pas énumérable.
     const ref = `ORD-${annee}-${String(numero).padStart(5, "0")}-${crypto
       .randomBytes(2)
       .toString("hex")
       .toUpperCase()}`;
-    order = {
+
+    const order: Order = {
       id: "ord_" + crypto.randomBytes(16).toString("hex"),
       ref,
       email: email.trim().toLowerCase(),
@@ -91,34 +92,36 @@ export function creerOrder(email: string, lines: CartLine[], total: number): Ord
       statut: "en_attente",
       createdAt: new Date().toISOString(),
     };
-    liste.push(order);
-    return liste;
+    await client.query("INSERT INTO commandes (ref, email, doc) VALUES ($1, $2, $3)", [
+      order.ref,
+      order.email,
+      order,
+    ]);
+    return order;
   });
-
-  if (!order) throw new Error("Impossible de créer la commande");
-  return order;
 }
 
-export function marquerPaye(ref: string, provider?: string, paymentRef?: string): Order | null {
-  let maj: Order | null = null;
-
-  modifierJson<Order[]>(FICHIER, [], (liste) => {
-    const order = liste.find((o) => o.ref === ref);
-    if (!order) return liste;
+export async function marquerPaye(
+  ref: string,
+  provider?: string,
+  paymentRef?: string,
+): Promise<Order | null> {
+  return avecTransaction(async (client) => {
+    const r = await client.query("SELECT doc FROM commandes WHERE ref = $1 FOR UPDATE", [ref]);
+    if (!r.rows.length) return null;
+    const order = r.rows[0].doc as Order;
     // Idempotent : rejouer un callback de passerelle ne duplique rien.
     order.statut = "paye";
     order.paidAt = order.paidAt || new Date().toISOString();
     if (provider) order.paymentProvider = provider;
     if (paymentRef) order.paymentRef = paymentRef;
-    maj = order;
-    return liste;
+    await client.query("UPDATE commandes SET doc = $2 WHERE ref = $1", [ref, order]);
+    return order;
   });
-
-  return maj;
 }
 
-export function statistiquesOrders() {
-  const payes = lireOrders().filter((o) => o.statut === "paye");
+export async function statistiquesOrders() {
+  const payes = (await lireOrders()).filter((o) => o.statut === "paye");
   return {
     nombre: payes.length,
     ca: payes.reduce((s, o) => s + (o.total || 0), 0),
@@ -134,6 +137,7 @@ export function statistiquesOrders() {
 }
 
 /** Exporté pour les tests : nombre de commandes enregistrées. */
-export function _nombreOrders(): number {
-  return lireOrders().length;
+export async function _nombreOrders(): Promise<number> {
+  const lignes = await query<{ n: string }>("SELECT COUNT(*)::text AS n FROM commandes");
+  return Number(lignes[0]?.n || 0);
 }
