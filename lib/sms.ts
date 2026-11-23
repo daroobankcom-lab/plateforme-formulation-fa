@@ -6,7 +6,7 @@
 //
 // ۱) وب‌سرویس خدماتی الگو (پترن) — مسیر توصیه‌شده:
 //    اگر MELLI_PATTERN_ID (کد الگوی تأییدشدهٔ کد تأیید در پنل) تنظیم شده
-//    باشد، کد با متد BaseService از «خط خدماتی اشتراکی سامانه» ارسال
+//    باشد، کد با متد BaseServiceNumber از «خط خدماتی اشتراکی سامانه» ارسال
 //    می‌شود. چرا مهم است؟ خطوط تبلیغاتی (مثل 500040…) سه محدودیت دارند:
 //    شماره‌های مسدودکردهٔ پیامک تبلیغاتی (بلک‌لیست مخابرات) پیامک را
 //    نمی‌گیرند، لینک نمی‌فرستند و فقط در بازهٔ ۸ صبح تا ۱۰ شب ارسال
@@ -238,7 +238,7 @@ const MARQUE_SMS = "زیبولوژی";
 /**
  * ارسال کد تأیید با پیامک — دو مسیر (به‌ترتیب اولویت) :
  *
- * ۱) الگو (MELLI_PATTERN_ID تنظیم شده) : متد BaseService از خط خدماتی
+ * ۱) الگو (MELLI_PATTERN_ID تنظیم شده) : متد BaseServiceNumber از خط خدماتی
  *    اشتراکی سامانه — متن، الگوی پیش‌تأییدشدهٔ پنل است و «text» فقط مقدار
  *    متغیر {0} (خودِ کد) است. عبور از بلک‌لیست و محدودیت بازهٔ ۸-۲۲ خط
  *    تبلیغاتی (توصیهٔ رسمی پشتیبانی ملی پیامک). MELLI_FROM لازم نیست.
@@ -271,7 +271,7 @@ export async function envoyerOtpSms(
 
   // مسیر ۱ — وب‌سرویس خدماتی الگو (خط خدماتی اشتراکی).
   if (pattern) {
-    const r = await restEnvoi("BaseService", { username, password, to, bodyId: pattern, text: code });
+    const r = await restEnvoi("BaseServiceNumber", { username, password, to, bodyId: pattern, text: code });
     if (r.recId) return { ok: true, via: "pattern", recId: r.recId };
     return { ok: false, via: "pattern", erreur: messageErreur(r.codeErreur) };
   }
