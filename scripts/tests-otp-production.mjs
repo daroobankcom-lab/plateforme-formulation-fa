@@ -152,7 +152,7 @@ delete process.env.MELLI_FROM; /* با الگو، خط اختصاصی لازم �
   const r = await sms.envoyerOtpSms("09120000003", "54321");
   global.fetch = vraiFetch;
   const corps = new URLSearchParams(appels[0]?.corps || "");
-  t("endpoint الگو (BaseService) فراخوانی می‌شود", appels[0]?.url === "https://rest.payamak-panel.com/api/SendSMS/BaseService");
+  t("endpoint الگو (BaseServiceNumber) فراخوانی می‌شود", appels[0]?.url === "https://rest.payamak-panel.com/api/SendSMS/BaseServiceNumber");
   t("bodyId = کد الگو", corps.get("bodyId") === "123456");
   t("text = خودِ کد (متغیر {0})", corps.get("text") === "54321");
   t("to = شمارهٔ گیرنده", corps.get("to") === "09120000003");

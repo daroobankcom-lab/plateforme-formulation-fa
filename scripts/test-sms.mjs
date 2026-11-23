@@ -159,8 +159,8 @@ async function commandePattern(to) {
   }
   if (!to) { console.error("❌ شمارهٔ موبایل را مشخص کنید: pattern 09123456789"); process.exit(1); }
   const code = crypto.randomInt(10000, 100000).toString();
-  console.log(`• ارسال کد آزمایشی ${code} با الگو ${PATTERN} به ${to} — از خط خدماتی اشتراکی (BaseService) …`);
-  const valeur = await restEnvoi("BaseService", { username: USERNAME, password: PASSWORD, to, bodyId: PATTERN, text: code });
+  console.log(`• ارسال کد آزمایشی ${code} با الگو ${PATTERN} به ${to} — از خط خدماتی اشتراکی (BaseServiceNumber) …`);
+  const valeur = await restEnvoi("BaseServiceNumber", { username: USERNAME, password: PASSWORD, to, bodyId: PATTERN, text: code });
   console.log(expliquer(valeur));
 }
 
