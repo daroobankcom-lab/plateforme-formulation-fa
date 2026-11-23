@@ -48,6 +48,7 @@ if (!process.env.DATABASE_URL) {
 /* ---------- کامپایل TypeScript همان لحظه (الگوی tests-auth.mjs) ---------- */
 console.log("[0] Compilation de lib/otp.ts + lib/db.ts + lib/sms.ts");
 let otp;
+let sms;
 try {
   execFileSync(
     process.execPath,
@@ -65,6 +66,7 @@ try {
     { stdio: "pipe" },
   );
   otp = require(path.join(temporaire, "otp.js"));
+  sms = require(path.join(temporaire, "sms.js"));
 } catch (e) {
   console.error("  ✘ compilation impossible :", e.stdout?.toString() || e.message);
   process.exit(1);
@@ -77,8 +79,15 @@ try {
   const { Client } = require(path.join(racine, "node_modules", "pg"));
   const c = new Client({ connectionString: process.env.DATABASE_URL });
   await c.connect();
-  await c.query("DELETE FROM otp_codes");
-  await c.query("DELETE FROM otp_envois");
+  /* در پایگاه تازه جداول هنوز ساخته نشده‌اند — نخستین demanderCode آنها را
+     می‌سازد؛ پاک‌سازیِ قبل از آن نباید تست را بشکند. */
+  for (const sql of ["DELETE FROM otp_codes", "DELETE FROM otp_envois"]) {
+    try {
+      await c.query(sql);
+    } catch {
+      /* جدول وجود ندارد — نادیده بگیر */
+    }
+  }
   await c.end();
 }
 
@@ -124,6 +133,61 @@ process.env.SMS_MODE = "dev";
 {
   const r = await otp.demanderCode("12345", "login");
   t("رد با ۴۰۰", r.ok === false && r.statut === 400);
+}
+
+/* ---------- ۵) وب‌سرویس الگو (پترن) — فراخوانی درست، بدون شبکه ---------- */
+console.log("[5] ارسال با الگو (MELLI_PATTERN_ID) — fetch قلابی، بدون شبکه");
+process.env.SMS_MODE = "live";
+process.env.MELLI_USERNAME = "utilisateur-test";
+process.env.MELLI_PASSWORD = "passe-test";
+process.env.MELLI_PATTERN_ID = "123456";
+delete process.env.MELLI_FROM; /* با الگو، خط اختصاصی لازم نیست */
+{
+  const appels = [];
+  const vraiFetch = global.fetch;
+  global.fetch = async (url, options = {}) => {
+    appels.push({ url, corps: options.body });
+    return { ok: true, text: async () => JSON.stringify({ Value: 1234567890123, StrRetStatus: "Ok" }) };
+  };
+  const r = await sms.envoyerOtpSms("09120000003", "54321");
+  global.fetch = vraiFetch;
+  const corps = new URLSearchParams(appels[0]?.corps || "");
+  t("endpoint الگو (BaseService) فراخوانی می‌شود", appels[0]?.url === "https://rest.payamak-panel.com/api/SendSMS/BaseService");
+  t("bodyId = کد الگو", corps.get("bodyId") === "123456");
+  t("text = خودِ کد (متغیر {0})", corps.get("text") === "54321");
+  t("to = شمارهٔ گیرنده", corps.get("to") === "09120000003");
+  t("با الگو، خط اختصاصی ارسال نمی‌شود (from غایب)", !corps.get("from"));
+  t("موفق با via=pattern و recId", r.ok === true && r.via === "pattern" && Boolean(r.recId));
+}
+
+/* ---------- ۶) خطای الگو (مثلاً -4: هنوز تأیید نشده) → پیام فارسی ---------- */
+console.log("[6] خطای الگو (کد -4)");
+{
+  const vraiFetch = global.fetch;
+  global.fetch = async () => ({ ok: true, text: async () => JSON.stringify({ Value: -4, StrRetStatus: "Error" }) });
+  const r = await sms.envoyerOtpSms("09120000004", "11111");
+  global.fetch = vraiFetch;
+  t("رد با پیام فارسی دربارهٔ الگو", r.ok === false && (r.erreur || "").includes("الگو"));
+}
+
+/* ---------- ۷) بدون الگو → همان مسیر متنی قبلی (SendSMS) ---------- */
+console.log("[7] بدون الگو — مسیر متنی قبلی دست‌نخورده");
+delete process.env.MELLI_PATTERN_ID;
+process.env.MELLI_FROM = "50004001280301";
+{
+  const appels = [];
+  const vraiFetch = global.fetch;
+  global.fetch = async (url, options = {}) => {
+    appels.push({ url, corps: options.body });
+    return { ok: true, text: async () => JSON.stringify({ Value: 999999999999, StrRetStatus: "Ok" }) };
+  };
+  const r = await sms.envoyerOtpSms("09120000005", "13579", "کد ورود");
+  global.fetch = vraiFetch;
+  const corps = new URLSearchParams(appels[0]?.corps || "");
+  t("SendSMS از خط اختصاصی فراخوانی می‌شود", appels[0]?.url === "https://rest.payamak-panel.com/api/SendSMS/SendSMS");
+  t("from = خط فرستنده", corps.get("from") === "50004001280301");
+  t("متن برند دو-خطی با کد", (corps.get("text") || "").includes("کد ورود : 13579"));
+  t("via=texte", r.via === "texte" && r.ok === true);
 }
 
 /* بستن استخر اتصال — بدون این، فرایند تست خارج نمی‌شود (الگوی tests-securite). */
