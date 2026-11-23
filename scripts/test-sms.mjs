@@ -147,6 +147,23 @@ async function commandeSend(to) {
   console.log(expliquer(valeur));
 }
 
+/* وب‌سرویس خدماتی الگو (پترن) — مسیر توصیه‌شده برای کد تأیید:
+   ارسال از خط خدماتی اشتراکی؛ عبور از بلک‌لیست و محدودیت ۸صبح-۱۰شبِ
+   خطوط تبلیغاتی. MELLI_PATTERN_ID = کد الگوی تأییدشدهٔ پنل. */
+async function commandePattern(to) {
+  verifierIdentifiants();
+  const PATTERN = (process.env.MELLI_PATTERN_ID || "").trim();
+  if (!PATTERN) {
+    console.error("❌ MELLI_PATTERN_ID تنظیم نشده است — کد الگوی «کد تأیید» تأییدشده را از پنل (ابزار ویژه ← وب‌سرویس خدماتی) بردارید و در .env بگذارید.");
+    process.exit(1);
+  }
+  if (!to) { console.error("❌ شمارهٔ موبایل را مشخص کنید: pattern 09123456789"); process.exit(1); }
+  const code = crypto.randomInt(10000, 100000).toString();
+  console.log(`• ارسال کد آزمایشی ${code} با الگو ${PATTERN} به ${to} — از خط خدماتی اشتراکی (BaseService) …`);
+  const valeur = await restEnvoi("BaseService", { username: USERNAME, password: PASSWORD, to, bodyId: PATTERN, text: code });
+  console.log(expliquer(valeur));
+}
+
 async function commandeContact(to, groupId, nom) {
   verifierIdentifiants();
   if (!groupId) { console.error("❌ شناسهٔ گروه دفترچه تلفن را مشخص کنید: contact 09123456799 <groupId> \"نام\""); process.exit(1); }
@@ -184,12 +201,14 @@ const [cmd, ...args] = process.argv.slice(2);
 try {
   if (cmd === "credit") await commandeCredit();
   else if (cmd === "send") await commandeSend(args[0]);
+  else if (cmd === "pattern") await commandePattern(args[0]);
   else if (cmd === "contact") await commandeContact(args[0], args[1], args[2]);
   else if (cmd === "groups") await commandeGroups(args[0]);
   else {
-    console.log("استفاده: node scripts/test-sms.mjs <credit|send|contact|groups> [آرگومان‌ها]");
+    console.log("استفاده: node scripts/test-sms.mjs <credit|send|pattern|contact|groups> [آرگومان‌ها]");
     console.log("  credit                — اعتبار باقی‌ماندهٔ پنل");
-    console.log("  send <موبایل>         — ارسال آزمایشی با متن ثابت برند (SendSMS)");
+    console.log("  send <موبایل>         — ارسال آزمایشی با متن ثابت برند (SendSMS از خط اختصاصی)");
+    console.log("  pattern <موبایل>      — ارسال آزمایشی با وب‌سرویس الگو (خط خدماتی اشتراکی — توصیه‌شده)");
     console.log('  contact <موبایل> <groupId> ["نام"] — افزودن به دفترچه تلفن');
     console.log('  groups ["نام گروه"]   — ساخت گروه در دفترچه تلفن');
   }

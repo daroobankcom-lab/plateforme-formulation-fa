@@ -2,13 +2,25 @@
 //
 // بدون هیچ وابستگی خارجی : فقط fetch بومی Node (≥ 18) — مطابق فلسفهٔ پروژه.
 //
-// ارسال کد تأیید (OTP) : متن ثابت برند، دقیقاً به این شکل (دو خط) :
-//   زیبولوژی
-//   کد ورود : 12345
-// پیامک از خط اختصاصی (MELLI_FROM) با متد SendSMS ارسال می‌شود تا متن و
-// قالب پیام همیشه همین باشد. کد در انتهای پیام می‌آید تا گوشی‌ها
-// (iOS/Android) بتوانند آن را به‌طور خودکار تشخیص دهند و بالای صفحه‌کلید
-// پیشنهاد دهند (قابلیت one-time-code با ویژگی autocomplete مرورگر).
+// ارسال کد تأیید (OTP) — دو مسیر:
+//
+// ۱) وب‌سرویس خدماتی الگو (پترن) — مسیر توصیه‌شده:
+//    اگر MELLI_PATTERN_ID (کد الگوی تأییدشدهٔ کد تأیید در پنل) تنظیم شده
+//    باشد، کد با متد BaseService از «خط خدماتی اشتراکی سامانه» ارسال
+//    می‌شود. چرا مهم است؟ خطوط تبلیغاتی (مثل 500040…) سه محدودیت دارند:
+//    شماره‌های مسدودکردهٔ پیامک تبلیغاتی (بلک‌لیست مخابرات) پیامک را
+//    نمی‌گیرند، لینک نمی‌فرستند و فقط در بازهٔ ۸ صبح تا ۱۰ شب ارسال
+//    می‌کنند — کدهای شب در پنل «سبز» دیده می‌شوند ولی به گوشی نمی‌رسند.
+//    الگوی خدماتی این سه محدودیت را دور می‌زند (پیام ضروری/خدماتی است).
+//    متن پیامک، همان الگوی پیش‌تأییدشدهٔ پنل است — فقط مقدار متغیر {0}
+//    (خودِ کد) ارسال می‌شود؛ MELLI_FROM در این مسیر لازم نیست.
+//
+// ۲) خط اختصاصی متنی (متد SendSMS) — وقتی الگو تنظیم نشده باشد:
+//    متن ثابت برند، دقیقاً به این شکل (دو خط) :
+//      زیبولوژی
+//      کد ورود : 12345
+//    از خط MELLI_FROM ارسال می‌شود. کد در انتهای پیام می‌آید تا گوشی‌ها
+//    (iOS/Android) بتوانند آن را تشخیص دهند (autocomplete one-time-code).
 //
 // دفترچه تلفن (Contacts.asmx با SOAP) : AddGroup / AddContact /
 // CheckMobileExistInContact. پاکت SOAP دستی ساخته می‌شود — باز هم بدون وابستگی.
@@ -31,6 +43,8 @@ type Identifiants = {
   username: string;
   password: string;
   from: string;
+  /** کد الگوی (پترن) تأییدشدهٔ «کد تأیید» در پنل — مسیر خط خدماتی اشتراکی. */
+  pattern: string;
   groupeLogin: string;
   groupeLeads: string;
 };
@@ -41,6 +55,7 @@ function identifiants(): Identifiants {
     username: (process.env.MELLI_USERNAME || "").trim(),
     password: (process.env.MELLI_PASSWORD || "").trim(),
     from: (process.env.MELLI_FROM || "").trim(),
+    pattern: (process.env.MELLI_PATTERN_ID || "").trim(),
     groupeLogin: (process.env.MELLI_GROUP_LOGIN || "").trim(),
     groupeLeads: (process.env.MELLI_GROUP_LEADS || "").trim(),
   };
@@ -212,24 +227,28 @@ async function soap(url: string, action: string, params: Record<string, string>)
 export type ResultatEnvoi = {
   ok: boolean;
   /** کدام مسیر ارسال استفاده شد. */
-  via: "texte" | "dev";
+  via: "texte" | "pattern" | "dev";
   recId?: string;
   erreur?: string;
 };
 
-/**برند ثابت پیامک کد تأیید — خط اول پیام. */
+/**برند ثابت پیامک کد تأیید — خط اول پیام (مسیر متنی). */
 const MARQUE_SMS = "زیبولوژی";
 
 /**
- * ارسال کد تأیید با پیامک — متن ثابت برند، دو خط :
- *   زیبولوژی
- *   کد ورود : 12345
+ * ارسال کد تأیید با پیامک — دو مسیر (به‌ترتیب اولویت) :
  *
- * متن از خط اختصاصی (MELLI_FROM) با متد SendSMS ارسال می‌شود تا قالب پیام
- * همیشه دقیقاً همین باشد. برچسب («کد ورود» برای ورود/ثبت‌نام، «کد تأیید»
- * برای سایر مقصدها) از هستهٔ OTP تعیین می‌شود. کد در انتهای پیام است تا
- * قابلیت تشخیص خودکار کد در گوشی‌ها (iOS/Android) کار کند. در حالت dev
- * هیچ درخواستی ارسال نمی‌شود.
+ * ۱) الگو (MELLI_PATTERN_ID تنظیم شده) : متد BaseService از خط خدماتی
+ *    اشتراکی سامانه — متن، الگوی پیش‌تأییدشدهٔ پنل است و «text» فقط مقدار
+ *    متغیر {0} (خودِ کد) است. عبور از بلک‌لیست و محدودیت بازهٔ ۸-۲۲ خط
+ *    تبلیغاتی (توصیهٔ رسمی پشتیبانی ملی پیامک). MELLI_FROM لازم نیست.
+ *
+ * ۲) خط اختصاصی (MELLI_FROM) : متد SendSMS با متن ثابت برند، دو خط —
+ *    «زیبولوژی / کد ورود : 12345». کد در انتهای پیام است تا گوشی‌ها
+ *    بتوانند آن را خودکار تشخیص دهند.
+ *
+ * برچسب (libelle) فقط در مسیر متنی به کار می‌رود؛ در مسیر الگو، متن از
+ * پنل می‌آید. در حالت dev هیچ درخواستی ارسال نمی‌شود.
  */
 export async function envoyerOtpSms(
   to: string,
@@ -245,10 +264,19 @@ export async function envoyerOtpSms(
     return { ok: true, via: "dev" };
   }
 
-  const { username, password, from } = identifiants();
+  const { username, password, from, pattern } = identifiants();
   if (!username || !password) {
     return { ok: false, via: "texte", erreur: "پیکربندی پیامک ناقص است (MELLI_USERNAME / MELLI_PASSWORD)." };
   }
+
+  // مسیر ۱ — وب‌سرویس خدماتی الگو (خط خدماتی اشتراکی).
+  if (pattern) {
+    const r = await restEnvoi("BaseService", { username, password, to, bodyId: pattern, text: code });
+    if (r.recId) return { ok: true, via: "pattern", recId: r.recId };
+    return { ok: false, via: "pattern", erreur: messageErreur(r.codeErreur) };
+  }
+
+  // مسیر ۲ — خط اختصاصی متنی.
   if (!from) {
     return { ok: false, via: "texte", erreur: "شمارهٔ خط فرستنده تنظیم نشده است (MELLI_FROM)." };
   }
