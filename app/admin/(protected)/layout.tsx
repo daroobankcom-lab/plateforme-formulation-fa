@@ -21,6 +21,7 @@ const SECTIONS = [
   { href: "/admin/messages", label: "پیام‌های تماس" },
   { href: "/admin/users", label: "کاربران" },
   { href: "/admin/phones", label: "شماره‌های موبایل" },
+  { href: "/admin/encyclopedie", label: "دانشنامۀ تخصصی" },
 ];
 
 /* Refonte v2 : la logique d'authentification (cookie + verifierJetonAdmin +

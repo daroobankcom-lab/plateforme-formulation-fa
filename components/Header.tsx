@@ -24,6 +24,7 @@ const LIENS = [
   { href: "/in-person-cosmetic-formulation-workshops", label: "حضوری" },
   { href: "/online-cosmetic-formulation-courses", label: "آنلاین" },
   { href: "/books", label: "کتاب‌ها" },
+  { href: "/knowledge-base", label: "دانشنامه" },
   { href: "/blog", label: "وبلاگ" },
   { href: "/about", label: "درباره ما" },
   { href: "/contact", label: "تماس" },

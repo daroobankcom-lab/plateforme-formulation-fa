@@ -1,6 +1,14 @@
 import type { MetadataRoute } from "next";
 import { lireCours, lireLivresPublies, lireArticlesResumes, urlSlugCours, urlSlugLivre } from "@/lib/catalog";
 import { BASE_FORMATIONS_EN_LIGNE, FORMATIONS_EN_LIGNE } from "@/lib/formations-en-ligne";
+import {
+  BASE_DANESHNAMEH,
+  BASE_FORMULATIONS_KGB,
+  BASE_INGREDIENTS_KGB,
+  lireCategoriesFormulations,
+  lireFormulations,
+  lireIngredients,
+} from "@/lib/encyclopedie";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://zibology.ir";
 
@@ -59,5 +67,38 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...statiques, ...cours, ...livres, ...articles, ...formations];
+  // دانشنامۀ تخصصی : هاب + کتابخانۀ فرمولاسیون (دسته‌ها و صفحات) + دایرة‌المعارف
+  // مواد اولیه. تاریخ «آخرین بازبینی» هر صفحه از خود منبع می‌آید — نه تاریخ امروز.
+  const daneshnameh: MetadataRoute.Sitemap = [
+    { url: `${SITE_URL}${BASE_DANESHNAMEH}`, lastModified: auj, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}${BASE_FORMULATIONS_KGB}`, lastModified: auj, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}${BASE_INGREDIENTS_KGB}`, lastModified: auj, changeFrequency: "weekly", priority: 0.8 },
+  ];
+
+  const categoriesKgb: MetadataRoute.Sitemap = lireCategoriesFormulations().map((c) => ({
+    url: `${SITE_URL}${BASE_FORMULATIONS_KGB}/${c.slug}`,
+    lastModified: auj,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
+
+  const formulationsKgb: MetadataRoute.Sitemap = lireFormulations()
+    .filter((f) => f.publie)
+    .map((f) => ({
+      url: `${SITE_URL}${BASE_FORMULATIONS_KGB}/${f.categorie}/${f.slug}`,
+      lastModified: new Date(f.revision.derniereRevision),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    }));
+
+  const ingredientsKgb: MetadataRoute.Sitemap = lireIngredients()
+    .filter((i) => i.publie)
+    .map((i) => ({
+      url: `${SITE_URL}${BASE_INGREDIENTS_KGB}/${i.slug}`,
+      lastModified: new Date(i.revision.derniereRevision),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    }));
+
+  return [...statiques, ...cours, ...livres, ...articles, ...formations, ...daneshnameh, ...categoriesKgb, ...formulationsKgb, ...ingredientsKgb];
 }

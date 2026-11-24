@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "sunscreen",
+    "titre": "فرمولاسیون‌های ضدآفتاب",
+    "titreEn": "Sunscreen Formulations",
+    "description": "سامانه‌های محافظت از پوست در برابر تشعشع فرابنفش UVA/UVB : کرم، لوسیون و ژل ضدآفتاب بر پایهٔ فیلترهای آلی، معدنی یا ترکیبی، برای انواع پوست و کاربرد.",
+    "sousCategories": [
+      { "slug": "oil-free", "titre": "ضدآفتاب فاقد چربی", "description": "فرمول‌های سبک O/W برای پوست چرب و مستعد آکنه؛ بدون امولینت‌های سنگین." },
+      { "slug": "with-oils", "titre": "ضدآفتاب حاوی روغن", "description": "فرمول‌های غنی از امولینت و روغن‌های گیاهی برای پوست خشک و حساس." },
+      { "slug": "sport", "titre": "ضدآفتاب ورزشی و ضدآب", "description": "مقاوم به آب و عرق با تشکیل‌دهندهٔ فیلم؛ برای ورزش و فعالیت در فضای باز." },
+      { "slug": "by-spf", "titre": "بر اساس ضریب حفاظت (SPF)", "description": "راهبرد انتخاب سطح SPF (15 تا 50+) متناسب با شدت مواجهه." },
+      { "slug": "by-skin-type", "titre": "بر اساس نوع پوست", "description": "معماری فرمول برای پوست چرب، خشک، حساس و مستعد آکنه." }
+    ]
+  },
+  {
+    "slug": "cleansing",
+    "titre": "فرمولاسیون‌های شوینده",
+    "titreEn": "Cleansing Formulations",
+    "description": "شامپوها، شامپوی بدن، پاک‌کننده‌های صورت و شوینده‌های تخصصی بر پایهٔ سورفکتانت‌ها ; انتخاب نوع و نسبت سورفکتانت، ملایمت و غلظت.",
+    "sousCategories": [
+      { "slug": "shampoo", "titre": "شامپو", "description": "شویندهٔ مو بر پایهٔ سورفکتانت‌های آنیونی/آمفوتریکی + عوامل مراقبت فیبر مو." },
+      { "slug": "body-wash", "titre": "شامپوی بدن", "description": "شویندهٔ ملایم بدن با کف غنی و pH متعادل." },
+      { "slug": "facial-cleansers", "titre": "پاک‌کننده‌های صورت", "description": "ژل، فوم، میسلار و کرم پاک‌کننده؛ از حالت ملایم تا گریسی." },
+      { "slug": "intimate", "titre": "شوینده‌های واژینال", "description": "شوینده‌های تخصصی ناحیهٔ حساس با pH فیزیولوژیک و بدون صابون." }
+    ]
+  },
+  {
+    "slug": "moisturizers",
+    "titre": "فرمولاسیون‌های مرطوب‌کننده و آبرسان",
+    "titreEn": "Moisturizers & Hydration",
+    "description": "کرم، لوسیون، سرم و ماسک آبرسان؛ ترکیب هومکتانت‌ها، امولینت‌ها و بازسازان سد اپیدرمی.",
+    "sousCategories": [
+      { "slug": "face-cream", "titre": "کرم صورت", "description": "امولسیون‌های O/W یا W/O برای مراقبت روزانه." },
+      { "slug": "body-lotion", "titre": "لوسیون بدن", "description": "امولسیون سبک با پخش‌پذیری بالا." },
+      { "slug": "hydrating-serum", "titre": "سرم آبرسان", "description": "غلظت بالای مواد فعال در پایهٔ آبی/ژلی." },
+      { "slug": "sheet-mask", "titre": "ماسک лист", "description": "حامل الیافی آغشته به سرم آبرسان." }
+    ]
+  },
+  {
+    "slug": "anti-aging",
+    "titre": "فرمولاسیون‌های ضدپیری",
+    "titreEn": "Anti-Aging Formulations",
+    "description": "فرمول‌های حاوی رتینوئیدها، پپتیدها و آنتی‌اکسیدان‌ها با ملاحظات پایداری و تحریک‌پذیری.",
+    "sousCategories": [
+      { "slug": "retinoid", "titre": "محصولات رتینوئیدی", "description": "رتینول و مشتقات؛ بسته‌بندی و پایداری خاص." },
+      { "slug": "peptide", "titre": "محصولات پپتیدی", "description": "سیگنال‌پپتیدها و حامل‌های پایدار." },
+      { "slug": "antioxidant", "titre": "محصولات آنتی‌اکسیدانی", "description": "ویتامین C مشتق‌شده، توکوفرول و هم‌افزایی." }
+    ]
+  },
+  {
+    "slug": "hair-care",
+    "titre": "فرمولاسیون‌های مراقبت مو",
+    "titreEn": "Hair Care Formulations",
+    "description": "نرم‌کننده، ماسک مو و محصولات بدون آب‌کشی بر پایهٔ ترکیبات کاتیونی.",
+    "sousCategories": [
+      { "slug": "conditioner", "titre": "نرم‌کنندهٔ مو", "description": "سورفکتانت کاتیونی + امولینت‌های سبک." },
+      { "slug": "hair-mask", "titre": "ماسک مو", "description": "درمان‌های تغذیه‌ای عمیق فیبر مو." },
+      { "slug": "leave-in", "titre": "محصولات بدون آب‌کشی", "description": "کرِم و سرم مو با فیلم‌سازهای سبک." }
+    ]
+  },
+  {
+    "slug": "special-care",
+    "titre": "فرمولاسیون‌های مراقبت ویژه",
+    "titreEn": "Special Care",
+    "description": "محصولات ناحیهٔ حساس، کودک، ضدآکنه و بعد از آفتاب با الزامات ایمنی سخت‌گیرانه‌تر.",
+    "sousCategories": [
+      { "slug": "after-sun", "titre": "بعد از آفتاب", "description": "فرمول‌های آرام‌بخش و آبرسان پس از مواجههٔ UV." },
+      { "slug": "acne", "titre": "ضدآکنه", "description": "ترکیب‌های حاوی سالیسیلیک‌اسید و نیاسینامید." },
+      { "slug": "baby", "titre": "کودک", "description": "فرمول‌های فیلتر معدنی با حداقل مواد." }
+    ]
+  }
+]
