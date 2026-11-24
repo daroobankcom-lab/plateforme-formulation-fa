@@ -1,72 +1,784 @@
 [
   {
     "slug": "sunscreen",
-    "titre": "فرمولاسیون‌های ضدآفتاب",
-    "titreEn": "Sunscreen Formulations",
-    "description": "سامانه‌های محافظت از پوست در برابر تشعشع فرابنفش UVA/UVB : کرم، لوسیون و ژل ضدآفتاب بر پایهٔ فیلترهای آلی، معدنی یا ترکیبی، برای انواع پوست و کاربرد.",
+    "titre": "ضدآفتاب",
+    "titreEn": "Sunscreen",
+    "description": "محافظت از پوست در برابر اشعۀ UVA/UVB — قلب پیشگیری از پیری نوری، لک و سرطان پوست ; فرمول‌های آلی، معدنی و ترکیبی.",
     "sousCategories": [
-      { "slug": "oil-free", "titre": "ضدآفتاب فاقد چربی", "description": "فرمول‌های سبک O/W برای پوست چرب و مستعد آکنه؛ بدون امولینت‌های سنگین." },
-      { "slug": "with-oils", "titre": "ضدآفتاب حاوی روغن", "description": "فرمول‌های غنی از امولینت و روغن‌های گیاهی برای پوست خشک و حساس." },
-      { "slug": "sport", "titre": "ضدآفتاب ورزشی و ضدآب", "description": "مقاوم به آب و عرق با تشکیل‌دهندهٔ فیلم؛ برای ورزش و فعالیت در فضای باز." },
-      { "slug": "by-spf", "titre": "بر اساس ضریب حفاظت (SPF)", "description": "راهبرد انتخاب سطح SPF (15 تا 50+) متناسب با شدت مواجهه." },
-      { "slug": "by-skin-type", "titre": "بر اساس نوع پوست", "description": "معماری فرمول برای پوست چرب، خشک، حساس و مستعد آکنه." }
+      {
+        "slug": "oil-free",
+        "titre": "بدون‌روغن",
+        "description": "فرمول‌های سبک برای پوست چرب و مستعد آکنه — فاقد امولینت‌های سنگین."
+      },
+      {
+        "slug": "with-oils",
+        "titre": "حاوی روغن",
+        "description": "فرمول‌های کلاسیک غنی‌تر برای پوست خشک و مواجههٔ طولانی با آفتاب."
+      },
+      {
+        "slug": "sport",
+        "titre": "ورزشی و ضدآب",
+        "description": "مقاوم به آب و عرق با معماری رئولوژیک پلیمری برای فعالیت بدنی."
+      },
+      {
+        "slug": "mineral",
+        "titre": "معدنی",
+        "description": "بر پایهٔ فیلترهای غیرآلی (تیتانیوم دی‌اکساید/زینک اکساید) — مناسب پوست حساس و کودک."
+      },
+      {
+        "slug": "kids",
+        "titre": "کودک",
+        "description": "معماری محافظه‌کارانه با فیلترهای معدنی و نگهدارندهٔ ملایم."
+      },
+      {
+        "slug": "by-spf",
+        "titre": "بر اساس SPF",
+        "description": "خانوادهٔ محصول بر پایهٔ ادعای عدد SPF."
+      },
+      {
+        "slug": "by-skin-type",
+        "titre": "بر اساس نوع پوست",
+        "description": "تنظیم حس نهایی و بار امولینت برای پوست چرب تا خشک."
+      }
     ]
   },
   {
     "slug": "cleansing",
-    "titre": "فرمولاسیون‌های شوینده",
-    "titreEn": "Cleansing Formulations",
-    "description": "شامپوها، شامپوی بدن، پاک‌کننده‌های صورت و شوینده‌های تخصصی بر پایهٔ سورفکتانت‌ها ; انتخاب نوع و نسبت سورفکتانت، ملایمت و غلظت.",
+    "titre": "شوینده‌ها",
+    "titreEn": "Cleansers",
+    "description": "اولین گام هر روتین : شست‌وشوی مو، بدن و صورت با سورفکتانت‌های متناسب با ناحیه — از شامپو تا شویندهٔ ناحیۀ خصوصی.",
     "sousCategories": [
-      { "slug": "shampoo", "titre": "شامپو", "description": "شویندهٔ مو بر پایهٔ سورفکتانت‌های آنیونی/آمفوتریکی + عوامل مراقبت فیبر مو." },
-      { "slug": "body-wash", "titre": "شامپوی بدن", "description": "شویندهٔ ملایم بدن با کف غنی و pH متعادل." },
-      { "slug": "facial-cleansers", "titre": "پاک‌کننده‌های صورت", "description": "ژل، فوم، میسلار و کرم پاک‌کننده؛ از حالت ملایم تا گریسی." },
-      { "slug": "intimate", "titre": "شوینده‌های واژینال", "description": "شوینده‌های تخصصی ناحیهٔ حساس با pH فیزیولوژیک و بدون صابون." }
+      {
+        "slug": "shampoo",
+        "titre": "شامپو",
+        "description": "شویندهٔ مو بر پایهٔ ترکیب سورفکتانت‌های آنیونی/آمفوتریکی/غیریونی."
+      },
+      {
+        "slug": "facial-cleansers",
+        "titre": "شویندهٔ صورت",
+        "description": "ژل، فوم، کرم و شیر پاک‌کننده متناسب با نوع پوست."
+      },
+      {
+        "slug": "micellar",
+        "titre": "آب میسلار",
+        "description": "پاک‌سازی ملایم با میسل‌های غیر یونی بدون آبکشی."
+      },
+      {
+        "slug": "cleansing-oil-balm",
+        "titre": "روغن و بالم پاک‌کننده",
+        "description": "پاک‌سازی مرحلهٔ اول چرب‌پایه برای آرایش سنگین و ضدآفتاب مقاوم."
+      },
+      {
+        "slug": "body-wash",
+        "titre": "شویندهٔ بدن",
+        "description": "ژل و کرم حمام با کف کنترل‌شده و pH پوستی."
+      },
+      {
+        "slug": "hand-wash",
+        "titre": "شویندهٔ دست",
+        "description": "فرمول‌های شست‌وشوی مکرر با حداقل خشکی‌زدگی."
+      },
+      {
+        "slug": "intimate",
+        "titre": "شویندهٔ ناحیۀ خصوصی",
+        "description": "pH فیزیولوژیک ناحیه و سورفکتانت‌های بسیار ملایم."
+      }
     ]
   },
   {
     "slug": "moisturizers",
-    "titre": "فرمولاسیون‌های مرطوب‌کننده و آبرسان",
-    "titreEn": "Moisturizers & Hydration",
-    "description": "کرم، لوسیون، سرم و ماسک آبرسان؛ ترکیب هومکتانت‌ها، امولینت‌ها و بازسازان سد اپیدرمی.",
+    "titre": "مرطوب‌کننده و آبرسان",
+    "titreEn": "Moisturizers",
+    "description": "ستون روتین مراقبت : بازگرداندن آب (هومکتانت‌ها)، نگه‌داشت (امولینت‌ها) و کاهش تبخیر (اکلوزیوها) — از ژل سبک تا کرم غنی.",
     "sousCategories": [
-      { "slug": "face-cream", "titre": "کرم صورت", "description": "امولسیون‌های O/W یا W/O برای مراقبت روزانه." },
-      { "slug": "body-lotion", "titre": "لوسیون بدن", "description": "امولسیون سبک با پخش‌پذیری بالا." },
-      { "slug": "hydrating-serum", "titre": "سرم آبرسان", "description": "غلظت بالای مواد فعال در پایهٔ آبی/ژلی." },
-      { "slug": "sheet-mask", "titre": "ماسک лист", "description": "حامل الیافی آغشته به سرم آبرسان." }
+      {
+        "slug": "gel",
+        "titre": "ژل مرطوب‌کننده",
+        "description": "پایۀ آبی سبک برای پوست چرب و دهیدراته."
+      },
+      {
+        "slug": "face-cream",
+        "titre": "کرم صورت",
+        "description": "امولسیون O/W برای مراقبت روزانه یا شبانه."
+      },
+      {
+        "slug": "body-lotion",
+        "titre": "لوسیون بدن",
+        "description": "امولسیون روان با پخش‌پذیری بالا."
+      },
+      {
+        "slug": "barrier-repair",
+        "titre": "ترمیم سد پوستی",
+        "description": "کانون بازسازی مانع لیپیدی پوست آسیب‌دیده."
+      },
+      {
+        "slug": "by-skin-type",
+        "titre": "بر اساس نوع پوست",
+        "description": "چرب / خشک / مختلط / حساس."
+      },
+      {
+        "slug": "facial-oil",
+        "titre": "روغن صورت",
+        "description": "ترکیب اسیدهای چرب و آنتی‌اکسیدان برای پوشش نهایی رطوبتی."
+      }
+    ]
+  },
+  {
+    "slug": "serums",
+    "titre": "سرم و بوستر",
+    "titreEn": "Serums & Boosters",
+    "description": "غلیظ‌ترین شکل تحویل مادۀ مؤثره : بافتی سبک، غلظت بالای مادۀ فعال و هدف درمانی مشخص — سرم‌های آبرسان تا بوسترهای فعال.",
+    "sousCategories": [
+      {
+        "slug": "vitamin-c",
+        "titre": "سرم ویتامین C",
+        "description": "آنتی‌اکسیدان و روشن‌کننده بر پایۀ اسکوربیک اسید و مشتقاتش."
+      },
+      {
+        "slug": "niacinamide",
+        "titre": "سرم نیاسینامید",
+        "description": "تنظیم سبوم، تقویت سد پوستی و کاهش التهاب."
+      },
+      {
+        "slug": "hydrating",
+        "titre": "سرم آبرسان",
+        "description": "هیالورونیک اسید و هومکتانت‌های چندسطحی."
+      },
+      {
+        "slug": "peptide",
+        "titre": "سرم پپتیدی",
+        "description": "سیگنال‌دهنده‌های کلاژن‌سازی برای پیری ساختاری."
+      },
+      {
+        "slug": "exfoliating",
+        "titre": "سرم لایه‌بردار",
+        "description": "احماض آلی در غلظت خانگی مکمل روتین."
+      },
+      {
+        "slug": "booster",
+        "titre": "بوستر",
+        "description": "غلیظ‌ترین شکل مادۀ مؤثره برای لایه‌بندی هدفمند."
+      }
     ]
   },
   {
     "slug": "anti-aging",
-    "titre": "فرمولاسیون‌های ضدپیری",
-    "titreEn": "Anti-Aging Formulations",
-    "description": "فرمول‌های حاوی رتینوئیدها، پپتیدها و آنتی‌اکسیدان‌ها با ملاحظات پایداری و تحریک‌پذیری.",
+    "titre": "ضدپیری و جوان‌سازی",
+    "titreEn": "Anti-Aging",
+    "description": "مداخله در پیری نوری و ساختاری : رتینوئیدها، پپتیدها، آنتی‌اکسیدان‌ها و لیفتینگ بدون جراحی.",
     "sousCategories": [
-      { "slug": "retinoid", "titre": "محصولات رتینوئیدی", "description": "رتینول و مشتقات؛ بسته‌بندی و پایداری خاص." },
-      { "slug": "peptide", "titre": "محصولات پپتیدی", "description": "سیگنال‌پپتیدها و حامل‌های پایدار." },
-      { "slug": "antioxidant", "titre": "محصولات آنتی‌اکسیدانی", "description": "ویتامین C مشتق‌شده، توکوفرول و هم‌افزایی." }
+      {
+        "slug": "retinoid",
+        "titre": "رتینوئید",
+        "description": "گلداستاندارد ضدپیری — از رتینول تا مشتقات ملایم‌تر."
+      },
+      {
+        "slug": "peptide",
+        "titre": "پپتید",
+        "description": "پپتیدهای سیگنالی برای فرمیریخت بافت و کلاژن."
+      },
+      {
+        "slug": "antioxidant",
+        "titre": "آنتی‌اکسیدان",
+        "description": "خنثی‌سازی رادیکال‌های نوری پیش از آسیب DNA و کلاژن."
+      },
+      {
+        "slug": "lift-firm",
+        "titre": "لیفت و سفت‌کننده",
+        "description": "بهبود قوام پوست با پلیمرهای سفت‌کننده و فعال‌های ساختاری."
+      }
+    ]
+  },
+  {
+    "slug": "eye-care",
+    "titre": "دور چشم",
+    "titreEn": "Eye Care",
+    "description": "مراقبت تخصصی ناحیۀ حساس اطراف چشم : پوست نازکتر، بدون سبوم، اولین محل ظهور پیری.",
+    "sousCategories": [
+      {
+        "slug": "eye-cream",
+        "titre": "کرم دور چشم",
+        "description": "بافت سبک فاقد عطر برای ناحیۀ حساس."
+      },
+      {
+        "slug": "eye-serum",
+        "titre": "سرم دور چشم",
+        "description": "مادۀ مؤثرهٔ غلیظ برای گودی و خط ریز."
+      },
+      {
+        "slug": "eye-patch",
+        "titre": "پچ دور چشم",
+        "description": "توصیل فعال با پوشش هیدروژلی خنک."
+      },
+      {
+        "slug": "dark-circle",
+        "titre": "گودی و تیرگی",
+        "description": "روشن‌سازی و تقویت میکروسیرکولاسیون."
+      },
+      {
+        "slug": "puffiness",
+        "titre": "تورم و پُف",
+        "description": "دریناژ و خنک‌کردن پف صبحگاهی."
+      }
+    ]
+  },
+  {
+    "slug": "brightening",
+    "titre": "ضدلک و روشن‌کننده",
+    "titreEn": "Brightening & Anti-Spot",
+    "description": "کاهش تولید ملانین و تحلیل لک‌های موجود : از مهار تیروزیناز تا تسریع نوسازی سلولی — با پایش ایمنی و واقع‌بینی اثربخشی.",
+    "sousCategories": [
+      {
+        "slug": "face-cream",
+        "titre": "کرم روشن‌کننده",
+        "description": "مراقبت روزانه برای یکنواخت‌کردن رنگ پوست."
+      },
+      {
+        "slug": "serum",
+        "titre": "سرم ضدلک",
+        "description": "غلظت بالای فعال‌های روشن‌کننده."
+      },
+      {
+        "slug": "spot-treatment",
+        "titre": "درمان نقطه‌ای لک",
+        "description": "اپلایکیشن موضعی روی لک مشخص."
+      },
+      {
+        "slug": "hands-body",
+        "titre": "ضدلک دست و بدن",
+        "description": "اصلاح لک‌های نوری و سنی در پوست بدن."
+      }
+    ]
+  },
+  {
+    "slug": "exfoliants",
+    "titre": "لایه‌بردار",
+    "titreEn": "Exfoliants",
+    "description": "حذف سلول‌های مرده و تحریک نوسازی : احمض آلی (AHA/BHA/PHA)، اسکراب‌های مکانیکی و پیلینگ‌های حرفه‌ای — با احترام به سد پوستی.",
+    "sousCategories": [
+      {
+        "slug": "aha",
+        "titre": "AHA",
+        "description": "اسیدهای آلفا‌هیدروکسی : گلیکولیک و لاکتیک — نوسازی و رطوبت."
+      },
+      {
+        "slug": "bha",
+        "titre": "BHA",
+        "description": "اسید بتا‌هیدروکسی : سالیسیلیک — نفوذ در منافذ چرب."
+      },
+      {
+        "slug": "pha",
+        "titre": "PHA",
+        "description": "پلی‌هیدروکسی‌اسیدها : ملایم‌ترین گزینه برای پوست حساس."
+      },
+      {
+        "slug": "scrub",
+        "titre": "اسکراب",
+        "description": "لایه‌برداری مکانیکی با ذرات گرد و بدون زاویهٔ تیز."
+      },
+      {
+        "slug": "peeling-gel",
+        "titre": "ژل پیلینگ",
+        "description": "سورفکتانت‌های لخته‌ساز برای پاک‌سازی سطحی ملایم."
+      },
+      {
+        "slug": "professional-peel",
+        "titre": "پیلینگ حرفه‌ای",
+        "description": "پروتکل‌های کلینیکال با احتیاط — مرجع آموزشی."
+      }
+    ]
+  },
+  {
+    "slug": "acne-care",
+    "titre": "ضدآکنه و کنترل سبوم",
+    "titreEn": "Acne & Sebum Control",
+    "description": "مدیریت آکنه از چهار جبهه : بهداشت، تنظیم سبوم، بازکردن منافذ و التیام جای جوش — بدون تخریب سد پوستی.",
+    "sousCategories": [
+      {
+        "slug": "cleanser",
+        "titre": "شویندهٔ ضدآکنه",
+        "description": "شست‌وشوی فعال با سورفکتانت‌های سبوم‌شور."
+      },
+      {
+        "slug": "treatment-serum",
+        "titre": "سرم درمانی",
+        "description": "فعال‌های ضدآکنه در غلظت خانگی مؤثر."
+      },
+      {
+        "slug": "mask",
+        "titre": "ماسک ضدآکنه",
+        "description": "خاک رس و گوگرد برای شست‌وشوی هفتگی منافذ."
+      },
+      {
+        "slug": "spot-treatment",
+        "titre": "درمان نقطه‌ای جوش",
+        "description": "توصیل متمرکز روی ضایعهٔ فعال."
+      },
+      {
+        "slug": "post-acne",
+        "titre": "جای جوش و لک پس از آکنه",
+        "description": "روشن‌سازی PIH و صاف‌کردن اسکار سطحی."
+      },
+      {
+        "slug": "sebum-control",
+        "titre": "کنترل سبوم",
+        "description": "کاهش چربیری و مات‌کردن اثر بصری."
+      }
+    ]
+  },
+  {
+    "slug": "sensitive",
+    "titre": "پوست حساس و قرمزی",
+    "titreEn": "Sensitive Skin & Redness",
+    "description": "مراقبت از پوست‌های واکنش‌پذیر : به حداقل رساندن تحریک‌کننده‌ها، التیام قرمزی و بازسازی سد — فلسفۀ «کمتر، اما دقیق‌تر».",
+    "sousCategories": [
+      {
+        "slug": "soothing",
+        "titre": "آرام‌بخش",
+        "description": "کاهش التهاب با فعال‌های تسکین‌دهنده."
+      },
+      {
+        "slug": "anti-redness",
+        "titre": "ضدقرمزی",
+        "description": "مدیریت اریتم و کوپروز."
+      },
+      {
+        "slug": "post-procedure",
+        "titre": "پس از عمل زیبایی",
+        "description": "بازسازی پوست پس از لیزر/پیلینگ کلینیکال."
+      }
+    ]
+  },
+  {
+    "slug": "masks",
+    "titre": "ماسک‌ها",
+    "titreEn": "Masks",
+    "description": "مراقبت متمرکز دوره‌ای : خاک رس برای منافذ، ورقه‌ای برای آبرسانی انفجاری، شبانه برای ترمیم طولانی.",
+    "sousCategories": [
+      {
+        "slug": "clay",
+        "titre": "ماسک خاک رس",
+        "description": "جذب سبوم با کائولن/بنتونیت."
+      },
+      {
+        "slug": "gel",
+        "titre": "ماسک ژلی",
+        "description": "خنکی و آبرسانی بدون چربی."
+      },
+      {
+        "slug": "sheet",
+        "titre": "ماسک ورقه‌ای",
+        "description": "اسنس اشباع روی ورقهٔ سلولزی."
+      },
+      {
+        "slug": "sleeping",
+        "titre": "ماسک شبانه",
+        "description": "اکلوزیو ملایم شبانه برای به دام انداختن تبخیر."
+      },
+      {
+        "slug": "wash-off",
+        "titre": "ماسک آبکشی",
+        "description": "فرمول‌های چندفعال برای شست‌وشوی ۱۰ دقیقه‌ای."
+      },
+      {
+        "slug": "bubble",
+        "titre": "ماسک حباب‌دار",
+        "description": "اکسیژن‌رسانی سرگرم‌کننده با کف‌زای خودکار."
+      }
+    ]
+  },
+  {
+    "slug": "toners",
+    "titre": "تونر و اسنس",
+    "titreEn": "Toners & Essences",
+    "description": "لایهٔ اول پس از شست‌وشو : بازگرداندن pH، آماده‌سازی پوست برای جذب سرم و آبرسانی مقدماتی — از تونر آبرسان تا اسنس کره‌ای.",
+    "sousCategories": [
+      {
+        "slug": "hydrating",
+        "titre": "تونر آبرسان",
+        "description": "گلیسیرین و هیالورونیک بدون الکل."
+      },
+      {
+        "slug": "exfoliating",
+        "titre": "تونر لایه‌بردار",
+        "description": "غلظت پایین AHA/BHA برای مصرف روزانه."
+      },
+      {
+        "slug": "sebum-balance",
+        "titre": "تونر تعادل چربی",
+        "description": "کنترل سبوم و مات‌سازی."
+      },
+      {
+        "slug": "essence",
+        "titre": "اسنس",
+        "description": "لایهٔ آبی تغذیه‌کننده در فلسفۀ کره‌ای."
+      },
+      {
+        "slug": "facial-mist",
+        "titre": "میست صورت",
+        "description": "اسپری رطوبتی مکمل در طول روز."
+      }
+    ]
+  },
+  {
+    "slug": "lip-care",
+    "titre": "مراقبت لب",
+    "titreEn": "Lip Care",
+    "description": "پوست لب بدون سبوم و در معرض مستقیم محیط : بالم، اسکراب و ماسک با ترکیب موم‌ها و امولینت‌های غنی.",
+    "sousCategories": [
+      {
+        "slug": "balm",
+        "titre": "بالم لب",
+        "description": "واکس + امولینت برای اکلوزیون و ترمیم."
+      },
+      {
+        "slug": "scrub",
+        "titre": "اسکراب لب",
+        "description": "نرم‌سازی پوسته‌های خشک."
+      },
+      {
+        "slug": "mask",
+        "titre": "ماسک لب",
+        "description": "ترمیم شبانهٔ غلیظ."
+      },
+      {
+        "slug": "spf",
+        "titre": "بالم حاوی ضدآفتاب",
+        "description": "محافظت نوری لب."
+      },
+      {
+        "slug": "tinted",
+        "titre": "بالم رنگی",
+        "description": "مراقبت + رنگ ملایم."
+      }
+    ]
+  },
+  {
+    "slug": "body-care",
+    "titre": "مراقبت بدن",
+    "titreEn": "Body Care",
+    "description": "مراقبت پوست بدن : لوسیون، باتر و روغن برای آبرسانی و نرمی، و اصلاح بافت‌های زبر و ترک‌دار.",
+    "sousCategories": [
+      {
+        "slug": "lotion",
+        "titre": "لوسیون بدن",
+        "description": "امولسیون سبک با پخش سریع."
+      },
+      {
+        "slug": "butter",
+        "titre": "باتر بدن",
+        "description": "فرمول غلیغ شه‌شی برای پوست خیلی خشک."
+      },
+      {
+        "slug": "body-oil",
+        "titre": "روغن بدن",
+        "description": "امولینت خالص یا ترکیبی برای ماساژ."
+      },
+      {
+        "slug": "firming",
+        "titre": "سفت‌کننده",
+        "description": "کرم‌های قوام‌بخش برای شلی پوست."
+      },
+      {
+        "slug": "body-scrub",
+        "titre": "اسکراب بدن",
+        "description": "پولیش دورۀای پوست بدن."
+      }
+    ]
+  },
+  {
+    "slug": "hand-foot",
+    "titre": "دست و پا",
+    "titreEn": "Hand & Foot",
+    "description": "پوست دست قربانی شست‌وشوی مکرر و پشت پا قربانی فشار و کفش : کرم‌های ترمیمی و کرآتولیتیک هدفمند.",
+    "sousCategories": [
+      {
+        "slug": "hand-cream",
+        "titre": "کرم دست",
+        "description": "تعمیر سریع سد پوستی مکررشسته."
+      },
+      {
+        "slug": "foot-heel",
+        "titre": "کرم پا و پاشنه",
+        "description": "نرم‌سازی پوست ضخیم و ترک‌دار."
+      },
+      {
+        "slug": "repair",
+        "titre": "ترمیم شدید",
+        "description": "فرمول‌های اکلوزیو شبانه (دستکش/جوراب)."
+      },
+      {
+        "slug": "spf-hand",
+        "titre": "کرم دست ضدآفتاب",
+        "description": "محافظت نوری برای لک‌گیری پشت دست."
+      }
+    ]
+  },
+  {
+    "slug": "deodorants",
+    "titre": "دئودورانت و ضدتعریق",
+    "titreEn": "Deodorants",
+    "description": "کنترل بوی ناشی از تجزیهٔ باکتریایی عرق و کاهش تعریق : فرم‌های رول، استیک و اسپری با فلسفۀ ملایم‌سازی تدریجی.",
+    "sousCategories": [
+      {
+        "slug": "roll-on",
+        "titre": "رول",
+        "description": "فرم آبی ماندگار با خشک‌شدن سریع."
+      },
+      {
+        "slug": "stick",
+        "titre": "استیک",
+        "description": "پایۀ مومی خشک و بدون لکه."
+      },
+      {
+        "slug": "spray",
+        "titre": "اسپری",
+        "description": "فرم اسپری پمپی یا آئروصول."
+      },
+      {
+        "slug": "natural",
+        "titre": "طبیعی",
+        "description": "بدون آلومینیوم، بر پایۀ ضدباکتری‌های گیاهی."
+      },
+      {
+        "slug": "foot",
+        "titre": "دئودورانت پا",
+        "description": "کنترل بوی ویژۀ پا."
+      }
     ]
   },
   {
     "slug": "hair-care",
-    "titre": "فرمولاسیون‌های مراقبت مو",
-    "titreEn": "Hair Care Formulations",
-    "description": "نرم‌کننده، ماسک مو و محصولات بدون آب‌کشی بر پایهٔ ترکیبات کاتیونی.",
+    "titre": "مراقبت مو",
+    "titreEn": "Hair Care",
+    "description": "مراقبت ساقهٔ مو و کف سر : نرم‌کننده‌های کاتیونی، ماسک، روغن و تونیک — بر پایۀ فیزیک-شیمی فیبر مو.",
     "sousCategories": [
-      { "slug": "conditioner", "titre": "نرم‌کنندهٔ مو", "description": "سورفکتانت کاتیونی + امولینت‌های سبک." },
-      { "slug": "hair-mask", "titre": "ماسک مو", "description": "درمان‌های تغذیه‌ای عمیق فیبر مو." },
-      { "slug": "leave-in", "titre": "محصولات بدون آب‌کشی", "description": "کرِم و سرم مو با فیلم‌سازهای سبک." }
+      {
+        "slug": "conditioner",
+        "titre": "نرم‌کننده",
+        "description": "رسوب کاتیونی روی ساقهٔ آسیب‌دیده."
+      },
+      {
+        "slug": "hair-mask",
+        "titre": "ماسک مو",
+        "description": "ترمیم عمیق هفتگی."
+      },
+      {
+        "slug": "leave-in",
+        "titre": "بدون آبکشی",
+        "description": "محافظت و حالت‌دهی روی موی نمدار."
+      },
+      {
+        "slug": "hair-oil-serum",
+        "titre": "روغن و سرم مو",
+        "description": "پوشش نهایی براق‌کننده و محافظ."
+      },
+      {
+        "slug": "tonic",
+        "titre": "تونیک مو",
+        "description": "تحریک پوست سر و کاهش ریزش."
+      },
+      {
+        "slug": "styling",
+        "titre": "حالت‌دهنده",
+        "description": "ژل/واکس/اسپری با پلیمرهای فیلم‌ساز."
+      }
+    ]
+  },
+  {
+    "slug": "hair-color",
+    "titre": "رنگ و صاف‌کنندهٔ مو",
+    "titreEn": "Hair Color & Straightening",
+    "description": "شیمی تغییر رنگ و فرم مو : اکسیداتیو، مستقیم و کراتینه — با مدیریت آسیب و مراقبت پس از رنگ.",
+    "sousCategories": [
+      {
+        "slug": "permanent",
+        "titre": "رنگ دائم",
+        "description": "اکسیداتیو با آمونیاک یا جایگزین."
+      },
+      {
+        "slug": "semi-permanent",
+        "titre": "نیمه‌دائم",
+        "description": "رنگ مستقیم بدون روشن‌سازی."
+      },
+      {
+        "slug": "bleach",
+        "titre": "دکلره",
+        "description": "روشن‌سازی با پروکسید و احتیاط ساختاری."
+      },
+      {
+        "slug": "keratin",
+        "titre": "کراتینه و صاف‌کننده",
+        "description": "صاف‌کردن دائم-موقت با مدیریت ایمنی فرمالدهید."
+      },
+      {
+        "slug": "color-care",
+        "titre": "مراقبت رنگ‌شده",
+        "description": "حفظ رنگ و ترمیمی پوست‌ساقه."
+      }
+    ]
+  },
+  {
+    "slug": "kids-moms",
+    "titre": "کودک و مادر",
+    "titreEn": "Baby & Mom",
+    "description": "فرمولاسیون با بالاترین سطح احتیاط : سورفکتانت‌های فوق‌ملایم، بدون عطر و رنگ، و مراقبت پوست مادر در دوران بارداری.",
+    "sousCategories": [
+      {
+        "slug": "baby-wash",
+        "titre": "شویندهٔ کودک",
+        "description": "شامپو بدن-مسرح بدون اشک (بدون سولفات)."
+      },
+      {
+        "slug": "baby-cream",
+        "titre": "کرم کودک",
+        "description": "سد پوستی ملایم و بدون پارابن/عطر."
+      },
+      {
+        "slug": "baby-oil",
+        "titre": "روغن کودک",
+        "description": "ماساژ و حمایت پوست نوزاد."
+      },
+      {
+        "slug": "massage",
+        "titre": "روغن ماساژ",
+        "description": "فرمول مادر-و-کودک ایمن."
+      },
+      {
+        "slug": "mom-care",
+        "titre": "مراقبت مادر",
+        "description": "استریا و پوست حساس بارداری."
+      }
+    ]
+  },
+  {
+    "slug": "men",
+    "titre": "اصلاح و مردانه",
+    "titreEn": "Shaving & Men's Grooming",
+    "description": "فرمولاسیون حول اصلاح : کاهش اصطکاک تیغ، آرام‌کردن پوست پس از اصلاح و مراقبت ریش.",
+    "sousCategories": [
+      {
+        "slug": "shave-foam",
+        "titre": "فوم و ژل اصلاح",
+        "description": "لغزش تیغ و مراقبت پوست."
+      },
+      {
+        "slug": "aftershave",
+        "titre": "افترشیو",
+        "description": "آرام‌سازی و ضدعفونی ملایم پس از تیغ."
+      },
+      {
+        "slug": "beard-care",
+        "titre": "مراقبت ریش",
+        "description": "روغن و شامپوی ریش."
+      },
+      {
+        "slug": "men-moisturizer",
+        "titre": "مرطوب‌کنندهٔ مردانه",
+        "description": "بافت سبک مات برای پوست چرب‌تر مردان."
+      }
+    ]
+  },
+  {
+    "slug": "oral",
+    "titre": "بهداشت دهان",
+    "titreEn": "Oral Care",
+    "description": "فرمولاسیون دهان-دندان : خمیردندان، دهان‌شویه و سفیدکننده با شیمی فلوراید و آنزیم‌ها.",
+    "sousCategories": [
+      {
+        "slug": "toothpaste",
+        "titre": "خمیردندان",
+        "description": "سیلانتیو و فلوراید - فرمول پایه و حرفه‌ای."
+      },
+      {
+        "slug": "mouthwash",
+        "titre": "دهان‌شویه",
+        "description": "کنترل پلاک و بوی دهان."
+      },
+      {
+        "slug": "whitening",
+        "titre": "سفیدکننده",
+        "description": "سفید‌سازی با abrasive کنترل‌شده یا پراکسید."
+      }
+    ]
+  },
+  {
+    "slug": "fragrance",
+    "titre": "عطر و رایحه",
+    "titreEn": "Fragrance",
+    "description": "آرایش رایحه‌ای : ساختار پیرامیدی نُت‌ها، غلظت‌های ادوکلن تا پرفیوم و میست‌های بدن.",
+    "sousCategories": [
+      {
+        "slug": "eau-de-parfum",
+        "titre": "ادوپرفیوم",
+        "description": "غلظت ۱۵-۲۰ درصد در پایهٔ الکل."
+      },
+      {
+        "slug": "body-mist",
+        "titre": "بادی‌میست",
+        "description": "رایحهٔ سبک روزانه."
+      },
+      {
+        "slug": "scented-lotion",
+        "titre": "لوسیون معطر",
+        "description": "مراقبت + رایحه."
+      }
+    ]
+  },
+  {
+    "slug": "bath",
+    "titre": "حمام",
+    "titreEn": "Bath",
+    "description": "تجربهٔ حمام : نمک‌ها، حباب‌سازها و روغن‌های حمام با شیمی سورفکتانت و امولسیون شادی‌بخش.",
+    "sousCategories": [
+      {
+        "slug": "bath-salt",
+        "titre": "نمک حمام",
+        "description": "سولفات‌ها و املاح معدنی."
+      },
+      {
+        "slug": "bubble-bath",
+        "titre": "حباب‌ساز",
+        "description": "کف پایدار با سورفکتانت‌های ملایم."
+      },
+      {
+        "slug": "bath-oil",
+        "titre": "روغن حمام",
+        "description": "امولسیون روغن-در-آب شیرین."
+      },
+      {
+        "slug": "shower-oil",
+        "titre": "روغن شست‌وشو",
+        "description": "شویندهٔ روغنی برای پوست خشک."
+      }
     ]
   },
   {
     "slug": "special-care",
-    "titre": "فرمولاسیون‌های مراقبت ویژه",
+    "titre": "مراقبت ویژه",
     "titreEn": "Special Care",
-    "description": "محصولات ناحیهٔ حساس، کودک، ضدآکنه و بعد از آفتاب با الزامات ایمنی سخت‌گیرانه‌تر.",
+    "description": "نیازهای خاص پوست : پس از آفتاب، ترمیم اسکار و افتادگی — فرمول‌های هدفمند خارج از روتین روزانه.",
     "sousCategories": [
-      { "slug": "after-sun", "titre": "بعد از آفتاب", "description": "فرمول‌های آرام‌بخش و آبرسان پس از مواجههٔ UV." },
-      { "slug": "acne", "titre": "ضدآکنه", "description": "ترکیب‌های حاوی سالیسیلیک‌اسید و نیاسینامید." },
-      { "slug": "baby", "titre": "کودک", "description": "فرمول‌های فیلتر معدنی با حداقل مواد." }
+      {
+        "slug": "after-sun",
+        "titre": "پس از آفتاب",
+        "description": "خنک‌سازی و جبران رطوبت پس از مواجههٔ نوری."
+      },
+      {
+        "slug": "scar-repair",
+        "titre": "ترمیم اسکار",
+        "description": "سیلیکون و ترکیبات صاف‌کنندهٔ اسکار."
+      },
+      {
+        "slug": "anti-stretch",
+        "titre": "ضداستریا",
+        "description": "مراقبت کشش پوست (بارداری/کاهش وزن)."
+      },
+      {
+        "slug": "mature",
+        "titre": "پوست پیر پیشرفته",
+        "description": "نیازهای پوست بالای ۶۰ سال."
+      }
     ]
   }
 ]
