@@ -768,7 +768,8 @@
       "bha-exfoliating-toner-2",
       "soothing-night-serum",
       "hydrating-cream-olivem-base",
-      "mineral-sunscreen-zno-tio2-spf30"
+      "mineral-sunscreen-zno-tio2-spf30",
+      "ceramide-barrier-repair-cream"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -968,7 +969,8 @@
       "bha-exfoliating-toner-2",
       "soothing-night-serum",
       "hydrating-cream-olivem-base",
-      "mineral-sunscreen-zno-tio2-spf30"
+      "mineral-sunscreen-zno-tio2-spf30",
+      "ceramide-barrier-repair-cream"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1179,7 +1181,8 @@
       "bha-exfoliating-toner-2",
       "soothing-night-serum",
       "hydrating-cream-olivem-base",
-      "mineral-sunscreen-zno-tio2-spf30"
+      "mineral-sunscreen-zno-tio2-spf30",
+      "ceramide-barrier-repair-cream"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1687,7 +1690,8 @@
       "bha-exfoliating-toner-2",
       "soothing-night-serum",
       "hydrating-cream-olivem-base",
-      "mineral-sunscreen-zno-tio2-spf30"
+      "mineral-sunscreen-zno-tio2-spf30",
+      "ceramide-barrier-repair-cream"
     ],
     "coursLies": [
       "proteines-peptides-soin-cutane-capillaire",
@@ -1850,7 +1854,8 @@
       "با کاتیون‌های چندظرفیتی (Al³⁺ و مشابه) رسوب می‌سازد — در فرمول‌های حاوی نمک‌های فلزی سنگین آزمون سازگاری الزامی"
     ],
     "formulationsLies": [
-      "hydrating-gel-hyaluronic-multiweight"
+      "hydrating-gel-hyaluronic-multiweight",
+      "ceramide-barrier-repair-cream"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -3166,7 +3171,8 @@
       "bha-exfoliating-toner-2",
       "soothing-night-serum",
       "hydrating-cream-olivem-base",
-      "mineral-sunscreen-zno-tio2-spf30"
+      "mineral-sunscreen-zno-tio2-spf30",
+      "ceramide-barrier-repair-cream"
     ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
@@ -3338,7 +3344,8 @@
       "brightening-cream-niacinamide-arbutin",
       "soothing-night-serum",
       "hydrating-cream-olivem-base",
-      "mineral-sunscreen-zno-tio2-spf30"
+      "mineral-sunscreen-zno-tio2-spf30",
+      "ceramide-barrier-repair-cream"
     ],
     "coursLies": [
       "epaississants-gommes-rheologie",
@@ -6883,7 +6890,8 @@
       "پایدار در برابر اکسیژن/نور"
     ],
     "formulationsLies": [
-      "soothing-night-serum"
+      "soothing-night-serum",
+      "ceramide-barrier-repair-cream"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -7684,7 +7692,8 @@
       "sunscreen-sport-waterproof-spf50",
       "brightening-cream-niacinamide-arbutin",
       "hydrating-cream-olivem-base",
-      "mineral-sunscreen-zno-tio2-spf30"
+      "mineral-sunscreen-zno-tio2-spf30",
+      "ceramide-barrier-repair-cream"
     ],
     "coursLies": [
       "silicones-soins-peau-strategies",
@@ -8184,7 +8193,8 @@
       "sunscreen-sport-waterproof-spf50",
       "brightening-cream-niacinamide-arbutin",
       "hydrating-cream-olivem-base",
-      "mineral-sunscreen-zno-tio2-spf30"
+      "mineral-sunscreen-zno-tio2-spf30",
+      "ceramide-barrier-repair-cream"
     ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
@@ -8350,7 +8360,8 @@
       "sunscreen-oil-free-spf30",
       "sunscreen-sport-waterproof-spf50",
       "hydrating-cream-olivem-base",
-      "mineral-sunscreen-zno-tio2-spf30"
+      "mineral-sunscreen-zno-tio2-spf30",
+      "ceramide-barrier-repair-cream"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -8510,7 +8521,8 @@
     ],
     "formulationsLies": [
       "hydrating-cream-olivem-base",
-      "mineral-sunscreen-zno-tio2-spf30"
+      "mineral-sunscreen-zno-tio2-spf30",
+      "ceramide-barrier-repair-cream"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -9664,6 +9676,493 @@
     "seo": {
       "title": "اکامسول / مکسوریل SX (TDSA) — فیلتر UVA2 آب‌محلول | شناسنامهٔ مواد زیبولوژی",
       "description": "برگهٔ علمی اکامسول : محلولیت در آب به‌عنوان فیلتر UVA2، تقویت PPD/UVAPF، پیوست VI ۱۰٪، مسیر NDA-محور FDA ۲۰۰۶، داستان پتنت لورآل و جایگاه در فرمول‌های سبک."
+    },
+    "publie": true
+  },
+  {
+    "slug": "ceramide-np",
+    "inci": "Ceramide NP",
+    "cas": "100403-19-5",
+    "synonymes": [
+      "سرامید NP",
+      "سرامید ۳",
+      "Ceramide 3",
+      "ان‌استاروئیل فیتوسفینگوزین",
+      "N-stearoyl phytosphingosine"
+    ],
+    "nomSystematique": "ان‌آسیل-فیتوسفینگوزین با اسید چرب غیر-هیدروکسی (معمولاً استاروئیک) — سرامید ۱ و ۲ سد پوست از نظر ساختاری",
+    "fonctions": [
+      "بازسازی لیپیدهای سد پوست",
+      "کاهش TEWL (تبخیر آب تباپیستی)",
+      "امولنت زیست‌سازگار"
+    ],
+    "categories": [
+      "actives"
+    ],
+    "proprietes": {
+      "ظاهر": "پودر/فلس سفید تا کرم، کریستالی",
+      "حلالیت": "عملاً نامحلول در آب ; پراکنده‌شونده در فاز روغنی داغ (۷۰-۸۰ درجه) ; حل‌شدنی در الکل‌های چرب گرم",
+      "pH": "خنثی — بدون محدودیت pH فرمول",
+      "پایداری": "بالا (بدون فرابربری/فتو sensitivity) ; مقاوم اکسیداسیون (اشباع)",
+      "دوز کاربرد": "۰٫۰۵ تا ۰٫۵ درصد (در ترکیب سه‌گانه معمول‌تر) ; مصرف ثبت‌شدهٔ CIR تا ~۰٫۲٪ و بالاتر",
+      "نقش ویژه": "پرکاربردترین سرامید آرایشی — «اهل کار» خانواده"
+    },
+    "sections": [
+      {
+        "id": "shenasnameh",
+        "titre": "شناسنامهٔ ماده : اهل‌کارِ خانوادهٔ سرامیدها",
+        "paragraphes": [
+          "سرامید NP (نام قدیمی : Ceramide 3)، ان-استاروئیل فیتوسفینگوزین، پرکاربردترین سرامید آرایشی و شناخته‌شده‌ترین عضو «سه‌گانهٔ سد» (NP/AP/EOP) است : بازسازی‌کنندهٔ مستقیم لایهٔ لیپیدی استراتوم کورنئوم و کاهش‌دهندهٔ TEWL.",
+          "نام‌گذاری جدید INCI حروفی است : حرف آخر «پایهٔ اسفینگوئیدی» (P = فیتوسفینگوزین) و حروف قبل «اسید چرب» (N = غیر-هیدروکسی) — یعنی NP = فیتوسفینگوزین + اسید چرب معمولی. برچسب‌های قدیمی و برخی بازارهای آسیایی هنوز «Ceramide 3» می‌نویسند.",
+          "جایگاه بالینی : عضو اصلی کرم‌های ترمیم سد درماتولوژیک (درماتیت آتوپیک، پس-رتینوئید، پس-پروسیجرر) ; در پوست سالم سهم قابل‌توجهی از سرامیدهای سد را می‌سازد."
+        ]
+      },
+      {
+        "id": "shimi",
+        "titre": "شیمی : آمفی‌فیلِ لاملار",
+        "paragraphes": [
+          "ساختار سر-دُم : سر قطبی (آمید + چند هیدروکسیل از فیتوسفینگوزین) + دُم بلند اشباع — آمفی‌فیلِ کلاسیک که با کلسترول و اسیدهای چرب، فازهای لاملار (Lamellar) آب‌گریز را می‌سازد.",
+          "پیوند هیدروژنی متراکم سرها (به‌ویژه با حضور AP و اسیدهای چرب) : «سیمان» بین سلول‌های کورنئوسیت — مدل آجر-سیمان پوست. این پیوندها همان چیزی است که در اگزما/شست‌وشوی زیاد با سورفکتانت خراب می‌شود.",
+          "ویژگی فرمولی : پودر کریستالی با نقطهٔ ذوب بالا — به‌جای «حل‌شدن»، «پراکنده/ذوب‌شده در روغن داغ» فرمول می‌شود ; گریدهای تجاری اغلب پیش‌مخلوط (premix با لسیتین/شوگر-استر) عرضه می‌شوند تا فنی‌تر کار کنند."
+        ]
+      },
+      {
+        "id": "nagsh-formulation",
+        "titre": "نقش در فرمولاسیون و سطوح مصرف",
+        "paragraphes": [
+          "سهم ۰٫۰۵-۰٫۵٪ (معمولاً با AP و EOP در نسبت مولی ~۳:۱:۱ همراه با کلسترول و اسید چرب — ترکیب «سه‌گانه + دو شریک») ; فرمول مرجع زیبولوژی : کرم ترمیم سد با NP/AP/EOP.",
+          "نکتهٔ مهندسی کلیدی : سرامید خالص نامحلول و کریستالی است — مسیرهای عملی : (۱) گرید پیش‌مخلوط تأمین‌کننده، (۲) ذوب/پخش در فاز روغنی داغ با امولسیفایر، (۳) سیستم‌های مولتی‌لاملار (لیپوزوم-گونه) که ساختار لاملار را در خود محصول بازسازی می‌کنند.",
+          "ادعاهای بالینی : کاهش TEWL و بهبود علائم درماتیت آتوپیک با فرمول‌های سه‌گانه در مطالعات نشریه‌های درماتولوژی پشتیبانی شده — ادعای برند باید به فرمول نهایی (آزمون خودتان) گره بخورد نه به مادهٔ خام."
+        ]
+      },
+      {
+        "id": "farayandi",
+        "titre": "نکات فرایندی",
+        "paragraphes": [
+          "پخش در فاز روغنی ۷۰-۸۰ درجه با هم‌زدن قوی تا شفافیت/پخش کامل ; سردکردن آرام برای جلوگیری از بازکریستالیزاسیون و دانه‌شدن (گرانول‌های سفید در محصول = سرامید نامحل‌شده).",
+          "جفت فرایندی : امولسیفایرهای بیو-سازگار (Olivem، آرام‌شوی گلیسریل-استئارات) بهتر از سولفونات‌های قوی ; pH نهایی ۵-۵٫۵ مشکلی ندارد.",
+          "کنترل کیفی خرید : خلوص (HPLC)، CoA با تأیید ساختار، و گرید آرایشی نه خوراکی/تحقیقاتی ; فیک‌های بازار (پارافین/موم با ادعای سرامید) مهم‌ترین ریسک خرید ایران‌اند."
+        ]
+      },
+      {
+        "id": "safety",
+        "titre": "ایمنی و سم‌شناسی",
+        "paragraphes": [
+          "CIR (گزارش اختصاصی «Safety Assessment of Ceramides as Used in Cosmetics»، Burnett و همکاران، IJT ۲۰۲۰؛ پیش‌نویس ۲۰۱۵) : «پنل نتیجه گرفت سرامیدها در شیوه‌های فعلی مصرف و غلظت، در لوازم آرایشی ایمن‌اند.» — داده‌ها : آمس منفی، تحریک/حساسیت پوستی پاک، جذب سیستمیک ناچیز (طبیعت پوستی-همسان).",
+          "پروفایل ذاتی : سرامیدها اجزای طبیعی پوست‌اند — بدون فوتوتوکسیسیته، بدون جهش‌زایی، مادهٔ از سالم‌ترین دسته‌ها برای پوست حساس/آتوپیک.",
+          "ریسک عملی : کیفیت/اصالت مادهٔ خام (ادعای دروغین سرامید در بازار) — نه خودِ ماده."
+        ]
+      },
+      {
+        "id": "ewg",
+        "titre": "امتیاز EWG و خوانش آن",
+        "paragraphes": [
+          "ثبت صفحات محصول EWG (کرم COSRX Ceramide Barrier، سرم Cetaphil Ceramide و…) امتیاز ۱ (از ۱۰، داده‌ها : Limited) را برای CERAMIDE NP نشان می‌دهند — نگرانی‌ها همه «کم».",
+          "خوانش صادقانه : امتیاز ۱ با «دادهٔ Limited» یعنی بی‌خطری شناسایی‌شده اما سوژهٔ کم‌مطالعه در ادبیات عمومی — نقطهٔ ضعفِ داده، نه پرچم خطر ; پروندهٔ CIR 2020 و تاریخچهٔ درماتولوژیک عمیق، خلأ را پر می‌کند."
+        ]
+      },
+      {
+        "id": "zibology-faq",
+        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
+        "paragraphes": [
+          "ستون مرکزی کتابخانهٔ سد : فرمول مرجع «کرم ترمیم سد با سه‌گانهٔ سرامید» (moisturizers/barrier-repair) — NP عضو ثابت آن است ; در درس لیپیدهای سد (دورهٔ lipides-biologiques) معماری لاملار با این نام تدریس می‌شود.",
+          "پرسش : «سرامید ۳ همان NP است؟» پاسخ : بله — نام قدیمی عددی. پرسش : «چرا در برچسب درصد ندارد؟» پاسخ : سرامیدها زیر ۱٪ مصرف می‌شوند و اعلام درصد اختیاری است — برند معتبر آن را اختیاری می‌نویسد."
+        ]
+      },
+      {
+        "id": "mahsulat-irani",
+        "titre": "سرامید NP در بازار ایران",
+        "paragraphes": [
+          "موج برندسازی «سرامید» در بازار ایران جدی است اما کیفیت متغیر : عرضهٔ گریدهای Evonik/Doosan/آسیایی کنار ادعاهای بدون-CoA.",
+          "نکتهٔ برند : CoA با تأیید خلوص HPLC الزامی ; «pseudo-ceramide» (شبه‌سرامید سنتزی ارزان‌تر) فنی-بالبال-متفاوت است و اگر ادعای «سرامید پوستی» می‌کنید، باید سرامید واقعی باشد."
+        ]
+      }
+    ],
+    "concerns": [
+      "پخش/ذوب سخت (کریستالی) — دانه‌شدن در فرایند بد",
+      "ریسک اصالت مادهٔ خام در بازار (فیک)",
+      "دادهٔ EWG Limited (خلأ مطالعه، نه خطر)",
+      "اثر بالینی به سیستم کامل (سه‌گانه + کلسترول/FFA) گره خورده"
+    ],
+    "cir": {
+      "statut": "revu",
+      "conclusion": "\"The Expert Panel for Cosmetic Ingredient Safety concluded that ceramides were safe in cosmetics in the present practices of use and concentration described in this safety assessment.\" (Burnett CL, Boyer IJ, Bergfeld WF, et al., Safety Assessment of Ceramides as Used in Cosmetics, Int J Toxicol 39(1 Suppl):5S-25S, 2020; draft final 2015 — ceramides function primarily as hair- and skin-conditioning agents; negative Ames, no irritation/sensitization, negligible systemic absorption, skin-native lipids.)",
+      "url": "https://doi.org/10.1177/1091581820958692",
+      "date": "2020"
+    },
+    "ewg": {
+      "score": "1",
+      "url": "https://www.ewg.org/skindeep/products/3116735-COSRX_The_Ceramide_Skin_Barrier_Moisturizer/",
+      "derniereVerification": "2026-11-24"
+    },
+    "reglementation": {
+      "اتحادیهٔ اروپا": "بدون محدودیت پیوست II/III ; CIR 2020 ایمن",
+      "آمریکا": "CIR 2020 ; بدون قید OTC خاص",
+      "ایران": "مطابق الزامات عمومی"
+    },
+    "compatibilite": [
+      "سه‌گانه با AP و EOP (نسبت مولی ۳:۱:۱ + کلسترول/FFA)",
+      "پخش در فاز روغنی داغ یا گرید premix",
+      "جفت هیالورونیک/گلیسیرین (مرطوب‌کن + سد)",
+      "سازگار پوست آتوپیک/پس-پروسیجرر"
+    ],
+    "formulationsLies": [
+      "ceramide-barrier-repair-cream"
+    ],
+    "coursLies": [
+      "lipides-biologiques-barriere-stratum-corneum",
+      "peaux-reactives-dermatite-apaisement"
+    ],
+    "references": [
+      {
+        "source": "CIR/IJT",
+        "titre": "Safety Assessment of Ceramides as Used in Cosmetics (Burnett et al., IJT 2020) — سرامیدها ایمن",
+        "url": "https://doi.org/10.1177/1091581820958692",
+        "annee": 2020
+      },
+      {
+        "source": "EWG Skin Deep",
+        "titre": "ثبت امتیاز ۱ برای Ceramide NP (صفحات محصول COSRX/Cetaphil، Limited)",
+        "url": "https://www.ewg.org/skindeep/products/3116735-COSRX_The_Ceramide_Skin_Barrier_Moisturizer/",
+        "annee": 2026
+      },
+      {
+        "source": "CIR",
+        "titre": "پیش‌نویس نهایی ۲۰۱۵ گزارش سرامیدها (cerami032015rep)",
+        "url": "https://www.cir-safety.org/sites/default/files/ceramides_1.pdf",
+        "annee": 2015
+      }
+    ],
+    "revision": {
+      "publieLe": "2026-11-24",
+      "derniereRevision": "2026-11-24",
+      "statut": "revu",
+      "version": 1
+    },
+    "seo": {
+      "title": "سرامید NP (Ceramide 3) — ستون ترمیم سد پوست | شناسنامهٔ مواد زیبولوژی",
+      "description": "برگهٔ علمی سرامید NP : ساختار ان-استاروئیل فیتوسفینگوزین، نقش لاملار و کاهش TEWL، سه‌گانهٔ ۳:۱:۱، چالش فرایندی پخش/ذوب، CIR 2020 (ایمن)، امتیاز EWG 1 و قواعد خرید بازار ایران."
+    },
+    "publie": true
+  },
+  {
+    "slug": "ceramide-ap",
+    "inci": "Ceramide AP",
+    "cas": "100403-19-8 (ثبت تجاری تلفیقی Ceramide 6II در عرضه‌ها — CoA مبنا)",
+    "synonymes": [
+      "سرامید AP",
+      "سرامید ۶II",
+      "Ceramide 6II",
+      "سرامید ۶-۲",
+      "آلفا-هیدروکسی فیتوسفینگوزین"
+    ],
+    "nomSystematique": "ان-(آلفا-هیدروکسی‌)آسیل-فیتوسفینگوزین — سرامید با اسید چرب آلفا-هیدروکسی (معمولاً استاروئیک هیدروکسی‌شده)",
+    "fonctions": [
+      "بازسازی لیپیدهای سد",
+      "تقویت سازمان‌دهی لاملار (پیوند هیدروژنی سرِ آلفا-هیدروکسی)",
+      "کاهش TEWL"
+    ],
+    "categories": [
+      "actives"
+    ],
+    "proprietes": {
+      "ظاهر": "پودر/فلس سفید تا کرم",
+      "حلالیت": "نامحلول آب ; پراکنده در فاز روغنی داغ ; گریدهای premix رایج",
+      "pH": "خنثی",
+      "پایداری": "بالا ; گروه آلفا-هیدروکسی اکسید-حساسیت جزئی دارد اما در فرمول پایدار است",
+      "دوز کاربرد": "۰٫۰۲ تا ۰٫۲ درصد (عضو سه‌گانه)",
+      "نقش ویژه": "«چسب لاملار» — سازمان‌دهندهٔ فاز لیپیدی سد"
+    },
+    "sections": [
+      {
+        "id": "shenasnameh",
+        "titre": "شناسنامهٔ ماده : چسبِ لاملارِ سه‌گانه",
+        "paragraphes": [
+          "سرامید AP (نام قدیمی : Ceramide 6II)، فیتوسفینگوزین با اسید چرب آلفا-هیدروکسی، عضو دومِ سه‌گانهٔ مرجع سد است : گروه OH روی کربن آلفا، پیوند هیدروژنی اضافی سر→سر می‌سازد و فازهای لاملار را سفت‌تر و منظم‌تر سازمان می‌دهد.",
+          "در طبقه‌بندی حروفی : A = اسید چرب آلفا-هیدروکسی، P = پایهٔ فیتوسفینگوزین ; در متون قدیمی «سرامید ۶II» (عددی) دیده می‌شود.",
+          "نقش بالینی : سهم طبیعی سد پوست از AP قابل‌توجه است و کاهش آن (سن/اگزما) با اختلال سازمان‌دهی لاملار همراه است — فرمول‌های سه‌گانهٔ مدرن (استاندارد کرم‌های درماتولوژیک) AP را با NP و EOP کنار هم می‌گذارند."
+        ]
+      },
+      {
+        "id": "shimi",
+        "titre": "شیمی : آلفا-هیدروکسی و پیوند هیدروژنی",
+        "paragraphes": [
+          "تفاوت با NP فقط یک OH روی کربن ۲ اسید چرب است — اما همین یک گروه، شبکهٔ هیدروژنی سرصفحهٔ لاملار را تقویت می‌کند : «سیمان» سخت‌تر، ترتیب بلندتر.",
+          "رفتار فیزیکی مشابه NP : پودر کریستالی، نامحلول، نیازمند فاز روغنی داغ یا premix ; ذوب کمی آسان‌تر از NP.",
+          "در فرمول : بدون تداخل pH/الکترولیت ; سازگار با امولسیون‌های O/W ملایم و سیستم‌های مولتی‌لاملار."
+        ]
+      },
+      {
+        "id": "nagsh-formulation",
+        "titre": "نقش در فرمولاسیون و سطوح مصرف",
+        "paragraphes": [
+          "سهم ۰٫۰۲-۰٫۲٪ در سه‌گانه (نسبت مولی مرجع : NP/AP/EOP ≈ ۳/۱/۱ همراه کلسترول و اسید چرب) ; فرمول مرجع زیبولوژی همان ترکیب را با دقت مولی اجرا می‌کند.",
+          "بدون AP، سه‌گانه «شل» می‌شود : مطالعات ساختاری فاز لیپیدی، نقش آلفا-هیدروکسی‌ها را در ترتیب بلند-برد لاملار نشان داده‌اند — این همان دلیلی است که برندهای جدی هر سه را می‌گذارند نه فقط NP.",
+          "ادعای برند : «حاوی سه سرامید پوستی» با ذکر NP/AP/EOP — شفافیت نسبت مولی، مزیت آموزشی برند است."
+        ]
+      },
+      {
+        "id": "farayandi",
+        "titre": "نکات فرایندی",
+        "paragraphes": [
+          "مثل NP : پخش در فاز روغنی ۷۰-۸۰ درجه ; سردکردن آرام ; جلوگیری از بازکریستالیزاسیون. اگر گرید premix (با لسیتین) می‌خرید، در فاز روغنی ولرم کافی است.",
+          "کنترل کیفی : CoA خلوص/ساختار ; CASهای تجاری سرامیدها تلفیقی‌اند (چند عرضه‌کننده یک CAS عمومی برای «Ceramides» می‌نویسند) — معیار، CoA و نام INCI دقیق است نه CAS.",
+          "انبارش : خشک/خنک/دربسته."
+        ]
+      },
+      {
+        "id": "safety",
+        "titre": "ایمنی و سم‌شناسی",
+        "paragraphes": [
+          "در پوشش گزارش CIR 2020 (Burnett و همکاران، «Safety Assessment of Ceramides as Used in Cosmetics») : «پنل نتیجه گرفت سرامیدها در شیوه‌های فعلی مصرف و غلظت در لوازم آرایشی ایمن‌اند.» — AP (Ceramide AP/6II) جزو فهرست ارزیابی‌شدهٔ همان گزارش است.",
+          "پروفایل : لیپید پوستی-همسان، بدون تحریک/حساسیت ثبت‌شده، جذب ناچیز — دستهٔ کم‌ریسک مطلق برای پوست حساس.",
+          "ریسک عملی : اصالت/خلوص مادهٔ خام — مانند بقیهٔ خانواده."
+        ]
+      },
+      {
+        "id": "ewg",
+        "titre": "امتیاز EWG و خوانش آن",
+        "paragraphes": [
+          "در این پژوهش صفحهٔ مستقیم EWG با امتیاز مستندِ جدا برای Ceramide AP استخراج نشد (الگوی خانواده در صفحات محصول : ۱، داده : Limited) — ثبت نوت‌محور و صادقانه.",
+          "خوانش : همان درس NP — «Limited data» یعنی خلأ ادبیات عمومی، نه پرچم خطر ; پشتوانهٔ واقعی ایمنی، گزارش CIR اختصاصی ۲۰۲۰ و مصرف درماتولوژیک طولانی است."
+        ]
+      },
+      {
+        "id": "zibology-faq",
+        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
+        "paragraphes": [
+          "عضو دومِ فرمول مرجع «کرم ترمیم سد» (barrier-repair) کتابخانهٔ زیبولوژی ; در دورهٔ لیپیدهای سد، نقش سازمان‌دهی لاملار AP تدریس می‌شود.",
+          "پرسش : «AP به‌تنهایی کافی است؟» پاسخ : بهتر است در سه‌گانه — نقتش ساختاری است نه مستقل. پرسش : «۶II با ۶I چه فرقی دارد؟» پاسخ : ایزومر پایه/زنجیره — در بازتاب تجاری جدید، INCI حروفی این ابهام را حل کرده."
+        ]
+      },
+      {
+        "id": "mahsulat-irani",
+        "titre": "سرامید AP در بازار ایران",
+        "paragraphes": [
+          "عرضهٔ premix و پودر از تأمین‌کنندگان آسیایی/اروپایی ; همان قاعدهٔ خرید : CoA و نام INCI دقیق.",
+          "نکتهٔ برند : سه‌گانهٔ کامل (NP+AP+EOP) در برچسب، سیگنال جدیت فنی است — فقط-NP و ادعای «سرامید» ناقص خوانده می‌شود."
+        ]
+      }
+    ],
+    "concerns": [
+      "پخش/ذوب سخت مانند NP",
+      "CAS تجاری تلفیقی — CoA مبنا",
+      "دادهٔ EWG جداگانه مستند نشده (الگوی خانواده : ۱)",
+      "معنا در سه‌گانه، نه تک‌ماده"
+    ],
+    "cir": {
+      "statut": "revu",
+      "conclusion": "\"The Expert Panel for Cosmetic Ingredient Safety concluded that ceramides were safe in cosmetics in the present practices of use and concentration described in this safety assessment.\" (Burnett CL, Boyer IJ, Bergfeld WF, et al., Safety Assessment of Ceramides as Used in Cosmetics, Int J Toxicol 39(1 Suppl):5S-25S, 2020 — Ceramide AP (formerly Ceramide 6II) is included in the assessed ceramide family: negative genotoxicity, no irritation/sensitization, negligible absorption; skin-native sphingolipid.)",
+      "url": "https://doi.org/10.1177/1091581820958692",
+      "date": "2020"
+    },
+    "ewg": {
+      "note": "صفحهٔ مستقیم جداگانه در این پژوهش مستند نشد ; الگوی خانواده در صفحات محصول EWG : امتیاز ۱ (Limited) — ثبت صادقانهٔ نوت‌محور",
+      "url": "https://www.ewg.org/skindeep/products/3116735-COSRX_The_Ceramide_Skin_Barrier_Moisturizer/",
+      "derniereVerification": "2026-11-24"
+    },
+    "reglementation": {
+      "اتحادیهٔ اروپا": "بدون محدودیت ; CIR 2020 ایمن",
+      "آمریکا": "CIR 2020",
+      "ایران": "مطابق الزامات عمومی"
+    },
+    "compatibilite": [
+      "سه‌گانهٔ NP/AP/EOP + کلسترول/FFA",
+      "premix لسیتینی یا فاز روغنی داغ",
+      "امولسیون‌های ملایم O/W و مولتی‌لاملار",
+      "پوست آتوپیک/حساس"
+    ],
+    "formulationsLies": [
+      "ceramide-barrier-repair-cream"
+    ],
+    "coursLies": [
+      "lipides-biologiques-barriere-stratum-corneum",
+      "peaux-reactives-dermatite-apaisement"
+    ],
+    "references": [
+      {
+        "source": "CIR/IJT",
+        "titre": "Safety Assessment of Ceramides as Used in Cosmetics (Burnett et al., IJT 2020) — پوشش AP/Ceramide 6II",
+        "url": "https://doi.org/10.1177/1091581820958692",
+        "annee": 2020
+      },
+      {
+        "source": "CosIng/EU",
+        "titre": "مدخل CERAMIDE AP — نام INCI، نام پیشین Ceramide 6 II و توابع",
+        "url": "https://ec.europa.eu/growth/tools-databases/cosing/",
+        "annee": 2026
+      }
+    ],
+    "revision": {
+      "publieLe": "2026-11-24",
+      "derniereRevision": "2026-11-24",
+      "statut": "revu",
+      "version": 1
+    },
+    "seo": {
+      "title": "سرامید AP (Ceramide 6II) — سازمان‌دهندهٔ لاملار سد | شناسنامهٔ مواد زیبولوژی",
+      "description": "برگهٔ علمی سرامید AP : نقش آلفا-هیدروکسی در پیوند هیدروژنی و ترتیب لاملار، جایگاه در سه‌گانهٔ سد، چالش premix/پخش، CIR 2020 (ایمن) و قواعد خرید با CoA."
+    },
+    "publie": true
+  },
+  {
+    "slug": "ceramide-eop",
+    "inci": "Ceramide EOP",
+    "cas": "ثبت تجاری متغیر (اکسی-سرامید/سرامید ۱ قدیم) — CoA مبنا",
+    "synonymes": [
+      "سرامید EOP",
+      "سرامید ۱",
+      "Ceramide 1",
+      "Ceramide 1A",
+      "اکسی‌سرامید",
+      "اسیل‌سرامید"
+    ],
+    "nomSystematique": "ان-(اُمگا-لیینولئویل‌)-آسیل-فیتوسفینگوزین — «اکسی‌سرامید» حلقه‌ساز با زنجیرهٔ اتصالی لینولئیک",
+    "fonctions": [
+      "بازسازی لیپیدهای سد",
+      "پایدارسازی فاز لاملار (سرامید «حلقه/اتصال‌دهنده»)",
+      "کاهش TEWL"
+    ],
+    "categories": [
+      "actives"
+    ],
+    "proprietes": {
+      "ظاهر": "موم/پودر زرد-کم‌رنگ تا کرم",
+      "حلالیت": "نامحلول آب ; پراکنده/نیم‌حل در فاز روغنی داغ (راحت‌تر از NP/AP)",
+      "pH": "خنثی",
+      "پایداری": "خوب ; زنجیرهٔ لینولئیک اکسید-حساس (همراه توکوفرول منطقی)",
+      "دوز کاربرد": "۰٫۰۱ تا ۰٫۱ درصد (کم‌سهم‌ترین عضو سه‌گانه)",
+      "نقش ویژه": "«اتصال‌دهندهٔ» لاملار — حلقه‌زنندهٔ دو لایه"
+    },
+    "sections": [
+      {
+        "id": "shenasnameh",
+        "titre": "شناسنامهٔ ماده : حلقه‌سازِ لاملار",
+        "paragraphes": [
+          "سرامید EOP (خویشاوند نام قدیمی Ceramide 1)، خاص‌ترین عضو سه‌گانه است : یک اسید چرب اُمگا-هیدروکسی بلند که سرِ آن با لینولئیک اسید استری شده (EO) و به فیتوسفینگوزین متصل است (P) — یعنی مولکولی با دو سرِ قطبی در دو انتهای دُم بلند.",
+          "این معماری «اسیل‌سرامید» به آن نقش ساختاری می‌دهد : زنجیرهٔ لینولئیک مثل حلقه/اتصال، دو لایهٔ مجاور لیپیدی را قفل می‌کند — در پوست سالم، EOP کم‌سهم اما حیاتی است و کاهش آن مشخصهٔ پوست آتوپیک/کهنسال گزارش شده.",
+          "در برچسب‌ها با نام Ceramide EOP یا (قدیمی) Ceramide 1/1A دیده می‌شود ; خویشاوند اُمساز آن EOS (پایهٔ اسفینگوزین) در متون پوست بیشتر مطالعه شده — خانوادهٔ «اکسی-سرامیدها»."
+        ]
+      },
+      {
+        "id": "shimi",
+        "titre": "شیمی : دوسَر در یک دُم",
+        "paragraphes": [
+          "طول زنجیرهٔ بلند (اسید چرب C30-C32 اُمگا-هیدروکسی + استر لینولئیک) : تنها سرامیدی که عملاً «دو-لایه‌ها را می‌دوازد» — انحنای منفی و پیوستگی فاز لاملار.",
+          "پیامد فرمولی : حس چرب‌تر/سنگین‌تر در سهم بالا و پخش راحت‌تر از NP/AP در روغن داغ ; نقطهٔ ذوب متفاوت — هم‌پختن با سه‌گانه در فاز روغنی، ترتیب افزودن را ساده می‌کند.",
+          "حساسیت اکسیداتیو استر لینولئیک : توکوفرول همراه و انبارش خنک/تیره — همان قاعدهٔ روغن‌های پلی‌اشباع."
+        ]
+      },
+      {
+        "id": "nagsh-formulation",
+        "titre": "نقش در فرمولاسیون و سطوح مصرف",
+        "paragraphes": [
+          "سهم ۰٫۰۱-۰٫۱٪ : کم‌سهم اما معماری-ساز ; بدون EOP، فاز لاملار «استک» ساده می‌شود و پایداری بلندمدت ساختار کم می‌شود — همین منطق، سه‌گانه را کامل می‌کند.",
+          "در فرمول مرجع زیبولوژی : EOP با NP/AP در نسبت مولی مرجع؛ همراه با کلسترول و اسید چرب ; فرصت ادعای برند : «پروفایل سرامیدی همسان سد سالم».",
+          "نکتهٔ بالینی : مطالعات درماتیت آتوپیک، افت اکسی-سرامیدها را برجسته کرده‌اند — جایگاه EOP در فرمول‌های «آتوپیک-محور» (apaisement) پررنگ است."
+        ]
+      },
+      {
+        "id": "farayandi",
+        "titre": "نکات فرایندی",
+        "paragraphes": [
+          "افزودن در فاز روغنی داغ (۷۰-۸۰) همراه NP/AP ; پیش‌گرم و پخش یکنواخت ; سردکردن آرام.",
+          "توکوفرول ۰٫۰۵-۰٫۱٪ برای محافظت استر لینولئیک ; انبارش خنک/تیره/در-بسته.",
+          "کنترل کیفی : CoA با تأیید ساختار (MS/NMR در گریدهای معتبر) ; فیک‌سازی رایج — موم‌های معمولی با ادعای «سرامید ۱» در بازارهای شل."
+        ]
+      },
+      {
+        "id": "safety",
+        "titre": "ایمنی و سم‌شناسی",
+        "paragraphes": [
+          "داخل پوشش گزارش CIR 2020 «Safety Assessment of Ceramides as Used in Cosmetics» (Burnett و همکاران) : جمع‌بندی «سرامیدها در شیوه‌های فعلی مصرف ایمن‌اند» شامل اعضای خانوادهٔ ارزیابی‌شده است ; EOP/Ceramide 1 در همان پروندهٔ خانواده‌ای می‌نشیند.",
+          "پروفایل : لیپید پوستی-همسان ; بدون تحریک/حساسیت شناخته‌شده ; ریسک عملی = اصالت ماده.",
+          "قید صادقانه : دادهٔ مستقلِ گسترده برای EOP (به‌تفکیک) کمتر از NP است — استناد در سطح خانواده/ساختار، روش درست گزارش است."
+        ]
+      },
+      {
+        "id": "ewg",
+        "titre": "امتیاز EWG و خوانش آن",
+        "paragraphes": [
+          "در این پژوهش صفحهٔ مستقیم مستند برای Ceramide EOP استخراج نشد (الگوی خانواده در صفحات محصول : ۱، Limited) — ثبت نوت‌محور.",
+          "خوانش : خلأ دادهٔ عمومی، نه خطر ; گزارش اختصاصی CIR و مصرف درماتولوژیک، پشتوانهٔ ایمنی است."
+        ]
+      },
+      {
+        "id": "zibology-faq",
+        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
+        "paragraphes": [
+          "عضو سوم فرمول مرجع «کرم ترمیم سد» کتابخانهٔ زیبولوژی ; درس «لیپیدهای بیولوژیک سد» معماری اکسی-سرامید را با همین برگه مرجع می‌خواند.",
+          "پرسش : «EOP همان EOS است؟» پاسخ : هم‌خانوادهٔ اکسی-سرامید با پایهٔ متفاوت (P فیتوسفینگوزین vs S اسفینگوزین) — در آرایشی، EOP فرم INCI رایج است. پرسش : «چرا سهمش کمتر است؟» پاسخ : نقش ساختاری است — مثل مهندسیِ «کم-مصرف، پُر-اثر»."
+        ]
+      },
+      {
+        "id": "mahsulat-irani",
+        "titre": "سرامید EOP در بازار ایران",
+        "paragraphes": [
+          "کمیاب‌ترین عضو سه‌گانه در عرضهٔ داخلی — معمولاً در premix سه‌گانهٔ تأمین‌کنندگان (Evonik/Doosan و آسیایی) می‌آید، نه پودر تک.",
+          "نکتهٔ برند : خرید premix سه‌گانه، ریسک فیک/خطای نسبت مولی را کم می‌کند — مسیر پیشنهادی برندهای ایرانی."
+        ]
+      }
+    ],
+    "concerns": [
+      "استر لینولئیک اکسید-حساس (توکوفرول همراه)",
+      "کمیابی عرضهٔ تک — premix سه‌گانه راه عملی",
+      "دادهٔ تفکیکی کمتر (گزارش در سطح خانواده)",
+      "سهم بالا : حس سنگین"
+    ],
+    "cir": {
+      "statut": "revu",
+      "conclusion": "\"The Expert Panel for Cosmetic Ingredient Safety concluded that ceramides were safe in cosmetics in the present practices of use and concentration described in this safety assessment.\" (Burnett CL, Boyer IJ, Bergfeld WF, et al., Safety Assessment of Ceramides as Used in Cosmetics, Int J Toxicol 39(1 Suppl):5S-25S, 2020 — family-level conclusion covering the assessed ceramide ingredients incl. the omega-esterified/acyl-ceramide class formerly Ceramide 1; no genotoxic, irritation or sensitization flags; skin-native lipids. Note: per-ingredient data for EOP specifically are sparser than for NP — family-level reliance is the honest reporting level.)",
+      "url": "https://doi.org/10.1177/1091581820958692",
+      "date": "2020"
+    },
+    "ewg": {
+      "note": "صفحهٔ مستقیم جداگانه مستند نشد ; الگوی خانواده در صفحات محصول EWG : ۱ (Limited) — نوت‌محور",
+      "url": "https://www.ewg.org/skindeep/products/3116735-COSRX_The_Ceramide_Skin_Barrier_Moisturizer/",
+      "derniereVerification": "2026-11-24"
+    },
+    "reglementation": {
+      "اتحادیهٔ اروپا": "بدون محدودیت ; CIR 2020 (سطح خانواده) ایمن",
+      "آمریکا": "CIR 2020",
+      "ایران": "مطابق الزامات عمومی"
+    },
+    "compatibilite": [
+      "عضو اتصال‌دهندهٔ سه‌گانه (NP/AP/EOP)",
+      "پخش فاز روغنی داغ ; premix سه‌گانه عملی‌تر",
+      "توکوفرول برای استر لینولئیک",
+      "پوست آتوپیک/کهنسال (افت اکسی-سرامید)"
+    ],
+    "formulationsLies": [
+      "ceramide-barrier-repair-cream"
+    ],
+    "coursLies": [
+      "lipides-biologiques-barriere-stratum-corneum",
+      "peaux-reactives-dermatite-apaisement"
+    ],
+    "references": [
+      {
+        "source": "CIR/IJT",
+        "titre": "Safety Assessment of Ceramides as Used in Cosmetics (Burnett et al., IJT 2020) — سطح خانواده، شامل اکسی-سرامیدها",
+        "url": "https://doi.org/10.1177/1091581820958692",
+        "annee": 2020
+      },
+      {
+        "source": "CosIng/EU",
+        "titre": "مدخل‌های CERAMIDE EOP/EO در CosIng — نام‌گذاری حروفی و پیشین",
+        "url": "https://ec.europa.eu/growth/tools-databases/cosing/",
+        "annee": 2026
+      }
+    ],
+    "revision": {
+      "publieLe": "2026-11-24",
+      "derniereRevision": "2026-11-24",
+      "statut": "revu",
+      "version": 1
+    },
+    "seo": {
+      "title": "سرامید EOP (اکسی‌سرامید/Ceramide 1) — حلقه‌ساز فاز لاملار | شناسنامهٔ مواد زیبولوژی",
+      "description": "برگهٔ علمی سرامید EOP : معماری اُمگا-استر لینولئیک و نقش اتصال‌دهندهٔ لاملار، جایگاه در سه‌گانهٔ سد و پوست آتوپیک، مدیریت اکسیداسیون، CIR 2020 و مسیر خرید premix."
     },
     "publie": true
   }
