@@ -770,7 +770,8 @@
       "hydrating-cream-olivem-base",
       "mineral-sunscreen-zno-tio2-spf30",
       "ceramide-barrier-repair-cream",
-      "brightening-serum-niacinamide-arbutin-licorice"
+      "brightening-serum-niacinamide-arbutin-licorice",
+      "peptide-night-serum-trio"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -972,7 +973,8 @@
       "hydrating-cream-olivem-base",
       "mineral-sunscreen-zno-tio2-spf30",
       "ceramide-barrier-repair-cream",
-      "brightening-serum-niacinamide-arbutin-licorice"
+      "brightening-serum-niacinamide-arbutin-licorice",
+      "peptide-night-serum-trio"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1695,7 +1697,8 @@
       "hydrating-cream-olivem-base",
       "mineral-sunscreen-zno-tio2-spf30",
       "ceramide-barrier-repair-cream",
-      "brightening-serum-niacinamide-arbutin-licorice"
+      "brightening-serum-niacinamide-arbutin-licorice",
+      "peptide-night-serum-trio"
     ],
     "coursLies": [
       "proteines-peptides-soin-cutane-capillaire",
@@ -1860,7 +1863,8 @@
     "formulationsLies": [
       "hydrating-gel-hyaluronic-multiweight",
       "ceramide-barrier-repair-cream",
-      "brightening-serum-niacinamide-arbutin-licorice"
+      "brightening-serum-niacinamide-arbutin-licorice",
+      "peptide-night-serum-trio"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -2028,7 +2032,8 @@
       "hydrating-gel-hyaluronic-multiweight",
       "brightening-cream-niacinamide-arbutin",
       "soothing-night-serum",
-      "brightening-serum-niacinamide-arbutin-licorice"
+      "brightening-serum-niacinamide-arbutin-licorice",
+      "peptide-night-serum-trio"
     ],
     "coursLies": [
       "peaux-reactives-dermatite-apaisement",
@@ -3181,7 +3186,8 @@
       "hydrating-cream-olivem-base",
       "mineral-sunscreen-zno-tio2-spf30",
       "ceramide-barrier-repair-cream",
-      "brightening-serum-niacinamide-arbutin-licorice"
+      "brightening-serum-niacinamide-arbutin-licorice",
+      "peptide-night-serum-trio"
     ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
@@ -3355,7 +3361,8 @@
       "hydrating-cream-olivem-base",
       "mineral-sunscreen-zno-tio2-spf30",
       "ceramide-barrier-repair-cream",
-      "brightening-serum-niacinamide-arbutin-licorice"
+      "brightening-serum-niacinamide-arbutin-licorice",
+      "peptide-night-serum-trio"
     ],
     "coursLies": [
       "epaississants-gommes-rheologie",
@@ -10779,7 +10786,9 @@
       "سرد-فاز/ولرم",
       "CoA خلوص/محتوای ppm"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "peptide-night-serum-trio"
+    ],
     "coursLies": [
       "proteines-peptides-soin-cutane-capillaire",
       "retinoides-bakuchiol-anti-age"
@@ -10937,7 +10946,9 @@
       "pH ۵-۷",
       "CoA محتوای پپتید"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "peptide-night-serum-trio"
+    ],
     "coursLies": [
       "proteines-peptides-soin-cutane-capillaire",
       "retinoides-bakuchiol-anti-age"
@@ -11101,7 +11112,9 @@
       "فاصله از ویتامین C/اسید قوی",
       "بستهٔ تیره"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "peptide-night-serum-trio"
+    ],
     "coursLies": [
       "proteines-peptides-soin-cutane-capillaire",
       "retinoides-bakuchiol-anti-age"
