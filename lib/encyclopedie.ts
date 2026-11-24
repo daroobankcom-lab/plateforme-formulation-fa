@@ -373,3 +373,52 @@ export async function statistiquesKgb(): Promise<StatistiquesKgb> {
     top: top.map((t) => ({ slug: t.slug, type: t.type, total: Number(t.total) })),
   };
 }
+
+/* ------------------------- گزارش پنل مدیریت ------------------------- */
+
+export type TelechargementKgb = {
+  id: string;
+  type: string;
+  slug: string;
+  telephone: string;
+  instant: number;
+};
+
+/** فهرست دانلودهای اخیر (صفحۀ گزارش پنل مدیریت). */
+export async function lireTelechargementsKgb(limit = 50): Promise<TelechargementKgb[]> {
+  const lignes = await query<{ id: string; type: string; slug: string; telephone: string; instant: string }>(
+    "SELECT id, type, slug, telephone, instant::text AS instant FROM kgb_telechargements " +
+      "ORDER BY instant DESC LIMIT $1",
+    [limit],
+  );
+  return lignes.map((l) => ({
+    id: l.id,
+    type: l.type,
+    slug: l.slug,
+    telephone: l.telephone,
+    instant: Number(l.instant),
+  }));
+}
+
+export type InventaireKgb = {
+  categories: number;
+  formulations: number;
+  ingredients: number;
+  liens: number;
+};
+
+/** شمارش ردیف‌های kgb_* برای مقایسهٔ «هم‌گامی دیتابیس با منبع JSON» در پنل. */
+export async function inventaireKgb(): Promise<InventaireKgb> {
+  const [cats, form, ings, liens] = await Promise.all([
+    query<{ n: string }>("SELECT count(*)::text AS n FROM kgb_categories"),
+    query<{ n: string }>("SELECT count(*)::text AS n FROM kgb_formulations"),
+    query<{ n: string }>("SELECT count(*)::text AS n FROM kgb_ingredients"),
+    query<{ n: string }>("SELECT count(*)::text AS n FROM kgb_formulation_ingredients"),
+  ]);
+  return {
+    categories: Number(cats[0]?.n ?? 0),
+    formulations: Number(form[0]?.n ?? 0),
+    ingredients: Number(ings[0]?.n ?? 0),
+    liens: Number(liens[0]?.n ?? 0),
+  };
+}
