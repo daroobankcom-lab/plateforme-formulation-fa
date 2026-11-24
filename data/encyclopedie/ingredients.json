@@ -769,7 +769,8 @@
       "soothing-night-serum",
       "hydrating-cream-olivem-base",
       "mineral-sunscreen-zno-tio2-spf30",
-      "ceramide-barrier-repair-cream"
+      "ceramide-barrier-repair-cream",
+      "brightening-serum-niacinamide-arbutin-licorice"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -970,7 +971,8 @@
       "soothing-night-serum",
       "hydrating-cream-olivem-base",
       "mineral-sunscreen-zno-tio2-spf30",
-      "ceramide-barrier-repair-cream"
+      "ceramide-barrier-repair-cream",
+      "brightening-serum-niacinamide-arbutin-licorice"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1182,7 +1184,8 @@
       "soothing-night-serum",
       "hydrating-cream-olivem-base",
       "mineral-sunscreen-zno-tio2-spf30",
-      "ceramide-barrier-repair-cream"
+      "ceramide-barrier-repair-cream",
+      "brightening-serum-niacinamide-arbutin-licorice"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1691,7 +1694,8 @@
       "soothing-night-serum",
       "hydrating-cream-olivem-base",
       "mineral-sunscreen-zno-tio2-spf30",
-      "ceramide-barrier-repair-cream"
+      "ceramide-barrier-repair-cream",
+      "brightening-serum-niacinamide-arbutin-licorice"
     ],
     "coursLies": [
       "proteines-peptides-soin-cutane-capillaire",
@@ -1855,7 +1859,8 @@
     ],
     "formulationsLies": [
       "hydrating-gel-hyaluronic-multiweight",
-      "ceramide-barrier-repair-cream"
+      "ceramide-barrier-repair-cream",
+      "brightening-serum-niacinamide-arbutin-licorice"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -2022,7 +2027,8 @@
       "shampoo-daily-sulfate-free-normal-hair",
       "hydrating-gel-hyaluronic-multiweight",
       "brightening-cream-niacinamide-arbutin",
-      "soothing-night-serum"
+      "soothing-night-serum",
+      "brightening-serum-niacinamide-arbutin-licorice"
     ],
     "coursLies": [
       "peaux-reactives-dermatite-apaisement",
@@ -2191,7 +2197,8 @@
       "ناپایدار در pH اسیدی شدید + حرارت (نیاسین) — افزودن سرد"
     ],
     "formulationsLies": [
-      "brightening-cream-niacinamide-arbutin"
+      "brightening-cream-niacinamide-arbutin",
+      "brightening-serum-niacinamide-arbutin-licorice"
     ],
     "coursLies": [
       "depigmentation-eclaircissant-anti-taches",
@@ -2356,7 +2363,8 @@
       "کنترل ناخالصی هیدروکینون با تأمین‌کننده — ریسک اصلی کیفیت"
     ],
     "formulationsLies": [
-      "brightening-cream-niacinamide-arbutin"
+      "brightening-cream-niacinamide-arbutin",
+      "brightening-serum-niacinamide-arbutin-licorice"
     ],
     "coursLies": [
       "depigmentation-eclaircissant-anti-taches",
@@ -3172,7 +3180,8 @@
       "soothing-night-serum",
       "hydrating-cream-olivem-base",
       "mineral-sunscreen-zno-tio2-spf30",
-      "ceramide-barrier-repair-cream"
+      "ceramide-barrier-repair-cream",
+      "brightening-serum-niacinamide-arbutin-licorice"
     ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
@@ -3345,7 +3354,8 @@
       "soothing-night-serum",
       "hydrating-cream-olivem-base",
       "mineral-sunscreen-zno-tio2-spf30",
-      "ceramide-barrier-repair-cream"
+      "ceramide-barrier-repair-cream",
+      "brightening-serum-niacinamide-arbutin-licorice"
     ],
     "coursLies": [
       "epaississants-gommes-rheologie",
@@ -10609,7 +10619,9 @@
       "سرد-فاز گلیکولی",
       "عصارهٔ deglycyrrhizinated برای مسیر حساس"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "brightening-serum-niacinamide-arbutin-licorice"
+    ],
     "coursLies": [
       "depigmentation-eclaircissant-anti-taches",
       "peaux-reactives-dermatite-apaisement"
@@ -10637,6 +10649,492 @@
     "seo": {
       "title": "عصارهٔ شیرین‌بیان (Glycyrrhiza Glabra / گلابردین) — روشن‌کنندهٔ گیاهی | شناسنامهٔ مواد زیبولوژی",
       "description": "برگهٔ علمی شیرین‌بیان : گلابردین و مهار تیروزیناز، آرام‌سازی شبه-کورتیکوئید ملایم، دوز ۰٫۵-۲٪، وضعیت صادقانهٔ CIR/EWG با پرچم DART گلیسیریزین و فرصت گیاه بومی ایران."
+    },
+    "publie": true
+  },
+  {
+    "slug": "palmitoyl-pentapeptide-4",
+    "inci": "Palmitoyl Pentapeptide-4",
+    "cas": "214047-00-4",
+    "synonymes": [
+      "ماتریسیل",
+      "Matrixyl",
+      "پالمیتویل پنتاپپتید-۴",
+      "Pal-KTTKS",
+      "پالمیتویل-لیزیل-ترئونین-ترئونین-لیزیل-سرین"
+    ],
+    "nomSystematique": "پنتاپپتید KTTKS با آسیل‌شدن پالمیتویل (پالمیتویل-لیزیل-ترئونین-ترئونین-لیزیل-سرین) — ماتریکین سیگنال‌دهندهٔ فیبروبلاست",
+    "fonctions": [
+      "تحریک سنتز کلاژن/فیبرونکتین (سیگنال ماتریکین)",
+      "کاهش عمق چین‌وچروک",
+      "پشتیبان ترمیم ماتریکس درم"
+    ],
+    "categories": [
+      "actives"
+    ],
+    "proprietes": {
+      "ظاهر": "پودر سفید تا کرم (پپتید خالص) ; عرضهٔ premix روغنی/گلیکولی متداول",
+      "حلالیت": "حل‌شونده در آب (به‌عنوان نمک) ; شاخهٔ پالمیتویل، نفوذ اپیدرمال بهتر از پپتید خالص",
+      "pH": "سازگار ۴-۸ ; دناتوره نمی‌شود (پپتید کوچک)",
+      "پایداری": "خوب در pH خنثی-ملایم ; حساس به پروتئاز/حرارت طولانی — سرد-فاز یا فاز ولرم",
+      "دوز کاربرد": "۰٫۰۰۱ تا ۰٫۰۰۴ درصد (۳-۴ ppm در premix سنتی ماتریسیل ۲ ppm هدف واقعی) — داِم تجاری معمول : premix ۲-۸ ppm پپتید خالص",
+      "نقش ویژه": "ماتریکین کلاژن-مشتق — سیگنال «ترمیم‌شو»"
+    },
+    "sections": [
+      {
+        "id": "shenasnameh",
+        "titre": "شناسنامهٔ ماده : سیگنالِ «ماتریکس بساز»",
+        "paragraphes": [
+          "پالمیتویل پنتاپپتید-۴ (نام تجاری شاخص : Matrixyl از Sederma)، عضو نسل اول پپتیدهای سیگنالی آرایشی است : قطعهٔ KTTKS از زنجیرهٔ پروکلاژن، ماتریکینی است که به گیرنده‌های فیبروبلاست «جراحت/بازسازی» را سیگنال می‌دهد — و شاخهٔ پالمیتویل (چرب) آن را از پپتید آب‌دوست به نفوذپذیر-تر تبدیل می‌کند.",
+          "شواهد : مطالعات بالینی (حامی صنعت + مستقل) بهبود عمق چروک/ضخامت پوست با premix ۳-۴ ppm (معمولاً ۲٪ تا ۸٪ محلول حامل) — در مقایسهٔ مستقیم، نتایج قابل-مقایسه با رتینول بدون تحریک‌زایی آن گزارش شده.",
+          "جایگاه : ستون «رویکرد سیگنالی» ضد-aging — مکمل/جایگزین رتینوئید برای پوست حساس ; نام قدیمی «Matrixyl» روی برچسب‌های کره‌ای-اروپایی فراوان است."
+        ]
+      },
+      {
+        "id": "shimi",
+        "titre": "شیمی : ماتریکین + شاخهٔ چرب",
+        "paragraphes": [
+          "KTTKS (لیزیل-ترئونین×۲-لیزیل-سرین) : توالی مشتق از پروکلاژن نوع I — ماتریکین‌ها قطعات پروتئینی‌اند که پس از آسیب بافت آزاد می‌شوند و بازسازی را فرا می‌خوانند ; تقلید مصنوعی همین سیگنال، ایدهٔ نسل اول پپتیدهای آرایشی است.",
+          "پالمیتویل‌سازی : اسید چرب C16 به انتهای N می‌چسبد — حلالیت لیپوفیل و عبور از لایهٔ شاخی بهتر، اما نه معجزه : نفوذ واقعی محدود به اپیدرم/حدود درم است (جرم ~۸۰۲ دالتون).",
+          "فرم عرضه : پودر خالص (گران، ppm-محور) یا premix آماده (۲٪ تا ۸٪ در حامل گلیکولی/روغنی — «Matrixyl 3000» ترکیب با پالمیتویل تتراپپتید-۷ است) ; CoA با خلوص HPLC مبنا."
+        ]
+      },
+      {
+        "id": "nagsh-formulation",
+        "titre": "نقش در فرمولاسیون و سطوح مصرف",
+        "paragraphes": [
+          "دوز واقعی پپتید خالص : ۳-۴ ppm (معمولاً از طریق premix) — «درصد بالا» در برچسب‌ها غالباً درصد premix است نه پپتید خالص ; فرمولاتور باید ppm را حساب کند.",
+          "فرمول‌ها : سرم/کرم ضد-aging شب، دور-چشم (جفت آرژیرلین)، و مسیر حساس-مبتنی-بر-سیگنال ; با رتینول/باکوخیول هم‌مسیر.",
+          "جفت‌ها : پالمیتویل تتراپپتید-۷ (ترکیب Matrixyl 3000 کلاسیک — ضد-التهاب + سیگنال)، هیالورونیک ; تداخلی با pH/الکترولیت ندارد."
+        ]
+      },
+      {
+        "id": "farayandi",
+        "titre": "نکات فرایندی",
+        "paragraphes": [
+          "افزودن در سرد-فاز/ولرم (زیر ۴۰) ; premix مستقیم قابل‌ریختن است، پودر خالص پیش‌محلول آب-می‌خواهد.",
+          "کنترل کیفی : CoA خلوص/محتوای پپتید، و (برای premix) سازگاری حامل ; گرمای فرایند طولانی و pH شدید، هیدرولیز آرام ایجاد می‌کند.",
+          "انبارش : خنک/خشک ; پودر خالص پایدار، محلول‌ها چرخش موجودی."
+        ]
+      },
+      {
+        "id": "safety",
+        "titre": "ایمنی و سم‌شناسی",
+        "paragraphes": [
+          "وضعیت CIR (صادقانه) : در این پژوهش گزارش اختصاصی نهایی CIR برای پالمیتویل پنتاپپتید-۴ جداگانه مستند نشد — اما پوشش خانواده‌ای : گزارش نهایی CIR ۲۰۱۸ «Tripeptide-1, Hexapeptide-12, Metal Salts, Fatty Acyl Derivatives, Palmitoyl Tetrapeptide-7» (Johnson، Bergfeld و همکاران، IJT 37S3:90-102) با جمع‌بندی «ایمن در شیوه‌های فعلی مصرف»، الگوی ایمنی پپتیدهای آسیل-شده را مستند می‌کند ; دادهٔ مستقیم این ماده : بی‌تحریکی/غیر-حساسیت‌زایی در مطالعات بالینی premix تا ~۸ ppm.",
+          "جرم ۸۰۲ دالتون + نفوذ محدود : جذب سیستمیک ناچیز — پروفایل دور-چشم و صورت بدون ریسک شناخته‌شده.",
+          "ملاحظت عملی : ppm-حساب‌شده باید با ادعا هم‌خوان باشد ; «۵٪ Matrixyl» در برچسب = ۵٪ premix (~۰٫۲-۰٫۴ ppm پپتید) — شفافیت ppm، آگاهانه بنویسید."
+        ]
+      },
+      {
+        "id": "ewg",
+        "titre": "امتیاز EWG و خوانش آن",
+        "paragraphes": [
+          "ثبت منابع مستند-ثانویه (مرور ۲۰۲۵ peptidejournal) : امتیاز EWG ۱ برای پالمیتویل پنتاپپتید-۴ (جرم بزرگ/نفوذ کم، بدون نگرانی) — صفحهٔ مستقیم در این پژوهش استخراج نشد.",
+          "خوانش : پپتیدهای سیگنالی از پاک‌ترین پروفایل‌های EWG‌اند — داستان واقعی «کارایی در ppm» است نه ایمنی."
+        ]
+      },
+      {
+        "id": "zibology-faq",
+        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
+        "paragraphes": [
+          "عضو ستون سیگنالی کتابخانهٔ زیبولوژی : در درس پپتیدها (proteines-peptides) و ضد-aging تدریس می‌شود ; فرمول مرجع آینده : «سرم پپتیدی شب».",
+          "پرسش : «Matrixyl با رتینول؟» پاسخ : سازگار و هم‌افزا — یکی تحریک بافتی، یکی سیگنالی. پرسش : «چرا ppm چقدر کم؟» پاسخ : سیگنال گیرنده-محور است، ماده-حجمی نیست — ۳ ppm داِم بالینی."
+        ]
+      },
+      {
+        "id": "mahsulat-irani",
+        "titre": "ماتریسیل در بازار ایران",
+        "paragraphes": [
+          "عرضهٔ premix‌های وارداتی (Sederma/چینی) و ادعاهای «Matrixyl» بی-سند ; معیار خرید : CoA خلوص + درصد واقعی پپتید خالص.",
+          "نکتهٔ برند : ادعای ppm واقعی (نه فقط درصد premix) نشان-گر انضباط فنی است."
+        ]
+      }
+    ],
+    "concerns": [
+      "ppm vs درصد premix — شفافیت برچسب",
+      "گزارش CIR اختصاصی جداگانه مستند نشد (پوشش خانواده ۲۰۱۸)",
+      "حساسیت حرارت/pH (هیدرولیز آرام)",
+      "قیمت — فیک premix در بازار"
+    ],
+    "cir": {
+      "statut": "خانواده/ثانویه",
+      "conclusion": "No dedicated final CIR report on palmitoyl pentapeptide-4 as a single ingredient was identified in this research. Family coverage: CIR final report \"Safety Assessment of Tripeptide-1, Hexapeptide-12, Their Metal Salts and Fatty Acyl Derivatives, and Palmitoyl Tetrapeptide-7 as Used in Cosmetics\" (Johnson W, Bergfeld WF, Belsito DV, et al., Int J Toxicol 37(Suppl 3):90-102, 2018) — Panel concluded these ingredients are safe in present practices of use and concentration. Direct clinical data for palmitoyl pentapeptide-4 (Matrixyl): non-irritating, non-sensitizing in premix studies (~3-8 ppm peptide); MW ~802 Da with limited dermal penetration, negligible systemic absorption.",
+      "url": "https://doi.org/10.1177/1091581818817037",
+      "date": "2018"
+    },
+    "ewg": {
+      "score": "1",
+      "url": "https://www.peptidejournal.org/peptides/matrixyl-skincare-profile",
+      "derniereVerification": "2026-11-24"
+    },
+    "reglementation": {
+      "اتحادیهٔ اروپا": "بدون محدودیت پیوست II/III",
+      "آمریکا": "CIR 2018 خانوادهٔ پپتیدها ; بدون قید OTC",
+      "ایران": "مطابق الزامات عمومی"
+    },
+    "compatibilite": [
+      "جفت پالمیتویل تتراپپتید-۷ (Matrixyl 3000)",
+      "هم‌مسیر رتینول/باکوخیول",
+      "سرد-فاز/ولرم",
+      "CoA خلوص/محتوای ppm"
+    ],
+    "formulationsLies": [],
+    "coursLies": [
+      "proteines-peptides-soin-cutane-capillaire",
+      "retinoides-bakuchiol-anti-age"
+    ],
+    "references": [
+      {
+        "source": "CIR/IJT",
+        "titre": "Safety Assessment of Tripeptide-1, Hexapeptide-12, Metal Salts, Fatty Acyl Derivatives, Palmitoyl Tetrapeptide-7 (Johnson et al., IJT 2018) — پوشش خانواده",
+        "url": "https://doi.org/10.1177/1091581818817037",
+        "annee": 2018
+      },
+      {
+        "source": "مرور ثانویه",
+        "titre": "Matrixyl (Palmitoyl Pentapeptide-4) — دادهٔ بالینی/تحمل و ثبت EWG ۱ (peptidejournal)",
+        "url": "https://www.peptidejournal.org/peptides/matrixyl-skincare-profile",
+        "annee": 2025
+      }
+    ],
+    "revision": {
+      "publieLe": "2026-11-24",
+      "derniereRevision": "2026-11-24",
+      "statut": "revu",
+      "version": 1
+    },
+    "seo": {
+      "title": "پالمیتویل پنتاپپتید-۴ (Matrixyl) — پپتید سیگنالی ضد-چروک | شناسنامهٔ مواد زیبولوژی",
+      "description": "برگهٔ علمی Matrixyl : مکانیسم ماتریکین KTTKS و سیگنال فیبروبلاست، دوز واقعی ppm vs درصد premix، پوشش CIR خانواده ۲۰۱۸، EWG 1 و قواعد خرید/برچسب‌گذاری premix."
+    },
+    "publie": true
+  },
+  {
+    "slug": "acetyl-hexapeptide-8",
+    "inci": "Acetyl Hexapeptide-8",
+    "cas": "616204-62-1",
+    "synonymes": [
+      "آرژیرلین",
+      "Argireline",
+      "اَستیل هگزاپپتید-۸",
+      "Acetyl Hexapeptide-3",
+      "آک-ژلس-P"
+    ],
+    "nomSystematique": "هگزاپپتید N-استیله (Ac-Glu-Glu-Met-Gln-Arg-Arg-NH₂) — شبه-مادهٔ SNARE برای شل‌سازی عضلانی موضعی",
+    "fonctions": [
+      "شل‌سازی نسبی انقباض عضلانی صورت (مهار SNARE)",
+      "کاهش چروک‌های بیان-محور",
+      "درشت-کنندهٔ ظاهری خطوط پیشانی"
+    ],
+    "categories": [
+      "actives"
+    ],
+    "proprietes": {
+      "ظاهر": "پودر سفید تا کرم ; عرضهٔ محلول آب-گلیکولی ۱۰-۳۰٪ متداول",
+      "حلالیت": "محلول آب (نمک) ; نفوذ محدود (جرم ~۸۸۹ دالتون)",
+      "pH": "سازگار ۴-۸",
+      "پایداری": "خوب ; پروتئاز-حساس — سرد-فاز",
+      "دوز کاربرد": "۳ تا ۱۰ درصد (محلول تجاری ۱۰-۳۰٪ در حامل) ; داِم مرجع بالینی : ۱۰٪ محلول",
+      "نقش ویژه": "پپتید «شل-کنندهٔ عضله» — بوتاکس-گونهٔ موضعی"
+    },
+    "sections": [
+      {
+        "id": "shenasnameh",
+        "titre": "شناسنامهٔ ماده : رقیبِ آرامِ بوتاکس",
+        "paragraphes": [
+          "اَستیل هگزاپپتید-۸ (نام تجاری شاخص : Argireline از Lipotec)، پپتید مهارکنندهٔ آزادسازی ناقص عصبی-عضلانی (SNARE complex) است : کمتر-انقباض = کمتر-چروکِ بیان-محور — همان منطق بوتاکس، بدون سوزن و بدون فلج کامل.",
+          "شواهد : مطالعات بالینی ۱۰٪ محلول، کاهش متوسط عمق خطوط پیشانی (~۳۰٪ در داده‌های حامی) ; مرورهای مستقل : اثر واقعی اما کوچک‌تر از هیاهوی بازاریابی و محل-مشخص (عضلات بیانی).",
+          "محدودیت مکانیکی : جرع ~۸۸۹ دالتون — نفوذ به هدف عمقی (اتصال عصبی-عضلانی) کامل نیست ; اثر واقعی بخشی از نفوذ سطوح + شل‌سازی نسبی. برند صادق = «کاهش ظاهر خطوط» نه «شل‌کردن عضله»."
+        ]
+      },
+      {
+        "id": "shimi",
+        "titre": "شیمی : شبه-مادهٔ SNARE",
+        "paragraphes": [
+          "توالی Ac-Glu-Glu-Met-Gln-Arg-Arg-NH2 : تقلید انتهای N پروتئین SNAP-25 — با رقابت در کمپلکس SNARE، ادغام وزیکول استیل‌کولین را کم می‌کند (مکانیسم درون‌کشتگاهی/حیوانی مستند).",
+          "استیله + آمید : پایداری در برابر اکسپپتیدازها را بالا می‌برد (سنتز طراحی‌شده، نه مشتق طبیعی).",
+          "عرضهٔ تجاری : پودر گران یا محلول آب-گلیکولی آماده (۱۰-۳۰٪) ; CoA محتوای پپتید مبنا — همان درس ppm/درصد premix."
+        ]
+      },
+      {
+        "id": "nagsh-formulation",
+        "titre": "نقش در فرمولاسیون و سطوح مصرف",
+        "paragraphes": [
+          "داِم ۱۰٪ محلول (بالینی) در سرم/کرم دور-چشم و پیشانی ; مسیر «بی-سوزن» برای مصرف‌کنندهٔ نگران بوتاکس.",
+          "جفت‌ها : ماتریسیل (ترکیب سیگنال+شل — مطالعات ترکیبی بهتر از تک), SNAP-8 (نسل بعد) ; با رتینول/پپتیدهای دیگر سازگار.",
+          "مرز ادعا : «کاهش ظاهر چروک‌های بیان» قابل-دفاع ; «مثل بوتاکس» / «لیفت واقعی» ادعای دروغ بازاریابی است."
+        ]
+      },
+      {
+        "id": "farayandi",
+        "titre": "نکات فرایندی",
+        "paragraphes": [
+          "سرد-فاز/ولرم (زیر ۴۰) ; محلول‌های آماده مستقیم ; پودر با پیش‌محلول آب.",
+          "کنترل کیفی : CoA محتوای پپتید (HPLC)، خلوص، پروفایل حامل.",
+          "انبارش : خنک/خشک، دور نور."
+        ]
+      },
+      {
+        "id": "safety",
+        "titre": "ایمنی و سم‌شناسی",
+        "paragraphes": [
+          "پروندهٔ CIR مستقیم : «Safety Assessment of Acetyl Hexapeptide-8 Amide as Used in Cosmetics» (گزارش CIR، ۲۰۲۰) — «پنل نتیجه گرفت Acetyl Hexapeptide-8 Amide در شیوه‌های فعلی مصرف و غلظت ایمن است» (داده‌ها : LD50 خوراکی >۲۵۰۰ mg/kg، نفوذ پوستی متعادل، بدون تحریک/حساسیت معنادار). پوشش خانواده : گزارش IJT 2018 پپتیدها.",
+          "پروفایل ۲۰+ سالهٔ تجاری : رویدادهای نادر خفیف (تingle موضعی) ; بدون سمیت سیستمیک (نفوذ محدود).",
+          "ملاحظت : فرم Amide در گزارش CIR، هم‌خانوادهٔ نزدیک فرم آرایشی رایج (AH-8) — استناد سطح-خانواده صادقانه است."
+        ]
+      },
+      {
+        "id": "ewg",
+        "titre": "امتیاز EWG و خوانش آن",
+        "paragraphes": [
+          "صفحهٔ مستقیم مستند در این پژوهش استخراج نشد ; الگوی ثبت خانوادهٔ پپتید در EWG : ۱-۲ (جرم بزرگ، نفوذ کم) — ثبت نوت‌محور.",
+          "خوانش : ایمنی پاک، داستان واقعی «کیفیت premix و صدق ادعا» است نه خطر."
+        ]
+      },
+      {
+        "id": "zibology-faq",
+        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
+        "paragraphes": [
+          "عضو ستون «شل-سازی موضعی» کتابخانهٔ زیبولوژی : در درس پپتیدها مکانیسم SNARE با همین برگه تدریس می‌شود.",
+          "پرسش : «آرژیرلین جای بوتاکس؟» پاسخ : نه — اثر ملایم/مکانیکی-محدود برای خطوط بیانی سطحی. پرسش : «چرا ۱۰٪؟» پاسخ : داِم بالینی مرجع — premix‌ها را به ppm پپتید خالص تبدیل کنید."
+        ]
+      },
+      {
+        "id": "mahsulat-irani",
+        "titre": "آرژیرلین در بازار ایران",
+        "paragraphes": [
+          "محبوب در برچسب‌های «در-حد-بوتاکس» بازار ایران — اغلب با premix نامشخص ; CoA محتوا الزامی.",
+          "نکتهٔ برند : ادعای صادقانه «کاهش ظاهر خطوط بیانی» + ppm مستند، تمایز اخلاق فنی است."
+        ]
+      }
+    ],
+    "concerns": [
+      "هیاهوی «بوتاکس-گونه» — ادعا باید محدود باشد",
+      "نفوذ محدود به هدف عمقی (جرع ۸۸۹)",
+      "پروندهٔ CIR برای فرم Amide هم‌خانواده (سطح-خانواده)",
+      "کیفیت premix بازار"
+    ],
+    "cir": {
+      "statut": "revu",
+      "conclusion": "\"The Expert Panel for Cosmetic Ingredient Safety (Panel) concluded that Acetyl Hexapeptide-8 Amide is safe in cosmetics in the present practices of use and concentration described in this safety assessment.\" (CIR Safety Assessment of Acetyl Hexapeptide-8 Amide as Used in Cosmetics, 2020 — functions as skin-conditioning agent-miscellaneous; acute oral LD50 >2500 mg/kg in rats; permeation through skin demonstrated but limited; no significant irritation/sensitization flags.) Family context: IJT 37(Suppl 3):90-102, 2018 peptide family report. Note: the assessed Amide form is the close family analog of the common cosmetic Acetyl Hexapeptide-8 — family-level reliance is the honest reporting level.",
+      "url": "https://www.cir-safety.org/sites/default/files/acetyl092020TR.pdf",
+      "date": "2020"
+    },
+    "ewg": {
+      "note": "صفحهٔ مستقیم مستند نشد ; الگوی خانوادهٔ پپتیدها در EWG : ۱-۲ — نوت‌محور",
+      "url": "https://www.ewg.org/skindeep/",
+      "derniereVerification": "2026-11-24"
+    },
+    "reglementation": {
+      "اتحادیهٔ اروپا": "بدون محدودیت پیوست II/III",
+      "آمریکا": "CIR 2020 (AH-8 Amide) ; خانواده ۲۰۱۸",
+      "ایران": "مطابق الزامات عمومی"
+    },
+    "compatibilite": [
+      "جفت ماتریسیل/SNAP-8",
+      "سرد-فاز",
+      "pH ۵-۷",
+      "CoA محتوای پپتید"
+    ],
+    "formulationsLies": [],
+    "coursLies": [
+      "proteines-peptides-soin-cutane-capillaire",
+      "retinoides-bakuchiol-anti-age"
+    ],
+    "references": [
+      {
+        "source": "CIR",
+        "titre": "Safety Assessment of Acetyl Hexapeptide-8 Amide (2020) — ایمن ; دادهٔ LD50/نفوذ",
+        "url": "https://www.cir-safety.org/sites/default/files/acetyl092020TR.pdf",
+        "annee": 2020
+      },
+      {
+        "source": "CIR/IJT",
+        "titre": "Safety Assessment of Tripeptide-1, Hexapeptide-12... Palmitoyl Tetrapeptide-7 (IJT 2018) — خانواده",
+        "url": "https://doi.org/10.1177/1091581818817037",
+        "annee": 2018
+      },
+      {
+        "source": "مرور ثانویه",
+        "titre": "Argireline Research Guide 2026 — مکانیسم SNARE و دادهٔ بالینی ۱۰٪",
+        "url": "https://pspeptides.com/blog/argireline-peptide-research-guide/",
+        "annee": 2026
+      }
+    ],
+    "revision": {
+      "publieLe": "2026-11-24",
+      "derniereRevision": "2026-11-24",
+      "statut": "revu",
+      "version": 1
+    },
+    "seo": {
+      "title": "آرژیرلین (Acetyl Hexapeptide-8) — پپتید شل-کنندهٔ SNARE | شناسنامهٔ مواد زیبولوژی",
+      "description": "برگهٔ علمی آرژیرلین : مکانیسم SNARE و شل‌سازی چروک‌های بیانی، داِم ۱۰٪ بالینی، مرز نفوذ/ادعا، CIR 2020 (فرم Amide، ایمن) و قواعد صدق برچسب بازار ایران."
+    },
+    "publie": true
+  },
+  {
+    "slug": "copper-tripeptide-1",
+    "inci": "Copper Tripeptide-1",
+    "cas": "89003-69-6 (GHK-Cu)",
+    "synonymes": [
+      "جی‌اچ‌کی-مس",
+      "GHK-Cu",
+      "کوپر تری‌پپتید-۱",
+      "کاپر پپتاید",
+      "گلیسیل-هیستیدید-لیزیل مس"
+    ],
+    "nomSystematique": "کمپلکس سه‌گانهٔ Gly-His-Lys با یون مس(II) — پپتید حامل/سیگنالی با تاریخچهٔ بیولوژیک عمیق",
+    "fonctions": [
+      "تحریک بازسازی بافت (سیگنال GHK)",
+      "پشتیبان سنتز کلاژن/گلیکوزآمینوگلیکان",
+      "آنتی‌اکسیدان/ضد-التهاب سبک ; مسیر مو : پشتیبان فولیکول"
+    ],
+    "categories": [
+      "actives"
+    ],
+    "proprietes": {
+      "ظاهر": "پودر/محلول آبی آبی-فیروزه‌ای (رنگ کمپلکس Cu)",
+      "حلالیت": "محلول آب ; حساس به کی‌لیت (EDTA رقیق خودش را می‌گیرد!)",
+      "pH": "بهینه ~۶-۷.۵ (پایداری کمپلکس) ; pH خیلی اسیدی رنگ/پایداری را می‌شکند",
+      "پایداری": "کی‌لیت-حساس و اکسید-حساس ; فرمول باید فاقد EDTA/اسید قوی نزدیکش باشد",
+      "دوز کاربرد": "۰٫۰۰۰۱ تا ۰٫۰۰۲ درصد (VCRP تا 0.002٪) — ppm-محور",
+      "نقش ویژه": "قدیمی‌ترین پپتید-داروگونه : «GHK» سیگنال بازسازی طبیعی"
+    },
+    "sections": [
+      {
+        "id": "shenasnameh",
+        "titre": "شناسنامهٔ ماده : کهن‌ترین پپتیدِ بازسازی",
+        "paragraphes": [
+          "کوپر تری‌پپتید-۱ (GHK-Cu)، کمپلکس سه‌آمینو-اسیدی (گلیسین-هیستیدین-لیزین) با مس، کهن‌ترین پپتید شناخته‌شدهٔ آرایشی-ترمیمی است : GHK در پلاسمای انسان با سن کاهش می‌یابد (بیومارکر پیری) و کمپلکس مسیش در بافت‌های آسیب‌دیده به‌طور طبیعی بالا می‌رود — یعنی «سیگنال بازسازیِ» خود بدن.",
+          "شواهد : داده‌های درون‌کشتگاهی/حیوانی گسترده (سنتز کلاژن، GAG، آنژیوژنز، ترمیم زخم) + کاربرد بالینی آرایشی (سرم/کرم بازسازی) ; مسیر مو : پشتیبان فولیکول/مقابل ریزش، محبوب دههٔ ۲۰۲۰.",
+          "جایگاه : پل «ترمیم-بازسازی» بین پپتیدهای سیگنالی (ماتریسیل) و شل‌سازها (آرژیرلین) — با مزیت داستان بیولوژیک منحصربه-فرد."
+        ]
+      },
+      {
+        "id": "shimi",
+        "titre": "شیمی : کمپلکس رنگی و بیوفیزیک",
+        "paragraphes": [
+          "GHK با یون Cu(II) کمپلکس پایدار آبی-فیروزه‌ای می‌سازد : His (ایمیدازول) و Gly/Lys گوشه‌های کی‌لیت‌اند — رنگ ماده، خودِ کمپلکس است (فرمول خوب آبی-سبز ملایم است).",
+          "پاشنهٔ آشیل فرمولی : هر کی‌لیت قوی‌تر (EDTA!) یا pH خیلی اسیدی، مس را از GHK می‌دزدند → رنگ و فعالیت می‌پرد. فرمول باید بدون-EDTA-نزدیک (یا EDTA خیلی کم/دور از فاز) طراحی شود — درس ساختاری واقعی برای فرمولاتور.",
+          "عرضه : پودر/پیش‌محلول آبی ; CoA با محتوای مس/پپتید مبنا ; ppm-محور (تا 0.002٪ مصرف VCRP)."
+        ]
+      },
+      {
+        "id": "nagsh-formulation",
+        "titre": "نقش در فرمولاسیون و سطوح مصرف",
+        "paragraphes": [
+          "دوز ppm (0.0001-0.002٪) در سرم/کرم بازسازی و تونیک/سرم مو ; رنگ آبی ملایم طبیعی است — در برند صادقانه توضیح داده شود.",
+          "جفت‌ها : ترمیم-ها (سرامید/پانتنول/سنته‌لا) سازگار ; **اجتناب** : EDTA هم‌فاز/اسید قوی/ویتامین C خالص هم‌زمان (مس را می‌گیرند/اکسید) — فاصلهٔ فرمولی یا جداسازی مصرف.",
+          "مسیر مو : سرم-اسکالپ با GHK-Cu + کافئین/روی-PCA — برنامهٔ خانوادهٔ آیندهٔ کتابخانه."
+        ]
+      },
+      {
+        "id": "farayandi",
+        "titre": "نکات فرایندی",
+        "paragraphes": [
+          "سرد-فاز ; بدون EDTA در همان فرمول (یا فقط EDTA بسیار کم در فاز جدا-و-دور) ; pH نهایی ~۶-۷.",
+          "بسته : تیره/غیرشفاف (نور-حساسیت کمپلکس) ; اکسیژن-جداسازی در حجیم.",
+          "کنترل کیفی : CoA مس/پپتید، رنگ (طیف)، پایداری رنگ در چرخه."
+        ]
+      },
+      {
+        "id": "safety",
+        "titre": "ایمنی و سم‌شناسی",
+        "paragraphes": [
+          "پروندهٔ CIR مستقیم : گزارش نهایی «Safety Assessment of Tripeptide-1, Hexapeptide-12, Their Metal Salts and Fatty Acyl Derivatives, and Palmitoyl Tetrapeptide-7 as Used in Cosmetics» (Johnson، Bergfeld، Belsito و همکاران، IJT 37S3:90-102، ۲۰۱۸) — «پنل نتیجه گرفت این مواد در شیوه‌های فعلی مصرف و غلظت ایمن‌اند» ; کوپر تری‌پپتید-۱ (نمک فلزی Tripeptide-1) صراحتاً داخل پوشش است.",
+          "دادهٔ مصرف VCRP : تا ۰٫۰۰۲٪ — ppm-محور، پروفایل تحریکی پاک.",
+          "ملاحظت عملی : مس آزاد در فرمول خراب، هم پروفایل رنگی و هم (در پوست حساس) تحریک بالقوه می‌سازد — کیفیت کمپلکس، مسئلهٔ ایمنی-عملی است."
+        ]
+      },
+      {
+        "id": "ewg",
+        "titre": "امتیاز EWG و خوانش آن",
+        "paragraphes": [
+          "صفحهٔ مستقیم مستند در این پژوهش استخراج نشد ; الگوی خانوادهٔ پپتیدها در EWG : ۱-۲ (جرم ~۴۰۳ + کمپلکس، نفوذ متعادل) — ثبت نوت‌محور.",
+          "خوانش : ایمنی پاک ; پرچم عملیِ واقعی «کیفیت کمپلکس در فرمول» است نه عدد EWG."
+        ]
+      },
+      {
+        "id": "zibology-faq",
+        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
+        "paragraphes": [
+          "عضو ستون «ترمیم-بازسازی» کتابخانهٔ زیبولوژی : در درس پپتیدها، درس سازگاری کی‌لیت (جدایی EDTA) با همین برگه تدریس می‌شود.",
+          "پرسش : «چرا سرمم آبی است؟» پاسخ : رنگ کمپلکس Cu — طبیعی و نشانهٔ سلامت کمپلکس. پرسش : «با ویتامین C؟» پاسخ : هم‌زمان نه — مس/اکسیدATION تضاد ; صبح/شب جدا."
+        ]
+      },
+      {
+        "id": "mahsulat-irani",
+        "titre": "GHK-Cu در بازار ایران",
+        "paragraphes": [
+          "موج «کاپر پپتاید» در بازار مو/پوست ایران (واردات آمریکا/چین) ; premix نامشخص فراوان — CoA مس/پپتید مبنا.",
+          "نکتهٔ برند : رنگ آبی ملایم را «نشانهٔ اصالت» در برندسازی کنید (درس آموزشی خریدار) ; مسیر مو، بازار رو به رشد."
+        ]
+      }
+    ],
+    "concerns": [
+      "تداخل کی‌لیت/EDTA و اسید قوی — طراحی فرمول محدود",
+      "تداخل با ویتامین C هم‌زمان",
+      "رنگ آبی (شفافیت برند)",
+      "کیفیت premix بازار"
+    ],
+    "cir": {
+      "statut": "revu",
+      "conclusion": "\"The Expert Panel for Cosmetic Ingredient Safety concluded that these ingredients [tripeptide-1, hexapeptide-12, their metal salts and fatty acyl derivatives, and palmitoyl tetrapeptide-7] are safe in the present practices of use and concentration in cosmetics, as described in this safety assessment.\" (Johnson W, Bergfeld WF, Belsito DV, et al., Safety Assessment of Tripeptide-1, Hexapeptide-12, Their Metal Salts and Fatty Acyl Derivatives, and Palmitoyl Tetrapeptide-7 as Used in Cosmetics, Int J Toxicol 37(Suppl 3):90-102, 2018 — Copper Tripeptide-1 (the copper metal-salt complex of Gly-His-Lys) is explicitly within scope; VCRP-reported use up to 0.002%; clean irritation/sensitization profile.)",
+      "url": "https://doi.org/10.1177/1091581818817037",
+      "date": "2018"
+    },
+    "ewg": {
+      "note": "صفحهٔ مستقیم مستند نشد ; الگوی خانوادهٔ پپتیدها در EWG : ۱-۲ — نوت‌محور",
+      "url": "https://www.ewg.org/skindeep/",
+      "derniereVerification": "2026-11-24"
+    },
+    "reglementation": {
+      "اتحادیهٔ اروپا": "بدون محدودیت پیوست II/III",
+      "آمریکا": "CIR 2018 — کوپر تری‌پپتید-۱ داخل پوشش مستقیم",
+      "ایران": "مطابق الزامات عمومی"
+    },
+    "compatibilite": [
+      "جفت ترمیم‌ها (سرامید/سنته‌لا/پانتنول)",
+      "بدون EDTA هم‌فاز ; pH ۶-۷٫۵",
+      "فاصله از ویتامین C/اسید قوی",
+      "بستهٔ تیره"
+    ],
+    "formulationsLies": [],
+    "coursLies": [
+      "proteines-peptides-soin-cutane-capillaire",
+      "retinoides-bakuchiol-anti-age"
+    ],
+    "references": [
+      {
+        "source": "CIR/IJT",
+        "titre": "Safety Assessment of Tripeptide-1... Palmitoyl Tetrapeptide-7 (Johnson et al., IJT 37S3:90-102، ۲۰۱۸) — کوپر تری‌پپتید-۱ مستقیم در پوشش",
+        "url": "https://doi.org/10.1177/1091581818817037",
+        "annee": 2018
+      },
+      {
+        "source": "CIR",
+        "titre": "صفحهٔ گزارش Copper Tripeptide-1 در CIR (وضعیت انتشار IJT 2018)",
+        "url": "https://www.cir-safety.org/sites/default/files/peptides.pdf",
+        "annee": 2018
+      },
+      {
+        "source": "مرور ثانویه",
+        "titre": "Copper Peptides — مسیر مو/اسکالپ و ملاحظات فرمول (کی‌لیت/پچ-حساسیت)",
+        "url": "https://anagen.xyz/blog/copper-peptides-for-hair-growth",
+        "annee": 2026
+      }
+    ],
+    "revision": {
+      "publieLe": "2026-11-24",
+      "derniereRevision": "2026-11-24",
+      "statut": "revu",
+      "version": 1
+    },
+    "seo": {
+      "title": "کوپر تری‌پپتید-۱ (GHK-Cu) — پپتید بازسازی و مس | شناسنامهٔ مواد زیبولوژی",
+      "description": "برگهٔ علمی GHK-Cu : کمپلکس GHK-مس و سیگنال بازسازی طبیعی، درس تداخل EDTA/ویتامین C، رنگ آبی کمپلکس، CIR 2018 (پوشش مستقیم)، دوز ppm و مسیر مو/اسکالپ بازار ایران."
     },
     "publie": true
   }
