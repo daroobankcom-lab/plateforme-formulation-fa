@@ -782,7 +782,9 @@
       "aha-weekly-peel-gel-glycolic-lactic",
       "acne-treatment-serum-azelaic-niacinamide-zincpca",
       "baby-cream-gentle-olivem-bisabolol",
-      "baby-wash-mild-glucoside"
+      "baby-wash-mild-glucoside",
+      "roll-on-deodorant-zincpca-hamamelis",
+      "aftershave-gel-soothing-hamamelis-panthenol"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -994,7 +996,9 @@
       "aha-weekly-peel-gel-glycolic-lactic",
       "acne-treatment-serum-azelaic-niacinamide-zincpca",
       "baby-cream-gentle-olivem-bisabolol",
-      "baby-wash-mild-glucoside"
+      "baby-wash-mild-glucoside",
+      "roll-on-deodorant-zincpca-hamamelis",
+      "aftershave-gel-soothing-hamamelis-panthenol"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1215,7 +1219,9 @@
       "aha-weekly-peel-gel-glycolic-lactic",
       "acne-treatment-serum-azelaic-niacinamide-zincpca",
       "baby-cream-gentle-olivem-bisabolol",
-      "baby-wash-mild-glucoside"
+      "baby-wash-mild-glucoside",
+      "roll-on-deodorant-zincpca-hamamelis",
+      "aftershave-gel-soothing-hamamelis-panthenol"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1737,7 +1743,9 @@
       "aha-weekly-peel-gel-glycolic-lactic",
       "acne-treatment-serum-azelaic-niacinamide-zincpca",
       "baby-cream-gentle-olivem-bisabolol",
-      "baby-wash-mild-glucoside"
+      "baby-wash-mild-glucoside",
+      "roll-on-deodorant-zincpca-hamamelis",
+      "aftershave-gel-soothing-hamamelis-panthenol"
     ],
     "coursLies": [
       "proteines-peptides-soin-cutane-capillaire",
@@ -2080,7 +2088,8 @@
       "after-sun-gel-aloe-centella-ectoin",
       "aha-weekly-peel-gel-glycolic-lactic",
       "acne-treatment-serum-azelaic-niacinamide-zincpca",
-      "baby-cream-gentle-olivem-bisabolol"
+      "baby-cream-gentle-olivem-bisabolol",
+      "aftershave-gel-soothing-hamamelis-panthenol"
     ],
     "coursLies": [
       "peaux-reactives-dermatite-apaisement",
@@ -3247,7 +3256,9 @@
       "aha-weekly-peel-gel-glycolic-lactic",
       "acne-treatment-serum-azelaic-niacinamide-zincpca",
       "baby-cream-gentle-olivem-bisabolol",
-      "baby-wash-mild-glucoside"
+      "baby-wash-mild-glucoside",
+      "roll-on-deodorant-zincpca-hamamelis",
+      "aftershave-gel-soothing-hamamelis-panthenol"
     ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
@@ -3430,7 +3441,9 @@
       "aha-weekly-peel-gel-glycolic-lactic",
       "acne-treatment-serum-azelaic-niacinamide-zincpca",
       "baby-cream-gentle-olivem-bisabolol",
-      "baby-wash-mild-glucoside"
+      "baby-wash-mild-glucoside",
+      "roll-on-deodorant-zincpca-hamamelis",
+      "aftershave-gel-soothing-hamamelis-panthenol"
     ],
     "coursLies": [
       "epaississants-gommes-rheologie",
@@ -5227,7 +5240,8 @@
     ],
     "formulationsLies": [
       "scalp-tonic-ghk-caffeine-zincpca",
-      "acne-treatment-serum-azelaic-niacinamide-zincpca"
+      "acne-treatment-serum-azelaic-niacinamide-zincpca",
+      "roll-on-deodorant-zincpca-hamamelis"
     ],
     "coursLies": [
       "formulation-anti-acne-seboregulation",
@@ -11386,7 +11400,8 @@
       "after-sun-gel-aloe-centella-ectoin",
       "modern-chemical-sunscreen-mbbt-spf50",
       "aha-weekly-peel-gel-glycolic-lactic",
-      "acne-treatment-serum-azelaic-niacinamide-zincpca"
+      "acne-treatment-serum-azelaic-niacinamide-zincpca",
+      "aftershave-gel-soothing-hamamelis-panthenol"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -11553,7 +11568,9 @@
       "repair-lip-balm-beeswax-shea",
       "sleeping-mask-gel-cream-aloe-ectoin",
       "acne-treatment-serum-azelaic-niacinamide-zincpca",
-      "baby-cream-gentle-olivem-bisabolol"
+      "baby-cream-gentle-olivem-bisabolol",
+      "roll-on-deodorant-zincpca-hamamelis",
+      "aftershave-gel-soothing-hamamelis-panthenol"
     ],
     "coursLies": [
       "peaux-reactives-dermatite-apaisement",
@@ -12545,7 +12562,9 @@
     "formulationsLies": [
       "acne-treatment-serum-azelaic-niacinamide-zincpca",
       "baby-cream-gentle-olivem-bisabolol",
-      "baby-wash-mild-glucoside"
+      "baby-wash-mild-glucoside",
+      "roll-on-deodorant-zincpca-hamamelis",
+      "aftershave-gel-soothing-hamamelis-panthenol"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -12704,7 +12723,10 @@
       "سرد-فاز/فیلتراسیون",
       "CoA تانن/الکل/میکروبی"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "roll-on-deodorant-zincpca-hamamelis",
+      "aftershave-gel-soothing-hamamelis-panthenol"
+    ],
     "coursLies": [
       "astringents-lotions-toniques-reequilibrantes",
       "formulation-anti-acne-seboregulation"
