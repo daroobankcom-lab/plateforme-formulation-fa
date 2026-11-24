@@ -12,7 +12,16 @@ import { useEffect, useState } from "react";
 
 const fa = (n: number) => new Intl.NumberFormat("fa-IR").format(n);
 
-export default function PorteTelechargement(props: { slug: string; libelle?: string; intro?: string }) {
+/* `chemin` اجازهٔ استفادهٔ مجدد از همین دروازه برای مسیرهای دانلود دیگر
+ * (مثل دانشنامۀ مواد اولیه /knowledge/download) را می‌دهد — مقدار پیش‌فرض
+ * رفتار قبلی را دقیقاً حفظ می‌کند. */
+export default function PorteTelechargement(props: {
+  slug: string;
+  libelle?: string;
+  intro?: string;
+  chemin?: string;
+}) {
+  const base = props.chemin ?? "/api/free/download";
   const [etape, setEtape] = useState<"tel" | "code" | "ok">("tel");
   const [telephone, setTelephone] = useState("");
   const [code, setCode] = useState("");
@@ -32,7 +41,7 @@ export default function PorteTelechargement(props: { slug: string; libelle?: str
     if (etape !== "ok") return;
     const t = setTimeout(() => {
       const link = document.createElement("a");
-      link.href = `/api/free/download/${encodeURIComponent(props.slug)}`;
+      link.href = `${base}/${encodeURIComponent(props.slug)}`;
       link.download = "";
       document.body.appendChild(link);
       link.click();
@@ -96,7 +105,7 @@ export default function PorteTelechargement(props: { slug: string; libelle?: str
     return (
       <div className="alert alert--ok" style={{ margin: 0, display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
         <span>✓ شمارهٔ شما تأیید شد — دانلود آغاز می‌شود.</span>
-        <a href={`/api/free/download/${encodeURIComponent(props.slug)}`} className="btn btn--primary btn--sm">
+        <a href={`${base}/${encodeURIComponent(props.slug)}`} className="btn btn--primary btn--sm">
           دانلود دوبارهٔ PDF
         </a>
       </div>

@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "uv-filters",
+    "titre": "فیلترهای فرابنفش",
+    "titreEn": "UV Filters",
+    "description": "مواد مؤثرهٔ محافظت در برابر UVA و UVB : فیلترهای آلی (جاذب UV) و معدنی (پراکنندهٔ UV)."
+  },
+  {
+    "slug": "surfactants",
+    "titre": "سورفکتانت‌ها و شوینده‌ها",
+    "titreEn": "Surfactants",
+    "description": "آنانیونی، کاتیونی، غیریمی و آمفوتریکی ; عامل کف‌زایی و پاک‌کنندگی."
+  },
+  {
+    "slug": "emulsifiers",
+    "titre": "امولسیفایرها",
+    "titreEn": "Emulsifiers",
+    "description": "شامل O/W ، W/O، غیریمی، پلیمری و هم‌امولسیفایرها ; پایدارکنندهٔ امولسیون."
+  },
+  {
+    "slug": "emollients",
+    "titre": "روغن‌ها و نرم‌کننده‌ها",
+    "titreEn": "Emollients & Oils",
+    "description": "روغن‌های گیاهی، روغن‌های معدنی، استرها، سیلیکون‌ها و عوامل انسدادی."
+  },
+  {
+    "slug": "humectants",
+    "titre": "مرطوب‌کننده‌ها",
+    "titreEn": "Humectants",
+    "description": "گلیسیرین، هیالورونیک‌اسید، اوره، پروپاندیول و سایر آبرسان‌ها."
+  },
+  {
+    "slug": "actives",
+    "titre": "مواد فعال و تخصصی",
+    "titreEn": "Actives",
+    "description": "رتینوئیدها، نیاسینامید، مشتقات ویتامین C، پپتیدها، AHA/BHA و آنتی‌اکسیدان‌ها."
+  },
+  {
+    "slug": "preservatives",
+    "titre": "نگهدارنده‌ها",
+    "titreEn": "Preservatives",
+    "description": "ضدمیکروب‌ها، تقویت‌کنندهٔ نگهدارنده و عوامل کلات‌کننده."
+  },
+  {
+    "slug": "thickeners",
+    "titre": "غلظت‌دهنده‌ها و اصلاح‌کننده‌های رئولوژی",
+    "titreEn": "Thickeners & Rheology",
+    "description": "پلیمرهای طبیعی و سنتزی، ژل‌سازها و عوامل تعدیل‌کنندهٔ بافت."
+  },
+  {
+    "slug": "specialty",
+    "titre": "مواد اولیهٔ تخصصی دیگر",
+    "titreEn": "Specialty Ingredients",
+    "description": "رایحه‌ها، رنگ‌ها، پیگمنت‌ها، مات‌کننده‌ها، پایدارکننده‌ها، تنظیم‌کننده‌های pH و فیلم‌سازها."
+  }
+]

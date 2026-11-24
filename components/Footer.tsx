@@ -41,6 +41,9 @@ const COLS = [
   {
     titre: "منابع",
     liens: [
+      { href: "/knowledge-base", label: "دانشنامۀ تخصصی" },
+      { href: "/knowledge-base/formulations", label: "فرمول‌های مرجع" },
+      { href: "/knowledge-base/ingredients", label: "دایرة‌المعارف مواد اولیه" },
       { href: "/blog", label: "وبلاگ آموزشی" },
       { href: "/faq", label: "پرسش‌های متداول" },
       { href: "/about", label: "درباره ما" },

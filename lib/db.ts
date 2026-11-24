@@ -136,6 +136,75 @@ CREATE TABLE IF NOT EXISTS demandes_gratuites (
   doc       jsonb NOT NULL
 );
 CREATE INDEX IF NOT EXISTS demandes_telephone ON demandes_gratuites (telephone);
+
+/* ---------- دانشنامهٔ تخصصی (2026-11) : فرمولاسیون + مواد اولیه ----------
+   منبع محتوا : data/encyclopedie/*.json در Git (بارگذاری idempotent با
+   scripts/charger-encyclopedie.mjs)؛ جدول‌ها نقش ایندکس/جست‌وجو/آمار را
+   دارند تا هزاران ماده و صدها فرمولاسیون بدون تغییر معماری قابل افزودن
+   باشند. الگو همان بقیهٔ پروژه است: ستون‌های کلیدی + سند کامل در doc. */
+CREATE TABLE IF NOT EXISTS kgb_categories (
+  slug     text PRIMARY KEY,
+  parent   text,
+  titre    text NOT NULL,
+  doc      jsonb NOT NULL
+);
+CREATE INDEX IF NOT EXISTS kgb_categories_parent ON kgb_categories (parent);
+
+CREATE TABLE IF NOT EXISTS kgb_formulations (
+  slug      text PRIMARY KEY,
+  categorie text NOT NULL,
+  publie    boolean NOT NULL DEFAULT false,
+  modifie_le bigint NOT NULL,
+  doc       jsonb NOT NULL
+);
+CREATE INDEX IF NOT EXISTS kgb_formulations_categorie ON kgb_formulations (categorie);
+CREATE INDEX IF NOT EXISTS kgb_formulations_publie ON kgb_formulations (publie);
+
+CREATE TABLE IF NOT EXISTS kgb_ingredients (
+  slug      text PRIMARY KEY,
+  inci      text,
+  cas       text,
+  publie    boolean NOT NULL DEFAULT false,
+  modifie_le bigint NOT NULL,
+  doc       jsonb NOT NULL
+);
+CREATE UNIQUE INDEX IF NOT EXISTS kgb_ingredients_inci ON kgb_ingredients (inci) WHERE inci IS NOT NULL;
+CREATE UNIQUE INDEX IF NOT EXISTS kgb_ingredients_cas ON kgb_ingredients (cas) WHERE cas IS NOT NULL;
+CREATE INDEX IF NOT EXISTS kgb_ingredients_publie ON kgb_ingredients (publie);
+
+/* پیوند فرمولاسیون ↔ مادهٔ اولیه (N-N با درصد/فاز/نقش). */
+CREATE TABLE IF NOT EXISTS kgb_formulation_ingredients (
+  formulation text NOT NULL,
+  ingredient  text NOT NULL,
+  pourcentage text NOT NULL,
+  phase       text,
+  role        text,
+  PRIMARY KEY (formulation, ingredient)
+);
+CREATE INDEX IF NOT EXISTS kgb_fi_ingredient ON kgb_formulation_ingredients (ingredient);
+
+/* منابع علمی هر صفحه (CIR/EWG/SCCS/مقالات). */
+CREATE TABLE IF NOT EXISTS kgb_references (
+  id      text PRIMARY KEY,
+  entite  text NOT NULL,
+  source  text NOT NULL,
+  titre   text NOT NULL,
+  url     text,
+  annee   integer,
+  ordre   integer NOT NULL DEFAULT 0
+);
+CREATE INDEX IF NOT EXISTS kgb_references_entite ON kgb_references (entite);
+
+/* آمار دانلودهای پشت دروازهٔ OTP (نوع: formulation | ingredient). */
+CREATE TABLE IF NOT EXISTS kgb_telechargements (
+  id        text PRIMARY KEY,
+  type      text NOT NULL,
+  slug      text NOT NULL,
+  telephone text NOT NULL,
+  instant   bigint NOT NULL
+);
+CREATE INDEX IF NOT EXISTS kgb_dl_slug ON kgb_telechargements (slug);
+CREATE INDEX IF NOT EXISTS kgb_dl_tel ON kgb_telechargements (telephone);
 `;
 
 async function initialiserSchema(): Promise<void> {
