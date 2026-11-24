@@ -778,7 +778,8 @@
       "scalp-tonic-ghk-caffeine-zincpca",
       "after-sun-gel-aloe-centella-ectoin",
       "modern-chemical-sunscreen-mbbt-spf50",
-      "sleeping-mask-gel-cream-aloe-ectoin"
+      "sleeping-mask-gel-cream-aloe-ectoin",
+      "aha-weekly-peel-gel-glycolic-lactic"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -986,7 +987,8 @@
       "scalp-tonic-ghk-caffeine-zincpca",
       "after-sun-gel-aloe-centella-ectoin",
       "modern-chemical-sunscreen-mbbt-spf50",
-      "sleeping-mask-gel-cream-aloe-ectoin"
+      "sleeping-mask-gel-cream-aloe-ectoin",
+      "aha-weekly-peel-gel-glycolic-lactic"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1203,7 +1205,8 @@
       "eye-serum-argireline-caffeine-bisabolol",
       "after-sun-gel-aloe-centella-ectoin",
       "modern-chemical-sunscreen-mbbt-spf50",
-      "sleeping-mask-gel-cream-aloe-ectoin"
+      "sleeping-mask-gel-cream-aloe-ectoin",
+      "aha-weekly-peel-gel-glycolic-lactic"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1719,7 +1722,8 @@
       "scalp-tonic-ghk-caffeine-zincpca",
       "after-sun-gel-aloe-centella-ectoin",
       "modern-chemical-sunscreen-mbbt-spf50",
-      "sleeping-mask-gel-cream-aloe-ectoin"
+      "sleeping-mask-gel-cream-aloe-ectoin",
+      "aha-weekly-peel-gel-glycolic-lactic"
     ],
     "coursLies": [
       "proteines-peptides-soin-cutane-capillaire",
@@ -1888,7 +1892,8 @@
       "peptide-night-serum-trio",
       "eye-serum-argireline-caffeine-bisabolol",
       "after-sun-gel-aloe-centella-ectoin",
-      "sleeping-mask-gel-cream-aloe-ectoin"
+      "sleeping-mask-gel-cream-aloe-ectoin",
+      "aha-weekly-peel-gel-glycolic-lactic"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -2058,7 +2063,8 @@
       "soothing-night-serum",
       "brightening-serum-niacinamide-arbutin-licorice",
       "peptide-night-serum-trio",
-      "after-sun-gel-aloe-centella-ectoin"
+      "after-sun-gel-aloe-centella-ectoin",
+      "aha-weekly-peel-gel-glycolic-lactic"
     ],
     "coursLies": [
       "peaux-reactives-dermatite-apaisement",
@@ -2717,7 +2723,8 @@
     ],
     "formulationsLies": [
       "vitamin-c-serum-cef-15",
-      "repair-lip-balm-beeswax-shea"
+      "repair-lip-balm-beeswax-shea",
+      "whipped-body-butter-shea-squalane"
     ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
@@ -3219,7 +3226,8 @@
       "scalp-tonic-ghk-caffeine-zincpca",
       "after-sun-gel-aloe-centella-ectoin",
       "modern-chemical-sunscreen-mbbt-spf50",
-      "sleeping-mask-gel-cream-aloe-ectoin"
+      "sleeping-mask-gel-cream-aloe-ectoin",
+      "aha-weekly-peel-gel-glycolic-lactic"
     ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
@@ -3398,7 +3406,8 @@
       "eye-serum-argireline-caffeine-bisabolol",
       "after-sun-gel-aloe-centella-ectoin",
       "modern-chemical-sunscreen-mbbt-spf50",
-      "sleeping-mask-gel-cream-aloe-ectoin"
+      "sleeping-mask-gel-cream-aloe-ectoin",
+      "aha-weekly-peel-gel-glycolic-lactic"
     ],
     "coursLies": [
       "epaississants-gommes-rheologie",
@@ -3734,7 +3743,9 @@
       "تضاد pH با ویتامین C خالص (۲٫۵) — متناوب",
       "هم‌نشینی BHA در pH ۳٫۵ تا ۴ با طراحی دقیق"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "aha-weekly-peel-gel-glycolic-lactic"
+    ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
       "peeling-chimique-exfoliation-regenerante",
@@ -3904,7 +3915,9 @@
       "متناوب با BHA و ویتامین C خالص (تضاد pH)",
       "pH ≥ ۳٫۵ برای مصرف عمومی"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "aha-weekly-peel-gel-glycolic-lactic"
+    ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
       "peeling-chimique-exfoliation-regenerante",
@@ -6952,7 +6965,8 @@
       "soothing-night-serum",
       "ceramide-barrier-repair-cream",
       "repair-lip-balm-beeswax-shea",
-      "sleeping-mask-gel-cream-aloe-ectoin"
+      "sleeping-mask-gel-cream-aloe-ectoin",
+      "whipped-body-butter-shea-squalane"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -8428,7 +8442,8 @@
       "mineral-sunscreen-zno-tio2-spf30",
       "ceramide-barrier-repair-cream",
       "modern-chemical-sunscreen-mbbt-spf50",
-      "repair-lip-balm-beeswax-shea"
+      "repair-lip-balm-beeswax-shea",
+      "whipped-body-butter-shea-squalane"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -8590,7 +8605,8 @@
       "hydrating-cream-olivem-base",
       "mineral-sunscreen-zno-tio2-spf30",
       "ceramide-barrier-repair-cream",
-      "repair-lip-balm-beeswax-shea"
+      "repair-lip-balm-beeswax-shea",
+      "whipped-body-butter-shea-squalane"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -11337,7 +11353,8 @@
       "eye-serum-argireline-caffeine-bisabolol",
       "scalp-tonic-ghk-caffeine-zincpca",
       "after-sun-gel-aloe-centella-ectoin",
-      "modern-chemical-sunscreen-mbbt-spf50"
+      "modern-chemical-sunscreen-mbbt-spf50",
+      "aha-weekly-peel-gel-glycolic-lactic"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -11670,7 +11687,8 @@
     ],
     "formulationsLies": [
       "after-sun-gel-aloe-centella-ectoin",
-      "sleeping-mask-gel-cream-aloe-ectoin"
+      "sleeping-mask-gel-cream-aloe-ectoin",
+      "aha-weekly-peel-gel-glycolic-lactic"
     ],
     "coursLies": [
       "peaux-reactives-dermatite-apaisement",
@@ -12326,7 +12344,8 @@
       "CoA نقطهٔ ذوب/عدد اسیدی"
     ],
     "formulationsLies": [
-      "repair-lip-balm-beeswax-shea"
+      "repair-lip-balm-beeswax-shea",
+      "whipped-body-butter-shea-squalane"
     ],
     "coursLies": [
       "occlusion-cires-alternatives-vegetales",
