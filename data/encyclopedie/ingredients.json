@@ -784,7 +784,9 @@
       "baby-cream-gentle-olivem-bisabolol",
       "baby-wash-mild-glucoside",
       "roll-on-deodorant-zincpca-hamamelis",
-      "aftershave-gel-soothing-hamamelis-panthenol"
+      "aftershave-gel-soothing-hamamelis-panthenol",
+      "diaper-cream-zinc-oxide-15",
+      "hand-cream-urea-glycerin-shea"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -998,7 +1000,9 @@
       "baby-cream-gentle-olivem-bisabolol",
       "baby-wash-mild-glucoside",
       "roll-on-deodorant-zincpca-hamamelis",
-      "aftershave-gel-soothing-hamamelis-panthenol"
+      "aftershave-gel-soothing-hamamelis-panthenol",
+      "diaper-cream-zinc-oxide-15",
+      "hand-cream-urea-glycerin-shea"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1221,7 +1225,9 @@
       "baby-cream-gentle-olivem-bisabolol",
       "baby-wash-mild-glucoside",
       "roll-on-deodorant-zincpca-hamamelis",
-      "aftershave-gel-soothing-hamamelis-panthenol"
+      "aftershave-gel-soothing-hamamelis-panthenol",
+      "diaper-cream-zinc-oxide-15",
+      "hand-cream-urea-glycerin-shea"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1745,7 +1751,9 @@
       "baby-cream-gentle-olivem-bisabolol",
       "baby-wash-mild-glucoside",
       "roll-on-deodorant-zincpca-hamamelis",
-      "aftershave-gel-soothing-hamamelis-panthenol"
+      "aftershave-gel-soothing-hamamelis-panthenol",
+      "diaper-cream-zinc-oxide-15",
+      "hand-cream-urea-glycerin-shea"
     ],
     "coursLies": [
       "proteines-peptides-soin-cutane-capillaire",
@@ -2089,7 +2097,8 @@
       "aha-weekly-peel-gel-glycolic-lactic",
       "acne-treatment-serum-azelaic-niacinamide-zincpca",
       "baby-cream-gentle-olivem-bisabolol",
-      "aftershave-gel-soothing-hamamelis-panthenol"
+      "aftershave-gel-soothing-hamamelis-panthenol",
+      "hand-cream-urea-glycerin-shea"
     ],
     "coursLies": [
       "peaux-reactives-dermatite-apaisement",
@@ -2750,7 +2759,8 @@
     "formulationsLies": [
       "vitamin-c-serum-cef-15",
       "repair-lip-balm-beeswax-shea",
-      "whipped-body-butter-shea-squalane"
+      "whipped-body-butter-shea-squalane",
+      "diaper-cream-zinc-oxide-15"
     ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
@@ -3258,7 +3268,9 @@
       "baby-cream-gentle-olivem-bisabolol",
       "baby-wash-mild-glucoside",
       "roll-on-deodorant-zincpca-hamamelis",
-      "aftershave-gel-soothing-hamamelis-panthenol"
+      "aftershave-gel-soothing-hamamelis-panthenol",
+      "diaper-cream-zinc-oxide-15",
+      "hand-cream-urea-glycerin-shea"
     ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
@@ -3443,7 +3455,9 @@
       "baby-cream-gentle-olivem-bisabolol",
       "baby-wash-mild-glucoside",
       "roll-on-deodorant-zincpca-hamamelis",
-      "aftershave-gel-soothing-hamamelis-panthenol"
+      "aftershave-gel-soothing-hamamelis-panthenol",
+      "diaper-cream-zinc-oxide-15",
+      "hand-cream-urea-glycerin-shea"
     ],
     "coursLies": [
       "epaississants-gommes-rheologie",
@@ -4116,7 +4130,9 @@
       "فرایند سرد (زیر ۴۰ درجه) و pH ۵ تا ۶",
       "جفت کلاسیک با سالیسیلیک در کرم پا"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "hand-cream-urea-glycerin-shea"
+    ],
     "coursLies": [
       "humectants-hydratation-cutanee",
       "lipides-biologiques-barriere-stratum-corneum",
@@ -7007,7 +7023,9 @@
       "repair-lip-balm-beeswax-shea",
       "sleeping-mask-gel-cream-aloe-ectoin",
       "whipped-body-butter-shea-squalane",
-      "baby-cream-gentle-olivem-bisabolol"
+      "baby-cream-gentle-olivem-bisabolol",
+      "diaper-cream-zinc-oxide-15",
+      "hand-cream-urea-glycerin-shea"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -7810,7 +7828,9 @@
       "hydrating-cream-olivem-base",
       "mineral-sunscreen-zno-tio2-spf30",
       "ceramide-barrier-repair-cream",
-      "modern-chemical-sunscreen-mbbt-spf50"
+      "modern-chemical-sunscreen-mbbt-spf50",
+      "diaper-cream-zinc-oxide-15",
+      "hand-cream-urea-glycerin-shea"
     ],
     "coursLies": [
       "silicones-soins-peau-strategies",
@@ -7980,7 +8000,8 @@
       "فرم کرم/لوسیون/استیک — نه اسپری"
     ],
     "formulationsLies": [
-      "mineral-sunscreen-zno-tio2-spf30"
+      "mineral-sunscreen-zno-tio2-spf30",
+      "diaper-cream-zinc-oxide-15"
     ],
     "coursLies": [
       "photoprotection-minerale-solaire-spf",
@@ -8316,7 +8337,9 @@
       "ceramide-barrier-repair-cream",
       "modern-chemical-sunscreen-mbbt-spf50",
       "sleeping-mask-gel-cream-aloe-ectoin",
-      "baby-cream-gentle-olivem-bisabolol"
+      "baby-cream-gentle-olivem-bisabolol",
+      "diaper-cream-zinc-oxide-15",
+      "hand-cream-urea-glycerin-shea"
     ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
@@ -8487,7 +8510,9 @@
       "modern-chemical-sunscreen-mbbt-spf50",
       "repair-lip-balm-beeswax-shea",
       "whipped-body-butter-shea-squalane",
-      "baby-cream-gentle-olivem-bisabolol"
+      "baby-cream-gentle-olivem-bisabolol",
+      "diaper-cream-zinc-oxide-15",
+      "hand-cream-urea-glycerin-shea"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -8651,7 +8676,9 @@
       "ceramide-barrier-repair-cream",
       "repair-lip-balm-beeswax-shea",
       "whipped-body-butter-shea-squalane",
-      "baby-cream-gentle-olivem-bisabolol"
+      "baby-cream-gentle-olivem-bisabolol",
+      "diaper-cream-zinc-oxide-15",
+      "hand-cream-urea-glycerin-shea"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -11570,7 +11597,9 @@
       "acne-treatment-serum-azelaic-niacinamide-zincpca",
       "baby-cream-gentle-olivem-bisabolol",
       "roll-on-deodorant-zincpca-hamamelis",
-      "aftershave-gel-soothing-hamamelis-panthenol"
+      "aftershave-gel-soothing-hamamelis-panthenol",
+      "diaper-cream-zinc-oxide-15",
+      "hand-cream-urea-glycerin-shea"
     ],
     "coursLies": [
       "peaux-reactives-dermatite-apaisement",
@@ -12396,7 +12425,8 @@
     ],
     "formulationsLies": [
       "repair-lip-balm-beeswax-shea",
-      "whipped-body-butter-shea-squalane"
+      "whipped-body-butter-shea-squalane",
+      "diaper-cream-zinc-oxide-15"
     ],
     "coursLies": [
       "occlusion-cires-alternatives-vegetales",
@@ -12564,7 +12594,9 @@
       "baby-cream-gentle-olivem-bisabolol",
       "baby-wash-mild-glucoside",
       "roll-on-deodorant-zincpca-hamamelis",
-      "aftershave-gel-soothing-hamamelis-panthenol"
+      "aftershave-gel-soothing-hamamelis-panthenol",
+      "diaper-cream-zinc-oxide-15",
+      "hand-cream-urea-glycerin-shea"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -12754,6 +12786,320 @@
     "seo": {
       "title": "هماملیس / ویچ‌هیزل (Witch Hazel Water) — قابض گیاهی | شناسنامهٔ مواد زیبولوژی",
       "description": "برگهٔ علمی هماملیس : تانن‌ها و مکانیسم قابض، تفکیک Water/Extract، الکل ~۱۴٪ در فرم تقطیری، CIR دسامبر ۲۰۱۷ (ایمن با قید غیر-محرک) و جایگاه تونر-جوش."
+    },
+    "publie": true
+  },
+  {
+    "slug": "triethyl-citrate",
+    "inci": "Triethyl Citrate",
+    "cas": "77-93-0",
+    "synonymes": [
+      "تری‌اتیل سیترات",
+      "TEC",
+      "تری‌اتیل استر اسید سیتریک",
+      "Citroflex 2 (بازار)"
+    ],
+    "nomSystematique": "تری‌اتیل استر اسید سیتریک — مهارکنندهٔ آنزیمی بو (استراز باکتری‌های بو-ساز)",
+    "fonctions": [
+      "ضد-بو (مهار آنزیم لیپاز/استراز باکتری)",
+      "حلال/plasticizer کمکی",
+      "فعال مرجع دئودورانت‌های طبیعی‌گرا"
+    ],
+    "categories": [
+      "actives"
+    ],
+    "proprietes": {
+      "ظاهر": "مایع روغنی-گونهٔ شفاف بی‌رنگ، تقریباً بی‌بو",
+      "حلالیت": "کم‌محلول آب ; محلول الکل/روغن‌ها (آمفی‌فیل‌مایل)",
+      "pH": "خنثی (استر)",
+      "پایداری": "خوب ; هیدرولیز آرام در pH قلیایی شدید (→ سیترات+اتانول — همان مسیر متابولیسم)",
+      "دوز کاربرد": "۱ تا ۵ درصد (دئودورانت) ; CIR : تا ۶٪ ماندگار",
+      "ویژگی": "فعال «مسیر طبیعی» ضد-بو — مهار زیستی، نه کشتن باکتری"
+    },
+    "sections": [
+      {
+        "id": "shenasnameh",
+        "titre": "شناسنامهٔ ماده : مهارِ مؤدبانهٔ بو",
+        "paragraphes": [
+          "تری‌اتیل سیترات (TEC)، استر سه‌گانهٔ اتانول و اسید سیتریک، فعالِ مرجعِ دئودورانت‌های طبیعی‌گراست : به‌جای «کشتن باکتری‌ها با الکل/آنتی‌باکتریال قوی»، آنزیم‌های استراز/لیپاز آن‌ها را مهار می‌کند — یعنی مواد سازندهٔ بو (اسیدهای چرب کوتاه از تعریق) تولید نمی‌شوند، اما میکروبیوم زیر-بغل سرِ جایش می‌ماند.",
+          "سازگاری زیستی : متابولیزم به دو مادهٔ طبیعی (اسید سیتریک + اتانول) — همین «زیست‌پذیری» پروفایل ایمنی‌اش را می‌سازد ; FDA آن را GRAS غذایی (طعم‌دهنده/حلال/سورفاکتانت-گونه با GMP) می‌داند.",
+          "در فارسی «تری‌اتیل سیترات» مستقیم می‌ماند ; نام تجاری بازار : Citroflex-گونه. جفت منطقی : روی-PCA/کاپریلیل‌گلیکول (کنسرت ضد-بو بدون آلومینیوم — فرمول مرجع دئودورانت کتابخانه)."
+        ]
+      },
+      {
+        "id": "shimi",
+        "titre": "شیمی : استر سه‌شاخه",
+        "paragraphes": [
+          "سه گروه استر روی اسید سیتریک : مولکول روغنی-مایل با پایداری مناسب ; هیدرولیز در پوست/محیط → سیترات + اتانول (هر دو بی‌خطر) — «سوخت تمیز» متابولیسم.",
+          "مکانیسم ضد-بو : بازدارندگی رقابتی استراز — برای «شروع بو» (تبدیل ترشحات بی‌بو به اسیدهای فرار) حیاتی ; اثر روی جمعیت باکتری ندارد (تفاوت فلسفی با تریکلوزان/الکل).",
+          "دادهٔ سم‌شناسی (مرور CIR/REACH) : سمیت حاد کم (LD50 پوستی >۵۰۰۰ mg/kg خرگوش)، غیر-محرک پوستی (پچ-تست بستهٔ مکرر ۲۰٪ منفی)، حساسیت‌زا نیست، جهش‌زا/تولیدمثلی-سمی نیست ; چشم-تحریک خفیف (فرمول باید رقیق-استاندارد باشد)."
+        ]
+      },
+      {
+        "id": "nagsh-formulation",
+        "titre": "نقش در فرمولاسیون و سطوح مصرف",
+        "paragraphes": [
+          "سهم ۱-۵٪ در رول-آن/استیک/اسپری دئودورانت ; CIR تا ۶٪ ماندگار را پوشش می‌دهد — پنجرهٔ فرمول آزاد.",
+          "جفت‌ها : روی-PCA (مهار رشد + مهار آنزیم = دو-لایهٔ ضد-بو)، کاپریلیل‌گلیکول/اسیدهای آلی (کنسرت ملایم) ; با هماملیس/الکل کم سازگار.",
+          "در کتابخانهٔ زیبولوژی : مکمل فiche دئودورانت رول-آن (مسیر توسعهٔ خانواده) — نسخهٔ «TEC-بها» با پنل بو مستقل."
+        ]
+      },
+      {
+        "id": "farayandi",
+        "titre": "نکات فرایندی",
+        "paragraphes": [
+          "افزودن سرد-فاز (مایع روان، مستقیم قابل‌ریختن) ; در فرمول‌های بی-آب استیک، با فاز موم-روغن گرم هم‌ساز است.",
+          "کنترل کیفی : خلوص/رنگ/بو CoA (گرید آرایشی نه صنعتی-پلاستیکی‌ساز).",
+          "انبارش : دربسته/معمولی — پایدار."
+        ]
+      },
+      {
+        "id": "safety",
+        "titre": "ایمنی و سم‌شناسی",
+        "paragraphes": [
+          "CIR (ارزیابی خانوادهٔ «اسید سیتریک، سیترات‌های معدنی و استرهای آلکیل-سیترات — شامل تری‌اتیل سیترات») : «ایمن در شیوه‌های مصرف آرایشی، به‌شرط فرموله‌شدهٔ غیر-محرک» — با پوشش سقف گزارش‌شده تا ۶٪ ماندگار.",
+          "FDA GRAS (مستقیم غذایی) ; REACH : سمیت حاد پایین/زیست‌تخریب‌پذیر.",
+          "مرز عملی : تحریک چشم خفیف — در فرمول صورت/چشم سهم پایین و آزمون درون‌اشیایی."
+        ]
+      },
+      {
+        "id": "ewg",
+        "titre": "امتیاز EWG و خوانش آن",
+        "paragraphes": [
+          "الگوی ثبت : ۱ (کم-خطر) در پایگاه‌ها — صفحهٔ مستقیم مستند نشد، نوت‌محور صادقانه.",
+          "خوانش : از پاک‌ترین فعال‌های ضد-بو (زیست-مخرب نیست، متابولیت طبیعی) — قوی‌ترین برگ برند طبیعی‌گرا."
+        ]
+      },
+      {
+        "id": "zibology-faq",
+        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
+        "paragraphes": [
+          "عضو ستون ضد-بو کتابخانه : در فرمول دئودورانت رول-آن (نسخهٔ توسعهٔ TEC) و درس «مهار vs کشتن» میکروبیوم.",
+          "پرسش : «TEC ضد-باکتریال است؟» پاسخ : نه — مهار آنزیم بو؛ میکروبیوم سالم می‌ماند. پرسش : «با آلومینیوم چه فرقی دارد؟» پاسخ : TEC ضد-بو است، تعریق را نمی‌بندد — آنتی‌پراسپیرانت آلومینیومی مسیر فیزیکی-غدد است."
+        ]
+      },
+      {
+        "id": "mahsulat-irani",
+        "titre": "TEC در بازار ایران",
+        "paragraphes": [
+          "واردات (اروپا/چین) ; گرید آرایشی با CoA — قیمت معقول.",
+          "نکتهٔ برند : «مهار آنزیمی بو» ادعای علمی-قابل‌فروش برای موج دئودورانت-های طبیعی بازار ایران است (به‌جای هیاهوی «بدون-شیمیایی»)."
+        ]
+      }
+    ],
+    "concerns": [
+      "تحریک چشم خفیف (فرمول چشم-پرهیز)",
+      "هیدرولیز در pH قلیایی (فرمول خنثی-مایل)",
+      "دادهٔ EWG تفکیکی محدود (الگوی ۱)",
+      "گرید صنعتی-پلاستیکی‌ساز در بازار (CoA)"
+    ],
+    "cir": {
+      "statut": "خانواده",
+      "conclusion": "CIR safety assessment of citric acid, inorganic citrate salts, and alkyl citrate esters (including triethyl citrate): safe as used in cosmetics when formulated to be non-irritating — reported safe up to 6% in leave-on products. Toxicological profile (CIR/REACH-SDS data): low acute toxicity (dermal LD50 >5000 mg/kg rabbit), not a skin irritant (20% in petrolatum, repeated closed patch — negative), non-sensitizing, not genotoxic/mutagenic/reproductive-toxic; slight eye irritation; readily biodegradable; hydrolyzes to citric acid + ethanol. FDA GRAS as direct food ingredient (flavor/solvent).",
+      "url": "https://zeruncosmetic.com/custom-deodorant-formulations/",
+      "date": "2014"
+    },
+    "ewg": {
+      "score": "1",
+      "url": "https://www.ewg.org/skindeep/",
+      "derniereVerification": "2026-11-24"
+    },
+    "reglementation": {
+      "اتحادیهٔ اروپا": "بدون محدودیت پیوست II/III",
+      "آمریکا": "CIR (خانوادهٔ سیترات‌ها) ; FDA GRAS غذایی",
+      "ایران": "مطابق الزامات عمومی"
+    },
+    "compatibilite": [
+      "جفت روی-PCA (دو-لایهٔ ضد-بو)",
+      "سرد-فاز مایع روان",
+      "pH خنثی-مایل (فرار از قلیایی)",
+      "CoA گرید آرایشی"
+    ],
+    "formulationsLies": [],
+    "coursLies": [
+      "formulation-anti-acne-seboregulation",
+      "pre-formulation-design-strategie"
+    ],
+    "references": [
+      {
+        "source": "CIR",
+        "titre": "خانوادهٔ سیترات‌ها (اسید سیتریک/سیترات‌ها/استرهای آلکیل — شامل TEC) : ایمن تا ۶٪ ماندگار",
+        "url": "https://zeruncosmetic.com/custom-deodorant-formulations/",
+        "annee": 2014
+      },
+      {
+        "source": "تحلیل",
+        "titre": "TEC — GRAS غذایی، متابولیزم به سیتریک+اتانول، دوز دئودورانت ۱-۵٪",
+        "url": "https://biologyinsights.com/what-is-triethyl-citrate-and-is-it-safe/",
+        "annee": 2026
+      }
+    ],
+    "revision": {
+      "publieLe": "2026-11-24",
+      "derniereRevision": "2026-11-24",
+      "statut": "revu",
+      "version": 1
+    },
+    "seo": {
+      "title": "تری‌اتیل سیترات (TEC) — فعال ضد-بوی طبیعی | شناسنامهٔ مواد زیبولوژی",
+      "description": "برگهٔ علمی TEC : مکانیسم مهار آنزیم استراز باکتری‌های بو-ساز (بدون کشتن میکروبیوم)، متابولیزم به سیترات+اتانول، CIR خانوادهٔ سیترات‌ها (تا ۶٪)، GRAS و جایگاه دئودورانت‌های طبیعی‌گرا."
+    },
+    "publie": true
+  },
+  {
+    "slug": "candelilla-wax",
+    "inci": "Euphorbia Cerifera (Candelilla) Cera",
+    "cas": "8006-44-8",
+    "synonymes": [
+      "موم کاندلیا",
+      "candelilla wax",
+      "موم گیاهی کاندلیا",
+      "ایوپوربیا سری‌فرا"
+    ],
+    "nomSystematique": "موم گیاهی از ساقهٔ بوتهٔ مکزیکی Euphorbia cerifera — هیدروکربن‌ها (~۵۰٪) + استرهای مومی (~۲۰-۳۵٪)",
+    "fonctions": [
+      "سفت‌کننده/ساختاردهنده (بدون-آب)",
+      "اکلوزیو-فیلم",
+      "جلا‌دهنده (gloss) در رژ/بالم"
+    ],
+    "categories": [
+      "emollients"
+    ],
+    "proprietes": {
+      "ظاهر": "گرانول/لکه‌های زرد-کهربایی تا قهوه‌ای-روشن، شکننده",
+      "نقطهٔ ذوب": "۶۸ تا ۷۳ درجه",
+      "حلالیت": "نامحلول آب ; محلول روغن‌های داغ",
+      "پایداری": "بالا ; پایداری اکسیداتیو خوب",
+      "دوز کاربرد": "۱ تا ۱۰ درصد (در جایگزینی موم زنبور معمولاً ~نصف سهم)",
+      "نقش ویژه": "موم گیاهی مرجع مسیر vegan — سخت‌تر از موم زنبور"
+    },
+    "sections": [
+      {
+        "id": "shenasnameh",
+        "titre": "شناسنامهٔ ماده : ستونِ گیاهیِ فرمول‌های vegan",
+        "paragraphes": [
+          "موم کاندلیا، از پوشش مومی ساقهٔ بوتهٔ مکزیکی Euphorbia cerifera (جمع‌آوری/جوشاندن سنتی)، مومِ گیاهیِ مرجع فرمول‌های vegan است : سخت‌تر از موم زنبور با ذوب ۶۸-۷۳، جلا (gloss) بیشتر و پوستهٔ فیلم لطیف — جایگزین ۱:۱ نیست (سهم کمتر می‌خواهد).",
+          "ترکیب متفاوت با کارنائوبا : ~۴۵-۵۰٪ هیدروکربن + فقط ۲۰-۳۵٪ استر مومی — «استر-فقیر» یعنی نرم‌تر از کارنائوبا اما سخت‌تر از موم زنبور ; درجه‌بندی سختی سه‌گانهٔ کتاب : زنبور < کاندلیا < کارنائوبا.",
+          "کاربردها : بالم لب vegan، رژ (جلا/قالب‌پذیری)، موم‌های مو/استیک‌های ضد-تعریق بی-آب ; تاریخچهٔ غذایی-پوشش (glazing) پشتوانهٔ ایمنی."
+        ]
+      },
+      {
+        "id": "shimi",
+        "titre": "شیمی : هیدروکربن-محور",
+        "paragraphes": [
+          "غلظت هیدروکربن بالاتر → رفتار «سخت-شکننده» با شیب ذوب تیز : قلمِ شارپ در رژ (snap) — ویژگی مطلوب فرمول رنگی.",
+          "رفتار فرمولی : با روغن‌های مایع، ژل-مومی با «playtime» متعادل می‌سازد (زمان پخش قبل از سخت‌شدن — پارامتر مستیک در رژ/بالم) ; سهم بیش از حد = لمس خشک/پوسته.",
+          "جانشینی موم زنبور : قاعدهٔ تجربی ~۵۰٪ سهم (کاندلیا قوی‌تر است) + کمی شی/روغن برای نرمی — درس «فرمول را بازطراحی کن، نه کپی-جایگزین»."
+        ]
+      },
+      {
+        "id": "nagsh-formulation",
+        "titre": "نقش در فرمولاسیون و سطوح مصرف",
+        "paragraphes": [
+          "سهم ۱-۵٪ بالم لب vegan (با شی/اسکوالان) ; ۳-۱۰٪ رژ/استیک (snap/gloss) ; ۰٫۵-۲٪ کرم‌های غنی (فیلم).",
+          "جفت‌ها : شی (نرمی)، اسکوالان/کوکو (پخش)، کارنائوبا (سختی‌تر در قلم) ; توکوفرول پایداری.",
+          "در کتابخانهٔ زیبولوژی : مسیر vegan فرمول بالم لب (خواهر بدون-حیوانی) و درس موم‌های گیاهی در دورهٔ اکلوزیون."
+        ]
+      },
+      {
+        "id": "farayandi",
+        "titre": "نکات فرایندی",
+        "paragraphes": [
+          "ذوب حمام ۷۵+ (ذوب بالاتر از موم زنبور — صبر/دمای پایدار) ; ریختن گرم/سردشدن کنترل‌شده (شوک = سطح ناهموار/شکوفه).",
+          "کنترل کیفی : نقطهٔ ذوب/رنگ/ناخالصی گیاهی (CoA) ; گرید آرایشی تصفیه‌شده.",
+          "انبارش : خنک/خشک — بی‌دغدغهٔ میکروب (بدون-آب/موم)."
+        ]
+      },
+      {
+        "id": "safety",
+        "titre": "ایمنی و سم‌شناسی",
+        "paragraphes": [
+          "CIR : موم‌های کاندلیا/کارنائوبا/زنبور در ارزیابی کلاسیک «ایمن در مصرف آرایشی» پوشش داده شدند و در چرخهٔ به-روزرسانی ادبیات‌اند (وضعیت صادقانهٔ ثبت‌شده) ; پروفایل : غیر-حساسیت‌زا/غیر-فتوتوکسیک، کومدون ۱/۵ — از پاک‌ترین مواد ساختاری.",
+          "تاریخچهٔ غذایی (پوشش‌دهندهٔ شیرینی/مکمل) پشتوانهٔ ایمنی خوراکی-جزئی ; بدون سمیت سیستمیک شناخته‌شده.",
+          "ملاحظت : بو/رنگ گرید خام — تصفیهٔ آرایشی استاندارد."
+        ]
+      },
+      {
+        "id": "ewg",
+        "titre": "امتیاز EWG و خوانش آن",
+        "paragraphes": [
+          "الگوی ثبت : کم-خطر (۱) در پایگاه‌های آلرژن-سنج (بدون آلرژن شایع) — نوت‌محور.",
+          "خوانش : ایمنی پاک + مزیت vegan (حیوانی-آزاد) — انتخاب اخلاقی-فنی دو-برد."
+        ]
+      },
+      {
+        "id": "zibology-faq",
+        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
+        "paragraphes": [
+          "عضو ستون «موم گیاهی» کتابخانه : خواهر vegan بالم لب و درس سختی-سه‌گانهٔ موم‌ها (زنبور/کاندلیا/کارنائوبا).",
+          "پرسش : «جای موم زنبور؟» پاسخ : ~نصف سهم + بازطراحی نرمی (شی/روغن بیشتر). پرسش : «کاندلیا یا کارنائوبا؟» پاسخ : کاندلیا نرم‌تر/جلا-دار، کارنائوبا سخت‌تر — قلم رژ کارنائوبا-تر، بالم کاندلیا-تر."
+        ]
+      },
+      {
+        "id": "mahsulat-irani",
+        "titre": "کاندلیا در بازار ایران",
+        "paragraphes": [
+          "واردات (مکزیک/بازفروش اروپایی) ; قیمت بالاتر از موم زنبور — سهم کم در فرمول جبران می‌کند.",
+          "نکتهٔ برند : «vegan/بدون-حیوانی» با موم گیاهی، بازار رو-به-رشد ایران ; CoA ذوب/رنگ مبنا."
+        ]
+      }
+    ],
+    "concerns": [
+      "ذوب بالاتر (فرایند ۷۵+)",
+      "سهم زیاد : لمس خشک/پوسته",
+      "جانشینی ۱:۱ با موم زنبور خطاست (~۵۰٪ سهم)",
+      "بو/رنگ گرید خام"
+    ],
+    "cir": {
+      "statut": "کلاسیک-در-بازنگری",
+      "conclusion": "Candelilla, carnauba, and beeswax were covered in the original CIR wax assessments concluding safe for cosmetic use based on documented toxicological data; the group is currently under literature re-review (status honestly recorded). Profile: non-sensitizing, non-phototoxic, comedogenic ~1/5, melting point 68-73°C, hydrocarbon-rich (~45-50%) with only 20-35% wax esters (softer than carnauba, harder than beeswax); CAS 8006-44-8; long food-industry glazing history.",
+      "url": "https://www.safic-alcan.com/en-us/industry-articles/formulate-natural-oils-waxes/",
+      "date": "2026"
+    },
+    "ewg": {
+      "score": "1",
+      "url": "https://skindetekt.com/ingredients/candelilla-wax",
+      "derniereVerification": "2026-11-24"
+    },
+    "reglementation": {
+      "اتحادیهٔ اروپا": "بدون محدودیت ; مسیر COSMOS مجاز (موم گیاهی)",
+      "آمریکا": "CIR (کلاسیک؛ در بازنگری) ; استفادهٔ غذایی-پوشش",
+      "ایران": "مطابق الزامات عمومی"
+    },
+    "compatibilite": [
+      "جفت شی/اسکوالان (بالم vegan)",
+      "ذوب ۷۵+ ; قاعدهٔ ~۵۰٪ جانشینی موم زنبور",
+      "کارنائوبا برای snap بیشتر",
+      "CoA ذوب/رنگ"
+    ],
+    "formulationsLies": [],
+    "coursLies": [
+      "occlusion-cires-alternatives-vegetales",
+      "lipides-biologiques-barriere-stratum-corneum"
+    ],
+    "references": [
+      {
+        "source": "تحلیل",
+        "titre": "Natural Waxes — ترکیب/ذوب/درجه‌بندی سختی کاندلیا vs کارنائوبا/زنبور و وضعیت CIR",
+        "url": "https://www.safic-alcan.com/en-us/industry-articles/formulate-natural-oils-waxes/",
+        "annee": 2026
+      },
+      {
+        "source": "تحلیل",
+        "titre": "Candelilla Cera — INCI/CAS 8006-44-8، کومدون ۱، vegan، gloss",
+        "url": "https://sincereskincare.com/ingredients/candelilla-cera/",
+        "annee": 2026
+      }
+    ],
+    "revision": {
+      "publieLe": "2026-11-24",
+      "derniereRevision": "2026-11-24",
+      "statut": "revu",
+      "version": 1
+    },
+    "seo": {
+      "title": "موم کاندلیا (Euphorbia Cerifera Cera) — موم vegan | شناسنامهٔ مواد زیبولوژی",
+      "description": "برگهٔ علمی موم کاندلیا : ذوب ۶۸-۷۳ و ترکیب هیدروکربن-محور، درجه‌بندی سختی سه‌گانهٔ موم‌ها، قاعدهٔ ~۵۰٪ جانشینی موم زنبور، مسیر vegan بالم/رژ و پروفایل ایمنی پاک."
     },
     "publie": true
   }
