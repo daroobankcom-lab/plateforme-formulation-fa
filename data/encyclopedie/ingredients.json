@@ -787,7 +787,10 @@
       "aftershave-gel-soothing-hamamelis-panthenol",
       "diaper-cream-zinc-oxide-15",
       "hand-cream-urea-glycerin-shea",
-      "foot-heel-balm-urea-10"
+      "foot-heel-balm-urea-10",
+      "color-protect-shampoo-sulfate-free",
+      "color-protect-conditioner-acidic",
+      "acne-clay-mask-sulfur-kaolin"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -1004,7 +1007,10 @@
       "aftershave-gel-soothing-hamamelis-panthenol",
       "diaper-cream-zinc-oxide-15",
       "hand-cream-urea-glycerin-shea",
-      "foot-heel-balm-urea-10"
+      "foot-heel-balm-urea-10",
+      "color-protect-shampoo-sulfate-free",
+      "color-protect-conditioner-acidic",
+      "acne-clay-mask-sulfur-kaolin"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1230,7 +1236,8 @@
       "aftershave-gel-soothing-hamamelis-panthenol",
       "diaper-cream-zinc-oxide-15",
       "hand-cream-urea-glycerin-shea",
-      "foot-heel-balm-urea-10"
+      "foot-heel-balm-urea-10",
+      "color-protect-shampoo-sulfate-free"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1397,7 +1404,8 @@
     ],
     "formulationsLies": [
       "shampoo-daily-sulfate-free-normal-hair",
-      "baby-wash-mild-glucoside"
+      "baby-wash-mild-glucoside",
+      "color-protect-shampoo-sulfate-free"
     ],
     "coursLies": [
       "shampoings-liquides-tensioactifs-mousse",
@@ -1564,7 +1572,8 @@
     ],
     "formulationsLies": [
       "shampoo-daily-sulfate-free-normal-hair",
-      "baby-wash-mild-glucoside"
+      "baby-wash-mild-glucoside",
+      "color-protect-shampoo-sulfate-free"
     ],
     "coursLies": [
       "shampoings-liquides-tensioactifs-mousse",
@@ -1756,7 +1765,9 @@
       "roll-on-deodorant-zincpca-hamamelis",
       "aftershave-gel-soothing-hamamelis-panthenol",
       "diaper-cream-zinc-oxide-15",
-      "hand-cream-urea-glycerin-shea"
+      "hand-cream-urea-glycerin-shea",
+      "color-protect-shampoo-sulfate-free",
+      "color-protect-conditioner-acidic"
     ],
     "coursLies": [
       "proteines-peptides-soin-cutane-capillaire",
@@ -2102,7 +2113,8 @@
       "baby-cream-gentle-olivem-bisabolol",
       "aftershave-gel-soothing-hamamelis-panthenol",
       "hand-cream-urea-glycerin-shea",
-      "foot-heel-balm-urea-10"
+      "foot-heel-balm-urea-10",
+      "acne-clay-mask-sulfur-kaolin"
     ],
     "coursLies": [
       "peaux-reactives-dermatite-apaisement",
@@ -2766,7 +2778,9 @@
       "whipped-body-butter-shea-squalane",
       "diaper-cream-zinc-oxide-15",
       "hair-oil-serum-shea-squalane-dimethicone",
-      "foot-heel-balm-urea-10"
+      "foot-heel-balm-urea-10",
+      "color-protect-conditioner-acidic",
+      "pre-shampoo-hair-mask-coconut-shea"
     ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
@@ -3277,7 +3291,10 @@
       "aftershave-gel-soothing-hamamelis-panthenol",
       "diaper-cream-zinc-oxide-15",
       "hand-cream-urea-glycerin-shea",
-      "foot-heel-balm-urea-10"
+      "foot-heel-balm-urea-10",
+      "color-protect-shampoo-sulfate-free",
+      "color-protect-conditioner-acidic",
+      "acne-clay-mask-sulfur-kaolin"
     ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
@@ -3465,7 +3482,10 @@
       "aftershave-gel-soothing-hamamelis-panthenol",
       "diaper-cream-zinc-oxide-15",
       "hand-cream-urea-glycerin-shea",
-      "foot-heel-balm-urea-10"
+      "foot-heel-balm-urea-10",
+      "color-protect-shampoo-sulfate-free",
+      "color-protect-conditioner-acidic",
+      "acne-clay-mask-sulfur-kaolin"
     ],
     "coursLies": [
       "epaississants-gommes-rheologie",
@@ -4305,7 +4325,9 @@
       "سازگار با روغن‌های گیاهی، استرها و سیلیکون‌ها",
       "نسبت C16/C18 ابزار تنظیم بافت سبک/سنگین"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "color-protect-conditioner-acidic"
+    ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
       "emollients-esters-huiles-etalement",
@@ -6077,13 +6099,13 @@
       "نگهدارندهٔ قوی الزامی (بار میکروبی عصاره)"
     ],
     "formulationsLies": [
-      "soothing-night-serum",
-      "after-sun-gel-aloe-centella-ectoin"
+      "after-sun-gel-aloe-centella-ectoin",
+      "soothing-night-serum"
     ],
     "coursLies": [
-      "peaux-reactives-dermatite-apaisement",
       "dermatite-inflammation-microcirculation-cutanee",
-      "evaluation-performance-soins-peau-humaine"
+      "evaluation-performance-soins-peau-humaine",
+      "peaux-reactives-dermatite-apaisement"
     ],
     "references": [
       {
@@ -7036,7 +7058,9 @@
       "diaper-cream-zinc-oxide-15",
       "hand-cream-urea-glycerin-shea",
       "hair-oil-serum-shea-squalane-dimethicone",
-      "foot-heel-balm-urea-10"
+      "foot-heel-balm-urea-10",
+      "color-protect-conditioner-acidic",
+      "pre-shampoo-hair-mask-coconut-shea"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -7843,7 +7867,8 @@
       "diaper-cream-zinc-oxide-15",
       "hand-cream-urea-glycerin-shea",
       "hair-oil-serum-shea-squalane-dimethicone",
-      "foot-heel-balm-urea-10"
+      "foot-heel-balm-urea-10",
+      "color-protect-conditioner-acidic"
     ],
     "coursLies": [
       "silicones-soins-peau-strategies",
@@ -8353,7 +8378,8 @@
       "baby-cream-gentle-olivem-bisabolol",
       "diaper-cream-zinc-oxide-15",
       "hand-cream-urea-glycerin-shea",
-      "foot-heel-balm-urea-10"
+      "foot-heel-balm-urea-10",
+      "color-protect-conditioner-acidic"
     ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
@@ -8695,7 +8721,9 @@
       "diaper-cream-zinc-oxide-15",
       "hand-cream-urea-glycerin-shea",
       "hair-oil-serum-shea-squalane-dimethicone",
-      "foot-heel-balm-urea-10"
+      "foot-heel-balm-urea-10",
+      "color-protect-conditioner-acidic",
+      "pre-shampoo-hair-mask-coconut-shea"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -10340,166 +10368,6 @@
     "publie": true
   },
   {
-    "slug": "centella-asiatica-extract",
-    "inci": "Centella Asiatica Extract",
-    "cas": "عصارهٔ گیاهی — CAS ثبت تجاری متغیر (مبنا : CoA با درصد ترپنوئیدها) ; آسیاتیکوزید خالص 16830-15-2",
-    "synonymes": [
-      "سنته‌لا",
-      "سیکا (CICA)",
-      "Centella",
-      "عصارهٔ سنته‌لا آسیاتیکا",
-      "گوچا (gotu kola)"
-    ],
-    "nomSystematique": "عصارهٔ گیاه Centella asiatica — غنی از ترپنوئیدهای آسیاتیکوزید/مدکاسسوزید و اسیدهای آسیاتیک/مدکاسیک",
-    "fonctions": [
-      "آرام‌کنندهٔ التهاب پوست",
-      "پشتیبان ترمیم و کلاژن‌سازی",
-      "تقویت سد و ریز-عروق"
-    ],
-    "categories": [
-      "actives"
-    ],
-    "proprietes": {
-      "ظاهر": "پودر/عصارهٔ قهوه‌ای-سبز تا کهربایی (وابسته به حامل)",
-      "حلالیت": "عصارهٔ گلیکولی/آبی متداول ; ترپنوئیدهای خالص (آسیاتیکوزید) محلول با محدودیت — گرید premix متداول",
-      "pH": "سازگار ۴-۸",
-      "پایداری": "خوب ; گرما-حساسیت جزئی — سرد-فاز توصیه",
-      "دوز کاربرد": "۰٫۵ تا ۲ درصد (عصاره) ; مدکاسسوزید خالص ۰٫۱-۰٫۳٪",
-      "نقش ویژه": "ستون آرام‌سازی نسل جدید «CICA»"
-    },
-    "sections": [
-      {
-        "id": "shenasnameh",
-        "titre": "شناسنامهٔ ماده : گیاهِ آرام‌سازیِ دههٔ ۲۰۲۰",
-        "paragraphes": [
-          "عصارهٔ Centella asiatica (متون قدیمی : gotu kola/هندی : mandukaparni)، سوژهٔ موج «CICA» کره‌ای-جهانی است : ترپنوئیدهای چهارگانه (آسیاتیکوزید، مدکاسسوزید، اسید آسیاتیک، اسید مدکاسیک) با شواهد درون‌کشتگاهی/بالینی برای آرام‌سازی التهاب، پشتیبانی ترمیم زخم و سنتز کلاژن.",
-          "جایگاه بالینی : پوست حساس، پس-پروسیجرر، اگزمای خفیف — همراه سنتی سرامید/نیاسینامید در فرمول‌های «ترمیم». مدکاسسوزید (فراگمنت پره‌مصرف اروپا) قوی‌ترین عضو شناخته‌شدهٔ پروندهٔ آرام‌سازی است.",
-          "در فارسی «سنته‌لا» یا برند‌گونهٔ «CICA» شناخته می‌شود ; نام گیاهی بومی فارسی مستقر ندارد — برچسب‌ها INCI یا کوتاه‌نوشت را می‌آورند."
-        ]
-      },
-      {
-        "id": "shimi",
-        "titre": "شیمی : ترپنوئیدهای سه‌حلقه‌ای",
-        "paragraphes": [
-          "اسکلت ترپنوئیدی آسیاتیکوزید/مدکاسسوزید (گلوکوزید اسیدهای آسیاتیک/مدکاسیک) : محرک بیان کلاژن I/III در فیبروبلاست (درون‌کشتگاهی) و مهار مسیرهای التهابی — مبنای ادعاهای «ترمیم».",
-          "عصارهٔ خام حامل‌محور است : glycerin/Butylene Glycol/water — «درصد عصاره» با «درصد ترپنوئید» یکی نیست ; CoA با تیتری ترپنوئید معیار خرید است (مثلاً ≥۲٪ آسیاتیکوزید).",
-          "مدکاسسوزید خالص : پودر سفید-کرم، حلالیت محدود — در سرد-فاز با پراکنده‌سازی یا premix ; فرم‌های سولفو-بوتیراته ( soluble ) برای فرمول‌های آبی-محور."
-        ]
-      },
-      {
-        "id": "nagsh-formulation",
-        "titre": "نقش در فرمولاسیون و سطوح مصرف",
-        "paragraphes": [
-          "سهم ۰٫۵-۲٪ عصاره (معمولاً سرد-فاز) ; مسیرهای فرمول : کرم ترمیم سد (همراه سرامید)، سرم آرام‌کنندهٔ پس-پروسیجرر، ماسک CICA.",
-          "جفت‌ها : سرامید سه‌گانه (کرم سد مرجع کتابخانه)، پانتنول، هیالورونیک ; نیاسینامید (مسیر قرمزی). تداخل شیمیایی جدی ندارد.",
-          "ادعای برند : «آرام‌سازی/پشتیبانی سد» با عصارهٔ استاندارد-شده قابل-دفاع است ; «ترمیم زخم» ادعای دارویی است و در لوازم آرایشی ممنوع."
-        ]
-      },
-      {
-        "id": "farayandi",
-        "titre": "نکات فرایندی",
-        "paragraphes": [
-          "افزودن در سرد-فاز (زیر ۴۰) برای حفظ ترپنوئیدها ; عصاره‌های گلیکولی مستقیم قابل‌ریختن هستند، پودرها premix می‌خواهند.",
-          "کنترل کیفی : CoA تیتر ترپنوئید، بار میکروبی (عصارهٔ گیاهی = ریسک آلودگی — پاستوریزاسیون/گواهی)، و رنگ (بافت قهوه‌ای در فرمول روشن).",
-          "انبارش : خنک/تیره/در-بسته."
-        ]
-      },
-      {
-        "id": "safety",
-        "titre": "ایمنی و سم‌شناسی",
-        "paragraphes": [
-          "CIR (گزارش نهایی «Centella Asiatica-Derived Ingredients»، ژوئن ۲۰۱۵) : «پنل نتیجه گرفت ۹ مادهٔ مشتق Centella در شیوه‌های فعلی مصرف و غلظت ایمن‌اند، به‌شرط فرموله‌شدن به‌گونه‌که حساسیت‌زا نباشد.» — قید معمول عصاره‌های گیاهی (کنترل پروفایل حساسیت در فرمول نهایی).",
-          "پروفایل : بدون تحریک/حساسیت شناخته‌شده در غلظت‌های مصرف ; تاریخچهٔ دارویی سنتی طولانی (خوراکی/موضعی) در طب هندی-چینی.",
-          "ریسک عملی : بار میکروبی عصارهٔ خام و ادعاهای دروغین استاندارد-سازی — نه خودِ گیاه."
-        ]
-      },
-      {
-        "id": "ewg",
-        "titre": "امتیاز EWG و خوانش آن",
-        "paragraphes": [
-          "صفحهٔ مستقیم مستند در این پژوهش استخراج نشد ; الگوی خانواده در صفحات محصول EWG : ۱ (کم-خطر، داده : Limited) — ثبت نوت‌محور صادقانه.",
-          "خوانش : عصارهٔ کم-خطری با خلأ دادهٔ تفکیکی ; منابع ثانویهٔ معتبر نیز «۱۰/۱ کم‌خطر» می‌دهند — پروفایل ایمنی پاک."
-        ]
-      },
-      {
-        "id": "zibology-faq",
-        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
-        "paragraphes": [
-          "عضو ستون آرام‌سازی کتابخانهٔ زیبولوژی : همراه سرامید در کرم ترمیم سد و در درس «پوست‌های واکنشی» به‌عنوان عصارهٔ مرجع تدریس می‌شود.",
-          "پرسش : «CICA یعنی چه؟» پاسخ : کوتاه‌نوشت بازاریابی برای Centella — مرجع علمی همان INCI است. پرسش : «مدکاسسوزید بهتر است یا عصاره؟» پاسخ : استاندارد-شده/خالص قابل-کنترل‌تر ; عصارهٔ خوب با CoA هم معتبر."
-        ]
-      },
-      {
-        "id": "mahsulat-irani",
-        "titre": "سنته‌لا در بازار ایران",
-        "paragraphes": [
-          "موج CICA در بازار ایران جدی است : عصاره‌های وارداتی (کره‌ای/اروپایی) و بازفروش‌های بی‌استاندارد ; معیار خرید CoA ترپنوئید و بار میکروبی.",
-          "نکتهٔ برند : «عصارهٔ استاندارد-شده» با عدد (مثلاً ≥۲٪ آسیاتیکوزید) را روی برچسب بیاورید — تمایز از «آب‌گل‌انداخته» بازار."
-        ]
-      }
-    ],
-    "concerns": [
-      "بار میکروبی عصارهٔ خام (کنترل الزامی)",
-      "استاندارد-سازی متغیر — CoA با تیتر ترپنوئید",
-      "قید CIR : فرموله‌شدن غیر-حساسیت‌زا",
-      "دادهٔ EWG تفکیکی مستند نشده (الگوی ۱)"
-    ],
-    "cir": {
-      "statut": "revu",
-      "conclusion": "\"The CIR Expert Panel concluded that the following 9 ingredients are safe in the present practices of use and concentration in cosmetics, as described in this safety assessment, when formulated to be non-sensitizing... Centella Asiatica Extract...\" (CIR Final Report on Centella Asiatica-Derived Ingredients, June 2015 — covers Centella Asiatica Extract, Flower/Leaf/Stem Extract, Leaf Extract, Leaf Cell Culture Extract, etc.; standard botanical qualification: non-sensitizing formulation.)",
-      "url": "https://www.cir-safety.org/sites/default/files/qrt-fix_0.pdf",
-      "date": "2015"
-    },
-    "ewg": {
-      "note": "صفحهٔ مستقیم مستند نشد ; الگوی خانواده در صفحات محصول : ۱ (Limited) — نوت‌محور",
-      "url": "https://www.ewg.org/skindeep/",
-      "derniereVerification": "2026-11-24"
-    },
-    "reglementation": {
-      "اتحادیهٔ اروپا": "بدون محدودیت پیوست II/III ; مدکاسسوزید : قواعد نانو/فراگمنت مرتبط نیست",
-      "آمریکا": "CIR 2015 (با قید non-sensitizing)",
-      "ایران": "مطابق الزامات عمومی"
-    },
-    "compatibilite": [
-      "جفت سرامید/پانتنول/نیاسینامید",
-      "سرد-فاز (گرما-حساسیت جزئی)",
-      "فرمول‌های پوست حساس/پس-پروسیجرر",
-      "CoA ترپنوئید + کنترل میکروبی"
-    ],
-    "formulationsLies": [
-      "after-sun-gel-aloe-centella-ectoin"
-    ],
-    "coursLies": [
-      "peaux-reactives-dermatite-apaisement",
-      "dermatite-inflammation-microcirculation-cutanee"
-    ],
-    "references": [
-      {
-        "source": "CIR",
-        "titre": "گزارش نهایی Centella Asiatica-Derived Ingredients (ژوئن ۲۰۱۵) — ۹ مادهٔ مشتق، ایمن با قید non-sensitizing",
-        "url": "https://www.cir-safety.org/sites/default/files/qrt-fix_0.pdf",
-        "annee": 2015
-      },
-      {
-        "source": "تحلیل",
-        "titre": "Centella Asiatica Extract (CICA) — پروفایل ایمنی و ترپنوئیدهای چهارگانه (مرور ثانویهٔ مستند به CIR)",
-        "url": "https://www.skinsensediary.com/ingredients/centella-asiatica-extract",
-        "annee": 2026
-      }
-    ],
-    "revision": {
-      "publieLe": "2026-11-24",
-      "derniereRevision": "2026-11-24",
-      "statut": "revu",
-      "version": 1
-    },
-    "seo": {
-      "title": "سنته‌لا (Centella Asiatica Extract / CICA) — عصارهٔ آرام‌سازی | شناسنامهٔ مواد زیبولوژی",
-      "description": "برگهٔ علمی سنته‌لا : ترپنوئیدهای آسیاتیکوزید/مدکاسسوزید و مکانیسم آرام‌سازی-ترمیم، دوز ۰٫۵-۲٪، CIR 2015 (ایمن با قید non-sensitizing)، قواعد خرید با CoA و جایگاه موج CICA بازار ایران."
-    },
-    "publie": true
-  },
-  {
     "slug": "camellia-sinensis-leaf-extract",
     "inci": "Camellia Sinensis Leaf Extract",
     "cas": "84650-60-2",
@@ -11231,7 +11099,7 @@
         "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
         "paragraphes": [
           "عضو ستون «ترمیم-بازسازی» کتابخانهٔ زیبولوژی : در درس پپتیدها، درس سازگاری کی‌لیت (جدایی EDTA) با همین برگه تدریس می‌شود.",
-          "پرسش : «چرا سرمم آبی است؟» پاسخ : رنگ کمپلکس Cu — طبیعی و نشانهٔ سلامت کمپلکس. پرسش : «با ویتامین C؟» پاسخ : هم‌زمان نه — مس/اکسیدATION تضاد ; صبح/شب جدا."
+          "پرسش : «چرا سرمم آبی است؟» پاسخ : رنگ کمپلکس Cu — طبیعی و نشانهٔ سلامت کمپلکس. پرسش : «با ویتامین C؟» پاسخ : هم‌زمان نه — مس/اکسیداسیون تضاد ; صبح/شب جدا."
         ]
       },
       {
@@ -11548,7 +11416,7 @@
         "id": "safety",
         "titre": "ایمنی و سم‌شناسی",
         "paragraphes": [
-          "CIR (گزارش نهایی اختصاصی Bisabolol، IJT 1999) : «بر پایهٔ داده‌های موجود، پنل نتیجه گرفت بیسابولول در فرمول‌های آرایشی ایمن است.» — داده‌ها : NOAEL پوستی ۲۸-روزه ۲۰۰ mg/kg/day (معادل محلول ۴٪)، سمیت تولیدمثلی/جهش‌زایی/فتوسانسیت covered-pur-پاک ; مطالعهٔ بالینی محصول ۰٫۱٪ : حساسیت منفی.",
+          "CIR (گزارش نهایی اختصاصی Bisabolol، IJT 1999) : «بر پایهٔ داده‌های موجود، پنل نتیجه گرفت بیسابولول در فرمول‌های آرایشی ایمن است.» — داده‌ها : NOAEL پوستی ۲۸-روزه ۲۰۰ mg/kg/day (معادل محلول ۴٪)، سمیت تولیدمثلی/جهش‌زایی/فتوسانسیت پوشش‌داده/پاک ; مطالعهٔ بالینی محصول ۰٫۱٪ : حساسیت منفی.",
           "قید صریح گزارش : نفوذ-افزایی (خصوصاً در لوسیون نوزادی) — فرمولاتور باید افزایش جذب سایر مواد را حساب کند ; مصرف ثبت‌شده عموماً ≤۱٪.",
           "تأیید مجدد ۲۰۱۵ (در ارزیابی اصلاح‌شدهٔ مشتقات بابونه) ; RIFM 2020: MOE>100. طبقهٔ GHS «حساسیت‌زای ضعیف» (H317) — ریسک عملی نادر."
         ]
@@ -12338,7 +12206,7 @@
       "ظاهر": "گرانول/بلوک زرد (زرد) یا سفید-کرم (سفیدشده) — بوی ملایم عسلی",
       "نقطهٔ ذوب": "۶۱ تا ۶۵ درجه",
       "حلالیت": "نامحلول آب ; محلول در روغن‌های گرم ; تا حدی در الکل داغ",
-      "پایداری": "بالا (موم مقاوم اکسیدATION) ; بدون نیاز نگهدارنده",
+      "پایداری": "بالا (موم مقاوم اکسیداسیون) ; بدون نیاز نگهدارنده",
       "دوز کاربرد": "۲ تا ۱۵ درصد (بالم/رژ) ; تا ~۲۰٪ در فرمول‌های ساختاری",
       "نقش ویژه": "کهن‌ترین موم آرایشی — «اسکلت» فرمول‌های بدون-آب"
     },
@@ -12445,7 +12313,8 @@
       "repair-lip-balm-beeswax-shea",
       "whipped-body-butter-shea-squalane",
       "diaper-cream-zinc-oxide-15",
-      "foot-heel-balm-urea-10"
+      "foot-heel-balm-urea-10",
+      "pre-shampoo-hair-mask-coconut-shea"
     ],
     "coursLies": [
       "occlusion-cires-alternatives-vegetales",
@@ -12616,7 +12485,10 @@
       "aftershave-gel-soothing-hamamelis-panthenol",
       "diaper-cream-zinc-oxide-15",
       "hand-cream-urea-glycerin-shea",
-      "foot-heel-balm-urea-10"
+      "foot-heel-balm-urea-10",
+      "color-protect-shampoo-sulfate-free",
+      "color-protect-conditioner-acidic",
+      "acne-clay-mask-sulfur-kaolin"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -12709,7 +12581,7 @@
         "titre": "نکات فرایندی",
         "paragraphes": [
           "افزودن سرد-فاز (تانن گرما-رسوب‌دار) ; فیلتراسیون اگر کدری ظاهر شد.",
-          "کنترل کیفی : CoA (تانن/الکل/میکروبی مطابق مشخصات CIR)، رنگ (اکسیدATION تانن = تیره‌شدن).",
+          "کنترل کیفی : CoA (تانن/الکل/میکروبی مطابق مشخصات CIR)، رنگ (اکسیداسیون تانن = تیره‌شدن).",
           "انبارش : خنک/تیره/در-بسته."
         ]
       },
@@ -12777,7 +12649,8 @@
     ],
     "formulationsLies": [
       "roll-on-deodorant-zincpca-hamamelis",
-      "aftershave-gel-soothing-hamamelis-panthenol"
+      "aftershave-gel-soothing-hamamelis-panthenol",
+      "acne-clay-mask-sulfur-kaolin"
     ],
     "coursLies": [
       "astringents-lotions-toniques-reequilibrantes",
@@ -13120,6 +12993,658 @@
     "seo": {
       "title": "موم کاندلیا (Euphorbia Cerifera Cera) — موم vegan | شناسنامهٔ مواد زیبولوژی",
       "description": "برگهٔ علمی موم کاندلیا : ذوب ۶۸-۷۳ و ترکیب هیدروکربن-محور، درجه‌بندی سختی سه‌گانهٔ موم‌ها، قاعدهٔ ~۵۰٪ جانشینی موم زنبور، مسیر vegan بالم/رژ و پروفایل ایمنی پاک."
+    },
+    "publie": true
+  },
+  {
+    "slug": "kaolin",
+    "inci": "Kaolin",
+    "cas": "1332-58-7",
+    "ec": "310-194-1",
+    "synonymes": [
+      "خاک چینی",
+      "رس سفید",
+      "China clay",
+      "White clay",
+      "CI 77004"
+    ],
+    "nomSystematique": "رس طبیعی کائولینیت — سیلیکات آلومینیوم آب‌دار Al2Si2O5(OH)4",
+    "fonctions": [
+      "جاذب (سبوم/آب/عرق)",
+      "بافت‌دهنده و حجم‌دهندهٔ خمیری ماسک",
+      "مات‌کننده/پوشاننده (opacifying)",
+      "کنترل رئولوژی معلق‌سازی"
+    ],
+    "categories": [
+      "thickeners"
+    ],
+    "proprietes": {
+      "ظاهر": "پودر سفید نرم (سفیدی ۷۵-۹۶ درجهٔ Hunter) ; بی‌بو در حالت خشک",
+      "ذرات": "لایه‌ای/ورقه‌ای کائولینیت — غیر-تنفسی‌تر از تالک پهن‌بلوری",
+      "حلالیت": "نامحلول در آب/اسید/قلیای رقیق",
+      "pH سوسپانسیون": "۶-۷ (۵۰ g/l)",
+      "دوز کاربرد": "۵ تا ۴۰ درصد در خمیر ماسک ; ۱-۵٪ در پودر/رژ",
+      "کومدون": "۰",
+      "نقش ویژه": "ملایم‌ترین رس — جاذب سبوم بدون خشکی تهاجمی (درس مقایسه با بنتونیت)"
+    },
+    "concerns": [
+      "گرد پودر (H315/H319 در GHS برای فرم خام — عینک/ماسک در توزین)",
+      "کیفیت معدن-محور (فلزات سنگین/کدری) — CoA الزامی",
+      "سهم بالای خمیری : ریسک خشکی/لمس خاک-مانند",
+      "ذرات درشت گرید پایین = زبری/افت حس"
+    ],
+    "cir": {
+      "statut": "تأیید",
+      "conclusion": "Amended Safety Assessment of Naturally-Sourced Clays (CIR, 2022-23): the Expert Panel assessed 8 naturally-sourced clay ingredients and concluded that Kaolin is safe in cosmetics in the present practices of use and concentration described in the assessment — with the noted exception of powder products where incidental inhalation must be avoided. Profile: non-irritating/non-sensitizing in finished use, comedogenic 0, insoluble, long pharma/food heritage (kaolin poultice, antidiarrheal).",
+      "url": "https://www.cir-safety.org/",
+      "date": "2023"
+    },
+    "ewg": {
+      "score": "1",
+      "url": "https://skindetekt.com/ingredients/kaolin",
+      "derniereVerification": "2026-11-24"
+    },
+    "reglementation": {
+      "اتحادیهٔ اروپا": "بدون محدودیت پیوست II/III/IV برای نقش جاذب/بافت ; به‌عنوان رنگ‌داده (CI 77004) در پیوست IV فهرست",
+      "آمریکا": "CIR 2022-23 (ایمن با پرهیز از استنشاق پودر)",
+      "ایران": "مطابق الزامات عمومی ; CoA فلزات سنگین برای گرید آرایشی"
+    },
+    "compatibilite": [
+      "جفت گلیسیرین/گلوکزیدها (ماسک شست‌وشویی)",
+      "پیش-مخلوط در گلیسیرین/روغن برای حل توده‌ای-شدن",
+      "pH خنثی — سازگار با اسیدهای ملایم (مالیک/لاکتیک) در ماسک",
+      "نسبت با آب : خمیر روان-قابل-پخش (خیس‌کردن اولیه)"
+    ],
+    "formulationsLies": [
+      "acne-clay-mask-sulfur-kaolin"
+    ],
+    "coursLies": [
+      "masques-visage-argiles-gels-actifs",
+      "epaississants-gommes-rheologie"
+    ],
+    "sections": [
+      {
+        "id": "shenasnameh",
+        "titre": "شناسنامهٔ ماده : سفیدِ ملایمِ خانوادهٔ رس‌ها",
+        "paragraphes": [
+          "کائولین (خاک چینی) رسِ طبیعی سیلیکات آلومینیوم آب‌دار است که از هوازدگی فلدسپارها حاصل می‌شود — سفیدترین و نرم‌ترین عضو خانوادهٔ رس‌های آرایشی ; برخلاف تصور «رس = لجن سبز-خاکستری»، آن تصویر متعلق به بنتونیت است.",
+          "تاریخچه : هزاران سال کاربرد پوست-مصرف (خمیر/پولتیس) و ورود قدیمی به دارو (کائولین دارویی/ضداسهال) — میراث ایمنی بلندمدت.",
+          "در کتابخانهٔ زیبولوژی : مادهٔ پایهٔ مسیر «ماسک رس-محور» — ستون جذب سبوم در دستهٔ ماسک‌های خمیری."
+        ]
+      },
+      {
+        "id": "shimi",
+        "titre": "شیمی : ورقه‌های سیلیکاتی و سطح ویژه",
+        "paragraphes": [
+          "ساختار لایه‌ای Al2Si2O5(OH)4 با سطح ویژهٔ متوسط — جذب فیزیکی سبوم/آب روی سطح ورقه‌ها (نه تورم کاتیونی مثل بنتونیت اسمکتیتی).",
+          "نامحلول در آب/اسید-قلیای رقیق ; pH سوسپانسیون ~۶-۷ — خنثی و غیر-تحریک در pH پوست.",
+          "رنگ CI 77004 : در سهم کم، سفیدکننده/پوشانندهٔ فرمول (سایه‌ها/پودر) — کاربرد دوگانهٔ رنگی-بافتی."
+        ]
+      },
+      {
+        "id": "nagsh-formulation",
+        "titre": "نقش در فرمولاسیون و سطوح مصرف",
+        "paragraphes": [
+          "۵-۴۰٪ خمیر ماسک (مات‌کننده/جاذب سبوم) — در آرایش : ۱-۵٪ پودر آزاد/سایه (پوشانندگی) ; فیلتر پایه‌ی «ماسک چهرهٔ رس-محور».",
+          "جفت‌ها : گلیسیرین (رطوبت حین ماسک)، سورفکتانت ملایم (ماسک شست‌وشویی)، اسیدهای AHA ملایم (ماسک ترکیبی) ; مکمل صمغ برای رئولوژی معلق.",
+          "درس مقایسه : کائولین جاذبِ «ملایم و کافی» — بنتونیت تورم‌پذیر/قوی‌تر برای پوست چرب-مقاوم، اما خشک‌تر ; انتخاب بر نوع پوست."
+        ]
+      },
+      {
+        "id": "farayandi",
+        "titre": "نکات فرایندی",
+        "paragraphes": [
+          "توزین با عینک/ماسک (گرد H315/H319 در حالت خام) ; پیش-خیس‌کردن یا پیش-مخلوط در گلیسیرین برای حل توده‌ای-شدن و «دانه» در بافت.",
+          "هم‌زدن پر-برش/هموژنیزر ملایم برای پخش یکنواخت (رس می‌نشیند — سوسپانسیون پایدار با صمغ/آگار سبک).",
+          "کنترل : CoA فلزات سنگین/سفیدی، آزمون پخش خمیر، رئولوژی (Bingham-مانند خمیری)، pH نهایی."
+        ]
+      },
+      {
+        "id": "safety",
+        "titre": "ایمنی و سم‌شناسی",
+        "paragraphes": [
+          "CIR (بازنگری ۲۰۲۲-۲۳ رس‌های طبیعی) : «ایمن در کاربردها و غلظت‌های فعلی» — با قید صریحِ پرهیز از استنشاق در محصولات پودری.",
+          "کومدون ۰/تحریک ~۰ (پروفایل پیشین درون-کاربردی) ; مطالعهٔ دوز پرتویی : دوز خارجی مصرف آرایشی ناچیز (<۱ μSv/سال).",
+          "احتیاط عملی : گرید آرایشی (نه سرامیکی/صنعتی) — فلزات سنگین و کدری، معیار پذیرش."
+        ]
+      },
+      {
+        "id": "ewg",
+        "titre": "امتیاز EWG و خوانش آن",
+        "paragraphes": [
+          "EWG Skin Deep : ۱ (کم-خطر) — پروفایل مادهٔ معدنی بی‌حلول و بی-نفوذ.",
+          "خوانش صادقانه : امتیاز مادهٔ خام است؛ کیفیت معدن/فرآوری (نه خودِ «کائولین») متغیر اصلی ریسک است."
+        ]
+      },
+      {
+        "id": "zibology-faq",
+        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
+        "paragraphes": [
+          "پرسش : «کائولین یا بنتونیت برای پوست خشک؟» پاسخ : کائولین — جاذب ملایم‌تر/کمتر خشک‌کننده.",
+          "پرسش : «ماسک رس هر شب؟» پاسخ : نه — ۱-۲ بار/هفته استاندارد ; بیش از آن نقطهٔ خشکی/التهاب.",
+          "پرسش : «چرا ماسکم ترک می‌خورد؟» پاسخ : سهم آب/رس بالاست — گلیسیرین/روغن سبک یا زودتر شست‌وشو."
+        ]
+      },
+      {
+        "id": "mahsulat-irani",
+        "titre": "کائولین در بازار ایران",
+        "paragraphes": [
+          "منابع : تأمین‌کنندگان مواد معدنی/سرامیکی فراوان‌اند — اما گرید آرایشی (سفیدی/فلزات سنگین مستند) باید صریح درخواست شود.",
+          "قاعدهٔ خرید : CoA + نمونه/پنل بافتی پیش از خرید عمده ; «کائولین دارویی/فارسی» گرید نزدیک‌تر به آرایشی است."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "CIR",
+        "titre": "Amended Safety Assessment of Naturally-Sourced Clays as Used in Cosmetics (2022-23) — Kaolin safe in present practices (avoid powder inhalation)",
+        "url": "https://www.cir-safety.org/",
+        "annee": 2023
+      },
+      {
+        "source": "CosIng/تحلیل",
+        "titre": "KAOLIN CAS 1332-58-7 / EC 310-194-1 — وظایف Absorbent/Bulking/Opacifying/CI 77004",
+        "url": "https://ec.europa.eu/growth/tools-databases/cosing/",
+        "annee": 2024
+      }
+    ],
+    "revision": {
+      "publieLe": "2026-11-24",
+      "derniereRevision": "2026-11-24",
+      "statut": "revu",
+      "version": 1
+    },
+    "seo": {
+      "title": "کائولین (خاک چینی) — جاذب ملایم ماسک | کتابخانهٔ مواد زیبولوژی",
+      "description": "برگهٔ علمی کائولین : سیلیکات آلومینیوم لایه‌ای، CAS 1332-58-7، جاذب سبوم ملایم (درس کائولین vs بنتونیت)، سهم ۵-۴۰٪ ماسک، جمع‌بندی CIR ۲۰۲۳، کومدون ۰، نکات توزین/پیش-مخلوط و راهنمای خرید گرید آرایشی در ایران."
+    },
+    "publie": true
+  },
+  {
+    "slug": "sulfur",
+    "inci": "Sulfur",
+    "cas": "7704-34-9",
+    "ec": "231-722-6",
+    "synonymes": [
+      "گوگرد",
+      "Sulphur",
+      "Sublimed sulfur (گوگرد تصعیدی)",
+      "Precipitated sulfur (گوگرد رسوبی)",
+      "Colloidal sulfur"
+    ],
+    "nomSystematique": "گوگرد عنصری — حلقه‌های S8 (چندشکلی رومبیک/مونوکلینیک)",
+    "fonctions": [
+      "کراتولیتیک (غلظت بالا) / کراتوپلاستیک (غلظت کم)",
+      "ضدسبوره و تنظیم سبوم",
+      "ضدباکتری/ضدقارچ (قارچ‌کش عامل شوره)",
+      "تسکین التهاب آکنه/روزاسه/درماتیت سبورئیک"
+    ],
+    "categories": [
+      "actives"
+    ],
+    "proprietes": {
+      "ظاهر": "پودر/گرانول زرد روشن ; بو مشخص (تخم-مرغ فاسد بعد از تماس)",
+      "ذرات": "اندازهٔ ذره = بازده (رسوبی < تصعیدی) ; بار سطحی ضعیف",
+      "حلالیت": "نامحلول آب ; محلول جزئی روغن/کربن-دیسولفاید — فرمول = سوسپانسیون/پماد",
+      "pH": "خنثی (عنصر) ; ترکیب با قلیا = سولفید/هیدروسولفید",
+      "دوز کاربرد": "۳-۱۰٪ OTC آکنه/ماسک ; ۲-۵٪ شویندهٔ سر/شوره ; ترکیب Rx کلاسیک : سولفاستامید ۱۰٪ + گوگرد ۵٪",
+      "نقش ویژه": "مکمل‌جفت سالیسیلیک-اسید در آکنه (کلاس «قدیمی اما مؤثر»)"
+    },
+    "concerns": [
+      "بو (H2S بعد از تعامل با کراتین) — پذیرش مصرف‌کننده",
+      "خشکی/سوزش خفیف در غلظت بالا یا پوست حساس",
+      "نامحلولی : ته‌نشینی/پخش ناهموار (ریسک غلظت-غیر-یکنواخت)",
+      "عدم-سازگاری با قلیاها/فلزات (تغییر رنگ/بو) ; پاک‌سازی رسوب گوگرد در خطوط"
+    ],
+    "cir": {
+      "statut": "تأیید",
+      "conclusion": "CIR safety assessment of Sodium Sulfacetamide and Sulfur (IJT 2003): the Panel concluded these ingredients are safe as used in cosmetic formulations — sulfur widely used in acne/seborrhea OTC at 3-10%; profile: elemental, low systemic absorption, primary risks are local irritation and odor rather than toxicity. Long OTC heritage (FDA OTC acne monograph family); modern European usage continues in masks/spot treatments/cleansers.",
+      "url": "https://www.cir-safety.org/",
+      "date": "2003"
+    },
+    "ewg": {
+      "score": "1-2",
+      "note": "پروفایل کم-خطر (skindetekt: LOW) ; صفحهٔ مستقیم مستند-نشد",
+      "url": "https://skindetekt.com/ingredients/sulfur",
+      "derniereVerification": "2026-11-24"
+    },
+    "reglementation": {
+      "اتحادیهٔ اروپا": "بدون محدودیت اختصاصی پیوست ; کاربرد آرایشی-دارویی آکنه/شوره رایج",
+      "آمریکا": "میراث OTC acne (مونوگراف قدیمی) ; فرم‌های Rx سولفاستامید-ترکیبی",
+      "ایران": "مطابق الزامات عمومی ; گوگرد دارویی/فارسی — پاک‌سازی/گرید قبل از مصرف"
+    },
+    "compatibilite": [
+      "جفت سالیسیلیک-اسید (دو-ضربهٔ آکنه : کراتولیز + ضدباکتری)",
+      "پماد/سوسپانسیون بدون-آب یا ژل غیر-قلیایی",
+      "پیش-مخلوط با گلیسیرین/روغن برای پخش ذره",
+      "پرهیز : قلیاها، فلزات سنگین، دمای بالا (ذوب/بو)"
+    ],
+    "formulationsLies": [
+      "acne-clay-mask-sulfur-kaolin"
+    ],
+    "coursLies": [
+      "formulation-anti-acne-seboregulation",
+      "masques-visage-argiles-gels-actifs"
+    ],
+    "sections": [
+      {
+        "id": "shenasnameh",
+        "titre": "شناسنامهٔ ماده : کلاسیکِ فراموش‌شدهٔ آکنه",
+        "paragraphes": [
+          "گوگرد عنصری (S) یکی از کهن‌ترین داروهای پوستی ثبت‌شده است — از خمیرهای سومری تا ماسک‌های مدرن آکنه ; با ظهور رتینوئیدها/بنزوئیل حضوری کمتر یافت اما در ماسک/اسپات-تریتمنت پوست چرب همچنان مرجع.",
+          "دو گرید دارویی USP : تصعیدی (sublimed) و رسوبی (precipitated) — رسوبی ذرهٔ ریزتر و بازده تماسی بالاتر (تعامل گوگرد با سطح پوست = مکانیسم کار).",
+          "در کتابخانهٔ زیبولوژی : مادهٔ فعال مسیر «آکنه-سبوره» — ستون کراتولیتیک-ضدباکتری در کنار سالیسیلیک."
+        ]
+      },
+      {
+        "id": "shimi",
+        "titre": "شیمی : عنصر، حلقهٔ S8 و مکانیسم کراتولیتیک",
+        "paragraphes": [
+          "مکانیسم پذیرفته‌شده : تعامل مستقیم گوگرد با کراتین/سیستئین سطحي → پلی‌سولفیدها + هیدروژن-سولفید ضعیف و پنتا‌تیونیک-اسید — «چسبِ» کراتینوسیت‌ها ضعیف می‌شود و لایه‌برداری آرام رخ می‌دهد.",
+          "وابستگی بازده به اندازهٔ ذره : مؤثرترین حالت محلول/کلوئیدی است اما گوگرد در آب نامحلول است → فرمول واقعی = سوسپانسیون میکرونیزه‌شدهٔ پخش-یکنواخت.",
+          "دو-حالتی دوز : غلظت کم (۱-۲٪) کراتوپلاستیک/نرمال‌ساز نرخ سلولی، غلظت بالاتر (۵-۱۰٪) کراتولیتیک-رهاکننده — یک ماده، دو رفتار."
+        ]
+      },
+      {
+        "id": "nagsh-formulation",
+        "titre": "نقش در فرمولاسیون و سطوح مصرف",
+        "paragraphes": [
+          "فرمت‌ها : ماسک ۵-۱۰٪ (۱۰-۲۰ دقیقه تماس)، اسپات-تریتمنت شبانه ۳-۵٪، شویندهٔ پوست/سر ۲-۵٪ (تماس کوتاه) — و ماسک رس-محور با جفت‌شدن به کائولین.",
+          "جفت‌ها : سالیسیلیک (هم‌افزایی آکنه)، کائولین/رس (ماسک جاذب)، گوگرد+سولفاستامید (کلاس Rx) ; رقیق‌کنندهٔ قالب : پماد بدون-آب یا ژل قلیایی-نبودن.",
+          "در کتابخانهٔ زیبولوژی : پیوند با فiche کائولین و فرمول ماسک آکنه (مسیر آیندهٔ خانواده) — درس «بازده تماسی» به‌جای «غلظت صرف»."
+        ]
+      },
+      {
+        "id": "farayandi",
+        "titre": "نکات فرایندی",
+        "paragraphes": [
+          "میکرونیزه/الک-شده استفاده شود ; پیش-مخلوط گوگرد در گلیسیرین/روغن carrier سپس برش ملایم به قالب — پخش یکنواخت = ایمنی غلظت-نقطه‌ای.",
+          "قالب بدون-آب (پماد/بالزم-مانند) یا ژل با pH ~۵-۶ : پرهیز از قلیا (تولید سولفید/بو) و فلز (تیرگی).",
+          "کنترل : درصد مؤثر (تعیین گوگرد)، آزمون پخش/هوموژنیته، بو-پنل، پایداری (ته‌نشینی قابل-شیک قالب ژلی/معلق)."
+        ]
+      },
+      {
+        "id": "safety",
+        "titre": "ایمنی و سم‌شناسی",
+        "paragraphes": [
+          "CIR (سولفاستامید/گوگرد، IJT 2003) : ایمن در کاربرد آرایشی ; جذب سیستمیک ناچیز (عنصر نامحلول) — ریسک واقعی = تحریک موضعی/خشکی/بو نه سمیت.",
+          "پروفایل بالینی : غلظت بالا/تماس طولانی → سوزش خفیف و خشکی (محدودکنندهٔ دوز) ; آلرژی واقعی نادر.",
+          "دورهٔ بارداری : «در نظر گرفته‌شده ایمن» در منابع راهنما — با این‌حال در پوست حساس با دوز کم/تماس کوتاه شروع شود."
+        ]
+      },
+      {
+        "id": "ewg",
+        "titre": "امتیاز EWG و خوانش آن",
+        "paragraphes": [
+          "پروفایل EWG/دیتابیس‌ها : ۱-۲ (کم-خطر) — عنصر بی-نفوذ با سابقهٔ OTC.",
+          "خوانش صادقانه : «بو و خشکی» مسئلهٔ تجربه/فرمول است نه سمیت — مدیریت با دوز/فرمت/رایحهٔ پوشانندهٔ سبک."
+        ]
+      },
+      {
+        "id": "zibology-faq",
+        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
+        "paragraphes": [
+          "پرسش : «چرا ماسک گوگردی می‌بوید؟» پاسخ : تعامل گوگرد-کراتین → H2S جزئی ; طبیعی است و با شست‌وشو می‌رود — بو نشانهٔ کارکرد است نه فساد.",
+          "پرسش : «با بنزوئیل/رتینول هم‌زمان؟» پاسخ : نه در یک لایه — خشکی تجمعی ; شب-روز جدا یا شب‌های متناوب.",
+          "پرسش : «برای پوست خشک؟» پاسخ : با احتیاط — گوگرد برای چرب/مختلط است ; خشک/حساس به ۲٪ شویندهٔ کوتاه-تماس محدود شود."
+        ]
+      },
+      {
+        "id": "mahsulat-irani",
+        "titre": "گوگرد در بازار ایران",
+        "paragraphes": [
+          "منابع : گوگرد دارویی/شیمیایی فراوان و ارزان — اما گرید آرایشی (میکرونیزه/رنگ/خلوص مستند) باید صریح درخشود ; «گلولهٔ گوگرد» کشاورزی ممنوع.",
+          "قاعدهٔ خرید : CoA خلوص/اندازهٔ ذره ; پاک‌سازی/الک در کارگاه قبل از استفاده."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "CIR/IJT",
+        "titre": "Final Report — Safety Assessment of Sodium Sulfacetamide and Sulfur (2003) : safe as used",
+        "url": "https://www.cir-safety.org/",
+        "annee": 2003
+      },
+      {
+        "source": "متون بالینی",
+        "titre": "Gupta 2004 (مرور) — خواص ضدقارچ/ضدباکتری/کراتولیتیک گوگرد ; پروفایل دوز ۳-۱۰٪ آکنه",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/",
+        "annee": 2004
+      }
+    ],
+    "revision": {
+      "publieLe": "2026-11-24",
+      "derniereRevision": "2026-11-24",
+      "statut": "revu",
+      "version": 1
+    },
+    "seo": {
+      "title": "گوگرد (Sulfur) — فعال کلاسیک آکنه و سبوره | کتابخانهٔ مواد زیبولوژی",
+      "description": "برگهٔ علمی گوگرد : CAS 7704-34-9، مکانیسم کراتولیتیک/کراتوپلاستیک دو-حالتی، دوز ۳-۱۰٪ آکنه/ماسک، جفت سالیسیلیک و کائولین، جمع‌بندی CIR 2003، مدیریت بو/خشکی و راهنمای گرید آرایشی در ایران."
+    },
+    "publie": true
+  },
+  {
+    "slug": "coco-glucoside",
+    "inci": "Coco Glucoside",
+    "cas": "141464-42-8",
+    "ec": "603-117-4",
+    "synonymes": [
+      "کوکو گلوکوزید",
+      "APG زنجیرهٔ نارگیل",
+      "Coco Polyglucoside",
+      "آلکیل-پلی‌گلوکوزید نارگیل"
+    ],
+    "nomSystematique": "گلیکوزیدهای نون-یونی — تراکم قند گلوکز با الکل‌های چرب زنجیرهٔ C8-C18 نارگیل (خانوادهٔ APG)",
+    "fonctions": [
+      "سورفکتانت غیر-یونی شوینده (اصلی یا مکمل)",
+      "کف‌دهنده (کف پایدار/خامه‌ای)",
+      "بهبود سازگاری پوستی سامانه‌های شوینده (co-surfactant)",
+      "مرطوب‌کنندهٔ سطحي در فرمول شست‌وشو"
+    ],
+    "categories": [
+      "surfactants"
+    ],
+    "proprietes": {
+      "ظاهر": "مایع زرد-روشن کمی-گرانرو ; بوی خفیف",
+      "مادهٔ مؤثر": "WAS ~۵۰-۵۳٪ (حل آبی)",
+      "pH محلول ۱۰٪": "۱۱٫۵-۱۲٫۵ — در فرمول با تنظیم به ۵-۷",
+      "HLB": "۱۱-۱۶ (بازهٔ خانوادهٔ APG)",
+      "پایداری pH": "۴ تا ۱۱ (پنجرهٔ وسیع)",
+      "دوز کاربرد": "۸-۱۵٪ شامپو ; ۸-۲۰٪ شست‌وشوی بدن ; ۱۰-۲۵٪ پاک‌کنندهٔ صورت (محلول تجاری)",
+      "منشأ": "الکل چرب نارگیل + گلوکز — ISO 16128 : منشأ-طبیعی ۱۰۰٪ ; مسیر COSMOS/ECOCERT"
+    },
+    "concerns": [
+      "pH قلیایی مادهٔ خام (تنظیم الزامی در فرمول)",
+      "ویسکوزیتهٔ کمتر از سولفات‌ها — گرانروسازی با بتائین/نمک‌ها متفاوت است",
+      "کف «نرم‌تر» از سولفاتی‌ها (مدیریت انتظار حسی)",
+      "ذخیره‌سازی نور-محافظ/خنک ; بدون-نگهدارندهٔ خام (رقیق آبی)"
+    ],
+    "cir": {
+      "statut": "تأیید",
+      "conclusion": "CIR safety assessment of Alkyl Glucosides (family report): the Panel concluded alkyl glucosides are safe as used in cosmetic formulations in the present practices of use and concentration — including Coco Glucoside (CAS 141464-42-8). Profile: nonionic sugar-based surfactant, very mild to skin/mucous membranes, well-tolerated in sensitive-skin and baby applications; no restrictions under EU 1223/2009; REACH-registered; COSMOS/ECOCERT-approved feedstock.",
+      "url": "https://www.cir-safety.org/",
+      "date": "2023"
+    },
+    "ewg": {
+      "score": "1",
+      "url": "https://skindetekt.com/ingredients/coco-glucoside",
+      "derniereVerification": "2026-11-24"
+    },
+    "reglementation": {
+      "اتحادیهٔ اروپا": "بدون محدودیت پیوست ; REACH ثبت‌شده",
+      "آمریکا": "CIR alkyl glucosides — safe as used",
+      "ایران": "مطابق الزامات عمومی ; CoA WAS/pH"
+    },
+    "compatibilite": [
+      "جفت کوکامیدوپروپیل-بتائین (سامانهٔ کامل بدون-سولفات)",
+      "سازگار با دسیل-گلوکوزید (دو گرید APG مکمل)",
+      "pH فرمولی ۵-۷ بهینه ; پایدار با اسیدها/قلیاهای ملایم",
+      "در ماسک‌های شست‌وشویی و پاک‌کننده‌های صورت حساس"
+    ],
+    "formulationsLies": [],
+    "coursLies": [
+      "shampoings-liquides-tensioactifs-mousse",
+      "nettoyants-cutanes-emulsions-demaquillantes"
+    ],
+    "sections": [
+      {
+        "id": "shenasnameh",
+        "titre": "شناسنامهٔ ماده : قند + نارگیل، ستون شویندهٔ طبیعی‌گرا",
+        "paragraphes": [
+          "کوکو گلوکوزید عضو خانوادهٔ APG (آلکیل-پلی‌گلوکوزید) است : تراکم گلوکز (نشاسته) با الکل چربِ زنجیرهٔ ترکیبی نارگیل C8-C18 — جایگاه عملکردی بین گریدهای دسیل و لوریل.",
+          "در کتابخانهٔ زیبولوژی : خواهرِ دسیل-گلوکوزید (فiche موجود) — با کف بهتر و شوندگی متعادل‌تر ; ستون دومِ سامانهٔ «بدون-سولفات» کنار بتائین.",
+          "میراث : استاندارد صنعت طبیعی‌گرا (COSMOS/ECOCERT) و پوست حساس/کودک — با پروفایل تحریک عملاً-پایین."
+        ]
+      },
+      {
+        "id": "shimi",
+        "titre": "شیمی : سرِ قندی + دُمِ چرب",
+        "paragraphes": [
+          "ساختار نون-یونی : سرِ پلی‌گلوکوز (درجهٔ پلیمریزاسیون ~۱٫۲-۱٫۸) + دُمِ الکل-چرب — بدون بار یونی = تحریک کم و سازگاری گسترده با یونی‌ها.",
+          "محصول تجاری : حل آبی ~۵۰-۵۳٪ مادهٔ مؤثر با pH قلیایی (۱۱٫۵-۱۲٫۵) — در فرمول نهایی با اسید (سیتریک) به ۵-۷ باز می‌گردد.",
+          "HLB ~۱۱-۱۶ : شوینده/کف‌دهندهٔ اصلی یا کمکی ; در زنجیره‌های بلندتر نقش امولسیفایر O/W هم می‌گیرد."
+        ]
+      },
+      {
+        "id": "nagsh-formulation",
+        "titre": "نقش در فرمولاسیون و سطوح مصرف",
+        "paragraphes": [
+          "شامپو ۸-۱۵٪ ; شست‌وشوی بدن ۸-۲۰٪ ; پاک‌کنندهٔ صورت ۱۰-۲۵٪ (به‌عنوان WAS محصول، نه محلول خام) — معمولاً با بتائین برای کف/ویسکوزیته.",
+          "مزیت ویژه : «بهبود سازگاری پوستی سامانه‌های شویندهٔ معمول» — حتی سهم کم، تحریک سولفونات‌ها را کم می‌کند (co-surfactant کلاسیک).",
+          "در کتابخانهٔ زیبولوژی : ستون دوم مسیر شامپو/پاک‌کنندهٔ بدون-سولفات (جفت دسیل-گلوکوزید/بتائین) و ماسک شست‌وشویی رس-محور آینده."
+        ]
+      },
+      {
+        "id": "farayandi",
+        "titre": "نکات فرایندی",
+        "paragraphes": [
+          "مادهٔ خام قلیایی است : pH نهایی را آخر کار با اسید سیتریک تنظیم کنید (۵-۷) ; افزودن زودهنگام اسید به سامانهٔ شوینده = افت بازده کف.",
+          "گرانروسازی : سیستم نمک-سولفات اینجا کار نمی‌کند — ویسکوزیته را با بتائین بیشتر، صمغ یا گرانروکنندهٔ پلیمری بسازید.",
+          "کنترل : WAS/pH/رنگ؛ ذخیره‌سازی نور-محافظ/خنک ; فرمول رقیق آبی → چالش ISO 11930 الزامی."
+        ]
+      },
+      {
+        "id": "safety",
+        "titre": "ایمنی و سم‌شناسی",
+        "paragraphes": [
+          "CIR (گزارش خانوادهٔ alkyl glucosides) : «ایمن در کاربردها و غلظت‌های فعلی» — پروفایل تحریک چشم/پوست از سولفات‌ها پایین‌تر.",
+          "منشأ قندی/گیاهی : بدون نگرانی باقی‌ماندهٔ اتیلن-اکسید (برخلاف SLES) — استدلال کلیدی خانوادهٔ بدون-سولفات.",
+          "احتیاط عملی : pH خام قلیایی — تماس مستقیم مادهٔ خام با پوست/چشم کارگاهی را پرهیز کنید."
+        ]
+      },
+      {
+        "id": "ewg",
+        "titre": "امتیاز EWG و خوانش آن",
+        "paragraphes": [
+          "EWG Skin Deep : ۱ (کم-خطر) — سورفکتانت گیاهی با پروفایل تحریک پایین.",
+          "خوانش صادقانه : امتیاز مادهٔ خام است؛ محصول نهایی شوینده به بازده شست‌وشو و pH نهایی هم بستگی دارد."
+        ]
+      },
+      {
+        "id": "zibology-faq",
+        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
+        "paragraphes": [
+          "پرسش : «کوکو یا دسیل گلوکوزید؟» پاسخ : کوکو = کف بهتر/شوندگی متعادل برای بدن-مو ; دسیل = ملایم-ترین برای صورت/کودک — هر دو در کتابخانه.",
+          "پرسش : «چرا شامپو بدون-سولفات من رقیق است؟» پاسخ : APG با نمک غلیظ نمی‌شود — گرانروی با بتائین/صمغ ساخته می‌شود.",
+          "پرسش : «آیا طبیعی-تر یعنی شوندگی کمتر؟» پاسخ : شوندگی کمتر نه — تحریک کمتر ; بازده پاک‌کنندگی APGها کافی و بازار-اثبات‌شده است."
+        ]
+      },
+      {
+        "id": "mahsulat-irani",
+        "titre": "کوکو گلوکوزید در بازار ایران",
+        "paragraphes": [
+          "تأمین : بازتوزیع‌کنندگان مواد اولیهٔ آرایشی (گرید BASF/Clariant/چینی) — CoA با WAS و pH بخواهید.",
+          "قاعدهٔ خرید : WAS ~۵۰٪ استاندارد ; پیشنهاد «خلالص ۱۰۰٪» = مشکوک (APG عملاً در آب عرضه می‌شود)."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "CIR",
+        "titre": "Safety Assessment of Alkyl Glucosides as Used in Cosmetics — safe as used (شامل Coco Glucoside)",
+        "url": "https://www.cir-safety.org/",
+        "annee": 2023
+      },
+      {
+        "source": "تحلیل",
+        "titre": "APG Family Guide — CAS 141464-42-8، WAS 50-53٪، pH خام 11.5-12.5، ISO 16128 طبیعی ۱۰۰٪",
+        "url": "https://www.guidechem.com/guideview/cos/alkyl-polyglucoside-surfactants-guide.html",
+        "annee": 2026
+      }
+    ],
+    "revision": {
+      "publieLe": "2026-11-24",
+      "derniereRevision": "2026-11-24",
+      "statut": "revu",
+      "version": 1
+    },
+    "seo": {
+      "title": "کوکو گلوکوزید (APG نارگیل) — شویندهٔ ملایم بدون-سولفات | کتابخانهٔ مواد زیبولوژی",
+      "description": "برگهٔ علمی کوکو گلوکوزید : CAS 141464-42-8، سورفکتانت قندی غیر-یونی با WAS ۵۰٪، pH قلیایی خام و تنظیم فرمولی، کف پایدار، جمع‌بندی CIR خانوادهٔ alkyl glucosides، درس گرانروسازی بدون نمک و راهنمای خرید در ایران."
+    },
+    "publie": true
+  },
+  {
+    "slug": "cocos-nucifera-oil",
+    "inci": "Cocos Nucifera Oil",
+    "cas": "8001-31-8",
+    "ec": "232-282-8",
+    "synonymes": [
+      "روغن نارگیل",
+      "Coconut oil",
+      "روغن هستهٔ نارگیل",
+      "کوکوس نوسیفرا"
+    ],
+    "nomSystematique": "روغن ثابت پرس-خارج‌شده از مغز میوهٔ نخل Cocos nucifera — تری‌گلیسیرید اشباع‌محور (لاوریک ~۴۸٪/میریستیک ~۲۰٪)",
+    "fonctions": [
+      "امولینت سنگین اکلوسیو",
+      "نرم‌کننده/مرطوب‌کنندهٔ پوست خشک",
+      "پیش-شامپو/نرم‌کنندهٔ فیبر مو (نفوذ لاوریک)",
+      "حلال روغنی فعال‌ها ; پوشانندهٔ رایحه"
+    ],
+    "categories": [
+      "emollients"
+    ],
+    "proprietes": {
+      "ظاهر": "جامد سفید زیر ~۲۴ درجه (نقطهٔ ذوب ۲۰-۲۸) ; مایع شفاف بی‌رنگ گرم",
+      "ترکیب اسید-چرب": "اشباع >۹۰٪ — لاوریک ~۴۷-۴۸٪، میریستیک ~۲۰٪ ; کم-اسید-چرب-آزاد در گرید تصفیه",
+      "حلالیت": "نامحلول آب ; محلول الکل-روغنی/حلال‌های آلی",
+      "پایداری": "بالا (اشباع = مقاوم اکسیداسیون) ; CoA پراکسید الزامی",
+      "دوز کاربرد": "۲-۱۰٪ امولسیون ; ۱۰۰٪ (خالص) در پیش-شامپو/ماسک مو",
+      "کومدون": "۴ (بالا — قاعدهٔ : در leave-on صورتی با احتیاط)",
+      "نقش ویژه": "روغن مرجع پیش-شامپو مو (کاهش پروتئین‌جوری فیبر)"
+    },
+    "concerns": [
+      "کومدون ۴/۵ — در پوست چرب/مستعد آکنه با احتیاط (به‌ویژه leave-on صورت)",
+      "غذای مالاسزیا — برای آکنه-قارچی (fungal acne) مناسب نیست",
+      "جامد/مایع با دمای محیط (بافت متغیر فرمول بدون کنترل دما)",
+      "ادعای «SPF طبیعی» — واقعیت ~۱٫۲ (بی‌معنی) ; اسطوره-زدایی"
+    ],
+    "cir": {
+      "statut": "تأیید",
+      "conclusion": "CIR 2023 assessment of coconut-derived ingredients: the Panel judged 10 ingredients from the flower, fruit, and endosperm (including Cocos Nucifera Oil) safe in current cosmetic uses — profile: emollient with no EU annex restrictions; the main formulation-relevant caution is pore-clogging potential (classic comedogenic listing 4/5, rabbit-ear-derived and unconfirmed as an absolute) and Malassezia feed-value in fungal-acne-prone skin.",
+      "url": "https://www.cir-safety.org/",
+      "date": "2023"
+    },
+    "ewg": {
+      "score": "1",
+      "url": "https://skincarisma.com/ingredients/2657/cocos-nucifera-coconut-oil",
+      "derniereVerification": "2026-11-24"
+    },
+    "reglementation": {
+      "اتحادیهٔ اروپا": "بدون محدودیت پیوست ; اسطورهٔ «روغن خوراکی=آرایشی» — گرید آرایشی با CoA",
+      "آمریکا": "CIR 2023 — ۱۰ مادهٔ مشتق نارگیل ایمن در کاربرد فعلی",
+      "ایران": "مطابق الزامات عمومی ; منبع فراوان جنوب کشور/واردات"
+    },
+    "compatibilite": [
+      "جفت شی/اسکوالان (امولسیون‌های غنی)",
+      "پیش-مخلوط فعال‌های روغنی-دوست",
+      "در مو : برنامهٔ پیش-شامپو ۳۰-۶۰ دقیقه یا ماسک ۲۰٪",
+      "با موم/شی در بالم ; پرهیز در فرمول leave-on صورتی پوست-آکنه"
+    ],
+    "formulationsLies": [
+      "pre-shampoo-hair-mask-coconut-shea"
+    ],
+    "coursLies": [
+      "emollients-esters-huiles-etalement",
+      "biologie-structure-fibre-capillaire"
+    ],
+    "sections": [
+      {
+        "id": "shenasnameh",
+        "titre": "شناسنامهٔ ماده : اشباع‌ترین روغن پرکاربرد کتابخانه",
+        "paragraphes": [
+          "روغن نارگیل (پرس مغز میوهٔ نخل) — بیش از ۹۰٪ اسید-چرب اشباع با ستارهٔ لاوریک ~۴۸٪ : جامد زیر ~۲۴ درجه، پایدار در برابر اکسیداسیون و یکی از پرمصرف‌ترین روغن‌های مراقبت در جهان.",
+          "در کتابخانهٔ زیبولوژی : مکمل سنگین‌تر مسیر امولینت‌ها — جفتِ شی در بالم‌ها و روغن مرجع برنامهٔ «پیش-شامپو مو» (تنها روغن با شواهد کاهش پروتئین‌جوری فیبر).",
+          "میراث : قرن‌ها کاربرد پوست/مو در مناطق حاره‌ای ; امروز : ستون فرمول‌های طبیعی‌گرا و بازار-گرم «coconut»."
+        ]
+      },
+      {
+        "id": "shimi",
+        "titre": "شیمی : لاوریک-محوری و چرا در مو نفوذ می‌کند",
+        "paragraphes": [
+          "چرا در مو «کار می‌کند» : زنجیرهٔ کوتاه-متوسط لاوریک-اسید جذب متقابل با پروتئین فیبر (کراتین) دارد و به درون ساقه نفوذ می‌کند — مطالعهٔ مقایسه‌ای (نارگیل vs مینرال vs آفتاب‌گردان) : تنها نارگیل کاهش پروتئن-لاس قابل‌اندازه‌گیری در موی سالم/آسیب‌دیده داشت.",
+          "پایداری اکسیداتیو بالا (اشباع) = بدون نیاز به آنتی‌اکسیدان سنگین ; اما CoA عدد پراکسید هنوز الزامی است (کهنگی انبار).",
+          "نقطهٔ ذوب ۲۰-۲۸ : بافت متغیر — در فرمول با ذوب-کنترل‌شده (هم-دمای فرایند) و هم‌زدن میانه مدیریت می‌شود."
+        ]
+      },
+      {
+        "id": "nagsh-formulation",
+        "titre": "نقش در فرمولاسیون و سطوح مصرف",
+        "paragraphes": [
+          "پوست : ۲-۱۰٪ امولسیون غنی (بدن/دست/پا) ; خالص-۱۰۰٪ در ماساژ — صورتِ آکنه-پرهیز، leave-on با احتیاط (کومدون ۴).",
+          "مو : پیش-شامپو خالص (۳۰-۶۰ دقیقه قبل شست‌وشو) یا ۱۵-۲۵٪ ماسک مو با شی/اسکوالان ; برنامهٔ ۲ بار/هفته.",
+          "نقش فنی : حلال روغنی فعال‌های گیاهی/پیش-مخلوط ; پوشانندهٔ رایحه در بالم‌های بدون-عطر."
+        ]
+      },
+      {
+        "id": "farayandi",
+        "titre": "نکات فرایندی",
+        "paragraphes": [
+          "گرمایش ملایم (~۳۰-۴۰) برای ذوب پیش از توزین ; گرمای بالا/مکرر = پراکسید-رشد ; ذوب سریع-سرد بهترین عادت کارگاهی.",
+          "در امولسیون O/W : فاز روغنی ۷۰-۷۵ هم‌دمایی؛ در بالم بدون-آب با شی/موم مستقیم-فرایند.",
+          "کنترل : CoA (لاوریک/میریستیک، پراکسید، رطوبت) ; آزمون بافتی جامد/مایع در دو دمای نگه‌داری (۲۰/۳۵) برای فرمول روغن-خالص."
+        ]
+      },
+      {
+        "id": "safety",
+        "titre": "ایمنی و سم‌شناسی",
+        "paragraphes": [
+          "CIR 2023 : ۱۰ مادهٔ مشتق نارگیل (شامل روغن) — «ایمن در کاربردهای فعلی» ; EWG ۱ ; بدون محدودیت EU.",
+          "احتیاط واقعی فرمولی نه سمّی : (۱) کومدون ۴ (آزمون گوش-خرگوش؛ فردی-متغیر — در فرمول نهایی به سهم/کل بستگی دارد) ; (۲) سوبسترا مالاسزیا → در آکنه-قارچی ممنوع.",
+          "اسطوره‌زدایی : SPF طبیعی نارگیل ~۱٫۲ است — هیچ جایگزین ضدآفتاب نیست (عدد تبلیغاتی SPF 7-8 قدیمی از آزمون آزمایشگاهی ناکافی)."
+        ]
+      },
+      {
+        "id": "ewg",
+        "titre": "امتیاز EWG و خوانش آن",
+        "paragraphes": [
+          "EWG Skin Deep : ۱/۱۰ (کم-خطر) — پروفایل ایمنی قوی برای یک روغن اشباع.",
+          "خوانش صادقانه : «کم-خطر» به معنی «مناسب همه-پوست‌ها» نیست — ریسک کومدون/قارچ، مسئلهٔ انتخاب پوست است نه سمیت."
+        ]
+      },
+      {
+        "id": "zibology-faq",
+        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
+        "paragraphes": [
+          "پرسش : «نارگیل برای رشد مو؟» پاسخ : شواهد کاهش-ریزش/رشد کافی نیست — آنچه مستند است کاهش پروتئن-لاس و شکنندگی است (مرور نظام‌مند : محدود).",
+          "پرسش : «پوست چرب می‌تواند بالم نارگیلی بزند؟» پاسخ : صورت-آکنه نه ; بدن/دست با سهم ≤۵٪ و شست‌وشو-محور بله.",
+          "پرسش : «روغن خوراکی سوپرمارکت خوب است؟» پاسخ : برای آزمایش بله ; برای فرمول تجاری گرید آرایشی/CoA پراکسید بخواهید."
+        ]
+      },
+      {
+        "id": "mahsulat-irani",
+        "titre": "روغن نارگیل در بازار ایران",
+        "paragraphes": [
+          "تأمین : فراوان (جنوب کشور + واردات) — گزینهٔ بکر (virgin) رایج در بازار سلامت ; برای فرمول راند-بزرگ گرید تصفیه با CoA.",
+          "قاعدهٔ ذخیره : خنک/تاریک ; بو-ترش = پراکسید بالا = دور-ریختن (فرمول‌تان بوی صابونی می‌گیرد)."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "CIR",
+        "titre": "Safety Assessment of Coconut-Derived Ingredients (2023) — 10 materials from flower/fruit/endosperm safe in current uses",
+        "url": "https://www.cir-safety.org/",
+        "annee": 2023
+      },
+      {
+        "source": "متون مو",
+        "titre": "Rele & Mohile — اثر روغن نارگیل/مینرال/آفتاب‌گردان روی پروتئن-لاس موی سالم/آسیب‌دیده (نفوذ لاوریک)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/",
+        "annee": 2003
+      }
+    ],
+    "revision": {
+      "publieLe": "2026-11-24",
+      "derniereRevision": "2026-11-24",
+      "statut": "revu",
+      "version": 1
+    },
+    "seo": {
+      "title": "روغن نارگیل (Cocos Nucifera Oil) — امولینت سنگین و پیش-شامپوی مو | کتابخانهٔ مواد زیبولوژی",
+      "description": "برگهٔ علمی روغن نارگیل : CAS 8001-31-8، لاوریک ~۴۸٪/اشباع >۹۰٪، کومدون ۴ و هشدار مالاسزیا، درس نفوذ لاوریک در فیبر مو و کاهش پروتئن-لاس، اسطورهٔ SPF طبیعی، جمع‌بندی CIR ۲۰۲۳ و قواعد ذوب/CoA."
     },
     "publie": true
   }
