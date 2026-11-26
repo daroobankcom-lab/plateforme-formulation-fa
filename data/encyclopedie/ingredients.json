@@ -819,7 +819,8 @@
       "color-protect-conditioner-acidic",
       "acne-clay-mask-sulfur-kaolin",
       "daily-conditioner-cationic-behentrimonium",
-      "sulfur-spot-treatment-overnight"
+      "sulfur-spot-treatment-overnight",
+      "deep-cleansing-clay-mask-bentonite"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -1050,7 +1051,8 @@
       "color-protect-conditioner-acidic",
       "acne-clay-mask-sulfur-kaolin",
       "daily-conditioner-cationic-behentrimonium",
-      "sulfur-spot-treatment-overnight"
+      "sulfur-spot-treatment-overnight",
+      "deep-cleansing-clay-mask-bentonite"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -2156,7 +2158,8 @@
       "hand-cream-urea-glycerin-shea",
       "foot-heel-balm-urea-10",
       "acne-clay-mask-sulfur-kaolin",
-      "sulfur-spot-treatment-overnight"
+      "sulfur-spot-treatment-overnight",
+      "deep-cleansing-clay-mask-bentonite"
     ],
     "coursLies": [
       "peaux-reactives-dermatite-apaisement",
@@ -3348,7 +3351,8 @@
       "color-protect-conditioner-acidic",
       "acne-clay-mask-sulfur-kaolin",
       "daily-conditioner-cationic-behentrimonium",
-      "sulfur-spot-treatment-overnight"
+      "sulfur-spot-treatment-overnight",
+      "deep-cleansing-clay-mask-bentonite"
     ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
@@ -3540,7 +3544,8 @@
       "color-protect-shampoo-sulfate-free",
       "color-protect-conditioner-acidic",
       "acne-clay-mask-sulfur-kaolin",
-      "sulfur-spot-treatment-overnight"
+      "sulfur-spot-treatment-overnight",
+      "deep-cleansing-clay-mask-bentonite"
     ],
     "coursLies": [
       "epaississants-gommes-rheologie",
@@ -5346,7 +5351,8 @@
       "scalp-tonic-ghk-caffeine-zincpca",
       "acne-treatment-serum-azelaic-niacinamide-zincpca",
       "roll-on-deodorant-zincpca-hamamelis",
-      "sulfur-spot-treatment-overnight"
+      "sulfur-spot-treatment-overnight",
+      "deep-cleansing-clay-mask-bentonite"
     ],
     "coursLies": [
       "formulation-anti-acne-seboregulation",
@@ -12551,7 +12557,8 @@
       "color-protect-conditioner-acidic",
       "acne-clay-mask-sulfur-kaolin",
       "daily-conditioner-cationic-behentrimonium",
-      "sulfur-spot-treatment-overnight"
+      "sulfur-spot-treatment-overnight",
+      "deep-cleansing-clay-mask-bentonite"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -12713,7 +12720,8 @@
     "formulationsLies": [
       "roll-on-deodorant-zincpca-hamamelis",
       "aftershave-gel-soothing-hamamelis-panthenol",
-      "acne-clay-mask-sulfur-kaolin"
+      "acne-clay-mask-sulfur-kaolin",
+      "deep-cleansing-clay-mask-bentonite"
     ],
     "coursLies": [
       "astringents-lotions-toniques-reequilibrantes",
@@ -13771,7 +13779,9 @@
       "پایدارساز سوسپانسیون‌های بی‌آب/معدنی (ماسک خاک-سنگ)",
       "pH قلیایی : در فرمول اسیدی‌محور آزمون تعادل/رئولوژی"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "deep-cleansing-clay-mask-bentonite"
+    ],
     "coursLies": [
       "masques-visage-argiles-gels-actifs",
       "epaississants-gommes-rheologie"
@@ -14034,6 +14044,327 @@
     "seo": {
       "title": "کلرید بهن‌تریمونیوم (کوات C22) — نرم‌کنندهٔ کاتیونیک مو | کتابخانهٔ مواد زیبولوژی",
       "description": "برگهٔ علمی بهن‌تریمونیوم : CAS 17301-53-0، مکانیسم جذب الکترواستاتیک به کوتیکول، شبکهٔ ژل کوات+الکل چربی، دوز ۰٫۵-۳٪ rinse-off، سقف EU ۳٪ leave-on (Annex III/287)، ناسازگاری با آنیونیک‌ها و راهنمای خرید فرم ۲۵٪."
+    },
+    "publie": true
+  },
+  {
+    "slug": "caprylic-capric-triglyceride",
+    "inci": "Caprylic/Capric Triglyceride",
+    "cas": "73398-61-5",
+    "synonymes": [
+      "کاپریلیک/کاپریک تری‌گلیسیرید",
+      "روغن MCT",
+      "MCT oil",
+      "تری‌گلیسیرید زنجیرهٔ متوسط"
+    ],
+    "nomSystematique": "تری‌گلیسیرید گلیسیرول با اسیدهای چرب کاپریلیک (C8) و کاپریک (C10) — کسر-گرفته از روغن نارگیل/پالم",
+    "fonctions": [
+      "امولینت سبک غیر-چرب (dry-touch)",
+      "حلال/حامل فعال‌های لیپوفیل",
+      "پخش‌دهنده و عامل اکلوسیو-تنفس‌پذیر (کاهش TEWL)",
+      "پراکندگی‌دهندهٔ پودرها/فیلترهای معدنی"
+    ],
+    "categories": [
+      "emollients"
+    ],
+    "proprietes": {
+      "ظاهر": "مایع شفاف بی‌رنگ/بی‌بو",
+      "خلوص": "≥۹۹٪ (گرید آرایشی)",
+      "حلالیت": "نامحلول آب ; محلول روغن/اتانول",
+      "پایداری": "بالا (اشباع، مقاوم اکسیداسیون) ; CoA پراکسید",
+      "دوز کاربرد": "۱-۲۰٪ (تا ۱۰۰٪ در فرمول بدون-آب)",
+      "کومدون": "۰-۱ (سبک — تفاوت کلیدی با روغن نارگیل کامل)",
+      "نقش ویژه": "روغن مرجع حس «خشک-لمسی» کتابخانه"
+    },
+    "concerns": [
+      "حساسیت نادر مشتق-نارگیل/پالم (پچ-تست در حساسیت شناخته‌شده)",
+      "قیمت بالاتر از روغن‌های طبیعی کامل",
+      "در غلظت بالا در پوست خیلی-خشک «به‌تنهایی کافی نیست» (بدون آبِ نافی)",
+      "ادعای «طبیعی‌گرای تمام-عیار» — مادهٔ فرآوری‌شده است (کسر/استری)"
+    ],
+    "cir": {
+      "statut": "تأیید",
+      "conclusion": "CIR triglycerides assessment (51 triglycerides including Caprylic/Capric Triglyceride): safe as used in cosmetics in present practices of use and concentration (reaffirmed). FDA GRAS (food, limited use). Profile: low irritation/sensitization, non-phototoxic, considered pregnancy-safe at cosmetic levels; the main caution is rare coconut/palm-derivative sensitivity in predisposed individuals.",
+      "url": "https://www.cir-safety.org/",
+      "date": "2003"
+    },
+    "ewg": {
+      "score": "1",
+      "url": "https://www.theskinformulary.com/ingredients/capryliccapric-triglyceride",
+      "derniereVerification": "2026-11-24"
+    },
+    "reglementation": {
+      "اتحادیهٔ اروپا": "بدون محدودیت پیوست",
+      "آمریکا": "CIR (تری‌گلیسیریدها — ایمن) ; GRAS غذایی",
+      "ایران": "مطابق الزامات عمومی ; عرضه وارداتی فراوان"
+    },
+    "compatibilite": [
+      "جفت همهٔ روغن‌ها/موم‌ها/امولسیفایرها",
+      "حلال نمونهٔ فعال‌های لیپوفیل و پیش-پخش ZnO/TiO2",
+      "در سرم بدون-آب جایگزین حس-سبکِ روغن‌های سنگین",
+      "درس تقابل : MCT (تری‌گلیسیرید کسری) vs کوکو-کاپریلات (استر) — هر دو سبک، شیمی متفاوت"
+    ],
+    "formulationsLies": [],
+    "coursLies": [
+      "emollients-esters-huiles-etalement",
+      "lipides-biologiques-barriere-stratum-corneum"
+    ],
+    "sections": [
+      {
+        "id": "shenasnameh",
+        "titre": "شناسنامهٔ ماده : روغن حس-خشک کتابخانه",
+        "paragraphes": [
+          "کاپریلیک/کاپریک تری‌گلیسیرید (روغن MCT آرایشی) از کسردن روغن نارگیل/پالم ساخته می‌شود : فقط زنجیره‌های متوسط C8/C10 با گلیسیرول استری می‌شوند — حاصل : مایعی شفاف، بی‌بو، با پخش ابریشمی و حس خشک.",
+          "در کتابخانهٔ زیبولوژی : سومین لنگر خانوادهٔ «امولینت سبک نارگیلی» — کنار کوکو-کاپریلات (استر) و روغن نارگیل کامل (کومدون ۴) ; هر سه یک منشأ، سه شخصیت فرمولی متفاوت.",
+          "میراث : میراث غذایی-دارویی MCT (GRAS) + استاندارد صنعت آرایش برای «حس-خشک» و حل فعال‌های روغنی."
+        ]
+      },
+      {
+        "id": "shimi",
+        "titre": "شیمی : چرا این‌قدر سبک است",
+        "paragraphes": [
+          "زنجیره‌های کوتاه C8/C10 (برخلاف لاوریک C12 و بلندتر) = ویسکوزیتهٔ پایین، پخش سریع و فیلم نازک — «وزن مولکولی سبک» حسِ خشک می‌سازد.",
+          "اشباع کامل = پایداری اکسیداتیو عالی (بدون پیوند دوگانه) ; با این‌حال CoA پراکسید برای کهنگی انبار الزامی است.",
+          "اکلوسیو تنفس‌پذیر : فیلم نازک TEWL را کم می‌کند بدون گیر-انداختن بخار پوست — تعادل امولینتی ایدئال برای پوست چرب/مختلط."
+        ]
+      },
+      {
+        "id": "nagsh-formulation",
+        "titre": "نقش در فرمولاسیون و سطوح مصرف",
+        "paragraphes": [
+          "۱-۱۰٪ در امولسیون‌های سبک/سرم ; ۲۰-۵۰٪ در روغن-سرم‌ها ; تا ۱۰۰٪ حامل خالص فعال/پیش-پخش پودرهای معدنی.",
+          "نقش فنی کلیدی : حلال انتخابی فعال‌های لیپوفیل (به‌جای روغن‌های سنگین) و پیش-پخش فیلترهای UV معدنی — درس ضدآفتاب-مینرال کتابخانه.",
+          "درس تقابل با روغن نارگیل : کومدون ~۰-۱ vs ۴ — صورت-آکنه با MCT مشکلی ندارد ; رازِ «نارگیل در فرمول حرفه‌ای» همین کسردن است."
+        ]
+      },
+      {
+        "id": "farayandi",
+        "titre": "نکات فرایندی",
+        "paragraphes": [
+          "فرایند سرد-پذیر : به فاز روغنی در هر دما اضافه می‌شود (بدون حساسیت گرمایی خاص) — نمونهٔ فرمول‌های بدون-آب سرد-فرایند.",
+          "پیش-پخش : ZnO/TiO2 را اول در MCT مرطوب/پخش کنید سپس برش — رسوب‌گیری اولیهٔ بهتر از افزودن پودر خشک به امولسیون.",
+          "کنترل : CoA (خلوص/پراکسید/رنگ)، ظاهر شفاف نهایی، در-بسته/خنک/تاریک."
+        ]
+      },
+      {
+        "id": "safety",
+        "titre": "ایمنی و سم‌شناسی",
+        "paragraphes": [
+          "CIR (تری‌گلیسیریدها) : ایمن در کاربرد فعلی ; FDA GRAS غذایی ; پروفایل تحریک/حساسیت پایین.",
+          "دورهٔ بارداری : بی‌خطر در سطح مصرف آرایشی (بدون تراتوژنیسیته در مطالعات).",
+          "احتیاط صادقانه : حساسیت نادر به مشتق نارگیل/پالم در افراد مستعد — پچ-تست در سابقهٔ آلرژی."
+        ]
+      },
+      {
+        "id": "ewg",
+        "titre": "امتیاز EWG و خوانش آن",
+        "paragraphes": [
+          "EWG : ۱ (کم-خطر) — امولینت اشباع بی-تحریک.",
+          "خوانش صادقانه : «فرآوری‌شده» به معنی «مضر» نیست — کسردن زنجیره‌های مشکل‌دار، ایمنی را بالا می‌برد (درس برعکسِ روایت طبیعی‌گرای ساده)."
+        ]
+      },
+      {
+        "id": "zibology-faq",
+        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
+        "paragraphes": [
+          "پرسش : «MCT همان روغن نارگیل است؟» پاسخ : نه — کسری C8/C10 بدون لاوریک-کومدون ; برای صورت آکنه‌ای انتخاب درست همین است.",
+          "پرسش : «چرا سرم حرفه‌ای روغنی سبک است؟» پاسخ : ماتریس MCT/استر — پخش سریع و فیلم نازک به‌جای روغن‌های سنگین.",
+          "پرسش : «قابل تعویض با کوکو-کاپریلات؟» پاسخ : اغلب بله (هر دو سبک) ; استر پخش-بهتر/MCT حلالیت-فعال-بله — هر دو در کتابخانه."
+        ]
+      },
+      {
+        "id": "mahsulat-irani",
+        "titre": "MCT در بازار ایران",
+        "paragraphes": [
+          "تأمین : فراوان (MCT دارویی/مکملی بازار ایران + گرید آرایشی وارداتی) — گرید آرایشی با CoA خلوص/پراکسید بخواهید.",
+          "قاعدهٔ خرید : «MCT 60/40» استاندارد C8/C10 ; شیشه‌ای تیره، بی‌بو — بوی اضافی = رقیق‌سازی با روغن‌های دیگر."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "CIR",
+        "titre": "Safety Assessment of Triglycerides (51 مواد شامل Caprylic/Capric Triglyceride) — safe as used",
+        "url": "https://www.cir-safety.org/",
+        "annee": 2003
+      },
+      {
+        "source": "تحلیل",
+        "titre": "MCT آرایشی — CAS 73398-61-5، خلوص ≥۹۹٪، حس خشک/حلال لیپوفیل، GRAS",
+        "url": "https://www.craftingcosmetics.com/products/caprylic-capric-triglyceride",
+        "annee": 2025
+      }
+    ],
+    "revision": {
+      "publieLe": "2026-11-24",
+      "derniereRevision": "2026-11-24",
+      "statut": "revu",
+      "version": 1
+    },
+    "seo": {
+      "title": "کاپریلیک/کاپریک تری‌گلیسیرید (روغن MCT) — امولینت حس-خشک | کتابخانهٔ مواد زیبولوژی",
+      "description": "برگهٔ علمی MCT آرایشی : CAS 73398-61-5، زنجیرهٔ C8/C10 و راز حس خشک، کومدون ۰-۱ (درس تقابل با روغن نارگیل)، حلال فعال‌های لیپوفیل و پیش-پخش فیلترهای معدنی، جمع‌بندی CIR تری‌گلیسیریدها و راهنمای خرید در ایران."
+    },
+    "publie": true
+  },
+  {
+    "slug": "sodium-pca",
+    "inci": "Sodium PCA",
+    "cas": "28874-51-3",
+    "ec": "249-277-1",
+    "synonymes": [
+      "سدیم پی‌سی‌ای",
+      "سدیم پیرولیدون-کربوکسیلیک-اسید",
+      "Sodium Pyrrolidone Carboxylic Acid",
+      "جزء NMF"
+    ],
+    "nomSystematique": "نمک سدیمِ اسید پیرولیدون-کربوکسیلیک (اسید پیروگلوتامیک) — جزء طبیعی عامل مرطوب‌کنندهٔ NMF",
+    "fonctions": [
+      "هومکتانت (جذب/نگهداشت آب قوی‌تر از گلیسیرین)",
+      "بازسازی NMF و حمایت سد",
+      "ضد-الکتریسیتهٔ ساکن/کاندیشنینگ مو",
+      "کاهش فعالیت آب (پایداری میکروبی فرمول)"
+    ],
+    "categories": [
+      "humectants"
+    ],
+    "proprietes": {
+      "ظاهر": "پودر/گرانول سفید بی‌بو ; یا محلول ۵۰٪",
+      "حلالیت": "محلول عالی در آب ; محلول اتانول ; نامحلول روغن",
+      "هیگروسکوپی": "بالا — محلول ۵۰٪ ~۵۰٪ آب-جذب بیشتر از گلیسیرین، ۲× پروپیلن‌گلیکول، ۶× سوربیتول",
+      "پایداری": "بازهٔ وسیع pH/دما ; زیست-تخریب‌پذیر سریع",
+      "دوز کاربرد": "۱-۴٪ (بدون سقف عملی ایمنی)",
+      "نقش ویژه": "ستارهٔ NMF کتابخانه — هومکتانت «طبیعی-پوست»"
+    },
+    "concerns": [
+      "هیگروسکوپی خام : انبار در-بسته/خشک (کلوخه)",
+      "در هوای خیلی-خشک مثل هر هومکتانتِ تنها : «معکوس» می‌شود (آب از پوست) — قید بستن با اکلوسیو",
+      "قیمت بالاتر از گلیسیرین (ROI فرمولی)",
+      "در فرمول بدون-آب بی‌معنا (نامحلول روغن)"
+    ],
+    "cir": {
+      "statut": "تأیید",
+      "conclusion": "CIR safety assessment of PCA and sodium PCA: safe as used in cosmetic formulations in present practices of use and concentration. Profile: endogenous NMF component, non-toxic, non-irritating and non-sensitizing even at high concentrations, water-soluble, rapidly biodegradable; 1-4% typical use range with strong humectant performance versus glycerin/sorbitol benchmarks.",
+      "url": "https://www.cir-safety.org/",
+      "date": "2021"
+    },
+    "ewg": {
+      "score": "1",
+      "note": "پروفایل «بدون جریمه» در همهٔ دسته‌ها (دیتابیس INCIBeauty)",
+      "url": "https://incibeauty.com/en/ingredients/16000-sodium-pca",
+      "derniereVerification": "2026-11-24"
+    },
+    "reglementation": {
+      "اتحادیهٔ اروپا": "بدون محدودیت پیوست",
+      "آمریکا": "CIR — ایمن در کاربرد فعلی (حتی غلظت بالا)",
+      "ایران": "مطابق الزامات عمومی ; عرضه وارداتی"
+    },
+    "compatibilite": [
+      "جفت هیالورونیک/گلیسیرین/بتائین (کوکتل NMF)",
+      "فاز آبی سرد ; سازگار هر pH پوست",
+      "در سرم/تونر/مَسک هیدراته",
+      "هم‌افزایی با اکلوسیو (شی/موم) برای قفل آب"
+    ],
+    "formulationsLies": [],
+    "coursLies": [
+      "humectants-hydratation-cutanee",
+      "evaluation-performance-soins-peau-humaine"
+    ],
+    "sections": [
+      {
+        "id": "shenasnameh",
+        "titre": "شناسنامهٔ ماده : عضو خودِ NMF",
+        "paragraphes": [
+          "سدیم-PCA نمک سدیمِ اسید پیروگلوتامیک است — یکی از اجزای اصلیِ NMF (عامل مرطوب‌کنندهٔ طبیعی) که در لایهٔ شاخی پوست خودمان ساخته می‌شود ; فرمول با آن «زبان مادرِ» آبرسانی پوست را تکلم می‌کند.",
+          "قدرت : هومکتانت کلاس-اول — در آزمون‌های مرجع، محلول ۵۰٪ آن ~۵۰٪ آب-جذب بیشتر از گلیسیرین و ۶ برابر سوربیتول دارد.",
+          "در کتابخانهٔ زیبولوژی : ستون NPF کنار گلیسیرین/هیالورونیک — «هومکتانت طبیعی-پوست» برای سرم‌های هیدراته و کاندیشنینگ مو (ضد-الکتریسیته)."
+        ]
+      },
+      {
+        "id": "shimi",
+        "titre": "شیمی : نمک آب‌محلولِ سدِ رطوبت",
+        "paragraphes": [
+          "فرم نمکِ سدیم = حلالیت عالی در آب (فرم اسیدِ آزاد تقریباً نامحلول) — استاندارد تجاری پودر/محلول ۵۰٪.",
+          "سازوکار : هیگروسکوپی قوی + موفقیت در «فاز آبیِ» NMF — نگهداشت آب لایهٔ شاخی و حفظ انعطاف کراتینوسیت.",
+          "نکتهٔ فرمولی : هومکتانت‌ها فعالیت آب (aw) فرمول را کم می‌کنند — کمک غیرمستقیم به پایداری میکروبی (درس مطالعهٔ ۲۰۲۲)."
+        ]
+      },
+      {
+        "id": "nagsh-formulation",
+        "titre": "نقش در فرمولاسیون و سطوح مصرف",
+        "paragraphes": [
+          "۱-۴٪ در سرم/تونر/مَسک هیدراته/کاندیشنر (ضد-استاتیک مو) — غلظت ایمنی-سقف عملی ندارد (پروفایل CIR حتی در غلظت بالا).",
+          "کوکتل NMF کتابخانه : سدیم-PCA + گلیسیرین + بتائین + هیالورونیک — لایه‌های جذب/نگهداشت/سطح.",
+          "درس قید : در هوای خشکِ شدید، هومکتانتِ بدون-اکلوسیو آب را از پوست برمی‌گرداند — فرمول را با شی/موم/سیلیکون «قفل» کنید."
+        ]
+      },
+      {
+        "id": "farayandi",
+        "titre": "نکات فرایندی",
+        "paragraphes": [
+          "افزودن سرد به فاز آبی (پایدار در pH/دما گسترده) ; حل‌شدن سریع — بدون نیاز گرما.",
+          "پودر خام هیگروسکوپیک : انبار در-بسته/ژلیکا ; توزین سریع (کلوخه در رطوبت).",
+          "کنترل : خلوص CoA/خاکستر، pH فرمول بی‌تغیر (نمک خنثی)، آزمون آبرسانی پنل (corneometer)."
+        ]
+      },
+      {
+        "id": "safety",
+        "titre": "ایمنی و سم‌شناسی",
+        "paragraphes": [
+          "CIR : ایمن در کاربرد فعلی — غیر-سمی/غیر-تحریک/غیر-حساسیت‌زا حتی در غلظت بالا (جزء درون‌زاد پوست).",
+          "سمت‌شناسی : زیست-تخریب‌پذیر سریع ; پروفایل محیطی تمیز.",
+          "ریسک واقعی تقریباً صفر — «معکوس‌شدن» هومکتانتی در هوای خشک مسئلهٔ طراحی فرمول است نه ایمنی ماده."
+        ]
+      },
+      {
+        "id": "ewg",
+        "titre": "امتیاز EWG و خوانش آن",
+        "paragraphes": [
+          "پروفایل «بدون جریمه» در همهٔ دسته‌ها (دیتابیس‌های چند-جانبه) — از پاک‌ترین مواد کتابخانه.",
+          "خوانش صادقانه : هزینه/ROI فرمولی محدودکنندهٔ اصلی است، نه ایمنی — در جای درست (سرم هیدراته) ارزش هر ریال."
+        ]
+      },
+      {
+        "id": "zibology-faq",
+        "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
+        "paragraphes": [
+          "پرسش : «سدیم-PCA یا گلیسیرین؟» پاسخ : PCA قوی‌تر اما گران‌تر — ترکیب ۱-۲٪ PCA با گلیسیرین economical best ; گلیسیرین همه-جا، PCA سرم‌های هیدراته.",
+          "پرسش : «چرا سرم NMF من در هوای خشک پوستم را خشک‌تر کرد؟» پاسخ : هومکتانت بدون اکلوسیو در RH پایین معکوس می‌شود — کرم قفل‌کننده روی آن.",
+          "پرسش : «برای مو هم کار دارد؟» پاسخ : بله — ضد-الکتریسیته/نرمی در کاندیشنر و تونیک اسکالپ (هم‌راستا با کارکرد NMF-مانند فیبر)."
+        ]
+      },
+      {
+        "id": "mahsulat-irani",
+        "titre": "سدیم-PCA در بازار ایران",
+        "paragraphes": [
+          "تأمین : وارداتی (تأمین‌کنندگان مواد آرایشی/فارما — عرضه پودر یا محلول ۵۰٪ مایع-پوست).",
+          "قاعدهٔ خرید : پودر سفید خالص/بی‌بو ; CoA خلوص — محلول ۵۰٪ آماده، دوز فرمول را نصفِ برچسب در نظر بگیرید."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "CIR",
+        "titre": "Safety Assessment of PCA/Sodium PCA — safe as used (even at high concentrations)",
+        "url": "https://www.cir-safety.org/",
+        "annee": 2021
+      },
+      {
+        "source": "متون",
+        "titre": "Nadarzynski et al. 2022 — هومکتانت‌ها/کاهش فعالیت آب و اثر سد پوستی ; بنچمارک جذب آب PCA vs گلیسیرین/سوربیتول",
+        "url": "https://www.mdpi.com/journal/cosmetics",
+        "annee": 2022
+      }
+    ],
+    "revision": {
+      "publieLe": "2026-11-24",
+      "derniereRevision": "2026-11-24",
+      "statut": "revu",
+      "version": 1
+    },
+    "seo": {
+      "title": "سدیم-PCA — هومکتانت NMF پوست | کتابخانهٔ مواد زیبولوژی",
+      "description": "برگهٔ علمی سدیم-PCA : CAS 28874-51-3، جزء طبیعی NMF با جذب آب ۵۰٪ بیشتر از گلیسیرین، دوز ۱-۴٪، پروفایل ایمنی CIR حتی در غلظت بالا، درس قفل-اکلوزیو در هوای خشک، کوکتل NMF و راهنمای خرید پودر/محلول در ایران."
     },
     "publie": true
   }
