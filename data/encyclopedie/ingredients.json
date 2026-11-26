@@ -821,7 +821,9 @@
       "daily-conditioner-cationic-behentrimonium",
       "sulfur-spot-treatment-overnight",
       "deep-cleansing-clay-mask-bentonite",
-      "cooling-leg-lotion-menthol-gms"
+      "cooling-leg-lotion-menthol-gms",
+      "gentle-facial-cleanser-gel-apg",
+      "charcoal-kaolin-detox-mask"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -1054,7 +1056,9 @@
       "daily-conditioner-cationic-behentrimonium",
       "sulfur-spot-treatment-overnight",
       "deep-cleansing-clay-mask-bentonite",
-      "cooling-leg-lotion-menthol-gms"
+      "cooling-leg-lotion-menthol-gms",
+      "gentle-facial-cleanser-gel-apg",
+      "charcoal-kaolin-detox-mask"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1281,7 +1285,8 @@
       "diaper-cream-zinc-oxide-15",
       "hand-cream-urea-glycerin-shea",
       "foot-heel-balm-urea-10",
-      "color-protect-shampoo-sulfate-free"
+      "color-protect-shampoo-sulfate-free",
+      "gentle-facial-cleanser-gel-apg"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1449,7 +1454,8 @@
     "formulationsLies": [
       "shampoo-daily-sulfate-free-normal-hair",
       "baby-wash-mild-glucoside",
-      "color-protect-shampoo-sulfate-free"
+      "color-protect-shampoo-sulfate-free",
+      "gentle-facial-cleanser-gel-apg"
     ],
     "coursLies": [
       "shampoings-liquides-tensioactifs-mousse",
@@ -1617,7 +1623,8 @@
     "formulationsLies": [
       "shampoo-daily-sulfate-free-normal-hair",
       "baby-wash-mild-glucoside",
-      "color-protect-shampoo-sulfate-free"
+      "color-protect-shampoo-sulfate-free",
+      "gentle-facial-cleanser-gel-apg"
     ],
     "coursLies": [
       "shampoings-liquides-tensioactifs-mousse",
@@ -1813,7 +1820,8 @@
       "color-protect-shampoo-sulfate-free",
       "color-protect-conditioner-acidic",
       "daily-conditioner-cationic-behentrimonium",
-      "cooling-leg-lotion-menthol-gms"
+      "cooling-leg-lotion-menthol-gms",
+      "gentle-facial-cleanser-gel-apg"
     ],
     "coursLies": [
       "proteines-peptides-soin-cutane-capillaire",
@@ -2162,7 +2170,8 @@
       "foot-heel-balm-urea-10",
       "acne-clay-mask-sulfur-kaolin",
       "sulfur-spot-treatment-overnight",
-      "deep-cleansing-clay-mask-bentonite"
+      "deep-cleansing-clay-mask-bentonite",
+      "charcoal-kaolin-detox-mask"
     ],
     "coursLies": [
       "peaux-reactives-dermatite-apaisement",
@@ -3357,7 +3366,9 @@
       "daily-conditioner-cationic-behentrimonium",
       "sulfur-spot-treatment-overnight",
       "deep-cleansing-clay-mask-bentonite",
-      "cooling-leg-lotion-menthol-gms"
+      "cooling-leg-lotion-menthol-gms",
+      "gentle-facial-cleanser-gel-apg",
+      "charcoal-kaolin-detox-mask"
     ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
@@ -3551,7 +3562,8 @@
       "acne-clay-mask-sulfur-kaolin",
       "sulfur-spot-treatment-overnight",
       "deep-cleansing-clay-mask-bentonite",
-      "cooling-leg-lotion-menthol-gms"
+      "cooling-leg-lotion-menthol-gms",
+      "charcoal-kaolin-detox-mask"
     ],
     "coursLies": [
       "epaississants-gommes-rheologie",
@@ -3717,7 +3729,8 @@
       "الزام ضدآفتاب هم‌زمان در آموزش مصرف"
     ],
     "formulationsLies": [
-      "bha-exfoliating-toner-2"
+      "bha-exfoliating-toner-2",
+      "charcoal-kaolin-detox-mask"
     ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
@@ -8531,7 +8544,7 @@
         "id": "shimi",
         "titre": "شیمی : استرِ کوتان‌زنجیره",
         "paragraphes": [
-          "ساختار : مخلوط استر (الکل چرب نارگیلی C12-C18 + اسیدهای C8/C10) — قطبیت متوسط، وزن مولکولی کم-متوسط، بدون پیوند غیر-پایدار. اکسیداتیون : بسیار مقاوم‌تر از روغن‌های تری‌گلیسیریدی (بدون پلی‌unsaturation) — ماندگاری فرمول بالا.",
+          "ساختار : مخلوط استر (الکل چرب نارگیلی C12-C18 + اسیدهای C8/C10) — قطبیت متوسط، وزن مولکولی کم-متوسط، بدون پیوند غیر-پایدار. اکسیداتیون : بسیار مقاوم‌تر از روغن‌های تری‌گلیسیریدی (بدون پلی‌غیراشباعی) — ماندگاری فرمول بالا.",
           "حلالیت‌های مفید : عصاره‌های روغنی، فیلترهای UV حل‌شونده، اسید سالیسیلیک (تا حدی) و فعال‌های لیپوفیل — نقش رقیق‌کنندهٔ حرفه‌ای، نه فقط حس.",
           "مقایسهٔ مستقیم : در برابر کاپریلیک/کاپریک تری‌گلیسیرید (MCT) : سبک‌تر و خشک‌تر ; در برابر دیمتایکن : حس مشابه اما قطبی‌تر (برگشت‌پذیری با آب بهتر) و براقیِ کمتر در سهم پایین."
         ]
@@ -12570,7 +12583,9 @@
       "daily-conditioner-cationic-behentrimonium",
       "sulfur-spot-treatment-overnight",
       "deep-cleansing-clay-mask-bentonite",
-      "cooling-leg-lotion-menthol-gms"
+      "cooling-leg-lotion-menthol-gms",
+      "gentle-facial-cleanser-gel-apg",
+      "charcoal-kaolin-detox-mask"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -12733,7 +12748,8 @@
       "roll-on-deodorant-zincpca-hamamelis",
       "aftershave-gel-soothing-hamamelis-panthenol",
       "acne-clay-mask-sulfur-kaolin",
-      "deep-cleansing-clay-mask-bentonite"
+      "deep-cleansing-clay-mask-bentonite",
+      "charcoal-kaolin-detox-mask"
     ],
     "coursLies": [
       "astringents-lotions-toniques-reequilibrantes",
@@ -13139,7 +13155,8 @@
       "نسبت با آب : خمیر روان-قابل-پخش (خیس‌کردن اولیه)"
     ],
     "formulationsLies": [
-      "acne-clay-mask-sulfur-kaolin"
+      "acne-clay-mask-sulfur-kaolin",
+      "charcoal-kaolin-detox-mask"
     ],
     "coursLies": [
       "masques-visage-argiles-gels-actifs",
@@ -13466,7 +13483,9 @@
       "pH فرمولی ۵-۷ بهینه ; پایدار با اسیدها/قلیاهای ملایم",
       "در ماسک‌های شست‌وشویی و پاک‌کننده‌های صورت حساس"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "gentle-facial-cleanser-gel-apg"
+    ],
     "coursLies": [
       "shampoings-liquides-tensioactifs-mousse",
       "nettoyants-cutanes-emulsions-demaquillantes"
@@ -13830,7 +13849,7 @@
         "id": "farayandi",
         "titre": "نکات فرایندی",
         "paragraphes": [
-          "هیدراتاسیون : پودر را کم‌کم روی آب بپاشید و صبر کنید (تورم خودکار) سپس برش — افزودن آب به تودهٔ پودر = دانه‌های ترک‌خورده/لump.",
+          "هیدراتاسیون : پودر را کم‌کم روی آب بپاشید و صبر کنید (تورم خودکار) سپس برش — افزودن آب به تودهٔ پودر = دانه‌های ترک‌خورده/توده.",
           "تورم سدیک حجم می‌سازد : درصد پایه را با آزمون رئولوژی نهایی کنید (۱-۲٪ تفاوت، خمیر را سفت/روان می‌کند).",
           "کنترل : CoA (کوارتز/فلزات سنگین/CEC)، pH سوسپانسیون، توزین با ماسک گرد ; ماسک نهایی = رئولوژی خمیری قابل-شست‌وشو."
         ]
@@ -14627,7 +14646,7 @@
         "titre": "شیمی : TRPM8 و سرمای دروغین",
         "paragraphes": [
           "مکانیسم : آگونیست TRPM8 (کانال یونی حساس به سرما در نورون‌های پوستی) — فعال‌سازی = سیگنال «سرد» به مغز بدون افت دمای واقعی.",
-          "کیralیت : اثر l-منتول ~۴۵ برابر d-ایزومر است — خرید «l-menthol طبیعی/سنتتیک چپ‌گرد» استاندارد است (راسمیک نصف بازده حسی دارد).",
+          "کیرالیتی : اثر l-منتول ~۴۵ برابر d-ایزومر است — خرید «l-menthol طبیعی/سنتتیک چپ‌گرد» استاندارد است (راسمیک نصف بازده حسی دارد).",
           "سم‌شناسی مکمل : بلوک کانال سدیم (مسکنی موضعی) + آگونیستی κ-اپپیوئید/مدولاسیون GABA (پروفایل آرام‌بخشی-ملایم) — پشتوانهٔ کاربرد ضدخارش/خستگی-پا."
         ]
       },
@@ -14766,7 +14785,9 @@
       "جفت الکل (ژل‌های الکلی شفاف)",
       "در سامانه‌های بدون-سولفات/APG و کاندیشنرهای کوات"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "gentle-facial-cleanser-gel-apg"
+    ],
     "coursLies": [
       "epaississants-gommes-rheologie",
       "conditionneurs-cationiques-apres-shampoings"
@@ -14926,7 +14947,9 @@
       "پایدار با هر pH/الکترولیت ; ضد-انجماد فرمول آبی",
       "حس سبک برای سرم‌های چرب-پوست (به‌جای گلیسیرین چسبناک)"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "charcoal-kaolin-detox-mask"
+    ],
     "coursLies": [
       "humectants-hydratation-cutanee",
       "pre-formulation-design-strategie"
@@ -15107,7 +15130,7 @@
         "paragraphes": [
           "ساختار : دُم چربی (C16/C18) + زنجیرهٔ پلی‌اتیلن‌گلیکول (سر آب‌دوست) — غلظت واحد EO طول سر را تعیین و HLB را می‌سازد ; ۲۰ واحد ≈ HLB ۱۵٫۵.",
           "درس جفت : برای امولسیون O/W پایدار، HLB ترکیبیِ هدف (بسته به روغن ~۱۰-۱۲) با مخلوط HLB-بالا + HLB-کم ساخته می‌شود — ceteareth-20 + GMS زوج ارزان/رایج.",
-          "رفتار آب : محلول کلوییدی شفاف (برخلاف امولسیفایرهای الترافаза) ; با غلظت‌دهنده‌های ژلی بهترین هم‌افزایی بافتی را می‌دهد."
+          "رفتار آب : محلول کلوییدی شفاف (برخلاف امولسیفایرهای بلوری-مایع) ; با غلظت‌دهنده‌های ژلی بهترین هم‌افزایی بافتی را می‌دهد."
         ]
       },
       {
@@ -15248,7 +15271,9 @@
       "سازگار با صابون/شوینده/ژل HEC",
       "کی-لیت EDTA برای پایداری رنگ در امولسیون"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "charcoal-kaolin-detox-mask"
+    ],
     "coursLies": [
       "masques-visage-argiles-gels-actifs",
       "nettoyants-cutanes-emulsions-demaquillantes"
