@@ -817,7 +817,9 @@
       "foot-heel-balm-urea-10",
       "color-protect-shampoo-sulfate-free",
       "color-protect-conditioner-acidic",
-      "acne-clay-mask-sulfur-kaolin"
+      "acne-clay-mask-sulfur-kaolin",
+      "daily-conditioner-cationic-behentrimonium",
+      "sulfur-spot-treatment-overnight"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -1046,7 +1048,9 @@
       "foot-heel-balm-urea-10",
       "color-protect-shampoo-sulfate-free",
       "color-protect-conditioner-acidic",
-      "acne-clay-mask-sulfur-kaolin"
+      "acne-clay-mask-sulfur-kaolin",
+      "daily-conditioner-cationic-behentrimonium",
+      "sulfur-spot-treatment-overnight"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1803,7 +1807,8 @@
       "diaper-cream-zinc-oxide-15",
       "hand-cream-urea-glycerin-shea",
       "color-protect-shampoo-sulfate-free",
-      "color-protect-conditioner-acidic"
+      "color-protect-conditioner-acidic",
+      "daily-conditioner-cationic-behentrimonium"
     ],
     "coursLies": [
       "proteines-peptides-soin-cutane-capillaire",
@@ -2150,7 +2155,8 @@
       "aftershave-gel-soothing-hamamelis-panthenol",
       "hand-cream-urea-glycerin-shea",
       "foot-heel-balm-urea-10",
-      "acne-clay-mask-sulfur-kaolin"
+      "acne-clay-mask-sulfur-kaolin",
+      "sulfur-spot-treatment-overnight"
     ],
     "coursLies": [
       "peaux-reactives-dermatite-apaisement",
@@ -2322,7 +2328,8 @@
       "brightening-cream-niacinamide-arbutin",
       "brightening-serum-niacinamide-arbutin-licorice",
       "sleeping-mask-gel-cream-aloe-ectoin",
-      "acne-treatment-serum-azelaic-niacinamide-zincpca"
+      "acne-treatment-serum-azelaic-niacinamide-zincpca",
+      "sulfur-spot-treatment-overnight"
     ],
     "coursLies": [
       "depigmentation-eclaircissant-anti-taches",
@@ -3339,7 +3346,9 @@
       "foot-heel-balm-urea-10",
       "color-protect-shampoo-sulfate-free",
       "color-protect-conditioner-acidic",
-      "acne-clay-mask-sulfur-kaolin"
+      "acne-clay-mask-sulfur-kaolin",
+      "daily-conditioner-cationic-behentrimonium",
+      "sulfur-spot-treatment-overnight"
     ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
@@ -3530,7 +3539,8 @@
       "foot-heel-balm-urea-10",
       "color-protect-shampoo-sulfate-free",
       "color-protect-conditioner-acidic",
-      "acne-clay-mask-sulfur-kaolin"
+      "acne-clay-mask-sulfur-kaolin",
+      "sulfur-spot-treatment-overnight"
     ],
     "coursLies": [
       "epaississants-gommes-rheologie",
@@ -4371,7 +4381,9 @@
       "نسبت C16/C18 ابزار تنظیم بافت سبک/سنگین"
     ],
     "formulationsLies": [
-      "color-protect-conditioner-acidic"
+      "color-protect-conditioner-acidic",
+      "daily-conditioner-cationic-behentrimonium",
+      "sulfur-spot-treatment-overnight"
     ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
@@ -5333,7 +5345,8 @@
     "formulationsLies": [
       "scalp-tonic-ghk-caffeine-zincpca",
       "acne-treatment-serum-azelaic-niacinamide-zincpca",
-      "roll-on-deodorant-zincpca-hamamelis"
+      "roll-on-deodorant-zincpca-hamamelis",
+      "sulfur-spot-treatment-overnight"
     ],
     "coursLies": [
       "formulation-anti-acne-seboregulation",
@@ -8424,7 +8437,8 @@
       "diaper-cream-zinc-oxide-15",
       "hand-cream-urea-glycerin-shea",
       "foot-heel-balm-urea-10",
-      "color-protect-conditioner-acidic"
+      "color-protect-conditioner-acidic",
+      "sulfur-spot-treatment-overnight"
     ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
@@ -8768,7 +8782,9 @@
       "hair-oil-serum-shea-squalane-dimethicone",
       "foot-heel-balm-urea-10",
       "color-protect-conditioner-acidic",
-      "pre-shampoo-hair-mask-coconut-shea"
+      "pre-shampoo-hair-mask-coconut-shea",
+      "daily-conditioner-cationic-behentrimonium",
+      "sulfur-spot-treatment-overnight"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -12533,7 +12549,9 @@
       "foot-heel-balm-urea-10",
       "color-protect-shampoo-sulfate-free",
       "color-protect-conditioner-acidic",
-      "acne-clay-mask-sulfur-kaolin"
+      "acne-clay-mask-sulfur-kaolin",
+      "daily-conditioner-cationic-behentrimonium",
+      "sulfur-spot-treatment-overnight"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -13265,7 +13283,8 @@
       "پرهیز : قلیاها، فلزات سنگین، دمای بالا (ذوب/بو)"
     ],
     "formulationsLies": [
-      "acne-clay-mask-sulfur-kaolin"
+      "acne-clay-mask-sulfur-kaolin",
+      "sulfur-spot-treatment-overnight"
     ],
     "coursLies": [
       "formulation-anti-acne-seboregulation",
@@ -13913,7 +13932,9 @@
       "ناخال-با آنیونیک‌ها/پلیمرهای آنیونیک (هیالورونیک قلیایی‌نشده)",
       "فرایند گرم ۷۵-۸۰ برای انحلال/پراکندگی"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "daily-conditioner-cationic-behentrimonium"
+    ],
     "coursLies": [
       "conditionneurs-cationiques-apres-shampoings",
       "shampoings-liquides-tensioactifs-mousse"
