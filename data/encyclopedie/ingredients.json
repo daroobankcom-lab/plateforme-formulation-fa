@@ -820,7 +820,8 @@
       "acne-clay-mask-sulfur-kaolin",
       "daily-conditioner-cationic-behentrimonium",
       "sulfur-spot-treatment-overnight",
-      "deep-cleansing-clay-mask-bentonite"
+      "deep-cleansing-clay-mask-bentonite",
+      "cooling-leg-lotion-menthol-gms"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -1052,7 +1053,8 @@
       "acne-clay-mask-sulfur-kaolin",
       "daily-conditioner-cationic-behentrimonium",
       "sulfur-spot-treatment-overnight",
-      "deep-cleansing-clay-mask-bentonite"
+      "deep-cleansing-clay-mask-bentonite",
+      "cooling-leg-lotion-menthol-gms"
     ],
     "coursLies": [
       "pre-formulation-design-strategie",
@@ -1810,7 +1812,8 @@
       "hand-cream-urea-glycerin-shea",
       "color-protect-shampoo-sulfate-free",
       "color-protect-conditioner-acidic",
-      "daily-conditioner-cationic-behentrimonium"
+      "daily-conditioner-cationic-behentrimonium",
+      "cooling-leg-lotion-menthol-gms"
     ],
     "coursLies": [
       "proteines-peptides-soin-cutane-capillaire",
@@ -2835,7 +2838,8 @@
       "hair-oil-serum-shea-squalane-dimethicone",
       "foot-heel-balm-urea-10",
       "color-protect-conditioner-acidic",
-      "pre-shampoo-hair-mask-coconut-shea"
+      "pre-shampoo-hair-mask-coconut-shea",
+      "facial-oil-mct-squalane-tocopherol"
     ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
@@ -3352,7 +3356,8 @@
       "acne-clay-mask-sulfur-kaolin",
       "daily-conditioner-cationic-behentrimonium",
       "sulfur-spot-treatment-overnight",
-      "deep-cleansing-clay-mask-bentonite"
+      "deep-cleansing-clay-mask-bentonite",
+      "cooling-leg-lotion-menthol-gms"
     ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
@@ -3545,7 +3550,8 @@
       "color-protect-conditioner-acidic",
       "acne-clay-mask-sulfur-kaolin",
       "sulfur-spot-treatment-overnight",
-      "deep-cleansing-clay-mask-bentonite"
+      "deep-cleansing-clay-mask-bentonite",
+      "cooling-leg-lotion-menthol-gms"
     ],
     "coursLies": [
       "epaississants-gommes-rheologie",
@@ -7124,7 +7130,9 @@
       "hair-oil-serum-shea-squalane-dimethicone",
       "foot-heel-balm-urea-10",
       "color-protect-conditioner-acidic",
-      "pre-shampoo-hair-mask-coconut-shea"
+      "pre-shampoo-hair-mask-coconut-shea",
+      "cooling-leg-lotion-menthol-gms",
+      "facial-oil-mct-squalane-tocopherol"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -8444,7 +8452,8 @@
       "hand-cream-urea-glycerin-shea",
       "foot-heel-balm-urea-10",
       "color-protect-conditioner-acidic",
-      "sulfur-spot-treatment-overnight"
+      "sulfur-spot-treatment-overnight",
+      "cooling-leg-lotion-menthol-gms"
     ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
@@ -8618,7 +8627,8 @@
       "baby-cream-gentle-olivem-bisabolol",
       "diaper-cream-zinc-oxide-15",
       "hand-cream-urea-glycerin-shea",
-      "hair-oil-serum-shea-squalane-dimethicone"
+      "hair-oil-serum-shea-squalane-dimethicone",
+      "cooling-leg-lotion-menthol-gms"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -8790,7 +8800,8 @@
       "color-protect-conditioner-acidic",
       "pre-shampoo-hair-mask-coconut-shea",
       "daily-conditioner-cationic-behentrimonium",
-      "sulfur-spot-treatment-overnight"
+      "sulfur-spot-treatment-overnight",
+      "facial-oil-mct-squalane-tocopherol"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -12558,7 +12569,8 @@
       "acne-clay-mask-sulfur-kaolin",
       "daily-conditioner-cationic-behentrimonium",
       "sulfur-spot-treatment-overnight",
-      "deep-cleansing-clay-mask-bentonite"
+      "deep-cleansing-clay-mask-bentonite",
+      "cooling-leg-lotion-menthol-gms"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -14104,7 +14116,9 @@
       "در سرم بدون-آب جایگزین حس-سبکِ روغن‌های سنگین",
       "درس تقابل : MCT (تری‌گلیسیرید کسری) vs کوکو-کاپریلات (استر) — هر دو سبک، شیمی متفاوت"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "facial-oil-mct-squalane-tocopherol"
+    ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
       "lipides-biologiques-barriere-stratum-corneum"
@@ -14426,7 +14440,9 @@
       "جفت الکل‌های چربی برای شبکهٔ بافت کرمی",
       "در فرمول‌های آفتاب/مرطوب‌کننده/کاندیشنر فراگیر"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "cooling-leg-lotion-menthol-gms"
+    ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
       "pre-formulation-design-strategie"
@@ -14589,7 +14605,9 @@
       "با پانتنول/آلانتوئین برای خنکی-آرام (اftershave)",
       "پرهیز : صورت/سینهٔ زیر ۵ سال ; چشمی/مخاطی"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "cooling-leg-lotion-menthol-gms"
+    ],
     "coursLies": [
       "mousses-galeniques-systemes-moussants",
       "evaluation-performance-soins-peau-humaine"
