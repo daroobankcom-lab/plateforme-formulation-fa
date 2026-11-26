@@ -2850,7 +2850,8 @@
       "pre-shampoo-hair-mask-coconut-shea",
       "facial-oil-mct-squalane-tocopherol",
       "cleansing-oil-facial-mct-ipm",
-      "cleansing-oil-emulsifying-mct"
+      "cleansing-oil-emulsifying-mct",
+      "cleansing-balm-solid-candelilla"
     ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
@@ -4409,7 +4410,8 @@
     "formulationsLies": [
       "color-protect-conditioner-acidic",
       "daily-conditioner-cationic-behentrimonium",
-      "sulfur-spot-treatment-overnight"
+      "sulfur-spot-treatment-overnight",
+      "cleansing-balm-solid-candelilla"
     ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
@@ -7149,7 +7151,8 @@
       "cooling-leg-lotion-menthol-gms",
       "facial-oil-mct-squalane-tocopherol",
       "cleansing-oil-facial-mct-ipm",
-      "cleansing-oil-emulsifying-mct"
+      "cleansing-oil-emulsifying-mct",
+      "cleansing-balm-solid-candelilla"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -13068,7 +13071,9 @@
       "کارنائوبا برای snap بیشتر",
       "CoA ذوب/رنگ"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "cleansing-balm-solid-candelilla"
+    ],
     "coursLies": [
       "occlusion-cires-alternatives-vegetales",
       "lipides-biologiques-barriere-stratum-corneum"
@@ -14142,7 +14147,8 @@
     "formulationsLies": [
       "facial-oil-mct-squalane-tocopherol",
       "cleansing-oil-facial-mct-ipm",
-      "cleansing-oil-emulsifying-mct"
+      "cleansing-oil-emulsifying-mct",
+      "cleansing-balm-solid-candelilla"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -15604,7 +15610,8 @@
     ],
     "formulationsLies": [
       "cleansing-oil-facial-mct-ipm",
-      "cleansing-oil-emulsifying-mct"
+      "cleansing-oil-emulsifying-mct",
+      "cleansing-balm-solid-candelilla"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -15768,7 +15775,8 @@
     ],
     "formulationsLies": [
       "cleansing-oil-facial-mct-ipm",
-      "cleansing-oil-emulsifying-mct"
+      "cleansing-oil-emulsifying-mct",
+      "cleansing-balm-solid-candelilla"
     ],
     "coursLies": [
       "photoprotection-minerale-solaire-spf",
@@ -16256,7 +16264,8 @@
     ],
     "formulationsLies": [
       "cleansing-oil-facial-mct-ipm",
-      "cleansing-oil-emulsifying-mct"
+      "cleansing-oil-emulsifying-mct",
+      "cleansing-balm-solid-candelilla"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -16322,7 +16331,7 @@
         "id": "zibology-faq",
         "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
         "paragraphes": [
-          "فرمول فعلی کتابخانه: cleansing-oil-facial-mct-ipm (۴٪ — حل‌کنندهٔ وکس آرایشی + نرمی). برنامهٔ بعدی: بال-بالم جامد مسیر lip-care/body-care (پلاستی‌سایزر جفت وکس‌ها) و استیک‌های کرمی.",
+          "فرمول‌های فعلی کتابخانه: cleansing-oil-facial-mct-ipm (۴٪ — حل‌کنندهٔ وکس آرایشی)، cleansing-oil-emulsifying-mct (۲٪) و cleansing-balm-solid-candelilla (۶٪ — پلاستی‌سایزر وکس، ضد-ترک). برنامهٔ بعدی: استیک‌های کرمی.",
           "پرسش: «جانشین وگان چیست؟» — در کتابخانه فعلی جانشین مستقیمِ «الکل چربی مایع» نداریم؛ نزدیک‌ترین راهِ حس، MCT + گلیسریل-کاپریلات است اما نقش پلاستی‌سایزر وکس کامل نمی‌شود.",
           "پرسش: «برای پوست آکنه‌ای؟» — در rinse-off (همان روغن پاک‌کن) بله؛ در leave-on صورت دوز را زیر ۲٪ نگه دارید و پچ نقطه‌ای بگیرید."
         ]
@@ -16354,7 +16363,7 @@
       "publieLe": "2026-11-26",
       "derniereRevision": "2026-11-26",
       "statut": "revu",
-      "version": 1
+      "version": 2
     },
     "seo": {
       "title": "اُلیئیک-الکل (Oleyl Alcohol) — الکل چربی مایع و پلاستی‌سایزر وکس | کتابخانهٔ فرمولاسیون زیبولوژی",
@@ -16422,7 +16431,8 @@
     ],
     "formulationsLies": [
       "cleansing-oil-facial-mct-ipm",
-      "cleansing-oil-emulsifying-mct"
+      "cleansing-oil-emulsifying-mct",
+      "cleansing-balm-solid-candelilla"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -16751,7 +16761,8 @@
     ],
     "formulationsLies": [
       "cleansing-oil-facial-mct-ipm",
-      "cleansing-oil-emulsifying-mct"
+      "cleansing-oil-emulsifying-mct",
+      "cleansing-balm-solid-candelilla"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -16917,7 +16928,8 @@
       "پراکنده‌سازی پیگمنت/فیلتر مینرال در مِیک‌آپ روغنی"
     ],
     "formulationsLies": [
-      "cleansing-oil-emulsifying-mct"
+      "cleansing-oil-emulsifying-mct",
+      "cleansing-balm-solid-candelilla"
     ],
     "coursLies": [
       "nettoyants-cutanes-emulsions-demaquillantes",
@@ -16983,7 +16995,7 @@
         "id": "zibology-faq",
         "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
         "paragraphes": [
-          "فرمول فعلی کتابخانه: cleansing-oil-emulsifying-mct (۱۰٪ — ستون امولسیفایر). برنامهٔ بعدی: بال‌بالم جامد مسیر lip-care/body-care (با وکس کانده‌سیا) و اسکراب روغنی.",
+          "فرمول‌های فعلی کتابخانه: cleansing-oil-emulsifying-mct (۱۰٪) و cleansing-balm-solid-candelilla (۱۲٪ — داخل شبکهٔ وکس). برنامهٔ بعدی: اسکراب روغنی و فرمت استیک.",
           "پرسش: «تفاوت با پلی‌گلیسریل-۴-کاپریت؟» — خواهرِ قطبی‌تر: HLB ~۱۳-۱۵، سولوبلایزر آب‌پراکنده برای بارِ روغنیِ کم؛ اولئات در فاز روغن می‌نشیند و برای بارِ روغنیِ زیاد است. نقش‌ها مکمل‌اند نه جایگزین.",
           "پرسش: «چرا توکوفرول در فرمولِ کنارش هست؟» — هم پایدارساز روغن‌هاست (پیوند دوگانهٔ دم اُلیئیک) و هم در خود فله ذاتی است؛ دو نقش در یک قلم.",
           "پرسش: «به‌جای پلی‌سوربات؟» — بله؛ پلی‌گلیسریل‌ها همان کارکرد شیری‌سازیِ روغن را بدون اتیلن-اکساید/PEG می‌دهند، با هزینهٔ کمی بالاتر و منشأ گیاهی."
@@ -17016,7 +17028,7 @@
       "publieLe": "2026-11-26",
       "derniereRevision": "2026-11-26",
       "statut": "revu",
-      "version": 1
+      "version": 2
     },
     "seo": {
       "title": "پلی‌گلیسریل-۴-اولئات (Polyglyceryl-4 Oleate) — امولسیفایر خود-امولسیون‌شوندهٔ روغن پاک‌کن | کتابخانهٔ فرمولاسیون زیبولوژی",
