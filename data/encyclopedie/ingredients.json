@@ -823,7 +823,9 @@
       "deep-cleansing-clay-mask-bentonite",
       "cooling-leg-lotion-menthol-gms",
       "gentle-facial-cleanser-gel-apg",
-      "charcoal-kaolin-detox-mask"
+      "charcoal-kaolin-detox-mask",
+      "vegan-body-wash-glucoside-cha",
+      "hydrating-toner-cha"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -1455,7 +1457,8 @@
       "shampoo-daily-sulfate-free-normal-hair",
       "baby-wash-mild-glucoside",
       "color-protect-shampoo-sulfate-free",
-      "gentle-facial-cleanser-gel-apg"
+      "gentle-facial-cleanser-gel-apg",
+      "vegan-body-wash-glucoside-cha"
     ],
     "coursLies": [
       "shampoings-liquides-tensioactifs-mousse",
@@ -1624,7 +1627,8 @@
       "shampoo-daily-sulfate-free-normal-hair",
       "baby-wash-mild-glucoside",
       "color-protect-shampoo-sulfate-free",
-      "gentle-facial-cleanser-gel-apg"
+      "gentle-facial-cleanser-gel-apg",
+      "vegan-body-wash-glucoside-cha"
     ],
     "coursLies": [
       "shampoings-liquides-tensioactifs-mousse",
@@ -1821,7 +1825,9 @@
       "color-protect-conditioner-acidic",
       "daily-conditioner-cationic-behentrimonium",
       "cooling-leg-lotion-menthol-gms",
-      "gentle-facial-cleanser-gel-apg"
+      "gentle-facial-cleanser-gel-apg",
+      "vegan-body-wash-glucoside-cha",
+      "hydrating-toner-cha"
     ],
     "coursLies": [
       "proteines-peptides-soin-cutane-capillaire",
@@ -1991,7 +1997,8 @@
       "eye-serum-argireline-caffeine-bisabolol",
       "after-sun-gel-aloe-centella-ectoin",
       "sleeping-mask-gel-cream-aloe-ectoin",
-      "aha-weekly-peel-gel-glycolic-lactic"
+      "aha-weekly-peel-gel-glycolic-lactic",
+      "hydrating-toner-cha"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -2851,7 +2858,8 @@
       "facial-oil-mct-squalane-tocopherol",
       "cleansing-oil-facial-mct-ipm",
       "cleansing-oil-emulsifying-mct",
-      "cleansing-balm-solid-candelilla"
+      "cleansing-balm-solid-candelilla",
+      "body-scrub-balm-sugar"
     ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
@@ -3371,7 +3379,9 @@
       "deep-cleansing-clay-mask-bentonite",
       "cooling-leg-lotion-menthol-gms",
       "gentle-facial-cleanser-gel-apg",
-      "charcoal-kaolin-detox-mask"
+      "charcoal-kaolin-detox-mask",
+      "vegan-body-wash-glucoside-cha",
+      "hydrating-toner-cha"
     ],
     "coursLies": [
       "hydroxy-acides-aha-bha-pha",
@@ -3566,7 +3576,8 @@
       "sulfur-spot-treatment-overnight",
       "deep-cleansing-clay-mask-bentonite",
       "cooling-leg-lotion-menthol-gms",
-      "charcoal-kaolin-detox-mask"
+      "charcoal-kaolin-detox-mask",
+      "vegan-body-wash-glucoside-cha"
     ],
     "coursLies": [
       "epaississants-gommes-rheologie",
@@ -4411,7 +4422,8 @@
       "color-protect-conditioner-acidic",
       "daily-conditioner-cationic-behentrimonium",
       "sulfur-spot-treatment-overnight",
-      "cleansing-balm-solid-candelilla"
+      "cleansing-balm-solid-candelilla",
+      "body-scrub-balm-sugar"
     ],
     "coursLies": [
       "emulsions-fondamentales-hipe-texture",
@@ -4576,7 +4588,8 @@
       "پایدار حرارتی — بدون قید فرایندی"
     ],
     "formulationsLies": [
-      "bha-exfoliating-toner-2"
+      "bha-exfoliating-toner-2",
+      "hydrating-toner-cha"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -4735,7 +4748,9 @@
       "فرایند : آب گرم ۶۰-۷۰ درجه و هم‌زدن طولانی",
       "مقاومت خوب به آب سخت و الکترولیت"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "vegan-body-wash-glucoside-cha"
+    ],
     "coursLies": [
       "nettoyants-cutanes-emulsions-demaquillantes",
       "shampoings-liquides-tensioactifs-mousse",
@@ -4757,9 +4772,9 @@
     ],
     "revision": {
       "publieLe": "2026-11-24",
-      "derniereRevision": "2026-11-24",
+      "derniereRevision": "2026-11-26",
       "statut": "revu",
-      "version": 1
+      "version": 2
     },
     "seo": {
       "title": "سدیم کوکویل‌ایزتیونات (SCI) — شویندهٔ ملایم سندت | شناسنامهٔ مواد زیبولوژی",
@@ -7152,7 +7167,8 @@
       "facial-oil-mct-squalane-tocopherol",
       "cleansing-oil-facial-mct-ipm",
       "cleansing-oil-emulsifying-mct",
-      "cleansing-balm-solid-candelilla"
+      "cleansing-balm-solid-candelilla",
+      "body-scrub-balm-sugar"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -11752,7 +11768,8 @@
     "formulationsLies": [
       "after-sun-gel-aloe-centella-ectoin",
       "sleeping-mask-gel-cream-aloe-ectoin",
-      "aha-weekly-peel-gel-glycolic-lactic"
+      "aha-weekly-peel-gel-glycolic-lactic",
+      "hydrating-toner-cha"
     ],
     "coursLies": [
       "peaux-reactives-dermatite-apaisement",
@@ -12592,7 +12609,9 @@
       "deep-cleansing-clay-mask-bentonite",
       "cooling-leg-lotion-menthol-gms",
       "gentle-facial-cleanser-gel-apg",
-      "charcoal-kaolin-detox-mask"
+      "charcoal-kaolin-detox-mask",
+      "vegan-body-wash-glucoside-cha",
+      "hydrating-toner-cha"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -13072,7 +13091,8 @@
       "CoA ذوب/رنگ"
     ],
     "formulationsLies": [
-      "cleansing-balm-solid-candelilla"
+      "cleansing-balm-solid-candelilla",
+      "body-scrub-balm-sugar"
     ],
     "coursLies": [
       "occlusion-cires-alternatives-vegetales",
@@ -14148,7 +14168,8 @@
       "facial-oil-mct-squalane-tocopherol",
       "cleansing-oil-facial-mct-ipm",
       "cleansing-oil-emulsifying-mct",
-      "cleansing-balm-solid-candelilla"
+      "cleansing-balm-solid-candelilla",
+      "body-scrub-balm-sugar"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -14310,7 +14331,9 @@
       "در سرم/تونر/مَسک هیدراته",
       "هم‌افزایی با اکلوسیو (شی/موم) برای قفل آب"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "hydrating-toner-cha"
+    ],
     "coursLies": [
       "humectants-hydratation-cutanee",
       "evaluation-performance-soins-peau-humaine"
@@ -14403,9 +14426,9 @@
     ],
     "revision": {
       "publieLe": "2026-11-24",
-      "derniereRevision": "2026-11-24",
+      "derniereRevision": "2026-11-26",
       "statut": "revu",
-      "version": 1
+      "version": 2
     },
     "seo": {
       "title": "سدیم-PCA — هومکتانت NMF پوست | کتابخانهٔ مواد زیبولوژی",
@@ -14960,7 +14983,9 @@
       "حس سبک برای سرم‌های چرب-پوست (به‌جای گلیسیرین چسبناک)"
     ],
     "formulationsLies": [
-      "charcoal-kaolin-detox-mask"
+      "charcoal-kaolin-detox-mask",
+      "vegan-body-wash-glucoside-cha",
+      "hydrating-toner-cha"
     ],
     "coursLies": [
       "humectants-hydratation-cutanee",
@@ -15611,7 +15636,8 @@
     "formulationsLies": [
       "cleansing-oil-facial-mct-ipm",
       "cleansing-oil-emulsifying-mct",
-      "cleansing-balm-solid-candelilla"
+      "cleansing-balm-solid-candelilla",
+      "body-scrub-balm-sugar"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -15776,7 +15802,8 @@
     "formulationsLies": [
       "cleansing-oil-facial-mct-ipm",
       "cleansing-oil-emulsifying-mct",
-      "cleansing-balm-solid-candelilla"
+      "cleansing-balm-solid-candelilla",
+      "body-scrub-balm-sugar"
     ],
     "coursLies": [
       "photoprotection-minerale-solaire-spf",
@@ -16265,7 +16292,8 @@
     "formulationsLies": [
       "cleansing-oil-facial-mct-ipm",
       "cleansing-oil-emulsifying-mct",
-      "cleansing-balm-solid-candelilla"
+      "cleansing-balm-solid-candelilla",
+      "body-scrub-balm-sugar"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -16432,7 +16460,8 @@
     "formulationsLies": [
       "cleansing-oil-facial-mct-ipm",
       "cleansing-oil-emulsifying-mct",
-      "cleansing-balm-solid-candelilla"
+      "cleansing-balm-solid-candelilla",
+      "body-scrub-balm-sugar"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -16596,7 +16625,10 @@
       "هم‌نشین با همهٔ امولسیفایرها و غلظت‌های معمول اکتیوها",
       "در فرمول بدون-آب کاربرد ندارد (نیاز به بستر آبی/گلیکولی)"
     ],
-    "formulationsLies": [],
+    "formulationsLies": [
+      "vegan-body-wash-glucoside-cha",
+      "hydrating-toner-cha"
+    ],
     "coursLies": [
       "pre-formulation-design-strategie",
       "evaluation-performance-soins-peau-humaine"
@@ -16661,7 +16693,7 @@
         "id": "zibology-faq",
         "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
         "paragraphes": [
-          "فرمول فعلی کتابخانه: ندارد — عمداً. فرمول آبیِ چالش-محور با CHA هنوز در صف نوشتن است (برنامه: شویندهٔ وگان و تونر مرطوب‌کننده)؛ چون اولین فرمولش باید با پروتکل چالش کامل مستند شود.",
+          "فرمول‌های فعلی کتابخانه: vegan-body-wash-glucoside-cha (۰٫۳٪ — شویندهٔ بدنِ بدون پیوست V) و hydrating-toner-cha (۰٫۳٪ — تونر مرطوب‌کننده) ; هر دو با پروتکل چالش ISO 11930 ثبت‌شده در کنترل‌ها. برنامهٔ بعدی: کرم O/W طبیعی با همین سامانه.",
           "پرسش: «با فنوکسی‌اتانول ترکیب می‌شود؟» — بله و رایج است (کاهش دوز هر دو)؛ ولی برچسب «بدون پیوست V» دیگر صادقانه نیست — یکی از دو ادعا را انتخاب کنید.",
           "پرسش: «به‌جای EDTA؟» — در pH قلیایی بله و بهتر؛ در pH ۵-۶ EDTA ارزان‌تر و قوی‌تر است. انتخاب به pH نهایی فرمول بسته است."
         ]
@@ -16693,7 +16725,7 @@
       "publieLe": "2026-11-26",
       "derniereRevision": "2026-11-26",
       "statut": "revu",
-      "version": 1
+      "version": 2
     },
     "seo": {
       "title": "کاپریل-هیدروکسامیک‌اسید (CHA) — کی‌لیت pH-گسترده و سامانهٔ بدون پیوست V | کتابخانهٔ فرمولاسیون زیبولوژی",
@@ -16762,7 +16794,8 @@
     "formulationsLies": [
       "cleansing-oil-facial-mct-ipm",
       "cleansing-oil-emulsifying-mct",
-      "cleansing-balm-solid-candelilla"
+      "cleansing-balm-solid-candelilla",
+      "body-scrub-balm-sugar"
     ],
     "coursLies": [
       "emollients-esters-huiles-etalement",
@@ -16929,7 +16962,8 @@
     ],
     "formulationsLies": [
       "cleansing-oil-emulsifying-mct",
-      "cleansing-balm-solid-candelilla"
+      "cleansing-balm-solid-candelilla",
+      "body-scrub-balm-sugar"
     ],
     "coursLies": [
       "nettoyants-cutanes-emulsions-demaquillantes",
@@ -16995,7 +17029,7 @@
         "id": "zibology-faq",
         "titre": "کاربرد در فرمول‌های زیبولوژی و پرسش‌های متداول",
         "paragraphes": [
-          "فرمول‌های فعلی کتابخانه: cleansing-oil-emulsifying-mct (۱۰٪) و cleansing-balm-solid-candelilla (۱۲٪ — داخل شبکهٔ وکس). برنامهٔ بعدی: اسکراب روغنی و فرمت استیک.",
+          "فرمول‌های فعلی کتابخانه: cleansing-oil-emulsifying-mct (۱۰٪)، cleansing-balm-solid-candelilla (۱۲٪) و body-scrub-balm-sugar (۸٪ — موتور شیریِ اسکراب). برنامهٔ بعدی: فرمت استیک پاک‌کن.",
           "پرسش: «تفاوت با پلی‌گلیسریل-۴-کاپریت؟» — خواهرِ قطبی‌تر: HLB ~۱۳-۱۵، سولوبلایزر آب‌پراکنده برای بارِ روغنیِ کم؛ اولئات در فاز روغن می‌نشیند و برای بارِ روغنیِ زیاد است. نقش‌ها مکمل‌اند نه جایگزین.",
           "پرسش: «چرا توکوفرول در فرمولِ کنارش هست؟» — هم پایدارساز روغن‌هاست (پیوند دوگانهٔ دم اُلیئیک) و هم در خود فله ذاتی است؛ دو نقش در یک قلم.",
           "پرسش: «به‌جای پلی‌سوربات؟» — بله؛ پلی‌گلیسریل‌ها همان کارکرد شیری‌سازیِ روغن را بدون اتیلن-اکساید/PEG می‌دهند، با هزینهٔ کمی بالاتر و منشأ گیاهی."
@@ -17028,7 +17062,7 @@
       "publieLe": "2026-11-26",
       "derniereRevision": "2026-11-26",
       "statut": "revu",
-      "version": 2
+      "version": 3
     },
     "seo": {
       "title": "پلی‌گلیسریل-۴-اولئات (Polyglyceryl-4 Oleate) — امولسیفایر خود-امولسیون‌شوندهٔ روغن پاک‌کن | کتابخانهٔ فرمولاسیون زیبولوژی",
