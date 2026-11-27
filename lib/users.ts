@@ -3,8 +3,12 @@
 // مهاجرت 2026-11 : data/users.json → جدول comptes. ساختار شیء «Compte»
 // دست‌نخورده مانده (در ستون jsonb «doc») تا هیچ بخش دیگری از سیستم تغییر
 // نکند؛ ستون‌های email/telephone برای جستجوهای ایندکس‌دار بالاتر آمده‌اند.
+import crypto from "node:crypto";
 import { query, avecTransaction } from "./db";
 import { hacherMotDePasse, verifierMotDePasse } from "./auth";
+
+/** شناسهٔ حساب : تصادفیِ رمزنگارانه (قابل حدس نیست — برخلاف Date.now). */
+const nouvelIdCompte = () => "usr_" + crypto.randomBytes(9).toString("hex");
 
 export type Compte = {
   id: string;
@@ -55,7 +59,7 @@ export async function trouverCompte(email: string): Promise<Compte | null> {
 export async function creerCompte(name: string, email: string, motDePasse: string): Promise<Compte> {
   const cible = email.trim().toLowerCase();
   const compte: Compte = {
-    id: "usr_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
+    id: nouvelIdCompte(),
     name: name.trim().slice(0, 120) || cible.split("@")[0],
     email: cible,
     password: hacherMotDePasse(motDePasse),
@@ -145,7 +149,7 @@ export async function connecterOuCreerParTelephone(
     }
 
     const nouveauCompte: Compte = {
-      id: "usr_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
+      id: nouvelIdCompte(),
       name: nomPropre,
       email,
       password: "", // بدون رمز — ورود فقط با کد پیامکی

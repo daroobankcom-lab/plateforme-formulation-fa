@@ -22,7 +22,7 @@ export const SUJETS_CONTACT = [
   "موضوع دیگر",
 ] as const;
 
-/** Message de contact tel qu'il est stocké dans `data/messages.json`. */
+/** Message de contact tel qu'il est stocké dans PostgreSQL (table messages). */
 export type MessageContact = {
   id: string;
   name: string;

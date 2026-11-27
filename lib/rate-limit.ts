@@ -52,6 +52,11 @@ const REGLES: Record<string, Regle> = {
   "otp-verify": { fenetreMs: 10 * 60_000, max: 20, blocageMs: 10 * 60_000 },
   // Téléchargements de ressources protégées : 30 / 10 min par numéro vérifié.
   "free-download": { fenetreMs: 10 * 60_000, max: 30, blocageMs: 10 * 60_000 },
+  // PDF de l'encyclopédie (/api/knowledge/download) : même garde que les
+  // ressources gratuites — 30 / 10 min par numéro vérifié. Sans règle
+  // dédiée, la clé tombait sur le repli générique (30/min, sans blocage),
+  // c'est-à-dire 10x plus permissif que la règle documentée.
+  "kgb-download": { fenetreMs: 10 * 60_000, max: 30, blocageMs: 10 * 60_000 },
 };
 
 /** Nettoyage périodique pour éviter que la Map ne grossisse sans fin. */

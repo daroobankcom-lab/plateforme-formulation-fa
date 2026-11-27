@@ -17,7 +17,7 @@
 // کدِ مقصدِ «دانلود» هرگز برای «ورود» پذیرفته نمی‌شود (و برعکس).
 
 import crypto from "node:crypto";
-import { query, avecTransaction } from "./db";
+import { query, avecTransaction, type PoolClient } from "./db";
 import { envoyerOtpSms, ajouterContactRepertoire, modeSms, groupesConfigures } from "./sms";
 
 /* --------------------------------- ثابت‌ها --------------------------------- */
@@ -104,25 +104,28 @@ function genererCode(): string {
 
 /* ---------------------- سقف ارسال : ۲ کد در هر ۳ دقیقه ---------------------- */
 
-/**لایهٔ ناز خواندن/نوشتن تاریخچهٔ ارسال‌ها (فقط ارسال‌های موفق شمرده می‌شوند). */
-async function lireEnvois(telephone: string): Promise<number[]> {
-  const lignes = await query<{ instants: string[] | number[] }>(
+/**لایهٔ ناز خواندن تاریخچهٔ ارسال‌ها (فقط ارسال‌های موفق شمرده می‌شوند). */
+async function lireEnvois(client: PoolClient, telephone: string): Promise<number[]> {
+  const r = await client.query<{ instants: (string | number)[] }>(
     "SELECT instants FROM otp_envois WHERE telephone = $1",
     [telephone],
   );
-  if (!lignes.length) return [];
-  return (lignes[0].instants || []).map(Number).filter((t) => Number.isFinite(t));
+  if (!r.rows.length) return [];
+  const bruts: (string | number)[] = r.rows[0].instants || [];
+  return bruts.map((x) => Number(x)).filter((t) => Number.isFinite(t));
 }
 
-function enregistrerEnvoi(telephone: string, instant: number): Promise<void> {
+function enregistrerEnvoi(client: PoolClient, telephone: string, instant: number): Promise<void> {
   // نوشتن، ورودی‌های قدیمی‌تر از پنجره را هم می‌زُد تا جدول کوچک بماند.
   const limite = instant - FENETRE_LIMITE_ENVOIS_S * 1000;
-  return query(
-    "INSERT INTO otp_envois (telephone, instants) VALUES ($1, ARRAY[$2::bigint]) " +
-      "ON CONFLICT (telephone) DO UPDATE SET instants = " +
-      "(SELECT COALESCE(array_agg(t), ARRAY[]::bigint[]) FROM unnest(otp_envois.instants || EXCLUDED.instants) AS t WHERE t > $3)",
-    [telephone, instant, limite],
-  ).then(() => undefined);
+  return client
+    .query(
+      "INSERT INTO otp_envois (telephone, instants) VALUES ($1, ARRAY[$2::bigint]) " +
+        "ON CONFLICT (telephone) DO UPDATE SET instants = " +
+        "(SELECT COALESCE(array_agg(t), ARRAY[]::bigint[]) FROM unnest(otp_envois.instants || EXCLUDED.instants) AS t WHERE t > $3)",
+      [telephone, instant, limite],
+    )
+    .then(() => undefined);
 }
 
 /**باقی‌ماندهٔ انتظار را به فارسی توصیف می‌کند («۴۵ ثانیه»، «حدود ۲ دقیقه»). */
@@ -142,53 +145,24 @@ export type ResultatDemande =
 /**
  * درخواست ارسال کد تأیید برای یک شماره.
  *
- * جریان: نرمال‌سازی → بررسی سقف (۲ ارسال موفق در ۳ دقیقه) → بررسی فاصلهٔ
- * ۹۰ ثانیه‌ای → تولید کد ۵ رقمی → ارسال پیامک با متن ثابت برند
- * («زیبولوژی / کد ورود : …») → ذخیرهٔ اثر انگشت با انقضای ۱۰ دقیقه.
- * اگر ارسال پیامک شکست بخورد، کدِ قبلی معتبر باقی می‌ماند و ارسال ناموفق
- * در سقف سه‌دقیقه‌ای شمرده نمی‌شود.
+ * جریان: نرمال‌سازی → محافظ حالت production → [در یک تراکنش با قفل مشورتیِ
+ * همان شماره: بررسی سقف ۲/۳ دقیقه + فاصلهٔ ۹۰ ثانیه‌ای → تولید کد → ارسال
+ * پیامک → ذخیرهٔ اثر انگشت + ثبت ارسال] → پاسخ.
+ *
+ * قفل مشورتی per-phone (pg_advisory_xact_lock) نقصِ TOCTOU را می‌بندد :
+ * بدون آن، دو درخواست هم‌زمان هر دو از سقف‌ها می‌گذشتند و دو پیامک
+ * می‌رفت. ارسال پیامک داخل تراکنش مانده چون زمانش کوتاه و کران‌دار است
+ * (AbortController با TIMEOUT_MS) — و فقط تراکنشِ «همان شماره» سریال
+ * می‌شود، نه بقیهٔ سیستم.
+ * اگر ارسال پیامک شکست بخورد، کل تراکنش برمی‌گردد — کدِ قبلی معتبر
+ * می‌مانَد و ارسال ناموفق در سقف سه‌دقیقه‌ای شمرده نمی‌شود (رفتار قبل
+ * حفظ شده، حالا به‌صورت اتمیک).
  */
 export async function demanderCode(telephoneBrut: string, but: OtpBut): Promise<ResultatDemande> {
   const telephone = normaliserTelephone(telephoneBrut);
   if (!telephone) return { ok: false, statut: 400, erreur: "شمارهٔ موبایل معتبر نیست. نمونه: 09123456789" };
 
   const maintenant = Date.now();
-
-  // ۱) سقف ارسال: حداکثر ۲ کد در هر پنجرهٔ ۳ دقیقه‌ای برای این شماره
-  //    (فقط ارسال‌های موفق — در همهٔ مقصدها: ورود و دانلود).
-  const fenetre = (await lireEnvois(telephone)).filter(
-    (t) => typeof t === "number" && t > maintenant - FENETRE_LIMITE_ENVOIS_S * 1000,
-  );
-  if (fenetre.length >= MAX_ENVOIS_FENETRE) {
-    const attenteS = Math.max(
-      1,
-      Math.ceil((fenetre[0] + FENETRE_LIMITE_ENVOIS_S * 1000 - maintenant) / 1000),
-    );
-    return {
-      ok: false,
-      statut: 429,
-      erreur:
-        `شما از حد مجاز درخواست کد گذشته‌اید: در سه دقیقهٔ گذشته دو کد برای این شماره ارسال شده است. ` +
-        `لطفاً ${decrireAttente(attenteS)} صبر کنید و بعد کد جدید درخواست دهید.`,
-      attenteS,
-    };
-  }
-
-  // ۲) فاصلهٔ حداقلی ۹۰ ثانیه‌ای بین دو ارسال برای یک شماره.
-  const cle = `${but}:${telephone}`;
-  const lignesCode = await query<{ doc: CodeEnCours }>(
-    "SELECT doc FROM otp_codes WHERE cle = $1",
-    [cle],
-  );
-  const existant = lignesCode.length ? lignesCode[0].doc : null;
-  if (existant && maintenant - existant.envoyeLe < DELAI_RENVOI_S * 1000) {
-    return {
-      ok: false,
-      statut: 429,
-      erreur: "کد تأیید همین حالا برای این شماره ارسال شده است؛ کمی صبر کنید.",
-      attenteS: Math.ceil((existant.envoyeLe + DELAI_RENVOI_S * 1000 - maintenant) / 1000),
-    };
-  }
 
   // محافظ حالت production : بدون پیکربندی، «موفق‌نماییِ» ارسال ممنوع است
   // (مانند حالت نمایشی پرداخت — بهتر است خطا ببینیم تا ورود ناامن).
@@ -205,52 +179,93 @@ export async function demanderCode(telephoneBrut: string, but: OtpBut): Promise<
       statut: 503,
       code: "SMS_NON_CONFIGURE",
       erreur:
-        "ارسال کد پیامکی در حال حاضر فعال نیست؛ این مشکل به ورودی شما مربوط نیست. " +
+        "ارسال کد پیامکی در حال حاضر فعال نیست؛ این مشکل به ورودی شما مربیت نیست. " +
         "لطفاً بعداً دوباره تلاش کنید یا با پشتیبانی تماس بگیرید.",
     };
   }
 
+  const cle = `${but}:${telephone}`;
   const code = genererCode();
-  const envoi = await envoyerOtpSms(telephone, code, but === "login" ? "کد ورود" : "کد تأیید");
-  if (!envoi.ok) {
-    return { ok: false, statut: 502, erreur: envoi.erreur || "ارسال پیامک ممکن نشد؛ دوباره تلاش کنید." };
-  }
 
-  const expireLe = maintenant + DUREE_VALIDITE_S * 1000;
-  const codeEnCours: CodeEnCours = {
-    telephone,
-    but,
-    empreinte: empreinteCode(but, telephone, code),
-    expireLe,
-    envoyeLe: maintenant,
-    tentatives: 0,
-  };
-  // کدهای منقضی در همان نوشتن پاک می‌شوند تا جدول کوچک بماند.
-  await query(
-    "DELETE FROM otp_codes WHERE expire_le <= $1",
-    [maintenant],
-  );
-  await query(
-    "INSERT INTO otp_codes (cle, expire_le, envoye_le, tentatives, doc) VALUES ($1, $2, $3, 0, $4) " +
-      "ON CONFLICT (cle) DO UPDATE SET expire_le = $2, envoye_le = $3, tentatives = 0, doc = $4",
-    [cle, expireLe, maintenant, codeEnCours],
-  );
+  return avecTransaction(async (client) => {
+    // سریال‌سازی درخواست‌های هم‌زمان برای «همین شماره» — بذر ثابت و مستقل
+    // از قفلِ DDL (941842011 در lib/db.ts).
+    await client.query("SELECT pg_advisory_xact_lock(hashtextextended($1, 4242))", [telephone]);
 
-  // ارسال موفق در سقف سه‌دقیقه‌ای ثبت می‌شود.
-  await enregistrerEnvoi(telephone, maintenant);
+    // ۱) سقف ارسال: حداکثر ۲ کد در هر پنجرهٔ ۳ دقیقه‌ای برای این شماره
+    //    (فقط ارسال‌های موفق — در همهٔ مقصدها: ورود و دانلود).
+    const fenetre = (await lireEnvois(client, telephone)).filter(
+      (t) => typeof t === "number" && t > maintenant - FENETRE_LIMITE_ENVOIS_S * 1000,
+    );
+    if (fenetre.length >= MAX_ENVOIS_FENETRE) {
+      const attenteS = Math.max(
+        1,
+        Math.ceil((fenetre[0] + FENETRE_LIMITE_ENVOIS_S * 1000 - maintenant) / 1000),
+      );
+      return {
+        ok: false as const,
+        statut: 429,
+        erreur:
+          `شما از حد مجاز درخواست کد گذشته‌اید: در سه دقیقهٔ گذشته دو کد برای این شماره ارسال شده است. ` +
+          `لطفاً ${decrireAttente(attenteS)} صبر کنید و بعد کد جدید درخواست دهید.`,
+        attenteS,
+      };
+    }
 
-  // زمان واقعی تا مجاز شدن درخواست بعدی: بزرگ‌ترینِ فاصلهٔ ۹۰ ثانیه‌ای و
-  // لحظهٔ آزاد شدن پنجرهٔ سقف (اگر همین ارسال، دومین کدِ پنجره بود).
-  const apres = [...fenetre, maintenant];
-  const attenteCap =
-    apres.length >= MAX_ENVOIS_FENETRE
-      ? Math.ceil((apres[0] + FENETRE_LIMITE_ENVOIS_S * 1000 - maintenant) / 1000)
-      : 0;
-  return {
-    ok: true,
-    expireEnS: DUREE_VALIDITE_S,
-    renvoiApresS: Math.max(DELAI_RENVOI_S, attenteCap, 1),
-  };
+    // ۲) فاصلهٔ حداقلی ۹۰ ثانیه‌ای بین دو ارسال برای یک شماره.
+    const lignesCode = await client.query<{ doc: CodeEnCours }>(
+      "SELECT doc FROM otp_codes WHERE cle = $1",
+      [cle],
+    );
+    const existant = lignesCode.rows.length ? lignesCode.rows[0].doc : null;
+    if (existant && maintenant - existant.envoyeLe < DELAI_RENVOI_S * 1000) {
+      return {
+        ok: false as const,
+        statut: 429,
+        erreur: "کد تأیید همین حالا برای این شماره ارسال شده است؛ کمی صبر کنید.",
+        attenteS: Math.ceil((existant.envoyeLe + DELAI_RENVOI_S * 1000 - maintenant) / 1000),
+      };
+    }
+
+    const envoi = await envoyerOtpSms(telephone, code, but === "login" ? "کد ورود" : "کد تأیید");
+    if (!envoi.ok) {
+      // برمی‌گردیم → ROLLBACK خودکار : ارسال ناموفق در هیچ سقفی شمرده نمی‌شود.
+      return { ok: false as const, statut: 502, erreur: envoi.erreur || "ارسال پیامک ممکن نشد؛ دوباره تلاش کنید." };
+    }
+
+    const expireLe = maintenant + DUREE_VALIDITE_S * 1000;
+    const codeEnCours: CodeEnCours = {
+      telephone,
+      but,
+      empreinte: empreinteCode(but, telephone, code),
+      expireLe,
+      envoyeLe: maintenant,
+      tentatives: 0,
+    };
+    // کدهای منقضی در همان نوشتن پاک می‌شوند تا جدول کوچک بماند.
+    await client.query("DELETE FROM otp_codes WHERE expire_le <= $1", [maintenant]);
+    await client.query(
+      "INSERT INTO otp_codes (cle, expire_le, envoye_le, tentatives, doc) VALUES ($1, $2, $3, 0, $4) " +
+        "ON CONFLICT (cle) DO UPDATE SET expire_le = $2, envoye_le = $3, tentatives = 0, doc = $4",
+      [cle, expireLe, maintenant, codeEnCours],
+    );
+
+    // ارسال موفق در سقف سه‌دقیقه‌ای ثبت می‌شود.
+    await enregistrerEnvoi(client, telephone, maintenant);
+
+    // زمان واقعی تا مجاز شدن درخواست بعدی: بزرگ‌ترینِ فاصلهٔ ۹۰ ثانیه‌ای و
+    // لحظهٔ آزاد شدن پنجرهٔ سقف (اگر همین ارسال، دومین کدِ پنجره بود).
+    const apres = [...fenetre, maintenant];
+    const attenteCap =
+      apres.length >= MAX_ENVOIS_FENETRE
+        ? Math.ceil((apres[0] + FENETRE_LIMITE_ENVOIS_S * 1000 - maintenant) / 1000)
+        : 0;
+    return {
+      ok: true as const,
+      expireEnS: DUREE_VALIDITE_S,
+      renvoiApresS: Math.max(DELAI_RENVOI_S, attenteCap, 1),
+    };
+  });
 }
 
 /* --------------------------------- تأیید کد --------------------------------- */

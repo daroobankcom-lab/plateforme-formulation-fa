@@ -20,7 +20,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { query } from "./db";
+import { query, avecTransaction } from "./db";
 
 /* --------------------------------- انواع --------------------------------- */
 
@@ -247,94 +247,136 @@ export function rechercherIngredients(q: string, categorie?: string): Ingredient
 
 type LigneKgb = Record<string, unknown>;
 
-/** idempotent — اجرای مجدد هیچ داده‌ای را تکراری/حذف نمی‌کند. */
+/**
+ * خواندن سخت‌گیر برای همگام‌سازی : برخلاف خوانندهٔ صفحه‌ها (که در خطا به
+ * مقدار پیش‌فرض برمی‌گردد)، خطای خواندن/تجزیه این‌جا همگام‌سازی را متوقف
+ * می‌کند — تا فایلِ خراب هرگز باعث پاک‌شدن ردیف‌های سالم نشود.
+ */
+function lireJsonKgbStrict<T>(nom: string): T {
+  const brut = fs.readFileSync(path.join(RACINE, nom), "utf8").replace(/^\uFEFF/, "").trim();
+  if (!brut) throw new Error(`${nom} خالی است — همگام‌سازی لغو شد.`);
+  return JSON.parse(brut) as T;
+}
+
+/**
+ * idempotent — اجرای مجدد هیچ داده‌ای را تکراری نمی‌کند و ردیف‌های حذف‌شدهٔ
+ * منبع را پاک می‌کند تا دیتابیس همیشه آینۀ دقیق منبع باشد.
+ *
+ * قرارداد (مطابق scripts/charger-encyclopedie.mjs) :
+ *  • کل همگام‌سازی در «یک» تراکنش — شکست در هر نقطه، همه‌چیز را برمی‌گرداند
+ *    (نیمه‌همگام‌شده وجود ندارد) ;
+ *  • خواندن فایل‌ها سخت‌گیر است : فایل خراب/خالی = توقف، نه پاک‌سازی ; 
+ *  • پاکسازی فقط kgb_* محتوایی را می‌گیرد — آمار دانلود
+ *    (kgb_telechargements) تاریخی است و دست‌نخورده می‌ماند.
+ */
 export async function chargerEncyclopedieEnPg(): Promise<{
   categories: number;
   formulations: number;
   ingredients: number;
   liens: number;
   references: number;
+  purges: { formulations: number; ingredients: number; categories: number; references: number; liens: number };
 }> {
-  const cats = lireCategoriesFormulations();
-  const formulations = lireFormulations();
-  const ingredients = lireIngredients();
-  const slugsFormulations = new Set(formulations.map((f) => f.slug));
-  const slugsIngredients = new Set(ingredients.map((i) => i.slug));
+  const cats = lireJsonKgbStrict<CategorieFormulationKgb[]>("categories-formulations.json");
+  const formulations = lireJsonKgbStrict<FormulationKgb[]>("formulations.json");
+  const ingredients = lireJsonKgbStrict<IngredientKgb[]>("ingredients.json");
 
-  let categories = 0;
-  for (const c of cats) {
-    await query(
-      "INSERT INTO kgb_categories (slug, parent, titre, doc) VALUES ($1, NULL, $2, $3) " +
-        "ON CONFLICT (slug) DO UPDATE SET titre = $2, doc = $3",
-      [c.slug, c.titre, c as unknown as LigneKgb],
-    );
-    categories++;
-    for (const sc of c.sousCategories ?? []) {
-      await query(
-        "INSERT INTO kgb_categories (slug, parent, titre, doc) VALUES ($1, $2, $3, $4) " +
-          "ON CONFLICT (slug) DO UPDATE SET titre = $3, doc = $4",
-        [`${c.slug}/${sc.slug}`, c.slug, sc.titre, sc as unknown as LigneKgb],
+  const slugsFormulations = formulations.map((f) => f.slug);
+  const slugsIngredients = ingredients.map((i) => i.slug);
+  const slugsCategories = cats.flatMap((c) => [c.slug, ...(c.sousCategories ?? []).map((sc) => `${c.slug}/${sc.slug}`)]);
+  const idsReferences = [
+    ...formulations.flatMap((f) => (f.references ?? []).map((_, idx) => `f:${f.slug}:${idx}`)),
+    ...ingredients.flatMap((i) => (i.references ?? []).map((_, idx) => `i:${i.slug}:${idx}`)),
+  ];
+  const ensembleFormulations = new Set(slugsFormulations);
+  const ensembleIngredients = new Set(slugsIngredients);
+
+  return avecTransaction(async (client) => {
+    let categories = 0;
+    for (const c of cats) {
+      await client.query(
+        "INSERT INTO kgb_categories (slug, parent, titre, doc) VALUES ($1, NULL, $2, $3) " +
+          "ON CONFLICT (slug) DO UPDATE SET titre = $2, doc = $3",
+        [c.slug, c.titre, c as unknown as LigneKgb],
       );
       categories++;
-    }
-  }
-
-  let liens = 0;
-  let refs = 0;
-  for (const f of formulations) {
-    const modifie = Date.parse(f.revision?.derniereRevision ?? "") || Date.now();
-    await query(
-      "INSERT INTO kgb_formulations (slug, categorie, publie, modifie_le, doc) VALUES ($1, $2, $3, $4, $5) " +
-        "ON CONFLICT (slug) DO UPDATE SET categorie = $2, publie = $3, modifie_le = $4, doc = $5",
-      [f.slug, f.categorie, Boolean(f.publie), Number.isFinite(modifie) ? modifie : Date.now(), f as unknown as LigneKgb],
-    );
-    for (const phase of f.phases ?? []) {
-      for (const ing of phase.ingredients ?? []) {
-        if (!ing.slug || !slugsIngredients.has(ing.slug)) continue;
-        await query(
-          "INSERT INTO kgb_formulation_ingredients (formulation, ingredient, pourcentage, phase, role) VALUES ($1, $2, $3, $4, $5) " +
-            "ON CONFLICT (formulation, ingredient) DO UPDATE SET pourcentage = $3, phase = $4, role = $5",
-          [f.slug, ing.slug, String(ing.pourcentage ?? ""), String(phase.nom ?? ""), String(ing.role ?? "")],
+      for (const sc of c.sousCategories ?? []) {
+        await client.query(
+          "INSERT INTO kgb_categories (slug, parent, titre, doc) VALUES ($1, $2, $3, $4) " +
+            "ON CONFLICT (slug) DO UPDATE SET titre = $3, doc = $4",
+          [`${c.slug}/${sc.slug}`, c.slug, sc.titre, sc as unknown as LigneKgb],
         );
-        liens++;
+        categories++;
       }
     }
-    for (const [idx, r] of (f.references ?? []).entries()) {
-      await query(
-        "INSERT INTO kgb_references (id, entite, source, titre, url, annee, ordre) VALUES ($1, $2, $3, $4, $5, $6, $7) " +
-          "ON CONFLICT (id) DO UPDATE SET source = $3, titre = $4, url = $5, annee = $6, ordre = $7",
-        [`f:${f.slug}:${idx}`, `formulation:${f.slug}`, r.source, r.titre, r.url ?? null, r.annee ?? null, idx],
-      );
-      refs++;
-    }
-  }
 
-  for (const ing of ingredients) {
-    const modifie = Date.parse(ing.revision?.derniereRevision ?? "") || Date.now();
-    await query(
-      "INSERT INTO kgb_ingredients (slug, inci, cas, publie, modifie_le, doc) VALUES ($1, $2, $3, $4, $5, $6) " +
-        "ON CONFLICT (slug) DO UPDATE SET inci = $2, cas = $3, publie = $4, modifie_le = $5, doc = $6",
-      [ing.slug, ing.inci ?? null, ing.cas ?? null, Boolean(ing.publie), Number.isFinite(modifie) ? modifie : Date.now(), ing as unknown as LigneKgb],
+    let liens = 0;
+    let refs = 0;
+    for (const f of formulations) {
+      const modifie = Date.parse(f.revision?.derniereRevision ?? "") || Date.now();
+      await client.query(
+        "INSERT INTO kgb_formulations (slug, categorie, publie, modifie_le, doc) VALUES ($1, $2, $3, $4, $5) " +
+          "ON CONFLICT (slug) DO UPDATE SET categorie = $2, publie = $3, modifie_le = $4, doc = $5",
+        [f.slug, f.categorie, Boolean(f.publie), Number.isFinite(modifie) ? modifie : Date.now(), f as unknown as LigneKgb],
+      );
+      for (const phase of f.phases ?? []) {
+        for (const ing of phase.ingredients ?? []) {
+          if (!ing.slug || !ensembleIngredients.has(ing.slug)) continue;
+          await client.query(
+            "INSERT INTO kgb_formulation_ingredients (formulation, ingredient, pourcentage, phase, role) VALUES ($1, $2, $3, $4, $5) " +
+              "ON CONFLICT (formulation, ingredient) DO UPDATE SET pourcentage = $3, phase = $4, role = $5",
+            [f.slug, ing.slug, String(ing.pourcentage ?? ""), String(phase.nom ?? ""), String(ing.role ?? "")],
+          );
+          liens++;
+        }
+      }
+      for (const [idx, r] of (f.references ?? []).entries()) {
+        await client.query(
+          "INSERT INTO kgb_references (id, entite, source, titre, url, annee, ordre) VALUES ($1, $2, $3, $4, $5, $6, $7) " +
+            "ON CONFLICT (id) DO UPDATE SET source = $3, titre = $4, url = $5, annee = $6, ordre = $7",
+          [`f:${f.slug}:${idx}`, `formulation:${f.slug}`, r.source, r.titre, r.url ?? null, r.annee ?? null, idx],
+        );
+        refs++;
+      }
+    }
+
+    for (const ing of ingredients) {
+      const modifie = Date.parse(ing.revision?.derniereRevision ?? "") || Date.now();
+      await client.query(
+        "INSERT INTO kgb_ingredients (slug, inci, cas, publie, modifie_le, doc) VALUES ($1, $2, $3, $4, $5, $6) " +
+          "ON CONFLICT (slug) DO UPDATE SET inci = $2, cas = $3, publie = $4, modifie_le = $5, doc = $6",
+        [ing.slug, ing.inci ?? null, ing.cas ?? null, Boolean(ing.publie), Number.isFinite(modifie) ? modifie : Date.now(), ing as unknown as LigneKgb],
+      );
+      for (const [idx, r] of (ing.references ?? []).entries()) {
+        await client.query(
+          "INSERT INTO kgb_references (id, entite, source, titre, url, annee, ordre) VALUES ($1, $2, $3, $4, $5, $6, $7) " +
+            "ON CONFLICT (id) DO UPDATE SET source = $3, titre = $4, url = $5, annee = $6, ordre = $7",
+          [`i:${ing.slug}:${idx}`, `ingredient:${ing.slug}`, r.source, r.titre, r.url ?? null, r.annee ?? null, idx],
+        );
+        refs++;
+      }
+    }
+
+    /* پاکسازی ردیف‌های منبعِ حذف‌شده — قرارداد «آینۀ دقیق منبع» :
+       هر ردیف kgb_* که در JSON نیست حذف می‌شود (فرمول، ماده، دسته، مرجع و
+       پیوندِ هر دو طرف). kgb_telechargements تاریخی است و دست نمی‌خورد. */
+    const purges = { formulations: 0, ingredients: 0, categories: 0, references: 0, liens: 0 };
+    const dL = await client.query(
+      "DELETE FROM kgb_formulation_ingredients WHERE NOT (formulation = ANY($1)) OR NOT (ingredient = ANY($2))",
+      [slugsFormulations, slugsIngredients],
     );
-    for (const [idx, r] of (ing.references ?? []).entries()) {
-      await query(
-        "INSERT INTO kgb_references (id, entite, source, titre, url, annee, ordre) VALUES ($1, $2, $3, $4, $5, $6, $7) " +
-          "ON CONFLICT (id) DO UPDATE SET source = $3, titre = $4, url = $5, annee = $6, ordre = $7",
-        [`i:${ing.slug}:${idx}`, `ingredient:${ing.slug}`, r.source, r.titre, r.url ?? null, r.annee ?? null, idx],
-      );
-      refs++;
-    }
-  }
+    purges.liens = dL.rowCount ?? 0;
+    const dF = await client.query("DELETE FROM kgb_formulations WHERE NOT (slug = ANY($1))", [slugsFormulations]);
+    purges.formulations = dF.rowCount ?? 0;
+    const dI = await client.query("DELETE FROM kgb_ingredients WHERE NOT (slug = ANY($1))", [slugsIngredients]);
+    purges.ingredients = dI.rowCount ?? 0;
+    const dC = await client.query("DELETE FROM kgb_categories WHERE NOT (slug = ANY($1))", [slugsCategories]);
+    purges.categories = dC.rowCount ?? 0;
+    const dR = await client.query("DELETE FROM kgb_references WHERE NOT (id = ANY($1))", [idsReferences]);
+    purges.references = dR.rowCount ?? 0;
 
-  /* فقط پیوندهای معتبر باقی می‌مانند (اصلاح محتوا = اصلاح پیوند). */
-  const tousLiens = await query<{ formulation: string }>("SELECT DISTINCT formulation FROM kgb_formulation_ingredients");
-  for (const { formulation } of tousLiens) {
-    if (!slugsFormulations.has(formulation)) {
-      await query("DELETE FROM kgb_formulation_ingredients WHERE formulation = $1", [formulation]);
-    }
-  }
-
-  return { categories, formulations: formulations.length, ingredients: ingredients.length, liens, references: refs };
+    return { categories, formulations: formulations.length, ingredients: ingredients.length, liens, references: refs, purges };
+  });
 }
 
 /* ------------------------------ آمار دانلودها ------------------------------ */

@@ -5,6 +5,7 @@
 // پرداخت‌شده به‌ازای (ایمیل، نوع، اسلاگ)» حالا با ایندکس یکتای جزئی
 // (partial unique index) تضمین می‌شود — دو کلیک یا دو درخواست هم‌زمان
 // فقط یک ردیف می‌سازند.
+import crypto from "node:crypto";
 import { query, avecTransaction } from "./db";
 import { lireCoursParSlug, lireLivre, type Cours, type Livre } from "./catalog";
 import { trouverFormation } from "./formations-en-ligne";
@@ -90,7 +91,8 @@ export async function enregistrerAchat(
     if (existant.rows.length) return existant.rows[0].doc as Achat;
 
     const achat: Achat = {
-      id: "ach_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
+      // شناسهٔ تصادفیِ رمزنگارانه : Date.now+Math.random قابل پیش‌بینی است.
+      id: "ach_" + crypto.randomBytes(9).toString("hex"),
       // Les achats utilisent le préfixe ACH- : ils ne peuvent pas être
       // confondus avec les références de commande ORD-.
       ref: "ACH-" + new Date().getFullYear() + "-" + Date.now().toString(36).toUpperCase(),
