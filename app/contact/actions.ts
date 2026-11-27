@@ -13,9 +13,10 @@ import {
  * Réception des messages du formulaire de contact.
  *
  * Chaîne complète : formulaire (client) → Server Action (ici) → écriture
- * atomique dans `data/messages.json` → consultation dans `/admin/messages`.
- * Aucune dépendance externe (pas de SMTP, pas de service tiers) : le message
- * est conservé sur le serveur et reste lisible depuis l'administration.
+ * atomique dans PostgreSQL (table messages) → consultation dans
+ * /admin/messages. Aucune dépendance externe (pas de SMTP, pas de service
+ * tiers) : le message est conservé sur le serveur et reste lisible depuis
+ * l'administration.
  */
 
 /* Bornes strictes : sans elles, un formulaire automatisé pouvait écrire des

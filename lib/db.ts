@@ -20,6 +20,8 @@
 //     می‌شوند (به‌جای قفل فایلِ تک‌فرایندی قبلی).
 import { Pool, type PoolClient } from "pg";
 
+export type { PoolClient };
+
 /** خطای راه‌انداز — بدون DATABASE_URL هیچ پرس‌وجویی نباید صادر شود. */
 export function exigerDatabaseUrl(): string {
   const url = process.env.DATABASE_URL;
@@ -107,6 +109,9 @@ CREATE TABLE IF NOT EXISTS otp_codes (
   tentatives integer NOT NULL DEFAULT 0,
   doc        jsonb NOT NULL
 );
+-- هم‌تراز با scripts/migrer-json-vers-pg.mjs : پاکسازی دوره‌ای کدهای منقضی
+-- (DELETE ... WHERE expire_le <= ...) روی این ایندکس می‌نشیند، نه Seq Scan.
+CREATE INDEX IF NOT EXISTS otp_codes_expire ON otp_codes (expire_le);
 
 CREATE TABLE IF NOT EXISTS otp_envois (
   telephone text PRIMARY KEY,

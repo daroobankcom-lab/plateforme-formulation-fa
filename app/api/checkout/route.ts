@@ -47,46 +47,62 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  // Créer la commande
-  const order = await creerOrder(email, lines, total);
+  try {
+    // Créer la commande
+    const order = await creerOrder(email, lines, total);
 
-  // Initier le paiement
-  const payment = initierPaiement(order);
+    // Initier le paiement
+    const payment = initierPaiement(order);
 
-  if (!payment.ok) {
+    if (!payment.ok) {
+      return NextResponse.json(
+        { error: payment.error || "خطا در پردازش پرداخت." },
+        { status: 500, headers: enTetesPrives() },
+      );
+    }
+
+    // Mode démo : marquer comme payé immédiatement et enregistrer les achats
+    if (payment.provider === "demo") {
+      const { marquerPaye } = await import("@/lib/orders");
+      await marquerPaye(order.ref, payment.provider, payment.paymentRef);
+
+      // Enregistrer chaque article comme achat (pour compatibilité avec l'ancien système).
+      // Chaque achat est idempotent (index unique partiel) : en cas d'échec
+      // partiel, la commande reste payée et un nouvel essai ne duplique rien.
+      for (const line of lines) {
+        await enregistrerAchat(email, line.type, line.slug);
+      }
+
+      // Vider le panier (cartId est vérifié non nul ci-dessus)
+      if (cartId) await clearCart(cartId);
+
+      // Rediriger vers la page de succès
+      return NextResponse.json(
+        { ok: true, redirect: `/checkout/success/${order.ref}` },
+        { headers: enTetesPrives() },
+      );
+    }
+
+    // Mode réel : rediriger vers la passerelle
+    if (payment.redirectUrl) {
+      return NextResponse.json({ ok: true, redirect: payment.redirectUrl }, { headers: enTetesPrives() });
+    }
+
     return NextResponse.json(
-      { error: payment.error || "خطا در پردازش پرداخت." },
+      { error: "Configuration de paiement invalide." },
+      { status: 500, headers: enTetesPrives() },
+    );
+  } catch (e) {
+    // Avant : une exception ici renvoyait la page d'erreur HTML par défaut de
+    // Next (format incohérent avec le reste de l'API, détails internes visibles).
+    // Désormais : JSON homogène + détail uniquement dans le log serveur.
+    console.error(
+      "[api/checkout] خطا در ثبت سفارش/خرید :",
+      e instanceof Error ? e.message : e,
+    );
+    return NextResponse.json(
+      { error: "خطا در پردازش پرداخت؛ سفارش شما ثبت نشد. دوباره تلاش کنید یا با پشتیبانی تماس بگیرید." },
       { status: 500, headers: enTetesPrives() },
     );
   }
-
-  // Mode démo : marquer comme payé immédiatement et enregistrer les achats
-  if (payment.provider === "demo") {
-    const { marquerPaye } = await import("@/lib/orders");
-    await marquerPaye(order.ref, payment.provider, payment.paymentRef);
-
-    // Enregistrer chaque article comme achat (pour compatibilité avec l'ancien système)
-    for (const line of lines) {
-      await enregistrerAchat(email, line.type, line.slug);
-    }
-
-    // Vider le panier (cartId est vérifié non nul ci-dessus)
-    if (cartId) await clearCart(cartId);
-
-    // Rediriger vers la page de succès
-    return NextResponse.json(
-      { ok: true, redirect: `/checkout/success/${order.ref}` },
-      { headers: enTetesPrives() },
-    );
-  }
-
-  // Mode réel : rediriger vers la passerelle
-  if (payment.redirectUrl) {
-    return NextResponse.json({ ok: true, redirect: payment.redirectUrl }, { headers: enTetesPrives() });
-  }
-
-  return NextResponse.json(
-    { error: "Configuration de paiement invalide." },
-    { status: 500, headers: enTetesPrives() },
-  );
 }

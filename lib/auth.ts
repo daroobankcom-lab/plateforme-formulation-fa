@@ -138,7 +138,19 @@ function lireJti(jeton: string): string | null {
 function estRevoque(jti: string | null): boolean {
   hydraterDepuisPostgres();
   if (!jti) return false;
+  nettoyerRevocations(Date.now());
   return revocations.has(jti);
+}
+
+/* Balayage périodique (au plus toutes les 10 min) : les entrées expirées ne
+   s'accumulent plus indéfiniment en mémoire entre les redémarrages. */
+let dernierNettoyageRevocations = 0;
+function nettoyerRevocations(maintenant: number): void {
+  if (maintenant - dernierNettoyageRevocations < 10 * 60_000) return;
+  dernierNettoyageRevocations = maintenant;
+  for (const [jti, exp] of revocations) {
+    if (exp <= maintenant) revocations.delete(jti);
+  }
 }
 
 /* --------------------------------- Jetons --------------------------------- */

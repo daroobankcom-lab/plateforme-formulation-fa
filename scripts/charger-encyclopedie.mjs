@@ -98,13 +98,12 @@ CREATE INDEX IF NOT EXISTS kgb_dl_tel ON kgb_telechargements (telephone);
 
 /* ------------------------------- دادهٔ منبع ------------------------------- */
 
-function lireJson(nom, defaut) {
-  try {
-    const brut = fs.readFileSync(path.join(DATA, nom), "utf8").replace(/^\uFEFF/, "").trim();
-    return brut ? JSON.parse(brut) : defaut;
-  } catch {
-    return defaut;
-  }
+/* خواندن سخت‌گیر : خطای تجزیه = توقف کل همگام‌سازی — تا فایل خراب هرگز
+   باعث پاک‌شدن ردیف‌های سالم دیتابیس نشود (قرارداد «آینۀ دقیق منبع»). */
+function lireJsonStrict(nom) {
+  const brut = fs.readFileSync(path.join(DATA, nom), "utf8").replace(/^\uFEFF/, "").trim();
+  if (!brut) throw new Error(`${nom} خالی است — همگام‌سازی لغو شد.`);
+  return JSON.parse(brut);
 }
 
 async function main() {
@@ -116,22 +115,33 @@ async function main() {
     process.exit(1);
   }
 
-  const cats = lireJson("categories-formulations.json", []);
-  const formulations = lireJson("formulations.json", []);
-  const ingredients = lireJson("ingredients.json", []);
-  const slugsFormulations = new Set(formulations.map((f) => f.slug));
-  const slugsIngredients = new Set(ingredients.map((i) => i.slug));
-
-  if (formulations.length === 0 && ingredients.length === 0) {
-    console.error("✘ هیچ داده‌ای در data/encyclopedie پیدا نشد — از ریشۀ مخزن اجرا کنید.");
+  let cats, formulations, ingredients;
+  try {
+    cats = lireJsonStrict("categories-formulations.json");
+    formulations = lireJsonStrict("formulations.json");
+    ingredients = lireJsonStrict("ingredients.json");
+  } catch (e) {
+    console.error(`✘ منبع دانشنامه خواندنی نیست — همگام‌سازی لغو شد : ${e.message}`);
     process.exit(1);
   }
+  const slugsFormulations = formulations.map((f) => f.slug);
+  const slugsIngredients = ingredients.map((i) => i.slug);
+  const slugsCategories = cats.flatMap((c) => [c.slug, ...(c.sousCategories ?? []).map((sc) => `${c.slug}/${sc.slug}`)]);
+  const idsReferences = [
+    ...formulations.flatMap((f) => (f.references ?? []).map((_, idx) => `f:${f.slug}:${idx}`)),
+    ...ingredients.flatMap((i) => (i.references ?? []).map((_, idx) => `i:${i.slug}:${idx}`)),
+  ];
+  const ensembleIngredients = new Set(slugsIngredients);
 
   const client = new Client({ connectionString: process.env.DATABASE_URL });
   await client.connect();
 
   try {
     await client.query(DDL);
+
+    /* کل همگام‌سازی در «یک» تراکنش — شکست در هر نقطه همه‌چیز را
+       برمی‌گرداند : نیمه‌همگام‌شده وجود ندارد. */
+    await client.query("BEGIN");
 
     let categories = 0;
     for (const c of cats) {
@@ -162,7 +172,7 @@ async function main() {
       );
       for (const phase of f.phases ?? []) {
         for (const ing of phase.ingredients ?? []) {
-          if (!ing.slug || !slugsIngredients.has(ing.slug)) continue;
+          if (!ing.slug || !ensembleIngredients.has(ing.slug)) continue;
           await client.query(
             "INSERT INTO kgb_formulation_ingredients (formulation, ingredient, pourcentage, phase, role) VALUES ($1, $2, $3, $4, $5) " +
               "ON CONFLICT (formulation, ingredient) DO UPDATE SET pourcentage = $3, phase = $4, role = $5",
@@ -198,13 +208,20 @@ async function main() {
       }
     }
 
-    /* فقط پیوندهای معتبر باقی می‌مانند (اصلاح محتوا = اصلاح پیوند). */
-    const { rows: tousLiens } = await client.query("SELECT DISTINCT formulation FROM kgb_formulation_ingredients");
-    for (const { formulation } of tousLiens) {
-      if (!slugsFormulations.has(formulation)) {
-        await client.query("DELETE FROM kgb_formulation_ingredients WHERE formulation = $1", [formulation]);
-      }
-    }
+    /* پاکسازی ردیف‌های منبعِ حذف‌شده — قرارداد «آینۀ دقیق منبع» : هر ردیف
+       kgb_* که در JSON نیست حذف می‌شود (فرمول، ماده، دسته، مرجع، پیوندِ هر
+       دو طرف). kgb_telechargements تاریخی است و دست نمی‌خورد. */
+    const purges = { liens: 0, formulations: 0, ingredients: 0, categories: 0, references: 0 };
+    purges.liens = (await client.query(
+      "DELETE FROM kgb_formulation_ingredients WHERE NOT (formulation = ANY($1)) OR NOT (ingredient = ANY($2))",
+      [slugsFormulations, slugsIngredients],
+    )).rowCount;
+    purges.formulations = (await client.query("DELETE FROM kgb_formulations WHERE NOT (slug = ANY($1))", [slugsFormulations])).rowCount;
+    purges.ingredients = (await client.query("DELETE FROM kgb_ingredients WHERE NOT (slug = ANY($1))", [slugsIngredients])).rowCount;
+    purges.categories = (await client.query("DELETE FROM kgb_categories WHERE NOT (slug = ANY($1))", [slugsCategories])).rowCount;
+    purges.references = (await client.query("DELETE FROM kgb_references WHERE NOT (id = ANY($1))", [idsReferences])).rowCount;
+
+    await client.query("COMMIT");
 
     console.log("📚 بارگذاری دانشنامۀ تخصصی — انجام شد :");
     console.log(`     دسته‌ها           : ${categories}`);
@@ -212,9 +229,17 @@ async function main() {
     console.log(`     مواد اولیه        : ${ingredients.length}`);
     console.log(`     پیوند مواد↔فرمول  : ${liens}`);
     console.log(`     مراجع             : ${refs}`);
+    if (Object.values(purges).some((n) => n > 0)) {
+      console.log(`     پاک‌سازی stale    : ${JSON.stringify(purges)}`);
+    }
 
     const { rows: dl } = await client.query("SELECT count(*)::int AS total FROM kgb_telechargements");
     console.log(`\n  📊 آمار دانلود ثبت‌شده : ${dl[0]?.total ?? 0} (kgb_telechargements دست‌نخورده)\n`);
+  } catch (e) {
+    try {
+      await client.query("ROLLBACK");
+    } catch { /* اتصال احتمالاً قطع شده — خطای اصلی مهم‌تر است */ }
+    throw e;
   } finally {
     await client.end();
   }

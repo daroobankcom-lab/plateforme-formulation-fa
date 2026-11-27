@@ -4,6 +4,7 @@ import { verifierJetonTelechargement, NOM_COOKIE_TELECHARGEMENT } from "@/lib/ot
 import { trouverRessource, cheminFichierGratuit, enregistrerDemande } from "@/lib/ressources-gratuites";
 import { typeMime } from "@/lib/files";
 import { tentative } from "@/lib/rate-limit";
+import { appliquerLimiteGlobale } from "@/lib/http";
 
 export const dynamic = "force-dynamic";
 
@@ -14,6 +15,9 @@ export const dynamic = "force-dynamic";
    هر دانلود موفق ثبت می‌شود (شماره + منبع + تاریخ) تا در پنل مدیریت
    بخش «شماره‌های موبایل» قابل پیگیری باشد. */
 export async function GET(req: NextRequest, ctx: { params: Promise<{ slug: string }> }) {
+  const refusGlobal = appliquerLimiteGlobale(req);
+  if (refusGlobal) return refusGlobal;
+
   const { slug } = await ctx.params;
 
   const telephone = verifierJetonTelechargement(req.cookies.get(NOM_COOKIE_TELECHARGEMENT)?.value);
