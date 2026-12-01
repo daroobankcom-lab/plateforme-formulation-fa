@@ -1,4 +1,3 @@
-import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -16,23 +15,26 @@ import {
   trouverIngredient,
   lireFormulations,
   lireCategoriesIngredients,
-  coursResumes,
+  imageCategorieIngredient,
+  imageCategorieFormulation,
   liaisonsIngredient,
 } from "@/lib/encyclopedie";
 
 type Params = { slug: string };
 
 /**
- * برگۀ علمی یک مادۀ اولیه (سطح ۳ دایرة‌المعارف).
+ * برگۀ علمی یک مادۀ اولیه (سطح ۳ دایرة‌المعارف) — بازطراحی ۱۴۰۵/۰۸.
  *
- * ساختار ثابت تحریر : سربرگ ← شناسنامه (INCI/CAS/EC/فرمول/وزن/مترادف‌ها) ←
- * خواص ← متن علمی کامل ← نگرانی‌ها ← بلوک CIR (نتیجه‌گیری متن‌به‌متن،
- * جدا از تفسیر) ← بلوک EWG (امتیاز فقط با منبع+تاریخ) ← وضعیت مقرراتی ←
- * ناسازگاری‌ها ← فرمول‌های مرجعِ حاوی مادۀ ← دوره‌های واقعی ← مراجع ← PDF.
+ * ساختار : سربرگ دوستونی (معرفی + کارت «دریافت PDF» در همان بالای صفحه، با
+ * تصویر دسته) ← فهرست صفحه ← شناسنامهٔ ماده (کاشی‌های داده) ← متن علمی ←
+ * ارزیابی‌های ایمنی (CIR/EWG/نگرانی‌ها/مقررات/سازگاری) ← فرمول‌های مرجعِ
+ * حاوی ماده (کارت‌های تصویری) ← دوره‌ها و کتاب‌های مرتبط ← مراجع.
  *
  * قواعد تحریر:
  *   • نتیجه‌گیری CIR هرگز با تفسیر ترکیب نمی‌شود — بلوک مستقل نقل قلمی است.
  *   • امتیاز EWG بدون تاریخ تأیید و منبع هرگز نمایش داده نمی‌شود.
+ *   • دروازۀ OTP دانلود PDF عمداً در سربرگ است (خواست صریح محصول)؛ در
+ *     @media print مخفی می‌شود.
  */
 
 export function generateStaticParams(): Params[] {
@@ -62,6 +64,8 @@ export default async function PageIngredient({ params }: { params: Promise<Param
   const chemin = urlIngredient(slug);
   const cats = lireCategoriesIngredients().filter((c) => m.categories.includes(c.slug));
   const cours = liaisonsIngredient(m);
+  const imageCat = imageCategorieIngredient(m.categories[0]);
+  const titreFa = m.synonymes.find((s) => /[\u0600-\u06FF]/.test(s)) ?? m.inci;
 
   // فرمول‌های مرجعی که این ماده در فازهایشان حاضر است.
   const formulationsLiees = lireFormulations().filter(
@@ -98,13 +102,11 @@ export default async function PageIngredient({ params }: { params: Promise<Param
     ],
   };
 
-  const titreFa = m.synonymes.find((s) => /[\u0600-\u06FF]/.test(s)) ?? m.inci;
-
   return (
-    <main>
+    <main className="kgb-page">
       <JsonLd data={jsonLd} />
 
-      {/* ------------------------------- سربرگ ------------------------------- */}
+      {/* ---------------- سربرگ دوستونی : معرفی + کارت PDF ---------------- */}
       <section className="section section--pine">
         <div className="container">
           <nav className="ol-crumbs" aria-label="مسیر صفحه">
@@ -117,97 +119,147 @@ export default async function PageIngredient({ params }: { params: Promise<Param
             <span aria-current="page">{titreFa}</span>
           </nav>
 
-          <p className="eyebrow">
-            {cats.map((c) => c.titre).join(" · ") || "مادۀ اولیه"} · نسخۀ {num(m.revision.version)}
-          </p>
-          <h1>
-            {titreFa} <span dir="ltr" style={{ opacity: 0.85 }}>({m.inci})</span>
-          </h1>
-          <p className="lede">{m.seo.description}</p>
+          <div className="kgb-dhero">
+            <div className="kgb-dhero__text">
+              <p className="eyebrow">
+                {cats.map((c) => c.titre).join(" · ") || "مادۀ اولیه"} · نسخۀ {num(m.revision.version)}
+              </p>
+              <h1>{titreFa}</h1>
+              <p className="kgb-dinci" dir="ltr">{m.inci}</p>
+              <p className="lede">{m.seo.description}</p>
 
-          <p className="badge badge--inverse" style={{ display: "inline-block", marginTop: 10 }}>
-            وضعیت تحریر : {m.revision.statut === "revu" ? "بازبینی‌شده" : "پیش‌نویس"} · بازبینی{" "}
-            {dateFa(m.revision.derniereRevision)}
-          </p>
+              <div className="kgb-stats">
+                <span className="kgb-stat" dir="ltr">
+                  <Icon name="search" size={15} /> CAS {m.cas}
+                </span>
+                {m.ec ? (
+                  <span className="kgb-stat" dir="ltr">
+                    <Icon name="file-text" size={15} /> EC {m.ec}
+                  </span>
+                ) : null}
+                <span className="kgb-stat">
+                  <Icon name="check" size={15} /> CIR : {m.cir.statut === "revu" ? "بررسی‌شده" : "بررسی‌نشده"}
+                </span>
+                <span className="kgb-stat">
+                  <Icon name="star" size={15} /> {m.ewg?.score ? `EWG ${m.ewg.score} از 10` : "EWG بدون امتیاز"}
+                </span>
+                <span className="kgb-stat">
+                  <Icon name="calendar" size={15} /> بازبینی {dateFa(m.revision.derniereRevision)}
+                </span>
+              </div>
+            </div>
+
+            {/* کارت اقدام : دریافت PDF — همان بالای صفحه */}
+            <aside className="kgb-dcard">
+              <div className="kgb-dcard__media">
+                {imageCat ? (
+                  <img src={imageCat} alt="" aria-hidden="true" width={720} height={400} fetchPriority="high" decoding="async" />
+                ) : (
+                  <span className="kgb-ph" aria-hidden="true">
+                    <Icon name="flask" size={34} />
+                  </span>
+                )}
+                {cats[0] ? <span className="kgb-dcard__tag">{cats[0].titre}</span> : null}
+              </div>
+              <div className="kgb-dcard__body">
+                <p className="kgb-dcard__eyebrow">نسخۀ چاپی</p>
+                <h2 className="kgb-dcard__titre">دریافت PDF این برگهٔ علمی</h2>
+                <p className="kgb-dcard__txt">
+                  سند چاپی کامل ماده (شناسنامه + متن علمی + منابع) پس از تأیید با کد یک‌بارمصرف
+                  قابل دانلود است.
+                </p>
+                <PorteTelechargement
+                  slug={`ingredient:${m.slug}`}
+                  chemin="/api/knowledge/download"
+                  libelle="دریافت کد و دانلود PDF برگهٔ ماده"
+                  intro="شمارهٔ موبایل یا ایمیل شما فقط برای تأیید دانلود استفاده می‌شود — نام پرسیده نمی‌شود."
+                />
+              </div>
+            </aside>
+          </div>
         </div>
       </section>
 
+      {/* ------------------------------ فهرست صفحه ------------------------------ */}
+      <nav className="kgb-toc" aria-label="فهرست این صفحه">
+        <div className="container">
+          <Link href="#shenasname">شناسنامهٔ ماده</Link>
+          <Link href="#matn">متن علمی</Link>
+          <Link href="#imeni">ایمنی و مقررات</Link>
+          {formulationsLiees.length > 0 ? <Link href="#formule-ha">فرمول‌های مرجع</Link> : null}
+          {cours.length > 0 ? <Link href="#doreha">دوره‌ها و کتاب‌ها</Link> : null}
+          <Link href="#maraje">مراجع</Link>
+        </div>
+      </nav>
+
       {/* ------------------------------- شناسنامه ------------------------------- */}
-      <section className="section">
+      <section className="section" id="shenasname">
         <div className="container" style={{ maxWidth: 940 }}>
           <p className="eyebrow">شناسنامهٔ ماده</p>
-          <h2 style={{ fontSize: "1.3rem" }}>داده‌های ثبت (INCI، CAS، ساختار)</h2>
+          <h2 className="kgb-h2">داده‌های ثبت (INCI، CAS، ساختار)</h2>
+
+          <div className="kgb-idgrid">
+            <div className="kgb-idtile">
+              <span className="kgb-idtile__k">نام INCI</span>
+              <span className="kgb-idtile__v" dir="ltr">{m.inci}</span>
+            </div>
+            <div className="kgb-idtile">
+              <span className="kgb-idtile__k">شمارهٔ ثبت CAS</span>
+              <span className="kgb-idtile__v" dir="ltr">{m.cas}</span>
+            </div>
+            {m.ec ? (
+              <div className="kgb-idtile">
+                <span className="kgb-idtile__k">شمارهٔ EC</span>
+                <span className="kgb-idtile__v" dir="ltr">{m.ec}</span>
+              </div>
+            ) : null}
+            {m.nomSystematique ? (
+              <div className="kgb-idtile kgb-idtile--wide">
+                <span className="kgb-idtile__k">نام سیستماتیک</span>
+                <span className="kgb-idtile__v kgb-idtile__v--sm" dir="ltr">{m.nomSystematique}</span>
+              </div>
+            ) : null}
+            {m.formule || m.poidsMolaire ? (
+              <div className="kgb-idtile">
+                <span className="kgb-idtile__k">فرمول / وزن مولی</span>
+                <span className="kgb-idtile__v" dir="ltr">
+                  {m.formule}
+                  {m.formule && m.poidsMolaire ? " — " : ""}
+                  {m.poidsMolaire}
+                </span>
+              </div>
+            ) : null}
+          </div>
 
           <div className="grid grid--2" style={{ marginTop: 16, gap: 16 }}>
-            <div className="card" style={{ padding: 20 }}>
-              <dl style={{ margin: 0, display: "grid", gap: 12 }}>
-                <div>
-                  <dt className="muted" style={{ fontSize: "0.8rem" }}>نام INCI</dt>
-                  <dd dir="ltr" style={{ margin: 0, textAlign: "left", fontWeight: 700 }}>{m.inci}</dd>
-                </div>
-                <div>
-                  <dt className="muted" style={{ fontSize: "0.8rem" }}>شمارهٔ ثبت CAS</dt>
-                  <dd dir="ltr" style={{ margin: 0, textAlign: "left", fontWeight: 700 }}>{m.cas}</dd>
-                </div>
-                {m.ec && (
-                  <div>
-                    <dt className="muted" style={{ fontSize: "0.8rem" }}>شمارهٔ EC</dt>
-                    <dd dir="ltr" style={{ margin: 0, textAlign: "left", fontWeight: 700 }}>{m.ec}</dd>
-                  </div>
-                )}
-                {m.nomSystematique && (
-                  <div>
-                    <dt className="muted" style={{ fontSize: "0.8rem" }}>نام سیستماتیک</dt>
-                    <dd dir="ltr" style={{ margin: 0, textAlign: "left", fontSize: "0.86rem" }}>{m.nomSystematique}</dd>
-                  </div>
-                )}
-                {(m.formule || m.poidsMolaire) && (
-                  <div>
-                    <dt className="muted" style={{ fontSize: "0.8rem" }}>فرمول / وزن مولی</dt>
-                    <dd dir="ltr" style={{ margin: 0, textAlign: "left", fontWeight: 600 }}>
-                      {m.formule}
-                      {m.formule && m.poidsMolaire ? " — " : ""}
-                      {m.poidsMolaire}
-                    </dd>
-                  </div>
-                )}
-              </dl>
+            <div className="card kgb-chipcard">
+              <h3 className="kgb-chipcard__titre">مترادف‌ها و نام‌های دیگر</h3>
+              <p className="kgb-chipcard__list">
+                {m.synonymes.map((s) => (
+                  <span key={s} className="badge badge--line kgb-chipcard__badge">{s}</span>
+                ))}
+              </p>
             </div>
-
-            <div className="card" style={{ padding: 20, display: "flex", flexDirection: "column", gap: 14 }}>
-              <div>
-                <h3 style={{ fontSize: "0.95rem", margin: "0 0 8px" }}>مترادف‌ها</h3>
-                <p style={{ margin: 0, lineHeight: 2 }}>
-                  {m.synonymes.map((s) => (
-                    <span key={s} className="badge badge--line" style={{ marginInlineEnd: 6, display: "inline-block", fontSize: "0.78rem" }}>
-                      {s}
-                    </span>
-                  ))}
-                </p>
-              </div>
-              <div>
-                <h3 style={{ fontSize: "0.95rem", margin: "0 0 8px" }}>نقش‌های کاربردی</h3>
-                <p style={{ margin: 0 }}>
-                  {m.fonctions.map((f) => (
-                    <span key={f} className="badge badge--pine" style={{ marginInlineEnd: 6, display: "inline-block", fontSize: "0.78rem" }}>
-                      {f}
-                    </span>
-                  ))}
-                </p>
-              </div>
+            <div className="card kgb-chipcard">
+              <h3 className="kgb-chipcard__titre">نقش‌های کاربردی</h3>
+              <p className="kgb-chipcard__list">
+                {m.fonctions.map((f) => (
+                  <span key={f} className="badge badge--pine kgb-chipcard__badge">{f}</span>
+                ))}
+              </p>
             </div>
           </div>
 
           {m.proprietes && Object.keys(m.proprietes).length > 0 && (
-            <div className="card" style={{ padding: 20, marginTop: 16 }}>
-              <h3 style={{ fontSize: "0.95rem", margin: "0 0 10px" }}>خواص کلیدی</h3>
-              <div style={{ overflowX: "auto" }}>
-                <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.9rem" }}>
+            <div className="card kgb-props">
+              <h3 className="kgb-props__titre">خواص کلیدی</h3>
+              <div className="kgb-tablwrap">
+                <table className="kgb-tabl kgb-tabl--kv">
                   <tbody>
                     {Object.entries(m.proprietes).map(([k, v]) => (
                       <tr key={k}>
-                        <th style={thProp}>{k}</th>
-                        <td style={tdProp}>{v}</td>
+                        <th className="kgb-tabl__key">{k}</th>
+                        <td>{v}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -219,16 +271,16 @@ export default async function PageIngredient({ params }: { params: Promise<Param
       </section>
 
       {/* ------------------------------ متن علمی ------------------------------ */}
-      <section className="section section--cream">
-        <div className="container" style={{ maxWidth: 900 }}>
+      <section className="section section--cream" id="matn">
+        <div className="container" style={{ maxWidth: 940 }}>
           <p className="eyebrow">متن علمی</p>
-          <h2 style={{ fontSize: "1.3rem" }}>برگهٔ کامل مادهٔ اولیه</h2>
+          <h2 className="kgb-h2">برگهٔ کامل مادۀ اولیه</h2>
 
           {m.sections.map((sec) => (
-            <article key={sec.id} style={{ marginTop: 26 }}>
-              <h3 style={{ fontSize: "1.1rem", marginBottom: 10 }}>{sec.titre}</h3>
+            <article key={sec.id} className="kgb-prose">
+              <h3 className="kgb-prose__titre">{sec.titre}</h3>
               {sec.paragraphes.map((p, idx) => (
-                <p key={idx} style={{ lineHeight: 2.1, marginBottom: 14 }}>
+                <p key={idx} className="kgb-prose__p">
                   {p}
                 </p>
               ))}
@@ -238,155 +290,160 @@ export default async function PageIngredient({ params }: { params: Promise<Param
       </section>
 
       {/* ---------------------- نگرانی‌ها / CIR / EWG (مستقل) ---------------------- */}
-      <section className="section">
-        <div className="container" style={{ maxWidth: 900 }}>
+      <section className="section" id="imeni">
+        <div className="container" style={{ maxWidth: 940 }}>
           <p className="eyebrow">ارزیابی‌های ایمنی — بدون تفسیر</p>
-          <h2 style={{ fontSize: "1.3rem" }}>نگرانی‌ها، CIR و EWG</h2>
+          <h2 className="kgb-h2">ایمنی، CIR و EWG</h2>
+
+          <div className="grid grid--2" style={{ marginTop: 20, gap: 16 }}>
+            {/* بلوک CIR — نتیجه‌گیری متن‌به‌متن، جدان از متن فارسی صفحه */}
+            <div className="card kgb-cir">
+              <div className="kgb-cir__head">
+                <span className={`kgb-pill ${m.cir.statut === "revu" ? "kgb-pill--ok" : "kgb-pill--mute"}`}>
+                  {m.cir.statut === "revu" ? "بررسی‌شده" : "بررسی‌نشده"}
+                </span>
+                <h3 className="kgb-cir__titre">نتیجه‌گیری CIR (مؤسسۀ مرور ایمنی مواد آرایشی آمریکا)</h3>
+              </div>
+              {m.cir.date ? <p className="kgb-cir__date">مرتبط با سند {m.cir.date}</p> : null}
+              <blockquote className="kgb-cir__quote" dir="ltr">
+                {m.cir.conclusion}
+              </blockquote>
+              {m.cir.url ? (
+                <p className="kgb-cir__lien">
+                  <a href={m.cir.url} target="_blank" rel="noopener noreferrer">سند اصلی ↗</a>
+                </p>
+              ) : null}
+            </div>
+
+            {/* بلوک EWG — امتیاز فقط با منبع و تاریخ */}
+            <div className="card kgb-ewg">
+              <h3 className="kgb-ewg__titre">امتیاز EWG (پایگاه Skin Deep)</h3>
+              {m.ewg?.score ? (
+                <>
+                  <div className="kgb-ewg__score">
+                    <span className={`kgb-ewg__n ${scoreClasse(m.ewg.score)}`}>{m.ewg.score}</span>
+                    <span className="kgb-ewg__sur">از 10</span>
+                  </div>
+                  <p className="kgb-ewg__meta">
+                    آخرین راستی‌آزمایی : {dateFa(m.ewg.derniereVerification ?? m.revision.derniereRevision)}
+                    {m.ewg.url ? (
+                      <>
+                        {" · "}
+                        <a href={m.ewg.url} target="_blank" rel="noopener noreferrer">صفحهٔ بررسی‌شده ↗</a>
+                      </>
+                    ) : null}
+                  </p>
+                </>
+              ) : (
+                <p className="kgb-ewg__meta kgb-ewg__meta--vide">این ماده در این نسخه «بدون امتیاز» است — تأیید مستقل از پایگاه EWG هنوز انجام نشده است.</p>
+              )}
+              <p className="kgb-ewg__note">امتیاز بدون منبع و تاریخ درج نمی‌شود؛ نحوۀ خوانش در متن علمی همین صفحه آمده است.</p>
+            </div>
+          </div>
 
           {m.concerns && m.concerns.length > 0 && (
-            <div className="card" style={{ padding: 20, marginTop: 16 }}>
-              <h3 style={{ fontSize: "1rem", margin: "0 0 10px" }}>نگرانی‌های ثبت‌شده (خطر ذاتی، جدا از ریسک مواجهه)</h3>
-              <ul style={{ margin: 0, paddingRight: 20, display: "grid", gap: 8, lineHeight: 1.9 }}>
+            <div className="card kgb-concerns">
+              <h3 className="kgb-concerns__titre">نگرانی‌های ثبت‌شده (خطر ذاتی، جدا از ریسک مواجهه)</h3>
+              <ul className="kgb-concerns__list">
                 {m.concerns.map((c, idx) => (
-                  <li key={idx} style={{ fontSize: "0.92rem" }}>{c}</li>
+                  <li key={idx}>{c}</li>
                 ))}
               </ul>
             </div>
           )}
 
-          {/* بلوک CIR — نتیجه‌گیری متن‌به‌متن، جدان از متن فارسی صفحه */}
-          <div className="card" style={{ padding: 20, marginTop: 16, borderInlineStart: "4px solid var(--color-pine, #2c6e63)" }}>
-            <h3 style={{ fontSize: "1rem", margin: "0 0 8px", display: "flex", alignItems: "center", gap: 8 }}>
-              <Icon name="check" size={18} />
-              نتیجه‌گیری CIR (مؤسسۀ مرور ایمنی مواد آرایشی آمریکا)
-            </h3>
-            <p className="muted" style={{ margin: "0 0 10px", fontSize: "0.86rem" }}>
-              وضعیت : {m.cir.statut === "revu" ? "بررسی‌شده" : "بررسی‌نشده توسط CIR"}
-              {m.cir.date ? ` · مرتبط با سند ${m.cir.date}` : ""}
-            </p>
-            <blockquote
-              dir="ltr"
-              style={{
-                margin: 0,
-                padding: "12px 16px",
-                background: "rgba(0,0,0,.04)",
-                borderRadius: 8,
-                fontFamily: "var(--font-mono, monospace)",
-                fontSize: "0.82rem",
-                lineHeight: 1.8,
-              }}
-            >
-              {m.cir.conclusion}
-            </blockquote>
-            {m.cir.url && (
-              <p style={{ margin: "10px 0 0", fontSize: "0.8rem" }}>
-                <a href={m.cir.url} target="_blank" rel="noopener noreferrer">
-                  سند اصلی ↗
-                </a>
-              </p>
-            )}
-          </div>
-
-          {/* بلوک EWG — امتیاز فقط با منبع و تاریخ */}
-          <div className="card" style={{ padding: 20, marginTop: 16 }}>
-            <h3 style={{ fontSize: "1rem", margin: "0 0 10px" }}>امتیاز EWG (پایگاه Skin Deep)</h3>
-            {m.ewg?.score ? (
-              <p style={{ margin: 0, lineHeight: 2 }}>
-                <span className="badge badge--pine" style={{ fontSize: "0.9rem" }}>
-                  امتیاز {m.ewg.score} از 10
-                </span>
-                {" — "}
-                آخرین راستی‌آزمایی : {dateFa(m.ewg.derniereVerification ?? m.revision.derniereRevision)}
-                {m.ewg.url && (
-                  <>
-                    {" · "}
-                    <a href={m.ewg.url} target="_blank" rel="noopener noreferrer">
-                      صفحهٔ بررسی‌شده ↗
-                    </a>
-                  </>
-                )}
-                <span className="muted" style={{ display: "block", marginTop: 6, fontSize: "0.84rem" }}>
-                  امتیاز بدون منبع و تاریخ درج نمی‌شود؛ نحوۀ خوانش در متن علمی همین صفحه آمده است.
-                </span>
-              </p>
-            ) : (
-              <p className="muted" style={{ margin: 0 }}>
-                این ماده در این نسخه «بدون امتیاز» است — تأیید مستقل از پایگاه EWG هنوز انجام نشده است.
-              </p>
-            )}
-          </div>
-
           {/* وضعیت مقرراتی */}
           {m.reglementation && Object.keys(m.reglementation).length > 0 && (
-            <div className="card" style={{ padding: 20, marginTop: 16 }}>
-              <h3 style={{ fontSize: "1rem", margin: "0 0 10px" }}>وضعیت مقرراتی</h3>
-              <dl style={{ margin: 0, display: "grid", gap: 10 }}>
-                {Object.entries(m.reglementation).map(([k, v]) => (
-                  <div key={k} style={{ display: "grid", gridTemplateColumns: "170px 1fr", gap: 10 }}>
-                    <dt style={{ fontWeight: 700, fontSize: "0.88rem" }}>{k}</dt>
-                    <dd style={{ margin: 0, fontSize: "0.88rem", lineHeight: 1.9 }}>{v}</dd>
-                  </div>
-                ))}
-              </dl>
+            <div className="card kgb-props">
+              <h3 className="kgb-props__titre">وضعیت مقرراتی</h3>
+              <div className="kgb-tablwrap">
+                <table className="kgb-tabl kgb-tabl--kv">
+                  <tbody>
+                    {Object.entries(m.reglementation).map(([k, v]) => (
+                      <tr key={k}>
+                        <th className="kgb-tabl__key">{k}</th>
+                        <td>{v}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
             </div>
           )}
 
           {/* ناسازگاری‌ها و نکات فرایندی */}
           {m.compatibilite && m.compatibilite.length > 0 && (
-            <div className="card" style={{ padding: 20, marginTop: 16 }}>
-              <h3 style={{ fontSize: "1rem", margin: "0 0 10px" }}>سازگاری‌ها و نکات فرایندی</h3>
-              <ul style={{ margin: 0, paddingRight: 20, display: "grid", gap: 8, lineHeight: 1.9 }}>
-                {m.compatibilite.map((c, idx) => (
-                  <li key={idx} style={{ fontSize: "0.92rem" }}>{c}</li>
-                ))}
-              </ul>
-            </div>
+            <ul className="kgb-checks">
+              {m.compatibilite.map((c, idx) => (
+                <li key={idx} className="kgb-check">
+                  <span className="kgb-check__icon" aria-hidden="true">
+                    <Icon name="check" size={15} />
+                  </span>
+                  <span>{c}</span>
+                </li>
+              ))}
+            </ul>
           )}
         </div>
       </section>
 
       {/* ---------------------- فرمول‌های مرجعِ حاوی این ماده ---------------------- */}
       {formulationsLiees.length > 0 && (
-        <section className="section section--cream">
-          <div className="container" style={{ maxWidth: 900 }}>
+        <section className="section section--cream" id="formule-ha">
+          <div className="container" style={{ maxWidth: 940 }}>
             <p className="eyebrow">پیوند متقابل</p>
-            <h2 style={{ fontSize: "1.3rem" }}>فرمول‌های مرجع حاوی این ماده</h2>
-            <div className="grid grid--2" style={{ marginTop: 16 }}>
-              {formulationsLiees.map((f) => (
-                <article key={f.slug} className="card" style={{ padding: 20, display: "flex", flexDirection: "column", gap: 8 }}>
-                  <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                    <Icon name="flask" size={18} />
-                    <h3 style={{ fontSize: "0.98rem", margin: 0 }}>
-                      <Link href={urlFormulation(f.categorie, f.slug)}>{f.titre}</Link>
-                    </h3>
-                  </div>
-                  <p className="muted" style={{ margin: 0, flex: 1, fontSize: "0.86rem" }}>{f.resume}</p>
-                </article>
-              ))}
+            <h2 className="kgb-h2">فرمول‌های مرجع حاوی این ماده</h2>
+            <div className="grid grid--2" style={{ marginTop: 20 }}>
+              {formulationsLiees.map((f) => {
+                const img = imageCategorieFormulation(f.categorie);
+                return (
+                  <Link key={f.slug} href={urlFormulation(f.categorie, f.slug)} className="kgb-matform card kgb-tile">
+                    <span className="kgb-matform__media">
+                      {img ? (
+                        <img src={img} alt="" aria-hidden="true" loading="lazy" decoding="async" width={720} height={400} />
+                      ) : (
+                        <span className="kgb-ph" aria-hidden="true">
+                          <Icon name="flask" size={26} />
+                        </span>
+                      )}
+                    </span>
+                    <span className="kgb-matform__body">
+                      <span className="kgb-matform__titre">{f.titre}</span>
+                      <span className="kgb-matform__txt">{f.resume}</span>
+                      <span className="kgb-matform__lien">مطالعۀ فرمول کامل ←</span>
+                    </span>
+                  </Link>
+                );
+              })}
             </div>
           </div>
         </section>
       )}
 
-      {/* ---------------------------- دوره‌های مرتبط واقعی ---------------------------- */}
+      {/* ---------------------------- دوره‌ها و کتاب‌های مرتبط ---------------------------- */}
       {cours.length > 0 && (
-        <section className="section">
-          <div className="container" style={{ maxWidth: 900 }}>
+        <section className="section" id="doreha">
+          <div className="container" style={{ maxWidth: 940 }}>
             <p className="eyebrow">آکادمی زیبولوژی</p>
-            <h2 style={{ fontSize: "1.3rem" }}>دوره‌ها و کتاب‌های مرتبط</h2>
-            <div className="grid grid--2" style={{ marginTop: 16 }}>
+            <h2 className="kgb-h2">دوره‌ها و کتاب‌های مرتبط</h2>
+            <div className="grid grid--2" style={{ marginTop: 20 }}>
               {cours.map((c) => (
-                <article key={c.slug} className="card" style={{ padding: 20, display: "flex", flexDirection: "column", gap: 8 }}>
-                  <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                    <Icon name={c.type === "livre" ? "book" : c.type === "en-ligne" ? "zap" : c.type === "presentiel" ? "map-pin" : "video"} size={18} />
-                    <h3 style={{ fontSize: "0.98rem", margin: 0, flex: 1, lineHeight: 1.7 }}>
+                <article key={c.slug} className="card kgb-liaison">
+                  <div className="kgb-liaison__head">
+                    <span className="kgb-liaison__icon" aria-hidden="true">
+                      <Icon name={c.type === "livre" ? "book" : c.type === "en-ligne" ? "zap" : c.type === "presentiel" ? "map-pin" : "video"} size={20} />
+                    </span>
+                    <h3 className="kgb-liaison__titre">
                       <Link href={c.url}>{c.titre}</Link>
                     </h3>
-                    <span className="badge badge--line" style={{ flex: "none" }}>
+                    <span className="badge badge--line kgb-liaison__badge">
                       {c.type === "livre" ? "کتاب" : c.type === "en-ligne" ? "آنلاین" : c.type === "presentiel" ? "حضوری" : "ویدئویی"}
                     </span>
                   </div>
-                  {c.resume && <p className="muted" style={{ margin: 0, fontSize: "0.86rem", lineHeight: 2 }}>{c.resume}</p>}
+                  {c.resume ? <p className="kgb-liaison__txt">{c.resume}</p> : null}
+                  <Link href={c.url} className="btn btn--primary btn--sm kgb-liaison__cta">
+                    {c.type === "livre" ? "رفتن به کتاب" : c.type === "presentiel" ? "مشاهدهٔ کارگاه" : "رفتن به دوره"}
+                  </Link>
                 </article>
               ))}
             </div>
@@ -395,65 +452,38 @@ export default async function PageIngredient({ params }: { params: Promise<Param
       )}
 
       {/* -------------------------------- مراجع -------------------------------- */}
-      <section className="section section--cream">
-        <div className="container" style={{ maxWidth: 900 }}>
+      <section className="section section--cream" id="maraje">
+        <div className="container" style={{ maxWidth: 940 }}>
           <p className="eyebrow">منابع</p>
-          <h2 style={{ fontSize: "1.3rem" }}>مراجع ایمنی، مقررات و استاندارد</h2>
-          <ol style={{ margin: "16px 0 0", paddingRight: 22, display: "grid", gap: 10, lineHeight: 1.9 }}>
+          <h2 className="kgb-h2">مراجع ایمنی، مقررات و استاندارد</h2>
+          <ol className="kgb-refs">
             {m.references.map((r, idx) => (
-              <li key={idx} style={{ fontSize: "0.9rem" }}>
-                <strong>{r.source}</strong>
-                {" — "}
-                {r.url ? (
-                  <a href={r.url} target="_blank" rel="noopener noreferrer" dir="auto">
-                    {r.titre}
-                  </a>
-                ) : (
-                  r.titre
-                )}
-                {r.annee ? ` (${num(r.annee)})` : ""}
+              <li key={idx} className="kgb-ref">
+                <span className="kgb-ref__src">{r.source}</span>
+                <span className="kgb-ref__txt">
+                  {r.url ? (
+                    <a href={r.url} target="_blank" rel="noopener noreferrer" dir="auto">
+                      {r.titre} ↗
+                    </a>
+                  ) : (
+                    r.titre
+                  )}
+                  {r.annee ? ` (${num(r.annee)})` : ""}
+                </span>
               </li>
             ))}
           </ol>
-        </div>
-      </section>
-
-      {/* --------------------------- دروازۀ دانلود PDF --------------------------- */}
-      <section className="section">
-        <div className="container" style={{ maxWidth: 720 }}>
-          <div className="card" style={{ padding: 26 }}>
-            <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 8 }}>
-              <Icon name="download" size={22} />
-              <h2 style={{ fontSize: "1.1rem", margin: 0 }}>نسخۀ PDF این برگهٔ علمی</h2>
-            </div>
-            <p className="muted" style={{ marginTop: 0 }}>
-              سند چاپی کامل ماده (شناسنامه + متن علمی + منابع) پس از تأیید شمارهٔ موبایل با کد
-              پیامکی قابل دانلود است. فایل هرگز عمومی نیست و دانلود در آمار دانشنامه ثبت می‌شود.
-            </p>
-            <PorteTelechargement
-              slug={`ingredient:${m.slug}`}
-              chemin="/api/knowledge/download"
-              libelle="دریافت کد و دانلود PDF برگهٔ ماده"
-              intro="شمارهٔ موبایل شما فقط برای تأیید دانلود استفاده می‌شود — نام و ایمیل پرسیده نمی‌شود."
-            />
-          </div>
         </div>
       </section>
     </main>
   );
 }
 
-const thProp: CSSProperties = {
-  textAlign: "right",
-  padding: "8px 12px",
-  borderBottom: "1px solid rgba(0,0,0,.08)",
-  fontWeight: 700,
-  width: 180,
-  verticalAlign: "top",
-};
-
-const tdProp: CSSProperties = {
-  padding: "8px 12px",
-  borderBottom: "1px solid rgba(0,0,0,.08)",
-  verticalAlign: "top",
-};
+/* کلاس رنگی امتیاز EWG : سبز (0-2) · کهربایی (3-6) · خاکی (7+). */
+function scoreClasse(score: string): string {
+  const n = Number(score);
+  if (Number.isNaN(n)) return "";
+  if (n <= 2) return "kgb-ewg__n--ok";
+  if (n <= 6) return "kgb-ewg__n--moyen";
+  return "kgb-ewg__n--eleve";
+}
