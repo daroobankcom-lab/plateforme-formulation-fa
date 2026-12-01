@@ -22,6 +22,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { query, avecTransaction } from "./db";
 import { cheminFormation, FORMATIONS_EN_LIGNE } from "./formations-en-ligne";
+import { ATELIERS } from "./ateliers";
 
 /* --------------------------------- انواع --------------------------------- */
 
@@ -213,7 +214,7 @@ export function formulationsParCategorie(categorie: string): FormulationKgb[] {
 
 /* ----------------------- دوره‌های مرتبط (فقط واقعی‌ها) ----------------------- */
 
-export type TypeLiaison = "video" | "en-ligne" | "livre";
+export type TypeLiaison = "video" | "en-ligne" | "livre" | "presentiel";
 
 /** کارت «دوره/کتاب مرتبط» — همیشه با مسیر واقعیِ موجود در سایت. */
 export type LiaisonCours = {
@@ -237,8 +238,13 @@ type EntreeCatalogue = {
   urlSlug?: string;
   titre?: string;
   title?: string;
+  sousTitre?: string;
+  pole?: string;
   resume?: string;
   description?: string;
+  matieres?: string[];
+  applications?: string[];
+  coursAssocies?: string[];
   publie?: boolean;
 };
 
@@ -321,6 +327,230 @@ export function coursResumes(slugs: string[]): LiaisonCours[] {
     }
   }
   return liaisons;
+}
+
+/* ------------- مطابقت موضوعی : دوره‌ها و کتاب‌های مرتبط از همهٔ کاتالوگ‌ها -------------
+ * علاوه بر courslies منتخب، هر صفحۀ دانشنامه با «موضوع» خودش در چهار کاتالوگ
+ * واقعی سایت رزولو می‌شود : ویدئویی، آنلاین، کتاب، کارگاه حضوری. سیگنال‌ها :
+ *   • واژه‌های موضوعی صفحه (عنوان، خلاصۀ، دسته، زیرمجموعه، مواد فازها/INCI)؛
+ *   • پیوندهای ساختاری واقعی — کتاب‌هایی که coursAssocies مشترک با courslies
+ *     دارند و دوره‌های آنلاینی که همان کتاب‌ها را ارجاع می‌دهند.
+ * هیچ آیتمی «ساخته» نمی‌شود؛ فقط تطبیق واقعی، و آستانه‌ها تضمین می‌کنند
+ * مورد نامرتبط نمایش داده نشود. */
+
+const STOP_KGB = new Set([
+  "و", "در", "به", "با", "از", "برای", "که", "تا", "بر", "یا", "هر", "این", "آن", "های", "هم", "نیز",
+  "ای", "هایت", "است", "می", "شد", "شده", "شوند", "می‌شود", "خود", "آن‌ها",
+  "فرمولاسیون", "فرمول", "فرموله", "محصولات", "محصول", "آرایشی", "بهداشتی", "مراقبت",
+  "دوره", "آموزش", "حرفه", "کارگاه", "علمی", "فنی", "کامل", "مرجع", "ساخت", "طراحی",
+  "تخصصی", "واقعی", "توسعه", "اصول", "مبانی", "کاربرد", "معرفی", "نسخه", "پایه", "مقدمه",
+  "کننده", "کنندگان", "نقش", "سیستم", "سامانه", "کاربردی",
+]);
+
+/** واژه‌های موضوعی — نرمال‌سازی فارسی/لاتین + حذف واژه‌های عمومی. */
+function jetonsKgb(texte: string): string[] {
+  const t = String(texte ?? "")
+    .toLowerCase()
+    .replace(/[\u200c\u200e\u200f]/g, " ")
+    .replace(/ي/g, "ی")
+    .replace(/ك/g, "ک")
+    .replace(/[^a-z0-9\u0600-\u06ff\s]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  return t.split(" ").filter((m) => m.length >= 2 && !STOP_KGB.has(m));
+}
+
+type EntreeNotée = {
+  slug: string; // اسلاگ عمومی همان کاتالوگ
+  url: string; // مسیر واقعی صفحه
+  titre: string;
+  resume: string;
+  type: TypeLiaison;
+  titreSet: Set<string>;
+  corpusSet: Set<string>;
+  slugsCatalogue: string[]; // شناسه‌های داخلی + عمومی (برای پیوندهای ساختاری)
+  associes: string[]; // coursAssocies (کتاب) یا livres (آنلاین)
+};
+
+let CACHE_NOTES: {
+  video: EntreeNotée[];
+  livres: EntreeNotée[];
+  enLigne: EntreeNotée[];
+  ateliers: EntreeNotée[];
+} | null = null;
+
+function entréesNotées() {
+  if (CACHE_NOTES) return CACHE_NOTES;
+
+  const video: EntreeNotée[] = lireCatalogueKgb("courses.json")
+    .filter((x) => x.slug && x.publie !== false)
+    .map((x) => {
+      const publicSlug = String(x.urlSlug || x.slug);
+      return {
+        slug: publicSlug,
+        url: `/video-cosmetic-formulation-courses/${publicSlug}`,
+        titre: String(x.titre ?? publicSlug),
+        resume: couperResume(x.resume ?? x.description),
+        type: "video" as const,
+        titreSet: new Set(jetonsKgb(String(x.titre ?? ""))),
+        corpusSet: new Set(
+          jetonsKgb(
+            [x.sousTitre ?? "", x.pole ?? "", x.resume ?? "", x.description ?? "",
+              ...(Array.isArray(x.matieres) ? x.matieres.map((m) => String(m)) : [])].join(" "),
+          ),
+        ),
+        slugsCatalogue: [String(x.slug), publicSlug],
+        associes: [],
+      };
+    });
+
+  const livres: EntreeNotée[] = lireCatalogueKgb("books.json")
+    .filter((x) => x.slug && x.publie !== false)
+    .map((x) => {
+      const publicSlug = String(x.urlSlug || x.slug);
+      return {
+        slug: publicSlug,
+        url: `/books/${publicSlug}`,
+        titre: String(x.titre ?? publicSlug),
+        resume: couperResume(x.resume ?? x.description),
+        type: "livre" as const,
+        titreSet: new Set(jetonsKgb(String(x.titre ?? ""))),
+        corpusSet: new Set(
+          jetonsKgb(
+            [x.sousTitre ?? "", x.resume ?? "", x.description ?? "",
+              ...(Array.isArray(x.applications) ? x.applications.map((a) => String(a)) : [])].join(" "),
+          ),
+        ),
+        slugsCatalogue: [String(x.slug), publicSlug],
+        associes: (Array.isArray(x.coursAssocies) ? x.coursAssocies.map(String) : []),
+      };
+    });
+
+  const enLigne: EntreeNotée[] = FORMATIONS_EN_LIGNE.map((f) => ({
+    slug: f.slug,
+    url: cheminFormation(f.slug),
+    titre: f.titre,
+    resume: couperResume(f.resume),
+    type: "en-ligne" as const,
+    titreSet: new Set(jetonsKgb(f.titre)),
+    corpusSet: new Set(
+      jetonsKgb(
+        [f.sousTitre ?? "", f.resume ?? "", ...(f.axes ?? []), ...(f.matieres ?? []).map((m) => m.nom)].join(" "),
+      ),
+    ),
+    slugsCatalogue: [f.slug],
+    associes: [...(f.livres ?? [])],
+  }));
+
+  const ateliers: EntreeNotée[] = ATELIERS.map((a, i) => ({
+    slug: `atelier-${i + 1}`,
+    url: "/in-person-cosmetic-formulation-workshops#themes",
+    titre: a.titre,
+    resume: couperResume(a.resume),
+    type: "presentiel" as const,
+    titreSet: new Set(jetonsKgb(a.titre)),
+    corpusSet: new Set(jetonsKgb([a.resume, a.objectif, a.science, a.pratique].join(" "))),
+    slugsCatalogue: [],
+    associes: [],
+  }));
+
+  CACHE_NOTES = { video, livres, enLigne, ateliers };
+  return CACHE_NOTES;
+}
+
+/** امتیاز تطبیق : عنوان ۴، متن ۱ (لاتین خاص ۲). */
+function scorerKgb(pageTokens: string[], e: EntreeNotée): number {
+  let s = 0;
+  for (const t of pageTokens) {
+    if (e.titreSet.has(t)) s += 4;
+    else if (e.corpusSet.has(t)) s += /^[a-z]{4,}$/.test(t) ? 2 : 1;
+  }
+  return s;
+}
+
+/** رزولوی کامل «دوره‌ها و کتاب‌های مرتبط» یک موضوع. */
+function liaisonsSujet(texte: string, coursLies: string[]): LiaisonCours[] {
+  const { video, livres, enLigne, ateliers } = entréesNotées();
+  const pageTokens = [...new Set(jetonsKgb(texte))];
+  const lies = new Set(coursLies);
+
+  // ۱) ویدئویی : courslies منتخب + کشف موضوعی (تا ۴)
+  const curated = coursLies
+    .map((sl) => video.find((v) => v.slugsCatalogue.includes(sl)))
+    .filter((v): v is EntreeNotée => Boolean(v));
+  const extrasVideo = video
+    .filter((v) => !curated.includes(v))
+    .map((v) => ({ v, s: scorerKgb(pageTokens, v) }))
+    .filter((x) => x.s >= 6)
+    .sort((a, b) => b.s - a.s)
+    .slice(0, Math.max(0, 4 - curated.length))
+    .map((x) => x.v);
+
+  // ۲) کتاب‌ها : پیوند ساختاری (coursAssocies مشترک) + مطابقت موضوعی (تا ۳)
+  const livresChoisis = livres
+    .map((l) => {
+      let s = scorerKgb(pageTokens, l);
+      if ((l.associes ?? []).some((a) => lies.has(a))) s += 50;
+      return { l, s };
+    })
+    .filter((x) => x.s >= 5)
+    .sort((a, b) => b.s - a.s)
+    .slice(0, 3);
+
+  // ۳) آنلاین : مطابقت + پیوند به کتاب‌های منتخب (تا ۳)
+  const slugsLivresChoisis = new Set(livresChoisis.flatMap((x) => x.l.slugsCatalogue));
+  const enLigneChoisis = enLigne
+    .map((f) => {
+      let s = scorerKgb(pageTokens, f);
+      if ((f.associes ?? []).some((a) => slugsLivresChoisis.has(a))) s += 30;
+      return { f, s };
+    })
+    .filter((x) => x.s >= 4)
+    .sort((a, b) => b.s - a.s)
+    .slice(0, 3);
+
+  // ۴) کارگاه حضوری : مطابقت موضوعی (تا ۲)
+  const ateliersChoisis = ateliers
+    .map((a) => ({ a, s: scorerKgb(pageTokens, a) }))
+    .filter((x) => x.s >= 6)
+    .sort((a, b) => b.s - a.s)
+    .slice(0, 2)
+    .map((x) => x.a);
+
+  return [...curated, ...extrasVideo, ...enLigneChoisis.map((x) => x.f), ...livresChoisis.map((x) => x.l), ...ateliersChoisis].map(
+    ({ slug, url, titre, resume, type }) => ({ slug, url, titre, resume, type }),
+  );
+}
+
+/** «دوره‌ها و کتاب‌های مرتبط» برای یک فرمول — از موضوع فرمول. */
+export function liaisonsFormulation(f: FormulationKgb): LiaisonCours[] {
+  const cats = lireCategoriesFormulations();
+  const cat = cats.find((c) => c.slug === f.categorie);
+  const sous = cat?.sousCategories?.find((sc) => sc.slug === f.sousCategorie);
+  const texte = [
+    f.titre,
+    f.sousTitre ?? "",
+    f.resume ?? "",
+    cat?.titre ?? "",
+    cat?.titreEn ?? "",
+    sous?.titre ?? "",
+    ...f.phases.flatMap((p) => p.ingredients.map((ing) => `${ing.nom} ${ing.role ?? ""}`)),
+  ].join(" ");
+  return liaisonsSujet(texte, f.coursLies ?? []);
+}
+
+/** «دوره‌ها و کتاب‌های مرتبط» برای یک مادۀ اولیه — از موضوع ماده. */
+export function liaisonsIngredient(m: IngredientKgb): LiaisonCours[] {
+  const cats = lireCategoriesIngredients().filter((c) => m.categories.includes(c.slug));
+  const texte = [
+    m.inci,
+    m.nomSystematique ?? "",
+    (m.synonymes ?? []).join(" "),
+    (m.fonctions ?? []).join(" "),
+    cats.map((c) => `${c.titre} ${c.titreEn ?? ""}`).join(" "),
+    m.seo?.description ?? "",
+  ].join(" ");
+  return liaisonsSujet(texte, m.coursLies ?? []);
 }
 
 /* ----------------------------- جست‌وجوی مواد ----------------------------- */
