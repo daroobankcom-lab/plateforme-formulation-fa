@@ -3858,3 +3858,296 @@ a.card:hover {
   .section { padding-block: 12px; }
   .card { box-shadow: none; }
 }
+
+
+/* ------------------------------------------------------------------ */
+/* دانشنامۀ تخصصی — بازطراحی بصری ۱۴۰۵/۰۸ (کاوشگر تصویری)             */
+/* همان توکن‌های سیستم اصلی؛ این لایه فقط چیدمان و کارت‌های تصویری    */
+/* صفحات knowledge-base را می‌افزاید. تصاویر ثابت در                  */
+/* public/images/encyclopedie/؛ تا تکمیل مجموعه، کاشی جایگزین         */
+/* (.kgb-ph) رندر می‌شود تا هیچ تصویر شکسته‌ای منتشر نشود.           */
+/* ------------------------------------------------------------------ */
+
+/* --- هیرو: متن + تصویر قاب‌شده روی نوار سبز --- */
+.kgb-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: 36px;
+  align-items: center;
+  margin-block-start: 18px;
+}
+.kgb-hero__media {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--inverse-border);
+  box-shadow: 0 26px 60px rgba(7, 21, 18, 0.45);
+  aspect-ratio: 16 / 10;
+}
+.kgb-hero__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* --- تراشه‌های آمار روی نوار سبز --- */
+.kgb-stats { display: flex; flex-wrap: wrap; gap: 10px; margin-block-start: 26px; }
+.kgb-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(242, 239, 228, 0.07);
+  border: 1px solid var(--inverse-border);
+  color: var(--inverse-text);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.8;
+}
+.kgb-stat svg { color: var(--accent-on-dark); flex: none; }
+
+/* --- پورتال‌های هاب (کارت افقی: تصویر + متن) --- */
+.kgb-portal { display: grid; grid-template-columns: 176px minmax(0, 1fr); }
+.kgb-portal__media { overflow: hidden; min-block-size: 100%; }
+.kgb-portal__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.kgb-portal__body { padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; }
+.kgb-portal__head { display: flex; align-items: center; gap: 10px; }
+.kgb-portal__head svg { color: var(--saffron-600); flex: none; }
+.kgb-portal__titre { font-size: 1.12rem; font-weight: 800; color: var(--heading); line-height: 1.7; }
+.kgb-portal__desc { font-size: 0.9rem; color: var(--text-muted); line-height: 2; flex: 1; }
+.kgb-portal__badge { align-self: flex-start; margin-block-start: 4px; }
+
+/* --- کاشی جایگزین تصویر (تا تکمیل مجموعهٔ تصاویر) --- */
+.kgb-ph {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-block-size: 100%;
+  background:
+    radial-gradient(120% 130% at 82% 12%, var(--saffron-50), transparent 58%),
+    linear-gradient(160deg, var(--forest-50) 0%, var(--surface-2) 100%);
+  color: var(--forest-300);
+}
+
+/* --- کارت دسته (کاوشگر دسته‌ها؛ دکمهٔ فیلتر یا لینک دسته) --- */
+.kgb-cat { font: inherit; color: inherit; text-align: start; cursor: pointer; width: 100%; }
+.kgb-cat__media { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--surface-2); display: block; }
+.kgb-cat__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s var(--ease-out-quint, ease);
+}
+a.kgb-cat:hover .kgb-cat__media img,
+button.kgb-cat:hover .kgb-cat__media img { transform: scale(1.045); }
+.kgb-cat__count {
+  position: absolute;
+  inset-block-start: 10px;
+  inset-inline-start: 10px;
+  padding: 3px 11px;
+  border-radius: 999px;
+  background: rgba(16, 31, 27, 0.8);
+  color: #fdfcf9;
+  font-size: 0.74rem;
+  font-weight: 700;
+  backdrop-filter: blur(5px);
+}
+.kgb-cat__body { padding: 15px 17px 17px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.kgb-cat__title { font-size: 1.02rem; font-weight: 800; color: var(--heading); line-height: 1.7; }
+.kgb-cat__en {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-faint);
+  font-weight: 700;
+}
+.kgb-cat__desc { font-size: 0.85rem; color: var(--text-muted); line-height: 1.95; flex: 1; }
+.kgb-cat__foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-block-start: 6px; }
+.kgb-cat__arrow { color: var(--saffron-600); font-weight: 800; }
+.kgb-cat--actif { border-color: var(--saffron-500); box-shadow: 0 0 0 1px var(--saffron-500); }
+
+/* --- تراشه‌های زیرمجموعه روی کارت دسته --- */
+.kgb-catchips { display: flex; flex-wrap: wrap; gap: 5px; margin-block-start: 4px; }
+.kgb-catchip { font-size: 0.71rem; padding: 2px 9px; border-radius: 999px; background: var(--surface-2); color: var(--text-muted); line-height: 1.9; }
+.kgb-catchip--more { background: var(--saffron-50); color: var(--saffron-700); font-weight: 700; }
+
+/* --- نوار جست‌وجوی بزرگ --- */
+.kgb-find { margin-block-start: 26px; padding: 6px; }
+.kgb-find__field { display: flex; align-items: center; gap: 12px; padding-inline-start: 14px; }
+.kgb-find__icon { color: var(--text-faint); display: inline-flex; flex: none; }
+.kgb-find__field input {
+  flex: 1;
+  min-inline-size: 0;
+  border: none;
+  background: transparent;
+  font: inherit;
+  font-size: 1rem;
+  padding: 13px 0;
+  color: var(--text);
+}
+.kgb-find__field input:focus { outline: none; }
+.kgb-find:focus-within { border-color: var(--forest-500); box-shadow: 0 0 0 1px var(--forest-500); }
+.kgb-find__clear {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 36px;
+  block-size: 36px;
+  border-radius: 999px;
+  border: none;
+  background: var(--surface-2);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+.kgb-find__clear:hover { background: var(--surface-3); color: var(--text); }
+
+/* --- تراشه‌های دسته (فیلتر سریع) --- */
+.kgb-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-block-start: 16px; }
+.kgb-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  min-block-size: 38px;
+  border-radius: 999px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: border-color 0.16s ease, color 0.16s ease, background 0.16s ease;
+}
+.kgb-chip:hover { border-color: var(--border-strong); color: var(--text); }
+.kgb-chip.is-actif { background: var(--forest-600); border-color: var(--forest-600); color: var(--on-primary); }
+.kgb-chip__n { font-size: 0.72rem; opacity: 0.72; font-variant-numeric: tabular-nums; }
+
+/* --- خط شمار نتایج + بازنشانی فیلتر --- */
+.kgb-resultmeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-block: 14px 0;
+}
+.kgb-reset {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 13px;
+  min-block-size: 34px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.kgb-reset:hover { border-color: var(--clay-200); background: var(--danger-tint); color: var(--danger); }
+
+/* --- کارت نتیجۀ ماده (افقی: بندانگشتی دسته + متن) --- */
+.kgb-cards { margin-block-start: 14px; }
+.kgb-card { display: grid; grid-template-columns: 96px minmax(0, 1fr); }
+.kgb-card__media { overflow: hidden; background: var(--surface-2); display: flex; }
+.kgb-card__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.kgb-card__media .kgb-ph { aspect-ratio: 1 / 1; }
+.kgb-card__body { padding: 13px 15px 15px; display: flex; flex-direction: column; gap: 3px; min-inline-size: 0; }
+.kgb-card__title { font-size: 0.98rem; font-weight: 800; color: var(--heading); line-height: 1.7; }
+.kgb-card__inci { font-size: 0.78rem; font-weight: 700; color: var(--forest-600); }
+.kgb-card__cas { font-size: 0.72rem; color: var(--text-faint); }
+.kgb-card__txt {
+  font-size: 0.81rem;
+  color: var(--text-muted);
+  line-height: 1.85;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex: 1;
+}
+.kgb-card__tags { display: flex; flex-wrap: wrap; gap: 6px; margin-block-start: 6px; }
+.kgb-card__tags .badge { font-size: 0.7rem; }
+
+/* --- حالت بدون نتیجه --- */
+.kgb-vide { padding: 34px 24px; margin-block-start: 14px; }
+.kgb-vide__icon { display: inline-flex; color: var(--forest-300); }
+
+/* --- کارت فرمول (عمودی: بنر دسته + متن) --- */
+.kgb-fiche__media { position: relative; aspect-ratio: 21 / 9; overflow: hidden; background: var(--surface-2); display: block; }
+.kgb-fiche__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s var(--ease-out-quint, ease);
+}
+.kgb-fiche:hover .kgb-fiche__media img { transform: scale(1.04); }
+.kgb-fiche__cat {
+  position: absolute;
+  inset-block-start: 10px;
+  inset-inline-start: 10px;
+  padding: 3px 11px;
+  border-radius: 999px;
+  background: rgba(16, 31, 27, 0.8);
+  color: #fdfcf9;
+  font-size: 0.73rem;
+  font-weight: 700;
+  backdrop-filter: blur(5px);
+}
+.kgb-fiche__body { padding: 17px 20px 20px; display: flex; flex-direction: column; gap: 9px; }
+
+/* --- کارت کوچک دسته در هاب --- */
+.kgb-mini { display: grid; grid-template-columns: 74px minmax(0, 1fr); }
+.kgb-mini__media { overflow: hidden; display: flex; background: var(--surface-2); }
+.kgb-mini__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.kgb-mini__media .kgb-ph { aspect-ratio: 1 / 1; }
+.kgb-mini__body { padding: 12px 15px; display: flex; flex-direction: column; gap: 3px; justify-content: center; min-inline-size: 0; }
+.kgb-mini__titre { font-size: 0.94rem; font-weight: 800; color: var(--heading); line-height: 1.65; }
+.kgb-mini__meta { font-size: 0.78rem; color: var(--text-muted); }
+
+/* --- آرشیو خلاصه (فهرست دوستونی) --- */
+.kgb-archive { margin: 14px 0 0; padding-inline-start: 20px; columns: 2; column-gap: 28px; line-height: 2.2; }
+.kgb-archive li { font-size: 0.88rem; break-inside: avoid; }
+
+/* --- دسترس‌پذیری: حلقهٔ فوکوس روی کنترل‌های جدید --- */
+.kgb-chip:focus-visible,
+.kgb-cat:focus-visible,
+.kgb-reset:focus-visible,
+.kgb-find__clear:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+
+/* --- واکنش‌گرایی --- */
+@media (max-width: 900px) {
+  .kgb-hero { grid-template-columns: 1fr; gap: 24px; }
+  .kgb-hero__media { max-inline-size: 560px; }
+}
+@media (max-width: 640px) {
+  .kgb-portal { grid-template-columns: 1fr; }
+  .kgb-portal__media { aspect-ratio: 16 / 9; }
+  .kgb-card { grid-template-columns: 76px minmax(0, 1fr); }
+  .kgb-mini { grid-template-columns: 64px minmax(0, 1fr); }
+  .kgb-archive { columns: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kgb-cat__media img,
+  .kgb-fiche__media img { transition: none; }
+  a.kgb-cat:hover .kgb-cat__media img,
+  button.kgb-cat:hover .kgb-cat__media img,
+  .kgb-fiche:hover .kgb-fiche__media img { transform: none; }
+}
+@media print {
+  .kgb-find,
+  .kgb-chips,
+  .kgb-resultmeta,
+  .kgb-stats { display: none !important; }
+  .kgb-card__media,
+  .kgb-cat__media,
+  .kgb-fiche__media,
+  .kgb-mini__media,
+  .kgb-portal__media,
+  .kgb-hero__media { display: none !important; }
+  .kgb-hero { grid-template-columns: 1fr; }
+}
