@@ -5,7 +5,6 @@ import { notFound } from "next/navigation";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
 import PorteTelechargement from "@/components/PorteTelechargement";
-import { cheminFormation } from "@/lib/formations-en-ligne";
 import { alternates, descriptionSeo, titreSeo, SITE_URL } from "@/lib/seo";
 import { num, dateFa } from "@/lib/store";
 import {
@@ -18,7 +17,6 @@ import {
   lireFormulations,
   lireCategoriesIngredients,
   coursResumes,
-  validerCoursLies,
 } from "@/lib/encyclopedie";
 
 type Params = { slug: string };
@@ -62,7 +60,7 @@ export default async function PageIngredient({ params }: { params: Promise<Param
 
   const chemin = urlIngredient(slug);
   const cats = lireCategoriesIngredients().filter((c) => m.categories.includes(c.slug));
-  const cours = coursResumes(validerCoursLies(m.coursLies));
+  const cours = coursResumes(m.coursLies);
 
   // فرمول‌های مرجعی که این ماده در فازهایشان حاضر است.
   const formulationsLiees = lireFormulations().filter(
@@ -379,12 +377,15 @@ export default async function PageIngredient({ params }: { params: Promise<Param
               {cours.map((c) => (
                 <article key={c.slug} className="card" style={{ padding: 20, display: "flex", flexDirection: "column", gap: 8 }}>
                   <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                    <Icon name="video" size={18} />
-                    <h3 style={{ fontSize: "0.98rem", margin: 0 }}>
-                      <Link href={cheminFormation(c.slug)}>{c.titre}</Link>
+                    <Icon name={c.type === "livre" ? "book" : c.type === "en-ligne" ? "zap" : "video"} size={18} />
+                    <h3 style={{ fontSize: "0.98rem", margin: 0, flex: 1, lineHeight: 1.7 }}>
+                      <Link href={c.url}>{c.titre}</Link>
                     </h3>
+                    <span className="badge badge--line" style={{ flex: "none" }}>
+                      {c.type === "livre" ? "کتاب" : c.type === "en-ligne" ? "آنلاین" : "ویدئویی"}
+                    </span>
                   </div>
-                  {c.resume && <p className="muted" style={{ margin: 0, fontSize: "0.86rem" }}>{c.resume}</p>}
+                  {c.resume && <p className="muted" style={{ margin: 0, fontSize: "0.86rem", lineHeight: 2 }}>{c.resume}</p>}
                 </article>
               ))}
             </div>

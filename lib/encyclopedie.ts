@@ -21,6 +21,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { query, avecTransaction } from "./db";
+import { cheminFormation, FORMATIONS_EN_LIGNE } from "./formations-en-ligne";
 
 /* --------------------------------- انواع --------------------------------- */
 
@@ -212,42 +213,114 @@ export function formulationsParCategorie(categorie: string): FormulationKgb[] {
 
 /* ----------------------- دوره‌های مرتبط (فقط واقعی‌ها) ----------------------- */
 
-/** فیلتر slugs دوره‌ها بر اساس کاتالوگ واقعی — هیچ دوره‌ای ساخته نمی‌شود. */
-export function validerCoursLies(slugs: string[]): string[] {
-  let catalogue: { slug?: string }[] = [];
+export type TypeLiaison = "video" | "en-ligne" | "livre";
+
+/** کارت «دوره/کتاب مرتبط» — همیشه با مسیر واقعیِ موجود در سایت. */
+export type LiaisonCours = {
+  slug: string; // شناسهٔ عمومی همان کاتالوگ
+  url: string; // مسیر واقعی صفحه — هرگز لینک 404 ساخته نمی‌شود
+  titre: string;
+  resume: string;
+  type: TypeLiaison;
+};
+
+/** نام قبلی نوع — برای سازگاری. */
+export type CoursResume = LiaisonCours;
+
+/* کاتالوگ‌های واقعی سایت (هیچ آیتمی «ساخته» نمی‌شود، فقط رزولو می‌شود) :
+ *  • ویدئویی : data/courses.json → /video-cosmetic-formulation-courses/[urlSlug]
+ *  • آنلاین : lib/formations-en-ligne → /online-cosmetic-formulation-courses/[slug]
+ *  • کتاب : data/books.json → /books/[urlSlug]
+ *  دوره‌های حضوری صفحۀ واحد دارند و در courslies ارجاعی به آن‌ها نیست. */
+type EntreeCatalogue = {
+  slug?: string;
+  urlSlug?: string;
+  titre?: string;
+  title?: string;
+  resume?: string;
+  description?: string;
+  publie?: boolean;
+};
+
+function lireCatalogueKgb(nomFichier: string): EntreeCatalogue[] {
   try {
-    const brut = fs.readFileSync(path.join(process.cwd(), "data", "courses.json"), "utf8");
-    const c = JSON.parse(brut);
-    catalogue = Array.isArray(c) ? c : ((c.courses ?? Object.values(c)[0]) as { slug?: string }[]);
+    const brut = fs.readFileSync(path.join(process.cwd(), "data", nomFichier), "utf8");
+    const c: unknown = JSON.parse(brut);
+    const liste = Array.isArray(c)
+      ? c
+      : ((c as { courses?: unknown })?.courses ?? Object.values(c as Record<string, unknown>)[0]);
+    return Array.isArray(liste) ? (liste as EntreeCatalogue[]) : [];
   } catch {
     return [];
   }
-  const valides = new Set(catalogue.map((x) => x.slug).filter(Boolean) as string[]);
-  return slugs.filter((s) => valides.has(s));
 }
 
-export type CoursResume = { slug: string; titre: string; resume: string };
+function couperResume(texte: unknown, max = 190): string {
+  const t = String(texte ?? "")
+    .trim()
+    .replace(/\s+/g, " ");
+  return t.length <= max ? t : `${t.slice(0, max - 1).trimEnd()}…`;
+}
 
-/** خلاصهٔ دوره‌های واقعی برای کارت‌های «دوره‌های مرتبط». */
-export function coursResumes(slugs: string[]): CoursResume[] {
-  let catalogue: Record<string, unknown>[] = [];
-  try {
-    const brut = fs.readFileSync(path.join(process.cwd(), "data", "courses.json"), "utf8");
-    const c = JSON.parse(brut);
-    catalogue = (Array.isArray(c) ? c : ((c.courses ?? Object.values(c)[0]) as Record<string, unknown>[])) as Record<string, unknown>[];
-  } catch {
-    return [];
+/** رزولوی شناسه‌های «دوره‌های مرتبط» به صفحات واقعی سایت :
+ *  ویدئویی و آنلاین و کتاب — شناسهٔ بی‌مرجع حذف می‌شود (بدون لینک 404).
+ *  باگ قبلی : اعتبارسنجی با کاتالوگ ویدئویی اما لینک با مسیر دوره‌های
+ *  آنلاین ساخته می‌شد → همهٔ لینک‌ها 404 می‌شدند. */
+export function coursResumes(slugs: string[]): LiaisonCours[] {
+  const video = new Map<string, EntreeCatalogue>();
+  for (const x of lireCatalogueKgb("courses.json")) {
+    if (!x.slug || x.publie === false) continue;
+    video.set(String(x.slug), x);
+    if (x.urlSlug) video.set(String(x.urlSlug), x);
   }
-  const parSlug = new Map<string, Record<string, unknown>>();
-  for (const x of catalogue) if (typeof x.slug === "string") parSlug.set(x.slug, x);
-  return slugs
-    .map((s) => parSlug.get(s))
-    .filter((x): x is Record<string, unknown> => Boolean(x))
-    .map((x) => ({
-      slug: String(x.slug),
-      titre: String(x.titre ?? x.title ?? x.slug),
-      resume: String(x.description ?? x.resume ?? ""),
-    }));
+  const livres = new Map<string, EntreeCatalogue>();
+  for (const x of lireCatalogueKgb("books.json")) {
+    if (!x.slug || x.publie === false) continue;
+    livres.set(String(x.slug), x);
+    if (x.urlSlug) livres.set(String(x.urlSlug), x);
+  }
+
+  const liaisons: LiaisonCours[] = [];
+  const vus = new Set<string>();
+  for (const s of slugs) {
+    if (typeof s !== "string" || vus.has(s)) continue;
+    vus.add(s);
+    const v = video.get(s);
+    if (v) {
+      const publicSlug = String(v.urlSlug || v.slug);
+      liaisons.push({
+        slug: publicSlug,
+        url: `/video-cosmetic-formulation-courses/${publicSlug}`,
+        titre: String(v.titre ?? v.title ?? publicSlug),
+        resume: couperResume(v.resume ?? v.description),
+        type: "video",
+      });
+      continue;
+    }
+    const f = FORMATIONS_EN_LIGNE.find((x) => x.slug === s);
+    if (f) {
+      liaisons.push({
+        slug: f.slug,
+        url: cheminFormation(f.slug),
+        titre: f.titre,
+        resume: couperResume(f.resume),
+        type: "en-ligne",
+      });
+      continue;
+    }
+    const l = livres.get(s);
+    if (l) {
+      const publicSlug = String(l.urlSlug || l.slug);
+      liaisons.push({
+        slug: publicSlug,
+        url: `/books/${publicSlug}`,
+        titre: String(l.titre ?? l.title ?? publicSlug),
+        resume: couperResume(l.resume ?? l.description),
+        type: "livre",
+      });
+    }
+  }
+  return liaisons;
 }
 
 /* ----------------------------- جست‌وجوی مواد ----------------------------- */
