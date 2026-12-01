@@ -8,6 +8,9 @@ import {
   BASE_DANESHNAMEH,
   BASE_FORMULATIONS_KGB,
   BASE_INGREDIENTS_KGB,
+  imageCategorieFormulation,
+  imageCategorieIngredient,
+  imagePortailDaneshnameh,
   urlCategorieFormulation,
   lireCategoriesFormulations,
   lireCategoriesIngredients,
@@ -16,10 +19,11 @@ import {
 } from "@/lib/encyclopedie";
 
 /**
- * صفحهٔ مرکزی «دانشنامۀ تخصصی زیبولوژی».
+ * صفحۀ مرکزی «دانشنامۀ تخصصی زیبولوژی» (بازطراحی بصری ۱۴۰۵/۰۸ —
+ * ساختار و روابط سه صفحۀ دانشنامه عیناً حفظ شده است).
  *
  * معماری محتوایی سایت سه ستون دارد — آموزش (دوره‌ها)، کتاب (PDFهای فروشی)
- * و این دانشنامهٔ مرجعِ رایگانِ عمق علمی : کتابخانۀ فرمولاسیون + دایره‌المعارف
+ * و این دانشنامۀ مرجعِ رایگانِ عمق علمی : کتابخانۀ فرمولاسیون + دایرة‌المعارف
  * مواد اولیه. این هاب، دو در ورودی و ساختار درختی دسته‌ها را به موتورهای
  * جست‌وجو و بازدیدکننده معرفی می‌کند (لینک‌های سطح-۲ برای خزش کامل).
  */
@@ -48,6 +52,8 @@ export default function PageHubDaneshnameh() {
   const catsI = lireCategoriesIngredients();
   const formulations = lireFormulations().filter((f) => f.publie);
   const ingredients = lireIngredients().filter((i) => i.publie);
+  const portailFormulations = imagePortailDaneshnameh("formulations");
+  const portailIngredients = imagePortailDaneshnameh("ingredients");
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -92,34 +98,57 @@ export default function PageHubDaneshnameh() {
             بی‌منبع، بدون نتیجه‌گیری بدون ارجاع.
           </p>
 
+          {/* دو در ورودی — پورتال‌های تصویری */}
           <div className="grid grid--2" style={{ marginTop: 28 }}>
-            <Link href={BASE_FORMULATIONS_KGB} className="card kgb-tile" style={{ padding: 24, display: "block" }}>
-              <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                <Icon name="flask" size={24} />
-                <h2 style={{ fontSize: "1.1rem", margin: 0 }}>کتابخانۀ فرمولاسیون</h2>
-              </div>
-              <p className="muted" style={{ margin: "10px 0 0" }}>
-                فرمول‌های مرجع با جدول فازها، رویۀ گام‌به‌گام ساخت، کنترل‌های پذیرش و مراجع
-                (ISO، EUR-Lex، FDA) — به‌همراه دوره‌های واقعی مرتبط آکادمی.
-              </p>
-              <p className="badge badge--line" style={{ marginTop: 14, display: "inline-block" }}>
-                {num(formulations.length)} فرمول منتشرشده · {num(catsF.length)} دسته
-              </p>
+            <Link href={BASE_FORMULATIONS_KGB} className="kgb-portal card kgb-tile">
+              <span className="kgb-portal__media">
+                {portailFormulations ? (
+                  <img src={portailFormulations} alt="" aria-hidden="true" loading="lazy" decoding="async" width={720} height={400} />
+                ) : (
+                  <span className="kgb-ph" aria-hidden="true">
+                    <Icon name="flask" size={34} />
+                  </span>
+                )}
+              </span>
+              <span className="kgb-portal__body">
+                <span className="kgb-portal__head">
+                  <Icon name="flask" size={22} />
+                  <span className="kgb-portal__titre">کتابخانۀ فرمولاسیون</span>
+                </span>
+                <span className="kgb-portal__desc">
+                  فرمول‌های مرجع با جدول فازها، رویۀ گام‌به‌گام ساخت، کنترل‌های پذیرش و مراجع
+                  (ISO، EUR-Lex، FDA) — به‌همراه دوره‌های واقعی مرتبط آکادمی.
+                </span>
+                <span className="badge badge--line kgb-portal__badge">
+                  {num(formulations.length)} فرمول منتشرشده · {num(catsF.length)} دسته
+                </span>
+              </span>
             </Link>
 
-            <Link href={BASE_INGREDIENTS_KGB} className="card kgb-tile" style={{ padding: 24, display: "block" }}>
-              <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                <Icon name="search" size={24} />
-                <h2 style={{ fontSize: "1.1rem", margin: 0 }}>دایرة‌المعارف مواد اولیه</h2>
-              </div>
-              <p className="muted" style={{ margin: "10px 0 0" }}>
-                برگهٔ علمی هر ماده : INCI، CAS، ساختار و مترادف‌ها، رفتار در فرمول، جمع‌بندی‌های
-                دقیق CIR/SCCS، امتیاز EWG (فقط با منبع و تاریخ) — قابل جست‌وجو با نام فارسی،
-                INCI یا شمارۀ CAS.
-              </p>
-              <p className="badge badge--line" style={{ marginTop: 14, display: "inline-block" }}>
-                {num(ingredients.length)} مادۀ منتشرشده · {num(catsI.length)} دسته
-              </p>
+            <Link href={BASE_INGREDIENTS_KGB} className="kgb-portal card kgb-tile">
+              <span className="kgb-portal__media">
+                {portailIngredients ? (
+                  <img src={portailIngredients} alt="" aria-hidden="true" loading="lazy" decoding="async" width={720} height={400} />
+                ) : (
+                  <span className="kgb-ph" aria-hidden="true">
+                    <Icon name="search" size={34} />
+                  </span>
+                )}
+              </span>
+              <span className="kgb-portal__body">
+                <span className="kgb-portal__head">
+                  <Icon name="search" size={22} />
+                  <span className="kgb-portal__titre">دایرة‌المعارف مواد اولیه</span>
+                </span>
+                <span className="kgb-portal__desc">
+                  برگۀ علمی هر ماده : INCI، CAS، ساختار و مترادف‌ها، رفتار در فرمول، جمع‌بندی‌های
+                  دقیق CIR/SCCS، امتیاز EWG (فقط با منبع و تاریخ) — قابل جست‌وجو با نام فارسی،
+                  INCI یا شمارۀ CAS.
+                </span>
+                <span className="badge badge--line kgb-portal__badge">
+                  {num(ingredients.length)} مادۀ منتشرشده · {num(catsI.length)} دسته
+                </span>
+              </span>
             </Link>
           </div>
         </div>
@@ -137,15 +166,24 @@ export default function PageHubDaneshnameh() {
           <div className="grid grid--3" style={{ marginTop: 20 }}>
             {catsF.map((c) => {
               const n = formulations.filter((f) => f.categorie === c.slug).length;
+              const image = imageCategorieFormulation(c.slug);
               return (
-                <Link key={c.slug} href={urlCategorieFormulation(c.slug)} className="card kgb-tile" style={{ padding: 18, display: "block" }}>
-                  <h3 style={{ fontSize: "1rem", margin: 0 }}>{c.titre}</h3>
-                  <p className="muted" style={{ fontSize: "0.85rem", margin: "8px 0 0", flex: 1 }}>
-                    {c.description}
-                  </p>
-                  <p className="badge badge--line" style={{ marginTop: 12, display: "inline-block" }}>
-                    {n > 0 ? `${num(n)} فرمول` : "در حال توسعه"} · {num(c.sousCategories?.length ?? 0)} زیرمجموعه
-                  </p>
+                <Link key={c.slug} href={urlCategorieFormulation(c.slug)} className="kgb-mini card kgb-tile">
+                  <span className="kgb-mini__media">
+                    {image ? (
+                      <img src={image} alt="" aria-hidden="true" loading="lazy" decoding="async" width={720} height={400} />
+                    ) : (
+                      <span className="kgb-ph" aria-hidden="true">
+                        <Icon name="flask" size={20} />
+                      </span>
+                    )}
+                  </span>
+                  <span className="kgb-mini__body">
+                    <span className="kgb-mini__titre">{c.titre}</span>
+                    <span className="kgb-mini__meta">
+                      {n > 0 ? `${num(n)} فرمول` : "در حال توسعه"} · {num(c.sousCategories?.length ?? 0)} زیرمجموعه
+                    </span>
+                  </span>
                 </Link>
               );
             })}
@@ -166,20 +204,28 @@ export default function PageHubDaneshnameh() {
           <div className="grid grid--3" style={{ marginTop: 20 }}>
             {catsI.map((c) => {
               const n = ingredients.filter((i) => i.categories.includes(c.slug)).length;
+              const image = imageCategorieIngredient(c.slug);
               return (
                 <Link
                   key={c.slug}
                   href={`${BASE_INGREDIENTS_KGB}?categorie=${encodeURIComponent(c.slug)}`}
-                  className="card kgb-tile"
-                  style={{ padding: 18, display: "block" }}
+                  className="kgb-mini card kgb-tile"
                 >
-                  <h3 style={{ fontSize: "1rem", margin: 0 }}>{c.titre}</h3>
-                  <p className="muted" style={{ fontSize: "0.85rem", margin: "8px 0 0" }}>
-                    {c.description}
-                  </p>
-                  <p className="badge badge--line" style={{ marginTop: 12, display: "inline-block" }}>
-                    {n > 0 ? `${num(n)} ماده` : "در حال توسعه"}
-                  </p>
+                  <span className="kgb-mini__media">
+                    {image ? (
+                      <img src={image} alt="" aria-hidden="true" loading="lazy" decoding="async" width={720} height={400} />
+                    ) : (
+                      <span className="kgb-ph" aria-hidden="true">
+                        <Icon name="flask" size={20} />
+                      </span>
+                    )}
+                  </span>
+                  <span className="kgb-mini__body">
+                    <span className="kgb-mini__titre">{c.titre}</span>
+                    <span className="kgb-mini__meta">
+                      {n > 0 ? `${num(n)} ماده` : "در حال توسعه"}
+                    </span>
+                  </span>
                 </Link>
               );
             })}
@@ -211,8 +257,8 @@ export default function PageHubDaneshnameh() {
                 slug)؛ لینک ساختگی وجود ندارد.
               </li>
               <li>
-                نسخهٔ PDF هر صفحه پشت دروازۀ تأیید شمارهٔ موبایل (کد پیامکی) قرار دارد و هرگز
-                عمومی نیست.
+                نسخهٔ PDF هر صفحه پشت دروازۀ تأیید شمارهٔ موبایل یا ایمیل (کد یک‌بارمصرف) قرار دارد
+                و هرگز عمومی نیست.
               </li>
             </ul>
           </div>

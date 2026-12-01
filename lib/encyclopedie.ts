@@ -136,6 +136,38 @@ export function urlIngredient(slug: string): string {
   return `${BASE_INGREDIENTS_KGB}/${slug}`;
 }
 
+/* تصاویر بصری دسته‌ها (بازطراحی ۱۴۰۵/۰۸) — فایل‌های ثابتِ
+ * public/images/encyclopedie/ . وجود فایل در زمان رندر بررسی می‌شود
+ * تا هیچ <img> شکسته‌ای منتشر نشود؛ برای دسته‌های هنوز بدون تصویر،
+ * صفحات کاشی جایگزین (آیکون روی طیف رنگی) رندر می‌کنند و با گذاشتن
+ * فایل تصویر، بدون تغییر کد به‌روز می‌شوند. */
+const DOSSIER_IMAGES_KGB = path.join(process.cwd(), "public", "images", "encyclopedie");
+
+function imageStatiqueKgb(nomFichier: string): string | null {
+  try {
+    return fs.existsSync(path.join(DOSSIER_IMAGES_KGB, nomFichier))
+      ? `/images/encyclopedie/${nomFichier}`
+      : null;
+  } catch {
+    return null;
+  }
+}
+
+/** تصویر دستۀ مواد اولیه (ing-<slug>.jpg) — یا null اگر هنوز ساخته نشده. */
+export function imageCategorieIngredient(slug: string): string | null {
+  return imageStatiqueKgb(`ing-${slug}.jpg`);
+}
+
+/** تصویر دستۀ فرمولاسیون (form-<slug>.jpg) — یا null اگر هنوز ساخته نشده. */
+export function imageCategorieFormulation(slug: string): string | null {
+  return imageStatiqueKgb(`form-${slug}.jpg`);
+}
+
+/** تصویر پورتال‌های صفحۀ هاب دانشنامه (hero-ingredients / hero-formulations). */
+export function imagePortailDaneshnameh(portail: "ingredients" | "formulations"): string | null {
+  return imageStatiqueKgb(`hero-${portail}.jpg`);
+}
+
 function lireJsonKgb<T>(nom: string, defaut: T): T {
   try {
     const brut = fs.readFileSync(path.join(RACINE, nom), "utf8").replace(/^\uFEFF/, "").trim();
