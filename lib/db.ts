@@ -142,6 +142,19 @@ CREATE TABLE IF NOT EXISTS demandes_gratuites (
 );
 CREATE INDEX IF NOT EXISTS demandes_telephone ON demandes_gratuites (telephone);
 
+/* ---------- ایمیل‌های ارسالی از پنل مدیریت (2026-11) ----------
+   هر ارسالِ مدیر به یک نشانی بیرونی این‌جا ثبت می‌شود (موضوع، گیرنده،
+   زمان، وضعیت) — تاریخچهٔ قابل پیگیری، بدون ذخیرهٔ متن کامل (حریم خصوصی
+   گیرنده + حجم کم). id رمزنگارانه در lib/email.ts ساخته می‌شود. */
+CREATE TABLE IF NOT EXISTS emails_envoyes (
+  id        text PRIMARY KEY,
+  instant   bigint NOT NULL,
+  destinataire text NOT NULL,
+  sujet     text NOT NULL,
+  doc       jsonb NOT NULL
+);
+CREATE INDEX IF NOT EXISTS emails_envoyes_instant ON emails_envoyes (instant);
+
 /* ---------- دانشنامهٔ تخصصی (2026-11) : فرمولاسیون + مواد اولیه ----------
    منبع محتوا : data/encyclopedie/*.json در Git (بارگذاری idempotent با
    scripts/charger-encyclopedie.mjs)؛ جدول‌ها نقش ایندکس/جست‌وجو/آمار را

@@ -1,7 +1,8 @@
-// lib/otp.ts — هستهٔ سیستم کد یک‌بارمصرف (OTP)
+// lib/otp.ts — هستهٔ سیستم کد یک‌بارمصرف (OTP) — پیامک و ایمیل
 //
 // وظایف این ماژول :
-//  • نرمال‌سازی شمارهٔ موبایل ایران (۰۹…، +989…، 00989…، ارقام فارسی/عربی) ;
+//  • شناسایی خودکار مخاطب: شمارهٔ موبایل ایران (۰۹…، +989…، ارقام فارسی/عربی)
+//    یا نشانی ایمیل — و ارسال کد از کانال متناسب (SMS / SMTP) ;
 //  • تولید کد ۵ رقمی با مولد رمزنگاری‌امن (crypto.randomInt) ;
 //  • ذخیرهٔ «اثر انگشتِ» کد با HMAC-SHA256 — کد خام هرگز ذخیره نمی‌شود ;
 //  • اعتبار ۱۰ دقیقه، فاصلهٔ ۹۰ ثانیه‌ای بین دو ارسال، حداکثر ۵ تلاش برای
@@ -19,6 +20,7 @@
 import crypto from "node:crypto";
 import { query, avecTransaction, type PoolClient } from "./db";
 import { envoyerOtpSms, ajouterContactRepertoire, modeSms, groupesConfigures } from "./sms";
+import { envoyerOtpEmail, modeEmail } from "./email";
 
 /* --------------------------------- ثابت‌ها --------------------------------- */
 
@@ -32,10 +34,16 @@ export const FENETRE_LIMITE_ENVOIS_S = 180; // ۳ دقیقه
 /* --------------------------------- انواع داده --------------------------------- */
 
 export type OtpBut = "login" | "download";
+/** کانال ارسال کد : پیامک (شمارهٔ موبایل) یا ایمیل. */
+export type CanalOtp = "sms" | "email";
+/** یک مخاطب شناسایی‌شده — شمارهٔ نرمال‌شده یا نشانی ایمیل. */
+export type ContactOtp = { canal: CanalOtp; valeur: string };
 
 /**یک کد در جریان — فقط اثر انگشتِ کد ذخیره می‌شود، نه خود کد. */
 type CodeEnCours = {
-  telephone: string;
+  /** مخاطب نرمال‌شده (شمارهٔ 09… یا ایمیل) — نام قدیمی «telephone» حفظ نشد. */
+  contact: string;
+  canal: CanalOtp;
   but: OtpBut;
   empreinte: string;
   expireLe: number;
@@ -82,6 +90,37 @@ export function normaliserTelephone(v: string | undefined | null): string | null
   return /^09\d{9}$/.test(s) ? s : null;
 }
 
+/* --------------------------------- شناسایی مخاطب --------------------------------- */
+
+const RE_EMAIL = /^[^\s@]{1,64}@[^\s@]{2,}\.[^\s@]{2,}$/;
+
+/**
+ * نرمال‌سازی نشانی ایمیل : حذف فاصله، حروف کوچک، سقف ۲۵۴ نویسه (RFC).
+ * قصداً ساده و محافظه‌کار است — منطق کامل MIME دامنهٔ سرور ایمیل است.
+ */
+export function normaliserEmail(v: string | undefined | null): string | null {
+  if (typeof v !== "string") return null;
+  const s = v.trim().toLowerCase();
+  if (s.length > 254 || !RE_EMAIL.test(s)) return null;
+  return s;
+}
+
+/**
+ * شناسایی خودکار مخاطب از ورودی آزاد کاربر :
+ * اگر «@» داشت → ایمیل (کانال email)؛ وگرنه → شمارهٔ موبایل (کانال sms).
+ * خروجی null یعنی هیچ‌کدام معتبر نبود.
+ */
+export function identifierContact(v: string | undefined | null): ContactOtp | null {
+  if (typeof v !== "string") return null;
+  const brut = v.trim();
+  if (brut.includes("@")) {
+    const email = normaliserEmail(brut);
+    return email ? { canal: "email", valeur: email } : null;
+  }
+  const telephone = normaliserTelephone(brut);
+  return telephone ? { canal: "sms", valeur: telephone } : null;
+}
+
 /* --------------------------------- ابزارهای داخلی --------------------------------- */
 
 function secretOtp(): string {
@@ -92,9 +131,9 @@ function secretOtp(): string {
   return s;
 }
 
-/**اثر انگشت کد — به مقصد و شماره گره خورده تا کدِ یک مقصد در مقصد دیگر کار نکند. */
-function empreinteCode(but: OtpBut, telephone: string, code: string): string {
-  return crypto.createHmac("sha256", secretOtp()).update(`otp:${but}:${telephone}:${code}`).digest("hex");
+/**اثر انگشت کد — به مقصد و مخاطب گره خورده تا کدِ یک مقصد در مقصد دیگر کار نکند. */
+function empreinteCode(but: OtpBut, contact: string, code: string): string {
+  return crypto.createHmac("sha256", secretOtp()).update(`otp:${but}:${contact}:${code}`).digest("hex");
 }
 
 function genererCode(): string {
@@ -104,18 +143,23 @@ function genererCode(): string {
 
 /* ---------------------- سقف ارسال : ۲ کد در هر ۳ دقیقه ---------------------- */
 
+/* یادداشت اسکیما : ستون «telephone» جدول otp_envois نقش «کلید مخاطب» را
+   دارد؛ از حمایت ایمیل، همان ستون مخاطبِ نرمال‌شده (شمارهٔ 09… یا ایمیل)
+   را نگه می‌دارد. تغییر نام ستون = مهاجرتِ بی‌دلیل روی production؛
+   آنچه مهم است یکتاییِ کلید است، نه واژه‌شناسی ستون. */
+
 /**لایهٔ ناز خواندن تاریخچهٔ ارسال‌ها (فقط ارسال‌های موفق شمرده می‌شوند). */
-async function lireEnvois(client: PoolClient, telephone: string): Promise<number[]> {
+async function lireEnvois(client: PoolClient, contact: string): Promise<number[]> {
   const r = await client.query<{ instants: (string | number)[] }>(
     "SELECT instants FROM otp_envois WHERE telephone = $1",
-    [telephone],
+    [contact],
   );
   if (!r.rows.length) return [];
   const bruts: (string | number)[] = r.rows[0].instants || [];
   return bruts.map((x) => Number(x)).filter((t) => Number.isFinite(t));
 }
 
-function enregistrerEnvoi(client: PoolClient, telephone: string, instant: number): Promise<void> {
+function enregistrerEnvoi(client: PoolClient, contact: string, instant: number): Promise<void> {
   // نوشتن، ورودی‌های قدیمی‌تر از پنجره را هم می‌زُد تا جدول کوچک بماند.
   const limite = instant - FENETRE_LIMITE_ENVOIS_S * 1000;
   return client
@@ -123,7 +167,7 @@ function enregistrerEnvoi(client: PoolClient, telephone: string, instant: number
       "INSERT INTO otp_envois (telephone, instants) VALUES ($1, ARRAY[$2::bigint]) " +
         "ON CONFLICT (telephone) DO UPDATE SET instants = " +
         "(SELECT COALESCE(array_agg(t), ARRAY[]::bigint[]) FROM unnest(otp_envois.instants || EXCLUDED.instants) AS t WHERE t > $3)",
-      [telephone, instant, limite],
+      [contact, instant, limite],
     )
     .then(() => undefined);
 }
@@ -140,61 +184,88 @@ function decrireAttente(secondes: number): string {
 
 export type ResultatDemande =
   | { ok: true; expireEnS: number; renvoiApresS: number }
-  | { ok: false; statut: number; erreur: string; attenteS?: number; code?: "SMS_NON_CONFIGURE" };
+  | { ok: false; statut: number; erreur: string; attenteS?: number; code?: "SMS_NON_CONFIGURE" | "EMAIL_NON_CONFIGURE" };
 
 /**
- * درخواست ارسال کد تأیید برای یک شماره.
+ * درخواست ارسال کد تأیید برای یک شمارهٔ موبایل یا نشانی ایمیل.
  *
- * جریان: نرمال‌سازی → محافظ حالت production → [در یک تراکنش با قفل مشورتیِ
- * همان شماره: بررسی سقف ۲/۳ دقیقه + فاصلهٔ ۹۰ ثانیه‌ای → تولید کد → ارسال
- * پیامک → ذخیرهٔ اثر انگشت + ثبت ارسال] → پاسخ.
+ * جریان: شناسایی مخاطب (موبایل → پیامک / ایمیل → میل سرور) → محافظ حالت
+ * production → [در یک تراکنش با قفل مشورتیِ همان مخاطب: بررسی سقف ۲/۳
+ * دقیقه + فاصلهٔ ۹۰ ثانیه‌ای → تولید کد → ارسال → ذخیرهٔ اثر انگشت +
+ * ثبت ارسال] → پاسخ.
  *
- * قفل مشورتی per-phone (pg_advisory_xact_lock) نقصِ TOCTOU را می‌بندد :
- * بدون آن، دو درخواست هم‌زمان هر دو از سقف‌ها می‌گذشتند و دو پیامک
- * می‌رفت. ارسال پیامک داخل تراکنش مانده چون زمانش کوتاه و کران‌دار است
- * (AbortController با TIMEOUT_MS) — و فقط تراکنشِ «همان شماره» سریال
- * می‌شود، نه بقیهٔ سیستم.
- * اگر ارسال پیامک شکست بخورد، کل تراکنش برمی‌گردد — کدِ قبلی معتبر
- * می‌مانَد و ارسال ناموفق در سقف سه‌دقیقه‌ای شمرده نمی‌شود (رفتار قبل
- * حفظ شده، حالا به‌صورت اتمیک).
+ * قفل مشورتی per-contact (pg_advisory_xact_lock) نقصِ TOCTOU را می‌بندد :
+ * بدون آن، دو درخواست هم‌زمان هر دو از سقف‌ها می‌گذشتند و دو پیامک/ایمیل
+ * می‌رفت. ارسال داخل تراکنش مانده چون زمانش کوتاه و کران‌دار است
+ * (TIMEOUT ۱۰ ثانیه‌ای در هر دو سرویس) — و فقط تراکنشِ «همان مخاطب»
+ * سریال می‌شود، نه بقیهٔ سیستم.
+ * اگر ارسال شکست بخورد، کل تراکنش برمی‌گردد — کدِ قبلی معتبر می‌مانَد و
+ * ارسال ناموفق در سقف سه‌دقیقه‌ای شمرده نمی‌شود (اتمیک).
  */
-export async function demanderCode(telephoneBrut: string, but: OtpBut): Promise<ResultatDemande> {
-  const telephone = normaliserTelephone(telephoneBrut);
-  if (!telephone) return { ok: false, statut: 400, erreur: "شمارهٔ موبایل معتبر نیست. نمونه: 09123456789" };
+export async function demanderCode(contactBrut: string, but: OtpBut): Promise<ResultatDemande> {
+  const identifie = identifierContact(contactBrut);
+  if (!identifie) {
+    return {
+      ok: false,
+      statut: 400,
+      erreur: "شمارهٔ موبایل یا ایمیل معتبر نیست. نمونه: 09123456789 یا name@example.com",
+    };
+  }
+  const { canal, valeur: contact } = identifie;
 
   const maintenant = Date.now();
 
   // محافظ حالت production : بدون پیکربندی، «موفق‌نماییِ» ارسال ممنوع است
   // (مانند حالت نمایشی پرداخت — بهتر است خطا ببینیم تا ورود ناامن).
-  const devExplicite = (process.env.SMS_MODE || "").trim().toLowerCase() === "dev";
-  if (modeSms() === "dev" && process.env.NODE_ENV === "production" && !devExplicite) {
-    // علت دقیق برای ادمین در لاگ سرور (docker logs) — پیام کاربر عمومی است.
-    console.error(
-      "[otp] ارسال کد در production بدون پیکربندی پیامک رد شد — " +
-        "SMS_MODE=live + MELLI_USERNAME/MELLI_PASSWORD/MELLI_FROM لازم است " +
-        "(یا موقتاً SMS_MODE=dev برای تست؛ کد فقط در لاگ سرور دیده می‌شود).",
-    );
-    return {
-      ok: false,
-      statut: 503,
-      code: "SMS_NON_CONFIGURE",
-      erreur:
-        "ارسال کد پیامکی در حال حاضر فعال نیست؛ این مشکل به ورودی شما مربیت نیست. " +
-        "لطفاً بعداً دوباره تلاش کنید یا با پشتیبانی تماس بگیرید.",
-    };
+  if (canal === "sms") {
+    const devExplicite = (process.env.SMS_MODE || "").trim().toLowerCase() === "dev";
+    if (modeSms() === "dev" && process.env.NODE_ENV === "production" && !devExplicite) {
+      // علت دقیق برای ادمین در لاگ سرور (docker logs) — پیام کاربر عمومی است.
+      console.error(
+        "[otp] ارسال کد در production بدون پیکربندی پیامک رد شد — " +
+          "SMS_MODE=live + MELLI_USERNAME/MELLI_PASSWORD لازم است " +
+          "(یا موقتاً SMS_MODE=dev برای تست؛ کد فقط در لاگ سرور دیده می‌شود).",
+      );
+      return {
+        ok: false,
+        statut: 503,
+        code: "SMS_NON_CONFIGURE",
+        erreur:
+          "ارسال کد پیامکی در حال حاضر فعال نیست؛ این مشکل به ورودی شما مربیت نیست. " +
+          "لطفاً بعداً دوباره تلاش کنید یا با پشتیبانی تماس بگیرید.",
+      };
+    }
+  } else {
+    const devExplicite = (process.env.EMAIL_MODE || "").trim().toLowerCase() === "dev";
+    if (modeEmail() === "dev" && process.env.NODE_ENV === "production" && !devExplicite) {
+      console.error(
+        "[otp] ارسال کد در production بدون پیکربندی ایمیل رد شد — " +
+          "EMAIL_MODE=live + EMAIL_HOST/EMAIL_USER/EMAIL_PASS لازم است " +
+          "(یا موقتاً EMAIL_MODE=dev برای تست؛ کد فقط در لاگ سرور دیده می‌شود).",
+      );
+      return {
+        ok: false,
+        statut: 503,
+        code: "EMAIL_NON_CONFIGURE",
+        erreur:
+          "ارسال کد ایمیلی در حال حاضر فعال نیست؛ این مشکل به ورودی شما مربیت نیست. " +
+          "لطفاً بعداً دوباره تلاش کنید یا با پشتیبانی تماس بگیرید.",
+      };
+    }
   }
 
-  const cle = `${but}:${telephone}`;
+  const cle = `${but}:${contact}`;
   const code = genererCode();
+  const libelle = but === "login" ? "کد ورود" : "کد تأیید";
 
   return avecTransaction(async (client) => {
-    // سریال‌سازی درخواست‌های هم‌زمان برای «همین شماره» — بذر ثابت و مستقل
+    // سریال‌سازی درخواست‌های هم‌زمان برای «همین مخاطب» — بذر ثابت و مستقل
     // از قفلِ DDL (941842011 در lib/db.ts).
-    await client.query("SELECT pg_advisory_xact_lock(hashtextextended($1, 4242))", [telephone]);
+    await client.query("SELECT pg_advisory_xact_lock(hashtextextended($1, 4242))", [contact]);
 
-    // ۱) سقف ارسال: حداکثر ۲ کد در هر پنجرهٔ ۳ دقیقه‌ای برای این شماره
+    // ۱) سقف ارسال: حداکثر ۲ کد در هر پنجرهٔ ۳ دقیقه‌ای برای این مخاطب
     //    (فقط ارسال‌های موفق — در همهٔ مقصدها: ورود و دانلود).
-    const fenetre = (await lireEnvois(client, telephone)).filter(
+    const fenetre = (await lireEnvois(client, contact)).filter(
       (t) => typeof t === "number" && t > maintenant - FENETRE_LIMITE_ENVOIS_S * 1000,
     );
     if (fenetre.length >= MAX_ENVOIS_FENETRE) {
@@ -206,38 +277,42 @@ export async function demanderCode(telephoneBrut: string, but: OtpBut): Promise<
         ok: false as const,
         statut: 429,
         erreur:
-          `شما از حد مجاز درخواست کد گذشته‌اید: در سه دقیقهٔ گذشته دو کد برای این شماره ارسال شده است. ` +
+          `شما از حد مجاز درخواست کد گذشته‌اید: در سه دقیقهٔ گذشته دو کد برای این ${canal === "email" ? "نشانی ایمیل" : "شماره"} ارسال شده است. ` +
           `لطفاً ${decrireAttente(attenteS)} صبر کنید و بعد کد جدید درخواست دهید.`,
         attenteS,
       };
     }
 
-    // ۲) فاصلهٔ حداقلی ۹۰ ثانیه‌ای بین دو ارسال برای یک شماره.
+    // ۲) فاصلهٔ حداقلی ۹۰ ثانیه‌ای بین دو ارسال برای یک مخاطب.
     const lignesCode = await client.query<{ doc: CodeEnCours }>(
       "SELECT doc FROM otp_codes WHERE cle = $1",
       [cle],
     );
-    const existant = lignesCode.rows.length ? lignesCode.rows[0].doc : null;
+    const existant = lignesCode.rows.length ? (lignesCode.rows[0].doc as CodeEnCours) : null;
     if (existant && maintenant - existant.envoyeLe < DELAI_RENVOI_S * 1000) {
       return {
         ok: false as const,
         statut: 429,
-        erreur: "کد تأیید همین حالا برای این شماره ارسال شده است؛ کمی صبر کنید.",
+        erreur: "کد تأیید همین حالا ارسال شده است؛ کمی صبر کنید.",
         attenteS: Math.ceil((existant.envoyeLe + DELAI_RENVOI_S * 1000 - maintenant) / 1000),
       };
     }
 
-    const envoi = await envoyerOtpSms(telephone, code, but === "login" ? "کد ورود" : "کد تأیید");
+    const envoi =
+      canal === "email"
+        ? await envoyerOtpEmail(contact, code, libelle)
+        : await envoyerOtpSms(contact, code, libelle);
     if (!envoi.ok) {
       // برمی‌گردیم → ROLLBACK خودکار : ارسال ناموفق در هیچ سقفی شمرده نمی‌شود.
-      return { ok: false as const, statut: 502, erreur: envoi.erreur || "ارسال پیامک ممکن نشد؛ دوباره تلاش کنید." };
+      return { ok: false as const, statut: 502, erreur: envoi.erreur || "ارسال کد ممکن نشد؛ دوباره تلاش کنید." };
     }
 
     const expireLe = maintenant + DUREE_VALIDITE_S * 1000;
     const codeEnCours: CodeEnCours = {
-      telephone,
+      contact,
+      canal,
       but,
-      empreinte: empreinteCode(but, telephone, code),
+      empreinte: empreinteCode(but, contact, code),
       expireLe,
       envoyeLe: maintenant,
       tentatives: 0,
@@ -251,7 +326,7 @@ export async function demanderCode(telephoneBrut: string, but: OtpBut): Promise<
     );
 
     // ارسال موفق در سقف سه‌دقیقه‌ای ثبت می‌شود.
-    await enregistrerEnvoi(client, telephone, maintenant);
+    await enregistrerEnvoi(client, contact, maintenant);
 
     // زمان واقعی تا مجاز شدن درخواست بعدی: بزرگ‌ترینِ فاصلهٔ ۹۰ ثانیه‌ای و
     // لحظهٔ آزاد شدن پنجرهٔ سقف (اگر همین ارسال، دومین کدِ پنجره بود).
@@ -271,27 +346,31 @@ export async function demanderCode(telephoneBrut: string, but: OtpBut): Promise<
 /* --------------------------------- تأیید کد --------------------------------- */
 
 export type ResultatVerification =
-  | { ok: true; telephone: string }
+  | { ok: true; contact: string; canal: CanalOtp }
   | { ok: false; statut: number; erreur: string; tentativesRestantes?: number };
 
 /**
- * تأیید کد واردشده. در صورت موفقیت: کد حذف و شماره در فهرست شماره‌های
- * تأییدشده ثبت می‌شود (نمایش در پنل مدیریت + همگام‌سازی دفترچه تلفن پنل).
- * کل چرخه در یک تراکنش با قفل ردیف — دو تأیید هم‌زمان روی یک کد ممکن نیست.
+ * تأیید کد واردشده. در صورت موفقیت: کد حذف و — برای کانال پیامک — شماره
+ * در فهرست شماره‌های تأییدشده ثبت می‌شود (نمایش در پنل مدیریت + همگام‌سازی
+ * دفترچه تلفن). کل چرخه در یک تراکنش با قفل ردیف — دو تأیید هم‌زمان روی
+ * یک کد ممکن نیست.
  */
 export async function verifierCode(
-  telephoneBrut: string,
+  contactBrut: string,
   codeBrut: string,
   but: OtpBut,
   nom?: string,
 ): Promise<ResultatVerification> {
-  const telephone = normaliserTelephone(telephoneBrut);
-  if (!telephone) return { ok: false, statut: 400, erreur: "شمارهٔ موبایل معتبر نیست." };
+  const identifie = identifierContact(contactBrut);
+  if (!identifie) {
+    return { ok: false, statut: 400, erreur: "شمارهٔ موبایل یا ایمیل معتبر نیست." };
+  }
+  const { canal, valeur: contact } = identifie;
 
   const code = (typeof codeBrut === "string" ? codeBrut : "").replace(/\D/g, "");
   if (code.length !== 5) return { ok: false, statut: 400, erreur: "کد تأیید باید ۵ رقم باشد." };
 
-  const cle = `${but}:${telephone}`;
+  const cle = `${but}:${contact}`;
   const maintenant = Date.now();
 
   const resultat = await avecTransaction(async (client) => {
@@ -300,7 +379,7 @@ export async function verifierCode(
       [cle],
     );
     if (!r.rows.length) {
-      return { ok: false as const, statut: 400, erreur: "کدی برای این شماره یافت نشد یا منقضی شده است؛ دوباره درخواست کنید." };
+      return { ok: false as const, statut: 400, erreur: "کدی برای این مخاطب یافت نشد یا منقضی شده است؛ دوباره درخواست کنید." };
     }
     const enCours = r.rows[0].doc as CodeEnCours;
     const expireLe = Number(r.rows[0].expire_le);
@@ -308,14 +387,15 @@ export async function verifierCode(
 
     if (expireLe <= maintenant) {
       await client.query("DELETE FROM otp_codes WHERE cle = $1", [cle]);
-      return { ok: false as const, statut: 400, erreur: "کدی برای این شماره یافت نشد یا منقضی شده است؛ دوباره درخواست کنید." };
+      return { ok: false as const, statut: 400, erreur: "کدی برای این مخاطب یافت نشد یا منقضی شده است؛ دوباره درخواست کنید." };
     }
     if (tentativesActuelles >= MAX_TENTATIVES) {
       await client.query("DELETE FROM otp_codes WHERE cle = $1", [cle]);
       return { ok: false as const, statut: 429, erreur: "تلاش‌های ناموفق بیش از حد مجاز است؛ کد جدید درخواست کنید." };
     }
 
-    const calculee = Buffer.from(empreinteCode(but, telephone, code));
+    // empreinte ذخیره‌شده قدیمی/جدید فرقی ندارد — فقط اثر انگشت مقایسه می‌شود.
+    const calculee = Buffer.from(empreinteCode(but, contact, code));
     const attendue = Buffer.from(enCours.empreinte);
     const bon = calculee.length === attendue.length && crypto.timingSafeEqual(calculee, attendue);
 
@@ -336,11 +416,14 @@ export async function verifierCode(
 
     // موفق: کد مصرف می‌شود (یک‌بارمصرف).
     await client.query("DELETE FROM otp_codes WHERE cle = $1", [cle]);
-    return { ok: true as const, telephone };
+    return { ok: true as const, contact, canal };
   });
 
-  if (resultat.ok) {
-    await enregistrerTelephoneVerifie(telephone, but, nom);
+  // ثبت «شمارهٔ تأییدشده» فقط برای کانال پیامک (پنل شماره‌ها + دفترچهٔ
+  // ملی‌پیامک). ایمیل‌های تأییدشده از طریق خودِ حساب‌ها (جدول comptes)
+  // قابل پیگیری‌اند — جدول جدا برای آن‌ها فعلاً افزوده نشد.
+  if (resultat.ok && canal === "sms") {
+    await enregistrerTelephoneVerifie(contact, but, nom);
   }
   return resultat;
 }
@@ -413,9 +496,10 @@ export async function statistiquesTelephones(): Promise<{ total: number; login: 
 /* --------------------- نشست کوتاهِ دانلود منابع رایگان --------------------- */
 
 /**
- * پس از تأیید شماره با کد پیامکی (but="download")، یک کوکی کوتاه‌مدت و
- * امضاشده صادر می‌شود تا مسیر دانلود بتواند مطمئن باشد درخواست از کاربری
- * می‌آید که شماره‌اش را همین حالا تأیید کرده — بدون نیاز به حساب کاربری.
+ * پس از تأیید مخاطب (موبایل یا ایمیل) با کد یک‌بارمصرف (but="download")،
+ * یک کوکی کوتاه‌مدت و امضاشده صادر می‌شود تا مسیر دانلود بتواند مطمئن
+ * باشد درخواست از کاربری می‌آید که مخاطبش را همین حالا تأیید کرده —
+ * بدون نیاز به حساب کاربری.
  */
 export const NOM_COOKIE_TELECHARGEMENT = "otp_dl";
 export const DUREE_TELECHARGEMENT_S = 30 * 60; // ۳۰ دقیقه اعتبار
@@ -424,15 +508,15 @@ function signerTelechargement(charge: string): string {
   return crypto.createHmac("sha256", secretOtp()).update("otpdl:" + charge).digest("base64url");
 }
 
-/**صدور نشست کوتاه دانلود برای یک شمارهٔ تأییدشده. */
-export function creerJetonTelechargement(telephone: string): string {
+/**صدور نشست کوتاه دانلود برای یک مخاطبِ (موبایل/ایمیل) تأییدشده. */
+export function creerJetonTelechargement(contact: string): string {
   const charge = Buffer.from(
-    JSON.stringify({ t: telephone, e: Date.now() + DUREE_TELECHARGEMENT_S * 1000 }),
+    JSON.stringify({ t: contact, e: Date.now() + DUREE_TELECHARGEMENT_S * 1000 }),
   ).toString("base64url");
   return charge + "." + signerTelechargement(charge);
 }
 
-/**بررسی نشست دانلود — شمارهٔ تأییدشده را برمی‌گرداند یا null. */
+/**بررسی نشست دانلود — مخاطبِ (موبایل/ایمیل) تأییدشده را برمی‌گرداند یا null. */
 export function verifierJetonTelechargement(jeton: string | undefined | null): string | null {
   if (!jeton) return null;
   const parties = jeton.split(".");

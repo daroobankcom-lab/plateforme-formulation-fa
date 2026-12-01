@@ -1,19 +1,25 @@
 import { NextRequest, NextResponse } from "next/server";
 import { creerJeton } from "@/lib/auth";
-import { sansSecret, connecterOuCreerParTelephone } from "@/lib/users";
-import { verifierCode, normaliserTelephone } from "@/lib/otp";
+import { sansSecret, connecterOuCreerParTelephone, connecterOuCreerParEmail } from "@/lib/users";
+import { verifierCode, identifierContact } from "@/lib/otp";
 import { appliquerLimiteGlobale, lireCorpsJson, enTetesPrives } from "@/lib/http";
 import { reinitialiser, tentative } from "@/lib/rate-limit";
 
 export const dynamic = "force-dynamic";
 
-/* POST /api/auth/otp — ورود/ثبت‌نام با کد پیامکی.
-   بدنهٔ درخواست : { "telephone": "09123456789", "code": "123456", "nom"?: "نام" }
+/* POST /api/auth/otp — ورود/ثبت‌نام با کد یک‌بارمصرف (پیامکی یا ایمیلی).
+   بدنهٔ درخواست : { "contact": "09123456789 یا name@example.com",
+                     "code": "12345", "nom"?: "نام" }
+   (کلید قدیمی «telephone» هنوز پذیرفته می‌شود — سازگاری.)
 
    ۱) کد یک‌بارمصرف با هستهٔ مشترک lib/otp بررسی می‌شود (but="login") ;
-   ۲) حساب کاربری پیدا یا ساخته می‌شود (بدون رمز عبور) ;
-   ۳) کوکی نشست auth_token تنظیم می‌شود — دقیقاً مانند ورود ایمیلی، پس
-      خریدها، سفارش‌ها و صفحات حساب بدون هیچ تغییری کار می‌کنند. */
+   ۲) حساب کاربری پیدا یا ساخته می‌شود :
+      • موبایل → حسابِ متصل به شماره (ایمیل داخلی {tel}@otp.local) ;
+      • ایمیل  → حسابِ با همان نشانی واقعی (ورود با مالکیتِ میل‌باکس) ;
+      در هر دو حالت بدون رمز عبور و بدون پرسیدن نام — نام بعداً از پروفایل
+      تکمیل می‌شود (POST /api/account) ;
+   ۳) کوکی نشست auth_token تنظیم می‌شود — دقیقاً مانند قبل، پس خریدها،
+      سفارش‌ها و صفحات حساب بدون هیچ تغییری کار می‌کنند. */
 export async function POST(req: NextRequest) {
   const refusGlobal = appliquerLimiteGlobale(req);
   if (refusGlobal) return refusGlobal;
@@ -22,16 +28,17 @@ export async function POST(req: NextRequest) {
   if (!corps.ok) return corps.reponse;
   const body = (corps.valeur ?? {}) as Record<string, unknown>;
 
-  const telephone = normaliserTelephone(typeof body.telephone === "string" ? body.telephone : "");
-  if (!telephone) {
+  const brut = typeof body.contact === "string" ? body.contact : typeof body.telephone === "string" ? body.telephone : "";
+  const identifie = identifierContact(brut);
+  if (!identifie) {
     return NextResponse.json(
-      { error: "شمارهٔ موبایل معتبر نیست. نمونه: 09123456789" },
+      { error: "شمارهٔ موبایل یا ایمیل معتبر نیست. نمونه: 09123456789 یا name@example.com" },
       { status: 400, headers: enTetesPrives() },
     );
   }
 
   // همان سقف مسیر عمومی تأیید کد — ضد حدسِ پیاپی.
-  const limite = tentative("otp-verify", "tel:" + telephone);
+  const limite = tentative("otp-verify", "contact:" + identifie.valeur);
   if (!limite.ok) {
     return NextResponse.json(
       { error: "تلاش‌های زیادی انجام شده است؛ کمی بعد دوباره امتحان کنید." },
@@ -40,15 +47,7 @@ export async function POST(req: NextRequest) {
   }
 
   const nom = typeof body.nom === "string" ? body.nom.trim().slice(0, 80) : undefined;
-  const emailContact = typeof body.email === "string" ? body.email.trim().slice(0, 120) : "";
-  // ایمیل اختیاری است — اما اگر پر شده باشد باید معتبر باشد.
-  if (emailContact && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(emailContact)) {
-    return NextResponse.json(
-      { error: "ایمیل واردشده معتبر نیست." },
-      { status: 400, headers: enTetesPrives() },
-    );
-  }
-  const resultat = await verifierCode(telephone, typeof body.code === "string" ? body.code : "", "login", nom || undefined);
+  const resultat = await verifierCode(brut, typeof body.code === "string" ? body.code : "", "login", nom || undefined);
   if (!resultat.ok) {
     return NextResponse.json(
       resultat.tentativesRestantes !== undefined
@@ -59,10 +58,13 @@ export async function POST(req: NextRequest) {
   }
 
   // موفق: شمارندهٔ تأیید آزاد شود تا کاربرِ درست قفل نماند.
-  reinitialiser("otp-verify", "tel:" + telephone);
+  reinitialiser("otp-verify", "contact:" + identifie.valeur);
 
   try {
-    const { compte, nouveau } = await connecterOuCreerParTelephone(telephone, nom, emailContact || undefined);
+    const { compte, nouveau } =
+      identifie.canal === "email"
+        ? await connecterOuCreerParEmail(identifie.valeur, nom)
+        : await connecterOuCreerParTelephone(identifie.valeur, nom);
     const token = creerJeton(compte.email);
     const res = NextResponse.json(
       { success: true, user: sansSecret(compte), nouveau },

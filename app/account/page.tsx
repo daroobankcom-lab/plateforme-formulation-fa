@@ -63,6 +63,9 @@ const TEINTES: Record<string, string> = {
 export default function AccountPage() {
   const [compte, setCompte] = useState<Compte | null>(null);
   const [chargement, setChargement] = useState(true);
+  const [nom, setNom] = useState("");
+  const [nomEnCours, setNomEnCours] = useState(false);
+  const [nomMessage, setNomMessage] = useState<{ ok: boolean; texte: string } | null>(null);
 
   useEffect(() => {
     fetch("/api/account")
@@ -73,12 +76,44 @@ export default function AccountPage() {
           return;
         }
         setCompte(d);
+        setNom(d?.user?.name || "");
         setChargement(false);
       })
       .catch(() => {
         window.location.href = "/login?next=/account";
       });
   }, []);
+
+  /* تکمیل پروفایل : ثبت نام و نام خانوادگی (روی گواهینامهٔ دوره‌ها درج
+     می‌شود). ثبت‌نام یک‌مرحله‌ای نام نمی‌پرسد — این‌جا تکمیل می‌شود. */
+  async function enregistrerNom(e: React.FormEvent) {
+    e.preventDefault();
+    setNomMessage(null);
+    const nomPropre = nom.trim();
+    if (nomPropre.length < 3 || nomPropre.length > 120) {
+      setNomMessage({ ok: false, texte: "نام و نام خانوادگی باید بین ۳ تا ۱۲۰ نویسه باشد." });
+      return;
+    }
+    setNomEnCours(true);
+    try {
+      const res = await fetch("/api/account", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name: nomPropre }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setNomMessage({ ok: false, texte: data.error || "ذخیرهٔ نام ممکن نشد؛ دوباره تلاش کنید." });
+        return;
+      }
+      setCompte((c) => (c ? { ...c, user: data.user ?? c.user } : c));
+      setNomMessage({ ok: true, texte: "نام شما ذخیره شد ✓" });
+    } catch {
+      setNomMessage({ ok: false, texte: "خطای شبکه؛ دوباره تلاش کنید." });
+    } finally {
+      setNomEnCours(false);
+    }
+  }
 
   async function deconnexion() {
     try {
@@ -128,6 +163,37 @@ export default function AccountPage() {
               </button>
             </div>
           </div>
+
+          {/* تکمیل پروفایل : نام و نام خانوادگی (لازم برای گواهینامهٔ دوره‌ها) */}
+          <form
+            onSubmit={enregistrerNom}
+            className="card"
+            style={{ padding: "18px 20px", marginBottom: 30, display: "flex", gap: 14, flexWrap: "wrap", alignItems: "flex-end" }}
+          >
+            <label className="field" style={{ flex: "1 1 260px", margin: 0 }}>
+              <span style={{ display: "block", marginBottom: 6, fontWeight: 700, fontSize: "0.9rem" }}>
+                نام و نام خانوادگی (برای گواهینامهٔ دوره‌ها)
+              </span>
+              <input
+                autoComplete="name"
+                value={nom}
+                onChange={(e) => setNom(e.target.value)}
+                placeholder="مثال: سارا محمدی"
+                maxLength={120}
+              />
+            </label>
+            <button type="submit" className="btn btn--primary btn--sm" disabled={nomEnCours}>
+              {nomEnCours ? "در حال ذخیره…" : "ذخیرهٔ نام"}
+            </button>
+            {nomMessage && (
+              <p
+                role="status"
+                style={{ margin: 0, flexBasis: "100%", fontSize: "0.85rem", fontWeight: 600, color: nomMessage.ok ? "var(--go, #1a7f37)" : "var(--danger, #b3261e)" }}
+              >
+                {nomMessage.texte}
+              </p>
+            )}
+          </form>
 
           {/* دوره‌های آنلاین من */}
           {compte.formations.length > 0 && (

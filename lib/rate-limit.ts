@@ -57,6 +57,8 @@ const REGLES: Record<string, Regle> = {
   // dédiée, la clé tombait sur le repli générique (30/min, sans blocage),
   // c'est-à-dire 10x plus permissif que la règle documentée.
   "kgb-download": { fenetreMs: 10 * 60_000, max: 30, blocageMs: 10 * 60_000 },
+  // ارسال ایمیل از پنل مدیریت — سقف مضاعف ضد سوءاستفادهٔ نشست مدیر.
+  "admin-email": { fenetreMs: 10 * 60_000, max: 10, blocageMs: 10 * 60_000 },
 };
 
 /** Nettoyage périodique pour éviter que la Map ne grossisse sans fin. */

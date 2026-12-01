@@ -91,7 +91,7 @@ export default async function AdminPhonesPage() {
             <table className="table">
               <thead>
                 <tr>
-                  <th>شماره موبایل</th>
+                  <th>موبایل / ایمیل</th>
                   <th>منبع دانلودشده</th>
                   <th>تاریخ</th>
                 </tr>
