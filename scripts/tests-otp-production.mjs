@@ -106,6 +106,20 @@ delete process.env.MELLI_FROM;
   t("پیام فارسی برای کاربر", typeof r.erreur === "string" && r.erreur.includes("فعال نیست"));
 }
 
+/* ---------- ۱b) production بدون پیکربندی ایمیل (EMAIL_NON_CONFIGURE) ---------- */
+console.log("[1b] production بدون EMAIL_MODE و بدون شناسه‌های SMTP");
+delete process.env.EMAIL_MODE;
+delete process.env.EMAIL_HOST;
+delete process.env.EMAIL_USER;
+delete process.env.EMAIL_PASS;
+{
+  const r = await otp.demanderCode("user@example.com", "login");
+  t("درخواست ایمیلی رد می‌شود (ok=false)", r.ok === false);
+  t("وضعیت ۵۰۳", r.statut === 503, `statut=${r.statut}`);
+  t("کد ماشین‌خوان EMAIL_NON_CONFIGURE", r.code === "EMAIL_NON_CONFIGURE");
+  t("پیام فارسی برای کاربر", typeof r.erreur === "string" && r.erreur.includes("فعال نیست"));
+}
+
 /* ---------- ۲) راه تست: SMS_MODE=dev صریح در production ---------- */
 console.log("[2] production با SMS_MODE=dev صریح (حالت تست مجاز)");
 process.env.SMS_MODE = "dev";

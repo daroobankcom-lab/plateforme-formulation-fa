@@ -1,11 +1,12 @@
 "use client";
 
-/* دروازهٔ OTP برای دانلود منابع رایگان.
+/* دروازهٔ OTP برای دانلود منابع رایگان (PDFهای فرمولاسیون).
  *
- * جریان: شمارهٔ موبایل (الزامی) → کد ۵ رقمی پیامکی → تأیید → دانلود PDF.
- * شمارهٔ تأییدشده در پنل مدیریت (بخش «شماره‌های موبایل») ثبت و به‌طور
- * خودکار به دفترچه تلفن ملی پیامک همگام می‌شود (اگر گروه تنظیم شده باشد).
- * این کامپوننت حساب کاربری نمی‌سازد — فقط شماره را تأیید و نشست کوتاه
+ * جریان: شمارهٔ موبایل یا ایمیل (یک فیلد) → تشخیص خودکار کانال → کد ۵
+ * رقمی (پیامک یا ایمیل) → تأیید → دانلود PDF.
+ * مخاطبِ پیامکیِ تأییدشده در پنل مدیریت (بخش «شماره‌های موبایل») ثبت و
+ * به دفترچهٔ تلفن ملی پیامک همگام می‌شود (اگر گروه تنظیم شده باشد).
+ * این کامپوننت حساب کاربری نمی‌سازد — فقط مخاطب را تأیید و نشست کوتاه
  * دانلود (کوکی otp_dl) را دریافت می‌کند. */
 
 import { useEffect, useState } from "react";
@@ -23,7 +24,7 @@ export default function PorteTelechargement(props: {
 }) {
   const base = props.chemin ?? "/api/free/download";
   const [etape, setEtape] = useState<"tel" | "code" | "ok">("tel");
-  const [telephone, setTelephone] = useState("");
+  const [contact, setContact] = useState("");
   const [code, setCode] = useState("");
   const [renvoiDans, setRenvoiDans] = useState(0);
   const [erreur, setErreur] = useState<string | null>(null);
@@ -58,7 +59,7 @@ export default function PorteTelechargement(props: {
       const res = await fetch("/api/otp/send", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ telephone, but: "download" }),
+        body: JSON.stringify({ contact, but: "download" }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
@@ -89,7 +90,7 @@ export default function PorteTelechargement(props: {
       const res = await fetch("/api/otp/verify", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ telephone, code, but: "download" }),
+        body: JSON.stringify({ contact, code, but: "download" }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || "تأیید کد ممکن نشد؛ دوباره تلاش کنید.");
@@ -104,7 +105,7 @@ export default function PorteTelechargement(props: {
   if (etape === "ok") {
     return (
       <div className="alert alert--ok" style={{ margin: 0, display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
-        <span>✓ شمارهٔ شما تأیید شد — دانلود آغاز می‌شود.</span>
+        <span>✓ مخاطب شما تأیید شد — دانلود آغاز می‌شود.</span>
         <a href={`${base}/${encodeURIComponent(props.slug)}`} className="btn btn--primary btn--sm">
           دانلود دوبارهٔ PDF
         </a>
@@ -127,14 +128,14 @@ export default function PorteTelechargement(props: {
       {etape === "tel" ? (
         <form onSubmit={envoyerCode}>
           <label className="field">
-            <span>شمارهٔ موبایل (الزامی)</span>
+            <span>کاربر محترم، شمارهٔ موبایل یا ایمیل خود را وارد کنید</span>
             <input
               dir="ltr"
               required
-              inputMode="tel"
-              value={telephone}
-              onChange={(e) => setTelephone(e.target.value)}
-              placeholder="09123456789"
+              inputMode="text"
+              value={contact}
+              onChange={(e) => setContact(e.target.value)}
+              placeholder="09123456789 یا name@example.com"
             />
           </label>
           <button type="submit" className="btn btn--gold btn--block" disabled={enCours}>
@@ -144,7 +145,7 @@ export default function PorteTelechargement(props: {
       ) : (
         <div>
           <p style={{ margin: "0 0 12px", fontSize: "0.9rem" }}>
-            کد ۵ رقمی به <strong dir="ltr">{telephone}</strong> ارسال شد.{" "}
+            کد ۵ رقمی به <strong dir="ltr">{contact}</strong> ارسال شد.{" "}
             <button
               type="button"
               style={{ background: "none", border: "none", padding: 0, cursor: "pointer", font: "inherit", textDecoration: "underline", fontWeight: 700 }}
@@ -154,7 +155,7 @@ export default function PorteTelechargement(props: {
                 setRenvoiDans(0);
               }}
             >
-              ویرایش شماره
+              ویرایش مخاطب
             </button>
           </p>
           <form onSubmit={verifierEtTelecharger}>

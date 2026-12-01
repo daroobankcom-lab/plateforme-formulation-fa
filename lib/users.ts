@@ -166,3 +166,74 @@ export async function connecterOuCreerParTelephone(
     return { compte: nouveauCompte, nouveau: true };
   });
 }
+
+/* --------------- ورود/ثبت‌نام با نشانی ایمیل (کد ایمیلی OTP) --------------- */
+
+/**
+ * ورود ایمیلی: حساب با همان نشانی واقعی پیدا یا — بار اول — ساخته می‌شود.
+ *
+ * کد یک‌بارمصرفِ رسیده به میل‌باکس، مالکیت نشانی را اثبات می‌کند — پس ورود
+ * بدون رمز عبور معتبر است (همان قرارداد حساب‌های پیامکی). اگر حسابِ کلاسیک
+ * (ثبت‌نام با رمز) با همین ایمیل وجود داشته باشد نیز همین‌طور وارد می‌شود.
+ *
+ * نام موقع ثبت‌نام پرسیده نمی‌شود (فرم یک‌مرحله‌ای): ابتدا نام نمایشی
+ * پیش‌فرض = بخش محلیِ ایمیل (قبل از @)؛ کاربر بعداً از پروفایل خودش
+ * (/account → POST /api/account) نام کامل را تکمیل می‌کند — لازمِ صدور
+ * گواهینامهٔ دوره‌ها همان نامِ تکمیل‌شده است.
+ * کل چرخه در یک تراکنش با SELECT ... FOR UPDATE — دو ورود هم‌زمان روی هم
+ * نمی‌افتند و حساب تکراری ساخته نمی‌شود.
+ */
+export async function connecterOuCreerParEmail(
+  email: string,
+  nom?: string,
+): Promise<{ compte: Compte; nouveau: boolean }> {
+  const cible = email.trim().toLowerCase();
+  const nomPropre = (nom || "").trim().slice(0, 120);
+  // پیش‌فرضِ نمایشی: بخش محلی ایمیل (نام کامل بعداً از پروفایل).
+  const nomDefaut = nomPropre || cible.split("@")[0].slice(0, 60) || "کاربر";
+
+  return avecTransaction(async (client) => {
+    const r = await client.query("SELECT doc FROM comptes WHERE email = $1 FOR UPDATE", [cible]);
+    if (r.rows.length) {
+      const u = r.rows[0].doc as Compte;
+      // نام فقط اگر هنوز پیش‌فرض/خالی است پر می‌شود (تکمیل تدریجی پروفایل).
+      if (nomPropre && (!u.name || u.name === cible.split("@")[0])) u.name = nomPropre;
+      await client.query("UPDATE comptes SET doc = $2 WHERE email = $1", [cible, u]);
+      return { compte: u, nouveau: false };
+    }
+
+    const nouveauCompte: Compte = {
+      id: nouvelIdCompte(),
+      name: nomDefaut,
+      email: cible,
+      password: "", // بدون رمز — ورود فقط با کد ایمیلی
+      role: "student",
+      createdAt: new Date().toISOString(),
+    };
+    await client.query(
+      "INSERT INTO comptes (email, doc) VALUES ($1, $2) " +
+        "ON CONFLICT (email) DO UPDATE SET doc = $2 RETURNING doc",
+      [cible, nouveauCompte],
+    );
+    return { compte: nouveauCompte, nouveau: true };
+  });
+}
+
+/* --------------- تکمیل پروفایل (نام نمایشی) --------------- */
+
+/**
+ * ثبت/به‌روزرسانی نام کامل حساب — همان نامی که روی گواهینامهٔ دوره‌ها
+ * درج می‌شود. تراکنش + FOR UPDATE؛ خالی/کوتاه رد می‌شود.
+ */
+export async function miseAJourNomCompte(email: string, nom: string): Promise<Compte | null> {
+  const nomPropre = nom.trim().slice(0, 120);
+  if (nomPropre.length < 3) return null;
+  return avecTransaction(async (client) => {
+    const r = await client.query("SELECT doc FROM comptes WHERE email = $1 FOR UPDATE", [email]);
+    if (!r.rows.length) return null;
+    const u = r.rows[0].doc as Compte;
+    u.name = nomPropre;
+    await client.query("UPDATE comptes SET doc = $2 WHERE email = $1", [email, u]);
+    return u;
+  });
+}

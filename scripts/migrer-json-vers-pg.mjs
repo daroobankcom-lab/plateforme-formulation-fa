@@ -105,6 +105,16 @@ CREATE TABLE IF NOT EXISTS demandes_gratuites (
   doc       jsonb NOT NULL
 );
 CREATE INDEX IF NOT EXISTS demandes_telephone ON demandes_gratuites (telephone);
+
+/* ---------- ایمیل‌های ارسالی از پنل مدیریت (2026-11) — آینهٔ lib/db.ts ---------- */
+CREATE TABLE IF NOT EXISTS emails_envoyes (
+  id        text PRIMARY KEY,
+  instant   bigint NOT NULL,
+  destinataire text NOT NULL,
+  sujet     text NOT NULL,
+  doc       jsonb NOT NULL
+);
+CREATE INDEX IF NOT EXISTS emails_envoyes_instant ON emails_envoyes (instant);
 `;
 
 /* --------------------------------- utilitaires -------------------------------- */

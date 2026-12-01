@@ -1,20 +1,26 @@
 import { NextRequest, NextResponse } from "next/server";
 import { appliquerLimiteGlobale, lireCorpsJson, enTetesPrives } from "@/lib/http";
 import { ipClient, tentative } from "@/lib/rate-limit";
-import { demanderCode, normaliserTelephone, type OtpBut } from "@/lib/otp";
+import { demanderCode, identifierContact, type OtpBut } from "@/lib/otp";
 
 export const dynamic = "force-dynamic";
 
-/* POST /api/otp/send — ارسال کد تأیید پیامکی.
-   بدنهٔ درخواست : { "telephone": "09123456789", "but": "login" | "download" }
+/* POST /api/otp/send — ارسال کد تأیید پیامکی یا ایمیلی.
+   بدنهٔ درخواست : { "contact": "09123456789 یا name@example.com",
+                     "but": "login" | "download" }
+   (کلید قدیمی «telephone» هنوز پذیرفته می‌شود — سازگاری.)
    پاسخ موفق    : { "ok": true, "expireEnS": 600, "renvoiApresS": 90 }
 
-   محدودیت‌ها (پیش از هر ارسال — هزینهٔ پیامک) :
-     • حداکثر ۲ ارسال موفق در هر ۳ دقیقه برای هر شماره — در هستهٔ OTP
+   تشخیص کانال سمت سرور است: اگر ورودی «@» داشته باشد ایمیل (کد با میل
+   سرور ارسال می‌شود)، وگرنه شمارهٔ موبایل ایران (پیامک). کلاینت هیچ
+   نقشی در انتخاب کانال ندارد — جعل مسیر ممکن نیست.
+
+   محدودیت‌ها (پیش از هر ارسال — هزینهٔ پیامک/ایمیل) :
+     • حداکثر ۲ ارسال موفق در هر ۳ دقیقه برای هر مخاطب — در هستهٔ OTP
        (lib/otp.ts) با شمارش ارسال‌های موفق (نه تلاش‌ها) اعمال می‌شود؛
-     • ۱۰ درخواست / ۱۰ دقیقه برای هر IP — ضد ارسال انبوه به شماره‌های
+     • ۱۰ درخواست / ۱۰ دقیقه برای هر IP — ضد ارسال انبوه به مخاطبین
        مختلف ;
-     • فاصلهٔ حداقلی ۹۰ ثانیه‌ای بین دو ارسال برای یک شماره. */
+     • فاصلهٔ حداقلی ۹۰ ثانیه‌ای بین دو ارسال برای یک مخاطب. */
 export async function POST(req: NextRequest) {
   const refusGlobal = appliquerLimiteGlobale(req);
   if (refusGlobal) return refusGlobal;
@@ -28,15 +34,16 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "نوع درخواست نامعتبر است." }, { status: 400, headers: enTetesPrives() });
   }
 
-  const telephone = normaliserTelephone(typeof body.telephone === "string" ? body.telephone : "");
-  if (!telephone) {
+  const brut = typeof body.contact === "string" ? body.contact : typeof body.telephone === "string" ? body.telephone : "";
+  const identifie = identifierContact(brut);
+  if (!identifie) {
     return NextResponse.json(
-      { error: "شمارهٔ موبایل معتبر نیست. نمونه: 09123456789" },
+      { error: "شمارهٔ موبایل یا ایمیل معتبر نیست. نمونه: 09123456789 یا name@example.com" },
       { status: 400, headers: enTetesPrives() },
     );
   }
 
-  // محدودیت هر IP — ضد ارسال انبوه به شماره‌های مختلف. سقف هر شماره
+  // محدودیت هر IP — ضد ارسال انبوه به مخاطبین مختلف. سقف هر مخاطب
   // (۲ کد / ۳ دقیقه) در lib/otp.ts و فقط روی ارسال‌های موفق اعمال می‌شود.
   const parIp = tentative("otp-send-ip", ipClient(req.headers));
   if (!parIp.ok) {
@@ -47,19 +54,19 @@ export async function POST(req: NextRequest) {
   }
 
   try {
-    const resultat = await demanderCode(telephone, but);
+    const resultat = await demanderCode(brut, but);
     if (!resultat.ok) {
       const enTetes: Record<string, string> = enTetesPrives();
       if (resultat.statut === 429 && resultat.attenteS) enTetes["Retry-After"] = String(resultat.attenteS);
-      // «code» (مثل SMS_NON_CONFIGURE) به کلاینت می‌رسد تا رابط کاربری
-      // پیام مناسب و دقیق نشان دهد — نه خطای کلی «سرور».
+      // «code» (مثل SMS_NON_CONFIGURE / EMAIL_NON_CONFIGURE) به کلاینت
+      // می‌رسد تا رابط کاربری پیام مناسب و دقیق نشان دهد.
       return NextResponse.json(
         resultat.code ? { error: resultat.erreur, code: resultat.code } : { error: resultat.erreur },
         { status: resultat.statut, headers: enTetes },
       );
     }
     return NextResponse.json(
-      { ok: true, expireEnS: resultat.expireEnS, renvoiApresS: resultat.renvoiApresS },
+      { ok: true, canal: identifie.canal, expireEnS: resultat.expireEnS, renvoiApresS: resultat.renvoiApresS },
       { headers: enTetesPrives() },
     );
   } catch (e) {

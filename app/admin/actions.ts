@@ -23,6 +23,7 @@ import { lireArticle, lireCoursParSlug, lireLivre, lireLivres, lireTousArticles,
 import { enregistrerFichier } from "@/lib/files";
 import { definirVideo, retirerVideo, definirLibrary } from "@/lib/videos";
 import { empreinteArticle, genererVariante, lireVariantes, modifierVariante, plateforme, publierVariante } from "@/lib/distribution";
+import { envoyerEmailLibre, enregistrerEmailEnvoye } from "@/lib/email";
 
 /* اکشن‌های پنل مدیریت — هر تغییری ابتدا نشست مدیر را بررسی می‌کند. */
 
@@ -394,4 +395,55 @@ export async function enregistrerLibraryAdmin(fd: FormData): Promise<void> {
   const res = definirLibrary(cours, texte(fd, "library"));
   if (!res.ok) retourner(retour, "ko", res.message);
   retourner(retour, "ok", "شناسهٔ کتابخانهٔ Bunny ذخیره شد.");
+}
+
+
+/* --------------------------------- ایمیل‌ها --------------------------------- */
+
+/* ارسال ایمیل از پنل مدیریت با سرویس اختصاصی سایت (lib/email.ts).
+   فرم: /admin/emails — گیرنده، موضوع، متن. هر ارسال در تاریخچهٔ
+   emails_envoyes ثبت می‌شود؛ سقف نرخِ «admin-email» هم ضد سوءاستفادهٔ
+   نشست مدیر فعال است (۱۰ ارسال / ۱۰ دقیقه + قفل ۱۰ دقیقه‌ای). */
+export async function envoyerEmailAdmin(fd: FormData): Promise<void> {
+  const utilisateur = await exigerAdmin();
+
+  const destinataire = texte(fd, "destinataire").trim().toLowerCase();
+  const sujet = texte(fd, "sujet");
+  const texteBrut = texte(fd, "texte");
+
+  if (!/^[^\s@]{1,64}@[^\s@]{2,}\.[^\s@]{2,}$/.test(destinataire)) {
+    retourner("/admin/emails", "ko", "نشانی ایمیل گیرنده معتبر نیست.");
+  }
+  if (sujet.trim().length < 3) {
+    retourner("/admin/emails", "ko", "موضوع ایمیل باید حداقل ۳ نویسه باشد.");
+  }
+  if (texteBrut.trim().length < 3) {
+    retourner("/admin/emails", "ko", "متن ایمیل نمی‌تواند خالی باشد.");
+  }
+
+  // سقف ارسال — جدا از نشست/ایمیل، برای هر مدیر.
+  const jarHeaders = await headers();
+  const limite = tentative("admin-email", utilisateur + ":" + ipClient(jarHeaders));
+  if (!limite.ok) {
+    retourner("/admin/emails", "ko", "تعداد ارسال‌های شما در ۱۰ دقیقهٔ گذشته بیش از حد مجاز است؛ کمی بعد دوباره تلاش کنید.");
+  }
+
+  const resultat = await envoyerEmailLibre(destinataire, sujet, texteBrut);
+
+  await enregistrerEmailEnvoye({
+    destinataire,
+    sujet: sujet.trim().slice(0, 150),
+    instant: Date.now(),
+    statut: resultat.ok ? "envoye" : "echec",
+    ...(resultat.ok ? {} : { erreur: resultat.erreur }),
+  }).catch((e) => {
+    // شکستِ ثبتِ تاریخچه نباید ارسالِ موفق را به خطا بکشاند.
+    console.error("[admin/emails] ثبت تاریخچه شکست خورد :", e instanceof Error ? e.message : e);
+  });
+
+  if (!resultat.ok) {
+    retourner("/admin/emails", "ko", resultat.erreur);
+  }
+  revalidatePath("/admin/emails");
+  retourner("/admin/emails", "ok", "ایمیل به " + destinataire + " ارسال شد.");
 }

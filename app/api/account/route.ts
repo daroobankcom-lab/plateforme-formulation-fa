@@ -1,13 +1,47 @@
 import { NextRequest, NextResponse } from "next/server";
 import { verifierJeton } from "@/lib/auth";
-import { sansSecret, trouverCompte } from "@/lib/users";
+import { sansSecret, trouverCompte, miseAJourNomCompte } from "@/lib/users";
 import { achatsDe } from "@/lib/purchase";
 import { lireCoursParSlug, lireLivre, urlSlugCours, urlSlugLivre } from "@/lib/catalog";
 import { toman, dateFa } from "@/lib/store";
 import { trouverFormation } from "@/lib/formations-en-ligne";
-import { enTetesPrives } from "@/lib/http";
+import { enTetesPrives, lireCorpsJson, appliquerLimiteGlobale } from "@/lib/http";
 
 export const dynamic = "force-dynamic";
+
+/* POST /api/account — تکمیل پروفایل : ثبت/به‌روزرسانی «نام و نام خانوادگی».
+   نام روی گواهینامهٔ دوره‌ها درج می‌شود؛ ثبت‌نامِ یک‌مرحله‌ای نام نمی‌پرسد،
+   این مسیر جای تکمیل آن است. هویت فقط از کوکی امضاشده خوانده می‌شود. */
+export async function POST(req: NextRequest) {
+  const email = verifierJeton(req.cookies.get("auth_token")?.value);
+  if (!email) return NextResponse.json({ error: "وارد نشده‌اید." }, { status: 401, headers: enTetesPrives() });
+
+  const corps = await lireCorpsJson(req);
+  if (!corps.ok) return corps.reponse;
+  const body = (corps.valeur ?? {}) as Record<string, unknown>;
+
+  const nom = typeof body.name === "string" ? body.name.trim().slice(0, 120) : "";
+  if (nom.length < 3 || nom.length > 120) {
+    return NextResponse.json(
+      { error: "نام و نام خانوادگی باید بین ۳ تا ۱۲۰ نویسه باشد." },
+      { status: 400, headers: enTetesPrives() },
+    );
+  }
+
+  try {
+    const compte = await miseAJourNomCompte(email, nom);
+    if (!compte) {
+      return NextResponse.json({ error: "حساب یافت نشد." }, { status: 404, headers: enTetesPrives() });
+    }
+    return NextResponse.json({ ok: true, user: sansSecret(compte) }, { headers: enTetesPrives() });
+  } catch (e) {
+    console.error("[api/account] خطا در تکمیل پروفایل :", e instanceof Error ? e.message : e);
+    return NextResponse.json(
+      { error: "ذخیرهٔ نام ممکن نشد؛ دوباره تلاش کنید." },
+      { status: 500, headers: enTetesPrives() },
+    );
+  }
+}
 
 /* GET /api/account — حساب کاربری + کتابخانه + دوره‌ها، در یک پاسخ */
 export async function GET(req: NextRequest) {

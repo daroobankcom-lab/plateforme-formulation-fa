@@ -8,11 +8,14 @@
  *   • بستن با Esc / کلیک روی فضای بیرونی / دکمهٔ × ;
  *   • بسته‌نشدن با کلیک داخل فرم ;
  *   • بازگشت وضعیت اسکرول پس از بستن + ریست کامل فرم در باز شدن مجدد ;
- *   • اعتبارسنجی فیلدها (شمارهٔ ایران، نام، نام خانوادگی، ایمیل) بدون
- *     ارسال هیچ درخواستی وقتی ورودی نامعتبر است ;
- *   • فراخوانی /api/otp/send فقط با ورودی معتبر و شمارهٔ نرمال‌شده ;
- *   • نمایش پیام اختصاصی وقتی سرور کد SMS_NON_CONFIGURE برمی‌گرداند ;
- *   • محتوای درست درخواست تأیید (nom = نام + « » + نام خانوادگی).
+ *   • اعتبارسنجی فیلد واحد (شمارهٔ ایران یا ایمیل) بدون ارسال هیچ
+ *     درخواستی وقتی ورودی نامعتبر است ;
+ *   • فراخوانی /api/otp/send فقط با ورودی معتبر و مخاطبِ نرمال‌شده
+ *     (شمارهٔ 09… یا ایمیل کوچک‌شده) ;
+ *   • نمایش پیام اختصاصی وقتی سرور SMS_NON_CONFIGURE یا
+ *     EMAIL_NON_CONFIGURE برمی‌گرداند ;
+ *   • محتوای درست درخواست تأیید (contact + code — فرم یک‌مرحله‌ای نام
+ *     نمی‌پرسد؛ نام از پروفایل تکمیل می‌شود).
  *
  * اجرا : node scripts/tests-modale.mjs  (jsdom از devDependencies)
  */
@@ -148,8 +151,9 @@ t("پنجرهٔ گفت‌وگو رندر می‌شود (role=dialog)", Boolean($
 t("پشتیبان تمام‌صفحه موجود است", Boolean($(".otp-modal-backdrop")));
 t("مودال با پورتال مستقیم روی body سوار می‌شود (نه داخل header — ریشهٔ چسبیدن به بالا)", $(".otp-modal-backdrop")?.parentElement === document.body);
 t("اسکرول بدنه هنگام باز بودن قفل است", document.body.style.overflow === "hidden");
-t("چهار فیلد حذف شد — فقط دو فیلد (موبایل + نام و نام خانوادگی)", document.querySelectorAll(".otp-modal .field input").length === 2);
-t("فیلد ایمیل به‌کلی حذف شده است", !$('.otp-modal input[type="email"]'));
+t("فرم یک‌مرحله‌ای — فقط یک فیلد (موبایل یا ایمیل)", document.querySelectorAll(".otp-modal .field input").length === 1);
+t("برچسب فیلد واحد: موبایل یا ایمیل", Boolean(document.body.textContent.includes("شمارهٔ موبایل یا ایمیل خود را وارد کنید")));
+t("فیلد نام و نام خانوادگی حذف شده است", !document.getElementById("auth-champ-nom"));
 
 /* ---------- ۲) بستن با Esc + بازگشت اسکرول ---------- */
 console.log("[2] بستن با Escape");
@@ -187,40 +191,62 @@ fermetures = 0;
 appels = [];
 rendre(true);
 soumettreFormulaire();
-t("فرم خالی → ۲ خطای فیلد نمایش داده می‌شود", document.body.textContent.includes("شمارهٔ موبایل معتبر نیست") && document.body.textContent.includes("نام و نام خانوادگی را وارد کنید"));
+t("فرم خالی → خطای فیلد واحد نمایش داده می‌شود", document.body.textContent.includes("شمارهٔ موبایل یا ایمیل معتبر نیست"));
 t("هیچ درخواستی ارسال نمی‌شود", appels.length === 0);
 
 const champs = document.querySelectorAll(".otp-modal .field input");
-ecrire(champs[0], "12345"); /* شمارهٔ نامعتبر */
-ecrire(champs[1], "س"); /* نام خیلی کوتاه */
+ecrire(champs[0], "12345"); /* نه موبایل است نه ایمیل */
 soumettreFormulaire();
-t("ورودی‌های نامعتبر → خطا زیر فیلدها", Boolean(document.body.textContent.includes("شمارهٔ موبایل معتبر نیست")));
-t("خطای نام و نام خانوادگی کوتاه", Boolean(document.body.textContent.includes("نام و نام خانوادگی را وارد کنید")));
+t("ورودی نامعتبر → خطا زیر فیلد", Boolean(document.body.textContent.includes("شمارهٔ موبایل یا ایمیل معتبر نیست")));
 t("هنوز هیچ درخواستی ارسال نشده", appels.length === 0);
+
+ecrire(champs[0], "abc@dom"); /* ایمیل ناقص */
+soumettreFormulaire();
+t("ایمیل ناقص هم رد می‌شود", appels.length === 0 && Boolean(document.body.textContent.includes("شمارهٔ موبایل یا ایمیل معتبر نیست")));
 
 /* ---------- ۵) ورودی معتبر → درخواست با شمارهٔ نرمال‌شده ---------- */
 console.log("[5] ارسال کد با ورودی معتبر");
 ecrire(champs[0], "+98 912 345 6789");
-ecrire(champs[1], "سارا محمدی");
 soumettreFormulaire();
 await act(async () => {});
 t("یک درخواست به /api/otp/send", appels.length === 1 && appels[0].url === "/api/otp/send");
-t("شماره نرمال‌شده ارسال می‌شود (09123456789)", appels[0]?.body?.telephone === "09123456789");
+t("شمارهٔ نرمال‌شده به‌عنوان «contact» ارسال می‌شود (09123456789)", appels[0]?.body?.contact === "09123456789");
 t("مقصد but=login", appels[0]?.body?.but === "login");
 t("رفتن به مرحلهٔ کد (فیلد one-time-code)", Boolean($('.otp-modal input[autocomplete="one-time-code"]')));
 
-/* ---------- ۶) خطای SMS_NON_CONFIGURE → پیام اختصاصی ---------- */
-console.log("[6] پیام اختصاصی سرویس پیامک غیرفعال");
+/* ایمیل معتبر → نرمال‌شده (حروف کوچک) */
+rendre(false);
+rendre(true);
 appels = [];
-reponseFetch = { status: 503, body: { error: "ارسال کد پیامکی در حال حاضر فعال نیست", code: "SMS_NON_CONFIGURE" } };
+const champEmail = document.querySelector(".otp-modal .field input");
+ecrire(champEmail, "  Sara@Example.COM ");
+soumettreFormulaire();
+await act(async () => {});
+t("ایمیل به‌عنوان contact نرمال‌شده ارسال می‌شود (sara@example.com)", appels[0]?.body?.contact === "sara@example.com");
+t("ایمیل هم به مرحلهٔ کد می‌رود", Boolean($('.otp-modal input[autocomplete="one-time-code"]')));
+
+/* ---------- ۶) خطای SMS_NON_CONFIGURE → پیام اختصاصی ---------- */
+console.log("[6] پیام اختصاصی سرویس غیرفعال (پیامک/ایمیل)");
+appels = [];
+reponseFetch = { status: 503, body: { error: "ارسال کد در حال حاضر فعال نیست", code: "SMS_NON_CONFIGURE" } };
 rendre(false);
 rendre(true);
 const champs2 = document.querySelectorAll(".otp-modal .field input");
 ecrire(champs2[0], "09123456789");
-ecrire(champs2[1], "سارا محمدی");
 soumettreFormulaire();
 await act(async () => {});
 t("پیام «فعال نیست» نمایش داده می‌شود", Boolean(document.body.textContent.includes("فعال نیست")));
+t("به مرحلهٔ کد نمی‌رود", !$('.otp-modal input[autocomplete="one-time-code"]'));
+
+/* همان رفتار برای EMAIL_NON_CONFIGURE */
+rendre(false);
+rendre(true);
+reponseFetch = { status: 503, body: { error: "ارسال کد در حال حاضر فعال نیست", code: "EMAIL_NON_CONFIGURE" } };
+const champEmail2 = document.querySelector(".otp-modal .field input");
+ecrire(champEmail2, "sara@example.com");
+soumettreFormulaire();
+await act(async () => {});
+t("EMAIL_NON_CONFIGURE هم پیام «فعال نیست» می‌گیرد", Boolean(document.body.textContent.includes("فعال نیست")));
 t("به مرحلهٔ کد نمی‌رود", !$('.otp-modal input[autocomplete="one-time-code"]'));
 
 /* ---------- ۷) تأیید کد: محتوای درخواست ---------- */
@@ -231,7 +257,6 @@ rendre(false);
 rendre(true);
 const champs3 = document.querySelectorAll(".otp-modal .field input");
 ecrire(champs3[0], "09123456789");
-ecrire(champs3[1], "سارا محمدی");
 soumettreFormulaire();
 await act(async () => {});
 t("رسیدن به مرحلهٔ کد", Boolean($('.otp-modal input[autocomplete="one-time-code"]')));
@@ -245,8 +270,8 @@ act(() => {
 });
 await act(async () => {});
 t("درخواست به /api/auth/otp", appels.length === 1 && appels[0].url === "/api/auth/otp");
-t("nom = نام کامل در یک فیلد", appels[0]?.body?.nom === "سارا محمدی");
-t("هیچ ایمیلی در درخواست ارسال نمی‌شود", appels[0]?.body?.email === undefined);
+t("contact + code ارسال می‌شود (فرم یک‌مرحله‌ای، بدون nom)", appels[0]?.body?.contact === "09123456789" && appels[0]?.body?.code === "54321");
+t("nom در درخواست تأیید نیست (نام از پروفایل تکمیل می‌شود)", appels[0]?.body?.nom === undefined);
 t("خطای کد نمایش داده می‌شود", Boolean(document.body.textContent.includes("کد واردشده صحیح نیست")));
 
 /* ---------- ۸) باز شدن مجدد = فرم تازه ---------- */
