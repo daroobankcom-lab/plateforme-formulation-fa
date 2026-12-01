@@ -16,6 +16,7 @@ import {
   lireFormulations,
   trouverFormulation,
   coursResumes,
+  liaisonsFormulation,
 } from "@/lib/encyclopedie";
 import type { FormulationKgb } from "@/lib/encyclopedie";
 
@@ -75,7 +76,7 @@ export default async function PageFormulation({ params }: { params: Promise<Para
   const f = trouverFormulation(categorie, slug);
   if (!f || !f.publie) notFound();
 
-  const cours = coursResumes(f.coursLies);
+  const cours = liaisonsFormulation(f);
 
   const slugsMateriaux = materiauxAvecPage(f);
   const chemin = urlFormulation(categorie, slug);
@@ -288,32 +289,28 @@ export default async function PageFormulation({ params }: { params: Promise<Para
         <section className="section" id="doreha">
           <div className="container" style={{ maxWidth: 900 }}>
             <p className="eyebrow">آکادمی زیبولوژی</p>
-            <h2 style={{ fontSize: "1.35rem" }}>دوره‌های واقعی مرتبط</h2>
+            <h2 style={{ fontSize: "1.35rem" }}>دوره‌ها و کتاب‌های مرتبط</h2>
             <div className="grid grid--2" style={{ marginTop: 16 }}>
               {cours.map((c) => (
                 <article key={c.slug} className="card" style={{ padding: 20, display: "flex", flexDirection: "column", gap: 10 }}>
                   <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                    <Icon name={c.type === "livre" ? "book" : c.type === "en-ligne" ? "zap" : "video"} size={20} />
+                    <Icon name={c.type === "livre" ? "book" : c.type === "en-ligne" ? "zap" : c.type === "presentiel" ? "map-pin" : "video"} size={20} />
                     <h3 style={{ fontSize: "0.98rem", margin: 0, flex: 1, lineHeight: 1.7 }}>
                       <Link href={c.url}>{c.titre}</Link>
                     </h3>
                     <span className="badge badge--line" style={{ flex: "none" }}>
-                      {c.type === "livre" ? "کتاب" : c.type === "en-ligne" ? "آنلاین" : "ویدئویی"}
+                      {c.type === "livre" ? "کتاب" : c.type === "en-ligne" ? "آنلاین" : c.type === "presentiel" ? "حضوری" : "ویدئویی"}
                     </span>
                   </div>
                   {c.resume && (
                     <p className="muted" style={{ margin: 0, flex: 1, fontSize: "0.88rem", lineHeight: 2 }}>{c.resume}</p>
                   )}
                   <Link href={c.url} className="btn btn--primary btn--sm" style={{ alignSelf: "flex-start" }}>
-                    {c.type === "livre" ? "رفتن به کتاب" : "رفتن به دوره"}
+                    {c.type === "livre" ? "رفتن به کتاب" : c.type === "presentiel" ? "مشاهدهٔ کارگاه" : "رفتن به دوره"}
                   </Link>
                 </article>
               ))}
             </div>
-            <p className="muted" style={{ marginTop: 12, fontSize: "0.82rem" }}>
-              {num(cours.length)} مورد واقعی از کاتالوگ آکادمی و کتابخانۀ زیبولوژی — اعتبارسنجی‌شده
-              با slug؛ همهٔ لینک‌ها به صفحات موجود می‌رسند.
-            </p>
           </div>
         </section>
       )}

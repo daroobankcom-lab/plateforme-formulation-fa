@@ -17,6 +17,7 @@ import {
   lireFormulations,
   lireCategoriesIngredients,
   coursResumes,
+  liaisonsIngredient,
 } from "@/lib/encyclopedie";
 
 type Params = { slug: string };
@@ -60,7 +61,7 @@ export default async function PageIngredient({ params }: { params: Promise<Param
 
   const chemin = urlIngredient(slug);
   const cats = lireCategoriesIngredients().filter((c) => m.categories.includes(c.slug));
-  const cours = coursResumes(m.coursLies);
+  const cours = liaisonsIngredient(m);
 
   // فرمول‌های مرجعی که این ماده در فازهایشان حاضر است.
   const formulationsLiees = lireFormulations().filter(
@@ -372,17 +373,17 @@ export default async function PageIngredient({ params }: { params: Promise<Param
         <section className="section">
           <div className="container" style={{ maxWidth: 900 }}>
             <p className="eyebrow">آکادمی زیبولوژی</p>
-            <h2 style={{ fontSize: "1.3rem" }}>دوره‌های واقعی مرتبط</h2>
+            <h2 style={{ fontSize: "1.3rem" }}>دوره‌ها و کتاب‌های مرتبط</h2>
             <div className="grid grid--2" style={{ marginTop: 16 }}>
               {cours.map((c) => (
                 <article key={c.slug} className="card" style={{ padding: 20, display: "flex", flexDirection: "column", gap: 8 }}>
                   <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                    <Icon name={c.type === "livre" ? "book" : c.type === "en-ligne" ? "zap" : "video"} size={18} />
+                    <Icon name={c.type === "livre" ? "book" : c.type === "en-ligne" ? "zap" : c.type === "presentiel" ? "map-pin" : "video"} size={18} />
                     <h3 style={{ fontSize: "0.98rem", margin: 0, flex: 1, lineHeight: 1.7 }}>
                       <Link href={c.url}>{c.titre}</Link>
                     </h3>
                     <span className="badge badge--line" style={{ flex: "none" }}>
-                      {c.type === "livre" ? "کتاب" : c.type === "en-ligne" ? "آنلاین" : "ویدئویی"}
+                      {c.type === "livre" ? "کتاب" : c.type === "en-ligne" ? "آنلاین" : c.type === "presentiel" ? "حضوری" : "ویدئویی"}
                     </span>
                   </div>
                   {c.resume && <p className="muted" style={{ margin: 0, fontSize: "0.86rem", lineHeight: 2 }}>{c.resume}</p>}
