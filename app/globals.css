@@ -4151,3 +4151,389 @@ button.kgb-cat:hover .kgb-cat__media img { transform: scale(1.045); }
   .kgb-hero__media { display: none !important; }
   .kgb-hero { grid-template-columns: 1fr; }
 }
+
+
+/* ------------------------------------------------------------------ */
+/* دانشنامۀ تخصصی — بازطراحی صفحات عمیق (فرمول + برگۀ ماده) ۱۴۰۵/۰۸  */
+/* ------------------------------------------------------------------ */
+
+/* لنگرها زیر سربرگ چسبان نیفتند */
+.kgb-page [id] { scroll-margin-top: 92px; }
+.kgb-h2 { font-size: 1.32rem; margin: 0 0 10px; line-height: 1.7; }
+
+/* --- سربرگ دوستونی : متن + کارت اقدام (PDF) --- */
+.kgb-dhero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: 36px;
+  align-items: start;
+  margin-block-start: 18px;
+}
+.kgb-dinci {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--saffron-200);
+  letter-spacing: 0.02em;
+  margin: 2px 0 10px;
+  direction: ltr;
+  text-align: start;
+}
+.kgb-dcard {
+  background: var(--bg-raised);
+  border: 1px solid var(--inverse-border);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 24px 55px rgba(7, 21, 18, 0.4);
+}
+.kgb-dcard__media { position: relative; aspect-ratio: 21 / 9; overflow: hidden; background: var(--surface-2); }
+.kgb-dcard__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.kgb-dcard__tag {
+  position: absolute;
+  inset-block-start: 10px;
+  inset-inline-start: 10px;
+  padding: 3px 11px;
+  border-radius: 999px;
+  background: rgba(16, 31, 27, 0.82);
+  color: #fdfcf9;
+  font-size: 0.74rem;
+  font-weight: 700;
+  backdrop-filter: blur(5px);
+}
+.kgb-dcard__body { padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; }
+.kgb-dcard__eyebrow {
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--saffron-700);
+  margin: 0;
+}
+.kgb-dcard__titre { font-size: 1.08rem; font-weight: 800; color: var(--heading); margin: 0; line-height: 1.7; }
+.kgb-dcard__txt { font-size: 0.86rem; color: var(--text-muted); line-height: 2; margin: 0; }
+
+/* --- فهرست صفحه (نوار لنگرها) --- */
+.kgb-toc {
+  background: var(--bg);
+  border-block-end: 1px solid var(--border);
+  padding-block: 12px;
+}
+.kgb-toc .container {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+.kgb-toc a {
+  flex: none;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+.kgb-toc a:hover { border-color: var(--forest-500); color: var(--forest-700); }
+.kgb-toc a:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+
+/* --- خلاصۀ فنی --- */
+.kgb-brief {
+  display: flex;
+  gap: 16px;
+  padding: 20px 22px;
+  align-items: flex-start;
+}
+.kgb-brief__icon {
+  flex: none;
+  inline-size: 44px;
+  block-size: 44px;
+  border-radius: 12px;
+  background: var(--forest-50);
+  color: var(--forest-600);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.kgb-brief__titre { font-size: 1.12rem; margin: 0 0 6px; line-height: 1.7; }
+.kgb-brief__txt { margin: 0; line-height: 2.1; }
+
+/* --- فاز‌ها : کارت هر فاز + جدول --- */
+.kgb-phase { padding: 18px 20px 20px; margin-block-start: 16px; }
+.kgb-phase__head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.kgb-phase__nom { font-size: 1.04rem; font-weight: 800; margin: 0; flex: 1; line-height: 1.7; }
+.kgb-phase__note { margin: 6px 0 12px; font-size: 0.85rem; color: var(--text-muted); line-height: 1.95; }
+.kgb-tablwrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.kgb-tabl { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.kgb-tabl th {
+  text-align: start;
+  padding: 9px 12px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--text-muted);
+  border-block-end: 2px solid var(--border-strong);
+  white-space: nowrap;
+}
+.kgb-tabl td {
+  padding: 10px 12px;
+  border-block-end: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.9;
+}
+.kgb-tabl tr:last-child td { border-block-end: none; }
+.kgb-tabl__pct { inline-size: 92px; }
+.kgb-tabl__pct--val { font-weight: 800; color: var(--forest-700); text-align: center; font-variant-numeric: tabular-nums; }
+.kgb-tabl--kv th.kgb-tabl__key {
+  text-align: start;
+  font-weight: 700;
+  color: var(--text);
+  font-size: 0.88rem;
+  border-block-end: 1px solid var(--border);
+  inline-size: 190px;
+  vertical-align: top;
+  padding: 9px 12px;
+}
+
+/* --- رویۀ ساخت : خط زمان --- */
+.kgb-steps { list-style: none; margin: 20px 0 0; padding: 0; display: grid; }
+.kgb-step { position: relative; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 16px; padding-block-end: 22px; }
+.kgb-step:last-child { padding-block-end: 0; }
+.kgb-step:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 21px;
+  top: 46px;
+  bottom: 4px;
+  inline-size: 2px;
+  background: var(--border-strong);
+}
+.kgb-step__n {
+  inline-size: 44px;
+  block-size: 44px;
+  border-radius: 999px;
+  background: var(--forest-600);
+  color: var(--on-primary);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+.kgb-step__body {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 18px;
+}
+.kgb-step__titre { font-size: 1rem; font-weight: 800; margin: 0 0 6px; line-height: 1.7; }
+.kgb-step__txt { margin: 0; color: var(--text-muted); line-height: 2; font-size: 0.92rem; }
+
+/* --- کنترل‌ها / سازگاری‌ها : سیاهۀ دوستونی --- */
+.kgb-checks { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.kgb-check {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  line-height: 1.95;
+  font-size: 0.92rem;
+}
+.kgb-check__icon {
+  flex: none;
+  inline-size: 26px;
+  block-size: 26px;
+  border-radius: 999px;
+  background: var(--ok-tint);
+  color: var(--ok);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-block-start: 3px;
+}
+
+/* --- متن علمی --- */
+.kgb-prose { margin-block-start: 26px; }
+.kgb-prose__titre {
+  font-size: 1.08rem;
+  font-weight: 800;
+  margin: 0 0 12px;
+  padding-inline-start: 12px;
+  border-inline-start: 3px solid var(--accent);
+  line-height: 1.7;
+}
+.kgb-prose__p { line-height: 2.15; margin: 0 0 14px; }
+
+/* --- کارت مادۀ اولیه (در صفحۀ فرمول) --- */
+.kgb-mat { display: grid; grid-template-columns: 64px minmax(0, 1fr); }
+.kgb-mat__media { overflow: hidden; display: flex; background: var(--surface-2); }
+.kgb-mat__media img { width: 100%; height: 100%; object-fit: cover; display: block; aspect-ratio: 1 / 1; }
+.kgb-mat__body { padding: 12px 14px; display: flex; flex-direction: column; gap: 3px; min-inline-size: 0; }
+.kgb-mat__nom { font-size: 0.94rem; font-weight: 800; color: var(--heading); line-height: 1.65; }
+.kgb-mat__inci { font-size: 0.72rem; font-weight: 700; color: var(--forest-600); }
+.kgb-mat__lien { font-size: 0.76rem; font-weight: 700; color: var(--saffron-700); margin-block-start: 4px; }
+
+/* --- کارت فرمول مرجع (در برگۀ ماده) --- */
+.kgb-matform { display: grid; grid-template-columns: 118px minmax(0, 1fr); }
+.kgb-matform__media { overflow: hidden; display: flex; background: var(--surface-2); }
+.kgb-matform__media img { width: 100%; height: 100%; object-fit: cover; display: block; aspect-ratio: 3 / 4; }
+.kgb-matform__body { padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; min-inline-size: 0; }
+.kgb-matform__titre { font-size: 0.98rem; font-weight: 800; color: var(--heading); line-height: 1.7; }
+.kgb-matform__txt {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.95;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.kgb-matform__lien { font-size: 0.78rem; font-weight: 700; color: var(--saffron-700); margin-block-start: auto; }
+
+/* --- کارت دوره/کتاب مرتبط --- */
+.kgb-liaison { padding: 18px 20px; }
+.kgb-liaison__head { display: flex; align-items: center; gap: 10px; }
+.kgb-liaison__icon {
+  flex: none;
+  inline-size: 40px;
+  block-size: 40px;
+  border-radius: 12px;
+  background: var(--forest-50);
+  color: var(--forest-600);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.kgb-liaison__titre { font-size: 0.98rem; font-weight: 800; margin: 0; flex: 1; line-height: 1.7; }
+.kgb-liaison__badge { flex: none; }
+.kgb-liaison__txt { margin: 12px 0 0; font-size: 0.87rem; color: var(--text-muted); line-height: 2; flex: 1; }
+.kgb-liaison__cta { margin-block-start: 14px; align-self: flex-start; }
+
+/* --- مراجع --- */
+.kgb-refs { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; counter-reset: none; }
+.kgb-ref {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 16px;
+}
+.kgb-ref__src {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--forest-700);
+  background: var(--forest-50);
+  border: 1px solid var(--forest-100);
+  border-radius: 999px;
+  padding: 3px 11px;
+  justify-self: start;
+  line-height: 1.8;
+}
+.kgb-ref__txt { font-size: 0.92rem; line-height: 2; }
+
+/* --- شناسنامۀ ماده : کاشی‌های داده --- */
+.kgb-idgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-block-start: 18px; }
+.kgb-idtile {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-inline-size: 0;
+}
+.kgb-idtile--wide { grid-column: span 2; }
+.kgb-idtile__k { font-size: 0.75rem; font-weight: 700; color: var(--text-muted); }
+.kgb-idtile__v { font-size: 0.96rem; font-weight: 800; color: var(--heading); text-align: left; direction: ltr; word-break: break-word; }
+.kgb-idtile__v--sm { font-size: 0.82rem; font-weight: 500; }
+
+.kgb-chipcard { padding: 16px 18px; }
+.kgb-chipcard__titre { font-size: 0.95rem; font-weight: 800; margin: 0 0 10px; }
+.kgb-chipcard__list { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.kgb-chipcard__badge { font-size: 0.78rem; display: inline-block; }
+
+.kgb-props { padding: 18px 20px; margin-block-start: 16px; }
+.kgb-props__titre { font-size: 0.98rem; font-weight: 800; margin: 0 0 10px; }
+
+/* --- ایمنی : CIR / EWG / نگرانی‌ها --- */
+.kgb-cir { padding: 18px 20px; border-inline-start: 4px solid var(--forest-500); }
+.kgb-cir__head { display: flex; align-items: flex-start; gap: 10px; }
+.kgb-cir__titre { font-size: 1rem; font-weight: 800; margin: 0; flex: 1; line-height: 1.7; }
+.kgb-pill {
+  flex: none;
+  padding: 3px 11px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  line-height: 1.9;
+}
+.kgb-pill--ok { background: var(--ok-tint); color: var(--ok); border: 1px solid var(--ok-border); }
+.kgb-pill--mute { background: var(--surface-2); color: var(--text-muted); border: 1px solid var(--border); }
+.kgb-cir__date { margin: 8px 0 0; font-size: 0.8rem; color: var(--text-muted); }
+.kgb-cir__quote {
+  margin: 12px 0 0;
+  padding: 12px 16px;
+  background: var(--surface-2);
+  border-inline-start: 3px solid var(--border-strong);
+  border-radius: 8px;
+  font-size: 0.82rem;
+  line-height: 1.85;
+  direction: ltr;
+  text-align: left;
+}
+.kgb-cir__lien { margin: 10px 0 0; font-size: 0.8rem; }
+
+.kgb-ewg { padding: 18px 20px; }
+.kgb-ewg__titre { font-size: 1rem; font-weight: 800; margin: 0 0 12px; }
+.kgb-ewg__score { display: flex; align-items: baseline; gap: 8px; }
+.kgb-ewg__n { font-size: 2.5rem; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; }
+.kgb-ewg__n--ok { color: var(--forest-600); }
+.kgb-ewg__n--moyen { color: var(--wait); }
+.kgb-ewg__n--eleve { color: var(--danger); }
+.kgb-ewg__sur { font-size: 0.85rem; color: var(--text-muted); }
+.kgb-ewg__meta { margin: 10px 0 0; font-size: 0.85rem; line-height: 2; }
+.kgb-ewg__meta--vide { color: var(--text-muted); }
+.kgb-ewg__note { margin: 10px 0 0; font-size: 0.78rem; color: var(--text-faint); line-height: 1.9; }
+
+.kgb-concerns {
+  padding: 18px 20px;
+  margin-block-start: 16px;
+  background: var(--wait-tint);
+  border: 1px solid var(--saffron-200);
+}
+.kgb-concerns__titre { font-size: 0.98rem; font-weight: 800; margin: 0 0 10px; color: var(--wait); }
+.kgb-concerns__list { margin: 0; padding-inline-start: 20px; display: grid; gap: 8px; line-height: 1.95; font-size: 0.92rem; }
+
+/* --- واکنش‌گرایی --- */
+@media (max-width: 900px) {
+  .kgb-dhero { grid-template-columns: 1fr; gap: 26px; }
+  .kgb-dcard { max-inline-size: 540px; }
+  .kgb-idtile--wide { grid-column: span 2; }
+}
+@media (max-width: 640px) {
+  .kgb-dcard { max-inline-size: none; }
+  .kgb-dcard__media { aspect-ratio: 16 / 9; }
+  .kgb-dinci { font-size: 1.08rem; }
+  .kgb-checks { grid-template-columns: 1fr; }
+  .kgb-ref { grid-template-columns: 1fr; gap: 6px; }
+  .kgb-matform { grid-template-columns: 88px minmax(0, 1fr); }
+  .kgb-matform__media img { aspect-ratio: 1 / 1; }
+  .kgb-idtile--wide { grid-column: auto; }
+  .kgb-brief { flex-direction: column; }
+  .kgb-tabl { font-size: 0.86rem; }
+  .kgb-step { grid-template-columns: 40px minmax(0, 1fr); gap: 12px; }
+  .kgb-step__n { inline-size: 40px; block-size: 40px; }
+  .kgb-step:not(:last-child)::before { inset-inline-start: 19px; }
+}
+@media print {
+  .kgb-toc, .kgb-dcard, .kgb-mat__media, .kgb-matform__media, .kgb-liaison__cta { display: none !important; }
+  .kgb-dhero { grid-template-columns: 1fr; }
+  .kgb-page [id] { scroll-margin-top: 0; }
+}
