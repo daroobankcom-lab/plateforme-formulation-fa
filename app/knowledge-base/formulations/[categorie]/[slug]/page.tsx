@@ -5,7 +5,6 @@ import { notFound } from "next/navigation";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
 import PorteTelechargement from "@/components/PorteTelechargement";
-import { cheminFormation, BASE_FORMATIONS_EN_LIGNE } from "@/lib/formations-en-ligne";
 import { alternates, descriptionSeo, titreSeo, SITE_URL } from "@/lib/seo";
 import { num, dateFa } from "@/lib/store";
 import {
@@ -17,7 +16,6 @@ import {
   lireFormulations,
   trouverFormulation,
   coursResumes,
-  validerCoursLies,
 } from "@/lib/encyclopedie";
 import type { FormulationKgb } from "@/lib/encyclopedie";
 
@@ -77,7 +75,7 @@ export default async function PageFormulation({ params }: { params: Promise<Para
   const f = trouverFormulation(categorie, slug);
   if (!f || !f.publie) notFound();
 
-  const cours = coursResumes(validerCoursLies(f.coursLies));
+  const cours = coursResumes(f.coursLies);
 
   const slugsMateriaux = materiauxAvecPage(f);
   const chemin = urlFormulation(categorie, slug);
@@ -295,23 +293,26 @@ export default async function PageFormulation({ params }: { params: Promise<Para
               {cours.map((c) => (
                 <article key={c.slug} className="card" style={{ padding: 20, display: "flex", flexDirection: "column", gap: 10 }}>
                   <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                    <Icon name="video" size={20} />
-                    <h3 style={{ fontSize: "0.98rem", margin: 0 }}>
-                      <Link href={cheminFormation(c.slug)}>{c.titre}</Link>
+                    <Icon name={c.type === "livre" ? "book" : c.type === "en-ligne" ? "zap" : "video"} size={20} />
+                    <h3 style={{ fontSize: "0.98rem", margin: 0, flex: 1, lineHeight: 1.7 }}>
+                      <Link href={c.url}>{c.titre}</Link>
                     </h3>
+                    <span className="badge badge--line" style={{ flex: "none" }}>
+                      {c.type === "livre" ? "کتاب" : c.type === "en-ligne" ? "آنلاین" : "ویدئویی"}
+                    </span>
                   </div>
                   {c.resume && (
-                    <p className="muted" style={{ margin: 0, flex: 1, fontSize: "0.88rem" }}>{c.resume}</p>
+                    <p className="muted" style={{ margin: 0, flex: 1, fontSize: "0.88rem", lineHeight: 2 }}>{c.resume}</p>
                   )}
-                  <Link href={cheminFormation(c.slug)} className="btn btn--primary btn--sm" style={{ alignSelf: "flex-start" }}>
-                    رفتن به دوره
+                  <Link href={c.url} className="btn btn--primary btn--sm" style={{ alignSelf: "flex-start" }}>
+                    {c.type === "livre" ? "رفتن به کتاب" : "رفتن به دوره"}
                   </Link>
                 </article>
               ))}
             </div>
             <p className="muted" style={{ marginTop: 12, fontSize: "0.82rem" }}>
-              {num(cours.length)} دورهٔ واقعی از کاتالوگ {BASE_FORMATIONS_EN_LIGNE.replace("/", "")} —
-              اعتبارسنجی‌شده با slug.
+              {num(cours.length)} مورد واقعی از کاتالوگ آکادمی و کتابخانۀ زیبولوژی — اعتبارسنجی‌شده
+              با slug؛ همهٔ لینک‌ها به صفحات موجود می‌رسند.
             </p>
           </div>
         </section>
