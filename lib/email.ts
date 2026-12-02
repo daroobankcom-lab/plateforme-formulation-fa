@@ -98,7 +98,7 @@ export function reinitialiserTransport(): void {
 type ResultatEnvoi = { ok: true } | { ok: false; erreur: string };
 
 /** قالب HTML مشترک — RTL، ساده، بدون تصویر خارجی (فیلترهای اسپم عالی). */
-function corpsHtml(titre: string, lignes: string[], pied: string): string {
+export function corpsHtml(titre: string, lignes: string[], pied: string): string {
   const para = lignes
     .map((l) => `<p style="margin:0 0 14px;font-size:15px;line-height:1.9">${l}</p>`)
     .join("");
@@ -236,4 +236,95 @@ export async function lireEmailsEnvoyes(limite = 50): Promise<EmailEnvoye[]> {
   return lignes
     .map((l) => l.doc)
     .filter((e) => e && typeof e === "object" && typeof e.destinataire === "string");
+}
+
+/* ================================================================== */
+/* کانال فاکتور — ارسال از میل‌سرور خودمان، جدا از رلۀ OTP             */
+/* ================================================================== */
+
+/**
+ * دو کانال ارسال ایمیل سایت (خواست مدیر — بخش‌بندی عمدی) :
+ *  • کانال اصلی (EMAIL_*)          → رلۀ بیرونی (SendPulse) — OTP و…
+ *  • کانال فاکتور (EMAIL_FACTURE_*) → میل‌سرور خودِ ما (mail.zibology.ir) —
+ *    فاکتور خرید مشتری و گزارش فروش مدیر. متغیرهای اختصاصی اگر تنظیم
+ *    نشده باشند به EMAIL_IMAP_* برمی‌گردند (SMTP و IMAP همان حساب‌اند؛
+ *    در .env سرور موجودند) — یعنی بدون هیچ تغییری کار می‌کند.
+ */
+let transportFacturation: Transporter | null = null;
+
+function identifiantsFacturation(): { host: string; port: number; user: string; pass: string; from: string } | null {
+  const host = (process.env.EMAIL_FACTURE_HOST || process.env.EMAIL_IMAP_HOST || "").trim();
+  const user = (process.env.EMAIL_FACTURE_USER || process.env.EMAIL_IMAP_USER || "").trim();
+  const pass = (process.env.EMAIL_FACTURE_PASS || process.env.EMAIL_IMAP_PASS || "").trim();
+  if (!host || !user || !pass) return null;
+  const port = Number(process.env.EMAIL_FACTURE_PORT) || 465;
+  const from = (process.env.EMAIL_FACTURE_FROM || process.env.EMAIL_FROM || "").trim();
+  return { host, port, user, pass, from };
+}
+
+function transportFacturationOu(): Transporter {
+  if (transportFacturation) return transportFacturation;
+  const { host, port, user, pass } = identifiantsFacturation()!;
+  transportFacturation = nodemailer.createTransport({
+    host,
+    port,
+    secure: port === 465,
+    auth: { user, pass },
+    connectionTimeout: 10_000,
+    greetingTimeout: 10_000,
+    socketTimeout: 15_000,
+    name: "zibology.ir",
+  });
+  return transportFacturation;
+}
+
+/** بی‌اعتبار کردن کش انتقال‌دهندهٔ فاکتور (تست‌ها). */
+export function reinitialiserTransportFacturation(): void {
+  transportFacturation = null;
+}
+
+/** ارسال از میل‌سرور خودمان — فاکتور خرید و گزارش فروش. */
+export async function envoyerEmailFacturation(o: {
+  to: string;
+  sujet: string;
+  texte: string;
+  html: string;
+}): Promise<ResultatEnvoi> {
+  if (modeEmail() === "dev") {
+    console.error(`[email-facture:dev] به: ${o.to} | موضوع: ${o.sujet}\n${o.texte}`);
+    return { ok: true };
+  }
+  const ids = identifiantsFacturation();
+  if (!ids) {
+    // از دست نرفتن پیام: با نبودِ پیکربندی اختصاصی، از کانال اصلی می‌رود.
+    console.warn(
+      "[email-facture] پیکربندی میل‌سرور خودمان یافت نشد (EMAIL_FACTURE_* یا EMAIL_IMAP_*) — از کانال اصلی ارسال می‌شود.",
+    );
+    return envoyer(o);
+  }
+  try {
+    const info = await transportFacturationOu().sendMail({
+      from: ids.from || ids.user,
+      to: o.to,
+      subject: o.sujet,
+      text: o.texte,
+      html: o.html,
+      headers: { "X-Mailer": "Zibology-Web", "Auto-Submitted": "auto-generated" },
+    });
+    if (info.rejected && info.rejected.length > 0) {
+      return { ok: false, erreur: "نشانی گیرنده از سوی میل‌سرور پذیرفته نشد." };
+    }
+    return { ok: true };
+  } catch (e) {
+    const message = e instanceof Error ? e.message : String(e);
+    console.error("[email-facture] خطای ارسال از میل‌سرور خودمان :", message);
+    return { ok: false, erreur: "ارسال ایمیل ممکن نشد؛ چند لحظه بعد دوباره تلاش کنید." };
+  }
+}
+
+/** گیرندهٔ گزارش فروش مدیر — پیش‌فرض حساب ایمیل میل‌سرور خودمان. */
+export function emailRapportVentes(): string {
+  return (process.env.EMAIL_NOTIF_VENTES || process.env.EMAIL_IMAP_USER || "dr.aria@zibology.ir")
+    .trim()
+    .toLowerCase();
 }

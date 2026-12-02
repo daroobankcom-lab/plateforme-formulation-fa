@@ -4,6 +4,7 @@ import { getCart, computeCartLines, clearCart } from "@/lib/cart";
 import { creerOrder } from "@/lib/orders";
 import { initierPaiement } from "@/lib/payment";
 import { enregistrerAchat } from "@/lib/purchase";
+import { notifierAchatReussi } from "@/lib/notifications-achat";
 import { appliquerLimiteGlobale, enTetesPrives } from "@/lib/http";
 import { ipClient, tentative } from "@/lib/rate-limit";
 
@@ -75,6 +76,9 @@ export async function POST(req: NextRequest) {
 
       // Vider le panier (cartId est vérifié non nul ci-dessus)
       if (cartId) await clearCart(cartId);
+
+      // اطلاع‌رسانی خرید (فاکتور/پیامک + گزارش مدیر) — هرگز خطا نمی‌دهد.
+      await notifierAchatReussi(order);
 
       // Rediriger vers la page de succès
       return NextResponse.json(

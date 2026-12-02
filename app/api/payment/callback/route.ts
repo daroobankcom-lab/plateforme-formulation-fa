@@ -4,6 +4,7 @@ import { verifierPaiement } from "@/lib/payment";
 import { marquerPaye, lireOrder } from "@/lib/orders";
 import { enregistrerAchat } from "@/lib/purchase";
 import { clearCart } from "@/lib/cart";
+import { notifierAchatReussi } from "@/lib/notifications-achat";
 import { appliquerLimiteGlobale, enTetesPrives } from "@/lib/http";
 import { ipClient, tentative } from "@/lib/rate-limit";
 
@@ -74,6 +75,10 @@ export async function GET(req: NextRequest) {
   // Vider le panier
   const cartId = req.cookies.get("cart_id")?.value;
   if (cartId) await clearCart(cartId);
+
+  // اطلاع‌رسانی خرید (فاکتور مشتری / پیامک تأیید + گزارش مدیر) — هرگز
+  // خطا نمی‌دهد و شکستش جریان پرداخت را نمی‌شکند.
+  await notifierAchatReussi(order);
 
   // Rediriger vers la page de succès
   return NextResponse.redirect(new URL(`/checkout/success/${order.ref}`, req.url));

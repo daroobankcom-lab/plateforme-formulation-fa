@@ -376,3 +376,29 @@ export async function ajouterContactRepertoire(options: { mobile: string; nom?: 
   if (brut === "1") return { ok: true };
   return { ok: false, erreur: brut === "0" ? "ثبت مخاطب در دفترچه تلفن انجام نشد." : messageErreur(brut ?? "reseau") };
 }
+
+/**
+ * ارسال پیامک متنی عمومی (بدون الگو) — اطلاع‌رسانی‌های تراکنشی مثل تأیید خرید.
+ * الگوهای خدماتی فقط متغیر کد می‌پذیرند؛ متن آزاد تنها از خط اختصاصی
+ * (MELLI_FROM) می‌رود. در حالت dev فقط لاگ — همان قاعدهٔ OTP.
+ */
+export async function envoyerSmsTexte(to: string, texte: string): Promise<ResultatEnvoi> {
+  const corps = texte.trim();
+  if (!corps) return { ok: false, via: "dev", erreur: "متن پیامک خالی است." };
+  if (modeSms() === "dev") {
+    console.info(
+      `[sms:dev] پیامک متنی برای ${to} ارسال نشد (SMS_MODE=dev — فقط لاگ) — متن: «${corps.replace(/\n/g, " | ")}»`,
+    );
+    return { ok: true, via: "dev" };
+  }
+  const { username, password, from } = identifiants();
+  if (!username || !password) {
+    return { ok: false, via: "texte", erreur: "پیکربندی پیامک ناقص است (MELLI_USERNAME / MELLI_PASSWORD)." };
+  }
+  if (!from) {
+    return { ok: false, via: "texte", erreur: "پیامک متنی به خط اختصاصی فرستنده نیاز دارد (MELLI_FROM)." };
+  }
+  const r = await restEnvoi("SendSMS", { username, password, to, from, text: corps });
+  if (r.recId) return { ok: true, via: "texte", recId: r.recId };
+  return { ok: false, via: "texte", erreur: messageErreur(r.codeErreur) };
+}
