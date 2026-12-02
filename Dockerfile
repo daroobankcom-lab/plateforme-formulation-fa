@@ -1,6 +1,9 @@
 # Image de production — sortie autonome Next.js (standalone)
 FROM node:22-alpine AS deps
 WORKDIR /app
+# مرورگر runtime از apk می‌آید (مرحلهٔ run) — دانلودِ کرومِ puppeteer در
+# زمان نصب بسته‌ها لازم نیست (سبک‌تر و سریع‌تر).
+ENV PUPPETEER_SKIP_DOWNLOAD=1
 COPY package.json package-lock.json* ./
 # Retries et timeouts generosos : les coupures reseau passageres
 # (ECONNRESET) re-eclatent seules au lieu de tuer le build.
@@ -22,6 +25,11 @@ FROM node:22-alpine AS run
 WORKDIR /app
 ENV NODE_ENV=production
 ENV NEXT_TELEMETRY_DISABLED=1
+# مرورگر headless برای تولید PDF فاکتور مشتری (lib/facture-pdf.ts) —
+# همان کرومِ Alpine که اسکریپت‌های PDF دانشنامه هم استفاده می‌کنند.
+ENV PUPPETEER_SKIP_DOWNLOAD=1
+ENV CHROME_EXECUTABLE_PATH=/usr/bin/chromium-browser
+RUN apk add --no-cache chromium
 COPY --from=build /app/.next/standalone ./
 COPY --from=build /app/.next/static ./.next/static
 COPY --from=build /app/public ./public

@@ -283,15 +283,19 @@ export function reinitialiserTransportFacturation(): void {
   transportFacturation = null;
 }
 
-/** ارسال از میل‌سرور خودمان — فاکتور خرید و گزارش فروش. */
+/** ارسال از میل‌سرور خودمان — فاکتور خرید و گزارش فروش (پیوست PDF اختیاری). */
 export async function envoyerEmailFacturation(o: {
   to: string;
   sujet: string;
   texte: string;
   html: string;
+  /** فایل PDF پیوست (فاکتور) — اختیاری. */
+  pjPdf?: { nom: string; contenu: Buffer };
 }): Promise<ResultatEnvoi> {
   if (modeEmail() === "dev") {
-    console.error(`[email-facture:dev] به: ${o.to} | موضوع: ${o.sujet}\n${o.texte}`);
+    console.error(
+      `[email-facture:dev] به: ${o.to} | موضوع: ${o.sujet}${o.pjPdf ? ` | پیوست: ${o.pjPdf.nom} (${o.pjPdf.contenu.length} بایت)` : ""}\n${o.texte}`,
+    );
     return { ok: true };
   }
   const ids = identifiantsFacturation();
@@ -309,6 +313,9 @@ export async function envoyerEmailFacturation(o: {
       subject: o.sujet,
       text: o.texte,
       html: o.html,
+      ...(o.pjPdf
+        ? { attachments: [{ filename: o.pjPdf.nom, content: o.pjPdf.contenu, contentType: "application/pdf" }] }
+        : {}),
       headers: { "X-Mailer": "Zibology-Web", "Auto-Submitted": "auto-generated" },
     });
     if (info.rejected && info.rejected.length > 0) {

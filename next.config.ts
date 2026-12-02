@@ -169,7 +169,7 @@ const nextConfig: NextConfig = {
 
   // درایور PostgreSQL نباید باندل شود — در زمان اجرا از node_modules بار
   // می‌شود (مهاجرت 2026-11 : lib/db.ts).
-  serverExternalPackages: ["pg", "imapflow", "mailparser"],
+  serverExternalPackages: ["pg", "imapflow", "mailparser", "puppeteer"],
 
   // Ne pas annoncer la technologie utilisée.
   poweredByHeader: false,

@@ -14,6 +14,7 @@
 
 import type { Order, OrderLine } from "./orders";
 import { envoyerEmailFacturation, emailRapportVentes, corpsHtml } from "./email";
+import { genererFacturePdf } from "./facture-pdf";
 import { envoyerSmsTexte } from "./sms";
 import { num } from "./store";
 
@@ -99,6 +100,7 @@ export async function notifierAchatReussi(order: Order): Promise<void> {
         `${order.lines.map(ligneTexte).join("\n")}\n\n` +
         `جمع کل: ${toman(order.total)}\n\n` +
         `دسترسی به محصولات خریداری‌شده:\n${LIEN_ESPACE}\n\n` +
+        `فاکتور کامل این خرید به‌صورت PDF پیوست همین ایمیل است.\n` +
         `از اعتماد شما به زیبولوژی سپاسگزاریم.`;
       const html = corpsHtml(
         "فاکتور خرید شما",
@@ -107,11 +109,20 @@ export async function notifierAchatReussi(order: Order): Promise<void> {
           ...order.lines.map((l) => ligneHtml(l)),
           `<strong>جمع کل: ${toman(order.total)}</strong>`,
           `دسترسی به محصولات خریداری‌شده: <a href="${LIEN_ESPACE}">${LIEN_ESPACE}</a>`,
+          `🧾 <strong>فاکتور کامل خرید (PDF)</strong> — پیوست همین ایمیل است.`,
         ],
         "این فاکتور برای سفارش شما در زیبولوژی صادر شده است. zibology.ir",
       );
+      // PDF فاکتور — اگر تولیدش شکست، ایمیل بدون پیوست می‌رود (خرید سالم می‌ماند).
+      const pj = await genererFacturePdfSsure(order);
       taches.push(
-        envoyerEmailFacturation({ to: order.email, sujet, texte, html }).then((r) => {
+        envoyerEmailFacturation({
+          to: order.email,
+          sujet,
+          texte,
+          html,
+          pjPdf: pj ? { nom: `zibology-facture-${order.ref}.pdf`, contenu: pj } : undefined,
+        }).then((r) => {
           if (!r.ok) console.error(`[notif-achat] ایمیل فاکتور ${order.ref} به ${order.email} ارسال نشد : ${r.erreur}`);
         }),
       );
@@ -150,5 +161,20 @@ export async function notifierAchatReussi(order: Order): Promise<void> {
   } catch (e) {
     // تور ایمنی نهایی — هرگز نباید رخ دهد، ولی اگر رخ داد خرید سالم می‌ماند.
     console.error("[notif-achat] خطای غیرمنتظرهٔ اطلاع‌رسانی خرید :", e instanceof Error ? e.message : e);
+  }
+}
+
+/** تولید PDF فاکتور بدون ریسک — خطا فقط لاگ می‌شود (ایمیل بدون پیوست می‌رود). */
+async function genererFacturePdfSsure(order: Order): Promise<Buffer | null> {
+  try {
+    const pdf = await genererFacturePdf(order);
+    console.info(`[notif-achat] PDF فاکتور ${order.ref} ساخته شد (${pdf.length} بایت)`);
+    return pdf;
+  } catch (e) {
+    console.error(
+      `[notif-achat] تولید PDF فاکتور ${order.ref} شکست خورد (ایمیل بدون پیوست می‌رود) :`,
+      e instanceof Error ? e.message : e,
+    );
+    return null;
   }
 }
