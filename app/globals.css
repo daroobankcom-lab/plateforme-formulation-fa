@@ -530,14 +530,6 @@ iframe, video, canvas { max-inline-size: 100%; }
   color: #e8e4d5;
 }
 /* Marque en tête du menu mobile déroulant. */
-.nav-mobile__brand {
-  display: block;
-  padding-block: 6px 12px !important;
-  border-block-end: 1px solid rgba(242, 239, 228, 0.14) !important;
-}
-.nav-mobile__brand .brand-logo {
-  block-size: 30px;
-}
 .nav-mobile a:last-child { border-block-end: 0; }
 .nav-mobile a:hover { color: var(--saffron-300); }
 

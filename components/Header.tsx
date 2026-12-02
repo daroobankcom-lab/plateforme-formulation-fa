@@ -112,11 +112,9 @@ export default function Header() {
         hidden={!ouvert}
         aria-label="ناوبری موبایل"
       >
-        {/* Marque en tête du menu mobile — même logotype que la barre. */}
-        <Link href="/" onClick={() => setOuvert(false)} className="nav-mobile__brand">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="brand-logo" src="/images/brand/zibology-logo-header.png" alt="زیبولوژی (Zibology)" />
-        </Link>
+        {/* نشان (لوگو) عمداً فقط در نوار سربرگ رندر می‌شود — در منوی بازشده
+            تکرار نمی‌شود (تصمیم طراحی ۱۴۰۵/۰۹): سربرگِ همیشه‌مرئی با لوگوی
+            خودش بالای منو می‌ماند و بازگشت به خانه از همان لوگو ممکن است. */}
         {LIENS.map((l) => (
           <Link key={l.href} href={l.href} onClick={() => setOuvert(false)}>
             {l.label}
