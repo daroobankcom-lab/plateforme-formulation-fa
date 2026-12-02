@@ -156,7 +156,7 @@ CREATE TABLE IF NOT EXISTS emails_envoyes (
 CREATE INDEX IF NOT EXISTS emails_envoyes_instant ON emails_envoyes (instant);
 
 /* ---------- دانشنامهٔ تخصصی (2026-11) : فرمولاسیون + مواد اولیه ----------
-   منبع محتوا : data/encyclopedie/*.json در Git (بارگذاری idempotent با
+   منبع محتوا : فایل‌های JSON پوشهٔ data/encyclopedie در Git (بارگذاری idempotent با
    scripts/charger-encyclopedie.mjs)؛ جدول‌ها نقش ایندکس/جست‌وجو/آمار را
    دارند تا هزاران ماده و صدها فرمولاسیون بدون تغییر معماری قابل افزودن
    باشند. الگو همان بقیهٔ پروژه است: ستون‌های کلیدی + سند کامل در doc. */
