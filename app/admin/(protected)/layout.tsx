@@ -20,6 +20,7 @@ const SECTIONS = [
   { href: "/admin/orders", label: "سفارش‌ها" },
   { href: "/admin/messages", label: "پیام‌های تماس" },
   { href: "/admin/emails", label: "ارسال ایمیل" },
+  { href: "/admin/boite-reception", label: "دریافت ایمیل" },
   { href: "/admin/users", label: "کاربران" },
   { href: "/admin/phones", label: "شماره‌های موبایل" },
   { href: "/admin/encyclopedie", label: "دانشنامۀ تخصصی" },
