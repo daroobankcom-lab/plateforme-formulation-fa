@@ -45,11 +45,17 @@ export type CourielComplet = ApercuCouriel & {
 
 /* --------------------------------- شناسه‌ها --------------------------------- */
 
+/* هویت IMAP مستقل از رلهٔ ارسال :
+   وقتی ارسال سایت به رلهٔ SMTP بیرونی (مثل SendPulse) سوئیچ می‌شود،
+   EMAIL_HOST/EMAIL_USER/EMAIL_PASS به رله اشاره می‌کنند — صندوق باید
+   همچنان به میل‌سرور خودمان وصل بماند. پس اول متغیرهای اختصاصی IMAP
+   را می‌خوانیم و اگر تعریف نشده باشند (راه‌اندازی تک‌سروریِ فعلی)
+   به همان متغیرهای EMAIL_* برمی‌گردیم — سازگار با امروز، آمادهٔ رله. */
 /** فقط نام متغیرها در پیام خطا — مقدار رمز هرگز ثبت/برگردانده نمی‌شود. */
 function identifiants(): { host: string; port: number; user: string; pass: string } | null {
-  const host = (process.env.EMAIL_HOST || "").trim();
-  const user = (process.env.EMAIL_USER || "").trim();
-  const pass = (process.env.EMAIL_PASS || "").trim();
+  const host = (process.env.EMAIL_IMAP_HOST || process.env.EMAIL_HOST || "").trim();
+  const user = (process.env.EMAIL_IMAP_USER || process.env.EMAIL_USER || "").trim();
+  const pass = (process.env.EMAIL_IMAP_PASS || process.env.EMAIL_PASS || "").trim();
   if (!host || !user || !pass) return null;
   return { host, user, pass, port: Number(process.env.EMAIL_IMAP_PORT) || 993 };
 }
