@@ -19,6 +19,7 @@ import {
   supprimerMessage as supprimerMessageBdd,
 } from "@/lib/messages";
 import { ipClient, tentative, reinitialiser } from "@/lib/rate-limit";
+import { verifierDefi } from "@/lib/captcha-admin";
 import { lireArticle, lireCoursParSlug, lireLivre, lireLivres, lireTousArticles, slugLibreLivre, urlSlugCours, type Article, type BlocArticle, type Livre } from "@/lib/catalog";
 import { enregistrerFichier } from "@/lib/files";
 import { definirVideo, retirerVideo, definirLibrary } from "@/lib/videos";
@@ -75,6 +76,19 @@ export async function connexionAdmin(fd: FormData): Promise<void> {
       CHEMIN_CONNEXION_ADMIN,
       "ko",
       `تلاش‌های زیادی انجام شد. لطفاً ${Math.ceil(attente / 60)} دقیقه دیگر امتحان کنید.`,
+    );
+  }
+
+  // --- کپچای خودساخت : پیش از هر بررسی رمز ---------------------------------
+  // توکن امضادارِ یک‌بارمصرف است؛ پاسخ در فرم نیست و در سرور با HMAC تطبیق
+  // داده می‌شود. شکست = پیام عمومی (بدون افشای علت) + چالش تازه در بازگشت.
+  const verdictCaptcha = verifierDefi(texte(fd, "captchaToken"), texte(fd, "captchaReponse"));
+  if (!verdictCaptcha.ok) {
+    console.warn(`[securite] Captcha admin échoué (${verdictCaptcha.raison}; ip=${ip})`);
+    retourner(
+      CHEMIN_CONNEXION_ADMIN,
+      "ko",
+      "پاسخ امنیتی نادرست است — عبارت تصویر را دوباره حل کنید یا عبارت جدید بگیرید.",
     );
   }
 
