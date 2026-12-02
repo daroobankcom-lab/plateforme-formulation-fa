@@ -68,7 +68,7 @@ function pageHtml(titre, soustitre, badge, corps) {
 <div class="soustitre">${escapeHtml(soustitre)}</div>
 <div>${badge}</div>
 ${corps}
-<div class="pied">zibology.ir — این سند پشت دروازۀ تأیید شمارهٔ موبایل (کد پیامکی) منتشر می‌شود و منبع آن data/encyclopedie در مخزن زیبولوژی است.</div>
+<div class="pied">zibology.ir — دانشنامۀ تخصصی زیبولوژی</div>
 </body></html>`;
 }
 
