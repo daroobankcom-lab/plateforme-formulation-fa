@@ -97,8 +97,11 @@ export function reinitialiserTransport(): void {
 
 type ResultatEnvoi = { ok: true } | { ok: false; erreur: string };
 
-/** قالب HTML مشترک — RTL، ساده، بدون تصویر خارجی (فیلترهای اسپم عالی). */
-export function corpsHtml(titre: string, lignes: string[], pied: string): string {
+/** قالب HTML مشترک — RTL، ساده (فیلترهای اسپم عالی).
+ * `htmlSupplement` : بلوک HTML خام انتهایی (بخش تبلیغاتی پیوست خرید) —
+ * فقط برای ایمیل‌های میل‌سرور خودمان که تصویر میزبانی‌شده دارند.
+ */
+export function corpsHtml(titre: string, lignes: string[], pied: string, htmlSupplement?: string): string {
   const para = lignes
     .map((l) => `<p style="margin:0 0 14px;font-size:15px;line-height:1.9">${l}</p>`)
     .join("");
@@ -108,6 +111,7 @@ export function corpsHtml(titre: string, lignes: string[], pied: string): string
   <p style="margin:0 0 4px;font-weight:700;color:#8a5a2b">زیبولوژی</p>
   <h2 style="margin:0 0 18px;font-size:18px;color:#2d2a26">${titre}</h2>
   ${para}
+  ${htmlSupplement ?? ""}
   <hr style="border:none;border-top:1px solid #eee;margin:22px 0 14px">
   <p style="margin:0;font-size:12.5px;color:#8c867e">${pied}</p>
 </div></body></html>`;

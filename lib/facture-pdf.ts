@@ -60,8 +60,11 @@ function typeProduitFa(t: string): string {
 
 /* ------------------------------- قالب HTML ------------------------------- */
 
-/** قالب HTML فاکتور — exported برای عیب‌یابی/تست (بدون مرورگر). */
-export function htmlFacture(o: Order): string {
+/**
+ * قالب HTML فاکتور — exported برای عیب‌یابی/تست (بدون مرورگر).
+ * `promoHtml` : بخش «گام بعدی شما» (blocPromoPdf) در انتهای فاکتور.
+ */
+export function htmlFacture(o: Order, promoHtml?: string): string {
   const f400 = fontB64(400);
   const f800 = fontB64(800);
 
@@ -116,6 +119,14 @@ export function htmlFacture(o: Order): string {
   .lien { color:#1d5b50; font-weight:800; text-decoration:none; border-bottom:1.5px solid #c99a4b; font-variant-numeric:tabular-nums; }
   .pied { margin-top:22px; border-top:1px solid #d8dedb; padding-top:10px; font-size:8.4pt; color:#6b7a75; display:flex; justify-content:space-between; }
   .grain { text-align:center; color:#8a7a55; font-size:9pt; margin-top:10px; }
+  .intro-promo { font-size:8.8pt; color:#6b7a75; margin:0 0 8px; }
+  .grille-promo { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .carte-promo { display:flex; align-items:center; gap:10px; border:1px solid #d8dedb; border-radius:9px;
+    padding:9px; text-decoration:none; color:#101f1b; background:#ffffff; }
+  .carte-promo img { height:58px; width:auto; max-width:86px; border-radius:5px; border:1px solid #e2e8e5; object-fit:cover; }
+  .cp-txt b { display:block; font-size:9.6pt; line-height:1.75; }
+  .cp-type { display:block; font-size:7.8pt; color:#6b7a75; }
+  .cp-prix { display:block; font-size:9pt; font-weight:800; color:#7a5a1e; margin-top:2px; font-variant-numeric:tabular-nums; }
 </style></head>
 <body>
   <div class="bandeau">
@@ -141,6 +152,8 @@ export function htmlFacture(o: Order): string {
       <br>پشتیبانی: از طریق صفحهٔ <a class="lien" href="${SITE}/contact">تماس با ما</a>
     </div>
 
+    ${promoHtml ?? ""}
+
     <div class="pied">
       <span>از اعتماد شما به زیبولوژی سپاسگزاریم.</span>
       <span dir="ltr">${echapper(o.ref)}</span>
@@ -165,8 +178,8 @@ let file: Promise<unknown> = Promise.resolve();
  * خطا (نبود کروم و…) به فراخواننده برمی‌گردد تا خودش تصمیم بگیرد
  * (ایمیل بدون پیوست بفرستد) — جریان خرید هرگز شکسته نمی‌شود.
  */
-export async function genererFacturePdf(order: Order): Promise<Buffer> {
-  const html = htmlFacture(order);
+export async function genererFacturePdf(order: Order, promoHtml?: string): Promise<Buffer> {
+  const html = htmlFacture(order, promoHtml);
   const execution: Promise<Uint8Array> = file.then(async (): Promise<Uint8Array> => {
     const puppeteer = (await import("puppeteer")).default;
     const browser = await puppeteer.launch({

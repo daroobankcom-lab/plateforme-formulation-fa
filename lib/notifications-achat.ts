@@ -12,9 +12,10 @@
 // اصل طلایی : این ماژول هرگز استثنا نمی‌اندازد — شکست ایمیل/پیامک هرگز
 // جریان خرید را نمی‌شکند؛ فقط در لاگ سرور ثبت می‌شود.
 
-import type { Order, OrderLine } from "./orders";
+import { ordersDe, type Order, type OrderLine } from "./orders";
 import { envoyerEmailFacturation, emailRapportVentes, corpsHtml } from "./email";
 import { genererFacturePdf } from "./facture-pdf";
+import { choisirPromo, ajouterImagesPdf, lignesPromoTexte, blocPromoEmail, blocPromoPdf } from "./promo-achat";
 import { envoyerSmsTexte } from "./sms";
 import { num } from "./store";
 
@@ -113,14 +114,18 @@ export async function notifierAchatReussi(order: Order): Promise<void> {
         ],
         "این فاکتور برای سفارش شما در زیبولوژی صادر شده است. zibology.ir",
       );
+      // پیشنهادهای تبلیغاتی این خرید — ۳ دورهٔ تصادفی + ۲ کتاب تصادفی،
+      // بدون آنچه مشتری همین الان یا قبلاً خریده است. شکست فقط لاگ می‌شود.
+      const { texte: textePromo, htmlBrut: htmlPromo, htmlPdf: promoPdf } = await preparerPromo(order);
+
       // PDF فاکتور — اگر تولیدش شکست، ایمیل بدون پیوست می‌رود (خرید سالم می‌ماند).
-      const pj = await genererFacturePdfSsure(order);
+      const pj = await genererFacturePdfSsure(order, promoPdf);
       taches.push(
         envoyerEmailFacturation({
           to: order.email,
           sujet,
-          texte,
-          html,
+          texte: texte + textePromo,
+          html: html + htmlPromo,
           pjPdf: pj ? { nom: `zibology-facture-${order.ref}.pdf`, contenu: pj } : undefined,
         }).then((r) => {
           if (!r.ok) console.error(`[notif-achat] ایمیل فاکتور ${order.ref} به ${order.email} ارسال نشد : ${r.erreur}`);
@@ -165,9 +170,9 @@ export async function notifierAchatReussi(order: Order): Promise<void> {
 }
 
 /** تولید PDF فاکتور بدون ریسک — خطا فقط لاگ می‌شود (ایمیل بدون پیوست می‌رود). */
-async function genererFacturePdfSsure(order: Order): Promise<Buffer | null> {
+async function genererFacturePdfSsure(order: Order, promoPdf?: string): Promise<Buffer | null> {
   try {
-    const pdf = await genererFacturePdf(order);
+    const pdf = await genererFacturePdf(order, promoPdf);
     console.info(`[notif-achat] PDF فاکتور ${order.ref} ساخته شد (${pdf.length} بایت)`);
     return pdf;
   } catch (e) {
@@ -176,5 +181,29 @@ async function genererFacturePdfSsure(order: Order): Promise<Buffer | null> {
       e instanceof Error ? e.message : e,
     );
     return null;
+  }
+}
+
+/* ------------------------- پیشنهادهای تبلیغاتی ------------------------- */
+
+/** آماده‌سازی بخش «گام بعدی شما» — هرگز استثنا نمی‌اندازد. */
+async function preparerPromo(order: Order): Promise<{ texte: string; htmlBrut: string; htmlPdf: string }> {
+  try {
+    const exclus = new Set(order.lines.map((l) => l.slug));
+    // خریدهای قبلی همان مشتری — تا محصولِ داشته‌اش تبلیغ نشود.
+    try {
+      const anciens = await ordersDe(order.email);
+      for (const o of anciens) for (const l of o.lines) exclus.add(l.slug);
+    } catch {
+      /* بدون حافظهٔ خرید — فقط همین سفارش حذف می‌شود */
+    }
+    const promo = ajouterImagesPdf(choisirPromo(exclus));
+    return { texte: lignesPromoTexte(promo), htmlBrut: blocPromoEmail(promo), htmlPdf: blocPromoPdf(promo) };
+  } catch (e) {
+    console.error(
+      "[notif-achat] ساخت پیشنهادهای تبلیغاتی شکست خورد (ایمیل بدون آن می‌رود) :",
+      e instanceof Error ? e.message : e,
+    );
+    return { texte: "", htmlBrut: "", htmlPdf: "" };
   }
 }
