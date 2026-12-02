@@ -14,7 +14,7 @@ services:
       - .env
     volumes:
       # Comptes, achats, commandes + PDF servis : la seule source de vérité
-      # hors git — à sauvegarder (voir docs/guide-deploiement-production.md).
+      # hors git — à sauvegarder.
       - ./data:/app/data
       - ./content:/app/content
     healthcheck:
