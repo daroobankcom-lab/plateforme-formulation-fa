@@ -32,7 +32,7 @@ COPY docker/entrypoint.sh /entrypoint.sh
 # Outil de migration data/*.json → PostgreSQL (à usage unique, voir le script).
 COPY --from=build /app/scripts/migrer-json-vers-pg.mjs /app/scripts/migrer-json-vers-pg.mjs
 # Chargement de l'encyclopédie (data/encyclopedie/*.json → kgb_*, idempotent) :
-# à relancer après chaque ajout de contenu (voir docs/daneshname-architecture.md §6).
+# à relancer après chaque ajout de contenu.
 COPY --from=build /app/scripts/charger-encyclopedie.mjs /app/scripts/charger-encyclopedie.mjs
 # Git sous Windows peut convertir le script en CRLF : Alpine attend un shebang LF.
 RUN sed -i 's/\r$//' /entrypoint.sh \

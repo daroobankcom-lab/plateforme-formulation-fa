@@ -4,7 +4,7 @@
 # natif par webhook), il n'est pas nécessaire. Il déploie par SSH sur un serveur
 # où le dépôt est cloné et tourne via deploy/docker-compose.staging.yml.
 #
-# Prérequis (une seule fois, voir docs/guide-deploiement-production.md §3) :
+# Prérequis (une seule fois) :
 #   Secrets   : STAGING_HOST, STAGING_USER, STAGING_SSH_KEY
 #   Variable  : STAGING_ENABLED = true   (garde-fou : sinon le job est sauté)
 name: Deploy staging
