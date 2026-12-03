@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>meghyas-hlb.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">مقیاسِ HLB — از ضدِ کف تا حل‌کننده</text>
+  <rect x="798.0" y="90" width="31.0" height="20" fill="hsl(120,45%,55%)"/>
+  <rect x="765.0" y="90" width="31.0" height="20" fill="hsl(114,45%,55%)"/>
+  <rect x="732.0" y="90" width="31.0" height="20" fill="hsl(108,45%,55%)"/>
+  <rect x="699.0" y="90" width="31.0" height="20" fill="hsl(102,45%,55%)"/>
+  <rect x="666.0" y="90" width="31.0" height="20" fill="hsl(96,45%,55%)"/>
+  <rect x="633.0" y="90" width="31.0" height="20" fill="hsl(90,45%,55%)"/>
+  <rect x="600.0" y="90" width="31.0" height="20" fill="hsl(84,45%,55%)"/>
+  <rect x="567.0" y="90" width="31.0" height="20" fill="hsl(78,45%,55%)"/>
+  <rect x="534.0" y="90" width="31.0" height="20" fill="hsl(72,45%,55%)"/>
+  <rect x="501.0" y="90" width="31.0" height="20" fill="hsl(66,45%,55%)"/>
+  <rect x="468.0" y="90" width="31.0" height="20" fill="hsl(60,45%,55%)"/>
+  <rect x="435.0" y="90" width="31.0" height="20" fill="hsl(54,45%,55%)"/>
+  <rect x="402.0" y="90" width="31.0" height="20" fill="hsl(48,45%,55%)"/>
+  <rect x="369.0" y="90" width="31.0" height="20" fill="hsl(42,45%,55%)"/>
+  <rect x="336.0" y="90" width="31.0" height="20" fill="hsl(36,45%,55%)"/>
+  <rect x="303.0" y="90" width="31.0" height="20" fill="hsl(30,45%,55%)"/>
+  <rect x="270.0" y="90" width="31.0" height="20" fill="hsl(24,45%,55%)"/>
+  <rect x="237.0" y="90" width="31.0" height="20" fill="hsl(18,45%,55%)"/>
+  <rect x="204.0" y="90" width="31.0" height="20" fill="hsl(12,45%,55%)"/>
+  <rect x="171.0" y="90" width="31.0" height="20" fill="hsl(6,45%,55%)"/>
+  <rect x="138.0" y="90" width="31.0" height="20" fill="hsl(0,45%,55%)"/>
+  <text direction="rtl" x="780.5" y="140" font-size="11.5" fill="#41504a" text-anchor="middle">W/O ضدکف</text>
+  <text direction="rtl" x="681.5" y="140" font-size="11.5" fill="#41504a" text-anchor="middle">W/O امولسیفایر</text>
+  <text direction="rtl" x="582.5" y="140" font-size="11.5" fill="#41504a" text-anchor="middle">نرم‌کننده</text>
+  <text direction="rtl" x="483.5" y="140" font-size="11.5" fill="#41504a" text-anchor="middle">O/W امولسیفایر</text>
+  <text direction="rtl" x="384.5" y="140" font-size="11.5" fill="#41504a" text-anchor="middle">شوینده</text>
+  <text direction="rtl" x="285.5" y="140" font-size="11.5" fill="#41504a" text-anchor="middle">پرکننده/میسل‌ساز</text>
+  <text direction="rtl" x="203.0" y="140" font-size="11.5" fill="#41504a" text-anchor="middle">حل‌کننده</text>
+  <line x1="830.0" y1="110" x2="830.0" y2="120" stroke="#8a968f"/>
+  <text x="830.0" y="72" font-size="12" fill="#22302b" text-anchor="middle" font-weight="700">0</text>
+  <line x1="764.0" y1="110" x2="764.0" y2="120" stroke="#8a968f"/>
+  <text x="764.0" y="72" font-size="12" fill="#22302b" text-anchor="middle" font-weight="700">2</text>
+  <line x1="698.0" y1="110" x2="698.0" y2="120" stroke="#8a968f"/>
+  <text x="698.0" y="72" font-size="12" fill="#22302b" text-anchor="middle" font-weight="700">4</text>
+  <line x1="632.0" y1="110" x2="632.0" y2="120" stroke="#8a968f"/>
+  <text x="632.0" y="72" font-size="12" fill="#22302b" text-anchor="middle" font-weight="700">6</text>
+  <line x1="566.0" y1="110" x2="566.0" y2="120" stroke="#8a968f"/>
+  <text x="566.0" y="72" font-size="12" fill="#22302b" text-anchor="middle" font-weight="700">8</text>
+  <line x1="500.0" y1="110" x2="500.0" y2="120" stroke="#8a968f"/>
+  <text x="500.0" y="72" font-size="12" fill="#22302b" text-anchor="middle" font-weight="700">10</text>
+  <line x1="434.0" y1="110" x2="434.0" y2="120" stroke="#8a968f"/>
+  <text x="434.0" y="72" font-size="12" fill="#22302b" text-anchor="middle" font-weight="700">12</text>
+  <line x1="368.0" y1="110" x2="368.0" y2="120" stroke="#8a968f"/>
+  <text x="368.0" y="72" font-size="12" fill="#22302b" text-anchor="middle" font-weight="700">14</text>
+  <line x1="302.0" y1="110" x2="302.0" y2="120" stroke="#8a968f"/>
+  <text x="302.0" y="72" font-size="12" fill="#22302b" text-anchor="middle" font-weight="700">16</text>
+  <line x1="236.0" y1="110" x2="236.0" y2="120" stroke="#8a968f"/>
+  <text x="236.0" y="72" font-size="12" fill="#22302b" text-anchor="middle" font-weight="700">18</text>
+  <line x1="170.0" y1="110" x2="170.0" y2="120" stroke="#8a968f"/>
+  <text x="170.0" y="72" font-size="12" fill="#22302b" text-anchor="middle" font-weight="700">20</text>
+  <text direction="rtl" x="830" y="60" font-size="12" fill="#5b6b64" text-anchor="middle">آبگریز</text>
+  <text direction="rtl" x="170" y="60" font-size="12" fill="#5b6b64" text-anchor="middle">آبدوست</text>
+  <line x1="688.1" y1="150" x2="688.1" y2="175" stroke="#b3492f" stroke-width="1.6"/>
+  <circle cx="688.1" cy="175" r="5" fill="#b3492f"/>
+  <text direction="rtl" x="688.1" y="196" font-size="11" fill="#7a2e1f" text-anchor="middle">Span 80 (4.3)</text>
+  <line x1="335.0" y1="150" x2="335.0" y2="175" stroke="#b3492f" stroke-width="1.6"/>
+  <circle cx="335.0" cy="175" r="5" fill="#b3492f"/>
+  <text direction="rtl" x="335.0" y="196" font-size="11" fill="#7a2e1f" text-anchor="middle">Polysorbate 80 (15)</text>
+  <line x1="328.4" y1="150" x2="328.4" y2="175" stroke="#b3492f" stroke-width="1.6"/>
+  <circle cx="328.4" cy="175" r="5" fill="#b3492f"/>
+  <text direction="rtl" x="328.4" y="196" font-size="11" fill="#7a2e1f" text-anchor="middle">Ceteareth-20 (15.2)</text>
+  <line x1="704.6" y1="150" x2="704.6" y2="175" stroke="#b3492f" stroke-width="1.6"/>
+  <circle cx="704.6" cy="175" r="5" fill="#b3492f"/>
+  <text direction="rtl" x="704.6" y="196" font-size="11" fill="#7a2e1f" text-anchor="middle">Glyceryl stearate (3.8)</text>
+  <line x1="463.7" y1="150" x2="463.7" y2="175" stroke="#b3492f" stroke-width="1.6"/>
+  <circle cx="463.7" cy="175" r="5" fill="#b3492f"/>
+  <text direction="rtl" x="463.7" y="196" font-size="11" fill="#7a2e1f" text-anchor="middle">سبدِ ۶۰/۲۰/۲۰ (11.1)</text>
+  <line x1="440.6" y1="150" x2="440.6" y2="175" stroke="#b3492f" stroke-width="1.6"/>
+  <circle cx="440.6" cy="175" r="5" fill="#b3492f"/>
+  <text direction="rtl" x="440.6" y="196" font-size="11" fill="#7a2e1f" text-anchor="middle">جفتِ 70/30 (11.8)</text>
+  <line x1="170.0" y1="150" x2="170.0" y2="175" stroke="#b3492f" stroke-width="1.6"/>
+  <circle cx="170.0" cy="175" r="5" fill="#b3492f"/>
+  <text direction="rtl" x="170.0" y="196" font-size="11" fill="#7a2e1f" text-anchor="middle">SLS (نظری) (40)</text>
+  <g>
+    <rect x="120" y="240" rx="10" width="660" height="120" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+    <text direction="rtl" x="450" y="268" font-size="14" font-weight="700" fill="#2e7d5b">مثالِ محاسبه (python ✓)</text>
+    <text direction="rtl" x="450" y="294" font-size="13" fill="#22302b">جفتِ 70/30: 0.7×15.2 + 0.3×3.8 = 11.78 → O/W ملایم</text>
+    <text direction="rtl" x="450" y="318" font-size="13" fill="#22302b">جفتِ 60/40: 0.6×15.8 + 0.4×4.3 = 11.20 → پنجرهٔ req=11.1</text>
+    <text direction="rtl" x="450" y="344" font-size="11.5" fill="#5b6b64">قاعده: x·HLB_A + (1−x)·HLB_B = HLB_req</text>
+  </g>
+  <text direction="rtl" x="450" y="410" font-size="13" font-weight="700" fill="#22302b">CMC — نقطهٔ اشباعِ سطحِ مشترک</text>
+  <path d="M 180 460 C 320 462, 350 408, 520 405 S 700 402, 820 402" fill="none" stroke="#3a5a80" stroke-width="2.6"/>
+  <line x1="360" y1="470" x2="360" y2="395" stroke="#b3492f" stroke-dasharray="6 4" stroke-width="1.8"/>
+  <text direction="rtl" x="380" y="475" font-size="12" fill="#b3492f">CMC</text>
+  <text direction="rtl" x="245" y="445" font-size="11" fill="#41504a">تک‌مولکول</text>
+  <text direction="rtl" x="650" y="440" font-size="11" fill="#41504a">میسل‌ها</text>
+  <text direction="rtl" x="450" y="500" font-size="11.5" fill="#5b6b64" text-anchor="middle">مثال: CMC سدیم‌لوریل‌سولفات ≈ 2.36 g/L (~0.24٪) — SLS در CMC است نه در «حدِ مجاز»</text>
+</svg>
