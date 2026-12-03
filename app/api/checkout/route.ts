@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { verifierJeton } from "@/lib/auth";
 import { getCart, computeCartLines, clearCart } from "@/lib/cart";
 import { creerOrder } from "@/lib/orders";
-import { initierPaiement } from "@/lib/payment";
+import { initierPaiement, paiementDisponible } from "@/lib/payment";
 import { enregistrerAchat } from "@/lib/purchase";
 import { notifierAchatReussi } from "@/lib/notifications-achat";
 import { appliquerLimiteGlobale, enTetesPrives } from "@/lib/http";
@@ -49,6 +49,18 @@ export async function POST(req: NextRequest) {
   }
 
   try {
+    // درگاه پرداخت فعال نیست؟ پیش از «ثبت سفارش» رد می‌شود : سفارشی ثبت
+    // نمی‌شود، سبد و حساب دست‌نخورده می‌مانند و کاربر با پیام روشن همان
+    // صفحهٔ سبد می‌ماند (نه صفحهٔ «خرید موفق»). تا اتصال درگاه واقعی —
+    // روی production حالت دمو مطلقاً غیرفعال است (lib/payment.ts).
+    const disponibilite = paiementDisponible();
+    if (!disponibilite.ok) {
+      return NextResponse.json(
+        { error: disponibilite.erreur || "پرداخت آنلاین فعلاً فعال نیست." },
+        { status: 503, headers: enTetesPrives() },
+      );
+    }
+
     // Créer la commande
     const order = await creerOrder(email, lines, total);
 
@@ -62,7 +74,8 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    // Mode démo : marquer comme payé immédiatement et enregistrer les achats
+    // Mode démo (فقط محیط توسعه — روی production هرگز به اینجا نمی‌رسد) :
+    // marquer comme payé immédiatement et enregistrer les achats
     if (payment.provider === "demo") {
       const { marquerPaye } = await import("@/lib/orders");
       await marquerPaye(order.ref, payment.provider, payment.paymentRef);
