@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>naghsheh-hokm-wo.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">نقشهٔ حکمِ ماتریسِ بیست‌خانهٔ W/O (WSL-B06-M)</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">قالبِ خانه: جداشدگی٪ · در W/O خانهٔ pH با D50ِ قطرهٔ آب عوض می‌شود (۱۱-۱۴)</text>
+  <g font-size="13" font-weight="700" text-anchor="middle" fill="#22302b">
+    <rect x="748" y="96" width="92" height="34" fill="#1d5b50" opacity="0.12"/>
+    <text direction="rtl" x="794.0" y="118">نقطه</text>
+    <rect x="616" y="96" width="132" height="34" fill="#1d5b50" opacity="0.08"/>
+    <text direction="rtl" x="682.0" y="118">۲۵ °C</text>
+    <rect x="484" y="96" width="132" height="34" fill="#1d5b50" opacity="0.08"/>
+    <text direction="rtl" x="550.0" y="118">۳۲ °C</text>
+    <rect x="352" y="96" width="132" height="34" fill="#1d5b50" opacity="0.08"/>
+    <text direction="rtl" x="418.0" y="118">۴۰ °C</text>
+    <rect x="220" y="96" width="132" height="34" fill="#1d5b50" opacity="0.08"/>
+    <text direction="rtl" x="286.0" y="118">۴۵ °C</text>
+    <rect x="88" y="96" width="132" height="34" fill="#1d5b50" opacity="0.08"/>
+    <text direction="rtl" x="154.0" y="118">چرخه (−۵↔۴۰)</text>
+  </g>
+  <g font-size="12.5" text-anchor="middle">
+    <rect x="748" y="130" width="92" height="64" fill="#ffffff" stroke="#d8dedb"/>
+    <text direction="rtl" x="794.0" y="166.0" font-weight="700" fill="#22302b">روز ۰</text>
+    <rect x="616" y="130" width="132" height="64" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="682.0" y="166.0" font-size="12.5" font-weight="400" fill="#2e7d5b">۰٪</text>
+    <rect x="484" y="130" width="132" height="64" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="550.0" y="166.0" font-size="12.5" font-weight="400" fill="#2e7d5b">۰٪</text>
+    <rect x="352" y="130" width="132" height="64" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="418.0" y="166.0" font-size="12.5" font-weight="400" fill="#2e7d5b">۰٪</text>
+    <rect x="220" y="130" width="132" height="64" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="286.0" y="166.0" font-size="12.5" font-weight="400" fill="#2e7d5b">۰٪</text>
+    <rect x="88" y="130" width="132" height="64" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="154.0" y="166.0" font-size="12.5" font-weight="400" fill="#2e7d5b">۰٪</text>
+  <g font-size="12.5" text-anchor="middle">
+    <rect x="748" y="194" width="92" height="64" fill="#ffffff" stroke="#d8dedb"/>
+    <text direction="rtl" x="794.0" y="230.0" font-weight="700" fill="#22302b">روز ۷</text>
+    <rect x="616" y="194" width="132" height="64" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="682.0" y="230.0" font-size="12.5" font-weight="400" fill="#2e7d5b">۲٫۲٪</text>
+    <rect x="484" y="194" width="132" height="64" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="550.0" y="230.0" font-size="12.5" font-weight="400" fill="#2e7d5b">۳٫۰٪</text>
+    <rect x="352" y="194" width="132" height="64" fill="#f7f0dc" stroke="#a97e1e" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="418.0" y="230.0" font-size="12.5" font-weight="400" fill="#a97e1e">۶٫۵٪</text>
+    <rect x="220" y="194" width="132" height="64" fill="#f7e0db" stroke="#b3492f" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="286.0" y="230.0" font-size="15" font-weight="700" fill="#b3492f">FAIL ۱۲٫۴</text>
+    <rect x="88" y="194" width="132" height="64" fill="#f7f0dc" stroke="#a97e1e" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="154.0" y="230.0" font-size="12.5" font-weight="400" fill="#a97e1e">۴٫۰٪</text>
+  <g font-size="12.5" text-anchor="middle">
+    <rect x="748" y="258" width="92" height="64" fill="#ffffff" stroke="#d8dedb"/>
+    <text direction="rtl" x="794.0" y="294.0" font-weight="700" fill="#22302b">روز ۱۴</text>
+    <rect x="616" y="258" width="132" height="64" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="682.0" y="294.0" font-size="12.5" font-weight="400" fill="#2e7d5b">۲٫۶٪</text>
+    <rect x="484" y="258" width="132" height="64" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="550.0" y="294.0" font-size="12.5" font-weight="400" fill="#2e7d5b">۳٫۴٪</text>
+    <rect x="352" y="258" width="132" height="64" fill="#f7f0dc" stroke="#a97e1e" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="418.0" y="294.0" font-size="12.5" font-weight="400" fill="#a97e1e">۷٫۲٪</text>
+    <rect x="220" y="258" width="132" height="64" fill="#eceff0" stroke="#8a9490" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="286.0" y="294.0" font-size="12.5" font-weight="400" fill="#8a9490">—</text>
+    <rect x="88" y="258" width="132" height="64" fill="#f7e0db" stroke="#b3492f" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="154.0" y="294.0" font-size="15" font-weight="700" fill="#b3492f">FAIL ترک</text>
+  <g font-size="12.5" text-anchor="middle">
+    <rect x="748" y="322" width="92" height="64" fill="#ffffff" stroke="#d8dedb"/>
+    <text direction="rtl" x="794.0" y="358.0" font-weight="700" fill="#22302b">روز ۲۸</text>
+    <rect x="616" y="322" width="132" height="64" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="682.0" y="358.0" font-size="12.5" font-weight="400" fill="#2e7d5b">۲٫۹٪</text>
+    <rect x="484" y="322" width="132" height="64" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="550.0" y="358.0" font-size="12.5" font-weight="400" fill="#2e7d5b">۳٫۸٪</text>
+    <rect x="352" y="322" width="132" height="64" fill="#f7e0db" stroke="#b3492f" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="418.0" y="358.0" font-size="15" font-weight="700" fill="#b3492f">FAIL ۸٫۶</text>
+    <rect x="220" y="322" width="132" height="64" fill="#eceff0" stroke="#8a9490" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="286.0" y="358.0" font-size="12.5" font-weight="400" fill="#8a9490">—</text>
+    <rect x="88" y="322" width="132" height="64" fill="#eceff0" stroke="#8a9490" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="154.0" y="358.0" font-size="12.5" font-weight="400" fill="#8a9490">—</text>
+  <g font-size="12.5" text-anchor="middle">
+    <rect x="748" y="386" width="92" height="64" fill="#ffffff" stroke="#d8dedb"/>
+    <text direction="rtl" x="794.0" y="422.0" font-weight="700" fill="#22302b">روز ۹۰</text>
+    <rect x="616" y="386" width="132" height="64" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="682.0" y="422.0" font-size="12.5" font-weight="400" fill="#2e7d5b">۳٫۰٪</text>
+    <rect x="484" y="386" width="132" height="64" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="550.0" y="422.0" font-size="12.5" font-weight="400" fill="#2e7d5b">۴٫۳٪</text>
+    <rect x="352" y="386" width="132" height="64" fill="#eceff0" stroke="#8a9490" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="418.0" y="422.0" font-size="12.5" font-weight="400" fill="#8a9490">—</text>
+    <rect x="220" y="386" width="132" height="64" fill="#eceff0" stroke="#8a9490" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="286.0" y="422.0" font-size="12.5" font-weight="400" fill="#8a9490">—</text>
+    <rect x="88" y="386" width="132" height="64" fill="#eceff0" stroke="#8a9490" stroke-opacity="0.55" rx="6"/>
+    <text direction="rtl" x="154.0" y="422.0" font-size="12.5" font-weight="400" fill="#8a9490">—</text>
+  </g>
+  <g font-size="12" fill="#22302b">
+    <rect x="670" y="455" width="18" height="18" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55" rx="4"/>
+    <text direction="rtl" x="694" y="469" font-size="11.5">PASS (زیرِ سقف)</text>
+    <rect x="465" y="455" width="18" height="18" fill="#f7f0dc" stroke="#a97e1e" stroke-opacity="0.55" rx="4"/>
+    <text direction="rtl" x="489" y="469" font-size="11.5">مرز/هشدار (روند را ببین)</text>
+    <rect x="260" y="455" width="18" height="18" fill="#f7e0db" stroke="#b3492f" stroke-opacity="0.55" rx="4"/>
+    <text direction="rtl" x="284" y="469" font-size="11.5">FAIL</text>
+    <rect x="55" y="455" width="18" height="18" fill="#eceff0" stroke="#8a9490" stroke-opacity="0.55" rx="4"/>
+    <text direction="rtl" x="79" y="469" font-size="11.5">خارج از برنامه</text>
+  </g>
+  <g>
+    <rect x="457" y="498" rx="8" width="383" height="52" fill="#f7f0dc" stroke="#c99a4b"/>
+    <text direction="rtl" x="648" y="520" font-size="12.5" font-weight="700" fill="#7a5a1e">چرا ۴۵ این‌جا FAIL است ولی در O/W «شتابِ بی‌فایده» بود؟</text>
+    <text direction="rtl" x="648" y="540" font-size="11.5" fill="#22302b">دمای ذوبِ شبکهٔ ستیلی/موم ~۴۵ °C → خانهٔ ۴۵ = حملِ کامیونِ تابستان</text>
+    <rect x="60" y="498" rx="8" width="372" height="52" fill="#f7e0db" stroke="#b3492f" stroke-opacity="0.6"/>
+    <text direction="rtl" x="246" y="520" font-size="12.5" font-weight="700" fill="#b3492f">چرا چرخه (−۵↔۴۰) دشمنِ W/O است؟</text>
+    <text direction="rtl" x="246" y="540" font-size="11.5" fill="#22302b">انجمادِ قطرهٔ آب +۹٪ حجم → ترکِ شبکه → شیرهٔ روغن؛ FAIL روزِ ۱۴</text>
+  </g>
+</svg>
