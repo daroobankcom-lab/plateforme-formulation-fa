@@ -1,0 +1,64 @@
+{
+  "slug": "stable-emulsions-lab-notebook",
+  "titre": "دفترچهٔ کار آزمایشگاهی فرمولاسیون امولسیون‌های پایدار",
+  "sousTitre": "محاسبات HLB، طراحی آزمایش و آزمون عملکرد — ۲۵ برگهٔ کار، ماتریس‌های طراحی آزمایش و پروتکل‌های گام‌به‌گام",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در حال نگارش — جلسهٔ ۱: ساختار کامل + پیش‌گفتار، راهنما، محاسبات HLB و برگهٔ کار ۱ از ۲۵",
+  "cible": "فرمولاتور مبتدی تا میانی، دانشجوی داروسازی و شیمی، کارآموز آزمایشگاه R&D آرایشی، مسئول کنترل کیفیت",
+  "objectifPages": "۳۰۰ تا ۳۵۰ صفحهٔ واقعی A4 (هدف: ۳۲۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-rahnamaye-daftrche.md",
+    "chapitres/02-mohasebat-hlb.md",
+    "chapitres/03-bargh-kar-01-emulsion-paye.md",
+    "chapitres/04-bargh-kar-02-sabt-hlb.md",
+    "chapitres/05-bargh-kar-03-gholzat-emulsifayer.md",
+    "chapitres/06-bargh-kar-04-sorat-hamzan.md",
+    "chapitres/07-bargh-kar-05-ghavam-dehande.md",
+    "chapitres/08-bargh-kar-06-emulsion-wo.md",
+    "chapitres/09-matris-tarrah-azmaeesh.md",
+    "chapitres/10-andazegiri-ph-viskozite.md",
+    "chapitres/11-azmoonha-shetabyafte.md",
+    "chapitres/12-analisis-tasviri-ghatre.md",
+    "chapitres/13-gonehshenasi-kharabi.md",
+    "chapitres/14-azmoon-masraf-konande.md",
+    "chapitres/15-gozaresh-nevisi.md",
+    "chapitres/16-silabus-arzyabi.md",
+    "chapitres/17-vazhehnameh-manabe.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار نویسنده",
+      "فصل ۱ (راهنمای استفاده از دفترچه)",
+      "فصل ۲ (محاسبات HLB)",
+      "فصل ۳ (برگهٔ کار ۱)",
+      "۲ شکل SVG",
+      "طرح جلد"
+    ],
+    "a_completer": [
+      "گسترش تراکم فصل‌های ۰ تا ۳ به ۲۵۰۰–۴۰۰۰ کلمه در گذار نهایی",
+      "فصل ۴ تا ۱۷ (۱۴ فصل)",
+      "۲۳ برگهٔ کار باقی‌مانده",
+      "واژه‌نامه و منابع نهایی",
+      "تولید PDF و تطبیق شمارهٔ صفحه"
+    ],
+    "plan": "content/livres/stable-emulsions-lab-notebook/00-plan.md"
+  },
+  "notesImages": "شکل‌های SVG با tools/livres/fig42.py سازگار (viewBox 900×520، راست‌به‌چپ)؛ نتایج نمونهٔ آموزشی با برچسب صریح «شبیه‌سازی‌شده».",
+  "couverture": "images/couverture/couverture-stable-emulsions-lab-notebook.jpg",
+  "stats": {
+    "mots": 3475,
+    "tableaux": 99,
+    "svg": 2,
+    "photos": 1,
+    "pagesEstimees": 8
+  }
+}

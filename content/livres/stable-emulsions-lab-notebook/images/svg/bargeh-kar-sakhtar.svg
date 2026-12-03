@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>bargeh-kar-sakhtar.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">آناتومی برگهٔ کار: از هدف تا سؤال تصمیم</text>
+  <g>
+    <rect x="640" y="62" rx="10" width="200" height="52" fill="#eef3f1" stroke="#2c6e63"/>
+    <text direction="rtl" x="740" y="84" font-size="14" text-anchor="middle" fill="#1d5b50">۱) هدف</text>
+    <text direction="rtl" x="740" y="104" font-size="11" text-anchor="middle" fill="#5b6b64">پرسشِ قابل‌سنجش</text>
+    <rect x="640" y="128" rx="10" width="200" height="52" fill="#eef3f1" stroke="#2c6e63"/>
+    <text direction="rtl" x="740" y="150" font-size="14" text-anchor="middle" fill="#1d5b50">۲) مواد و تجهیزات</text>
+    <text direction="rtl" x="740" y="170" font-size="11" text-anchor="middle" fill="#5b6b64">با دقت و ظرفیت</text>
+    <rect x="640" y="194" rx="10" width="200" height="52" fill="#eef3f1" stroke="#2c6e63"/>
+    <text direction="rtl" x="740" y="216" font-size="14" text-anchor="middle" fill="#1d5b50">۳) پیش‌محاسبه</text>
+    <text direction="rtl" x="740" y="236" font-size="11" text-anchor="middle" fill="#5b6b64">جمع ۱۰۰٪ پیش از وزن‌کشی</text>
+    <rect x="640" y="260" rx="10" width="200" height="52" fill="#f5efe2" stroke="#c99a4b"/>
+    <text direction="rtl" x="740" y="282" font-size="14" text-anchor="middle" fill="#7a5a1e">۴) پروتکل گام‌به‌گام</text>
+    <text direction="rtl" x="740" y="302" font-size="11" text-anchor="middle" fill="#8a7a55">دما · دور · زمان</text>
+    <rect x="640" y="326" rx="10" width="200" height="52" fill="#eef3f1" stroke="#2c6e63"/>
+    <text direction="rtl" x="740" y="348" font-size="14" text-anchor="middle" fill="#1d5b50">۵) جدول ثبت</text>
+    <text direction="rtl" x="740" y="368" font-size="11" text-anchor="middle" fill="#5b6b64">R1 · R2 · میانگین ± SD</text>
+    <rect x="640" y="392" rx="10" width="200" height="52" fill="#f5efe2" stroke="#c99a4b"/>
+    <text direction="rtl" x="740" y="414" font-size="14" text-anchor="middle" fill="#7a5a1e">۶) نقاط کنترل CPP</text>
+    <text direction="rtl" x="740" y="434" font-size="11" text-anchor="middle" fill="#8a7a55">شرط نبود = توقف</text>
+    <rect x="640" y="458" rx="10" width="200" height="46" fill="#2c6e63"/>
+    <text direction="rtl" x="740" y="487" font-size="14" text-anchor="middle" fill="#faf7f2">۷) سؤال تصمیم</text>
+    <line x1="740" y1="114" x2="740" y2="128" stroke="#2c6e63" stroke-width="1.6"/>
+    <line x1="740" y1="180" x2="740" y2="194" stroke="#2c6e63" stroke-width="1.6"/>
+    <line x1="740" y1="246" x2="740" y2="260" stroke="#c99a4b" stroke-width="1.6"/>
+    <line x1="740" y1="312" x2="740" y2="326" stroke="#2c6e63" stroke-width="1.6"/>
+    <line x1="740" y1="378" x2="740" y2="392" stroke="#c99a4b" stroke-width="1.6"/>
+    <line x1="740" y1="444" x2="740" y2="458" stroke="#2c6e63" stroke-width="1.6"/>
+  </g>
+  <g>
+    <text direction="rtl" x="560" y="150" font-size="15" font-weight="700" text-anchor="middle" fill="#22302b">حلقهٔ بازخورد</text>
+    <text direction="rtl" x="560" y="176" font-size="11.5" text-anchor="middle" fill="#5b6b64">نتیجه، فرمولِ بچ بعد را عوض می‌کند؛</text>
+    <text direction="rtl" x="560" y="196" font-size="11.5" text-anchor="middle" fill="#5b6b64">در غیر این صورت برگه را بازطراحی کنید.</text>
+    <path d="M 560 230 C 500 300, 500 380, 630 440" fill="none" stroke="#b08d3e" stroke-width="2" stroke-dasharray="5 4"/>
+    <polygon points="630,440 616,432 622,447" fill="#b08d3e"/>
+    <g>
+      <rect x="70" y="70" rx="12" width="400" height="120" fill="#ffffff" stroke="#d8dedb"/>
+      <text direction="rtl" x="270" y="98" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1d5b50">قواعد ثبت (فصل ۱-۲)</text>
+      <text direction="rtl" x="270" y="122" font-size="11.5" text-anchor="middle" fill="#5b6b64">جوهر · تاریخ · امضا · واحد همان لحظه</text>
+      <text direction="rtl" x="270" y="142" font-size="11.5" text-anchor="middle" fill="#5b6b64">خطا خط‌خورده، نه پاک‌شده · تکرار، ستون است</text>
+      <text direction="rtl" x="270" y="170" font-size="11" text-anchor="middle" fill="#8a7a55">کد نمونه: WSL-B01-C01-R1</text>
+    </g>
+    <g>
+      <rect x="70" y="230" rx="12" width="400" height="230" fill="#ffffff" stroke="#d8dedb"/>
+      <text direction="rtl" x="270" y="258" font-size="13.5" font-weight="700" text-anchor="middle" fill="#7a5a1e">نمونهٔ جدول ثبت — شبیه‌سازی‌شده</text>
+      <line x1="95" y1="270" x2="445" y2="270" stroke="#d8dedb"/>
+      <text direction="rtl" x="430" y="292" font-size="11" text-anchor="end" fill="#22302b">کمیت</text>
+      <text direction="rtl" x="180" y="292" font-size="11" text-anchor="end" fill="#22302b">R1</text>
+      <text direction="rtl" x="110" y="292" font-size="11" text-anchor="end" fill="#22302b">R2</text>
+      <line x1="95" y1="302" x2="445" y2="302" stroke="#d8dedb"/>
+      <text direction="rtl" x="430" y="324" font-size="11" text-anchor="end" fill="#5b6b64">دما (°C)</text>
+      <text direction="rtl" x="180" y="324" font-size="11" text-anchor="end" fill="#5b6b64">۷۲</text>
+      <text direction="rtl" x="110" y="324" font-size="11" text-anchor="end" fill="#5b6b64">۷۱٫۵</text>
+      <text direction="rtl" x="430" y="348" font-size="11" text-anchor="end" fill="#5b6b64">pH</text>
+      <text direction="rtl" x="180" y="348" font-size="11" text-anchor="end" fill="#5b6b64">۵٫۶</text>
+      <text direction="rtl" x="110" y="348" font-size="11" text-anchor="end" fill="#5b6b64">۵٫۵</text>
+      <text direction="rtl" x="430" y="372" font-size="11" text-anchor="end" fill="#5b6b64">ویسکوزیته (mPa·s)</text>
+      <text direction="rtl" x="180" y="372" font-size="11" text-anchor="end" fill="#5b6b64">۹۲۰۰</text>
+      <text direction="rtl" x="110" y="372" font-size="11" text-anchor="end" fill="#5b6b64">۸۸۰۰</text>
+      <text direction="rtl" x="270" y="430" font-size="10.5" text-anchor="middle" fill="#8a7a55">اعداد، الگوی ثبت‌اند نه مرجع (برچسب صریح)</text>
+    </g>
+  </g>
+</svg>
