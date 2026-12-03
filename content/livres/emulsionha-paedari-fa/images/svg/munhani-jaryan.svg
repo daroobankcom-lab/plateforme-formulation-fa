@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Vazirmatn, Tahoma, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1c4a42"/>
+    </marker>
+  </defs>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text x="450" y="34" text-anchor="middle" direction="rtl" font-size="21" font-weight="700" fill="#1c4a42">سه رفتارِ جریان در نمودارِ لزجتِ ظاهری — نرخِ برشی</text>
+  <text x="450" y="58" text-anchor="middle" direction="rtl" font-size="13" fill="#5b6b64">لزجتِ ظاهری η بر حسبِ نرخِ برشی γ در مقیاسِ لگاریتمی</text>
+
+  <!-- قاب نمودار -->
+  <rect x="80" y="60" width="740" height="400" fill="#ffffff" stroke="#c8d4cf" stroke-width="1"/>
+
+  <!-- خطوط شبکه‌ای افقی -->
+  <g stroke="#e3eae7" stroke-width="1">
+    <line x1="80" y1="393.3" x2="820" y2="393.3"/>
+    <line x1="80" y1="326.7" x2="820" y2="326.7"/>
+    <line x1="80" y1="260" x2="820" y2="260"/>
+    <line x1="80" y1="193.3" x2="820" y2="193.3"/>
+    <line x1="80" y1="126.7" x2="820" y2="126.7"/>
+  </g>
+  <!-- خطوط شبکه‌ای عمودی -->
+  <g stroke="#e3eae7" stroke-width="1">
+    <line x1="228.5" y1="60" x2="228.5" y2="460"/>
+    <line x1="377" y1="60" x2="377" y2="460"/>
+    <line x1="525.5" y1="60" x2="525.5" y2="460"/>
+    <line x1="674" y1="60" x2="674" y2="460"/>
+  </g>
+
+  <!-- محورها -->
+  <line x1="80" y1="460" x2="828" y2="460" stroke="#1c4a42" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="80" y1="460" x2="80" y2="56" stroke="#1c4a42" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="450" y="492" text-anchor="middle" direction="rtl" font-size="15" fill="#1c4a42">نرخِ برشی γ (بر ثانیه) — از شرایطِ انبار (چپ) تا هموژنیزاسیون (راست)</text>
+  <text x="40" y="260" text-anchor="middle" direction="rtl" font-size="15" fill="#1c4a42" transform="rotate(-90 40 260)">لزجتِ ظاهری η (Pa·s)</text>
+
+  <!-- برچسب محور x -->
+  <g font-size="13" fill="#2c3a34" text-anchor="middle">
+    <text x="80" y="480">۰٫۰۱</text>
+    <text x="228.5" y="480">۰٫۱</text>
+    <text x="377" y="480">۱</text>
+    <text x="525.5" y="480">۱۰</text>
+    <text x="674" y="480">۱۰۰</text>
+    <text x="820" y="480">۱۰۰۰</text>
+  </g>
+  <!-- برچسب محور y -->
+  <g font-size="13" fill="#2c3a34" text-anchor="end">
+    <text x="74" y="465">۰٫۰۱</text>
+    <text x="74" y="398">۰٫۱</text>
+    <text x="74" y="331">۱</text>
+    <text x="74" y="264">۱۰</text>
+    <text x="74" y="198">۱۰۰</text>
+    <text x="74" y="131">۱۰۰۰</text>
+    <text x="74" y="66">۱۰۰۰۰</text>
+  </g>
+
+  <!-- نیوتنی: خط افقی -->
+  <line x1="80" y1="326.7" x2="820" y2="326.7" stroke="#9a7a39" stroke-width="3.5" stroke-dasharray="10 6"/>
+  <text x="560" y="318" text-anchor="middle" direction="rtl" font-size="14" font-weight="700" fill="#9a7a39">نیوتنی — η ثابت</text>
+
+  <!-- قانون توان: برش‌خورِ ساده -->
+  <polyline fill="none" stroke="#2c6e63" stroke-width="3.5" stroke-linejoin="round"
+    points="80,153.3 228.5,196.7 377,240 525.5,380 674,370.6 822,436.7" opacity="0.55"/>
+  <text x="300" y="150" text-anchor="middle" direction="rtl" font-size="14" font-weight="700" fill="#2c6e63" opacity="0.8">قانونِ توان — بدونِ تنشِ وارسی</text>
+
+  <!-- هرشل–بالکلی -->
+  <polyline fill="none" stroke="#1c4a42" stroke-width="4" stroke-linejoin="round"
+    points="80,118 228.5,180.6 377,240 525.5,355 674,405.6 822,452.7"/>
+  <circle cx="80" cy="118" r="5" fill="#1c4a42"/>
+  <text x="260" y="108" text-anchor="middle" direction="rtl" font-size="14" font-weight="700" fill="#1c4a42">هِرشل–بالکلی — با تنشِ وارسی τ₀</text>
+
+  <!-- پنجره‌های کاربرد -->
+  <g direction="rtl" font-size="12.5" fill="#5b6b64" text-anchor="middle">
+    <rect x="80" y="60" width="148" height="400" fill="#1c4a42" opacity="0.05"/>
+    <text x="154" y="446">انبار / خاست</text>
+    <rect x="525.5" y="60" width="294.5" height="400" fill="#9a7a39" opacity="0.06"/>
+    <text x="700" y="446">پمپ / هموژنیزر / مالش</text>
+  </g>
+
+  <text x="450" y="512" text-anchor="middle" direction="rtl" font-size="12" fill="#7b8a83">نمودارِ مفهومی — مقادیرِ نمونه: HB با τ₀=۱۲ Pa، K=۸، n=۰٫۳۵؛ قانونِ توانِ ساده با K=۲۰، n=۰٫۶۵؛ نیوتنی η=۱ Pa·s</text>
+</svg>
