@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "توسعهٔ موجی (موج C۵۰) — 269 صفحهٔ PDF واقعی؛ هدف ۳۰۰–۳۵۰",
+  "statut": "توسعهٔ موجی (موج C۵۱) — 271 صفحهٔ PDF واقعی؛ هدف ۳۰۰–۳۵۰",
   "cible": "دانشجویان، فرمولاتورها، کارشناسان آزمایشگاه، مسئولان کنترل کیفیت، کارآفرینان",
   "objectifPages": "۳۰۰ تا ۳۵۰ صفحهٔ واقعی A4 (هدف: ۳۲۰)",
   "protection": {
@@ -86,6 +86,7 @@
     "chapitres/69-piyast-inci.md",
     "chapitres/70-piyast-protokolha.md",
     "chapitres/71-piyast-jadavelha.md",
+    "chapitres/72-piyast-ashbah.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
   "couverture": "images/couverture/couverture.jpg",
@@ -106,12 +107,12 @@
   },
   "notesImages": "تصاویر از نسخهٔ فرانسوی گرفته شده‌اند (نقاشی‌های تولیدشده و SVG)؛ متنِ SVGها فارسی است؛ تصویرِ نویسنده: images/auteur.jpg (تأییدشده).",
   "stats": {
-    "mots": 51751,
+    "mots": 52259,
     "tableaux": 10,
     "svg": 7,
     "photos": 2,
-    "pagesEstimees": 269,
-    "chapitres": 73,
+    "pagesEstimees": 271,
+    "chapitres": 74,
     "sections": 247
   }
 }
