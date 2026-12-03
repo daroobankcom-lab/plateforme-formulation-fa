@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>dha-rang.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">واکنشِ DHA با کراتین و توسعهٔ رنگ در زمان</text>
+
+  <!-- واکنش شماتیک -->
+  <circle cx="720" cy="140" r="46" fill="#c9e0c2" stroke="#6a9e5a" stroke-width="2"/>
+  <text x="720" y="136" font-size="14" fill="#2f4d2a" text-anchor="middle">DHA</text>
+  <text x="720" y="154" font-size="11" fill="#2f4d2a" text-anchor="middle">قندِ سه‌کربنی</text>
+
+  <text x="640" y="146" font-size="22" fill="#41504a" text-anchor="middle">+</text>
+
+  <rect x="430" y="105" width="150" height="70" rx="10" fill="#f2d7c4" stroke="#c98a63" stroke-width="2"/>
+  <text x="505" y="135" font-size="14" fill="#6b3d22" text-anchor="middle">کراتینِ SC</text>
+  <text x="505" y="155" font-size="11" fill="#6b3d22" text-anchor="middle">گروه‌های آمین</text>
+
+  <path d="M 430 140 L 360 140" fill="none" stroke="#41504a" stroke-width="2.5" marker-end="url(#ar3)"/>
+  <text direction="rtl" x="320" y="132" font-size="13" fill="#41504a" text-anchor="middle">واکنشِ مایارد</text>
+  <text direction="rtl" x="320" y="152" font-size="12" fill="#6b5c48" text-anchor="middle">pH ۴–۵ · ۲–۴ ساعت شروع</text>
+
+  <rect x="130" y="105" width="160" height="70" rx="10" fill="#a9743f" stroke="#7a5024" stroke-width="2"/>
+  <text x="210" y="135" font-size="14" fill="#fff2e2" text-anchor="middle">ملانوئیدین</text>
+  <text x="210" y="155" font-size="11" fill="#fff2e2" text-anchor="middle">پلیمرِ قهوه‌ای</text>
+
+  <!-- خط زمان رنگ -->
+  <line x1="120" y1="330" x2="820" y2="330" stroke="#41504a" stroke-width="2.5" marker-end="url(#ar3)"/>
+  <rect x="120" y="300" width="110" height="30" fill="#f2d7c4" opacity="0.5"/>
+  <rect x="230" y="290" width="110" height="40" fill="#e0b088" opacity="0.6"/>
+  <rect x="340" y="280" width="110" height="50" fill="#c98a5f" opacity="0.7"/>
+  <rect x="450" y="270" width="110" height="60" fill="#a9743f" opacity="0.8"/>
+  <rect x="560" y="260" width="110" height="70" fill="#8c5a2e" opacity="0.9"/>
+  <rect x="670" y="250" width="110" height="80" fill="#6e451f" opacity="1"/>
+  <text direction="rtl" x="175" y="360" font-size="12.5" fill="#41504a" text-anchor="middle">۰ ساعت</text>
+  <text direction="rtl" x="285" y="360" font-size="12.5" fill="#41504a" text-anchor="middle">۲</text>
+  <text direction="rtl" x="395" y="360" font-size="12.5" fill="#41504a" text-anchor="middle">۴</text>
+  <text direction="rtl" x="505" y="360" font-size="12.5" fill="#41504a" text-anchor="middle">۸</text>
+  <text direction="rtl" x="615" y="360" font-size="12.5" fill="#41504a" text-anchor="middle">۱۲</text>
+  <text direction="rtl" x="725" y="360" font-size="12.5" fill="#41504a" text-anchor="middle">۲۴ ساعت</text>
+  <text direction="rtl" x="460" y="410" font-size="13.5" fill="#6b5c48" text-anchor="middle">رنگِ کامل تا ۲۴ ساعت — شسته‌شدن با پوسته‌ریزیِ طبیعیِ ۳–۷ روز</text>
+
+  <!-- هشدار SPF -->
+  <rect x="190" y="440" width="520" height="52" rx="10" fill="#fdeeda" stroke="#b3541e" stroke-width="1.5"/>
+  <text direction="rtl" x="450" y="462" font-size="14" font-weight="700" fill="#8c3b2e" text-anchor="middle">DHA محافظِ آفتاب نیست — SPF جداگانه لازم است</text>
+  <text direction="rtl" x="450" y="482" font-size="12.5" fill="#6b5c48" text-anchor="middle">رنگِ قهوه‌ایِ DHA در برابرِ UVA «اکسید» می‌شود و «برنزهِ» جعلی می‌دهد</text>
+
+  <defs>
+    <marker id="ar3" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 Z" fill="#41504a"/>
+    </marker>
+  </defs>
+</svg>
