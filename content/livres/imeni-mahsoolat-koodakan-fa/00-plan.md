@@ -29,11 +29,7 @@
 | ۶ | 08-fasl-06-shoyandeha.md | شوینده‌های ملایم | ⏳ |
 | ۷ | 09-fasl-07-emulsion-martoub.md | امولسیون‌ها و مرطوب‌کننده‌ها | ⏳ |
 | ۸ | 10-fasl-08-nahiyeh-pooshak.md | محصولات ناحیهٔ پوشک | ⏳ |
-| ۹ | 11-fasl-09-zedaftab.md | ضدآفتاب کودک | ⏳ |
-| ۱۰ | 12-fasl-10-mo-dahan.md | مو، دهان و موارد ویژه | ⏳ |
-| ۱۱ | 13-fasl-11-formulnevisi-azmoon.md | فرمول‌نویسی و آزمون‌ها | ⏳ |
-| ۱۲ | 14-fasl-12-arzyabi-imeni.md | ارزیابی ایمنی زیر سه سال (SED/MoS) | ⏳ |
-| ۱۳ | 15-fasl-13-barchasb-edaa.md | برچسب، ادعا و هشدار | ⏳ |
+| ۹ | 11-fasl-09-zedaftab.md | ضدآفتاب کودک | ⏳ | ✅ بازنویسی شد | ۱۰ | 12-fasl-10-mo-dahan.md | مو، دهان و موارد ویژه | ⏳ | ✅ بازنویسی شد | ۱۱ | 13-fasl-11-formulnevisi-azmoon.md | فرمول‌نویسی و آزمون‌ها | ⏳ | ✅ بازنویسی شد | ۱۲ | 14-fasl-12-arzyabi-imeni.md | ارزیابی ایمنی زیر سه سال (SED/MoS) | ⏳ | ✅ بازنویسی شد | ۱۳ | 15-fasl-13-barchasb-edaa.md | برچسب، ادعا و هشدار | ⏳ |
 | ۱۴ | 16-fasl-14-kargah-panj-formul.md | کارگاه پنج فرمول (قالب ۱۳ فیلدی + کنترل ۱۰۰٪) | ⏳ |
 | ۱۵ | 17-fasl-15-motaleat-moredi.md | مطالعات موردی، خطاها و مرز ارجاع | ⏳ |
 | — | 18-natijegiri.md | نتیجه‌گیری | ⏳ |
