@@ -14,7 +14,8 @@
 // جداول otp_codes / otp_envois / telephones_verifies. چرخهٔ «بررسی →
 // نوشتن» هر کد در تراکنش با SELECT ... FOR UPDATE انجام می‌شود.
 //
-// مقصدهای (but) کد : "login" (ورود/ثبت‌نام) و "download" (دریافت منابع رایگان).
+// مقصدهای (but) کد : "login" (ورود/ثبت‌نام)، "download" (دریافت منابع رایگان) و
+// "profil" (تأیید ایمیل/شمارهٔ تماسِ کانالِ مقابل در تکمیل پروفایل خرید).
 // کدِ مقصدِ «دانلود» هرگز برای «ورود» پذیرفته نمی‌شود (و برعکس).
 
 import crypto from "node:crypto";
@@ -33,7 +34,7 @@ export const FENETRE_LIMITE_ENVOIS_S = 180; // ۳ دقیقه
 
 /* --------------------------------- انواع داده --------------------------------- */
 
-export type OtpBut = "login" | "download";
+export type OtpBut = "login" | "download" | "profil";
 /** کانال ارسال کد : پیامک (شمارهٔ موبایل) یا ایمیل. */
 export type CanalOtp = "sms" | "email";
 /** یک مخاطب شناسایی‌شده — شمارهٔ نرمال‌شده یا نشانی ایمیل. */

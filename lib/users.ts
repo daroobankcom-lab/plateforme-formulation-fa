@@ -21,6 +21,8 @@ export type Compte = {
   telephone?: string;
   /** ایمیل تماس اختیاری (اعلان‌ها/گواهی‌ها) — جدا از کلید `email` سیستم. */
   emailContact?: string;
+  /** کد ملی (۱۰ رقم، رقم کنترل معتبر) — بخشی از تکمیل پروفایل خرید. */
+  codeMelli?: string;
 };
 
 type LigneDoc = { doc: Compte };
@@ -87,7 +89,113 @@ export async function verifierCompte(email: string, motDePasse: string): Promise
 export function sansSecret(u: Compte | null) {
   if (!u) return null;
   const { password, ...propres } = u;
-  return propres;
+  return {
+    ...propres,
+    /** کانالِ ورودِ این حساب — برای UI پروفایل (فیلد قفل‌شده). */
+    compteTelephone: estCompteTelephone(u),
+    /** آیا پروفایل خرید کامل است (نام + کد ملی + کانال مقابل تأییدشده)؟ */
+    profilComplet: profilComplet(u),
+  };
+}
+
+/* --------------- تکمیل پروفایل خرید (۲۰۲۶-۱۲ — خواست مدیر) --------------- */
+
+/** حسابِ ساخته‌شده با ورود پیامکی؟ (کلید داخلی {tel}@otp.local) */
+export function estCompteTelephone(u: Pick<Compte, "email">): boolean {
+  return u.email.trim().toLowerCase().endsWith("@otp.local");
+}
+
+const RE_EMAIL_CONTACT = /^[^\s@]{1,64}@[^\s@]{2,}\.[^\s@]{2,}$/;
+
+/**
+ * اعتبارسنجی کد ملی ایران : ۱۰ رقم + رقم کنترل استاندارد؛ ارقام فارسی/عربی
+ * پذیرفته و به لاتین نرمال می‌شوند. رقمِ کنترل نادرست یا ارقام تماماً یکسان
+ * رد می‌شوند. خروجی : کدِ نرمال‌شده یا null.
+ */
+export function validerCodeMelli(brut: string): string | null {
+  const FA = "۰۱۲۳۴۵۶۷۸۹";
+  const AR = "٠١٢٣٤٥٦٧٨٩";
+  let s = "";
+  for (const c of (brut || "").trim()) {
+    const f = FA.indexOf(c);
+    const a = AR.indexOf(c);
+    s += f >= 0 ? String(f) : a >= 0 ? String(a) : c;
+  }
+  s = s.replace(/\D/g, "");
+  if (!/^\d{10}$/.test(s)) return null;
+  if (/^(\d)\1{9}$/.test(s)) return null; // 0000000000 و مشابه
+  let somme = 0;
+  for (let i = 0; i < 9; i++) somme += Number(s[i]) * (10 - i);
+  const r = somme % 11;
+  const attendu = r < 2 ? r : 11 - r;
+  return Number(s[9]) === attendu ? s : null;
+}
+
+/** نام هنوز «واقعی» نشده؟ (خالی، یا همان پیش‌فرضِ بخش محلی ایمیل) */
+function nomEstDefaut(u: Compte): boolean {
+  const n = (u.name || "").trim();
+  if (n.length < 3) return true;
+  return n === u.email.split("@")[0];
+}
+
+/**
+ * پروفایلِ خرید کامل : نام کامل + کد ملی + کانالِ مقابلِ ورود تأییدشده —
+ * حساب پیامکی باید ایمیلِ تماسِ معتبر داشته باشد؛ حساب ایمیلی شمارهٔ موبایل.
+ */
+export function profilComplet(u: Compte): boolean {
+  if (nomEstDefaut(u)) return false;
+  if (!u.codeMelli || !/^\d{10}$/.test(u.codeMelli)) return false;
+  if (estCompteTelephone(u)) {
+    return RE_EMAIL_CONTACT.test((u.emailContact || "").trim().toLowerCase());
+  }
+  return /^09\d{9}$/.test(u.telephone || "");
+}
+
+/** ذخیرهٔ نام + کد ملی (کد ملی قبلاً با validerCodeMelli اعتبارسنجی شده). */
+export async function miseAJourProfilCompte(
+  email: string,
+  nom: string,
+  codeMelli?: string,
+): Promise<Compte | null> {
+  const nomPropre = nom.trim().slice(0, 120);
+  if (nomPropre.length < 3) return null;
+  return avecTransaction(async (client) => {
+    const r = await client.query("SELECT doc FROM comptes WHERE email = $1 FOR UPDATE", [email]);
+    if (!r.rows.length) return null;
+    const u = r.rows[0].doc as Compte;
+    u.name = nomPropre;
+    if (codeMelli) u.codeMelli = codeMelli;
+    await client.query("UPDATE comptes SET doc = $2 WHERE email = $1", [email, u]);
+    return u;
+  });
+}
+
+/**
+ * ثبت کانالِ مقابلِ تأییدشده (پس از OTP موفق) :
+ * حساب پیامکی + ایمیل → emailContact ; حساب ایمیلی + پیامک → telephone
+ * (ستون telephone هم به‌روز می‌شود تا جستجوهای شماره کار کنند).
+ */
+export async function enregistrerContactVerifie(
+  email: string,
+  contact: { canal: "sms" | "email"; valeur: string },
+): Promise<Compte | null> {
+  return avecTransaction(async (client) => {
+    const r = await client.query("SELECT doc FROM comptes WHERE email = $1 FOR UPDATE", [email]);
+    if (!r.rows.length) return null;
+    const u = r.rows[0].doc as Compte;
+    if (contact.canal === "email") {
+      u.emailContact = contact.valeur;
+    } else {
+      u.telephone = contact.valeur;
+    }
+    await client.query(
+      contact.canal === "email"
+        ? "UPDATE comptes SET doc = $2 WHERE email = $1"
+        : "UPDATE comptes SET telephone = $2, doc = $3 WHERE email = $1",
+      contact.canal === "email" ? [email, u] : [email, contact.valeur, u],
+    );
+    return u;
+  });
 }
 
 /* --------------- ورود/ثبت‌نام با شمارهٔ موبایل (کد پیامکی OTP) --------------- */

@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from "next/server";
 import { appliquerLimiteGlobale, lireCorpsJson, enTetesPrives } from "@/lib/http";
 import { ipClient, tentative } from "@/lib/rate-limit";
 import { demanderCode, identifierContact, type OtpBut } from "@/lib/otp";
+import { verifierJeton } from "@/lib/auth";
+import { estCompteTelephone, trouverCompte } from "@/lib/users";
 
 export const dynamic = "force-dynamic";
 
@@ -29,7 +31,14 @@ export async function POST(req: NextRequest) {
   if (!corps.ok) return corps.reponse;
   const body = (corps.valeur ?? {}) as Record<string, unknown>;
 
-  const but: OtpBut | null = body.but === "login" ? "login" : body.but === "download" ? "download" : null;
+  const but: OtpBut | null =
+    body.but === "login"
+      ? "login"
+      : body.but === "download"
+        ? "download"
+        : body.but === "profil"
+          ? "profil"
+          : null;
   if (!but) {
     return NextResponse.json({ error: "نوع درخواست نامعتبر است." }, { status: 400, headers: enTetesPrives() });
   }
@@ -41,6 +50,34 @@ export async function POST(req: NextRequest) {
       { error: "شمارهٔ موبایل یا ایمیل معتبر نیست. نمونه: 09123456789 یا name@example.com" },
       { status: 400, headers: enTetesPrives() },
     );
+  }
+
+  // کدِ «تأیید پروفایل» فقط برای کاربرِ واردشده و فقط برای کانالِ مقابلِ
+  // کانال ورود او (حساب پیامکی → ایمیل؛ حساب ایمیلی → شمارهٔ موبایل).
+  if (but === "profil") {
+    const emailSession = verifierJeton(req.cookies.get("auth_token")?.value);
+    if (!emailSession) {
+      return NextResponse.json(
+        { error: "برای تأیید اطلاعات تماس، ابتدا وارد حساب خود شوید." },
+        { status: 401, headers: enTetesPrives() },
+      );
+    }
+    const compte = await trouverCompte(emailSession);
+    if (!compte) {
+      return NextResponse.json({ error: "حساب یافت نشد." }, { status: 401, headers: enTetesPrives() });
+    }
+    const canalAttendu = estCompteTelephone(compte) ? "email" : "sms";
+    if (identifie.canal !== canalAttendu) {
+      return NextResponse.json(
+        {
+          error:
+            canalAttendu === "email"
+              ? "شما با شمارهٔ موبایل وارد شده‌اید — در پروفایل باید «ایمیل» خود را تأیید کنید."
+              : "شما با ایمیل وارد شده‌اید — در پروفایل باید «شمارهٔ موبایل» خود را تأیید کنید.",
+        },
+        { status: 400, headers: enTetesPrives() },
+      );
+    }
   }
 
   // محدودیت هر IP — ضد ارسال انبوه به مخاطبین مختلف. سقف هر مخاطب

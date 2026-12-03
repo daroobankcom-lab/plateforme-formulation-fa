@@ -4,6 +4,7 @@ import { getCart, computeCartLines, clearCart } from "@/lib/cart";
 import { creerOrder } from "@/lib/orders";
 import { initierPaiement, paiementDisponible } from "@/lib/payment";
 import { enregistrerAchat } from "@/lib/purchase";
+import { trouverCompte, profilComplet } from "@/lib/users";
 import { notifierAchatReussi } from "@/lib/notifications-achat";
 import { appliquerLimiteGlobale, enTetesPrives } from "@/lib/http";
 import { ipClient, tentative } from "@/lib/rate-limit";
@@ -45,6 +46,30 @@ export async function POST(req: NextRequest) {
     return NextResponse.json(
       { error: "سبد خرید شما خالی است." },
       { status: 400, headers: enTetesPrives() },
+    );
+  }
+
+  // گیتِ پروفایل (خواست مدیر ۲۰۲۶-۱۲) : پیش از ثبت سفارش، پروفایل باید
+  // کامل باشد — نام و نام خانوادگی (برای گواهینامه)، کد ملی و تأییدِ
+  // کانالِ مقابل (ایمیل برای حساب‌های پیامکی، موبایل برای حساب‌های ایمیلی).
+  // سبد خرید دست‌نخورده می‌ماند و کاربر به تکمیل پروفایل هدایت می‌شود.
+  try {
+    const compte = await trouverCompte(email);
+    if (!compte || !profilComplet(compte)) {
+      return NextResponse.json(
+        {
+          error:
+            "برای تکمیل خرید، ابتدا پروفایل خود را کامل کنید: نام و نام خانوادگی، کد ملی و تأیید ایمیل/شمارهٔ تماس.",
+          redirection: "/account?next=/cart",
+        },
+        { status: 409, headers: enTetesPrives() },
+      );
+    }
+  } catch (e) {
+    console.error("[api/checkout] خطا در بررسی پروفایل :", e instanceof Error ? e.message : e);
+    return NextResponse.json(
+      { error: "خطا در بررسی پروفایل؛ دوباره تلاش کنید." },
+      { status: 500, headers: enTetesPrives() },
     );
   }
 

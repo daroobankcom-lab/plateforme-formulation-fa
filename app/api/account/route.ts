@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { verifierJeton } from "@/lib/auth";
-import { sansSecret, trouverCompte, miseAJourNomCompte } from "@/lib/users";
+import { sansSecret, trouverCompte, miseAJourProfilCompte, validerCodeMelli } from "@/lib/users";
 import { achatsDe } from "@/lib/purchase";
 import { lireCoursParSlug, lireLivre, urlSlugCours, urlSlugLivre } from "@/lib/catalog";
 import { toman, dateFa } from "@/lib/store";
@@ -28,8 +28,29 @@ export async function POST(req: NextRequest) {
     );
   }
 
+  // کد ملی — اختیاری برای سازگاری با فرم‌های قدیمی؛ اگر فرستاده شود باید
+  // معتبر باشد (۱۰ رقم + رقم کنترل؛ ارقام فارسی/عربی نرمال می‌شوند).
+  let melli: string | undefined;
+  if (body.codeMelli !== undefined) {
+    const brut = typeof body.codeMelli === "string" ? body.codeMelli : "";
+    if (brut.trim() === "") {
+      return NextResponse.json(
+        { error: "کد ملی را وارد کنید (۱۰ رقم)." },
+        { status: 400, headers: enTetesPrives() },
+      );
+    }
+    const valide = validerCodeMelli(brut);
+    if (!valide) {
+      return NextResponse.json(
+        { error: "کد ملی معتبر نیست — ۱۰ رقم با رقم کنترل درست وارد کنید." },
+        { status: 400, headers: enTetesPrives() },
+      );
+    }
+    melli = valide;
+  }
+
   try {
-    const compte = await miseAJourNomCompte(email, nom);
+    const compte = await miseAJourProfilCompte(email, nom, melli);
     if (!compte) {
       return NextResponse.json({ error: "حساب یافت نشد." }, { status: 404, headers: enTetesPrives() });
     }

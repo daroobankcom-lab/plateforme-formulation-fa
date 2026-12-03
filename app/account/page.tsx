@@ -7,9 +7,20 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import BookCover from "@/components/BookCover";
 import Icon from "@/components/Icon";
+import { destinationSure } from "@/components/FormulaireAuth";
 
 type Compte = {
-  user: { name: string; email: string; telephone?: string } | null;
+  user: {
+    name: string;
+    email: string;
+    telephone?: string;
+    emailContact?: string;
+    codeMelli?: string;
+    /** حسابِ ورود با موبایل؟ (کانال ورود = پیامک → باید ایمیل تأیید شود) */
+    compteTelephone?: boolean;
+    /** پروفایل خرید کامل است؟ (نام + کد ملی + کانال مقابل تأییدشده) */
+    profilComplet?: boolean;
+  } | null;
   books: {
     ref: string;
     date: string;
@@ -66,32 +77,79 @@ export default function AccountPage() {
   const [nom, setNom] = useState("");
   const [nomEnCours, setNomEnCours] = useState(false);
   const [nomMessage, setNomMessage] = useState<{ ok: boolean; texte: string } | null>(null);
+  /* تکمیل پروفایل خرید (۲۰۲۶-۱۲) : کد ملی + تأیید کانال مقابل با OTP */
+  const [melli, setMelli] = useState("");
+  const [suivant, setSuivant] = useState<string | null>(null);
+  const [contact, setContact] = useState("");
+  const [codeContact, setCodeContact] = useState("");
+  const [codeEnvoye, setCodeEnvoye] = useState(false);
+  const [contactEnCours, setContactEnCours] = useState(false);
+  const [contactMessage, setContactMessage] = useState<{ ok: boolean; texte: string } | null>(null);
+
+  /** نرمال‌سازی ارقام فارسی/عربی به لاتین + حذف غیررقمی (کد ملی/کد تأیید). */
+  function normaliserChiffres(v: string): string {
+    const FA = "۰۱۲۳۴۵۶۷۸۹";
+    const AR = "٠١٢٣٤٥٦٧٨٩";
+    let out = "";
+    for (const c of v) {
+      const f = FA.indexOf(c);
+      const a = AR.indexOf(c);
+      out += f >= 0 ? String(f) : a >= 0 ? String(a) : c;
+    }
+    return out.replace(/\D/g, "");
+  }
 
   useEffect(() => {
+    // مقصدِ بازگشت پس از تکمیل پروفایل (?next=/cart از گیت خرید) — فقط مسیر داخلی.
+    const cible = destinationSure(new URLSearchParams(window.location.search).get("next"), "");
+    setSuivant(cible || null);
+
     fetch("/api/account")
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => {
         if (!d || !d.user) {
-          window.location.href = "/login?next=/account";
+          // next خود صفحه حفظ می‌شود تا پس از ورود، همان زنجیره ادامه یابد.
+          window.location.href = "/login?next=" + encodeURIComponent("/account" + window.location.search);
           return;
         }
         setCompte(d);
         setNom(d?.user?.name || "");
+        setMelli(d?.user?.codeMelli || "");
         setChargement(false);
       })
       .catch(() => {
-        window.location.href = "/login?next=/account";
+        window.location.href = "/login?next=" + encodeURIComponent("/account" + window.location.search);
       });
   }, []);
 
-  /* تکمیل پروفایل : ثبت نام و نام خانوادگی (روی گواهینامهٔ دوره‌ها درج
-     می‌شود). ثبت‌نام یک‌مرحله‌ای نام نمی‌پرسد — این‌جا تکمیل می‌شود. */
-  async function enregistrerNom(e: React.FormEvent) {
+  /* پروفایل کامل + مقصد مشخص → انتقال خودکار به ادامهٔ خرید (سبد). */
+  useEffect(() => {
+    if (compte?.user?.profilComplet && suivant) {
+      setNomMessage({ ok: true, texte: "پروفایل شما کامل است ✓ — در حال انتقال به ادامهٔ خرید…" });
+      const t = setTimeout(() => {
+        window.location.href = suivant;
+      }, 1500);
+      return () => clearTimeout(t);
+    }
+  }, [compte?.user?.profilComplet, suivant]);
+
+  function majUser(u: unknown) {
+    setCompte((c) => (c && u ? { ...c, user: u as Compte["user"] } : c));
+  }
+
+  /* ذخیرهٔ اطلاعات پایهٔ پروفایل : نام و نام خانوادگی (روی گواهینامهٔ دوره‌ها
+     درج می‌شود — ثبت‌نام یک‌مرحله‌ای آن را نمی‌پرسد) + کد ملی. */
+  async function enregistrerProfil(e: React.FormEvent) {
     e.preventDefault();
     setNomMessage(null);
     const nomPropre = nom.trim();
+    const melliNormalise = normaliserChiffres(melli);
     if (nomPropre.length < 3 || nomPropre.length > 120) {
       setNomMessage({ ok: false, texte: "نام و نام خانوادگی باید بین ۳ تا ۱۲۰ نویسه باشد." });
+      return;
+    }
+    if (!/^\d{10}$/.test(melliNormalise)) {
+      setNomMessage({ ok: false, texte: "کد ملی باید دقیقاً ۱۰ رقم باشد." });
       return;
     }
     setNomEnCours(true);
@@ -99,19 +157,86 @@ export default function AccountPage() {
       const res = await fetch("/api/account", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name: nomPropre }),
+        body: JSON.stringify({ name: nomPropre, codeMelli: melliNormalise }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
-        setNomMessage({ ok: false, texte: data.error || "ذخیرهٔ نام ممکن نشد؛ دوباره تلاش کنید." });
+        setNomMessage({ ok: false, texte: data.error || "ذخیرهٔ پروفایل ممکن نشد؛ دوباره تلاش کنید." });
         return;
       }
-      setCompte((c) => (c ? { ...c, user: data.user ?? c.user } : c));
-      setNomMessage({ ok: true, texte: "نام شما ذخیره شد ✓" });
+      majUser(data.user);
+      setMelli(data?.user?.codeMelli || melliNormalise);
+      setNomMessage({ ok: true, texte: "اطلاعات پایهٔ پروفایل ذخیره شد ✓" });
     } catch {
       setNomMessage({ ok: false, texte: "خطای شبکه؛ دوباره تلاش کنید." });
     } finally {
       setNomEnCours(false);
+    }
+  }
+
+  /* ارسال کد تأیید به کانالِ مقابلِ ورود (حساب پیامکی → ایمیل؛ ایمیلی → موبایل). */
+  async function envoyerCodeContact() {
+    setContactMessage(null);
+    const cible = contact.trim();
+    if (!cible) {
+      setContactMessage({
+        ok: false,
+        texte: compte?.user?.compteTelephone ? "نشانی ایمیل خود را وارد کنید." : "شمارهٔ موبایل خود را وارد کنید.",
+      });
+      return;
+    }
+    setContactEnCours(true);
+    try {
+      const res = await fetch("/api/account/profil", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action: "envoyer", contact: cible }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setContactMessage({ ok: false, texte: data.error || "ارسال کد ممکن نشد؛ کمی بعد دوباره تلاش کنید." });
+        return;
+      }
+      setCodeEnvoye(true);
+      setContactMessage({
+        ok: true,
+        texte: `کد تأیید ۵ رقمی به ${cible} ارسال شد — کد را در کادر زیر وارد کنید (مهلت ۱۰ دقیقه).`,
+      });
+    } catch {
+      setContactMessage({ ok: false, texte: "خطای شبکه؛ دوباره تلاش کنید." });
+    } finally {
+      setContactEnCours(false);
+    }
+  }
+
+  /* تأیید کد → کانال مقابل در حساب ثبت و قفل می‌شود. */
+  async function verifierCodeContact() {
+    setContactMessage(null);
+    setContactEnCours(true);
+    try {
+      const res = await fetch("/api/account/profil", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action: "verifier", contact: contact.trim(), code: normaliserChiffres(codeContact) }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        const reste = typeof data.tentativesRestantes === "number" ? ` (${data.tentativesRestantes} تلاش باقی مانده)` : "";
+        setContactMessage({ ok: false, texte: (data.error || "کد تأیید نشد.") + reste });
+        return;
+      }
+      majUser(data.user);
+      setCodeEnvoye(false);
+      setContact("");
+      setCodeContact("");
+      setContactMessage({
+        ok: true,
+        texte: compte?.user?.compteTelephone ? "ایمیل شما تأیید و ثبت شد ✓" : "شمارهٔ موبایل شما تأیید و ثبت شد ✓",
+      });
+    } catch {
+      setContactMessage({ ok: false, texte: "خطای شبکه؛ دوباره تلاش کنید." });
+    } finally {
+      setContactEnCours(false);
     }
   }
 
@@ -164,33 +289,223 @@ export default function AccountPage() {
             </div>
           </div>
 
-          {/* تکمیل پروفایل : نام و نام خانوادگی (لازم برای گواهینامهٔ دوره‌ها) */}
+          {/* تکمیل پروفایل خرید (خواست مدیر ۲۰۲۶-۱۲) : نام، کد ملی، ایمیل و
+              شمارهٔ تماس. کانالِ ورود قفل است؛ کانالِ مقابل با کد یک‌بارمصرف
+              تأیید می‌شود. کامل که شد (و ?next= باشد) خودکار به سبد می‌رود. */}
           <form
-            onSubmit={enregistrerNom}
+            onSubmit={enregistrerProfil}
             className="card"
-            style={{ padding: "18px 20px", marginBottom: 30, display: "flex", gap: 14, flexWrap: "wrap", alignItems: "flex-end" }}
+            style={{ padding: "22px 24px", marginBottom: 30 }}
           >
-            <label className="field" style={{ flex: "1 1 260px", margin: 0 }}>
-              <span style={{ display: "block", marginBottom: 6, fontWeight: 700, fontSize: "0.9rem" }}>
-                نام و نام خانوادگی (برای گواهینامهٔ دوره‌ها)
-              </span>
-              <input
-                autoComplete="name"
-                value={nom}
-                onChange={(e) => setNom(e.target.value)}
-                placeholder="مثال: سارا محمدی"
-                maxLength={120}
-              />
-            </label>
-            <button type="submit" className="btn btn--primary btn--sm" disabled={nomEnCours}>
-              {nomEnCours ? "در حال ذخیره…" : "ذخیرهٔ نام"}
+            <h2 style={{ fontSize: "1.25rem", margin: "0 0 4px" }}>تکمیل پروفایل</h2>
+            <p className="muted" style={{ margin: "0 0 18px", fontSize: "0.9rem" }}>
+              لازم برای تکمیل خرید و صدور گواهینامهٔ دوره‌ها.
+              {!compte?.user?.profilComplet && " تا خرید بعدی، این چهار فیلد را کامل کنید."}
+            </p>
+
+            {compte?.user?.profilComplet && (
+              <p
+                role="status"
+                style={{
+                  margin: "0 0 16px",
+                  padding: "10px 14px",
+                  borderRadius: 10,
+                  background: "rgba(26,127,55,0.08)",
+                  color: "var(--go, #1a7f37)",
+                  fontWeight: 700,
+                  fontSize: "0.88rem",
+                }}
+              >
+                ✓ پروفایل شما کامل است{suivant ? " — در حال انتقال به ادامهٔ خرید…" : ""}
+              </p>
+            )}
+
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))", gap: 14 }}>
+              {/* ۱) نام و نام خانوادگی */}
+              <label className="field" style={{ margin: 0 }}>
+                <span style={{ display: "block", marginBottom: 4, fontWeight: 700, fontSize: "0.9rem" }}>
+                  نام و نام خانوادگی
+                </span>
+                <span className="muted" style={{ display: "block", marginBottom: 6, fontSize: "0.78rem" }}>
+                  برای درج بر روی گواهینامه بسیار مهم است.
+                </span>
+                <input
+                  autoComplete="name"
+                  value={nom}
+                  onChange={(e) => setNom(e.target.value)}
+                  placeholder="مثال: سارا محمدی"
+                  maxLength={120}
+                />
+              </label>
+
+              {/* ۲) کد ملی */}
+              <label className="field" style={{ margin: 0 }}>
+                <span style={{ display: "block", marginBottom: 4, fontWeight: 700, fontSize: "0.9rem" }}>
+                  کد ملی
+                </span>
+                <span className="muted" style={{ display: "block", marginBottom: 6, fontSize: "0.78rem" }}>
+                  ۱۰ رقم — بدون خط تیره.
+                </span>
+                <input
+                  inputMode="numeric"
+                  value={melli}
+                  onChange={(e) => setMelli(e.target.value)}
+                  placeholder="مثال: 0012345678"
+                  maxLength={12}
+                />
+              </label>
+
+              {/* ۳) کانال ورود — تأییدشده و قفل */}
+              {compte?.user?.compteTelephone ? (
+                <label className="field" style={{ margin: 0 }}>
+                  <span style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 4, fontWeight: 700, fontSize: "0.9rem" }}>
+                    شماره تماس
+                    <span className="badge badge--pine" style={{ fontWeight: 700, fontSize: "0.7rem" }}>✓ تأییدشده · کانال ورود</span>
+                  </span>
+                  <span className="muted" style={{ display: "block", marginBottom: 6, fontSize: "0.78rem" }}>
+                    شما با این شماره وارد شده‌اید — تغییری لازم ندارد.
+                  </span>
+                  <input value={compte?.user?.telephone || ""} readOnly dir="ltr" style={{ background: "#f2f4f3" }} />
+                </label>
+              ) : (
+                <label className="field" style={{ margin: 0 }}>
+                  <span style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 4, fontWeight: 700, fontSize: "0.9rem" }}>
+                    ایمیل
+                    <span className="badge badge--pine" style={{ fontWeight: 700, fontSize: "0.7rem" }}>✓ تأییدشده · کانال ورود</span>
+                  </span>
+                  <span className="muted" style={{ display: "block", marginBottom: 6, fontSize: "0.78rem" }}>
+                    شما با این ایمیل وارد شده‌اید — تغییری لازم ندارد.
+                  </span>
+                  <input value={compte?.user?.email || ""} readOnly dir="ltr" style={{ background: "#f2f4f3" }} />
+                </label>
+              )}
+            </div>
+
+            <button
+              type="submit"
+              className="btn btn--primary"
+              style={{ marginTop: 16 }}
+              disabled={nomEnCours}
+            >
+              {nomEnCours ? "در حال ذخیره…" : "ذخیرهٔ نام و کد ملی"}
             </button>
             {nomMessage && (
               <p
                 role="status"
-                style={{ margin: 0, flexBasis: "100%", fontSize: "0.85rem", fontWeight: 600, color: nomMessage.ok ? "var(--go, #1a7f37)" : "var(--danger, #b3261e)" }}
+                style={{ margin: "12px 0 0", fontSize: "0.85rem", fontWeight: 600, color: nomMessage.ok ? "var(--go, #1a7f37)" : "var(--danger, #b3261e)" }}
               >
                 {nomMessage.texte}
+              </p>
+            )}
+
+            <hr className="hairline" style={{ margin: "20px 0 16px" }} />
+
+            {/* ۴) کانالِ مقابلِ ورود — تأیید با کد یک‌بارمصرف */}
+            {compte?.user?.compteTelephone ? (
+              compte?.user?.emailContact ? (
+                <label className="field" style={{ margin: 0 }}>
+                  <span style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 4, fontWeight: 700, fontSize: "0.9rem" }}>
+                    ایمیل
+                    <span className="badge badge--pine" style={{ fontWeight: 700, fontSize: "0.7rem" }}>✓ تأییدشده</span>
+                  </span>
+                  <span className="muted" style={{ display: "block", marginBottom: 6, fontSize: "0.78rem" }}>
+                    فاکتور و اطلاع‌رسانی‌های خرید به این نشانی می‌رسد.
+                  </span>
+                  <input value={compte?.user?.emailContact || ""} readOnly dir="ltr" style={{ background: "#f2f4f3" }} />
+                </label>
+              ) : (
+                <div>
+                  <span style={{ display: "block", marginBottom: 4, fontWeight: 700, fontSize: "0.9rem" }}>ایمیل (تأیید شود)</span>
+                  <span className="muted" style={{ display: "block", marginBottom: 6, fontSize: "0.78rem" }}>
+                    برای تأیید مالکیت، کد ۵ رقمی به این ایمیل ارسال می‌شود.
+                  </span>
+                  <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+                    <input
+                      dir="ltr"
+                      value={contact}
+                      onChange={(e) => setContact(e.target.value)}
+                      placeholder="name@example.com"
+                      style={{ flex: "1 1 240px" }}
+                      inputMode="email"
+                      autoComplete="email"
+                    />
+                    <button type="button" className="btn btn--light" onClick={envoyerCodeContact} disabled={contactEnCours}>
+                      {codeEnvoye ? "ارسال دوبارهٔ کد" : "ارسال کد تأیید"}
+                    </button>
+                  </div>
+                  {codeEnvoye && (
+                    <div style={{ display: "flex", gap: 10, flexWrap: "wrap", marginTop: 10 }}>
+                      <input
+                        dir="ltr"
+                        inputMode="numeric"
+                        maxLength={5}
+                        value={codeContact}
+                        onChange={(e) => setCodeContact(e.target.value)}
+                        placeholder="کد ۵ رقمی"
+                        style={{ flex: "0 1 140px", letterSpacing: 2 }}
+                      />
+                      <button type="button" className="btn btn--primary" onClick={verifierCodeContact} disabled={contactEnCours}>
+                        تأیید ایمیل
+                      </button>
+                    </div>
+                  )}
+                </div>
+              )
+            ) : compte?.user?.telephone ? (
+              <label className="field" style={{ margin: 0 }}>
+                <span style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 4, fontWeight: 700, fontSize: "0.9rem" }}>
+                  شماره تماس
+                  <span className="badge badge--pine" style={{ fontWeight: 700, fontSize: "0.7rem" }}>✓ تأییدشده</span>
+                </span>
+                <span className="muted" style={{ display: "block", marginBottom: 6, fontSize: "0.78rem" }}>
+                  پیامک تأیید خرید به این شماره می‌رسد.
+                </span>
+                <input value={compte?.user?.telephone || ""} readOnly dir="ltr" style={{ background: "#f2f4f3" }} />
+              </label>
+            ) : (
+              <div>
+                <span style={{ display: "block", marginBottom: 4, fontWeight: 700, fontSize: "0.9rem" }}>شماره تماس (تأیید شود)</span>
+                <span className="muted" style={{ display: "block", marginBottom: 6, fontSize: "0.78rem" }}>
+                  برای تأیید مالکیت، کد ۵ رقمی به این شماره پیامک می‌شود.
+                </span>
+                <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+                  <input
+                    dir="ltr"
+                    value={contact}
+                    onChange={(e) => setContact(e.target.value)}
+                    placeholder="09123456789"
+                    style={{ flex: "1 1 240px" }}
+                    inputMode="tel"
+                    autoComplete="tel"
+                  />
+                  <button type="button" className="btn btn--light" onClick={envoyerCodeContact} disabled={contactEnCours}>
+                    {codeEnvoye ? "ارسال دوبارهٔ کد" : "ارسال کد پیامکی"}
+                  </button>
+                </div>
+                {codeEnvoye && (
+                  <div style={{ display: "flex", gap: 10, flexWrap: "wrap", marginTop: 10 }}>
+                    <input
+                      dir="ltr"
+                      inputMode="numeric"
+                      maxLength={5}
+                      value={codeContact}
+                      onChange={(e) => setCodeContact(e.target.value)}
+                      placeholder="کد ۵ رقمی"
+                      style={{ flex: "0 1 140px", letterSpacing: 2 }}
+                    />
+                    <button type="button" className="btn btn--primary" onClick={verifierCodeContact} disabled={contactEnCours}>
+                      تأیید شماره
+                    </button>
+                  </div>
+                )}
+              </div>
+            )}
+            {contactMessage && (
+              <p
+                role="status"
+                style={{ margin: "12px 0 0", fontSize: "0.85rem", fontWeight: 600, color: contactMessage.ok ? "var(--go, #1a7f37)" : "var(--danger, #b3261e)" }}
+              >
+                {contactMessage.texte}
               </p>
             )}
           </form>

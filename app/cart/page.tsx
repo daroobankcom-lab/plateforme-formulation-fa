@@ -18,6 +18,16 @@ type CartLine = {
   image?: string | null;
 };
 
+/* گزیدهٔ کاتالوگ برای «محصول دیگری در نظر دارید؟» (GET /api/catalogue/selection) */
+type ItemCatalogue = {
+  type: "course" | "formation" | "book" | "atelier";
+  slug: string;
+  titre: string;
+  sousTitre: string;
+  prix: number;
+};
+type Catalogue = { cours: ItemCatalogue[]; formations: ItemCatalogue[]; ateliers: ItemCatalogue[]; livres: ItemCatalogue[] };
+
 const nombre = (n: number) => new Intl.NumberFormat("fa-IR").format(n);
 const toman = (n: number) => `${nombre(n)} تومان`;
 
@@ -28,6 +38,11 @@ export default function CartPage() {
   const [chargement, setChargement] = useState(true);
   const [checkout, setCheckout] = useState(false);
   const [erreur, setErreur] = useState<string | null>(null);
+  /* انتخاب محصول بیشتر داخل سبد (خواست مدیر ۲۰۲۶-۱۲) */
+  const [catalogueOuvert, setCatalogueOuvert] = useState(false);
+  const [catalogue, setCatalogue] = useState<Catalogue | null>(null);
+  const [catalogueDemande, setCatalogueDemande] = useState(false);
+  const [ajoutOk, setAjoutOk] = useState<string | null>(null);
 
   useEffect(() => {
     fetch("/api/cart")
@@ -39,6 +54,18 @@ export default function CartPage() {
         setChargement(false);
       })
       .catch(() => setChargement(false));
+
+    // گیت پروفایل (خواست مدیر) : کاربرِ واردشده‌ای که پروفایلش ناقص است،
+    // پیش از رسیدن به پرداخت به تکمیل پروفایل می‌رود و خودکار برمی‌گردد.
+    // مهمان همین‌جا می‌ماند (ورود در لحظهٔ «تکمیل خرید» خواسته می‌شود).
+    fetch("/api/auth/me", { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (d && d.user && d.user.profilComplet === false) {
+          window.location.replace("/account?next=/cart");
+        }
+      })
+      .catch(() => undefined);
   }, []);
 
   async function retirer(type: string, slug: string) {
@@ -61,6 +88,100 @@ export default function CartPage() {
     setCount(d.count || 0);
   }
 
+  /* باز/بستن «محصول دیگری در نظر دارید؟» — کاتالوگ بار اول lazy بار می‌شود. */
+  function basculerCatalogue() {
+    setCatalogueOuvert((v) => !v);
+    if (!catalogueDemande) {
+      setCatalogueDemande(true);
+      fetch("/api/catalogue/selection", { cache: "no-store" })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => {
+          if (d) setCatalogue(d as Catalogue);
+        })
+        .catch(() => undefined);
+    }
+  }
+
+  /* افزودن یکی از اقلام پیشنهادی داخل سبد (قیمت سمت سرور حل می‌شود). */
+  async function ajouterDuCatalogue(item: ItemCatalogue) {
+    const cle = `${item.type}:${item.slug}`;
+    try {
+      const res = await fetch("/api/cart", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ type: item.type, slug: item.slug }),
+      });
+      const d = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(d.error || "خطا در افزودن به سبد.");
+      setLines(d.lines || []);
+      setTotal(d.total || 0);
+      setCount(d.count || 0);
+      setErreur(null);
+      setAjoutOk(cle);
+      setTimeout(() => setAjoutOk((v) => (v === cle ? null : v)), 2200);
+    } catch (e: any) {
+      setErreur(e.message || "خطایی رخ داد.");
+    }
+  }
+
+  /* یک گروه از کاتالوگ (دوره‌های ویدیویی/آنلاین/کتاب/کارگاه حضوری). */
+  function groupeCatalogue(titre: string, items: ItemCatalogue[] | undefined, lien: string) {
+    if (!items || !items.length) return null;
+    return (
+      <div style={{ marginBottom: 20 }}>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 10, marginBottom: 8, flexWrap: "wrap" }}>
+          <strong style={{ fontSize: "1rem" }}>{titre}</strong>
+          <Link href={lien} style={{ fontSize: "0.8rem", fontWeight: 700 }}>
+            مشاهدهٔ همه ←
+          </Link>
+        </div>
+        <div style={{ display: "grid", gap: 8 }}>
+          {items.map((it) => {
+            const cle = `${it.type}:${it.slug}`;
+            return (
+              <div
+                key={cle}
+                style={{
+                  display: "flex",
+                  justifyContent: "space-between",
+                  alignItems: "center",
+                  gap: 12,
+                  padding: "10px 12px",
+                  border: "1px solid #e3e7e4",
+                  borderRadius: 10,
+                  flexWrap: "wrap",
+                  background: it.type === "atelier" ? "rgba(44,110,99,0.05)" : undefined,
+                }}
+              >
+                <div style={{ flex: "1 1 220px", minWidth: 0 }}>
+                  <strong style={{ display: "block", fontSize: "0.92rem", lineHeight: 1.7 }}>{it.titre}</strong>
+                  {it.sousTitre && (
+                    <span className="meta" style={{ display: "block", fontSize: "0.75rem" }}>
+                      {it.sousTitre}
+                    </span>
+                  )}
+                </div>
+                {it.type === "atelier" ? (
+                  <Link href={lien} className="btn btn--sm btn--light">
+                    جزئیات و ثبت‌نام ←
+                  </Link>
+                ) : ajoutOk === cle ? (
+                  <span className="btn btn--sm" style={{ pointerEvents: "none", background: "rgba(26,127,55,0.12)", color: "#1a7f37", fontWeight: 700 }}>
+                    ✓ افزوده شد
+                  </span>
+                ) : (
+                  <button type="button" className="btn btn--sm btn--primary" onClick={() => ajouterDuCatalogue(it)}>
+                    افزودن · {toman(it.prix)}
+                  </button>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    );
+  }
+
   async function passerCommande() {
     setCheckout(true);
     setErreur(null);
@@ -69,6 +190,11 @@ export default function CartPage() {
       const d = await res.json();
       if (res.status === 401) {
         window.location.href = "/login?next=/cart";
+        return;
+      }
+      if (res.status === 409 && d.redirection) {
+        // تکمیل پروفایل پیش از خرید — سبد دست‌نخورده می‌ماند.
+        window.location.href = d.redirection;
         return;
       }
       if (!res.ok) throw new Error(d.error || "خطا در پردازش سفارش.");
@@ -155,6 +281,32 @@ export default function CartPage() {
                 >
                   پاک‌کردن سبد خرید
                 </button>
+
+                {/* انتخاب محصول بیشتر، بدون ترک صفحهٔ سبد (خواست مدیر ۲۰۲۶-۱۲) */}
+                <button
+                  type="button"
+                  onClick={basculerCatalogue}
+                  className="btn btn--light btn--block"
+                  style={{ marginTop: 16, fontWeight: 700 }}
+                >
+                  {catalogueOuvert ? "بستن فهرست انتخاب" : "＋ محصول دیگری برای خرید در نظر دارید؟"}
+                </button>
+                {catalogueOuvert && (
+                  <div className="card" style={{ padding: "18px 20px", marginTop: 14 }}>
+                    {!catalogue ? (
+                      <p className="muted" style={{ margin: 0 }}>
+                        در حال بارگذاری کاتالوگ…
+                      </p>
+                    ) : (
+                      <>
+                        {groupeCatalogue("دوره‌های ویدیویی", catalogue.cours, "/video-cosmetic-formulation-courses")}
+                        {groupeCatalogue("دوره‌های آنلاین", catalogue.formations, "/online-cosmetic-formulation-courses")}
+                        {groupeCatalogue("کتاب‌ها", catalogue.livres, "/books")}
+                        {groupeCatalogue("کارگاه‌های حضوری", catalogue.ateliers, "/in-person-cosmetic-formulation-workshops#themes")}
+                      </>
+                    )}
+                  </div>
+                )}
               </div>
 
               {/* Résumé */}
