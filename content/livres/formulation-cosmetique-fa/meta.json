@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "توسعهٔ موجی (موج C۲۷) — 185 صفحهٔ PDF واقعی؛ هدف ۳۰۰–۳۵۰",
+  "statut": "توسعهٔ موجی (موج C۲۸) — 188 صفحهٔ PDF واقعی؛ هدف ۳۰۰–۳۵۰",
   "cible": "دانشجویان، فرمولاتورها، کارشناسان آزمایشگاه، مسئولان کنترل کیفیت، کارآفرینان",
   "objectifPages": "۳۰۰ تا ۳۵۰ صفحهٔ واقعی A4 (هدف: ۳۲۰)",
   "protection": {
@@ -66,6 +66,7 @@
     "chapitres/49-atlas-eybyabi.md",
     "chapitres/50-formulhaye-lab.md",
     "chapitres/51-vazhenameh.md",
+    "chapitres/52-tamrinat-hal-shode.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
   "couverture": "images/couverture/couverture.jpg",
@@ -86,12 +87,12 @@
   },
   "notesImages": "تصاویر از نسخهٔ فرانسوی گرفته شده‌اند (نقاشی‌های تولیدشده و SVG)؛ متنِ SVGها فارسی است؛ تصویرِ نویسنده: images/auteur.jpg (تأییدشده).",
   "stats": {
-    "mots": 38953,
+    "mots": 39518,
     "tableaux": 10,
     "svg": 7,
     "photos": 2,
-    "pagesEstimees": 185,
-    "chapitres": 53,
+    "pagesEstimees": 188,
+    "chapitres": 54,
     "sections": 247
   }
 }
