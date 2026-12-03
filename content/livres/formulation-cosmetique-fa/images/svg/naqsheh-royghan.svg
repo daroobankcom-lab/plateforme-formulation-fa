@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>naqsheh-royghan.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">نقشهٔ روغن‌های امولینت: سبکی در برابر پوشش‌دهی</text>
+
+  <!-- محورها -->
+  <line x1="90" y1="440" x2="860" y2="440" stroke="#41504a" stroke-width="1.5"/>
+  <line x1="90" y1="440" x2="90" y2="90" stroke="#41504a" stroke-width="1.5"/>
+  <text direction="rtl" x="475" y="470" font-size="14" fill="#41504a" text-anchor="middle">«حسِ» سبک (روانی) → چسبندگی</text>
+  <text direction="rtl" x="40" y="265" font-size="14" fill="#41504a" text-anchor="middle" transform="rotate(-90, 40, 265)">پوشش‌دهی/مانع‌بُنی ← محسوس در پوست</text>
+
+  <!-- نقاط -->
+  <circle cx="150" cy="395" r="11" fill="#bfe0f0" stroke="#5f8ca0"/>
+  <text direction="rtl" x="150" y="425" font-size="13" fill="#41504a" text-anchor="middle">ایزودودکان (فرّار)</text>
+
+  <circle cx="235" cy="330" r="11" fill="#e8d3b8" stroke="#a08555"/>
+  <text direction="rtl" x="235" y="360" font-size="13" fill="#41504a" text-anchor="middle">کاپریلیک</text>
+
+  <circle cx="330" cy="360" r="11" fill="#f2d98d" stroke="#b98d5c"/>
+  <text direction="rtl" x="330" y="390" font-size="13" fill="#41504a" text-anchor="middle">IPM</text>
+
+  <circle cx="300" cy="185" r="11" fill="#d9c2ef" stroke="#8d84c2"/>
+  <text direction="rtl" x="300" y="165" font-size="13" fill="#41504a" text-anchor="middle">جوجوبا (مومی)</text>
+
+  <circle cx="420" cy="150" r="11" fill="#c9e0c2" stroke="#6a9e5a"/>
+  <text direction="rtl" x="420" y="130" font-size="13" fill="#41504a" text-anchor="middle">اسکوالان</text>
+
+  <circle cx="520" cy="230" r="11" fill="#f2d7c4" stroke="#c98a63"/>
+  <text direction="rtl" x="520" y="260" font-size="13" fill="#41504a" text-anchor="middle">آفتابگردان</text>
+
+  <circle cx="600" cy="300" r="11" fill="#e3d5c3" stroke="#a08555"/>
+  <text direction="rtl" x="600" y="330" font-size="13" fill="#41504a" text-anchor="middle">روغنِ زیتون</text>
+
+  <circle cx="680" cy="210" r="11" fill="#d9c2ef" stroke="#8d84c2"/>
+  <text direction="rtl" x="680" y="190" font-size="13" fill="#41504a" text-anchor="middle">آرگان</text>
+
+  <circle cx="760" cy="400" r="11" fill="#c9a227" stroke="#8c6d10"/>
+  <text direction="rtl" x="760" y="430" font-size="13" fill="#41504a" text-anchor="middle">شیا (جامد)</text>
+
+  <circle cx="820" cy="370" r="11" fill="#b9a27e" stroke="#8f7c5c"/>
+  <text direction="rtl" x="820" y="345" font-size="13" fill="#41504a" text-anchor="middle">پترولاتوم</text>
+
+  <!-- ناحیه‌های راهنما -->
+  <rect x="110" y="100" width="260" height="130" fill="#7a9e43" opacity="0.10"/>
+  <text direction="rtl" x="240" y="125" font-size="13.5" fill="#5a7a30" text-anchor="middle">«سبک/سریع» — سرم و ژل</text>
+  <rect x="560" y="270" width="280" height="160" fill="#b3541e" opacity="0.10"/>
+  <text direction="rtl" x="700" y="295" font-size="13.5" fill="#8c3b2e" text-anchor="middle">«غنی/مانع» — کرمِ شب و خمیرِ پوشک</text>
+
+  <text direction="rtl" x="450" y="500" font-size="13.5" fill="#6b5c48" text-anchor="middle">ترکیبِ «نقطه‌ها» = فرمولِ حسی: دو روغنِ متفاوتْ تعادلِ «سبکی/پوشش» را می‌سازند (فصل ۴۲)</text>
+</svg>
