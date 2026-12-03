@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>paydari-zamane.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">خطِ زمانِ پایداری: از T0 تا تصمیمِ انقضا</text>
+
+  <!-- خط زمان (راست به چپ) -->
+  <line x1="820" y1="280" x2="80" y2="280" stroke="#41504a" stroke-width="2.5" marker-end="url(#ar2)"/>
+
+  <!-- T0 -->
+  <rect x="720" y="120" width="170" height="70" rx="10" fill="#ffffff" stroke="#5f6b62" stroke-width="1.5"/>
+  <text direction="rtl" x="805" y="145" font-size="15" font-weight="700" fill="#22302b" text-anchor="middle">T0 — مرجع</text>
+  <text direction="rtl" x="805" y="167" font-size="12.5" fill="#41504a" text-anchor="middle">pH · visc · رنگ · بو · میکروب</text>
+  <line x1="805" y1="190" x2="805" y2="280" stroke="#5f6b62" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- 1 ماه -->
+  <rect x="520" y="120" width="170" height="70" rx="10" fill="#ffffff" stroke="#b3541e" stroke-width="1.5"/>
+  <text direction="rtl" x="605" y="145" font-size="15" font-weight="700" fill="#8c3b2e" text-anchor="middle">ماه ۱ — شتاب</text>
+  <text direction="rtl" x="605" y="167" font-size="12.5" fill="#41504a" text-anchor="middle">40 °C · 75٪RH · چرخهٔ سرما/گرما</text>
+  <line x1="605" y1="190" x2="605" y2="280" stroke="#b3541e" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- 3 ماه -->
+  <rect x="320" y="120" width="170" height="70" rx="10" fill="#ffffff" stroke="#7a9e43" stroke-width="1.5"/>
+  <text direction="rtl" x="405" y="145" font-size="15" font-weight="700" fill="#5a7a30" text-anchor="middle">ماه ۳ — میان‌گام</text>
+  <text direction="rtl" x="405" y="167" font-size="12.5" fill="#41504a" text-anchor="middle">شتاب + 25 °C + بستهٔ باز</text>
+  <line x1="405" y1="190" x2="405" y2="280" stroke="#7a9e43" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- 6 ماه -->
+  <rect x="100" y="120" width="180" height="70" rx="10" fill="#ffffff" stroke="#4a5899" stroke-width="1.5"/>
+  <text direction="rtl" x="190" y="145" font-size="15" font-weight="700" fill="#3a4575" text-anchor="middle">ماه ۶ — نهایی</text>
+  <text direction="rtl" x="190" y="167" font-size="12.5" fill="#41504a" text-anchor="middle">دادهٔ انقضا + PAO + پرونده</text>
+  <line x1="190" y1="190" x2="190" y2="280" stroke="#4a5899" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- برچسب‌های خط -->
+  <text direction="rtl" x="805" y="302" font-size="13" fill="#5f6b62" text-anchor="middle">نقطهٔ صفر</text>
+  <text direction="rtl" x="605" y="302" font-size="13" fill="#8c3b2e" text-anchor="middle">30 روز</text>
+  <text direction="rtl" x="405" y="302" font-size="13" fill="#5a7a30" text-anchor="middle">90 روز</text>
+  <text direction="rtl" x="190" y="302" font-size="13" fill="#3a4575" text-anchor="middle">180 روز</text>
+
+  <text direction="rtl" x="450" y="370" font-size="14.5" fill="#41504a" text-anchor="middle">قاعدهٔ تجربی: هر ماهِ 40 °C ≈ چهار ماهِ قفسهٔ 25 °C (آموزشی، نه قانون)</text>
+  <text direction="rtl" x="450" y="400" font-size="13.5" fill="#6b5c48" text-anchor="middle">نمونهٔ «درِ باز» را هم در همان نقاطِ زمانی بسنجید — مصرف‌کنندهْ در را باز می‌کند</text>
+  <text direction="rtl" x="450" y="430" font-size="13.5" fill="#6b5c48" text-anchor="middle">خروجی: «تاریخِ انقضا» از داده می‌آید، از حدسِ فروش نه (فصل ۲۱)</text>
+
+  <defs>
+    <marker id="ar2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#41504a"/>
+    </marker>
+  </defs>
+</svg>

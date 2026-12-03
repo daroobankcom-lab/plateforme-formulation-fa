@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>radar-hess.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">نقشهٔ راداریِ حسِ دو فرمول (پنل ۸ نفره)</text>
+
+  <!-- شبکهٔ پنج‌ضلعی -->
+  <polygon points="450,220 402.45,254.55 420.6,310.45 479.4,310.45 497.55,254.55" fill="none" stroke="#c8bfae" stroke-width="1"/>
+  <polygon points="450,170 354.9,239.1 391.2,350.9 508.8,350.9 545.1,239.1" fill="none" stroke="#c8bfae" stroke-width="1"/>
+  <polygon points="450,120 307.35,223.65 361.8,391.35 538.2,391.35 592.65,223.65" fill="none" stroke="#8a8172" stroke-width="1.5"/>
+
+  <!-- محورها -->
+  <line x1="450" y1="270" x2="450" y2="120" stroke="#c8bfae" stroke-width="1"/>
+  <line x1="450" y1="270" x2="307.35" y2="223.65" stroke="#c8bfae" stroke-width="1"/>
+  <line x1="450" y1="270" x2="361.8" y2="391.35" stroke="#c8bfae" stroke-width="1"/>
+  <line x1="450" y1="270" x2="538.2" y2="391.35" stroke="#c8bfae" stroke-width="1"/>
+  <line x1="450" y1="270" x2="592.65" y2="223.65" stroke="#c8bfae" stroke-width="1"/>
+
+  <!-- برچسب محورها -->
+  <text direction="rtl" x="450" y="105" font-size="15" font-weight="700" fill="#22302b" text-anchor="middle">اسپرد</text>
+  <text direction="rtl" x="295" y="218" font-size="15" font-weight="700" fill="#22302b" text-anchor="middle">لغزش</text>
+  <text direction="rtl" x="350" y="415" font-size="15" font-weight="700" fill="#22302b" text-anchor="middle">عدمِ چَک</text>
+  <text direction="rtl" x="552" y="415" font-size="15" font-weight="700" fill="#22302b" text-anchor="middle">پس‌Feel</text>
+  <text direction="rtl" x="610" y="218" font-size="15" font-weight="700" fill="#22302b" text-anchor="middle">جذبِ سریع</text>
+
+  <!-- محصول A -->
+  <polygon points="450,150 321.6,228.3 379.4,367.1 511.7,354.9 535.6,242.2" fill="#4a5899" fill-opacity="0.25" stroke="#4a5899" stroke-width="2.5"/>
+  <!-- محصول B -->
+  <polygon points="450,180 350.1,237.6 397.1,342.8 520.6,367.1 578.4,228.3" fill="#7a9e43" fill-opacity="0.25" stroke="#7a9e43" stroke-width="2.5"/>
+
+  <!-- راهنما -->
+  <line x1="660" y1="460" x2="690" y2="460" stroke="#4a5899" stroke-width="2.5"/>
+  <text direction="rtl" x="696" y="465" font-size="14" fill="#41504a">فرمول A (کرمِ غنی)</text>
+  <line x1="360" y1="460" x2="390" y2="460" stroke="#7a9e43" stroke-width="2.5"/>
+  <text direction="rtl" x="396" y="465" font-size="14" fill="#41504a">فرمول B (لوسیونِ سبک)</text>
+
+  <text direction="rtl" x="450" y="500" font-size="13.5" fill="#6b5c48" text-anchor="middle">امتیاز ۱–۵ (میانگینِ پنل) — فصل ۲۷ و ۴۲: تفاوتِ کمتر از ۱ امتیاز واقعی نیست</text>
+</svg>
