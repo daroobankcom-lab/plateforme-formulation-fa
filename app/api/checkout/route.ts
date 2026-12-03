@@ -55,7 +55,8 @@ export async function POST(req: NextRequest) {
   // سبد خرید دست‌نخورده می‌ماند و کاربر به تکمیل پروفایل هدایت می‌شود.
   try {
     const compte = await trouverCompte(email);
-    if (!compte || !profilComplet(compte)) {
+    // ادمین معاف است — گیت پروفایل مخصوص خریدِ دانشجوهاست.
+    if (!compte || (compte.role !== "admin" && !profilComplet(compte))) {
       return NextResponse.json(
         {
           error:

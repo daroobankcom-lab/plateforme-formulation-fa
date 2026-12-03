@@ -76,6 +76,15 @@ export async function POST(req: NextRequest) {
     );
   }
 
+  // ایمیل داخلیِ سیستم (@otp.local) نشانی واقعی نیست — کدِ آن هرگز تحویل
+  // نمی‌شود و کاربر در بن‌بست می‌ماند؛ همان‌جا رد می‌شود.
+  if (identifie.canal === "email" && identifie.valeur.toLowerCase().endsWith("@otp.local")) {
+    return NextResponse.json(
+      { error: "نشانی واردشده ایمیل داخلی سیستم است — نشانی ایمیل واقعی خود را وارد کنید." },
+      { status: 400, headers: enTetesPrives() },
+    );
+  }
+
   /* ── ارسال کد ── */
   if (action === "envoyer") {
     // همان سقفِ مسیر عمومی ارسال — ضد ارسال انبوه از یک IP.

@@ -61,7 +61,8 @@ export default function CartPage() {
     fetch("/api/auth/me", { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => {
-        if (d && d.user && d.user.profilComplet === false) {
+        // ادمین خرید نمی‌کند — گیت پروفایل خرید فقط برای دانشجوهاست.
+        if (d && d.user && d.user.profilComplet === false && d.user.role !== "admin") {
           window.location.replace("/account?next=/cart");
         }
       })
@@ -136,8 +137,9 @@ export default function CartPage() {
           </Link>
         </div>
         <div style={{ display: "grid", gap: 8 }}>
-          {items.map((it) => {
-            const cle = `${it.type}:${it.slug}`;
+          {items.map((it, idx) => {
+            // کارگاه حضوری slug ندارد — کلید با نمایهٔ ردیف کامل می‌شود (کلید تکراری = خطای رندر).
+            const cle = `${it.type}:${it.slug || idx}`;
             return (
               <div
                 key={cle}

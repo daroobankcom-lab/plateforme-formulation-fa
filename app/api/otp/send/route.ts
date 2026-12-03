@@ -78,6 +78,12 @@ export async function POST(req: NextRequest) {
         { status: 400, headers: enTetesPrives() },
       );
     }
+    if (identifie.canal === "email" && identifie.valeur.toLowerCase().endsWith("@otp.local")) {
+      return NextResponse.json(
+        { error: "نشانی واردشده ایمیل داخلی سیستم است — نشانی ایمیل واقعی خود را وارد کنید." },
+        { status: 400, headers: enTetesPrives() },
+      );
+    }
   }
 
   // محدودیت هر IP — ضد ارسال انبوه به مخاطبین مختلف. سقف هر مخاطب
