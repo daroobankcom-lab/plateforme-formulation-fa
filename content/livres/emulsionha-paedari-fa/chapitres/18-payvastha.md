@@ -411,6 +411,41 @@ ISO 22716 می‌خواهد.
 *(نمادِ مشترک با معنای دوگانه (Π) در متنِ هر فصل معلوم شده
 است؛ مرجعِ سریعِ برگردن، همین جدول.)*
 
+## پیوست ۳-۲۰ نقشهٔ تصاویر کتاب (۱۷ شکل + ۶ عکس)
+
+| شکل | موضوع | فصل |
+|---|---|---|
+| chahar-noe-emulsion | چهار نوعِ امولسیون | ۱ |
+| film-va-se-sad | فیلمِ سرفعال و سه سد | ۲ |
+| shabakeh-zhel-lamelar | شبکهٔ ژلِ لاملار | ۲ |
+| granravi-vs-tanesh-taslim | گرانروی و تنشِ تسلیم | ۲ |
+| ghotbiat-roghan-hlb | قطراتِ روغن و HLB | ۳ |
+| meghyas-hlb | مقیاسِ HLB | ۳ |
+| panj-sazokar | پنج سازوکارِ ناپایداری | ۴ |
+| ghanoon-stokes | قانونِ استوکس | ۴ |
+| electrolit-va-polimer | الکترولیت و پلیمر | ۶ |
+| munhani-jaryan | منحنیِ جریان | ۷ |
+| bargeh-farayand | برگهٔ فرایند | ۸ |
+| naghsheh-dah-marhaleh | نقشهٔ ده مرحله | ۸ |
+| wo-va-pit | W/O و PIT | ۹ |
+| andazeh-ghatreh-zaher | اندازهٔ قطره و ظاهر | ۱۰ |
+| barnameh-paedari | برنامهٔ پایداری | ۱۱ |
+| derakht-eybyabi | درختِ عیب‌یابی | ۱۲ |
+| panj-formool | پنج فرمولِ مرجع | ۱۳ |
+
+| عکس | موضوع | فصل |
+|---|---|---|
+| do-bashar-ow-wo | دو شیشهٔ O/W و W/O | ۱ |
+| homozhenayzer-va-bonmari | هموژنایزر و بن‌ماری | ۸ |
+| ghafaseh-istgahha | قفسهٔ ایستگاه‌های پایداری | ۱۱ |
+| mikroskop-va-lam | میکروسکوپ و لام | ۱۰ |
+| santrifiozh-va-loolehha | سانتریفیوژ و تیوب‌ها | ۱۱ |
+| basteh-ha-va-shenasnameh | بسته‌ها و شناسنامه | ۱۴ |
+
+*(همهٔ SVGها با پالتِ یکدستِ کتاب (teal/brass/ivoire) و
+viewBox ۹۰۰×۵۲۰؛ مسیرها: `../images/svg/…` — برایِ چاپِ
+برگه‌هایِ آموزشی مستقیم قابلِ استفاده.)*
+
 ## پیوست ۳-۱۴ فهرست «پیش از عرضه» (همهٔ فصل‌ها)
 
 - [ ] HLB محاسبه و با سه نمونه تأیید شد.
