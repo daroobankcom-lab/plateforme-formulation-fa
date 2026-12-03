@@ -153,6 +153,31 @@
 مهارتِ خواندنْ مهارتِ «کنارگذاشتنِ» سریع است — پانزده
 دقیقهٔ ساخت‌یافته، بهتر از سه ساعتِ خطی.
 
+## ح) واژگانِ جست‌وجو (کلیدواژه‌ی انگلیسی برایِ یافتنِ مرجع)
+
+- **پایداری/ناپایداری:** emulsion stability · creaming ·
+  flocculation · coalescence · Ostwald ripening · phase
+  inversion · DLVO · disjoining pressure
+- **سرفعال:** surfactant · CMC · adsorption isotherm ·
+  HLB · PIT (phase inversion temperature) · cloud point ·
+  mixed micelle · synergism (β parameter)
+- **رئولوژی:** rheology · Herschel–Bulkley · yield stress ·
+  thixotropy · Cox–Merz · extensional viscosity ·
+  Krieger–Dougherty
+- **فرایند:** rotor–stator · high-pressure homogenizer ·
+  scale-up · specific energy · CIP · PAT
+- **اندازه‌گیری:** droplet size distribution · DLS · laser
+  diffraction · span · Z-average · PDI
+- **آزمون:** accelerated stability · Arrhenius · challenge
+  test (ISO 11930) · in-use test · packaging compatibility
+- **ویژه:** Pickering emulsion · nanoemulsion · multiple
+  emulsion (W/O/W) · microemulsion (Winsor) · silicone
+  emulsion (W/Si)
+
+*(هر واژه + «review» برایِ مرورِ نخست؛ + «cosmetic» یا
+«topical» برایِ محدودکردن؛ پایگاه‌هایِ عمومیِ علمی +
+ناشرانِ مرجعِ بخشِ الف.)*
+
 ## د) راهنمای استفاده از منابع (مهارتِ خواندن، نه فقط فهرست)
 
 ۱. **مرجع را به پرسشِ خود گره بزنید:** قبل از بازکردنِ کتاب، سؤال را
