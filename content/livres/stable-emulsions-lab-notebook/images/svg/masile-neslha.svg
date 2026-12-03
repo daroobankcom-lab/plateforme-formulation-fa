@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>masile-neslha.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">مسیلِ نسل‌ها: از B01 تا E3 (و شاخهٔ W/O)</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر جعبه = یک نسل؛ زیرش «تغییرِ کلیدی + حکم»؛ FAILEDها سیری مجبورند (۱۱-۱۲)</text>
+  <g>
+    <rect x="815" y="140" width="132" height="104" rx="10" fill="#eef1f5" stroke="#3a5a80" stroke-width="1.8"/>
+    <text direction="rtl" x="881.0" y="166" font-size="16" font-weight="700" text-anchor="middle" fill="#3a5a80">B01</text>
+    <text direction="rtl" x="881.0" y="190" font-size="12" text-anchor="middle" fill="#22302b">پایه</text>
+    <text direction="rtl" x="881.0" y="212" font-size="11" text-anchor="middle" fill="#5b6b64">12گام/φ20%</text>
+    <text direction="rtl" x="881.0" y="234" font-size="11" text-anchor="middle" fill="#5b6b64">جدایش۷: 12→2.5</text>
+  </g>
+  <g>
+    <rect x="668" y="140" width="132" height="104" rx="10" fill="#eef1f5" stroke="#3a5a80" stroke-width="1.8"/>
+    <text direction="rtl" x="734.0" y="166" font-size="16" font-weight="700" text-anchor="middle" fill="#3a5a80">B02</text>
+    <text direction="rtl" x="734.0" y="190" font-size="12" text-anchor="middle" fill="#22302b">زانو</text>
+    <text direction="rtl" x="734.0" y="212" font-size="11" text-anchor="middle" fill="#5b6b64">جفت 4.8%</text>
+    <text direction="rtl" x="734.0" y="234" font-size="11" text-anchor="middle" fill="#5b6b64">جدایش۷: 12→2.5</text>
+  </g>
+  <g>
+    <rect x="521" y="140" width="132" height="104" rx="10" fill="#eef1f5" stroke="#3a5a80" stroke-width="1.8"/>
+    <text direction="rtl" x="587.0" y="166" font-size="16" font-weight="700" text-anchor="middle" fill="#3a5a80">B04</text>
+    <text direction="rtl" x="587.0" y="190" font-size="12" text-anchor="middle" fill="#22302b">انرژی</text>
+    <text direction="rtl" x="587.0" y="212" font-size="11" text-anchor="middle" fill="#5b6b64">دور 9500</text>
+    <text direction="rtl" x="587.0" y="234" font-size="11" text-anchor="middle" fill="#5b6b64">جدایش۷: 12→2.5</text>
+  </g>
+  <g>
+    <rect x="374" y="140" width="132" height="104" rx="10" fill="#f7e0db" stroke="#b3492f" stroke-width="1.8"/>
+    <text direction="rtl" x="440.0" y="166" font-size="16" font-weight="700" text-anchor="middle" fill="#b3492f">E1</text>
+    <text direction="rtl" x="440.0" y="190" font-size="12" text-anchor="middle" fill="#22302b">FAIL</text>
+    <text direction="rtl" x="440.0" y="212" font-size="11" text-anchor="middle" fill="#5b6b64">چرخه: ترک</text>
+    <text direction="rtl" x="440.0" y="234" font-size="11" text-anchor="middle" fill="#5b6b64">جدایش۷: 12→2.5</text>
+  </g>
+  <g>
+    <rect x="227" y="140" width="132" height="104" rx="10" fill="#f7f0dc" stroke="#a97e1e" stroke-width="1.8"/>
+    <text direction="rtl" x="293.0" y="166" font-size="16" font-weight="700" text-anchor="middle" fill="#a97e1e">E2</text>
+    <text direction="rtl" x="293.0" y="190" font-size="12" text-anchor="middle" fill="#22302b">بازمقا</text>
+    <text direction="rtl" x="293.0" y="212" font-size="11" text-anchor="middle" fill="#5b6b64">وکس 0.5</text>
+    <text direction="rtl" x="293.0" y="234" font-size="11" text-anchor="middle" fill="#5b6b64">جدایش۷: 12→2.5</text>
+  </g>
+  <g>
+    <rect x="80" y="140" width="132" height="104" rx="10" fill="#e3f0e9" stroke="#2e7d5b" stroke-width="1.8"/>
+    <text direction="rtl" x="146.0" y="166" font-size="16" font-weight="700" text-anchor="middle" fill="#2e7d5b">E3</text>
+    <text direction="rtl" x="146.0" y="190" font-size="12" text-anchor="middle" fill="#22302b">برنده</text>
+    <text direction="rtl" x="146.0" y="212" font-size="11" text-anchor="middle" fill="#5b6b64">+TWIN×2</text>
+    <text direction="rtl" x="146.0" y="234" font-size="11" text-anchor="middle" fill="#5b6b64">جدایش۷: 12→2.5</text>
+  </g>
+  <line x1="676" y1="192.0" x2="807" y2="192.0" stroke="#5b6b64" stroke-width="2"/>
+  <path d="M 815 186.0 L 823 192.0 L 815 198.0 Z" fill="#5b6b64"/>
+  <line x1="529" y1="192.0" x2="660" y2="192.0" stroke="#5b6b64" stroke-width="2"/>
+  <path d="M 668 186.0 L 676 192.0 L 668 198.0 Z" fill="#5b6b64"/>
+  <line x1="382" y1="192.0" x2="513" y2="192.0" stroke="#5b6b64" stroke-width="2"/>
+  <path d="M 521 186.0 L 529 192.0 L 521 198.0 Z" fill="#5b6b64"/>
+  <line x1="235" y1="192.0" x2="366" y2="192.0" stroke="#5b6b64" stroke-width="2"/>
+  <path d="M 374 186.0 L 382 192.0 L 374 198.0 Z" fill="#5b6b64"/>
+  <path d="M 440.0 244 q 0 34 -60 34 l -147 0" fill="none" stroke="#b3492f" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text direction="rtl" x="330" y="300" font-size="11.5" fill="#b3492f">FAIL → فرضیه → نسلِ بعد (چرخهٔ ۱۱-۸)</text>
+  <g>
+    <rect x="640" y="340" rx="10" width="150" height="86" fill="#f7f0dc" stroke="#a97e1e" stroke-width="1.6"/>
+    <text direction="rtl" x="715" y="366" font-size="14" font-weight="700" text-anchor="middle" fill="#7a5a1e">شاخهٔ W/O</text>
+    <text direction="rtl" x="715" y="388" font-size="11.5" text-anchor="middle" fill="#22302b">B06: شبکهٔ ستیلی/موم</text>
+    <text direction="rtl" x="715" y="408" font-size="11.5" text-anchor="middle" fill="#22302b">ماتریسِ ۱۱-۱۴ · چرخه FAIL</text>
+  </g>
+  <path d="M 715 340 q 0 -30 -51 -46" fill="none" stroke="#a97e1e" stroke-width="1.8"/>
+  <g>
+    <rect x="380" y="340" rx="10" width="170" height="86" fill="#eef1f5" stroke="#3a5a80" stroke-width="1.6"/>
+    <text direction="rtl" x="465" y="366" font-size="14" font-weight="700" text-anchor="middle" fill="#3a5a80">سادِکِ MX1</text>
+    <text direction="rtl" x="465" y="388" font-size="11.5" text-anchor="middle" fill="#22302b">سبدِ سه‌جزئی ۶۰/۲۰/۲۰</text>
+    <text direction="rtl" x="465" y="408" font-size="11.5" text-anchor="middle" fill="#22302b">b₁₂=−۵۲ (۹-۱۹)</text>
+  </g>
+  <path d="M 465 340 q 0 -30 -61 -46" fill="none" stroke="#3a5a80" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <g>
+    <rect x="60" y="452" rx="8" width="780" height="52" fill="#e3f0e9" stroke="#2e7d5b" stroke-opacity="0.55"/>
+    <text direction="rtl" x="450" y="474" font-size="12.5" font-weight="700" fill="#2e7d5b">قاعدهٔ مسیل: هر نسل فقط «یک» تغییرِ کلیدی؛ دو تغییر = داده‌ی غیرقابل‌تفسیر</text>
+    <text direction="rtl" x="450" y="494" font-size="11.5" fill="#22302b">شاخه‌ها (W/O و MX1) داده‌ی موازی‌اند نه ادامه — در گزارش جدا داوری می‌شوند (۱۵-۱۳)</text>
+  </g>
+</svg>
