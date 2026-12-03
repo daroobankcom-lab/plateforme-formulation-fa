@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "توسعهٔ موجی (موج B۲۰) — 108 صفحهٔ PDF واقعی؛ هدف ۳۰۰–۳۵۰",
+  "statut": "توسعهٔ موجی (موج B۲۱) — 111 صفحهٔ PDF واقعی؛ هدف ۳۰۰–۳۵۰",
   "cible": "فرمولاتور مبتدی تا میانی، دانشجوی داروسازی و شیمی، کارآموز آزمایشگاه R&D آرایشی، مسئول کنترل کیفیت",
   "objectifPages": "۳۰۰ تا ۳۵۰ صفحهٔ واقعی A4 (هدف: ۳۲۰)",
   "protection": {
@@ -52,10 +52,10 @@
   "notesImages": "شکل‌های SVG با tools/livres/fig42.py سازگار (viewBox 900×520، راست‌به‌چپ)؛ نتایج نمونهٔ آموزشی با برچسب صریح «شبیه‌سازی‌شده».",
   "couverture": "images/couverture/couverture-stable-emulsions-lab-notebook.jpg",
   "stats": {
-    "mots": 22155,
+    "mots": 22489,
     "tableaux": 489,
     "svg": 6,
     "photos": 1,
-    "pagesEstimees": 109
+    "pagesEstimees": 111
   }
 }
