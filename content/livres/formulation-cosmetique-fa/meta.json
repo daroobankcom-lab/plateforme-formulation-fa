@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "توسعهٔ موجی (موج C۲۴) — 175 صفحهٔ PDF واقعی؛ هدف ۳۰۰–۳۵۰",
+  "statut": "توسعهٔ موجی (موج C۲۵) — 178 صفحهٔ PDF واقعی؛ هدف ۳۰۰–۳۵۰",
   "cible": "دانشجویان، فرمولاتورها، کارشناسان آزمایشگاه، مسئولان کنترل کیفیت، کارآفرینان",
   "objectifPages": "۳۰۰ تا ۳۵۰ صفحهٔ واقعی A4 (هدف: ۳۲۰)",
   "protection": {
@@ -63,6 +63,7 @@
     "chapitres/46-formulhaye-badan.md",
     "chapitres/47-serum-aktiv.md",
     "chapitres/48-vatr-miselar-toner.md",
+    "chapitres/49-atlas-eybyabi.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
   "couverture": "images/couverture/couverture.jpg",
@@ -83,12 +84,12 @@
   },
   "notesImages": "تصاویر از نسخهٔ فرانسوی گرفته شده‌اند (نقاشی‌های تولیدشده و SVG)؛ متنِ SVGها فارسی است؛ تصویرِ نویسنده: images/auteur.jpg (تأییدشده).",
   "stats": {
-    "mots": 37214,
+    "mots": 37769,
     "tableaux": 10,
     "svg": 7,
     "photos": 2,
-    "pagesEstimees": 175,
-    "chapitres": 50,
+    "pagesEstimees": 178,
+    "chapitres": 51,
     "sections": 247
   }
 }
