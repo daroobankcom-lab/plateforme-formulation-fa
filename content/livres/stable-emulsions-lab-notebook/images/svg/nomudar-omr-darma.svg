@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>nomudar-omr-darma.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">نمودارِ عمر–دما: روزِ FAIL با داده‌های سانسورشده</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">محورِ عمودی لگاریتمی است — O/W نسلِ E3 (۱۱-۱۳) · W/O نسلِ B06-M (۱۱-۱۴)</text>
+  <line x1="95" y1="430.0" x2="845" y2="430.0" stroke="#d8dedb" stroke-width="1"/>
+  <text x="85" y="434.0" font-size="11.5" text-anchor="end" fill="#5b6b64">1</text>
+  <line x1="95" y1="315.3" x2="845" y2="315.3" stroke="#d8dedb" stroke-width="1"/>
+  <text x="85" y="319.3" font-size="11.5" text-anchor="end" fill="#5b6b64">10</text>
+  <line x1="95" y1="200.7" x2="845" y2="200.7" stroke="#d8dedb" stroke-width="1"/>
+  <text x="85" y="204.7" font-size="11.5" text-anchor="end" fill="#5b6b64">100</text>
+  <line x1="95" y1="86.0" x2="845" y2="86.0" stroke="#d8dedb" stroke-width="1"/>
+  <text x="85" y="90.0" font-size="11.5" text-anchor="end" fill="#5b6b64">1000</text>
+  <text direction="rtl" x="470.0" y="490" font-size="13" font-weight="700" text-anchor="middle" fill="#22302b">شرط</text>
+  <text direction="rtl" x="32" y="258.0" font-size="13" font-weight="700" text-anchor="middle" fill="#22302b" transform="rotate(-90 32 258.0)">روز تا FAIL (لگاریتمی)</text>
+  <text direction="rtl" x="170.0" y="454" font-size="12" text-anchor="middle" fill="#22302b">۲۵ °C</text>
+  <text direction="rtl" x="320.0" y="454" font-size="12" text-anchor="middle" fill="#22302b">۳۲ °C</text>
+  <text direction="rtl" x="470.0" y="454" font-size="12" text-anchor="middle" fill="#22302b">۴۰ °C</text>
+  <text direction="rtl" x="620.0" y="454" font-size="12" text-anchor="middle" fill="#22302b">۴۵ °C</text>
+  <text direction="rtl" x="770.0" y="454" font-size="12" text-anchor="middle" fill="#22302b">چرخه (−۵↔۴۰)</text>
+  <line x1="470.0" y1="214.3" x2="620.0" y2="333.1" stroke="#2e7d5b" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <line x1="470.0" y1="264.1" x2="620.0" y2="333.1" stroke="#b3492f" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <g>
+    <path d="M 164.0 205.9 L 170.0 189.9 L 176.0 205.9 Z" fill="none" stroke="#2e7d5b" stroke-width="2.4"/>
+    <line x1="170.0" y1="205.9" x2="170.0" y2="430" stroke="#2e7d5b" stroke-width="1.2" stroke-dasharray="3 4"/>
+    <text direction="rtl" x="184.0" y="183.9" font-size="12" font-weight="700" fill="#2e7d5b">O/W ≥۹۰ (سانسور)</text>
+    <path d="M 314.0 205.9 L 320.0 189.9 L 326.0 205.9 Z" fill="none" stroke="#2e7d5b" stroke-width="2.4"/>
+    <line x1="320.0" y1="205.9" x2="320.0" y2="430" stroke="#2e7d5b" stroke-width="1.2" stroke-dasharray="3 4"/>
+    <text direction="rtl" x="334.0" y="183.9" font-size="12" font-weight="700" fill="#2e7d5b">O/W ≥۹۰ (سانسور)</text>
+    <circle cx="470.0" cy="214.3" r="8" fill="#2e7d5b" opacity="0.85"/>
+    <text direction="rtl" x="484.0" y="204.3" font-size="12.5" font-weight="700" fill="#2e7d5b">O/W 76 روز</text>
+    <rect x="462.0" y="256.1" width="16" height="16" fill="#b3492f" opacity="0.85" rx="3"/>
+    <text direction="rtl" x="456.0" y="290.1" font-size="12.5" font-weight="700" fill="#b3492f" text-anchor="end">W/O 28 روز</text>
+    <circle cx="620.0" cy="333.1" r="8" fill="#2e7d5b" opacity="0.85"/>
+    <text direction="rtl" x="634.0" y="323.1" font-size="12.5" font-weight="700" fill="#2e7d5b">O/W 7 روز</text>
+    <rect x="612.0" y="325.1" width="16" height="16" fill="#b3492f" opacity="0.85" rx="3"/>
+    <text direction="rtl" x="606.0" y="359.1" font-size="12.5" font-weight="700" fill="#b3492f" text-anchor="end">W/O 7 روز</text>
+    <rect x="762.0" y="290.6" width="16" height="16" fill="#b3492f" opacity="0.85" rx="3"/>
+    <text direction="rtl" x="756.0" y="324.6" font-size="12.5" font-weight="700" fill="#b3492f" text-anchor="end">W/O 14 روز</text>
+  </g>
+  <g>
+    <rect x="95" y="452" rx="8" width="750" height="52" fill="#f7f0dc" stroke="#c99a4b"/>
+    <text direction="rtl" x="470" y="474" font-size="12.5" font-weight="700" fill="#7a5a1e">فلش = «هنوز زنده» (سانسور): در ۲۵/۳۲ هنوز FAIL نداریم — «بدون داده» را حذف نکن، بنویس</text>
+    <text direction="rtl" x="470" y="494" font-size="11.5" fill="#22302b">دو نقطهٔ FAIL هر سیستم، شیبِ «شتاب» را می‌دهد؛ برایِ حکمِ نهایی به دُمِ سرد (۲۵/۳۲) برگرد (۱۱-۱۳)</text>
+  </g>
+</svg>
