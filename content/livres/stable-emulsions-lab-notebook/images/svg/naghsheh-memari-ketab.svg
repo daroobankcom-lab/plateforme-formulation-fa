@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>naghsheh-memari-ketab.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">نقشهٔ معماریِ دفترچه — ۳۱ فصل در هشت بلوک</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">ف۰/ف۱ ورودی · ف۳۱ (پیوند) خروجی نیست؛ «حلقه» است — ۳۰ فصلِ ابزار</text>
+  <g>
+    <rect x="690" y="88" width="155" height="170" rx="12" fill="#eef1f5" stroke="#3a5a80" stroke-width="1.7"/>
+    <text direction="rtl" x="767.5" y="118" font-size="14" font-weight="700" text-anchor="middle" fill="#3a5a80">پایه (۲–۸)</text>
+    <text direction="rtl" x="767.5" y="146" font-size="11.5" text-anchor="middle" fill="#22302b">HLB</text>
+    <text direction="rtl" x="767.5" y="166" font-size="11.5" text-anchor="middle" fill="#22302b">برگه</text>
+    <text direction="rtl" x="767.5" y="186" font-size="11.5" text-anchor="middle" fill="#22302b">نردبان</text>
+    <text direction="rtl" x="767.5" y="206" font-size="11.5" text-anchor="middle" fill="#22302b">برش</text>
+    <text direction="rtl" x="767.5" y="226" font-size="11.5" text-anchor="middle" fill="#22302b">قوام</text>
+    <text direction="rtl" x="767.5" y="246" font-size="11.5" text-anchor="middle" fill="#22302b">W/O</text>
+  </g>
+  <g>
+    <rect x="515" y="88" width="155" height="170" rx="12" fill="#eef1f5" stroke="#3a5a80" stroke-width="1.7"/>
+    <text direction="rtl" x="592.5" y="118" font-size="14" font-weight="700" text-anchor="middle" fill="#3a5a80">طرح (۹)</text>
+    <text direction="rtl" x="592.5" y="146" font-size="11.5" text-anchor="middle" fill="#22302b">DOE</text>
+    <text direction="rtl" x="592.5" y="166" font-size="11.5" text-anchor="middle" fill="#22302b">مخلوط</text>
+    <text direction="rtl" x="592.5" y="186" font-size="11.5" text-anchor="middle" fill="#22302b">سادِک</text>
+  </g>
+  <g>
+    <rect x="340" y="88" width="155" height="170" rx="12" fill="#e3f0e9" stroke="#2e7d5b" stroke-width="1.7"/>
+    <text direction="rtl" x="417.5" y="118" font-size="14" font-weight="700" text-anchor="middle" fill="#2e7d5b">سنجه (۱۰–۱۲)</text>
+    <text direction="rtl" x="417.5" y="146" font-size="11.5" text-anchor="middle" fill="#22302b">pH/ویس/رنگ/بو</text>
+    <text direction="rtl" x="417.5" y="166" font-size="11.5" text-anchor="middle" fill="#22302b">تصویر</text>
+    <text direction="rtl" x="417.5" y="186" font-size="11.5" text-anchor="middle" fill="#22302b">D</text>
+  </g>
+  <g>
+    <rect x="165" y="88" width="155" height="170" rx="12" fill="#f7f0dc" stroke="#a97e1e" stroke-width="1.7"/>
+    <text direction="rtl" x="242.5" y="118" font-size="14" font-weight="700" text-anchor="middle" fill="#a97e1e">داوری (۱۳–۱۵)</text>
+    <text direction="rtl" x="242.5" y="146" font-size="11.5" text-anchor="middle" fill="#22302b">عیب</text>
+    <text direction="rtl" x="242.5" y="166" font-size="11.5" text-anchor="middle" fill="#22302b">مرزی</text>
+    <text direction="rtl" x="242.5" y="186" font-size="11.5" text-anchor="middle" fill="#22302b">پنل</text>
+    <text direction="rtl" x="242.5" y="206" font-size="11.5" text-anchor="middle" fill="#22302b">گزارش</text>
+    <text direction="rtl" x="242.5" y="226" font-size="11.5" text-anchor="middle" fill="#22302b">ادعا</text>
+  </g>
+  <g>
+    <rect x="690" y="300" width="155" height="170" rx="12" fill="#f7f0dc" stroke="#a97e1e" stroke-width="1.7"/>
+    <text direction="rtl" x="767.5" y="330" font-size="14" font-weight="700" text-anchor="middle" fill="#a97e1e">آموزش (۱۶–۱۷)</text>
+    <text direction="rtl" x="767.5" y="358" font-size="11.5" text-anchor="middle" fill="#22302b">سیلابس</text>
+    <text direction="rtl" x="767.5" y="378" font-size="11.5" text-anchor="middle" fill="#22302b">ارزشیابی</text>
+    <text direction="rtl" x="767.5" y="398" font-size="11.5" text-anchor="middle" fill="#22302b">گواهی</text>
+    <text direction="rtl" x="767.5" y="418" font-size="11.5" text-anchor="middle" fill="#22302b">واژه</text>
+  </g>
+  <g>
+    <rect x="515" y="300" width="155" height="170" rx="12" fill="#e3f0e9" stroke="#2e7d5b" stroke-width="1.7"/>
+    <text direction="rtl" x="592.5" y="330" font-size="14" font-weight="700" text-anchor="middle" fill="#2e7d5b">ابزار (۱۸–۲۲)</text>
+    <text direction="rtl" x="592.5" y="358" font-size="11.5" text-anchor="middle" fill="#22302b">پیوست A–S</text>
+    <text direction="rtl" x="592.5" y="378" font-size="11.5" text-anchor="middle" fill="#22302b">تمرین</text>
+    <text direction="rtl" x="592.5" y="398" font-size="11.5" text-anchor="middle" fill="#22302b">پروژه</text>
+    <text direction="rtl" x="592.5" y="418" font-size="11.5" text-anchor="middle" fill="#22302b">SOP</text>
+    <text direction="rtl" x="592.5" y="438" font-size="11.5" text-anchor="middle" fill="#22302b">ایندکس</text>
+  </g>
+  <g>
+    <rect x="340" y="300" width="155" height="170" rx="12" fill="#eef1f5" stroke="#3a5a80" stroke-width="1.7"/>
+    <text direction="rtl" x="417.5" y="330" font-size="14" font-weight="700" text-anchor="middle" fill="#3a5a80">عمق (۲۳–۲۶)</text>
+    <text direction="rtl" x="417.5" y="358" font-size="11.5" text-anchor="middle" fill="#22302b">محاسبات</text>
+    <text direction="rtl" x="417.5" y="378" font-size="11.5" text-anchor="middle" fill="#22302b">خام</text>
+    <text direction="rtl" x="417.5" y="398" font-size="11.5" text-anchor="middle" fill="#22302b">مقیاس</text>
+    <text direction="rtl" x="417.5" y="418" font-size="11.5" text-anchor="middle" fill="#22302b">مسئله</text>
+  </g>
+  <g>
+    <rect x="165" y="300" width="155" height="170" rx="12" fill="#f7e0db" stroke="#b3492f" stroke-width="1.7"/>
+    <text direction="rtl" x="242.5" y="330" font-size="14" font-weight="700" text-anchor="middle" fill="#b3492f">سازمان (۲۷–۳۰)</text>
+    <text direction="rtl" x="242.5" y="358" font-size="11.5" text-anchor="middle" fill="#22302b">سرپرست</text>
+    <text direction="rtl" x="242.5" y="378" font-size="11.5" text-anchor="middle" fill="#22302b">آرشیو</text>
+    <text direction="rtl" x="242.5" y="398" font-size="11.5" text-anchor="middle" fill="#22302b">دیواری</text>
+    <text direction="rtl" x="242.5" y="418" font-size="11.5" text-anchor="middle" fill="#22302b">گزارش‌ها</text>
+  </g>
+  <line x1="690" y1="173.0" x2="670" y2="173.0" stroke="#5b6b64" stroke-width="2.4"/>
+  <line x1="515" y1="173.0" x2="495" y2="173.0" stroke="#5b6b64" stroke-width="2.4"/>
+  <line x1="340" y1="173.0" x2="320" y2="173.0" stroke="#5b6b64" stroke-width="2.4"/>
+  <line x1="165" y1="173.0" x2="165" y2="286" stroke="#5b6b64" stroke-width="2.4"/>
+  <line x1="165" y1="286" x2="870" y2="286" stroke="#5b6b64" stroke-width="2.4" opacity="0.35" stroke-dasharray="5 5"/>
+  <path d="M 870 280 L 870 330 L 855 330" fill="none" stroke="#5b6b64" stroke-width="2.4" opacity="0.6"/>
+  <path d="M 870 330 L 700 330 L 700 458" fill="none" stroke="#b3492f" stroke-width="2" stroke-dasharray="6 4"/>
+  <text direction="rtl" x="700" y="474" font-size="11.5" fill="#b3492f">حلقه: از «سازمان» دوباره به «پایه»ی نسلِ بعد</text>
+  <rect x="740" y="36" rx="8" width="105" height="34" fill="#ffffff" stroke="#d8dedb"/>
+  <text direction="rtl" x="792" y="58" font-size="12.5" font-weight="700" fill="#22302b">ف ۰/۱ · ورود</text>
+  <line x1="792" y1="70" x2="770" y2="94" stroke="#5b6b64" stroke-width="1.8"/>
+  <g>
+    <rect x="60" y="470" rx="8" width="780" height="40" fill="#ffffff" stroke="#d8dedb"/>
+    <text direction="rtl" x="450" y="495" font-size="12" fill="#22302b">مسیرِ پیشنهادیِ خواندن: پایه → طرح → سنجه → داوری؛ بقیه «میزِ کنار» اند — مرجعِ روزِ نیاز (۱۶-۹)</text>
+  </g>
+</svg>
