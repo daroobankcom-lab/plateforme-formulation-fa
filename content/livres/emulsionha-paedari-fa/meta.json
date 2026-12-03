@@ -54,10 +54,10 @@
   "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig42.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.",
   "couverture": "images/couverture/couverture-emulsionha-paedari-fa.jpg",
   "stats": {
-    "mots": 30753,
-    "tableaux": 686,
+    "mots": 31498,
+    "tableaux": 700,
     "svg": 17,
     "photos": 6,
-    "pagesPdf": 128
+    "pagesPdf": 131
   }
 }
