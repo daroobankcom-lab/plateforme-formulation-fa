@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>florid-ppm.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">سه نمکِ متفاوت، یک هدف: ۱۰۰۰ ppm فلوئورید</text>
+
+  <!-- خط هدف 1000 ppm -->
+  <line x1="120" y1="121.8" x2="800" y2="121.8" stroke="#8c3b2e" stroke-width="2" stroke-dasharray="8 5"/>
+  <text direction="rtl" x="795" y="112" font-size="14" fill="#8c3b2e" text-anchor="end">هدف: ۱۰۰۰ ppm F</text>
+
+  <!-- محور -->
+  <line x1="120" y1="440" x2="800" y2="440" stroke="#41504a" stroke-width="1.5"/>
+  <text x="112" y="444" font-size="12" fill="#41504a" text-anchor="end">0</text>
+  <text x="112" y="285" font-size="12" fill="#41504a" text-anchor="end">۵۰۰</text>
+  <text x="112" y="130" font-size="12" fill="#41504a" text-anchor="end">۱۰۰۰</text>
+  <text direction="rtl" x="460" y="480" font-size="14" fill="#41504a" text-anchor="middle">درصدِ نمک در فرمول (python ✓: ۹۹۵ / ۹۹۶ / ۹۹۰ ppm)</text>
+
+  <!-- NaF 0.22% -->
+  <rect x="180" y="123.4" width="130" height="316.6" fill="#4a5899" opacity="0.88"/>
+  <text direction="rtl" x="245" y="106" font-size="15" font-weight="700" fill="#3a4575" text-anchor="middle">NaF ۰٫۲۲٪ → ۹۹۵ ppm</text>
+
+  <!-- NaMFP 0.76% -->
+  <rect x="400" y="123.1" width="130" height="316.9" fill="#7a9e43" opacity="0.88"/>
+  <text direction="rtl" x="465" y="106" font-size="15" font-weight="700" fill="#5a7a30" text-anchor="middle">Na₂MFP ۰٫۷۶٪ → ۹۹۶ ppm</text>
+
+  <!-- SnF2 0.31% -->
+  <rect x="620" y="125" width="130" height="315" fill="#b3541e" opacity="0.88"/>
+  <text direction="rtl" x="685" y="106" font-size="15" font-weight="700" fill="#8c3b2e" text-anchor="middle">SnF₂ ۰٫۳۱٪ → ۹۹۰ ppm</text>
+
+  <text direction="rtl" x="450" y="505" font-size="13.5" fill="#6b5c48" text-anchor="middle">درصدِ سدیم‌فلوئورید از سدیم‌مونوفلوئوروفسفات کمتر است چون سهمِ F در مولکولش بیشتر است</text>
+</svg>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>filtr-uv-spektr.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">طیفِ جذبِ فیلترهای UV — چه کسی کدام نوار را می‌پوشاند</text>
+
+  <!-- نوارهای UVB و UVA -->
+  <rect x="90" y="80" width="224.6" height="360" fill="#f7e8b0" opacity="0.55"/>
+  <rect x="314.6" y="80" width="545.4" height="360" fill="#ded4f0" opacity="0.55"/>
+  <line x1="314.6" y1="80" x2="314.6" y2="440" stroke="#8b7fa0" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="200" y="100" font-size="15" fill="#7a6420" text-anchor="middle">UVB 280–315</text>
+  <text x="590" y="100" font-size="15" fill="#4a3f78" text-anchor="middle">UVA 315–400</text>
+
+  <!-- محورها -->
+  <line x1="90" y1="440" x2="860" y2="440" stroke="#41504a" stroke-width="1.5"/>
+  <line x1="90" y1="440" x2="90" y2="90" stroke="#41504a" stroke-width="1.5"/>
+  <text x="860" y="463" font-size="13" fill="#41504a" text-anchor="middle">400</text>
+  <text x="731.7" y="463" font-size="13" fill="#41504a" text-anchor="middle">380</text>
+  <text x="603.3" y="463" font-size="13" fill="#41504a" text-anchor="middle">360</text>
+  <text x="475" y="463" font-size="13" fill="#41504a" text-anchor="middle">340</text>
+  <text x="346.7" y="463" font-size="13" fill="#41504a" text-anchor="middle">320</text>
+  <text x="218.3" y="463" font-size="13" fill="#41504a" text-anchor="middle">300</text>
+  <text x="90" y="463" font-size="13" fill="#41504a" text-anchor="middle">280</text>
+  <text direction="rtl" x="475" y="490" font-size="14" fill="#41504a" text-anchor="middle">طول موج (نانومتر)</text>
+  <text x="80" y="444" font-size="12" fill="#41504a" text-anchor="end">0</text>
+  <text x="80" y="356.5" font-size="12" fill="#41504a" text-anchor="end">۰٫۲۵</text>
+  <text x="80" y="269" font-size="12" fill="#41504a" text-anchor="end">۰٫۵۰</text>
+  <text x="80" y="181.5" font-size="12" fill="#41504a" text-anchor="end">۰٫۷۵</text>
+  <text x="80" y="94" font-size="12" fill="#41504a" text-anchor="end">۱٫۰</text>
+
+  <!-- منحنی‌ها -->
+  <polyline points="90,352.5 186.25,195 250.4,125 282.5,107.5 346.7,247.5 443,387.5 603.3,433" fill="none" stroke="#b3541e" stroke-width="3"/>
+  <polyline points="90,265 186.25,177.5 237.5,142.5 314.6,282.5 410.8,405 507.1,433" fill="none" stroke="#7a9e43" stroke-width="3"/>
+  <polyline points="282.5,422.5 410.8,335 507.1,195 584.2,125 667.5,177.5 795.8,282.5 860,317.5" fill="none" stroke="#4a5899" stroke-width="3"/>
+  <polyline points="90,160 218.3,247.5 346.7,335 475,398 603.3,429.5" fill="none" stroke="#c9a227" stroke-width="3"/>
+  <polyline points="218.3,422.5 410.8,387.5 603.3,335 731.7,300 860,282.5" fill="none" stroke="#5f6b62" stroke-width="3"/>
+
+  <!-- راهنما -->
+  <line x1="130" y1="500" x2="158" y2="500" stroke="#b3541e" stroke-width="3"/>
+  <text direction="rtl" x="163" y="505" font-size="13" fill="#41504a">EHMC ۷٫۵٪</text>
+  <line x1="288" y1="500" x2="316" y2="500" stroke="#7a9e43" stroke-width="3"/>
+  <text direction="rtl" x="321" y="505" font-size="13" fill="#41504a">اکتوکریلن ۵٪</text>
+  <line x1="446" y1="500" x2="474" y2="500" stroke="#4a5899" stroke-width="3"/>
+  <text direction="rtl" x="479" y="505" font-size="13" fill="#41504a">آووبنزون ۳٪</text>
+  <line x1="604" y1="500" x2="632" y2="500" stroke="#c9a227" stroke-width="3"/>
+  <text direction="rtl" x="637" y="505" font-size="13" fill="#41504a">TiO₂ ۵٪</text>
+  <line x1="722" y1="500" x2="750" y2="500" stroke="#5f6b62" stroke-width="3"/>
+  <text direction="rtl" x="755" y="505" font-size="13" fill="#41504a">ZnO ۱۲٪</text>
+</svg>

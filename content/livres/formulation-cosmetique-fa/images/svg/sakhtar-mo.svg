@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>sakhtar-mo.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">ساختار ساقهٔ مو و اثر pH بر فلس‌های کوتیکول</text>
+
+  <!-- برش عرضی -->
+  <circle cx="225" cy="285" r="168" fill="#b98d5c" stroke="#8a6238" stroke-width="2"/>
+  <circle cx="225" cy="285" r="146" fill="#dcb989" stroke="#a97f4e" stroke-width="1.5"/>
+  <circle cx="225" cy="285" r="58" fill="#efe0c3" stroke="#c9ab7c" stroke-width="1.5"/>
+  <line x1="225" y1="285" x2="390" y2="150" stroke="#5b4a33" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text direction="rtl" x="470" y="150" font-size="15" fill="#41504a">کوتیکول: فلس‌های روی‌هم</text>
+  <line x1="225" y1="285" x2="390" y2="225" stroke="#5b4a33" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text direction="rtl" x="470" y="225" font-size="15" fill="#41504a">کورتکس: کراتین + ملانین</text>
+  <line x1="225" y1="285" x2="390" y2="300" stroke="#5b4a33" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text direction="rtl" x="470" y="300" font-size="15" fill="#41504a">مدولا: هستهٔ میانی</text>
+  <text direction="rtl" x="225" y="490" font-size="13.5" fill="#6b5c48" text-anchor="middle">برشِ عرضی: سه لایه</text>
+
+  <!-- نمای جانبی: فلس بسته (pH اسیدی) -->
+  <path d="M 470 150 L 500 130 L 530 150 L 560 130 L 590 150 L 620 130 L 650 150 L 680 130 L 710 150 L 740 130 L 770 150 L 800 130 L 830 150" fill="none" stroke="#8a6238" stroke-width="2"/>
+  <rect x="470" y="150" width="360" height="34" fill="#dcb989" stroke="#a97f4e" stroke-width="1.5"/>
+  <text direction="rtl" x="650" y="112" font-size="14.5" fill="#3f5d43" text-anchor="middle">pH ~۵: فلس‌های بسته — سطح صاف و براق</text>
+
+  <!-- نمای جانبی: فلس باز (pH قلیایی) -->
+  <path d="M 470 380 L 505 350 L 540 380 L 575 350 L 610 380 L 645 350 L 680 380 L 715 350 L 750 380 L 785 350 L 820 380" fill="none" stroke="#8a6238" stroke-width="2"/>
+  <rect x="470" y="380" width="360" height="34" fill="#dcb989" stroke="#a97f4e" stroke-width="1.5"/>
+  <text direction="rtl" x="650" y="330" font-size="14.5" fill="#8c3b2e" text-anchor="middle">pH ~۹: فلس‌های باز — مو خشن و کدر</text>
+  <text direction="rtl" x="650" y="460" font-size="13.5" fill="#6b5c48" text-anchor="middle">نرم‌کنندهٔ کاتیونی فلس‌های باز را با بارِ مخالف می‌خواباند</text>
+</svg>

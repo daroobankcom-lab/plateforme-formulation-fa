@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>deo-ph.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">نقشهٔ pH در دئودورانت: کارِ مؤثرِ نمکِ آلومینیوم</text>
+
+  <!-- نوار pH -->
+  <rect x="120" y="230" width="110" height="46" fill="hsl(8,60%,62%)"/>
+  <rect x="230" y="230" width="110" height="46" fill="hsl(22,60%,62%)"/>
+  <rect x="340" y="230" width="110" height="46" fill="hsl(38,60%,62%)"/>
+  <rect x="450" y="230" width="110" height="46" fill="hsl(60,45%,64%)"/>
+  <rect x="560" y="230" width="110" height="46" fill="hsl(95,38%,62%)"/>
+  <rect x="670" y="230" width="110" height="46" fill="hsl(140,38%,60%)"/>
+  <rect x="780" y="230" width="110" height="46" fill="hsl(170,38%,58%)"/>
+
+  <!-- تیک‌ها -->
+  <text x="120" y="300" font-size="13" fill="#41504a" text-anchor="middle">3</text>
+  <text x="230" y="300" font-size="13" fill="#41504a" text-anchor="middle">4</text>
+  <text x="340" y="300" font-size="13" fill="#41504a" text-anchor="middle">5</text>
+  <text x="450" y="300" font-size="13" fill="#41504a" text-anchor="middle">6</text>
+  <text x="560" y="300" font-size="13" fill="#41504a" text-anchor="middle">7</text>
+  <text x="670" y="300" font-size="13" fill="#41504a" text-anchor="middle">8</text>
+  <text x="890" y="300" font-size="13" fill="#41504a" text-anchor="middle">9</text>
+
+  <!-- ناحیهٔ کار ACH -->
+  <rect x="175" y="222" width="165" height="62" fill="#7a9e43" opacity="0.28"/>
+  <text direction="rtl" x="285" y="205" font-size="15" font-weight="700" fill="#5a7a30" text-anchor="middle">ناحیهٔ کارِ ACH: ۳٫۵–۵</text>
+
+  <!-- pH پوست -->
+  <rect x="285" y="222" width="110" height="62" fill="none" stroke="#4a5899" stroke-width="2" stroke-dasharray="5 4"/>
+  <text direction="rtl" x="340" y="345" font-size="14" fill="#3a4575" text-anchor="middle">pH پوستِ سالم: ۴٫۵–۵٫۵</text>
+
+  <!-- قلمرو باکتری‌های بو -->
+  <rect x="505" y="222" width="385" height="62" fill="#b3541e" opacity="0.25"/>
+  <text direction="rtl" x="725" y="205" font-size="15" font-weight="700" fill="#8c3b2e" text-anchor="middle">قلمروِ باکتری‌های تولیدکنندهٔ بو: ۶٫۵–۹</text>
+
+  <text direction="rtl" x="450" y="400" font-size="14.5" fill="#41504a" text-anchor="middle">قاعدهٔ فرمول: دئودورانت را در پنجرهٔ ۳٫۵–۵٫۵ فرموله کنید</text>
+  <text direction="rtl" x="450" y="430" font-size="13.5" fill="#6b5c48" text-anchor="middle">در pH پایین، نمکِ آلومینیوم «فعال» می‌ماند و رشدِ فلورِ بوکننده کم می‌شود</text>
+  <text direction="rtl" x="450" y="460" font-size="13.5" fill="#6b5c48" text-anchor="middle">بافرِ ملایم (سیترات/لاکتات) فرمول را در پنجره نگه می‌دارد — نه اسیدِ آزادِ قوی</text>
+</svg>
