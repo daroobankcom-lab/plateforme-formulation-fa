@@ -150,6 +150,13 @@ html_doc = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <title>{esc(titre)}</title>
+<meta name="description" content="{esc((sous or titre)[:157])}" />
+<meta name="author" content="{esc(auteur)}" />
+<meta property="og:type" content="book" />
+<meta property="og:title" content="{esc(titre)}" />
+<meta property="og:description" content="{esc((sous or titre)[:157])}" />
+<meta property="og:image" content="{esc(couverture)}" />
+<meta name="robots" content="index, follow" />
 <style>
 {css}
 </style>
