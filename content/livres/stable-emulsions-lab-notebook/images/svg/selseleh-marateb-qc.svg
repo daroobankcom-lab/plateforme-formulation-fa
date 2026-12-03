@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>selseleh-marateb-qc.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">سلسله‌مراتبِ کنترلِ کیفیت — از گمرک تا دستِ مشتری</text>
+  <g>
+    <rect x="150" y="70" rx="10" width="600" height="64" fill="#ffffff" stroke="#2e7d5b" stroke-width="2.2"/>
+    <text direction="rtl" x="735" y="97" font-size="15.5" font-weight="700" fill="#2e7d5b" text-anchor="end">IQC — ورودی</text>
+    <text direction="rtl" x="735" y="120" font-size="11.8" fill="#41504a" text-anchor="end">ماده‌ی خامْ هنوز بسته است؛ COA + شش‌خانه (۳۴-۱)</text>
+    <rect x="150" y="70" width="70" height="64" rx="10" fill="#2e7d5b" opacity="0.14"/>
+    <text direction="rtl" x="185" y="108" font-size="12" font-weight="700" fill="#2e7d5b" text-anchor="middle">1</text>
+    <text direction="rtl" x="130" y="108" font-size="10.5" fill="#5b6b64" text-anchor="end">ورود به انبار</text>
+  </g>
+  <path d="M 450 138 L 450 156" stroke="#8a968f" stroke-width="2.4" marker-end="url(#arr)"/>
+  <g>
+    <rect x="150" y="150" rx="10" width="600" height="64" fill="#ffffff" stroke="#3a5a80" stroke-width="2.2"/>
+    <text direction="rtl" x="735" y="177" font-size="15.5" font-weight="700" fill="#3a5a80" text-anchor="end">In-process — حینِ فرایند</text>
+    <text direction="rtl" x="735" y="200" font-size="11.8" fill="#41504a" text-anchor="end">دما/دور/زمان؛ سه سیگنالِ زنده (۳۴-۳)</text>
+    <rect x="150" y="150" width="70" height="64" rx="10" fill="#3a5a80" opacity="0.14"/>
+    <text direction="rtl" x="185" y="188" font-size="12" font-weight="700" fill="#3a5a80" text-anchor="middle">2</text>
+    <text direction="rtl" x="130" y="188" font-size="10.5" fill="#5b6b64" text-anchor="end">روی همزن</text>
+  </g>
+  <path d="M 450 218 L 450 236" stroke="#8a968f" stroke-width="2.4" marker-end="url(#arr)"/>
+  <g>
+    <rect x="150" y="230" rx="10" width="600" height="64" fill="#ffffff" stroke="#7a5a8e" stroke-width="2.2"/>
+    <text direction="rtl" x="735" y="257" font-size="15.5" font-weight="700" fill="#7a5a8e" text-anchor="end">FP — محصولِ نهایی</text>
+    <text direction="rtl" x="735" y="280" font-size="11.8" fill="#41504a" text-anchor="end">pH/ویس/جدایش/حس؛ برگه‌ی سیزده‌خانه (۳۰-۲)</text>
+    <rect x="150" y="230" width="70" height="64" rx="10" fill="#7a5a8e" opacity="0.14"/>
+    <text direction="rtl" x="185" y="268" font-size="12" font-weight="700" fill="#7a5a8e" text-anchor="middle">3</text>
+    <text direction="rtl" x="130" y="268" font-size="10.5" fill="#5b6b64" text-anchor="end">در انبارِ بچ</text>
+  </g>
+  <path d="M 450 298 L 450 316" stroke="#8a968f" stroke-width="2.4" marker-end="url(#arr)"/>
+  <g>
+    <rect x="150" y="310" rx="10" width="600" height="64" fill="#ffffff" stroke="#c99a4b" stroke-width="2.2"/>
+    <text direction="rtl" x="735" y="337" font-size="15.5" font-weight="700" fill="#c99a4b" text-anchor="end">Stability — پایداری</text>
+    <text direction="rtl" x="735" y="360" font-size="11.8" fill="#41504a" text-anchor="end">۲۸/۹۰/۳۶۵ روز + شتابِ آرنیوس (۲۳)</text>
+    <rect x="150" y="310" width="70" height="64" rx="10" fill="#c99a4b" opacity="0.14"/>
+    <text direction="rtl" x="185" y="348" font-size="12" font-weight="700" fill="#c99a4b" text-anchor="middle">4</text>
+    <text direction="rtl" x="130" y="348" font-size="10.5" fill="#5b6b64" text-anchor="end">قفسه‌ی آزمون</text>
+  </g>
+  <path d="M 450 378 L 450 396" stroke="#8a968f" stroke-width="2.4" marker-end="url(#arr)"/>
+  <g>
+    <rect x="150" y="390" rx="10" width="600" height="64" fill="#ffffff" stroke="#b3492f" stroke-width="2.2"/>
+    <text direction="rtl" x="735" y="417" font-size="15.5" font-weight="700" fill="#b3492f" text-anchor="end">In-use — در-مصرف</text>
+    <text direction="rtl" x="735" y="440" font-size="11.8" fill="#41504a" text-anchor="end">بازکردنِ درِ بطری؛ چرخه‌ی واقعی (۱۱-۱۵)</text>
+    <rect x="150" y="390" width="70" height="64" rx="10" fill="#b3492f" opacity="0.14"/>
+    <text direction="rtl" x="185" y="428" font-size="12" font-weight="700" fill="#b3492f" text-anchor="middle">5</text>
+    <text direction="rtl" x="130" y="428" font-size="10.5" fill="#5b6b64" text-anchor="end">دستِ مشتری</text>
+  </g>
+  <defs><marker id="arr" markerWidth="9" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0,0 L9,3.5 L0,7 z" fill="#8a968f"/></marker></defs>
+  <text direction="rtl" x="450" y="500" font-size="12.5" fill="#5b6b64" text-anchor="middle">قاعده: هر مرحله فقط به مرحله‌ی قبل اعتماد می‌کند؛ «رهاشده» = «بی‌آزمون» — ۳۴-۵</text>
+</svg>
