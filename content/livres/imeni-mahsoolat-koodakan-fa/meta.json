@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول — بازنویسی Dermato Plus",
-  "statut": "Réécriture du contenu terminée — phase QA/HTML/PDF en cours",
+  "statut": "En cours — contenu réécrit (22/22) + livre.html + PDF 144 pp; expansion vers 300-400 pp en cours",
   "cible": "فرمولاتور، مسئول فنی، بنیان‌گذار برند کودک، داروساز، ماما و پرستار کودک، پزشک، دانشجوی فرمولاسیون، والد با پیش‌زمینهٔ علمی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -37,14 +37,15 @@
     "chapitres/20-manabe.md",
     "chapitres/21-payvastha.md"
   ],
-  "avancement": "22/22 fichiers réécrits",
+  "avancement": "Couverture nettoyée (sans texte); QA formules 100.00%; expansion des chapitres en cours",
   "notesImages": "۱۶ شکل SVG و ۷ تصویر آموزشی از نسخهٔ قبلی حفظ شده‌اند؛ تصویر نویسنده از public/images/auteur/dr-aria-moradkhani.jpg به images/photos/ منتقل شد. طرح جلد در مرحلهٔ بازبینی جلد بازتولید می‌شود.",
   "couverture": "images/couverture/couverture-imeni-mahsoolat-koodakan-fa.jpg",
   "stats": {
     "chapitres": 22,
-    "mots": 38069,
+    "mots": 38395,
     "tableaux": 687,
     "figures": "30+",
-    "pages_estimees": 166
+    "pages_pdf_actuelles": 144,
+    "pages_cible": "300-400"
   }
 }
