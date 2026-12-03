@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول — بازنویسی Dermato Plus",
-  "statut": "En cours — contenu réécrit (22/22) + livre.html + PDF 144 pp; expansion vers 300-400 pp en cours",
+  "statut": "En cours — expansion vers 300-400 pp (170 pp actuellement)",
   "cible": "فرمولاتور، مسئول فنی، بنیان‌گذار برند کودک، داروساز، ماما و پرستار کودک، پزشک، دانشجوی فرمولاسیون، والد با پیش‌زمینهٔ علمی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -42,10 +42,10 @@
   "couverture": "images/couverture/couverture-imeni-mahsoolat-koodakan-fa.jpg",
   "stats": {
     "chapitres": 22,
-    "mots": 38395,
-    "tableaux": 687,
+    "mots": 49000,
+    "tableaux": 720,
     "figures": "30+",
-    "pages_pdf_actuelles": 144,
+    "pages_pdf_actuelles": 170,
     "pages_cible": "300-400"
   }
 }
