@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>budjeh-adamghatit.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">بودجهٔ عدم‌قطعیتِ pH — سهمِ هر جزء در u_c</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر میله = u_j؛ ترکیبْ جذرِ مجموعِ مربع‌هاست (GUM کوچکِ ۱۰-۱۴؛ python ✓)</text>
+  <g>
+    <rect x="496" y="95" width="194" height="44" rx="6" fill="#5b8fa8" opacity="0.85"/>
+    <text direction="rtl" x="706" y="122.0" font-size="13.5" font-weight="700" fill="#22302b">تکرار (uA)</text>
+    <text x="486" y="122.0" font-size="12.5" text-anchor="end" fill="#22302b">0.0088</text>
+  </g>
+  <g>
+    <rect x="626" y="157" width="64" height="44" rx="6" fill="#8fb0a0" opacity="0.85"/>
+    <text direction="rtl" x="706" y="184.0" font-size="13.5" font-weight="700" fill="#22302b">تفکیک</text>
+    <text x="616" y="184.0" font-size="12.5" text-anchor="end" fill="#22302b">0.0029</text>
+  </g>
+  <g>
+    <rect x="470" y="219" width="220" height="44" rx="6" fill="#c99a4b" opacity="0.85"/>
+    <text direction="rtl" x="706" y="246.0" font-size="13.5" font-weight="700" fill="#22302b">کالیبراسیون</text>
+    <text x="460" y="246.0" font-size="12.5" text-anchor="end" fill="#22302b">0.0100</text>
+  </g>
+  <g>
+    <rect x="437" y="281" width="253" height="44" rx="6" fill="#b3713f" opacity="0.85"/>
+    <text direction="rtl" x="706" y="308.0" font-size="13.5" font-weight="700" fill="#22302b">دما</text>
+    <text x="427" y="308.0" font-size="12.5" text-anchor="end" fill="#22302b">0.0115</text>
+  </g>
+  <g>
+    <rect x="298" y="343" width="392" height="44" rx="6" fill="#2e7d5b" opacity="0.85"/>
+    <text direction="rtl" x="706" y="370.0" font-size="13.5" font-weight="700" fill="#22302b">u_c (ترکیب)</text>
+    <text x="288" y="370.0" font-size="12.5" text-anchor="end" fill="#22302b">0.0178</text>
+  </g>
+  <text direction="rtl" x="450" y="405.0" font-size="13" font-weight="700" text-anchor="middle" fill="#2e7d5b">u_c = √(Σ u_j²) = 0.0179 → U(k=2) = 0.04 → گزارش: pH = ۵٫۶۰ ± ۰٫۰۴</text>
+  <text direction="rtl" x="450" y="429.0" font-size="12" text-anchor="middle" fill="#7a5a1e">درس: بزرگ‌ترین جزء «کالیبراسیون/دما» است — تکرارِ بیشترْ u_c را کمی کم می‌کند؛ «بهِ» دستگاه بخرید نه «شمارِ» خوانش</text>
+</svg>
