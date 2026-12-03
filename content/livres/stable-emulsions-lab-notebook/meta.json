@@ -52,10 +52,10 @@
   "notesImages": "شکل‌های SVG با tools/livres/fig42.py سازگار (viewBox 900×520، راست‌به‌چپ)؛ نتایج نمونهٔ آموزشی با برچسب صریح «شبیه‌سازی‌شده».",
   "couverture": "images/couverture/couverture-stable-emulsions-lab-notebook.jpg",
   "stats": {
-    "mots": 21924,
+    "mots": 22155,
     "tableaux": 489,
     "svg": 6,
     "photos": 1,
-    "pagesEstimees": 108
+    "pagesEstimees": 109
   }
 }
