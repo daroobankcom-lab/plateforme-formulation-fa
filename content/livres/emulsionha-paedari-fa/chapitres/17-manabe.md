@@ -48,6 +48,30 @@
 - Montgomery, D.C. — *Design and Analysis of Experiments* (ماتریس‌های
   عاملی — خوانشِ کتابِ خواهری).
 
+## و) مراجعِ تک‌موضوعی برای عمقِ بیشتر (قفسهٔ دوم)
+
+- Hiemenz, P.C. & Rajagopalan, R. — *Principles of Colloid and
+  Surface Chemistry* (کتابِ درسیِ کاملِ کلوئید).
+- Holmberg, K., Jönsson, B., Kronberg, B. & Lindman, B. —
+  *Surfactants and Polymers in Aqueous Solution* (سرفعال و
+  پلیمر در آب؛ میسلِ مخلوط).
+- Napper, D.H. — *Polymeric Stabilization of Colloidal
+  Dispersions* (تثبیتِ فضایی؛ کلاسیک).
+- Goodwin, J.W. & Hughes, R.W. — *Rheology for Chemists: An
+  Introduction* (رئولوژی برایِ شیمیدان).
+- Merkus, H.G. — *Particle Size Measurements* (اندازه‌گیری؛
+  روش‌ها و کیفیت).
+- Dickinson, E. — *Introduction to Food Colloids* (پروتئین در
+  سطح؛ درس‌های غذا — ۱-۱۶).
+- Lissant, K.J. (ed) — *Emulsions and Emulsion Technology*
+  (مجموعهٔ کلاسیکِ فناوری).
+- Schick, M.J. (ed) — *Nonionic Surfactants* (غیریونی‌ها؛
+  زمینهٔ HLB/PIT).
+
+*(قفسهٔ دوم برای «نفرِ عمیق» است: هر کتابْ یک فصلِ این کتاب را
+به هزار صفحه گسترش می‌دهد — پیش ازِ خرید، فهرستِ فصل‌ها را از
+ناشر ببینید و با «نقشهٔ وابستگی» (۱-۱۹) هم‌راستا بردارید.)*
+
 ## ب) استانداردها و مقررات (همیشه آخرینِ نسخه)
 
 - ISO 22716 — شیوه‌هایِ خوبِ تولید (GMP) محصولات آرایشی.
