@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>negahdarande-dar.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">درختِ تصمیمِ انتخابِ نگه‌دارنده</text>
+
+  <!-- گره شروع -->
+  <rect x="345" y="60" width="210" height="46" rx="14" fill="#ffffff" stroke="#41504a" stroke-width="2"/>
+  <text direction="rtl" x="450" y="89" font-size="15.5" font-weight="700" fill="#22302b" text-anchor="middle">فرمولْ آب دارد؟</text>
+
+  <!-- شاخه نه -->
+  <path d="M 345 83 L 150 83" fill="none" stroke="#41504a" stroke-width="2" marker-end="url(#aa)"/>
+  <text direction="rtl" x="240" y="72" font-size="13" fill="#8c3b2e" text-anchor="middle">نه (خمیر/روغن)</text>
+  <rect x="60" y="110" width="180" height="70" rx="12" fill="#f7e8b0" opacity="0.5" stroke="#c9a227" stroke-width="1.5"/>
+  <text direction="rtl" x="150" y="138" font-size="14" fill="#41504a" text-anchor="middle">aw پایین؟</text>
+  <text direction="rtl" x="150" y="160" font-size="13" fill="#6b5c48" text-anchor="middle">نگه‌دارنده لازم نیست؛</text>
+  <text direction="rtl" x="150" y="176" font-size="13" fill="#6b5c48" text-anchor="middle">فقط رطوبت را مدیریت کن</text>
+
+  <!-- شاخه بله -->
+  <path d="M 555 83 L 700 83" fill="none" stroke="#41504a" stroke-width="2" marker-end="url(#aa)"/>
+  <text direction="rtl" x="630" y="72" font-size="13" fill="#5a7a30" text-anchor="middle">بله</text>
+  <rect x="610" y="110" width="180" height="46" rx="14" fill="#ffffff" stroke="#41504a" stroke-width="1.5"/>
+  <text direction="rtl" x="700" y="139" font-size="14.5" font-weight="700" fill="#22302b" text-anchor="middle">pH فرمول؟</text>
+
+  <!-- pH پایین -->
+  <path d="M 700 156 C 700 200, 560 195, 520 215" fill="none" stroke="#41504a" stroke-width="2" marker-end="url(#aa)"/>
+  <text direction="rtl" x="620" y="200" font-size="13" fill="#41504a" text-anchor="middle">&lt; ۴</text>
+  <rect x="380" y="220" width="180" height="60" rx="12" fill="#ded4f0" opacity="0.6" stroke="#6a619f" stroke-width="1.5"/>
+  <text direction="rtl" x="470" y="245" font-size="14" fill="#41504a" text-anchor="middle">محیطِ اسیدی</text>
+  <text direction="rtl" x="470" y="267" font-size="13" fill="#6b5c48" text-anchor="middle">گزینهٔ طیفِ اسیدی + چالشِ سخت</text>
+
+  <!-- pH خنثی -->
+  <path d="M 700 156 C 700 230, 640 240, 640 250" fill="none" stroke="#41504a" stroke-width="2" marker-end="url(#aa)"/>
+  <text direction="rtl" x="700" y="225" font-size="13" fill="#41504a" text-anchor="middle">۴–۸</text>
+  <rect x="630" y="255" width="220" height="70" rx="12" fill="#c9e0c2" opacity="0.6" stroke="#6a9e5a" stroke-width="1.5"/>
+  <text direction="rtl" x="740" y="282" font-size="14" fill="#41504a" text-anchor="middle">پنجرهٔ خنثی: انتخابِ گسترده</text>
+  <text direction="rtl" x="740" y="304" font-size="13" fill="#6b5c48" text-anchor="middle">فنوکسی/اتیل‌هگزیل‌گلیسیرین</text>
+  <text direction="rtl" x="740" y="320" font-size="13" fill="#6b5c48" text-anchor="middle">+ «تقویت» با EDTA/عواملِ پایدار</text>
+
+  <!-- قلمرو فرمول -->
+  <rect x="120" y="360" width="340" height="70" rx="12" fill="#f2d7c4" opacity="0.6" stroke="#c98a63" stroke-width="1.5"/>
+  <text direction="rtl" x="290" y="387" font-size="14" fill="#41504a" text-anchor="middle">«بارِ آلی» زیاد (عصاره/پروتئین)؟</text>
+  <text direction="rtl" x="290" y="409" font-size="13" fill="#6b5c48" text-anchor="middle">چالشِ سخت‌گیر + سیستمِ ترکیبی</text>
+  <text direction="rtl" x="290" y="425" font-size="13" fill="#6b5c48" text-anchor="middle">(۶۲-۴: طرحِ PET الزامی)</text>
+
+  <path d="M 470 280 C 430 320, 400 340, 340 360" fill="none" stroke="#41504a" stroke-width="2" marker-end="url(#aa)"/>
+  <path d="M 700 325 C 660 350, 600 360, 460 385" fill="none" stroke="#41504a" stroke-width="2" marker-end="url(#aa)"/>
+
+  <text direction="rtl" x="450" y="470" font-size="14" fill="#41504a" text-anchor="middle">قاعدهٔ نهایی: انتخابِ نگه‌دارندهْ «فرمول-اختصاصی» است — با چالشِ میکروبی تأیید کنید نه با ادعای فروشنده</text>
+  <text direction="rtl" x="450" y="500" font-size="13.5" fill="#6b5c48" text-anchor="middle">(فصل ۳۳ و ۶: جزئیاتِ کاملِ آزمونِ چالش)</text>
+
+  <defs>
+    <marker id="aa" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 Z" fill="#41504a"/>
+    </marker>
+  </defs>
+</svg>

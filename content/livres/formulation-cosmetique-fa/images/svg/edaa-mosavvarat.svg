@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>edaa-mosavvarat.svg</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="21" font-weight="700" text-anchor="middle" fill="#22302b">ماتریسِ ادعا ← مستند: چه ادعایی چه دلیلی می‌خواهد</text>
+
+  <!-- ردیف‌ها: ادعاها -->
+  <text direction="rtl" x="700" y="120" font-size="14" fill="#22302b" text-anchor="middle">آبرسان</text>
+  <text direction="rtl" x="700" y="170" font-size="14" fill="#22302b" text-anchor="middle">روشن‌کنندگی</text>
+  <text direction="rtl" x="700" y="220" font-size="14" fill="#22302b" text-anchor="middle">ضدّچروک</text>
+  <text direction="rtl" x="700" y="270" font-size="14" fill="#22302b" text-anchor="middle">ضدّباکتری</text>
+  <text direction="rtl" x="700" y="320" font-size="14" fill="#22302b" text-anchor="middle">ضدّآفتابی SPF</text>
+  <text direction="rtl" x="700" y="370" font-size="14" fill="#22302b" text-anchor="middle">درمانِ آکنه/اگزما</text>
+
+  <!-- ستون‌ها: مستندات -->
+  <text direction="rtl" x="520" y="80" font-size="13.5" fill="#41504a" text-anchor="middle">کورنومتری</text>
+  <text direction="rtl" x="400" y="80" font-size="13.5" fill="#41504a" text-anchor="middle">ملانین‌سنج/عکس</text>
+  <text direction="rtl" x="270" y="80" font-size="13.5" fill="#41504a" text-anchor="middle">پنلِ ۸ هفته‌ای</text>
+  <text direction="rtl" x="150" y="80" font-size="13.5" fill="#41504a" text-anchor="middle">آزمونِ مرجع</text>
+
+  <!-- خانه‌ها -->
+  <rect x="480" y="105" width="80" height="30" fill="#7a9e43" opacity="0.8"/>
+  <rect x="360" y="105" width="80" height="30" fill="#ffffff" stroke="#c8bfae"/>
+  <rect x="230" y="105" width="80" height="30" fill="#ffffff" stroke="#c8bfae"/>
+  <rect x="110" y="105" width="80" height="30" fill="#ffffff" stroke="#c8bfae"/>
+
+  <rect x="480" y="155" width="80" height="30" fill="#ffffff" stroke="#c8bfae"/>
+  <rect x="360" y="155" width="80" height="30" fill="#7a9e43" opacity="0.8"/>
+  <rect x="230" y="155" width="80" height="30" fill="#7a9e43" opacity="0.8"/>
+  <rect x="110" y="155" width="80" height="30" fill="#ffffff" stroke="#c8bfae"/>
+
+  <rect x="480" y="205" width="80" height="30" fill="#ffffff" stroke="#c8bfae"/>
+  <rect x="360" y="205" width="80" height="30" fill="#c9a227" opacity="0.8"/>
+  <rect x="230" y="205" width="80" height="30" fill="#7a9e43" opacity="0.8"/>
+  <rect x="110" y="205" width="80" height="30" fill="#ffffff" stroke="#c8bfae"/>
+
+  <rect x="480" y="255" width="80" height="30" fill="#ffffff" stroke="#c8bfae"/>
+  <rect x="360" y="255" width="80" height="30" fill="#ffffff" stroke="#c8bfae"/>
+  <rect x="230" y="255" width="80" height="30" fill="#ffffff" stroke="#c8bfae"/>
+  <rect x="110" y="255" width="80" height="30" fill="#7a9e43" opacity="0.8"/>
+
+  <rect x="480" y="305" width="80" height="30" fill="#ffffff" stroke="#c8bfae"/>
+  <rect x="360" y="305" width="80" height="30" fill="#ffffff" stroke="#c8bfae"/>
+  <rect x="230" y="305" width="80" height="30" fill="#ffffff" stroke="#c8bfae"/>
+  <rect x="110" y="305" width="80" height="30" fill="#7a9e43" opacity="0.8"/>
+
+  <rect x="480" y="355" width="80" height="30" fill="#b3541e" opacity="0.9"/>
+  <rect x="360" y="355" width="80" height="30" fill="#b3541e" opacity="0.9"/>
+  <rect x="230" y="355" width="80" height="30" fill="#b3541e" opacity="0.9"/>
+  <rect x="110" y="355" width="80" height="30" fill="#b3541e" opacity="0.9"/>
+
+  <!-- راهنما -->
+  <rect x="560" y="440" width="30" height="18" fill="#7a9e43" opacity="0.8"/>
+  <text direction="rtl" x="555" y="454" font-size="13" fill="#41504a" text-anchor="end">کفایت می‌کند</text>
+  <rect x="400" y="440" width="30" height="18" fill="#c9a227" opacity="0.8"/>
+  <text direction="rtl" x="395" y="454" font-size="13" fill="#41504a" text-anchor="end">به‌تنهایی کافی نیست</text>
+  <rect x="240" y="440" width="30" height="18" fill="#b3541e" opacity="0.9"/>
+  <text direction="rtl" x="235" y="454" font-size="13" fill="#41504a" text-anchor="end">قلمروِ دارو — ممنوعِ آرایشی</text>
+
+  <text direction="rtl" x="450" y="495" font-size="13.5" fill="#6b5c48" text-anchor="middle">ادعا بدونِ مستند = ریسکِ پرونده (فصل ۵۳) و اعتمادِ مشتری؛ مستندِ سادهْ بهتر از ادعای بزرگِ بی‌پایه است</text>
+</svg>
