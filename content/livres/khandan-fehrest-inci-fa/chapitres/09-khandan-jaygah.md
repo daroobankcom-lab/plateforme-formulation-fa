@@ -174,3 +174,13 @@ Citric Acid*
 - Cosmetics Europe. *Guidelines on Labelling* (آخرین نسخه).
 - Draelos ZD. *Cosmetic Dermatology: Products and Procedures*. 2nd ed. Wiley; 2016 —
   فصل خواندن فهرست مواد.
+
+## ۹-۶ قاعدهٔ ۱٪ — کار بر روی سه نمونهٔ واقعیِ آموزشی
+
+برچسب کرم نمونه (شبیه‌سازی‌شدهٔ آموزشی): Aqua, Glycerin, Caprylic/Capric Triglyceride, Cetearyl Alcohol, Niacinamide, Glyceryl Stearate Citrate, Dimethicone, Cetearyl Glucoside, Phenoxyethanol, Ethylhexylglycerin, Panthenol, Sodium Hyaluronate, Disodium EDTA, Parfum, Limonene.
+
+تحلیل: Aqua > ۶۰٪؛ گلیسرین و CTC احتمالاً بالای ۱٪؛ Cetearyl alcohol ۱–۳٪ (ساختار)؛ نیاسینامید بالای ۱٪ (احتمالاً ۲–۴٪)؛ جلوتر از Cos: امولسیفایرها؛ پانتنول ۱٪ یا کمتر؛ هیالورونیک زیر ۱٪؛ EDTA زیر ۱٪. **نکتهٔ کلیدی:** ترتیبِ پس از «۱٪ مرز» آزاد است؛ بنابراین نیامدن «Sodium Hyaluronate» جلوتر از روغن به معنی کم بودن آن نیست — ولی آمدن آن قبل از روغن به معنی زیاد بودن آن (بیش از سدیم‌های اولیه) است. تمرین خانگی: سه برچسب واقعی از کیفتان انتخاب کنید و با همین روش «حد پایینِ هر ماده» را برآورد و آن را با COMPISِ تأمین‌کننده مقایسه کنید.
+
+## ۹-۷ ترتیبِ رنگ‌ها و عطر — چرا همیشه در انتها؟
+
+طبق آیین‌نامهٔ (EC) 1223/2009 و الزامات مشابه در ایران، رنگ‌ها (CI xxxxx) و عطر (Parfum/Aroma) نیازی به ترتیب وزنی ندارند و به همین دلیل همیشه در انتها درج می‌شوند؛ آلرژن‌های عطرِ اعلام‌پذیر (پیوست III) نیز در انتها و با نامِ خودِ آلرژن (مثلاً Limonene, Linalool, Citral) اعلام می‌شوند. بنابراین: درج «Limonene» در انتها = عطرِ حاوی لیمونن، نه «ماده‌ای با دوز لیمونن بیشتر از روغن».
