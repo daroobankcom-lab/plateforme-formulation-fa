@@ -1,64 +1,91 @@
 {
- "slug": "vitamine-c-fa",
- "titre": "ویتامین C و فرم‌های پایدار آن در مراقبت از پوست",
- "sousTitre": "انتخاب فرم، فرمولاسیون سرم، پایدارسازی و آزمون پایداری",
- "auteur": "دکتر آریا مرادخانی",
- "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
- "langue": "fa",
- "edition": "نسخه اول",
- "statut": "نسخهٔ کامل ساختار — ۱۹ بخش، ≈۱۳۶ صفحه (آمادهٔ بازبینی نهایی)",
- "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان، کارشناسان مقرراتی، مصرف‌کنندگان آگاه",
- "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
- "protection": {
-  "filigrane": false,
-  "accesProtege": false
- },
- "chapitres": [
-  "chapitres/00-pishgoftar.md",
-  "chapitres/01-vitamin-c-chist.md",
-  "chapitres/02-nopayedari.md",
-  "chapitres/03-moshtaghha.md",
-  "chapitres/04-ph-va-nafoz.md",
-  "chapitres/05-formulasion-serum.md",
-  "chapitres/06-anhydrous-va-poudr.md",
-  "chapitres/07-paydarsazi.md",
-  "chapitres/08-azmayesh-payedari.md",
-  "chapitres/09-shavahed-balini.md",
-  "chapitres/10-tarkib-ba-mavad.md",
-  "chapitres/11-kargah-panj-formol.md",
-  "chapitres/12-moqarrarat-va-edaa.md",
-  "chapitres/13-eybyabi-va-movared.md",
-  "chapitres/14-natije-giri.md",
-  "chapitres/15-vazhenameh.md",
-  "chapitres/16-manabe.md",
-  "chapitres/17-pivashtha.md",
-  "chapitres/99-darbareh-nevisande.md"
- ],
- "avancement": {
-  "redige": [
-   "پیش‌گفتار",
-   "فصل ۱ تا ۱۳",
-   "نتیجه‌گیری",
-   "واژه‌نامه (۵ بخش)",
-   "منابع (۷ بخش، ۳۵ مدخل)",
-   "۹ پیوست",
-   "دربارهٔ نویسنده"
-  ],
-  "chiffres": {
-   "mots": 32043,
-   "tableaux": 98,
-   "illustrations": 24,
-   "svg": 17,
-   "photos": 7,
-   "pages_estimees": 136
+  "slug": "vitamine-c-fa",
+  "titre": "ویتامین C و فرم‌های پایدار آن در مراقبت از پوست",
+  "sousTitre": "انتخاب فرم، فرمولاسیون سرم، پایدارسازی و آزمون پایداری",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "تکمیل‌شده — نسخهٔ نهایی: ۱۹ فصل + پیش‌گفتار، ۱۳۰ صفحهٔ PDF واقعی (شمارش با pypdf)",
+  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان، کارشناسان مقرراتی، مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵) — خروجی واقعی: ۱۳۰ صفحه",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
   },
-  "a_completer": [
-   "بازبینی نهایی متن فارسی و یکدست‌سازی اصطلاح‌ها",
-   "بازبینی DOI منابع و مراجع مقرراتی",
-   "تولید PDF نهایی"
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-vitamin-c-chist.md",
+    "chapitres/02-nopayedari.md",
+    "chapitres/03-moshtaghha.md",
+    "chapitres/04-ph-va-nafoz.md",
+    "chapitres/05-formulasion-serum.md",
+    "chapitres/06-anhydrous-va-poudr.md",
+    "chapitres/07-paydarsazi.md",
+    "chapitres/08-azmayesh-payedari.md",
+    "chapitres/09-shavahed-balini.md",
+    "chapitres/10-tarkib-ba-mavad.md",
+    "chapitres/11-kargah-panj-formol.md",
+    "chapitres/12-moqarrarat-va-edaa.md",
+    "chapitres/13-eybyabi-va-movared.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
   ],
-  "plan": "content/livres/vitamine-c-fa/00-plan.md"
- },
- "notesImages": "۱۷ شکل SVG (فارسی، بدون CDN) + ۷ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «شبیه‌سازی» در شرح + طرح جلد. هیچ تصویر تجاری یا متعلق به شخص ثالث.",
- "couverture": "images/couverture/couverture.jpg"
+  "avancement": {
+    "redige": [
+      "پیش‌گفتار (نویسنده + نقشهٔ کتاب؛ با تصویر نویسنده)",
+      "فصل ۱ — ویتامین C چیست (با جدول جایگاه در سبد آنتی‌اکسیدان‌ها)",
+      "فصل ۲ — ناپایداری و اکسایش (با جدول بسته‌بندی و محافظت)",
+      "فصل ۳ — مشتق‌ها و فرم‌های پایدار (با جدول تصمیم مشتق‌ها)",
+      "فصل ۴ — pH و نفوذ",
+      "فصل ۵ — فرمولاسیون سرم",
+      "فصل ۶ — فرم‌های بدون آب و پودری (با جدول سامانه‌های بدون آب)",
+      "فصل ۷ — پایدارسازی و هم‌افزایی هرمه‌ای",
+      "فصل ۸ — آزمون پایداری (با نمونهٔ اجرایی کامل سرم ۱۵٪)",
+      "فصل ۹ — شواهد بالینی (با جدول ۹-۱۰ تصمیم: ادعا ↔ شواهد ↔ شرط)",
+      "فصل ۱۰ — ترکیب با مواد فعال (با جدول ترکیب‌ها در یک قاب)",
+      "فصل ۱۱ — کارگاه: پنج فرمول کامل",
+      "فصل ۱۲ — مقررات و ادعا (با چک‌لیست مصرف‌کننده و جدول هشت ادعا از غلط به درست)",
+      "فصل ۱۳ — عیب‌یابی و مطالعات موردی (با ماتریس ریسک زردی)",
+      "فصل ۱۴ — نتیجه‌گیری (با جدول هشت عدد کلیدی)",
+      "فصل ۱۵ — واژه‌نامهٔ فارسی–لاتین (با بخش ۶ اختصارها)",
+      "فصل ۱۶ — منابع (با بخش ۸ پایگاه‌های دادهٔ عمومی)",
+      "فصل ۱۷ — پیوست‌ها (۱۰ پیوست؛ شامل برگهٔ تصمیم انتخاب فرم)",
+      "دربارهٔ نویسنده"
+    ],
+    "chiffres": {
+      "mots": 34379,
+      "tableaux": 57,
+      "illustrations": 24,
+      "svg": 17,
+      "photos": 7,
+      "pages_estimees": 130
+    },
+    "a_completer": [
+      "بازبینی DOI منابع و تطبیق نهایی مقررات با متن رسمی بازار هدف",
+      "بازبینی بصری نهایی جلد و صفحه‌آرایی HTML",
+      "تصمیم دربارهٔ واترمارک/دسترسی محافظت‌شده در مرحلهٔ انتشار"
+    ],
+    "plan": "content/livres/vitamine-c-fa/00-plan.md"
+  },
+  "notesImages": "۱۷ نمودار SVG با برچسب فارسی + ۷ عکس تولیدشده با ذکر «شبیه‌سازی» + جلد (images/couverture/couverture.jpg)؛ دارایی کمکی پوشهٔ couverture (cover-art.jpg) به‌عنوان هنر جایگزین نگه داشته شد و ارجاع درون‌متنی ندارد؛ تصویر نویسنده: images/auteur.jpg (از نسخهٔ تأییدشدهٔ emulsionha-paedari-fa کپی شد). بدون تصویر تجاری فروشنده.",
+  "couverture": "images/couverture/couverture.jpg",
+  "pagination": "۱۳۰ صفحهٔ A4 واقعی (شمارش با pypdf)",
+  "illustrations": {
+    "svg": 17,
+    "photos": 7,
+    "couverture": 1
+  },
+  "stats": {
+    "mots": 34379,
+    "tableaux": 57,
+    "svg": 17,
+    "photos": 7,
+    "pagesEstimees": 130,
+    "chapitres": 19,
+    "sections": 186
+  }
 }

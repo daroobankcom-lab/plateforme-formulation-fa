@@ -175,3 +175,30 @@
 دربارهٔ اصطلاح فارسی «برچسب‌گذاری نانو»، **معادل:** [nano] labeling؛ **توضیح:** الزام درج برای مواد نانومقیاس.
 
 دربارهٔ اصطلاح فارسی «IRC»، **معادل:** Iran Registration Code؛ **توضیح:** شناسهٔ ثبت فرآورده در ایران.
+
+## بخش ۶ — اختصارها
+
+| اختصار | معنای کامل |
+|---|---|
+| L-AA | L-Ascorbic Acid (اسید اسکوربیک، ویتامین C خالص) |
+| MAP | Magnesium Ascorbyl Phosphate (منیزیم آسکوربیل فسفات) |
+| SAP | Sodium Ascorbyl Phosphate (سدیم آسکوربیل فسفات) |
+| AA-2G | Ascorbyl Glucoside (اسکوربیل گلوکوزید) |
+| 3-O-EA | 3-O-Ethyl Ascorbic Acid (۳-O-اتیل اسکوربیک اسید) |
+| THD | Tetrahexyldecyl Ascorbate (تتراهگزادسیل آسکوربات) |
+| AA-PAL | Ascorbyl Palmitate (آسکوربیل پالمیتات) |
+| INCI | International Nomenclature of Cosmetic Ingredients |
+| PAO | Period After Opening (مدت مصرف پس از باز شدن) |
+| HPLC | High-Performance Liquid Chromatography |
+| UV-Vis | Ultraviolet-Visible (طیف‌سنجی فرابنفش-مرئی) |
+| APHA | واحد رنگ سنجی استاندارد (پلاتین-کبالت) |
+| ΔE | اختلاف رنگ در فضای رنگی (اندازهٔ تغییر بصری) |
+| ISO | International Organization for Standardization |
+| PIF | Product Information File (پروندهٔ فنی محصول) |
+| CPSR | Cosmetic Product Safety Report |
+| RCT | Randomized Controlled Trial |
+| SCCS | Scientific Committee on Consumer Safety |
+| CIR | Cosmetic Ingredient Review |
+| IFDA | Iran Food and Drug Administration |
+| QC / QA | Quality Control / Quality Assurance |
+
