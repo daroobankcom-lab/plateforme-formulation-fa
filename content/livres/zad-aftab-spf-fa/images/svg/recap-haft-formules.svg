@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>راهنمای انتخاب هفت فرمول کارگاه دوم</title>
+  <rect width="900" height="640" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="32" font-size="21" text-anchor="middle" fill="#22302b">کدام فرمول برای کدام موقعیت؟</text>
+  <text direction="rtl" x="450" y="53" font-size="12" text-anchor="middle" fill="#5b6b64">نقشهٔ هفت معماری کارگاه دوم بر اساس کاربرد، جمعیت هدف و میزان دشواری ساخت</text>
+
+  <!-- ردیف اول: چهار کارت -->
+  <rect x="695" y="72" width="185" height="180" rx="10" fill="#eef6f0" stroke="#a7cdb4"/>
+  <text direction="rtl" x="862" y="97" font-size="13" fill="#2f6b45">فرمول ۶ — ژل شفاف</text>
+  <g direction="rtl" font-size="11.5" fill="#2f6b45">
+    <text x="862" y="122">کاربرد: روزهای گرم، پوست چرب</text>
+    <text x="862" y="142">پوست: مختلط و مستعد جوش</text>
+    <text x="862" y="162">ویژگی: نامرئی، سبک، غیرچرب</text>
+    <text x="862" y="182">فیلتر: آلی محلول در آب</text>
+    <text x="862" y="202">دشواری: متوسط</text>
+    <text x="862" y="226">هشدار: طیف محدودتر</text>
+  </g>
+
+  <rect x="488" y="72" width="185" height="180" rx="10" fill="#f3efe4" stroke="#c9bd96"/>
+  <text direction="rtl" x="655" y="97" font-size="13" fill="#6b5220">فرمول ۷ — استیک جامد</text>
+  <g direction="rtl" font-size="11.5" fill="#6b5220">
+    <text x="655" y="122">کاربرد: بینی، گونه، خال‌ها</text>
+    <text x="655" y="142">موقعیت: کوهنوردی، اسکی</text>
+    <text x="655" y="162">ویژگی: بی‌آب، غلیظ، مقاوم</text>
+    <text x="655" y="182">فیلتر: معدنی + آلی</text>
+    <text x="655" y="202">دشواری: متوسط</text>
+    <text x="655" y="226">هشدار: بلع اتفاقی محدود</text>
+  </g>
+
+  <rect x="281" y="72" width="185" height="180" rx="10" fill="#eaf0f8" stroke="#a8bde0"/>
+  <text direction="rtl" x="448" y="97" font-size="13" fill="#1f3a76">فرمول ۸ — مینرال کودک</text>
+  <g direction="rtl" font-size="11.5" fill="#1f3a76">
+    <text x="448" y="122">کاربرد: کودک بالای ۶ ماه</text>
+    <text x="448" y="142">با نظر پزشک / داروساز</text>
+    <text x="448" y="162">ویژگی: بدون فیلتر آلی</text>
+    <text x="448" y="182">فیلتر: فقط معدنی</text>
+    <text x="448" y="202">دشواری: بالا (تحمل)</text>
+    <text x="448" y="226">هشدار: عطر ممنوع</text>
+  </g>
+
+  <rect x="74" y="72" width="185" height="180" rx="10" fill="#fdeeee" stroke="#e0a8a8"/>
+  <text direction="rtl" x="241" y="97" font-size="13" fill="#7a2a2a">فرمول ۹ — ورزشی</text>
+  <g direction="rtl" font-size="11.5" fill="#7a2a2a">
+    <text x="241" y="122">کاربرد: ورزش، تعریق شدید</text>
+    <text x="241" y="142">اقلیم: یزد تا اهواز</text>
+    <text x="241" y="162">ویژگی: فیلم‌ساز مقاوم</text>
+    <text x="241" y="182">فیلتر: هیبرید پهن‌باند</text>
+    <text x="241" y="202">دشواری: بالا (فیلم)</text>
+    <text x="241" y="226">تأیید: آزمون تعریق</text>
+  </g>
+
+  <!-- ردیف دوم: سه کارت -->
+  <rect x="592" y="292" width="185" height="180" rx="10" fill="#f4eefb" stroke="#c5aee0"/>
+  <text direction="rtl" x="759" y="317" font-size="13" fill="#4a2a7a">فرمول ۱۰ — اسپری</text>
+  <g direction="rtl" font-size="11.5" fill="#4a2a7a">
+    <text x="759" y="342">کاربرد: ساحل و کوه، بدن</text>
+    <text x="759" y="362">ویژگی: خشک‌شدن آنی</text>
+    <text x="759" y="382">فیلتر: آلی محلول</text>
+    <text x="759" y="402">دشواری: پرکن صنعتی</text>
+    <text x="759" y="422">هشدار: اشتعال‌پذیر</text>
+    <text x="759" y="446">نه روی صورت اسپری</text>
+  </g>
+
+  <rect x="349" y="292" width="185" height="180" rx="10" fill="#fdf3e4" stroke="#e3c896"/>
+  <text direction="rtl" x="516" y="317" font-size="13" fill="#7d4a12">فرمول ۱۱ — تینتد ضد لک</text>
+  <g direction="rtl" font-size="11.5" fill="#7d4a12">
+    <text x="516" y="342">کاربرد: ملاسما، لک آفتابی</text>
+    <text x="516" y="362">جایگزین فاندیشن روزانه</text>
+    <text x="516" y="382">فیلتر: معدنی + اکسید آهن</text>
+    <text x="516" y="402">دشواری: بالا (رنگ)</text>
+    <text x="516" y="422">فوتوتایپ ۳ تا ۶</text>
+    <text x="516" y="446">تأیید: ثبات رنگ</text>
+  </g>
+
+  <rect x="106" y="292" width="185" height="180" rx="10" fill="#eef4f4" stroke="#a9c9c9"/>
+  <text direction="rtl" x="273" y="317" font-size="13" fill="#1f5656">فرمول ۱۲ — پودر فشرد</text>
+  <g direction="rtl" font-size="11.5" fill="#1f5656">
+    <text x="273" y="342">کاربرد: تجدید روی آرایش</text>
+    <text x="273" y="362">مکمل کرم صبحگاهی</text>
+    <text x="273" y="382">فیلتر: فقط معدنی</text>
+    <text x="273" y="402">دشواری: فشردگی صنعتی</text>
+    <text x="273" y="422">هشدار: جایگزین کرم نیست</text>
+    <text x="273" y="446">تأیید: فشردگی/ریزش</text>
+  </g>
+
+  <!-- نوار پایین -->
+  <rect x="106" y="500" width="671" height="96" rx="10" fill="#22302b"/>
+  <text direction="rtl" x="441" y="532" font-size="13.5" text-anchor="middle" fill="#faf7f2">قاعدهٔ مشترک دوازده فرمول کتاب</text>
+  <text direction="rtl" x="441" y="558" font-size="12" text-anchor="middle" fill="#d8e2dc">همه جمع ۱۰۰٫۰ راستی‌آزمایی‌شده دارند؛ هیچ ادعای SPF/UVA بدون آزمون رسمی معتبر نیست</text>
+  <text direction="rtl" x="441" y="580" font-size="12" text-anchor="middle" fill="#d8e2dc">ساخت → پایداری تسریع‌شده → میکروبی → طیفی → آزمون رسمی → پرونده و برچسب</text>
+</svg>
