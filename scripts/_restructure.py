@@ -20,7 +20,7 @@ def h2_matches(raw):
     return list(re.finditer(rf'(?m)^##\s+(\d+|{FA_NUM})-(\d+|{FA_NUM})([^\n]*)$', raw))
 
 def compute_maps(chap_dir, groups, appendices):
-    sec_map, chap_map = {}, {}
+    sec_map, sec_lists, chap_map = {}, {}, {}
     new_ch = 1
     for g in groups:
         counter = 1
@@ -31,7 +31,8 @@ def compute_maps(chap_dir, groups, appendices):
                 chap_map[chap_old] = new_ch
             for m in h2_matches(raw):
                 sec_old = fa2int(m.group(2))
-                sec_map[(chap_old, sec_old)] = (new_ch, counter)
+                key = (chap_old, sec_old)
+                sec_lists.setdefault(key, []).append((new_ch, counter))
                 counter += 1
         new_ch += 1
     for src in appendices:
@@ -39,11 +40,17 @@ def compute_maps(chap_dir, groups, appendices):
         if chap_old is not None:
             chap_map[chap_old] = new_ch
         new_ch += 1
-    return sec_map, chap_map
+    # ارجاع‌های متنی به اولین رخداد کلید نگاشت می‌شوند
+    for key, lst in sec_lists.items():
+        sec_map[key] = lst[0]
+    return sec_map, sec_lists, chap_map
 
-def remap_core(text, sec_map, chap_map, old_ch=None, new_ch=None):
+def remap_core(text, sec_map, sec_lists, chap_map, old_ch=None, new_ch=None, cursor=None):
     """یک‌گذر روی متن اصلی؛ هر الگو فقط یک بار مصرف می‌شود.
-    اگر old_ch داده شده باشد (منبعِ فصلِ ادغام‌شده)، عنوان‌های ## و ### همان فصل بازشماره می‌شوند."""
+    اگر old_ch داده شده باشد (منبعِ فصلِ ادغام‌شده)، عنوان‌های ## و ### همان فصل بازشماره می‌شوند.
+    cursor: دیکشنری مشترک برای مصرف متوالیِ رخدادهای تکراری در یک فصل."""
+    if cursor is None:
+        cursor = {}
     FA_N = FA_NUM
 
     def pair_key(c, sec):
@@ -52,20 +59,30 @@ def remap_core(text, sec_map, chap_map, old_ch=None, new_ch=None):
     def fmt_pair(pair):
         return f'{int2fa(pair[0])}-{int2fa(pair[1])}'
 
+    # ارجاع به «کتابِ» دیگر (خواهر/مقررات/مجموعه) نباید بازنگاشت شود؛ بلوک را ببند
+    def cross_book(pos):
+        return 'کتاب' in text[pos:pos+24]
+
     def repl(m):
         # h2 (فقط در منبع فصل)
-        if m.group('h2chap') is not None:
+        if old_ch is not None and m.group('h2chap') is not None:
             key = (old_ch, fa2int(m.group('h2sec')))
-            if key in sec_map:
-                return f"## {fmt_pair(sec_map[key])}{m.group('h2rest')}"
+            lst = sec_lists.get(key)
+            if lst:
+                idx = cursor.get(key, 0)
+                if idx < len(lst):
+                    cursor[key] = idx + 1
+                    return f"## {fmt_pair(lst[idx])}{m.group('h2rest')}"
             return m.group(0)
         # h3
-        if m.group('h3chap') is not None:
+        if old_ch is not None and m.group('h3chap') is not None:
             key = (old_ch, fa2int(m.group('h3sec')))
             sub = fa2int(m.group('h3sub'))
             if key in sec_map:
                 ch_new, sec_new = sec_map[key]
                 return f"### {int2fa(ch_new)}-{int2fa(sec_new)}-{int2fa(sub)}{m.group('h3rest')}"
+            return m.group(0)
+        if cross_book(m.end()):
             return m.group(0)
         # شکل/جدول/بخش/قسمت/پیوست + pair
         if m.group('kw') is not None:
@@ -102,12 +119,8 @@ def remap_core(text, sec_map, chap_map, old_ch=None, new_ch=None):
         return m.group(0)
 
     parts = []
-    if old_ch is not None:
-        parts.append(rf'(?m)^##\s+(?P<h2chap>\d+|{FA_N})-(?P<h2sec>\d+|{FA_N})(?P<h2rest>[^\n]*)$')
-        parts.append(rf'(?m)^###\s+(?P<h3chap>\d+|{FA_N})-(?P<h3sec>\d+|{FA_N})-(?P<h3sub>\d+|{FA_N})(?P<h3rest>[^\n]*)$')
-    else:
-        parts.append(r'(?P<h2chap>(?!x)x)')  # never match
-        parts.append(r'(?P<h3chap>(?!x)x)')
+    parts.append(rf'^##\s+(?P<h2chap>\d+|{FA_N})-(?P<h2sec>\d+|{FA_N})(?P<h2rest>[^\n]*)$')
+    parts.append(rf'^###\s+(?P<h3chap>\d+|{FA_N})-(?P<h3sec>\d+|{FA_N})-(?P<h3sub>\d+|{FA_N})(?P<h3rest>[^\n]*)$')
     parts += [
         rf'(?P<kw>شکل|جدول|بخش|قسمت|پیوست){DIAC}*\s*(?P<kwc>\d+|{FA_N})-(?P<kws>\d+|{FA_N})',
         rf'(?P<rng>فصل)(?:‌های|های)?{DIAC}*\s*(?P<r1>\d+|{FA_N})\s*تا\s*(?P<r2>\d+|{FA_N})',
@@ -116,14 +129,14 @@ def remap_core(text, sec_map, chap_map, old_ch=None, new_ch=None):
         rf'ف\s*(?P<fN>\d+|{FA_N})(?P<fsingle>)(?![\d۰-۹-])',
         rf'(?<![\d۰-۹A-Za-z_-])(?P<barec>\d+|{FA_N})-(?P<bares>\d+|{FA_N})(?![\d۰-۹A-Za-z_-])',
     ]
-    pattern = re.compile('|'.join(f'(?:{p})' for p in parts))
+    pattern = re.compile('|'.join(f'(?:{p})' for p in parts), re.M)
     return pattern.sub(repl, text)
 
-def transform_simple(text, sec_map, chap_map):
-    return remap_core(text, sec_map, chap_map)
+def transform_simple(text, sec_map, sec_lists, chap_map):
+    return remap_core(text, sec_map, sec_lists, chap_map)
 
-def transform_simple_fix(text, new_ch, old_ch, sec_map, chap_map):
-    return remap_core(text, sec_map, chap_map, old_ch=old_ch, new_ch=new_ch)
+def transform_simple_fix(text, new_ch, old_ch, sec_map, sec_lists, chap_map, cursor):
+    return remap_core(text, sec_map, sec_lists, chap_map, old_ch=old_ch, new_ch=new_ch, cursor=cursor)
 
 def run(slug, spec_path):
     book_dir = os.path.join(ROOT, 'content', 'livres', slug)
@@ -138,7 +151,7 @@ def run(slug, spec_path):
     if used - existing:
         print('هشدار: منابع ناموجود:', sorted(used - existing))
 
-    sec_map, chap_map = compute_maps(chap_dir, groups, appendices)
+    sec_map, sec_lists, chap_map = compute_maps(chap_dir, groups, appendices)
 
     written, new_stems = set(), []
     new_ch = 1
@@ -151,11 +164,12 @@ def run(slug, spec_path):
 
     for g in groups:
         body_parts = []
+        cursor = {}
         for src in g['sources']:
             raw = open(os.path.join(chap_dir, src + '.md'), encoding='utf-8').read()
             old_ch = chap_num_of_stem(src)
             raw = re.sub(r'^#\s+[^\n]*\n+', '', raw, count=1)
-            body_parts.append(transform_simple_fix(raw, new_ch, old_ch, sec_map, chap_map).rstrip())
+            body_parts.append(transform_simple_fix(raw, new_ch, old_ch, sec_map, sec_lists, chap_map, cursor).rstrip())
         content = f"# فصل {int2fa(new_ch)} — {g['title']}\n\n" + '\n\n'.join(body_parts) + '\n'
         emit(g['file'], content)
         new_ch += 1
@@ -169,7 +183,7 @@ def run(slug, spec_path):
         title = re.sub(r'^[۰-۹۰-۹]+[.\s]+', '', title)      # پیشوند «۱۷.» حذف شود
         title = re.sub(r'\s*\(فصل\s*[۰-۹]+\)\s*$', '', title)  # پسوند «(فصل ۴۱)» حذف شود
         body = raw[m.end():] if m else raw
-        body = transform_simple(body, sec_map, chap_map)
+        body = transform_simple_fix(body, new_ch, old_ch, sec_map, sec_lists, chap_map, {})
         emit(src, f"# فصل {int2fa(new_ch)} — {title}\n\n" + body)
         new_ch += 1
 
@@ -178,7 +192,7 @@ def run(slug, spec_path):
         if os.path.exists(p):
             raw = open(p, encoding='utf-8').read()
             cur = open(p, 'w', encoding='utf-8')
-            cur.write(transform_simple(raw, sec_map, chap_map))
+            cur.write(transform_simple(raw, sec_map, sec_lists, chap_map))
             cur.close()
             written.add(p); new_stems.append(stem)
 
@@ -212,49 +226,6 @@ def run(slug, spec_path):
         tot += len(t); words += len(t.split())
     print(f'✓ {slug}: {len(new_stems)} فایل | کاراکترها: {tot} | واژه‌ها: {words}')
     print('chap_map:', dict(sorted(chap_map.items())))
-
-def transform_simple_fix(text, new_ch, old_ch, sec_map, chap_map):
-    """ارجاع‌ها + عناوین فصلِ همین منبع را یک‌جا و یک‌گذر پردازش می‌کند."""
-    def heading_new(kind, sec_old):
-        key = (old_ch, sec_old)
-        return sec_map.get(key)
-
-    combined = re.compile(
-        rf'(?m)^##\s+(\d+|{FA_NUM})-(\d+|{FA_NUM})([^\n]*)$'
-        rf'|^###\s+(\d+|{FA_NUM})-(\d+|{FA_NUM})-(\d+|{FA_NUM})([^\n]*)$'
-        rf'|(شکل|جدول|بخش|قسمت|پیوست){DIAC}*\s*(\d+|{FA_NUM})-(\d+|{FA_NUM})'
-        rf'|(فصل)(?:‌های|های)?{DIAC}*\s*(\d+|{FA_NUM})(?:\s*تا\s*|\s*–\s*|\s*-\s*)(\d+|{FA_NUM})'
-        rf'|(فصل)(?:‌های|های)?{DIAC}*\s*(\d+|{FA_NUM})'
-    )
-    def repl(m):
-        if m.group(1) is not None:
-            key = (old_ch, fa2int(m.group(2)))
-            if key in sec_map:
-                ch_new, sec_new = sec_map[key]
-                return f'## {int2fa(ch_new)}-{int2fa(sec_new)}{m.group(3)}'
-            return m.group(0)
-        if m.group(4) is not None:
-            key = (old_ch, fa2int(m.group(5)))
-            if key in sec_map:
-                ch_new, sec_new = sec_map[key]
-                return f'### {int2fa(ch_new)}-{int2fa(sec_new)}-{int2fa(fa2int(m.group(6)))}{m.group(7)}'
-            return m.group(0)
-        if m.group(8) is not None:
-            key = (fa2int(m.group(9)), fa2int(m.group(10)))
-            if key in sec_map:
-                ch_new, sec_new = sec_map[key]
-                return f'{m.group(8)} {int2fa(ch_new)}-{int2fa(sec_new)}'
-            if fa2int(m.group(9)) in chap_map:
-                return f'{m.group(8)} {int2fa(chap_map[fa2int(m.group(9))])}-{int2fa(fa2int(m.group(10)))}'
-            return m.group(0)
-        if m.group(11) is not None:
-            a, b = fa2int(m.group(12)), fa2int(m.group(13))
-            return f'{m.group(11)} {int2fa(chap_map.get(a, a))} تا {int2fa(chap_map.get(b, b))}'
-        if m.group(14) is not None:
-            old_c = fa2int(m.group(15))
-            return f'{m.group(14)} {int2fa(chap_map.get(old_c, old_c))}'
-        return m.group(0)
-    return combined.sub(repl, text)
 
 if __name__ == '__main__':
     run(sys.argv[1], sys.argv[2])
