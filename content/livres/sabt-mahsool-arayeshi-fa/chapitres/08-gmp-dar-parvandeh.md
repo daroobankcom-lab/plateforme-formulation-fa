@@ -146,3 +146,7 @@
   dossiers*, 2021 (GMP certificate for animal-test exemption).
 - سازمان غذا و دارو. ضوابط صدور پروانهٔ تأسیس و بهره‌برداری؛ چک‌لیست بازرسی GMP واحدهای
   تولید آرایشی و بهداشتی؛ ضوابط واردات و الصاق برچسب — نسخهٔ جاری.
+
+## ۸-۹ وضعیت حقوقی ISO 22716 در ۲۰۲۶ — چیزی که باید بدانید
+
+ISO 22716:2007 «Cosmetics — Good Manufacturing Practices (GMP) — Guidelines on Good Manufacturing Practices» همچنان «International Standard confirmed» است (تأیید دوره‌ای ۲۰۲۲-۱۲-۱۰ در کاتالوگ ISO). یعنی برای EU و اغلب بازارها، ISO 22716 مرجعِ GMP است و تصمیم ۲۰۱۳/674/EU راهنمای پیوست I (PIF) را پوشش می‌دهد. تفاوت عملیاتی کلیدی هنگام ممیزی: «سیستم مستند» (Master Formula، Batch Record، Change Control، شکایات، فراخوانی) در برابر «تولید خوبِ غیررسمی». آمادگی عملی برای ممیزی = سه چیز: پروندهٔ بچِ کامل، نمونه‌های مرجع (retention) و نمونهٔ جلسهٔ فراخوانی (mock recall) سالانه. [ISO](https://www.iso.org/standard/51276.html) — تاریخ بررسی: ۱۴۰۵/۰۹/۲۱.
