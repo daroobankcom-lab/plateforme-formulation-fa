@@ -106,3 +106,13 @@ Le pH influence la stabilité chimique et physique de la formule. Il agit sur la
 1. Calculez le HLB d'un mélange de 70 % d'un émulsionnant de HLB 15 et de 30 % d'un émulsionnant de HLB 4.
 2. Une émulsion O/W se sépare en trois jours à 45 °C. Quels mécanismes d'instabilité proposez-vous, et quels essais permettraient de les distinguer ?
 3. Pourquoi un shampooing contenant uniquement un tensioactif anionique fort est-il souvent qualifié d'agressif ? Quelles solutions de formulation proposez-vous ?
+
+## Approfondissement — HLB en pratique : calcul complet et limites
+
+L'HLB (hydrophile-lipophile balance) de Griffin reste l'outil de premier choix pour une première sélection d'émulsifiant. La démarche : (1) déterminer l'HLB requis de la phase huileuse par la formule pondérée HLB_requis = Σ(w_i × HLB_i) / Σ w_i sur les seuls composants huileux qui ont un HLB ; (2) choisir un émulsifiant ou une paire dont l'HLB global s'en approche ; (3) valider par l'essai — l'HLB est un filtre, jamais une preuve de stabilité. Exemple : phase huileuse composée de 6 % de caprylic/capric triglyceride (HLB ≈ 7), 2 % de cetearyl alcohol (sans HLB, agent de structure) et 1 % de dimethicone (HLB ≈ 10) : HLB_requis = (6×7 + 1×10) / 7 = 7,4. Le couple glyceryl stearate citrate / cetearyl glucoside (≈ 10/10) stabilise correctement la plupart des huiles légères ; pour les huiles minérales lourdes ou la vaseline (HLB requis 9–12), il faut un couple plus hydrophile, par exemple ceteareth-20 / ceteareth-12.
+
+Limites à connaître : l'HLB ne dit rien sur l'épaisseur et l'élasticité du film interfacial, ni sur la température de cristallisation des cires, ni sur le comportement électrolytique. Deux émulsifiants de même HLB peuvent donner des stabilités opposées. C'est pourquoi ce livre insiste sur le duo HLB + essais de stabilité, jamais sur l'un sans l'autre.
+
+## Approfondissement — rhéologie : ce que la bouteille ne dit pas
+
+Les émulsions cosmétiques sont presque toujours pseudo-plastiques avec un seuil d'écoulement (yield stress) : elles résistent au début de la contrainte puis s'affinent en cisaillement. Conséquences pratiques : (1) une viscosité unique (ex. à 10 rpm) ne décrit pas le produit ; il faut au minimum deux points de mesure, idéalement une courbe complète ; (2) la thixotropie (récupération progressive) gouverne la sensation sur la peau après application et le comportement à la pompe ; (3) le seuil d'écoulement garantit un maintien dans le pot et évite le synérèse ; (4) en QC, fixez des tolérances sur le couple (viscosimètre, broche, vitesse, température) — « 25 000 mPa·s » seul ne signifie rien.

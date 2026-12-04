@@ -74,3 +74,11 @@ Le cahier des charges (chapitre 9) fixe les critères de décision. Un produit e
 1. Concevez un plan de stabilité simplifié pour une crème, en indiquant les conditions, les dates et les paramètres.
 2. Pourquoi un test accéléré à 45 °C ne peut-il pas remplacer un suivi en conditions réelles ?
 3. Un lot présente une viscosité de 5 % hors spécification, mais une conformité microbiologique parfaite. Quelle démarche suivez-vous pour décider de sa libération ?
+
+## Approfondissement — protocole complet à 4/25/40 °C + cycles
+
+Programme type : T0 → toutes les mesures de référence ; T+1, T+3, T+6 mois à 4 °C, 25 °C, 40 °C (et 40 °C/75 % HR si l'emballage est concerné) ; 3 cycles gel/dégel (−5 °C ↔ 25 °C) ; centrifugation 3 000 g 30 min en début de programme comme test de criblage. Mesures : aspect, couleur, odeur, pH, viscosité, densité, dosage(s) clé(s) si actif(s), microbiologique (au moins T+3 mois). Critères d'acceptation fixés à l'avance dans la fiche de développement : ΔpH ≤ 0,5 ; Δviscosité ≤ 20 % ; absence de séparation ; absence de granules ; odeur inchangée au panel à 3 personnes. Tout écart = retour au laboratoire, jamais « on relâchera quand même ». Un lot qui sort sans mesures T0 archivées n'a pas été développé, il a été deviné.
+
+## Approfondissement — stabilité perçue et expérience d'usage
+
+Le consommateur ne voit pas la courbe viscosimétrique ; il voit : la crème qui tranche dans le pot, le gel qui devient liquide sur l'étagère, la couleur qui jaunit. D'où trois contrôles complémentaires obligatoires : (1) test d'ouverture/fermeture (30 cycles) sur l'emballage final — étanchéité, propreté du col, comportement de la pompe ; (2) test « salle de bain » à 35 °C/80 % HR pendant 4 semaines — température réelle d'un environnement humide ; (3) panel usage sur 10–20 volontaires pour la sensation (glissement, collant résiduel, parfum après 2 semaines). Ces trois tests capturent 80 % des réclamations typiques du marché — pour une fraction du coût d'un retour produit.

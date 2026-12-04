@@ -99,3 +99,16 @@ Ces six cas montrent une même logique : observer précisément, formuler des hy
 1. Pour le cas 1, concevez un plan d'essai de trois semaines qui distingue crémage et coalescence.
 2. Pour le cas 4, expliquez pourquoi un test de pH sur une solution diluée est-il utile, et quelles précautions il exige.
 3. Pour le cas 6, rédigez le message que vous proposeriez à la marque pour expliquer le refus de l'allégation, de manière claire et non technique.
+
+## Étude de cas transversale — du brief au lancement, un fil complet
+
+**Brief :** « Soin de jour anti-âge léger pour peaux mixtes, 30+, sous maquillage, au Maroc/France, budget maîtrisé. »
+
+1. **Cahier des charges (S1) :** cible 30–45 ans, peau mixte ; allégation : « aide à réduire l'apparence des ridules » + « hydratation longue durée » ; texture légère, absorption rapide ; SPF non requis (supplément séparé) ; emballage pompe airless 50 ml ; COGS max fixé ; lancement T+9 mois.
+2. **Matières (S2) :** émulsifiant glyceryl stearate citrate/cetearyl glucoside ; actifs niacinamide 4 % + panthénol 1 % ; hyaluronate 0,15 % (poids combinés) ; squalane 3 % ; aucune fragrance forte.
+3. **Prototypage (S3) :** 4 candidats en 100 g, comparaison aveugle sur 8 volontaires internes ; candidat retenu : viscosité 22–28 k mPa·s, absorption < 4 min, aucune trace blanche.
+4. **Stabilité (S4–S8) :** 4/25/40 °C, cycle gel/dégel, centrifugation ; aucune séparation à 40 °C/4 semaines ; pH stable.
+5. **Industrialisation (S9) :** pilote 8 kg puis 60 kg ; recalcul des temps de chauffe/refroidissement ; eau RO < 10 µS/cm ; fiche de lot Master.
+6. **Dossier marché (S9–S10) :** PIF/CPSR (EU) + étiquetage bilingue (FR/AR ou FR/FA selon marché) ; allégations avec preuves ; notification/registration IFDA si Iran.
+
+Enseignement : le produit fini est une décision enchaînée, pas une inspiration ; chaque jalon produit un document signé qui protège le suivant.

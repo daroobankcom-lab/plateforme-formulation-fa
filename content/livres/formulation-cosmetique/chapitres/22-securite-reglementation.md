@@ -84,3 +84,11 @@ Après la mise sur le marché, la personne responsable doit assurer une vigilanc
 1. Expliquez les différences entre le danger et le risque, avec un exemple tiré d'une formule cosmétique.
 2. Quelles informations doivent figurer dans la fiche de données de sécurité d'un ingrédient ?
 3. Un parfum contient un allergène présent au-dessus du seuil réglementaire. Décrivez les actions à mener.
+
+## Approfondissement — PIF et CPSR : le contenu concret
+
+Le dossier d'information produit (PIF) comprend : la description complète du produit et de sa formule quantitative ; les spécifications physicochimiques et microbiologiques ; le rapport d'évaluation de la sécurité (CPSR) — partie A : profil toxicologique de chaque ingrédient, marge de sécurité (MoS ≥ 100 attendue pour le consommateur général), exposition calculée selon la catégorie de produit ; partie B : conclusion de l'évaluateur qualifié ; les preuves de conformité GMP (ISO 22716 ou équivalent) ; les preuves des allégations ; la méthode de fabrication et les contrôles ; la conduite en cas d'effets indésirables (notification CosIng/vigilance selon le pays). En Iran, le parcours passe par l'enregistrement technique auprès de l'Organisation des aliments et médicaments (IFDA) et les normes ISIRI ; le dossier doit être conforme avant la mise sur le marché. Aucun argument marketing ne remplace ces documents.
+
+## Approfondissement — allégations : le trio « vérité, preuve, proportionnalité »
+
+Toute allégation cosmétique doit reposer sur : (1) une vérité vérifiable (« hydrate la peau » avec données cornéométriques) ; (2) une preuve adaptée (étude consommateurs n ≥ 20–30, méthode décrite, intervalles de confiance) ; (3) une proportionnalité — jamais de promesse thérapeutique. Les allégations interdites ou à risque en Europe (règlement 655/2013) : tout effet médical, toute revendication de restructuration cellulaire, toute comparaison dénigrante non étayée. Les allégations « sans » (sans parabens, sans sulfates) sont licites mais ne doivent pas laisser entendre que l'alternative est dangereuse. En pratique : chaque allégation imprimée sur l'emballage doit pointer vers un dossier — sinon elle sort de l'emballage.

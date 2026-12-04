@@ -70,3 +70,7 @@ Les allégations de traitement des pellicules ou de la chute de cheveux relèven
 1. Proposez un système de tensioactifs pour un shampooing doux destiné aux cheveux fins. Justifiez chaque composant.
 2. Un shampooing transparent devient trouble après trois mois. Quelles hypothèses formulez-vous ?
 3. Quelles preuves demanderiez-vous pour afficher « réduit les pellicules » sur un shampooing ?
+
+## Étude de cas — conditionneur après-shampoing (formule complète, 100 g)
+
+A : eau 88,0 ; hydrolyzed wheat protein 1,0 ; glycérine 2,0 | B : cetearyl alcohol 5,0 ; behentrimonium methosulfate 2,5 (actifs conditionnants cationiques, pH 4,5–5,5) | C : phénoxyéthanol/éthylhexylglycérine 0,8 ; parfum 0,2 ; acide citrique q.s. pH 4,5–5,5. Fabrication : chauffage de B à 75 °C jusqu'à fonte, ajout de A chauffée à 75 °C sous agitation modérée, émulsification, refroidissement lent, ajout de C < 40 °C. QC : peignabilité blinded sur cheveux naturels/décolorés, pH, viscosité. Règle : jamais de cationique dans une formule anionique ; le rinçage élimine l'anionique puis dépose le cationique — c'est la synergie, pas le mélange.

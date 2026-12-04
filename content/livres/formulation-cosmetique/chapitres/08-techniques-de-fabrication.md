@@ -72,3 +72,11 @@ La fabrication doit être décrite dans un **mode opératoire** précis : quanti
 1. Pourquoi ajoute-t-on la vitamine C à basse température dans une crème fabriquée à chaud ?
 2. Décrivez ce qui se passe lors d'une inversion de phase et pourquoi un refroidissement brusque est souvent recherché.
 3. Rédigez les cinq lignes essentielles d'un mode opératoire pour une crème émulsionnée à chaud.
+
+## Approfondissement — chauffage, cisaillement, refroidissement : les trois leviers
+
+Le procédé chaud classique (émulsion O/W) : phases A (aqueuse) et B (huileuse) chauffées séparément à 70–75 °C, B incorporée lentement dans A sous agitation modérée, homogénéisation 5–10 minutes, refroidissement contrôlé sous agitation lente jusqu'à < 40 °C, puis ajout des phase C (conservateur, parfum, actifs thermosensibles). Trois leviers : (1) la température — trop bas, la phase huileuse cristallise mal et l'émulsion est grossière ; trop haut, les actifs sont détruits et l'énergie est gaspillée ; (2) le cisaillement — l'homogénéisation à haut cisaillement réduit la taille des gouttes, mais un excès détruit les polymères (carbomer) et peut faire monter la température ; (3) la courbe de refroidissement — trop rapide, les cristaux grossiers créent la granuleuse ; trop lente, la structure thixotrope s'organise tardivement. La fiche de lot doit enregistrer les trois, à chaque fabrication.
+
+## Procédés alternatifs — à froid et inversion de phase (PIT)
+
+Le procédé à froid avec polymères associatifs (acrylates/steareth-20) et émulsifiants « cold process » permet de fabriquer sans chauffer : intéressant pour les actifs fragiles et le petit atelier, mais exige des matières premières certifiées cold process et un contrôle de viscosité plus serré. La méthode PIT (phase inversion temperature) exploite le point de transition des émulsifiants non ioniques : on chauffe la formule au-delà du PIT (l'émulsion devient W/O), puis on refroidit rapidement sous agitation ; le retour à O/W produit une dispersion ultrafine et une stabilité remarquable — technique réservée aux ateliers équipés et aux formules riches en non-ions éthoxylés.

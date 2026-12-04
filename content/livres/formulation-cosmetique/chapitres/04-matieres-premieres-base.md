@@ -68,3 +68,11 @@ Cette démarche par la sensorialité, plutôt que par la liste de matières prem
 1. Proposez une combinaison d'humectant et d'émollient pour une crème destinée aux peaux très sèches, et justifiez vos choix.
 2. Un gel au carbomère perd la moitié de sa viscosité après l'ajout d'un actif salin. Quelles hypothèses formulez-vous ?
 3. Comparez, en termes de sensorialité et de stabilité, une huile végétale et un ester léger dans une crème fluide.
+
+## Approfondissement — lire un TDS et une FDS sans se tromper
+
+Le TDS (technical data sheet) dit ce que la matière fait ; la FDS (fiche de données de sécurité) dit ce qu'elle peut faire subir. Avant tout achat : vérifier la nomenclature INCI exacte et la pureté (un excipient « 99 % » n'est pas le même que le « 95 % » du lot précédent), la teneur en métaux lourds pour les minéraux, la présence de traces de solvant résiduel pour les actifs synthétiques, la teneur en eau pour les poudres hygroscopiques (acide hyaluronique, carraghénanes), et les conditions de stockage. Côté FDS : classification CLP, mentions H/P, incompatibilités. Un fournisseur sérieux fournit les deux sans friction ; un fournisseur qui « oublie » le FDS n'est pas un fournisseur pour une production à l'échelle.
+
+## Approfondissement — famille par famille : esters, triglycérides, hydrocarbures
+
+Les esters (isopropyl myristate, C12-15 alkyl benzoate, cetyl palmitate) donnent la glisse et l'étalement ; les triglycérides fractionnés (MCT, caprylic/capric triglyceride) apportent légèreté et stabilité oxydative modérée ; les hydrocarbures (paraffines, petrolatum) restent les références d'occlusion à faible coût ; les alcools gras (cetearyl, cetyl, stearyl) structurent et épaississent la phase huileuse ; les silicones volatiles (cyclopentasiloxane) procurent le fini « sec » mais font l'objet de restrictions environnementales croissantes pour les produits rincés — vérifier la réglementation au moment de la mise sur le marché ; le squalane (végétal) est le compromis le plus élégant « peau » à ce jour.

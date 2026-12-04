@@ -67,3 +67,7 @@ Les allégations solaires sont encadrées : « protection élevée », « très 
 1. Expliquez pourquoi un SPF 50 ne protège pas trois fois plus qu'un SPF 15 dans la pratique.
 2. Une formule au dioxyde de titane laisse un film blanc. Proposez trois améliorations de formulation.
 3. Listez les étapes d'un plan de tests pour valider une allégation « résistant à l'eau ».
+
+## Étude de cas — crème solaire minérale (formule de départ, 100 g)
+
+A : eau 45,0 ; glycérine 5,0 ; propanediol 3,0 ; gomme xanthane 0,4 | B : caprylic/capric triglyceride 10,0 ; oxyde de zinc micronisé (non-nano si allégation "reef-safe" visée) 12,0 ; dioxyde de titane 4,0 ; cetearyl alcohol 3,0 ; glycéryl stéarate citrate 3,0 ; cetearyl glucoside 1,5 ; dimethicone 2,0 | C : phénoxyéthanol/éthylhexylglycérine 1,0 ; tocophérol 0,3. Fabrication : dispersion pigmentaire à haut cisaillement dans B (broyage 3 rouleaux ou homogénéisateur pour casser les agglomérats — étape critique pour l'uniformité SPF), incorporation dans A à 75 °C, refroidissement, ajout de C. QC : uniformité de teinte, absence de traces blanches inhabituelles, viscosité, stabilité thermique. **Légal : toute allégation SPF chiffrée exige une mesure in-vivo ou in-vitro validée (ISO 24444 / ISO 24443). Sans mesure, l'emballage ne mentionne aucun facteur — seulement « contient des filtres minéraux ».**

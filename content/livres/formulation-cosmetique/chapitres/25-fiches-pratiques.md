@@ -78,3 +78,19 @@ Le coefficient 0,714 (soit 40/56) traduit la conversion de l'indice exprimé en 
 ## Fiche 10 — Étiqueter un échantillon pour les essais
 
 Chaque échantillon porte au minimum : le code produit, le numéro de lot, la date de fabrication, les conditions de conservation prévues, la date de début d'essai et les initiales de l'opérateur. Un échantillon sans étiquette complète est retiré de l'essai.
+
+## Fiche 10 — Sérum niacinamide 5 % (formule complète, 100 g)
+
+Eau 84,7 ; niacinamide 5,0 ; glycérine 4,0 ; propanediol 3,0 ; hyaluronate de sodium 0,2 (poids combinés) ; panthénol 1,0 ; EDTA disodique 0,1 ; phénoxyéthanol/éthylhexylglycérine 1,0 ; q.s. pH 5,3–5,6. Procédé : dissolution à froid, hyaluronate poudré en surface (30 min d'attente), réglage pH. Emballage : airless ou compte-gouttes étroit. QC : limpidité, pH, stabilité 40 °C/4 semaines (précipite si pH < 5 — niacinamide se hydrolyse en acide nicotinique).
+
+## Fiche 11 — Lotion après-rasage sans alcool (formule complète, 100 g)
+
+Eau 80,5 ; glycérine 5,0 ; allantoïne 0,3 ; panthénol 1,0 ; bisabolol naturel 0,2 ; carbomère 0,4 + neutralisant q.s. pH 5,5 ; EDTA 0,1 ; phénoxyéthanol/éthylhexylglycérine 1,0 ; parfum 0,1. Procédé : dispersion carbomère, neutralisation, ajout des actifs. QC : pH 5,2–5,8, viscosité légère, pas de résidu collant.
+
+## Fiche 12 — Shampoing doux sans sulfates (formule complète, 100 g)
+
+Eau 64,7 ; EDTA 0,2 ; decyl glucoside 7,0 ; cocamidopropyl bétaïne 11,0 ; sodium lauroyl sarcosinate 6,5 ; PEG-7 glycéryl cocoate 2,0 ; NaCl q.s. (0,8 max) ; protéine hydrolysée (kératine ou blé) 1,5 ; acide citrique/citrate q.s. pH 5,5 ; phénoxyéthanol/éthylhexylglycérine 0,9 ; parfum 0,3. Procédé dissolution lente, épaississement progressif au NaCl ; QC : pH, viscosité 5–9 k mPa·s, mousse, transparence.
+
+## Fiche 13 — Crème riche nuit (formule complète, 100 g)
+
+Eau 55,9 ; glycérine 5,0 ; beurre de karité 5,0 ; CTG 5,0 ; alcool cétylique 3,0 ; glycéryl stéarate citrate 3,5 ; cetearyl glucoside 1,5 ; squalane 4,0 ; tocophérol 0,5 ; panthénol 1,0 ; niacinamide 3,0 ; phénoxyéthanol/éthylhexylglycérine 1,0 ; parfum 0,35. Procédé chaud classique ; QC : viscosité 25–35 k mPa·s, aspect uniforme, stabilité 4/25/40 °C 3 mois.

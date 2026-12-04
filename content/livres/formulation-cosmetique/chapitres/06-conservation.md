@@ -74,3 +74,11 @@ L'information donnée à l'utilisateur (durée après ouverture, symbole du pot 
 1. Un sérum aqueux à pH 6,5 contient un conservateur à base d'acide benzoïque. Anticipez les problèmes d'efficacité.
 2. Décrivez les étapes d'un challenge test et les raisons de la sélection des micro-organismes de référence.
 3. Un fabricant propose un baume anhydre « sans conservateur ». Quels arguments techniques le soutiennent, et quels points faut-il vérifier ?
+
+## Approfondissement — construire un système de conservation, pas « un conservateur »
+
+Erreur classique du débutant : verser un flacon de phénoxyéthanol et crier victoire. Une conservation robuste combine : (1) une barrière physique — emballage airless, dose unique, pompe plutôt qu'un grand pot ouvert ; (2) une réduction de l'activité de l'eau (glycérol, sorbitol, rondelles de sel) lorsque c'est compatible ; (3) des chélatants (EDTA disodique, phytate de sodium) pour gêner les métalloprotéases et l'auto-oxydation ; (4) le conservateur proprement dit choisi selon pH, aw, compatibilité (émulsion ≠ gel ≠ wash-off) ; (5) un essais de challenge (ISO 11930) sur le produit fini. Si la formulation est acide (pH ≤ 5,5), les acides organiques (benzoïque, sorbique) deviennent très efficaces ; si elle est neutre, phénoxyéthanol/éthylhexylglycérine est une base solide ; si le produit est sans eau (baume), le risque s'effondre — mais l'hygiène de fabrication reste non négociable.
+
+## Approfondissement — phénomènes de résistance et perturbateurs
+
+Certains excipients neutralisent ou masquent l'action du conservateur : les non-ions fortement éthoxylés peuvent séquestrer les paranols ; les protéines hydrolysées et les humectants polyols nourrissent la biomasse ; les parfums naturels apportent des charges microbiennes. D'où la règle : le conservateur se dimensionne sur le produit fini, pas sur la théorie. Et la règle d'or complémentaire : aucun lot n'est « autorisé » sans données microbiologiques conformes.

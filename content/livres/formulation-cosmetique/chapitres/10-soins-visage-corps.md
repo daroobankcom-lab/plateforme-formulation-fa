@@ -75,3 +75,11 @@ Les gommages agissent par exfoliation mécanique (particules) ou chimique (acide
 1. Proposez une formule qualitative de crème légère pour peau mixte, en précisant la fonction de chaque composant.
 2. Un sérum à la vitamine C change de couleur après un mois. Quelles causes envisagez-vous ?
 3. Comparez les avantages d'un gommage à particules et d'un exfoliant chimique pour une peau sensible.
+
+## Étude de cas — crème de jour légère (formule complète, 100 g)
+
+A : eau purifiée 71,0 ; glycérine 4,0 ; propanediol 2,0 ; EDTA disodique 0,1 | B : caprylic/capric triglyceride 6,0 ; cetearyl alcohol 2,5 ; glyceryl stearate citrate 3,0 ; cetearyl glucoside 1,5 ; dimethicone 1,0 | C : panthénol 1,0 ; niacinamide 2,0 ; phénoxyéthanol/éthylhexylglycérine 1,0 ; parfum (≤ 0,2, facultatif) | D : q.s. pH 5,5 ± 0,3. Fabrication : chauffage séparé 70–75 °C, B dans A lentement, homogénéisation 5–10 min, refroidissement < 40 °C, ajout de C, réglage du pH. QC : aspect, pH, viscosité cible (ex. 20 000–30 000 mPa·s), séparation à 40 °C. Leçon : une formule de départ n'est pas un produit — elle devient un produit après les essais de stabilité et la validation d'usage.
+
+## Étude de cas — baume lèvres occlusif (formule complète, 100 g)
+
+A : petrolatum 40,0 ; huile de ricin 20,0 ; beurre de karité 15,0 ; cire d'abeille 15,0 ; isopropyl myristate 8,0 | B : tocophérol 0,2 ; parfum cosmétique labial 0,8 ; mica/CI 77491 (facultatif) 1,0. Fabrication : fonte 75 °C, homogénéisation, ajout de B < 60 °C, coulée dans les sticks. QC : point de ramollissement ~ 55–65 °C, absence de bloom, stabilité 40 °C/4 semaines.

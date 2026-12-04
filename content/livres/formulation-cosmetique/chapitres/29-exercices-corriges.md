@@ -61,3 +61,19 @@ Deux crèmes doivent être comparées par un panel de 12 évaluateurs entraîné
 Vous devez écrire le point de contrôle « pH après ajustement » dans un mode opératoire. Quels éléments doivent y figurer ?
 
 **Correction.** La valeur cible, la tolérance (par exemple 5,5 ± 0,2), la méthode de mesure (appareil, étalonnage préalable, température de l'échantillon), la personne responsable, l'action en cas de non-conformité (ajout d'un correcteur selon une procédure définie, ou mise en quarantaine), et l'enregistrement dans le rapport de fabrication.
+
+## Exercices supplémentaires avec corrigés détaillés
+
+**Exercice 6.** Calculez l'HLB requis d'une phase huileuse : 8 % CTG (HLB 7), 4 % C12-15 alkyl benzoate (HLB 6), 2 % cetearyl alcohol, 1 % dimethicone (HLB 10). → HLB = (8×7 + 4×6 + 1×10)/13 = (56+24+10)/13 = 6,9. Le couple 4 % glyceryl stearate citrate + 2 % cetearyl glucoside convient en première intention ; confirmer par essai 40 °C.
+
+**Exercice 7.** Un gel carbomère reste liquide après ajout du neutralisant. Montrez trois causes et trois remèdes. → (1) ionisation insuffisante : ajouter progressivement triéthanolamine/NaOH dilué jusqu'à pH 6–6,8 ; (2) électrolytes trop élevés (NaCl > 0,5 %) : réduire ou passer au xanthane ; (3) dispersion grumeleuse initiale : reverser la poudre en pluie sous forte agitation, filtrer à 500 µm.
+
+**Exercice 8.** Expliquez pourquoi un sérum vitamine C L-ascorbique brunit et proposez deux corrections formulation et deux corrections emballage. → Oxydation en déhydro-LAA (brune) puis érythrulose ; corrections : pH ≤ 3,5 et/ou passer aux dérivés stables (ascorbyl glucoside, 3-O-ethyl ascorbic acid) ; emballage : flacon airless opaque + headspace minimal ; remplissage sous azote si possible.
+
+**Exercice 9.** Analysez l'échec : « crème parfaite au labo, séparation en pots après 6 semaines stockage été 35 °C ». → Causes probables : courbe de refroidissement trop lente (structure mal serrée), homogénéisation insuffisante (gouttes > 5 µm), emulsionné sous-dosé (< 4 %), eau froide lors du rincage. Protocole : mesurer la taille des gouttes, revoir la vitesse tip (m/s constant), ajouter 1 % co-émulsifiant, 5 lots + centrifugation de criblage.
+
+**Exercice 10.** Rédigez les spécifications de sortie d'un lot shampooing : pH 5,0–6,5 ; aspect limpide sans dépôt ; viscosité 4–8 k mPa·s (sp 3, 10 rpm, 25 °C) ; mousse stable ≥ 2 min ; microbio TVC ≤ 100 UFC/g ; aucune trace de séparation 4/25/40 °C 4 semaines.
+
+**Exercice 11.** Calculez le coût matière d'une crème jour (niacinamide 2 % à 90 €/kg, CTG 6 % à 18 €/kg, glycérine 4 % à 2 €/kg, etc.) pour un lot de 200 kg : méthode — multiplier chaque % par prix/kg ÷ 100 × 200. Comparez deux scénarios (CTG vs C12-15 alkyl benzoate) et discutez le compromis coût/texture.
+
+**Exercice 12.** Montrez pourquoi « sans conservateur » est impossible pour un produit aqueux multi-doses : aw > 0,95 quasi toujours → croissance microbienne ; exemptions : produits sans eau (baumes), doses unitaires scellées, pH < 4 + challenge démontré. Concluez : la conservation est une question scientifique, pas marketing.
