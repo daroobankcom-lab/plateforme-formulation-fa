@@ -195,3 +195,24 @@
 **SCCS / CIR (Scientific Committee on Consumer Safety / Cosmetic Ingredient Review)**: نهادهای ارزیابی ایمنی؛ **فصل:** ۱۱.
 
 **USAN (United States Adopted Name)**: نام فیلترها در US (Octinoxate)؛ **فصل:** ۸.
+
+## اختصارها
+
+| اختصار | معنای کامل |
+|---|---|
+| INCI | International Nomenclature of Cosmetic Ingredients |
+| CI | Colour Index (شمارهٔ رنگ) |
+| CAS | Chemical Abstracts Service number |
+| EC | شناسهٔ اروپایی (EINECS/ELINCS) |
+| IFRA | International Fragrance Association (استاندارد عطری) |
+| CosIng | پایگاه اروپایی مواد آرایشی (ec.europa.eu/growth/tools-databases/cosing) |
+| CIR | Cosmetic Ingredient Review |
+| PAO | Period After Opening |
+| PIF | Product Information File |
+| CPSR | Cosmetic Product Safety Report |
+| HRIPT | Human Repeated Insult Patch Test |
+| IRC | Iran Registration Code |
+| GMP | Good Manufacturing Practice (ISO 22716) |
+| QC / QA | Quality Control / Quality Assurance |
+| COA | Certificate of Analysis |
+
