@@ -1,0 +1,61 @@
+{
+  "slug": "complete-guide-cosmetic-formulation",
+  "titre": "راهنمای جامع فرمولاسیون آرایشی",
+  "sousTitre": "از بریف محصول تا فرمول پایدار؛ روش کامل آزمایشگاه",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "ویراست اول — ۱۴۰۵",
+  "statut": "فاز ۱ — ساختار مستقل و محتوای پایهٔ واقعی (آذر ۱۴۰۵)؛ ۵۲ صفحهٔ PDF واقعی؛ هدف ≥۳۰۰ ص در ویراست‌های بعدی",
+  "cible": "فرمولاتور R&D، دانشجوی داروسازی و شیمی، مسئول QC، کارآفرین برند آرایشی",
+  "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-az-brief-ta-moshakhasat.md",
+    "chapitres/02-moghadarat-va-chasb.md",
+    "chapitres/03-elm-mavade-avalie.md",
+    "chapitres/04-emulsion-va-gel.md",
+    "chapitres/05-surfaktant-va-shoyandeha.md",
+    "chapitres/06-design-formula-doe.md",
+    "chapitres/07-talmha-va-farmoloha.md",
+    "chapitres/08-azmoon-paydari.md",
+    "chapitres/09-qc-iso-22716.md",
+    "chapitres/10-mikyas-afzayi.md",
+    "chapitres/11-basteh-bandi-va-label.md",
+    "chapitres/12-edha-va-bazariabi.md",
+    "chapitres/16-pust-va-imenyi.md",
+    "chapitres/17-modiryat-proje.md",
+    "chapitres/15-faq-masael-proje.md",
+    "chapitres/13-piyast-jadval-hlb.md",
+    "chapitres/14-piyast-vazhename.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "couverture": "images/couverture/couverture-complete-guide-cosmetic-formulation.jpg",
+  "notesImages": "جلد اختصاصی: پس‌زمینهٔ AI آزمایشگاهی (cover-bg-guide.jpg) + تایپوگرافیِ مستقلِ فارسی (PIL)؛ تصویر نویسنده: images/auteur.jpg؛ بدون تصویر تجاری.",
+  "avancement": {
+    "redige": [
+      "ساختار مستقلِ روش‌محور (از بریف تا launch)",
+      "۱۳ فصل + ۲ پیوست + دربارهٔ نویسنده",
+      "۴ فرمول کاملِ توزین‌شده (کرم روز، کرم شب، سرم ویتامین C، بالم لب، شامپوی ملایم)"
+    ],
+    "a_completer": [
+      "افزایش حجم علمی به ≥۳۰۰ صفحهٔ واقعی (ویراست‌های موج‌دار)",
+      "SVGهای آموزشی اختصاصی",
+      "ممیزی خطبه‌خط منابع و ادعاها"
+    ],
+    "plan": "00-plan.md"
+  },
+  "stats": {
+    "mots": 11694,
+    "sections": 64,
+    "chapitres": 19,
+    "svg": 0,
+    "photos": 1,
+    "pagesReelles": 52,
+    "tableaux": 0
+  }
+}
