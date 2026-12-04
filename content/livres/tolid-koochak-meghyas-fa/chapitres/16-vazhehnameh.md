@@ -204,3 +204,25 @@
 **SOP (Standard operating procedure)**: روش اجرایی استاندارد؛ **فصل:** ۱۰.
 
 **TAMC / TYMC (Total aerobic microbial count / total yeast and mould count)**: شمارش کل هوازی / مخمر و کپک (ISO 21149 / 16212)؛ **فصل:** ۸.
+
+## اختصارها
+
+| اختصار | معنای کامل |
+|---|---|
+| ISO 22716 | استاندارد بین‌المللی رویهٔ خوب تولید لوازم آرایشی (GMP) |
+| GMP | Good Manufacturing Practice |
+| SOP | Standard Operating Procedure (رویهٔ عملیاتی استاندارد) |
+| MBR / BR | Master Batch Record / Batch Record |
+| SOP / WI | Work Instruction (دستور کار) |
+| SOP / Form | Record Form (فرم ثبت) |
+| CIP / COP | Clean-in-Place / Clean-out-of-Place |
+| QC / QA | Quality Control / Quality Assurance |
+| COA | Certificate of Analysis |
+| CAPA | Corrective and Preventive Action |
+| RH | Relative Humidity (رطوبت نسبی) |
+| ppm | parts per million (mg/kg) |
+| ΔE | اختلاف رنگ در فضای رنگی |
+| HACCP | Hazard Analysis Critical Control Points |
+| PIF | Product Information File |
+| IRC | Iran Registration Code (شناسهٔ ثبت فرآورده) |
+
