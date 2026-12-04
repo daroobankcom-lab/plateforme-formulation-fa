@@ -1,68 +1,89 @@
 {
- "slug": "niacinamide-fa",
- "titre": "نیاسین‌آمید در مراقبت از پوست: راهنمای کاربردی",
- "sousTitre": "شواهد، غلظت، pH و محدودیت‌های یک ماده پرکاربرد",
- "auteur": "دکتر آریا مرادخانی",
- "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
- "langue": "fa",
- "edition": "نسخه اول",
- "statut": "نگارش کامل — آماده بازبینی نهایی",
- "cible": "مصرف‌کنندگان آگاه، دانشجویان، فرمولاتورها، کارشناسان کنترل کیفیت",
- "objectifPages": "۱۳۵ تا ۱۵۰ صفحه (هدف: ۱۴۰)",
- "protection": {
-  "filigrane": false,
-  "accesProtege": false
- },
- "chapitres": [
-  "chapitres/00-pishgoftar.md",
-  "chapitres/01-niacinamide-chist.md",
-  "chapitres/02-mekanism-amal.md",
-  "chapitres/03-shavahed-va-mahdoodiyat.md",
-  "chapitres/04-gharat-va-pasokh-dose.md",
-  "chapitres/05-ph-paydari-nikotinik.md",
-  "chapitres/06-formulasion-serum-va-zhel.md",
-  "chapitres/07-formulasion-emulsion-va-karam.md",
-  "chapitres/08-sazegari-ba-mavad-faal.md",
-  "chapitres/09-tahamol-va-jamiat-khas.md",
-  "chapitres/10-moqarrarat-va-edaa.md",
-  "chapitres/11-kontrol-keyfiyat.md",
-  "chapitres/12-kargah-panj-formul.md",
-  "chapitres/13-eybyabi-motaleye-morede.md",
-  "chapitres/14-natije-giri.md",
-  "chapitres/15-vazhenameh.md",
-  "chapitres/16-manabe.md",
-  "chapitres/17-pivashtha.md",
-  "chapitres/99-darbareh-nevisande.md"
- ],
- "avancement": {
-  "redige": [
-   "پیش‌گفتار",
-   "فصل ۱ تا ۱۳",
-   "نتیجه‌گیری",
-   "واژه‌نامه",
-   "منابع",
-   "پیوست‌ها",
-   "دربارهٔ نویسنده"
+  "slug": "niacinamide-fa",
+  "titre": "نیاسین‌آمید در مراقبت از پوست: راهنمای کاربردی",
+  "sousTitre": "شواهد، غلظت، pH و محدودیت‌های یک ماده پرکاربرد",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "تکمیل‌شده — نسخهٔ نهایی: ۱۹ فصل + پیش‌گفتار، ۱۳۶ صفحهٔ PDF واقعی (شمارش با pypdf)",
+  "cible": "مصرف‌کنندگان آگاه، دانشجویان، فرمولاتورها، کارشناسان کنترل کیفیت",
+  "objectifPages": "۱۳۵ تا ۱۵۰ صفحه (هدف: ۱۴۰) — خروجی واقعی: ۱۳۶ صفحه",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-niacinamide-chist.md",
+    "chapitres/02-mekanism-amal.md",
+    "chapitres/03-shavahed-va-mahdoodiyat.md",
+    "chapitres/04-gharat-va-pasokh-dose.md",
+    "chapitres/05-ph-paydari-nikotinik.md",
+    "chapitres/06-formulasion-serum-va-zhel.md",
+    "chapitres/07-formulasion-emulsion-va-karam.md",
+    "chapitres/08-sazegari-ba-mavad-faal.md",
+    "chapitres/09-tahamol-va-jamiat-khas.md",
+    "chapitres/10-moqarrarat-va-edaa.md",
+    "chapitres/11-kontrol-keyfiyat.md",
+    "chapitres/12-kargah-panj-formol.md",
+    "chapitres/13-eybyabi-motaleye-morede.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
   ],
-  "a_completer": [
-   "بازبینی نهایی و نمونه‌خوانی متن فارسی",
-   "تولید PDF و نسخهٔ چاپی",
-   "افزودن عکس‌های اختصاصی در صورت دسترسی به آزمایشگاه"
-  ],
-  "plan": "content/livres/niacinamide-fa/00-plan.md",
-  "chiffres": {
-   "chapitres": 19,
-   "mots": 33304,
-   "tableaux": 83,
-   "illustrations": 28
+  "avancement": {
+    "redige": [
+      "پیش‌گفتار (با تصویر نویسنده)",
+      "فصل ۱ — نیاسین‌آمید چیست",
+      "فصل ۲ — مکانیسم عمل در پوست",
+      "فصل ۳ — شواهد و محدودیت‌ها (با جدول ۳-۱۲ تصمیم: ادعا ↔ شواهد ↔ شرط)",
+      "فصل ۴ — غلظت و پاسخ-دوز",
+      "فصل ۵ — pH، پایداری و تبدیل به نیکوتینیک اسید",
+      "فصل ۶ — فرمولاسیون سرم و ژل",
+      "فصل ۷ — فرمولاسیون امولسیون و کرم",
+      "فصل ۸ — سازگاری با مواد فعال",
+      "فصل ۹ — تحمل و جمعیت‌های خاص (با جدول ۹-۸ جمعیت‌های خاص)",
+      "فصل ۱۰ — مقررات و ادعا",
+      "فصل ۱۱ — کنترل کیفیت (با جدول ۱۱-۹ مشخصات پذیرش محصول نهایی)",
+      "فصل ۱۲ — کارگاه: پنج فرمول کامل",
+      "فصل ۱۳ — عیب‌یابی و مطالعات موردی",
+      "فصل ۱۴ — نتیجه‌گیری (با جدول شش عدد کلیدی)",
+      "فصل ۱۵ — واژه‌نامهٔ فارسی–لاتین",
+      "فصل ۱۶ — منابع (با بخش ۹ پایگاه‌های داده عمومی)",
+      "فصل ۱۷ — پیوست‌ها (با پیوست ۸ جدول انتخاب سریع بر اساس هدف)",
+      "دربارهٔ نویسنده"
+    ],
+    "a_completer": [
+      "بازبینی نهایی مطابقت اعداد مقرراتی با متن رسمی بازار هدف",
+      "بازبینی بصری نهایی جلد و صفحه‌آرایی HTML",
+      "تصمیم دربارهٔ واترمارک/دسترسی محافظت‌شده در مرحلهٔ انتشار"
+    ],
+    "plan": "content/livres/niacinamide-fa/00-plan.md",
+    "chiffres": {
+      "chapitres": 19,
+      "mots": 33304,
+      "tableaux": 83,
+      "illustrations": 28
+    }
+  },
+  "notesImages": "۲۰ نمودار SVG با برچسب فارسی + ۷ عکس تولیدشده/آزاد + جلد؛ تصویر نویسنده: images/auteur.jpg (از نسخهٔ تأییدشدهٔ emulsionha-paedari-fa کپی شد). بدون تصویر تجاری فروشنده.",
+  "couverture": "images/couverture/couverture.jpg",
+  "illustrations": {
+    "svg": 20,
+    "photos": 7,
+    "couverture": 1
+  },
+  "pagination": "۱۳۶ صفحهٔ A4 واقعی (شمارش با pypdf)",
+  "stats": {
+    "mots": 34195,
+    "tableaux": 42,
+    "svg": 20,
+    "photos": 7,
+    "pagesEstimees": 136,
+    "chapitres": 19,
+    "sections": 179
   }
- },
- "notesImages": "شکل‌های SVG با برچسب فارسی؛ عکس‌های تولیدشده در پایان کار. بدون تصویر تجاری فروشنده.",
- "couverture": "images/couverture/couverture.jpg",
- "illustrations": {
-  "svg": 20,
-  "photos": 7,
-  "couverture": 1
- },
- "pagination": "≈۱۳۶ صفحه (بر پایهٔ ۳۱۰ کلمه در صفحه + جدول‌ها و شکل‌ها)"
 }
