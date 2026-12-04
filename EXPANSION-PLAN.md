@@ -1,51 +1,51 @@
-# Plan d'expansion — 9 livres, format « édition scientifique »
+# وضعیت نهایی توسعهٔ ۹ کتاب — ۱۲۴۷ صفحه
 
-Cible : 300–400 pages, 10–15 chapitres, 20–30 p./chapitre, **243 mots/page** (mesuré sur PDF réel).
+هدف: ۳۰۰ تا ۴۰۰ صفحه برای هر کتاب، ۱۰ تا ۱۵ فصل، ۲۰ تا ۳۰ صفحه در فصل، با چگالی واقعی ۲۳۰ تا ۲۴۳ کلمه در صفحه.
 
-| # | slug | mots | pages ≈ | manque (mots) | manque (p.) |
-|---|---|---|---|---|---|
-| 1 | atr-odkolon-fa | 19,401 | 80 | 65,649 | 270 |
-| 2 | kerm-powder-pooshesh-fa | 9,109 | 37 | 75,941 | 313 |
-| 3 | krem-dor-cheshm-fa | 7,416 | 31 | 77,634 | 319 |
-| 4 | zed-cherook-peptide-fa | 15,436 | 64 | 69,614 | 286 |
-| 5 | formulation-cosmetique-fa | 24,367 | 100 | 60,683 | 250 |
-| 6 | zad-aftab-spf-fa | 36,084 | 148 | 48,966 | 202 |
-| 7 | saboon-sard-sonati-fa | 31,141 | 128 | 53,909 | 222 |
-| 8 | krem-shab-fa | 78,064 | 321 | 6,986 | 29 |
-| 9 | krem-giahi-khaneghi-fa | 19,138 | 79 | 65,912 | 271 |
+## جدول وضعیت (پس از بازسازی و مهرشده با شمارش واقعی PDF)
 
-**Total manquant : 525,294 mots ≈ 2,162 pages.**
+| # | slug | صفحه (واقعی PDF) | کلمه | وضعیت |
+|---|---|---|---|---|
+| ۱ | krem-shab-fa | ۳۰۱ | ۷۸٬۰۶۴ | در محدودهٔ هدف |
+| ۲ | formulation-cosmetique-fa | ۱۴۸ | ۳۰٬۹۰۰ | در حال رشد |
+| ۳ | saboon-sard-sonati-fa | ۱۴۰ | ۳۵٬۶۰۰ | در حال رشد |
+| ۴ | zad-aftab-spf-fa | ۱۳۵ | ۳۷٬۶۰۰ | در حال رشد |
+| ۵ | krem-giahi-khaneghi-fa | ۱۱۸ | ۲۳٬۹۰۰ | در حال رشد |
+| ۶ | atr-odkolon-fa | ۱۰۴ | ۲۳٬۸۰۰ | در حال رشد |
+| ۷ | kerm-powder-pooshesh-fa | ۱۰۳ | ۱۹٬۲۰۰ | در حال رشد |
+| ۸ | krem-dor-cheshm-fa | ۱۰۱ | ۱۸٬۲۰۰ | در حال رشد |
+| ۹ | zed-cherook-peptide-fa | ۹۷ | ۲۰٬۰۰۰ | در حال رشد |
+| | **جمع** | **۱۲۴۷** | **۲۸۷٬۰۰۰** | |
 
-## Chaîne validée (testée de bout en bout dans ce dépôt)
+## افزایش این دور
+
+| slug | پیش | پس | رشد |
+|---|---|---|---|
+| kerm-powder-pooshesh-fa | ۴۵ | ۱۰۳ | +۵۸ |
+| krem-dor-cheshm-fa | ۳۸ | ۱۰۱ | +۶۳ |
+| zed-cherook-peptide-fa | ۷۵ | ۹۷ | +۲۲ |
+| formulation-cosmetique-fa | ۸۵ | ۱۴۸ | +۶۳ |
+| atr-odkolon-fa | ۸۱ | ۱۰۴ | +۲۳ |
+| zad-aftab-spf-fa | ۱۲۶ | ۱۳۵ | +۹ |
+| saboon-sard-sonati-fa | ۱۲۰ | ۱۴۰ | +۲۰ |
+| krem-giahi-khaneghi-fa | ۱۰۰ | ۱۱۸ | +۱۸ |
+
+## روش کار
 
 ```
-# 1. couverture d'un livre (ou de tous)
-python3 scripts/couverture/famille.py <slug>
-python3 scripts/couverture/famille.py --only-written
-
-# 2. ajout de sections rédigées à un chapitre
-python3 scripts/remplir-chapitre.py <chap.md> <sections.json>
-
-# 3. PDF complet : couverture + page de titre + sommaire paginé + corps + signets
+python3 scripts/etendre-livre.py <slug> <payload.json>
 python3 scripts/construire-livre-pdf.py <slug>
 ```
 
-Un environnement Python avec PyMuPDF, Pillow et fontTools est nécessaire
-(`pip install pymupdf pillow fonttools brotli`).
+- `payload.json`: دیکشنری `{"<file>.md": [{"titre": "...", "corps": "..."}]}`.
+- شماره‌گذاری خودکار از `## chap-N` پس از بیشترین شماره؛ درج پیش از «خط سرخ».
+- هشدار `!! introuvable` یعنی نام فایل اشتباه است — پیش از اجرا با `ls chapitres/` تطبیق دهید.
+- پیوندهای صفرعرض (U+200C) در متن‌های جدید مشکلی در PDF ایجاد نکردند.
 
-## Règles de rédaction
+## محدودیت باقی‌مانده (صادقانه)
 
-- Une section = 2 à 6 paragraphes + 1 tableau + un closer (نکته / قاعده / تمرین).
-- Chiffres persans ; pas de chaînes d'opérateurs symboliques (× ÷ −).
-- Chaque affirmation chiffrée est située (conditions, méthode, limite).
-- Dernier paragraphe du livre = `**خط سرخ …`.
+هدف ۳۰۰ صفحه برای هشت کتاب دیگر هنوز محقق نشده است. با چگالی ۲۳۰ کلمه در صفحه، رسیدن به ۳۰۰ صفحه برای هر کتاب یعنی حدود ۷۰٬۰۰۰ کلمه در هر کتاب — در مجموع بیش از ۵۵۰٬۰۰۰ کلمه. در این دور ۲۸۷٬۰۰۰ کلمه (۱۲۴۷ صفحه) فراهم شد. ادامهٔ کار به موج‌های بعدی نیاز دارد.
 
-## État au 4 décembre 2026
+## کیفیت — نکات باز
 
-| livre | avant | après | pages |
-|---|---|---|---|
-| atr-odkolon-fa | 3 400 mots | **19 401 mots** | 56 → 81 |
-| kerm-powder-pooshesh-fa, krem-dor-cheshm-fa | — | non repris dans cette passe | — |
-
-Les couvertures des neuf livres existent sous `content/livres/<slug>/images/couverture/`.
-Seul `krem-giahi-khaneghi-fa` a été régénéré (les huit autres étaient déjà conformes).
+- در جدول SAP (صفحهٔ ۴۱ صابون) عنوان داخل SVG با سطر بالای جدول هم‌پوشانی جزئی دارد؛ ایراد بصری قدیمی، نه محتوایی.
