@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="Vazirmatn, Tahoma, sans-serif">
+  <title>مسیرِ ثبتِ ضدآفتاب در ایران</title>
+  <rect width="900" height="460" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="32" font-size="21" text-anchor="middle" fill="#22302b">مسیرِ ثبتِ ضدآفتاب در ایران: از ایده تا قفسه</text>
+  <text direction="rtl" x="450" y="55" font-size="12" text-anchor="middle" fill="#5b6b64">۷ ایستگاه؛ اگر پرونده کامل باشد، ~۹۰ روز</text>
+  <rect x="40" y="80" width="110" height="70" rx="10" fill="#eef4ef" stroke="#2f6b45" stroke-width="2"/>
+  <text direction="rtl" x="95" y="108" font-size="12" text-anchor="middle" fill="#2f6b45">۱) پرونده</text>
+  <text direction="rtl" x="95" y="130" font-size="10.5" text-anchor="middle" fill="#22302b">فرمول + COA</text>
+  <path d="M 152 115 L 192 115" stroke="#22302b" stroke-width="2.5" marker-end="url(#a3)"/>
+  <rect x="197" y="80" width="110" height="70" rx="10" fill="#f4f0e8" stroke="#8a6a2f" stroke-width="2"/>
+  <text direction="rtl" x="252" y="108" font-size="12" text-anchor="middle" fill="#8a6a2f">۲) آزمون‌ها</text>
+  <text direction="rtl" x="252" y="130" font-size="10.5" text-anchor="middle" fill="#22302b">SPF/UVA/چالش</text>
+  <path d="M 309 115 L 349 115" stroke="#22302b" stroke-width="2.5" marker-end="url(#a3)"/>
+  <rect x="354" y="80" width="110" height="70" rx="10" fill="#eef1f5" stroke="#3d5a7a" stroke-width="2"/>
+  <text direction="rtl" x="409" y="108" font-size="12" text-anchor="middle" fill="#3d5a7a">۳) بچِ پیش‌نمونه</text>
+  <text direction="rtl" x="409" y="130" font-size="10.5" text-anchor="middle" fill="#22302b">۳ تیوب نهایی</text>
+  <path d="M 466 115 L 506 115" stroke="#22302b" stroke-width="2.5" marker-end="url(#a3)"/>
+  <rect x="511" y="80" width="110" height="70" rx="10" fill="#f7efec" stroke="#a1563f" stroke-width="2"/>
+  <text direction="rtl" x="566" y="108" font-size="12" text-anchor="middle" fill="#a1563f">۴) ارسال به IFDA</text>
+  <text direction="rtl" x="566" y="130" font-size="10.5" text-anchor="middle" fill="#22302b">فایل + نمونه</text>
+  <path d="M 623 115 L 663 115" stroke="#22302b" stroke-width="2.5" marker-end="url(#a3)"/>
+  <rect x="668" y="80" width="190" height="70" rx="10" fill="#f0f2ee" stroke="#4d5b46" stroke-width="2"/>
+  <text direction="rtl" x="763" y="108" font-size="12" text-anchor="middle" fill="#4d5b46">۵) صدورِ سیب سلامت</text>
+  <text direction="rtl" x="763" y="130" font-size="10.5" text-anchor="middle" fill="#22302b">کدِ رهگیری + پروانهٔ فروش</text>
+  <rect x="120" y="220" width="660" height="110" rx="12" fill="#ffffff" stroke="#d8c39a" stroke-width="2"/>
+  <text direction="rtl" x="450" y="252" font-size="13.5" text-anchor="middle" fill="#8a6a2f">حلقهٔ پس از بازار (همیشگی)</text>
+  <text direction="rtl" x="450" y="280" font-size="11.5" text-anchor="middle" fill="#22302b">نمونه‌رُداریِ سالانه + گزارشِ شکایات + تمدیدِ پروانه (هر ۲ سال)</text>
+  <text direction="rtl" x="450" y="304" font-size="11.5" text-anchor="middle" fill="#22302b">«ثبت، پایان نیست؛ «آغازِ مسئولیت» است»</text>
+  <text direction="rtl" x="450" y="400" font-size="12" text-anchor="middle" fill="#5b6b64">نکته: پروندهٔ ناقص = ماه‌ها تأخیر؛ دو روزِ سرمایه‌گذاری روی پرونده = «۹۰ روزِ مسیرِ شفاف»</text>
+  <defs><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#22302b"/></marker></defs>
+</svg>

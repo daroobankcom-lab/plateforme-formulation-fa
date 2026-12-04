@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, sans-serif">
+  <title>هرمِ هزینه‌های کارگاهِ ضدآفتاب</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">هرمِ هزینه‌های واقعیِ کارگاهِ ضدآفتاب</text>
+  <text direction="rtl" x="450" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64">تخمینِ تقریبیِ سهمِ هر قلم؛ رقم‌ها برایِ برنامه‌ریزی‌اند، نهِ فاکتورِ واقعی</text>
+  <polygon points="450,80 690,175 210,175" fill="#22302b"/>
+  <text direction="rtl" x="450" y="148" font-size="12.5" text-anchor="middle" fill="#ffffff">مواد اولیه — ۳۰–۴۰٪ (فیلترها بخشِ اصلی)</text>
+  <polygon points="210,175 690,175 740,255 160,255" fill="#8a6a2f"/>
+  <text direction="rtl" x="450" y="232" font-size="12.5" text-anchor="middle" fill="#ffffff">بسته‌بندی — ۱۵–۲۵٪ (airless گران‌تر از تیوبِ ساده)</text>
+  <polygon points="160,255 740,255 790,335 110,335" fill="#3d5a7a"/>
+  <text direction="rtl" x="450" y="312" font-size="12.5" text-anchor="middle" fill="#ffffff">تبدیل/QC/آزمون‌ها — ۱۰–۲۰٪ (ISO 24444 گران اما الزامی)</text>
+  <polygon points="110,335 790,335 840,415 60,415" fill="#a1563f"/>
+  <text direction="rtl" x="450" y="392" font-size="12.5" text-anchor="middle" fill="#ffffff">پخش/مارکتینگ/مجوز/مالیات — ۲۵–۳۵٪ (اغلب نادیده گرفته می‌شود)</text>
+  <text direction="rtl" x="450" y="465" font-size="12" text-anchor="middle" fill="#22302b">قاعده: اگر «حاشیهٔ خالص» زیر ۱۵٪ است، «بهای تمام‌شده را دوباره بشمارید» — نه «قیمت را پایین بیاورید»</text>
+</svg>

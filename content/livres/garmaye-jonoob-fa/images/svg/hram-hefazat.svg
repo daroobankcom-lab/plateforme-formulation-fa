@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', sans-serif">
+  <title>هرم حفاظتِ لایه‌لایه در برابر UV</title>
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">هرمِ حفاظتِ لایه‌لایه در برابر UV</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">هیچ ضدآفتابی به‌تنهایی کافی نیست؛ لایه‌ها روی هم می‌ایستند</text>
+  <polygon points="450,80 640,180 260,180" fill="#22302b"/>
+  <text direction="rtl" x="450" y="150" font-size="13" text-anchor="middle" fill="#ffffff">لباس + کلاهِ لبه‌پهن (UPF ۵۰)</text>
+  <polygon points="260,180 640,180 690,260 210,260" fill="#8a6a2f"/>
+  <text direction="rtl" x="450" y="242" font-size="13" text-anchor="middle" fill="#ffffff">سایه و اجتناب از ساعتِ اوج UV</text>
+  <polygon points="210,260 690,260 740,340 160,340" fill="#3d5a7a"/>
+  <text direction="rtl" x="450" y="322" font-size="13" text-anchor="middle" fill="#ffffff">ضدآفتابِ Broad Spectrum (SPF ≥ ۳۰)</text>
+  <polygon points="160,340 740,340 790,420 110,420" fill="#a1563f"/>
+  <text direction="rtl" x="450" y="402" font-size="13" text-anchor="middle" fill="#ffffff">تجدیدِ هر ۲ ساعت + عینک UV400 + بالمِ SPF</text>
+  <text direction="rtl" x="450" y="455" font-size="11.5" text-anchor="middle" fill="#22302b">برداشت: حذف هر لایه، «نشتِ UV» ایجاد می‌کند؛ لایه‌ها با هم کامل می‌شوند</text>
+</svg>
