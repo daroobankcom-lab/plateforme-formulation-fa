@@ -25,6 +25,7 @@ import html as htmlmod
 import json
 import re
 import sys
+import tempfile
 from pathlib import Path
 
 import pymupdf
@@ -208,21 +209,57 @@ class Paginator:
         self.page = None
         self.y = TOP
         self.scratch_doc = pymupdf.open()
-        self.scratch = self.scratch_doc.new_page(width=PAGE_W, height=PAGE_H)
         self._cache: dict[str, float] = {}
+        self._measures = 0
+        self._tmpdir = Path(tempfile.mkdtemp(prefix="livre-"))
+        self._ckpt = 0
 
     def measure(self, html: str) -> float:
         if html in self._cache:
             return self._cache[html]
-        rect = pymupdf.Rect(MARGIN_X0, 0, MARGIN_X1, 2400)
-        spare, _ = self.scratch.insert_htmlbox(rect, html, css=CSS, archive=self.archive, scale_low=1)
-        used = 2400 - spare
+        # Mesure sur une page brouillon neuve à chaque fois : réutiliser la même
+        # page accumule les objets insérés (la page brouillon devient énorme et le
+        # processus finit par être tué par l'OOM). Une page par mesure garde une
+        # empreinte mémoire stable et plate.
+        scratch = self.scratch_doc.new_page(width=PAGE_W, height=2400)
+        try:
+            rect = pymupdf.Rect(MARGIN_X0, 0, MARGIN_X1, 2400)
+            spare, _ = scratch.insert_htmlbox(rect, html, css=CSS, archive=self.archive,
+                                              scale_low=1)
+            used = 2400 - spare
+        finally:
+            self.scratch_doc.delete_page(scratch.number)
+        self._measures += 1
+        if self._measures % 120 == 0:
+            # chaque mesure embarque une copie des polices dans le document
+            # brouillon : on le remet à zéro pour garder une empreinte stable.
+            self.scratch_doc.close()
+            self.scratch_doc = pymupdf.open()
         self._cache[html] = used
         return used
 
     def new_page(self):
         self.page = self.doc.new_page(width=PAGE_W, height=PAGE_H)
         self.y = TOP
+        if self.doc.page_count % 24 == 0:
+            self.compact()
+
+    def compact(self):
+        """Sauvegarde/recharge le document pour libérer la mémoire des polices.
+
+        PyMuPDF garde en mémoire les sous-ensembles de polices de chaque page
+        insérée ; sur un livre de 300 pages cela dépasse la RAM disponible et le
+        processus est tué. Un aller-retour par fichier temporaire remet le
+        compteur à zéro sans changer la pagination.
+        """
+        self._ckpt += 1
+        path = self._tmpdir / f"ckpt-{self._ckpt}.pdf"
+        self.doc.save(str(path), garbage=3, deflate=True)
+        last = self.doc.page_count - 1
+        self.doc.close()
+        self.doc = pymupdf.open(str(path))
+        self.page = self.doc[last]
+        path.unlink(missing_ok=True)
 
     def room(self) -> float:
         return BOTTOM - self.y - 8
@@ -333,7 +370,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     starts: list[tuple[str, int]] = []
     for rel, chapter_title, md in chapters:
         pag.new_page()
-        starts.append((chapter_title, doc.page_count))
+        starts.append((chapter_title, pag.doc.page_count))
         blocks = md_to_blocks(md)
 
         # supprime les légendes en italique qui répètent le texte interne du SVG
@@ -374,6 +411,8 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                     pag.place(g["html"], g["h"])
             i += len(group)
     pag.close()
+    # compact() peut avoir remplacé l'objet Document : on récupère la référence
+    doc = pag.doc
 
     # ---- sommaire paginé ----------------------------------------------
     rows = "".join(
