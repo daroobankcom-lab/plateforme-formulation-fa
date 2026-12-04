@@ -5,13 +5,14 @@
   "auteur": "دکتر آریا مرادخانی",
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "پیش‌نویس",
+  "edition": "ویرایش بازبینی‌شدهٔ ۲۰۲۶",
+  "statut": "نسخهٔ نهایی آموزشی",
   "cible": "دانشجویان، فرمولاتورها، کارشناسان آزمایشگاه، مسئولان کنترل کیفیت، کارآفرینان",
   "objectifPages": "۸۰ تا ۱۰۰ صفحه",
   "protection": {
     "filigrane": true,
-    "accesProtege": true
+    "accesProtege": true,
+    "filigraneType": "marque éditoriale du maître PDF ; accès acheteur via la plateforme"
   },
   "chapitres": [
     "chapitres/00-pishgoftar.md",
@@ -48,16 +49,15 @@
     "chapitres/99-darbareh-nevisande.md"
   ],
   "couverture": "images/couverture/couverture.jpg",
-  "avancement": {
-    "redige": [
-      "پیش‌گفتار",
-      "فصل‌های ۱ تا ۳۰ (ترجمه شده)"
-    ],
-    "a_completer": [
-      "بازبینی فصل‌های ۲ تا ۵ و اصطلاحات تخصصی با معادل‌های رایج فارسی",
-      "ترجمه متن تصاویر SVG",
-      "پیاده‌سازی حفاظت: واترمارک نام‌دار و دسترسی با ورود کاربر"
-    ]
-  },
-  "notesImages": "تصاویر از نسخه فرانسوی گرفته شده‌اند (نقاشی‌های تولیدشده و SVG). عکس‌های تجاری فروشندگان استفاده نشده‌اند."
+  "notesImages": "۹ نمودار فارسی با فونت داخلی، ۲ تصویر آموزشی شبیه‌سازی‌شده و جلد فارسی.",
+  "dateRevision": "2026-12-03",
+  "stats": {
+    "sections": 32,
+    "pagesFinales": 85,
+    "svg": 9,
+    "photos": 2,
+    "cas": 6,
+    "exercicesCorriges": 10,
+    "references": 10
+  }
 }

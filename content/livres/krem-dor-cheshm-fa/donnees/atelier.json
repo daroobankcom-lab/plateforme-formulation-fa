@@ -1,0 +1,255 @@
+{
+  "batch_g": 1000,
+  "basis": "w/w hypothetical teaching models, unmade and untested; neat inputs except the two declared model stocks",
+  "stocks": {
+    "R • محلول روغنی رتینول": {
+      "Retinol": "10",
+      "Caprylic/Capric Triglyceride": "90"
+    },
+    "P • محلول آبی پپتید": {
+      "Acetyl Hexapeptide-8": "0.05",
+      "Glycerin": "49.95",
+      "Aqua": "50"
+    }
+  },
+  "designs": [
+    {
+      "id": "F1",
+      "title": "ژل آبی با کافئین",
+      "rows": [
+        {
+          "material": "Aqua",
+          "pct": "91.9"
+        },
+        {
+          "material": "Glycerin",
+          "pct": "3"
+        },
+        {
+          "material": "Propanediol",
+          "pct": "2"
+        },
+        {
+          "material": "Caffeine",
+          "pct": "0.5"
+        },
+        {
+          "material": "Hydroxyethylcellulose",
+          "pct": "0.6"
+        },
+        {
+          "material": "Panthenol",
+          "pct": "1"
+        },
+        {
+          "material": "Phenoxyethanol",
+          "pct": "0.8"
+        },
+        {
+          "material": "Ethylhexylglycerin",
+          "pct": "0.2"
+        }
+      ],
+      "focus": "Caffeine",
+      "plan": "در طراحی پایلوت، حل‌شدن کافئین و آب‌گیری پلیمر را جدا کنترل کنید. شفافیت ظاهری را پس از برگشت به دمای مرجع دوباره بررسی کنید؛ محلول گرم ممکن است هنگام سردشدن بلور بدهد.",
+      "compare": "شاهد برای آزمون نقش کافئین، همان پایه با جبران جرم حذف‌شده است. حجم ظاهری زیر چشم از شفافیت ژل یا درصد کافئین به دست نمی‌آید.",
+      "stop": "بلور، ذره یا تغییر قوام: تا مشخص‌شدن ماهیت تغییر و بررسی حفاظت محصول، تصمیم دربارهٔ بسته یا کاربرد متوقف است."
+    },
+    {
+      "id": "F2",
+      "title": "سرم نیاسین‌آمید برای مطالعهٔ ظاهر رنگ",
+      "rows": [
+        {
+          "material": "Aqua",
+          "pct": "90.75"
+        },
+        {
+          "material": "Glycerin",
+          "pct": "4"
+        },
+        {
+          "material": "Niacinamide",
+          "pct": "2"
+        },
+        {
+          "material": "Panthenol",
+          "pct": "1"
+        },
+        {
+          "material": "Betaine",
+          "pct": "1"
+        },
+        {
+          "material": "Xanthan Gum",
+          "pct": "0.25"
+        },
+        {
+          "material": "Phenoxyethanol",
+          "pct": "0.8"
+        },
+        {
+          "material": "Ethylhexylglycerin",
+          "pct": "0.2"
+        }
+      ],
+      "focus": "Niacinamide",
+      "plan": "برای سرم، یکنواختی، حل‌شدن مواد و رئولوژی بعد از آب‌گیری را ثبت کنید. pH را با روش مناسب پس از تعادل بخوانید؛ عددی از روی نام ماده به فرمول نسبت ندهید.",
+      "compare": "فرمول فاقد نیاسین‌آمید با جرم جبرانی برای مقایسه لازم است. تغییر نور عکس یا کاهش بازتاب سطح می‌تواند تقلید تغییر رنگ کند.",
+      "stop": "بدون دادهٔ رنگ ناحیه در شرایط همسان و پروندهٔ ایمنی، ادعای روشن‌کردن حلقه یا رفع لک پذیرفته نیست."
+    },
+    {
+      "id": "F3",
+      "title": "امولسیون شب؛ مثال محاسبهٔ رتینول",
+      "rows": [
+        {
+          "material": "Aqua",
+          "pct": "80.35"
+        },
+        {
+          "material": "Glycerin",
+          "pct": "4"
+        },
+        {
+          "material": "Xanthan Gum",
+          "pct": "0.25"
+        },
+        {
+          "material": "Caprylic/Capric Triglyceride",
+          "pct": "6"
+        },
+        {
+          "material": "Squalane",
+          "pct": "3"
+        },
+        {
+          "material": "Glyceryl Stearate Citrate",
+          "pct": "3"
+        },
+        {
+          "material": "Cetearyl Alcohol",
+          "pct": "2"
+        },
+        {
+          "material": "Tocopherol",
+          "pct": "0.2"
+        },
+        {
+          "material": "R • محلول روغنی رتینول",
+          "pct": "0.2"
+        },
+        {
+          "material": "Phenoxyethanol",
+          "pct": "0.8"
+        },
+        {
+          "material": "Ethylhexylglycerin",
+          "pct": "0.2"
+        }
+      ],
+      "focus": "Retinol",
+      "plan": "امولسیون پایه و ورود محلول حساس به نور و اکسیژن را در برگهٔ فرایند جدا کنید. دما و شرایط افزودن تابع مشخصات گرید است. بستهٔ محافظ را همراه فرمول بررسی کنید.",
+      "compare": "برای شاهدِ فاقد رتینول هم سهم حامل را نگه دارید. برای پایداری، سنجش اختصاصی مقدار رتینول در زمان صفر و پس از نگهداری در بسته لازم است؛ رنگ به تنهایی کافی نیست.",
+      "stop": "این محاسبه دوز پیشنهادی برای پلک نیست. بدون دادهٔ گرید، مقدار باقی‌مانده، ارزیابی مواجهه و تحمل و بررسی مقررات، مدل فقط روی کاغذ باقی می‌ماند."
+    },
+    {
+      "id": "F4",
+      "title": "کرم آبرسان با محلول پپتیدی",
+      "rows": [
+        {
+          "material": "Aqua",
+          "pct": "78.65"
+        },
+        {
+          "material": "Glycerin",
+          "pct": "3"
+        },
+        {
+          "material": "Panthenol",
+          "pct": "1"
+        },
+        {
+          "material": "Hydroxyethylcellulose",
+          "pct": "0.35"
+        },
+        {
+          "material": "Squalane",
+          "pct": "5"
+        },
+        {
+          "material": "Caprylic/Capric Triglyceride",
+          "pct": "4"
+        },
+        {
+          "material": "Glyceryl Stearate Citrate",
+          "pct": "3"
+        },
+        {
+          "material": "Cetearyl Alcohol",
+          "pct": "2"
+        },
+        {
+          "material": "P • محلول آبی پپتید",
+          "pct": "2"
+        },
+        {
+          "material": "Phenoxyethanol",
+          "pct": "0.8"
+        },
+        {
+          "material": "Ethylhexylglycerin",
+          "pct": "0.2"
+        }
+      ],
+      "focus": "Acetyl Hexapeptide-8",
+      "plan": "ابتدا پایهٔ امولسیونی را طراحی کنید و محلول پپتید را طبق محدودیت‌های گرید جدا منظور کنید. این محلول فرضی محصول تجاری نیست؛ آب و گلیسرین همراهش بخشی از فرمول‌اند.",
+      "compare": "در شاهد، حذف محلول پپتید به معنی حذف هم‌زمان دو حامل است. سهم آب و گلیسرین را جبران کنید تا تغییر حس پایه با اثر پپتید اشتباه نشود.",
+      "stop": "مدرک یک آزمون مولکولی یا وجود واژهٔ پپتید، کاهش حرکت عضله یا اثری هم‌ارز تزریق را ثابت نمی‌کند."
+    },
+    {
+      "id": "F5",
+      "title": "ماسک‌ژل بدون عامل خنک‌کنندهٔ عطری",
+      "rows": [
+        {
+          "material": "Aqua",
+          "pct": "89.0"
+        },
+        {
+          "material": "Glycerin",
+          "pct": "4"
+        },
+        {
+          "material": "Propanediol",
+          "pct": "2"
+        },
+        {
+          "material": "Betaine",
+          "pct": "2"
+        },
+        {
+          "material": "Panthenol",
+          "pct": "1"
+        },
+        {
+          "material": "Hydroxyethylcellulose",
+          "pct": "0.9"
+        },
+        {
+          "material": "Sodium Hyaluronate",
+          "pct": "0.1"
+        },
+        {
+          "material": "Phenoxyethanol",
+          "pct": "0.8"
+        },
+        {
+          "material": "Ethylhexylglycerin",
+          "pct": "0.2"
+        }
+      ],
+      "focus": "Panthenol",
+      "plan": "پراکندگی دو پلیمر و زمان لازم برای قوام نهایی را بررسی کنید. شکل ظرف و جرم خروجی را در کنار روان‌شدن روی بستر مایل بسنجید. این طرح برای ماسک روی کرهٔ چشم یا زیر پوشش بسته نیست.",
+      "compare": "برای بررسی حس بالقوهٔ خنکی، دمای اولیهٔ نمونه و بستر را برابر بگیرید. حس سردی، اندازه‌گیری کاهش ادم نیست و به منتول یا اسانس نیاز ندارد.",
+      "stop": "ریزش، باقی‌ماندن ذره یا نشت بسته دلیل بازبینی است. ژل آبی با ظاهر سالم یا نگهداری در یخچال، استریل یا آمادهٔ مصرف نیست."
+    }
+  ]
+}

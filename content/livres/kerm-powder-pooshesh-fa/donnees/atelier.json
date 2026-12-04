@@ -1,0 +1,322 @@
+{
+  "batch_g": 1000,
+  "basis": "w/w; hypothetical, unmade and untested; single-component grades assumed neat",
+  "paste": {
+    "name": "P • خمیر رنگ فرضی",
+    "pct": {
+      "CI 77891": "36",
+      "CI 77492": "9",
+      "CI 77491": "4",
+      "CI 77499": "1",
+      "Caprylic/Capric Triglyceride": "48",
+      "Polyhydroxystearic Acid": "2"
+    }
+  },
+  "designs": [
+    {
+      "id": "F1",
+      "title": "فلوئید روزمره",
+      "rows": [
+        {
+          "group": "A",
+          "material": "Aqua",
+          "pct": "71.25"
+        },
+        {
+          "group": "A",
+          "material": "Glycerin",
+          "pct": "3"
+        },
+        {
+          "group": "A",
+          "material": "Xanthan Gum",
+          "pct": "0.25"
+        },
+        {
+          "group": "A",
+          "material": "Phenoxyethanol",
+          "pct": "0.8"
+        },
+        {
+          "group": "A",
+          "material": "Ethylhexylglycerin",
+          "pct": "0.2"
+        },
+        {
+          "group": "B",
+          "material": "Coco-Caprylate/Caprate",
+          "pct": "4"
+        },
+        {
+          "group": "B",
+          "material": "Glyceryl Stearate Citrate",
+          "pct": "3"
+        },
+        {
+          "group": "B",
+          "material": "Cetearyl Alcohol",
+          "pct": "1.5"
+        },
+        {
+          "group": "B",
+          "material": "Mica",
+          "pct": "2"
+        },
+        {
+          "group": "P",
+          "material": "P • خمیر رنگ فرضی",
+          "pct": "14"
+        }
+      ],
+      "process": "برای مدل روغن‌درآب، صمغ را بدون کلوخه در فاز آبی آب‌گیری کنید. خمیر رنگ را با بخشی از روغن یکنواخت و فاز روغنی را مطابق بازهٔ ذوب گرید آماده کنید. ترتیب امولسیون‌سازی و افزودن مواد حساس را برای تجهیزات واقعی تعیین کنید.",
+      "test": "از ابتدا، میانه و پایان پرکردن روی کارتِ یکسان فیلم بکشید. تفاوت رنگ یا جرم هر پاف را جدا ثبت کنید؛ پمپی که کمتر تحویل می‌دهد ممکن است پوشش را کمتر جلوه دهد."
+    },
+    {
+      "id": "F2",
+      "title": "کرم نرم با هدف کاهش حس خشکی",
+      "rows": [
+        {
+          "group": "A",
+          "material": "Aqua",
+          "pct": "64.0"
+        },
+        {
+          "group": "A",
+          "material": "Glycerin",
+          "pct": "6"
+        },
+        {
+          "group": "A",
+          "material": "Hydroxyethylcellulose",
+          "pct": "0.5"
+        },
+        {
+          "group": "A",
+          "material": "Phenoxyethanol",
+          "pct": "0.8"
+        },
+        {
+          "group": "A",
+          "material": "Ethylhexylglycerin",
+          "pct": "0.2"
+        },
+        {
+          "group": "A",
+          "material": "Panthenol",
+          "pct": "1"
+        },
+        {
+          "group": "B",
+          "material": "Squalane",
+          "pct": "7"
+        },
+        {
+          "group": "B",
+          "material": "Glyceryl Stearate Citrate",
+          "pct": "3"
+        },
+        {
+          "group": "B",
+          "material": "Cetearyl Alcohol",
+          "pct": "2.5"
+        },
+        {
+          "group": "B",
+          "material": "Mica",
+          "pct": "1"
+        },
+        {
+          "group": "P",
+          "material": "P • خمیر رنگ فرضی",
+          "pct": "14"
+        }
+      ],
+      "process": "ابتدا فرصت آب‌گیری پلیمر را فراهم کنید. اسکوالان و فاز ساختاردهنده را با خمیر رنگ و فاز آبی طبق فرایند منتخب ترکیب کنید. از یک بچ دو نمونهٔ شاهد با بسته‌بندی همسان برای مقایسهٔ زمان صفر و نگهداری بردارید.",
+      "test": "بار رنگ خشک با F1 برابر است، ولی جرم روغن و نوع پلیمر فرق دارد. اگر پوشش فرق کرد آن را فقط به رنگدانه نسبت ندهید. حس نرمی، شاهد افزایش آب لایهٔ شاخی نیست."
+    },
+    {
+      "id": "F3",
+      "title": "فلوئید با هدف نمای مات",
+      "rows": [
+        {
+          "group": "A",
+          "material": "Aqua",
+          "pct": "65.2"
+        },
+        {
+          "group": "A",
+          "material": "Glycerin",
+          "pct": "3"
+        },
+        {
+          "group": "A",
+          "material": "Xanthan Gum",
+          "pct": "0.3"
+        },
+        {
+          "group": "A",
+          "material": "Phenoxyethanol",
+          "pct": "0.8"
+        },
+        {
+          "group": "A",
+          "material": "Ethylhexylglycerin",
+          "pct": "0.2"
+        },
+        {
+          "group": "B",
+          "material": "Coco-Caprylate/Caprate",
+          "pct": "3"
+        },
+        {
+          "group": "B",
+          "material": "Glyceryl Stearate Citrate",
+          "pct": "3"
+        },
+        {
+          "group": "B",
+          "material": "Cetearyl Alcohol",
+          "pct": "1.5"
+        },
+        {
+          "group": "B",
+          "material": "Silica",
+          "pct": "3"
+        },
+        {
+          "group": "B",
+          "material": "Tapioca Starch",
+          "pct": "2"
+        },
+        {
+          "group": "P",
+          "material": "P • خمیر رنگ فرضی",
+          "pct": "18"
+        }
+      ],
+      "process": "جاذب‌ها را در مسیر بسته، با روش مناسب کنترل گردوغبار و مطابق مشخصات گرید وارد کنید؛ سهم مایعِ لازم برای خیس‌کردن آن‌ها جزو همین جدول است. پس از اختلاط، هوا و کلوخه را از ته‌نشینی واقعی تفکیک کنید.",
+      "test": "روی دو فیلم هم‌جرم، پیش و پس از تماس با مقدار تعریف‌شدهٔ روغن مرجع، براقیت را با هندسهٔ ثابت بسنجید. نتیجه دربارهٔ ظاهر فیلم است، نه کاهش ترشح غدد چربی."
+    },
+    {
+      "id": "F4",
+      "title": "کرم پوششی برای بررسی انعطاف فیلم",
+      "rows": [
+        {
+          "group": "A",
+          "material": "Aqua",
+          "pct": "56.55"
+        },
+        {
+          "group": "A",
+          "material": "Glycerin",
+          "pct": "4"
+        },
+        {
+          "group": "A",
+          "material": "Hydroxyethylcellulose",
+          "pct": "0.45"
+        },
+        {
+          "group": "A",
+          "material": "Phenoxyethanol",
+          "pct": "0.8"
+        },
+        {
+          "group": "A",
+          "material": "Ethylhexylglycerin",
+          "pct": "0.2"
+        },
+        {
+          "group": "A",
+          "material": "PVP",
+          "pct": "1"
+        },
+        {
+          "group": "B",
+          "material": "Coco-Caprylate/Caprate",
+          "pct": "5"
+        },
+        {
+          "group": "B",
+          "material": "Glyceryl Stearate Citrate",
+          "pct": "3.5"
+        },
+        {
+          "group": "B",
+          "material": "Cetearyl Alcohol",
+          "pct": "2.5"
+        },
+        {
+          "group": "B",
+          "material": "Squalane",
+          "pct": "3"
+        },
+        {
+          "group": "B",
+          "material": "Mica",
+          "pct": "1"
+        },
+        {
+          "group": "P",
+          "material": "P • خمیر رنگ فرضی",
+          "pct": "22"
+        }
+      ],
+      "process": "پلیمر محلول در آب را با گرید و ترتیب مناسب حل کنید. خمیر رنگ به سهم روغنی می‌افزاید؛ ظرفیت سامانهٔ امولسیونی را برای این بار جدا بررسی کنید. قوام سردشده را با دمای پرکردن اشتباه نگیرید.",
+      "test": "فیلم خشک را روی بستر انعطاف‌پذیر با شعاع خم یکسان مقایسه کنید. گسست و انتقال را جدا نمره دهید. پودر بیشتر یا حضور پلیمر تضمین نمی‌کند محصول روی خطوط پوست جمع نشود."
+    },
+    {
+      "id": "F5",
+      "title": "کرم‌به‌پودر بی‌آب در ظرف کم‌عمق",
+      "rows": [
+        {
+          "group": "A",
+          "material": "Caprylic/Capric Triglyceride",
+          "pct": "22.8"
+        },
+        {
+          "group": "A",
+          "material": "Squalane",
+          "pct": "8"
+        },
+        {
+          "group": "A",
+          "material": "Cera Alba",
+          "pct": "7"
+        },
+        {
+          "group": "A",
+          "material": "Cetyl Alcohol",
+          "pct": "3"
+        },
+        {
+          "group": "A",
+          "material": "Tocopherol",
+          "pct": "0.2"
+        },
+        {
+          "group": "B",
+          "material": "Mica",
+          "pct": "22"
+        },
+        {
+          "group": "B",
+          "material": "Tapioca Starch",
+          "pct": "12"
+        },
+        {
+          "group": "B",
+          "material": "Silica",
+          "pct": "5"
+        },
+        {
+          "group": "P",
+          "material": "P • خمیر رنگ فرضی",
+          "pct": "20"
+        }
+      ],
+      "process": "بستر مومی و روغنی را مطابق بازهٔ ذوب گرید همگن کنید. خمیر و پودرهای خیس‌شده را با کنترل غبار به بستر وارد کنید و هنگام سردشدن توزیع رنگ را پایش کنید. این مدل گرم‌پر است، نه قرص پودری تحت فشار.",
+      "test": "جرم برداشت از سطح، سختی، پس‌دادن روغن و ظاهر پس از تماس با ابزار را بسنجید. توکوفرول آنتی‌اکسیدان است؛ حفاظت میکروبی نیست. آب افزوده نشده، اما ابزار مرطوب می‌تواند آب وارد کند."
+    }
+  ]
+}

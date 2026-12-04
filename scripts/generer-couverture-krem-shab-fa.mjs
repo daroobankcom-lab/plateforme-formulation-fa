@@ -1,0 +1,45 @@
+#!/usr/bin/env node
+/** Compose the A4 Persian cover with original vector artwork, without invoking shared book generators. */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import puppeteer from 'puppeteer-core';
+import chromium from '@sparticuz/chromium';
+
+const repo = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const dir = path.join(repo, 'content/livres/krem-shab-fa');
+const outputPath = path.join(dir, 'images/couverture/couverture-krem-shab-fa.jpg');
+const font = (weight) => fs.readFileSync(path.join(repo, `public/fonts/vazirmatn-${weight}.woff2`)).toString('base64');
+const html = `<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><style>
+@font-face{font-family:Vazirmatn;src:url(data:font/woff2;base64,${font(400)}) format('woff2');font-weight:400}
+@font-face{font-family:Vazirmatn;src:url(data:font/woff2;base64,${font(800)}) format('woff2');font-weight:700 900}
+*{box-sizing:border-box}html,body{margin:0;width:1240px;height:1754px;overflow:hidden}body{font-family:Vazirmatn,Tahoma,sans-serif;background:#203b33;color:#fff}
+.cover{position:relative;width:100%;height:100%;overflow:hidden;background:#203b33}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 65%;filter:saturate(.78) contrast(1.035)}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(59,35,29,.98) 0%,rgba(91,55,45,.96) 29%,rgba(91,55,45,.81) 47%,rgba(91,55,45,.16) 68%,rgba(17,40,34,.10) 85%,rgba(17,40,34,.36) 100%)}
+.rule{position:absolute;right:82px;top:90px;width:112px;height:7px;background:#c8a765;border-radius:5px}
+.series{position:absolute;right:82px;top:128px;font-size:29px;color:#eee5d4}
+.mark{position:absolute;left:72px;top:92px;border:1px solid rgba(255,255,255,.50);padding:12px 20px;border-radius:50px;color:#f4eee4;font-size:21px}
+.title{position:absolute;right:78px;top:236px;width:1084px;font-size:75px;line-height:1.45;font-weight:800;letter-spacing:-.035em;text-shadow:0 3px 20px rgba(0,0,0,.20)}
+.subtitle{position:absolute;right:84px;top:508px;width:1020px;font-size:29px;line-height:1.95;color:#f5efe5}
+.author{position:absolute;right:82px;top:662px;padding:18px 28px;border-right:4px solid #c8a765;background:rgba(12,46,38,.69);backdrop-filter:blur(5px);font-size:33px;line-height:1.65}
+.author small{display:block;font-size:22px;color:#eee4d2}
+.note{position:absolute;right:64px;left:64px;bottom:55px;padding:14px 22px;background:rgba(247,243,234,.94);color:#203b33;border-radius:7px;font-size:20px;text-align:center;border:1px solid rgba(200,167,101,.8)}
+</style><body><div class="cover"><svg style="position:absolute;inset:0" viewBox="0 0 1240 1754" aria-hidden="true"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#222a4e"/><stop offset="1" stop-color="#424c70"/></linearGradient></defs><rect width="1240" height="1754" fill="url(#g)"/><g fill="none" stroke="#e6d4a3"><path fill="#e6d4a3" d="M810 857 A218 218 0 1 0 922 1198 A207 207 0 0 1 810 857Z"/><path d="M113 1390 Q370 1270 620 1370 T1130 1330 M113 1420 Q370 1300 620 1400 T1130 1360 M113 1450 Q370 1330 620 1430 T1130 1390" stroke-width="3"/><circle cx="253" cy="986" r="5"/><circle cx="904" cy="936" r="8"/><circle cx="422" cy="1136" r="3"/><circle cx="325" cy="854" r="6"/><circle cx="112" cy="1494" r="6" fill="#d7d9e4"/><path d="M110 1503 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="143" cy="1489" r="6" fill="#d7d9e4"/><path d="M141 1498 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="174" cy="1486" r="6" fill="#d7d9e4"/><path d="M172 1495 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="205" cy="1485" r="6" fill="#d7d9e4"/><path d="M203 1494 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="236" cy="1486" r="6" fill="#d7d9e4"/><path d="M234 1495 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="267" cy="1489" r="6" fill="#d7d9e4"/><path d="M265 1498 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="298" cy="1494" r="6" fill="#d7d9e4"/><path d="M296 1503 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="329" cy="1489" r="6" fill="#d7d9e4"/><path d="M327 1498 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="360" cy="1486" r="6" fill="#d7d9e4"/><path d="M358 1495 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="391" cy="1485" r="6" fill="#d7d9e4"/><path d="M389 1494 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="422" cy="1486" r="6" fill="#d7d9e4"/><path d="M420 1495 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="453" cy="1489" r="6" fill="#d7d9e4"/><path d="M451 1498 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="484" cy="1494" r="6" fill="#d7d9e4"/><path d="M482 1503 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="515" cy="1489" r="6" fill="#d7d9e4"/><path d="M513 1498 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="546" cy="1486" r="6" fill="#d7d9e4"/><path d="M544 1495 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="577" cy="1485" r="6" fill="#d7d9e4"/><path d="M575 1494 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="608" cy="1486" r="6" fill="#d7d9e4"/><path d="M606 1495 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="639" cy="1489" r="6" fill="#d7d9e4"/><path d="M637 1498 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="670" cy="1494" r="6" fill="#d7d9e4"/><path d="M668 1503 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="701" cy="1489" r="6" fill="#d7d9e4"/><path d="M699 1498 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="732" cy="1486" r="6" fill="#d7d9e4"/><path d="M730 1495 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="763" cy="1485" r="6" fill="#d7d9e4"/><path d="M761 1494 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="794" cy="1486" r="6" fill="#d7d9e4"/><path d="M792 1495 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="825" cy="1489" r="6" fill="#d7d9e4"/><path d="M823 1498 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="856" cy="1494" r="6" fill="#d7d9e4"/><path d="M854 1503 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="887" cy="1489" r="6" fill="#d7d9e4"/><path d="M885 1498 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="918" cy="1486" r="6" fill="#d7d9e4"/><path d="M916 1495 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="949" cy="1485" r="6" fill="#d7d9e4"/><path d="M947 1494 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="980" cy="1486" r="6" fill="#d7d9e4"/><path d="M978 1495 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="1011" cy="1489" r="6" fill="#d7d9e4"/><path d="M1009 1498 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="1042" cy="1494" r="6" fill="#d7d9e4"/><path d="M1040 1503 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="1073" cy="1489" r="6" fill="#d7d9e4"/><path d="M1071 1498 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/><circle cx="1104" cy="1486" r="6" fill="#d7d9e4"/><path d="M1102 1495 l-4 15 6 14 m5 -29 l3 16 -3 16" stroke="#a5abc4" stroke-width="2"/></g></svg><div class="rule"></div><div class="series">مجموعهٔ فرمولاسیون و بهداشت · مراقبت از پوست</div><div class="mark">ویرایش جامع تخصصی · ۲۰۲۶</div><div class="title">کرم شب<br>ساختار و کاربرد</div><div class="subtitle">ریتم پوست، معماری امولسیون و سنجش اثر صبحگاهی</div><div class="author">دکتر آریا مرادخانی</div><div class="note">علوم پوست · طراحی امولسیون · پایداری و کنترل کیفیت</div></div></body></html>`;
+
+const browser = await puppeteer.launch({ executablePath: await chromium.executablePath(), args: chromium.args, headless: true });
+try {
+  const page = await browser.newPage();
+  await page.setViewport({ width: 1240, height: 1754, deviceScaleFactor: 1 });
+  await page.setContent(html, { waitUntil: 'load' });
+  await page.evaluate(() => document.fonts.ready);
+  const overflow = await page.evaluate(() => [...document.querySelectorAll('.title,.subtitle,.author,.note,.series,.mark')].filter((el) => {
+    const r = el.getBoundingClientRect();
+    return r.left < 0 || r.top < 0 || r.right > innerWidth || r.bottom > innerHeight;
+  }).map((el) => el.className));
+  if (overflow.length) throw new Error(`Cover overflow: ${overflow.join(', ')}`);
+  await page.screenshot({ path: outputPath, type: 'jpeg', quality: 95 });
+  console.log(`A4 cover written: ${path.relative(repo, outputPath)}`);
+} finally {
+  await browser.close();
+}

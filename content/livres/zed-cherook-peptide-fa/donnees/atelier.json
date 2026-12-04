@@ -1,0 +1,356 @@
+{
+  "batch_g": 1000,
+  "status": "educational; not manufactured or tested",
+  "blends": {
+    "Aqua (and) Acetyl Hexapeptide-8": {
+      "Aqua": "99.95",
+      "Acetyl Hexapeptide-8": "0.05"
+    },
+    "Caprylic/Capric Triglyceride (and) Retinol": {
+      "Caprylic/Capric Triglyceride": "90",
+      "Retinol": "10"
+    }
+  },
+  "forms": [
+    {
+      "id": "P1",
+      "title": "سرم پپتیدی آبی",
+      "ingredients": [
+        {
+          "phase": "A",
+          "inci": "Aqua",
+          "percent": "86.75",
+          "role": "آب دیونیزه؛ موازنهٔ جرم"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "percent": "4",
+          "role": "رطوبت‌گیر"
+        },
+        {
+          "phase": "A",
+          "inci": "Xanthan Gum",
+          "percent": "0.25",
+          "role": "تنظیم جریان"
+        },
+        {
+          "phase": "A",
+          "inci": "Propanediol",
+          "percent": "4",
+          "role": "حلال کمکی"
+        },
+        {
+          "phase": "A",
+          "inci": "Panthenol",
+          "percent": "1",
+          "role": "رطوبت‌گیر"
+        },
+        {
+          "phase": "B",
+          "inci": "Aqua (and) Acetyl Hexapeptide-8",
+          "percent": "3",
+          "role": "محلول فرضی پپتید؛ محاسبهٔ بار فعال"
+        },
+        {
+          "phase": "C",
+          "inci": "Phenoxyethanol",
+          "percent": "0.8",
+          "role": "جزء سامانهٔ نگهدارنده"
+        },
+        {
+          "phase": "C",
+          "inci": "Ethylhexylglycerin",
+          "percent": "0.2",
+          "role": "همراه نگهدارنده"
+        }
+      ],
+      "method": "صمغ را با گلیسرین پیش‌پخش کنید؛ آب و مواد محلول A را به‌تدریج وارد کنید. پیش از افزودن B، نبود کلوخه را بررسی کنید. محلول پپتید و سپس C را در شرایط سازگار با مشخصات گرید مخلوط کنید.",
+      "control": "از ابتدا و انتهای پرکردن نمونه بگیرید. اختلاف سنجش پپتید می‌تواند به ناهمگنی، جذب روی ظرف یا بازیابی ناقص روش مربوط باشد؛ افت ماده را فقط از روی ویسکوزیته نتیجه نگیرید."
+    },
+    {
+      "id": "P2",
+      "title": "امولسیون صورت با رتینول",
+      "ingredients": [
+        {
+          "phase": "A",
+          "inci": "Aqua",
+          "percent": "78.05",
+          "role": "آب دیونیزه؛ موازنهٔ جرم"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "percent": "4",
+          "role": "رطوبت‌گیر"
+        },
+        {
+          "phase": "A",
+          "inci": "Xanthan Gum",
+          "percent": "0.25",
+          "role": "تنظیم جریان"
+        },
+        {
+          "phase": "B",
+          "inci": "Caprylic/Capric Triglyceride",
+          "percent": "8",
+          "role": "نرم‌کننده"
+        },
+        {
+          "phase": "B",
+          "inci": "Glyceryl Stearate Citrate",
+          "percent": "2.5",
+          "role": "امولسیفایر"
+        },
+        {
+          "phase": "B",
+          "inci": "Cetearyl Alcohol",
+          "percent": "2",
+          "role": "قوام‌دهنده"
+        },
+        {
+          "phase": "B",
+          "inci": "Squalane",
+          "percent": "3",
+          "role": "نرم‌کننده"
+        },
+        {
+          "phase": "C",
+          "inci": "Caprylic/Capric Triglyceride (and) Retinol",
+          "percent": "1",
+          "role": "کنسانترهٔ روغنی فرضی رتینول"
+        },
+        {
+          "phase": "C",
+          "inci": "Tocopherol",
+          "percent": "0.2",
+          "role": "آنتی‌اکسیدان فاز چرب"
+        },
+        {
+          "phase": "C",
+          "inci": "Phenoxyethanol",
+          "percent": "0.8",
+          "role": "جزء سامانهٔ نگهدارنده"
+        },
+        {
+          "phase": "C",
+          "inci": "Ethylhexylglycerin",
+          "percent": "0.2",
+          "role": "همراه نگهدارنده"
+        }
+      ],
+      "method": "A را جداگانه هیدراته کنید. اجزای B را در بازهٔ ذوب گریدها همگن و B را در A امولسیون کنید. دما، زمان و هندسهٔ همزن ثبت شود. هنگام سردشدن، C را دور از نور شدید و در دمای سازگار با کنسانتره وارد کنید.",
+      "control": "رتینول را با روش اختصاصی در زمان صفر و طی نگهداری در بستهٔ منتخب بسنجید. نمونهٔ شاهدِ دور از نور را با نمونهٔ مواجهه‌یافته مقایسه کنید. رنگ و ادعای «بدون هوا» جای سنجش را نمی‌گیرند."
+    },
+    {
+      "id": "P3",
+      "title": "سرم حاوی مشتق ویتامین C",
+      "ingredients": [
+        {
+          "phase": "A",
+          "inci": "Aqua",
+          "percent": "86.75",
+          "role": "آب دیونیزه؛ موازنهٔ جرم"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "percent": "4",
+          "role": "رطوبت‌گیر"
+        },
+        {
+          "phase": "A",
+          "inci": "Xanthan Gum",
+          "percent": "0.25",
+          "role": "تنظیم جریان"
+        },
+        {
+          "phase": "A",
+          "inci": "Propanediol",
+          "percent": "4",
+          "role": "حلال کمکی"
+        },
+        {
+          "phase": "B",
+          "inci": "3-O-Ethyl Ascorbic Acid",
+          "percent": "3",
+          "role": "مشتق ویتامین C"
+        },
+        {
+          "phase": "B",
+          "inci": "Panthenol",
+          "percent": "1",
+          "role": "رطوبت‌گیر"
+        },
+        {
+          "phase": "C",
+          "inci": "Phenoxyethanol",
+          "percent": "0.8",
+          "role": "جزء سامانهٔ نگهدارنده"
+        },
+        {
+          "phase": "C",
+          "inci": "Ethylhexylglycerin",
+          "percent": "0.2",
+          "role": "همراه نگهدارنده"
+        }
+      ],
+      "method": "آب را میان هیدراته‌کردن صمغ و حل‌کردن اجزای B تقسیم و مقدار هر برداشت را ثبت کنید. محلول B را به A بیفزایید؛ C را مخلوط کنید. پس از تعادل، pH، رنگ و شفافیت را ثبت کنید.",
+      "control": "پایداری این مشتق مفروض نیست. محتوای مشتق، تشکیل رسوب و تغییر رنگ با شاهد و معیار جداگانه ارزیابی شوند. اگر pH نامناسب بود، نسخه را اصلاح کنید؛ افزودن باز به جرمِ از پیش بسته‌شده مجاز نیست."
+    },
+    {
+      "id": "P4",
+      "title": "کرم غنی با سرامید و پپتید",
+      "ingredients": [
+        {
+          "phase": "A",
+          "inci": "Aqua",
+          "percent": "74.95",
+          "role": "آب دیونیزه؛ موازنهٔ جرم"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "percent": "4",
+          "role": "رطوبت‌گیر"
+        },
+        {
+          "phase": "A",
+          "inci": "Xanthan Gum",
+          "percent": "0.25",
+          "role": "تنظیم جریان"
+        },
+        {
+          "phase": "A",
+          "inci": "Panthenol",
+          "percent": "1",
+          "role": "رطوبت‌گیر فاز آبی"
+        },
+        {
+          "phase": "B",
+          "inci": "Caprylic/Capric Triglyceride",
+          "percent": "8",
+          "role": "نرم‌کننده"
+        },
+        {
+          "phase": "B",
+          "inci": "Glyceryl Stearate Citrate",
+          "percent": "2.5",
+          "role": "امولسیفایر"
+        },
+        {
+          "phase": "B",
+          "inci": "Cetearyl Alcohol",
+          "percent": "2",
+          "role": "قوام‌دهنده"
+        },
+        {
+          "phase": "B",
+          "inci": "Squalane",
+          "percent": "4",
+          "role": "نرم‌کننده"
+        },
+        {
+          "phase": "B",
+          "inci": "Ceramide NP",
+          "percent": "0.1",
+          "role": "لیپید؛ گرید پودری"
+        },
+        {
+          "phase": "B",
+          "inci": "Cholesterol",
+          "percent": "0.2",
+          "role": "لیپید"
+        },
+        {
+          "phase": "C",
+          "inci": "Aqua (and) Acetyl Hexapeptide-8",
+          "percent": "2",
+          "role": "محلول فرضی پپتید"
+        },
+        {
+          "phase": "C",
+          "inci": "Phenoxyethanol",
+          "percent": "0.8",
+          "role": "جزء سامانهٔ نگهدارنده"
+        },
+        {
+          "phase": "C",
+          "inci": "Ethylhexylglycerin",
+          "percent": "0.2",
+          "role": "همراه نگهدارنده"
+        }
+      ],
+      "method": "A را آماده کنید. در بخش ثبت‌شده‌ای از فاز B، رفتار گرید سرامید و کلسترول را در اختلاط و سردشدن بررسی کنید. اگر بلور درشت یا جدایش باقی ماند، فرایند را متوقف و گرید یا بستر را بازطراحی کنید. B را در A امولسیون و سپس C را در دمای مناسب وارد کنید.",
+      "control": "میکروسکوپی، آزمون بسته و سنجش پپتید لازم‌اند. وجود سرامید و کلسترول اثبات ساختار لایه‌ای یا ترمیم سد نیست؛ برای ادعای پوستی شاهد پایه لازم است."
+    },
+    {
+      "id": "P5",
+      "title": "ژل‌کرم با نیاسین‌آمید",
+      "ingredients": [
+        {
+          "phase": "A",
+          "inci": "Aqua",
+          "percent": "83.75",
+          "role": "آب دیونیزه؛ موازنهٔ جرم"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "percent": "4",
+          "role": "رطوبت‌گیر"
+        },
+        {
+          "phase": "A",
+          "inci": "Xanthan Gum",
+          "percent": "0.25",
+          "role": "تنظیم جریان"
+        },
+        {
+          "phase": "A",
+          "inci": "Niacinamide",
+          "percent": "4",
+          "role": "مادهٔ محلول برای تمرین سنجش"
+        },
+        {
+          "phase": "A",
+          "inci": "Panthenol",
+          "percent": "1",
+          "role": "رطوبت‌گیر"
+        },
+        {
+          "phase": "B",
+          "inci": "Caprylic/Capric Triglyceride",
+          "percent": "3",
+          "role": "نرم‌کننده"
+        },
+        {
+          "phase": "B",
+          "inci": "Glyceryl Stearate Citrate",
+          "percent": "2",
+          "role": "امولسیفایر"
+        },
+        {
+          "phase": "B",
+          "inci": "Cetearyl Alcohol",
+          "percent": "1",
+          "role": "قوام‌دهنده"
+        },
+        {
+          "phase": "C",
+          "inci": "Phenoxyethanol",
+          "percent": "0.8",
+          "role": "جزء سامانهٔ نگهدارنده"
+        },
+        {
+          "phase": "C",
+          "inci": "Ethylhexylglycerin",
+          "percent": "0.2",
+          "role": "همراه نگهدارنده"
+        }
+      ],
+      "method": "اجزای محلول را در آب حل و صمغ پیش‌پخش‌شده را هیدراته کنید. B را در دمای سازگار با گریدها آماده و در A امولسیون کنید. در مرحلهٔ سردشدن C را بیفزایید. نمونه را پس از زمان تعادل با نمونهٔ روز ساخت مقایسه کنید.",
+      "control": "تغییر ویسکوزیته، جدایش و pH را در کنار مقدار نیاسین‌آمید ثبت کنید. این ژل‌کرم SPF ندارد؛ مقایسهٔ نرمی با پایهٔ فاقد ماده، آزمایشی مستقل از سنجش چین است."
+    }
+  ]
+}

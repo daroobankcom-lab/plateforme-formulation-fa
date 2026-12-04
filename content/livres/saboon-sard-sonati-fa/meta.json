@@ -1,12 +1,12 @@
 {
   "slug": "saboon-sard-sonati-fa",
   "titre": "صابون سرد و صابون سنتی: آموزش ایمن",
-  "sousTitre": "از محاسبهٔ لیم و عدد صابونی تا ردیابی، دورهٔ استراحت، آزمون قلیای آزاد، ایمنی کارگاه و پنج فرمول",
+  "sousTitre": "از محاسبهٔ NaOH/KOH و SAP تا ایمنی کارگاه، کنترل کیفیت، بسته‌بندی، مقررات و پنج فرمول آموزشی آزمون‌نشده",
   "auteur": "دکتر آریا مرادخانی",
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن (۲۰ بخش)، ۱۶ شکل SVG، ۶ تصویر آموزشی و طرح جلد",
+  "edition": "بازبینی علمی ۲۰۲۶",
+  "statut": "نسخهٔ کامل علمی و تولیدی — ۲۰ بخش، ۱۶ شکل SVG، ۶ تصویر آموزشی، HTML خودکفا و PDF نهایی ۱۲۰صفحه",
   "cible": "سازندگان خانگی، کارگاه‌های کوچک، فرمولاتورها، مدرسان کارگاه، فروشندگان محصول دست‌ساز و مصرف‌کنندگان آگاه",
   "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
   "protection": {
@@ -23,41 +23,57 @@
     "chapitres/06-jadval-sap-va-formool.md",
     "chapitres/07-additive-ha.md",
     "chapitres/08-rang-va-boo.md",
-    "chapitres/09-trace-gel-cure.md",
-    "chapitres/10-azmayeshhaye-keyfiat.md",
-    "chapitres/11-imani-kargah.md",
-    "chapitres/12-mikrobiyologi-va-anbaresh.md",
-    "chapitres/13-kargah-panj-formool-saboon.md",
-    "chapitres/14-barchasb-edaa.md",
-    "chapitres/15-natijegiri.md",
-    "chapitres/16-vazhehnameh.md",
-    "chapitres/17-manabe.md",
+    "chapitres/09-imani-va-tajhizat.md",
+    "chapitres/10-tarh-kargah.md",
+    "chapitres/11-formoolhaye-sonati.md",
+    "chapitres/12-marhaleh-be-marhaleh.md",
+    "chapitres/13-estrahat-va-control-keyfiat.md",
+    "chapitres/14-kaf-sakhtar-va-bastehbandi.md",
+    "chapitres/15-ghalathaye-rayej.md",
+    "chapitres/16-moghararrat-va-barchasb.md",
+    "chapitres/17-bazargani-va-paydari.md",
     "chapitres/18-payvastha.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار (00-plan.md)",
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۵",
-      "واژه‌نامه",
-      "منابع",
-      "پیوست‌ها (۱۲ برگهٔ کار)",
-      "دربارهٔ نویسنده",
-      "۱۶ شکل SVG",
-      "۶ تصویر آموزشی",
-      "طرح جلد"
+      "۲۰ بخش نهایی و فهرست یکپارچه",
+      "پنج فرمول آموزشی با دادهٔ ماشین‌خوان و آزمون مستقل محاسبات",
+      "۳۰ مدخل منابع با شناسهٔ یکتا",
+      "۱۶ شکل SVG علمی با فونت داخلی",
+      "۶ تصویر شبیه‌سازی‌شدهٔ آموزشی",
+      "جلد A4 با تایپوگرافی فارسی",
+      "HTML خودکفا و PDF نهایی ۱۲۰صفحه با فهرست، نشان‌ک و پیوند"
     ],
     "a_completer": [],
-    "plan": "content/livres/saboon-sard-sonati-fa/00-plan.md"
+    "limites": [
+      "P1 تا P5 ساخته، آزمون‌شده و برای مصرف یا فروش تأیید نشده‌اند.",
+      "هیچ نتیجهٔ pH، قلیای آزاد، رطوبت، میکروبی، پایداری یا بالینی برای فرمول‌ها وجود ندارد.",
+      "آزمون‌های ذکرشده در فراداده، کنترل تحریریه و فایل‌اند، نه آزمون محصول."
+    ]
   },
-  "notesImages": "۱۶ شکل SVG فارسی و بدون CDN (آناتومی واکنش صابونی‌شدن، نقشهٔ محاسبهٔ لیم و آب، جدول عدد صابونی، منحنی سوپرچربی و ملایمت، مقایسهٔ چهار روش ساخت، مراحل ردیابی، فاز ژل و دورهٔ استراحت، شش آزمون کیفیت، نمودار قلیای آزاد و pH محلول، نقشهٔ ایمنی کارگاه، مسیر افزودنی‌ها، سقف اسانس و رنگ مجاز، نقشهٔ انبارش و بسته، انتخاب روغن بر پایهٔ کف و سختی، مقایسهٔ شش فرمول، نقشهٔ تصمیم صابون)؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح (ترازوی دقیق و ظرف لیم، قالب چوبی و میله‌های تازه برش‌خورده، دماسنج و هم‌زن در ردیابی، میله‌های صابون در دورهٔ استراحت با برچسب تاریخ، برگهٔ آزمون قلیای آزاد، قفسهٔ صابون خشک با فاصلهٔ تهویه)؛ جلد «کتاب سی‌ونهم» با قالب چوبی صابون، میله‌های صابون در دورهٔ استراحت، ترازوی دقیق و ظرف لیم روی سطح مرمری روشن، بدون متن.",
+  "notesImages": "۱۶ نقشهٔ علمی فارسی با فونت داخلی: واکنش و محاسبه، SAP، تخفیف قلیا، چهار روش، انتخاب روغن، افزودنی، عطر/رنگ، ایمنی، پنج فرمول، جریان روش سرد، ژل/خشک‌کردن، تفکیک pH و قلیای آزاد، بسته، مقررات و عیب‌یابی. ۶ عکس شبیه‌سازی‌شده در ۸ جای‌گذاری استفاده شده‌اند؛ برچسب‌ها و نمایشگرهای خالی، مدرک تاریخ، pH یا آزمون نیستند. جلد A4 جلد ۲۹ مجموعه و وضعیت آزمون‌نشدهٔ فرمول‌ها را نمایش می‌دهد.",
   "couverture": "images/couverture/couverture-saboon-sard-sonati-fa.jpg",
   "stats": {
-    "mots": 20190,
-    "tableaux": 163,
+    "mots": 31141,
+    "tableaux": 100,
     "svg": 16,
     "photos": 6,
-    "pagesEstimees": 114
+    "placementsPhotos": 8,
+    "figuresDansTexte": 24,
+    "pagesEstimees": 120,
+    "pagesFinales": 120
+  },
+  "controleEditorial": {
+    "calculsReussis": 91,
+    "controlesStructurelsReussis": 127,
+    "controlesPdfReussis": 16,
+    "references": 30,
+    "pages": 120,
+    "liensInternes": 602,
+    "liensExternes": 46,
+    "signets": 21,
+    "statut": "PASS — کنترل فایل و محاسبه، نه آزادسازی محصول",
+    "adressesExternesUniques": 34
   }
 }

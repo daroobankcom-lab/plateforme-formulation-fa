@@ -1,92 +1,69 @@
 # ۱۶. منابع
 
-منابع در شش بخش دسته‌بندی شده‌اند: کتاب‌های مرجع، مقالات و مرورهای حوزهٔ محصولات رنگی،
-استانداردها، مقررات و اسناد قانونی، ارزیابی‌های ایمنی نهادی، و یادداشت روش‌شناسی.
+منابع قانونی، روش‌های فنی و منابع بالینی به پرسش‌های متفاوت پاسخ می‌دهند. تاریخ ویرایش کتاب: ۳ دسامبر ۲۰۲۶.
 
-> **یادداشت دسترسی:** همهٔ پیوندها و شماره‌های شناسایی مدرک، در زمان نگارش بازبینی و
-> راستی‌آزمایی شده‌اند. برای تصمیم مقرراتی، همیشه **نسخهٔ جاری متن در مرجع رسمی بازار خود** را
-> مبنا بگیرید؛ فهرست رنگ‌های مجاز و مواد نگه‌دارنده در بازه‌های زمانی تغییر می‌کند.
+### R01 — مختصات رنگ
 
-## ۱۶-۱ کتاب‌های مرجع
+ISO/CIE 11664-4:2019 — Colorimetry: CIE 1976 L*a*b* colour space
 
-۱. Schueller R, Romanowski P, eds. *Multifunctional Cosmetics.* New York: Marcel Dekker; 2002.
-   ISBN 0-8247-0865-2 (اثر مرجع الگوی نگارش این مجموعه).
-۲. Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology:
-   Theoretical Principles and Applications.* Amsterdam: Elsevier; 2017. ISBN 978-0-12-802005-0.
-   (فصل‌های مربوط به رنگ‌دانه، پراکندگی نور، امولسیون‌ها و ارزیابی حسی.)
-۳. Bouillon C, Wilkinson J, eds. *The Science of Hair Care.* 2nd ed. Boca Raton: CRC Press;
-   2005. ISBN 978-0-8247-5487-5. (برای مرزهای مشترک محصولات رنگی با مراقبت از مو در فصل ۱۳.)
-۴. Robbins CR. *Chemical and Physical Behavior of Human Hair.* 5th ed. Berlin: Springer; 2012.
-   ISBN 978-3-642-25610-3. (مرجع مکمل برای فصل‌های مرزی؛ در این کتاب فقط به‌عنوان مرز کاربرد.)
+مبنای گزارش مختصات و فاصلهٔ سادهٔ رنگ؛ حد پذیرش شید را تعیین نمی‌کند.
 
-## ۱۶-۲ مقالات و مرورهای حوزهٔ محصولات رنگی و پیگمنت
+### R02 — فاصلهٔ رنگی CIEDE2000
 
-۵. مرورهای *International Journal of Cosmetic Science* دربارهٔ اندازه‌گیری رنگ، پراکندگی نور
-   و ارزیابی حسی محصولات رنگی (دوره‌های ۲۰۱۵ به بعد؛ سال و شماره در نسخهٔ کتابخانه‌ای استناد
-   می‌شود).
-۶. مرورهای *Journal of Cosmetic Science* و *Journal of Cosmetic Dermatology* دربارهٔ ITA،
-   طبقه‌بندی روشنی پوست و تفکیک روشنی از ته‌رنگ.
-۷. مقالات *Colloids and Surfaces A* و *Powder Technology* دربارهٔ پراکندگی پیگمنت، ته‌نشینی
-   سوسپانسیون و پایداری خمیر رنگی.
-۸. مقالات *Skin Research and Technology* دربارهٔ چربی سطحی پوست، TBWL و اندازه‌گیری
-   و درخشش.
+ISO/CIE 11664-6:2022 — Colorimetry: CIEDE2000 colour-difference formula
 
-> **قاعدهٔ استناد این کتاب:** هر ادعای «تازه» یا «روند» در متن، به منبع تاریخ‌دار ارجاع
-> می‌دهد؛ هر عدد کارگاهی، از آزمون همین کتاب با شرایط ثبت‌شده است، نه از منبع تجاری.
+فرمول متفاوت با فاصلهٔ اقلیدسی؛ نام روش همراه عدد ثبت شود.
 
-## ۱۶-۳ استانداردها
+### R03 — مقررات محصولات آرایشی در اروپا
 
-۹. ISO 24443 — *Determination of sunscreen UVA photoprotection in vitro.* ISO, Geneva.
-۱۰. ISO 24444 — *Cosmetics — Sun protection test methods — In vivo determination of the sun
-    protection factor (SPF).* ISO, Geneva.
-۱۱. ISO 11930 — *Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a
-    cosmetic product.* ISO, Geneva.
-۱۲. ISO 21149 — *Cosmetics — Microbiology — Enumeration and detection of aerobic mesophilic
-    bacteria.* ISO, Geneva.
-۱۳. ISO 16212 — *Cosmetics — Microbiology — Enumeration of yeast and mould.* ISO, Geneva.
-۱۴. ISO/TR 18811 — *Cosmetics — Guidelines for the stability testing of cosmetic products.*
-    ISO, Geneva.
-۱۵. ISO 22716 — *Cosmetics — Good Manufacturing Practices (GMP) — Guidelines on good
-    manufacturing practices.* ISO, Geneva.
-۱۶. ISO 3960 — *Animal and vegetable fats and oils — Determination of peroxide value.*
-    ISO, Geneva. (برای پایش اکسیداسیون روغن‌های فرمول‌های بی‌آب و چسب‌های گیاهی.)
+[Regulation (EC) No 1223/2009](https://eur-lex.europa.eu/eli/reg/2009/1223/oj)
 
-## ۱۶-۴ مقررات و اسناد قانونی
+مادهٔ ۱۹، پیوست IV رنگ و پیوست VI فیلتر UV؛ متن اولیه همراه اصلاحیه‌های نافذ خوانده شود.
 
-۱۷. Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November
-    2009 on cosmetic products. *Official Journal of the European Union.* (پیوست‌های رنگ‌ها،
-    نگه‌دارنده‌ها، فیلترهای ضدآفتاب و الزامات نانومواد.)
-۱۸. Commission Regulation (EU) No 655/2013 of 10 July 2013 laying down common criteria for the
-    justification of claims used in relation to cosmetic products. *Official Journal of the
-    European Union.*
-۱۹. Commission Regulation (EU) 2021/1902 amending Annexes II, III and V of Regulation (EC) No
-    1223/2009 as regards the use of certain substances in cosmetic products.
-۲۰. Commission Regulation (EU) 2023/1545 amending Regulation (EC) No 1223/2009 as regards
-    labelling of fragrance allergens.
-۲۱. US Food and Drug Administration. *Modernization of Cosmetics Regulation Act of 2022
-    (MoCRA)* and related FDA guidance documents on cosmetic product facility registration and
-    product listing.
-۲۲. سازمان غذا و دارو — ضوابط برچسب‌گذاری و پروانهٔ محصولات آرایشی و بهداشتی (مرجع رسمی
-    بازار ایران).
+### R04 — توجیه ادعای محصول
 
-## ۱۶-۵ ارزیابی‌های ایمنی نهادی
+[Commission Regulation (EU) No 655/2013](https://eur-lex.europa.eu/eli/reg/2013/655/oj)
 
-۲۳. Cosmetic Ingredient Review (CIR) Expert Panel. Safety assessments for **Titanium Dioxide**،
-    **Iron Oxides**، **Talc**، **Mica**، **Kaolin**، **Silica** و گروه‌های نگه‌دارنده و
-    امولینت مورد استفاده در این کتاب. Washington, DC: CIR.
-۲۴. Scientific Committee on Consumer Safety (SCCS). Opinions on **Titanium Dioxide (nano
-    form)** and on the use of nanomaterials in cosmetic products. European Commission, Health
-    and Consumers.
-۲۵. Scientific Committee on Consumer Safety (SCCS). Notes of Guidance for the Testing of
-    Cosmetic Ingredients and their Safety Evaluation (نسخهٔ جاری).
+معیارهای مشترک ادعا؛ آزمون روی یک ماده جای آزمون محصول را نمی‌گیرد.
 
-## ۱۶-۶ یادداشت روش‌شناسی
+### R05 — مجوز رنگ در ایالات متحده
 
-۲۶. **سلسله‌مراتب شواهد:** در این کتاب، «تثبیت‌شده» به قانون فیزیکی یا الزام آزمونیِ قابل
-    تکرار گفته می‌شود؛ «نوظهور» به یافته‌ای که داده‌های آن محدود یا نو است؛ و «روند تجاری» به
-    ادعایی که بیشتر از بازار می‌آید تا از داده.
-۲۷. **قاعدهٔ نبود عدد بی‌منبع:** هر عددی که به منبع بیرونی نسبت داده شود، در متن با ارجاع
-    سال‌دار می‌آید. اعداد برآمده از آزمایش‌های کارگاهی این کتاب، با ذکر روش و شرایط، «یافتهٔ
-    داخلی» نام می‌گیرند.
-۲۸. **قاعدهٔ محدودیت:** هیچ فرمولی در این کتاب ادعای درمان آکنه، لک، ملاسما یا ترمیم آسیب
-    پوست ندارد؛ مرزهای درمانی در فصل ۱۳ توضیح داده شده است.
+[US FDA — Color Additives and Cosmetics: Fact Sheet](https://www.fda.gov/industry/color-additives-specific-products/color-additives-and-cosmetics-fact-sheet)
+
+کاربرد مجاز، شرایط و گواهی بچ برای رنگ‌های مشمول؛ با مجوز بازارهای دیگر متفاوت است.
+
+### R06 — حفاظت ضدمیکروبی
+
+ISO 11930:2019 — Cosmetics: Evaluation of the antimicrobial protection of a cosmetic product
+
+چارچوب ارزیابی محصول نهایی؛ توصیهٔ مقدار ثابت نگهدارنده نیست.
+
+### R07 — محصول کم‌خطر میکروبی
+
+ISO 29621:2017 — Cosmetics: Microbiology — Guidelines for the risk assessment and identification of microbiologically low-risk products
+
+شناسایی و توجیه خطر کم؛ نام بی‌آب به‌تنهایی کافی نیست.
+
+### R08 — پایداری در بسته
+
+ISO/TR 18811:2018 — Cosmetics: Guidelines on the stability testing of cosmetic products
+
+انتخاب شرایط با توجه به محصول؛ تبدیل قطعی آزمون شتاب‌یافته به عمر قفسه نیست.
+
+### R09 — سنجش حفاظت خورشیدی
+
+ISO 24444:2019 و ISO 24443:2021
+
+به‌ترتیب روش درون‌تنی SPF و روش برون‌تنی UVA. نسخه و اصلاحیهٔ معتبر برای بازار هدف بررسی شود.
+
+### R10 — توصیهٔ اروپایی ضدآفتاب
+
+[Commission Recommendation 2006/647/EC](https://eur-lex.europa.eu/eli/reco/2006/647/oj)
+
+خواندن دو شرط نسبت حفاظت UVA و طول موج بحرانی.
+
+### R11 — ارزیابی حساسیت تماسی
+
+[DermNet — Patch tests](https://dermnetnz.org/topics/patch-tests)
+
+کاربرد و تفسیر بالینی؛ آزمون خانگی برای تأیید یک فرمول نیست.

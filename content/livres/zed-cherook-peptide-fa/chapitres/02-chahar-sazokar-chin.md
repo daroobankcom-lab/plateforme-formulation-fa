@@ -15,9 +15,9 @@
 دربارهٔ سازوکار «۴. کشش مکانیکی»، **چه اتفاقی می‌افتد:** حرکت عضله و فشار مکرر؛ **نشانهٔ ظاهری:** خطوط پیشانی، دور چشم، چین خوابی؛ **ابزار محصول:** پیشگیری + روش‌های پزشکی.
 
 
-![چهار سازوکار چین و افتادگی، ایستگاه مداخله و جایگاه محصول در برابر ارجاع پزشکی.](../images/svg/chahar-sazokar.svg)
+![چهار مسیر، چهار پرسش متفاوت](../images/svg/chahar-sazokar.svg)
 
-*شکل ۲-۱ — چهار سازوکار چین و افتادگی، ایستگاه مداخله و جایگاه محصول در برابر ارجاع پزشکی.*
+*شکل ۲-۱ — چهار مسیر، چهار پرسش متفاوت.*
 ## ۲-۲ سازوکار ۱: کندی بازسازی
 
 سه پیامد قابل اندازه‌گیری این سازوکار:
@@ -98,9 +98,9 @@
 دربارهٔ هدف مراجع ««پوستم افتاده و گود شده»»، **سازوکار غالب:** ۳؛ **گام اول:** ارجاع پزشکی؛ **سقف محصول:** بدون اثر.
 
 
-![جدول تصمیم چهارمسیره: از سازوکار غالب تا گام اول برنامه یا ارجاع.](../images/svg/tarh-decision.svg)
+![از مشاهده تا انتخاب نوع ارزیابی](../images/svg/tarh-decision.svg)
 
-*شکل ۲-۲ — جدول تصمیم چهارمسیره: از سازوکار غالب تا گام اول برنامه یا ارجاع.*
+*شکل ۲-۲ — از مشاهده تا انتخاب نوع ارزیابی.*
 ## ۲-۷ سرعت واقعی تغییر: تقویم پیری چهره
 
 دربارهٔ دهه «دههٔ ۲۰»، **تغییر غالب:** پیری نوری آغاز می‌شود، بدون نشانهٔ ظاهری؛ **تمرکز درست:** محافظت نوری، روتین ساده.
@@ -211,23 +211,4 @@
 ۱۲. در این دوره، رتینوئید دیرتر و آهسته‌تر آغاز می‌شود.
 ۱۳. سنجهٔ هر سازوکار را با همان سازوکار هم‌خوان کنید؛ TEWL، ادعای «کاهش چین» نمی‌سازد.
 
-## منابع فصل
-
-۱. Fisher GJ, Kang S, Varani J, et al. Mechanisms of photoaging and chronological skin
-   aging. *Arch Dermatol*. 2002;138(11):1462–1470.
-۲. Rittie L, Fisher GJ. Natural and sun-induced aging of human skin. *Cold Spring Harb
-   Perspect Med*. 2015;5(1):a015370.
-۳. Krutmann J, Bouloc A, Sore G, et al. The skin aging exposome. *J Dermatol Sci*.
-   2017;85(3):152–161.
-۴. Flament F, Bazin R, Laquieze S, et al. Effect of the sun on visible clinical signs
-   of aging in Caucasian skin. *Clin Cosmet Investig Dermatol*. 2013;6:221–232.
-۵. Kruglikov IL, Scherer PE. Skin aging: are adipocytes the next target?
-   *Aging (Albany NY)*. 2016;8(7):1457–1469.
-۶. Shaw RB Jr, Katzel EB, Koltz PF, et al. Aging of the facial skeleton: aesthetic
-   implications and rejuvenation strategies. *Plast Reconstr Surg*. 2011;127(1):374–383.
-۷. Coleman SR, Grover R. The anatomy of the aging face: volume loss and changes in
-   3-dimensional topography. *Aesthet Surg J*. 2006;26(1S):S4–S9.
-۸. Ganceviciene R, Liakou AI, Theodoridis A, et al. Skin anti-aging strategies.
-   *Dermatoendocrinol*. 2012;4(3):308–319.
-۹. مرجع رسمی و راهنماهای تخصصی پوست در بازار هدف، برای تفکیک اهداف محصول و روش‌های
-   پزشکی–زیبایی.
+**برای پیگیری:** [R01].

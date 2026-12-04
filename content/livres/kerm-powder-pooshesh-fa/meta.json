@@ -5,10 +5,9 @@
   "auteur": "دکتر آریا مرادخانی",
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن (۱۹ بخش)، ۱۶ شکل SVG، ۶ تصویر آموزشی و طرح جلد",
+  "edition": "ویرایش بازبینی‌شدهٔ ۲۰۲۶",
+  "statut": "نسخهٔ نهایی آموزشی",
   "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، مشاوران فروش، آرایشگران، دانشجویان علوم آرایشی و مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -34,29 +33,16 @@
     "chapitres/17-pivashtha.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
-  "avancement": {
-    "redige": [
-      "طرح ساختار (00-plan.md)",
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۴",
-      "واژه‌نامه",
-      "منابع",
-      "پیوست‌ها",
-      "دربارهٔ نویسنده",
-      "۱۶ شکل SVG",
-      "۶ تصویر آموزشی",
-      "طرح جلد"
-    ],
-    "a_completer": [],
-    "plan": "content/livres/kerm-powder-pooshesh-fa/00-plan.md"
-  },
-  "notesImages": "۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر آموزشی (شبیه‌سازی‌شده، با ذکر در شرح)؛ جلد «کتاب بیست و نهم» با نگارهٔ شیشهٔ کرم پودر، کارت سواچ تُن، جار شیشه‌ای و سه پودر پیگمنت، بدون برچسب.",
+  "notesImages": "۱۶ نمودار فارسی با فونت داخلی و ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی؛ تصاویر و جلد مستند ساخت محصول نیستند.",
   "couverture": "images/couverture/couverture-kerm-powder-pooshesh-fa.jpg",
+  "dateRevision": "2026-12-03",
+  "sourceFormules": "donnees/atelier.json",
   "stats": {
-    "mots": 21210,
-    "tableaux": 122,
+    "sections": 19,
     "svg": 16,
     "photos": 6,
-    "pagesEstimees": 107
+    "formules": 5,
+    "references": 11,
+    "pagesFinales": 45
   }
 }
