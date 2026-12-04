@@ -211,3 +211,24 @@
 اصطلاح «حساسیت نوری» به معنای واکنش پوست به تابش با واسطهٔ مواد (دارو، عطر، برخی روغن‌ها) است.
 
 اصطلاح «پچ تست» به معنای آزمون محدود روی پوست برای بررسی تحمل پیش از مصرف گسترده است.
+
+## بخش ۸ — اختصارها
+
+| اختصار | معنای کامل |
+|---|---|
+| UVA / UVB / UVC | پرتوهای فرابنفش آ، بی، سی |
+| SPF | Sun Protection Factor |
+| PA / PPD | نشان‌های آسیایی/اروپایی محافظت UVA |
+| UPF | Ultraviolet Protection Factor (پارچه) |
+| INCI | International Nomenclature of Cosmetic Ingredients |
+| TEWL | Transepidermal Water Loss (تبخیر آب از پوست) |
+| NMF | Natural Moisturizing Factor |
+| pH | شاخص اسیدیته (۰ تا ۱۴) |
+| RH | Relative Humidity (رطوبت نسبی) |
+| UVI | UV Index (شاخص فرابنفش سازمان جهانی بهداشت) |
+| IRC | Iran Registration Code |
+| PAO | Period After Opening |
+| ΔE | اختلاف رنگ در فضای رنگی |
+| CIR | Cosmetic Ingredient Review |
+| IFDA | Iran Food and Drug Administration |
+

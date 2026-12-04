@@ -1,65 +1,83 @@
 {
- "slug": "garmaye-jonoob-fa",
- "titre": "مراقبت از پوست در گرمای جنوب ایران",
- "sousTitre": "از رطوبت و تعریق تا آفتاب سوزان، گردوغبار و آب شور — راهنمای اقلیمی و کارگاه پنج فرمول",
- "auteur": "دکتر آریا مرادخانی",
- "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
- "langue": "fa",
- "edition": "نسخه اول",
- "statut": "نسخهٔ کامل — ۱۳ فصل، پارامتن، ۱۶ شکل SVG، ۶ عکس آموزشی و طرح جلد (کتاب دهم)",
- "cible": "فرمولاتورها و کارشناسان تولید در استان‌های جنوبی، مشاوران فروش، آموزش‌دهندگان پوست، مصرف‌کنندگان اقلیم گرم و مرطوب",
- "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
- "protection": {
-  "filigrane": false,
-  "accesProtege": false
- },
- "chapitres": [
-  "chapitres/00-pishgoftar.md",
-  "chapitres/01-gholim-jonoob.md",
-  "chapitres/02-pust-dar-garma.md",
-  "chapitres/03-aftab-soozan.md",
-  "chapitres/04-ratubat-mandegari.md",
-  "chapitres/05-paksazi-garma.md",
-  "chapitres/06-abresani-ratubat-bala.md",
-  "chapitres/07-lak-melasma.md",
-  "chapitres/08-josh-areqsooz.md",
-  "chapitres/09-gardoghabar-rizgard.md",
-  "chapitres/10-mo-sar.md",
-  "chapitres/11-safar-darya.md",
-  "chapitres/12-bavarha-adaa.md",
-  "chapitres/13-kargah-panj-formool.md",
-  "chapitres/14-natije-giri.md",
-  "chapitres/15-vazhenameh.md",
-  "chapitres/16-manabe.md",
-  "chapitres/17-pivashtha.md",
-  "chapitres/99-darbareh-nevisande.md"
- ],
- "avancement": {
-  "redige": [
-   "طرح ساختار (00-plan.md)",
-   "پیش‌گفتار",
-   "فصل ۱ تا ۱۳",
-   "نتیجه‌گیری",
-   "واژه‌نامه (۷ بخش)",
-   "منابع (۸ بخش، ۸۰ مدخل)",
-   "۱۰ پیوست",
-   "دربارهٔ نویسنده",
-   "۱۶ شکل SVG + ۶ عکس آموزشی + طرح جلد"
+  "slug": "garmaye-jonoob-fa",
+  "titre": "مراقبت از پوست در گرمای جنوب ایران",
+  "sousTitre": "از رطوبت و تعریق تا آفتاب سوزان، گردوغبار و آب شور — راهنمای اقلیمی و کارگاه پنج فرمول",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "تکمیل‌شده — نسخهٔ نهایی: ۱۹ فصل + پیش‌گفتار، ۱۳۲ صفحهٔ PDF واقعی (شمارش با pypdf)",
+  "cible": "فرمولاتورها و کارشناسان تولید در استان‌های جنوبی، مشاوران فروش، آموزش‌دهندگان پوست، مصرف‌کنندگان اقلیم گرم و مرطوب",
+  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵) — خروجی واقعی: ۱۳۲ صفحه",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-gholim-jonoob.md",
+    "chapitres/02-pust-dar-garma.md",
+    "chapitres/03-aftab-soozan.md",
+    "chapitres/04-ratubat-mandegari.md",
+    "chapitres/05-paksazi-garma.md",
+    "chapitres/06-abresani-ratubat-bala.md",
+    "chapitres/07-lak-melasma.md",
+    "chapitres/08-josh-areqsooz.md",
+    "chapitres/09-gardoghabar-rizgard.md",
+    "chapitres/10-mo-sar.md",
+    "chapitres/11-safar-darya.md",
+    "chapitres/12-bavarha-adaa.md",
+    "chapitres/13-kargah-panj-formool.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
   ],
-  "a_completer": [
-   "بازبینی مستقل فارسی",
-   "تکمیل DOI منابع",
-   "تولید PDF نهایی"
-  ],
-  "plan": "content/livres/garmaye-jonoob-fa/00-plan.md"
- },
- "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
- "stats": {
-  "mots": 30909,
-  "tableaux": 115,
-  "svg": 16,
-  "photos": 6,
-  "pagesEstimees": 136
- },
- "couverture": "images/couverture/couverture.jpg"
+  "avancement": {
+    "redige": [
+      "پیش‌گفتار (نویسنده + نقشهٔ کتاب؛ با تصویر نویسنده)",
+      "فصل ۱ — اقلیم جنوب",
+      "فصل ۲ — پوست در گرما",
+      "فصل ۳ — آفتاب سوزان",
+      "فصل ۴ — پایداری محصولات در گرما",
+      "فصل ۵ — پاک‌سازی در گرما",
+      "فصل ۶ — آبرسانی در رطوبت بالا",
+      "فصل ۷ — لک و ملاسما",
+      "فصل ۸ — آکنه و عرق‌سوز",
+      "فصل ۹ — گردوغبار و ریزگرد",
+      "فصل ۱۰ — مو و پوست سر (با جدول انتخاب محصولات مو)",
+      "فصل ۱۱ — سفر و دریا (با جدول کیف ساحلی اقلیم جنوب)",
+      "فصل ۱۲ — ادعا و باورها (با جدول باور ↔ واقعیت ↔ منبع)",
+      "فصل ۱۳ — کارگاه: پنج فرمول",
+      "فصل ۱۴ — نتیجه‌گیری (با جدول شش عدد کلیدی)",
+      "فصل ۱۵ — واژه‌نامه (با بخش ۸ اختصارها)",
+      "فصل ۱۶ — منابع (۸ بخش)",
+      "فصل ۱۷ — پیوست‌ها (۱۰ پیوست + پیوست ۱۱ چک‌لیست تابستان)",
+      "دربارهٔ نویسنده"
+    ],
+    "a_completer": [
+      "بازبینی نهایی DOI منابع",
+      "تطبیق نهایی با ویرایش‌های روز",
+      "بازبینی بصری نهایی جلد و صفحه‌آرایی HTML",
+      "تصمیم دربارهٔ واترمارک/دسترسی محافظت‌شده در مرحلهٔ انتشار"
+    ],
+    "plan": "content/livres/garmaye-jonoob-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ نمودار SVG با برچسب فارسی + ۶ عکس آموزشی + جلد؛ تصویر نویسنده: images/auteur.jpg (از نسخهٔ تأییدشدهٔ emulsionha-paedari-fa کپی شد). بدون تصویر تجاری فروشنده.",
+  "stats": {
+    "mots": 31538,
+    "tableaux": 39,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 132,
+    "chapitres": 19,
+    "sections": 196
+  },
+  "couverture": "images/couverture/couverture.jpg",
+  "illustrations": {
+    "svg": 16,
+    "photos": 6,
+    "couverture": 1
+  }
 }
