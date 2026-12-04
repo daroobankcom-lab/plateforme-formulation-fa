@@ -12,6 +12,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Install wikitext parser
+        run: pip install mwparserfromhell
       - name: Fetch openly licensed Persian reference extracts
         run: python .github/source-fetch/fetch_wikipedia_exact.py .github/source-fetch/exact-titles.json fetched-sources-exact
       - name: Commit source archive to current branch
