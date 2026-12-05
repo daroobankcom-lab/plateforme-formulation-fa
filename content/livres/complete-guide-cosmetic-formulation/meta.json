@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "ویراست اول — ۱۴۰۵",
-  "statut": "فاز ۳ — ساختار کامل + گسترش علمی (آذر ۱۴۰۵)؛ 15877 واژه؛ PDF واقعی: ۶۶ ص (pypdf) — هدف ≥۳۰۰ ص هنوز برآورده نشده",
+  "statut": "فاز ۴ — گسترش دسامبر ۱۴۰۵؛ pypdf: ۷۷ ص — کمتر از ۳۰۰ (فاز ۱ صادقانه)",
   "cible": "فرمولاتور R&D، دانشجوی داروسازی و شیمی، مسئول QC، کارآفرین برند آرایشی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -30,6 +30,11 @@
     "chapitres/16-pust-va-imenyi.md",
     "chapitres/17-modiryat-proje.md",
     "chapitres/15-faq-masael-proje.md",
+    "chapitres/18-abi-va-controle-microbi.md",
+    "chapitres/19-haccp-tolid.md",
+    "chapitres/20-basteh-bandi-interactions.md",
+    "chapitres/21-panel-hessi.md",
+    "chapitres/22-farmoloha-tose.md",
     "chapitres/13-piyast-jadval-hlb.md",
     "chapitres/14-piyast-vazhename.md",
     "chapitres/99-darbareh-nevisande.md"
@@ -40,22 +45,24 @@
     "redige": [
       "ساختار روش‌محورِ مستقل (از بریف تا launch) — ۲۰ فایل فصلی",
       "۸ فرمول کامل توزین‌شده + DOE عددی + Mixture-DOE + FAQ + ۴ پیوستِ مرجع",
-      "جلد اختصاصی زیبولوژی؛ صفحهٔ نویسنده؛ PDF واقعی"
+      "جلد اختصاصی زیبولوژی؛ صفحهٔ نویسنده؛ PDF واقعی",
+      "گسترش دسامبر ۱۴۰۵: آب و aw و کنترل میکروبی، HACCP خط تولید، بسته‌بندی و برهم‌کنش‌ها، پروتکل آزمون حسی، تصحیحِ انحرافات مقیاس + چارچوب سه‌لایهٔ ادعا"
     ],
     "a_completer": [
-      "گسترش علمی به ≥۳۰۰ ص (موج‌های بعدی)",
+      "گسترش علمی به ≥۳۰۰ ص (فعلی ۷۷ ص؛ هر دور ≈ +۸ تا +۱۲ ص)",
       "SVGهای آموزشی",
       "ممیزی منابع و ادعاها؛ بازبینی ویراست نهایی"
     ],
     "plan": "00-plan.md"
   },
   "stats": {
-    "mots": 15877,
+    "mots": 18597,
     "sections": 153,
-    "chapitres": 19,
+    "chapitres": 24,
     "svg": 0,
     "photos": 1,
-    "pagesReelles": 66,
-    "tableaux": 0
+    "pagesReelles": 77,
+    "tableaux": 0,
+    "pagesEstimees": 77
   }
 }
