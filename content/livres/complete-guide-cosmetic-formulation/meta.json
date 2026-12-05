@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "ویراست اول — ۱۴۰۵",
-  "statut": "فاز ۵ — گسترش دسامبر ۱۴۰۵؛ pypdf: ۸۹ ص — کمتر از ۳۰۰ (فاز ۱ صریح)",
+  "statut": "فاز ۶ — گسترش دسامبر ۱۴۰۵؛ pypdf: ۱۰۴ ص — کمتر از ۳۰۰ (فاز ۱ صریح)",
   "cible": "فرمولاتور R&D، دانشجوی داروسازی و شیمی، مسئول QC، کارآفرین برند آرایشی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -41,6 +41,13 @@
     "chapitres/26-paydari-pak.md",
     "chapitres/27-pust-imenyi.md",
     "chapitres/28-gharardad-delivery.md",
+    "chapitres/29-surfaktant-toli.md",
+    "chapitres/30-sheysh-daste.md",
+    "chapitres/31-lab-tajhizat.md",
+    "chapitres/32-pif-estesh.md",
+    "chapitres/33-mavad-kham.md",
+    "chapitres/34-eghtesad.md",
+    "chapitres/35-enttabegh.md",
     "chapitres/13-piyast-jadval-hlb.md",
     "chapitres/14-piyast-vazhename.md",
     "chapitres/99-darbareh-nevisande.md"
@@ -54,23 +61,24 @@
       "جلد اختصاصی زیبولوژی؛ صفحهٔ نویسنده؛ PDF واقعی",
       "گسترش دسامبر ۱۴۰۵: آب و aw و کنترل میکروبی، HACCP خط تولید، بسته‌بندی و برهم‌کنش‌ها، پروتکل آزمون حسی، تصحیحِ انحرافات مقیاس + چارچوب سه‌لایهٔ ادعا",
       "دور ۲: ژل‌های آرایشی (کاربومر/زانتان/HEC)، برچسب‌گذاری INCI و الزامات چاپ، میز عیب‌یابی ۴۰ نشانه",
-      "دور ۲ و ۳: ژل‌ها، INCI، عیب‌یابی ۴۰ نشانه، پایداری ۱۲هفته‌ای، پوست/ایمنی، قرارداد و تحویل بچ"
+      "دور ۲ و ۳: ژل‌ها، INCI، عیب‌یابی ۴۰ نشانه، پایداری ۱۲هفته‌ای، پوست/ایمنی، قرارداد و تحویل بچ",
+      "دور ۴: سورفکتانت در عمل، شش دستهٔ محصول از صفر، تجهیزات آزمایشگاه، پروندهٔ فنی (PIF)، مادهٔ خام و FIFO، اقتصاد COGS/break-even، چک‌لیست انطباق ایران/EU/UK/US"
     ],
     "a_completer": [
-      "گسترش علمی به ≥۳۰۰ ص (فعلی ۸۹ ص)",
+      "گسترش علمی به ≥۳۰۰ ص (فعلی ۱04 ص)",
       "SVGهای آموزشی",
       "ممیزی منابع و ادعاها؛ بازبینی ویراست نهایی"
     ],
     "plan": "00-plan.md"
   },
   "stats": {
-    "mots": 21550,
+    "mots": 25059,
     "sections": 153,
-    "chapitres": 30,
+    "chapitres": 37,
     "svg": 0,
     "photos": 1,
-    "pagesReelles": 89,
+    "pagesReelles": 104,
     "tableaux": 0,
-    "pagesEstimees": 89
+    "pagesEstimees": 104
   }
 }
