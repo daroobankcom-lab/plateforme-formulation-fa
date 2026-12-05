@@ -29,7 +29,7 @@
     "chapitres/12-payesh-pas-az-arzeh.md",
     "chapitres/13-kargah-panj-parvandeh.md",
     "chapitres/14-dalayel-rad-checklist.md",
-    "chapitres/20-iftetah-parvandeh-pif-کامل.md",
+    "chapitres/20-pif-art11.md",
     "chapitres/21-cpsr-part-a-data.md",
     "chapitres/22-cpsr-part-b-conclusion.md",
     "chapitres/23-iso22716-gmp.md",
@@ -52,6 +52,14 @@
     "chapitres/40-product-launch.md",
     "chapitres/41-appendix-60-inci.md",
     "chapitres/42-appendix-120-sual.md",
+    "chapitres/43-faq-parvandeh.md",
+    "chapitres/44-pif-template.md",
+    "chapitres/45-declaration-ingredients-table.md",
+    "chapitres/46-export-customs.md",
+    "chapitres/47-glossary-200.md",
+    "chapitres/48-training-manual.md",
+    "chapitres/49-case-studies.md",
+    "chapitres/50-incoterms-finance.md",
     "chapitres/15-natijegiri.md",
     "chapitres/16-vazhehnameh.md",
     "chapitres/17-manabe.md",
@@ -78,7 +86,10 @@
       "دور ۲ (کتاب ۷): فصول ۲۳–۲۹ — GMP/ISO 22716، چالش ISO 11930، نقشهٔ صادرات، آزمایشگاه، برچسب، چک‌لیست ثبت، کالبدشکافی بازار",
       "دور ۳ (کتاب ۷): فصول ۳۰–۳۷ — شکایت، recall، scale-up، QMS، CAPA، ممیزی داخلی/تأمین‌کننده، برچسب فارسی",
       "دور ۴ (کتاب ۷): فصول ۳۸–۴۰ — Cosmetovigilance، پروتکل پایداری ۱۲ماهه، چک‌لیست لانچ محصول",
-      "دور ۵ (کتاب ۷): پیوست س ۶۰ مادهٔ مرجع + پیوست ش ۱۲۰ سؤال ممیزی"
+      "دور ۵ (کتاب ۷): پیوست س ۶۰ مادهٔ مرجع + پیوست ش ۱۲۰ سؤال ممیزی",
+      "دور ۶ (کتاب ۷): FAQ ۴۰پرسشی، اسکلت پرکردنی PIF، جدول مرجع اجزا، صادرات و گمرک",
+      "دور ۷ (کتاب ۷): پیوست ک واژه‌نامهٔ ۲۰۰ مدخل + فصل دورهٔ آموزش ۲۰ جلسه‌ای",
+      "دور ۸ (کتاب ۷): ۳۰ مطالعهٔ رد/تأیید/recall + فصل اقتصاد پرونده (COGS، هزینهٔ ثبت، تصمیم سرمایه‌گذاری)"
     ],
     "a_completer": [
       "گسترش به ≥۳۰۰ ص",
@@ -90,11 +101,11 @@
   "notesImages": "",
   "couverture": "images/couverture/couverture-sabt-mahsool-arayeshi-fa.jpg",
   "stats": {
-    "mots": 43883,
+    "mots": 49912,
     "tableaux": 89,
     "svg": 16,
     "photos": 6,
     "pagesEstimees": 0,
-    "chapitres": 44
+    "chapitres": 52
   }
 }
