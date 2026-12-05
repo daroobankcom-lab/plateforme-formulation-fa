@@ -29,6 +29,29 @@
     "chapitres/12-payesh-pas-az-arzeh.md",
     "chapitres/13-kargah-panj-parvandeh.md",
     "chapitres/14-dalayel-rad-checklist.md",
+    "chapitres/20-iftetah-parvandeh-pif-کامل.md",
+    "chapitres/21-cpsr-part-a-data.md",
+    "chapitres/22-cpsr-part-b-conclusion.md",
+    "chapitres/23-iso22716-gmp.md",
+    "chapitres/24-iso11930-conservant.md",
+    "chapitres/25-moghayese-baze-market.md",
+    "chapitres/26-mouneh-azmayeshgah.md",
+    "chapitres/27-registr-label-fa.md",
+    "chapitres/28-cik-list-parvandeh.md",
+    "chapitres/29-moshahede-bazar-iran.md",
+    "chapitres/30-complaint-workflow.md",
+    "chapitres/31-recall-workflow.md",
+    "chapitres/32-form-scale-up.md",
+    "chapitres/33-qms-iso9001-10002.md",
+    "chapitres/34-capa-defect.md",
+    "chapitres/35-audit-internal.md",
+    "chapitres/36-supplier-audit.md",
+    "chapitres/37-label-checklist-fa.md",
+    "chapitres/38-cosmetovigilance.md",
+    "chapitres/39-stability-protocol.md",
+    "chapitres/40-product-launch.md",
+    "chapitres/41-appendix-60-inci.md",
+    "chapitres/42-appendix-120-sual.md",
     "chapitres/15-natijegiri.md",
     "chapitres/16-vazhehnameh.md",
     "chapitres/17-manabe.md",
@@ -50,7 +73,12 @@
       "طرح جلد",
       "پیوست ویژه: بلوک راستی‌آزمایی مقرراتی (منبع رسمی + تاریخ بررسی ۱۴۰۵/۰۹/۲۱ + محدودهٔ جغرافیایی) برای EU/US/ISO/IR",
       "گسترش ۱۱-۱۰ (MoCRA عملیاتی) و ۸-۹ (وضعیت ISO 22716)",
-      "جلد اختصاصی ۱۴۰۵"
+      "جلد اختصاصی ۱۴۰۵",
+      "دور ۱ (کتاب ۷): فصول ۲۰–۲۲ — PIF Art.11 و CPSR A/B کامل",
+      "دور ۲ (کتاب ۷): فصول ۲۳–۲۹ — GMP/ISO 22716، چالش ISO 11930، نقشهٔ صادرات، آزمایشگاه، برچسب، چک‌لیست ثبت، کالبدشکافی بازار",
+      "دور ۳ (کتاب ۷): فصول ۳۰–۳۷ — شکایت، recall، scale-up، QMS، CAPA، ممیزی داخلی/تأمین‌کننده، برچسب فارسی",
+      "دور ۴ (کتاب ۷): فصول ۳۸–۴۰ — Cosmetovigilance، پروتکل پایداری ۱۲ماهه، چک‌لیست لانچ محصول",
+      "دور ۵ (کتاب ۷): پیوست س ۶۰ مادهٔ مرجع + پیوست ش ۱۲۰ سؤال ممیزی"
     ],
     "a_completer": [
       "گسترش به ≥۳۰۰ ص",
@@ -62,11 +90,11 @@
   "notesImages": "",
   "couverture": "images/couverture/couverture-sabt-mahsool-arayeshi-fa.jpg",
   "stats": {
-    "mots": 28792,
+    "mots": 43883,
     "tableaux": 89,
     "svg": 16,
     "photos": 6,
     "pagesEstimees": 0,
-    "chapitres": 20
+    "chapitres": 44
   }
 }
