@@ -41,6 +41,16 @@
     "chapitres/28-iran-climates-peeling.md",
     "chapitres/29-incompatibilities.md",
     "chapitres/30-pms-case-studies.md",
+    "chapitres/31-inci-100-peeling.md",
+    "chapitres/32-peeling-calendar-12.md",
+    "chapitres/33-counseling-80.md",
+    "chapitres/34-claims-40.md",
+    "chapitres/35-clinical-protocol.md",
+    "chapitres/36-cost-10-formulas.md",
+    "chapitres/37-sds-peeling.md",
+    "chapitres/38-60-formulas-matrix.md",
+    "chapitres/39-scenario-matrix.md",
+    "chapitres/40-map-90-days.md",
     "chapitres/14-natije-giri.md",
     "chapitres/15-vazhenameh.md",
     "chapitres/16-manabe.md",
@@ -60,7 +70,10 @@
       "۱۶ شکل SVG + ۶ عکس آموزشی + طرح جلد",
       "دور ۱ (کتاب ۱۱): شیمی مولکولی AHA، BHA عمیق، ریاضیات اسید آزاد، مقررات EU/FDA/ایران، HRIPT، عوارض پیلینگ",
       "دور ۲ (کتاب ۱۱): ۵۲ مطالعهٔ بالینی، واژه‌نامهٔ ۱۸۰ اصطلاح، ۲۰ فرمول کامل",
-      "دور ۳ (کتاب ۱۱): ۱۰۰ FAQ، ۱۰ اقلیم ایران، ۶۰ جفت ناسازگار/هم‌افزا، ۱۵ پروندهٔ واقعی"
+      "دور ۳ (کتاب ۱۱): ۱۰۰ FAQ، ۱۰ اقلیم ایران، ۶۰ جفت ناسازگار/هم‌افزا، ۱۵ پروندهٔ واقعی",
+      "دور ۴ (کتاب ۱۱): ۱۰۰ مادهٔ کلیدی INCI، تقویم ۱۲ ماهه، ۸۰ نکتهٔ مشاورهٔ پیشخوان",
+      "دور ۵ (کتاب ۱۱): ۴۰ ادعای اثبات‌شده، پروتکل مطالعهٔ بالینی، اقتصاد فرمول‌ها، SDS کارگاهی",
+      "دور ۶ (کتاب ۱۱): ۶۰ فرمول واقعی پیلینگ، جدول تصمیم ۶۰ سناریو، نقشهٔ راه ۹۰ روزه"
     ],
     "a_completer": [
       "بازبینی مستقل فارسی",
@@ -71,11 +84,11 @@
   },
   "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
   "stats": {
-    "mots": 38035,
+    "mots": 45384,
     "tableaux": 140,
     "svg": 16,
     "photos": 6,
-    "pagesEstimees": 167
+    "pagesEstimees": 199
   },
   "couverture": "images/couverture/couverture.jpg"
 }
