@@ -51,6 +51,14 @@
     "chapitres/38-60-formulas-matrix.md",
     "chapitres/39-scenario-matrix.md",
     "chapitres/40-map-90-days.md",
+    "chapitres/41-checklist-150.md",
+    "chapitres/42-forms-templates.md",
+    "chapitres/43-glossary-200-en-fa.md",
+    "chapitres/44-references-64.md",
+    "chapitres/45-stability-calendar.md",
+    "chapitres/46-special-populations.md",
+    "chapitres/47-market-108.md",
+    "chapitres/48-100-mistakes.md",
     "chapitres/14-natije-giri.md",
     "chapitres/15-vazhenameh.md",
     "chapitres/16-manabe.md",
@@ -73,7 +81,10 @@
       "دور ۳ (کتاب ۱۱): ۱۰۰ FAQ، ۱۰ اقلیم ایران، ۶۰ جفت ناسازگار/هم‌افزا، ۱۵ پروندهٔ واقعی",
       "دور ۴ (کتاب ۱۱): ۱۰۰ مادهٔ کلیدی INCI، تقویم ۱۲ ماهه، ۸۰ نکتهٔ مشاورهٔ پیشخوان",
       "دور ۵ (کتاب ۱۱): ۴۰ ادعای اثبات‌شده، پروتکل مطالعهٔ بالینی، اقتصاد فرمول‌ها، SDS کارگاهی",
-      "دور ۶ (کتاب ۱۱): ۶۰ فرمول واقعی پیلینگ، جدول تصمیم ۶۰ سناریو، نقشهٔ راه ۹۰ روزه"
+      "دور ۶ (کتاب ۱۱): ۶۰ فرمول واقعی پیلینگ، جدول تصمیم ۶۰ سناریو، نقشهٔ راه ۹۰ روزه",
+      "دور ۷ (کتاب ۱۱): چک‌لیست ۱۵۰ الزامی، فرم‌های آمادهٔ کارگاه، واژه‌نامهٔ ۲۰۰+ اصطلاح EN-FA",
+      "دور ۸ (کتاب ۱۱): ۶۴ مرجع واقعی، تقویم پایداری ۱۲ هفته‌ای، جمعیت‌های خاص",
+      "دور ۹ (کتاب ۱۱): تحلیل ۹۴ محصول بازار، اطلس ۱۰۰ اشتباه مُهلک"
     ],
     "a_completer": [
       "بازبینی مستقل فارسی",
@@ -84,11 +95,11 @@
   },
   "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
   "stats": {
-    "mots": 45384,
+    "mots": 56264,
     "tableaux": 140,
     "svg": 16,
     "photos": 6,
-    "pagesEstimees": 199
+    "pagesEstimees": 247
   },
   "couverture": "images/couverture/couverture.jpg"
 }
