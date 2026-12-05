@@ -69,6 +69,20 @@
     "chapitres/57-ifda-sensory-law.md",
     "chapitres/58-sensory-cost-summary.md",
     "chapitres/59-packaging-light.md",
+    "chapitres/60-accelerated-stability-design.md",
+    "chapitres/61-packaging-compatibility.md",
+    "chapitres/62-worked-anova-r.md",
+    "chapitres/63-sensory-consumer-segmentation.md",
+    "chapitres/64-ifda-product-ranges.md",
+    "chapitres/65-microbial-limits.md",
+    "chapitres/66-stability-report-full.md",
+    "chapitres/67-annual-stability-program.md",
+    "chapitres/68-in-market-surveillance.md",
+    "chapitres/69-stability-glossary-complete.md",
+    "chapitres/70-sensory-20-products-matrix.md",
+    "chapitres/71-formula-change-control.md",
+    "chapitres/72-sunscreen-in-depth.md",
+    "chapitres/73-eye-irritation.md",
     "chapitres/15-natijegiri.md",
     "chapitres/16-vazhehnameh.md",
     "chapitres/17-manabe.md",
@@ -96,7 +110,10 @@
       "دور ۶ (کتاب ۶): ممیزی آزمایشگاه حسی ۶۰بندی، قرارداد برون‌سپاری آزمون، اثبات ادعاهای حسی",
       "دور ۷ (کتاب ۶): شیمی اکسیداسیون (LAA/رتینول/لیپید/عطر)، پایداری میکروبیولوژیکی عمیق، نرم‌افزارهای حسی",
       "دور ۸ (کتاب ۶): آموزش ۱۲ جلسه‌ای پانل، ۱۵۰ واژه‌نامه، گزارش پایداری کامل، بودجهٔ آزمایشگاه حسی",
-      "دور ۹ (کتاب ۶): طراحی پرسشنامهٔ مصرف‌کننده، ادعاهای حسی و قانون IFDA، جدول هزینه‌های آزمون، آزمون انتقال نور بسته"
+      "دور ۹ (کتاب ۶): طراحی پرسشنامهٔ مصرف‌کننده، ادعاهای حسی و قانون IFDA، جدول هزینه‌های آزمون، آزمون انتقال نور بسته",
+      "دور ۱۰ (کتاب ۶): طراحی مطالعات تسریع‌شده، سازگاری بسته، ANOVA با R، بخش‌بندی مصرف‌کنندگان، دسته‌بندی IFDA، محدودیت‌های میکروبی",
+      "دور ۱۱ (کتاب ۶): گزارش کامل پایداری، برنامهٔ سالانهٔ QC، پایش پس از بازار، واژه‌نامهٔ جامع ۳۰۰ اصطلاح",
+      "دور ۱۲ (کتاب ۶): ماتریس حسی ۲۰ محصول، کنترل تغییر فرمول، ضدآفتاب از صفر تا صد، آزمون ایمنی چشم"
     ],
     "a_completer": [
       "گسترش به ≥۳۰۰ ص (موج‌های بعدی)",
@@ -107,12 +124,12 @@
   "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig45.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.؛ جلد اختصاصی ۱۴۰۵ با تایپوگرافی مستقل.",
   "couverture": "images/couverture/couverture-arzyabi-hessi-paedari-fa.jpg",
   "stats": {
-    "mots": 48012,
+    "mots": 58171,
     "tableaux": 165,
     "svg": 16,
     "photos": 6,
     "pagesReelles": 130,
-    "chapitres": 60,
+    "chapitres": 74,
     "sections": 0
   }
 }
