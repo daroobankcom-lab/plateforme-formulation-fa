@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "فاز ۲ — گسترش دسامبر ۱۴۰۵؛ pypdf: ۲۲۳ ص — کمتر از ۳۰۰ (فاز ۱ صریح)",
+  "statut": "فاز ۲ — گسترش دسامبر ۱۴۰۵؛ pypdf: ۲۵۳ ص — کمتر از ۳۰۰ (فاز ۱ صریح)",
   "cible": "مصرف‌کنندهٔ آگاه، فروشنده و مشاور، داروساز، فرمولاتور مبتدی تا میانی، مسئول فنی و برچسب‌گذاری",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -49,6 +49,14 @@
     "chapitres/38-inci-moo.md",
     "chapitres/40-preer-case.md",
     "chapitres/42-batch-trace.md",
+    "chapitres/43-mantegh-inci-64.md",
+    "chapitres/44-ghelzat-jadval.md",
+    "chapitres/45-hamafza-neyasazgar.md",
+    "chapitres/46-formula-15.md",
+    "chapitres/47-derakht-karar.md",
+    "chapitres/48-qa-120.md",
+    "chapitres/49-vazhehname-160.md",
+    "chapitres/50-guide-dasteha.md",
     "chapitres/15-natijegiri.md",
     "chapitres/16-vazhehnameh.md",
     "chapitres/17-manabe.md",
@@ -87,10 +95,12 @@
       "دور ۳: جدول ۷۰ روغن/کره/استر، جدول ۴۱ سورفکتانت با کد کوتاه و ملایمت، جدول ۵۴ آلرژن عطر (2023/1545)، دیکشنری ۵۰ پسوند، ۵۰ تلهٔ برچسب",
       "دور ۴: بازار ایران واردات/تولید و استعلام IFDA، نقشهٔ انتخاب مواد بر اساس نوع پوست، ۳۰ پرسش ممیز/مسئول فنی",
       "دور ۵: ۱۵ دوراههٔ انتخاب INCI با ملاک تصمیم، تاریخ انقضا/PAO/FIFO، INCI مو/ناخن/رنگ مو + پیوست پ جدول ۱۴۱ INCI تکمیلی (مجموع ≈ ۲۵۷ نام)",
-      "دور ۶: پیوست ت رنگ‌های CI (۶۵ ردیف) + پیوست ث پلیمرها/ژل‌سازها (۴۱ ردیف) + دو پروندهٔ کامل ممیزی برچسب + بچ CFR/recall"
+      "دور ۶: پیوست ت رنگ‌های CI (۶۵ ردیف) + پیوست ث پلیمرها/ژل‌سازها (۴۱ ردیف) + دو پروندهٔ کامل ممیزی برچسب + بچ CFR/recall",
+      "دور ۷: پیوست ج ۶۹ ترجمهٔ غلط INCI، جدول ۴۰ غلظت/آستانهٔ قانونی، ۴۶ جفت هم‌افزا/ناسازگار، ۱۵ فرمول کامل با تحلیل، درخت تصمیم ۱۲ سوال، ۹۰ سؤال Q&A",
+      "دور ۸: پیوست د واژه‌نامهٔ ۱۳۶ مدخل + راهنمای خرید ۱۰ دستهٔ محصول"
     ],
     "a_completer": [
-      "گسترش علمی به ≥۳۰۰ ص (فعلی ۲۲۳ ص)",
+      "گسترش علمی به ≥۳۰۰ ص (فعلی ۲۵۳ ص)",
       "تطبیق نهایی پیوست III روی منبع رسمی"
     ],
     "plan": "content/livres/khandan-fehrest-inci-fa/00-plan.md"
@@ -98,13 +108,13 @@
   "notesImages": "۱۶ نمودار SVG با برچسب فارسی + ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «شبیه‌سازی» + جلد (couverture-khandan-fehrest-inci-fa.jpg)؛ تصویر نویسنده: images/auteur.jpg (از نسخهٔ تأییدشدهٔ emulsionha-paedari-fa کپی شد). بدون تصویر تجاری فروشنده.",
   "couverture": "images/couverture/couverture-khandan-fehrest-inci-fa.jpg",
   "stats": {
-    "mots": 48406,
+    "mots": 55428,
     "tableaux": 31,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 223,
-    "chapitres": 44,
-    "pagesEstimees": 223
+    "pagesReelles": 253,
+    "chapitres": 52,
+    "pagesEstimees": 253
   },
   "illustrations": {
     "svg": 16,
