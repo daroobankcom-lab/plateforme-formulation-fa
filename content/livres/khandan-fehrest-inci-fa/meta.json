@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "بازطراحی ۱۴۰۵ — عنوان مطابق فهرست زیبولوژی؛ جلد اختصاصی؛ PDF واقعی: ۱۴۸ ص pypdf؛ گسترش علمی فاز ۱ (هدف ≥۳۰۰ ص برآورده نشده)",
+  "statut": "فاز ۲ گسترش — گسترش دسامبر ۱۴۰۵ (۷ فصل مرجع + پیوست ۱۱۶ INCI)؛ pypdf: ۱۷۴ ص — کمتر از ۳۰۰ (فاز ۱ صریح)",
   "cible": "مصرف‌کنندهٔ آگاه، فروشنده و مشاور، داروساز، فرمولاتور مبتدی تا میانی، مسئول فنی و برچسب‌گذاری",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -29,10 +29,18 @@
     "chapitres/12-inci-baraye-formulator.md",
     "chapitres/13-kargah-panj-barchasb.md",
     "chapitres/14-eybyabi-marja-tarjomeh.md",
+    "chapitres/19-negahdarande-jadval.md",
+    "chapitres/20-uv-filter-list.md",
+    "chapitres/21-silicon-typeha.md",
+    "chapitres/22-peg-reading.md",
+    "chapitres/23-se-barchasb-decoding.md",
+    "chapitres/24-alergen-2023.md",
+    "chapitres/26-pediatri-inci.md",
     "chapitres/15-natijegiri.md",
     "chapitres/16-vazhehnameh.md",
     "chapitres/17-manabe.md",
     "chapitres/18-payvastha.md",
+    "chapitres/25-appendix-120-inci.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
   "avancement": {
@@ -58,10 +66,11 @@
       "فصل ۱۸ — پیوست‌ها",
       "دربارهٔ نویسنده",
       "گسترش ۹-۶/۹-۷/۱۱-۹/۱۱-۱۰ (قاعدهٔ ۱٪ با مثال عددی، ترتیب رنگ/عطر، آلرژن‌های عطری 2023/1545 با تاریخ بررسی، تشخیص برچسب فریبنده)",
-      "جلد اختصاصی ۱۴۰۵"
+      "جلد اختصاصی ۱۴۰۵",
+      "دور ۲ گسترش دسامبر ۱۴۰۵: جدول جامع نگه‌دارنده‌ها، فیلترهای ضدآفتاب (EU پیوست VI)، سیلیکون‌ها و دی-کد پسوندها، PEGها و رمز INCI، کالبدشکافی ۱۰ برچسب واقعی، آلرژن‌های عطر 2023/1545 (از ۲۶ به ۸۰+، گذار 2026/2028)، پیوست ب جدول ۱۱۶ نام INCI پرتکرار، INCI برای نوزاد/کودک"
     ],
     "a_completer": [
-      "گسترش به ≥۳۰۰ ص",
+      "گسترش علمی به ≥۳۰۰ ص (فعلی ۱۷۴ ص)",
       "تطبیق نهایی پیوست III (EU) 2023/1545 روی منبع رسمی"
     ],
     "plan": "content/livres/khandan-fehrest-inci-fa/00-plan.md"
@@ -69,12 +78,13 @@
   "notesImages": "۱۶ نمودار SVG با برچسب فارسی + ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «شبیه‌سازی» + جلد (couverture-khandan-fehrest-inci-fa.jpg)؛ تصویر نویسنده: images/auteur.jpg (از نسخهٔ تأییدشدهٔ emulsionha-paedari-fa کپی شد). بدون تصویر تجاری فروشنده.",
   "couverture": "images/couverture/couverture-khandan-fehrest-inci-fa.jpg",
   "stats": {
-    "mots": 31757,
+    "mots": 37141,
     "tableaux": 31,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 148,
-    "chapitres": 20
+    "pagesReelles": 174,
+    "chapitres": 28,
+    "pagesEstimees": 174
   },
   "illustrations": {
     "svg": 16,
