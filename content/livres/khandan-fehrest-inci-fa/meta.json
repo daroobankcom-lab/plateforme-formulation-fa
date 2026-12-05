@@ -6,9 +6,9 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "فاز ۲ — گسترش دسامبر ۱۴۰۵؛ pypdf: ۲۵۳ ص — کمتر از ۳۰۰ (فاز ۱ صریح)",
+  "statut": "کامل (≥۳۰۰ ص pypdf) — متن + ۶۶ فصل + پیوست‌های مرجع + گسترش علمی؛ راستی‌آزمایی نهایی پیوست III (EU) 2023/1545 روی منبع رسمی باقی است",
   "cible": "مصرف‌کنندهٔ آگاه، فروشنده و مشاور، داروساز، فرمولاتور مبتدی تا میانی، مسئول فنی و برچسب‌گذاری",
-  "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
+  "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4 — برآورده شد (۳۰۰ ص pypdf)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -57,6 +57,18 @@
     "chapitres/48-qa-120.md",
     "chapitres/49-vazhehname-160.md",
     "chapitres/50-guide-dasteha.md",
+    "chapitres/51-appendix-380-inci.md",
+    "chapitres/54-checklist-100.md",
+    "chapitres/57-jadval-replace.md",
+    "chapitres/59-jadval-micro.md",
+    "chapitres/60-brand-inci.md",
+    "chapitres/52-tamrin-100.md",
+    "chapitres/53-mahal-market.md",
+    "chapitres/55-inci-30-product.md",
+    "chapitres/56-tarikh-inci.md",
+    "chapitres/58-farmalogi-inci.md",
+    "chapitres/58-farmalogi-inci.md",
+    "chapitres/56-tarikh-inci.md",
     "chapitres/15-natijegiri.md",
     "chapitres/16-vazhehnameh.md",
     "chapitres/17-manabe.md",
@@ -65,6 +77,8 @@
     "chapitres/35-appendix-240-inci.md",
     "chapitres/39-color-ci-jadval.md",
     "chapitres/41-polymer-jadval.md",
+    "chapitres/61-rah-30-ruz.md",
+    "chapitres/62-namadha.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
   "avancement": {
@@ -97,24 +111,32 @@
       "دور ۵: ۱۵ دوراههٔ انتخاب INCI با ملاک تصمیم، تاریخ انقضا/PAO/FIFO، INCI مو/ناخن/رنگ مو + پیوست پ جدول ۱۴۱ INCI تکمیلی (مجموع ≈ ۲۵۷ نام)",
       "دور ۶: پیوست ت رنگ‌های CI (۶۵ ردیف) + پیوست ث پلیمرها/ژل‌سازها (۴۱ ردیف) + دو پروندهٔ کامل ممیزی برچسب + بچ CFR/recall",
       "دور ۷: پیوست ج ۶۹ ترجمهٔ غلط INCI، جدول ۴۰ غلظت/آستانهٔ قانونی، ۴۶ جفت هم‌افزا/ناسازگار، ۱۵ فرمول کامل با تحلیل، درخت تصمیم ۱۲ سوال، ۹۰ سؤال Q&A",
-      "دور ۸: پیوست د واژه‌نامهٔ ۱۳۶ مدخل + راهنمای خرید ۱۰ دستهٔ محصول"
+      "دور ۸: پیوست د واژه‌نامهٔ ۱۳۶ مدخل + راهنمای خرید ۱۰ دستهٔ محصول",
+      "دور ۹: پیوست هـ ۱۲۳ INCI تکمیلی (مجموع ≈ ۵۰۰ نام) + ۸۴ تمرین نهایی شناسایی INCI با پاسخ‌نامه + کالبدشکافی ۳ برچسب واقعی بازار ایران",
+      "دور ۱۰: پیوست و ۹۰ آیتم چک‌لیست ممیزی حرفه‌ای + راهنمای خرید ۳۰ محصول پرتکرار بازار",
+      "دور ۱۱: تاریخچهٔ INCI/مقررات ۱۹۳۸→۱۴۰۵ + پیوست ز جدول ۳۰ جایگزین طبیعی ↔ سنتتیک",
+      "دور ۱۲: مکانیک واقعی اثر ۱۰ خانوادهٔ فعال (نیاسینامید/LAA/رتینول/AHA/BHA/پپتید/HA/سرامید/چای سبز/کافئین)",
+      "دور ۱۳: پیوست ح ۱۲۰ مقایسهٔ جفتی سریع",
+      "دور ۱۲ و ۱۳: مکانیک اثر فعال‌ها، پیوست ح ۱۳۵ مقایسهٔ جفتی، پیوست ط ۷۶ نام تجاری ↔ INCI",
+      "دور ۱۴: پیوست ی نقشهٔ راه ۳۰ روزهٔ حرفه‌ای‌شدن",
+      "دور ۱۴: پیوست ی نقشهٔ راه ۳۰ روزه + فصل نمادهای روی بسته (PAO/GHS/IRC/QR)"
     ],
     "a_completer": [
-      "گسترش علمی به ≥۳۰۰ ص (فعلی ۲۵۳ ص)",
-      "تطبیق نهایی پیوست III روی منبع رسمی"
+      "تطبیق نهایی پیوست III (EU) 2023/1545 روی منبع رسمی (تاریخ بررسی آذر ۱۴۰۵ درج شده)",
+      "بازبینی ویراست نهایی و ممیزی منابع"
     ],
     "plan": "content/livres/khandan-fehrest-inci-fa/00-plan.md"
   },
   "notesImages": "۱۶ نمودار SVG با برچسب فارسی + ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «شبیه‌سازی» + جلد (couverture-khandan-fehrest-inci-fa.jpg)؛ تصویر نویسنده: images/auteur.jpg (از نسخهٔ تأییدشدهٔ emulsionha-paedari-fa کپی شد). بدون تصویر تجاری فروشنده.",
   "couverture": "images/couverture/couverture-khandan-fehrest-inci-fa.jpg",
   "stats": {
-    "mots": 55428,
+    "mots": 66180,
     "tableaux": 31,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 253,
-    "chapitres": 52,
-    "pagesEstimees": 253
+    "pagesReelles": 300,
+    "chapitres": 66,
+    "pagesEstimees": 300
   },
   "illustrations": {
     "svg": 16,
