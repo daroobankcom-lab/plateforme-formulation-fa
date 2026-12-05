@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "ویراست اول — ۱۴۰۵",
-  "statut": "فاز ۶ — گسترش دسامبر ۱۴۰۵؛ pypdf: ۱۰۴ ص — کمتر از ۳۰۰ (فاز ۱ صریح)",
+  "statut": "فاز ۷ — گسترش دسامبر ۱۴۰۵؛ pypdf: ۱۱۶ ص — کمتر از ۳۰۰ (فاز ۱ صریح)",
   "cible": "فرمولاتور R&D، دانشجوی داروسازی و شیمی، مسئول QC، کارآفرین برند آرایشی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -48,6 +48,12 @@
     "chapitres/33-mavad-kham.md",
     "chapitres/34-eghtesad.md",
     "chapitres/35-enttabegh.md",
+    "chapitres/36-hlb-amali.md",
+    "chapitres/37-wo-kerem.md",
+    "chapitres/38-nano.md",
+    "chapitres/39-texture-elm.md",
+    "chapitres/40-dermkozmetik.md",
+    "chapitres/41-atr-asans.md",
     "chapitres/13-piyast-jadval-hlb.md",
     "chapitres/14-piyast-vazhename.md",
     "chapitres/99-darbareh-nevisande.md"
@@ -62,23 +68,24 @@
       "گسترش دسامبر ۱۴۰۵: آب و aw و کنترل میکروبی، HACCP خط تولید، بسته‌بندی و برهم‌کنش‌ها، پروتکل آزمون حسی، تصحیحِ انحرافات مقیاس + چارچوب سه‌لایهٔ ادعا",
       "دور ۲: ژل‌های آرایشی (کاربومر/زانتان/HEC)، برچسب‌گذاری INCI و الزامات چاپ، میز عیب‌یابی ۴۰ نشانه",
       "دور ۲ و ۳: ژل‌ها، INCI، عیب‌یابی ۴۰ نشانه، پایداری ۱۲هفته‌ای، پوست/ایمنی، قرارداد و تحویل بچ",
-      "دور ۴: سورفکتانت در عمل، شش دستهٔ محصول از صفر، تجهیزات آزمایشگاه، پروندهٔ فنی (PIF)، مادهٔ خام و FIFO، اقتصاد COGS/break-even، چک‌لیست انطباق ایران/EU/UK/US"
+      "دور ۴: سورفکتانت در عمل، شش دستهٔ محصول از صفر، تجهیزات آزمایشگاه، پروندهٔ فنی (PIF)، مادهٔ خام و FIFO، اقتصاد COGS/break-even، چک‌لیست انطباق ایران/EU/UK/US",
+      "دور ۵: HLB محاسباتی (فاز روغنی ۹٫۶)، امولسیون W/O، نانوتکنولوژی (EU nano/DLS)، علم بافت و بازطراحی کرم شب، درماکوزمتیک و مرز قانونی دارو/آرایشی، عطر و IFRA"
     ],
     "a_completer": [
-      "گسترش علمی به ≥۳۰۰ ص (فعلی ۱04 ص)",
+      "گسترش علمی به ≥۳۰۰ ص (فعلی ۱۱۶ ص)",
       "SVGهای آموزشی",
       "ممیزی منابع و ادعاها؛ بازبینی ویراست نهایی"
     ],
     "plan": "00-plan.md"
   },
   "stats": {
-    "mots": 25059,
+    "mots": 27688,
     "sections": 153,
-    "chapitres": 37,
+    "chapitres": 43,
     "svg": 0,
     "photos": 1,
-    "pagesReelles": 104,
+    "pagesReelles": 116,
     "tableaux": 0,
-    "pagesEstimees": 104
+    "pagesEstimees": 116
   }
 }
