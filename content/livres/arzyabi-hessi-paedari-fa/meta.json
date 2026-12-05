@@ -83,6 +83,19 @@
     "chapitres/71-formula-change-control.md",
     "chapitres/72-sunscreen-in-depth.md",
     "chapitres/73-eye-irritation.md",
+    "chapitres/74-fragrance-allergen-law.md",
+    "chapitres/75-emulsion-theory.md",
+    "chapitres/76-quality-metrics-spc.md",
+    "chapitres/77-120-inci-names.md",
+    "chapitres/78-preservatives-master-table.md",
+    "chapitres/79-uv-filters-table.md",
+    "chapitres/80-heavy-metals-methods.md",
+    "chapitres/81-sensory-session-scripts.md",
+    "chapitres/82-storage-warehouse.md",
+    "chapitres/83-organic-halal-iran.md",
+    "chapitres/84-faq-sensory.md",
+    "chapitres/85-claims-substantiation-dossier.md",
+    "chapitres/86-final-checklist.md",
     "chapitres/15-natijegiri.md",
     "chapitres/16-vazhehnameh.md",
     "chapitres/17-manabe.md",
@@ -113,7 +126,13 @@
       "دور ۹ (کتاب ۶): طراحی پرسشنامهٔ مصرف‌کننده، ادعاهای حسی و قانون IFDA، جدول هزینه‌های آزمون، آزمون انتقال نور بسته",
       "دور ۱۰ (کتاب ۶): طراحی مطالعات تسریع‌شده، سازگاری بسته، ANOVA با R، بخش‌بندی مصرف‌کنندگان، دسته‌بندی IFDA، محدودیت‌های میکروبی",
       "دور ۱۱ (کتاب ۶): گزارش کامل پایداری، برنامهٔ سالانهٔ QC، پایش پس از بازار، واژه‌نامهٔ جامع ۳۰۰ اصطلاح",
-      "دور ۱۲ (کتاب ۶): ماتریس حسی ۲۰ محصول، کنترل تغییر فرمول، ضدآفتاب از صفر تا صد، آزمون ایمنی چشم"
+      "دور ۱۲ (کتاب ۶): ماتریس حسی ۲۰ محصول، کنترل تغییر فرمول، ضدآفتاب از صفر تا صد، آزمون ایمنی چشم",
+      "دور ۱۳ (کتاب ۶): آلرژن‌های عطر EU 2023/1545، تئوری امولسیون، SPC خط پرکن، ۱۲۰ نام INCI",
+      "دور ۱۴ (کتاب ۶): جدول ۶۰ نگه‌دارنده، جدول فیلتر UV، فلزات سنگین و روش‌های آزمون",
+      "دور ۱۵ (کتاب ۶): اسکریپت‌های جلسهٔ پانل، انبارداری و حمل‌ونقل آرایشی",
+      "دور ۱۶ (کتاب ۶): ارگانیک/حلال در ایران، ۱۰۰ پرسش و پاسخ رایج",
+      "دور ۱۷ (کتاب ۶): پروندهٔ اثبات ادعا با ۵ نمونهٔ کامل",
+      "دور ۱۸ (کتاب ۶): چک‌لیست ۱۰۰ قلمی آزادسازی بچ"
     ],
     "a_completer": [
       "گسترش به ≥۳۰۰ ص (موج‌های بعدی)",
@@ -124,12 +143,12 @@
   "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig45.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.؛ جلد اختصاصی ۱۴۰۵ با تایپوگرافی مستقل.",
   "couverture": "images/couverture/couverture-arzyabi-hessi-paedari-fa.jpg",
   "stats": {
-    "mots": 58171,
+    "mots": 67087,
     "tableaux": 165,
     "svg": 16,
     "photos": 6,
     "pagesReelles": 130,
-    "chapitres": 74,
+    "chapitres": 87,
     "sections": 0
   }
 }
