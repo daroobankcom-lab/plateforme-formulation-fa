@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "ویراست اول — ۱۴۰۵",
-  "statut": "فاز ۴ — گسترش دسامبر ۱۴۰۵؛ pypdf: ۷۷ ص — کمتر از ۳۰۰ (فاز ۱ صادقانه)",
+  "statut": "فاز ۵ — گسترش دسامبر ۱۴۰۵؛ pypdf: ۸۹ ص — کمتر از ۳۰۰ (فاز ۱ صریح)",
   "cible": "فرمولاتور R&D، دانشجوی داروسازی و شیمی، مسئول QC، کارآفرین برند آرایشی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -35,6 +35,12 @@
     "chapitres/20-basteh-bandi-interactions.md",
     "chapitres/21-panel-hessi.md",
     "chapitres/22-farmoloha-tose.md",
+    "chapitres/23-gel-amali.md",
+    "chapitres/24-label-inchi-kamel.md",
+    "chapitres/25-eybyabi-40.md",
+    "chapitres/26-paydari-pak.md",
+    "chapitres/27-pust-imenyi.md",
+    "chapitres/28-gharardad-delivery.md",
     "chapitres/13-piyast-jadval-hlb.md",
     "chapitres/14-piyast-vazhename.md",
     "chapitres/99-darbareh-nevisande.md"
@@ -46,23 +52,25 @@
       "ساختار روش‌محورِ مستقل (از بریف تا launch) — ۲۰ فایل فصلی",
       "۸ فرمول کامل توزین‌شده + DOE عددی + Mixture-DOE + FAQ + ۴ پیوستِ مرجع",
       "جلد اختصاصی زیبولوژی؛ صفحهٔ نویسنده؛ PDF واقعی",
-      "گسترش دسامبر ۱۴۰۵: آب و aw و کنترل میکروبی، HACCP خط تولید، بسته‌بندی و برهم‌کنش‌ها، پروتکل آزمون حسی، تصحیحِ انحرافات مقیاس + چارچوب سه‌لایهٔ ادعا"
+      "گسترش دسامبر ۱۴۰۵: آب و aw و کنترل میکروبی، HACCP خط تولید، بسته‌بندی و برهم‌کنش‌ها، پروتکل آزمون حسی، تصحیحِ انحرافات مقیاس + چارچوب سه‌لایهٔ ادعا",
+      "دور ۲: ژل‌های آرایشی (کاربومر/زانتان/HEC)، برچسب‌گذاری INCI و الزامات چاپ، میز عیب‌یابی ۴۰ نشانه",
+      "دور ۲ و ۳: ژل‌ها، INCI، عیب‌یابی ۴۰ نشانه، پایداری ۱۲هفته‌ای، پوست/ایمنی، قرارداد و تحویل بچ"
     ],
     "a_completer": [
-      "گسترش علمی به ≥۳۰۰ ص (فعلی ۷۷ ص؛ هر دور ≈ +۸ تا +۱۲ ص)",
+      "گسترش علمی به ≥۳۰۰ ص (فعلی ۸۹ ص)",
       "SVGهای آموزشی",
       "ممیزی منابع و ادعاها؛ بازبینی ویراست نهایی"
     ],
     "plan": "00-plan.md"
   },
   "stats": {
-    "mots": 18597,
+    "mots": 21550,
     "sections": 153,
-    "chapitres": 24,
+    "chapitres": 30,
     "svg": 0,
     "photos": 1,
-    "pagesReelles": 77,
+    "pagesReelles": 89,
     "tableaux": 0,
-    "pagesEstimees": 77
+    "pagesEstimees": 89
   }
 }
