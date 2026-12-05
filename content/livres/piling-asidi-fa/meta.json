@@ -1,65 +1,81 @@
 {
- "slug": "piling-asidi-fa",
- "titre": "پیلینگ‌های اسیدی: AHA و BHA",
- "sousTitre": "از pH و اسید آزاد تا فرمول، تحمل پوست و کارگاه پنج فرمول",
- "auteur": "دکتر آریا مرادخانی",
- "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
- "langue": "fa",
- "edition": "نسخه اول",
- "statut": "نسخهٔ کامل — ۱۳ فصل، پارامتن، ۱۶ شکل SVG، ۶ عکس آموزشی و طرح جلد (کتاب یازدهم)",
- "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه پیلینگ",
- "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
- "protection": {
-  "filigrane": false,
-  "accesProtege": false
- },
- "chapitres": [
-  "chapitres/00-pishgoftar.md",
-  "chapitres/01-esid-dar-pust.md",
-  "chapitres/02-khanvade-aha.md",
-  "chapitres/03-bha-salicylic.md",
-  "chapitres/04-pha-azelaic.md",
-  "chapitres/05-gholzat-ph-zaman.md",
-  "chapitres/06-formhaye-mahsol.md",
-  "chapitres/07-sakht-tahamol.md",
-  "chapitres/08-piling-gholim-garm.md",
-  "chapitres/09-piling-akne-manafez.md",
-  "chapitres/10-piling-lak.md",
-  "chapitres/11-avariz-modiriyat.md",
-  "chapitres/12-imani-mogharrarat.md",
-  "chapitres/13-kargah-panj-formool.md",
-  "chapitres/14-natije-giri.md",
-  "chapitres/15-vazhenameh.md",
-  "chapitres/16-manabe.md",
-  "chapitres/17-pivashtha.md",
-  "chapitres/99-darbareh-nevisande.md"
- ],
- "avancement": {
-  "redige": [
-   "طرح ساختار (00-plan.md)",
-   "پیش‌گفتار",
-   "فصل ۱ تا ۱۳",
-   "نتیجه‌گیری",
-   "واژه‌نامه (۷ بخش)",
-   "منابع (۸ بخش، ۶۲ مدخل)",
-   "۱۰ پیوست",
-   "دربارهٔ نویسنده",
-   "۱۶ شکل SVG + ۶ عکس آموزشی + طرح جلد"
+  "slug": "piling-asidi-fa",
+  "titre": "پیلینگ‌های اسیدی: AHA و BHA",
+  "sousTitre": "از pH و اسید آزاد تا فرمول، تحمل پوست و کارگاه پنج فرمول",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل — ۱۳ فصل، پارامتن، ۱۶ شکل SVG، ۶ عکس آموزشی و طرح جلد (کتاب یازدهم)",
+  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه پیلینگ",
+  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-esid-dar-pust.md",
+    "chapitres/02-khanvade-aha.md",
+    "chapitres/03-bha-salicylic.md",
+    "chapitres/04-pha-azelaic.md",
+    "chapitres/05-gholzat-ph-zaman.md",
+    "chapitres/06-formhaye-mahsol.md",
+    "chapitres/07-sakht-tahamol.md",
+    "chapitres/08-piling-gholim-garm.md",
+    "chapitres/09-piling-akne-manafez.md",
+    "chapitres/10-piling-lak.md",
+    "chapitres/11-avariz-modiriyat.md",
+    "chapitres/12-imani-mogharrarat.md",
+    "chapitres/13-kargah-panj-formool.md",
+    "chapitres/18-molculi-aha.md",
+    "chapitres/19-bha-deep.md",
+    "chapitres/20-free-acid-math.md",
+    "chapitres/21-europe-fda-aha.md",
+    "chapitres/22-hript-peeling.md",
+    "chapitres/23-peeling-side-effects.md",
+    "chapitres/24-clinical-50.md",
+    "chapitres/25-glossary-peeling.md",
+    "chapitres/26-twenty-formulas.md",
+    "chapitres/27-faq-peeling.md",
+    "chapitres/28-iran-climates-peeling.md",
+    "chapitres/29-incompatibilities.md",
+    "chapitres/30-pms-case-studies.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
   ],
-  "a_completer": [
-   "بازبینی مستقل فارسی",
-   "تکمیل DOI منابع",
-   "تولید PDF نهایی"
-  ],
-  "plan": "content/livres/piling-asidi-fa/00-plan.md"
- },
- "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
- "stats": {
-  "mots": 29196,
-  "tableaux": 140,
-  "svg": 16,
-  "photos": 6,
-  "pagesEstimees": 137
- },
- "couverture": "images/couverture/couverture.jpg"
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۳",
+      "نتیجه‌گیری",
+      "واژه‌نامه (۷ بخش)",
+      "منابع (۸ بخش، ۶۲ مدخل)",
+      "۱۰ پیوست",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG + ۶ عکس آموزشی + طرح جلد",
+      "دور ۱ (کتاب ۱۱): شیمی مولکولی AHA، BHA عمیق، ریاضیات اسید آزاد، مقررات EU/FDA/ایران، HRIPT، عوارض پیلینگ",
+      "دور ۲ (کتاب ۱۱): ۵۲ مطالعهٔ بالینی، واژه‌نامهٔ ۱۸۰ اصطلاح، ۲۰ فرمول کامل",
+      "دور ۳ (کتاب ۱۱): ۱۰۰ FAQ، ۱۰ اقلیم ایران، ۶۰ جفت ناسازگار/هم‌افزا، ۱۵ پروندهٔ واقعی"
+    ],
+    "a_completer": [
+      "بازبینی مستقل فارسی",
+      "تکمیل DOI منابع",
+      "تولید PDF نهایی"
+    ],
+    "plan": "content/livres/piling-asidi-fa/00-plan.md"
+  },
+  "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+  "stats": {
+    "mots": 38035,
+    "tableaux": 140,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 167
+  },
+  "couverture": "images/couverture/couverture.jpg"
 }
