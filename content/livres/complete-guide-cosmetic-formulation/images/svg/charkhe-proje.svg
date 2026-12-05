@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 420" font-family="Vazirmatn, Tahoma, sans-serif" direction="rtl">
+<rect width="1160" height="420" rx="18" fill="#0b1b24"/>
+<text x="580" y="42" text-anchor="middle" font-size="26" fill="#57d7d0" font-weight="bold">چرخهٔ عمر پروژهٔ فرمولاسیون آرایشی</text>
+<g font-size="17" fill="#f2fbfa">
+<rect x="920" y="80" width="200" height="70" rx="12" fill="#123039" stroke="#57d7d0" stroke-width="2"/><text x="1020" y="120" text-anchor="middle">بریف و مشخصات</text>
+<rect x="680" y="80" width="200" height="70" rx="12" fill="#123039" stroke="#57d7d0" stroke-width="2"/><text x="780" y="120" text-anchor="middle">گزینهٔ مواد خام</text>
+<rect x="440" y="80" width="200" height="70" rx="12" fill="#123039" stroke="#57d7d0" stroke-width="2"/><text x="540" y="120" text-anchor="middle">پیش‌نمونه‌ها</text>
+<rect x="200" y="80" width="200" height="70" rx="12" fill="#123039" stroke="#57d7d0" stroke-width="2"/><text x="300" y="120" text-anchor="middle">بهینه‌سازی و DOE</text>
+<rect x="920" y="240" width="200" height="70" rx="12" fill="#123039" stroke="#8ce7e2" stroke-width="2"/><text x="1020" y="280" text-anchor="middle">پایداری + چالش</text>
+<rect x="680" y="240" width="200" height="70" rx="12" fill="#123039" stroke="#8ce7e2" stroke-width="2"/><text x="780" y="280" text-anchor="middle">بسته و لیبل</text>
+<rect x="440" y="240" width="200" height="70" rx="12" fill="#123039" stroke="#8ce7e2" stroke-width="2"/><text x="540" y="280" text-anchor="middle">ثبت و انطباق</text>
+<rect x="200" y="240" width="200" height="70" rx="12" fill="#123039" stroke="#8ce7e2" stroke-width="2"/><text x="300" y="280" text-anchor="middle">پایلوت و تولید</text>
+</g>
+<g stroke="#57d7d0" stroke-width="3" fill="none">
+<path d="M 920 115 L 880 115" marker-end="url(#a)"/>
+<path d="M 680 115 L 640 115" marker-end="url(#a)"/>
+<path d="M 440 115 L 400 115" marker-end="url(#a)"/>
+<path d="M 300 150 L 300 210" marker-end="url(#a)"/>
+<path d="M 400 275 L 440 275" marker-end="url(#a)"/>
+<path d="M 640 275 L 680 275" marker-end="url(#a)"/>
+<path d="M 880 275 L 920 275" marker-end="url(#a)"/>
+</g>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#57d7d0"/></marker></defs>
+<text x="580" y="385" text-anchor="middle" font-size="15" fill="#8ba39f">هر دروازه بدون خروجی امضاشده = پروژه متوقف؛ نه «تقریباً آماده»</text>
+</svg>

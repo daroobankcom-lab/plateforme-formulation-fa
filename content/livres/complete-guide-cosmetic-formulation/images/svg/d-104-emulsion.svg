@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 400" font-family="Vazirmatn, Tahoma, sans-serif" direction="rtl">
+<rect width="1160" height="400" rx="18" fill="#0b1b24"/>
+<text x="580" y="42" text-anchor="middle" font-size="26" fill="#57d7d0" font-weight="bold">درخت تصمیم: O/W یا W/O؟</text>
+<rect x="430" y="70" width="300" height="60" rx="10" fill="#123039" stroke="#57d7d0" stroke-width="2"/><text x="580" y="107" text-anchor="middle" font-size="18" fill="#f2fbfa">غلظت کل روغنِ فرمول؟</text>
+<rect x="60" y="190" width="330" height="55" rx="10" fill="#123039" stroke="#8ce7e2" stroke-width="2"/><text x="225" y="223" text-anchor="middle" font-size="17" fill="#f2fbfa">کم‌تر از ۲۵٪ و حس سبک</text>
+<rect x="770" y="190" width="330" height="55" rx="10" fill="#123039" stroke="#8ce7e2" stroke-width="2"/><text x="935" y="223" text-anchor="middle" font-size="17" fill="#f2fbfa">بیش از ۳۰٪ یا repair</text>
+<rect x="60" y="290" width="330" height="60" rx="10" fill="#0e2b33" stroke="#57d7d0" stroke-width="2"/><text x="225" y="325" text-anchor="middle" font-size="18" font-weight="bold" fill="#57d7d0">→ امولسیون O/W</text>
+<rect x="770" y="290" width="330" height="60" rx="10" fill="#0e2b33" stroke="#57d7d0" stroke-width="2"/><text x="935" y="325" text-anchor="middle" font-size="18" font-weight="bold" fill="#57d7d0">→ امولسیون W/O</text>
+<g stroke="#57d7d0" stroke-width="3" fill="none"><path d="M 500 130 L 260 190"/><path d="M 660 130 L 900 190"/><path d="M 225 245 L 225 290"/><path d="M 935 245 L 935 290"/></g>
+</svg>
