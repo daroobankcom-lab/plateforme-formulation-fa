@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | ۱ | krem-shab-fa | ۳۰۱ | ۷۸٬۰۶۴ | در محدودهٔ هدف |
 | ۲ | formulation-cosmetique-fa | ۳۱۹ | ۶۵٬۵۷۶ | در محدودهٔ هدف |
-| ۳ | saboon-sard-sonati-fa | ۱۴۰ | ۳۵٬۶۰۰ | در حال رشد |
+| ۳ | saboon-sard-sonati-fa | ۳۰۰ | ۹۹٬۸۳۹ | در محدودهٔ هدف |
 | ۴ | zad-aftab-spf-fa | ۱۳۵ | ۳۷٬۶۰۰ | در حال رشد |
 | ۵ | krem-giahi-khaneghi-fa | ۱۱۸ | ۲۳٬۹۰۰ | در حال رشد |
 | ۶ | atr-odkolon-fa | ۱۰۴ | ۲۳٬۸۰۰ | در حال رشد |
@@ -16,7 +16,7 @@
 | ۸ | krem-dor-cheshm-fa | ۱۰۱ | ۱۸٬۲۰۰ | در حال رشد |
 | ۹ | zed-cherook-peptide-fa | ۳۰۲ | ۱۱۱٬۹۴۱ | در محدودهٔ هدف |
 | ۱۰ | retinol-fa | ۳۰۴ | ۱۲۲٬۷۰۳ | در محدودهٔ هدف |
-| | **جمع** | **۱۷۵۸** | **۵۳۲٬۷۰۳** | |
+| | **جمع** | **۱۹۱۸** | **۵۹۶٬۹۴۲** | |
 
 ## افزایش این دور
 
@@ -28,7 +28,7 @@
 | formulation-cosmetique-fa | ۸۵ | ۳۱۹ | +۲۳۴ |
 | atr-odkolon-fa | ۸۱ | ۱۰۴ | +۲۳ |
 | zad-aftab-spf-fa | ۱۲۶ | ۱۳۵ | +۹ |
-| saboon-sard-sonati-fa | ۱۲۰ | ۱۴۰ | +۲۰ |
+| saboon-sard-sonati-fa | ۱۲۰ | ۳۰۰ | +۱۸۰ |
 | krem-giahi-khaneghi-fa | ۱۰۰ | ۱۱۸ | +۱۸ |
 | retinol-fa | ۱۱۷ | ۳۰۴ | +۱۸۷ |
 
