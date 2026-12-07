@@ -1,13 +1,13 @@
 {
   "slug": "emulsionha-paedari-fa",
-  "titre": "فرمولاسیون امولسیون‌های آرایشی و بهداشتی؛ طراحی ساختار، مهندسی پایداری و عیب‌یابی",
-  "sousTitre": "مرجع نظری و عملی زنجیرهٔ امولسیون: شیمی سطح مشترک، HLB، رئولوژی، پایداری و عیب‌یابیِ فرمولاسیون",
+  "titre": "فرمولاسیون امولسیون‌های آرایشی و بهداشتی: طراحی ساختار و مهندسی پایداری",
+  "sousTitre": "ترمودینامیک سطح مشترک، سامانهٔ HLB، رئولوژی، فرآیند هموژنیزاسیون و عیب‌یابی",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "تکمیل‌شده — نسخهٔ نهایی: ۲۰ فصل + ۱۰ پیوست، ۳۰۷ صفحهٔ PDF واقعی (pypdf) — عنوان و جلد اختصاصی به‌روز (۱۴۰۵)",
-  "cible": "فرمولاتور مبتدی تا میانی، دانشجوی داروسازی و شیمی، تولیدکنندهٔ کوچک‌مقیاس، مسئول کنترل کیفیت",
+  "statut": "ویراست علمی بازآرایی‌شده — ۱۱ فصل + ۳ پیوست — ۲۵۵ صفحهٔ واقعی A4",
+  "cible": "متخصصان فرمولاسیون، داروسازان، مهندسان فرآیند و پژوهشگران سامانه‌های کلوییدی و امولسیونی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4 — خروجی فعلی: ۳۰۷ صفحه (pypdf)",
   "protection": {
     "filigrane": false,
@@ -26,10 +26,9 @@
     "chapitres/09-kargah-panj-emulsion.md",
     "chapitres/10-mostanadsazi-basteh-edaa.md",
     "chapitres/11-natijegiri.md",
-    "chapitres/16-vazhehnameh.md",
-    "chapitres/17-manabe.md",
-    "chapitres/18-payvastha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/12-piyast-alef-vazhehnameh.md",
+    "chapitres/13-piyast-be-manabe.md",
+    "chapitres/14-piyast-jim-payvastha.md"
   ],
   "avancement": {
     "redige": [
@@ -50,13 +49,15 @@
   "notesImages": "۱۷ نمودار SVG با برچسب فارسی + عکس‌های آموزشی + جلدِ اختصاصی (پس‌زمینهٔ AI مولکولی + تایپوگرافیِ مستقلِ فارسی) + تصویر نویسنده (images/auteur.jpg). بدون تصویر تجاری فروشنده.",
   "couverture": "images/couverture/couverture-emulsionha-paedari-fa.jpg",
   "stats": {
-    "mots": 82521,
+    "mots": 82040,
     "sections": 531,
-    "pagesEstimees": 307,
-    "chapitres": 20,
+    "pagesEstimees": 255,
+    "chapitres": 11,
     "svg": 17,
     "photos": 6,
-    "tableaux": 1395
+    "tableaux": 170,
+    "annexes": 3,
+    "pagesReellesPdf": 255
   },
   "illustrations": {
     "svg": 17,

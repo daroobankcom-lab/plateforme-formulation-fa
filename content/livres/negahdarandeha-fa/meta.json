@@ -1,13 +1,13 @@
 {
   "slug": "negahdarandeha-fa",
-  "titre": "نگه‌دارنده‌ها در فرمولاسیون آرایشی و بهداشتی؛ انتخاب سیستم حفاظتی، سازگاری و آزمون کارایی",
-  "sousTitre": "از میکروبیولوژی محصول و فعالیت آبی تا انتخاب سیستم حفاظتی، سازگاری و اثبات کارایی با آزمون چالش ISO 11930",
+  "titre": "نگه‌دارنده‌ها و کنترل میکروبی در فرمولاسیون آرایشی و بهداشتی",
+  "sousTitre": "میکروبیولوژی فرآورده، سینتیک ضدمیکروبی، طراحی سامانهٔ ترکیبی، آزمون چالش ISO 11930 و مقررات",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "بازطراحی ۱۴۰۵ — عنوان مطابق فهرست زیبولوژی؛ جلد اختصاصی؛ PDF واقعی: ۱۱۸ ص pypdf؛ گسترش علمی فاز ۱ (هدف ≥۳۰۰ ص برآورده نشده)",
-  "cible": "فرمولاتور مبتدی تا میانی، مسئول کنترل کیفیت، داروساز آرایشی، تولیدکنندهٔ کوچک‌مقیاس",
+  "statut": "ویراست علمی بازآرایی‌شده — ۱۵ فصل + ۳ پیوست — ۱۰۷ صفحهٔ واقعی A4",
+  "cible": "فرمولاتورها، میکروبیولوژیست‌های صنعتی، مسئولان کنترل کیفیت و ارزیابان ایمنی آرایشی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
     "filigrane": false,
@@ -30,10 +30,9 @@
     "chapitres/13-kargah-panj-samaneh.md",
     "chapitres/14-mogharrarat-imani-edaa.md",
     "chapitres/15-natijegiri.md",
-    "chapitres/16-vazhehnameh.md",
-    "chapitres/17-manabe.md",
-    "chapitres/18-payvastha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/16-piyast-alef-vazhehnameh.md",
+    "chapitres/17-piyast-be-manabe.md",
+    "chapitres/18-piyast-jim-payvastha.md"
   ],
   "avancement": {
     "redige": [
@@ -59,11 +58,14 @@
   "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig43.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.",
   "couverture": "images/couverture/couverture-negahdarandeha-fa.jpg",
   "stats": {
-    "mots": 25450,
-    "tableaux": 147,
+    "mots": 25027,
+    "tableaux": 51,
     "svg": 16,
     "photos": 6,
     "pagesReelles": 118,
-    "chapitres": 20
+    "chapitres": 15,
+    "annexes": 3,
+    "pagesEstimees": 107,
+    "pagesReellesPdf": 107
   }
 }

@@ -1,13 +1,13 @@
 {
   "slug": "brandsazi-foroosh-online-fa",
-  "titre": "توسعه برند و بازاریابی دیجیتال محصولات آرایشی و بهداشتی؛ استراتژی محصول، قیمت‌گذاری و فروش آنلاین",
-  "sousTitre": "از اقتصاد برند کوچک و موقعیت‌یابی تا معماری سبد، قیمت‌گذاری، ادعای صادقانه، فروش آنلاین، تجربهٔ مشتری و داده‌محوری — ویژهٔ آرایشی و بهداشتی، نه یک کتاب عمومی بازاریابی",
+  "titre": "توسعهٔ برند و بازاریابی دیجیتال محصولات آرایشی و بهداشتی",
+  "sousTitre": "اقتصاد واحد (Unit Economics)، معماری سبد محصول، قیمت‌گذاری چندکاناله، مستندسازی ادعاهای علمی و فروش آنلاین",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "بازطراحی ۱۴۰۵ — عنوان مطابق فهرست زیبولوژی؛ جلد اختصاصی؛ PDF واقعی: ۱۱۳ ص pypdf؛ گسترش علمی فاز ۱ (هدف ≥۳۰۰ ص برآورده نشده)",
-  "cible": "بنیان‌گذار برند کوچک مراقبت پوست، فرمولاتور کارآفرین، مدیر بازاریابی دیجیتال فراورده‌های سلامت، فروشندهٔ آنلاین، مشاور کسب‌وکار زیبایی",
+  "statut": "ویراست علمی بازآرایی‌شده — ۱۵ فصل + ۳ پیوست — ۱۰۱ صفحهٔ واقعی A4",
+  "cible": "بنیان‌گذاران برندهای آرایشی، مدیران محصول، داروسازان کارآفرین و مدیران تجارت الکترونیک سلامت‌محور",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
     "filigrane": false,
@@ -30,10 +30,9 @@
     "chapitres/13-kargah-panj-brand.md",
     "chapitres/14-khatahaye-rayej-90-rooz.md",
     "chapitres/15-natijegiri.md",
-    "chapitres/16-vazhehnameh.md",
-    "chapitres/17-manabe.md",
-    "chapitres/18-payvastha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/16-piyast-alef-vazhehnameh.md",
+    "chapitres/17-piyast-be-manabe.md",
+    "chapitres/18-piyast-jim-payvastha.md"
   ],
   "avancement": {
     "redige": [
@@ -50,11 +49,14 @@
   "notesImages": "",
   "couverture": "images/couverture/couverture-brandsazi-foroosh-online-fa.jpg",
   "stats": {
-    "mots": 23762,
-    "tableaux": 94,
+    "mots": 23394,
+    "tableaux": 27,
     "svg": 22,
     "photos": 6,
     "pagesReelles": 113,
-    "chapitres": 20
+    "chapitres": 15,
+    "annexes": 3,
+    "pagesEstimees": 101,
+    "pagesReellesPdf": 101
   }
 }
