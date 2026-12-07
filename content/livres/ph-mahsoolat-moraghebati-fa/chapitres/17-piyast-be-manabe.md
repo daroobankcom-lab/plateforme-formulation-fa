@@ -1,4 +1,4 @@
-# پیوست ب — منابع
+# پیوست ۲ — منابع
 
 منابع به چهار دسته تقسیم شده‌اند. برای هر منبع، در صورت وجود، ناشر، سال، DOI یا شمارهٔ
 استاندارد آمده است.
@@ -148,3 +148,52 @@
 > **یادداشت:** سقف‌ها و وضعیت‌های قانونی در این کتاب بر پایهٔ متون در دسترس تا زمان نگارش
 > آمده‌اند؛ پیش از هر تصمیم، نسخهٔ جاری پیوست III، اصلاحیه‌های بعدی و ضوابط مرجع رسمی بازار
 > خود را بررسی کنید.
+
+## تکمیل منابع (ویرایش دوم)
+
+### منابع تکمیلی اندازه‌گیری
+
+- Galster H. pH Measurement: Fundamentals, Methods, Applications, Instrumentation.
+  VCH; 1991.
+- Buck RP, Cosofret VV. Recommended procedures for calibration of ion-selective
+  electrodes. Pure Appl Chem. 1993;65(8):1849–1858.
+- Naumann R, Alexander-Weber C, Baucke FGK. pH measurements: a review. Anal Bioanal
+  Chem. 2002;374(3):388–392.
+- ISO 10523:2008. Water quality — Determination of pH.
+- ASTM E70-19. Standard Test Method for pH of Aqueous Solutions with the Glass
+  Electrode.
+
+### منابع تکمیلی بافر و تعادل
+
+- Beynon RJ, Easterby JS. Buffer Solutions: The Basics. Taylor & Francis; 2001.
+- Ferguson WJ, et al. Hydrogen ion buffers for biological research. Anal Biochem.
+  1980;104(2):300–310.
+- Kandori K, et al. Ionic strength effects on pH measurements. Anal Sci.
+  2005;21(10):1195–1199.
+
+### منابع تکمیلی پوست و مو
+
+- Ali SM, Yosipovitch G. Skin pH: from basic science to basic skin care. Acta Derm
+  Venereol. 2013;93(3):261–267. doi:10.2340/00015555-1531
+- Schmid-Wendtner MH, Korting HC. The pH of the skin surface and its impact on the
+  barrier function. Skin Pharmacol Physiol. 2006;19(6):296–302.
+  doi:10.1159/000094670
+- Robbins CR. Chemical and Physical Behavior of Human Hair. 5th ed. Springer; 2012.
+  doi:10.1007/978-3-642-25611-0
+
+### منابع تکمیلی فرمولاسیون
+
+- Lochhead RY. The role of polymers in cosmetic formulations. In: Cosmetic Science
+  and Technology. Elsevier; 2017.
+- Tadros TF. Formulation Science and Technology. De Gruyter; 2018.
+- Rosen MJ, Kunjappu JT. Surfactants and Interfacial Phenomena. 4th ed. Wiley; 2012.
+
+### منابع مقرراتی و استانداردها (نسخه/تاریخ باید بازبینی شود)
+
+- Regulation (EC) No 1223/2009, Annexes III and V (وضعیت: نیازمند راستی‌آزمایی با
+  نسخهٔ جاری).
+- ISO 22716:2007. Cosmetics — Good Manufacturing Practices.
+- ISO 11930:2019. Cosmetics — Microbiology — Evaluation of the antimicrobial protection.
+- ISO 17516:2014. Cosmetics — Microbiology — Microbiological limits.
+- USP <791> pH؛ Ph. Eur. 2.2.3 (تفسیر، بدون بازتولید متن).
+
