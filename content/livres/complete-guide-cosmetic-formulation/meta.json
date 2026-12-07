@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "ویراست اول — ۱۴۰۵",
-  "statut": "ویراست علمی تکمیل‌شده — ۱۹ فصل + ۴ پیوست — ۱۸۱ صفحهٔ واقعی A4",
+  "statut": "ویراست علمی تکمیل‌شده — ۲۱ فصل + ۱۵ پیوست — ۳۰۶ صفحهٔ واقعی A4",
   "cible": "فرمولاتورهای تحقیق و توسعه (R&D)، داروسازان، شیمی‌دانان، مسئولان کنترل کیفیت و مدیران فنی صنعت آرایشی و بهداشتی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -34,10 +34,23 @@
     "chapitres/19-case-shampoo.md",
     "chapitres/20-case-balm.md",
     "chapitres/25-zedaftab-formulation.md",
+    "chapitres/26-rheology-texture.md",
+    "chapitres/27-fragrance-design.md",
     "chapitres/31-piyast-alef-jadhavol.md",
     "chapitres/32-piyast-be-vazhename.md",
     "chapitres/33-piyast-j-formolbank.md",
-    "chapitres/34-piyast-d-raveshha.md"
+    "chapitres/34-piyast-d-raveshha.md",
+    "chapitres/35-piyast-he-troubleshoot.md",
+    "chapitres/36-piyast-v-standards.md",
+    "chapitres/37-piyast-z-faq.md",
+    "chapitres/38-piyast-h-checklists.md",
+    "chapitres/39-piyast-t-problems.md",
+    "chapitres/40-piyast-y-curriculum.md",
+    "chapitres/41-piyast-k-quiz.md",
+    "chapitres/42-piyast-l-essay.md",
+    "chapitres/43-piyast-m-pif.md",
+    "chapitres/44-piyast-n-formulas.md",
+    "chapitres/45-piyast-s-mistakes.md"
   ],
   "couverture": "images/couverture/couverture-complete-guide-cosmetic-formulation.jpg",
   "notesImages": "جلد اختصاصی: پس‌زمینهٔ AI آزمایشگاهی (cover-bg-guide.jpg) + تایپوگرافیِ مستقلِ فارسی (PIL)؛ تصویر نویسنده: images/auteur.jpg؛ بدون تصویر تجاری.",
@@ -51,23 +64,22 @@
       "دور ۲ و ۳: ژل‌ها، INCI، عیب‌یابی ۴۰ نشانه، پایداری ۱۲هفته‌ای، پوست/ایمنی، قرارداد و تحویل بچ",
       "دور ۴: سورفکتانت در عمل، شش دستهٔ محصول از صفر، تجهیزات آزمایشگاه، پروندهٔ فنی (PIF)، مادهٔ خام و FIFO، اقتصاد COGS/break-even، چک‌لیست انطباق ایران/EU/UK/US",
       "دور ۵: HLB محاسباتی (فاز روغنی ۹٫۶)، امولسیون W/O، نانوتکنولوژی (EU nano/DLS)، علم بافت و بازطراحی کرم شب، درماکوزمتیک و مرز قانونی دارو/آرایشی، عطر و IFRA",
-      "دور ۶: امولسیون‌سازی سرد، رنگ و CI و لاک‌ها، پروتکل گام‌به‌گام آزمون چالش ISO 11930، رئولوژی و بروکفیلد، پروندهٔ مروری (شکست لوسیون ضدولک + برد ژل آبرسان) + ۲ شکل SVG"
+      "دور ۶: امولسیون‌سازی سرد، رنگ و CI و لاک‌ها، پروتکل گام‌به‌گام آزمون چالش ISO 11930، رئولوژی و بروکفیلد، پروندهٔ مروری (شکست لوسیون ضدولک + برد ژل آبرسان) + ۲ شکل SVG",
+      "دور ۷: فصل ۲۰ (رئولوژی و بافت) و ۲۱ (عطر)، مطالعهٔ موردی ۵ (ژل شفاف ضدآکنه)، پیوست‌های ه–س (عیب‌یابی، استانداردها، ۸۰ پرسش، ۴۰ چک‌لیست، ۴۰ مسئله، برنامهٔ آموزشی، بانک آزمون، ۵۰ پرسش تشریحی، پروندهٔ فنی، فرمول‌نامه، ۲۵ اشتباه)، واژه‌نامهٔ سه‌زبانه"
     ],
-    "a_completer": [
-      "حجم فعلی اندازه‌گیری‌شده: ۱۸۱ صفحهٔ واقعی A4 (57,399 کلمه)"
-    ],
+    "a_completer": [],
     "plan": "00-plan.md"
   },
   "stats": {
-    "mots": 57399,
-    "sections": 337,
-    "chapitres": 19,
+    "mots": 96014,
+    "sections": 526,
+    "chapitres": 21,
     "svg": 2,
     "photos": 0,
-    "pagesReelles": 181,
-    "tableaux": 209,
-    "annexes": 4,
-    "pagesReellesPdf": 181
+    "pagesReelles": 306,
+    "tableaux": 427,
+    "annexes": 15,
+    "pagesReellesPdf": 306
   },
   "fichierPdf": "complete-guide-cosmetic-formulation.pdf"
 }
