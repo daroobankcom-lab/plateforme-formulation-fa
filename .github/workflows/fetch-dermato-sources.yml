@@ -1,0 +1,19 @@
+name: Fetch Dermato sources (temporary)
+on:
+  workflow_dispatch:
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch openly licensed Persian reference extracts
+        run: python .github/source-fetch/fetch_wikipedia.py .github/source-fetch/queries.json fetched-sources
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dermato-wikipedia-sources
+          path: fetched-sources
+          retention-days: 3
