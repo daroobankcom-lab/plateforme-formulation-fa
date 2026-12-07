@@ -42,30 +42,29 @@
       "واژه‌نامه",
       "منابع",
       "پیوست‌ها",
-      "دربارهٔ نویسنده",
+      "صفحهٔ دربارهٔ نویسنده در آغاز کتاب (Front Matter)",
       "۱۶ شکل SVG",
       "۶ تصویر آموزشی",
       "طرح جلد",
       "گسترش ۶-۱۰/۶-۱۱/۹-۱۰/۹-۱۱/۱۲-۹/۱۲-۱۰ (روش گام‌به‌گام + Weibull + مثال عددی ZnO)"
     ],
     "a_completer": [
-      "گسترش به ≥۳۰۰ ص (موج‌های بعدی)",
-      "ممیزی خطبه‌خط منابع و rebuild نهایی"
+      "گسترش محتوای علمی در فاز بعدی تا بازهٔ هدف ۳۰۰–۴۰۰ صفحهٔ A4 (حجم فعلی اندازه‌گیری‌شده: 119 صفحهٔ واقعی A4، 29,220 کلمه)"
     ],
-    "plan": "content/livres/arzyabi-hessi-paedari-fa/00-plan.md"
+    "plan": null
   },
   "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig45.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.؛ جلد اختصاصی ۱۴۰۵ با تایپوگرافی مستقل.",
   "couverture": "images/couverture/couverture-arzyabi-hessi-paedari-fa.jpg",
   "stats": {
-    "mots": 29216,
+    "mots": 29220,
     "tableaux": 42,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 130,
+    "pagesReelles": 119,
     "chapitres": 15,
-    "sections": 0,
+    "sections": 200,
     "annexes": 3,
-    "pagesEstimees": 119,
     "pagesReellesPdf": 119
-  }
+  },
+  "fichierPdf": "arzyabi-hessi-paedari-fa.pdf"
 }

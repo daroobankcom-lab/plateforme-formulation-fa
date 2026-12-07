@@ -42,7 +42,7 @@
       "واژه‌نامه",
       "منابع",
       "پیوست‌ها (۱۸ برگهٔ کار)",
-      "دربارهٔ نویسنده",
+      "صفحهٔ دربارهٔ نویسنده در آغاز کتاب (Front Matter)",
       "۱۶ شکل SVG",
       "۶ تصویر آموزشی",
       "طرح جلد",
@@ -50,10 +50,9 @@
       "جلد اختصاصی ۱۴۰۵"
     ],
     "a_completer": [
-      "گسترش به ≥۳۰۰ ص",
-      "راستی‌آزمایی ISO 11930 و IFDA روی منابع رسمی"
+      "گسترش محتوای علمی در فاز بعدی تا بازهٔ هدف ۳۰۰–۴۰۰ صفحهٔ A4 (حجم فعلی اندازه‌گیری‌شده: 94 صفحهٔ واقعی A4، 19,809 کلمه)"
     ],
-    "plan": "content/livres/krem-giahi-khaneghi-fa/00-plan.md"
+    "plan": null
   },
   "notesImages": "۱۶ شکل SVG فارسی و بدون CDN (tools/livres/fig41.py)؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح؛ طرح جلد «کتاب چهل‌ویکم»: ظرف عصارهٔ گیاهی، ترازوی دقیق، ظرف دوفازی، pH‌سنج روی کرم، بدون متن.",
   "couverture": "images/couverture/couverture-krem-giahi-khaneghi-fa.jpg",
@@ -62,10 +61,11 @@
     "tableaux": 41,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 100,
+    "pagesReelles": 94,
     "chapitres": 15,
     "annexes": 3,
-    "pagesEstimees": 94,
-    "pagesReellesPdf": 94
-  }
+    "pagesReellesPdf": 94,
+    "sections": 216
+  },
+  "fichierPdf": "krem-giahi-khaneghi-fa.pdf"
 }

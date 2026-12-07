@@ -55,33 +55,32 @@
       "فصل ۱۶ — واژه‌نامه (با بخش اختصارها)",
       "فصل ۱۷ — منابع (با بخش ز پایگاه‌های دادهٔ عمومی)",
       "فصل ۱۸ — پیوست‌ها (۸ پیوست، ۱۶ جدول)",
-      "دربارهٔ نویسنده",
+      "صفحهٔ دربارهٔ نویسنده در آغاز کتاب (Front Matter)",
       "گسترش ۲-۱۰/۲-۱۱/۴-۸/۶-۹/۶-۱۰ (خط بزرگ/انتقال حرارت/مشخصات خرید همزن/MBR توسعه‌یافته/تلورانس‌ها)",
       "جلد اختصاصی ۱۴۰۵"
     ],
     "a_completer": [
-      "گسترش به ≥۳۰۰ ص",
-      "انطباق نهایی با ISO 22716/IFDA روز"
+      "گسترش محتوای علمی در فاز بعدی تا بازهٔ هدف ۳۰۰–۴۰۰ صفحهٔ A4 (حجم فعلی اندازه‌گیری‌شده: 118 صفحهٔ واقعی A4، 32,366 کلمه)"
     ],
-    "plan": "content/livres/tolid-koochak-meghyas-fa/00-plan.md"
+    "plan": null
   },
   "notesImages": "۱۶ نمودار SVG با برچسب فارسی + ۶ تصویر آموزشی + جلد؛ تصویر نویسنده: images/auteur.jpg (از نسخهٔ تأییدشدهٔ emulsionha-paedari-fa کپی شد). بدون تصویر تجاری فروشنده.",
   "couverture": "images/couverture/couverture-tolid-koochak-meghyas-fa.jpg",
   "stats": {
-    "mots": 32365,
+    "mots": 32366,
     "tableaux": 40,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 131,
+    "pagesReelles": 118,
     "chapitres": 15,
     "sections": 226,
     "annexes": 3,
-    "pagesEstimees": 118,
     "pagesReellesPdf": 118
   },
   "illustrations": {
     "svg": 16,
     "photos": 6,
     "couverture": 1
-  }
+  },
+  "fichierPdf": "tolid-koochak-meghyas-fa.pdf"
 }

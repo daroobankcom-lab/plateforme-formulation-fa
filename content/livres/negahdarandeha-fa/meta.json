@@ -42,7 +42,7 @@
       "واژه‌نامه",
       "منابع",
       "پیوست‌ها (۱۴ برگهٔ کار)",
-      "دربارهٔ نویسنده",
+      "صفحهٔ دربارهٔ نویسنده در آغاز کتاب (Front Matter)",
       "۱۶ شکل SVG",
       "۶ تصویر آموزشی",
       "طرح جلد",
@@ -50,10 +50,9 @@
       "جلد اختصاصی ۱۴۰۵"
     ],
     "a_completer": [
-      "گسترش به ≥۳۰۰ ص",
-      "راستی‌آزمایی Annex V/IFDA روی منابع رسمی با تاریخ بررسی"
+      "گسترش محتوای علمی در فاز بعدی تا بازهٔ هدف ۳۰۰–۴۰۰ صفحهٔ A4 (حجم فعلی اندازه‌گیری‌شده: 107 صفحهٔ واقعی A4، 25,027 کلمه)"
     ],
-    "plan": "content/livres/negahdarandeha-fa/00-plan.md"
+    "plan": null
   },
   "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig43.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.",
   "couverture": "images/couverture/couverture-negahdarandeha-fa.jpg",
@@ -62,10 +61,11 @@
     "tableaux": 51,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 118,
+    "pagesReelles": 107,
     "chapitres": 15,
     "annexes": 3,
-    "pagesEstimees": 107,
-    "pagesReellesPdf": 107
-  }
+    "pagesReellesPdf": 107,
+    "sections": 204
+  },
+  "fichierPdf": "negahdarandeha-fa.pdf"
 }

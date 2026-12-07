@@ -36,15 +36,14 @@
   ],
   "avancement": {
     "redige": [
-      "متن کامل ۲۰ بخش + اصلاح و راستی‌آزمایی عنوان مطابق فهرست زیبولوژی",
+      "متن کامل ۲۰ بخش + اصلاح و راستی‌آزمایی عنوان مطابق فهرست داروبانک",
       "گسترش ۱-۸/۱-۹/۷-۱۰/۷-۱۱ (مثالِ عددیِ کاملِ اقتصاد واحد، سه مدل درآمدی، معادلهٔ سه‌لایهٔ ادعا، پروتکل اینفلوئنسر علمی)",
       "جلد اختصاصی ۱۴۰۵"
     ],
     "a_completer": [
-      "گسترش به ≥۳۰۰ ص",
-      "ممیزی علمی و حقوقیِ ادعاها روی بازار هدف"
+      "گسترش محتوای علمی در فاز بعدی تا بازهٔ هدف ۳۰۰–۴۰۰ صفحهٔ A4 (حجم فعلی اندازه‌گیری‌شده: 101 صفحهٔ واقعی A4، 23,394 کلمه)"
     ],
-    "plan": "content/livres/brandsazi-foroosh-online-fa/00-plan.md"
+    "plan": null
   },
   "notesImages": "",
   "couverture": "images/couverture/couverture-brandsazi-foroosh-online-fa.jpg",
@@ -53,10 +52,11 @@
     "tableaux": 27,
     "svg": 22,
     "photos": 6,
-    "pagesReelles": 113,
+    "pagesReelles": 101,
     "chapitres": 15,
     "annexes": 3,
-    "pagesEstimees": 101,
-    "pagesReellesPdf": 101
-  }
+    "pagesReellesPdf": 101,
+    "sections": 194
+  },
+  "fichierPdf": "brandsazi-foroosh-online-fa.pdf"
 }
