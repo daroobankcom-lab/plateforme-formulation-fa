@@ -138,3 +138,17 @@
   labelling of fragrance allergens.
 - US Food and Drug Administration. Modernization of Cosmetics Regulation Act (MoCRA, 2022).
 - ISO 11930 · ISO/TR 18811 · ISO 22716. ISO, Geneva.
+
+## ۱۳-۱۱ ادعای رژ لب: سه نمونه
+
+**«۸ ساعت ماندگار»:** آزمون in vivo.
+
+**«مرطوب‌کننده»:** آزمون رطوبت‌سنجی.
+
+**«SPF ۱۵»:** آزمون SPF.
+
+**ادعای ممنوع:** «درمان ترک لب»، «بدون انتقال».
+
+**نکتهٔ مهم:** برای هر ادعا، سند و روش.
+
+**تمرین:** سه ادعا را با سه سند جفت کنید.

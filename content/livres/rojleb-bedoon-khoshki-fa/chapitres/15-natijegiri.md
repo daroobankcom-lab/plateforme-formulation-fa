@@ -83,3 +83,17 @@
 - Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.*
   Amsterdam: Elsevier; 2017.
 - Commission Regulation (EU) No 655/2013 ... *Official Journal of the European Union.*
+
+## ۱۵-۶ نقشهٔ تصمیم رژ لب
+
+**گام ۱ — هدف:** مرطوب، مات، ماندگار.
+
+**گام ۲ — ساختار:** موم، روغن، فیلم.
+
+**گام ۳ — پیگمنت:** مجاز، پایدار.
+
+**گام ۴ — آزمون:** انتقال، خشکی، پایداری.
+
+**گام ۵ — ایمنی:** بلع، رنگ، فلزات.
+
+**تمرین:** نقشه را برای سه محصول پر کنید.

@@ -106,3 +106,17 @@
 - ISO 22716 — Cosmetics: Good Manufacturing Practices (GMP). ISO, Geneva.
 - Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.*
   Amsterdam: Elsevier; 2017.
+
+## ۱۴-۸ راهنمای انتخاب رژ لب
+
+**۱. خشکی لب:** بالم رنگی، نه مات.
+
+**۲. ماندگاری:** مایع مات، با مرطوب‌کننده زیر.
+
+**۳. آفتاب:** SPF، تجدید.
+
+**۴. رنگ:** زیرتُن.
+
+**۵. پاک‌سازی:** میکروبی، ملایم.
+
+**تمرین:** راهنما را برای سه محصول اعمال کنید.
