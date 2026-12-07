@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "ویراست اول — ۱۴۰۵",
-  "statut": "ویراست علمی بازآرایی‌شده — ۱۴ فصل + ۲ پیوست — ۱۰۰ صفحهٔ واقعی A4",
+  "statut": "ویراست علمی تکمیل‌شده — ۱۸ فصل + ۴ پیوست — ۱۷۶ صفحهٔ واقعی A4",
   "cible": "فرمولاتورهای تحقیق و توسعه (R&D)، داروسازان، شیمی‌دانان، مسئولان کنترل کیفیت و مدیران فنی صنعت آرایشی و بهداشتی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -29,8 +29,14 @@
     "chapitres/12-basteh-bandi-va-label.md",
     "chapitres/13-edha-va-bazariabi.md",
     "chapitres/14-modiryat-proje.md",
-    "chapitres/15-piyast-alef-jadhavol.md",
-    "chapitres/16-piyast-be-vazhename.md"
+    "chapitres/17-case-cream.md",
+    "chapitres/18-case-serum.md",
+    "chapitres/19-case-shampoo.md",
+    "chapitres/20-case-balm.md",
+    "chapitres/21-piyast-alef-jadhavol.md",
+    "chapitres/22-piyast-be-vazhename.md",
+    "chapitres/23-piyast-j-formolbank.md",
+    "chapitres/24-piyast-d-raveshha.md"
   ],
   "couverture": "images/couverture/couverture-complete-guide-cosmetic-formulation.jpg",
   "notesImages": "جلد اختصاصی: پس‌زمینهٔ AI آزمایشگاهی (cover-bg-guide.jpg) + تایپوگرافیِ مستقلِ فارسی (PIL)؛ تصویر نویسنده: images/auteur.jpg؛ بدون تصویر تجاری.",
@@ -47,20 +53,20 @@
       "دور ۶: امولسیون‌سازی سرد، رنگ و CI و لاک‌ها، پروتکل گام‌به‌گام آزمون چالش ISO 11930، رئولوژی و بروکفیلد، پروندهٔ مروری (شکست لوسیون ضدولک + برد ژل آبرسان) + ۲ شکل SVG"
     ],
     "a_completer": [
-      "گسترش محتوای علمی در فاز بعدی تا بازهٔ هدف ۳۰۰–۴۰۰ صفحهٔ A4 (حجم فعلی اندازه‌گیری‌شده: 100 صفحهٔ واقعی A4، 30,149 کلمه)"
+      "حجم فعلی اندازه‌گیری‌شده: ۱۷۶ صفحهٔ واقعی A4 (55,906 کلمه)"
     ],
     "plan": "00-plan.md"
   },
   "stats": {
-    "mots": 30149,
-    "sections": 187,
-    "chapitres": 14,
+    "mots": 55906,
+    "sections": 323,
+    "chapitres": 18,
     "svg": 2,
     "photos": 0,
-    "pagesReelles": 100,
-    "tableaux": 61,
-    "annexes": 2,
-    "pagesReellesPdf": 100
+    "pagesReelles": 176,
+    "tableaux": 196,
+    "annexes": 4,
+    "pagesReellesPdf": 176
   },
   "fichierPdf": "complete-guide-cosmetic-formulation.pdf"
 }
