@@ -171,3 +171,23 @@
 - Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.* Amsterdam: Elsevier; 2017.
 - ISO 11930 · ISO/TR 18811 · ISO 22716. ISO, Geneva.
 - Regulation (EC) No 1223/2009 on cosmetic products. *Official Journal of the European Union.*
+
+## ۱۵-۹ واژه‌های تکمیلی شامپو
+
+**CMC:** غلظت میسلی بحرانی.
+
+**میسل:** تجمع مولکول‌های سورفکتانت.
+
+**HLB:** تعادل آب‌دوست-چربی.
+
+**هم‌افزایی:** افزایش اثر با ترکیب.
+
+**ایزتیونات:** سورفکتانت ملایم آنیونی.
+
+**بتائین:** سورفکتانت آمفوتریک.
+
+**گلوکوزید:** سورفکتانت غیرهیونی.
+
+**چالش میکروبی:** آزمون کارآمدی نگه‌دارنده.
+
+**تمرین:** پنج واژه را با یک جملهٔ کاربردی بنویسید.
