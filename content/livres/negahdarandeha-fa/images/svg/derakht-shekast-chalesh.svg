@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, sans-serif">
+  <title>درخت تفسیر شکست چالش</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#3d5a7a"/></marker></defs>
+  <text direction="rtl" x="450" y="40" font-size="20" text-anchor="middle" fill="#173e69" font-weight="bold">شکست چالش: سه لایه و ترتیب بررسی</text>
+  <rect x="300" y="70" width="300" height="70" rx="10" fill="#eef2f7" stroke="#173e69"/>
+  <text direction="rtl" x="450" y="112" font-size="17" text-anchor="middle" fill="#173e69" font-weight="bold">نتیجهٔ آزمون چالش پذیرفته نشد</text>
+  <line x1="450" y1="140" x2="170" y2="180" stroke="#3d5a7a" stroke-width="2.4" marker-end="url(#a)"/>
+  <rect x="45" y="180" width="250" height="90" rx="10" fill="#ffffff" stroke="#c9d3dd"/>
+  <text direction="rtl" x="170" y="214" font-size="16" text-anchor="middle" fill="#173e69" font-weight="bold">۱. لایهٔ آزمون</text>
+  <text direction="rtl" x="170" y="244" font-size="12" text-anchor="middle" fill="#5b6b64">سویه، تلقیح، خنثی‌سازی، شمارش</text>
+  <line x1="450" y1="140" x2="450" y2="180" stroke="#3d5a7a" stroke-width="2.4" marker-end="url(#a)"/>
+  <rect x="325" y="180" width="250" height="90" rx="10" fill="#ffffff" stroke="#c9d3dd"/>
+  <text direction="rtl" x="450" y="214" font-size="16" text-anchor="middle" fill="#173e69" font-weight="bold">۲. لایهٔ فرآیند</text>
+  <text direction="rtl" x="450" y="244" font-size="12" text-anchor="middle" fill="#5b6b64">آب، تجهیزات، محیط، زمان نگهداری</text>
+  <line x1="450" y1="140" x2="730" y2="180" stroke="#3d5a7a" stroke-width="2.4" marker-end="url(#a)"/>
+  <rect x="605" y="180" width="250" height="90" rx="10" fill="#ffffff" stroke="#c9d3dd"/>
+  <text direction="rtl" x="730" y="214" font-size="16" text-anchor="middle" fill="#173e69" font-weight="bold">۳. لایهٔ فرمول</text>
+  <text direction="rtl" x="730" y="244" font-size="12" text-anchor="middle" fill="#5b6b64">pH، پارتیشن، میسل، تجزیه</text>
+  <rect x="45" y="320" width="810" height="120" rx="10" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="450" y="355" font-size="16" text-anchor="middle" fill="#22302b" font-weight="bold">ترتیب درست: اعتبار آزمون ← اعتبار فرآیند ← اعتبار فرمول</text>
+  <text direction="rtl" x="450" y="385" font-size="13" text-anchor="middle" fill="#5b6b64">هر تغییر فرمول پیش از این سه گام، مشکل را پنهان می‌کند و هزینهٔ بعدی را بالا می‌برد.</text>
+  <text direction="rtl" x="450" y="412" font-size="13" text-anchor="middle" fill="#5b6b64">اگر نتیجه تکرار نشد: شکست در لایهٔ آزمون است، نه در فرمول.</text>
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, sans-serif">
+  <title>پنج لایهٔ حفاظت</title>
+  <rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#3d5a7a"/></marker></defs>
+  <text direction="rtl" x="450" y="42" font-size="20" text-anchor="middle" fill="#173e69" font-weight="bold">پنج لایهٔ حفاظت: نگه‌دارنده تنها یکی از پنج است</text>
+  <rect x="90" y="120" width="720" height="44" rx="8" fill="#ffffff" stroke="#c9d3dd"/>
+  <text direction="rtl" x="780" y="149" font-size="16" text-anchor="end" fill="#173e69" font-weight="bold">فرمول</text>
+  <text direction="rtl" x="300" y="149" font-size="13" text-anchor="start" fill="#5b6b64">pH، aw، نگه‌دارنده، بافر</text>
+  <rect x="90" y="170" width="720" height="44" rx="8" fill="#ffffff" stroke="#c9d3dd"/>
+  <text direction="rtl" x="780" y="199" font-size="16" text-anchor="end" fill="#173e69" font-weight="bold">فرآیند</text>
+  <text direction="rtl" x="300" y="199" font-size="13" text-anchor="start" fill="#5b6b64">بار ورودی، دما، زمان</text>
+  <rect x="90" y="220" width="720" height="44" rx="8" fill="#ffffff" stroke="#c9d3dd"/>
+  <text direction="rtl" x="780" y="249" font-size="16" text-anchor="end" fill="#173e69" font-weight="bold">تجهیزات</text>
+  <text direction="rtl" x="300" y="249" font-size="13" text-anchor="start" fill="#5b6b64">CIP، نقاط مرده، سواب</text>
+  <rect x="90" y="270" width="720" height="44" rx="8" fill="#ffffff" stroke="#c9d3dd"/>
+  <text direction="rtl" x="780" y="299" font-size="16" text-anchor="end" fill="#173e69" font-weight="bold">محیط و پرسنل</text>
+  <text direction="rtl" x="300" y="299" font-size="13" text-anchor="start" fill="#5b6b64">EMP، آموزش، هوا</text>
+  <rect x="90" y="320" width="720" height="44" rx="8" fill="#ffffff" stroke="#c9d3dd"/>
+  <text direction="rtl" x="780" y="349" font-size="16" text-anchor="end" fill="#173e69" font-weight="bold">بسته</text>
+  <text direction="rtl" x="300" y="349" font-size="13" text-anchor="start" fill="#5b6b64">no-touch، جذب، نشتی</text>
+  <text direction="rtl" x="450" y="400" font-size="14" text-anchor="middle" fill="#22302b">حذف یک لایه، بار روی چهار لایهٔ دیگر را افزایش می‌دهد.</text>
+  <text direction="rtl" x="450" y="430" font-size="14" text-anchor="middle" fill="#22302b">بیشترین اثر با کمترین هزینه: pH و بار ورودی.</text>
+  <text direction="rtl" x="450" y="470" font-size="13" text-anchor="middle" fill="#5b6b64">هیچ لایه‌ای به‌تنهایی جایگزین نگه‌دارنده نیست؛ نگه‌دارنده هم جایگزین هیچ لایه‌ای نیست.</text>
+</svg>
