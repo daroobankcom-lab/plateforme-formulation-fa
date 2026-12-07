@@ -112,3 +112,172 @@
 
 47. مرجع مقررات، پروندهٔ PIF و ثبت محصول(ثبت محصول و پروندهٔ ادعا)، ۴۷ (تولید کوچک‌مقیاس و هزینهٔ واحد)، ۴۶ (خواندن
     INCI)، ۴۵ (پایداری و PAO)، ۴۳ (نگه‌دارنده‌ها)، ۴۱ (کرم گیاهی خانگی)، ۵۰ (کودکان).
+
+<!--b2-x17-a-->
+## کتاب‌شناسیِ تفصیلی: منبعِ هر عدد، در دسترسِ خواننده
+
+فهرستِ کوتاهِ منابع در پایانِ هر فصل، برای «پیگیری» کافی است؛ این بخش برای «استناد» است.
+هر مدخل با شناسهٔ دیجیتال (DOI) آمده تا مستقیماً قابلِ بازیابی باشد، و در یک جمله گفته
+شده که **کدام argued در کدام فصل به آن تکیه کرده است**. قاعدهٔ ما ساده است: اگر عددی در
+متن آمده و منبعش اینجا نیست، آن عدد آموزشی است، نه استنادی.
+
+### الف) ارزشِ عمرِ مشتری و مدل‌های خریدِ تکرارشونده
+
+- Fader PS, Hardie BGS, Lee KL. “Counting Your Customers” the Easy Way: An Alternative
+  to the Pareto/NBD Model. *Marketing Science*. 2005;24(2):275–284.
+  doi:10.1287/mksc.1040.0098 — مدلِ BG/NBD؛ پایهٔ جدولِ ۱-۱۴ و بحثِ ناهمگنی.
+- Fader PS, Hardie BGS, Lee KL. RFM and CLV: Using Iso-Value Curves for Customer Base
+  Analysis. *Journal of Marketing Research*. 2005;42(4):415–430.
+  doi:10.1509/jmkr.2005.42.4.415 — پیوندِ RFM با CLV و مفهومِ «منحنیِ هم‌ارزش».
+- Jerath K, Fader PS, Hardie BGS. New Perspectives on Customer “Death” Using a
+  Generalization of the Pareto/NBD Model. *Marketing Science*. 2011;30(5):866–880.
+  doi:10.1287/mksc.1110.0654 — تفکیکِ «مرگ» از «عدمِ فعالیت»؛ توضیحِ چرا پیش‌بینیِ خطی،
+  ماندگاریِ بلندمدت را دستِ‌کم می‌گیرد (فصل ۱۲).
+- Kumar V, Reinartz W. *Customer Relationship Management: Concept, Strategy, and
+  Tools*. 3rd ed. Springer; 2018. doi:10.1007/978-3-662-55381-7 — چارچوبِ کلیِ مدیریتِ
+  رابطه و معیارهای وفاداری.
+
+### ب) پذیرشِ نوآوری و برآوردِ تقاضا
+
+- Bass FM. A New Product Growth for Model Consumer Durables. *Management Science*.
+  1969;15(5):215–227. doi:10.1287/mnsc.15.5.215 — مدلِ انتشار؛ جدولِ ۲-۱۲ و مفهومِ
+  $t^{*}$.
+- Rogers EM. *Diffusion of Innovations*. 5th ed. Free Press; 2003. — چارچوبِ پذیرندگانِ
+  اولیه و اکثریتِ میانه؛ زمینهٔ نظریِ فصل ۲.
+
+### ج) قیمت‌گذاری، ارزشِ ادراکی و ترجیحات
+
+- Green PE, Srinivasan V. Conjoint Analysis in Marketing: New Developments with
+  Implications for Research and Practice. *Journal of Marketing*. 1990;54(4):3–19.
+  doi:10.1177/002224299005400402 — تجزیهٔ مطلوبیتِ چندصفتی؛ پایهٔ روشِ WTP.
+- Ding M, Grewal R, Liechty J. Incentive-Aligned Conjoint Analysis. *Journal of
+  Marketing Research*. 2005;42(1):67–82. doi:10.1509/jmkr.42.1.67.56890 — چرا آزمونِ
+  ترجیحِ بدونِ پیامدِ واقعی، WTP را بیش‌برآورد می‌کند.
+- Dodds WB, Monroe KB, Grewal D. Effects of Price, Brand, and Store Information on
+  Buyers’ Product Evaluations. *Journal of Marketing Research*. 1991;28(3):307–319.
+  doi:10.1509/jmkr.28.3.307 — قیمت به‌عنوان نشانهٔ کیفیت؛ مبنای بحثِ «خیلی ارزان»
+  در PSM (فصل ۶).
+- Van Westendorp PH. NSS-Price Sensitivity Meter. *ESOMAR Congress*; 1976. — روشِ
+  اصلیِ PSM؛ مقالهٔ کنفرانسی و بدونِ DOI، ولی مرجعِ استانداردِ روش.
+
+### د) نظرِ آنلاین، اعتبارِ منبع و بازاریابیِ تأثیرگذار
+
+- Chevalier JA, Mayzlin D. The Effect of Word of Mouth on Sales: Online Book Reviews.
+  *Journal of Marketing Research*. 2006;43(3):345–354. doi:10.1509/jmkr.43.3.345 —
+  اثرِ نظرها بر فروش؛ پایهٔ بخشِ ۱-۲ و ۹-۱۴.
+- Han Y, et al. Influencer Marketing and Consumer Responses: A Meta-Analysis.
+  *Psychology & Marketing*. 2024;41(2):394–426. doi:10.1002/mar.21927 — ۵۳ مطالعه،
+  بیش از ۲۵ هزار نمونه؛ نقشِ اعتبارِ منبع.
+- *Sustainability*. 2023;15(3):2744. doi:10.3390/su15032744 — متاآنالیزِ ۶۲ مطالعه در
+  بازاریابیِ تأثیرگذار؛ هم‌خوان با یافتهٔ اولویتِ اعتبار بر شمارِ دنبال‌کننده.
+- Wang X, Xu Y, Lin Z. Credibility and Congruence in Social Media Endorsement: A
+  Meta-Analytic Review. *Social Sciences*. 2026;15(11):762. doi:10.3390/socsci15110762
+  — ۵۰ مطالعه؛ تطابقِ برند و اینفلوئنسر (فصل ۷-۱۶).
+
+### ه) ادعا، شفافیت و ادعاهای زیست‌محیطی
+
+- European Commission. *Guidance on the Interpretation and Application of Directive
+  2005/29/EC on Unfair Commercial Practices — Environmental Claims*. 2021/C 280/01 —
+  شش اصلِ ادعای منصفانه؛ جدولِ ۷-۱۲.
+- Directive (EU) 2024/825 — تقویتِ حمایتِ مصرف‌کننده در برابرِ ادعاهای سبزِ بی‌سند و
+  ممنوعیتِ ادعاهای عمومیِ مبهم؛ بخشِ ۷-۱۲.
+- *Sustainability*. 2026;18(5):2404. doi:10.3390/su18052404 — تحلیلِ ادعاهای سبز در
+  دستهٔ محصولاتِ مراقبتی.
+- *Sustainability*. 2026;18(17):9033. doi:10.3390/su18179033 — پایشِ نزدیک به ۱۰۰ هزار
+  رکوردِ محصول در دورهٔ انتقالِ دستورالعمل؛ شاهدِ تغییرِ ادعاها.
+- *Sustainability*. 2023;15(18):13286. doi:10.3390/su151813286 — مقایسهٔ ۲۴ طرحِ
+  گواهیِ پایداری در آرایشی؛ نشان‌دهندهٔ ناهمگنیِ معیارها.
+- Regulation (EC) No 1223/2009 on cosmetic products — چارچوبِ اصلیِ ایمنی، PIF و
+  گزارشِ عوارض.
+- Commission Regulation (EU) No 655/2013 — معیارهای مشترکِ ادعاهای آرایشی.
+
+### و) طراحیِ فریبکارانه، اعتماد و رابطِ کاربری
+
+- Mathur A, et al. Dark Patterns at Scale: Findings from a Crawl of 11K Shopping
+  Websites. *Proceedings of the ACM on Human-Computer Interaction*. 2019;3(CSCW):81.
+  doi:10.1145/3359183 — شیوعِ الگوهای فریبکارانه (حدودِ ۱۱٪ سایت‌ها)؛ بخشِ ۹-۱۶.
+- Luguri J, Strahilevitz LJ. Shining a Light on Dark Patterns. *Journal of Legal
+  Analysis*. 2021;13(1):43–109. doi:10.1093/jla/laaa006 — اثرِ آزمایشیِ الگوها بر
+  رفتارِ خرید و بطلان‌پذیریِ حقوقی.
+- W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023 — معیارهای سطحِ AA؛
+  جدولِ ۹-۱۵.
+
+### ز) انتساب، کانال و بازدهیِ تبلیغ
+
+- Li H, Kannan PK. Attributing Conversions in a Multichannel Online Marketing
+  Environment: An Empirical Model and a Field Experiment. *Journal of Marketing
+  Research*. 2014;51(1):40–56. doi:10.1509/jmr.13.0050 — اثرِ متقابلِ کانال‌ها و
+  سوگیریِ مدل‌های ساده.
+- Li H, Kannan PK, Viswanathan S, Pani A. Attribution of Conversion Funnel in
+  E-Commerce. *Marketing Science*. 2016;35(6):831–848. doi:10.1287/mksc.2016.0987 —
+  انتساب در مراحلِ قیف، نه فقط خرید.
+- Singal H, et al. Shapley Meets Bayes: Attribution in Online Advertising.
+  *Management Science*. 2022;68:7457–7479. doi:10.1287/mnsc.2021.4263 — مقدارِ شپلی
+  برای تخصیصِ اعتبار و بودجهٔ بهینه؛ بخشِ ۱۲-۱۲.
+
+### ح) ایمنی، عوارض و کوزتوویژیلانس
+
+- Salverda JGW, et al. Cosmetovigilance: A Ten-Year Overview of the Netherlands.
+  *Contact Dermatitis*. 2013;68(3):139–148. doi:10.1111/cod.12005 — بیش از ۱٬۶۰۰
+  گزارش؛ سهمِ مرطوب‌کننده‌ها و عواملِ حساسیت‌زا.
+- Vigan M, Castelain F. Cosmetovigilance: Definition, Regulation and Use “in
+  Practice”. *European Journal of Dermatology*. 2014;24(6):643–649.
+  doi:10.1684/ejd.2014.2493 — رویهٔ عملیِ ارزیابی.
+- Cosmetics Europe. Cosmetovigilance: A Guide for the Cosmetics Industry.
+  *Cosmetics*. 2017;4(1):1. doi:10.3390/cosmetics4010001 — چارچوبِ استانداردِ
+  علت‌شناسی؛ جدولِ ۷-۱۷ و ۱۱-۱۵.
+- ISO 11930 — ارزیابیِ حفاظتِ ضدمیکروبیِ فراوردهٔ آرایشی (آزمونِ چالشی).
+- ISO 16128-1/-2 — تعریف و محاسبهٔ شاخص‌های طبیعی و ارگانیک؛ پایهٔ ادعای «۹۴٪
+  منشأ گیاهی».
+
+### ط) بازار، رفتارِ مصرف‌کننده و بسترِ ایران
+
+- McKinsey & Company. *The Beauty Market in 2023: A Special State of Fashion Report*.
+  2023 — روندِ کلیِ بازار و سهمِ فروشِ آنلاین.
+- McKinsey & Company. *State of Fashion: Beauty* (نسخه‌های بعدی) — برای به‌روزرسانیِ
+  روند.
+- مرجعِ رسمیِ مقرراتِ فراورده‌های آرایشی و بهداشتیِ ایران (سامانهٔ سازمان غذا و دارو)
+  — پروانه، کدِ ثبت و ضوابطِ ادعا و برچسب.
+- سامانهٔ نمایشِ نشانِ اعتمادِ تجارت الکترونیک (اینماد) — الزاماتِ نمادِ اعتماد و
+  رسیدگی به شکایت.
+- مرکزِ توسعهٔ تجارت الکترونیک — گزارش‌های سالانهٔ تجارت الکترونیکِ ایران (آمارِ
+  کلان؛ با احتیاطِ روش‌شناختی).
+
+### ی) مبانیِ مدیریت، مالی و بازاریابی
+
+- Osterwalder A, Pigneur Y. *Business Model Generation*. Wiley; 2010 — بومِ مدلِ
+  کسب‌وکار؛ چارچوبِ فصل ۱.
+- Porter ME. *Competitive Strategy*. Free Press; 1980 — پنج نیرو و تمایز؛ زمینهٔ
+  فصل ۲.
+- Kotler P, Keller KL. *Marketing Management*. 15th ed. Pearson; 2016 — چارچوبِ
+  عمومیِ جایگاه‌یابی و آمیختهٔ بازاریابی.
+- Brealey RA, Myers SC, Allen F. *Principles of Corporate Finance*. 13th ed.
+  McGraw-Hill; 2020 — ارزشِ فعلی، سرمایهٔ در گردش و تصمیمِ سرمایه‌گذاری.
+
+## چگونه یک منبع را ارزیابی کنیم (کارتِ امتیازِ منبع)
+
+| معیار | پرسش | وزن |
+|---|---|---|
+| داوریِ همتا | آیا در نشریهٔ داوری‌شده منتشر شده؟ | ۲۵٪ |
+| تکرارپذیری | روش قابلِ بازتولید است؟ | ۲۰٪ |
+| اندازه و نمونه | نمونه کافی و معرفِ جامعه است؟ | ۲۰٪ |
+| هم‌خوانی | با سایرِ مطالعات هم‌خوان است؟ | ۱۵٪ |
+| به‌روزی | در پنج سالِ گذشته منتشر شده؟ | ۱۰٪ |
+| تعارضِ منافع | منبع، مالیِ ذی‌نفع است؟ | ۱۰٪ |
+
+**قاعدهٔ سه‌گانه:** هر عددِ مهم را با سه منبعِ مستقل بسنجید؛ اگر هر سه هم‌خوان بودند،
+با اطمینان نقل کنید؛ اگر دو منبع مخالف بودند، هر دو را با شرط نقل کنید؛ اگر فقط یک
+منبع بود، آن را «شاهدِ اولیه» بنامید، نه «واقعیت».
+
+## درگاه‌های رسمی که باید در مرورگرِ شما نشان‌شده باشند
+
+| درگاه | برای چه | نکته |
+|---|---|---|
+| سامانهٔ سازمان غذا و دارو | پروانه، کدِ ثبت، ضوابطِ برچسب | مرجعِ نهاییِ ایران |
+| اینماد | اعتمادِ فروشگاهِ آنلاین | الزامِ فعالیتِ قانونیِ آنلاین |
+| ادارهٔ مالکیتِ صنعتی | جست‌وجو و ثبتِ علامت | چهار کلاسِ ۳، ۵، ۳۵، ۴۴ |
+| WIPO Global Brand Database | جست‌وجوی بین‌المللیِ علامت | پیش از صادرات |
+| EUIPO | ثبت در اتحادیهٔ اروپا | مسیرِ صادرات |
+| CosIng (کمیسیون اروپا) | پایگاهِ موادِ آرایشی و INCI | کنترلِ نام‌گذاری |
+| EUR-Lex | متنِ مقرراتِ اتحادیهٔ اروپا | مرجعِ حقوقیِ اصلی |
+| PubMed / Crossref | منابعِ علمی و DOI | برای پروندهٔ ادعا |
