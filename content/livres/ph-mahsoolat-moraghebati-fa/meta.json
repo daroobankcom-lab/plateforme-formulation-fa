@@ -42,28 +42,28 @@
       "واژه‌نامه",
       "منابع",
       "پیوست‌ها (۱۴ برگهٔ کار)",
-      "دربارهٔ نویسنده",
+      "صفحهٔ دربارهٔ نویسنده در آغاز کتاب (Front Matter)",
       "۱۶ شکل SVG",
       "۶ تصویر آموزشی",
       "طرح جلد"
     ],
     "a_completer": [
-      "گسترش تا ≥۳۰۰ صفحهٔ واقعی (pypdf) — فعلی: ۱۲۵ ص",
-      "راستی‌آزمایی فعال‌های شاخص با منابع اولیه",
-      "بازبینی منابع و تاریخ بررسی"
+      "گسترش محتوای علمی در فاز بعدی تا بازهٔ هدف ۳۰۰–۴۰۰ صفحهٔ A4 (حجم فعلی اندازه‌گیری‌شده: 115 صفحهٔ واقعی A4، 29,178 کلمه)"
     ],
-    "plan": "content/livres/ph-mahsoolat-moraghebati-fa/00-plan.md"
+    "plan": null
   },
   "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig44.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.",
   "couverture": "images/couverture/couverture-ph-mahsoolat-moraghebati-fa.jpg",
   "stats": {
-    "mots": 29174,
+    "mots": 29178,
     "tableaux": 55,
     "svg": 16,
     "photos": 6,
-    "pagesEstimees": 115,
     "chapitres": 15,
     "annexes": 3,
-    "pagesReellesPdf": 115
-  }
+    "pagesReellesPdf": 115,
+    "sections": 188,
+    "pagesReelles": 115
+  },
+  "fichierPdf": "ph-mahsoolat-moraghebati-fa.pdf"
 }

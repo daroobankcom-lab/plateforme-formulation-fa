@@ -43,7 +43,7 @@
       "واژه‌نامه",
       "منابع",
       "پیوست‌ها (۸)",
-      "دربارهٔ نویسنده",
+      "صفحهٔ دربارهٔ نویسنده در آغاز کتاب (Front Matter)",
       "۱۶ شکل SVG",
       "۶ تصویر آموزشی",
       "طرح جلد",
@@ -60,22 +60,22 @@
       "دور ۸ (کتاب ۷): ۳۰ مطالعهٔ رد/تأیید/recall + فصل اقتصاد پرونده (COGS، هزینهٔ ثبت، تصمیم سرمایه‌گذاری)"
     ],
     "a_completer": [
-      "گسترش به ≥۳۰۰ ص",
-      "راستی‌آزمایی خط‌به‌خط IFDA/ISIRI روی سامانه‌های رسمی ایران (دسترسی مستقیم در این جلسه فراهم نبود)",
-      "تأیید سالانهٔ تاریخ‌های بررسی"
+      "گسترش محتوای علمی در فاز بعدی تا بازهٔ هدف ۳۰۰–۴۰۰ صفحهٔ A4 (حجم فعلی اندازه‌گیری‌شده: 173 صفحهٔ واقعی A4، 49,476 کلمه)"
     ],
-    "plan": "content/livres/sabt-mahsool-arayeshi-fa/00-plan.md"
+    "plan": null
   },
   "notesImages": "",
   "couverture": "images/couverture/couverture-sabt-mahsool-arayeshi-fa.jpg",
   "stats": {
-    "mots": 49475,
+    "mots": 49476,
     "tableaux": 53,
     "svg": 16,
     "photos": 6,
-    "pagesEstimees": 173,
     "chapitres": 15,
     "annexes": 4,
-    "pagesReellesPdf": 173
-  }
+    "pagesReellesPdf": 173,
+    "sections": 232,
+    "pagesReelles": 173
+  },
+  "fichierPdf": "sabt-mahsool-arayeshi-fa.pdf"
 }

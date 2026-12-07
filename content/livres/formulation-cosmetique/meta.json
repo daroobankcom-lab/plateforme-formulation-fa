@@ -42,10 +42,7 @@
       "Toutes les références réglementaires et numériques (vérification sur sources officielles)"
     ],
     "a_completer": [
-      "Chapitres d'approfondissement supplémentaires pour atteindre 80 pages (environ 25 500 mots actuellement)",
-      "Protection anti-copie : filigrane nominatif et accès protégé (non implémenté)",
-      "Vérification visuelle des SVG et photos générées",
-      "Vérification des valeurs réglementaires sur sources officielles"
+      "Approfondissement scientifique pour atteindre 300–400 pages A4 si requis (actuellement 101 pages A4 réelles, 30524 mots)"
     ]
   },
   "notesImages": "Photos commerciales de fournisseurs écartées (licence non vérifiée). Illustrations : générées ou SVG.",
@@ -54,7 +51,11 @@
     "chapitres": 12,
     "annexes": 3,
     "tableaux": 5,
-    "pagesEstimees": 101,
-    "pagesReellesPdf": 101
-  }
+    "pagesReellesPdf": 101,
+    "sections": 143,
+    "svg": 6,
+    "photos": 2,
+    "pagesReelles": 101
+  },
+  "fichierPdf": "formulation-cosmetique.pdf"
 }

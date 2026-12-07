@@ -34,25 +34,27 @@
   ],
   "avancement": {
     "redige": [
-      "ساختارِ مستقلِ آزمایشگاهی (۱۲ فصل + برگه‌های کار، DOE، ANOVA، پایداری، گزارش‌نویسی) — متمایز از جلد نظریِ مجموعهٔ زیبولوژی",
+      "ساختارِ مستقلِ آزمایشگاهی (۱۲ فصل + برگه‌های کار، DOE، ANOVA، پایداری، گزارش‌نویسی) — متمایز از جلد نظریِ مجموعهٔ داروبانک",
       "۲۶ بخشِ علمی و اجرایی (کنترل‌چارت، Q دیکسون، in-use، MOC، آزمونِ سه‌تایی، پرونده‌های شکست)",
       "PDF و livre.html بازساخته؛ هم‌نام‌گذاری و ارجاع‌ها بازنقشه شد"
     ],
-    "a_completer": [],
-    "plan": "content/livres/stable-emulsions-lab-notebook/00-plan.md"
+    "a_completer": [
+      "گسترش محتوای علمی در فاز بعدی تا بازهٔ هدف ۳۰۰–۴۰۰ صفحهٔ A4 (حجم فعلی اندازه‌گیری‌شده: 255 صفحهٔ واقعی A4، 75,415 کلمه)"
+    ],
+    "plan": "00-plan.md"
   },
   "notesImages": "شکل‌های SVG با سبکِ سازگار (viewBox 900×520، راست‌به‌چپ)؛ نتایج نمونهٔ آموزشی با برچسب صریح «شبیه‌سازی‌شده»؛ جلدِ اختصاصی تایپوگرافیِ مستقل. تصویر نویسنده: images/auteur.jpg.",
   "couverture": "images/couverture/couverture-stable-emulsions-lab-notebook.jpg",
   "stats": {
-    "mots": 75143,
+    "mots": 75415,
     "tableaux": 294,
     "svg": 20,
-    "photos": 1,
-    "pagesReelles": 300,
+    "photos": 0,
+    "pagesReelles": 255,
     "chapitres": 12,
-    "sections": 606,
+    "sections": 596,
     "annexes": 4,
-    "pagesEstimees": 255,
     "pagesReellesPdf": 255
-  }
+  },
+  "fichierPdf": "stable-emulsions-lab-notebook.pdf"
 }

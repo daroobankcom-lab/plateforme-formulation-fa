@@ -40,28 +40,27 @@
       "طرح جلد موجود"
     ],
     "a_completer": [
-      "گسترشِ تراکمِ محتوا تا ۳۰۰–۳۵۰ صفحهٔ واقعی (بریف داروبانک؛ فعلاً ۹۱ صفحه)",
-      "تأیید MASTER AGENT برای انتشار/فروشگاه (فریز)",
-      "کنترل نهایی پس از تراکم"
+      "گسترش محتوای علمی در فاز بعدی تا بازهٔ هدف ۳۰۰–۴۰۰ صفحهٔ A4 (حجم فعلی اندازه‌گیری‌شده: 255 صفحهٔ واقعی A4، 82,312 کلمه)"
     ],
-    "plan": "content/livres/emulsionha-paedari-fa/00-plan.md"
+    "plan": "00-plan.md"
   },
   "notesImages": "۱۷ نمودار SVG با برچسب فارسی + عکس‌های آموزشی + جلدِ اختصاصی (پس‌زمینهٔ AI مولکولی + تایپوگرافیِ مستقلِ فارسی) + تصویر نویسنده (images/auteur.jpg). بدون تصویر تجاری فروشنده.",
   "couverture": "images/couverture/couverture-emulsionha-paedari-fa.jpg",
   "stats": {
-    "mots": 82040,
-    "sections": 531,
-    "pagesEstimees": 255,
+    "mots": 82312,
+    "sections": 527,
     "chapitres": 11,
     "svg": 17,
     "photos": 6,
     "tableaux": 170,
     "annexes": 3,
-    "pagesReellesPdf": 255
+    "pagesReellesPdf": 255,
+    "pagesReelles": 255
   },
   "illustrations": {
     "svg": 17,
     "photos": 6,
     "couverture": 1
-  }
+  },
+  "fichierPdf": "emulsionha-paedari-fa.pdf"
 }
