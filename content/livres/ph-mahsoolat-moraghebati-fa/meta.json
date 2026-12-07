@@ -1,13 +1,13 @@
 {
   "slug": "ph-mahsoolat-moraghebati-fa",
-  "titre": "pH در فرمولاسیون محصولات آرایشی و بهداشتی؛ تعادل اسید و باز، بافرها و پایداری مواد فعال",
-  "sousTitre": "از شیمیِ اسید و باز و بافرها تا pH پوست و مو، اندازه‌گیری درست، پایداری مواد فعال، فرمول‌های اسیدی و قلیایی، رانش pH، عیب‌یابی و پنج پروندهٔ مرجع",
+  "titre": "pH در فرمولاسیون محصولات آرایشی و بهداشتی",
+  "sousTitre": "تعادل اسید و باز، طراحی سامانه‌های بافری، فیزیولوژی مانتوی اسیدی پوست و پایداری مواد فعال",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "فاز ۱ — pypdf: ۱۲۵ صفحه (کمتر از ۳۰۰)؛ متن (۲۰ بخش) + گسترش علمی",
-  "cible": "فرمولاتور مبتدی تا میانی، مسئول کنترل کیفیت، داروساز آرایشی، تولیدکنندهٔ کوچک‌مقیاس، سازندهٔ پیشرفتهٔ خانگی",
+  "statut": "ویراست علمی بازآرایی‌شده — ۱۵ فصل + ۳ پیوست — ۱۱۵ صفحهٔ واقعی A4",
+  "cible": "فرمولاتورها، مسئولان کنترل کیفیت، داروسازان آرایشی و تولیدکنندگان فرآورده‌های مراقبت پوست و مو",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحه (هدف)؛ این نسخه فاز ۱ است",
   "protection": {
     "filigrane": false,
@@ -30,10 +30,9 @@
     "chapitres/13-kargah-panj-parvandeh.md",
     "chapitres/14-eybyabi-imani-edaa.md",
     "chapitres/15-natijegiri.md",
-    "chapitres/16-vazhehnameh.md",
-    "chapitres/17-manabe.md",
-    "chapitres/18-payvastha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/16-piyast-alef-vazhehnameh.md",
+    "chapitres/17-piyast-be-manabe.md",
+    "chapitres/18-piyast-jim-payvastha.md"
   ],
   "avancement": {
     "redige": [
@@ -58,10 +57,13 @@
   "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig44.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.",
   "couverture": "images/couverture/couverture-ph-mahsoolat-moraghebati-fa.jpg",
   "stats": {
-    "mots": 29663,
-    "tableaux": 117,
+    "mots": 29174,
+    "tableaux": 55,
     "svg": 16,
     "photos": 6,
-    "pagesEstimees": 125
+    "pagesEstimees": 115,
+    "chapitres": 15,
+    "annexes": 3,
+    "pagesReellesPdf": 115
   }
 }

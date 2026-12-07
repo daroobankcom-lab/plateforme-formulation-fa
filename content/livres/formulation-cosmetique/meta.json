@@ -1,13 +1,13 @@
 {
   "slug": "formulation-cosmetique",
-  "titre": "Formulation cosmétique et produits d'hygiène",
-  "sousTitre": "Principes physicochimiques, procédés de fabrication, sécurité et tendances du secteur",
+  "titre": "Formulation cosmétique et produits d’hygiène",
+  "sousTitre": "Principes physicochimiques, génie des procédés, évaluation de la sécurité et contrôle qualité",
   "auteur": "Dr Aria Moradkhani",
-  "auteurTitre": "Pharmacien, spécialiste en cosmétique et hygiène",
+  "auteurTitre": "Docteur en Pharmacie (PharmD, Université de Téhéran), Pharmacien et spécialiste en formulation cosmétique et produits d’hygiène",
   "langue": "fr",
   "edition": "Première édition",
-  "statut": "brouillon",
-  "cible": "Étudiants, formulateurs, techniciens de laboratoire, responsables qualité, entrepreneurs",
+  "statut": "Édition scientifique restructurée — 12 chapitres + 3 annexes — 101 pages A4 réelles",
+  "cible": "Formulateurs R&D, pharmaciens, ingénieurs chimistes, responsables qualité et affaires réglementaires",
   "objectifPages": "80 à 100 pages minimum",
   "protection": {
     "filigrane": true,
@@ -15,38 +15,23 @@
   },
   "chapitres": [
     "chapitres/00-avant-propos.md",
-    "chapitres/01-cosmetique-et-hygiene.md",
-    "chapitres/02-peau-et-cheveux.md",
-    "chapitres/03-physicochimie.md",
-    "chapitres/04-matieres-premieres-base.md",
-    "chapitres/05-actifs.md",
-    "chapitres/06-conservation.md",
-    "chapitres/07-equipements.md",
-    "chapitres/08-techniques-de-fabrication.md",
-    "chapitres/09-echelle-industrielle.md",
-    "chapitres/10-soins-visage-corps.md",
-    "chapitres/11-protection-solaire.md",
-    "chapitres/12-soins-capillaires.md",
-    "chapitres/13-hygiene-corporelle.md",
-    "chapitres/14-maquillage.md",
-    "chapitres/15-hygiene-bucco-dentaire.md",
-    "chapitres/16-naturalite-clean-beauty.md",
-    "chapitres/17-microbiome-cutane.md",
-    "chapitres/18-formules-solides-sans-eau-durables.md",
-    "chapitres/19-personnalisation-numerique.md",
-    "chapitres/20-emballages-ecoconception.md",
-    "chapitres/21-stabilite-qualite.md",
-    "chapitres/22-securite-reglementation.md",
-    "chapitres/23-etiquetage-inci.md",
-    "chapitres/24-etudes-de-cas.md",
-    "chapitres/25-fiches-pratiques.md",
-    "chapitres/26-procedures-laboratoire.md",
-    "chapitres/27-analyse-sensorielle-performance.md",
-    "chapitres/28-bonnes-pratiques-fabrication.md",
-    "chapitres/29-exercices-corriges.md",
-    "chapitres/30-glossaire-bibliographie-annexes.md"
+    "chapitres/01-fondements-et-biologie.md",
+    "chapitres/02-physicochimie-et-excipients.md",
+    "chapitres/03-actifs-et-conservation.md",
+    "chapitres/04-procedes-et-transposition.md",
+    "chapitres/05-soins-cutanes-et-solaires.md",
+    "chapitres/06-capillaires-et-hygiene.md",
+    "chapitres/07-maquillage-et-bucco-dentaire.md",
+    "chapitres/08-naturalite-et-microbiome.md",
+    "chapitres/09-emballages-et-numerique.md",
+    "chapitres/10-stabilite-et-sensoriel.md",
+    "chapitres/11-reglementation-et-bpf.md",
+    "chapitres/12-etudes-de-cas.md",
+    "chapitres/13-annexe-a-procedures.md",
+    "chapitres/14-annexe-b-exercices.md",
+    "chapitres/15-annexe-c-glossaire.md"
   ],
-  "couverture": "images/couverture/couverture.jpg",
+  "couverture": "images/couverture/couverture-formulation-cosmetique.jpg",
   "avancement": {
     "redige": [
       "Avant-propos",
@@ -63,5 +48,13 @@
       "Vérification des valeurs réglementaires sur sources officielles"
     ]
   },
-  "notesImages": "Photos commerciales de fournisseurs écartées (licence non vérifiée). Illustrations : générées ou SVG."
+  "notesImages": "Photos commerciales de fournisseurs écartées (licence non vérifiée). Illustrations : générées ou SVG.",
+  "stats": {
+    "mots": 30524,
+    "chapitres": 12,
+    "annexes": 3,
+    "tableaux": 5,
+    "pagesEstimees": 101,
+    "pagesReellesPdf": 101
+  }
 }

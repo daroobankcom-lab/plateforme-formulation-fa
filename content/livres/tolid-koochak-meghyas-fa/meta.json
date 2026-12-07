@@ -1,13 +1,13 @@
 {
   "slug": "tolid-koochak-meghyas-fa",
-  "titre": "مقیاس‌افزایی و تولید صنعتی محصولات آرایشی و بهداشتی؛ انتقال فرمول از آزمایشگاه به تولید",
-  "sousTitre": "از اثر مقیاس و سه پلهٔ آزمایشگاه–پایلوت–تولید تا فضا، آب، تجهیزات، دستور ساخت، نظافت، کنترل و آزادسازی، مستندسازی ISO 22716، اقتصاد بچ و عیب‌یابی تولید",
+  "titre": "تولید کوچک‌مقیاس و کارگاهی محصولات آرایشی و بهداشتی",
+  "sousTitre": "اصول GMP آرایشی (ISO 22716)، طراحی کارگاه، انتقال مقیاس (Scale-Up) و مستندسازی بچ",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "بازطراحی ۱۴۰۵ — عنوان مطابق فهرست زیبولوژی؛ جلد اختصاصی؛ PDF واقعی: ۱۳۱ ص pypdf؛ گسترش علمی فاز ۱ (هدف ≥۳۰۰ ص برآورده نشده)",
-  "cible": "فرمولاتور مبتدی تا میانی، بنیان‌گذار برند کوچک، مسئول فنی کارگاه، تولیدکنندهٔ قراردادی نوپا",
+  "statut": "ویراست علمی بازآرایی‌شده — ۱۵ فصل + ۳ پیوست — ۱۱۸ صفحهٔ واقعی A4",
+  "cible": "تولیدکنندگان کوچک‌مقیاس، مدیران کارگاه و کارخانه، مسئولان فنی و بنیان‌گذاران برندهای تولیدی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
     "filigrane": false,
@@ -30,10 +30,9 @@
     "chapitres/13-kargah-panj-parvandeh.md",
     "chapitres/14-imani-shoghli-mohit.md",
     "chapitres/15-natijegiri.md",
-    "chapitres/16-vazhehnameh.md",
-    "chapitres/17-manabe.md",
-    "chapitres/18-payvastha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/16-piyast-alef-vazhehnameh.md",
+    "chapitres/17-piyast-be-manabe.md",
+    "chapitres/18-piyast-jim-payvastha.md"
   ],
   "avancement": {
     "redige": [
@@ -69,13 +68,16 @@
   "notesImages": "۱۶ نمودار SVG با برچسب فارسی + ۶ تصویر آموزشی + جلد؛ تصویر نویسنده: images/auteur.jpg (از نسخهٔ تأییدشدهٔ emulsionha-paedari-fa کپی شد). بدون تصویر تجاری فروشنده.",
   "couverture": "images/couverture/couverture-tolid-koochak-meghyas-fa.jpg",
   "stats": {
-    "mots": 32772,
-    "tableaux": 42,
+    "mots": 32365,
+    "tableaux": 40,
     "svg": 16,
     "photos": 6,
     "pagesReelles": 131,
-    "chapitres": 20,
-    "sections": 226
+    "chapitres": 15,
+    "sections": 226,
+    "annexes": 3,
+    "pagesEstimees": 118,
+    "pagesReellesPdf": 118
   },
   "illustrations": {
     "svg": 16,

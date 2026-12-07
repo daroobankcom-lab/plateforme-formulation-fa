@@ -1,13 +1,13 @@
 {
   "slug": "arzyabi-hessi-paedari-fa",
-  "titre": "ارزیابی حسی، عملکرد و پایداری محصولات آرایشی و بهداشتی؛ روش‌های آزمون و تحلیل نتایج",
-  "sousTitre": "از علم حس لمسی و واژگان استاندارد تا پانل آموزش‌دیده، رئولوژی کاربردی، طراحی برنامهٔ پایداری، آمار عمر مفید و پنج پروندهٔ مرجع",
+  "titre": "ارزیابی حسی و آزمون‌های پایداری در محصولات آرایشی و بهداشتی",
+  "sousTitre": "پروتکل‌های ISO/TR 18811، آنالیز بافت و رئولوژی، طراحی پانل حسی و پیش‌بینی عمر قفسه‌ای",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "بازطراحی ۱۴۰۵ — عنوان مطابق فهرست زیبولوژی؛ جلد اختصاصی؛ PDF واقعی: ۱۳۰ ص pypdf؛ گسترش علمی فاز ۱ (هدف ≥۳۰۰ ص برآورده نشده)",
-  "cible": "فرمولاتور مبتدی تا میانی، مسئول کنترل و تضمین کیفیت، مدیر محصول، تولیدکنندهٔ کوچک‌مقیاس",
+  "statut": "ویراست علمی بازآرایی‌شده — ۱۵ فصل + ۳ پیوست — ۱۱۹ صفحهٔ واقعی A4",
+  "cible": "مسئولان کنترل و تضمین کیفیت، مدیران R&D، کارشناسان ارزیابی حسی و تدوین‌کنندگان پروندهٔ PIF",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
     "filigrane": false,
@@ -30,10 +30,9 @@
     "chapitres/13-kargah-panj-parvandeh.md",
     "chapitres/14-mostanadsazi-tasmim-edaa.md",
     "chapitres/15-natijegiri.md",
-    "chapitres/16-vazhehnameh.md",
-    "chapitres/17-manabe.md",
-    "chapitres/18-payvastha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/16-piyast-alef-vazhehnameh.md",
+    "chapitres/17-piyast-be-manabe.md",
+    "chapitres/18-piyast-jim-payvastha.md"
   ],
   "avancement": {
     "redige": [
@@ -58,12 +57,15 @@
   "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig45.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.؛ جلد اختصاصی ۱۴۰۵ با تایپوگرافی مستقل.",
   "couverture": "images/couverture/couverture-arzyabi-hessi-paedari-fa.jpg",
   "stats": {
-    "mots": 29609,
-    "tableaux": 165,
+    "mots": 29216,
+    "tableaux": 42,
     "svg": 16,
     "photos": 6,
     "pagesReelles": 130,
-    "chapitres": 20,
-    "sections": 0
+    "chapitres": 15,
+    "sections": 0,
+    "annexes": 3,
+    "pagesEstimees": 119,
+    "pagesReellesPdf": 119
   }
 }

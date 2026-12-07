@@ -1,13 +1,13 @@
 {
   "slug": "stable-emulsions-lab-notebook",
-  "titre": "دفترچه کار آزمایشگاهی فرمولاسیون امولسیون‌های پایدار؛ محاسبات HLB، طراحی آزمایش و آزمون عملکرد",
-  "sousTitre": "۲۵ برگهٔ کار، ماتریس‌های DOE و پروتکل‌های گام‌به‌گام — از محاسبهٔ HLB و پایداری تا گزارشِ عملکردِ آزمایشگاهی",
+  "titre": "دفترچهٔ کار آزمایشگاهی فرمولاسیون امولسیون‌های پایدار",
+  "sousTitre": "پروتکل‌های عملی، محاسبات HLB، طراحی آزمایش (DOE)، رئولوژی و عیب‌یابی سیستماتیک",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "تکمیل‌شده — نسخهٔ نهایی: ۱۲ فصل + ۶ پیوست، ۳۰۰ صفحهٔ PDF واقعی (pypdf) — عنوان مطابقِ فهرستِ مجموعهٔ زیبولوژی (۱۴۰۵)",
-  "cible": "فرمولاتور مبتدی تا میانی، دانشجوی داروسازی و شیمی، کارآموز آزمایشگاه R&D آرایشی، مسئول کنترل کیفیت",
+  "statut": "ویراست علمی بازآرایی‌شده — ۱۲ فصل + ۴ پیوست — ۲۵۵ صفحهٔ واقعی A4",
+  "cible": "فرمولاتورهای عملی آزمایشگاه، کارآموزان R&D، دانشجویان داروسازی و مهندسی شیمی و کارشناسان QC",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4 — خروجی فعلی: ۳۰۰ صفحه (pypdf)",
   "protection": {
     "filigrane": false,
@@ -27,13 +27,10 @@
     "chapitres/10-mavade-sop.md",
     "chapitres/11-dadeh-amaar.md",
     "chapitres/12-amoozesh-va-tamrin.md",
-    "chapitres/22-index-mozoee.md",
-    "chapitres/18-piyasthaye-bargh-kar.md",
-    "chapitres/41-zamimeh-jadavel-marja.md",
-    "chapitres/42-nameh-shanasehha.md",
-    "chapitres/17-vazhehnameh-manabe.md",
-    "chapitres/37-vazhehnameh-dozabaneh.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/13-piyast-alef-barghha.md",
+    "chapitres/14-piyast-be-jadhavol.md",
+    "chapitres/15-piyast-jim-vazhename.md",
+    "chapitres/16-piyast-dal-namayeh.md"
   ],
   "avancement": {
     "redige": [
@@ -47,12 +44,15 @@
   "notesImages": "شکل‌های SVG با سبکِ سازگار (viewBox 900×520، راست‌به‌چپ)؛ نتایج نمونهٔ آموزشی با برچسب صریح «شبیه‌سازی‌شده»؛ جلدِ اختصاصی تایپوگرافیِ مستقل. تصویر نویسنده: images/auteur.jpg.",
   "couverture": "images/couverture/couverture-stable-emulsions-lab-notebook.jpg",
   "stats": {
-    "mots": 75601,
-    "tableaux": 1147,
+    "mots": 75143,
+    "tableaux": 294,
     "svg": 20,
     "photos": 1,
     "pagesReelles": 300,
-    "chapitres": 20,
-    "sections": 606
+    "chapitres": 12,
+    "sections": 606,
+    "annexes": 4,
+    "pagesEstimees": 255,
+    "pagesReellesPdf": 255
   }
 }

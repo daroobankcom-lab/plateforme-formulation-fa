@@ -1,13 +1,13 @@
 {
   "slug": "krem-giahi-khaneghi-fa",
-  "titre": "ایمنی میکروبی و کنترل کیفیت کرم‌های آرایشی آب‌پایه؛ نگه‌دارنده‌ها، پایداری و فرایند ساخت",
-  "sousTitre": "از سامانهٔ آبی و منابع آلودگی خانه تا نگه‌دارنده، pH، پایداری، بسته‌بندی، آزمون چالش ISO 11930 و فرایند ساخت — لحن علمی و مسئولانه؛ بدون پنهان‌کاریِ خطرها",
+  "titre": "اصول علمی و ایمنی ساخت کرم‌های گیاهی در مقیاس خانگی و کارگاهی",
+  "sousTitre": "شیمی عصاره‌های گیاهی، کنترل فعالیت آبی، نگهداشت میکروبی (ISO 11930) و مدیریت ریسک",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "بازطراحی ۱۴۰۵ — عنوان مطابق فهرست زیبولوژی؛ جلد اختصاصی؛ PDF واقعی: ۱۰۰ ص pypdf؛ گسترش علمی فاز ۱ (هدف ≥۳۰۰ ص برآورده نشده)",
-  "cible": "سازندهٔ خانگی، تولیدکنندهٔ کوچک‌مقیاس، مشاور فروش، داروساز آرایشی و مصرف‌کنندهٔ آگاه",
+  "statut": "ویراست علمی بازآرایی‌شده — ۱۵ فصل + ۳ پیوست — ۹۴ صفحهٔ واقعی A4",
+  "cible": "سازندگان کارگاهی و خانگی پیشرفته، داروسازان علاقه‌مند به فرآورده‌های گیاهی و کارشناسان ایمنی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
     "filigrane": false,
@@ -30,10 +30,9 @@
     "chapitres/13-kargah-panj-formool.md",
     "chapitres/14-barchasb-tarikh-edaa.md",
     "chapitres/15-natijegiri.md",
-    "chapitres/16-vazhehnameh.md",
-    "chapitres/17-manabe.md",
-    "chapitres/18-payvastha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/16-piyast-alef-vazhehnameh.md",
+    "chapitres/17-piyast-be-manabe.md",
+    "chapitres/18-piyast-jim-payvastha.md"
   ],
   "avancement": {
     "redige": [
@@ -59,11 +58,14 @@
   "notesImages": "۱۶ شکل SVG فارسی و بدون CDN (tools/livres/fig41.py)؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح؛ طرح جلد «کتاب چهل‌ویکم»: ظرف عصارهٔ گیاهی، ترازوی دقیق، ظرف دوفازی، pH‌سنج روی کرم، بدون متن.",
   "couverture": "images/couverture/couverture-krem-giahi-khaneghi-fa.jpg",
   "stats": {
-    "mots": 19666,
-    "tableaux": 150,
+    "mots": 19809,
+    "tableaux": 41,
     "svg": 16,
     "photos": 6,
     "pagesReelles": 100,
-    "chapitres": 20
+    "chapitres": 15,
+    "annexes": 3,
+    "pagesEstimees": 94,
+    "pagesReellesPdf": 94
   }
 }
