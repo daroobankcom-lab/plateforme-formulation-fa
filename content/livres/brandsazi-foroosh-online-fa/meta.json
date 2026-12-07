@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی بازآرایی‌شده — ۱۵ فصل + ۳ پیوست — ۱۰۱ صفحهٔ واقعی A4",
+  "statut": "ویراست علمی تکمیل‌شده — ۱۵ فصل + ۵ پیوست — ۳۱۰ صفحهٔ واقعی A4",
   "cible": "بنیان‌گذاران برندهای آرایشی، مدیران محصول، داروسازان کارآفرین و مدیران تجارت الکترونیک سلامت‌محور",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -32,7 +32,9 @@
     "chapitres/15-natijegiri.md",
     "chapitres/16-piyast-alef-vazhehnameh.md",
     "chapitres/17-piyast-be-manabe.md",
-    "chapitres/18-piyast-jim-payvastha.md"
+    "chapitres/18-piyast-jim-payvastha.md",
+    "chapitres/19-piyast-d-porseshha.md",
+    "chapitres/20-piyast-h-chaklistha.md"
   ],
   "avancement": {
     "redige": [
@@ -40,23 +42,21 @@
       "گسترش ۱-۸/۱-۹/۷-۱۰/۷-۱۱ (مثالِ عددیِ کاملِ اقتصاد واحد، سه مدل درآمدی، معادلهٔ سه‌لایهٔ ادعا، پروتکل اینفلوئنسر علمی)",
       "جلد اختصاصی ۱۴۰۵"
     ],
-    "a_completer": [
-      "گسترش محتوای علمی در فاز بعدی تا بازهٔ هدف ۳۰۰–۴۰۰ صفحهٔ A4 (حجم فعلی اندازه‌گیری‌شده: 101 صفحهٔ واقعی A4، 23,394 کلمه)"
-    ],
+    "a_completer": [],
     "plan": null
   },
   "notesImages": "",
   "couverture": "images/couverture/couverture-brandsazi-foroosh-online-fa.jpg",
   "stats": {
-    "mots": 23394,
-    "tableaux": 27,
+    "mots": 99483,
+    "tableaux": 293,
     "svg": 22,
     "photos": 6,
-    "pagesReelles": 101,
+    "pagesReelles": 310,
     "chapitres": 15,
-    "annexes": 3,
-    "pagesReellesPdf": 101,
-    "sections": 194
+    "annexes": 5,
+    "pagesReellesPdf": 310,
+    "sections": 612
   },
   "fichierPdf": "brandsazi-foroosh-online-fa.pdf"
 }
