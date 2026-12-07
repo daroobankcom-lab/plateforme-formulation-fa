@@ -99,3 +99,17 @@
 - Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.*
   Amsterdam: Elsevier; 2017.
 - Commission Regulation (EU) No 655/2013 ... *Official Journal of the European Union.*
+
+## ۱۵-۷ نقشهٔ تصمیم محصول مقاوم
+
+**گام ۱ — هدف:** ضدآب، مقاوم به عرق، ماندگار؟
+
+**گام ۲ — سازوکار:** آب‌گریزی، فیلم، اتصال.
+
+**گام ۳ — مواد:** پلیمر، سیلیکون، پیگمنت پوشش‌دار.
+
+**گام ۴ — آزمون:** مالش، غوطه‌وری، in vivo.
+
+**گام ۵ — پاک‌سازی:** محصول همراه.
+
+**تمرین:** نقشه را برای سه محصول پر کنید.
