@@ -53,10 +53,11 @@
   "notesImages": "۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر آموزشی (شبیه‌سازی‌شده، با ذکر در شرح)؛ جلد «کتاب سی‌ام» با نگارهٔ تیوب ریمل، برگ مژهٔ مصنوعی، سواچ، پودر پیگمنت سیاه و شاخهٔ گیاهی، بدون برچسب.",
   "couverture": "images/couverture/couverture-rimel-mozheh-imani-fa.jpg",
   "stats": {
-    "mots": 21110,
+    "mots": 21836,
     "tableaux": 110,
     "svg": 16,
     "photos": 6,
-    "pagesEstimees": 103
+    "pagesEstimees": 98,
+    "pagesFinales": 98
   }
 }

@@ -128,3 +128,15 @@
   claims used in relation to cosmetic products. *Official Journal of the European Union.*
 - ISO/TR 18811 — Cosmetics: Guidelines for the stability testing of cosmetic products. ISO, Geneva.
 - Schueller R, Romanowski P, eds. *Multifunctional Cosmetics.* New York: Marcel Dekker; 2002.
+
+## ۸-۱۰ ضدآب و ضداشک: مرز میان ادعا و آزمون
+
+**تفاوت:** آب مقطر و اشک، ترکیب متفاوت (نمک، پروتئین، لیپید). ریملی که در آب مقاوم است، در اشک می‌تواند پخش شود.
+
+**آزمون:** غوطه‌وری، مالش، in vivo. برای ادعای «ضداشک»، آزمون با اشک مصنوعی.
+
+**محدودیت:** ضدآب قوی، پاک‌سازی سخت و مالش چشم. برای چشم حساس، تعادل.
+
+**نکتهٔ مهم:** «ضدآب ۲۴ ساعته» ادعای مطلق است. ادعای واقع‌بینانه: «مقاوم تا X ساعت».
+
+**تمرین:** سه ریمل را با آب و اشک مصنوعی آزمون کنید و تفاوت را ثبت کنید.

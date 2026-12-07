@@ -137,3 +137,17 @@
   claims used in relation to cosmetic products. *Official Journal of the European Union.*
 - US Food and Drug Administration. Modernization of Cosmetics Regulation Act (MoCRA, 2022).
 - ISO 11930 · ISO/TR 18811 · ISO 22716. ISO, Geneva.
+
+## ۱۳-۱۱ ادعای ریمل: سه نمونه و سه سند
+
+**«ضدآب»:** آزمون غوطه‌وری و مالش.
+
+**«حجم ۲ برابر»:** آزمون تصویری/مصرف‌کننده.
+
+**«مناسب لنز»:** آزمون چشمی.
+
+**ادعای ممنوع:** «رشد مژه»، «درمان ریزش مژه».
+
+**نکتهٔ مهم:** برای هر ادعا، روش و سند؛ برای ادعای مطلق، ریسک قانونی.
+
+**تمرین:** سه ادعا را با سه سند جفت کنید.
