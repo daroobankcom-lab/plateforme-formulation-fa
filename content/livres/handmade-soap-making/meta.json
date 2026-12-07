@@ -1,0 +1,69 @@
+{
+  "slug": "handmade-soap-making",
+  "titre": "صابون‌سازی دستی: از شیمی صابونی‌شدن تا کارگاه تولید",
+  "sousTitre": "محاسبهٔ دقیق قلیا، روش‌های سرد و گرم، هشت فرمول بازبینی‌شده، کنترل کیفیت، ایمنی و مقررات",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ مستقل — ۱۶ فصل + ۸ پیوست",
+  "cible": "صابون‌سازان دستی، کارگاه‌های کوچک، مدرسان کارگاه و فرمولاتورهای تازه‌کار",
+  "objectifPages": "۱۵۰ تا ۳۰۰ صفحه (هدف توسعه‌ای)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-shimi-saboonshoidan.md",
+    "chapitres/02-roghanha.md",
+    "chapitres/03-mohasebeh-ghalia.md",
+    "chapitres/04-ravesh-sard.md",
+    "chapitres/05-ravesh-garm-melt.md",
+    "chapitres/06-afzoudaniha.md",
+    "chapitres/07-formoolha.md",
+    "chapitres/08-baft-vizhegiha.md",
+    "chapitres/09-eybyabi.md",
+    "chapitres/10-qc-saboon.md",
+    "chapitres/11-imani-ghalia.md",
+    "chapitres/12-mostanadsazi-meghyas.md",
+    "chapitres/13-bastebandi-negahdari.md",
+    "chapitres/14-mogharrarat-barchasb.md",
+    "chapitres/15-motaleat-moredi.md",
+    "chapitres/16-natijegiri.md",
+    "chapitres/17-piyast-1-jadval-sap.md",
+    "chapitres/18-piyast-2-mashin-hesab.md",
+    "chapitres/19-piyast-3-formha.md",
+    "chapitres/20-piyast-4-vazhehnameh.md",
+    "chapitres/21-piyast-5-manabe.md",
+    "chapitres/22-piyast-6-masael.md",
+    "chapitres/23-piyast-7-faq.md",
+    "chapitres/24-piyast-8-checklist.md",
+    "chapitres/25-piyast-9-kargah-tarh.md"
+  ],
+  "avancement": {
+    "redige": [
+      "پیش‌گفتار",
+      "۱۶ فصل",
+      "۸ پیوست",
+      "۸ فرمول محاسبه‌شده"
+    ],
+    "a_complet": [
+      "گسترش حجمی در فاز بعدی"
+    ],
+    "plan": null
+  },
+  "notesImages": "بدون تصویر؛ نمودارها و جدول‌های متنی.",
+  "couverture": "",
+  "stats": {
+    "mots": 20558,
+    "tableaux": 192,
+    "svg": 0,
+    "photos": 0,
+    "chapitres": 16,
+    "annexes": 9,
+    "sections": 249,
+    "pagesReellesPdf": 103
+  },
+  "fichierPdf": "handmade-soap-making.pdf"
+}
