@@ -100,3 +100,17 @@
 - Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.*
   Amsterdam: Elsevier; 2017.
 - Commission Regulation (EU) No 655/2013 ... *Official Journal of the European Union.*
+
+## ۱۵-۷ نقشهٔ تصمیم پودر و کانسیلر
+
+**گام ۱ — ناحیه:** T، U، زیر چشم.
+
+**گام ۲ — پوست:** چرب، خشک، حساس.
+
+**گام ۳ — محصول:** پودر آزاد/فشرده، کانسیلر مایع/کرمی.
+
+**گام ۴ — رنگ:** زیرتُن و اصلاح رنگ.
+
+**گام ۵ — آزمون:** پوشش، ماندگاری، خط.
+
+**تمرین:** نقشه را برای سه صورت پر کنید.
