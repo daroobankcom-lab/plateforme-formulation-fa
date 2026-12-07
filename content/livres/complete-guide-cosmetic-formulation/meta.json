@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "ویراست اول — ۱۴۰۵",
-  "statut": "ویراست علمی تکمیل‌شده — ۱۸ فصل + ۴ پیوست — ۱۷۶ صفحهٔ واقعی A4",
+  "statut": "ویراست علمی تکمیل‌شده — ۱۹ فصل + ۴ پیوست — ۱۸۱ صفحهٔ واقعی A4",
   "cible": "فرمولاتورهای تحقیق و توسعه (R&D)، داروسازان، شیمی‌دانان، مسئولان کنترل کیفیت و مدیران فنی صنعت آرایشی و بهداشتی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -33,10 +33,11 @@
     "chapitres/18-case-serum.md",
     "chapitres/19-case-shampoo.md",
     "chapitres/20-case-balm.md",
-    "chapitres/21-piyast-alef-jadhavol.md",
-    "chapitres/22-piyast-be-vazhename.md",
-    "chapitres/23-piyast-j-formolbank.md",
-    "chapitres/24-piyast-d-raveshha.md"
+    "chapitres/25-zedaftab-formulation.md",
+    "chapitres/31-piyast-alef-jadhavol.md",
+    "chapitres/32-piyast-be-vazhename.md",
+    "chapitres/33-piyast-j-formolbank.md",
+    "chapitres/34-piyast-d-raveshha.md"
   ],
   "couverture": "images/couverture/couverture-complete-guide-cosmetic-formulation.jpg",
   "notesImages": "جلد اختصاصی: پس‌زمینهٔ AI آزمایشگاهی (cover-bg-guide.jpg) + تایپوگرافیِ مستقلِ فارسی (PIL)؛ تصویر نویسنده: images/auteur.jpg؛ بدون تصویر تجاری.",
@@ -53,20 +54,20 @@
       "دور ۶: امولسیون‌سازی سرد، رنگ و CI و لاک‌ها، پروتکل گام‌به‌گام آزمون چالش ISO 11930، رئولوژی و بروکفیلد، پروندهٔ مروری (شکست لوسیون ضدولک + برد ژل آبرسان) + ۲ شکل SVG"
     ],
     "a_completer": [
-      "حجم فعلی اندازه‌گیری‌شده: ۱۷۶ صفحهٔ واقعی A4 (55,906 کلمه)"
+      "حجم فعلی اندازه‌گیری‌شده: ۱۸۱ صفحهٔ واقعی A4 (57,399 کلمه)"
     ],
     "plan": "00-plan.md"
   },
   "stats": {
-    "mots": 55906,
-    "sections": 323,
-    "chapitres": 18,
+    "mots": 57399,
+    "sections": 337,
+    "chapitres": 19,
     "svg": 2,
     "photos": 0,
-    "pagesReelles": 176,
-    "tableaux": 196,
+    "pagesReelles": 181,
+    "tableaux": 209,
     "annexes": 4,
-    "pagesReellesPdf": 176
+    "pagesReellesPdf": 181
   },
   "fichierPdf": "complete-guide-cosmetic-formulation.pdf"
 }
