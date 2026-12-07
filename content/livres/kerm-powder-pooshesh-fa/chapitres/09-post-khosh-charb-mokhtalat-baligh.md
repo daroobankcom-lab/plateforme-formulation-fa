@@ -104,3 +104,17 @@
 - Commission Regulation (EU) No 655/2013 laying down common criteria for the justification of claims used in relation to cosmetic products.
 - ISO/TR 18811. *Cosmetics — Guidelines for the stability testing of cosmetic products.* ISO, Geneva.
 - Cosmetic Ingredient Review (CIR). Safety assessments of emollients and humectants in cosmetics.
+
+## ۹-۹ پوست خشک، چرب، مختلط و بالغ: چهار انتخاب
+
+**پوست خشک:** O/W با گلیسرین، هیالورونیک، روغن سبک. پرهیز از الکل و پودر زیاد.
+
+**پوست چرب:** بی‌آب یا W/O سبک، سیلیکا، فیلم نیمه‌مات. پرهیز از روغن سنگین.
+
+**پوست مختلط:** دو محصول یا یک محصول نیمه‌مات با پوشش متوسط. مقدار کم در ناحیهٔ T.
+
+**پوست بالغ:** مرطوب‌کننده + soft focus + پوشش متوسط. فیلم انعطاف‌پذیر، پرهیز از پودر زیاد.
+
+**نکتهٔ مهم:** «یک کرم پودر برای همه» افسانه است. انتخاب، بر پایهٔ پوست و ناحیه.
+
+**تمرین:** چهار فرمول برای چهار نوع پوست بسازید و حس و ماندگاری را مقایسه کنید.

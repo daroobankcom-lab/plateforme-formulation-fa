@@ -142,3 +142,17 @@
 - Commission Regulation (EU) 2023/1545 amending Regulation (EC) No 1223/2009 as regards labelling of fragrance allergens.
 - US Food and Drug Administration. Modernization of Cosmetics Regulation Act (MoCRA, 2022) and related guidance documents.
 - ISO 11930 · ISO/TR 18811 · ISO 22716. ISO, Geneva.
+
+## ۱۳-۱۱ ادعای کرم پودر: سه نمونه
+
+**«۲۴ ساعت ماندگار»:** آزمون in vivo.
+
+**«SPF ۱۵»:** آزمون SPF.
+
+**«non-comedogenic»:** آزمون comedogenicity.
+
+**ادعای ممنوع:** «درمان آکنه»، «حذف لک».
+
+**نکتهٔ مهم:** برای هر ادعا، سند و روش.
+
+**تمرین:** سه ادعا را با سه سند جفت کنید.

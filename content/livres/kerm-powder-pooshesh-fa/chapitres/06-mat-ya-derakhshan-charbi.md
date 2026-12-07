@@ -109,3 +109,17 @@
 - Commission Regulation (EU) No 655/2013 laying down common criteria for the justification of claims used in relation to cosmetic products.
 - ISO/TR 18811. *Cosmetics — Guidelines for the stability testing of cosmetic products.* ISO, Geneva.
 - Cosmetic Ingredient Review (CIR). Safety assessments of silica and starch derivatives in cosmetics.
+
+## ۶-۹ مات یا درخشان: کنترل چربی و درخشش
+
+**مات:** سیلیکا، نشاسته، تالک، فیلم مات. برای پوست چرب و اقلیم گرم. مقدار زیاد، خشکی و خط.
+
+**درخشان:** میکا، روغن، پلیمر براق. برای پوست خشک و ظاهر شبنمی. در گرما، براقی سریع.
+
+**نیمه‌مات:** تعادل. مناسب اکثر پوست‌ها و اقلیم‌ها.
+
+**کنترل چربی:** جاذب + فیلم + پودر. جذب بیش از حد، تولید سبوم را تحریک می‌کند.
+
+**نکتهٔ مهم:** «مات ۲۴ ساعته» ادعای مطلق است. ادعای واقع‌بینانه: «کاهش براقی تا X ساعت».
+
+**تمرین:** سه کرم پودر (مات، نیمه‌مات، درخشان) را در گرما مقایسه و براقی را ثبت کنید.

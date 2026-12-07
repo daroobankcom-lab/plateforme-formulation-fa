@@ -109,3 +109,15 @@
 - US Food and Drug Administration. Modernization of Cosmetics Regulation Act (MoCRA, 2022) and related guidance documents.
 - Cosmetic Ingredient Review (CIR). Safety assessments of colorants and mineral fillers used in cosmetics.
 - ISO 22716. *Cosmetics — Good Manufacturing Practices (GMP).* ISO, Geneva.
+
+## ۱۱-۸ مواد رنگی و ایمنی: چارچوب مقرراتی پیگمنت‌ها
+
+**فهرست مجاز:** هر بازار، فهرست رنگ مجاز دارد (EU 1223/2009 پیوست IV، FDA). رنگ خارج از فهرست، ممنوع.
+
+**فلزات سنگین:** سرب، کادمیوم، جیوه در پیگمنت‌ها باید زیر حد مجاز باشد. آزمون.
+
+**ناپاکی‌ها:** رنگ‌های صنعتی، ناخالصی دارند؛ درجهٔ خلوص آرایشی.
+
+**نکتهٔ مهم:** «طبیعی» به معنای «مجاز» نیست. اکسید آهن طبیعی، ممکن است فلزات سنگین داشته باشد.
+
+**تمرین:** سه پیگمنت را از نظر مجاز بودن و خلوص بررسی کنید.

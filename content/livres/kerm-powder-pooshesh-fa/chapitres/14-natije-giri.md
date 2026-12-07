@@ -106,3 +106,19 @@
 - Commission Regulation (EU) No 655/2013 laying down common criteria for the justification of claims used in relation to cosmetic products.
 - ISO 11930 · ISO/TR 18811 · ISO 22716. ISO, Geneva.
 - Regulation (EC) No 1223/2009 on cosmetic products. *Official Journal of the European Union.*
+
+## ۱۴-۸ نقشهٔ تصمیم کرم پودر و پرسش‌های باز
+
+**گام ۱ — پوست:** خشک، چرب، مختلط، حساس.
+
+**گام ۲ — معماری:** O/W، W/O، بی‌آب.
+
+**گام ۳ — پوشش:** نازک، متوسط، کامل.
+
+**گام ۴ — تُن و ته‌رنگ:** نور روز، خط فک.
+
+**گام ۵ — آزمون:** ماندگاری، پوشش، حس.
+
+**پرسش‌های باز:** استاندارد SPF در محصولات رنگی، اثر میکروبیوم.
+
+**تمرین:** نقشه را برای سه پوست پر کنید.

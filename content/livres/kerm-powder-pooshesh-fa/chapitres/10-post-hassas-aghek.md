@@ -106,3 +106,15 @@
 - Commission Regulation (EU) No 655/2013 laying down common criteria for the justification of claims used in relation to cosmetic products.
 - Cosmetic Ingredient Review (CIR). Safety assessments of colorants, preservatives and emollients in cosmetics.
 - ISO 11930. *Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a cosmetic product.* ISO, Geneva.
+
+## ۱۰-۹ پوست حساس و مستعد آکنه: چه چیزی را حذف کنیم؟
+
+**حذف:** عطر، الکل، نگه‌دارنده‌های قوی، برخی امولسیفایرها، روغن‌های سنگین.
+
+**جایگزین:** فرمول ساده، نگه‌دارندهٔ ملایم، روغن سبک (اسکوالان)، سیلیکون سبک.
+
+**آکنه:** non-comedogenic با آزمون، پاک‌سازی کامل، پرهیز از لایهٔ ضخیم.
+
+**نکتهٔ مهم:** «مینرال، برای آکنه بهتر» قاعدهٔ کلی نیست. اکسید روی می‌تواند خشک کند.
+
+**تمرین:** سه کرم پودر را روی سه داوطلب مستعد آکنه استفاده کنید و تغییر را در چهار هفته ثبت کنید.

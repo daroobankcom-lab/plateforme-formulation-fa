@@ -103,3 +103,17 @@
 - ISO 24444 — *Cosmetics — Sun protection test methods — In vivo determination of the sun protection factor (SPF).* ISO, Geneva.
 - Regulation (EC) No 1223/2009 on cosmetic products (Annex VI: UV filters). *Official Journal of the European Union.*
 - Commission Regulation (EU) No 655/2013 laying down common criteria for the justification of claims used in relation to cosmetic products.
+
+## ۸-۹ SPF در کرم پودر: فرصت و محدودیت
+
+**فرصت:** کرم پودر، لایهٔ یکنواخت روی پوست می‌دهد و می‌تواند فیلتر UV داشته باشد.
+
+**محدودیت ۱ — مقدار:** مصرف کرم پودر، بسیار کمتر از مقدار استاندارد آزمون SPF (۲ میلی‌گرم بر سانتی‌متر مربع) است. SPF واقعی، کمتر از عدد.
+
+**محدودیت ۲ — پوشش:** پیگمنت، فیلتر را می‌پوشاند و SPF را کم می‌کند.
+
+**محدودیت ۳ — یکنواختی:** لایهٔ نازک و ناهمگن، حفاظت ناهمگن.
+
+**نکتهٔ مهم:** SPF در کرم پودر، مکمل است نه جایگزین ضدآفتاب. برای آفتاب مستقیم، ضدآفتاب جداگانه.
+
+**تمرین:** سه کرم پودر SPF را از نظر فیلتر، مقدار مصرف و ادعا مقایسه کنید.

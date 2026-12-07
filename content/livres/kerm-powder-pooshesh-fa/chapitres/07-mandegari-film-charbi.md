@@ -126,3 +126,15 @@
 - Commission Regulation (EU) No 655/2013 laying down common criteria for the justification of claims used in relation to cosmetic products.
 - ISO/TR 18811. *Cosmetics — Guidelines for the stability testing of cosmetic products.* ISO, Geneva.
 - ISO 11930. *Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a cosmetic product.* ISO, Geneva.
+
+## ۷-۱۰ ماندگاری: فیلم، آب‌گریزی و مقاومت به چربی
+
+**فیلم‌ساز:** پلیمر انعطاف‌پذیر، پیگمنت را نگه می‌دارد. آکریلیک، پلی‌اورتان، سیلیکون.
+
+**آب‌گریزی:** سیلیکون و موم، مقاومت به عرق. برای اقلیم گرم.
+
+**مقاومت به چربی:** فیلم غیرچرب‌دوست، پودر جاذب. سبوم، فیلم را حل می‌کند اگر سازگار باشد.
+
+**نکتهٔ مهم:** ماندگاری، تعادل فیلم و حس است. فیلم قوی، خشکی و کشیدگی. برای پوست خشک، فیلم انعطاف‌پذیر با مرطوب‌کننده.
+
+**تمرین:** سه فرمول با فیلم‌ساز متفاوت بسازید و ماندگاری را در ۸ ساعت ثبت کنید.

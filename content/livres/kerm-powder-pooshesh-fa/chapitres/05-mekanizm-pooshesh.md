@@ -111,3 +111,17 @@
 - Commission Regulation (EU) No 655/2013 laying down common criteria for the justification of claims used in relation to cosmetic products.
 - Regulation (EC) No 1223/2009 on cosmetic products. *Official Journal of the European Union.*
 - ISO/TR 18811. *Cosmetics — Guidelines for the stability testing of cosmetic products.* ISO, Geneva.
+
+## ۵-۹ مکانیزم پوشش: از نازک تا کامل
+
+پوشش، تابع ضخامت لایه و ضریب شکست مواد است.
+
+**پوشش نازک:** لایهٔ کم، پیگمنت کم. اثر: یکنواختی رنگ، بدون پنهان‌کردن لکه. مناسب پوست خوب.
+
+**پوشش متوسط:** پیگمنت بیشتر، لایهٔ ضخیم‌تر. اثر: پنهان‌کردن قرمزی خفیف و لکه‌های روشن.
+
+**پوشش کامل:** پیگمنت بالا، لایهٔ ضخیم، اغلب بی‌آب. اثر: پنهان‌کردن لکه‌های تیره. ریسک: کیک، خط، حس سنگین.
+
+**نکتهٔ مهم:** پوشش کامل، همیشه بهتر نیست. لایه‌های نازک و چندباره، طبیعی‌تر. برای پوست بالغ، پوشش متوسط با soft focus بهتر از پوشش کامل است.
+
+**تمرین:** سه فرمول با پوشش متفاوت بسازید و پوشش لکه را با عکس مقایسه کنید.

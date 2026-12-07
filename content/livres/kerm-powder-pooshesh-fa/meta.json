@@ -53,10 +53,11 @@
   "notesImages": "۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر آموزشی (شبیه‌سازی‌شده، با ذکر در شرح)؛ جلد «کتاب بیست و نهم» با نگارهٔ شیشهٔ کرم پودر، کارت سواچ تُن، جار شیشه‌ای و سه پودر پیگمنت، بدون برچسب.",
   "couverture": "images/couverture/couverture-kerm-powder-pooshesh-fa.jpg",
   "stats": {
-    "mots": 21210,
+    "mots": 22027,
     "tableaux": 122,
     "svg": 16,
     "photos": 6,
-    "pagesEstimees": 107
+    "pagesEstimees": 92,
+    "pagesFinales": 92
   }
 }

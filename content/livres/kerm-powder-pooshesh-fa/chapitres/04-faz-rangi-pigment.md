@@ -146,3 +146,17 @@
 - Regulation (EC) No 1223/2009 on cosmetic products (Annex IV: colorants; provisions on nanomaterials). *Official Journal of the European Union.*
 - ISO/TR 18811. *Cosmetics — Guidelines for the stability testing of cosmetic products.* ISO, Geneva.
 - Cosmetic Ingredient Review (CIR). Safety assessments of titanium dioxide, iron oxides and talc in cosmetics.
+
+## ۴-۱۰ فاز رنگی: پیگمنت، پرکننده و اصلاح‌کننده
+
+فاز رنگی، هویت کرم پودر است و سه جزء دارد.
+
+**پیگمنت اصلی:** تیتانیوم دی‌اکسید (پوشش سفید)، اکسید آهن (زرد/قرمز/مشکی)، اکسید کروم (سبز). نسبت‌ها، تُن را می‌سازند.
+
+**پرکننده:** تالک، میکا، کائولین، سیلیکا. نقش: پخش، جذب، حس، کاهش هزینه. پرکننده زیاد، پوشش کم و حس خشک.
+
+**اصلاح‌کننده:** رنگ‌های مکمل برای خنثی‌سازی (سبز برای قرمزی). در کرم پودر، مقدار کم.
+
+**نکتهٔ مهم:** تیتانیوم دی‌اکسید، SPF هم می‌دهد اما برای ادعای SPF کافی نیست. پوشش سفید، در غلظت بالا، سفیدک در عکس.
+
+**تمرین:** سه فرمول با نسبت پیگمنت/پرکننده متفاوت بسازید و پوشش و حس را مقایسه کنید.
