@@ -1,13 +1,13 @@
 {
   "slug": "negahdarandeha-fa",
-  "titre": "نگه‌دارنده‌ها و کنترل میکروبی در فرمولاسیون آرایشی و بهداشتی",
-  "sousTitre": "میکروبیولوژی فرآورده، سینتیک ضدمیکروبی، طراحی سامانهٔ ترکیبی، آزمون چالش ISO 11930 و مقررات",
+  "titre": "نگه‌دارنده‌ها در فرمولاسیون آرایشی و بهداشتی؛ انتخاب سیستم حفاظتی، سازگاری و آزمون کارایی",
+  "sousTitre": "از میکروبیولوژی محصول و فعالیت آبی تا انتخاب سیستم حفاظتی، سازگاری و اثبات کارایی با آزمون چالش ISO 11930",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی بازآرایی‌شده — ۱۵ فصل + ۳ پیوست — ۱۰۷ صفحهٔ واقعی A4",
-  "cible": "فرمولاتورها، میکروبیولوژیست‌های صنعتی، مسئولان کنترل کیفیت و ارزیابان ایمنی آرایشی",
+  "statut": "نسخهٔ کامل و آمادهٔ بازبینی نهایی — ۱۸ فصل در ۵ بخش، ۹ پیوست کاربردی، ۹ مطالعهٔ موردی، ۲۶ شکل، ۳۰۸ صفحهٔ واقعی A4",
+  "cible": "فرمولاتور مبتدی تا میانی، مسئول کنترل کیفیت، داروساز آرایشی، تولیدکنندهٔ کوچک‌مقیاس",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
     "filigrane": false,
@@ -29,43 +29,52 @@
     "chapitres/12-paedari-shimiayi-basteh.md",
     "chapitres/13-kargah-panj-samaneh.md",
     "chapitres/14-mogharrarat-imani-edaa.md",
-    "chapitres/15-natijegiri.md",
-    "chapitres/16-piyast-alef-vazhehnameh.md",
-    "chapitres/17-piyast-be-manabe.md",
-    "chapitres/18-piyast-jim-payvastha.md"
+    "chapitres/15-ab-tajhizat-payesh-mohit.md",
+    "chapitres/16-eibyabi-tahlil-shekast.md",
+    "chapitres/17-motaleat-moredi.md",
+    "chapitres/18-natijegiri.md",
+    "chapitres/19-vazhehnameh.md",
+    "chapitres/20-manabe.md",
+    "chapitres/21-payvastha.md",
+    "chapitres/22-payvastha-4-masael.md",
+    "chapitres/23-payvastha-5-faq.md",
+    "chapitres/24-payvastha-6-parvandeh.md",
+    "chapitres/25-payvastha-7-tamrin.md",
+    "chapitres/26-payvastha-8-ketabshenasi.md",
+    "chapitres/27-colophon.md",
+    "chapitres/99-darbareh-nevisande.md"
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار (00-plan.md)",
+      "طرح ساختار",
       "پیش‌گفتار",
-      "فصل ۱ تا ۱۵",
-      "واژه‌نامه",
-      "منابع",
-      "پیوست‌ها (۱۴ برگهٔ کار)",
-      "صفحهٔ دربارهٔ نویسنده در آغاز کتاب (Front Matter)",
-      "۱۶ شکل SVG",
-      "۶ تصویر آموزشی",
+      "۱۸ فصل (۵ بخش)",
+      "۹ پیوست",
+      "واژه‌نامه فارسی–انگلیسی",
+      "منابع (۸۵ مدخل با بررسی DOI)",
+      "دربارهٔ نویسنده",
+      "۲۶ شکل SVG/عکس",
       "طرح جلد",
-      "گسترش ۱۱-۱۰/۱۱-۱۱/۱۰-۹/۱۰-۱۰ (پارامترهای چالش، درخت تصمیم شکست، ۳ سناریوی واقعی، محدودیت‌های Annex V با تاریخ بررسی)",
-      "جلد اختصاصی ۱۴۰۵"
+      "۹ مطالعهٔ موردی با فرمول ۱۰۰٫۰۰٪",
+      "یادداشت شواهد و ویرایش"
     ],
     "a_completer": [
-      "گسترش محتوای علمی در فاز بعدی تا بازهٔ هدف ۳۰۰–۴۰۰ صفحهٔ A4 (حجم فعلی اندازه‌گیری‌شده: 107 صفحهٔ واقعی A4، 25,027 کلمه)"
+      "بازبینی مستقل فارسی توسط ویراستار",
+      "راستی‌آزمایی نهایی پیوست V/IFDA پیش از چاپ",
+      "تولید نسخهٔ چاپی/EPUB در صورت نیاز"
     ],
-    "plan": null
+    "plan": "content/livres/negahdarandeha-fa/chapitres/00-pishgoftar.md"
   },
-  "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig43.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.",
+  "notesImages": "۲۶ ارجاع تصویری: ۲۰ فایل SVG تولیدی (بدون CDN) و ۶ تصویر آموزشی شبیه‌سازی‌شده با برچسب؛ طرح جلد اختصاصی. شکل‌های SVG با متن فارسی و جهت RTL.",
   "couverture": "images/couverture/couverture-negahdarandeha-fa.jpg",
   "stats": {
-    "mots": 25027,
-    "tableaux": 51,
-    "svg": 16,
+    "mots": 76067,
+    "tableaux": 2833,
+    "svg": 20,
     "photos": 6,
-    "pagesReelles": 107,
-    "chapitres": 15,
-    "annexes": 3,
-    "pagesReellesPdf": 107,
-    "sections": 204
-  },
-  "fichierPdf": "negahdarandeha-fa.pdf"
+    "pagesReelles": 308,
+    "chapitres": 18,
+    "annexes": 9,
+    "etudesDeCas": 9
+  }
 }
