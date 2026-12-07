@@ -29,7 +29,7 @@
 | 19 | golab-gol-mohammadi-fa | 22 128 | 94 | 130 | −36 | 21 | 0 |
 | 20 | giyahan-darouei-mahsoolat-arayeshi-fa | 23 600 | 104 | 130 | −26 | 21 | 0 |
 
-- **Tous les livres sont dans la fourchette éditoriale 89–150 pp** sauf aloe-vera, roghan-zeytoon et golab (89, 89, 94), qui restent au-dessus du plancher « ۱۰۰ »… **non** : ces trois-là sont *sous* le plancher de 100 pp (89, 89, 94).
+- **11 livres sur 20 atteignent le plancher de 100 pp** de la fourchette éditoriale. **9 livres restent en dessous du plancher** : arayesh-zedab (91), poodr (92), kerm (92), rojleb (93), golab (94), atr (95), rimel (98), aloe-vera (89), roghan-zeytoon (89). Aucun livre ne dépasse 150 pp sauf saboon, pile à 150.
 - **Fuites de caractères (CJK/cyrillique) : 0 sur les 20 livres.**
 - **meta.json synchronisé** (`stats.mots`, `stats.pagesFinales = pagesEstimees`) sur les 20 livres de ce sprint.
 - Chaque livre a **20–21 signets** et **19–20 chapitres** au sommaire.
