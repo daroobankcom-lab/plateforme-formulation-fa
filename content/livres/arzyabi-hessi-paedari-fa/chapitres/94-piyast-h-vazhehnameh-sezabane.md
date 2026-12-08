@@ -62,6 +62,11 @@
 | رنگ | Colorant | Colorant |
 | رگرسیون | Regression | Régression |
 | ریشه‌یابی | Root cause analysis | Analyse des causes racines |
+
+### ادامهٔ واژه‌نامه (از «زمان واقعی» به بعد)
+
+| فارسی | English | Français |
+|---|---|---|
 | زمان واقعی | Real time | Temps réel |
 | سازگاری بسته | Pack compatibility | Compatibilité emballage |
 | سختی | Firmness | Fermeté |
