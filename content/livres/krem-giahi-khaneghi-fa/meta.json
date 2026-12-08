@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی تکمیل‌شده — ۱۵ فصل + ۳ پیوست — ۲۷۳ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF پس از پاک‌سازی باقی‌ماندهٔ LaTeX)",
+  "statut": "ویراست علمی — ۱۷ فصل + ۳ پیوست — ۲۸۳ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
   "cible": "سازندگان کارگاهی و خانگی پیشرفته، داروسازان علاقه‌مند به فرآورده‌های گیاهی و کارشناسان ایمنی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -29,7 +29,9 @@
     "chapitres/12-azmayeshhaye-khaneghi.md",
     "chapitres/13-kargah-panj-formool.md",
     "chapitres/14-barchasb-tarikh-edaa.md",
-    "chapitres/15-natijegiri.md",
+    "chapitres/15-atar-va-esans.md",
+    "chapitres/16-poost-hassas-atopic-koodak.md",
+    "chapitres/17-natijegiri.md",
     "chapitres/16-piyast-alef-vazhehnameh.md",
     "chapitres/17-piyast-be-manabe.md",
     "chapitres/18-piyast-jim-payvastha.md"
@@ -48,15 +50,15 @@
   "notesImages": "۱۶ شکل SVG فارسی و بدون CDN (tools/livres/fig41.py)؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح؛ طرح جلد «کتاب چهل‌ویکم»: ظرف عصارهٔ گیاهی، ترازوی دقیق، ظرف دوفازی، pH‌سنج روی کرم، بدون متن.",
   "couverture": "images/couverture/couverture-krem-giahi-khaneghi-fa.jpg",
   "stats": {
-    "mots": 96669,
-    "tableaux": 162,
+    "mots": 99340,
+    "tableaux": 181,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 273,
-    "chapitres": 15,
+    "pagesReelles": 283,
+    "chapitres": 17,
     "annexes": 3,
-    "pagesReellesPdf": 273,
-    "sections": 345
+    "pagesReellesPdf": 283,
+    "sections": 368
   },
   "fichierPdf": "krem-giahi-khaneghi-fa.pdf"
 }
