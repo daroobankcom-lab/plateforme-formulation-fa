@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی — ۴۷ فصل + ۷ پیوست — ۲۷۴ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
+  "statut": "ویراست علمی — ۴۹ فصل + ۷ پیوست — ۲۸۷ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
   "cible": "مسئولان کنترل و تضمین کیفیت، مدیران R&D، کارشناسان ارزیابی حسی و تدوین‌کنندگان پروندهٔ PIF",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -29,6 +29,7 @@
     "chapitres/12-az-dadeh-ta-omr-mofid.md",
     "chapitres/13-kargah-panj-parvandeh.md",
     "chapitres/14-mostanadsazi-tasmim-edaa.md",
+    "chapitres/15-sinetik-eft-hessi.md",
     "chapitres/16-amar-karbordi.md",
     "chapitres/17-tarh-azmayesh-tavan.md",
     "chapitres/18-etebar-takrarpaziri.md",
@@ -60,6 +61,7 @@
     "chapitres/44-akkasi-standard.md",
     "chapitres/45-pishbini-madl.md",
     "chapitres/46-faq.md",
+    "chapitres/88-odamt-ghatiat-budge.md",
     "chapitres/89-natijegiri.md",
     "chapitres/90-piyast-alef-vazhehnameh.md",
     "chapitres/91-piyast-be-manabe.md",
@@ -92,15 +94,15 @@
   "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig45.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.؛ جلد اختصاصی ۱۴۰۵ با تایپوگرافی مستقل.",
   "couverture": "images/couverture/couverture-arzyabi-hessi-paedari-fa.jpg",
   "stats": {
-    "mots": 61705,
-    "tableaux": 446,
+    "mots": 65809,
+    "tableaux": 467,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 274,
-    "chapitres": 47,
-    "sections": 654,
+    "pagesReelles": 287,
+    "chapitres": 49,
+    "sections": 682,
     "annexes": 7,
-    "pagesReellesPdf": 274
+    "pagesReellesPdf": 287
   },
   "fichierPdf": "arzyabi-hessi-paedari-fa.pdf"
 }
