@@ -1,9 +1,9 @@
-# ۱۷. منابع
+# ۲۰. منابع
 
 این فهرست، کتاب‌های مرجع، مقالات داوری‌شده، استانداردها و متون مقرراتی است که در نوشتن
 این کتاب به آن‌ها تکیه شده است. در پایان هر فصل نیز منابع همان فصل، به‌صورت کوتاه آمده است.
 
-## ۱۷-۱ کتاب‌های مرجع
+## ۲۰-۱ کتاب‌های مرجع
 
 ۱. Draelos ZD. *Cosmetic Dermatology: Products and Procedures*. 3rd ed. Hoboken:
    Wiley-Blackwell; 2022. ISBN 978-1-119-67482-1.
@@ -21,7 +21,7 @@
 ۸. Humbert P, Fanian F, Maibach H, Agache P (eds). *Agache's Measuring the Skin*.
    Cham: Springer; 2017.
 
-## ۱۷-۲ مقالات: شوره و درماتیت سبورئیک
+## ۲۰-۲ مقالات: شوره و درماتیت سبورئیک
 
 ۹. Borda LJ, Wikramanayake TC. Seborrheic dermatitis and dandruff: a comprehensive
    review. *J Clin Investig Dermatol*. 2015;3(2):10. doi:10.13188/2373-1044.1000019
@@ -40,7 +40,7 @@
 ۱۴. Elewski BE. Tinea capitis: a current perspective. *J Am Acad Dermatol*.
     2000;42(1 Pt 1):1–20.
 
-## ۱۷-۳ مقالات: مواد ضدشوره و شواهد بالینی
+## ۲۰-۳ مقالات: مواد ضدشوره و شواهد بالینی
 
 ۱۵. Schmidt-Rose T, Braren S, Fölster H, Hillemann T, Oltrogge B, Philipp P, Weets G,
     Fey S. Efficacy of a piroctone olamine/climbazol shampoo in comparison with a
@@ -64,7 +64,7 @@
 ۲۲. *Cosmetics* (MDPI). Market transformation in dandruff control: recent
     developments on anti-dandruff active ingredients. 2025;13(2):84.
 
-## ۱۷-۴ مقالات و متون: ملایمت، سورفکتانت و سد پوستی
+## ۲۰-۴ مقالات و متون: ملایمت، سورفکتانت و سد پوستی
 
 ۲۳. Ananthapadmanabhan KP, Moore DJ, Subramanyan K, Misra M, Meyer F. Cleansing
     without compromise: the impact of cleansers on the skin barrier and the
@@ -73,7 +73,7 @@
     production. *J Cosmet Laser Ther*. 2006;8(2):96–101.
 ۲۵. Corazza M, et al. Surfactants and skin irritation (مرور). *Contact Dermatitis*.
 
-## ۱۷-۵ استانداردها و مقررات
+## ۲۰-۵ استانداردها و مقررات
 
 ۲۶. Regulation (EC) No 1223/2009 of the European Parliament and of the Council on
     cosmetic products (consolidated text) — پیوست‌های II، III، IV، V و VI.
@@ -100,14 +100,14 @@
 ۳۸. ISO 22716:2007 — Cosmetics — Good Manufacturing Practices (GMP).
 **مرجع مقررات:** بازار هدف.
 
-## ۱۷-۶ گزارش‌های پایش بازار
+## ۲۰-۶ گزارش‌های پایش بازار
 
 ۴۰. Hong Kong Consumer Council. Anti-dandruff shampoo models: EU-banned substances
     found; press release, December 2024.
 ۴۱. Consumer Council. Test report on anti-dandruff shampoos: ZPT, piroctone olamine,
     climbazole and salicylic acid levels. December 2024.
 
-## ۱۷-۷ یادداشت روش‌شناختی
+## ۲۰-۷ یادداشت روش‌شناختی
 
 ۱. همهٔ منابع این کتاب، کتاب مرجع، مقالهٔ داوری‌شده، استاندارد یا متن رسمی‌اند.
 ۲. هر عدد مقرراتی، با شمارهٔ سند و در حد امکان با شمارهٔ ورودی پیوست آمده است.

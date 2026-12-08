@@ -6,9 +6,9 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد — ۶۸ صفحه (اندازه‌گیری‌شده)",
+  "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد — ۱۱۷ صفحه (اندازه‌گیری‌شده)",
   "cible": "فرمولاتورها، آرایشگران و سالن‌ها، دانشجویان، مشاوران فروش و مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۲۰ تا ۱۴۵ صفحه (هدف: ۱۴۰)",
+  "objectifPages": "۳۰۰ تا ۴۰۰ صفحه (هدف: ۳۲۰)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -26,25 +26,42 @@
     "chapitres/09-memari-shampoo.md",
     "chapitres/10-melayemat-ph-sad.md",
     "chapitres/11-negahdarande-va-azmoon.md",
-    "chapitres/12-edaa-va-barchasb.md"
+    "chapitres/12-edaa-va-barchasb.md",
+    "chapitres/13-barnameh-moraghebat.md",
+    "chapitres/14-kargah-panj-formool.md",
+    "chapitres/15-natije-giri.md",
+    "chapitres/16-ab-va-sakhti.md",
+    "chapitres/17-moghias-va-tolid.md",
+    "chapitres/18-bastebandi.md",
+    "chapitres/19-vazhenameh.md",
+    "chapitres/20-manabe.md",
+    "chapitres/21-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار (00-plan.md)",
-      "پیش‌گفتار",
-      "فصل ۱",
-      "فصل ۲",
-      "فصل ۳",
-      "فصل ۴",
-      "فصل ۵",
-      "فصل ۶",
-      "فصل ۷",
-      "فصل ۸",
-      "فصل ۹",
-      "فصل ۱۰",
-      "فصل ۱۱",
-      "فصل ۱۲",
-      "۱۶ شکل SVG + ۶ عکس آموزشی + طرح جلد"
+      "فصل 1",
+      "فصل 2",
+      "فصل 3",
+      "فصل 4",
+      "فصل 5",
+      "فصل 6",
+      "فصل 7",
+      "فصل 8",
+      "فصل 9",
+      "فصل 10",
+      "فصل 11",
+      "فصل 12",
+      "فصل 13",
+      "فصل 14",
+      "فصل 15",
+      "فصل 16",
+      "فصل 17",
+      "فصل 18",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده"
     ],
     "a_completer": [],
     "plan": "content/livres/shampoo-zed-shure-fa/00-plan.md"
@@ -52,11 +69,12 @@
   "notesImages": "۱۶ شکل SVG بدون CDN؛ ۶ عکس شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیست و دوم» با نگارهٔ بطری شامپو، قطره، برگ و سپر محافظ.",
   "couverture": "images/couverture/couverture.jpg",
   "stats": {
-    "mots": 21451,
+    "mots": 23455,
     "tableaux": 122,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 68,
-    "pagesReellesPdf": 68
+    "pagesReelles": 117,
+    "pagesReellesPdf": 117,
+    "chapitres": 19
   }
 }
