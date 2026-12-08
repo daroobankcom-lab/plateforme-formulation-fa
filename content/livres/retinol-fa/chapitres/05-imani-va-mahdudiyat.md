@@ -201,5 +201,4 @@
    safety. *Am J Clin Dermatol*. 2008;9(6):369–381.
 4. Fluhr JW, Vienne MP, Lauze C, et al. Tolerance profile of retinol, retinaldehyde and
    retinoic acid. *Dermatology*. 1999;199(Suppl 1):57–60.
-5. US Food and Drug Administration — اطلاعات ایمنی رتینوئیدها و ایزوترتینوئین (برچسب
-   محصولات دارویی).
+۵. US FDA — اطلاعات ایمنی رتینوئیدها و ایزوترتینوئین.

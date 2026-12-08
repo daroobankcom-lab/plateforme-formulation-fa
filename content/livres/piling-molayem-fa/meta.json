@@ -1,64 +1,66 @@
 {
- "slug": "piling-molayem-fa",
- "titre": "لایه‌برداری ملایم در خانه: مرز ایمنی و اثر",
- "sousTitre": "از آنزیم‌ها و PHA تا ابزارهای خانگی و عادت‌های هفتگی؛ با ترسیم مرز میان لایه‌برداری ایمن و آسیب سد",
- "auteur": "دکتر آریا مرادخانی",
- "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
- "langue": "fa",
- "edition": "نسخه اول",
- "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد",
- "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
- "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
- "protection": {
-  "filigrane": false,
-  "accesProtege": false
- },
- "chapitres": [
-  "chapitres/00-pishgoftar.md",
-  "chapitres/01-piling-chist.md",
-  "chapitres/02-char-khanevadeh.md",
-  "chapitres/03-anzim-ha.md",
-  "chapitres/04-asid-haye-molayem.md",
-  "chapitres/05-mekaniki-abzar.md",
-  "chapitres/06-mavad-khanegi.md",
-  "chapitres/07-badan-pa-ris.md",
-  "chapitres/08-sharayet-vizheh.md",
-  "chapitres/09-aftab-pih.md",
-  "chapitres/10-barnameh.md",
-  "chapitres/11-tarkib-rooutine.md",
-  "chapitres/12-sanjesh-edaa.md",
-  "chapitres/13-kargah-panj-formool.md",
-  "chapitres/14-natije-giri.md",
-  "chapitres/15-vazhenameh.md",
-  "chapitres/16-manabe.md",
-  "chapitres/17-pivashtha.md",
-  "chapitres/99-darbareh-nevisande.md"
- ],
- "avancement": {
-  "redige": [
-   "طرح ساختار (00-plan.md)",
-   "پیش‌گفتار",
-   "فصل ۱ تا ۱۳",
-   "نتیجه‌گیری",
-   "واژه‌نامه (۷ بخش)",
-   "منابع (۸ بخش، ۵۰ مدخل)",
-   "۱۰ پیوست کاربردی",
-   "دربارهٔ نویسنده",
-   "۱۶ شکل SVG",
-   "۶ عکس آموزشی",
-   "طرح جلد «کتاب شانزدهم»",
-   "یادداشت‌های تولید (NOTES.md)"
+  "slug": "piling-molayem-fa",
+  "titre": "لایه‌برداری ملایم در خانه: مرز ایمنی و اثر",
+  "sousTitre": "از آنزیم‌ها و PHA تا ابزارهای خانگی و عادت‌های هفتگی؛ با ترسیم مرز میان لایه‌برداری ایمن و آسیب سد",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد؛ PDF اندازه‌گیری‌شده: ۱۱۰ صفحه",
+  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-piling-chist.md",
+    "chapitres/02-char-khanevadeh.md",
+    "chapitres/03-anzim-ha.md",
+    "chapitres/04-asid-haye-molayem.md",
+    "chapitres/05-mekaniki-abzar.md",
+    "chapitres/06-mavad-khanegi.md",
+    "chapitres/07-badan-pa-ris.md",
+    "chapitres/08-sharayet-vizheh.md",
+    "chapitres/09-aftab-pih.md",
+    "chapitres/10-barnameh.md",
+    "chapitres/11-tarkib-rooutine.md",
+    "chapitres/12-sanjesh-edaa.md",
+    "chapitres/13-kargah-panj-formool.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
   ],
-  "a_completer": [],
-  "plan": "content/livres/piling-molayem-fa/00-plan.md"
- },
- "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب شانزدهم».",
- "stats": {
-  "mots": 25601,
-  "tableaux": 176,
-  "svg": 16,
-  "photos": 6,
-  "pagesEstimees": 134
- },
- "couverture": "images/couverture/couverture.jpg"
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۳",
+      "نتیجه‌گیری",
+      "واژه‌نامه (۷ بخش)",
+      "منابع (۸ بخش، ۵۰ مدخل)",
+      "۱۰ پیوست کاربردی",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ عکس آموزشی",
+      "طرح جلد «کتاب شانزدهم»",
+      "یادداشت‌های تولید (NOTES.md)"
+    ],
+    "a_completer": [],
+    "plan": "content/livres/piling-molayem-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب شانزدهم».",
+  "stats": {
+    "mots": 25601,
+    "tableaux": 176,
+    "svg": 16,
+    "photos": 6,
+    "pagesReelles": 110,
+    "pagesReellesPdf": 110,
+    "sections": 202
+  },
+  "couverture": "images/couverture/couverture.jpg"
 }

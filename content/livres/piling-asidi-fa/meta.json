@@ -1,65 +1,66 @@
 {
- "slug": "piling-asidi-fa",
- "titre": "پیلینگ‌های اسیدی: AHA و BHA",
- "sousTitre": "از pH و اسید آزاد تا فرمول، تحمل پوست و کارگاه پنج فرمول",
- "auteur": "دکتر آریا مرادخانی",
- "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
- "langue": "fa",
- "edition": "نسخه اول",
- "statut": "نسخهٔ کامل — ۱۳ فصل، پارامتن، ۱۶ شکل SVG، ۶ عکس آموزشی و طرح جلد (کتاب یازدهم)",
- "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه پیلینگ",
- "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
- "protection": {
-  "filigrane": false,
-  "accesProtege": false
- },
- "chapitres": [
-  "chapitres/00-pishgoftar.md",
-  "chapitres/01-esid-dar-pust.md",
-  "chapitres/02-khanvade-aha.md",
-  "chapitres/03-bha-salicylic.md",
-  "chapitres/04-pha-azelaic.md",
-  "chapitres/05-gholzat-ph-zaman.md",
-  "chapitres/06-formhaye-mahsol.md",
-  "chapitres/07-sakht-tahamol.md",
-  "chapitres/08-piling-gholim-garm.md",
-  "chapitres/09-piling-akne-manafez.md",
-  "chapitres/10-piling-lak.md",
-  "chapitres/11-avariz-modiriyat.md",
-  "chapitres/12-imani-mogharrarat.md",
-  "chapitres/13-kargah-panj-formool.md",
-  "chapitres/14-natije-giri.md",
-  "chapitres/15-vazhenameh.md",
-  "chapitres/16-manabe.md",
-  "chapitres/17-pivashtha.md",
-  "chapitres/99-darbareh-nevisande.md"
- ],
- "avancement": {
-  "redige": [
-   "طرح ساختار (00-plan.md)",
-   "پیش‌گفتار",
-   "فصل ۱ تا ۱۳",
-   "نتیجه‌گیری",
-   "واژه‌نامه (۷ بخش)",
-   "منابع (۸ بخش، ۶۲ مدخل)",
-   "۱۰ پیوست",
-   "دربارهٔ نویسنده",
-   "۱۶ شکل SVG + ۶ عکس آموزشی + طرح جلد"
+  "slug": "piling-asidi-fa",
+  "titre": "پیلینگ‌های اسیدی: AHA و BHA",
+  "sousTitre": "از pH و اسید آزاد تا فرمول، تحمل پوست و کارگاه پنج فرمول",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل — ۱۳ فصل، پارامتن، ۱۶ شکل SVG، ۶ عکس آموزشی و طرح جلد (کتاب یازدهم)؛ PDF اندازه‌گیری‌شده: ۱۱۶ صفحه",
+  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه پیلینگ",
+  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-esid-dar-pust.md",
+    "chapitres/02-khanvade-aha.md",
+    "chapitres/03-bha-salicylic.md",
+    "chapitres/04-pha-azelaic.md",
+    "chapitres/05-gholzat-ph-zaman.md",
+    "chapitres/06-formhaye-mahsol.md",
+    "chapitres/07-sakht-tahamol.md",
+    "chapitres/08-piling-gholim-garm.md",
+    "chapitres/09-piling-akne-manafez.md",
+    "chapitres/10-piling-lak.md",
+    "chapitres/11-avariz-modiriyat.md",
+    "chapitres/12-imani-mogharrarat.md",
+    "chapitres/13-kargah-panj-formool.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
   ],
-  "a_completer": [
-   "بازبینی مستقل فارسی",
-   "تکمیل DOI منابع",
-   "تولید PDF نهایی"
-  ],
-  "plan": "content/livres/piling-asidi-fa/00-plan.md"
- },
- "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
- "stats": {
-  "mots": 29196,
-  "tableaux": 140,
-  "svg": 16,
-  "photos": 6,
-  "pagesEstimees": 137
- },
- "couverture": "images/couverture/couverture.jpg"
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۳",
+      "نتیجه‌گیری",
+      "واژه‌نامه (۷ بخش)",
+      "منابع (۸ بخش، ۶۲ مدخل)",
+      "۱۰ پیوست",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG + ۶ عکس آموزشی + طرح جلد"
+    ],
+    "a_completer": [
+      "بازبینی مستقل فارسی",
+      "تکمیل DOI منابع"
+    ],
+    "plan": "content/livres/piling-asidi-fa/00-plan.md"
+  },
+  "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+  "stats": {
+    "mots": 29196,
+    "tableaux": 140,
+    "svg": 16,
+    "photos": 6,
+    "pagesReelles": 116,
+    "pagesReellesPdf": 116,
+    "sections": 195
+  },
+  "couverture": "images/couverture/couverture.jpg"
 }
