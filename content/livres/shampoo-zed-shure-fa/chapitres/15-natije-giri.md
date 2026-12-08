@@ -95,4 +95,4 @@
 ۴. Commission Regulation (EU) No 655/2013 — معیار مشترک ادعاها.
 ۵. *Cosmetics* (MDPI). Market transformation in dandruff control. 2025;13(2):84.
 ۶. ISO 11930:2019 — سنجش حفاظت میکروبی محصول.
-۷. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.

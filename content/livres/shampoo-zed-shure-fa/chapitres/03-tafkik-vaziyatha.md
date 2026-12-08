@@ -149,4 +149,4 @@
    2000;42(1 Pt 1):1–20.
 ۶. Draelos ZD. *Cosmetic Dermatology: Products and Procedures*. 3rd ed. Hoboken:
    Wiley-Blackwell; 2022.
-۷. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.

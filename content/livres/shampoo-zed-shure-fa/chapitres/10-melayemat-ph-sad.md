@@ -116,4 +116,4 @@
    Springer; 2012.
 ۵. Borda LJ, Wikramanayake TC. Seborrheic dermatitis and dandruff: a comprehensive
    review. *J Clin Investig Dermatol*. 2015;3(2):10.
-۶. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.

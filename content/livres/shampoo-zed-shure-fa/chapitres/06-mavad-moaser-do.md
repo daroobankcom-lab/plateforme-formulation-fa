@@ -167,4 +167,4 @@
 ۶. Commission Regulation (EU) 2019/698 (Climbazole: پیوست III و V) و Commission
    Regulation (EU) 2019/1966 (Salicylic acid: پیوست III، ورودی ۹۸).
 ۷. *Cosmetics* (MDPI). Market transformation in dandruff control. 2025;13(2):84.
-۸. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.
