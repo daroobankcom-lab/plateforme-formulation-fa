@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "تکمیل‌شده — نسخهٔ نهایی: ۱۳ فصل + پیش‌گفتار، ۳۰۰ صفحهٔ PDF واقعی (شمارش با pypdf)",
+  "statut": "تکمیل‌شده — نسخهٔ نهایی: ۸ فصل + پیش‌گفتار — ۲۸۶ صفحه (اندازه‌گیری‌شده)",
   "cible": "فرمولاتورها و کارشناسان تولید در استان‌های جنوبی، مشاوران فروش، آموزش‌دهندگان پوست، مصرف‌کنندگان اقلیم گرم و مرطوب",
   "objectifPages": "۳۰۰ صفحهٔ واقعی A4 — محقق شد (pypdf: ۳۰۰ صفحه)",
   "protection": {
@@ -54,12 +54,12 @@
   "stats": {
     "mots": 93006,
     "sections": 387,
-    "chapitres": 13,
+    "chapitres": 8,
     "svg": 25,
     "photos": 6,
     "tableaux": 1586,
-    "pagesReelles": 300,
-    "pagesReellesPdf": 300
+    "pagesReelles": 286,
+    "pagesReellesPdf": 286
   },
   "couverture": "images/couverture/couverture.jpg",
   "illustrations": {
