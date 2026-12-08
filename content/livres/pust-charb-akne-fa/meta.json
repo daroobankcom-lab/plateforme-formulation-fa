@@ -1,66 +1,67 @@
 {
- "slug": "pust-charb-akne-fa",
- "titre": "پوست چرب و آکنه: مراقبت علمی بدون خشکی",
- "sousTitre": "سبوم، منافذ، باکتری و التهاب — فرمولاسیون، روتین و کارگاه",
- "auteur": "دکتر آریا مرادخانی",
- "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
- "langue": "fa",
- "edition": "نسخه اول",
- "statut": "نسخهٔ کامل — ۱۳ فصل، نتیجه‌گیری، واژه‌نامهٔ ۶ بخش، ۸ بخش منابع، ۱۰ پیوست، طرح جلد؛ آمادهٔ بازبینی نهایی",
- "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان، کارشناسان فروش، مصرف‌کنندگان آگاه",
- "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵) — برآورد فعلی ۱۳۷ صفحه",
- "protection": {
-  "filigrane": false,
-  "accesProtege": false
- },
- "chapitres": [
-  "chapitres/00-pishgoftar.md",
-  "chapitres/01-sebum-va-manafez.md",
-  "chapitres/02-akne-az-mikrokomedon.md",
-  "chapitres/03-bakteri-eltehab-mikrobiom.md",
-  "chapitres/04-mavad-moaser.md",
-  "chapitres/05-tarkib-mavad.md",
-  "chapitres/06-shuandeha.md",
-  "chapitres/07-formulasion-zhel.md",
-  "chapitres/08-aftab-pust-charb.md",
-  "chapitres/09-pas-az-darman-jaye-jush.md",
-  "chapitres/10-rotin-akhne.md",
-  "chapitres/11-ghalim-garm-martub.md",
-  "chapitres/12-eybyabi-akhne.md",
-  "chapitres/13-kargah-panj-formol.md",
-  "chapitres/14-natije-giri.md",
-  "chapitres/15-vazhenameh.md",
-  "chapitres/16-manabe.md",
-  "chapitres/17-pivashtha.md",
-  "chapitres/99-darbareh-nevisande.md"
- ],
- "avancement": {
-  "redige": [
-   "طرح ساختار",
-   "پیش‌گفتار",
-   "فصل ۱ تا ۱۳",
-   "نتیجه‌گیری",
-   "واژه‌نامه (۶ بخش)",
-   "منابع (۸ بخش)",
-   "۱۰ پیوست",
-   "دربارهٔ نویسنده",
-   "۱۸ شکل SVG + ۷ عکس + طرح جلد"
+  "slug": "pust-charb-akne-fa",
+  "titre": "پوست چرب و آکنه: مراقبت علمی بدون خشکی",
+  "sousTitre": "سبوم، منافذ، باکتری و التهاب — فرمولاسیون، روتین و کارگاه",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل — ۱۳ فصل، نتیجه‌گیری، واژه‌نامهٔ ۶ بخش، ۸ بخش منابع، ۱۰ پیوست، طرح جلد؛ PDF اندازه‌گیری‌شده: ۱۱۵ صفحه",
+  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان، کارشناسان فروش، مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵) — برآورد فعلی ۱۳۷ صفحه",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-sebum-va-manafez.md",
+    "chapitres/02-akne-az-mikrokomedon.md",
+    "chapitres/03-bakteri-eltehab-mikrobiom.md",
+    "chapitres/04-mavad-moaser.md",
+    "chapitres/05-tarkib-mavad.md",
+    "chapitres/06-shuandeha.md",
+    "chapitres/07-formulasion-zhel.md",
+    "chapitres/08-aftab-pust-charb.md",
+    "chapitres/09-pas-az-darman-jaye-jush.md",
+    "chapitres/10-rotin-akhne.md",
+    "chapitres/11-ghalim-garm-martub.md",
+    "chapitres/12-eybyabi-akhne.md",
+    "chapitres/13-kargah-panj-formol.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
   ],
-  "a_completer": [
-   "بازبینی مستقل فارسی",
-   "تکمیل DOI منابع",
-   "تولید PDF نهایی"
-  ],
-  "plan": "00-plan.md",
-  "cible": "۱۳۰ تا ۱۴۵ صفحه (هدف ۱۳۵) — برآورد فعلی ۱۳۲ صفحه"
- },
- "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
- "couverture": "images/couverture/couverture.jpg",
- "stats": {
-  "mots": 29419,
-  "tableaux": 132,
-  "svg": 18,
-  "photos": 7,
-  "pagesEstimees": 137
- }
+  "avancement": {
+    "redige": [
+      "طرح ساختار",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۳",
+      "نتیجه‌گیری",
+      "واژه‌نامه (۶ بخش)",
+      "منابع (۸ بخش)",
+      "۱۰ پیوست",
+      "دربارهٔ نویسنده",
+      "۱۸ شکل SVG + ۷ عکس + طرح جلد"
+    ],
+    "a_completer": [
+      "بازبینی مستقل فارسی",
+      "تکمیل DOI منابع"
+    ],
+    "plan": "00-plan.md",
+    "cible": "۱۳۰ تا ۱۴۵ صفحه (هدف ۱۳۵) — برآورد فعلی ۱۳۲ صفحه"
+  },
+  "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+  "couverture": "images/couverture/couverture.jpg",
+  "stats": {
+    "mots": 29419,
+    "tableaux": 132,
+    "svg": 18,
+    "photos": 7,
+    "pagesReelles": 115,
+    "pagesReellesPdf": 115,
+    "sections": 190
+  }
 }
