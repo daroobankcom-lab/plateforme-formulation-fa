@@ -235,6 +235,9 @@ Emollient، Skin Conditioning و غیره. این فصل و سه فصل بعد،
 | 26 | Carthamus Tinctorius Seed Oil | روغن گلرنگ | لینولئیک بالا |
 | | Linum Usitatissimum Seed Oil | بذرک/بزرک | لینولنیک؛ سریع‌اکسید |
 | 28 | Rosa Canina Fruit Oil | روغن دانهٔ رزهیپ | ترمیرا |
+
+| # | INCI | فارسی | دسته/نقش |
+|---|---|---|---|
 | 29 | Macadamia Ternifolia Seed Oil | روغن ماکادمیا | نزدیک سد پوست |
 | 30 | Calophyllum Inophyllum Seed Oil | روغن تامنو | مصارف سنتی |
 | 31 | Caprylic/Capric Triglyceride | MCT | سبک‌ترین؛ بدون رنگ |
@@ -263,6 +266,9 @@ Emollient، Skin Conditioning و غیره. این فصل و سه فصل بعد،
 | 54 | Hydrogenated Olive Oil | زیتون هیدروژنه | ساختار |
 | 55 | Glyceryl Caprylate | گلیسریل کاپریلات | مرطوب‌کننده |
 | 56 | Glyceryl Stearate | گلیسریل استئارات | امولسیفایر |
+
+| # | INCI | فارسی | دسته/نقش |
+|---|---|---|---|
 | 57 | Glyceryl Oleate | گلیسریل اولئات | آبدوست/چربی دوست متعادل |
 | 58 | Glyceryl Laurate | گلیسریل لورئات | ضدمیکروبی ملایم |
 | 59 | Polyglyceryl-3 Stearate | پلی‌گلیسریل استئارات | امولسیفایر طبیعی |

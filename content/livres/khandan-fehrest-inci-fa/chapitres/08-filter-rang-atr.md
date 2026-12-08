@@ -32,6 +32,9 @@
 | *Disodium Phenyl Dibenzimidazole Tetrasulfonate* | Bisdisulizole, Neo Heliopan AP | UVA؛ آبی | ۱۰٪ | — |
 | *Polysilicone-15* | Parsol SLX | UVB | ۱۰٪ | — |
 | *Methoxypropylamino Cyclohexenylidene Ethoxyethylcyanoacetate* | Mexoryl 400 | UVA بلند | ۳٪ | جدید (۲۰۲۲) |
+
+| نام INCI | نام رایج/USAN | پوشش | سقف EU | خواندن |
+|---|---|---|---|---|
 | *Phenylene Bis-Diphenyltriazine* | TriAsorB | پهن‌طیف | ۵٪ | جدید (۲۰۲۰) |
 | *Titanium Dioxide* / *(nano)* | TiO₂ | UVB + UVA کوتاه | ۲۵٪ | معدنی؛ بدون «(nano)» در فیلتر معمولاً پیگمانی است؛ هر دو نام با CI 77891 به‌عنوان رنگ تفاوت دارند |
 | *Zinc Oxide* / *(nano)* | ZnO | پهن‌طیف | ۲۵٪ | معدنی |

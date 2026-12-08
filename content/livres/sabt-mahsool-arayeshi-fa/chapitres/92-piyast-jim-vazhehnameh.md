@@ -227,6 +227,9 @@
 | Cosmetovigilance | پایش عوارض پس از عرضه |
 | CPNP | Portal Notification Cosmetic Products (EU) — اعلان |
 | CPSR | Cosmetic Product Safety Report — گزارش ایمنی |
+
+| اصطلاح | معنی کوتاه |
+|---|---|
 | CRCI | Community Register of Cosmetic Ingredients (EU، قدیمی) |
 | CTFA | انجمن آمریکا (PCPC امروز) |
 | DID | دَرخواست/Directive Interface Document |
@@ -272,6 +275,9 @@
 | PCPC | انجمن تولیدکنندگان آمریکا (CTFA سابق) |
 | PIF | Product Information File — پروندهٔ محصول |
 | PM | نگهداری پیشگیرانه |
+
+| اصطلاح | معنی کوتاه |
+|---|---|
 | PQS | سیستم کیفیت محصول (Quality Product System) |
 | QMS | سیستم مدیریت کیفیت |
 | RCA | تحلیل علت ریشه‌ای |
@@ -317,6 +323,9 @@
 | Compliance, Audit, Certification | |
 | Master Batch Record, In-process | |
 | EU 1223/2009, 655/2013, 2023/1545 | |
+
+| اصطلاح | معنی کوتاه |
+|---|---|
 | 1938 FD&C Act, 1976 76/768/EEC | |
 | Nano materials, Allergens, Fragrance | |
 | Stability, Challenge, Microbial Limits | |
@@ -362,6 +371,9 @@
 | NOEL, LD50, Local tolerance | |
 | Skin irritation, Eye irritation | |
 | Sensitization, Photoallergy, Phototoxicity | |
+
+| اصطلاح | معنی کوتاه |
+|---|---|
 | CMR, Carcinogenicity, Mutagenicity | |
 | Reproductive toxicity, Endocrine disruption | |
 | Environmental safety, Ecotoxicity (اختیاری) | |
@@ -407,6 +419,9 @@
 | INCI اصلاح‌شده: نانو پروانتز الزامی است | |
 | «Fragrance» بدون نام هرگز برای آلرژن‌ها کافی نیست | |
 | PAO نماد «شیشهٔ باز» عدد+M | |
+
+| اصطلاح | معنی کوتاه |
+|---|---|
 | ساعت شنی = عمر مفید ≤ 30 ماه | |
 | Complaint serious → 15 days to authority | |
 | Recall simulation = سالانه در تقویم GMP | |

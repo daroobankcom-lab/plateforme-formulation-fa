@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست توسعه‌یافته — ۲۱ فصل + ۴ پیوست — ۱۹۴ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
+  "statut": "ویراست توسعه‌یافته — ۲۱ فصل + ۴ پیوست — ۲۰۳ صفحه (اندازه‌گیری‌شده)",
   "cible": "مسئولان فنی، کارشناسان امور رگولاتوری و ثبت، ارزیابان ایمنی، تولیدکنندگان و صادرکنندگان آرایشی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -79,9 +79,9 @@
     "photos": 6,
     "chapitres": 21,
     "annexes": 4,
-    "pagesReellesPdf": 194,
+    "pagesReellesPdf": 203,
     "sections": 307,
-    "pagesReelles": 194
+    "pagesReelles": 203
   },
   "fichierPdf": "sabt-mahsool-arayeshi-fa.pdf"
 }

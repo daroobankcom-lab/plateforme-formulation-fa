@@ -199,6 +199,9 @@ Hydrogenated Castor Oil* در تونر و میست یعنی: **عطر یا رو�
 | 26 | Lauramide DEA | لوریل DEA | آنیونی/قوام‌دهنده | همان محدودیت |
 | 27 | PEG-7 Glyceryl Cocoate | PEG استر | غیر یونی | نرم‌کنندهٔ فوم |
 | 28 | PEG-200 Glyceryl Palmate | PEG پالمیتات | غیر یونی | برای مو |
+
+| # | INCI | کد کوتاه | خانواده | یادداشت |
+|---|---|---|---|---|
 | 29 | Cocamidopropylamine Oxide | آمین اکساید | غیر یونی | جایگزین DEA؛ تثبیت کف |
 | 30 | Lauramine Oxide | لوریل آمین اکساید | غیر یونی | تثبیت‌کنندهٔ فوم |
 | 31 | Laurdimonium Hydroxypropyl Hydrolyzed Wheat Protein | پروتین هیدرولیز | کاتیونیک | مو؛ مرطوب‌کننده |

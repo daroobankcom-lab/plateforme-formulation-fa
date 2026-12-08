@@ -84,8 +84,9 @@
     "tableaux": 57,
     "svg": 17,
     "photos": 7,
-    "pagesEstimees": 130,
     "chapitres": 19,
-    "sections": 186
+    "sections": 186,
+    "pagesReelles": 130,
+    "pagesReellesPdf": 130
   }
 }

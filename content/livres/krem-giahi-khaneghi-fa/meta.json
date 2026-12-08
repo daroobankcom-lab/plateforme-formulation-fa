@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی — ۲۰ فصل + ۴ پیوست — ۳۰۰ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
+  "statut": "ویراست علمی — ۲۰ فصل + ۴ پیوست — ۳۰۳ صفحه (اندازه‌گیری‌شده)",
   "cible": "سازندگان کارگاهی و خانگی پیشرفته، داروسازان علاقه‌مند به فرآورده‌های گیاهی و کارشناسان ایمنی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -58,10 +58,10 @@
     "tableaux": 211,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 300,
+    "pagesReelles": 303,
     "chapitres": 20,
     "annexes": 4,
-    "pagesReellesPdf": 300,
+    "pagesReellesPdf": 303,
     "sections": 409
   },
   "fichierPdf": "krem-giahi-khaneghi-fa.pdf"

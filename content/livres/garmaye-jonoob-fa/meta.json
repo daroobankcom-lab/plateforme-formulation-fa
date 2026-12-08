@@ -54,11 +54,12 @@
   "stats": {
     "mots": 93006,
     "sections": 387,
-    "pagesEstimees": 300,
     "chapitres": 13,
     "svg": 25,
     "photos": 6,
-    "tableaux": 1586
+    "tableaux": 1586,
+    "pagesReelles": 300,
+    "pagesReellesPdf": 300
   },
   "couverture": "images/couverture/couverture.jpg",
   "illustrations": {
