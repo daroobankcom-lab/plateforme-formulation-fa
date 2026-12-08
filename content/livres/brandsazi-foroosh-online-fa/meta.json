@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی — ۲۱ فصل + پیوست — ۲۸۶ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF پس از پاک‌سازی LaTeX)",
+  "statut": "ویراست علمی — ۱۹ فصل + ۶ پیوست — ۳۰۰ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
   "cible": "بنیان‌گذاران برندهای آرایشی، مدیران محصول، داروسازان کارآفرین و مدیران تجارت الکترونیک سلامت‌محور",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -29,12 +29,16 @@
     "chapitres/12-dadeh-sanjesh.md",
     "chapitres/13-kargah-panj-brand.md",
     "chapitres/14-khatahaye-rayej-90-rooz.md",
-    "chapitres/15-natijegiri.md",
+    "chapitres/16-jaryan-naghdi.md",
+    "chapitres/17-baznegari-gheymat-tavarom.md",
+    "chapitres/18-az-online-be-gofsheh.md",
+    "chapitres/19-natijegiri.md",
     "chapitres/16-piyast-alef-vazhehnameh.md",
     "chapitres/17-piyast-be-manabe.md",
     "chapitres/18-piyast-jim-payvastha.md",
     "chapitres/19-piyast-d-porseshha.md",
-    "chapitres/20-piyast-h-chaklistha.md"
+    "chapitres/20-piyast-h-chaklistha.md",
+    "chapitres/21-piyast-v-form-pool.md"
   ],
   "avancement": {
     "redige": [
@@ -48,15 +52,15 @@
   "notesImages": "",
   "couverture": "images/couverture/couverture-brandsazi-foroosh-online-fa.jpg",
   "stats": {
-    "mots": 99521,
-    "tableaux": 293,
+    "mots": 103302,
+    "tableaux": 317,
     "svg": 22,
     "photos": 6,
-    "pagesReelles": 286,
-    "chapitres": 15,
-    "annexes": 5,
-    "pagesReellesPdf": 286,
-    "sections": 612
+    "pagesReelles": 300,
+    "chapitres": 19,
+    "annexes": 6,
+    "pagesReellesPdf": 300,
+    "sections": 648
   },
   "fichierPdf": "brandsazi-foroosh-online-fa.pdf"
 }
