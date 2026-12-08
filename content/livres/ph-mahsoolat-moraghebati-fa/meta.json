@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل بازنویسی‌شده — ۲۷ فصل + ۱۰ پیوست — ۲۸۴ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
+  "statut": "ویراست علمی — ۳۱ فصل + ۱۰ پیوست — ۳۰۰ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
   "cible": "فرمولاتورها، مسئولان کنترل کیفیت، داروسازان آرایشی و تولیدکنندگان فرآورده‌های مراقبت پوست و مو",
   "objectifPages": "۲۸۰ تا ۳۲۰ صفحهٔ واقعی A4 — خروجی فعلی: ۲۸۴ صفحه",
   "protection": {
@@ -41,6 +41,10 @@
     "chapitres/20-motaleat-moredi.md",
     "chapitres/21-kargah-mohasebat.md",
     "chapitres/13-kargah-panj-parvandeh.md",
+    "chapitres/ch27-ph-dahan-dandan.md",
+    "chapitres/ch28-ph-cheshm-koodak.md",
+    "chapitres/ch29-ph-deodorant.md",
+    "chapitres/ch30-ph-labels.md",
     "chapitres/15-natijegiri.md",
     "chapitres/16-piyast-alef-vazhehnameh.md",
     "chapitres/17-piyast-be-manabe.md",
@@ -72,18 +76,18 @@
   "notesImages": "۱۶ شکل SVG و ۶ تصویر آموزشی برچسب‌دار (بدون انسان)؛ طرح جلد در images/couverture.",
   "couverture": "images/couverture/couverture-ph-mahsoolat-moraghebati-fa.jpg",
   "stats": {
-    "mots": 76305,
-    "tableaux": 310,
+    "mots": 63423,
+    "tableaux": 281,
     "lignesTableaux": 2331,
     "svg": 16,
     "photos": 6,
-    "chapitres": 27,
+    "chapitres": 31,
     "annexes": 10,
-    "sections": 469,
+    "sections": 424,
     "etudesDeCas": 9,
     "problemesResolus": 42,
-    "pagesReellesPdf": 284,
-    "pagesReelles": 284
+    "pagesReellesPdf": 300,
+    "pagesReelles": 300
   },
   "fichierPdf": "ph-mahsoolat-moraghebati-fa.pdf"
 }
