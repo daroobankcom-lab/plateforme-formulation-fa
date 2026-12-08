@@ -177,7 +177,7 @@
 | پوست سر چرب (روزانه‌شو) | ژل شست‌وشوی پوست سر | منتول سبک، نیاسینامید | عطر سنگین | رایج |
 | مو زیر روسری/مقنعه | اسپری روزانهٔ سبک آبرسان | آب + گلیسرین + پانتنول | روغن‌های سنگین | رایج |
 
-## خلاصه
+## خلاصهٔ بخش ۱
 
 ۱. پوست سر با تراکم فولیکول و چربی بیشتر، در گرما سریع‌تر نامتعادل می‌شود.
 ۲. تعریق محبوس زیر مو، محیط مناسبی برای قارچ‌های سطحی و شوره می‌سازد.
@@ -189,29 +189,6 @@
 ۸. کلر و آب شور، مو را خشک می‌کنند؛ خیس‌کردن پیش از شنا و آبکشی پس از آن، پروتکل سادهٔ درست است.
 ۹. ریزش موی طولانی، موضعی یا همراه علائم عمومی، نیازمند ارجاع پزشکی است.
 ۱۰. در گرما، محصولات حالت‌دهندهٔ سبک و پرهیز از روغن سنگین روی پوست سر، قاعدهٔ طلایی است.
-
-## منابع فصل ۱. Piérard-Franchimont C, Xhauflaire-Uhoda E, Piérard GE. Revisiting dandruff.
-   *Int J Cosmet Sci*. 2006;28(5):311–318.
-۲. Borda LJ, Wikramanayake TC. Seborrheic dermatitis and dandruff: a comprehensive
-   review. *J Clin Investig Dermatol*. 2015;3(2):10.
-۳. Vlachos C, Henning MAS, Gaitanis G, Faergemann J, Saunte DM. Critical synthesis
-   of available data in Malassezia folliculitis and a systematic review of
-   treatments. *J Eur Acad Dermatol Venereol*. 2020;34(8):1670–1683.
-۴. Robbins CR. *Chemical and Physical Behavior of Human Hair*. 5th ed. Berlin:
-   Springer; 2012.
-۵. Sinclair RD. Healthy hair: what is it? *J Investig Dermatol Symp Proc*.
-   2007;12(2):2–5.
-۶. Courtois M, Loussouarn G, Hourseau C, Grollier JF. Periodicity in the growth
-   and shedding of hair. *Br J Dermatol*. 1996;134(1):47–54.
-۷. D'Souza P, Rathi SK. Shampoo and conditioners: what a dermatologist should
-   know? *Indian J Dermatol*. 2015;60(3):248–254.
-۸. Gavazzoni Dias MF. Hair cosmetics: an overview. *Int J Trichology*.
-   2015;7(1):2–15.
-۹. مرجع رسمی مقررات بازار هدف، برای ادعاهای مربوط به محافظت نوری مو.
-
-پوست ساکن جنوب، در طول یک روز، میان چند محیط جابه‌جا می‌شود؛ و پوست مسافر، در طول یک
-هفته، میان چند اقلیم. این فصل، پوست را در حرکت می‌بیند: در کیف سفر، در ساحل، در استخر
-کلردار، در فضای خشک کولر و در خودروی گرم. هر بخش، یک پروتکل کوتاه و اجرایی دارد.
 
 ## ۶-۱۲ کیف سفر: چه ببریم، چه نبریم
 
@@ -397,19 +374,6 @@
 ۸. شب‌های گرم، با پوشاک نخی و ملحفهٔ قابل شست‌وشو راحت‌تر می‌گذرند.
 ۹. در تغییر اقلیم، هفتهٔ اول را با روتین ساده‌شده بگذرانید.
 ۱۰. چک‌لیست ده‌موردی سفر، تصمیم‌های کتاب را در عمل جمع می‌کند.
-
-## منابع فصل ۱. Krutmann J, Bouloc A, Sore G, Bernard BA, Passeron T. The skin aging exposome.
-   *J Dermatol Sci*. 2017;85(3):152–161.
-۲. World Health Organization. *Heat and health* (fact sheets and guidance on heat
-   stress and heat exhaustion). Geneva: WHO.
-۳. Baran R, Maibach HI (eds). *Textbook of Cosmetic Dermatology*. 5th ed. Boca
-   Raton: CRC Press; 2017.
-۴. Hay RJ, Johns NE, Williams HC, et al. The global burden of skin disease in
-   2010. *J Invest Dermatol*. 2014;134(6):1527–1534.
-۵. Draelos ZD. *Cosmetic Dermatology: Products and Procedures*. 3rd ed.
-   Hoboken: Wiley-Blackwell; 2016.
-۶. مرجع رسمی هواشناسی و سلامت محیط استان‌های جنوبی، برای هشدارهای گرما و شاخص
-   فرابنفش روزانه.
 
 ## ۶-۲۳ آبِ شور و کلر: برنامهٔ مو برای شناگرانِ جنوب
 
@@ -654,3 +618,23 @@
 **اشتباهاتِ «کشندهٔ» روزِ اول:** (۱) «تولیدِ انبوه بدونِ «پروتکلِ آزادسازیِ کیفیت»»; (۲) «فروشِ «ضدآفتابِ بدونِ سیب سلامت» (مجازاتِ سنگین); (۳) «قیمتِ پایینِ خودکشی»; (۴) «بسته‌بندیِ ارزانِ شفاف»; (۵) ««پخشِ توزیع‌نشدهٔ «بدونِ پیگیریِ فروش»»؛
 
 **جمعِ فنی:** «روزِ اول» تصمیمِ «۱۸۰ روز» را می‌سازد؛ «برنامهٔ روی کاغذ + مشاورِ واقعی + «سندِ واقعی» = «ضدآفتابِ ایرانیِ موفق».
+
+## منابع فصل
+
+۱. Piérard-Franchimont C, Xhauflaire-Uhoda E, Piérard GE. Revisiting dandruff. *Int J Cosmet Sci*. 2006;28(5):311–318.
+۲. Borda LJ, Wikramanayake TC. Seborrheic dermatitis and dandruff: a comprehensive review. *J Clin Investig Dermatol*. 2015;3(2):10.
+۳. Vlachos C, Henning MAS, Gaitanis G, Faergemann J, Saunte DM. Critical synthesis of available data in Malassezia folliculitis and a systematic review of treatments. *J Eur Acad Dermatol Venereol*. 2020;34(8):1670–1683.
+۴. Robbins CR. *Chemical and Physical Behavior of Human Hair*. 5th ed. Berlin: Springer; 2012.
+۵. Sinclair RD. Healthy hair: what is it? *J Investig Dermatol Symp Proc*. 2007;12(2):2–5.
+۶. Courtois M, Loussouarn G, Hourseau C, Grollier JF. Periodicity in the growth and shedding of hair. *Br J Dermatol*. 1996;134(1):47–54.
+۷. D'Souza P, Rathi SK. Shampoo and conditioners: what a dermatologist should know? *Indian J Dermatol*. 2015;60(3):248–254.
+۸. Gavazzoni Dias MF. Hair cosmetics: an overview. *Int J Trichology*. 2015;7(1):2–15.
+۹. مرجع رسمی مقررات بازار هدف، برای ادعاهای مربوط به محافظت نوری مو.
+۱۰. Krutmann J, Bouloc A, Sore G, Bernard BA, Passeron T. The skin aging exposome. *J Dermatol Sci*. 2017;85(3):152–161.
+
+۱۱. World Health Organization. *Heat and health* (fact sheets and guidance on heat stress and heat exhaustion). Geneva: WHO.
+۱۲. Baran R, Maibach HI (eds). *Textbook of Cosmetic Dermatology*. 5th ed. Boca Raton: CRC Press; 2017.
+۱۳. Hay RJ, Johns NE, Williams HC, et al. The global burden of skin disease in
+۱۴. *J Invest Dermatol*. 2014;134(6):1527–1534.
+۱۵. Draelos ZD. *Cosmetic Dermatology: Products and Procedures*. 3rd ed. Hoboken: Wiley-Blackwell; 2016.
+۱۶. مرجع رسمی هواشناسی و سلامت محیط استان‌های جنوبی، برای هشدارهای گرما و شاخص فرابنفش روزانه.

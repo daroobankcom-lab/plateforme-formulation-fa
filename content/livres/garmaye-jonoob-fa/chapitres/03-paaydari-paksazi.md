@@ -204,7 +204,7 @@
 
 **باور:** «اسپری، سریع‌ترین و کافی‌ترین است»؛ **واقعیت:** پوشش اسپری نایکنواخت است و مقدار مصرف را سخت کنترل می‌کند.
 
-## خلاصه
+## خلاصهٔ بخش ۱
 
 ۱. سه سازوکار ریزش محصول در گرما: افت ویسکوزیته، تسریع تخریب و جداشدگی امولسیون.
 ۲. فیلم روی پوست باید بچسبد، پهن شود و مقاوم باشد؛ روی پوست خیس، هیچ فیلمی خوب نمی‌نشیند.
@@ -218,33 +218,6 @@
 ۹. ماندگاری، مجموعه‌ای از آزمون‌های درون‌شیشه‌ای و روی پوست است؛ هیچ آزمونی جای دیگری را
    نمی‌گیرد.
 ۱۰. انبارش، بخشی از فرمول است؛ بستهٔ کوچک و پرهیز از خودروی گرم، دو تصمیم ارزان و مؤثرند.
-
-## منابع فصل ۱. Barel AO, Paye M, Maibach HI (eds). *Handbook of Cosmetic Science and Technology*.
-   4th ed. Boca Raton: CRC Press; 2014.
-۲. Rosen MR. *Delivery System Handbook for Personal Care and Cosmetic Products*.
-   Norwich: William Andrew; 2005.
-۳. Latha MS, Martis J, Shobha V, et al. Sunscreening agents: a review.
-   *J Clin Aesthet Dermatol*. 2013;6(1):16–26.
-۴. International Organization for Standardization. *ISO 16217: Cosmetics — Sun
-   protection test methods — Water immersion procedure for determining water
-   resistance*. Geneva: ISO.
-۵. Nohynek GJ, Antignac E, Re T, Toutain H. Safety assessment of personal care
-   products/cosmetics and their ingredients. *Toxicol Appl Pharmacol*.
-   2010;243(2):239–259.
-۶. Namer M, Luporsi E, Gligorov J, Lokiec F, Spielmann M. The use of deodorants/
-   antiperspirants does not constitute a risk factor for breast cancer
-   (review). *Bull Cancer*. 2008;95(9):871–880.
-۷. Farage MA, Miller KW, Elsner P, Maibach HI. Structural characteristics of the
-   aging skin: a review. *Cutan Ocul Toxicol*. 2007;26(4):343–357.
-۸. Draelos ZD. *Cosmetic Dermatology: Products and Procedures*. 3rd ed.
-   Hoboken: Wiley-Blackwell; 2016.
-۹. مرجع رسمی مقررات بازار هدف، برای سقف درصد فیلترها و الزامات برچسب‌گذاری
-   مقاومت به آب.
-
-پرسشی که بیشتر از همه در جنوب تکرار می‌شود، این است: «پوستم چرب است و در گرما عرق‌ می‌کند؛
-چند بار در روز صورتم را بشویم؟» پاسخ کوتاه، «کمتر از آن‌چه فکر می‌کنید، اما درست‌تر» است.
-این فصل، منطق شست‌وشو در اقلیم گرم را می‌گوید: چرا شویندهٔ قوی، مسئله را بدتر می‌کند،
-کلر و نمک چه می‌کنند و پروتکل پاک‌سازی روز جنوب چگونه است.
 
 ## ۳-۱۱ حلقهٔ شست‌وشو: چگونه یک اقدام درست، به مشکل تبدیل می‌شود
 
@@ -439,30 +412,6 @@
 ۹. پوست شسته‌شده نفوذپذیرتر است؛ عطر و مواد تحریک‌کننده در شوینده، بیشترین واکنش را
    می‌سازند.
 ۱۰. لایه‌برداری روزانه در اقلیم گرم، ریسک تحریک و لک را زیاد می‌کند.
-
-## منابع فصل ۱. Ananthapadmanabhan KP, Moore DJ, Subramanyan K, Misra M, Meyer F. Cleansing
-   without compromise: the impact of cleansers on the skin barrier and the
-   technology for mild cleansing of the face. *Dermatol Ther*. 2004;17(Suppl 1):
-   16–25.
-۲. Baranda L, González-Amaro R, Torres-Alvarez B, Alvarez C, Ramírez V.
-   Correlation between pH and irritant effect of cleansers marketed for dry skin.
-   *Int J Dermatol*. 2002;41(8):494–499.
-۳. Draelos ZD. The science behind skin care: cleansers. *J Cosmet Dermatol*.
-   2018;17(1):8–14.
-۴. Wolf R, Wolf D, Tüzün B, Tüzün Y. Soaps, shampoos, and detergents. *Clin
-   Dermatol*. 2001;19(4):393–397.
-۵. Fluhr JW, Darlenski R, Angelova-Fischer I, Tsankov N, Basketter D. Skin
-   irritation and sensitization: new insights into the development of a new
-   generation of skin care products. *Int J Cosmet Sci*. 2008;30(5):323–334.
-۶. Seki T, Morimatsu S, Nagahori H, Morohashi M. Free residual chlorine in
-   bathing water as a causative agent of dry skin. *Dermatology*.
-   2003;206(3):230–234.
-۷. Moadel RM, et al. Saltwater and skin (review of seawater effects on skin).
-   *Clin Dermatol* (review articles on marine environment and skin).
-۸. Loden M, Maibach HI (eds). *Dry Skin and Moisturizers: Chemistry and Function*.
-   2nd ed. Boca Raton: CRC Press; 2006.
-۹. مرجع رسمی مقررات بازار هدف، برای فهرست مواد حساسیت‌زا و الزامات برچسب‌گذاری
-   شوینده‌ها.
 
 ## ۳-۲۱ ماشینِ داغ: چرا محصولِ شما آنجا می‌میرد
 
@@ -918,3 +867,25 @@ FMEA (Failure Modes and Effects Analysis) یک تکنیکِ سیستماتیکِ
 **۷) آموزشِ ۶ ماههٔ یک‌بارِ تیم:** «شبیه‌سازیِ «ریختنِ بنزوئیل پروکساید روی چشم» — «همه باید تمرینِ عملی داشته باشند»;
 
 **جمعِ فنی:** «کارگاهِ ایمن»، «مطمئن‌ترینِ ضدآفتاب» می‌سازد — «ایمنی، بخشی از فرمولاسیون است، نه «هزینهٔ اضافی»».
+
+## منابع فصل
+
+۱. Barel AO, Paye M, Maibach HI (eds). *Handbook of Cosmetic Science and Technology*. 4th ed. Boca Raton: CRC Press; 2014.
+۲. Rosen MR. *Delivery System Handbook for Personal Care and Cosmetic Products*. Norwich: William Andrew; 2005.
+۳. Latha MS, Martis J, Shobha V, et al. Sunscreening agents: a review. *J Clin Aesthet Dermatol*. 2013;6(1):16–26.
+۴. International Organization for Standardization. *ISO 16217: Cosmetics — Sun protection test methods — Water immersion procedure for determining water resistance*. Geneva: ISO.
+۵. Nohynek GJ, Antignac E, Re T, Toutain H. Safety assessment of personal care products/cosmetics and their ingredients. *Toxicol Appl Pharmacol*. 2010;243(2):239–259.
+۶. Namer M, Luporsi E, Gligorov J, Lokiec F, Spielmann M. The use of deodorants/ antiperspirants does not constitute a risk factor for breast cancer (review). *Bull Cancer*. 2008;95(9):871–880.
+۷. Farage MA, Miller KW, Elsner P, Maibach HI. Structural characteristics of the aging skin: a review. *Cutan Ocul Toxicol*. 2007;26(4):343–357.
+۸. Draelos ZD. *Cosmetic Dermatology: Products and Procedures*. 3rd ed. Hoboken: Wiley-Blackwell; 2016.
+۹. مرجع رسمی مقررات بازار هدف، برای سقف درصد فیلترها و الزامات برچسب‌گذاری مقاومت به آب.
+۱۰. Ananthapadmanabhan KP, Moore DJ, Subramanyan K, Misra M, Meyer F. Cleansing without compromise: the impact of cleansers on the skin barrier and the technology for mild cleansing of the face. *Dermatol Ther*. 2004;17(Suppl 1): 16–25.
+
+۱۱. Baranda L, González-Amaro R, Torres-Alvarez B, Alvarez C, Ramírez V. Correlation between pH and irritant effect of cleansers marketed for dry skin. *Int J Dermatol*. 2002;41(8):494–499.
+۱۲. Draelos ZD. The science behind skin care: cleansers. *J Cosmet Dermatol*. 2018;17(1):8–14.
+۱۳. Wolf R, Wolf D, Tüzün B, Tüzün Y. Soaps, shampoos, and detergents. *Clin Dermatol*. 2001;19(4):393–397.
+۱۴. Fluhr JW, Darlenski R, Angelova-Fischer I, Tsankov N, Basketter D. Skin irritation and sensitization: new insights into the development of a new generation of skin care products. *Int J Cosmet Sci*. 2008;30(5):323–334.
+۱۵. Seki T, Morimatsu S, Nagahori H, Morohashi M. Free residual chlorine in bathing water as a causative agent of dry skin. *Dermatology*. 2003;206(3):230–234.
+۱۶. Moadel RM, et al. Saltwater and skin (review of seawater effects on skin). *Clin Dermatol* (review articles on marine environment and skin).
+۱۷. Loden M, Maibach HI (eds). *Dry Skin and Moisturizers: Chemistry and Function*. 2nd ed. Boca Raton: CRC Press; 2006.
+۱۸. مرجع رسمی مقررات بازار هدف، برای فهرست مواد حساسیت‌زا و الزامات برچسب‌گذاری شوینده‌ها.

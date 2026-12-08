@@ -49,3 +49,4 @@ content/books/*/*.zip
 
 # Archives de la version serveur (générées par scripts/preparer-version-serveur.*)
 dist/
+content/books/*/*.pdf

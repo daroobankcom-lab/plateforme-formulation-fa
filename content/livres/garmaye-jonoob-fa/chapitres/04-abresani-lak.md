@@ -152,7 +152,7 @@
 
 **باور:** «ماسک ورقه‌ای روزانه، پوست را آب‌رسانی می‌کند»؛ **واقعیت:** استفادهٔ مکرر و طولانی، آب‌گیری و تحریک می‌سازد.
 
-## خلاصه
+## خلاصهٔ بخش ۱
 
 ۱. آب‌رسانی یعنی نگه‌داشتن آب در لایهٔ شاخی و ترمیم سد؛ نه پاشیدن آب روی پوست.
 ۲. سه خانوادهٔ مواد: هومکتانت، امولینت، اکلوزیو؛ به‌علاوهٔ ترمیم‌کننده‌های سد.
@@ -166,31 +166,6 @@
 ۸. ماسک ورقه‌ای، ابزار گاه‌به‌گاه است؛ در گرما، مصرف مکرر و طولانی، آب‌گیری می‌سازد.
 ۹. پروتکل روز: آب‌رسان سبک پیش از ضدآفتاب، ترمیم سد در شب.
 ۱۰. در آب‌رسانی هم «کم و مرتب» از «زیاد و یک‌بار» بهتر است.
-
-## منابع فصل ۱. Rawlings AV, Harding CR. Moisturization and skin barrier function. *Dermatol
-   Ther*. 2004;17(Suppl 1):43–48.
-۲. Fluhr JW, Darlenski R, Surber C. Glycerol and the skin: holistic approach to
-   its origin, presence, and benefits. *Skin Pharmacol Physiol*. 2008;21(3):124–135.
-۳. Hara-Chikuma M, Verkman AS. Roles of aquaporin-3 in the epidermis. *J Investig
-   Dermatol*. 2008;128(9):2145–2151.
-۴. Juncan AM, Moisă DG, Santini A, et al. Advantages of hyaluronic acid and its
-   combination with other ingredients in antiaging products. *Processes*.
-   2021;9(6):1017.
-۵. Essendoubi M, Gobinet C, Reynaud R, Angiboust JF, Manfait M, Piot O.
-   Human skin penetration of hyaluronic acid of different molecular weights as
-   probed by Raman spectroscopy. *Skin Res Technol*. 2016;22(1):55–62.
-۶. Ebner F, Heller A, Rippke F, Tausch I. Topical use of dexpanthenol in skin
-   disorders. *Am J Clin Dermatol*. 2002;3(6):427–433.
-۷. Graf R, Anzali S, Buenger J, Pfluecker F, Driller H. The multifunctional role
-   of ectoine as a natural cell protectant. *Clin Dermatol*. 2008;26(4):326–333.
-۸. Loden M, Maibach HI (eds). *Dry Skin and Moisturizers: Chemistry and Function*.
-   2nd ed. Boca Raton: CRC Press; 2006.
-۹. مرجع رسمی مقررات بازار هدف، برای فهرست مواد حساسیت‌زا و درصدهای مجاز.
-
-در جنوب، «لک» پرسش اول بسیاری از مراجعان است — و صادقانه بگوییم، مقاوم‌ترین پرسش این
-کتاب است. لک، در اقلیمی با تابش شدید و گرمای مداوم، آسان‌تر ساخته می‌شود، دیرتر می‌رود و
-اگر پایهٔ درمان ضعیف باشد، برمی‌گردد. این فصل، به‌جای وعدهٔ حذف، **مدیریت** را آموزش
-می‌دهد: چرا لک می‌آید، چه چیزی واقعاً کار می‌کند، و چه انتظاری واقع‌بینانه است.
 
 ## ۴-۱۰ رنگدانه: دفاع یا آسیب؟
 
@@ -345,29 +320,6 @@ PIH، لکهٔ تیره‌ای است که پس از التهاب پوست می�
 ۸. پیلینگ در اقلیم گرم، نیازمند زمان‌بندی و احتیاط بیشتر است.
 ۹. بازهٔ ارزیابی معقول، ۸ تا ۱۲ هفته است؛ قطع محافظت، بازگشت لک را در پی دارد.
 ۱۰. ضایعهٔ در حال تغییر و نامتقارن، ارجاع پزشکی است، نه موضوع محصول.
-
-## منابع فصل ۱. Sheth VM, Pandya AG. Melasma: a comprehensive update. *J Am Acad Dermatol*.
-   2011;65(4):689–697.
-۲. Passeron T, Picardo M. Melasma, a photoaging disorder. *Pigment Cell Melanoma
-   Res*. 2018;31(4):461–465.
-۳. Mahmoud BH, Ruvolo E, Hexsel CL, et al. Impact of long-wavelength UVA and
-   visible light on melanocompetent skin. *J Invest Dermatol*.
-   2010;130(8):2092–2097.
-۴. Castanedo-Cazares JP, Hernandez-Blanco D, Carlos-Ortega B, Fuentes-Ahumada C,
-   Torres-Álvarez B. Near-visible light and UV photoprotection in the treatment
-   of melasma: a double-blind randomized trial. *Photodermatol Photoimmunol
-   Photomed*. 2014;30(1):35–42.
-۵. Kaufman BP, Aman T, Alexis AF. Postinflammatory hyperpigmentation: epidemiology,
-   clinical presentation, pathogenesis and treatment. *Am J Clin Dermatol*.
-   2018;19(4):489–503.
-۶. Draelos ZD, Yatskayer M, Bhushan P, Pillai S, Oresajo C. Evaluation of a
-   products containing niacinamide, N-acetylglucosamine, and tranexamic acid for
-   treatment of hyperpigmentation. *J Cosmet Dermatol*. 2019;18(6):1776–1779.
-۷. Sarkar R, Arora P, Garg VK, Sonthalia S, Gokhale N. Melasma update. *Indian
-   Dermatol Online J*. 2014;5(4):426–435.
-۸. Briganti S, Camera E, Picardo M. Chemical and instrumental approaches to treat
-   hyperpigmentation. *Pigment Cell Res*. 2003;16(2):101–110.
-۹. مرجع رسمی مقررات بازار هدف، برای وضعیت هیدروکینون و درصدهای مجاز روشن‌کننده‌ها.
 
 ## ۴-۱۸ ماتریسِ تصمیمِ آبرسان‌ها در گرمای مرطوب: از ایده‌ال تا واقعیت
 
@@ -654,3 +606,25 @@ PIH، لکهٔ تیره‌ای است که پس از التهاب پوست می�
 **تداخل‌ها و «ممنوعیت‌ها»:** (۱) «نیاسینامید + ویتامین C» — «زمانی افسانه‌ای بود» که «نباید هم‌زمان» مصرف شود؛ امروز می‌دانیم «در فرمول‌های پایدارِ مدرن، «ترکیبِ این دو» ضرورتاً خطرناک نیست»؛ با این حال، در «پوست‌های حساس»، «جدا کردنِ صبح/شب» انتخابِ محافظه‌کارانه است؛ نکتهٔ فنی: «نیاسینامید در pHِ پایین‌تر از ~۳٫۵ به‌تدریج به «نیاسیتی» (Niacin) تبدیل می‌شود که «برافروختگی و قرمزیِ موقت» ایجاد می‌کند؛ «فرمولِ pHِ متعادل (۵–۶)» این مشکل را حل می‌کند؛ (۲) «نیاسینامید + رتینول» — هم‌افزاییِ خوبی دارند و جزو «ترکیب‌های محبوبِ شب» هستند؛ (۳) «نیاسینامید + آووبنزون» — تداخلی ندارد؛
 
 ![درختِ تصمیمِ انتخابِ بافتِ ضدآفتاب: دهیدراته ← کرم؛ چرب/آکنه‌ای ← ژل-کرم؛ حساس/کودک ← مینرال.](../images/svg/darakht-baft.svg)
+
+## منابع فصل
+
+۱. Rawlings AV, Harding CR. Moisturization and skin barrier function. *Dermatol Ther*. 2004;17(Suppl 1):43–48.
+۲. Fluhr JW, Darlenski R, Surber C. Glycerol and the skin: holistic approach to its origin, presence, and benefits. *Skin Pharmacol Physiol*. 2008;21(3):124–135.
+۳. Hara-Chikuma M, Verkman AS. Roles of aquaporin-3 in the epidermis. *J Investig Dermatol*. 2008;128(9):2145–2151.
+۴. Juncan AM, Moisă DG, Santini A, et al. Advantages of hyaluronic acid and its combination with other ingredients in antiaging products. *Processes*. 2021;9(6):1017.
+۵. Essendoubi M, Gobinet C, Reynaud R, Angiboust JF, Manfait M, Piot O. Human skin penetration of hyaluronic acid of different molecular weights as probed by Raman spectroscopy. *Skin Res Technol*. 2016;22(1):55–62.
+۶. Ebner F, Heller A, Rippke F, Tausch I. Topical use of dexpanthenol in skin disorders. *Am J Clin Dermatol*. 2002;3(6):427–433.
+۷. Graf R, Anzali S, Buenger J, Pfluecker F, Driller H. The multifunctional role of ectoine as a natural cell protectant. *Clin Dermatol*. 2008;26(4):326–333.
+۸. Loden M, Maibach HI (eds). *Dry Skin and Moisturizers: Chemistry and Function*. 2nd ed. Boca Raton: CRC Press; 2006.
+۹. مرجع رسمی مقررات بازار هدف، برای فهرست مواد حساسیت‌زا و درصدهای مجاز.
+۱۰. Sheth VM, Pandya AG. Melasma: a comprehensive update. *J Am Acad Dermatol*. 2011;65(4):689–697.
+
+۱۱. Passeron T, Picardo M. Melasma, a photoaging disorder. *Pigment Cell Melanoma Res*. 2018;31(4):461–465.
+۱۲. Mahmoud BH, Ruvolo E, Hexsel CL, et al. Impact of long-wavelength UVA and visible light on melanocompetent skin. *J Invest Dermatol*. 2010;130(8):2092–2097.
+۱۳. Castanedo-Cazares JP, Hernandez-Blanco D, Carlos-Ortega B, Fuentes-Ahumada C, Torres-Álvarez B. Near-visible light and UV photoprotection in the treatment of melasma: a double-blind randomized trial. *Photodermatol Photoimmunol Photomed*. 2014;30(1):35–42.
+۱۴. Kaufman BP, Aman T, Alexis AF. Postinflammatory hyperpigmentation: epidemiology, clinical presentation, pathogenesis and treatment. *Am J Clin Dermatol*. 2018;19(4):489–503.
+۱۵. Draelos ZD, Yatskayer M, Bhushan P, Pillai S, Oresajo C. Evaluation of a products containing niacinamide, N-acetylglucosamine, and tranexamic acid for treatment of hyperpigmentation. *J Cosmet Dermatol*. 2019;18(6):1776–1779.
+۱۶. Sarkar R, Arora P, Garg VK, Sonthalia S, Gokhale N. Melasma update. *Indian Dermatol Online J*. 2014;5(4):426–435.
+۱۷. Briganti S, Camera E, Picardo M. Chemical and instrumental approaches to treat hyperpigmentation. *Pigment Cell Res*. 2003;16(2):101–110.
+۱۸. مرجع رسمی مقررات بازار هدف، برای وضعیت هیدروکینون و درصدهای مجاز روشن‌کننده‌ها.

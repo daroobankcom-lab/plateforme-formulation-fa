@@ -177,7 +177,7 @@
 | «کرم مرطوب‌کننده در گرما مضر است» | نوع اشتباه مضر است (چرب)؛ نوع درست ضروری است | فصل ۳ و ۶ |
 | «شامپو ضد شوره هر روز ضرر ندارد» | در گرمای عرق‌زا ممکن است خشک‌کننده باشد؛ تناوب لازم است | فصل ۶ |
 
-## خلاصه
+## خلاصهٔ بخش ۱
 
 ۱. هر ادعا باید روش مشخص، عدد و نتیجه، و محدودیت‌های خود را داشته باشد.
 ۲. SPF، PA و مقاومت به آب، ادعاهای آزمون‌پذیرند؛ «مقاوم به تعریق» و «محافظت از آلودگی»
@@ -190,35 +190,6 @@
 ۸. در سفارش تولید، پنج پرسش مستندسازی، تفاوت برند حرفه‌ای و آماتور را می‌سازد.
 ۹. در فروشگاه، سه پرسش کلیدی، خرید را از سلیقه به تصمیم تبدیل می‌کند.
 ۱۰. جمله‌های قابل دفاع، اعتماد بلندمدت می‌سازند؛ وعده‌های بزرگ، اعتبار را می‌سوزانند.
-
-## منابع فصل ۱. European Commission, Directorate-General for Justice and Consumers. *Technical
-   document on the common criteria for the justification of claims used in
-   relation to cosmetic products* (Regulation (EU) No 655/2013).
-۲. Rhein LD, Simion FA, Bardin C (eds). *Cosmetic Claims Substantiation*
-   (Cosmetic Science and Technology Series). New York: Marcel Dekker; 1998.
-۳. Draelos ZD. *Cosmetic Dermatology: Products and Procedures*. 3rd ed.
-   Hoboken: Wiley-Blackwell; 2016.
-۴. International Organization for Standardization. *ISO 24444* and *ISO 24443*
-   (SPF and UVA test methods); *ISO 16217* (water immersion).
-۵. International Organization for Standardization. *ISO 11930: Cosmetics —
-   Microbiology — Evaluation of the antimicrobial protection of a cosmetic
-   product*.
-۶. International Organization for Standardization. *ISO 22716: Cosmetics — Good
-   Manufacturing Practices (GMP) — Guidelines on Good Manufacturing Practices*.
-۷. Nohynek GJ, Antignac E, Re T, Toutain H. Safety assessment of personal care
-   products/cosmetics and their ingredients. *Toxicol Appl Pharmacol*.
-   2010;243(2):239–259.
-۸. مرجع رسمی مقررات بازار هدف، برای الزامات ادعا و برچسب‌گذاری.
-
-این فصل، جمع‌بندی عملی کتاب است. پنج فرمول، پنج تصمیم اقلیمی را در قالب محصول نشان
-می‌دهند: یک ژل‌سرم آبرسان سبک، یک ضدآفتاب مقاوم به آب، یک فوم شویندهٔ ملایم، یک شامپوی
-ملایم برای پوست سر چرب و یک لوسیون تسکین‌دهندهٔ پس از آفتاب و عرق‌سوز. هر فرمول با
-درصد، pH هدف، روش ساخت، بستهٔ پیشنهادی و آزمون‌های لازم آمده است.
-
-> **هشدار عمومی کارگاه:** هیچ‌یک از این فرمول‌ها بدون **پچ تست** و بدون **آزمون پایداری
-> و آزمون چالش در بستهٔ نهایی** آمادهٔ عرضه نیست. سقف درصد مجاز هر ماده را از **مرجع
-> رسمی بازار خود** بگیرید؛ درصدهای این فصل نمونهٔ آموزشی‌اند و برای هر بازار باید
-> تطبیق داده شوند.
 
 ## ۷-۱۲ قواعد کارگاه
 
@@ -530,24 +501,6 @@
 ۹. آزمون‌ها باید نوع ادعا را تعیین کنند؛ ادعای بدون آزمون، ریسک مقرراتی است.
 ۱۰. جملهٔ قابل گفتن به مصرف‌کننده، بخشی از طراحی محصول است، نه افزودنی تبلیغاتی.
 
-## منابع فصل ۱. International Organization for Standardization. *ISO 22716: Cosmetics — Good
-   Manufacturing Practices (GMP) — Guidelines on Good Manufacturing Practices*.
-۲. International Organization for Standardization. *ISO 11930: Cosmetics —
-   Microbiology — Evaluation of the antimicrobial protection of a cosmetic
-   product*.
-۳. International Organization for Standardization. *ISO 24444* (SPF, in vivo),
-   *ISO 24443* (UVA, in vitro), *ISO 16217* (water immersion).
-۴. Barel AO, Paye M, Maibach HI (eds). *Handbook of Cosmetic Science and
-   Technology*. 4th ed. Boca Raton: CRC Press; 2014.
-۵. Rhein LD, Simion FA, Bardin C (eds). *Cosmetic Claims Substantiation*.
-   New York: Marcel Dekker; 1998.
-۶. Loden M, Maibach HI (eds). *Dry Skin and Moisturizers: Chemistry and Function*.
-   2nd ed. Boca Raton: CRC Press; 2006.
-۷. Scientific Committee on Consumer Safety. *Notes of Guidance for the Testing of
-   Cosmetic Ingredients and Their Safety Evaluation* (latest revision).
-   Brussels: European Commission.
-۸. مرجع رسمی مقررات بازار هدف، برای فهرست مجاز فیلترها، نگهدارنده‌ها و سقف درصدها.
-
 ## ۷-۲۲ کارگاهِ فرمولِ «ضدآفتابِ جنوب»: از ایده تا بچِ اول
 
 در این بخش، یک فرمولِ واقعی را «از سبدِ خرید تا تیوبِ آماده» می‌بریم. سفارش: ضدآفتابِ SPF 50، بسیار مقاوم به آب، برای کارگرانِ فضای بازِ جنوب — ۲۰۰ گرم.
@@ -844,3 +797,21 @@
 ![هرمِ هزینه‌های واقعیِ کارگاهِ ضدآفتاب: مواد، بسته، تبدیل/QC، پخش و مارکتینگ.](../images/svg/naqd-heghni.svg)
 
 ![مسیرِ ثبتِ ضدآفتاب در ایران: هفت ایستگاه از ایده تا قفسه؛ پروندهٔ کامل ≈ ۹۰ روز.](../images/svg/masir-ifda.svg)
+
+## منابع فصل
+
+۱. European Commission, Directorate-General for Justice and Consumers. *Technical document on the common criteria for the justification of claims used in relation to cosmetic products* (Regulation (EU) No 655/2013).
+۲. Rhein LD, Simion FA, Bardin C (eds). *Cosmetic Claims Substantiation* (Cosmetic Science and Technology Series). New York: Marcel Dekker; 1998.
+۳. Draelos ZD. *Cosmetic Dermatology: Products and Procedures*. 3rd ed. Hoboken: Wiley-Blackwell; 2016.
+۴. International Organization for Standardization. *ISO 24444* and *ISO 24443* (SPF and UVA test methods); *ISO 16217* (water immersion).
+۵. International Organization for Standardization. *ISO 11930: Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a cosmetic product*.
+۶. International Organization for Standardization. *ISO 22716: Cosmetics — Good Manufacturing Practices (GMP) — Guidelines on Good Manufacturing Practices*.
+۷. Nohynek GJ, Antignac E, Re T, Toutain H. Safety assessment of personal care products/cosmetics and their ingredients. *Toxicol Appl Pharmacol*. 2010;243(2):239–259.
+۸. مرجع رسمی مقررات بازار هدف، برای الزامات ادعا و برچسب‌گذاری.
+۹. International Organization for Standardization. *ISO 24444* (SPF, in vivo), *ISO 24443* (UVA, in vitro), *ISO 16217* (water immersion).
+۱۰. Barel AO, Paye M, Maibach HI (eds). *Handbook of Cosmetic Science and Technology*. 4th ed. Boca Raton: CRC Press; 2014.
+
+۱۱. Rhein LD, Simion FA, Bardin C (eds). *Cosmetic Claims Substantiation*. New York: Marcel Dekker; 1998.
+۱۲. Loden M, Maibach HI (eds). *Dry Skin and Moisturizers: Chemistry and Function*. 2nd ed. Boca Raton: CRC Press; 2006.
+۱۳. Scientific Committee on Consumer Safety. *Notes of Guidance for the Testing of Cosmetic Ingredients and Their Safety Evaluation* (latest revision). Brussels: European Commission.
+۱۴. مرجع رسمی مقررات بازار هدف، برای فهرست مجاز فیلترها، نگهدارنده‌ها و سقف درصدها.

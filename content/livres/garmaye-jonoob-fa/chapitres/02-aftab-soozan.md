@@ -223,7 +223,9 @@
 ۹. پوشش فیزیکی، مؤثرترین و ارزان‌ترین ابزار محافظت است؛ در ساحل و جزایر، واجب است.
 ۱۰. در پوست تیره، آسیب زیرسطحی و لک پایدار، مهم‌تر از سوختگی ظاهری است.
 
-## منابع فصل ۱. D'Orazio J, Jarrett S, Amaro-Ortiz A, Scott T. UV radiation and the skin.
+## منابع فصل
+
+۱. D'Orazio J, Jarrett S, Amaro-Ortiz A, Scott T. UV radiation and the skin.
    *Int J Mol Sci*. 2013;14(6):12222–12248.
 ۲. World Health Organization et al. *Global Solar UV Index: A Practical Guide*.
    Geneva: WHO; 2002.
