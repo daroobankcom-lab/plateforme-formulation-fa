@@ -6,9 +6,9 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل بازنویسی‌شده — ۲۷ فصل + ۱۰ پیوست — ۳۰۰ صفحهٔ واقعی A4",
+  "statut": "نسخهٔ کامل بازنویسی‌شده — ۲۷ فصل + ۱۰ پیوست — ۲۸۴ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
   "cible": "فرمولاتورها، مسئولان کنترل کیفیت، داروسازان آرایشی و تولیدکنندگان فرآورده‌های مراقبت پوست و مو",
-  "objectifPages": "۳۰۰ تا ۴۰۰ صفحه — تحقق‌یافته: ۳۰۰ صفحهٔ واقعی A4",
+  "objectifPages": "۲۸۰ تا ۳۲۰ صفحهٔ واقعی A4 — خروجی فعلی: ۲۸۴ صفحه",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -72,7 +72,7 @@
   "notesImages": "۱۶ شکل SVG و ۶ تصویر آموزشی برچسب‌دار (بدون انسان)؛ طرح جلد در images/couverture.",
   "couverture": "images/couverture/couverture-ph-mahsoolat-moraghebati-fa.jpg",
   "stats": {
-    "mots": 76294,
+    "mots": 76305,
     "tableaux": 310,
     "lignesTableaux": 2331,
     "svg": 16,
@@ -82,8 +82,8 @@
     "sections": 469,
     "etudesDeCas": 9,
     "problemesResolus": 42,
-    "pagesReellesPdf": 300,
-    "pagesReelles": 300
+    "pagesReellesPdf": 284,
+    "pagesReelles": 284
   },
   "fichierPdf": "ph-mahsoolat-moraghebati-fa.pdf"
 }
