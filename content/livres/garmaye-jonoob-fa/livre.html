@@ -12,50 +12,431 @@
 <meta name="robots" content="index, follow" />
 <style>
 
-@page { size: A4; margin: 18mm 16mm; }
-* { box-sizing: border-box; }
-body { font-family: Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', serif; color: #22302b; font-size: 14px; line-height: 1.8; max-width: 840px; margin: 0 auto; padding: 24px; overflow-wrap: break-word; }
-p { margin-block: .72em; text-align: start; }
-.couverture { text-align: center; page-break-after: always; min-height: 90vh; display: flex; flex-direction: column; justify-content: center; align-items: center; }
-.couverture img { max-width: 100%; max-height: 62vh; border-radius: 8px; box-shadow: 0 6px 24px rgba(0,0,0,.18); }
-.couverture h1 { font-size: 2.2em; margin: 28px 0 6px; color: #1e5c4f; }
-.couverture .sous { font-style: italic; color: #5b6b64; font-size: 1.1em; }
-.couverture .auteur { margin-top: 28px; font-size: 1.1em; }
-.page-titre { text-align: center; page-break-after: always; padding-top: 30vh; }
-.page-titre h1 { font-size: 2em; color: #1e5c4f; }
-.toc { page-break-after: always; }
-.toc ol { line-height: 2; padding-inline-start: 1.6em; }
-.toc a { color: #1e5c4f; text-decoration: none; }
-h1 { color: #1e5c4f; font-size: 1.8em; line-height: 1.45; border-bottom: 2px solid #a67c34; padding-bottom: 6px; margin-top: 56px; page-break-before: always; break-after: avoid; }
-h2 { color: #1e5c4f; font-size: 1.35em; line-height: 1.5; margin-top: 36px; break-after: avoid; }
-h3 { color: #22302b; font-size: 1.1em; line-height: 1.5; break-after: avoid; }
-img { max-width: 100%; height: auto; display: block; margin: 24px auto; border-radius: 6px; }
-figure.illustration { max-width: 100%; margin: 24px auto; padding: 10px; border: 1px solid #e1dbd0; border-radius: 10px; background: #fff; text-align: center; break-inside: avoid; page-break-inside: avoid; }
-figure.illustration img { display: block; width: auto; max-width: 100%; max-height: 82vh; height: auto; margin: 0 auto; border-radius: 4px; }
-figure.illustration figcaption { margin-block-start: 10px; color: #5b6b64; font-size: .91em; line-height: 1.6; text-align: center; }
-.table-scroll { max-width: 100%; width: 100%; margin: 18px 0 24px; overflow-x: auto; overscroll-behavior-inline: contain; -webkit-overflow-scrolling: touch; border: 1px solid #cfc6b4; border-radius: 10px; background: #fff; scroll-padding-inline: 12px; }
-.table-scroll:focus-visible { outline: 2px solid #1e5c4f; outline-offset: 2px; }
-table { border-collapse: collapse; width: max-content; min-width: 100%; margin: 0; font-size: .93em; line-height: 1.6; }
-th, td { border: 1px solid #e1dbd0; padding: 9px 11px; text-align: start; vertical-align: top; min-width: 7rem; max-width: 24rem; overflow-wrap: anywhere; }
-th { background: #e7f0e8; border-bottom: 2px solid #9dc4ab; font-weight: 700; }
-tbody tr:nth-child(even) td { background: #fbf9f5; }
-caption { caption-side: top; padding: 8px; font-weight: 700; text-align: start; }
-blockquote { border-inline-start: 4px solid #a67c34; background: #f6ebd6; margin: 18px 0; padding: 10px 16px; }
-code { font-family: Consolas, monospace; background: #f1efe9; padding: 1px 4px; border-radius: 3px; }
-hr { border: none; border-top: 1px solid #cfc6b4; margin: 36px 0; }
-[dir=rtl] body { font-family: Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', serif; }
-@media (max-width: 640px) { body { padding: 16px; } figure.illustration { padding: 6px; } th, td { padding: 8px; } }
-@media print {
-  body { max-width: none; padding: 0; font-size: 11pt; }
-  .toc a { color: inherit; }
-  .table-scroll { overflow: visible; border: 0; border-radius: 0; margin: 14px 0; break-inside: avoid; page-break-inside: avoid; }
-  .table-scroll table { width: 100%; min-width: 0; table-layout: fixed; font-size: 8.5pt; }
-  thead { display: table-header-group; }
-  tr { break-inside: avoid; page-break-inside: avoid; }
-  th, td { min-width: 0; max-width: none; padding: 4px 5px; overflow-wrap: anywhere; }
-  figure.illustration { border: 0; padding: 0; background: transparent; margin: 16px auto; }
-  figure.illustration img { max-height: 72vh; }
-}
+
+
+  @page {
+    size: A4;
+    margin: 22mm 20mm 24mm 20mm;
+  }
+  @page :first {
+    margin: 0;
+  }
+  * { box-sizing: border-box; }
+  html {
+    font-size: 10.5pt;
+  }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+    color: #16202a;
+    background: #ffffff;
+    line-height: 1.92;
+    direction: rtl;
+    text-align: justify;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+  /* Cover Page - Full Bleed First Page */
+  .fm-cover {
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    padding: 0;
+    page-break-after: always;
+    break-after: page;
+    overflow: hidden;
+    background: #0b131e;
+  }
+  .fm-cover img {
+    width: 210mm;
+    height: 297mm;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+  }
+  /* Internal Title Page */
+  .fm-half-title {
+    min-height: 235mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 24mm 12mm;
+    border: 1.5px solid #cbd5e1;
+    border-top: 6px solid #0f2942;
+    background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+    page-break-after: always;
+    break-after: page;
+  }
+  .fm-series-tag {
+    font-size: 9pt;
+    font-weight: 700;
+    color: #1d4ed8;
+    letter-spacing: 0.4px;
+    margin-bottom: 18px;
+    padding: 5px 14px;
+    background: #eff6ff;
+    border-radius: 4px;
+    border: 1px solid #bfdbfe;
+  }
+  .fm-main-title {
+    font-size: 22pt;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.4;
+    margin: 0 0 16px 0;
+    border: none;
+    padding: 0;
+    page-break-before: auto !important;
+    break-before: auto !important;
+  }
+  .fm-subtitle {
+    font-size: 12.5pt;
+    font-weight: 500;
+    color: #334155;
+    line-height: 1.65;
+    max-width: 145mm;
+    margin: 0 0 14px 0;
+  }
+  .fm-en-title {
+    font-size: 10pt;
+    color: #64748b;
+    margin: 0 0 36px 0;
+    font-weight: 500;
+  }
+  .fm-author-block {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #cbd5e1;
+    width: 120mm;
+  }
+  .fm-author-name {
+    font-size: 14pt;
+    font-weight: 800;
+    color: #0f2942;
+    margin-bottom: 6px;
+  }
+  .fm-author-cred {
+    font-size: 9.5pt;
+    color: #475569;
+    line-height: 1.6;
+  }
+  .fm-imprint {
+    margin-top: auto;
+    padding-top: 28px;
+    font-size: 9.5pt;
+    font-weight: 700;
+    color: #0f2942;
+    letter-spacing: 0.5px;
+  }
+  /* Colophon / Book Specs Page */
+  .fm-colophon {
+    page-break-after: always;
+    break-after: page;
+    padding-top: 6mm;
+  }
+  .fm-colophon h2, .fm-author-bio h2, .toc-main-heading {
+    font-size: 15pt;
+    font-weight: 800;
+    color: #0f2942;
+    border-bottom: 2px solid #0f2942;
+    padding-bottom: 8px;
+    margin-top: 0;
+    margin-bottom: 16px;
+  }
+  .colophon-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 18px;
+    font-size: 9.5pt;
+  }
+  .colophon-table th {
+    width: 28%;
+    background: #f1f5f9;
+    color: #0f2942;
+    font-weight: 700;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    text-align: right;
+  }
+  .colophon-table td {
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    color: #1e293b;
+  }
+  .disclaimer-box {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-right: 4px solid #0f2942;
+    padding: 12px 14px;
+    font-size: 9pt;
+    line-height: 1.75;
+    color: #334155;
+    border-radius: 3px;
+  }
+  /* Upfront Author Bio Page */
+  .fm-author-bio {
+    page-break-after: always;
+    break-after: page;
+    padding-top: 6mm;
+  }
+  .author-card {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: flex-start;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 18px;
+  }
+  .author-photo-wrap {
+    flex: 0 0 42mm;
+  }
+  .author-photo-wrap img {
+    width: 42mm;
+    height: auto;
+    border-radius: 6px;
+    border: 2px solid #0f2942;
+    display: block;
+  }
+  .author-bio-text {
+    flex: 1;
+  }
+  .author-bio-text h3 {
+    margin: 0 0 4px 0;
+    font-size: 14pt;
+    font-weight: 800;
+    color: #0f2942;
+  }
+  .author-tagline {
+    margin: 0 0 12px 0;
+    font-size: 9.5pt;
+    font-weight: 700;
+    color: #1d4ed8;
+  }
+  .author-bio-text p {
+    margin: 0 0 10px 0;
+    font-size: 10pt;
+    line-height: 1.85;
+  }
+  /* Table of Contents */
+  .fm-toc {
+    page-break-after: always;
+    break-after: page;
+    padding-top: 4mm;
+  }
+  .toc-group {
+    margin-bottom: 12px;
+  }
+  .toc-group-title {
+    font-size: 10.5pt;
+    font-weight: 800;
+    color: #1e3a8a;
+    background: #eff6ff;
+    padding: 5px 10px;
+    border-right: 3px solid #1d4ed8;
+    margin-bottom: 8px;
+  }
+  .toc-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .toc-list li {
+    padding: 4px 8px;
+    border-bottom: 1px dotted #cbd5e1;
+    font-size: 9.4pt;
+    line-height: 1.52;
+  }
+  .toc-list li a {
+    color: #0f172a;
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .toc-page-num {
+    font-weight: 700;
+    color: #1d4ed8;
+    white-space: nowrap;
+    font-size: 9.2pt;
+  }
+  /* Book Body Sections */
+  .book-section {
+    page-break-before: always;
+    break-before: page;
+  }
+  h1.chapter-h1 {
+    font-size: 17pt;
+    font-weight: 800;
+    color: #0f2942;
+    background: #f1f5f9;
+    padding: 12px 16px;
+    border-right: 5px solid #0f2942;
+    border-radius: 3px;
+    margin-top: 0;
+    margin-bottom: 18px;
+    line-height: 1.45;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  .appendix-section h1.chapter-h1 {
+    background: #eff6ff;
+    border-right-color: #1d4ed8;
+  }
+  h2 {
+    font-size: 13pt;
+    font-weight: 700;
+    color: #0f2942;
+    margin-top: 22px;
+    margin-bottom: 8px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #e2e8f0;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  h3 {
+    font-size: 11.2pt;
+    font-weight: 700;
+    color: #1e3a8a;
+    margin-top: 16px;
+    margin-bottom: 6px;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  h4 {
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #334155;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  p {
+    margin: 0 0 10px 0;
+    orphans: 3;
+    widows: 3;
+  }
+  ul, ol {
+    margin: 6px 0 12px 0;
+    padding-right: 22px;
+  }
+  li {
+    margin-bottom: 4px;
+  }
+  blockquote {
+    margin: 12px 0;
+    padding: 10px 14px;
+    background: #f8fafc;
+    border-right: 4px solid #2563eb;
+    color: #1e293b;
+    border-radius: 3px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  blockquote p:last-child { margin-bottom: 0; }
+  .table-wrap {
+    margin: 12px 0 16px 0;
+    overflow-x: visible;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8.8pt;
+    line-height: 1.55;
+  }
+  thead {
+    display: table-header-group;
+  }
+  tr {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  th {
+    white-space: normal;
+    background: #0f2942;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 6px 8px;
+    border: 1px solid #0f2942;
+    text-align: right;
+  }
+  td:first-child, th:first-child { white-space: nowrap; }
+  td {
+    padding: 5px 8px;
+    border: 1px solid #cbd5e1;
+    vertical-align: top;
+    text-align: right;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+  tbody tr:nth-child(even) td {
+    background: #f8fafc;
+  }
+  figure.book-figure {
+    margin: 16px auto;
+    text-align: center;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  figure.book-figure img {
+    max-width: 100%;
+    max-height: 115mm;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid #e2e8f0;
+  }
+  figure.book-figure figcaption {
+    margin-top: 6px;
+    font-size: 8.8pt;
+    color: #475569;
+    font-style: italic;
+  }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 8.8pt;
+    background: #f1f5f9;
+    padding: 1px 4px;
+    border-radius: 3px;
+    direction: ltr;
+    unicode-bidi: embed;
+  }
+  pre.code-block {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 10px 12px;
+    border-radius: 4px;
+    font-size: 8.4pt;
+    line-height: 1.5;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  pre.code-block code {
+    background: none;
+    color: inherit;
+    padding: 0;
+  }
+  hr.sec-divider {
+    border: none;
+    border-top: 1px solid #cbd5e1;
+    margin: 20px 0;
+  }
+  .ext-link {
+    color: #1d4ed8;
+    text-decoration: underline;
+  }
+  .math-expr {
+    font-family: "Times New Roman", Georgia, serif;
+    unicode-bidi: isolate;
+  }
+
+
 
 </style>
 </head>
@@ -83,9 +464,9 @@ hr { border: none; border-top: 1px solid #cfc6b4; margin: 36px 0; }
 <li><a href="#c6-فصل-۶-مو-و-پوست-سر-در-جنوب؛-سفر-و-دریا">فصل ۶ — مو و پوست سر در جنوب؛ سفر و دریا</a></li>
 <li><a href="#c7-فصل-۷-باورها-و-واقعیتها؛-کارگاه-پنج-فرمول">فصل ۷ — باورها و واقعیت‌ها؛ کارگاه پنج فرمول</a></li>
 <li><a href="#c8-فصل-۸-نتیجهگیری-پوستِ-مقاوم-در-اقلیم-گرم">فصل ۸ — نتیجه‌گیری: پوستِ مقاوم در اقلیم گرم</a></li>
-<li><a href="#c9-فصل-۹-واژهنامه">فصل ۹ — واژه‌نامه</a></li>
-<li><a href="#c10-فصل-۱۰-منابع">فصل ۱۰ — منابع</a></li>
-<li><a href="#c11-فصل-۱۱-پیوستها">فصل ۱۱ — پیوست‌ها</a></li>
+<li><a href="#c9-پیوست-الف-واژهنامه">پیوست الف — واژه‌نامه</a></li>
+<li><a href="#c10-پیوست-ب-منابع">پیوست ب — منابع</a></li>
+<li><a href="#c11-پیوست-ج-پیوستها">پیوست ج — پیوست‌ها</a></li>
 <li><a href="#c12-دربارهٔ-نویسنده">دربارهٔ نویسنده</a></li>
 </ol>
 </section>
@@ -1807,6 +2188,8 @@ STEP 8 — «کرمِ شب» (سرامید) — نخودی؛
 <li>هم‌زدنِ مداوم تا حل شدن کامل</li>
 <li>گرم‌کردنِ فازِ آبی جداگانه</li>
 <li>افزودنِ فازِ روغنی به آبی (برشِ بالا)</li>
+</ol>
+<ol>
 <li>هموژنیزاسیونِ ۱۲–۱۵ دقیقه</li>
 <li>خنک‌کاریِ تدریجی (تا زیرِ ۴۰°C)</li>
 <li>افزودنِ نگهدارنده‌ها و BHT</li>
@@ -1817,6 +2200,8 @@ STEP 8 — «کرمِ شب» (سرامید) — نخودی؛
 <li>پرکردنِ ظروف (نیمه‌اتوماتیک بهتر است)</li>
 <li>درب‌بندیِ محکم + تاریخ‌زنِ بچ</li>
 <li>نگهداریِ «نمونهٔ مرجع» (۲۴ ماه)</li>
+</ol>
+<ol>
 <li>ثبت در «سندِ بچ»</li>
 <li>برچسب‌زنی (INCI + IRC + تاریخ)</li>
 <li>دپوی «قرنطینهٔ ۷۲ ساعته» قبل از عرضه</li>
@@ -2790,7 +3175,7 @@ STEP 8 — «کرمِ شب» (سرامید) — نخودی؛
 <p><strong>درمانِ جنوب:</strong> (۱) «کتوکونازول شامپو» (هفته‌ای ۲ بار روی پوستِ بدن); (۲) «کلاب‌مایتِ موضعی» (پماد فلوئوسینولون؟ نه — هیدروکورتیزون ۱٪ کم); (۳) «لباسِ آزاد + خشک‌کردن»; (۴) «ضدِ قارچِ خوراکی» فقط در صورت تعمیم (تحت نظر دکتر);</p>
 <p><strong>پیشگیری:</strong> (۱) لباسِ نخیِ آزاد؛ (۲) دوشِ فوری پس از تعریق؛ (۳) خشک‌نگه‌داشتنِ کشاله/زیر بغل/باسن؛ (۴) شویندهٔ pH 5.5؛ (۵) در باشگاه: حولهٔ شخصی + دوشِ فوری؛</p>
 <p><strong>تفاوت با آکنه:</strong> آکنه «سربسته/سرباز» است و «جوشِ چرکی» دارد؛ فولیکولیت «یکنواخت و ریز» است و «بدونِ سرِ سفید» است. اگر مطمئن نیستید — متخصصِ پوست؛ خودتشخیصی خطرناک است.</p>
-<h2>۵-۲۴ جوشِ背 رویِ پشت و سینه: «bacne» در جنوب</h2>
+<h2>۵-۲۴ جوش‌های پشت و سینه: «bacne» در جنوب</h2>
 <p>«Bacne» (آکنه رویِ پشت/سینه) در جنوب — به‌دلیلِ عرق + لباسِ تنگ + ACِ خشک — بسیار شایع است:</p>
 <p><strong>مکانیسم:</strong> فولیکول‌های مو در پشت/سینه «چرب‌تر» و «ضخیم‌تر»اند؛ در گرما → سبوم + عرق + سلول‌های مرده → comedones → التهاب؛</p>
 <p><strong>پروتکلِ جنوب (بدن، نه صورت):</strong></p>
@@ -3213,6 +3598,8 @@ STEP 8 — «کرمِ شب» (سرامید) — نخودی؛
 <li>مرطوب‌کنندهٔ سرامیدی (بعد از آفتاب);</li>
 <li>ژلِ آلوئه‌ورا (برای سوختگی);</li>
 <li>قرص استامینوفن/ایبوپروفن؛</li>
+</ol>
+<ol>
 <li>سرم نیاسینامید (اگر عادت داری);</li>
 <li>چسبِ تاول (برای پاهای شن‌خورده);</li>
 <li>آب‌رسانِ اسپری (هواپیما/ماشین);</li>
@@ -4004,6 +4391,8 @@ Brussels: European Commission.</p>
 <li>«ترکیبات (INCI)» به ترتیب نزولی</li>
 <li>«شرایطِ نگهداری» (دور از نور &gt;۳۰°C ممنوع)</li>
 <li>«روشِ مصرف» (۲ mg/cm²؛ تجدید هر ۲ ساعت)</li>
+</ol>
+<ol>
 <li>«هشدارها» (برای چشم؛ برای کودک زیر ۶ ماه؛ برای پوستِ آسیب‌دیده)</li>
 <li>«شمارهٔ بچ»</li>
 <li>«بلدِ مبدأ» (ساختِ ایران/وارد)</li>
@@ -4142,7 +4531,7 @@ Brussels: European Commission.</p>
 <p>«موفق باشید — و «ضدآفتابِ مستند» بسازید؛ «ایرانِ آفتابی، خونسرد نماند».</p>
 <h2>۸-۵ سخنِ آخر: «ضدآفتابِ ایرانیِ مستند»</h2>
 <p>این کتاب، صفحه‌به‌صفحه، یک هدف داشت: «ضدآفتابِ ایرانیِ مستند»؛ از فیزیکِ UV تا رفتارِ مصرف‌کننده؛ از فرمولاسیونِ آووبنزون/OC تا « Recallِ ۷۲ ساعته»؛ از «سیبِ سلامت» تا «پاسخِ علمیِ داروخانه»؛ کتابِ ۵، «نقطه‌ای» است که «علمِ ساختِ ایران» در آن «تکیه‌زده» است — «نهِ تقلید، «تکامل»؛ اگر «حتی یکِ ضدآفتابِ ایرانیِ موفق در دهه‌های آینده» از دلِ این کتاب بیرون بیاید، «این کتاب کارش را کرده است»؛ «با آرزویِ موفقیت — «ضدآفتابِ مستند» بسازید».</p>
-<h1 id="c9-فصل-۹-واژهنامه">فصل ۹ — واژه‌نامه</h1>
+<h1 id="c9-پیوست-الف-واژهنامه">پیوست الف — واژه‌نامه</h1>
 <p>واژه‌نامه در هفت بخش آمده است: پوست و فیزیولوژی گرما؛ آفتاب و محافظت نوری؛ پاک‌سازی و سد؛ آبرسانی و مواد؛ مواد فعال و لک؛ فرمولاسیون، آزمون و مقررات؛ اقلیم، آلودگی و سلامت.
 نام‌های بین‌المللی مواد (INCI) به لاتین و در پرانتز آمده است.</p>
 <h2>بخش ۱ — پوست و فیزیولوژی گرما</h2>
@@ -4309,6 +4698,14 @@ Brussels: European Commission.</p>
 <tr><td>سیب سلامت</td><td>نمادِ رسمیِ ثبتِ محصولِ سلامت‌محور در ایران</td></tr>
 <tr><td>شست‌وشو (CIP)</td><td>پاک‌کاریِ در‌جا برای تانک‌ها و لوله‌ها</td></tr>
 <tr><td>شیشه (Glass)</td><td>مادهٔ بسته‌بندیِ محافظِ UV</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>اصطلاح</th>
+<th>توضیح کوتاه</th>
+</tr></thead>
+<tbody>
 <tr><td>صمغ</td><td>قوام‌دهندهٔ طبیعی</td></tr>
 <tr><td>فراماعی (Pharmaceutical)</td><td>مربوط به تولید دارو</td></tr>
 <tr><td>فلاش‌پویش (Flash)</td><td>تغییرِ رنگِ لحظه‌ایِ UVِ قفسه</td></tr>
@@ -4337,6 +4734,14 @@ Brussels: European Commission.</p>
 <tr><td>اسپری (Spray)</td><td>بسته‌بندیِ اسپریِ ضدآفتاب</td></tr>
 <tr><td>استر (Ester)</td><td>گروهِ شیمیاییِ پیوندِ کربوکسی-الکل</td></tr>
 <tr><td>اسکراب</td><td>دانه‌بندیِ لایه‌بردار</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>اصطلاح</th>
+<th>توضیح کوتاه</th>
+</tr></thead>
+<tbody>
 <tr><td>کادمیوم (Cd)</td><td>فلزِ سنگینِ غیرمجاز در فرمول</td></tr>
 <tr><td>کلودی (Chelator)</td><td>مادهٔ شلاته‌کنندهٔ فلزات (EDTA)</td></tr>
 <tr><td>کوآنزیم Q10</td><td>آنتی‌اکسیدان؛ در ضدآفتاب‌ها کم‌مصرف</td></tr>
@@ -4365,6 +4770,14 @@ Brussels: European Commission.</p>
 <tr><td>ترازنامه (Balance Sheet)</td><td>— در این کتاب به معنای «تعادلِ فرمول» است</td></tr>
 <tr><td>تنشِ تسلیم (Yield Stress)</td><td>حداقلِ نیرو برای شروعِ جریان</td></tr>
 <tr><td>Break</td><td>شکستِ امولسیون</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>اصطلاح</th>
+<th>توضیح کوتاه</th>
+</tr></thead>
+<tbody>
 <tr><td>QC (Quality Control)</td><td>کنترل کیفیت</td></tr>
 <tr><td>CAPA</td><td>اقدام اصلاحی و پیشگیرانه</td></tr>
 <tr><td>FMEA</td><td>تحلیلِ حالت‌های خطا و اثرات</td></tr>
@@ -4385,7 +4798,7 @@ Brussels: European Commission.</p>
 <tr><td>PPD</td><td>تیرگیِ پایدارِ پیگمانتاسیون (روشِ PA)</td></tr>
 <tr><td>Boots star</td><td>رتبه‌بندیِ UVAِ انگلیس</td></tr>
 </tbody></table></div>
-<h1 id="c10-فصل-۱۰-منابع">فصل ۱۰ — منابع</h1>
+<h1 id="c10-پیوست-ب-منابع">پیوست ب — منابع</h1>
 <p>منابع در هشت بخش آمده است: کتاب‌های مرجع؛ فیزیولوژی پوست، تعریق و سد؛ محافظت نوری و فیلترها؛ رنگدانه‌سازی و لک؛ پاک‌سازی، شوینده و مو؛ آکنه، فولیکولیت و عرق‌سوز؛ فرمولاسیون، آزمون، استانداردها و ایمنی؛ و مراجع رسمی داخلی.</p>
 <h2>بخش ۱ — کتاب‌های مرجع</h2>
 <ol>
@@ -4731,7 +5144,7 @@ Geneva: WHO; 2021.</p>
 <p><strong>متونِ علمیِ کلاسیک (ترجمه‌های دانشجویی در دسترس):</strong> (۱) Green AC و همکاران — «کاهشِ بروزِ ملانوما با استفادهٔ منظم از ضدآفتاب؛ پیگیریِ کارآزماییِ Nambour» — «J Clin Oncol (۲۰۱۱)»؛ (۲) Young AR — «محافظت در برابر نور خورشید» — در «Textbook of Dermatology»؛ (۳) Rhodes LE و همکاران — «مداخله‌های محافظت نوریِ عمومی»؛ (۴) Kripke ML — «بنیان‌های مولکولیِ فتوکارسینوژنز»؛ (۵) Osterlind A — «عواملِ خطرِ ملانوما و فتوتایپ‌ها»؛</p>
 <p><strong>پایگاه‌های دادهٔ جستجو برایِ به‌روزرسانی:</strong> PubMed، SciELO، و «گزارش‌های سالانهٔ IFDA»؛ هرگز به «خلاصهٔ اینترنتِ بدونِ منبع» اعتماد نکنید — «سند، قدرت است».</p>
 <p><strong>جمع‌بندیِ منابع:</strong> هر ادعای علمیِ این کتاب یا «در یکی از این مراجع» آمده، یا «در متن، خود را «برآورد/تجربه/دیدگاهِ بالینی» معرفی کرده است»؛ اگر منبعی با ادعایی تناقض دارد، «منبعِ معتبرتر را بپذیرید» — «علم، فرمول نیست؛ «فرآیندِ تصحیحِ مداوم» است».</p>
-<h1 id="c11-فصل-۱۱-پیوستها">فصل ۱۱ — پیوست‌ها</h1>
+<h1 id="c11-پیوست-ج-پیوستها">پیوست ج — پیوست‌ها</h1>
 <p>ده پیوست این کتاب، ابزارهای عملی کار روزمرهٔ فرمولاتور و مشاور پوست در اقلیم گرم و مرطوب‌اند: از پچ تست و رکورد بچ تا تقویم فصلی و جدول ترجمهٔ ادعاهای برچسب.</p>
 <h2>پیوست ۱ — پروتکل پچ تست</h2>
 <p><strong>هدف:</strong> بررسی تحمل پوستی یک فرمول، پیش از مصرف گسترده.</p>
@@ -4885,6 +5298,15 @@ Geneva: WHO; 2021.</p>
 <tr><td>کدرشدنِ پوست</td><td>گردوغبار</td><td>AHA + ماسک خاک</td></tr>
 <tr><td>سایهٔ تیرگی</td><td>کم‌خوابی + UV</td><td>کافئین + SPF</td></tr>
 <tr><td>دستِ کارگر</td><td>سیمان + نفت</td><td>کرمِ ترمیم + دستکش</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>مشکل</th>
+<th>علت در جنوب</th>
+<th>راه‌حلِ سریع</th>
+</tr></thead>
+<tbody>
 <tr><td>صورتِ کارگری</td><td>گرد + UV</td><td>ضدآفتابِ کارگری</td></tr>
 <tr><td>گردنِ سوخته</td><td>عدم پوشش</td><td>لباسِ یقه‌بلند + SPF</td></tr>
 <tr><td>بینیِ سوخته</td><td>بازتاب</td><td>کلاه + SPF</td></tr>
@@ -4970,6 +5392,14 @@ Geneva: WHO; 2021.</p>
 <tr><td>۲۶</td><td>فرم رضایت تأمین‌کنندگان</td></tr>
 <tr><td>۲۷</td><td>قراردادِ تأمین‌کننده</td></tr>
 <tr><td>۲۸</td><td>بیمهٔ مسئولیت محصول</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>#</th>
+<th>سند</th>
+</tr></thead>
+<tbody>
 <tr><td>۲۹</td><td>ثبتِ برند (سازمان ثبت)</td></tr>
 <tr><td>۳۰</td><td>دستورالعملِ استفاده</td></tr>
 <tr><td>۳۱</td><td>بروشورِ علمی (برای داروخانه)</td></tr>
@@ -5019,6 +5449,14 @@ Geneva: WHO; 2021.</p>
 <tr><td>HACCP</td><td>آنالیز خطر و نقاط کنترل</td></tr>
 <tr><td>HLB</td><td>تعادلِ آب‌گریزی-آب‌دوستی سورفاکتانت</td></tr>
 <tr><td>O/W</td><td>امولسیون روغن در آب</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>اختصار</th>
+<th>معنا</th>
+</tr></thead>
+<tbody>
 <tr><td>W/O</td><td>امولسیون آب در روغن</td></tr>
 <tr><td>cP</td><td>سانتی‌پوآز (ویسکوزیته)</td></tr>
 <tr><td>TDS</td><td>کل جامداتِ حل‌شده</td></tr>
@@ -5047,6 +5485,14 @@ Geneva: WHO; 2021.</p>
 <tr><td>photocarcinogenesis</td><td>سرطان‌زاییِ نوری</td></tr>
 <tr><td>photoprotection</td><td>محافظتِ نوری</td></tr>
 <tr><td>tint</td><td>تینتِ آهنیِ آرایشی</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>اختصار</th>
+<th>معنا</th>
+</tr></thead>
+<tbody>
 <tr><td>VE</td><td>ویتامین E</td></tr>
 <tr><td>VC</td><td>ویتامین C</td></tr>
 <tr><td>BHT</td><td>بوتیل‌هیدروکسی‌تولوئن</td></tr>
@@ -5107,6 +5553,17 @@ Geneva: WHO; 2021.</p>
 <tr><td>Terephthalylidene Dicamphor Sulfonic Acid (TDSA / Mexoryl SX)</td><td>UVA-II</td><td>تا ۱۰٪ (EU)</td><td>فتوپایدار و پرقدرت در UVA-II</td><td>وارداتی</td></tr>
 <tr><td>Drometrizole Trisiloxane (MTS / Mexoryl XL)</td><td>UVA + UVB</td><td>تا ۱۵٪ (EU)</td><td>سیلوکسانِ فتوپایدار؛ پوششِ وسیع</td><td>وارداتی و گران</td></tr>
 <tr><td>Iscotrizinol / Diethylamino Hydroxybenzoyl Hexyl Benzoate (DHHB / Uvinul A Plus)</td><td>UVA-I</td><td>تا ۱۰٪ (EU)</td><td>پوششِ UVA-I قوی و فتوپایدار</td><td>وارداتی</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>فیلتر (نامِ عام / تجاری)</th>
+<th>پوشش</th>
+<th>سقفِ معمولِ EU</th>
+<th>نقاط قوت</th>
+<th>محدودیت‌ها</th>
+</tr></thead>
+<tbody>
 <tr><td>Bisdisulizole Disodium (Neo Heliopan AP)</td><td>UVA-II</td><td>تا ۱۰٪ (EU)</td><td>محلولِ آبی؛ تقویت‌کنندهٔ UVA</td><td>ته‌رنگِ آبی</td></tr>
 <tr><td>Camphor Benzalkonium Methosulfate (CBM)</td><td>UVA-I</td><td>تا ۶٪ (EU)</td><td>جذبِ سیستمیک بسیار محدود</td><td>بازارِ محدود</td></tr>
 </tbody></table></div>
@@ -5147,6 +5604,15 @@ Geneva: WHO; 2021.</p>
 <tr><td>تغییر pH پس از ۳ ماه</td><td>واکنش‌های شیمیاییِ داخلی</td><td>فرمولاسیونِ مجدد یا بافر</td></tr>
 <tr><td>کاهشِ مقاومت آبی</td><td>پلیمرِ فیلم‌سازِ کم</td><td>افزایشِ سیلیکونِ اکریلاتی</td></tr>
 <tr><td>بسته‌بندیِ خمیده</td><td>حرارتِ انبار</td><td>بهبودِ حمل و انبار</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>عیب/شکایت</th>
+<th>علت</th>
+<th>راه‌حل</th>
+</tr></thead>
+<tbody>
 <tr><td>برچسبِ بلندشده</td><td>چسبِ نامناسب/گرما</td><td>چسبِ مقاومِ حرارتی</td></tr>
 <tr><td>خطای بچ‌کد</td><td>کدگذاریِ غیرسیستماتیک</td><td>بارکد + اسکنِ QCِ آزادسازی</td></tr>
 <tr><td>آبنماییِ ضعیف</td><td>قطر دهانهٔ نامناسب</td><td>قطر ۵–۸mm یا airless</td></tr>
@@ -5225,6 +5691,14 @@ Geneva: WHO; 2021.</p>
 <tr><td>«Water Resistant» یعنی چی؟</td><td>مقاومتِ ۴۰ یا ۸۰ دقیقه؛ پس از آن تجدید لازم است.</td></tr>
 <tr><td>ضدآفتاب تاریخ‌گذشته را به پوست بزنیم؟</td><td>خیر؛ فرمول تخریب‌شده؛ حداقلِ بی‌اثری و حداکثرِ حساسیت.</td></tr>
 <tr><td>SPF پماد برای لب‌ها؟</td><td>بله؛ بالمِ لب با SPFِ ۱۵+؛ هر ۲ ساعت.</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>سوال</th>
+<th>پاسخِ کوتاهِ علمی</th>
+</tr></thead>
+<tbody>
 <tr><td>ضدآفتاب «دورِ چشم» چطور؟</td><td>با احتیاط؛ نهِ داخلِ چشم؛ مینرال ملایم‌تر است.</td></tr>
 <tr><td>چقدر قبل از آفتاب بزنیم؟</td><td>۱۵–۲۰ دقیقه قبل؛ فیلم باید قبل از تابش تشکیل شود.</td></tr>
 <tr><td>ضدآفتاب «غیرکومدوژن» چیست؟</td><td>فرمولی که منافذ را نمی‌بندد؛ اما «تست‌شده» بودن را بپرسید نه «ادعا».</td></tr>
@@ -5290,6 +5764,16 @@ Geneva: WHO; 2021.</p>
 <tr><td>Glycerin</td><td>مرطوب‌کننده</td><td>آبرسانی و پایداری</td><td>«sticky» بودن در درصدهای بالا</td></tr>
 <tr><td>Propylene Glycol</td><td>حلال و مرطوب‌کننده</td><td>کمک به حلِ فیلترها</td><td>تحریک‌پذیری در درصدهای بالا</td></tr>
 <tr><td>Panthenol</td><td>ترمیم‌کننده (B5)</td><td>التیامِ پوست</td><td>—</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>جزء</th>
+<th>نقشِ فنی</th>
+<th>مزیت</th>
+<th>ملاحظه</th>
+</tr></thead>
+<tbody>
 <tr><td>Butylene Glycol</td><td>حلال/مرطوب‌کننده</td><td>سبک</td><td>حساسیت به برخی پوست‌ها</td></tr>
 <tr><td>Phenoxyethanol</td><td>نگهدارنده</td><td>کاربرد وسیع، تا ۱٪</td><td>حدودِ EU؛ در برخی گزارش‌ها تماسِ خفیف</td></tr>
 <tr><td>Ethylhexylglycerin</td><td>هم‌افزاییِ نگهدارنده</td><td>تقویتِ فنوکسی‌اتانول</td><td>—</td></tr>
@@ -5314,6 +5798,16 @@ Geneva: WHO; 2021.</p>
 <tr><td>Hydrolyzed Hyaluronic Acid</td><td>مرطوب‌کنندهٔ قوی</td><td>چندمولکولی</td><td>طول عمرِ اثر</td></tr>
 <tr><td>Ceramides NP/AP/EOP</td><td>لیپیدِ سد</td><td>ترمیمِ سد</td><td>قیمت</td></tr>
 <tr><td>Cholesterol</td><td>لیپیدِ سد</td><td>تکمیل‌کنندهٔ سرامید</td><td>—</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>جزء</th>
+<th>نقشِ فنی</th>
+<th>مزیت</th>
+<th>ملاحظه</th>
+</tr></thead>
+<tbody>
 <tr><td>Linoleic Acid</td><td>اسیدِ چربِ آزاد</td><td>سدِ سالم</td><td>اکسیداسیونِ سریع</td></tr>
 <tr><td>TEA (Triethanolamine)</td><td>خنثی‌کنندهٔ کاربومر</td><td>تنظیمِ pH</td><td>حداقلِ ممکن استفاده شود</td></tr>
 <tr><td>NaOH</td><td>خنثی‌کننده</td><td>ارزان و مؤثر</td><td>محلولِ غلیظ خطرناک است</td></tr>
@@ -5356,6 +5850,14 @@ Geneva: WHO; 2021.</p>
 <tr><td>هفتهٔ 26</td><td>بازبینیِ برچسب‌ها (قانونِ جدید؟)؛ تست‌های گستردهٔ مقاومت آبی</td></tr>
 <tr><td>هفتهٔ 27</td><td>تولیدِ عمده برای فصلِ اوج؛ آموزشِ «مصرفِ درست» به داروخانه‌ها</td></tr>
 <tr><td>هفتهٔ 28</td><td>تولیدِ عمده برای فصلِ اوج؛ آموزشِ «مصرفِ درست» به داروخانه‌ها</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>هفته</th>
+<th>چرخهٔ ممیزیِ سالانه</th>
+</tr></thead>
+<tbody>
 <tr><td>هفتهٔ 29</td><td>تولیدِ عمده برای فصلِ اوج؛ آموزشِ «مصرفِ درست» به داروخانه‌ها</td></tr>
 <tr><td>هفتهٔ 30</td><td>تولیدِ عمده برای فصلِ اوج؛ آموزشِ «مصرفِ درست» به داروخانه‌ها</td></tr>
 <tr><td>هفتهٔ 31</td><td>تولیدِ عمده برای فصلِ اوج؛ آموزشِ «مصرفِ درست» به داروخانه‌ها</td></tr>
@@ -5437,6 +5939,14 @@ Geneva: WHO; 2021.</p>
 <tr><td>Dimethicone</td><td>دی‌مِتیکون</td></tr>
 <tr><td>Cyclopentasiloxane</td><td>سیکلوپنتالوگزان</td></tr>
 <tr><td>Triethanolamine</td><td>تری‌اتانول‌آمین</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>INCI (فهرستِ بین‌المللی)</th>
+<th>معادلِ فارسی</th>
+</tr></thead>
+<tbody>
 <tr><td>Disodium EDTA</td><td>سدیم EDTA</td></tr>
 <tr><td>Chlorphenesin</td><td>کلورفنزین</td></tr>
 <tr><td>Benzoic Acid</td><td>بنزوئیک اسید</td></tr>
@@ -5465,6 +5975,14 @@ Geneva: WHO; 2021.</p>
 <tr><td>Centella Asiatica</td><td>سنتلا آسیاتیکا</td></tr>
 <tr><td>Alpha-Arbutin</td><td>آلفا-آربوتین</td></tr>
 <tr><td>Kojic Acid</td><td>کوجیک اسید</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>INCI (فهرستِ بین‌المللی)</th>
+<th>معادلِ فارسی</th>
+</tr></thead>
+<tbody>
 <tr><td>Tranexamic Acid</td><td>ترنس‌ژمینیک اسید</td></tr>
 <tr><td>Ascorbyl Glucoside</td><td>اسکوربیل گلوکوزاید</td></tr>
 <tr><td>Magnesium Ascorbyl Phosphate</td><td>منیزیم آسکوربیل فسفات</td></tr>
@@ -5493,6 +6011,14 @@ Geneva: WHO; 2021.</p>
 <tr><td>Propylene Glycol</td><td>پروپیلن‌گلایکول</td></tr>
 <tr><td>Butylene Glycol</td><td>بوتیلن‌گلایکول</td></tr>
 <tr><td>Dipropylene Glycol</td><td>دی‌پروپیلن‌گلایکول</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>INCI (فهرستِ بین‌المللی)</th>
+<th>معادلِ فارسی</th>
+</tr></thead>
+<tbody>
 <tr><td>Beta-Carotene</td><td>بتاکاروتن</td></tr>
 <tr><td>Astaxanthin</td><td>آستاگزانثین</td></tr>
 <tr><td>Coenzyme Q10</td><td>کوآنزیم Q10</td></tr>
@@ -5558,6 +6084,15 @@ Geneva: WHO; 2021.</p>
 <tr><td>آمارهٔ میانگینِ بسته</td><td>۹۰٪ تیوب‌ها در تلرانس</td><td>نمونه‌گیری ۱۰ عددی</td></tr>
 <tr><td>نشتیِ تیوب</td><td>صفر</td><td>آزمونِ فشار</td></tr>
 <tr><td>چاپِ برچسب</td><td>کامل، بدونِ اشتباهِ چاپی</td><td>بررسیِ بصری</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>آزمون</th>
+<th>حدِ پذیرش</th>
+<th>روش</th>
+</tr></thead>
+<tbody>
 <tr><td>کدِ رهگیری</td><td>خوانایی ۱۰۰٪</td><td>اسکنر</td></tr>
 </tbody></table></div>
 <h2>پیوست ۲۸ — بیست پرسشِ امتحانیِ داروسازِ ضدآفتاب (با پاسخ کوتاه)</h2>
@@ -5657,6 +6192,15 @@ Geneva: WHO; 2021.</p>
 <tr><td>aw</td><td>آب‌فعالی</td><td>۰ تا ۱</td></tr>
 <tr><td>d50</td><td>قطرِ میانهٔ ذرات</td><td></td></tr>
 <tr><td>Span</td><td>(d90−d10)/d50</td><td></td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>اصطلاح/پارامتر</th>
+<th>تعریف/مقدار</th>
+<th>یادداشت</th>
+</tr></thead>
+<tbody>
 <tr><td>∆E</td><td>تفاوتِ رنگِ کل (CIELAB)</td><td></td></tr>
 <tr><td>viscosity</td><td>مقاومتِ مایع در برابر جریان</td><td></td></tr>
 <tr><td>shear-thinning</td><td>کاهشِ ویسکوزیته با برش</td><td></td></tr>
@@ -5702,6 +6246,14 @@ Geneva: WHO; 2021.</p>
 <tr><td>d50</td><td>۱، ۳</td></tr>
 <tr><td>EDTA</td><td>۳</td></tr>
 <tr><td>FIFO</td><td>۳، ۷</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>اصطلاح</th>
+<th>فصل(ها)</th>
+</tr></thead>
+<tbody>
 <tr><td>FITZPATRICK</td><td>۲</td></tr>
 <tr><td>FMEA</td><td>۳، ۷</td></tr>
 <tr><td>GMP</td><td>۷</td></tr>
@@ -5730,6 +6282,14 @@ Geneva: WHO; 2021.</p>
 <tr><td>UVB</td><td>۲</td></tr>
 <tr><td>UVI</td><td>۲</td></tr>
 <tr><td>Zinc Oxide</td><td>۲، ۳</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>اصطلاح</th>
+<th>فصل(ها)</th>
+</tr></thead>
+<tbody>
 <tr><td>کالسیپوترینول</td><td>۵</td></tr>
 <tr><td>سرامیدها</td><td>۴</td></tr>
 <tr><td>لیپیدهای سد</td><td>۴</td></tr>
@@ -5872,6 +6432,14 @@ Geneva: WHO; 2021.</p>
 <tr><td>۲۶</td><td>سیبِ سلامت درج شده</td></tr>
 <tr><td>۲۷</td><td>PAOِ چاپ شده</td></tr>
 <tr><td>۲۸</td><td>تاریخِ تولید/انقضا</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>#</th>
+<th>ارزیابی</th>
+</tr></thead>
+<tbody>
 <tr><td>۲۹</td><td>INCI کامل و مرتب</td></tr>
 <tr><td>۳۰</td><td>شرایطِ انبار</td></tr>
 <tr><td>۳۱</td><td>FIFOِ انبار</td></tr>
@@ -5900,6 +6468,14 @@ Geneva: WHO; 2021.</p>
 <tr><td>۵۴</td><td>آموزشِ ماهانهٔ تیم</td></tr>
 <tr><td>۵۵</td><td>ملاقاتِ کیفیتِ ماهانه</td></tr>
 <tr><td>۵۶</td><td>شکایت‌های ۳۰ روز اخیر بررسی شده</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>#</th>
+<th>ارزیابی</th>
+</tr></thead>
+<tbody>
 <tr><td>۵۷</td><td>انحرافاتِ بچِ قبلی بسته شده</td></tr>
 <tr><td>۵۸</td><td>چک‌لیستِ آزادسازیِ کامل</td></tr>
 <tr><td>۵۹</td><td>تأییدیهٔ نهاییِ مسئولِ فنی</td></tr>
@@ -5944,6 +6520,16 @@ Geneva: WHO; 2021.</p>
 <tr><td>قزوین</td><td>۹–۱۰</td><td>۳</td><td>نیمه‌کوهستانی</td></tr>
 <tr><td>ساری</td><td>۷–۹</td><td>۲–۳</td><td>شمالیِ مرطوب</td></tr>
 <tr><td>بندر انزلی</td><td>۷–۸</td><td>۲–۳</td><td>ابری/بارانی</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>شهر</th>
+<th>UVIِ تیر (تقریبی)</th>
+<th>UVIِ دی (تقریبی)</th>
+<th>تصمیم پوستی</th>
+</tr></thead>
+<tbody>
 <tr><td>یاسوج</td><td>۱۰–۱۱</td><td>۳–۴</td><td>مرتفع</td></tr>
 <tr><td>بوشهر</td><td>۱۱–۱۲</td><td>۴</td><td>ساحلی</td></tr>
 </tbody></table></div>
@@ -5984,6 +6570,14 @@ Geneva: WHO; 2021.</p>
 <tr><td>مجوزِ ورودِ فیلترهای خاص را دارید؟</td><td>بله — برای BEMT/MBBT و غیره</td></tr>
 <tr><td>آیا «قیمتِ لحظه‌ای» می‌دهید؟</td><td>بله؛ روزِ خرید ملاک است</td></tr>
 <tr><td>آیا «تأییدیهٔ آزمایشگاهِ همکارِ IFDA» دارید؟</td><td>بله/خیر</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>پرسش</th>
+<th>پاسخِ مورد انتظار</th>
+</tr></thead>
+<tbody>
 <tr><td>آیا «تستِ پایداریِ واقعی» را به اشتراک می‌گذارید؟</td><td>بله — محرمانگیِ دوجانبه</td></tr>
 <tr><td>آیا «کنترلِ d50» هفتگی دارید؟</td><td>بله</td></tr>
 <tr><td>آیا «آموزشِ کاربردِ مواد» ارائه می‌دهید؟</td><td>بله؛ جزوهٔ فنی</td></tr>
@@ -6035,6 +6629,15 @@ Geneva: WHO; 2021.</p>
 <tr><td>BHT</td><td>——</td><td>فنولیِ استاندارد</td></tr>
 <tr><td>Fragrance</td><td>پوست‌های حساس/اطفال</td><td>حذفِ کامل</td></tr>
 <tr><td>Alcohol denat</td><td>——</td><td>خشک‌کنندگی؛ در فلوئیدهای سبک حداقل</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>جزء / سیستم</th>
+<th>با چه چیزی</th>
+<th>توضیح</th>
+</tr></thead>
+<tbody>
 <tr><td>Squalane</td><td>——</td><td>پایدار و مقاوم؛ ایده‌آل</td></tr>
 <tr><td>Mineral oil</td><td>——</td><td>سازگار؛ نگرانیِ فقطِ مصرف‌کنندهٔ «طبیعی‌پسند»</td></tr>
 </tbody></table></div>
@@ -6161,6 +6764,15 @@ Geneva: WHO; 2021.</p>
 <tr><td>۲۵</td><td>ضدآفتاب برای «بیمارِ ملاسما»؟</td><td>SPF 50+ + تینت (Iron oxides) + Broad Spectrum</td></tr>
 <tr><td>۲۶</td><td>برای «اگزما»؟</td><td>مینرالِ بدونِ عطر و الکل</td></tr>
 <tr><td>۲۷</td><td>برای «پس از لیزر»؟</td><td>فقط مینرال + احتیاطِ کامل</td></tr>
+</tbody></table></div>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>#</th>
+<th>پرسشِ مشتری</th>
+<th>پاسخِ علمیِ داروساز</th>
+</tr></thead>
+<tbody>
 <tr><td>۲۸</td><td>ضدآفتابِ «کومدون‌زا»؟</td><td>فرمولاسیونِ Non-Comedogenic؛ بافتِ سبک</td></tr>
 <tr><td>۲۹</td><td>ضدآفتابِ «با فرمالدهید»؟</td><td>هرگز؛ به‌ویژه در کراتین‌تراپی‌ها</td></tr>
 <tr><td>۳۰</td><td>ضدآفتابِ «بدونِ ضدآفتاب»؟</td><td>یعنی «حفاظت صفر»؛ داروخانه نباید چنین محصولی بفروشد</td></tr>
