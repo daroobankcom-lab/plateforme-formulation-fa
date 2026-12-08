@@ -134,5 +134,4 @@
 - Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.*
   Amsterdam: Elsevier; 2017.
 - Schueller R, Romanowski P, eds. *Multifunctional Cosmetics.* New York: Marcel Dekker; 2002.
-- ISO/TR 18811 — Cosmetics: Guidelines for the stability testing of cosmetic products.
-  ISO, Geneva.
+- ISO/TR 18811 — Cosmetic stability testing guidelines. Geneva: ISO.

@@ -96,8 +96,9 @@
     protection of a cosmetic product.
 ۳۷. ISO/TR 18811:2018 — Cosmetics — Guidelines on the stability testing of cosmetic
     products.
+
 ۳۸. ISO 22716:2007 — Cosmetics — Good Manufacturing Practices (GMP).
-۳۹. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.
 
 ## ۱۷-۶ گزارش‌های پایش بازار
 

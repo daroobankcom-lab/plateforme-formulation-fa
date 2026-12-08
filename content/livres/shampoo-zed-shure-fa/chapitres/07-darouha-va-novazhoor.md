@@ -141,4 +141,4 @@
    2024 (PMC11416180).
 ۶. Draelos ZD. *Cosmetic Dermatology: Products and Procedures*. 3rd ed. Hoboken:
    Wiley-Blackwell; 2022.
-۷. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.

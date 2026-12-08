@@ -136,4 +136,4 @@ ZPT نشان می‌دهد که بازار ضدشوره، بازاری **در ح
 ۵. de Groot AC, et al. Adverse effects of cosmetics: zinc pyrithione (مرور).
 ۶. *Cosmetics* (MDPI). Market transformation in dandruff control: recent developments
    on anti-dandruff active ingredients. 2025;13(2):84.
-۷. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.

@@ -120,5 +120,4 @@
 - ISO 3960 — Animal and vegetable fats and oils: Determination of peroxide value. ISO, Geneva.
 - Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.*
   Amsterdam: Elsevier; 2017.
-- ISO/TR 18811 — Cosmetics: Guidelines for the stability testing of cosmetic products.
-  ISO, Geneva.
+- ISO/TR 18811 — Cosmetic stability testing guidelines. Geneva: ISO.

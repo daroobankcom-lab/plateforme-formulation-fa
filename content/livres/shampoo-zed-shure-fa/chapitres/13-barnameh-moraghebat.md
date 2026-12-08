@@ -155,4 +155,4 @@
    Wiley-Blackwell; 2022.
 ۵. Schwartz JR, et al. A comprehensive pathophysiology of dandruff and seborrheic
    dermatitis. *Actas Dermosifiliogr*. 2013;104(2 suppl):1–8.
-۶. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.

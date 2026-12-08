@@ -155,4 +155,4 @@
    compromise: the impact of cleansers on the skin barrier and the technology of mild
    cleansing. *Dermatol Ther*. 2004;17(Suppl 1):16–25.
 ۶. Corazza M, et al. Surfactants and skin irritation. *Contact Dermatitis* (مرور).
-۷. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.

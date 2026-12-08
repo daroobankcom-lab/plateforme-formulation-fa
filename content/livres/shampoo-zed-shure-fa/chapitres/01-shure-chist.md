@@ -123,4 +123,4 @@
    Seborrheic dermatitis. *An Bras Dermatol*. 2011;86(6):1061–1071.
 ۵. Draelos ZD. *Cosmetic Dermatology: Products and Procedures*. 3rd ed. Hoboken:
    Wiley-Blackwell; 2022.
-۶. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.

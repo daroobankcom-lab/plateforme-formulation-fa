@@ -224,4 +224,4 @@ ISO 11930.
 ۶. Schmidt-Rose T, et al. *Int J Cosmet Sci*. 2011;33(3):276–282.
 ۷. Baki G, Alexander KS. *Introduction to Cosmetic Formulation and Technology*.
    Hoboken: Wiley; 2015.
-۸. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.

@@ -130,4 +130,4 @@
    Wiley-Blackwell; 2022.
 ۵. Hong Kong Consumer Council. Anti-dandruff shampoo test report. December 2024.
 ۶. ISO 22716:2007 — اصول تولید خوب (GMP)، الزام شناسایی دسته.
-۷. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.

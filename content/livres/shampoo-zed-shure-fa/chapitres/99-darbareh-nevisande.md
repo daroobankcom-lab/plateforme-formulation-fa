@@ -98,4 +98,4 @@
 ۵. Commission Regulation (EU) 2021/1902 — ممنوعیت Zinc Pyrithione.
 ۶. ISO 22716:2007؛ ISO 11930:2019.
 ۷. Borda LJ, Wikramanayake TC. *J Clin Investig Dermatol*. 2015;3(2):10.
-۸. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.

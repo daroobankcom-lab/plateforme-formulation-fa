@@ -143,4 +143,4 @@
    4th ed. Boca Raton: CRC Press; 2014.
 ۶. Borda LJ, Wikramanayake TC. Seborrheic dermatitis and dandruff: a comprehensive
    review. *J Clin Investig Dermatol*. 2015;3(2):10.
-۷. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.

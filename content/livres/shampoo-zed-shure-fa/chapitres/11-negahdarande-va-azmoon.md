@@ -127,4 +127,4 @@
 ۵. Steinberg DC. *Preservatives for Cosmetics*. 4th ed. Carol Stream: Allured; 2012.
 ۶. Barel AO, Paye M, Maibach HI (eds). *Handbook of Cosmetic Science and Technology*.
    4th ed. Boca Raton: CRC Press; 2014.
-۷. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
+**مرجع مقررات:** بازار هدف.
