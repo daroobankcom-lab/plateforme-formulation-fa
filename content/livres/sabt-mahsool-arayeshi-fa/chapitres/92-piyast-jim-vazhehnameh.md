@@ -195,10 +195,6 @@
 
 **TİTCK:** آژانس دارو و تجهیزات پزشکی ترکیه.
 
-
-
----
-
 ## واژه‌نامهٔ مقرراتی و فنی (۲۰۰ مدخل)؛ هر اصطلاح که در پرونده دیده‌اید
 
 | اصطلاح | معنی کوتاه |
@@ -243,6 +239,11 @@
 | FOB / CIF / EXW / DDP | شرایط پرداخت حمل بین‌المللی |
 | FSSC 22000 | گواهی ایمنی غذا (گاهی برای مواد طبیعی) |
 | GC / GC-MS | کروماتوگرافی گازی |
+
+### ادامهٔ جدول (بخش 2)
+
+| اصطلاح | معنی کوتاه |
+|---|---|
 | GMP / ISO 22716 | بهترین شیوه‌های ساخت |
 | GHS | سیستم هماهنگ جهانی طبقه‌بندی برچسب‌ها |
 | GLP | بهترین شیوه آزمایشگاهی |
@@ -283,6 +284,11 @@
 | SCCNFP | کمیتهٔ علمی آرایشی EU (قدیم) |
 | SCCP | کمیتهٔ علمی آرایشی EU (قدیم‌تر) |
 | SCCS | کمیتهٔ علمی ایمنی مصرف‌کننده EU (فعلی) |
+
+### ادامهٔ جدول (بخش 3)
+
+| اصطلاح | معنی کوتاه |
+|---|---|
 | SDS | برگهٔ ایمنی ماده |
 | SFDA | سازمان غذا و داروی عربستان |
 | SOP | رویهٔ اجرایی استاندارد |
@@ -323,6 +329,11 @@
 | FOB/CIF/DDP, HS Code, Customs, Clearance | |
 | Safety Gate, RAPEX, MedWatch, UVID | |
 | SCPN, UK RP, GB, Northern Ireland | |
+
+### ادامهٔ جدول (بخش 4)
+
+| اصطلاح | معنی کوتاه |
+|---|---|
 | IECIC, Filing, Registration, China | |
 | Stability chamber, Photostability, UV | |
 | Oxidation, hydrolysis, microbial growth | |
@@ -363,6 +374,11 @@
 | Design Space, Control Strategy | |
 | Process Analytical Technology (PAT) | |
 | Life cycle, Change control | |
+
+### ادامهٔ جدول (بخش 5)
+
+| اصطلاح | معنی کوتاه |
+|---|---|
 | Deviation, Out-of-Specification (OOS) | |
 | Out-of-Trend (OOT), Investigation | |
 | Corrective action effectiveness check | |
