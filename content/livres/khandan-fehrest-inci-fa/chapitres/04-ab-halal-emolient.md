@@ -143,7 +143,6 @@ Emollient، Skin Conditioning و غیره. این فصل و سه فصل بعد،
 
 ![طیف امولینت‌ها از نام (شماتیک): از فرّارهای سبک (Isododecane) تا بسته‌کننده‌های سنگین (Petrolatum)؛ جایگاه نسبی آموزشی است.](../images/svg/teyf-emolienthaa.svg)
 
-
 ***Aqua, Glycerin, Butylene Glycol, Carbomer…*:** ژل آبی سبک، بدون فاز روغنی اصلی؛ سرم.
 
 ***Aqua, Caprylic/Capric Triglyceride, Glycerin, Cetearyl Alcohol…*:** امولسیون O/W متوسط؛ کرم یا لوسیون غنی‌تر.
@@ -182,7 +181,6 @@ Emollient، Skin Conditioning و غیره. این فصل و سه فصل بعد،
 **سه-چهار نام اول، فاز پیوسته و وزن محصول را می‌گویند.** آب‌پایه یا روغن‌پایه، سبک یا
 غنی، سیلیکونی یا نه — همه از همین ابتدا خوانده می‌شود؛ باقی فهرست جزئیات است.
 
-
 ## خلاصه
 
 - حلال‌ها: آب، گلیکول‌ها، الکل، سیلیکون فرّار، ایزودودکان.
@@ -202,10 +200,6 @@ Emollient، Skin Conditioning و غیره. این فصل و سه فصل بعد،
   disorders. *Am J Clin Dermatol*. 2003;4(11):771–788.
 - Barel AO, Paye M, Maibach HI (eds). *Handbook of Cosmetic Science and Technology*. 4th ed.
   CRC; 2014 — فصل‌های امولینت‌ها و سیلیکون‌ها.
-
-
-
----
 
 ## روغن‌ها، کره‌ها و استرهای آرایشی در INCI؛ جدول مرجع ۷۰ ماده
 

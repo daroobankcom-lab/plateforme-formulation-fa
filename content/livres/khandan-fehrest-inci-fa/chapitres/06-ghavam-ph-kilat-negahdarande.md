@@ -34,7 +34,6 @@
 
 ![خواندن pH تقریبی از نام‌ها: نگه‌دارندهٔ اسیدی، خنثی‌ساز، صابون و رنگ مو هر یک ناحیه‌ای از محور pH را نشان می‌دهند؛ حدس است، اندازه‌گیری نیست.](../images/svg/khandan-ph-az-namha.svg)
 
-
 دربارهٔ نام «*Citric Acid*, *Lactic Acid*, *Sodium Citrate*, *Sodium Lactate*»، **نقش:** اسیدی‌کننده / بافر؛ **خواندن:** در انتهای فهرست: تنظیم pH به ۴٫۵ تا ۵٫۵؛ **نه** AHA لایه‌بردار (مگر بالا در فهرست).
 
 دربارهٔ نام «*Sodium Hydroxide*, *Potassium Hydroxide*»، **نقش:** قلیا؛ **خواندن:** همراه کاربومر/اسید چرب = خنثی‌سازی؛ **هیچ سود آزاد** در محصول نهایی؛ در صابون: واکنش‌داده.
@@ -71,7 +70,6 @@
 ## ۶-۶ نگه‌دارنده‌ها: شناختن و لنگرکردن
 
 ![بطری‌های نگه‌دارندهٔ آزمایشگاهی با برچسب INCI (Phenoxyethanol، Sodium Benzoate، Benzyl Alcohol) کنار pH‌متر و نوار pH. تصویر شبیه‌سازی‌شدهٔ آموزشی است.](../images/photos/negahdarandeha-va-ph-metr.jpg)
-
 
 مرجع سامانه‌های نگه‌دارنده انتخاب و ایمنی را گفته است؛ اینجا فقط **شناختن در فهرست** و **استفاده به‌عنوان لنگر**.
 
@@ -175,10 +173,6 @@
 - Lundov MD, et al. Contamination versus preservation of cosmetics. *Contact Dermatitis*.
   2009;60(2):70–78. doi:10.1111/j.1600-0536.2008.01501.x
 - Geis PA (ed). *Cosmetic Microbiology: A Practical Approach*. 2nd ed. CRC; 2006.
-
-
-
----
 
 ## جدول جامع نگه‌دارنده‌های INCI؛ از برچسب تا علم
 
