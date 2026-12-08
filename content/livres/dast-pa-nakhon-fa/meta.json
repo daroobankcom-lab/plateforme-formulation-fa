@@ -1,63 +1,64 @@
 {
- "slug": "dast-pa-nakhon-fa",
- "titre": "مراقبت از پوست دست، پا و ناخن",
- "sousTitre": "از ساختار پوست کف دست و پا و صفحهٔ ناخن تا فرمول‌سازی کرم دست، بالم پاشنه و مراقبت ایمن کوتیکول",
- "auteur": "دکتر آریا مرادخانی",
- "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
- "langue": "fa",
- "edition": "نسخه اول",
- "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد",
- "cible": "فرمولاتورها، کارشناسان بهداشت محیط کار، متخصصان ناخن، دانشجویان، مصرف‌کنندگان آگاه",
- "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
- "protection": {
-  "filigrane": false,
-  "accesProtege": false
- },
- "chapitres": [
-  "chapitres/00-pishgoftar.md",
-  "chapitres/01-chera-joda.md",
-  "chapitres/02-sakhtar-pust.md",
-  "chapitres/03-nakhon-sakhtar.md",
-  "chapitres/04-abresani-sad.md",
-  "chapitres/05-tarak-pashneh.md",
-  "chapitres/06-dast-dar-kar.md",
-  "chapitres/07-pa-taargh-bo.md",
-  "chapitres/08-marz-pezeshki.md",
-  "chapitres/09-manicure-imen.md",
-  "chapitres/10-nakhon-shakandeh.md",
-  "chapitres/11-mavad-faal.md",
-  "chapitres/12-formoolasion.md",
-  "chapitres/13-kargah-panj-formool.md",
-  "chapitres/14-natije-giri.md",
-  "chapitres/15-vazhenameh.md",
-  "chapitres/16-manabe.md",
-  "chapitres/17-pivashtha.md",
-  "chapitres/99-darbareh-nevisande.md"
- ],
- "avancement": {
-  "redige": [
-   "طرح ساختار (00-plan.md)",
-   "پیش‌گفتار",
-   "فصل ۱ تا ۱۳ (کامل)",
-   "نتیجه‌گیری",
-   "واژه‌نامه",
-   "منابع",
-   "پیوست‌ها",
-   "دربارهٔ نویسنده",
-   "۱۶ شکل SVG و ۶ عکس آموزشی",
-   "طرح جلد «کتاب نوزدهم»",
-   "NOTES.md"
+  "slug": "dast-pa-nakhon-fa",
+  "titre": "مراقبت از پوست دست، پا و ناخن",
+  "sousTitre": "از ساختار پوست کف دست و پا و صفحهٔ ناخن تا فرمول‌سازی کرم دست، بالم پاشنه و مراقبت ایمن کوتیکول",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد — ۱۰۸ صفحه (اندازه‌گیری‌شده)",
+  "cible": "فرمولاتورها، کارشناسان بهداشت محیط کار، متخصصان ناخن، دانشجویان، مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-chera-joda.md",
+    "chapitres/02-sakhtar-pust.md",
+    "chapitres/03-nakhon-sakhtar.md",
+    "chapitres/04-abresani-sad.md",
+    "chapitres/05-tarak-pashneh.md",
+    "chapitres/06-dast-dar-kar.md",
+    "chapitres/07-pa-taargh-bo.md",
+    "chapitres/08-marz-pezeshki.md",
+    "chapitres/09-manicure-imen.md",
+    "chapitres/10-nakhon-shakandeh.md",
+    "chapitres/11-mavad-faal.md",
+    "chapitres/12-formoolasion.md",
+    "chapitres/13-kargah-panj-formool.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
   ],
-  "a_completer": [],
-  "plan": "content/livres/dast-pa-nakhon-fa/00-plan.md"
- },
- "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب نوزدهم».",
- "couverture": "images/couverture/couverture.jpg",
- "stats": {
-  "mots": 22796,
-  "tableaux": 166,
-  "svg": 16,
-  "photos": 6,
-  "pagesEstimees": 123
- }
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۳ (کامل)",
+      "نتیجه‌گیری",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG و ۶ عکس آموزشی",
+      "طرح جلد «کتاب نوزدهم»",
+      "NOTES.md"
+    ],
+    "a_completer": [],
+    "plan": "content/livres/dast-pa-nakhon-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب نوزدهم».",
+  "couverture": "images/couverture/couverture.jpg",
+  "stats": {
+    "mots": 22796,
+    "tableaux": 166,
+    "svg": 16,
+    "photos": 6,
+    "pagesReelles": 108,
+    "pagesReellesPdf": 108
+  }
 }
