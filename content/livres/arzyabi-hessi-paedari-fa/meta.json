@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی — ۴۹ فصل + ۷ پیوست — ۲۸۷ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
+  "statut": "ویراست علمی — ۵۰ فصل + ۹ پیوست — ۳۰۰ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
   "cible": "مسئولان کنترل و تضمین کیفیت، مدیران R&D، کارشناسان ارزیابی حسی و تدوین‌کنندگان پروندهٔ PIF",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -62,6 +62,8 @@
     "chapitres/45-pishbini-madl.md",
     "chapitres/46-faq.md",
     "chapitres/88-odamt-ghatiat-budge.md",
+    "chapitres/48-sanjesh-boo.md",
+    "chapitres/49-boy-badan-deodorant.md",
     "chapitres/89-natijegiri.md",
     "chapitres/90-piyast-alef-vazhehnameh.md",
     "chapitres/91-piyast-be-manabe.md",
@@ -70,7 +72,8 @@
     "chapitres/94-piyast-h-vazhehnameh-sezabane.md",
     "chapitres/95-piyast-v-formha-2.md",
     "chapitres/96-piyast-z-barnameh-90rooz.md",
-    "chapitres/97-piyast-h-jadval-tasmim.md"
+    "chapitres/97-piyast-h-jadval-tasmim.md",
+    "chapitres/98-piyast-t-form-boo.md"
   ],
   "avancement": {
     "redige": [
@@ -94,15 +97,15 @@
   "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig45.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.؛ جلد اختصاصی ۱۴۰۵ با تایپوگرافی مستقل.",
   "couverture": "images/couverture/couverture-arzyabi-hessi-paedari-fa.jpg",
   "stats": {
-    "mots": 65809,
-    "tableaux": 467,
+    "mots": 69107,
+    "tableaux": 490,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 287,
-    "chapitres": 49,
-    "sections": 682,
-    "annexes": 7,
-    "pagesReellesPdf": 287
+    "pagesReelles": 300,
+    "chapitres": 50,
+    "sections": 711,
+    "annexes": 9,
+    "pagesReellesPdf": 300
   },
   "fichierPdf": "arzyabi-hessi-paedari-fa.pdf"
 }
