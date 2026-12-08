@@ -4,7 +4,7 @@ La qualité d'une formule dépend autant de la précision des équipements que d
 
 ![Homogénéisateur et instruments de mesure en laboratoire](../images/photos/laboratoire-homogeneisateur.jpg)
 
-## 7.1 Peser : la balance
+## 4.1 Peser : la balance
 
 La pesée est l'opération la plus fréquente. On distingue :
 
@@ -16,7 +16,7 @@ Règles de base : étalonnez régulièrement la balance avec des masses de réf�
 
 > **Calcul de correction.** Pour un actif fourni à 20 % de matière active, la quantité à peser pour obtenir 2 g de matière active est : 2 / 0,20 = 10 g de produit commercial.
 
-## 7.2 Agiter et cisailler
+## 4.2 Agiter et cisailler
 
 L'agitation a pour but de mélanger les phases et, pour les émulsions, de réduire la taille des gouttes. On utilise :
 
@@ -26,25 +26,25 @@ L'agitation a pour but de mélanger les phases et, pour les émulsions, de rédu
 
 Le choix dépend de la viscosité, du volume et de la taille de gouttes visée. Un agitateur trop faible produit une émulsion grossière qui se sépare rapidement ; un cisaillement excessif peut au contraire dégrader certains polymères.
 
-## 7.3 Chauffer et refroidir
+## 4.3 Chauffer et refroidir
 
 Les procédés d'émulsification demandent souvent de chauffer les phases grasse et aqueuse séparément, puis de refroidir le mélange. On utilise des **bains-marie** ou des **chauffe-ballons** équipés de régulation de température. La température doit être contrôlée à la sonde, dans le produit lui-même, et non seulement sur la plaque chauffante.
 
 Le refroidissement est une étape critique : une vitesse mal contrôlée peut modifier la cristallisation des cires, la viscosité ou la stabilité de l'émulsion.
 
-## 7.4 Mesurer le pH
+## 4.4 Mesurer le pH
 
 Le **pH-mètre** est indispensable. Il se calibre avant chaque série de mesures, avec des solutions tampons de pH connu (typiquement pH 4 et pH 7, ou pH 7 et pH 10 selon la gamme attendue). L'électrode doit être rincée entre les mesures et conservée dans sa solution de stockage.
 
 Pour les formules visqueuses ou semi-solides, la mesure se fait après dilution dans de l'eau déminéralisée, selon le protocole interne. Cette dilution doit être documentée, car elle influence la valeur mesurée.
 
-## 7.5 Mesurer la viscosité
+## 4.5 Mesurer la viscosité
 
 Le **viscosimètre rotatif** (type Brookfield ou équivalent) mesure la résistance au mouvement d'un mobile immergé dans le produit. Les mesures se font à vitesse de rotation et à température contrôlées, et l'on note le mobile et la vitesse utilisés.
 
-La rhéologie n'est pas une valeur unique : une même crème peut afficher des viscosités très différentes selon la vitesse de cisaillement. On réalise donc des mesures à plusieurs vitesses pour caractériser le comportement du produit, comme indiqué au chapitre 3.
+La rhéologie n'est pas une valeur unique : une même crème peut afficher des viscosités très différentes selon la vitesse de cisaillement. On réalise donc des mesures à plusieurs vitesses pour caractériser le comportement du produit, comme indiqué au chapitre 2.
 
-## 7.6 Mesurer la taille des gouttes
+## 4.6 Mesurer la taille des gouttes
 
 La taille des gouttes d'une émulsion conditionne sa stabilité. Plusieurs techniques existent :
 
@@ -54,7 +54,7 @@ La taille des gouttes d'une émulsion conditionne sa stabilité. Plusieurs techn
 
 Le choix dépend de la taille attendue et du niveau de précision recherché. En laboratoire de formulation, la microscopie est souvent le premier outil.
 
-## 7.7 Tester la stabilité
+## 4.7 Tester la stabilité
 
 ![Enceinte et tests de stabilité](../images/photos/laboratoire-stabilite.jpg)
 
@@ -62,7 +62,7 @@ Pour évaluer la stabilité d'une formule, on utilise des **étuves** et des **e
 
 Ces tests accélérés ne remplacent pas un suivi en conditions réelles : une formule peut bien se comporter en étuve et se dégrader en conditions de stockage plus variables.
 
-## 7.8 Hygiène et propreté du laboratoire
+## 4.8 Hygiène et propreté du laboratoire
 
 Les équipements doivent être nettoyés entre les lots. Les contaminations croisées sont une source fréquente de non-conformités. Un plan de nettoyage documenté, avec les produits utilisés et les contrôles effectués, fait partie des bonnes pratiques.
 

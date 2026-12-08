@@ -2,7 +2,7 @@
 
 Les soins capillaires forment un domaine à part : le produit agit sur une fibre morte, en surface, mais doit nettoyer le cuir chevelu, déposer des agents de soin et laisser une sensation agréable. Le shampooing, en particulier, concentre les défis de la formulation : mousse, nettoyage, tolérance et conservation dans un même produit.
 
-## 12.1 Le shampooing : fonctions et équilibre
+## 6.1 Le shampooing : fonctions et équilibre
 
 Un shampooing doit :
 
@@ -14,7 +14,7 @@ Un shampooing doit :
 
 Le système de nettoyage repose généralement sur un tensioactif anionique principal, complété par un ou plusieurs co-tensioactifs (amphotères, non ioniques) qui améliorent la douceur et la mousse.
 
-## 12.2 Les tensioactifs des shampooings
+## 6.2 Les tensioactifs des shampooings
 
 Les tensioactifs anioniques comme le lauryl éther sulfate de sodium sont très efficaces pour nettoyer et mousser. Leur agressivité potentielle sur la barrière cutanée et la cuticule a conduit à développer :
 
@@ -24,7 +24,7 @@ Les tensioactifs anioniques comme le lauryl éther sulfate de sodium sont très 
 
 Les shampooings dits « sans sulfates » reposent souvent sur des systèmes de tensioactifs doux. Cette allégation doit être précise : elle ne signifie pas automatiquement une meilleure tolérance, et la douceur doit être démontrée par des tests.
 
-## 12.3 Les agents de soin
+## 6.3 Les agents de soin
 
 Pour compenser l'effet dégraissant des tensioactifs et améliorer le démêlage, on ajoute :
 
@@ -35,13 +35,13 @@ Pour compenser l'effet dégraissant des tensioactifs et améliorer le démêlage
 
 Un excès de polymères cationiques peut alourdir les cheveux fins. Le dosage doit donc être adapté au type de cheveu.
 
-## 12.4 Les après-shampooings et masques
+## 6.4 Les après-shampooings et masques
 
 Les après-shampooings reposent sur des émulsions simplifiées ou des formules à base de tensioactifs cationiques (chlorure de béhentrimonium, par exemple). Ces ingrédients se fixent sur la fibre chargée négativement et réduisent les charges électrostatiques, ce qui facilite le démêlage.
 
 Les masques capillaires, plus riches, combinent émollients, polymères et parfois protéines. Leur temps de pose est plus long ; ils doivent rester stables et ne pas s'accumuler de façon excessive.
 
-## 12.5 Le cuir chevelu
+## 6.5 Le cuir chevelu
 
 Le cuir chevelu est une zone à part, où les actifs ciblent des problématiques comme les pellicules, la séborrhée ou la sensibilité. Parmi les actifs fréquemment utilisés :
 
@@ -51,7 +51,7 @@ Le cuir chevelu est une zone à part, où les actifs ciblent des problématiques
 
 Les allégations de traitement des pellicules ou de la chute de cheveux relèvent d'un encadrement spécifique et doivent être évaluées avec précaution. La chute de cheveux, notamment, n'est pas une simple question de cosmétique : elle nécessite un diagnostic médical.
 
-## 12.6 Les défis techniques
+## 6.6 Les défis techniques
 
 - **La viscosité** : les shampooings sont souvent épaissis par des sels, dont la concentration influence la viscosité et la stabilité.
 - **La mousse** : elle dépend du système de tensioactifs, mais aussi de la présence de polymères et de sels.
@@ -123,7 +123,7 @@ Les formes sont variées : sprays, roll-on, stick, crèmes. Chacune a ses contra
 
 - **Irritation du rasage** : les tensioactifs et les parfums sont en cause fréquemment ; les acides et les alcools accentuent la sensation.
 - **Durée de vie** : un gel douche à base de savon peut se troubler avec une eau dure ; un déodorant peut s'assécher ou se séparer.
-- **Parfum** : certains allergènes parfumés doivent être déclarés (chapitre 23).
+- **Parfum** : certains allergènes parfumés doivent être déclarés (chapitre 11).
 
 ### 13.5 Hygiène et hydratation
 

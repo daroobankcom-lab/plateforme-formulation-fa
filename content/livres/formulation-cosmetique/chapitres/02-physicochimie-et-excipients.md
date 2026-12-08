@@ -2,13 +2,13 @@
 
 Une formule cosmétique est un système dispersé. Une crème, par exemple, contient deux liquides non miscibles, l'eau et l'huile, plus des solides et des molécules qui agissent aux interfaces. Comprendre ces interfaces, c'est comprendre pourquoi une formule tient ou se défait.
 
-## 3.1 Tension superficielle et interfaces
+## 2.1 Tension superficielle et interfaces
 
 À l'interface entre deux phases, les molécules subissent des forces asymétriques : elles sont attirées par leur propre phase, mais pas par la phase voisine. Il en résulte une énergie par unité de surface, la **tension interfaciale** (mN/m). L'eau, par exemple, a une tension superficielle d'environ 72 mN/m à 20 °C, contre environ 30 mN/m pour beaucoup d'huiles végétales vis-à-vis de l'air.
 
 Un système dispersé tend à réduire son aire interfaciale, car cette réduction abaisse l'énergie du système. C'est pourquoi les gouttes d'huile dans l'eau tendent à se rassembler et à se séparer. Le formulateur cherche à contrecarrer cette tendance naturelle, en abaissant la tension interfaciale et en stabilisant les gouttes.
 
-## 3.2 Les tensioactifs
+## 2.2 Les tensioactifs
 
 Un **tensioactif** (ou agent de surface) est une molécule amphiphile : elle possède une partie hydrophile (qui aime l'eau) et une partie lipophile (qui aime l'huile). Placée à une interface, elle s'oriente de manière à réduire la tension interfaciale.
 
@@ -40,7 +40,7 @@ Pour un mélange de deux émulsionnants de HLB respectifs HLB₁ et HLB₂, pré
 
 **Exemple.** Une huile demande un HLB de 11. On dispose d'un émulsionnant A (HLB 14) et d'un émulsionnant B (HLB 6). Pour obtenir un HLB de 11, il faut un mélange avec une proportion d'environ 60 % de A et 40 % de B. En effet, (0,6 × 14) + (0,4 × 6) = 8,4 + 2,4 = 10,8, valeur proche de la cible. Dans la pratique, on ajuste à l'expérimentation.
 
-## 3.3 Les émulsions
+## 2.3 Les émulsions
 
 Une **émulsion** est un système constitué d'au moins deux liquides non miscibles, dont l'un est dispersé sous forme de gouttelettes dans l'autre. On distingue :
 
@@ -70,7 +70,7 @@ Pour éviter ces instabilités, on combine plusieurs mécanismes :
 
 Une émulsion est rarement stable par un seul mécanisme. Le plus souvent, la stabilité résulte de la combinaison d'un système émulsionnant, d'un épaississant et d'un contrôle de la taille des gouttes.
 
-## 3.4 Rhéologie : comment un produit s'écoule
+## 2.4 Rhéologie : comment un produit s'écoule
 
 La **rhéologie** étudie l'écoulement et la déformation des matériaux. Elle conditionne la sensorialité d'un produit : sa facilité d'étalement, sa sensation au toucher, sa tenue dans le récipient et son comportement pendant l'application.
 
@@ -89,11 +89,11 @@ Les **épaississants** modifient cette rhéologie. Parmi les plus utilisés :
 
 Une mesure simple au viscosimètre rotatif, réalisée à plusieurs vitesses de cisaillement, permet de caractériser le comportement d'une formule et de comparer des lots entre eux.
 
-## 3.5 Le rôle du pH
+## 2.5 Le rôle du pH
 
 Le pH influence la stabilité chimique et physique de la formule. Il agit sur la charge des tensioactifs ioniques, sur l'activité des conservateurs (certains ne sont efficaces que dans une zone de pH donnée), sur l'hydrolyse de certains actifs et sur la gélification de certains polymères. Pour la peau, un pH proche de 5,5 est généralement recherché, car il est proche du pH naturel de l'épiderme ; ce n'est toutefois pas une obligation, et de nombreuses formules efficaces s'en écartent légèrement.
 
-## 3.6 Résumé du chapitre
+## 2.6 Résumé du chapitre
 
 - La tension interfaciale explique la tendance des systèmes dispersés à se séparer.
 - Les tensioactifs se classent par charge ; un système combinant plusieurs tensioactifs est généralement plus doux.
