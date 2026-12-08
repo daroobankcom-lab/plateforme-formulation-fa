@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست توسعه‌یافته — ۴۷ فصل + ۷ پیوست — بازسازی کامل با ابزارهای تصمیم",
+  "statut": "ویراست علمی — ۴۷ فصل + ۷ پیوست — ۲۷۴ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
   "cible": "مسئولان کنترل و تضمین کیفیت، مدیران R&D، کارشناسان ارزیابی حسی و تدوین‌کنندگان پروندهٔ PIF",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -92,15 +92,15 @@
   "notesImages": "۱۶ شکل SVG تولیدشده با tools/livres/fig45.py؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی (بدون انسان) با برچسب الزامی؛ طرح جلد در images/couverture.؛ جلد اختصاصی ۱۴۰۵ با تایپوگرافی مستقل.",
   "couverture": "images/couverture/couverture-arzyabi-hessi-paedari-fa.jpg",
   "stats": {
-    "mots": 61689,
-    "tableaux": 445,
+    "mots": 61705,
+    "tableaux": 446,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 300,
+    "pagesReelles": 274,
     "chapitres": 47,
     "sections": 654,
     "annexes": 7,
-    "pagesReellesPdf": 300
+    "pagesReellesPdf": 274
   },
   "fichierPdf": "arzyabi-hessi-paedari-fa.pdf"
 }
