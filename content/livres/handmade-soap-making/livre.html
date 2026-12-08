@@ -13,50 +13,427 @@
 <style>
 
 
-@page { size: A4; margin: 18mm 16mm; }
-* { box-sizing: border-box; }
-body { font-family: Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', serif; color: #22302b; font-size: 14px; line-height: 1.8; max-width: 840px; margin: 0 auto; padding: 24px; overflow-wrap: break-word; }
-p { margin-block: .72em; text-align: start; }
-.couverture { text-align: center; page-break-after: always; min-height: 90vh; display: flex; flex-direction: column; justify-content: center; align-items: center; }
-.couverture img { max-width: 100%; max-height: 62vh; border-radius: 8px; box-shadow: 0 6px 24px rgba(0,0,0,.18); }
-.couverture h1 { font-size: 2.2em; margin: 28px 0 6px; color: #1e5c4f; }
-.couverture .sous { font-style: italic; color: #5b6b64; font-size: 1.1em; }
-.couverture .auteur { margin-top: 28px; font-size: 1.1em; }
-.page-titre { text-align: center; page-break-after: always; padding-top: 30vh; }
-.page-titre h1 { font-size: 2em; color: #1e5c4f; }
-.toc { page-break-after: always; }
-.toc ol { line-height: 2; padding-inline-start: 1.6em; }
-.toc a { color: #1e5c4f; text-decoration: none; }
-h1 { color: #1e5c4f; font-size: 1.8em; line-height: 1.45; border-bottom: 2px solid #a67c34; padding-bottom: 6px; margin-top: 56px; page-break-before: always; break-after: avoid; }
-h2 { color: #1e5c4f; font-size: 1.35em; line-height: 1.5; margin-top: 36px; break-after: avoid; }
-h3 { color: #22302b; font-size: 1.1em; line-height: 1.5; break-after: avoid; }
-img { max-width: 100%; height: auto; display: block; margin: 24px auto; border-radius: 6px; }
-figure.illustration { max-width: 100%; margin: 24px auto; padding: 10px; border: 1px solid #e1dbd0; border-radius: 10px; background: #fff; text-align: center; break-inside: avoid; page-break-inside: avoid; }
-figure.illustration img { display: block; width: auto; max-width: 100%; max-height: 82vh; height: auto; margin: 0 auto; border-radius: 4px; }
-figure.illustration figcaption { margin-block-start: 10px; color: #5b6b64; font-size: .91em; line-height: 1.6; text-align: center; }
-.table-scroll { max-width: 100%; width: 100%; margin: 18px 0 24px; overflow-x: auto; overscroll-behavior-inline: contain; -webkit-overflow-scrolling: touch; border: 1px solid #cfc6b4; border-radius: 10px; background: #fff; scroll-padding-inline: 12px; }
-.table-scroll:focus-visible { outline: 2px solid #1e5c4f; outline-offset: 2px; }
-table { border-collapse: collapse; width: max-content; min-width: 100%; margin: 0; font-size: .93em; line-height: 1.6; }
-th, td { border: 1px solid #e1dbd0; padding: 9px 11px; text-align: start; vertical-align: top; min-width: 7rem; max-width: 24rem; overflow-wrap: anywhere; }
-th { background: #e7f0e8; border-bottom: 2px solid #9dc4ab; font-weight: 700; }
-tbody tr:nth-child(even) td { background: #fbf9f5; }
-caption { caption-side: top; padding: 8px; font-weight: 700; text-align: start; }
-blockquote { border-inline-start: 4px solid #a67c34; background: #f6ebd6; margin: 18px 0; padding: 10px 16px; }
-code { font-family: Consolas, monospace; background: #f1efe9; padding: 1px 4px; border-radius: 3px; }
-hr { border: none; border-top: 1px solid #cfc6b4; margin: 36px 0; }
-[dir=rtl] body { font-family: Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', serif; }
-@media (max-width: 640px) { body { padding: 16px; } figure.illustration { padding: 6px; } th, td { padding: 8px; } }
-@media print {
-  body { max-width: none; padding: 0; font-size: 11pt; }
-  .toc a { color: inherit; }
-  .table-scroll { overflow: visible; border: 0; border-radius: 0; margin: 14px 0; break-inside: avoid; page-break-inside: avoid; }
-  .table-scroll table { width: 100%; min-width: 0; table-layout: fixed; font-size: 8.5pt; }
-  thead { display: table-header-group; }
-  tr { break-inside: avoid; page-break-inside: avoid; }
-  th, td { min-width: 0; max-width: none; padding: 4px 5px; overflow-wrap: anywhere; }
-  figure.illustration { border: 0; padding: 0; background: transparent; margin: 16px auto; }
-  figure.illustration img { max-height: 72vh; }
-}
+  @page {
+    size: A4;
+    margin: 22mm 20mm 24mm 20mm;
+  }
+  @page :first {
+    margin: 0;
+  }
+  * { box-sizing: border-box; }
+  html {
+    font-size: 10.5pt;
+  }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+    color: #16202a;
+    background: #ffffff;
+    line-height: 1.92;
+    direction: rtl;
+    text-align: justify;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+  /* Cover Page - Full Bleed First Page */
+  .fm-cover {
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    padding: 0;
+    page-break-after: always;
+    break-after: page;
+    overflow: hidden;
+    background: #0b131e;
+  }
+  .fm-cover img {
+    width: 210mm;
+    height: 297mm;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+  }
+  /* Internal Title Page */
+  .fm-half-title {
+    min-height: 235mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 24mm 12mm;
+    border: 1.5px solid #cbd5e1;
+    border-top: 6px solid #0f2942;
+    background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+    page-break-after: always;
+    break-after: page;
+  }
+  .fm-series-tag {
+    font-size: 9pt;
+    font-weight: 700;
+    color: #1d4ed8;
+    letter-spacing: 0.4px;
+    margin-bottom: 18px;
+    padding: 5px 14px;
+    background: #eff6ff;
+    border-radius: 4px;
+    border: 1px solid #bfdbfe;
+  }
+  .fm-main-title {
+    font-size: 22pt;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.4;
+    margin: 0 0 16px 0;
+    border: none;
+    padding: 0;
+    page-break-before: auto !important;
+    break-before: auto !important;
+  }
+  .fm-subtitle {
+    font-size: 12.5pt;
+    font-weight: 500;
+    color: #334155;
+    line-height: 1.65;
+    max-width: 145mm;
+    margin: 0 0 14px 0;
+  }
+  .fm-en-title {
+    font-size: 10pt;
+    color: #64748b;
+    margin: 0 0 36px 0;
+    font-weight: 500;
+  }
+  .fm-author-block {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #cbd5e1;
+    width: 120mm;
+  }
+  .fm-author-name {
+    font-size: 14pt;
+    font-weight: 800;
+    color: #0f2942;
+    margin-bottom: 6px;
+  }
+  .fm-author-cred {
+    font-size: 9.5pt;
+    color: #475569;
+    line-height: 1.6;
+  }
+  .fm-imprint {
+    margin-top: auto;
+    padding-top: 28px;
+    font-size: 9.5pt;
+    font-weight: 700;
+    color: #0f2942;
+    letter-spacing: 0.5px;
+  }
+  /* Colophon / Book Specs Page */
+  .fm-colophon {
+    page-break-after: always;
+    break-after: page;
+    padding-top: 6mm;
+  }
+  .fm-colophon h2, .fm-author-bio h2, .toc-main-heading {
+    font-size: 15pt;
+    font-weight: 800;
+    color: #0f2942;
+    border-bottom: 2px solid #0f2942;
+    padding-bottom: 8px;
+    margin-top: 0;
+    margin-bottom: 16px;
+  }
+  .colophon-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 18px;
+    font-size: 9.5pt;
+  }
+  .colophon-table th {
+    width: 28%;
+    background: #f1f5f9;
+    color: #0f2942;
+    font-weight: 700;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    text-align: right;
+  }
+  .colophon-table td {
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    color: #1e293b;
+  }
+  .disclaimer-box {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-right: 4px solid #0f2942;
+    padding: 12px 14px;
+    font-size: 9pt;
+    line-height: 1.75;
+    color: #334155;
+    border-radius: 3px;
+  }
+  /* Upfront Author Bio Page */
+  .fm-author-bio {
+    page-break-after: always;
+    break-after: page;
+    padding-top: 6mm;
+  }
+  .author-card {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: flex-start;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 18px;
+  }
+  .author-photo-wrap {
+    flex: 0 0 42mm;
+  }
+  .author-photo-wrap img {
+    width: 42mm;
+    height: auto;
+    border-radius: 6px;
+    border: 2px solid #0f2942;
+    display: block;
+  }
+  .author-bio-text {
+    flex: 1;
+  }
+  .author-bio-text h3 {
+    margin: 0 0 4px 0;
+    font-size: 14pt;
+    font-weight: 800;
+    color: #0f2942;
+  }
+  .author-tagline {
+    margin: 0 0 12px 0;
+    font-size: 9.5pt;
+    font-weight: 700;
+    color: #1d4ed8;
+  }
+  .author-bio-text p {
+    margin: 0 0 10px 0;
+    font-size: 10pt;
+    line-height: 1.85;
+  }
+  /* Table of Contents */
+  .fm-toc {
+    page-break-after: always;
+    break-after: page;
+    padding-top: 4mm;
+  }
+  .toc-group {
+    margin-bottom: 12px;
+  }
+  .toc-group-title {
+    font-size: 10.5pt;
+    font-weight: 800;
+    color: #1e3a8a;
+    background: #eff6ff;
+    padding: 5px 10px;
+    border-right: 3px solid #1d4ed8;
+    margin-bottom: 8px;
+  }
+  .toc-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .toc-list li {
+    padding: 4px 8px;
+    border-bottom: 1px dotted #cbd5e1;
+    font-size: 9.4pt;
+    line-height: 1.52;
+  }
+  .toc-list li a {
+    color: #0f172a;
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .toc-page-num {
+    font-weight: 700;
+    color: #1d4ed8;
+    white-space: nowrap;
+    font-size: 9.2pt;
+  }
+  /* Book Body Sections */
+  .book-section {
+    page-break-before: always;
+    break-before: page;
+  }
+  h1.chapter-h1 {
+    font-size: 17pt;
+    font-weight: 800;
+    color: #0f2942;
+    background: #f1f5f9;
+    padding: 12px 16px;
+    border-right: 5px solid #0f2942;
+    border-radius: 3px;
+    margin-top: 0;
+    margin-bottom: 18px;
+    line-height: 1.45;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  .appendix-section h1.chapter-h1 {
+    background: #eff6ff;
+    border-right-color: #1d4ed8;
+  }
+  h2 {
+    font-size: 13pt;
+    font-weight: 700;
+    color: #0f2942;
+    margin-top: 22px;
+    margin-bottom: 8px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #e2e8f0;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  h3 {
+    font-size: 11.2pt;
+    font-weight: 700;
+    color: #1e3a8a;
+    margin-top: 16px;
+    margin-bottom: 6px;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  h4 {
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #334155;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  p {
+    margin: 0 0 10px 0;
+    orphans: 3;
+    widows: 3;
+  }
+  ul, ol {
+    margin: 6px 0 12px 0;
+    padding-right: 22px;
+  }
+  li {
+    margin-bottom: 4px;
+  }
+  blockquote {
+    margin: 12px 0;
+    padding: 10px 14px;
+    background: #f8fafc;
+    border-right: 4px solid #2563eb;
+    color: #1e293b;
+    border-radius: 3px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  blockquote p:last-child { margin-bottom: 0; }
+  .table-wrap {
+    margin: 12px 0 16px 0;
+    overflow-x: visible;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8.8pt;
+    line-height: 1.55;
+  }
+  thead {
+    display: table-header-group;
+  }
+  tr {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  th {
+    white-space: normal;
+    background: #0f2942;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 6px 8px;
+    border: 1px solid #0f2942;
+    text-align: right;
+  }
+  td:first-child, th:first-child { white-space: nowrap; }
+  td {
+    padding: 5px 8px;
+    border: 1px solid #cbd5e1;
+    vertical-align: top;
+    text-align: right;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+  tbody tr:nth-child(even) td {
+    background: #f8fafc;
+  }
+  figure.book-figure {
+    margin: 16px auto;
+    text-align: center;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  figure.book-figure img {
+    max-width: 100%;
+    max-height: 115mm;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid #e2e8f0;
+  }
+  figure.book-figure figcaption {
+    margin-top: 6px;
+    font-size: 8.8pt;
+    color: #475569;
+    font-style: italic;
+  }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 8.8pt;
+    background: #f1f5f9;
+    padding: 1px 4px;
+    border-radius: 3px;
+    direction: ltr;
+    unicode-bidi: embed;
+  }
+  pre.code-block {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 10px 12px;
+    border-radius: 4px;
+    font-size: 8.4pt;
+    line-height: 1.5;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  pre.code-block code {
+    background: none;
+    color: inherit;
+    padding: 0;
+  }
+  hr.sec-divider {
+    border: none;
+    border-top: 1px solid #cbd5e1;
+    margin: 20px 0;
+  }
+  .ext-link {
+    color: #1d4ed8;
+    text-decoration: underline;
+  }
+  .math-expr {
+    font-family: "Times New Roman", Georgia, serif;
+    unicode-bidi: isolate;
+  }
 
 
 </style>
@@ -2371,7 +2748,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <li>ایمنی، رویه است، نه تجهیز تنها.</li>
 <li>هر حادثه باید ثبت و بررسی شود.</li>
 </ul>
-<h2>۱۱-۹ ارزیابی ریسک قلیا</h2>
+<h2>۱۱-۱۰ ارزیابی ریسک قلیا</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -2387,7 +2764,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>برش صابون تازه</td><td>متوسط</td><td>متوسط</td><td>متوسط</td></tr>
 <tr><td>تمیزکاری</td><td>کم</td><td>متوسط</td><td>کم</td></tr>
 </tbody></table></div>
-<h2>۱۱-۱۰ طرح واکنش اضطراری</h2>
+<h2>۱۱-۱۱ طرح واکنش اضطراری</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -2402,7 +2779,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>ریختن روی سطح</td><td>خنثی‌سازی با اسید رقیق</td></tr>
 <tr><td>آتش</td><td>کپسول پودری/CO₂</td></tr>
 </tbody></table></div>
-<h2>۱۱-۱۱ آموزش کارکنان</h2>
+<h2>۱۱-۱۲ آموزش کارکنان</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -2566,7 +2943,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <li>مقیاس، نسبت‌ها را تغییر نمی‌دهد، رفتار حرارتی را تغییر می‌دهد.</li>
 <li>انتقال مقیاس، سه‌مرحله‌ای است.</li>
 </ul>
-<h2>۱۲-۹ محاسبهٔ بهای تمام‌شدهٔ یک بچ ۱۰ کیلویی</h2>
+<h2>۱۲-۱۰ محاسبهٔ بهای تمام‌شدهٔ یک بچ ۱۰ کیلویی</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -2588,7 +2965,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>بهای هر قطعه</td><td>÷۱۰۰</td><td>—</td><td><strong>۷۸</strong></td></tr>
 </tbody></table></div>
 <p><strong>اعداد بالا نمونهٔ ساختگی‌اند</strong> و فقط ساختار محاسبه را نشان می‌دهند.</p>
-<h2>۱۲-۱۰ شاخص‌های کارگاه</h2>
+<h2>۱۲-۱۱ شاخص‌های کارگاه</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -2603,7 +2980,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>زمان تولید</td><td>دقیقه بر کیلو</td><td>کاهش تدریجی</td></tr>
 <tr><td>هزینهٔ قلیا</td><td>٪ از کل</td><td>۲ تا ۵٪</td></tr>
 </tbody></table></div>
-<h2>۱۲-۱۱ نگهداری سوابق</h2>
+<h2>۱۲-۱۲ نگهداری سوابق</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -2759,7 +3136,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <li>برچسب، سند حقوقی و فنی است.</li>
 <li>عمر مفید باید با آزمون تأیید شود، نه حدس.</li>
 </ul>
-<h2>۱۳-۸ سازگاری بسته‌بندی</h2>
+<h2>۱۳-۱۰ سازگاری بسته‌بندی</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -2777,7 +3154,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>کاغذ بازیافتی</td><td>متوسط</td><td>جوهر و بو</td></tr>
 <tr><td>PVC</td><td>ضعیف</td><td>مهاجرت نرم‌کننده</td></tr>
 </tbody></table></div>
-<h2>۱۳-۹ آزمون پایداری بسته‌بندی</h2>
+<h2>۱۳-۱۱ آزمون پایداری بسته‌بندی</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -2792,7 +3169,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>چرخهٔ دما</td><td>۳ چرخه</td><td>جدایش</td></tr>
 <tr><td>نور مستقیم</td><td>۴ هفته</td><td>رنگ‌پریدگی</td></tr>
 </tbody></table></div>
-<h2>۱۳-۱۰ اطلاعات اجباری برچسب (ساختار عمومی)</h2>
+<h2>۱۳-۱۲ اطلاعات اجباری برچسب (ساختار عمومی)</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -2957,7 +3334,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <li>ادعاها باید با شاهد و برچسب هم‌خوان باشند.</li>
 <li>تفکیک حوزهٔ قضایی و تاریخ بررسی، الزامی است.</li>
 </ul>
-<h2>۱۴-۸ ساختار پروندهٔ اطلاعات محصول (PIF)</h2>
+<h2>۱۴-۱۰ ساختار پروندهٔ اطلاعات محصول (PIF)</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -2979,7 +3356,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>۱۲</td><td>برچسب نهایی</td></tr>
 </tbody></table></div>
 <p><strong>نکته:</strong> این ساختار بر پایهٔ چارچوب اتحادیهٔ اروپا است؛ سایر کشورها ممکن است اقلام کمتری بخواهند. متن مقررات بازتولید نشده است.</p>
-<h2>۱۴-۹ تفاوت ادعا و واقعیت</h2>
+<h2>۱۴-۱۱ تفاوت ادعا و واقعیت</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -2995,7 +3372,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>«ارگانیک»</td><td>گواهی معتبر</td></tr>
 <tr><td>«بدون مواد شیمیایی»</td><td>ادعای نادرست</td></tr>
 </tbody></table></div>
-<h2>۱۴-۱۰ بسته‌بندی و محیط‌زیست</h2>
+<h2>۱۴-۱۲ بسته‌بندی و محیط‌زیست</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3200,7 +3577,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <p>صابون دست‌ساز، محصولی است که در آن سادگی ظاهری با دقت شیمیایی همراه است. هر گرم قلیا، هر درجه دما و هر هفته cure، در نتیجه دیده می‌شود. کسی که این سه را جدی بگیرد، صابونی می‌سازد که هم می‌شوید و هم می‌ماند.</p>
 <h1 id="c17-پیوست-۱-جدول-SAP،-ید-و-INS-روغنها">پیوست ۱ — جدول SAP، ید و INS روغن‌ها</h1>
 <p><strong>منبع اعداد:</strong> مقادیر مرجع رایج در ادبیات صابون‌سازی؛ بین منابع ±۵ واحد اختلاف دارد. برای تولید، عدد برگهٔ فنی تأمین‌کننده مبناست.</p>
-<h2>۱-۱ روغن‌های گیاهی</h2>
+<h2>پیوست ۱-۱ روغن‌های گیاهی</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3239,7 +3616,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>خوک</td><td>۱۹۵</td><td>۵۵</td><td>۱۴۰</td><td>۰٫۱۳۹</td></tr>
 <tr><td>روغن سرخ‌کردنی</td><td>۱۹۰</td><td>۱۲۰</td><td>۷۰</td><td>۰٫۱۳۵</td></tr>
 </tbody></table></div>
-<h2>۱-۲ اسیدهای چرب خالص</h2>
+<h2>پیوست ۱-۲ اسیدهای چرب خالص</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3255,7 +3632,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>اولئیک</td><td>۱۹۹</td><td>۰٫۱۴۲</td></tr>
 <tr><td>لینولئیک</td><td>۲۰۰</td><td>۰٫۱۴۳</td></tr>
 </tbody></table></div>
-<h2>۱-۳ پروفایل اسید چرب روغن‌های اصلی</h2>
+<h2>پیوست ۱-۳ پروفایل اسید چرب روغن‌های اصلی</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3280,7 +3657,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>برنج</td><td>۰</td><td>۰</td><td>۲۲</td><td>۳</td><td>۳۸</td><td>۳۴</td></tr>
 <tr><td>سویا</td><td>۰</td><td>۰</td><td>۱۱</td><td>۴</td><td>۲۴</td><td>۵۳</td></tr>
 </tbody></table></div>
-<h2>۱-۴ محدودهٔ مطلوب شاخص‌ها</h2>
+<h2>پیوست ۱-۴ محدودهٔ مطلوب شاخص‌ها</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3296,7 +3673,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>ید</td><td>۴۱</td><td>۷۰</td></tr>
 <tr><td>INS</td><td>۱۳۶</td><td>۱۶۰</td></tr>
 </tbody></table></div>
-<h2>۱-۵ نحوهٔ استفاده</h2>
+<h2>پیوست ۱-۵ نحوهٔ استفاده</h2>
 <ol>
 <li>جرم هر روغن را از درصد حساب کنید.</li>
 <li>SAP را از جدول بردارید.</li>
@@ -3307,7 +3684,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 </ol>
 <p><strong>تأکید:</strong> اعداد این جدول مرجع آموزشی است؛ برای هر محمولهٔ جدید، برگهٔ فنی را بگیرید.</p>
 <h1 id="c18-پیوست-۲-ماشینحساب-دستی-و-مثالهای-گامبهگام">پیوست ۲ — ماشین‌حساب دستی و مثال‌های گام‌به‌گام</h1>
-<h2>۲-۱ فرمول‌های پایه</h2>
+<h2>پیوست ۲-۱ فرمول‌های پایه</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3323,7 +3700,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>نسبت آب:قلیا</td><td>آب ÷ NaOH</td></tr>
 <tr><td>INS مخلوط</td><td>Σ (درصد × INS) ÷ ۱۰۰</td></tr>
 </tbody></table></div>
-<h2>۲-۲ مثال ۱ — بچ ۷۵۰ گرمی</h2>
+<h2>پیوست ۲-۲ مثال ۱ — بچ ۷۵۰ گرمی</h2>
 <p>فرمول: ۵۰٪ زیتون، ۲۰٪ نارگیل، ۳۰٪ نخل؛ SF ۵٪؛ آب ۳۳٪؛ NaOH ۹۹٪.</p>
 <div class="table-scroll">
 <table>
@@ -3346,10 +3723,10 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>آب</td><td>۷۵۰ × ۰٫۳۳</td><td>۲۴۷٫۵۰</td></tr>
 <tr><td>نسبت آب/قلیا</td><td>۲۴۷٫۵ ÷ ۱۰۴</td><td>۲٫۳۸</td></tr>
 </tbody></table></div>
-<h2>۲-۳ مثال ۲ — بازمحاسبه با خلوص ۹۶٪</h2>
+<h2>پیوست ۲-۳ مثال ۲ — بازمحاسبه با خلوص ۹۶٪</h2>
 <p>اگر قلیای موجود ۹۶٪ باشد: ۱۰۴٫۰۰ ÷ ۰٫۹۶ = ۱۰۸٫۳۳ گرم.</p>
 <p><strong>تفاوت:</strong> ۳٫۳ گرم بیشتر؛ در بچ ۷۵۰ گرمی، این تفاوت می‌تواند pH را چند دهم جابه‌جا کند.</p>
-<h2>۲-۴ مثال ۳ — تغییر superfat</h2>
+<h2>پیوست ۲-۴ مثال ۳ — تغییر superfat</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3364,7 +3741,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>۸٪</td><td>۱۰۰٫۷۱</td><td>ملایم</td></tr>
 <tr><td>۱۰٪</td><td>۹۸٫۵۲</td><td>کرمی، ریسک اکسایش</td></tr>
 </tbody></table></div>
-<h2>۲-۵ مثال ۴ — صابون مایع با KOH</h2>
+<h2>پیوست ۲-۵ مثال ۴ — صابون مایع با KOH</h2>
 <p>۱ کیلو روغن با ۳۰٪ نارگیل و ۷۰٪ زیتون، KOH ۹۰٪:</p>
 <div class="table-scroll">
 <table>
@@ -3380,10 +3757,10 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>با SF ۳٪</td><td>۲۰۸ × ۰٫۹۷</td><td>۲۰۱٫۷۶</td></tr>
 <tr><td>تجاری ۹۰٪</td><td>۲۰۱٫۷۶ ÷ ۰٫۹۰</td><td>۲۲۴٫۱۸</td></tr>
 </tbody></table></div>
-<h2>۲-۶ مثال ۵ — محاسبهٔ آب برای غلظت ۳۳٪</h2>
+<h2>پیوست ۲-۶ مثال ۵ — محاسبهٔ آب برای غلظت ۳۳٪</h2>
 <p>اگر هدف، محلول قلیای ۳۳٪ باشد و NaOH خالص ۱۰۴ گرم:</p>
 <p>آب = ۱۰۴ × (۶۷ ÷ ۳۳) = ۲۱۱٫۲ گرم</p>
-<h2>۲-۷ مثال ۶ — بچ کوچک ۲۵۰ گرمی</h2>
+<h2>پیوست ۲-۷ مثال ۶ — بچ کوچک ۲۵۰ گرمی</h2>
 <p>همان فرمول مثال ۱ با تقسیم بر ۳:</p>
 <div class="table-scroll">
 <table>
@@ -3399,7 +3776,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>آب</td><td>۸۲٫۵ گرم</td></tr>
 </tbody></table></div>
 <p><strong>نکته:</strong> در بچ کوچک، خطای توزین درصد بیشتری از کل است؛ ترازوی ۰٫۰۱ گرم لازم است.</p>
-<h2>۲-۸ جدول کنترل سریع</h2>
+<h2>پیوست ۲-۸ جدول کنترل سریع</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3414,7 +3791,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>KOH/NaOH</td><td>KOH ÷ NaOH</td><td>۱٫۴۰۲۵</td></tr>
 </tbody></table></div>
 <h1 id="c19-پیوست-۳-فرمهای-کارگاهی">پیوست ۳ — فرم‌های کارگاهی</h1>
-<h2>۳-۱ برگهٔ بچ</h2>
+<h2>پیوست ۳-۱ برگهٔ بچ</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3435,7 +3812,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>اپراتور</td><td></td></tr>
 <tr><td>بازبین</td><td></td></tr>
 </tbody></table></div>
-<h2>۳-۲ فرم محاسبهٔ قلیا</h2>
+<h2>پیوست ۳-۲ فرم محاسبهٔ قلیا</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3469,7 +3846,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>امضای محاسبه‌کننده</td><td></td></tr>
 <tr><td>امضای بازبین</td><td></td></tr>
 </tbody></table></div>
-<h2>۳-۳ فرم QC بچ</h2>
+<h2>پیوست ۳-۳ فرم QC بچ</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3488,7 +3865,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>وزن</td><td>±۵٪</td><td></td><td></td></tr>
 <tr><td>برچسب</td><td>کامل</td><td></td><td></td></tr>
 </tbody></table></div>
-<h2>۳-۴ فرم انحراف</h2>
+<h2>پیوست ۳-۴ فرم انحراف</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3506,7 +3883,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>مسئول</td><td></td></tr>
 <tr><td>تاریخ بستن</td><td></td></tr>
 </tbody></table></div>
-<h2>۳-۵ فرم پایداری</h2>
+<h2>پیوست ۳-۵ فرم پایداری</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3523,7 +3900,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>سختی</td><td></td><td></td><td></td><td></td></tr>
 <tr><td>وزن</td><td></td><td></td><td></td><td></td></tr>
 </tbody></table></div>
-<h2>۳-۶ چک‌لیست پیش از عرضه</h2>
+<h2>پیوست ۳-۶ چک‌لیست پیش از عرضه</h2>
 <ul>
 <li>[ ] فرمول مرجع نسخه‌دار است</li>
 <li>[ ] محاسبهٔ قلیا بازبینی شده</li>
@@ -3534,7 +3911,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <li>[ ] بسته‌بندی آزمون‌شده</li>
 <li>[ ] نمونهٔ شاهد نگه‌داری شد</li>
 </ul>
-<h2>۳-۷ چک‌لیست ایمنی روزانه</h2>
+<h2>پیوست ۳-۷ چک‌لیست ایمنی روزانه</h2>
 <ul>
 <li>[ ] دستکش، عینک، ماسک</li>
 <li>[ ] تهویه</li>
@@ -3543,7 +3920,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <li>[ ] ترازو کالیبره</li>
 <li>[ ] جعبهٔ کمک اولیه</li>
 </ul>
-<h2>۳-۸ فرم آموزش</h2>
+<h2>پیوست ۳-۸ فرم آموزش</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3614,39 +3991,39 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 </tbody></table></div>
 <h1 id="c21-پیوست-۵-منابع">پیوست ۵ — منابع</h1>
 <p><strong>توجه:</strong> منابع این پیوست برای مطالعهٔ بیشتر معرفی شده‌اند. شماره‌های DOI و نسخهٔ استانداردها باید پیش از استناد در پروندهٔ محصول، با نسخهٔ جاری راستی‌آزمایی شوند («نیازمند راستی‌آزمایی»).</p>
-<h2>۵-۱ شیمی چربی و صابون</h2>
+<h2>پیوست ۵-۱ شیمی چربی و صابون</h2>
 <ul>
 <li>Bailey's Industrial Oil and Fat Products. 6th ed. Wiley; 2005.</li>
 <li>Gunstone FD. Fatty Acid and Lipid Chemistry. Springer; 1996.</li>
 <li>Ophardt CE. Soap. Virtual Chembook (منبع آموزشی، نیازمند راستی‌آزمایی نسخه).</li>
 <li>Warra AA. Soap production processes. Int J Chem. 2011 (نیازمند راستی‌آزمایی).</li>
 </ul>
-<h2>۵-۲ صنعت صابون</h2>
+<h2>پیوست ۵-۲ صنعت صابون</h2>
 <ul>
 <li>Zoller U, Sosis P (eds). Handbook of Detergents. CRC Press; 2008.</li>
 <li>Spitz L. Soap Manufacturing Technology. AOCS Press; 2009.</li>
 <li>Cavitch SM. The Natural Soap Book. Storey; 1995 (منبع کاربردی، نه علمی).</li>
 </ul>
-<h2>۵-۳ استانداردها (نسخه باید بررسی شود)</h2>
+<h2>پیوست ۵-۳ استانداردها (نسخه باید بررسی شود)</h2>
 <ul>
 <li>ISO 22716:2007 — Cosmetics — Good Manufacturing Practices.</li>
 <li>ISO 17516:2014 — Cosmetics — Microbiological limits.</li>
 <li>ISO 11930:2019 — Evaluation of antimicrobial protection.</li>
 <li>ASTM D460 — روش‌های آزمون صابون (نیازمند راستی‌آزمایی نسخه).</li>
 </ul>
-<h2>۵-۴ ایمنی و مقررات</h2>
+<h2>پیوست ۵-۴ ایمنی و مقررات</h2>
 <ul>
 <li>Regulation (EC) No 1223/2009 — نسخهٔ جاری، نیازمند بازبینی.</li>
 <li>مقررات سازمان غذا و دارو (ایران) — نسخهٔ جاری، نیازمند بازبینی.</li>
 <li>OSHA Hazard Communication Standard — SDS و برچسب.</li>
 </ul>
-<h2>۵-۵ منابع کارگاهی</h2>
+<h2>پیوست ۵-۵ منابع کارگاهی</h2>
 <ul>
 <li>برگهٔ فنی (TDS/MSDS) تأمین‌کنندگان روغن و قلیا.</li>
 <li>راهنمای ترازو و کالیبراسیون سازنده.</li>
 <li>راهنمای ایمنی سدیم هیدروکسید (SDS).</li>
 </ul>
-<h2>۵-۶ چگونگی استناد در پروندهٔ محصول</h2>
+<h2>پیوست ۵-۶ چگونگی استناد در پروندهٔ محصول</h2>
 <div class="table-scroll">
 <table>
 <thead><tr>
@@ -3740,7 +4117,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <tr><td>کپک زده؟</td><td>رطوبت و گیاه</td></tr>
 </tbody></table></div>
 <h1 id="c24-پیوست-۸-چکلیستهای-عملیاتی">پیوست ۸ — چک‌لیست‌های عملیاتی</h1>
-<h2>۸-۱ چک‌لیست راه‌اندازی کارگاه</h2>
+<h2>پیوست ۸-۱ چک‌لیست راه‌اندازی کارگاه</h2>
 <ul>
 <li>[ ] فضای جدا با تهویه</li>
 <li>[ ] سطح کار غیرجاذب</li>
@@ -3753,7 +4130,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <li>[ ] ظروف با برچسب</li>
 <li>[ ] سطل ضایعات جدا</li>
 </ul>
-<h2>۸-۲ چک‌لیست ساخت بچ</h2>
+<h2>پیوست ۸-۲ چک‌لیست ساخت بچ</h2>
 <ul>
 <li>[ ] فرمول نسخه‌دار</li>
 <li>[ ] محاسبهٔ قلیا بازبینی‌شده</li>
@@ -3765,7 +4142,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <li>[ ] قالب و برچسب تاریخ</li>
 <li>[ ] فرم بچ امضاشده</li>
 </ul>
-<h2>۸-۳ چک‌لیست QC</h2>
+<h2>پیوست ۸-۳ چک‌لیست QC</h2>
 <ul>
 <li>[ ] pH در محدوده</li>
 <li>[ ] رطوبت در محدوده</li>
@@ -3776,7 +4153,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <li>[ ] نمونهٔ شاهد</li>
 <li>[ ] ثبت در سابقه</li>
 </ul>
-<h2>۸-۴ چک‌لیست پیش از فروش</h2>
+<h2>پیوست ۸-۴ چک‌لیست پیش از فروش</h2>
 <ul>
 <li>[ ] سه بچ متوالی قبول</li>
 <li>[ ] ارزیابی ایمنی</li>
@@ -3787,7 +4164,7 @@ pH صابون تابع ترکیب اسیدهای چرب، آب آزاد و گل�
 <li>[ ] بیمه/مجوز محلی (بررسی شود)</li>
 <li>[ ] قیمت‌گذاری بر پایهٔ هزینهٔ واقعی</li>
 </ul>
-<h2>۸-۵ چک‌لیست سالانه</h2>
+<h2>پیوست ۸-۵ چک‌لیست سالانه</h2>
 <ul>
 <li>[ ] آموزش ایمنی</li>
 <li>[ ] کالیبراسیون ترازو</li>
