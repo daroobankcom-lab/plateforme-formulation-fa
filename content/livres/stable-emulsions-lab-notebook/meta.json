@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی بازآرایی‌شده — ۱۲ فصل + ۴ پیوست — ۲۵۵ صفحهٔ واقعی A4",
+  "statut": "ویراست توسعه‌یافته — ۱۴ فصل + ۴ پیوست — ۳۰۰ صفحهٔ واقعی A4",
   "cible": "فرمولاتورهای عملی آزمایشگاه، کارآموزان R&D، دانشجویان داروسازی و مهندسی شیمی و کارشناسان QC",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4 — خروجی فعلی: ۳۰۰ صفحه (pypdf)",
   "protection": {
@@ -27,10 +27,13 @@
     "chapitres/10-mavade-sop.md",
     "chapitres/11-dadeh-amaar.md",
     "chapitres/12-amoozesh-va-tamrin.md",
-    "chapitres/13-piyast-alef-barghha.md",
-    "chapitres/14-piyast-be-jadhavol.md",
-    "chapitres/15-piyast-jim-vazhename.md",
-    "chapitres/16-piyast-dal-namayeh.md"
+    "chapitres/13-bastebandi-sazegari.md",
+    "chapitres/14-mostanadsazi-basari-rang.md",
+    "chapitres/15-kalibrasion-tajhizat.md",
+    "chapitres/90-piyast-alef-barghha.md",
+    "chapitres/91-piyast-be-jadhavol.md",
+    "chapitres/92-piyast-jim-vazhename.md",
+    "chapitres/93-piyast-dal-namayeh.md"
   ],
   "avancement": {
     "redige": [
@@ -46,15 +49,15 @@
   "notesImages": "شکل‌های SVG با سبکِ سازگار (viewBox 900×520، راست‌به‌چپ)؛ نتایج نمونهٔ آموزشی با برچسب صریح «شبیه‌سازی‌شده»؛ جلدِ اختصاصی تایپوگرافیِ مستقل. تصویر نویسنده: images/auteur.jpg.",
   "couverture": "images/couverture/couverture-stable-emulsions-lab-notebook.jpg",
   "stats": {
-    "mots": 75415,
-    "tableaux": 294,
-    "svg": 20,
+    "mots": 78304,
+    "tableaux": 338,
+    "svg": 21,
     "photos": 0,
-    "pagesReelles": 255,
-    "chapitres": 12,
-    "sections": 596,
+    "pagesReelles": 301,
+    "chapitres": 14,
+    "sections": 644,
     "annexes": 4,
-    "pagesReellesPdf": 255
+    "pagesReellesPdf": 301
   },
   "fichierPdf": "stable-emulsions-lab-notebook.pdf"
 }
