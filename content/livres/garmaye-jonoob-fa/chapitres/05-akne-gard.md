@@ -154,7 +154,7 @@
 
 **باور:** «شست‌وشوی مکرر، آکنه را کنترل می‌کند»؛ **واقعیت:** شست‌وشوی مکرر، تحریک و چربی جبرانی می‌سازد.
 
-## خلاصه
+## خلاصهٔ بخش ۱
 
 ۱. سه عارضهٔ رایج: آکنه، فولیکولیت و عرق‌سوز؛ مراقبت هرکدام متفاوت است.
 ۲. عرق‌سوز از انسداد مجرای عرق می‌آید؛ درمانش خنک‌کردن و کاهش تعریق است، نه لایه‌برداری.
@@ -166,32 +166,6 @@
 ۸. جوش تنه، دو علت متفاوت دارد؛ درمان آن‌ها یکی نیست.
 ۹. یک مادهٔ فعال در یک زمان و با هدف روشن، ایمن‌تر از انبوه مواد است.
 ۱۰. ضایعهٔ دردناک، گسترده یا همراه با تب، ارجاع پزشکی است.
-
-## منابع فصل ۱. Williams HC, Dellavalle RP, Garner S. Acne vulgaris. *Lancet*.
-   2012;379(9813):361–372.
-۲. Bhate K, Williams HC. Epidemiology of acne vulgaris. *Br J Dermatol*.
-   2013;168(3):474–485.
-۳. Sargen MR, Allen HB. Miliaria. *StatPearls* [Internet]. Treasure Island (FL):
-   StatPearls Publishing.
-۴. Kirkland EB, Adams BB. Methicillin-resistant *Staphylococcus aureus* and
-   community-acquired skin infections in athletes (folliculitis in sports).
-   *Curr Sports Med Rep*. 2008;7(5):281–284.
-۵. Gustafson TL, Band JD, Hutcheson RH Jr, Schaffner W. Pseudomonas folliculitis:
-   an outbreak and review. *Rev Infect Dis*. 1983;5(1):1–8.
-۶. Vlachos C, Henning MAS, Gaitanis G, Faergemann J, Saunte DM. Critical
-   synthesis of available data in Malassezia folliculitis and a systematic review
-   of treatments. *J Eur Acad Dermatol Venereol*. 2020;34(8):1670–1683.
-۷. Mills OH, Kligman AM. Acne mechanica. *Arch Dermatol*. 1975;111(4):481–483.
-۸. Dreno B, Araviiskaia E, Berardesca E, et al. Microbiome in healthy skin, update
-   for dermatologists. *J Eur Acad Dermatol Venereol*. 2016;30(12):2038–2047.
-۹. Nast A, Dréno B, Bettoli V, et al. European evidence-based (S3) guideline for
-   the treatment of acne — update 2016. *J Eur Acad Dermatol Venereol*.
-   2016;30(8):1261–1268.
-
-در بخشی از روزهای سال، آسمان جنوب رنگ دیگری دارد: خاکی، مه‌آلود و سنگین. در این روزها،
-پوست با بار تازه‌ای روبه‌رو می‌شود که در فصل‌های پیشین نبود: **ذرات**. ذرات معلق، فقط
-مسئلهٔ تنفس نیستند؛ روی پوست می‌نشینند، با چربی سطحی ترکیب می‌شوند، التهاب می‌سازند و
-مسیر منافذ را تنگ می‌کنند. این فصل، از اندازهٔ ذره تا پروتکل روز پربار می‌پردازد.
 
 ## ۵-۱۰ ذرات معلق: اندازه، منشأ، رفتار
 
@@ -352,24 +326,6 @@
 ۸. ادعای «سد ضدآلودگی» نیازمند آزمون انسانی است؛ منطق درون‌شیشه‌ای کافی نیست.
 ۹. دود و ذرات احتراق، بار التهابی پوست را بیشتر می‌کنند؛ پاسخ، کاهش تماس و تقویت سد است.
 ۱۰. پوست سر و مو هم از ذرات اثر می‌گیرند؛ شست‌وشوی منظم و ملایم، پاسخ درست است.
-
-## منابع فصل ۱. Krutmann J, Bouloc A, Sore G, Bernard BA, Passeron T. The skin aging exposome.
-   *J Dermatol Sci*. 2017;85(3):152–161.
-۲. Mancebo SE, Wang SQ. Recognizing the impact of ambient air pollution on skin
-   health: a review for dermatologists. *Int J Dermatol*. 2015;54(9):1004–1011.
-۳. Kim KE, Cho D, Park HJ. Air pollution and skin diseases: adverse effects of
-   airborne particulate matter on various skin diseases. *Life Sci*.
-   2016;152:126–134.
-۴. Vierkötter A, Schikowski T, Ranft U, et al. Airborne particle exposure and
-   extrinsic skin aging. *J Invest Dermatol*. 2010;130(12):2719–2726.
-۵. Puri P, Nandar SK, Kathuria S, Ramesh V. Effects of air pollution on the skin:
-   a review. *Indian J Dermatol Venereol Leprol*. 2017;83(4):415–423.
-۶. Drakaki E, Dessinioti C, Antoniou CV. Air pollution and the skin. *Front
-   Environ Sci*. 2014;2:11.
-۷. World Health Organization. *WHO global air quality guidelines: particulate
-   matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon
-   monoxide*. Geneva: WHO; 2021.
-۸. مرجع رسمی کیفیت هوا و هواشناسی استان‌های جنوبی، برای شاخص روزانهٔ ذرات معلق.
 
 ## ۵-۲۰ میکرودرم و آلودگیِ ذرات: برنامهٔ هفته‌ای برای جنوب‌نشینان
 
@@ -606,3 +562,24 @@
 **نکتهٔ ضدآفتاب در آکنهٔ مکانیکی:** «ضدآفتاب‌های سفت و غلیظ اصطکاک و انسداد را بدتر می‌کنند»؛ انتخاب: «فلوئیدِ Non-Comedogenic با «فیلمِ سبکِ پلیمری»; «بدونِ الکلِ سنگین»; «تجدید بدونِ «چاق‌کردنِ لایه»»؛
 
 **جمعِ فنی:** در اقلیمِ گرم، «پوستِ سالم = پوستِ «تماسِ کم»»؛ «آکنهٔ مکانیکی «بیماری نیست» — «نتیجهٔ فیزیکِ تماس» است؛ «لباس + بهداشت + ضدآفتابِ سبک = «فرمولِ سه‌گانهٔ پیشگیری».
+
+## منابع فصل
+
+۱. Williams HC, Dellavalle RP, Garner S. Acne vulgaris. *Lancet*. 2012;379(9813):361–372.
+۲. Bhate K, Williams HC. Epidemiology of acne vulgaris. *Br J Dermatol*. 2013;168(3):474–485.
+۳. Sargen MR, Allen HB. Miliaria. *StatPearls* [Internet]. Treasure Island (FL): StatPearls Publishing.
+۴. Kirkland EB, Adams BB. Methicillin-resistant *Staphylococcus aureus* and community-acquired skin infections in athletes (folliculitis in sports). *Curr Sports Med Rep*. 2008;7(5):281–284.
+۵. Gustafson TL, Band JD, Hutcheson RH Jr, Schaffner W. Pseudomonas folliculitis: an outbreak and review. *Rev Infect Dis*. 1983;5(1):1–8.
+۶. Vlachos C, Henning MAS, Gaitanis G, Faergemann J, Saunte DM. Critical synthesis of available data in Malassezia folliculitis and a systematic review of treatments. *J Eur Acad Dermatol Venereol*. 2020;34(8):1670–1683.
+۷. Mills OH, Kligman AM. Acne mechanica. *Arch Dermatol*. 1975;111(4):481–483.
+۸. Dreno B, Araviiskaia E, Berardesca E, et al. Microbiome in healthy skin, update for dermatologists. *J Eur Acad Dermatol Venereol*. 2016;30(12):2038–2047.
+۹. Nast A, Dréno B, Bettoli V, et al. European evidence-based (S3) guideline for the treatment of acne — update 2016. *J Eur Acad Dermatol Venereol*. 2016;30(8):1261–1268.
+۱۰. Krutmann J, Bouloc A, Sore G, Bernard BA, Passeron T. The skin aging exposome. *J Dermatol Sci*. 2017;85(3):152–161.
+
+۱۱. Mancebo SE, Wang SQ. Recognizing the impact of ambient air pollution on skin health: a review for dermatologists. *Int J Dermatol*. 2015;54(9):1004–1011.
+۱۲. Kim KE, Cho D, Park HJ. Air pollution and skin diseases: adverse effects of airborne particulate matter on various skin diseases. *Life Sci*. 2016;152:126–134.
+۱۳. Vierkötter A, Schikowski T, Ranft U, et al. Airborne particle exposure and extrinsic skin aging. *J Invest Dermatol*. 2010;130(12):2719–2726.
+۱۴. Puri P, Nandar SK, Kathuria S, Ramesh V. Effects of air pollution on the skin: a review. *Indian J Dermatol Venereol Leprol*. 2017;83(4):415–423.
+۱۵. Drakaki E, Dessinioti C, Antoniou CV. Air pollution and the skin. *Front Environ Sci*. 2014;2:11.
+۱۶. World Health Organization. *WHO global air quality guidelines: particulate matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide*. Geneva: WHO; 2021.
+۱۷. مرجع رسمی کیفیت هوا و هواشناسی استان‌های جنوبی، برای شاخص روزانهٔ ذرات معلق.

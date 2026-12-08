@@ -292,7 +292,7 @@
 - **فتواسناژ (photoaging):** پیری زودرس ناشی از نور؛ چین‌وچروک، خشکی، لک‌های آفتابی.
 - **فتو‌سرطان‌زایی (photocarcinogenesis):** فرایند ایجاد سرطان توسط نور.
 
-## خلاصه
+## خلاصهٔ بخش ۱
 
 - لایهٔ اوزون پرتو زیر ۲۹۰ نانومتر را جذب می‌کند؛ آنچه به پوست می‌رسد عمدتاً UVB و UVA است
   و هر دو در ایران در بخش بزرگی از سال شدیدند.
@@ -306,35 +306,6 @@
 - مسئلهٔ ویتامین D، دلیلی برای حذف ضدآفتاب نیست؛ تأمین آن از راه تغذیه و مکمل پیگیری می‌شود.
 - تنوع اقلیمی ایران، چهار الزام عملی به فرمول تحمیل می‌کند: بافت سبک، مقاومت آبی، سازگاری با
   پوست کم‌تحمل، و طراحی متناسب با محدودیت‌های تأمین.
-
-## منابع فصل ۱
-
-1. World Health Organization, World Meteorological Organization, UNEP, ICNIRP. *Global Solar
-   UV Index: A Practical Guide*. WHO, Geneva, 2002.
-2. IARC. *Radiation: Solar and Ultraviolet Radiation*. IARC Monographs on the Evaluation of
-   Carcinogenic Risks to Humans, Vol. 100D. Lyon, 2012.
-3. CIE / ISO. *Erythema Reference Action Spectrum and Standard Erythema Dose* —
-   CIE S 007/E / ISO 17166:1999.
-4. Fitzpatrick TB. *The validity and practicality of sun-reactive skin types I through VI*.
-   Archives of Dermatology. 1988;124(6):869–871. DOI: 10.1001/archderm.1988.01670060015008.
-5. Diffey BL. *Sources and measurement of ultraviolet radiation*. Methods.
-   2002;28(1):4–13. DOI: 10.1016/S1046-2023(02)00204-9.
-6. Norval M, Wulf HC. *Does chronic sunscreen use reduce vitamin D production to insufficient
-   levels?* British Journal of Dermatology. 2009;161(4):732–736. DOI: 10.1111/j.1365-2133.2009.09332.x.
-7. Young AR, Narbutt J, Harrison GI, et al. *Optimal sunscreen use, during a sun holiday with a
-   very high ultraviolet index, allows vitamin D synthesis without sunburn*. British Journal of
-   Dermatology. 2019;181(5):1052–1062. DOI: 10.1111/bjd.17888.
-8. Iranian Journal of Dermatology. *Dermoscopy findings in basal cell carcinoma: a case series in
-   III–IV Fitzpatrick skin-type population*. 2022;25(3). (نمونه‌ای از طبقه‌بندی رایج III–IV در
-   مطالعات بالینی ایران)
-9. گزارش‌های خبری دربارهٔ شاخص پرتو فرابنفش ایران: خبرگزاری شینهوا، ۴ اوت ۲۰۲۳ (شاخص ۱۲ در
-   تهران)؛ ایران‌وایر، ۲۲ ژوئیه ۲۰۲۵ (شاخص ۱۱ تا ۱۳ در تهران و شهرهای بزرگ).
-10. داده‌های ماهانهٔ بیشینهٔ شاخص UV تهران: پایگاه‌های دادهٔ هواشناسی عمومی (۲۰۲۴–۲۰۲۵)،
-    برای مقایسهٔ کیفی فصلی؛ پیش از استناد به عدد مشخص، به مرجع هواشناسی رسمی مراجعه شود.
-
-هیچ کتاب ضدآفتابی نباید این پرسش را دور بزند: آیا استفادهٔ مرتب از ضدآفتاب، واقعاً خطر
-سرطان پوست را کم می‌کند — یا فقط از آفتاب‌سوختگی جلوگیری می‌کند؟ پاسخ علمی، «هر دو، با
-قدرت‌های متفاوت» است و این فصل، تفاوت را روشن می‌کند — بدون وعدهٔ درمانی.
 
 ## ۱-۱۰ چه چیزی ثابت شده است
 
@@ -507,28 +478,13 @@ jelodeh قبل از ملانین است — نه جایگزین آن.
 آفتابی (پیش‌سرطان)، افزایش خطر SCC/BCC. هر مرحله با ضدآفتاب منظم — به‌ویژه SPF 30+ با
 UVA-PF خوب — قابل‌کاهش است؛ ولی هرگز نمی‌تواند کاملاً برگشت کند.
 
-## خلاصه
+## خلاصهٔ بخش ۲
 
 - ضدآفتاب روزانه، خطر کراتوز اکتینیک و SCC را کم می‌کند؛ شواهد ملانوما هم همسوست ولی قوی‌تر نیست.
 - هیچ ضدآفتابی جای دوری از آفتاب و غربالگری پوست را نمی‌گیرد.
 - قانون ABCDE ابزار triage داروساز است، نه ابزار تشخیص.
 - برای افراد پرخطر، ضدآفتاب بخشی از «درمان نگهدارنده» است و مصرفش باید برنامه‌ریزی شود.
 - هیچ ادعای درمانی روی بستهٔ آرایشی معتبر نیست؛ هر ادعای درمان، محصول را دارویی می‌کند.
-
-## منابع فصل ۱
-
-1. Green AC, Williams GM, Logan V, Strutton GM. Reduced melanoma after regular sunscreen use.
-   *J Clin Oncol*. 2011;29(3):257–263.
-2. Chen AC, Martin AJ, Choy B, et al. A Phase 3 Randomized Trial of Nicotinamide for Skin-Cancer
-   Chemoprevention. *N Engl J Med*. 2015;373(17):1618–1626.
-3. Olsen CM, Wilson LF, Green AC, et al. Cancers in Australia attributable to UV radiation.
-   *Aust N Z J Public Health*. 2015.
-4. American Cancer Society / Skin Cancer Foundation — مرورهای آموزشی عمومی.
-5. WHO IARC Monographs — طبقه‌بندی UV و سولاریوم (کلاس ۱).
-
-ایران، بلندترین قله‌های خاورمیانه را دارد و پیست‌های اسکی‌اش (شیرآباد، دربندسر، پولادکف) هر
-سال زمستان پذیرای هزاران نفرند. اما توصیهٔ ضدآفتابی که برای اسپهبدِ تابستانِ تهران نوشته شده،
-برای ارتفاع ۳۰۰۰ متری جواب نمی‌دهد. این فصل تفاوت‌ها را عددی می‌کند.
 
 ## ۱-۲۵ ارتفاع و شدت پرتو: عددی که باید دانست
 
@@ -694,13 +650,6 @@ SPF 50 کفایت می‌کند **اگر تجدید منظم رعایت شود**
 - پوشش و عینک UV400 مقدم‌اند؛ ضدآفتاب آخرین لایه است.
 - کیت کوه‌نوردی: استیک ضدآفتاب + بالم SPF + عینک یدکی.
 
-## منابع فصل ۱
-
-1. UV Index و ارتفاع: راهنمای WHO و سازمان هواشناسی ایران.
-2. Rigel DS. Photoprotection in the mountains. *Dermatol Clin*. مرورهای کوهنوردی.
-3. International Organization for Standardization — ISO 24444 و ISO 16217.
-4. فدراسیون پزشکی ورزشی ایران — دستورالعمل‌های کوهستان.
-
 ## ۱-۴۰ UVA، UVB و UVC: کدام خطرناک است و برای چه؟
 
 طیفِ فرابنفش سه بازهٔ متفاوت دارد و هرکدام داستانِ خود را دارد:
@@ -763,3 +712,26 @@ SPF 50 کفایت می‌کند **اگر تجدید منظم رعایت شود**
 **نکتهٔ علمی:** سرطانِ پوست در ایران در همهٔ فتوتیپ‌ها اتفاق می‌افتد؛ فتوتیپِ تیره‌تر کمتر می‌سوزد اما سرطانِ دیرتر و تهاجمی‌تر تشخیص داده می‌شود؛ ضدآفتاب برای «همه» لازم است — نه فقط برای «سپروتِ روشن»؛
 
 **توصیهٔ فرمولاتور:** (۱) فرمولِ ما «فتوتیپِ III–IV» را هدف بگیرد (۹۰٪ِ بازار); (۲) روی جعبه «برای پوستِ چرب/مختلط/خشک» بنویسید — نه «برای فتوتیپ» (مصرف‌کننده نمی‌داند); (۳) اما «phوتیپِ روشن» نیاز به SPF بالاتر دارد — نسخه با راهنمای داروخانه پیچیده‌تر می‌شود؛ (۴) برای فتوتیپ‌های V–VI ضدآفتابِ «بدونِ رنگِ سفید» (tinted/chemical) ترجیح دارد.
+
+## منابع فصل
+
+۱. World Health Organization, World Meteorological Organization, UNEP, ICNIRP. *Global Solar UV Index: A Practical Guide*. WHO, Geneva, 2002.
+۲. IARC. *Radiation: Solar and Ultraviolet Radiation*. IARC Monographs on the Evaluation of Carcinogenic Risks to Humans, Vol. 100D. Lyon, 2012.
+۳. CIE / ISO. *Erythema Reference Action Spectrum and Standard Erythema Dose* — CIE S 007/E / ISO 17166:1999.
+۴. Fitzpatrick TB. *The validity and practicality of sun-reactive skin types I through VI*. Archives of Dermatology. 1988;124(6):869–871. DOI: 10.1001/archderm.1988.01670060015008.
+۵. Diffey BL. *Sources and measurement of ultraviolet radiation*. Methods. 2002;28(1):4–13. DOI: 10.1016/S1046-2023(02)00204-9.
+۶. Norval M, Wulf HC. *Does chronic sunscreen use reduce vitamin D production to insufficient levels?* British Journal of Dermatology. 2009;161(4):732–736. DOI: 10.1111/j.1365-2133.2009.09332.x.
+۷. Young AR, Narbutt J, Harrison GI, et al. *Optimal sunscreen use, during a sun holiday with a very high ultraviolet index, allows vitamin D synthesis without sunburn*. British Journal of Dermatology. 2019;181(5):1052–1062. DOI: 10.1111/bjd.17888.
+۸. Iranian Journal of Dermatology. *Dermoscopy findings in basal cell carcinoma: a case series in III–IV Fitzpatrick skin-type population*. 2022;25(3). (نمونه‌ای از طبقه‌بندی رایج III–IV در مطالعات بالینی ایران)
+۹. گزارش‌های خبری دربارهٔ شاخص پرتو فرابنفش ایران: خبرگزاری شینهوا، ۴ اوت ۲۰۲۳ (شاخص ۱۲ در تهران)؛ ایران‌وایر، ۲۲ ژوئیه ۲۰۲۵ (شاخص ۱۱ تا ۱۳ در تهران و شهرهای بزرگ).
+۱۰. داده‌های ماهانهٔ بیشینهٔ شاخص UV تهران: پایگاه‌های دادهٔ هواشناسی عمومی (۲۰۲۴–۲۰۲۵)، برای مقایسهٔ کیفی فصلی؛ پیش از استناد به عدد مشخص، به مرجع هواشناسی رسمی مراجعه شود.
+
+۱۱. Green AC, Williams GM, Logan V, Strutton GM. Reduced melanoma after regular sunscreen use. *J Clin Oncol*. 2011;29(3):257–263.
+۱۲. Chen AC, Martin AJ, Choy B, et al. A Phase 3 Randomized Trial of Nicotinamide for Skin-Cancer Chemoprevention. *N Engl J Med*. 2015;373(17):1618–1626.
+۱۳. Olsen CM, Wilson LF, Green AC, et al. Cancers in Australia attributable to UV radiation. *Aust N Z J Public Health*. 2015.
+۱۴. American Cancer Society / Skin Cancer Foundation — مرورهای آموزشی عمومی.
+۱۵. WHO IARC Monographs — طبقه‌بندی UV و سولاریوم (کلاس ۱).
+۱۶. UV Index و ارتفاع: راهنمای WHO و سازمان هواشناسی ایران.
+۱۷. Rigel DS. Photoprotection in the mountains. *Dermatol Clin*. مرورهای کوهنوردی.
+۱۸. International Organization for Standardization — ISO 24444 و ISO 16217.
+۱۹. فدراسیون پزشکی ورزشی ایران — دستورالعمل‌های کوهستان.

@@ -48,6 +48,7 @@
 ۱۸. Fluhr JW, Darlenski R, Surber C. Glycerol and the skin: holistic approach to
     its origin, presence, and benefits. *Skin Pharmacol Physiol*. 2008;21(3):
     124–135.
+
 ۱۹. Hara-Chikuma M, Verkman AS. Roles of aquaporin-3 in the epidermis.
     *J Invest Dermatol*. 2008;128(9):2145–2151.
 
@@ -119,6 +120,7 @@
     Venereol*. 2020;34(8):1670–1683.
 ۴۴. D'Souza P, Rathi SK. Shampoo and conditioners: what a dermatologist should
     know? *Indian J Dermatol*. 2015;60(3):248–254.
+
 ۴۵. Gavazzoni Dias MF. Hair cosmetics: an overview. *Int J Trichology*.
     2015;7(1):2–15.
 ۴۶. Courtois M, Loussouarn G, Hourseau C, Grollier JF. Periodicity in the growth
@@ -169,6 +171,7 @@
 ۶۳. European Commission. *Regulation (EU) No 655/2013 laying down common criteria
     for the justification of claims used in relation to cosmetic products*;
     accompanying technical document.
+
 ۶۴. Nohynek GJ, Antignac E, Re T, Toutain H. Safety assessment of personal care
     products/cosmetics and their ingredients. *Toxicol Appl Pharmacol*.
     2010;243(2):239–259.
@@ -210,6 +213,7 @@
     مجاز، فهرست مواد و الزامات برچسب).
 ۷۹. سازمان هواشناسی کشور — داده‌های اقلیمی، شاخص فرابنفش و هشدارهای گرمای
     استان‌های جنوبی (برای مقادیر عددی هر شهر، مرجع رسمی همان استان).
+
 ۸۰. سازمان حفاظت محیط زیست — شاخص کیفیت هوا و داده‌های ذرات معلق (PM10 و PM2.5)
     برای استان‌های جنوبی.
 

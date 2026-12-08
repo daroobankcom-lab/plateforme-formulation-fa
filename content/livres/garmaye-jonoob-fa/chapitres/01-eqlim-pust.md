@@ -228,7 +228,7 @@
 کتاب را در یک جمله بخوانید، این است: **در جنوب، پیروزی از آنِ محصول سبک، ساده، پایدار و
 درست‌بسته‌بندی‌شده است — نه از آنِ محصول پرلایه و پرمدعا.**
 
-## خلاصه
+## خلاصهٔ بخش ۱
 
 ۱. «جنوب ایران» یک اقلیم نیست؛ چهار پهنهٔ متفاوت با تنش غالب متفاوت است.
 ۲. چهار مؤلفهٔ فشار: دما (تشدیدکننده)، رطوبت (تعیین‌کنندهٔ سرنوشت عرق)، تابش (آسیب
@@ -244,34 +244,6 @@
 ۹. پایداری تسریع‌شده در دمای بالا، مقاومت به آب و آزمون حس، سه ابزار سنجش محصول برای
    اقلیم گرم‌اند؛ هیچ‌کدام جای دیگری را نمی‌گیرد.
 ۱۰. راهبرد برندهٔ جنوب، سبک و ساده و پایدار است؛ افزودن لایه و ماده، مسئله را حل نمی‌کند.
-
-## منابع فصل ۱. World Health Organization, United Nations Environment Programme, World
-   Meteorological Organization, International Commission on Non-Ionizing Radiation
-   Protection. *Global Solar UV Index: A Practical Guide*. Geneva: WHO; 2002.
-۲. International Organization for Standardization. *ISO 24444: Cosmetics — Sun
-   protection test methods — In vivo determination of the sun protection factor
-   (SPF)*. Geneva: ISO.
-۳. International Organization for Standardization. *ISO 16217: Cosmetics — Sun
-   protection test methods — Water immersion procedure for determining water
-   resistance*. Geneva: ISO.
-۴. Krutmann J, Bouloc A, Sore G, Bernard BA, Passeron T. The skin aging exposome.
-   *J Dermatol Sci*. 2017;85(3):152–161.
-۵. D'Orazio J, Jarrett S, Amaro-Ortiz A, Scott T. UV radiation and the skin.
-   *Int J Mol Sci*. 2013;14(6):12222–12248.
-۶. Saga K. Structure and function of human sweat glands studied with histochemistry
-   and cytochemistry. *Prog Histochem Cytochem*. 2002;37(4):323–386.
-۷. Kolarsick PAJ, Kolarsick MA, Goodwin C. Anatomy and physiology of the skin.
-   *J Dermatol Nurses Assoc*. 2011;3(4):203–213.
-۸. Weller RB, Johnstone A. *The Scientific Basis of Skin Disease* (skin and
-   environment chapters). Oxford: Blackwell.
-۹. سازمان هواشناسی استان‌های جنوبی — داده‌های اقلیمی و شاخص فرابنفش روزانه (برای
-   مقادیر عددی هر شهر، مرجع رسمی همان استان).
-
-پوست، برای گرما ساخته شده است؛ اما برای گرمای **همیشگی** ساخته نشده. غدد عرق، شبکیهٔ
-عروقی سطحی، چربی سطحی و میکروبیوم پوست، همه در حالت آماده‌به‌کارند؛ اما وقتی چند ماه از
-سال، دما بالای چهل درجه و رطوبت نزدیک اشباع باشد، همین سامانهٔ منظم، به میدان تنش تبدیل
-می‌شود. این فصل، فیزیولوژی پوست در اقلیم گرم را می‌شکافد و در پایان، چهار تصمیم فرمولی
-از آن بیرون می‌کشد.
 
 ## ۱-۱۲ تعریق: دو نوع غده، یک کارکرد
 
@@ -443,26 +415,6 @@
 ۹. قرمزی گرمایی طبیعی است؛ اما در پوست حساس می‌تواند پایدار و آزارنده شود؛ خنک‌کردن
    تدریجی بهتر از شوک دمایی است.
 ۱۰. آستانهٔ تحریک در گرما پایین می‌آید؛ ساده‌سازی فهرست مواد، مؤثرترین اقدام پیشگیرانه است.
-
-## منابع فصل ۱. Kolarsick PAJ, Kolarsick MA, Goodwin C. Anatomy and physiology of the skin.
-   *J Dermatol Nurses Assoc*. 2011;3(4):203–213.
-۲. Saga K. Structure and function of human sweat glands studied with histochemistry
-   and cytochemistry. *Prog Histochem Cytochem*. 2002;37(4):323–386.
-۳. Rawlings AV, Harding CR. Moisturization and skin barrier function. *Dermatol
-   Ther*. 2004;17(Suppl 1):43–48.
-۴. Lambers H, Piessens S, Bloem A, Pronk H, Finkel P. Natural skin surface pH is
-   on average below 5, which is beneficial for its resident flora. *Int J Cosmet
-   Sci*. 2006;28(5):359–370.
-۵. Boelsma E, van de Vijver LPL, Goldbohm RA, Kluft C, van't Veer P, Roza L.
-   Human skin condition and its associations with nutrient concentrations in
-   serum and diet. *Am J Clin Nutr*. 2003;77(2):348–355.
-۶. Parra JL, Paye M. EEMCO guidance for the in vivo assessment of skin surface pH.
-   *Skin Pharmacol Appl Skin Physiol*. 2003;16(3):188–202.
-۷. Grice EA, Segre JA. The skin microbiome. *Nat Rev Microbiol*. 2011;9(4):244–253.
-۸. Cundell AM. Microbial ecology of the human skin. *Adv Appl Microbiol*.
-   2016;97:1–30.
-۹. Loden M. Role of topical emollients and moisturizers in the treatment of dry
-   skin barrier disorders. *Am J Clin Dermatol*. 2003;4(11):771–788.
 
 ## ۱-۲۱ شاخص گرمای ایران جنوبی: دما + رطوبت روی پوست
 
@@ -845,3 +797,23 @@ pHِ سطحِ پوست (۵٫۵ به‌طورِ متوسط) «سپرِ شیمیا
 **جدولِ خلاصهٔ تصمیم (پیوستِ شخصی):** (۱) بهار: ضدآفتابِ سبک + کلاه؛ (۲) تابستان: ژل/فلوئید + لباسِ UPF + آبِ فراوان؛ (۳) پاییز: ترمیم + آبرسان؛ (۴) زمستان: اُکلوسیو + رطوبت‌ساز؛
 
 **جمعِ فنی:** «اقلیمِ جنوب ثابت نیست؛ «پوستِ شما هم ثابت نیست» — «فصل‌به‌فصل پوست را بازطراحی کنید» — «این کتاب «توصیهٔ چهار فصله» است، نهِ «یک نسخه برای همهٔ سال‌ها».
+
+## منابع فصل
+
+۱. World Health Organization, United Nations Environment Programme, World Meteorological Organization, International Commission on Non-Ionizing Radiation Protection. *Global Solar UV Index: A Practical Guide*. Geneva: WHO; 2002.
+۲. International Organization for Standardization. *ISO 24444: Cosmetics — Sun protection test methods — In vivo determination of the sun protection factor (SPF)*. Geneva: ISO.
+۳. International Organization for Standardization. *ISO 16217: Cosmetics — Sun protection test methods — Water immersion procedure for determining water resistance*. Geneva: ISO.
+۴. Krutmann J, Bouloc A, Sore G, Bernard BA, Passeron T. The skin aging exposome. *J Dermatol Sci*. 2017;85(3):152–161.
+۵. D'Orazio J, Jarrett S, Amaro-Ortiz A, Scott T. UV radiation and the skin. *Int J Mol Sci*. 2013;14(6):12222–12248.
+۶. Saga K. Structure and function of human sweat glands studied with histochemistry and cytochemistry. *Prog Histochem Cytochem*. 2002;37(4):323–386.
+۷. Kolarsick PAJ, Kolarsick MA, Goodwin C. Anatomy and physiology of the skin. *J Dermatol Nurses Assoc*. 2011;3(4):203–213.
+۸. Weller RB, Johnstone A. *The Scientific Basis of Skin Disease* (skin and environment chapters). Oxford: Blackwell.
+۹. سازمان هواشناسی استان‌های جنوبی — داده‌های اقلیمی و شاخص فرابنفش روزانه (برای مقادیر عددی هر شهر، مرجع رسمی همان استان).
+۱۰. Rawlings AV, Harding CR. Moisturization and skin barrier function. *Dermatol Ther*. 2004;17(Suppl 1):43–48.
+
+۱۱. Lambers H, Piessens S, Bloem A, Pronk H, Finkel P. Natural skin surface pH is on average below 5, which is beneficial for its resident flora. *Int J Cosmet Sci*. 2006;28(5):359–370.
+۱۲. Boelsma E, van de Vijver LPL, Goldbohm RA, Kluft C, van't Veer P, Roza L. Human skin condition and its associations with nutrient concentrations in serum and diet. *Am J Clin Nutr*. 2003;77(2):348–355.
+۱۳. Parra JL, Paye M. EEMCO guidance for the in vivo assessment of skin surface pH. *Skin Pharmacol Appl Skin Physiol*. 2003;16(3):188–202.
+۱۴. Grice EA, Segre JA. The skin microbiome. *Nat Rev Microbiol*. 2011;9(4):244–253.
+۱۵. Cundell AM. Microbial ecology of the human skin. *Adv Appl Microbiol*. 2016;97:1–30.
+۱۶. Loden M. Role of topical emollients and moisturizers in the treatment of dry skin barrier disorders. *Am J Clin Dermatol*. 2003;4(11):771–788.
