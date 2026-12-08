@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی بازآرایی‌شده — ۱۵ فصل + ۴ پیوست — ۲۲۹ صفحهٔ واقعی A4",
+  "statut": "ویراست توسعه‌یافته — ۲۰ فصل + ۴ پیوست",
   "cible": "داروسازان، مشاوران پوست، فرمولاتورها، ممیزان برچسب و مصرف‌کنندگان حرفه‌ای محصولات مراقبتی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4 — برآورده شد (۳۰۰ ص pypdf)",
   "protection": {
@@ -29,11 +29,16 @@
     "chapitres/12-inci-baraye-formulator.md",
     "chapitres/13-kargah-panj-barchasb.md",
     "chapitres/14-eybyabi-marja-tarjomeh.md",
-    "chapitres/15-natijegiri.md",
-    "chapitres/16-piyast-alef-inci-bank.md",
-    "chapitres/17-piyast-be-abzarha.md",
-    "chapitres/18-piyast-jim-vazhehnameh.md",
-    "chapitres/19-piyast-dal-manabe.md"
+    "chapitres/16-giahi-esare.md",
+    "chapitres/17-nanomavad-microplastic.md",
+    "chapitres/18-govahi-edaat.md",
+    "chapitres/19-inci-moo-rang.md",
+    "chapitres/20-vazhehaye-gomrahkonande.md",
+    "chapitres/89-natijegiri.md",
+    "chapitres/90-piyast-alef-inci-bank.md",
+    "chapitres/91-piyast-be-abzarha.md",
+    "chapitres/92-piyast-jim-vazhehnameh.md",
+    "chapitres/93-piyast-dal-manabe.md"
   ],
   "avancement": {
     "redige": [
@@ -83,15 +88,15 @@
   "notesImages": "۱۶ نمودار SVG با برچسب فارسی + ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «شبیه‌سازی» + جلد (couverture-khandan-fehrest-inci-fa.jpg)؛ تصویر نویسنده: images/auteur.jpg (از نسخهٔ تأییدشدهٔ emulsionha-paedari-fa کپی شد). بدون تصویر تجاری فروشنده.",
   "couverture": "images/couverture/couverture-khandan-fehrest-inci-fa.jpg",
   "stats": {
-    "mots": 64479,
-    "tableaux": 62,
+    "mots": 67756,
+    "tableaux": 114,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 229,
-    "chapitres": 15,
+    "pagesReelles": 230,
+    "chapitres": 20,
     "annexes": 4,
-    "pagesReellesPdf": 229,
-    "sections": 234
+    "pagesReellesPdf": 230,
+    "sections": 296
   },
   "illustrations": {
     "svg": 16,
