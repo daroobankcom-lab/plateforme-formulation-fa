@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی بازآرایی‌شده — ۱۵ فصل + ۴ پیوست — ۱۷۳ صفحهٔ واقعی A4",
+  "statut": "ویراست توسعه‌یافته — ۲۱ فصل + ۴ پیوست",
   "cible": "مسئولان فنی، کارشناسان امور رگولاتوری و ثبت، ارزیابان ایمنی، تولیدکنندگان و صادرکنندگان آرایشی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -29,11 +29,17 @@
     "chapitres/12-payesh-pas-az-arzeh.md",
     "chapitres/13-kargah-panj-parvandeh.md",
     "chapitres/14-dalayel-rad-checklist.md",
-    "chapitres/15-natijegiri.md",
-    "chapitres/16-piyast-alef-ghalebha.md",
-    "chapitres/17-piyast-be-rasti-azmayi.md",
-    "chapitres/18-piyast-jim-vazhehnameh.md",
-    "chapitres/19-piyast-dal-manabe.md"
+    "chapitres/16-hoosh-mogharrarati.md",
+    "chapitres/17-bazrasi-momayzi.md",
+    "chapitres/18-gharardad-masooliyat.md",
+    "chapitres/19-mahramiat-malekiyat.md",
+    "chapitres/20-bazarhaye-mantaghe.md",
+    "chapitres/21-eftebakhsh-efade.md",
+    "chapitres/89-natijegiri.md",
+    "chapitres/90-piyast-alef-ghalebha.md",
+    "chapitres/91-piyast-be-rasti-azmayi.md",
+    "chapitres/92-piyast-jim-vazhehnameh.md",
+    "chapitres/93-piyast-dal-manabe.md"
   ],
   "avancement": {
     "redige": [
@@ -67,15 +73,15 @@
   "notesImages": "",
   "couverture": "images/couverture/couverture-sabt-mahsool-arayeshi-fa.jpg",
   "stats": {
-    "mots": 49476,
-    "tableaux": 53,
+    "mots": 53343,
+    "tableaux": 116,
     "svg": 16,
     "photos": 6,
-    "chapitres": 15,
+    "chapitres": 21,
     "annexes": 4,
-    "pagesReellesPdf": 173,
-    "sections": 232,
-    "pagesReelles": 173
+    "pagesReellesPdf": 190,
+    "sections": 307,
+    "pagesReelles": 190
   },
   "fichierPdf": "sabt-mahsool-arayeshi-fa.pdf"
 }
