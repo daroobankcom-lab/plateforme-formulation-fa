@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "ویراست اول — ۱۴۰۵",
-  "statut": "ویراست علمی تکمیل‌شده — ۲۱ فصل + ۱۵ پیوست — ۳۰۶ صفحهٔ واقعی A4",
+  "statut": "ویراست علمی تکمیل‌شده — ۲۱ فصل + ۱۵ پیوست — ۳۰۷ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
   "cible": "فرمولاتورهای تحقیق و توسعه (R&D)، داروسازان، شیمی‌دانان، مسئولان کنترل کیفیت و مدیران فنی صنعت آرایشی و بهداشتی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -71,15 +71,15 @@
     "plan": "00-plan.md"
   },
   "stats": {
-    "mots": 96014,
+    "mots": 95949,
     "sections": 526,
     "chapitres": 21,
     "svg": 2,
     "photos": 0,
-    "pagesReelles": 306,
-    "tableaux": 427,
+    "pagesReelles": 307,
+    "tableaux": 428,
     "annexes": 15,
-    "pagesReellesPdf": 306
+    "pagesReellesPdf": 307
   },
   "fichierPdf": "complete-guide-cosmetic-formulation.pdf"
 }
