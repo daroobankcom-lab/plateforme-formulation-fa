@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی بازآرایی‌شده — ۱۲ فصل + ۲ پیوست — ۲۸۶ صفحهٔ واقعی A4",
+  "statut": "ویراست علمی بازآرایی‌شده — ۱۲ فصل + ۲ پیوست — ۳۰۹ صفحهٔ واقعی A4 (زنجیرهٔ رسمی پروژه)",
   "cible": "دانشجویان داروسازی و شیمی، فرمولاتورهای آزمایشگاهی، مسئولان فنی و پژوهشگران علوم کازمتیک",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -49,11 +49,11 @@
     "tableaux": 241,
     "svg": 23,
     "photos": 2,
-    "pagesReelles": 286,
+    "pagesReelles": 309,
     "chapitres": 12,
     "sections": 779,
     "annexes": 2,
-    "pagesReellesPdf": 286
+    "pagesReellesPdf": 309
   },
   "fichierPdf": "formulation-cosmetique-fa.pdf"
 }
