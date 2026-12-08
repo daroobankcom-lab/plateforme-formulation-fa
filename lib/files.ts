@@ -7,6 +7,18 @@ export function racineFichiers(): string {
   return path.join(process.cwd(), "content", "books");
 }
 
+/**
+ * Racine de repli : les PDF publiés (versionnés) de chaque livre.
+ *
+ * `content/books` reçoit les fichiers déposés depuis l'admin et les sorties du
+ * générateur ; il n'est plus versionné (258 Mo de doublons). Un déploiement
+ * issu de git ne contient donc que `content/livres`, où vit le PDF publié de
+ * chaque livre : sans ce repli, aucun téléchargement ne fonctionnerait.
+ */
+export function racineFichiersPublies(): string {
+  return path.join(process.cwd(), "content", "livres");
+}
+
 function extAutorisee(nom: string): boolean {
   return /\.(pdf|epub|zip)$/i.test(nom);
 }
@@ -14,10 +26,13 @@ function extAutorisee(nom: string): boolean {
 /** مسیر مطلق فایل کتاب یا null */
 export function cheminFichier(slug: string, fichier: string | null): string | null {
   if (!fichier || !/^[a-z0-9-]+$/.test(slug) || !extAutorisee(fichier)) return null;
-  const base = path.join(racineFichiers(), slug);
-  const cible = path.join(base, fichier);
-  if (!cible.startsWith(base + path.sep)) return null; // مسدودسازی خروج از پوشه
-  return fs.existsSync(/*turbopackIgnore: true*/ cible) ? cible : null;
+  for (const racine of [racineFichiers(), racineFichiersPublies()]) {
+    const base = path.join(racine, slug);
+    const cible = path.join(base, fichier);
+    if (!cible.startsWith(base + path.sep)) continue; // مسدودسازی خروج از پوشه
+    if (fs.existsSync(/*turbopackIgnore: true*/ cible)) return cible;
+  }
+  return null;
 }
 
 export function typeMime(fichier: string): string {
