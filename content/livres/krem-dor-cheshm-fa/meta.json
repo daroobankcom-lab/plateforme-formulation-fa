@@ -1,64 +1,65 @@
 {
- "slug": "krem-dor-cheshm-fa",
- "titre": "کرم دور چشم: حقیقت و افسانه",
- "sousTitre": "از آناتومی ناحیهٔ دور چشم و حلقهٔ تیرگی تا پف، چین‌های ریز و کارگاه پنج فرمول",
- "auteur": "دکتر آریا مرادخانی",
- "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
- "langue": "fa",
- "edition": "نسخه اول",
- "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد",
- "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
- "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
- "protection": {
-  "filigrane": false,
-  "accesProtege": false
- },
- "chapitres": [
-  "chapitres/00-pishgoftar.md",
-  "chapitres/01-anatomi-dor-cheshm.md",
-  "chapitres/02-halke-tiregi.md",
-  "chapitres/03-pof-edem.md",
-  "chapitres/04-chin-riz.md",
-  "chapitres/05-mavad-moaser.md",
-  "chapitres/06-mavad-biposhtiban.md",
-  "chapitres/07-formoolasion-krem-dor-cheshm.md",
-  "chapitres/08-mask-khanegi.md",
-  "chapitres/09-sanjesh-asar.md",
-  "chapitres/10-barnameh-12-hafte.md",
-  "chapitres/11-marz-pezeshki.md",
-  "chapitres/12-imani-edaa.md",
-  "chapitres/13-kargah-panj-formool.md",
-  "chapitres/14-natije-giri.md",
-  "chapitres/15-vazhenameh.md",
-  "chapitres/16-manabe.md",
-  "chapitres/17-pivashtha.md",
-  "chapitres/99-darbareh-nevisande.md"
- ],
- "avancement": {
-  "redige": [
-   "طرح ساختار (00-plan.md)",
-   "پیش‌گفتار",
-   "فصل ۱ تا ۱۳",
-   "نتیجه‌گیری",
-   "واژه‌نامه (۷ بخش)",
-   "منابع (۸ بخش، ۵۳ مدخل)",
-   "۱۰ پیوست کاربردی",
-   "دربارهٔ نویسنده",
-   "۱۶ شکل SVG",
-   "۶ عکس آموزشی",
-   "طرح جلد «کتاب چهاردهم»",
-   "یادداشت‌های تولید (NOTES.md)"
+  "slug": "krem-dor-cheshm-fa",
+  "titre": "کرم دور چشم: حقیقت و افسانه",
+  "sousTitre": "از آناتومی ناحیهٔ دور چشم و حلقهٔ تیرگی تا پف، چین‌های ریز و کارگاه پنج فرمول",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد — ۱۲۰ صفحه (اندازه‌گیری‌شده)",
+  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-anatomi-dor-cheshm.md",
+    "chapitres/02-halke-tiregi.md",
+    "chapitres/03-pof-edem.md",
+    "chapitres/04-chin-riz.md",
+    "chapitres/05-mavad-moaser.md",
+    "chapitres/06-mavad-biposhtiban.md",
+    "chapitres/07-formoolasion-krem-dor-cheshm.md",
+    "chapitres/08-mask-khanegi.md",
+    "chapitres/09-sanjesh-asar.md",
+    "chapitres/10-barnameh-12-hafte.md",
+    "chapitres/11-marz-pezeshki.md",
+    "chapitres/12-imani-edaa.md",
+    "chapitres/13-kargah-panj-formool.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
   ],
-  "a_completer": [],
-  "plan": "content/livres/krem-dor-cheshm-fa/00-plan.md"
- },
- "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب چهاردهم».",
- "stats": {
-  "mots": 27562,
-  "tableaux": 160,
-  "svg": 16,
-  "photos": 6,
-  "pagesEstimees": 137
- },
- "couverture": "images/couverture/couverture.jpg"
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۳",
+      "نتیجه‌گیری",
+      "واژه‌نامه (۷ بخش)",
+      "منابع (۸ بخش، ۵۳ مدخل)",
+      "۱۰ پیوست کاربردی",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ عکس آموزشی",
+      "طرح جلد «کتاب چهاردهم»",
+      "یادداشت‌های تولید (NOTES.md)"
+    ],
+    "a_completer": [],
+    "plan": "content/livres/krem-dor-cheshm-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب چهاردهم».",
+  "stats": {
+    "mots": 27562,
+    "tableaux": 160,
+    "svg": 16,
+    "photos": 6,
+    "pagesReelles": 120,
+    "pagesReellesPdf": 120
+  },
+  "couverture": "images/couverture/couverture.jpg"
 }

@@ -1,65 +1,66 @@
 {
- "slug": "hyaluronic-fa",
- "titre": "هیالورونیک اسید و آب‌رسانی پوست",
- "sousTitre": "از مولکول تا فرمول: آب‌رسان‌ها، سد پوستی و سرم‌سازی",
- "auteur": "دکتر آریا مرادخانی",
- "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
- "langue": "fa",
- "edition": "نسخه اول",
- "statut": "نسخهٔ کامل — ۱۳ فصل، پارامتن، ۱۸ شکل SVG، ۷ عکس آموزشی و طرح جلد؛ آمادهٔ بازبینی نهایی",
- "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران فروش، دانشجویان، مصرف‌کنندگان",
- "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
- "protection": {
-  "filigrane": false,
-  "accesProtege": false
- },
- "chapitres": [
-  "chapitres/00-pishgoftar.md",
-  "chapitres/01-abresani-mabani.md",
-  "chapitres/02-hyaluronan-zist.md",
-  "chapitres/03-vazn-molokoli-nafuz.md",
-  "chapitres/04-paydari-hyaluronan.md",
-  "chapitres/05-khanvadeh-abresan.md",
-  "chapitres/06-naqsh-lipidha.md",
-  "chapitres/07-memari-formol.md",
-  "chapitres/08-abkeshi-hava-khoshk.md",
-  "chapitres/09-abrresani-noe-pust.md",
-  "chapitres/10-sanjesh-korneometri.md",
-  "chapitres/11-mask-vaqe-i.md",
-  "chapitres/12-bavar-va-vaghei.md",
-  "chapitres/13-kargah-panj-abresan.md",
-  "chapitres/14-natije-giri.md",
-  "chapitres/15-vazhenameh.md",
-  "chapitres/16-manabe.md",
-  "chapitres/17-pivashtha.md",
-  "chapitres/99-darbareh-nevisande.md"
- ],
- "avancement": {
-  "redige": [
-   "طرح ساختار (00-plan.md)",
-   "پیش‌گفتار",
-   "فصل ۱ تا ۱۳",
-   "نتیجه‌گیری",
-   "واژه‌نامه (۶ بخش)",
-   "منابع (۸ بخش، ۷۳ مدخل)",
-   "۱۰ پیوست",
-   "دربارهٔ نویسنده",
-   "۱۸ شکل SVG + ۷ عکس آموزشی + طرح جلد"
+  "slug": "hyaluronic-fa",
+  "titre": "هیالورونیک اسید و آب‌رسانی پوست",
+  "sousTitre": "از مولکول تا فرمول: آب‌رسان‌ها، سد پوستی و سرم‌سازی",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل — ۱۳ فصل، پارامتن، ۱۸ شکل SVG، ۷ عکس آموزشی و طرح جلد؛ آمادهٔ بازبینی نهایی — ۱۲۰ صفحه (اندازه‌گیری‌شده)",
+  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران فروش، دانشجویان، مصرف‌کنندگان",
+  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-abresani-mabani.md",
+    "chapitres/02-hyaluronan-zist.md",
+    "chapitres/03-vazn-molokoli-nafuz.md",
+    "chapitres/04-paydari-hyaluronan.md",
+    "chapitres/05-khanvadeh-abresan.md",
+    "chapitres/06-naqsh-lipidha.md",
+    "chapitres/07-memari-formol.md",
+    "chapitres/08-abkeshi-hava-khoshk.md",
+    "chapitres/09-abrresani-noe-pust.md",
+    "chapitres/10-sanjesh-korneometri.md",
+    "chapitres/11-mask-vaqe-i.md",
+    "chapitres/12-bavar-va-vaghei.md",
+    "chapitres/13-kargah-panj-abresan.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
   ],
-  "a_completer": [
-   "بازبینی مستقل فارسی",
-   "تکمیل DOI منابع",
-   "تولید PDF نهایی"
-  ],
-  "plan": "content/livres/hyaluronic-fa/00-plan.md"
- },
- "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
- "stats": {
-  "mots": 27653,
-  "tableaux": 147,
-  "svg": 18,
-  "photos": 7,
-  "pagesEstimees": 135
- },
- "couverture": "images/couverture/couverture.jpg"
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۳",
+      "نتیجه‌گیری",
+      "واژه‌نامه (۶ بخش)",
+      "منابع (۸ بخش، ۷۳ مدخل)",
+      "۱۰ پیوست",
+      "دربارهٔ نویسنده",
+      "۱۸ شکل SVG + ۷ عکس آموزشی + طرح جلد"
+    ],
+    "a_completer": [
+      "بازبینی مستقل فارسی",
+      "تکمیل DOI منابع",
+      "تولید PDF نهایی"
+    ],
+    "plan": "content/livres/hyaluronic-fa/00-plan.md"
+  },
+  "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+  "stats": {
+    "mots": 27653,
+    "tableaux": 147,
+    "svg": 18,
+    "photos": 7,
+    "pagesReelles": 120,
+    "pagesReellesPdf": 120
+  },
+  "couverture": "images/couverture/couverture.jpg"
 }
