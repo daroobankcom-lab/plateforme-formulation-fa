@@ -1,14 +1,14 @@
 {
   "slug": "emulsionha-paedari-fa",
   "titre": "فرمولاسیون امولسیون‌های آرایشی و بهداشتی: طراحی ساختار و مهندسی پایداری",
-  "sousTitre": "ترمودینامیک سطح مشترک، سامانهٔ HLB، رئولوژی، فرآیند هموژنیزاسیون و عیب‌یابی",
+  "sousTitre": "ترمودینامیک سطح مشترک، سامانهٔ HLB، رئولوژی، فرآیند هموژنیزاسیون، پایداری میکروبی و عیب‌یابی",
   "auteur": "دکتر آریا مرادخانی",
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی بازآرایی‌شده — ۱۱ فصل + ۳ پیوست — ۲۵۵ صفحهٔ واقعی A4",
+  "statut": "ویراست علمی بازآرایی‌شده — ۱۳ فصل + ۳ پیوست — بازسازمان‌دهی ارجاع‌ها و افزودن دو فصل تازه (پایداری میکروبی، پودرسازی)",
   "cible": "متخصصان فرمولاسیون، داروسازان، مهندسان فرآیند و پژوهشگران سامانه‌های کلوییدی و امولسیونی",
-  "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4 — خروجی فعلی: ۳۰۷ صفحه (pypdf)",
+  "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4 — خروجی فعلی: ۳۰۵ صفحهٔ واقعی A4 (PyMuPDF)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -25,37 +25,39 @@
     "chapitres/08-eybyabi.md",
     "chapitres/09-kargah-panj-emulsion.md",
     "chapitres/10-mostanadsazi-basteh-edaa.md",
-    "chapitres/11-natijegiri.md",
-    "chapitres/12-piyast-alef-vazhehnameh.md",
-    "chapitres/13-piyast-be-manabe.md",
-    "chapitres/14-piyast-jim-payvastha.md"
+    "chapitres/11-paedari-microbi-va-negahdarande.md",
+    "chapitres/12-podr-sazi-va-rizpooshani.md",
+    "chapitres/13-natijegiri.md",
+    "chapitres/90-piyast-alef-vazhehnameh.md",
+    "chapitres/91-piyast-be-manabe.md",
+    "chapitres/92-piyast-jim-payvastha.md"
   ],
   "avancement": {
     "redige": [
-      "هر ۲۰ فصل: بازنویسی علمی کامل (جلسه‌های ۱–۳) با مثال‌های حل‌شده و کنترل python",
-      "۱۷ شکل SVG (۱۶ موجود + munhani-jaryan تازه؛ همه ارجاع‌شده)",
+      "۱۳ فصل: بازنویسی علمی کامل با مثال‌های حل‌شده و کنترل محاسبه",
+      "۱۷ شکل SVG (همه ارجاع‌شده)",
       "۶ تصویر آموزشی",
       "پرترهٔ نویسنده",
       "پنج فرمول مرجع با جمع ۱۰۰٫۰۰",
-      "طرح جلد موجود"
+      "طرح جلد موجود",
+      "دو فصل تازه: پایداری میکروبی/نگه‌دارنده و آزمون چالش (ف۱۱)، پودرسازی و ریزپوشانی (ف۱۲)",
+      "بازسازمان‌دهی کامل ارجاع‌های بین‌فصلی و شماره‌گذاری پیوست ج (ج-۱…ج-۳۱)"
     ],
-    "a_completer": [
-      "گسترش محتوای علمی در فاز بعدی تا بازهٔ هدف ۳۰۰–۴۰۰ صفحهٔ A4 (حجم فعلی اندازه‌گیری‌شده: 255 صفحهٔ واقعی A4، 82,312 کلمه)"
-    ],
+    "a_completer": [],
     "plan": "00-plan.md"
   },
   "notesImages": "۱۷ نمودار SVG با برچسب فارسی + عکس‌های آموزشی + جلدِ اختصاصی (پس‌زمینهٔ AI مولکولی + تایپوگرافیِ مستقلِ فارسی) + تصویر نویسنده (images/auteur.jpg). بدون تصویر تجاری فروشنده.",
   "couverture": "images/couverture/couverture-emulsionha-paedari-fa.jpg",
   "stats": {
-    "mots": 82312,
-    "sections": 527,
-    "chapitres": 11,
+    "mots": 88563,
+    "sections": 562,
+    "chapitres": 13,
     "svg": 17,
     "photos": 6,
-    "tableaux": 170,
+    "tableaux": 202,
     "annexes": 3,
-    "pagesReellesPdf": 255,
-    "pagesReelles": 255
+    "pagesReellesPdf": 305,
+    "pagesReelles": 305
   },
   "illustrations": {
     "svg": 17,
