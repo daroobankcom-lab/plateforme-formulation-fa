@@ -141,7 +141,7 @@
 
 - Bass FM. A New Product Growth for Model Consumer Durables. *Management Science*.
   1969;15(5):215–227. doi:10.1287/mnsc.15.5.215 — مدلِ انتشار؛ جدولِ ۲-۱۲ و مفهومِ
-  $t^{*}$.
+  t^(*).
 - Rogers EM. *Diffusion of Innovations*. 5th ed. Free Press; 2003. — چارچوبِ پذیرندگانِ
   اولیه و اکثریتِ میانه؛ زمینهٔ نظریِ فصل ۲.
 

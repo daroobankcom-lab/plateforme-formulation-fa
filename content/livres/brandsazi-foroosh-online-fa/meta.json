@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی تکمیل‌شده — ۱۵ فصل + ۵ پیوست — ۳۱۰ صفحهٔ واقعی A4",
+  "statut": "ویراست علمی — ۲۱ فصل + پیوست — ۲۸۶ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF پس از پاک‌سازی LaTeX)",
   "cible": "بنیان‌گذاران برندهای آرایشی، مدیران محصول، داروسازان کارآفرین و مدیران تجارت الکترونیک سلامت‌محور",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -48,14 +48,14 @@
   "notesImages": "",
   "couverture": "images/couverture/couverture-brandsazi-foroosh-online-fa.jpg",
   "stats": {
-    "mots": 99483,
+    "mots": 99521,
     "tableaux": 293,
     "svg": 22,
     "photos": 6,
-    "pagesReelles": 310,
+    "pagesReelles": 286,
     "chapitres": 15,
     "annexes": 5,
-    "pagesReellesPdf": 310,
+    "pagesReellesPdf": 286,
     "sections": 612
   },
   "fichierPdf": "brandsazi-foroosh-online-fa.pdf"
