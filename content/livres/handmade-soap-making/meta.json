@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "نسخهٔ مستقل — ۱۶ فصل + ۸ پیوست",
+  "statut": "نسخهٔ مستقل — ۱۶ فصل + ۹ پیوست — ۱۰۲ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
   "cible": "صابون‌سازان دستی، کارگاه‌های کوچک، مدرسان کارگاه و فرمولاتورهای تازه‌کار",
   "objectifPages": "۱۵۰ تا ۳۰۰ صفحه (هدف توسعه‌ای)",
   "protection": {
@@ -56,14 +56,15 @@
   "notesImages": "بدون تصویر؛ نمودارها و جدول‌های متنی.",
   "couverture": "",
   "stats": {
-    "mots": 20558,
+    "mots": 20590,
     "tableaux": 192,
     "svg": 0,
     "photos": 0,
     "chapitres": 16,
     "annexes": 9,
     "sections": 249,
-    "pagesReellesPdf": 103
+    "pagesReellesPdf": 102,
+    "pagesReelles": 102
   },
   "fichierPdf": "handmade-soap-making.pdf"
 }
