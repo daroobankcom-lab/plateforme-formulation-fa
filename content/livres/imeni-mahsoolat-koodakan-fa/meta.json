@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول — بازنویسی Dermato Plus",
-  "statut": "En cours — expansion vers 300-400 pp (170 pp actuellement)",
+  "statut": "نسخهٔ اول — بازنویسی Dermato Plus، ۱۷۸ صفحه (اندازه‌گیری‌شده)",
   "cible": "فرمولاتور، مسئول فنی، بنیان‌گذار برند کودک، داروساز، ماما و پرستار کودک، پزشک، دانشجوی فرمولاسیون، والد با پیش‌زمینهٔ علمی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -16,7 +16,6 @@
   "chapitres": [
     "chapitres/00-darbareh-nevisande.md",
     "chapitres/01-moqaddameh-elmi.md",
-    "chapitres/02-fehrest-matab.md",
     "chapitres/03-fasl-01-boloogh-sad-pust.md",
     "chapitres/04-fasl-02-pust-nozad-ta-bozorgsal.md",
     "chapitres/05-fasl-03-mojaveheh-vizheh.md",
@@ -37,7 +36,7 @@
     "chapitres/20-manabe.md",
     "chapitres/21-payvastha.md"
   ],
-  "avancement": "Couverture nettoyée (sans texte); QA formules 100.00%; expansion des chapitres en cours",
+  "avancement": "PDF اندازه‌گیری‌شده ساخته شد؛ گسترش فصل‌ها در جریان است",
   "notesImages": "۱۶ شکل SVG و ۷ تصویر آموزشی از نسخهٔ قبلی حفظ شده‌اند؛ تصویر نویسنده از public/images/auteur/dr-aria-moradkhani.jpg به images/photos/ منتقل شد. طرح جلد در مرحلهٔ بازبینی جلد بازتولید می‌شود.",
   "couverture": "images/couverture/couverture-imeni-mahsoolat-koodakan-fa.jpg",
   "stats": {
@@ -45,7 +44,9 @@
     "mots": 49000,
     "tableaux": 720,
     "figures": "30+",
-    "pages_pdf_actuelles": 170,
-    "pages_cible": "300-400"
+    "pages_pdf_actuelles": 178,
+    "pages_cible": "300-400",
+    "pagesReelles": 178,
+    "pagesReellesPdf": 178
   }
 }
