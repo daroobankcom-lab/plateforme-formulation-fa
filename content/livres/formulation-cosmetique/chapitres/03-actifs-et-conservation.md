@@ -2,11 +2,11 @@
 
 Un actif est une substance qui revendique un effet précis sur la peau ou le cheveu. C'est lui qui justifie souvent le prix du produit et qui attire l'attention du consommateur. Pourtant, c'est aussi le domaine où les promesses sont les plus fréquentes et les preuves les plus inégales. Ce chapitre propose une méthode pour sélectionner un actif, déterminer sa concentration et évaluer la solidité des allégations.
 
-## 5.1 Qu'est-ce qu'un actif ?
+## 3.1 Qu'est-ce qu'un actif ?
 
 On distingue les **excipients**, qui assurent la fonction du produit (texture, stabilité, conservation), des **actifs**, qui revendiquent un effet biologique ou cosmétique. Cette distinction n'est pas toujours nette : un humectant comme la glycérine est à la fois un excipient et un actif hydratant. La frontière est surtout une question de revendication.
 
-## 5.2 Les grandes familles d'actifs
+## 3.2 Les grandes familles d'actifs
 
 Pour **Vitamines et dérivés**, **Exemples :** niacinamide, vitamine C, vitamine E, panthénol; **Effet revendiqué :** antioxydant, régulation du sébum, soutien de la barrière; **Niveau de preuve général :** variable selon l'actif et la forme.
 
@@ -22,7 +22,7 @@ Pour **Peptides**, **Exemples :** palmitoyl pentapeptide, peptides de cuivre; **
 
 Le niveau de preuve est un concept central. Un actif peut être efficace dans des conditions de laboratoire et peu performant dans une formule réelle, si sa pénétration, sa stabilité ou sa concentration sont insuffisantes.
 
-## 5.3 Concentration et efficacité
+## 3.3 Concentration et efficacité
 
 La relation entre concentration et effet n'est pas linéaire. Une concentration plus élevée n'entraîne pas forcément un effet plus important ; elle peut au contraire augmenter le risque d'irritation sans bénéfice supplémentaire. Pour chaque actif, il faut donc identifier la plage efficace et la plage tolérée.
 
@@ -34,7 +34,7 @@ Exemples de plages usuelles, à titre indicatif :
 
 Ces plages changent selon la forme chimique, le pH et les autres composants. Elles doivent être vérifiées dans la littérature et dans les réglementations applicables.
 
-## 5.4 La stabilité des actifs
+## 3.4 La stabilité des actifs
 
 Un actif doit rester actif jusqu'à la fin de la durée de vie du produit. Plusieurs phénomènes le menacent :
 
@@ -45,7 +45,7 @@ Un actif doit rester actif jusqu'à la fin de la durée de vie du produit. Plusi
 
 Les solutions passent par le choix de dérivés plus stables, l'encapsulation, l'ajout d'antioxydants, le conditionnement opaque et sans air, et le contrôle du pH.
 
-## 5.5 Évaluer une allégation
+## 3.5 Évaluer une allégation
 
 Une allégation d'efficacité doit s'appuyer sur des preuves. Le formulateur doit se poser quatre questions :
 
@@ -56,7 +56,7 @@ Une allégation d'efficacité doit s'appuyer sur des preuves. Le formulateur doi
 
 Ces questions sont aussi celles des autorités de contrôle et des consommateurs avertis.
 
-## 5.6 Ce qu'il faut éviter
+## 3.6 Ce qu'il faut éviter
 
 - afficher un actif dans la liste des ingrédients sans en assurer une concentration utile ;
 - promettre un résultat médical (traitement, guérison) qui relève d'un autre cadre ;

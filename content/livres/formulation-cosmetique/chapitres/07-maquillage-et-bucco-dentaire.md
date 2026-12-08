@@ -2,7 +2,7 @@
 
 Le maquillage associe la chimie des pigments, la rhéologie des formes solides et semi-solides, la tenue sur la peau et l'esthétique. Un fond de teint doit couvrir sans marquer, un rouge à lèvres doit colorer sans dessécher, un mascara doit allonger sans coller. Ce chapitre présente les grandes familles et leurs contraintes.
 
-## 14.1 Les pigments
+## 7.1 Les pigments
 
 Les pigments donnent la couleur et l'opacité. On distingue :
 
@@ -12,7 +12,7 @@ Les pigments donnent la couleur et l'opacité. On distingue :
 
 La taille des particules, leur forme et leur état de dispersion déterminent la couleur perçue, la couvrance et le fini (mat, satiné, brillant).
 
-## 14.2 Les fonds de teint
+## 7.2 Les fonds de teint
 
 Un fond de teint est une émulsion, souvent E/H ou H/E, chargée de pigments. Sa formulation vise :
 
@@ -23,7 +23,7 @@ Un fond de teint est une émulsion, souvent E/H ou H/E, chargée de pigments. Sa
 
 La dispersion des pigments dans la phase grasse ou aqueuse demande un broyage soigneux, et la stabilité est contrôlée par la viscosité et la densité. Les fonds de teint à base de silicone offrent un fini lisse et tenace, mais demandent un démaquillage adapté.
 
-## 14.3 Les rouges à lèvres
+## 7.3 Les rouges à lèvres
 
 Le rouge à lèvres est un solide, composé de cires (cire de candelilla, cire de carnauba, cire microcristalline), d'huiles, d'esters et de pigments. Le défi est de le rendre :
 
@@ -34,7 +34,7 @@ Le rouge à lèvres est un solide, composé de cires (cire de candelilla, cire d
 
 Le choix des cires détermine le point de fusion. La formulation doit tenir compte de la chaleur de stockage, en particulier dans les climats chauds, où un rouge à lèvres peut se déformer.
 
-## 14.4 Les mascaras
+## 7.4 Les mascaras
 
 Le mascara est une émulsion ou une dispersion de pigments (oxydes de fer, noir de carbone) dans une matrice de cires, de polymères filmogènes et de conservateurs. Son rôle est de déposer un film sur les cils, qui les épaissit et les allonge.
 
@@ -43,13 +43,13 @@ Les contraintes principales sont :
 - une tenue sans coulure ;
 - une facilité d'application et de démaquillage ;
 - une tolérance oculaire, qui impose une attention particulière aux conservateurs et aux parfums ;
-- une conservation rigoureuse, car le produit est souvent ouvert et exposé à l'air et aux micro-organismes. Les mascaras sont donc un cas d'école pour le challenge test (chapitre 6).
+- une conservation rigoureuse, car le produit est souvent ouvert et exposé à l'air et aux micro-organismes. Les mascaras sont donc un cas d'école pour le challenge test (chapitre 3).
 
-## 14.5 Les poudres
+## 7.5 Les poudres
 
 Les poudres compactes ou libres sont composées de charges (talc, amidon, silice, nitrure de bore), de pigments et de liants. Elles doivent couvrir, matifier et coller à la peau. La fluidité de la poudre, sa compacité et sa capacité à se disperser sur la peau dépendent de la granulométrie.
 
-## 14.6 Sécurité et réglementation
+## 7.6 Sécurité et réglementation
 
 Les produits de maquillage sont soumis à des listes précises de colorants autorisés, d'interdictions (certaines substances sont interdites en contact avec les yeux ou en bouche) et de limites de concentration. Les pigments doivent être documentés, et leurs impuretés (métaux lourds, par exemple) contrôlées. Le formulateur doit vérifier chaque pigment dans les listes applicables.
 
@@ -114,7 +114,7 @@ Le formulateur doit donc veiller à ce que le dosage soit exact, à ce que le fl
 
 Les bains de bouche sont des solutions aqueuses ou hydroalcooliques contenant des agents antiseptiques ou des agents de soin. Leur formulation doit concilier efficacité, goût et tolérance, car ils sont en contact prolongé avec les muqueuses. Les alcools sont fréquents, mais certaines formules se tournent vers des alternatives sans alcool pour répondre à des attentes de confort.
 
-Les allégations antibactériennes ou anti-plaque doivent être justifiées : elles peuvent relever de la réglementation des biocides ou des médicaments selon la formule et la revendication. Ce point doit être clarifié dès le départ, comme indiqué au chapitre 1.
+Les allégations antibactériennes ou anti-plaque doivent être justifiées : elles peuvent relever de la réglementation des biocides ou des médicaments selon la formule et la revendication. Ce point doit être clarifié dès le départ, comme indiqué au chapitre 11.
 
 ### 15.5 Sécurité et usage
 
@@ -122,7 +122,7 @@ Plusieurs précautions guident la formulation :
 
 - **ingestion accidentelle** : les dentifrices doivent être sûrs en petite quantité, notamment pour les enfants ;
 - **irritation** : les agents abrasifs et les tensioactifs doivent rester à un niveau doux pour la muqueuse ;
-- **allergènes** : arômes et conservateurs doivent être vérifiés (chapitre 22) ;
+- **allergènes** : arômes et conservateurs doivent être vérifiés (chapitre 11) ;
 - **usage** : les mises en garde (âge, dosage pour les enfants, rinçage) doivent figurer sur l'étiquette.
 
 ### 15.6 Tendances

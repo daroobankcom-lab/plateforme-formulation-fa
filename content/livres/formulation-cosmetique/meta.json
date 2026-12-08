@@ -6,7 +6,7 @@
   "auteurTitre": "Docteur en Pharmacie (PharmD, Université de Téhéran), Pharmacien et spécialiste en formulation cosmétique et produits d’hygiène",
   "langue": "fr",
   "edition": "Première édition",
-  "statut": "Édition scientifique restructurée — 12 chapitres + 3 annexes — 101 pages A4 réelles",
+  "statut": "Édition scientifique restructurée — 12 chapitres + 3 annexes — 108 pages A4 réelles (numérotation des sections et renvois harmonisés)",
   "cible": "Formulateurs R&D, pharmaciens, ingénieurs chimistes, responsables qualité et affaires réglementaires",
   "objectifPages": "80 à 100 pages minimum",
   "protection": {
@@ -51,11 +51,12 @@
     "chapitres": 12,
     "annexes": 3,
     "tableaux": 5,
-    "pagesReellesPdf": 101,
+    "pagesReellesPdf": 108,
     "sections": 143,
     "svg": 6,
     "photos": 2,
-    "pagesReelles": 101
+    "pagesReelles": 108
   },
-  "fichierPdf": "formulation-cosmetique.pdf"
+  "fichierPdf": "formulation-cosmetique.pdf",
+  "notes": "Cible du livre : 80 à 100 pages minimum (objectifPages). Le volume actuel respecte cette cible ; aucune inflation de pages n'a été ajoutée."
 }

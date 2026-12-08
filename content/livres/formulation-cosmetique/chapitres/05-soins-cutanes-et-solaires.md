@@ -2,7 +2,7 @@
 
 Les soins du visage et du corps représentent la plus grande famille de produits cosmétiques. Crèmes de jour, crèmes de nuit, sérums, laits corporels, gommages : leur diversité apparente cache une grande logique commune. Ce chapitre présente les architectures de formules, les bases de la sensorialité et les pièges les plus fréquents.
 
-## 10.1 Les formes galéniques
+## 5.1 Les formes galéniques
 
 La forme galénique détermine l'usage, la sensation et la stabilité. Les principales formes sont :
 
@@ -13,7 +13,7 @@ La forme galénique détermine l'usage, la sensation et la stabilité. Les princ
 - **les huiles de soin** : phase grasse seule, qui demande une formulation soignée pour éviter l'effet gras et les pertes de sensorialité ;
 - **les masques et gommages** : formes à action temporaire, avec agents exfoliants physiques ou chimiques.
 
-## 10.2 Architecture d'une crème
+## 5.2 Architecture d'une crème
 
 Une crème O/W typique s'organise autour de cinq fonctions :
 
@@ -25,23 +25,23 @@ Pour **Système émulsionnant**, **Rôle :** stabilité; **Exemples de matières
 
 Pour **Épaississants**, **Rôle :** texture, stabilité; **Exemples de matières :** gommes, polymères acryliques.
 
-Pour **Conservateurs**, **Rôle :** sécurité; **Exemples de matières :** systèmes conservateurs (chapitre 6).
+Pour **Conservateurs**, **Rôle :** sécurité; **Exemples de matières :** systèmes conservateurs (chapitre 3).
 
 La proportion de phase grasse, la nature des émollients et la présence de polymères déterminent la sensorialité : une crème peut être « riche » sans être grasse, si la phase huileuse est bien choisie.
 
-## 10.3 Les sérums : concentrer les actifs
+## 5.3 Les sérums : concentrer les actifs
 
 Le sérum est souvent le véhicule des actifs les plus recherchés. Sa formulation repose sur :
 
 - une base aqueuse ou hydroalcoolique structurée par un épaississant léger ;
 - des humectants pour favoriser le confort ;
-- des actifs à des concentrations efficaces (chapitre 5) ;
+- des actifs à des concentrations efficaces (chapitre 3) ;
 - un pH contrôlé, pour la stabilité et la tolérance ;
 - un conservateur compatible, parfois renforcé par un agent antioxydant.
 
 Les sérums à base d'actifs instables (vitamine C, rétinol) posent des défis particuliers : sensibilité à la lumière, à l'oxygène et au pH. Ils sont souvent conditionnés en flacons opaques, avec pompe airless, et formulés avec des dérivés plus stables.
 
-## 10.4 La sensorialité
+## 5.4 La sensorialité
 
 Le consommateur juge un soin par ses sensations : facilité d'étalement, temps d'absorption, toucher final, absence de film collant, parfum. La sensorialité se mesure par des panels d'évaluateurs entraînés, qui notent les attributs selon une grille définie, et par des mesures instrumentales (viscosité, tack, friction).
 
@@ -52,16 +52,16 @@ Un formulateur ajuste la sensorialité en jouant sur :
 - les poudres (amidon, silice) pour les effets mats ;
 - le parfum et les extraits, qui peuvent aussi influencer la perception.
 
-## 10.5 Les gommages et exfoliants
+## 5.5 Les gommages et exfoliants
 
-Les gommages agissent par exfoliation mécanique (particules) ou chimique (acides, enzymes). Pour les particules, la forme, la taille et la dureté doivent être choisies pour éviter les micro-lésions. Les noyaux d'abricot, très utilisés, sont aujourd'hui souvent remplacés par des particules synthétiques ou minérales plus régulières, car les fragments irréguliers peuvent irriter. Les exfoliants chimiques demandent un pH et une concentration maîtrisés (chapitre 5).
+Les gommages agissent par exfoliation mécanique (particules) ou chimique (acides, enzymes). Pour les particules, la forme, la taille et la dureté doivent être choisies pour éviter les micro-lésions. Les noyaux d'abricot, très utilisés, sont aujourd'hui souvent remplacés par des particules synthétiques ou minérales plus régulières, car les fragments irréguliers peuvent irriter. Les exfoliants chimiques demandent un pH et une concentration maîtrisés (chapitre 3).
 
-## 10.6 Les pièges fréquents
+## 5.6 Les pièges fréquents
 
 - **Une émulsion instable** après quelques semaines à température élevée : revoir le système émulsionnant et le cisaillement.
 - **Une texture trop collante** : réduire les polymères ou ajuster les esters.
 - **Une sensation de picotement** : vérifier le pH, les acides et les tensioactifs résiduels.
-- **Un parfum trop présent** : réduire la concentration et vérifier l'allergénicité (chapitre 22).
+- **Un parfum trop présent** : réduire la concentration et vérifier l'allergénicité (chapitre 11).
 
 ## Résumé
 

@@ -149,7 +149,7 @@ Une huile de densité 0,92 mesurée à 20 °C occupe 1 mL pour 0,92 g. Les densi
 3. Attendre une minute entre deux ajouts : le pH d'un gel ou d'une émulsion met du temps à se stabiliser.
 4. Noter la quantité totale ajoutée. Un écart important avec la formule prévue signale une erreur de matière première, par exemple un tampon déjà présent.
 
-**Rappel.** Le pH final doit être compatible avec la tolérance cutanée visée et avec l'efficacité des conservateurs ou des actifs. Ce point est développé au chapitre 5.
+**Rappel.** Le pH final doit être compatible avec la tolérance cutanée visée et avec l'efficacité des conservateurs ou des actifs. Ce point est développé au chapitre 2.
 
 ### Fiche 4 — Mesurer la viscosité de façon reproductible
 
@@ -162,7 +162,7 @@ Une huile de densité 0,92 mesurée à 20 °C occupe 1 mL pour 0,92 g. Les densi
 
 Une séparation n'apparaît pas toujours immédiatement. Avant d'envoyer un échantillon au test de stabilité, observer :
 
-- la présence d'une goutte d'huile en surface après centrifugation (voir chapitre 21) ;
+- la présence d'une goutte d'huile en surface après centrifugation (voir chapitre 10) ;
 - un liseré translucide au fond ou en haut du pot ;
 - un changement de texture au toucher après 24 heures ;
 - une odeur de rance dans les huiles insaturées.
