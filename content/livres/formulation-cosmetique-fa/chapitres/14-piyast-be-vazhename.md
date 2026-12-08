@@ -254,6 +254,7 @@ COA (Certificate of Analysis) تنها سندِ «این ماده آن چیزی 
 ۸. Eccleston GM. Functions of mixed emulsifiers and emulsifying waxes in dermatological lotions and creams. *Colloids Surf A Physicochem Eng Asp*. 1997;123–124:169–182. doi:10.1016/S0927-7757(96)03846-0.
 ۹. Chevalier Y, Bolzinger MA. Emulsions stabilized with solid nanoparticles: Pickering emulsions. *Colloids Surf A Physicochem Eng Asp*. 2013;439:23–34. doi:10.1016/j.colsurfa.2013.02.054.
 ۱۰. Lambers H, Piessens S, Bloem A, Pronk H, Finkel P. Natural skin surface pH is on average below 5, which is beneficial for its resident flora. *Int J Cosmet Sci*. 2006;28(5):359–370. doi:10.1111/j.1467-2494.2006.00344.x.
+
 ۱۱. Halla N, Fernandes IP, Heleno SA, et al. Cosmetics preservation: a review on present strategies. *Molecules*. 2018;23(7):1571. doi:10.3390/molecules23071571.
 ۱۲. **ISO/TR 18811:2018** (*Guidelines on the stability testing of cosmetic products*) · **ISO 11930:2019** (*Evaluation of the antimicrobial protection*) · **ISO 22716:2007** (*Cosmetics GMP*) · **ISO 3219** (*Rheology and viscometry*).
 

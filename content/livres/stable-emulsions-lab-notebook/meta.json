@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست توسعه‌یافته — ۱۴ فصل + ۴ پیوست — ۳۰۰ صفحهٔ واقعی A4",
+  "statut": "ویراست توسعه‌یافته — ۱۴ فصل + ۴ پیوست — ۳۱۰ صفحه (اندازه‌گیری‌شده)",
   "cible": "فرمولاتورهای عملی آزمایشگاه، کارآموزان R&D، دانشجویان داروسازی و مهندسی شیمی و کارشناسان QC",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4 — خروجی فعلی: ۳۰۰ صفحه (pypdf)",
   "protection": {
@@ -53,11 +53,11 @@
     "tableaux": 338,
     "svg": 21,
     "photos": 0,
-    "pagesReelles": 301,
+    "pagesReelles": 310,
     "chapitres": 14,
     "sections": 644,
     "annexes": 4,
-    "pagesReellesPdf": 301
+    "pagesReellesPdf": 310
   },
   "fichierPdf": "stable-emulsions-lab-notebook.pdf"
 }

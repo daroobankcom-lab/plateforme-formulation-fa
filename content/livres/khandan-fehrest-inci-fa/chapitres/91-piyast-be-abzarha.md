@@ -409,6 +409,9 @@
 | 26 | TiO₂/ZnO با (nano) اگر نانو | ☐ |
 | 27 | SPF ادعا با فیلتر پهن‌طیف | ☐ |
 | 28 | PA+++ یا broad-spectrum اگر ادعا UVA | ☐ |
+
+| # | آیتم | وضعیت |
+|---|---|---|
 | 29 | بدون ادعای درمانی (ملاسما/اگزما/آکنه) | ☐ |
 | 30 | ادعا با مدارک حمایتی | ☐ |
 | 31 | «ضدپیری» با نیاسینامید/پپتید — نه رتینوئید ممنوعه | ☐ |
@@ -454,6 +457,9 @@
 | 66 | آموزش پرسنل | ☐ |
 | 67 | بازرسی داخلی سه‌ماهه | ☐ |
 | 68 | شبیه‌سازی recall | ☐ |
+
+| # | آیتم | وضعیت |
+|---|---|---|
 | 69 | FIFO انبار | ☐ |
 | 70 | انبار ۱۵–۲۵°C | ☐ |
 | 71 | دور از نور مستقیم | ☐ |
@@ -517,6 +523,9 @@
 | 20 | Synthetic Hyaluronic | Hyaluronic (Fermentation) | هر دو نیمه‌سنتتیک → فرمنتاسیون باکتریایی؛ «وگان»‌تر |
 | 21 | Petroleum Wax | Candelilla/Carnauba | موم مشتق نفت → موم‌های گیاهی؛ وگان |
 | 22 | Synthetic Pearl | Mica (Natural) / Fluorphlogopite | براق سنتتیک → میکا طبیعی یا فلوروفلورولوژوپیت |
+
+| # | سنتتیک کلاسیک | جایگزین | یادداشت علمی |
+|---|---|---|---|
 | 23 | Synthetic Retinol | Bakuchiol | ویتامین A → جایگزین گیاهی (ادعای آرایشی)؛ شب فقط |
 | 24 | Synthetic Vitamin C (LAA) | Kakadu Plum Extract (Vit C طبیعی) | خالص قوی → طبیعی ضعیف‌تر ولی پایدارتر |
 | 25 | Petroleum Gel | Shea Butter | وازلین → کرهٔ شیا؛ طبیعی؛ تغذیه‌کننده |
@@ -566,6 +575,9 @@
 | 24 | `Coco-Glucoside` | سورفکتانت ملایم |
 | 25 | `Decyl Glucoside` | سورفکتانت ملایم‌تر |
 | 26 | `Lauryl Glucoside` | سورفکتانت ملایم |
+
+| # | ماده | معنی سریع |
+|---|---|---|
 | 27 | `Caprylyl/Capryl Glucoside` | ملایم‌ترین |
 | 28 | `Sodium Laureth Sulfate` | SLES |
 | 29 | `Sodium Lauryl Sulfate` | SLS (قوی‌تر) |
@@ -611,6 +623,9 @@
 | 64 | `Diazolidinyl Urea` | فرمالدهید ریلزر |
 | 65 | `Imidazolidinyl Urea` | فرمالدهید ریلزر |
 | 66 | `Cetearyl Alcohol` | قوام‌دهنده |
+
+| # | ماده | معنی سریع |
+|---|---|---|
 | 67 | `Cetyl Alcohol` | همان |
 | 68 | `Stearyl Alcohol` | همان |
 | 69 | `Behenyl Alcohol` | زنجیر بلند |
@@ -656,6 +671,9 @@
 | 104 | `Zinc Oxide (nano)` | ZnO نانو |
 | 105 | `Avobenzone` | UVA آلی |
 | 106 | `Octocrylene` | UVB آلی |
+
+| # | ماده | معنی سریع |
+|---|---|---|
 | 107 | `Ethylhexyl Salicylate` | UVB آلی |
 | 108 | `Ethylhexyl Methoxycinnamate` | Octinoxate UVB |
 | 109 | `Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine` | تینوزرب S |
@@ -722,6 +740,9 @@
 | 23 | Bakuchiol | `Psoralea Corylifolia Seed Extract` | جایگزین رتینول گیاهی |
 | 24 | Niacinamide (Vitamin B3) | `Niacinamide` | همان |
 | 25 | Vitamin B3 | `Niacinamide` | همان |
+
+| # | نام تجاری/عمومی | نام INCI | یادداشت |
+|---|---|---|---|
 | 26 | Zinc PCA | `Zinc Pyrrolidone Carboxylate` | زینک PCA |
 | 27 | Hyaluronic | `Sodium Hyaluronate` | هیالورونات سدیم |
 | 28 | HA | `Sodium Hyaluronate` | هیالورونیک |
@@ -768,6 +789,9 @@
 | 64 | SLES | `Sodium Laureth Sulfate` | سورفکتانت آنیونی |
 | 65 | SLS | `Sodium Lauryl Sulfate` | قوی‌تر |
 | 66 | CAPB | `Cocamidopropyl Betaine` | بتائین |
+
+| # | نام تجاری/عمومی | نام INCI | یادداشت |
+|---|---|---|---|
 | 67 | BTMS | `Behentrimonium Methosulfate` | نرم‌کنندهٔ مو |
 | 68 | PQ-10 | `Polyquaternium-10` | مو؛ مرطوب‌کننده |
 | 69 | PVP | `Polyvinylpyrrolidone` | فیلم مو |

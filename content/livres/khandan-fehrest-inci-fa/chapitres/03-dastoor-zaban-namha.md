@@ -338,6 +338,9 @@ INCI یک زبان منسجم دارد: پسوندها نقش شیمیایی/س�
 | -Sarcosinate | نمک آمینه‌اسیدی | Sodium Lauroyl Sarcosinate | سورفکتانت ملایم |
 | -Glutamate | نمک گلوتامات | Sodium Cocoyl Glutamate | سورفکتانت ملایم |
 | -Sulfonate | سولفونات | Sodium C14-16 Olefin Sulfonate | سورفکتانت قوی |
+
+| پسوند/الگو | معنی شیمیایی | مثال | دستهٔ کلیدی |
+|---|---|---|---|
 | -Sulfate | سولفات | Sodium Laureth Sulfate | سورفکتانت آنیونی |
 | -Sulfosuccinate | سولفوسوکسینات | Disodium Laureth Sulfosuccinate | آنیونی ملایم |
 | -carboxylate | کربوکسیلات | Sodium Carboxymethyl Cellulose | غلظت‌دهنده |

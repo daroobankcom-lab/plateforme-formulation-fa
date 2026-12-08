@@ -136,6 +136,9 @@
 | Zinc PCA | زینک |
 | Adenosine | آدنوزین |
 | Acetyl Hexapeptide-8 | آرژیرلین |
+
+| INCI | نقش |
+|---|---|
 | Palmitoyl Tripeptide-1 | ماتریکسیل ۳۰۰۰ (جزء) |
 | Copper Tripeptide-1 | مس-پپتید |
 | Kojic Acid | کوژیک |

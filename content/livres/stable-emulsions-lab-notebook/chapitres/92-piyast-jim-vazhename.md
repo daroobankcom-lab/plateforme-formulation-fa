@@ -32,6 +32,9 @@
 | آزمونِ پخش | Spreadability test |
 | پانلِ حسی | Sensory panel |
 | مقیاسِ هدونیک | Hedonic scale |
+
+| فارسی | معادل |
+|---|---|
 | کورسازی | Blinding |
 | PIF | Product Information File (پروندهٔ اطلاعاتِ محصول) |
 | GMP (ISO 22716) | خوبِ تولیدِ آرایشی |
@@ -120,6 +123,7 @@
 ۸. N≥۱۰۰ قاعدهٔ شمارش است. (د)
 ۹. آرنیوس با یک نقطهٔ FAIL ساخته می‌شود. (غ — دو)
 ۱۰. t < t-crit یعنی «فرمول‌ها برابرند». (غ)
+
 ۱۱. گزارشْ بدونِ «گامِ بعدِ زمان‌دار» ناقص است. (د)
 ۱۲. برگهٔ بی-امضا داده نیست. (د)
 
@@ -337,6 +341,9 @@ COAهای انگلیسی‌زبان هم مرز دارد؛ این فصل
 | **Bridging flocculation** | فلوکولِ پل‌زننده — پلیمر میانِ دو ذره |
 | **Zeta potential** | پتانسیلِ زتا — بارِ سطحیِ مؤثر (ف ۲-۲۸) |
 | **Electrical double layer** | لایه‌ی دوگانه‌ی الکتریکی |
+
+| اصطلاح | معادل و توضیح |
+|---|---|
 | **Debye length λD** | طولِ دبای — شعاعِ سپرِ الکتریکی |
 | **DLVO** | نظریه‌ی DLVO — جمعِ جاذبه/دافعه |
 | **Schulze–Hardy** | قاعده‌ی شولتزه–هاردی — ظرفیتِ یون و فلوکول |
@@ -396,6 +403,9 @@ COAهای انگلیسی‌زبان هم مرز دارد؛ این فصل
 | **Spike recovery** | بازیافتِ افزوده — درستیِ روش |
 | **Rotor–stator** | روتر–استاتور — برشِ مکانیکی |
 | **Sonication** | اولتراسونیک — موجِ شدید |
+
+| اصطلاح (ادامه) | معادل و توضیح (ادامه) |
+|---|---|
 | **Homogenization** | هموژنیزاسیون |
 | **Tip speed v_tip** | سرعتِ نوکِ پروانه |
 | **Passes (dose)** | گذر — هر دورِ کامل از سر |
@@ -424,6 +434,9 @@ COAهای انگلیسی‌زبان هم مرز دارد؛ این فصل
 | **Hardness (water)** | سختیِ آب — Ca/Mg (ف ۲-۲۹) |
 | **PCB (preservative challenge)** | آزمونِ چالش (ف ۱۰) |
 | **D-value** | زمانِ کاهشِ یک‌لاگِ میکروب |
+
+| اصطلاح (ادامه) | معادل و توضیح (ادامه) |
+|---|---|
 | **Log reduction** | کاهشِ لاگِ میکروبی |
 
 **یادآوری:**
@@ -448,6 +461,7 @@ COAهای انگلیسی‌زبان هم مرز دارد؛ این فصل
 ۷. Kabalnov AS, Shchukin ED. Ostwald ripening theory: applications to fluorocarbon emulsion stability. *Adv Colloid Interface Sci*. 1992;38:69–97. doi:10.1016/0001-8686(92)80043-W.
 ۸. Eccleston GM. Functions of mixed emulsifiers and emulsifying waxes in dermatological lotions and creams. *Colloids Surf A Physicochem Eng Asp*. 1997;123–124:169–182. doi:10.1016/S0927-7757(96)03846-0.
 ۹. Chevalier Y, Bolzinger MA. Emulsions stabilized with solid nanoparticles: Pickering emulsions. *Colloids Surf A Physicochem Eng Asp*. 2013;439:23–34. doi:10.1016/j.colsurfa.2013.02.054.
+
 ۱۰. Lambers H, Piessens S, Bloem A, Pronk H, Finkel P. Natural skin surface pH is on average below 5, which is beneficial for its resident flora. *Int J Cosmet Sci*. 2006;28(5):359–370. doi:10.1111/j.1467-2494.2006.00344.x.
 ۱۱. Halla N, Fernandes IP, Heleno SA, et al. Cosmetics preservation: a review on present strategies. *Molecules*. 2018;23(7):1571. doi:10.3390/molecules23071571.
 ۱۲. **ISO/TR 18811:2018** (*Guidelines on the stability testing of cosmetic products*) · **ISO 11930:2019** (*Evaluation of the antimicrobial protection*) · **ISO 22716:2007** (*Cosmetics GMP*) · **ISO 3219** (*Rheology and viscometry*).
