@@ -342,5 +342,4 @@ Bisabolol تصفیه‌شده، بدون عصاره. تحلیل: خانواده�
   Bangladesh. *Lancet*. 2005;365(9464):1039–1045. doi:10.1016/S0140-6736(05)71140-5.
 - Commission Regulation (EU) No 1004/2014; Regulation (EU) 2023/1545; Commission
   Delegated Regulation (EU) 2020/217 (classification TiO₂).
-- CIR Expert Panel. Safety assessment of Cocamidopropyl Betaine; Decyl Glucoside and
-  other alkyl glucosides; Petrolatum. *Int J Toxicol* (various years).
+- CIR Expert Panel. Safety assessment of Cocamidopropyl Betaine and Decyl Glucoside. *Int J Toxicol* (various years).
