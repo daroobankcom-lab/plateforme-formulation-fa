@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "تکمیل‌شده — نسخهٔ نهایی: ۱۹ فصل + پیش‌گفتار، ۱۳۶ صفحهٔ PDF واقعی (شمارش با pypdf)",
+  "statut": "تکمیل‌شده — ۱۴ فصل + ۳ پیوست — ۱۳۰ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
   "cible": "مصرف‌کنندگان آگاه، دانشجویان، فرمولاتورها، کارشناسان کنترل کیفیت",
   "objectifPages": "۱۳۵ تا ۱۵۰ صفحه (هدف: ۱۴۰) — خروجی واقعی: ۱۳۶ صفحه",
   "protection": {
@@ -26,7 +26,7 @@
     "chapitres/09-tahamol-va-jamiat-khas.md",
     "chapitres/10-moqarrarat-va-edaa.md",
     "chapitres/11-kontrol-keyfiyat.md",
-    "chapitres/12-kargah-panj-formol.md",
+    "chapitres/12-kargah-panj-formul.md",
     "chapitres/13-eybyabi-motaleye-morede.md",
     "chapitres/14-natije-giri.md",
     "chapitres/15-vazhenameh.md",
@@ -82,8 +82,10 @@
     "tableaux": 42,
     "svg": 20,
     "photos": 7,
-    "pagesEstimees": 136,
-    "chapitres": 19,
-    "sections": 179
+    "chapitres": 14,
+    "sections": 179,
+    "pagesReelles": 130,
+    "pagesReellesPdf": 130,
+    "annexes": 3
   }
 }
