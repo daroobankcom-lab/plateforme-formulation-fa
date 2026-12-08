@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی بازآرایی‌شده — ۱۵ فصل + ۳ پیوست — ۱۱۸ صفحهٔ واقعی A4",
+  "statut": "ویراست توسعه‌یافته — ۲۷ فصل + ۳ پیوست",
   "cible": "تولیدکنندگان کوچک‌مقیاس، مدیران کارگاه و کارخانه، مسئولان فنی و بنیان‌گذاران برندهای تولیدی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -29,10 +29,21 @@
     "chapitres/12-eybyabi-meghyas.md",
     "chapitres/13-kargah-panj-parvandeh.md",
     "chapitres/14-imani-shoghli-mohit.md",
-    "chapitres/15-natijegiri.md",
-    "chapitres/16-piyast-alef-vazhehnameh.md",
-    "chapitres/17-piyast-be-manabe.md",
-    "chapitres/18-piyast-jim-payvastha.md"
+    "chapitres/16-tasisat-janebi.md",
+    "chapitres/17-shostoshu-validasi.md",
+    "chapitres/18-asnad-bach.md",
+    "chapitres/19-khat-porkon.md",
+    "chapitres/20-azmayeshgah-qc.md",
+    "chapitres/21-bironsopari.md",
+    "chapitres/22-neghahdari-kalibrasion.md",
+    "chapitres/23-az-formool-ta-foroosh.md",
+    "chapitres/25-nirou-ensani.md",
+    "chapitres/26-bahrevari-zayaat.md",
+    "chapitres/27-control-taghir.md",
+    "chapitres/89-natijegiri.md",
+    "chapitres/90-piyast-alef-vazhehnameh.md",
+    "chapitres/91-piyast-be-manabe.md",
+    "chapitres/92-piyast-jim-payvastha.md"
   ],
   "avancement": {
     "redige": [
@@ -67,15 +78,15 @@
   "notesImages": "۱۶ نمودار SVG با برچسب فارسی + ۶ تصویر آموزشی + جلد؛ تصویر نویسنده: images/auteur.jpg (از نسخهٔ تأییدشدهٔ emulsionha-paedari-fa کپی شد). بدون تصویر تجاری فروشنده.",
   "couverture": "images/couverture/couverture-tolid-koochak-meghyas-fa.jpg",
   "stats": {
-    "mots": 32366,
-    "tableaux": 40,
+    "mots": 41317,
+    "tableaux": 167,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 118,
-    "chapitres": 15,
-    "sections": 226,
+    "pagesReelles": 165,
+    "chapitres": 27,
+    "sections": 375,
     "annexes": 3,
-    "pagesReellesPdf": 118
+    "pagesReellesPdf": 165
   },
   "illustrations": {
     "svg": 16,
