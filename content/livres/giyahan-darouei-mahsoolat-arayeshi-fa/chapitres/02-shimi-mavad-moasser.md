@@ -157,8 +157,7 @@
 
 ## منابع فصل
 
-- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.*
-  Amsterdam: Elsevier; 2017.
+- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.* Amsterdam: Elsevier; 2017.
 - Barel AO, Paye M, Maibach HI, eds. *Handbook of Cosmetic Science and Technology.* 4th ed.
   Boca Raton: CRC Press; 2014.
 - ISO 3960 (اندیس پراکسید روغن‌ها و چربی‌ها).
