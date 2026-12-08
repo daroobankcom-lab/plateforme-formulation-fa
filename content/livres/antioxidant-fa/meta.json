@@ -60,7 +60,8 @@
     "photos": 7,
     "pagesReelles": 117,
     "pagesReellesPdf": 117,
-    "sections": 205
+    "sections": 205,
+    "chapitres": 13
   },
   "couverture": "images/couverture/couverture.jpg"
 }
