@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست توسعه‌یافته — ۲۰ فصل + ۴ پیوست — ۲۳۳ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
+  "statut": "ویراست توسعه‌یافته — ۲۰ فصل + ۴ پیوست — ۲۴۷ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
   "cible": "داروسازان، مشاوران پوست، فرمولاتورها، ممیزان برچسب و مصرف‌کنندگان حرفه‌ای محصولات مراقبتی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4 — برآورده شد (۳۰۰ ص pypdf)",
   "protection": {
@@ -89,13 +89,13 @@
   "couverture": "images/couverture/couverture-khandan-fehrest-inci-fa.jpg",
   "stats": {
     "mots": 67707,
-    "tableaux": 114,
+    "tableaux": 135,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 233,
+    "pagesReelles": 247,
     "chapitres": 20,
     "annexes": 4,
-    "pagesReellesPdf": 233,
+    "pagesReellesPdf": 247,
     "sections": 487
   },
   "illustrations": {
