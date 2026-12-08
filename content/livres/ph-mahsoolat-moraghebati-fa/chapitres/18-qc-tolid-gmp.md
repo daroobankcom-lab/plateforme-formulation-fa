@@ -226,5 +226,4 @@ Cpk = min[(۵٫۶۰−۵٫۳۱)/(۳×۰٫۰۴), (۵٫۳۱−۵٫۰۰)/(۳×۰٫�
 - ICH Q2(R2). Validation of Analytical Procedures. 2023.
 - ICH Q1A(R2). Stability Testing of New Drug Substances and Products. 2003.
 - Montgomery DC. Introduction to Statistical Quality Control. 8th ed. Wiley; 2019.
-- FDA. Guidance for Industry: Investigating Out-of-Specification (OOS) Test Results
-  for Pharmaceutical Production. 2006.
+- FDA. Guidance for Industry: Investigating Out-of-Specification (OOS) Test Results. 2006.
