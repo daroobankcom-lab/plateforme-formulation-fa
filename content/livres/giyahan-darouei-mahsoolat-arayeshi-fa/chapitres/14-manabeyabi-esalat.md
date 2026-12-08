@@ -137,7 +137,6 @@
 ## منابع فصل
 
 - ISO 22716 (تولید خوب — تأمین‌کننده، ورود مواد، ردیابی).
-- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.*
-  Amsterdam: Elsevier; 2017.
+- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.* Amsterdam: Elsevier; 2017.
 - ISO 21149 و ISO 16212 (شمارش میکروبی مواد ورودی).
 - COSMOS-standard (نظام گواهی‌دهی ارگانیک و طبیعی در محصولات آرایشی — متن جاری استاندارد).

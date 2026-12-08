@@ -135,7 +135,6 @@
 ## منابع فصل
 
 - Regulation (EC) No 1223/2009 و Regulation (EU) 2023/1545 (مواد حساسیت‌زای عطری).
-- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.*
-  Amsterdam: Elsevier; 2017.
+- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.* Amsterdam: Elsevier; 2017.
 - ISO 11930 (محافظت ضدمیکروبی در سامانهٔ آبی).
 - Schueller R, Romanowski P, eds. *Multifunctional Cosmetics.* New York: Marcel Dekker; 2002.

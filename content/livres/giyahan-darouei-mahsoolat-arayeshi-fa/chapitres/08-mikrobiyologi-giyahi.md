@@ -143,5 +143,4 @@
 - ISO 11930 (ارزیابی حفاظت ضدمیکروبی محصول آرایشی).
 - ISO 21149 · ISO 16212 · ISO 22718 · ISO 22717 · ISO 18416 · ISO 21150 (روش‌های شمارش و شناسایی میکروبی).
 - ISO 22716 (تولید خوب — بهداشت و کنترل فرآیند).
-- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.*
-  Amsterdam: Elsevier; 2017.
+- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.* Amsterdam: Elsevier; 2017.

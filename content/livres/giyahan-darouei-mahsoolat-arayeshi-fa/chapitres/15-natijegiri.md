@@ -117,7 +117,6 @@
 ## منابع فصل
 
 - Schueller R, Romanowski P, eds. *Multifunctional Cosmetics.* New York: Marcel Dekker; 2002.
-- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.*
-  Amsterdam: Elsevier; 2017.
+- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.* Amsterdam: Elsevier; 2017.
 - Regulation (EC) No 1223/2009 · Regulation (EU) No 655/2013.
 - ISO 11930 · ISO/TR 18811 · ISO 22716 · ISO 3960.

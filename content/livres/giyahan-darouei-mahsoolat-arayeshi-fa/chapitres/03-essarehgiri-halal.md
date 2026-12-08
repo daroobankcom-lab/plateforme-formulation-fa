@@ -202,7 +202,6 @@ DER فقط یک عدد تبلیغاتی است.
 ## منابع فصل
 
 - Tadros TF. *Emulsions: Formation, Stability, Industrial Applications.* Berlin: De Gruyter; 2016.
-- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.*
-  Amsterdam: Elsevier; 2017.
+- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.* Amsterdam: Elsevier; 2017.
 - ISO 22716 (تولید خوب — مستندسازی و کنترل فرآیند).
 - ISO 3960 (اندیس پراکسید).

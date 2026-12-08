@@ -135,5 +135,4 @@
   Press; 2011.
 - Regulation (EC) No 1223/2009 (فهرست مواد ممنوع و محدود؛ برچسب حساسیت‌زاها).
 - Regulation (EU) 2023/1545 (به‌روزرسانی فهرست مواد حساسیت‌زای عطری و آستانه‌های علامت‌گذاری).
-- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.*
-  Amsterdam: Elsevier; 2017.
+- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.* Amsterdam: Elsevier; 2017.

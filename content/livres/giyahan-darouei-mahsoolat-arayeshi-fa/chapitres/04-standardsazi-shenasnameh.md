@@ -162,8 +162,7 @@
 
 ## منابع فصل
 
-- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.*
-  Amsterdam: Elsevier; 2017.
+- Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.* Amsterdam: Elsevier; 2017.
 - ISO 22716 (تولید خوب — کنترل مواد اولیه و مستندسازی).
 - ISO 21149 و ISO 16212 (شمارش باکتری‌های هوازی و کپک و مخمر).
 - ISO 3960 (اندیس پراکسید).
