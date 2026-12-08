@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد — ۱۳۲ صفحه (اندازه‌گیری‌شده)",
+  "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد — ۱۳۹ صفحه (اندازه‌گیری‌شده)",
   "cible": "فرمولاتورها، آرایشگران و سالن‌ها، دانشجویان، مشاوران فروش و مصرف‌کنندگان آگاه",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحه (هدف: ۳۲۰)",
   "protection": {
@@ -38,6 +38,8 @@
     "chapitres/21-ph-va-zarfiyat-bafari.md",
     "chapitres/22-goroohaye-khas.md",
     "chapitres/23-formhaye-jayegozin.md",
+    "chapitres/24-atar-va-alerzhen.md",
+    "chapitres/25-az-ide-ta-arze.md",
     "chapitres/90-vazhenameh.md",
     "chapitres/91-manabe.md",
     "chapitres/92-pivashtha.md",
@@ -74,12 +76,12 @@
   "notesImages": "۱۶ شکل SVG بدون CDN؛ ۶ عکس شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیست و دوم» با نگارهٔ بطری شامپو، قطره، برگ و سپر محافظ.",
   "couverture": "images/couverture/couverture.jpg",
   "stats": {
-    "mots": 27704,
+    "mots": 29631,
     "tableaux": 122,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 132,
-    "pagesReellesPdf": 132,
+    "pagesReelles": 139,
+    "pagesReellesPdf": 139,
     "chapitres": 19
   }
 }
