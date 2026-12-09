@@ -6,9 +6,9 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "تکمیل‌شده — ۱۴ فصل + ۸ پیوست — ۱۳۰ صفحهٔ واقعی A4 (اندازه‌گیری PyMuPDF)",
+  "statut": "تکمیل‌شده — ۱۴ فصل + ۸ پیوست — ۱۳۲ صفحهٔ واقعی A4 (اندازه‌گیری‌شده با PyMuPDF)",
   "cible": "مصرف‌کنندگان آگاه، دانشجویان، فرمولاتورها، کارشناسان کنترل کیفیت",
-  "objectifPages": "۱۳۵ تا ۱۵۰ صفحه (هدف: ۱۴۰) — خروجی واقعی: ۱۳۶ صفحه",
+  "objectifPages": "۱۳۵ تا ۱۵۰ صفحه (هدف: ۱۴۰) — خروجی واقعی: ۱۳۲ صفحه",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -78,14 +78,14 @@
   },
   "pagination": "۱۳۶ صفحهٔ A4 واقعی (شمارش با pypdf)",
   "stats": {
-    "mots": 34195,
-    "tableaux": 42,
+    "mots": 34922,
+    "tableaux": 43,
     "svg": 20,
     "photos": 7,
     "chapitres": 14,
-    "sections": 179,
-    "pagesReelles": 130,
-    "pagesReellesPdf": 130,
+    "sections": 180,
+    "pagesReelles": 132,
+    "pagesReellesPdf": 132,
     "annexes": 3
   }
 }
