@@ -64,7 +64,7 @@
 
 | ماده (INCI) | نقش | ٪ وزنی |
 |---|---|---|
-| Aqua | فاز پیوسته | تا ۱۰۰ |
+| Aqua | فاز پیوسته | ۸۵٫۰ |
 | Glycerin | آب‌رسان | ۴٫۰ |
 | Betaine | آب‌رسان سبک | ۲٫۰ |
 | Panthenol | آرام‌کننده | ۱٫۵ |
@@ -76,7 +76,7 @@
 | Beta-glucan | فیلم‌ساز مرطوب | ۰٫۲ |
 | Xanthan Gum | پایدارکننده | ۰٫۲ |
 | Disodium EDTA | کلات‌کننده | ۰٫۱ |
-| Phenoxyethanol + Ethylhexylglycerin | نگهدارنده | ۰٫۸ + ۰٫۱ |
+| Phenoxyethanol + Ethylhexylglycerin | نگهدارنده | ۰٫۹ |
 | Citric Acid | pH ۵٫۲–۵٫۵ | به مقدار لازم |
 
 **روش ساخت:** فاز آبی (آب، گلیسرین، بتائین، پانتنول، ژل‌ساز) → پیش‌پخش هیالورونان در
