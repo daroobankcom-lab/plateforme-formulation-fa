@@ -62,7 +62,7 @@
 
 | ماده (INCI) | نقش | ٪ وزنی |
 |---|---|---|
-| Aqua | فاز پیوسته | تا ۱۰۰ |
+| Aqua | فاز پیوسته | ۷۶٫۶ |
 | Glycerin | آب‌رسان پایه | ۵٫۰ |
 | Sodium PCA | جزء NMF | ۲٫۰ |
 | Panthenol | آب‌رسان/آرام‌کننده | ۲٫۰ |
@@ -77,7 +77,7 @@
 | Dimethicone | پوشش سبک | ۱٫۰ |
 | Xanthan Gum | پایدارکننده | ۰٫۲ |
 | Disodium EDTA | کلات‌کننده | ۰٫۱ |
-| Phenoxyethanol + Ethylhexylglycerin | نگهدارنده | ۰٫۸ + ۰٫۱ |
+| Phenoxyethanol + Ethylhexylglycerin | نگهدارنده | ۰٫۹ |
 | Citric Acid | pH ۵٫۲–۵٫۵ | به مقدار لازم |
 
 **روش ساخت:** فاز آبی (آب، گلیسرین، PCA، پانتنول، ژل‌ساز) تا ۷۰ درجه → حل هیالورونان

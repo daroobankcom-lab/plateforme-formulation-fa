@@ -31,7 +31,7 @@
 
 | ماده (INCI) | نقش | ٪ وزنی |
 |---|---|---|
-| Aqua | فاز پیوسته | تا ۱۰۰ |
+| Aqua | فاز پیوسته | ۸۸٫۱ |
 | Glycerin | آب‌رسان اصلی | ۵٫۰ |
 | Betaine | آب‌رسان سبک | ۲٫۰ |
 | Panthenol | آرام‌کننده | ۲٫۰ |
@@ -41,7 +41,7 @@
 | Sodium PCA | NMF | ۱٫۰ |
 | Hydroxyethylcellulose | تنظیم ویسکوزیته | ۰٫۲ |
 | Disodium EDTA | کلات‌کننده | ۰٫۱ |
-| Phenoxyethanol + Ethylhexylglycerin | نگهدارنده | ۰٫۸ + ۰٫۱ |
+| Phenoxyethanol + Ethylhexylglycerin | نگهدارنده | ۰٫۹ |
 | Citric Acid | pH ۵٫۲–۵٫۵ | به مقدار لازم |
 
 **روش ساخت:** آب و ژل‌ساز → حل آب‌رسان‌ها → افزودن مواد فعال → تنظیم pH و نگهدارنده →
