@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست علمی بازآرایی‌شده — ۱۲ فصل + ۲ پیوست — ۳۱۰ صفحه (اندازه‌گیری‌شده)",
+  "statut": "ویراست علمی بازآرایی‌شده — ۱۲ فصل + ۲ پیوست — ۳۱۱ صفحه (اندازه‌گیری‌شده)",
   "cible": "دانشجویان داروسازی و شیمی، فرمولاتورهای آزمایشگاهی، مسئولان فنی و پژوهشگران علوم کازمتیک",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -45,15 +45,15 @@
   },
   "notesImages": "جلدِ اختصاصی ۱۴۰۵: پس‌زمینهٔ AI (cover-bg-fcfa.jpg) + تایپوگرافیِ مستقلِ فارسی (PIL)؛ تصاویر داخلی از نسخهٔ قبلی (SVG فارسی + auteur.jpg تأییدشده).",
   "stats": {
-    "mots": 75215,
+    "mots": 75844,
     "tableaux": 241,
     "svg": 23,
     "photos": 2,
-    "pagesReelles": 310,
+    "pagesReelles": 311,
     "chapitres": 12,
     "sections": 779,
     "annexes": 2,
-    "pagesReellesPdf": 310
+    "pagesReellesPdf": 311
   },
   "fichierPdf": "formulation-cosmetique-fa.pdf"
 }
