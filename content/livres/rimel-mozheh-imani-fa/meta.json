@@ -6,9 +6,9 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "در حال بازبینی علمی و ایمنی — جمع اجزای طرح‌های فصل ۱۲ کنترل‌شده؛ فرمول آمادهٔ ساخت نیست — ۸۲ صفحه (اندازه‌گیری‌شده)",
+  "statut": "در حال بازبینی علمی و ایمنی — جمع اجزای طرح‌های فصل ۱۲ کنترل‌شده؛ فرمول آمادهٔ ساخت نیست — ۳۰۰ صفحه (اندازه‌گیری‌شده)",
   "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، متخصصان زیبایی و مژه، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "objectifPages": "۳۰۰ صفحه (نسخهٔ کامل، اندازه‌گیری‌شده)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -18,33 +18,38 @@
     "chapitres/01-rimel-mozheh-panj-porsesh.md",
     "chapitres/02-cheshm-mozheh-anatomi-marz.md",
     "chapitres/03-moomha-sotoon-fiziki.md",
-    "chapitres/04-se-memari-rimel.md",
-    "chapitres/05-pigment-rang-nazdik-cheshm.md",
-    "chapitres/06-polimerha-film-mandegari.md",
-    "chapitres/07-hajm-bolandi-far.md",
-    "chapitres/08-zedab-zedashk-marz-adah.md",
-    "chapitres/09-aloodegi-microbi.md",
-    "chapitres/10-post-hassas-cheshm-khoshk-lenz.md",
-    "chapitres/11-limozhe-ekstenshen-chasb.md",
-    "chapitres/12-kargah-panj-formool-rimel.md",
-    "chapitres/13-edaa-barchasb-moghararat.md",
-    "chapitres/14-natije-giri.md",
-    "chapitres/15-vazhenameh.md",
-    "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
+    "chapitres/04-afzoodaniha-va-mahsolat.md",
+    "chapitres/05-se-memari-rimel.md",
+    "chapitres/06-pigment-rang-nazdik-cheshm.md",
+    "chapitres/07-polimerha-film-mandegari.md",
+    "chapitres/08-reoloji.md",
+    "chapitres/09-bors-va-bastebandi.md",
+    "chapitres/10-hajm-bolandi-far.md",
+    "chapitres/11-zedab-zedashk-marz-adah.md",
+    "chapitres/12-paksaazi-hazf.md",
+    "chapitres/13-aloodegi-microbi.md",
+    "chapitres/14-post-hassas-cheshm-khoshk-lenz.md",
+    "chapitres/15-limozhe-ekstenshen-chasb.md",
+    "chapitres/16-kifiat-tolid.md",
+    "chapitres/17-kargah-panj-formool-rimel.md",
+    "chapitres/18-edaa-barchasb-moghararat.md",
+    "chapitres/19-natije-giri.md",
+    "chapitres/20-mollaghazeh-moredi.md",
+    "chapitres/21-vazhenameh.md",
+    "chapitres/22-manabe.md",
+    "chapitres/23-pivashtha.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
   "avancement": {
     "redige": [
       "پیش‌گفتار",
-      "فصل ۱ تا ۱۴",
+      "فصل ۱ تا ۲۳ (۲۵ فصل با پیش‌گفتار و دربارهٔ نویسنده)",
       "واژه‌نامه",
       "منابع",
       "پیوست‌ها",
       "دربارهٔ نویسنده",
-      "۶ تصویر آموزشی",
-      "طرح جلد",
-      "1 شکل SVG استفاده‌شده در متن"
+      "۱۶ شکل SVG و ۶ تصویر آموزشی",
+      "طرح جلد"
     ],
     "a_completer": [
       "ساخت و آزمون آزمایشگاهی طرح‌های فصل ۱۲ (جمع درصدی کنترل شده است؛ آزمون تجربی انجام نشده)",
@@ -52,14 +57,14 @@
       "ارزیابی ایمنی تخصصی و آزمون‌های تجربی محصول نهایی پیش از انتشار"
     ]
   },
-  "notesImages": "1 شکل SVG استفاده‌شده و 6 تصویر آموزشی شبیه‌سازی‌شده در متن؛ جلد موجود. شکل‌های کنارگذاشته‌شده در پوشه حفظ شده‌اند و نیازمند بازبینی‌اند.",
+  "notesImages": "16 شکل SVG و 6 تصویر آموزشی شبیه‌سازی‌شده در متن؛ جلد موجود. شکل‌های کنارگذاشته‌شده در پوشه حفظ شده‌اند و نیازمند بازبینی‌اند.",
   "couverture": "images/couverture/couverture-rimel-mozheh-imani-fa.jpg",
   "stats": {
-    "mots": 24587,
-    "tableaux": 44,
-    "svg": 1,
+    "mots": 124741,
+    "tableaux": 104,
+    "svg": 16,
     "photos": 6,
-    "pagesReelles": 82,
-    "pagesReellesPdf": 82
+    "pagesReelles": 300,
+    "pagesReellesPdf": 300
   }
 }
