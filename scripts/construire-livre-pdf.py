@@ -419,21 +419,42 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         f'<tr><td class="tn">{htmlmod.escape(t)}</td><td class="tp">{fa_num(p)}</td></tr>'
         for t, p in starts
     )
-    toc_page = doc[2]
-    toc_page.insert_htmlbox(
-        pymupdf.Rect(56, 56, 539, 800),
+    def _toc_css(fs, pad, lh):
+        return CSS + f"""
+        .toc h1{{font-size:17pt;font-weight:800;margin:0 0 6mm;color:#12261f}}
+        .toctab{{width:100%;border-collapse:collapse}}
+        .toctab td{{padding:{pad} 0;border:0;border-bottom:0.4pt dotted #c9d4cc;
+          font-size:{fs}pt;line-height:{lh};vertical-align:bottom}}
+        .toctab td.tn{{text-align:right;width:86%}}
+        .toctab td.tp{{text-align:left;width:14%;color:#8a5a12;font-weight:800}}
+        """
+
+    toc_html = (
         f'<div class="toc"><h1>فهرست مطالب</h1>'
-        f'<table class="toctab"><tbody>{rows}</tbody></table></div>',
-        css=CSS + """
-        .toc h1{font-size:18pt;font-weight:800;margin:0 0 7mm;color:#12261f}
-        .toctab{width:100%;border-collapse:collapse}
-        .toctab td{padding:1.55mm 0;border:0;border-bottom:0.4pt dotted #c9d4cc;
-          font-size:9.7pt;line-height:1.72;vertical-align:bottom}
-        .toctab td.tn{text-align:right;width:86%}
-        .toctab td.tp{text-align:left;width:14%;color:#8a5a12;font-weight:800}
-        """,
-        archive=archive, scale_low=1,
+        f'<table class="toctab"><tbody>{rows}</tbody></table></div>'
     )
+    toc_box = pymupdf.Rect(56, 52, 539, 800)
+    toc_page = doc[2]
+    # درج فهرست: اگر محتوا جا نشود، insert_htmlbox بی‌صدا انجام نمی‌شود؛
+    # بنابراین با چیدمان‌های تدریجاً جمع‌وجورتر و مقیاس مجاز دوباره تلاش می‌شود.
+    _toc_done = False
+    for _fs, _pad, _lh, _low in ((9.4, "1.35mm", "1.6", 1.0),
+                                 (8.6, "1.0mm", "1.45", 0.9),
+                                 (8.0, "0.7mm", "1.35", 0.75),
+                                 (7.4, "0.5mm", "1.25", 0.6)):
+        _res = toc_page.insert_htmlbox(
+            toc_box, toc_html, css=_toc_css(_fs, _pad, _lh),
+            archive=archive, scale_low=_low,
+        )
+        _spare = _res[0] if isinstance(_res, tuple) else _res
+        if isinstance(_spare, (int, float)) and _spare >= 0:
+            _toc_done = True
+            break
+        if toc_page.get_text().strip():
+            _toc_done = True
+            break
+    if not _toc_done:
+        print("WARN: فهرست مطالب درج نشد (سرریز محتوا)")
 
     # ---- folios --------------------------------------------------------
     total = doc.page_count
