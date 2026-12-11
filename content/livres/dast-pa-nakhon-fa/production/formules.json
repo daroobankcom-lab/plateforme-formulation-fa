@@ -1,0 +1,692 @@
+[
+  {
+    "id": "F01",
+    "title": "کرم محافظ و مرطوب‌کننده دست",
+    "kind": "emulsion",
+    "target_pH": "۵٫۰ تا ۶٫۰",
+    "caution": "فقط پوست سالم؛ بدون عطر. تحمل‌پذیری باید ارزیابی شود.",
+    "ingredients": [
+      {
+        "phase": "A",
+        "inci": "Aqua",
+        "percent": "78.25",
+        "role": "حلال؛ آب تصفیه‌شده با مشخصات میکروبی"
+      },
+      {
+        "phase": "A",
+        "inci": "Glycerin",
+        "percent": "4",
+        "role": "هومکتانت"
+      },
+      {
+        "phase": "A",
+        "inci": "Disodium EDTA",
+        "percent": "0.05",
+        "role": "کلات‌کننده"
+      },
+      {
+        "phase": "A",
+        "inci": "Xanthan Gum",
+        "percent": "0.2",
+        "role": "رئولوژی"
+      },
+      {
+        "phase": "B",
+        "inci": "Caprylic/Capric Triglyceride",
+        "percent": "6",
+        "role": "امولینت"
+      },
+      {
+        "phase": "B",
+        "inci": "Cetearyl Alcohol (and) Polysorbate 60",
+        "percent": "5",
+        "role": "موم امولسیون‌کننده؛ مشخصات گرید ثبت شود"
+      },
+      {
+        "phase": "B",
+        "inci": "Cetyl Alcohol",
+        "percent": "1.5",
+        "role": "قوام‌دهنده"
+      },
+      {
+        "phase": "C",
+        "inci": "Panthenol",
+        "percent": "1",
+        "role": "هومکتانت؛ گرید پودری"
+      },
+      {
+        "phase": "C",
+        "inci": "Phenoxyethanol (and) Ethylhexylglycerin",
+        "percent": "1",
+        "role": "مخلوط نگهدارندهٔ تجاری ۹۰:۱۰؛ نیازمند تأیید تأمین‌کننده"
+      },
+      {
+        "phase": "B",
+        "inci": "Petrolatum",
+        "percent": "3",
+        "role": "کاهندهٔ تبخیر آب"
+      }
+    ]
+  },
+  {
+    "id": "F02",
+    "title": "کرم بهبود ظاهر خشکی دست",
+    "kind": "emulsion",
+    "target_pH": "۵٫۰ تا ۶٫۰",
+    "caution": "فقط پوست سالم؛ بدون عطر. تحمل‌پذیری باید ارزیابی شود.",
+    "ingredients": [
+      {
+        "phase": "A",
+        "inci": "Aqua",
+        "percent": "74.25",
+        "role": "حلال؛ آب تصفیه‌شده با مشخصات میکروبی"
+      },
+      {
+        "phase": "A",
+        "inci": "Glycerin",
+        "percent": "4",
+        "role": "هومکتانت"
+      },
+      {
+        "phase": "A",
+        "inci": "Disodium EDTA",
+        "percent": "0.05",
+        "role": "کلات‌کننده"
+      },
+      {
+        "phase": "A",
+        "inci": "Xanthan Gum",
+        "percent": "0.2",
+        "role": "رئولوژی"
+      },
+      {
+        "phase": "B",
+        "inci": "Caprylic/Capric Triglyceride",
+        "percent": "6",
+        "role": "امولینت"
+      },
+      {
+        "phase": "B",
+        "inci": "Cetearyl Alcohol (and) Polysorbate 60",
+        "percent": "5",
+        "role": "موم امولسیون‌کننده؛ مشخصات گرید ثبت شود"
+      },
+      {
+        "phase": "B",
+        "inci": "Cetyl Alcohol",
+        "percent": "1.5",
+        "role": "قوام‌دهنده"
+      },
+      {
+        "phase": "C",
+        "inci": "Panthenol",
+        "percent": "1",
+        "role": "هومکتانت؛ گرید پودری"
+      },
+      {
+        "phase": "C",
+        "inci": "Phenoxyethanol (and) Ethylhexylglycerin",
+        "percent": "1",
+        "role": "مخلوط نگهدارندهٔ تجاری ۹۰:۱۰؛ نیازمند تأیید تأمین‌کننده"
+      },
+      {
+        "phase": "B",
+        "inci": "Butyrospermum Parkii Butter",
+        "percent": "4",
+        "role": "امولینت"
+      },
+      {
+        "phase": "B",
+        "inci": "Squalane",
+        "percent": "3",
+        "role": "امولینت"
+      }
+    ]
+  },
+  {
+    "id": "F03",
+    "title": "لوسیون روزانه دست",
+    "kind": "emulsion",
+    "target_pH": "۵٫۰ تا ۶٫۰",
+    "caution": "فقط پوست سالم؛ بدون عطر. تحمل‌پذیری باید ارزیابی شود.",
+    "ingredients": [
+      {
+        "phase": "A",
+        "inci": "Aqua",
+        "percent": "84.25",
+        "role": "حلال؛ آب تصفیه‌شده با مشخصات میکروبی"
+      },
+      {
+        "phase": "A",
+        "inci": "Glycerin",
+        "percent": "4",
+        "role": "هومکتانت"
+      },
+      {
+        "phase": "A",
+        "inci": "Disodium EDTA",
+        "percent": "0.05",
+        "role": "کلات‌کننده"
+      },
+      {
+        "phase": "A",
+        "inci": "Xanthan Gum",
+        "percent": "0.2",
+        "role": "رئولوژی"
+      },
+      {
+        "phase": "B",
+        "inci": "Caprylic/Capric Triglyceride",
+        "percent": "6",
+        "role": "امولینت"
+      },
+      {
+        "phase": "B",
+        "inci": "Cetearyl Alcohol (and) Polysorbate 60",
+        "percent": "3",
+        "role": "موم امولسیون‌کننده؛ مشخصات گرید ثبت شود"
+      },
+      {
+        "phase": "B",
+        "inci": "Cetyl Alcohol",
+        "percent": "0.5",
+        "role": "قوام‌دهنده"
+      },
+      {
+        "phase": "C",
+        "inci": "Panthenol",
+        "percent": "1",
+        "role": "هومکتانت؛ گرید پودری"
+      },
+      {
+        "phase": "C",
+        "inci": "Phenoxyethanol (and) Ethylhexylglycerin",
+        "percent": "1",
+        "role": "مخلوط نگهدارندهٔ تجاری ۹۰:۱۰؛ نیازمند تأیید تأمین‌کننده"
+      }
+    ]
+  },
+  {
+    "id": "F04",
+    "title": "بالم محافظ دست",
+    "kind": "balm",
+    "target_pH": "کاربرد ندارد",
+    "caution": "فقط پوست سالم؛ بدون عطر. تحمل‌پذیری باید ارزیابی شود.",
+    "ingredients": [
+      {
+        "phase": "B",
+        "inci": "Petrolatum",
+        "percent": "65",
+        "role": "انسدادی"
+      },
+      {
+        "phase": "B",
+        "inci": "Caprylic/Capric Triglyceride",
+        "percent": "20",
+        "role": "امولینت"
+      },
+      {
+        "phase": "B",
+        "inci": "Cera Alba",
+        "percent": "10",
+        "role": "قوام"
+      },
+      {
+        "phase": "B",
+        "inci": "Butyrospermum Parkii Butter",
+        "percent": "4.8",
+        "role": "امولینت"
+      },
+      {
+        "phase": "C",
+        "inci": "Tocopherol",
+        "percent": "0.2",
+        "role": "آنتی‌اکسیدان؛ نگهدارنده نیست"
+      }
+    ]
+  },
+  {
+    "id": "F05",
+    "title": "کرم غنی شبانه دست",
+    "kind": "emulsion",
+    "target_pH": "۵٫۰ تا ۶٫۰",
+    "caution": "فقط پوست سالم؛ بدون عطر. تحمل‌پذیری باید ارزیابی شود.",
+    "ingredients": [
+      {
+        "phase": "A",
+        "inci": "Aqua",
+        "percent": "69.25",
+        "role": "حلال؛ آب تصفیه‌شده با مشخصات میکروبی"
+      },
+      {
+        "phase": "A",
+        "inci": "Glycerin",
+        "percent": "4",
+        "role": "هومکتانت"
+      },
+      {
+        "phase": "A",
+        "inci": "Disodium EDTA",
+        "percent": "0.05",
+        "role": "کلات‌کننده"
+      },
+      {
+        "phase": "A",
+        "inci": "Xanthan Gum",
+        "percent": "0.2",
+        "role": "رئولوژی"
+      },
+      {
+        "phase": "B",
+        "inci": "Caprylic/Capric Triglyceride",
+        "percent": "6",
+        "role": "امولینت"
+      },
+      {
+        "phase": "B",
+        "inci": "Cetearyl Alcohol (and) Polysorbate 60",
+        "percent": "5",
+        "role": "موم امولسیون‌کننده؛ مشخصات گرید ثبت شود"
+      },
+      {
+        "phase": "B",
+        "inci": "Cetyl Alcohol",
+        "percent": "1.5",
+        "role": "قوام‌دهنده"
+      },
+      {
+        "phase": "C",
+        "inci": "Panthenol",
+        "percent": "1",
+        "role": "هومکتانت؛ گرید پودری"
+      },
+      {
+        "phase": "C",
+        "inci": "Phenoxyethanol (and) Ethylhexylglycerin",
+        "percent": "1",
+        "role": "مخلوط نگهدارندهٔ تجاری ۹۰:۱۰؛ نیازمند تأیید تأمین‌کننده"
+      },
+      {
+        "phase": "B",
+        "inci": "Petrolatum",
+        "percent": "8",
+        "role": "انسدادی"
+      },
+      {
+        "phase": "B",
+        "inci": "Butyrospermum Parkii Butter",
+        "percent": "4",
+        "role": "امولینت"
+      }
+    ]
+  },
+  {
+    "id": "F06",
+    "title": "کرم اوره برای پوست ضخیم پا",
+    "kind": "emulsion",
+    "target_pH": "۵٫۵ تا ۶٫۵",
+    "caution": "نه روی زخم، ترک خونریزی‌دهنده یا پوست ملتهب؛ در دیابت، نوروپاتی یا اختلال گردش خون فقط با نظر تیم درمان. افزایش غلظت خودسرانه ممنوع.",
+    "ingredients": [
+      {
+        "phase": "A",
+        "inci": "Aqua",
+        "percent": "71.25",
+        "role": "حلال؛ آب تصفیه‌شده با مشخصات میکروبی"
+      },
+      {
+        "phase": "A",
+        "inci": "Glycerin",
+        "percent": "4",
+        "role": "هومکتانت"
+      },
+      {
+        "phase": "A",
+        "inci": "Disodium EDTA",
+        "percent": "0.05",
+        "role": "کلات‌کننده"
+      },
+      {
+        "phase": "A",
+        "inci": "Xanthan Gum",
+        "percent": "0.2",
+        "role": "رئولوژی"
+      },
+      {
+        "phase": "B",
+        "inci": "Caprylic/Capric Triglyceride",
+        "percent": "6",
+        "role": "امولینت"
+      },
+      {
+        "phase": "B",
+        "inci": "Cetearyl Alcohol (and) Polysorbate 60",
+        "percent": "5",
+        "role": "موم امولسیون‌کننده؛ مشخصات گرید ثبت شود"
+      },
+      {
+        "phase": "B",
+        "inci": "Cetyl Alcohol",
+        "percent": "1.5",
+        "role": "قوام‌دهنده"
+      },
+      {
+        "phase": "C",
+        "inci": "Panthenol",
+        "percent": "1",
+        "role": "هومکتانت؛ گرید پودری"
+      },
+      {
+        "phase": "C",
+        "inci": "Phenoxyethanol (and) Ethylhexylglycerin",
+        "percent": "1",
+        "role": "مخلوط نگهدارندهٔ تجاری ۹۰:۱۰؛ نیازمند تأیید تأمین‌کننده"
+      },
+      {
+        "phase": "C",
+        "inci": "Urea",
+        "percent": "10",
+        "role": "هومکتانت؛ گرید خالص"
+      }
+    ]
+  },
+  {
+    "id": "F07",
+    "title": "کرم مرطوب‌کننده پاشنه",
+    "kind": "emulsion",
+    "target_pH": "۵٫۰ تا ۶٫۰",
+    "caution": "فقط پوست سالم؛ بدون عطر. تحمل‌پذیری باید ارزیابی شود.",
+    "ingredients": [
+      {
+        "phase": "A",
+        "inci": "Aqua",
+        "percent": "71.25",
+        "role": "حلال؛ آب تصفیه‌شده با مشخصات میکروبی"
+      },
+      {
+        "phase": "A",
+        "inci": "Glycerin",
+        "percent": "4",
+        "role": "هومکتانت"
+      },
+      {
+        "phase": "A",
+        "inci": "Disodium EDTA",
+        "percent": "0.05",
+        "role": "کلات‌کننده"
+      },
+      {
+        "phase": "A",
+        "inci": "Xanthan Gum",
+        "percent": "0.2",
+        "role": "رئولوژی"
+      },
+      {
+        "phase": "B",
+        "inci": "Caprylic/Capric Triglyceride",
+        "percent": "6",
+        "role": "امولینت"
+      },
+      {
+        "phase": "B",
+        "inci": "Cetearyl Alcohol (and) Polysorbate 60",
+        "percent": "5",
+        "role": "موم امولسیون‌کننده؛ مشخصات گرید ثبت شود"
+      },
+      {
+        "phase": "B",
+        "inci": "Cetyl Alcohol",
+        "percent": "1.5",
+        "role": "قوام‌دهنده"
+      },
+      {
+        "phase": "C",
+        "inci": "Panthenol",
+        "percent": "1",
+        "role": "هومکتانت؛ گرید پودری"
+      },
+      {
+        "phase": "C",
+        "inci": "Phenoxyethanol (and) Ethylhexylglycerin",
+        "percent": "1",
+        "role": "مخلوط نگهدارندهٔ تجاری ۹۰:۱۰؛ نیازمند تأیید تأمین‌کننده"
+      },
+      {
+        "phase": "B",
+        "inci": "Petrolatum",
+        "percent": "7",
+        "role": "انسدادی"
+      },
+      {
+        "phase": "B",
+        "inci": "Butyrospermum Parkii Butter",
+        "percent": "3",
+        "role": "امولینت"
+      }
+    ]
+  },
+  {
+    "id": "F08",
+    "title": "بالم محافظ پوست خشک مستعد ترک سطحی پا",
+    "kind": "balm",
+    "target_pH": "کاربرد ندارد",
+    "caution": "برای پوست سالم اطراف نواحی خشک؛ نه پرکردن شکاف باز. ادعای درمان زخم ندارد.",
+    "ingredients": [
+      {
+        "phase": "B",
+        "inci": "Petrolatum",
+        "percent": "75",
+        "role": "انسدادی"
+      },
+      {
+        "phase": "B",
+        "inci": "Caprylic/Capric Triglyceride",
+        "percent": "15",
+        "role": "امولینت"
+      },
+      {
+        "phase": "B",
+        "inci": "Cera Alba",
+        "percent": "5",
+        "role": "قوام"
+      },
+      {
+        "phase": "B",
+        "inci": "Butyrospermum Parkii Butter",
+        "percent": "4.8",
+        "role": "امولینت"
+      },
+      {
+        "phase": "C",
+        "inci": "Tocopherol",
+        "percent": "0.2",
+        "role": "آنتی‌اکسیدان"
+      }
+    ]
+  },
+  {
+    "id": "F09",
+    "title": "امولسیون مراقبت روزانه پا",
+    "kind": "emulsion",
+    "target_pH": "۵٫۰ تا ۶٫۰",
+    "caution": "فقط پوست سالم؛ بدون عطر. تحمل‌پذیری باید ارزیابی شود.",
+    "ingredients": [
+      {
+        "phase": "A",
+        "inci": "Aqua",
+        "percent": "79.25",
+        "role": "حلال؛ آب تصفیه‌شده با مشخصات میکروبی"
+      },
+      {
+        "phase": "A",
+        "inci": "Glycerin",
+        "percent": "4",
+        "role": "هومکتانت"
+      },
+      {
+        "phase": "A",
+        "inci": "Disodium EDTA",
+        "percent": "0.05",
+        "role": "کلات‌کننده"
+      },
+      {
+        "phase": "A",
+        "inci": "Xanthan Gum",
+        "percent": "0.2",
+        "role": "رئولوژی"
+      },
+      {
+        "phase": "B",
+        "inci": "Caprylic/Capric Triglyceride",
+        "percent": "6",
+        "role": "امولینت"
+      },
+      {
+        "phase": "B",
+        "inci": "Cetearyl Alcohol (and) Polysorbate 60",
+        "percent": "5",
+        "role": "موم امولسیون‌کننده؛ مشخصات گرید ثبت شود"
+      },
+      {
+        "phase": "B",
+        "inci": "Cetyl Alcohol",
+        "percent": "1.5",
+        "role": "قوام‌دهنده"
+      },
+      {
+        "phase": "C",
+        "inci": "Panthenol",
+        "percent": "1",
+        "role": "هومکتانت؛ گرید پودری"
+      },
+      {
+        "phase": "C",
+        "inci": "Phenoxyethanol (and) Ethylhexylglycerin",
+        "percent": "1",
+        "role": "مخلوط نگهدارندهٔ تجاری ۹۰:۱۰؛ نیازمند تأیید تأمین‌کننده"
+      },
+      {
+        "phase": "B",
+        "inci": "Squalane",
+        "percent": "2",
+        "role": "امولینت"
+      }
+    ]
+  },
+  {
+    "id": "F10",
+    "title": "روغن مراقبت کوتیکول",
+    "kind": "oil",
+    "target_pH": "کاربرد ندارد",
+    "caution": "فقط پوست سالم؛ بدون عطر. تحمل‌پذیری باید ارزیابی شود.",
+    "ingredients": [
+      {
+        "phase": "A",
+        "inci": "Squalane",
+        "percent": "40",
+        "role": "امولینت"
+      },
+      {
+        "phase": "A",
+        "inci": "Caprylic/Capric Triglyceride",
+        "percent": "39.8",
+        "role": "امولینت"
+      },
+      {
+        "phase": "A",
+        "inci": "Simmondsia Chinensis Seed Oil",
+        "percent": "20",
+        "role": "امولینت"
+      },
+      {
+        "phase": "C",
+        "inci": "Tocopherol",
+        "percent": "0.2",
+        "role": "آنتی‌اکسیدان"
+      }
+    ]
+  },
+  {
+    "id": "F11",
+    "title": "روغن مراقبتی صفحه ناخن شکننده",
+    "kind": "oil",
+    "target_pH": "کاربرد ندارد",
+    "caution": "نرم‌کنندگی و کاهش خشکی ظاهری؛ اثبات تقویت ساختاری، درمان قارچ یا افزایش رشد ناخن ندارد.",
+    "ingredients": [
+      {
+        "phase": "A",
+        "inci": "Caprylic/Capric Triglyceride",
+        "percent": "59.8",
+        "role": "امولینت"
+      },
+      {
+        "phase": "A",
+        "inci": "Squalane",
+        "percent": "20",
+        "role": "امولینت"
+      },
+      {
+        "phase": "A",
+        "inci": "Simmondsia Chinensis Seed Oil",
+        "percent": "20",
+        "role": "امولینت"
+      },
+      {
+        "phase": "C",
+        "inci": "Tocopherol",
+        "percent": "0.2",
+        "role": "آنتی‌اکسیدان"
+      }
+    ]
+  },
+  {
+    "id": "F12",
+    "title": "شوینده ملایم دست و پا",
+    "kind": "cleanser",
+    "target_pH": "۵٫۰ تا ۶٫۰",
+    "caution": "مادهٔ فعال کل اسمی ۵٫۵٪ است. ملایمت ادعایی تا انجام آزمون تأیید نشده؛ گرید گلوکوزید ممکن است محصول را قلیایی کند. بچ خارج از pH هدف مردود است.",
+    "ingredients": [
+      {
+        "phase": "A",
+        "inci": "Aqua",
+        "percent": "80.25",
+        "role": "حلال؛ آب تصفیه‌شده با مشخصات میکروبی"
+      },
+      {
+        "phase": "A",
+        "inci": "Glycerin",
+        "percent": "3",
+        "role": "هومکتانت"
+      },
+      {
+        "phase": "A",
+        "inci": "Disodium EDTA",
+        "percent": "0.05",
+        "role": "کلات‌کننده"
+      },
+      {
+        "phase": "A",
+        "inci": "Hydroxyethylcellulose",
+        "percent": "0.7",
+        "role": "قوام‌دهنده"
+      },
+      {
+        "phase": "B",
+        "inci": "Cocamidopropyl Betaine",
+        "percent": "10",
+        "role": "محلول تجاری با ۳۰٪ ماده فعال؛ کنترل ناخالصی آمیدوآمین و DMAPA"
+      },
+      {
+        "phase": "B",
+        "inci": "Decyl Glucoside",
+        "percent": "5",
+        "role": "محلول تجاری با ۵۰٪ ماده فعال؛ الزام بررسی pH"
+      },
+      {
+        "phase": "C",
+        "inci": "Phenoxyethanol (and) Ethylhexylglycerin",
+        "percent": "1",
+        "role": "مخلوط تجاری ۹۰:۱۰"
+      }
+    ]
+  }
+]

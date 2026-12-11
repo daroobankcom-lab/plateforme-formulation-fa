@@ -1,0 +1,306 @@
+{
+  "base_commit": "0dcca1e4099466d2e065ebbeae8de309c63aaa69",
+  "origin_main_at_audit": "0dcca1e4099466d2e065ebbeae8de309c63aaa69",
+  "customer_pages": 108,
+  "original_chapters": 19,
+  "open_pull_requests_at_audit": [],
+  "other_agent_activity": "not observable; absence of open PR does not prove no concurrent agent",
+  "source_files": [
+    {
+      "path": "chapitres/00-pishgoftar.md",
+      "bytes": 6564,
+      "sha256": "1a2aa4d360a1f5e643d223927d0456772c13aef1c1b0a1a3199836fffa56d19d"
+    },
+    {
+      "path": "chapitres/01-chera-joda.md",
+      "bytes": 8353,
+      "sha256": "9825ffd0da7ed4c7f6f96e8ffd360b86e68b31c5443c21897b317f47fe8bf723"
+    },
+    {
+      "path": "chapitres/02-sakhtar-pust.md",
+      "bytes": 9348,
+      "sha256": "9855be303e2b74fb83ec97e7debc06ebb6f3937ec438d5898d368d1b7a7d0cb1"
+    },
+    {
+      "path": "chapitres/03-nakhon-sakhtar.md",
+      "bytes": 10643,
+      "sha256": "5e462261e67d81af043da282986758295dffeaaddf863c8e94faea73722fa20f"
+    },
+    {
+      "path": "chapitres/04-abresani-sad.md",
+      "bytes": 8963,
+      "sha256": "da6c3b1b039e07ba9539a4507754ecb9963c1e18c4baa9f40d260be3aa662707"
+    },
+    {
+      "path": "chapitres/05-tarak-pashneh.md",
+      "bytes": 10060,
+      "sha256": "d54d453ee649e7b9a2157f0daf1347b1a43e4304bfd453b2dd49ad3a5d652546"
+    },
+    {
+      "path": "chapitres/06-dast-dar-kar.md",
+      "bytes": 9934,
+      "sha256": "9a6c9300e845baf0ba4d60a909d95851e961517882be67fa267f990748476c78"
+    },
+    {
+      "path": "chapitres/07-pa-taargh-bo.md",
+      "bytes": 10913,
+      "sha256": "be9f3e194c59c014f6eb7475b0447c50820b950efcfc628d77e0c422998457e0"
+    },
+    {
+      "path": "chapitres/08-marz-pezeshki.md",
+      "bytes": 8680,
+      "sha256": "a1b2242ec7426f90ed639bf2dc88de6e4042c459226e0776e0adfc7264752791"
+    },
+    {
+      "path": "chapitres/09-manicure-imen.md",
+      "bytes": 10607,
+      "sha256": "77c28f8c4bdfff6322cf5a9b0b964acc76d4440a3189b226a76e41f558f01d40"
+    },
+    {
+      "path": "chapitres/10-nakhon-shakandeh.md",
+      "bytes": 10220,
+      "sha256": "746147bfe3d0a51aed93b848a72b312b071bdf15c95ed2b634104f89f6e6a7c4"
+    },
+    {
+      "path": "chapitres/11-mavad-faal.md",
+      "bytes": 11032,
+      "sha256": "67e0923834a8014146ba2df643e9116aa576b70fc521a060b0161195b1f01211"
+    },
+    {
+      "path": "chapitres/12-formoolasion.md",
+      "bytes": 12459,
+      "sha256": "383a8989b32a57953de22c8614f64585baa0c2d4852b5dcf23ada67a5afff8b2"
+    },
+    {
+      "path": "chapitres/13-kargah-panj-formool.md",
+      "bytes": 17076,
+      "sha256": "3f3d6652df03efc4c6a667db74bbca8279dc5dae97b98c8e38686485490d840b"
+    },
+    {
+      "path": "chapitres/14-natije-giri.md",
+      "bytes": 8029,
+      "sha256": "5603a5dcc42b4f590165005332deb0e2f7ca5d546b93a132987759d0e6a2aa7f"
+    },
+    {
+      "path": "chapitres/15-vazhenameh.md",
+      "bytes": 10897,
+      "sha256": "f2e727540733eec219ff396a7402922a46ef7c53e411e3754c27a3f4ca4d3319"
+    },
+    {
+      "path": "chapitres/16-manabe.md",
+      "bytes": 8085,
+      "sha256": "c614891da0092bfaea0a4d127e9c9079f8ad0e40238a74b0fc82e68e46afd010"
+    },
+    {
+      "path": "chapitres/17-pivashtha.md",
+      "bytes": 12606,
+      "sha256": "8e11cc126a1170a3e4c0f623a35f318c348301b41e908b784072bf1698ce4dca"
+    },
+    {
+      "path": "chapitres/99-darbareh-nevisande.md",
+      "bytes": 6964,
+      "sha256": "d70e728c0cc43dbd0b17f075d02d1a726ded00ea63f9fdce5eb5c6dd2946d4e6"
+    },
+    {
+      "path": "dast-pa-nakhon-fa.pdf",
+      "bytes": 3971228,
+      "sha256": "f723dbe9f9c2d1e5d8049fba5fa8da76cef3de3fe10fb68a5e1d8068a1a86100"
+    },
+    {
+      "path": "images/couverture/couverture.jpg",
+      "bytes": 96979,
+      "sha256": "cec99d5cc6861302d3ed9d159c908ea8581e34959519bec590ed9c679cc863ef"
+    },
+    {
+      "path": "images/photos/abzar-zedofooni-manicure.jpg",
+      "bytes": 149339,
+      "sha256": "49474f6d018837c4d2c229249d9188ad69d3537108382803f49383cd9e62c445"
+    },
+    {
+      "path": "images/photos/baft-se-mahsool-dast.jpg",
+      "bytes": 121512,
+      "sha256": "7c192e819f95ec5d1bb042c0eefca45c8def06eac38022adc066ccf34c7be111"
+    },
+    {
+      "path": "images/photos/chideman-barnameh-moraghebat.jpg",
+      "bytes": 218161,
+      "sha256": "5a810e3422532c5769a478a027e5dfe520e2e96c8cdb2996e5b12a151721a2ef"
+    },
+    {
+      "path": "images/photos/kargah-panj-formool-dast-pa.jpg",
+      "bytes": 165274,
+      "sha256": "73e527194b3df8e349d004455a0bf361fee40dc17bb947671f7f92a5224241d9"
+    },
+    {
+      "path": "images/photos/kontrol-ph-balm-pashneh.jpg",
+      "bytes": 125734,
+      "sha256": "92c7bc8c9da386acca19a4e97028ce9c03186b0004ec3271607d9494a2c61a99"
+    },
+    {
+      "path": "images/photos/roghan-serom-nakhon.jpg",
+      "bytes": 153555,
+      "sha256": "15908411869ec0c005274998ff52e7e37c15329b8d47088ab30b3c4b98f8f934"
+    },
+    {
+      "path": "images/svg/abzar-zedofooni-manicure.svg",
+      "bytes": 5625,
+      "sha256": "2c9bf5192ff10a106837937fa49ad8b326f3f419769ecd19b97cc2a0c6fd601f"
+    },
+    {
+      "path": "images/svg/anvaa-taghirat-nakhon.svg",
+      "bytes": 5801,
+      "sha256": "e7f6eb1b7d0f5bb005c7c738d884b206a2d65fe59854701143cc33c97b9d6b48"
+    },
+    {
+      "path": "images/svg/basteh-pomp-mahsool.svg",
+      "bytes": 6260,
+      "sha256": "cc00bc34bdc969d71e4b8f58c175498c6c73d28b61b182a0c87cf5b3c4f807d3"
+    },
+    {
+      "path": "images/svg/charkheh-roshd-nakhon.svg",
+      "bytes": 4569,
+      "sha256": "3954280bf0d086231a4dd4bcb1d5f2810ce48058aa25a98a26de953637d00eb9"
+    },
+    {
+      "path": "images/svg/charkheh-rotoobat-kafsh.svg",
+      "bytes": 4987,
+      "sha256": "3275c0a62e5bd67e49cfa706b0feb8aa680d64ccb9fae420eeab67e41a6fc366"
+    },
+    {
+      "path": "images/svg/layeh-pust-kaf-dast.svg",
+      "bytes": 6121,
+      "sha256": "3dbeef795ac7d23ce67894e76ea58a05275d716d6617f3b0907b82ab5929c36b"
+    },
+    {
+      "path": "images/svg/marz-araieshi-darman-garch.svg",
+      "bytes": 5635,
+      "sha256": "efbfb3d9117fe1852f384a6f2a080a8704e9c41f17c39b2cce1937c657ac8e21"
+    },
+    {
+      "path": "images/svg/memari-krem-dast.svg",
+      "bytes": 5588,
+      "sha256": "f3108844be57b9f1a9c46d2899ff9f90f44058123b7379a247b3a8d5c28f3afa"
+    },
+    {
+      "path": "images/svg/monhani-abraftgi.svg",
+      "bytes": 4851,
+      "sha256": "f80c87cf8362571d2190394031d3bda4c1dd0c42557a88e23fcc7217c3487581"
+    },
+    {
+      "path": "images/svg/naghsheh-feshar-pa.svg",
+      "bytes": 5654,
+      "sha256": "414a83705b6573e12227ccad921ac20c37e5cae8db18b0964286e4080f742a43"
+    },
+    {
+      "path": "images/svg/naghsheh-mavad-moaser.svg",
+      "bytes": 6425,
+      "sha256": "5d30104d4988c89beb813d3a270f693fce415f94a77ac288b266d56d7c50983d"
+    },
+    {
+      "path": "images/svg/naghsheh-zekhamat-pust.svg",
+      "bytes": 5798,
+      "sha256": "58308cb66e0c611fa62a4df240cd51dec8b53a0cc9ba3c627115da47f9e46782"
+    },
+    {
+      "path": "images/svg/sakhtar-nakhon.svg",
+      "bytes": 5091,
+      "sha256": "331a2de4b0da8448ba87c476042c579653e9fad08f596f5db0ce285d11431385"
+    },
+    {
+      "path": "images/svg/sazokar-tarak-pashneh.svg",
+      "bytes": 4932,
+      "sha256": "209b888a333949776de7c7331c664ecb5c89bdbae158b36346b656ae5732f9e5"
+    },
+    {
+      "path": "images/svg/se-sath-shavahed-dast.svg",
+      "bytes": 5663,
+      "sha256": "38be680c33310a661fd22c86984aae0eb55fa391747e23a01fe411caf03764c7"
+    },
+    {
+      "path": "images/svg/taghvim-moraghebat-haftegi.svg",
+      "bytes": 7132,
+      "sha256": "8e41a743ce8eba30ac46f7f9c96c922d27b487e7c99bc237660327a94bfd7afa"
+    },
+    {
+      "path": "livre.html",
+      "bytes": 240297,
+      "sha256": "20d20b15d83e086116fa7f6523a7d01ebe7e80ce0fa89d1dbff0f52475efa5ea"
+    },
+    {
+      "path": "meta.json",
+      "bytes": 2549,
+      "sha256": "e9e332bbd2cac7846faec11e5cb20905bcc918fe0e56b907d2649dae94dbcc7e"
+    }
+  ],
+  "doi_candidates": [
+    {
+      "literal": "10.1007/s11882-008-0048-0",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.1016/j.clindermatol.2009.06.009",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.1016/j.fct.2008.04.008",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.1016/j.jaad.2018.06.049",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.1046/j.1365-2133.2000.03415.x",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.1046/j.1523-1747.1998.00178.x",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.1046/j.1523-1747.2003.12365.x",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.1080/09546634.2019.1597240",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.1111/j.1365-2133.2008.08635.x",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.1111/j.1396-0296.2004.04S1005.x",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.1111/j.1440-0960.2007.00409.x",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.1111/j.1468-3083.2009.03423.x",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.1111/j.1600-0625.2008.00786.x",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.1128/CMR.11.3.415",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.1139/w05-130",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.2165/00128071-200304020-00004",
+      "verification": "not verified against publisher or registry"
+    },
+    {
+      "literal": "10.2165/00128071-200304110-00005",
+      "verification": "not verified against publisher or registry"
+    }
+  ],
+  "external_access_limit": "Publisher, DOI and standards hosts are outside the execution environment outbound allowlist; no primary-source verification claimed."
+}
