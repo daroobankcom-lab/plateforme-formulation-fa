@@ -175,7 +175,7 @@ export function computeCartLines(cart: Cart): { lines: CartLine[]; total: number
         quantity: item.quantity,
         titre: livre.titre,
         sousTitre: livre.sousTitre,
-        prix: livre.prix,
+        prix: livre.prix ?? 0,
         couleur: livre.couleur,
         image: livre.couverture,
       });

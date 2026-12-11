@@ -59,8 +59,8 @@ export default function BooksCatalog({
       return memeCategorie && memeNiveau && (!q || texte.includes(q));
     });
 
-    if (tri === "prix-asc") return [...resultat].sort((a, b) => a.prix - b.prix);
-    if (tri === "prix-desc") return [...resultat].sort((a, b) => b.prix - a.prix);
+    if (tri === "prix-asc") return [...resultat].sort((a, b) => (a.prix ?? Infinity) - (b.prix ?? Infinity));
+    if (tri === "prix-desc") return [...resultat].sort((a, b) => (b.prix ?? -Infinity) - (a.prix ?? -Infinity));
     if (tri === "pages-desc") return [...resultat].sort((a, b) => b.pages - a.pages);
     return resultat;
   }, [categorie, livres, niveau, recherche, tri]);
@@ -199,7 +199,7 @@ export default function BooksCatalog({
                   key={livre.slug}
                   href={`/books/${urlSlugLivre(livre)}`}
                   className="book-card"
-                  aria-label={`${livre.titre} — ${toman(livre.prix)}`}
+                  aria-label={typeof livre.prix === "number" ? `${livre.titre} — ${toman(livre.prix)}` : livre.titre}
                 >
                   <span className="book-card__cover">
                     <BookCover
@@ -219,7 +219,9 @@ export default function BooksCatalog({
                     <span className="book-card__sous">{livre.sousTitre}</span>
                     <span className="book-card__extrait">{livre.resume}</span>
                     <span className="book-card__pied">
-                      <span className="price">{toman(livre.prix)}</span>
+                      {typeof livre.prix === "number" ? (
+                        <span className="price">{toman(livre.prix)}</span>
+                      ) : null}
                       <span className="book-card__meta">
                         {num(livre.pages)} صفحه · {livre.format}
                       </span>

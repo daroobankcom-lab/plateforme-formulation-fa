@@ -109,7 +109,7 @@ export default function SuccessPage({ params }: { params: Promise<{ ref: string 
               خرید شما با موفقیت ثبت شد
             </h1>
             <p>
-              سفارش <strong dir="ltr">{order.ref}</strong> · {toman(order.total)}
+              سفارش <strong dir="ltr">{order.ref}</strong> · {order.total > 0 ? toman(order.total) : "—"}
             </p>
           </div>
 

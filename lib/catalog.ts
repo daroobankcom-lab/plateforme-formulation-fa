@@ -40,7 +40,8 @@ export type Livre = {
   resume: string;
   description: string;
   sommaire: string[];
-  prix: number; // تومان
+  /** Prix en tomans. Absent = ouvrage sans prix affiché (ni 0, ni « gratuit »). */
+  prix?: number;
   pages: number;
   format: string;
   couleur: string;

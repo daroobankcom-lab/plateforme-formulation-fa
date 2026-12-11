@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, sans-serif">
+<title>زنجیرهٔ ارزیابی محصول پوست حساس</title>
+<rect width="900" height="500" fill="#faf7f2"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d7d75"/></marker></defs>
+<text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#1f2f28" font-weight="bold">زنجیرهٔ ارزیابی: از طراحی آزمون تا ادعا</text>
+<text direction="rtl" x="450" y="57" font-size="12" text-anchor="middle" fill="#6d7d75">هر حلقهٔ ضعیف، نتیجهٔ کل را ضعیف می‌کند</text>
+<rect x="60" y="180" width="100" height="90" rx="10" fill="#ffffff" stroke="#2f6b45" stroke-width="1"/>
+<text direction="rtl" x="110" y="232" font-size="9.8" text-anchor="middle" fill="#1f2f28" font-weight="normal" line-height="14.2">طراحی آزمون</text>
+<line x1="160" y1="225" x2="165.5" y2="225.0" stroke="#6d7d75" stroke-width="1.6"/>
+<polygon points="172.0,225.0 165.0,228.2 165.0,221.8" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="172" y="180" width="100" height="90" rx="10" fill="#ffffff" stroke="#2f6b45" stroke-width="1"/>
+<text direction="rtl" x="222" y="232" font-size="9.8" text-anchor="middle" fill="#1f2f28" font-weight="normal" line-height="14.2">انتخاب شاخص</text>
+<line x1="272" y1="225" x2="277.5" y2="225.0" stroke="#6d7d75" stroke-width="1.6"/>
+<polygon points="284.0,225.0 277.0,228.2 277.0,221.8" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="284" y="180" width="100" height="90" rx="10" fill="#ffffff" stroke="#2f6b45" stroke-width="1"/>
+<text direction="rtl" x="334" y="232" font-size="9.8" text-anchor="middle" fill="#1f2f28" font-weight="normal" line-height="14.2">نمونهٔ هدف</text>
+<line x1="384" y1="225" x2="389.5" y2="225.0" stroke="#6d7d75" stroke-width="1.6"/>
+<polygon points="396.0,225.0 389.0,228.2 389.0,221.8" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="396" y="180" width="100" height="90" rx="10" fill="#ffffff" stroke="#2f6b45" stroke-width="1"/>
+<text direction="rtl" x="446" y="232" font-size="9.8" text-anchor="middle" fill="#1f2f28" font-weight="normal" line-height="14.2">اجرای کنترل‌شده</text>
+<line x1="496" y1="225" x2="501.5" y2="225.0" stroke="#6d7d75" stroke-width="1.6"/>
+<polygon points="508.0,225.0 501.0,228.2 501.0,221.8" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="508" y="180" width="100" height="90" rx="10" fill="#ffffff" stroke="#2f6b45" stroke-width="1"/>
+<text direction="rtl" x="558" y="232" font-size="9.8" text-anchor="middle" fill="#1f2f28" font-weight="normal" line-height="14.2">تحلیل</text>
+<line x1="608" y1="225" x2="613.5" y2="225.0" stroke="#6d7d75" stroke-width="1.6"/>
+<polygon points="620.0,225.0 613.0,228.2 613.0,221.8" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="620" y="180" width="100" height="90" rx="10" fill="#ffffff" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="670" y="232" font-size="9.8" text-anchor="middle" fill="#1f2f28" font-weight="normal" line-height="14.2">تفسیر محتاطانه</text>
+<line x1="720" y1="225" x2="725.5" y2="225.0" stroke="#6d7d75" stroke-width="1.6"/>
+<polygon points="732.0,225.0 725.0,228.2 725.0,221.8" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="732" y="180" width="100" height="90" rx="10" fill="#ffffff" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="782" y="232" font-size="9.8" text-anchor="middle" fill="#1f2f28" font-weight="normal" line-height="14.2">ادعا</text>
+<text direction="rtl" x="60" y="120" font-size="10.4" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.1">■ TEWL و کورنئومتری، سنجهٔ سد</text>
+<text direction="rtl" x="320" y="120" font-size="10.4" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.1">■ رنگ‌سنجی، سنجهٔ قرمزی</text>
+<text direction="rtl" x="580" y="120" font-size="10.4" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.1">■ آزمون حسی، تجربهٔ فرد</text>
+<rect x="60" y="320" width="780" height="120" rx="12" fill="#f8ece7" stroke="#a4432c" stroke-width="1"/>
+<text direction="rtl" x="820" y="348" font-size="11.4" text-anchor="start" fill="#a4432c" font-weight="bold" line-height="16.5">سه ادعای غیرقابل دفاع</text>
+<text direction="rtl" x="810" y="376" font-size="10.2" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.8">«بدون حساسیت»  •  «مناسب همهٔ پوست‌ها»  •  «اثر قطعی در ۲۴ ساعت»</text>
+<text direction="rtl" x="810" y="404" font-size="10.2" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.8">ادعای قابل دفاع، همیشه سه جزء دارد: سنجه، مدت، و گروه مقایسه.</text>
+</svg>

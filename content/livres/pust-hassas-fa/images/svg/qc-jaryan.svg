@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Vazirmatn, Tahoma, sans-serif">
+<title>جریان آزادسازی بچ و دروازه‌های کنترل کیفیت</title>
+<rect width="900" height="540" fill="#faf7f2"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d7d75"/></marker></defs>
+<text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#1f2f28" font-weight="bold">از مواد اولیه تا آزادسازی بچ: پنج دروازه</text>
+<text direction="rtl" x="450" y="57" font-size="12" text-anchor="middle" fill="#6d7d75">هر دروازه، شرط عبور دارد؛ عبور بدون سند، مجاز نیست</text>
+<rect x="220" y="96" width="470" height="66" rx="10" fill="#e8f1ea" stroke="#2f6b45" stroke-width="1"/>
+<text direction="rtl" x="670" y="124" font-size="12" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="17.4">۱. ورود مواد اولیه</text>
+<text direction="rtl" x="670" y="146" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">CoA، MSDS، انطباق مقرراتی</text>
+<line x1="455" y1="162" x2="455.0" y2="178.5" stroke="#6d7d75" stroke-width="1.8"/>
+<polygon points="455.0,184.0 452.3,178.0 457.7,178.0" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="220" y="184" width="470" height="66" rx="10" fill="#eaf0f5" stroke="#2d5b7a" stroke-width="1"/>
+<text direction="rtl" x="670" y="212" font-size="12" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="17.4">۲. ساخت طبق دستور</text>
+<text direction="rtl" x="670" y="234" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">سند بچ، دمای هر فاز، ترتیب افزودن</text>
+<line x1="455" y1="250" x2="455.0" y2="266.5" stroke="#6d7d75" stroke-width="1.8"/>
+<polygon points="455.0,272.0 452.3,266.0 457.7,266.0" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="220" y="272" width="470" height="66" rx="10" fill="#f6efdd" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="670" y="300" font-size="12" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="17.4">۳. آزمون محصول</text>
+<text direction="rtl" x="670" y="322" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">pH، ویسکوزیته، ظاهر، شمارش میکروبی</text>
+<line x1="455" y1="338" x2="455.0" y2="354.5" stroke="#6d7d75" stroke-width="1.8"/>
+<polygon points="455.0,360.0 452.3,354.0 457.7,354.0" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="220" y="360" width="470" height="66" rx="10" fill="#f3ecf1" stroke="#6b3f5e" stroke-width="1"/>
+<text direction="rtl" x="670" y="388" font-size="12" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="17.4">۴. چالش و پایداری</text>
+<text direction="rtl" x="670" y="410" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">ISO 11930، ۴۰ درجه، چرخهٔ انجماد-ذوب</text>
+<line x1="455" y1="426" x2="455.0" y2="442.5" stroke="#6d7d75" stroke-width="1.8"/>
+<polygon points="455.0,448.0 452.3,442.0 457.7,442.0" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="220" y="448" width="470" height="66" rx="10" fill="#e8f1ea" stroke="#2f6b45" stroke-width="1"/>
+<text direction="rtl" x="670" y="476" font-size="12" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="17.4">۵. آزادسازی</text>
+<text direction="rtl" x="670" y="498" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">بازبینی پرونده، نمونهٔ نگهداری، امضا</text>
+<rect x="706" y="96" width="156" height="374" rx="10" fill="#ffffff" stroke="#c9d4cc" stroke-width="1"/>
+<text direction="rtl" x="784" y="126" font-size="11" text-anchor="middle" fill="#a4432c" font-weight="bold" line-height="15.9">در صورت شکست</text>
+<text direction="rtl" x="784" y="158" font-size="9.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.3">پایداری:</text>
+<text direction="rtl" x="784" y="194" font-size="9.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.3">بازفرمولاسیون</text>
+<text direction="rtl" x="784" y="230" font-size="9.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.3">چالش:</text>
+<text direction="rtl" x="784" y="266" font-size="9.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.3">تغییر نگهدارنده</text>
+<text direction="rtl" x="784" y="302" font-size="9.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.3">تحمل:</text>
+<text direction="rtl" x="784" y="338" font-size="9.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.3">حذف جزء مشکوک</text>
+<text direction="rtl" x="784" y="374" font-size="9.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.3">سند:</text>
+<text direction="rtl" x="784" y="410" font-size="9.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.3">توقف آزادسازی</text>
+<rect x="40" y="96" width="160" height="300" rx="10" fill="#f6efdd" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="120" y="124" font-size="11" text-anchor="middle" fill="#8a5a12" font-weight="bold" line-height="15.9">اصل طلایی</text>
+<text direction="rtl" x="120" y="154" font-size="10.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.8">اگر آزمونی</text>
+<text direction="rtl" x="120" y="180" font-size="10.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.8">انجام نشده،</text>
+<text direction="rtl" x="120" y="206" font-size="10.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.8">نتیجه «نامعلوم»</text>
+<text direction="rtl" x="120" y="232" font-size="10.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.8">است، نه «قبول».</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Vazirmatn, Tahoma, sans-serif">
+<title>مسیر تصمیم: از قرمزی صورت تا رزاسه، درماتیت، آکنه و پوست حساس</title>
+<rect width="900" height="560" fill="#faf7f2"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d7d75"/></marker></defs>
+<text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#1f2f28" font-weight="bold">از قرمزی صورت تا تشخیص</text>
+<text direction="rtl" x="450" y="57" font-size="12" text-anchor="middle" fill="#6d7d75">چهار وضعیت شبیه، چهار تصمیم متفاوت؛ نشانهٔ تعیین‌کننده را پیدا کنید</text>
+<rect x="330" y="92" width="240" height="38" rx="19.0" fill="#ffffff" stroke="#1f2f28" stroke-width="1"/>
+<text direction="rtl" x="450.0" y="115.32" font-size="12" text-anchor="middle" fill="#1f2f28" font-weight="normal" line-height="17.4">قرمزی پایدار مرکز صورت</text>
+<line x1="450" y1="130" x2="450.0" y2="148.5" stroke="#1f2f28" stroke-width="1.6"/>
+<polygon points="450.0,154.0 447.3,148.0 452.7,148.0" fill="#1f2f28" stroke="#1f2f28" stroke-width="0.5"/>
+<rect x="300" y="154" width="300" height="34" rx="17.0" fill="#f6efdd" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="450.0" y="174.96" font-size="11" text-anchor="middle" fill="#8a5a12" font-weight="normal" line-height="15.9">نشانهٔ تعیین‌کننده کدام است؟</text>
+<text direction="rtl" x="760" y="212" font-size="10.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.8">جوش و پاپول بدون کومدون؟</text>
+<text direction="rtl" x="550" y="212" font-size="10.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.8">خارش و پوستهٔ چرب؟</text>
+<text direction="rtl" x="340" y="212" font-size="10.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.8">سوزش با محصولات؟</text>
+<text direction="rtl" x="140" y="212" font-size="10.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.8">رگ‌های ریز و ضخیم‌شدن؟</text>
+<rect x="640" y="226" width="170" height="96" rx="10" fill="#f3ecf1" stroke="#6b3f5e" stroke-width="1"/>
+<text direction="rtl" x="725" y="252" font-size="11" text-anchor="middle" fill="#6b3f5e" font-weight="bold" line-height="15.9">رزاسه پاپولوپوستولار</text>
+<text direction="rtl" x="725" y="276" font-size="9.4" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.6">پاپول و پوستول در مرکز صورت، بدون کومدون</text>
+<path d="M450 188 L450 200 L725 200 L725 224" fill="none" stroke="#6b3f5e" stroke-width="1.2"/>
+<line x1="725" y1="322" x2="725.0" y2="340.5" stroke="#6b3f5e" stroke-width="1.1"/>
+<polygon points="725.0,346.0 722.3,340.0 727.7,340.0" fill="#6b3f5e" stroke="#6b3f5e" stroke-width="0.5"/>
+<rect x="450" y="226" width="170" height="96" rx="10" fill="#f6efdd" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="535" y="252" font-size="11" text-anchor="middle" fill="#8a5a12" font-weight="bold" line-height="15.9">درماتیت سبورئیک</text>
+<text direction="rtl" x="535" y="276" font-size="9.4" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.6">پوستهٔ چرب در چین بینی و ابرو</text>
+<path d="M450 188 L450 200 L535 200 L535 224" fill="none" stroke="#8a5a12" stroke-width="1.2"/>
+<line x1="535" y1="322" x2="535.0" y2="340.5" stroke="#8a5a12" stroke-width="1.1"/>
+<polygon points="535.0,346.0 532.3,340.0 537.7,340.0" fill="#8a5a12" stroke="#8a5a12" stroke-width="0.5"/>
+<rect x="260" y="226" width="170" height="96" rx="10" fill="#e8f1ea" stroke="#2f6b45" stroke-width="1"/>
+<text direction="rtl" x="345" y="252" font-size="11" text-anchor="middle" fill="#2f6b45" font-weight="bold" line-height="15.9">پوست حساس</text>
+<text direction="rtl" x="345" y="276" font-size="9.4" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.6">سوزش بدون ضایعهٔ قابل مشاهده</text>
+<path d="M450 188 L450 200 L345 200 L345 224" fill="none" stroke="#2f6b45" stroke-width="1.2"/>
+<line x1="345" y1="322" x2="345.0" y2="340.5" stroke="#2f6b45" stroke-width="1.1"/>
+<polygon points="345.0,346.0 342.3,340.0 347.7,340.0" fill="#2f6b45" stroke="#2f6b45" stroke-width="0.5"/>
+<rect x="70" y="226" width="170" height="96" rx="10" fill="#f8ece7" stroke="#a4432c" stroke-width="1"/>
+<text direction="rtl" x="155" y="252" font-size="11" text-anchor="middle" fill="#a4432c" font-weight="bold" line-height="15.9">رزاسه اریتماتوتلانژکتاتیک</text>
+<text direction="rtl" x="155" y="276" font-size="9.4" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.6">رگ‌های قابل مشاهده، فلاش</text>
+<path d="M450 188 L450 200 L155 200 L155 224" fill="none" stroke="#a4432c" stroke-width="1.2"/>
+<line x1="155" y1="322" x2="155.0" y2="340.5" stroke="#a4432c" stroke-width="1.1"/>
+<polygon points="155.0,346.0 152.3,340.0 157.7,340.0" fill="#a4432c" stroke="#a4432c" stroke-width="0.5"/>
+<rect x="70" y="346" width="780" height="76" rx="10" fill="#ffffff" stroke="#c9d4cc" stroke-width="1"/>
+<text direction="rtl" x="780" y="376" font-size="9.8" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.2">مترونیدازول/ایورمکتین + پرهیز از محرک</text>
+<text direction="rtl" x="590" y="376" font-size="9.8" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.2">شامپو ضدقارچ + کاهش چربی</text>
+<text direction="rtl" x="400" y="376" font-size="9.8" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.2">بازسازی سد + حذف محرک</text>
+<text direction="rtl" x="210" y="376" font-size="9.8" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.2">بریمونیدین + لیزر عروقی</text>
+<rect x="70" y="440" width="780" height="92" rx="10" fill="#f8ece7" stroke="#a4432c" stroke-width="1"/>
+<text direction="rtl" x="818" y="468" font-size="12" text-anchor="start" fill="#a4432c" font-weight="bold" line-height="17.4">ارجاع فوری به متخصص پوست</text>
+<text direction="rtl" x="818" y="496" font-size="9.8" text-anchor="start" fill="#a4432c" font-weight="normal" line-height="14.2">■ تورم بینی (فیماتوز)</text>
+<text direction="rtl" x="628" y="496" font-size="9.8" text-anchor="start" fill="#a4432c" font-weight="normal" line-height="14.2">■ درگیری چشم و سوزش قرنیه</text>
+<text direction="rtl" x="438" y="496" font-size="9.8" text-anchor="start" fill="#a4432c" font-weight="normal" line-height="14.2">■ ندول سخت</text>
+<text direction="rtl" x="248" y="496" font-size="9.8" text-anchor="start" fill="#a4432c" font-weight="normal" line-height="14.2">■ قرمزی یک‌طرفه</text>
+<text direction="rtl" x="60" y="546" font-size="10" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="14.5">رزاسه تشخیص بالینی است؛ پچ تست و آزمون حسی جای آن را نمی‌گیرند.</text>
+</svg>

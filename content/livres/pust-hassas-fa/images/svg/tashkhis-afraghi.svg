@@ -1,61 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>درخت تشخیص افتراقی قرمزی پوست: چهار مسیر</title>
-  <rect width="900" height="520" fill="#faf7f2"/>
-  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">قرمزی پوست: چهار مسیر، چهار تصمیم</text>
-  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">عامل زمان، نخستین ابزار تفکیک است: دقیقه، ساعت، روز یا هفته‌ها</text>
-
-  <!-- Q1 -->
-  <rect x="40" y="86" width="198" height="26" rx="6" fill="#2f6b45"/>
-  <text direction="rtl" x="228" y="105" font-size="12.5" text-anchor="start" fill="#ffffff">واکنش در دقیقه تا ساعت؟</text>
-  <rect x="40" y="122" width="198" height="150" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="228" y="148" font-size="13" text-anchor="start" fill="#2f6b45">پاسخ تحریکی / حسی</text>
-  <text direction="rtl" x="228" y="172" font-size="11" text-anchor="start" fill="#3f5a4d">سوزش، قرمزی زودگذر</text>
-  <text direction="rtl" x="228" y="192" font-size="11" text-anchor="start" fill="#3f5a4d">ناحیهٔ مصرف محصول</text>
-  <text direction="rtl" x="228" y="216" font-size="11" text-anchor="start" fill="#3f5a4d">پوست حساس یا تحریک شیمیایی</text>
-  <text direction="rtl" x="228" y="242" font-size="11" text-anchor="start" fill="#8a5a4c">اقدام: حذف محرک + ترمیم سد</text>
-
-  <!-- Q2 -->
-  <rect x="252" y="86" width="198" height="26" rx="6" fill="#a4432c"/>
-  <text direction="rtl" x="440" y="105" font-size="12.5" text-anchor="start" fill="#ffffff">واکنش ۲۴ تا ۷۲ ساعت بعد؟</text>
-  <rect x="252" y="122" width="198" height="150" rx="12" fill="#f7ece8" stroke="#d9a79a"/>
-  <text direction="rtl" x="440" y="148" font-size="13" text-anchor="start" fill="#a4432c">آلرژی تماسی</text>
-  <text direction="rtl" x="440" y="172" font-size="11" text-anchor="start" fill="#8a5a4c">تاول ریز، خارش شدید</text>
-  <text direction="rtl" x="440" y="192" font-size="11" text-anchor="start" fill="#8a5a4c">مرز مشخص در ناحیهٔ تماس</text>
-  <text direction="rtl" x="440" y="216" font-size="11" text-anchor="start" fill="#8a5a4c">یا فلاش و رگ‌های ریز روی گونه؟</text>
-  <text direction="rtl" x="440" y="242" font-size="11" text-anchor="start" fill="#8a5a4c">اقدام: توقف + ارجاع پزشکی</text>
-
-  <!-- Q3 -->
-  <rect x="464" y="86" width="198" height="26" rx="6" fill="#b88d51"/>
-  <text direction="rtl" x="652" y="105" font-size="12.5" text-anchor="start" fill="#ffffff">وزوزالو / پوستهٔ چرب زرد؟</text>
-  <rect x="464" y="122" width="198" height="150" rx="12" fill="#fbf3e6" stroke="#d7bb8a"/>
-  <text direction="rtl" x="652" y="148" font-size="13" text-anchor="start" fill="#8a6224">درماتیت سبورئیک</text>
-  <text direction="rtl" x="652" y="172" font-size="11" text-anchor="start" fill="#6b5638">چین کنار بینی، ابرو، خط مو</text>
-  <text direction="rtl" x="652" y="192" font-size="11" text-anchor="start" fill="#6b5638">پوستهٔ زرد-چرب، خارش ملایم</text>
-  <text direction="rtl" x="652" y="216" font-size="11" text-anchor="start" fill="#6b5638">مزمن و کنترل‌شونده</text>
-  <text direction="rtl" x="652" y="242" font-size="11" text-anchor="start" fill="#6b5638">اقدام: شویندهٔ ملایم + مشاوره</text>
-
-  <!-- Q4 -->
-  <rect x="676" y="86" width="184" height="26" rx="6" fill="#58596b"/>
-  <text direction="rtl" x="850" y="105" font-size="12.5" text-anchor="start" fill="#ffffff">خشکی و خارش ممتد؟</text>
-  <rect x="676" y="122" width="184" height="150" rx="12" fill="#f0f0f4" stroke="#b6b7c4"/>
-  <text direction="rtl" x="850" y="148" font-size="13" text-anchor="start" fill="#4b4c60">اگزما / آتوپیک</text>
-  <text direction="rtl" x="850" y="172" font-size="11" text-anchor="start" fill="#5b5c70">خشکی، خارش شبانه</text>
-  <text direction="rtl" x="850" y="192" font-size="11" text-anchor="start" fill="#5b5c70">صورت، دست، چین آرنج</text>
-  <text direction="rtl" x="850" y="216" font-size="11" text-anchor="start" fill="#5b5c70">زمینهٔ سد ضعیف</text>
-  <text direction="rtl" x="850" y="242" font-size="11" text-anchor="start" fill="#5b5c70">اقدام: مراقبت ممتد + پزشک</text>
-
-  <!-- Bandeau decideur -->
-  <rect x="40" y="296" width="820" height="96" rx="12" fill="#fffdf9" stroke="#cfc6b4"/>
-  <text direction="rtl" x="846" y="322" font-size="13" text-anchor="start" fill="#22302b">سه پرسش تصمیم‌ساز</text>
-  <text direction="rtl" x="846" y="348" font-size="11.5" text-anchor="start" fill="#3f5a4d">۱) قرمزی همیشه هست یا گاه‌به‌گاه؟ ۲) با محصول شروع شد یا بدون آن؟ ۳) محدود به ناحیهٔ مصرف است یا گسترده‌تر؟</text>
-  <text direction="rtl" x="846" y="374" font-size="11.5" text-anchor="start" fill="#8a5a4c">تاول، ضایعات یک‌طرفه، درگیری چشمی یا پیشروندگی = پرچم قرمز ارجاع پزشکی</text>
-
-  <!-- Echelle temporelle -->
-  <rect x="40" y="408" width="820" height="86" rx="12" fill="#f6f2ea" stroke="#d8cfbf"/>
-  <text direction="rtl" x="846" y="434" font-size="12.5" text-anchor="start" fill="#22302b">خط زمان واکنش</text>
-  <line x1="80" y1="466" x2="820" y2="466" stroke="#8a8377" stroke-width="2"/>
-  <circle cx="120" cy="466" r="6" fill="#2f6b45"/><text x="112" y="492" font-size="10.5" fill="#3f5a4d">دقیقه</text>
-  <circle cx="300" cy="466" r="6" fill="#2f6b45"/><text x="288" y="492" font-size="10.5" fill="#3f5a4d">ساعت</text>
-  <circle cx="480" cy="466" r="6" fill="#a4432c"/><text x="455" y="492" font-size="10.5" fill="#8a5a4c">۱ تا ۳ روز (آلرژی)</text>
-  <circle cx="700" cy="466" r="6" fill="#58596b"/><text x="668" y="492" font-size="10.5" fill="#4b4c60">هفته‌ها (رزاسه/اگزما)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Vazirmatn, Tahoma, sans-serif">
+<title>درخت تشخیص افتراقی قرمزی: چهار مسیر</title>
+<rect width="900" height="580" fill="#faf7f2"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d7d75"/></marker></defs>
+<text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#1f2f28" font-weight="bold">قرمزی پوست: چهار مسیر، چهار تصمیم</text>
+<text direction="rtl" x="450" y="57" font-size="12" text-anchor="middle" fill="#6d7d75">زمان پاسخ نخستین ابزار تفکیک است: دقیقه، ساعت، روز یا هفته</text>
+<rect x="350" y="92" width="200" height="40" rx="20.0" fill="#ffffff" stroke="#1f2f28" stroke-width="1"/>
+<text direction="rtl" x="450.0" y="116.5" font-size="12.5" text-anchor="middle" fill="#1f2f28" font-weight="normal" line-height="18.1">قرمزی صورت یا بدن</text>
+<line x1="450" y1="132" x2="450.0" y2="150.5" stroke="#1f2f28" stroke-width="1.6"/>
+<polygon points="450.0,156.0 447.3,150.0 452.7,150.0" fill="#1f2f28" stroke="#1f2f28" stroke-width="0.5"/>
+<rect x="330" y="158" width="240" height="34" rx="17.0" fill="#f6efdd" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="450.0" y="179.14" font-size="11.5" text-anchor="middle" fill="#8a5a12" font-weight="normal" line-height="16.7">زمان پاسخ و الگوی تکرار؟</text>
+<rect x="640" y="220" width="160" height="110" rx="10" fill="#f3ecf1" stroke="#6b3f5e" stroke-width="1"/>
+<text direction="rtl" x="720" y="246" font-size="12.5" text-anchor="middle" fill="#6b3f5e" font-weight="bold" line-height="18.1">عصبی-عروقی</text>
+<text direction="rtl" x="720" y="268" font-size="10.5" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="15.2">زمان: دقیقه</text>
+<text direction="rtl" x="720" y="292" font-size="9.8" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.2">فلاش، سوزش، گرما</text>
+<text direction="rtl" x="720" y="314" font-size="9.5" text-anchor="middle" fill="#6b3f5e" font-weight="normal" line-height="13.8">رزاسه · حساسیت عروقی</text>
+<path d="M450 192 C450 206 720 200 720 218" fill="none" stroke="#6b3f5e" stroke-width="1.3"/>
+<line x1="720" y1="330" x2="720.0" y2="350.5" stroke="#6b3f5e" stroke-width="1.2"/>
+<polygon points="720.0,356.0 717.3,350.0 722.7,350.0" fill="#6b3f5e" stroke="#6b3f5e" stroke-width="0.5"/>
+<rect x="450" y="220" width="160" height="110" rx="10" fill="#f8ece7" stroke="#a4432c" stroke-width="1"/>
+<text direction="rtl" x="530" y="246" font-size="12.5" text-anchor="middle" fill="#a4432c" font-weight="bold" line-height="18.1">التهابی</text>
+<text direction="rtl" x="530" y="268" font-size="10.5" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="15.2">زمان: ساعت تا روز</text>
+<text direction="rtl" x="530" y="292" font-size="9.8" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.2">پوسته، خارش، خشکی</text>
+<text direction="rtl" x="530" y="314" font-size="9.5" text-anchor="middle" fill="#a4432c" font-weight="normal" line-height="13.8">درماتیت تماسی · اگزما</text>
+<path d="M450 192 C450 206 530 200 530 218" fill="none" stroke="#a4432c" stroke-width="1.3"/>
+<line x1="530" y1="330" x2="530.0" y2="350.5" stroke="#a4432c" stroke-width="1.2"/>
+<polygon points="530.0,356.0 527.3,350.0 532.7,350.0" fill="#a4432c" stroke="#a4432c" stroke-width="0.5"/>
+<rect x="260" y="220" width="160" height="110" rx="10" fill="#f6efdd" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="340" y="246" font-size="12.5" text-anchor="middle" fill="#8a5a12" font-weight="bold" line-height="18.1">ساختاری</text>
+<text direction="rtl" x="340" y="268" font-size="10.5" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="15.2">زمان: همیشگی</text>
+<text direction="rtl" x="340" y="292" font-size="9.8" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.2">نازکی، رگ‌های ریز</text>
+<text direction="rtl" x="340" y="314" font-size="9.5" text-anchor="middle" fill="#8a5a12" font-weight="normal" line-height="13.8">پیری · آسیب سد</text>
+<path d="M450 192 C450 206 340 200 340 218" fill="none" stroke="#8a5a12" stroke-width="1.3"/>
+<line x1="340" y1="330" x2="340.0" y2="350.5" stroke="#8a5a12" stroke-width="1.2"/>
+<polygon points="340.0,356.0 337.3,350.0 342.7,350.0" fill="#8a5a12" stroke="#8a5a12" stroke-width="0.5"/>
+<rect x="70" y="220" width="160" height="110" rx="10" fill="#eaf0f5" stroke="#2d5b7a" stroke-width="1"/>
+<text direction="rtl" x="150" y="246" font-size="12.5" text-anchor="middle" fill="#2d5b7a" font-weight="bold" line-height="18.1">رنگدانه‌ای</text>
+<text direction="rtl" x="150" y="268" font-size="10.5" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="15.2">زمان: هفته‌ها</text>
+<text direction="rtl" x="150" y="292" font-size="9.8" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.2">تیره‌شدن پس از التهاب</text>
+<text direction="rtl" x="150" y="314" font-size="9.5" text-anchor="middle" fill="#2d5b7a" font-weight="normal" line-height="13.8">PIH · ملاسما</text>
+<path d="M450 192 C450 206 150 200 150 218" fill="none" stroke="#2d5b7a" stroke-width="1.3"/>
+<line x1="150" y1="330" x2="150.0" y2="350.5" stroke="#2d5b7a" stroke-width="1.2"/>
+<polygon points="150.0,356.0 147.3,350.0 152.7,350.0" fill="#2d5b7a" stroke="#2d5b7a" stroke-width="0.5"/>
+<rect x="70" y="356" width="760" height="70" rx="10" fill="#ffffff" stroke="#c9d4cc" stroke-width="1"/>
+<text direction="rtl" x="770" y="396" font-size="10.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.8">آرام‌کننده + پرهیز</text>
+<text direction="rtl" x="590" y="396" font-size="10.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.8">حذف ماده + پچ تست</text>
+<text direction="rtl" x="410" y="396" font-size="10.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.8">بازسازی سد + ضدآفتاب</text>
+<text direction="rtl" x="230" y="396" font-size="10.2" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.8">ضدآفتاب + درمان</text>
+<rect x="70" y="450" width="760" height="90" rx="10" fill="#f8ece7" stroke="#a4432c" stroke-width="1"/>
+<text direction="rtl" x="810" y="478" font-size="12" text-anchor="start" fill="#a4432c" font-weight="bold" line-height="17.4">پرچم‌های قرمز: ارجاع فوری</text>
+<text direction="rtl" x="810" y="508" font-size="10.5" text-anchor="start" fill="#a4432c" font-weight="normal" line-height="15.2">■ تورم یک‌طرفهٔ صورت</text>
+<text direction="rtl" x="620" y="508" font-size="10.5" text-anchor="start" fill="#a4432c" font-weight="normal" line-height="15.2">■ تاول و زخم</text>
+<text direction="rtl" x="430" y="508" font-size="10.5" text-anchor="start" fill="#a4432c" font-weight="normal" line-height="15.2">■ درگیری چشم</text>
+<text direction="rtl" x="240" y="508" font-size="10.5" text-anchor="start" fill="#a4432c" font-weight="normal" line-height="15.2">■ تب یا درد شدید</text>
+<text direction="rtl" x="60" y="566" font-size="10" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="14.5">هر شاخه یک آزمون و یک تصمیم دارد؛ اگر دو شاخه هم‌زمان فعال‌اند، اول شاخهٔ التهابی را درمان کنید.</text>
 </svg>
