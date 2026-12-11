@@ -23,8 +23,15 @@ def inline(s):
     return s
 
 def img_html(alt, src):
+    src = src.strip()
+    w = ''
+    if ' =' in src:
+        s2, wpart = src.rsplit(' =', 1)
+        if wpart.strip().isdigit():
+            src, w = s2.strip(), f' width="{wpart.strip()}"'
     src = src.replace('../images/', 'images/')
-    return f'<figure class="illustration">\n  <img alt="{esc(alt)}" src="{esc(src)}" />\n</figure>'
+    wattr = (w + ' ') if w else ''
+    return f'<figure class="illustration">\n  <img alt="{esc(alt)}" src="{esc(src)}" {wattr}/>\n</figure>'
 
 def table_html(rows):
     # rows: list of list of cell strings (row separator حذف شده)
@@ -140,6 +147,12 @@ for idx, rel in enumerate(chapters):
 # ── فهرست
 toc_items = ''.join(f'<li><a href="#{sid}">{esc(title)}</a></li>\n' for sid, title in toc_entries)
 
+# ── front matter éventuel placé AVANT le sommaire (meta.frontMatterAvantSommaire)
+n_fm = int(meta.get('frontMatterAvantSommaire', 0) or 0)
+n_fm = max(0, min(n_fm, len(chapter_html)))
+fm_html = chr(10).join(chapter_html[:n_fm])
+rest_html = chr(10).join(chapter_html[n_fm:])
+
 css = open(STYLE_PATH, encoding='utf-8').read()
 # فونت بدنه: وزیرمتن برای فارسی
 css = css.replace("body { font-family: Georgia, 'Times New Roman', serif;",
@@ -173,12 +186,13 @@ html_doc = f'''<!DOCTYPE html>
   <p class="sous">{esc(sous)}</p>
   <p class="auteur">{esc(auteur)}</p>
 </section>
+{fm_html}
 <section class="toc">
   <h1>فهرست مطالب</h1>
   <ol>
 {toc_items}</ol>
 </section>
-{chr(10).join(chapter_html)}
+{rest_html}
 </body>
 </html>
 '''

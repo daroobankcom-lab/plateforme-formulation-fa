@@ -38,8 +38,9 @@ FONTS = REPO / "public/fonts"
 PERSIAN = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
 
 PAGE_W, PAGE_H = 595, 842
-MARGIN_X0, MARGIN_X1 = 48, 547
-TOP, BOTTOM = 40, 812
+# marges de livre standard (20 mm), alignées sur livre-style.css (22 mm)
+MARGIN_X0, MARGIN_X1 = 56, 539
+TOP, BOTTOM = 56, 795
 BODY_W = MARGIN_X1 - MARGIN_X0
 
 
@@ -48,9 +49,19 @@ def fa_num(n: int) -> str:
 
 
 # ------------------------------------------------------------------ markdown
+def _img_repl(m) -> str:
+    src = m.group(2).strip()
+    w = ""
+    if " =" in src:
+        s2, wpart = src.rsplit(" =", 1)
+        if wpart.strip().isdigit():
+            src, w = s2.strip(), f' width="{wpart.strip()}"'
+    return f'<img src="{src}" alt="{m.group(1)}"{w}>'
+
+
 def inline(text: str) -> str:
     text = htmlmod.escape(text)
-    text = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", r'<img src="\2" alt="\1">', text)
+    text = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", _img_repl, text)
     text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r"<b>\1</b>", text)
     text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", text)
@@ -133,8 +144,16 @@ def md_to_blocks(md: str) -> list[dict]:
 
         if line.startswith(">"):
             flush_list()
-            blocks.append({"kind": "quote", "html": f"<blockquote>{inline(line.lstrip('> ').strip())}</blockquote>"})
+            # lignes ">" consécutives => une seule citation (sinon chaque
+            # ligne devient un bloc isolé et la dernière part seule en haut
+            # d'une page)
+            qlines = [line.lstrip("> ").strip()]
             i += 1
+            while i < len(lines) and lines[i].startswith(">"):
+                qlines.append(lines[i].lstrip("> ").strip())
+                i += 1
+            blocks.append({"kind": "quote",
+                           "html": f"<blockquote>{inline(' '.join(qlines))}</blockquote>"})
             continue
 
         m = re.fullmatch(r"!\[([^\]]*)\]\(([^)]+)\)", line.strip())
@@ -148,13 +167,36 @@ def md_to_blocks(md: str) -> list[dict]:
         flush_list()
         para = [line]
         i += 1
-        while i < len(lines) and lines[i].strip() and not re.match(r"^(#|\||>|\s*[-*]\s|\s*\d+[.)]\s)", lines[i]):
+        while (i < len(lines) and lines[i].strip()
+               and not re.match(r"^(#|\||>|!\[|\s*[-*]\s|\s*\d+[.)]\s)", lines[i])):
             para.append(lines[i].rstrip())
             i += 1
         blocks.append({"kind": "p", "html": f"<p>{inline(' '.join(para))}</p>"})
 
     flush_list()
     return blocks
+
+
+def _svg_height(path: Path, width: float) -> float:
+    """Hauteur réelle d'un SVG à largeur donnée.
+
+    insert_htmlbox ne sait pas embedder un <img> SVG : la mesure rendait
+    2401 pt pour chaque figure, ce qui forçait une page neuve avant TOUTE
+    figure SVG et laissait des queues orphelines (pages quasi vides) avant
+    elle. On calcule la hauteur depuis le viewBox.
+    """
+    try:
+        head = path.read_text(encoding="utf-8")[:600]
+    except OSError:
+        return 0.0
+    m = re.search(
+        r'viewBox="([\d.eE+-]+)[\s,]+([\d.eE+-]+)[\s,]+([\d.eE+-]+)[\s,]+([\d.eE+-]+)"',
+        head,
+    )
+    if not m:
+        return 0.0
+    vw, vh = float(m.group(3)), float(m.group(4))
+    return width * vh / vw if vw > 0 else 0.0
 
 
 def _para_chunks(html: str) -> list[str] | None:
@@ -173,13 +215,13 @@ CSS = """
 @font-face{font-family:V;src:url(vazirmatn-400.ttf);font-weight:400}
 @font-face{font-family:V;src:url(vazirmatn-800.ttf);font-weight:800}
 @page{size:A4;margin:0}
-body{font-family:V;font-size:10.3pt;line-height:1.75;color:#1c2b25;direction:rtl;
+body{font-family:V;font-size:11pt;line-height:1.9;color:#1c2b25;direction:rtl;
   text-align:justify;hyphens:none;margin:0}
-h1.chapter-title{font-size:18.6pt;font-weight:800;line-height:1.5;color:#12261f;
+h1.chapter-title{font-size:19.5pt;font-weight:800;line-height:1.5;color:#12261f;
   margin:0 0 6mm;padding:0 0 4mm;border-bottom:2.6pt solid #8a5a12}
-h2{font-size:13.2pt;font-weight:800;color:#12261f;margin:5.4mm 0 2mm;line-height:1.55}
-h3{font-size:11.4pt;font-weight:800;color:#24463a;margin:4.6mm 0 1.8mm}
-p{margin:0 0 2.2mm}
+h2{font-size:14pt;font-weight:800;color:#12261f;margin:5.8mm 0 2.2mm;line-height:1.55}
+h3{font-size:12pt;font-weight:800;color:#24463a;margin:4.8mm 0 2mm}
+p{margin:0 0 2.4mm}
 ul,ol{margin:2mm 0 3.4mm;padding-right:7mm}
 li{margin:0 0 1.2mm}
 ol{list-style:none;padding-right:8mm}
@@ -187,16 +229,16 @@ ol .n{display:inline-block;min-width:5.4mm;color:#8a5a12;font-weight:800}
 strong{font-weight:800}
 em{font-style:normal;color:#3d5a4d}
 .tw{margin:3.2mm 0 4.4mm}
-table{width:100%;border-collapse:collapse;font-size:8.5pt;line-height:1.62}
+table{width:100%;border-collapse:collapse;font-size:9pt;line-height:1.66}
 table,tr,td,th{direction:rtl}
-th{background:#eef2ee;font-weight:800;text-align:right;padding:1.7mm 2mm;border:0.5pt solid #b9c6bd}
-td{padding:1.5mm 2mm;border:0.5pt solid #cfd8d1;vertical-align:top;text-align:right}
-blockquote{margin:3mm 0;padding:2.4mm 3.4mm;border-right:2.4pt solid #8a5a12;
-  background:#f7f5ee;font-size:10.1pt}
+th{background:#eef2ee;font-weight:800;text-align:right;padding:1.8mm 2.1mm;border:0.5pt solid #b9c6bd}
+td{padding:1.6mm 2.1mm;border:0.5pt solid #cfd8d1;vertical-align:top;text-align:right}
+blockquote{margin:3.2mm 0;padding:2.6mm 3.6mm;border-right:2.4pt solid #8a5a12;
+  background:#f7f5ee;font-size:10.8pt}
 code{font-family:V;font-size:9.2pt;background:#eef2ee}
 figure{margin:3.2mm 0;text-align:center}
 img{max-width:100%}
-.cap{font-size:8.6pt;color:#5b6b63;text-align:center;direction:rtl;margin:1.2mm 0 4mm}
+.cap{font-size:9pt;color:#5b6b63;text-align:center;direction:rtl;margin:1.2mm 0 4mm}
 """
 
 
@@ -287,8 +329,19 @@ class Paginator:
                 buf = trial
                 chunks.pop(0)
                 continue
-            body = "<p>" + " ".join(buf) + "</p>"
-            self.place(body, self.measure(body))
+            # Pas de queue orpheline : si le reste à reporter ferait moins
+            # d'environ trois lignes en haut de la page suivante, on remonte
+            # la fin du morceau actuel pour équilibrer (sinon on obtient des
+            # pages quasi vides d'une ligne avant un changement de chapitre).
+            while len(buf) > 1 and self.measure("<p>" + " ".join(chunks) + "</p>") < 72:
+                chunks.insert(0, buf.pop())
+            if buf and self.measure("<p>" + " ".join(chunks) + "</p>") < 72:
+                # même un seul morceau ne suffirait pas à remplir la suite :
+                # on emmène tout le paragraphe vers la page suivante.
+                chunks.insert(0, buf.pop())
+            if buf:
+                body = "<p>" + " ".join(buf) + "</p>"
+                self.place(body, self.measure(body))
             self.new_page()
             buf = []
         if buf:
@@ -340,7 +393,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
       <div class="t-sub">{htmlmod.escape(sous)}</div>
       <div class="t-rule"></div>
       <div class="t-author">{htmlmod.escape(auteur)}
-        <small>داروساز، متخصص لوازم آرایشی و بهداشتی</small></div>
+        <small>{htmlmod.escape(meta.get('auteurTitre', 'داروساز، متخصص لوازم آرایشی و بهداشتی'))}</small></div>
       <div class="t-ed">{htmlmod.escape(meta.get('edition', ''))}</div>
     </div>"""
     tcss = CSS + """
@@ -356,8 +409,14 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     title_page.insert_htmlbox(pymupdf.Rect(56, 40, 539, 800), title_html, css=tcss,
                               archive=archive, scale_low=1)
 
-    # ---- sommaire (rempli après pagination) ---------------------------
-    doc.new_page(width=PAGE_W, height=PAGE_H)
+    # ---- front matter avant sommaire (option meta) --------------------
+    n_fm = int(meta.get("frontMatterAvantSommaire", 0) or 0)
+    if n_fm <= 0:
+        # ---- sommaire (rempli après pagination) -----------------------
+        doc.new_page(width=PAGE_W, height=PAGE_H)
+        toc_index = 2
+    else:
+        toc_index = None
 
     # ---- corps --------------------------------------------------------
     chapters = []
@@ -368,9 +427,13 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
 
     pag = Paginator(doc, archive)
     starts: list[tuple[str, int]] = []
+    fm_done = 0
     for rel, chapter_title, md in chapters:
+        is_fm = fm_done < n_fm
         pag.new_page()
         starts.append((chapter_title, pag.doc.page_count))
+        if is_fm:
+            fm_done += 1
         blocks = md_to_blocks(md)
 
         # supprime les légendes en italique qui répètent le texte interne du SVG
@@ -389,13 +452,26 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         blocks = kept
 
         for b in blocks:
-            b["h"] = pag.measure(b["html"])
+            if b["kind"] == "figure" and b.get("src", "").lower().endswith(".svg"):
+                b["h"] = _svg_height(root / "chapitres" / b["src"], BODY_W)
+            else:
+                b["h"] = pag.measure(b["html"])
 
         i = 0
         while i < len(blocks):
             b = blocks[i]
             group = [b]
             if b["kind"] in ("h1", "h2", "h3") and i + 1 < len(blocks):
+                group.append(blocks[i + 1])
+            elif (b["kind"] == "figure" and i + 1 < len(blocks)
+                  and blocks[i + 1]["kind"] == "p" and blocks[i + 1]["h"] <= 64):
+                # legende collée à sa figure (sinon elle peut partir seule
+                # en haut d'une page suivante)
+                group.append(blocks[i + 1])
+            elif (b["kind"] == "list" and i + 1 < len(blocks)
+                  and blocks[i + 1]["kind"] == "p" and blocks[i + 1]["h"] <= 64):
+                # numéro de référence collé à sa continuation (sinon la
+                # dernière ligne d'une référence part seule sur une page)
                 group.append(blocks[i + 1])
             gh = sum(g["h"] for g in group)
             if gh > pag.room() and pag.y > TOP:
@@ -410,6 +486,14 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                 else:
                     pag.place(g["html"], g["h"])
             i += len(group)
+        if is_fm and toc_index is None and fm_done >= n_fm:
+            # la page du sommaire suit le front matter
+            pag.doc.new_page(width=PAGE_W, height=PAGE_H)
+            toc_index = pag.doc.page_count - 1
+    if toc_index is None:
+        # sécurité : le front matter est incomplet, on pose le sommaire à la fin
+        pag.doc.new_page(width=PAGE_W, height=PAGE_H)
+        toc_index = pag.doc.page_count - 1
     pag.close()
     # compact() peut avoir remplacé l'objet Document : on récupère la référence
     doc = pag.doc
@@ -434,7 +518,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         f'<table class="toctab"><tbody>{rows}</tbody></table></div>'
     )
     toc_box = pymupdf.Rect(56, 52, 539, 800)
-    toc_page = doc[2]
+    toc_page = doc[toc_index]
     # درج فهرست: اگر محتوا جا نشود، insert_htmlbox بی‌صدا انجام نمی‌شود؛
     # بنابراین با چیدمان‌های تدریجاً جمع‌وجورتر و مقیاس مجاز دوباره تلاش می‌شود.
     _toc_done = False
@@ -459,7 +543,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     # ---- folios --------------------------------------------------------
     total = doc.page_count
     for n, page in enumerate(doc, start=1):
-        if n <= 3:
+        if n <= toc_index + 1:
             continue
         page.insert_htmlbox(
             pymupdf.Rect(40, 816, 555, 834),

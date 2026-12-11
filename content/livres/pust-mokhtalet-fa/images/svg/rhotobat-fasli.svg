@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>الگوی تقریبی رطوبت داخلی خانه در چهار حالت فصلی و تصمیم متناسب با هر حالت</title>
+  <rect width="900" height="430" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#22302b">رطوبت داخلی خانه در چهار حالت فصلی (الگوی تقریبی)</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">اعداد راهنمای عمومی‌اند؛ هیگرومتر خانه شما، مرجع نهایی است</text>
+
+  <g font-size="12">
+    <rect x="40" y="90" width="195" height="180" rx="10" fill="#fffdf9" stroke="#cfc6b4"/>
+    <text direction="rtl" x="225" y="115" text-anchor="start" fill="#22302b" font-size="13.5">زمستان + بخاری</text>
+    <rect x="70" y="130" width="34" height="70" fill="#9db8d4"/>
+    <text direction="rtl" x="95" y="222" text-anchor="middle" fill="#31506b">≈ ۲۰ تا ۳۰٪</text>
+    <text direction="rtl" x="225" y="245" text-anchor="start" fill="#5b6b64">خشک‌ترین حالت سال</text>
+    <text direction="rtl" x="225" y="263" text-anchor="start" fill="#8a6224">تصمیم: رطوبت‌ساز + غنی‌تر کردن گونه</text>
+
+    <rect x="248" y="90" width="195" height="180" rx="10" fill="#fffdf9" stroke="#cfc6b4"/>
+    <text direction="rtl" x="433" y="115" text-anchor="start" fill="#22302b" font-size="13.5">بهار / پاییز (بدون سامانه)</text>
+    <rect x="278" y="145" width="34" height="55" fill="#9dc4ab"/>
+    <text direction="rtl" x="303" y="222" text-anchor="middle" fill="#2f6b45">≈ ۴۰ تا ۵۵٪</text>
+    <text direction="rtl" x="433" y="245" text-anchor="start" fill="#5b6b64">نزدیک‌ترین حالت به بیرون</text>
+    <text direction="rtl" x="433" y="263" text-anchor="start" fill="#8a6224">تصمیم: تثبیت روتین پایه</text>
+
+    <rect x="456" y="90" width="195" height="180" rx="10" fill="#fffdf9" stroke="#cfc6b4"/>
+    <text direction="rtl" x="641" y="115" text-anchor="start" fill="#22302b" font-size="13.5">تابستان + کولر گازی</text>
+    <rect x="486" y="137" width="34" height="63" fill="#d8b978"/>
+    <text direction="rtl" x="511" y="222" text-anchor="middle" fill="#7a5a1e">≈ ۲۵ تا ۴۰٪</text>
+    <text direction="rtl" x="641" y="245" text-anchor="start" fill="#5b6b64">گرمِ خشکِ مصنوعی</text>
+    <text direction="rtl" x="641" y="263" text-anchor="start" fill="#8a6224">تصمیم: سبک نگه‌داشتن + آبرسانی</text>
+
+    <rect x="664" y="90" width="196" height="180" rx="10" fill="#fffdf9" stroke="#cfc6b4"/>
+    <text direction="rtl" x="850" y="115" text-anchor="start" fill="#22302b" font-size="13.5">تابستان + کولر آبی</text>
+    <rect x="694" y="152" width="34" height="48" fill="#7fb3c8"/>
+    <text direction="rtl" x="719" y="222" text-anchor="middle" fill="#2a5f74">≈ ۵۰ تا ۶۵٪</text>
+    <text direction="rtl" x="850" y="245" text-anchor="start" fill="#5b6b64">مرطوب‌ترین حالت سال</text>
+    <text direction="rtl" x="850" y="263" text-anchor="start" fill="#8a6224">تصمیم: سبک‌تر کردن فاز چرب T</text>
+  </g>
+
+  <rect x="40" y="292" width="820" height="104" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="846" y="320" font-size="13.5" text-anchor="start" fill="#2f6b45">قاعدهٔ تبدیل عدد به تصمیم</text>
+  <text direction="rtl" x="846" y="346" font-size="12.5" text-anchor="start" fill="#22302b">زیر ۳۰٪ ← رطوبت‌ساز و غنی‌تر کردن ناحیهٔ خشک · بالای ۵۵٪ ← سبک‌تر کردن فاز چرب T و پاک‌سازی منظم‌تر</text>
+  <text direction="rtl" x="846" y="372" font-size="12.5" text-anchor="start" fill="#22302b">بین این دو ← همان روتین پایه · اعتبارسنجی فقط با دو سنجهٔ خانگی فصل ۱، نه با خوانش هیگرومتر به‌تنهایی</text>
+</svg>
