@@ -6,9 +6,9 @@
   "auteurTitre": "PharmD, University of Tehran — Cosmetic & Personal-Care Formulation Specialist",
   "langue": "fa",
   "edition": "نسخه دوم — بازسازی کامل",
-  "statut": "نسخهٔ کامل — بازسازی علمی: ۱۵ فصل اصلی + واژه‌نامه، منابع و پیوست‌ها؛ ۱۰ فرمول کامل (جمع دقیقاً ۱۰۰٪)؛ منابع راستی‌آزمایی‌شده",
+  "statut": "نسخهٔ بازسازی‌شده: ۱۵ فصل اصلی + واژه‌نامه، منابع و پیوست‌ها؛ ۱۰ فرمول کامل با جمع دقیقاً ۱۰۰٪؛ PDF نهایی ۱۳۶ صفحه",
   "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، کارشناسان فنی برند، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
-  "objectifPages": "۳۰۰ صفحه (هدف مجموعه) — حجم نهایی با اندازه‌گیری PDF گزارش می‌شود",
+  "objectifPages": "هدف پیشین مجموعه: ۳۰۰ صفحه؛ نسخهٔ نهایی فعلی پس از بازسازی: ۱۳۶ صفحه (هدف ۳۰۰ صفحه محقق نشده است)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -47,14 +47,14 @@
     ],
     "a_completer": []
   },
-  "notesImages": "۱۷ شکل SVG فارسی و ۶ تصویر آموزشی (با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است») و طرح جلد موجود.",
+  "notesImages": "۱۷ شکل SVG فارسی و ۶ تصویر آموزشی (با ذکر آموزشی/شبیه‌سازی‌شده در متن) و طرح جلد موجود؛ ۲۲ تصویر داخلی در متن استفاده شده‌اند.",
   "couverture": "images/couverture/couverture-rojleb-bedoon-khoshki-fa.jpg",
   "stats": {
-    "mots": 36000,
-    "tableaux": 95,
+    "mots": 34470,
+    "tableaux": 117,
     "svg": 17,
     "photos": 6,
-    "pagesReelles": 0,
-    "pagesReellesPdf": 0
+    "pagesReelles": 136,
+    "pagesReellesPdf": 136
   }
 }
