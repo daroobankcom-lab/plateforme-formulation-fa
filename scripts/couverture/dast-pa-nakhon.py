@@ -79,8 +79,8 @@ def build() -> Path:
 
     box(page, (42, 176, 553, 232),
         f'<div style="font-size:10.4pt;line-height:1.9;color:{GRAPHITE};text-align:right;'
-        f'direction:rtl">از فیزیولوژی پوست و بهداشت ناخن<br>'
-        f'تا فرمولاسیون محصولات تخصصی و طراحی روتین مراقبتی</div>')
+        f'direction:rtl">راهنمای علمی آناتومی، مراقبت تخصصی، فرمولاسیون<br>'
+        f'و حفظ سلامت پوست و ناخن</div>')
 
     # ---- frise anatomique ---------------------------------------------
     art_rect = pymupdf.Rect(42, 252, 553, 252 + (553 - 42) * 528 / 1276)
