@@ -285,6 +285,18 @@ class Paginator:
         self.page.insert_htmlbox(rect, html, css=CSS, archive=self.archive, scale_low=0.86)
         self.y += h
 
+    def place_shrunk_together(self, html: str, room: float) -> bool:
+        """عنوان و فهرست کوتاهش را یکجا، با فونت کوچک‌تر، در فضای باقی‌مانده می‌گذارد."""
+        base = self.measure(html)
+        for scale in (0.9, 0.82, 0.74, 0.66):
+            if base * scale <= room - 2:
+                rect = pymupdf.Rect(MARGIN_X0, self.y, MARGIN_X1, self.y + room)
+                self.page.insert_htmlbox(rect, html, css=CSS, archive=self.archive,
+                                         scale_low=scale)
+                self.y += base * scale
+                return True
+        return False
+
     def place_shrunk(self, html: str, room: float) -> bool:
         """بلوک را با کوچک‌کردن تدریجی فونت در فضای باقی‌مانده جای می‌دهد."""
         for scale in (0.94, 0.88, 0.82, 0.76):
@@ -406,6 +418,24 @@ class Paginator:
             self.y += h
             return h
         return 0.0
+
+    def place_photo(self, src: str, base: Path, width: float) -> float:
+        """عکس رستری را با نسبت تصویر اصلی در عرض متن جای می‌دهد."""
+        path = (base / src).resolve() if not Path(src).is_absolute() else Path(src)
+        if not path.exists():
+            return 0.0
+        pix = pymupdf.Pixmap(str(path))
+        if pix.alpha:
+            pix = pymupdf.Pixmap(pix, 0)
+        h = width * pix.height / pix.width
+        if h > self.room() and self.y > TOP:
+            self.new_page()
+        if self.page is None:
+            self.new_page()
+        rect = pymupdf.Rect(MARGIN_X0, self.y, MARGIN_X0 + width, self.y + h)
+        self.page.insert_image(rect, filename=str(path))
+        self.y += h
+        return h
 
     def close(self):
         self.scratch_doc.close()
@@ -550,6 +580,9 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         for b in blocks:
             b["h"] = pag.measure(b["html"])
 
+        # خوشه‌بندی پایان فصل: اگر پس از یک سرفصل فقط چند قلم کم می‌آید،
+        # آخرین بندها با فونت کمی کوچک‌تر یکجا می‌آیند تا صفحهٔ نیمه‌خالی نسازد.
+
         # فهرست‌های کوتاه به‌صورت یک بلوک یکجا نگه داشته می‌شوند تا در دو صفحه
         # نشکنند و یک قلم تنها در پایین صفحه نماند.
         merged: list[dict] = []
@@ -617,6 +650,12 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                             break
                         take = trial
                         rest.pop(0)
+                    if rest and len(rest) <= 3 and pag.room() > 34:
+                        # چند قلم باقی‌مانده: با فونت کوچک‌تر در همین صفحه جا می‌شوند
+                        merged_html = b["html"] + "".join(rest)
+                        if pag.place_shrunk_together(merged_html, pag.room()):
+                            i += 2
+                            continue
                     if rest and len(rest) < 2 and len(take) >= 2:
                         rest.insert(0, take.pop())   # قلم تنها در صفحهٔ بعد نمی‌ماند
                     if take:
@@ -660,6 +699,19 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                 # فهرست: به اندازهٔ فضای همین صفحه شکسته می‌شود
                 if (len(group) == 1 and b["kind"] == "list" and b.get("items")
                         and pag.room() > 26):
+                    # اگر فقط دو یا سه قلم برای صفحهٔ بعد می‌ماند و کل فهرست در یک
+                    # صفحه جا می‌شود، فهرست از صفحهٔ تازه شروع می‌شود تا صفحهٔ
+                    # سه‌خطی ساخته نشود.
+                    _room = pag.room()
+                    _fit = 0
+                    while _fit < len(b["items"]) and pag.measure(
+                            "".join(b["items"][:_fit + 1])) <= _room - 6:
+                        _fit += 1
+                    if (0 < len(b["items"]) - _fit <= 3 and pag.room() > 120
+                            and b["h"] > 0 and pag.room() / b["h"] >= 0.87
+                            and pag.place_shrunk(b["html"], pag.room())):
+                        i += 1
+                        continue
                     room = pag.room()
                     head, tail = [], b["items"][:]
                     while tail:
@@ -697,6 +749,8 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                         submarks.append((_txt[:90], pag.doc.page_count))
                 if g["kind"] == "figure" and g.get("src", "").lower().endswith(".svg"):
                     pag.place_figure(g["src"], g.get("alt", ""), root / "chapitres", BODY_W)
+                elif g["kind"] == "figure" and g.get("src", "").lower().endswith((".jpg", ".jpeg", ".png")):
+                    pag.place_photo(g["src"], root / "chapitres", BODY_W)
                 else:
                     pag.place(g["html"], g["h"])
             i += len(group)
