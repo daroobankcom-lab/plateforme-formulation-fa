@@ -145,6 +145,59 @@ css = open(STYLE_PATH, encoding='utf-8').read()
 css = css.replace("body { font-family: Georgia, 'Times New Roman', serif;",
                   "body { font-family: Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', serif;")
 
+toc_section = f'''<section class="toc">
+  <h1>فهرست مطالب</h1>
+  <ol>
+{toc_items}</ol>
+</section>'''
+
+# ── صفحات پیش‌گفتار (در صورت وجود pageAuteur در meta) ──
+pa = meta.get('pageAuteur') or {}
+front_html = ''
+if pa:
+    edition = meta.get('edition', '')
+    droit = ('تمامی حقوق مادی و معنوی این اثر متعلق به نویسنده است. هیچ بخشی از این کتاب '
+             'بدون اجازهٔ کتبی نویسنده، به هر شکلی قابل بازتولید یا توزیع نیست.')
+    mention = ('فرمول‌ها و روش‌های این کتاب جنبهٔ آموزشی دارند و پیش از عرضهٔ تجاری، باید '
+               'از نظر ایمنی، پایداری و انطباق با مقررات بازار هدف ارزیابی شوند. این کتاب '
+               'جایگزین مشورت پزشکی نیست.')
+    photo_rel = pa.get('photo', '')
+    photo_html = ''
+    if photo_rel:
+        base = os.path.basename(photo_rel)
+        local = os.path.join(BOOK_DIR, 'images', 'auteur', base)
+        if not os.path.exists(local) and os.path.exists(photo_rel):
+            os.makedirs(os.path.dirname(local), exist_ok=True)
+            with open(photo_rel, 'rb') as fi, open(local, 'wb') as fo:
+                fo.write(fi.read())
+        if os.path.exists(local):
+            photo_html = f'  <img alt="تصویر نویسنده" src="images/auteur/{esc(base)}" />\n'
+    bio_html = ''.join(f'  <p class="au-bio">{esc(b)}</p>\n' for b in pa.get('bio') or [])
+    front_html = f'''<section class="page-copyright">
+  <div class="cr-rule"></div>
+  <h2>{esc(titre)}</h2>
+  <p class="cr-sub">{esc(sous)}</p>
+  <p class="cr-author">{esc(auteur)}</p>
+  <p class="cr-col">{esc(edition)}</p>
+  <p>{esc(droit)}</p>
+  <p>{esc(mention)}</p>
+  <p class="cr-foot">{esc(pa.get('collection', ''))}</p>
+</section>
+<section class="page-auteur">
+  <p class="au-series">{esc(pa.get('collection', ''))}</p>
+  <h2>دربارهٔ نویسنده</h2>
+{photo_html}  <p class="au-name">{esc(auteur)}</p>
+  <p class="au-role">{esc(meta.get('auteurTitre', ''))}</p>
+  <div class="au-rule"></div>
+{bio_html}</section>
+'''
+
+# ترتیب: جلد ← صفحهٔ عنوان ← حقوق ← نویسنده ← پیش‌گفتار ← فهرست ← بقیهٔ فصل‌ها
+if front_html:
+    body_parts = [front_html, chapter_html[0], toc_section] + chapter_html[1:]
+else:
+    body_parts = [toc_section] + chapter_html
+
 html_doc = f'''<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -173,12 +226,7 @@ html_doc = f'''<!DOCTYPE html>
   <p class="sous">{esc(sous)}</p>
   <p class="auteur">{esc(auteur)}</p>
 </section>
-<section class="toc">
-  <h1>فهرست مطالب</h1>
-  <ol>
-{toc_items}</ol>
-</section>
-{chr(10).join(chapter_html)}
+{chr(10).join(body_parts)}
 </body>
 </html>
 '''

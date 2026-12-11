@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>فلوچارت انتخاب روتین مراقبت از پوست دست</title>
+  <rect width="900" height="560" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#22302b">فلوچارت انتخاب روتین مراقبت از پوست دست</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">از شدت خشکی و شرایط کار تا روتین مناسب</text>
+
+  <rect x="300" y="76" width="300" height="52" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="586" y="98" font-size="12.6" text-anchor="start" fill="#22302b">آیا نشانهٔ ارجاع هست؟</text>
+  <text direction="rtl" x="586" y="118" font-size="10.4" text-anchor="start" fill="#5b6b64">درد، تورم، ترشح، تغییر رنگ نوپا</text>
+  <line x1="450" y1="128" x2="450" y2="158" stroke="#8a5a12" stroke-width="2"/>
+  <polygon points="450,166 444,154 456,154" fill="#8a5a12"/>
+
+  <rect x="300" y="166" width="300" height="52" rx="12" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="586" y="188" font-size="12.6" text-anchor="start" fill="#22302b">شدت خشکی را تعیین کنید</text>
+  <text direction="rtl" x="586" y="208" font-size="10.4" text-anchor="start" fill="#5b6b64">خفیف، متوسط یا شدید (جدول فصل ۵)</text>
+
+  <line x1="300" y1="192" x2="180" y2="192" stroke="#8a5a12" stroke-width="2"/>
+  <line x1="180" y1="192" x2="180" y2="252" stroke="#8a5a12" stroke-width="2"/>
+  <polygon points="180,260 174,248 186,248" fill="#8a5a12"/>
+  <line x1="450" y1="218" x2="450" y2="252" stroke="#8a5a12" stroke-width="2"/>
+  <polygon points="450,260 444,248 456,248" fill="#8a5a12"/>
+  <line x1="600" y1="192" x2="720" y2="192" stroke="#8a5a12" stroke-width="2"/>
+  <line x1="720" y1="192" x2="720" y2="252" stroke="#8a5a12" stroke-width="2"/>
+  <polygon points="720,260 714,248 726,248" fill="#8a5a12"/>
+
+  <rect x="60" y="260" width="240" height="76" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="286" y="284" font-size="12.2" text-anchor="start" fill="#8a6a2f">خفیف</text>
+  <text direction="rtl" x="286" y="306" font-size="10.4" text-anchor="start" fill="#22302b">شست‌وشوی ملایم</text>
+  <text direction="rtl" x="286" y="326" font-size="10.4" text-anchor="start" fill="#22302b">+ کرم بعد از شست‌وشو</text>
+
+  <rect x="330" y="260" width="240" height="76" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="556" y="284" font-size="12.2" text-anchor="start" fill="#3d5a7a">متوسط</text>
+  <text direction="rtl" x="556" y="306" font-size="10.4" text-anchor="start" fill="#22302b">+ کرم غنی روزانه</text>
+  <text direction="rtl" x="556" y="326" font-size="10.4" text-anchor="start" fill="#22302b">+ محافظ شبانه</text>
+
+  <rect x="600" y="260" width="240" height="76" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="826" y="284" font-size="12.2" text-anchor="start" fill="#8a6a2f">شدید</text>
+  <text direction="rtl" x="826" y="306" font-size="10.4" text-anchor="start" fill="#22302b">+ بالکم شبانه</text>
+  <text direction="rtl" x="826" y="326" font-size="10.4" text-anchor="start" fill="#22302b">+ بازبینی علت</text>
+
+  <line x1="180" y1="336" x2="180" y2="386" stroke="#8a5a12" stroke-width="2"/>
+  <line x1="450" y1="336" x2="450" y2="386" stroke="#8a5a12" stroke-width="2"/>
+  <line x1="720" y1="336" x2="720" y2="386" stroke="#8a5a12" stroke-width="2"/>
+  <line x1="180" y1="386" x2="720" y2="386" stroke="#8a5a12" stroke-width="2"/>
+  <line x1="450" y1="386" x2="450" y2="416" stroke="#8a5a12" stroke-width="2"/>
+  <polygon points="450,424 444,412 456,412" fill="#8a5a12"/>
+
+  <rect x="250" y="424" width="400" height="58" rx="12" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="636" y="448" font-size="12.4" text-anchor="start" fill="#22302b">کاهش عامل آسیب: شست‌وشو، کفش، رطوبت</text>
+  <text direction="rtl" x="636" y="470" font-size="10.4" text-anchor="start" fill="#5b6b64">بدون اصلاح عامل، محصول نتیجهٔ پایدار نمی‌دهد</text>
+
+  <line x1="450" y1="482" x2="450" y2="506" stroke="#8a5a12" stroke-width="2"/>
+  <polygon points="450,514 444,502 456,502" fill="#8a5a12"/>
+
+  <rect x="250" y="514" width="400" height="38" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="636" y="539" font-size="11.6" text-anchor="start" fill="#3d5a7a">ارزیابی در چهار هفته: بهبود ← ادامه | بدون تغییر ← ارجاع</text>
+</svg>
