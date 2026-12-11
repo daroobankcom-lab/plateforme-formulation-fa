@@ -269,14 +269,14 @@ CSS = """
 html,body{margin:0;padding:0}
 /* Vazirmatn n'a pas la barre verticale : on la rend en DejaVu */
 .vbar{font-family:D}
-body{font-family:V,D;font-size:10.1pt;line-height:1.62;color:#1c2b25;direction:rtl;
+body{font-family:V,D;font-size:11.2pt;line-height:1.76;color:#1c2b25;direction:rtl;
 
   text-align:justify;hyphens:none;margin:0}
 h1.chapter-title{margin:0;font-size:17.4pt;font-weight:800;line-height:1.4;color:#12261f;
   margin:0 0 4.6mm;padding:0 0 3mm;border-bottom:2.4pt solid #8a5a12}
-h2{font-size:12.6pt;font-weight:800;color:#12261f;margin:4.6mm 0 1.6mm;line-height:1.45}
+h2{font-size:13.6pt;font-weight:800;color:#12261f;margin:5.4mm 0 1.9mm;line-height:1.5}
 h3{font-size:11pt;font-weight:800;color:#24463a;margin:3.8mm 0 1.4mm;line-height:1.4}
-p{margin:0 0 1.6mm}
+p{margin:0 0 2.0mm}
 table.lt{width:100%;border-collapse:collapse;margin:1.2mm 0 2.2mm}
 table.lt td{border:0;padding:0 0 1.0mm 0;vertical-align:top;text-align:right}
 table.lt td.num{width:8mm;color:#8a5a12;font-weight:800;text-align:right;padding-left:0.5mm}
@@ -287,12 +287,12 @@ em{font-style:normal;color:#3d5a4d}
 .tw{margin:2.4mm 0 3.0mm}
 p.ref{direction:ltr;text-align:left;font-size:8.9pt;line-height:1.45;
   margin:0 0 1.3mm;white-space:normal}
-table{width:100%;border-collapse:collapse;font-size:8.1pt;line-height:1.42}
+table{width:100%;border-collapse:collapse;font-size:8.7pt;line-height:1.5}
 table,tr,td,th{direction:rtl}
 th{background:#eef2ee;font-weight:800;text-align:right;padding:1.2mm 1.6mm;border:0.5pt solid #b9c6bd}
 td{padding:1.0mm 1.6mm;border:0.5pt solid #cfd8d1;vertical-align:top;text-align:right}
-blockquote{margin:2.2mm 0;padding:1.8mm 3mm;border-right:2.4pt solid #8a5a12;
-  background:#f7f5ee;font-size:9.7pt;line-height:1.55}
+blockquote{margin:2.6mm 0;padding:2.2mm 3.2mm;border-right:2.6pt solid #8a5a12;
+  background:#f7f5ee;font-size:10.3pt;line-height:1.62}
 code{font-family:V,D;font-size:9.2pt;background:#eef2ee}
 figure{margin:2.4mm 0;text-align:center}
 img{max-width:100%}
@@ -672,7 +672,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         ("نویسنده", "دکتر آریا مرادخانی (Dr. Aria Moradkhani)، دکترای داروسازی، دانشگاه تهران"),
         ("ویراستار علمی", "گروه ویرایش مجموعهٔ فرمولاسیون و بهداشت"),
         ("ناشر", "مجموعهٔ فرمولاسیون و بهداشت — زیوولوژی"),
-        ("نوبت چاپ", "نسخهٔ اول، ۱۴۰۵"),
+        ("نوبت چاپ", "نسخهٔ دوم، ۱۴۰۵"),
         ("شمارهٔ شناسه", "pust-hassas-fa"),
         ("زبان", "فارسی"),
         ("قالب", "A4، دیجیتال (PDF) و نسخهٔ وب (HTML)"),
@@ -695,7 +695,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         <p><b>دربارهٔ منابع:</b> منابع هر فصل در پایان همان فصل آمده است و شامل مقالهٔ داوری‌شده،
         مرور نظام‌مند، کتاب مرجع و استاندارد بین‌المللی است. شمارهٔ DOI، در صورت وجود، ذکر شده است.</p>
       </div>
-      <div class="r-foot">چاپ اول · ۱۴۰۵ · نسخهٔ بازبینی‌شدهٔ علمی</div>
+      <div class="r-foot">چاپ دوم · ۱۴۰۵ · نسخهٔ بازبینی‌شدهٔ علمی</div>
     </div>""")
 
     rcss = CSS + """

@@ -5,10 +5,10 @@
   "auteur": "دکتر آریا مرادخانی",
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
-  "edition": "نسخه اول",
+  "edition": "نسخهٔ دوم",
   "statut": "نسخهٔ بازبینی‌شدهٔ علمی — ۱۹ فصل + پیوست، ۲۲ شکل آموزشی، ۷ عکس، طرح جلد تازه؛ آمادهٔ انتشار",
   "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران فروش، دانشجویان، مصرف‌کنندگان با پوست حساس",
-  "objectifPages": "۸۵ تا ۱۱۰ صفحه",
+  "objectifPages": "۳۰۰ تا ۳۲۰ صفحه نسخهٔ دوم (هدف: ۳۱۰)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -34,33 +34,35 @@
     "chapitres/18-formulation.md",
     "chapitres/19-kargah.md",
     "chapitres/20-kontrol.md",
-    "chapitres/21-payvast.md"
+    "chapitres/21-parvandeh.md",
+    "chapitres/22-payvast.md"
   ],
   "avancement": {
     "redige": [
-      "پیش‌گفتار",
-      "۱۹ فصل در شش بخش",
-      "پیوست (واژه‌نامه، شاخص‌ها، چک‌لیست)",
-      "۲۱ شکل SVG اصیل",
-      "هفت فرمول کارگاه با مجموع ۱۰۰٪",
-      "طرح جلد",
-      "دربارهٔ نویسنده"
+      "پیش‌گفتار و ۲۰ فصل در نه بخش",
+      "پیوست (واژه‌نامه، شاخص‌ها، چک‌لیست، درس‌نامه)",
+      "۳۱ شکل SVG اصیل",
+      "شانزده فرمول کارگاه با مجموع ۱۰۰٫۰۰٪",
+      "دربارهٔ نویسنده",
+      "جلد"
     ],
     "a_completer": [
       "بازبینی مستقل فارسی",
-      "تکمیل DOI منابع"
+      "اعتبارسنجی آزمایشگاهی فرمول‌ها پیش از هر ادعای تولید"
     ]
   },
   "notesImages": "شکل‌ها SVG اصیل با برچسب فارسی و بدون CDN؛ در PDF با موتور PyMuPDF و insert_htmlbox بازسازی می‌شوند.",
   "stats": {
-    "mots": 32071,
-    "chapitres": 19,
+    "mots": 104966,
+    "chapitres": 20,
     "annexes": 1,
-    "svg": 21,
+    "svg": 31,
     "photos": 7,
-    "pagesReelles": 97,
-    "tableaux": 83,
-    "pagesReellesPdf": 97
+    "pagesReelles": 310,
+    "tableaux": 487,
+    "pagesReellesPdf": 310,
+    "formules": 16,
+    "references": 535
   },
   "couverture": "images/couverture/couverture-pust-hassas-fa.jpg"
 }

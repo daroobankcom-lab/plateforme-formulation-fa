@@ -400,7 +400,9 @@ export default async function VideoCourseDetailPage({ params }: Props) {
                   <span className="vc2-livre__corps">
                     <span className="meta">{categorieDeLivre(l).titre}</span>
                     <strong>{l.titre}</strong>
-                    <span className="price">{toman(l.prix)}</span>
+                    {typeof l.prix === "number" && l.prix > 0 ? (
+                      <span className="price">{toman(l.prix)}</span>
+                    ) : null}
                   </span>
                 </Link>
               ))}

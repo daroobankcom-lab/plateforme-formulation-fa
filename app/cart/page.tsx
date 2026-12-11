@@ -173,7 +173,7 @@ export default function CartPage() {
                   </span>
                 ) : (
                   <button type="button" className="btn btn--sm btn--primary" onClick={() => ajouterDuCatalogue(it)}>
-                    افزودن · {toman(it.prix)}
+                    افزودن · {it.prix > 0 ? toman(it.prix) : "بدون قیمت"}
                   </button>
                 )}
               </div>
@@ -264,7 +264,7 @@ export default function CartPage() {
                       <strong style={{ fontSize: "1.05rem", display: "block", marginBottom: 4, lineHeight: 1.7 }}>{line.titre}</strong>
                       <span className="meta" style={{ display: "block", marginBottom: 10 }}>{line.sousTitre}</span>
                       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
-                        <span className="price">{toman(line.prix)}</span>
+                        <span className="price">{line.prix > 0 ? toman(line.prix) : "—"}</span>
                         <button
                           type="button"
                           onClick={() => retirer(line.type, line.slug)}
@@ -320,7 +320,7 @@ export default function CartPage() {
                 </div>
                 <div className="sum-row sum-total">
                   <span className="muted">جمع کل</span>
-                  <strong className="price">{toman(total)}</strong>
+                  <strong className="price">{total > 0 ? toman(total) : "—"}</strong>
                 </div>
                 <hr className="hairline" style={{ margin: "18px 0" }} />
                 <button

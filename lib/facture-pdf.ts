@@ -86,8 +86,8 @@ export function htmlFacture(o: Order, promoHtml?: string): string {
       <td><b>${echapper(l.titre)}</b>${l.sousTitre ? `<span class="sous">${echapper(l.sousTitre)}</span>` : ""}</td>
       <td class="c">${typeProduitFa(l.type)}</td>
       <td class="c">${num(l.quantity)}</td>
-      <td class="c">${toman(l.prix)}</td>
-      <td class="c"><b>${toman(l.prix * l.quantity)}</b></td>
+      <td class="c">${l.prix > 0 ? toman(l.prix) : "—"}</td>
+      <td class="c"><b>${l.prix > 0 ? toman(l.prix * l.quantity) : "—"}</b></td>
     </tr>`,
     )
     .join("");
