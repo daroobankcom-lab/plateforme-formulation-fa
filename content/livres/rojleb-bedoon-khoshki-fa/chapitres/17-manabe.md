@@ -1,64 +1,94 @@
 # ۱۷. منابع
 
-فهرست منابع به ترتیب دسته: کتاب‌های مرجع، استانداردها، مقررات و مقاله‌ها. هر جا شمارهٔ
-استاندارد یا شناسهٔ مقررات موجود بوده، ذکر شده است.
+## ۱۷-۱ دربارهٔ این فهرست
 
-## ۱۷-۱ کتاب‌های مرجع
+قاعدهٔ این فهرست ساده است: **فقط منابع واقعی و قابل بررسی.** شمارهٔ مقررات، تاریخ، دامنهٔ
+کاربرد و DOIها کنترل شده‌اند؛ جایی که داده یا سند قابل استناد در دست نبوده، منبع اضافه نشده و
+ادعای متناظر در متن کتاب حذف یا با احتیاط بیان شده است. برای اسناد مقرراتی، همیشه آخرین نسخهٔ
+منتشرشده در مرجع رسمی (EUR-Lex، eCFR، سایت ISO/FDA/SCCS) ملاک است.
 
-| # | مرجع | مشخصات |
-|---|---|---|
-| ۱ | Schueller R, Romanowski P, eds. *Multifunctional Cosmetics.* | New York: Marcel Dekker; 2002. (مدل سبک و ساختار کتاب) |
-| ۲ | Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology: Theoretical Principles and Applications.* | Amsterdam: Elsevier; 2017. ISBN 978-0-12-802005-0 |
-| ۳ | Bouillon C, Wilkinson J, eds. *The Science of Hair Care.* 2nd ed. | Boca Raton: CRC Press; 2005. (مرجع مکمل ساختار پوست و ضمائم) |
-| ۴ | Barel AO, Paye M, Maibach HI, eds. *Handbook of Cosmetic Science and Technology.* 4th ed. | Boca Raton: CRC Press; 2014. |
-| ۵ | Tadros TF. *Emulsions: Formation, Stability, Industrial Applications.* | Berlin: De Gruyter; 2016. (پایداری امولسیون) |
-| ۶ | Loden M, Maibach HI, eds. *Dry Skin and Moisturizers: Chemistry and Function.* 2nd ed. | Boca Raton: CRC Press; 2005. (مبنای فصل امولینت‌ها) |
+## ۱۷-۲ مقررات و اسناد رسمی
 
-## ۱۷-۲ استانداردها
+1. **Regulation (EC) No 1223/2009** of the European Parliament and of the Council of 30 November
+   2009 on cosmetic products. OJ L 342, 22.12.2009, p. 59 (و اصلاحات بعدی). — تعریف محصول
+   آرایشی (مادهٔ ۲)، ایمنی (مادهٔ ۳)، برچسب (مادهٔ ۱۹)، ادعا (مادهٔ ۲۰)، پیوست II (مواد
+   ممنوع)، پیوست III (مواد محدود)، پیوست IV (رنگ‌دانه‌ها)، پیوست VI (فیلترهای UV).
+2. **Commission Regulation (EU) No 655/2013** of 10 July 2013 laying down common criteria for
+   the justification of claims used in relation to cosmetic products. — معیارهای ادعای
+   آرایشی.
+3. **Federal Food, Drug, and Cosmetic Act (FD&C Act)**, United States — بخش ۲۰۱(i) (تعریف
+   آرایشی)، بخش ۶۰۱ (Adulterated)، بخش ۶۰۲ (Misbranded)، بخش ۷۲۱ (رنگ‌دانه‌ها).
+4. **21 CFR Part 70** — تعاریف (70.3(v): «externally applied» شامل لب نمی‌شود؛ 70.5(a):
+   ناحیهٔ چشم).
+5. **21 CFR Part 73** — رنگ‌دانه‌های معاف از گواهی (73.2250 اکسیدهای آهن؛ 73.2575 دی‌اکسید
+   تیتانیوم؛ 73.2496 میکا؛ 73.2991 اکسید روی؛ 73.2087 کارمین).
+6. **21 CFR Part 74** — رنگ‌دانه‌های مشمول گواهی (74.2306 و 74.2307 قرمز ۶ و ۷؛ 74.2321 و
+   74.2322 قرمز ۲۱ و ۲۲؛ 74.2327 و 74.2328 قرمز ۲۷ و ۲۸؛ 74.2330 قرمز ۳۰؛ 74.2333 قرمز ۳۳
+   با محدودیت ۳٪ در رژلب؛ 74.2336 قرمز ۳۶ با محدودیت ۳٪ در رژلب؛ 74.2331 و 74.2334 قرمز
+   ۳۱ و ۳۴ فقط مصارف خارجی).
+7. **21 CFR Parts 701, 710, 720, 740** — برچسب‌گذاری، ثبت داوطلبانه، هشدارها.
+8. **Modernization of Cosmetics Regulation Act of 2022 (MoCRA)** — بخشی از Consolidated
+   Appropriations Act, 2023 (Pub. L. 117-328)، امضا ۲۹ دسامبر ۲۰۲۲؛ بخش ۶۰۷ FD&C Act
+   (ثبت کارخانه و فهرست محصول)، گزارش رویداد جدی ظرف ۱۵ روز کاری، GMP (هماهنگ با ISO 22716).
+9. **FDA, Color Additives Permitted for Use in Cosmetics** (فهرست مرجع رنگ‌دانه‌ها) و
+   **Color Additives and Cosmetics: Fact Sheet** — اسناد راهنمای FDA.
+10. **SCCS, Notes of Guidance for the testing of cosmetic ingredients and their safety
+    evaluation, 12th revision (SCCS/1647/22)** — تصویب ۱۵ مه ۲۰۲۳ (با اصلاحات ۲۶ اکتبر ۲۰۲۳
+    و ۲۱ دسامبر ۲۰۲۳). Scientific Committee on Consumer Safety, European Commission.
 
-| # | استاندارد | عنوان |
-|---|---|---|
-| ۱ | ISO 11930 | Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a cosmetic product |
-| ۲ | ISO 22716 | Cosmetics — Good Manufacturing Practices (GMP) — Guidelines on good manufacturing practices |
-| ۳ | ISO/TR 18811 | Cosmetics — Guidelines for the stability testing of cosmetic products |
-| ۴ | ISO 21149 | Cosmetics — Microbiology — Enumeration and detection of aerobic mesophilic bacteria |
-| ۵ | ISO 16212 | Cosmetics — Microbiology — Enumeration of yeast and mould |
-| ۶ | ISO 3960 | Animal and vegetable fats and oils — Determination of peroxide value |
-| ۷ | ISO 24444 | Cosmetics — Sun protection test methods — In vivo determination of the sun protection factor (SPF) |
-| ۸ | ISO 24443 | Cosmetics — Determination of sunscreen UVA photoprotection in vitro |
+## ۱۷-۳ استانداردهای ISO
 
-## ۱۷-۳ مقررات
+11. **ISO 22716:2007** — Cosmetics — Good Manufacturing Practices (GMP).
+12. **ISO 17516:2014** — Cosmetics — Microbiology — Microbiological limits (ویرایش دوم در
+    دست انتشار، ۲۰۲۶). حدود کمّی: ≤ ۱۰² CFU/g برای محصولات تماس‌دار با مخاط/چشم/کودکان
+    زیر ۳ سال و ≤ ۱۰³ CFU/g برای سایر؛ عدم وجود E. coli، P. aeruginosa، S. aureus،
+    C. albicans در ۱ g یا ml.
+13. **ISO 11930:2019** — Cosmetics — Microbiology — Evaluation of the antimicrobial
+    protection of a cosmetic product.
+14. **ISO 21149:2017** — Cosmetics — Microbiology — Enumeration and detection of aerobic
+    mesophilic bacteria.
+15. **ISO 16212:2017** — Cosmetics — Microbiology — Enumeration of yeast and mould.
+16. **ISO 21150:2015** — Cosmetics — Microbiology — Detection of Escherichia coli.
+17. **ISO 22717:2015** — Cosmetics — Microbiology — Detection of Pseudomonas aeruginosa.
+18. **ISO 22718:2015** — Cosmetics — Microbiology — Detection of Staphylococcus aureus.
+19. **ISO 18416:2015** — Cosmetics — Microbiology — Detection of Candida albicans.
+20. **ISO 29621:2017** — Cosmetics — Microbiology — Guidelines for the risk assessment and
+    identification of microbiologically low-risk products.
+21. **ISO 24444:2019** — Cosmetics — Sun protection test methods — In vivo determination of
+    the sun protection factor (SPF).
+22. **ISO 24443:2012** — Cosmetics — Sun protection test methods — Determination of UVA
+    photo-protection in vitro.
+23. **ISO 22715:2008** — Cosmetics — Packaging — Packaging requirements (الزامات بسته‌بندی).
 
-| # | مقرره | موضوع |
-|---|---|---|
-| ۱ | Regulation (EC) No 1223/2009 | مقررهٔ محصولات آرایشی اتحادیهٔ اروپا؛ پیوست رنگ‌ها، مواد محدود و فیلترها |
-| ۲ | Commission Regulation (EU) No 655/2013 | معیارهای مشترک توجیه ادعاهای محصولات آرایشی |
-| ۳ | Commission Regulation (EU) 2023/1545 | برچسب‌گذاری مواد حساسیت‌زای عطری |
-| ۴ | Modernization of Cosmetics Regulation Act (MoCRA) | قانون مقرراتی محصولات آرایشی آمریکا (۲۰۲۲) |
-| ۵ | فهرست رنگ‌های مجاز مخصوص محصول لب (FDA) | مواد رنگی مجاز در محصولات لب |
-| ۶ | ضوابط سازمان غذا و دارو (ایران) | پروانه، برچسب فارسی و ضوابط مواد رنگی |
-| ۷ | NMPA | الزامات ثبت محصولات آرایشی در چین |
+## ۱۷-۴ مقالات داوری‌شده
 
-## ۱۷-۴ مقاله‌ها و ارزیابی‌های ایمنی
+24. **Rogiers V.** EEMCO guidance for the assessment of transepidermal water loss in cosmetic
+    sciences. *Skin Pharmacol Appl Skin Physiol.* 2001;14(2):117–128.
+    **doi:10.1159/000056341** — روش استاندارد اندازه‌گیری TEWL و کاربرد آن در ادعاهای
+    آرایشی (فصل ۲).
+25. **Luo MR, Cui G, Rigg B.** The development of the CIE 2000 colour-difference formula:
+    CIEDE2000. *Color Res Appl.* 2001;26(5):340–350. **doi:10.1002/col.1049** — فرمول
+    اختلاف رنگ CIEDE2000 (فصل ۶).
 
-| # | مرجع | موضوع |
-|---|---|---|
-| ۱ | Cosmetic Ingredient Review (CIR). Safety assessments | ارزیابی ایمنی رنگ‌ها، امولینت‌ها و موم‌ها |
-| ۲ | Scientific Committee on Consumer Safety (SCCS). Opinions | نظرهای علمی دربارهٔ فیلترها و مواد لب |
-| ۳ | Loden M. Role of topical emollients and moisturizers in the treatment of dry skin barrier disorders. *Am J Clin Dermatol.* 2003;4(11):771–788. | نقش امولینت در اختلال سد و کاهش از دست رفتن آب |
-| ۴ | Draelos ZD. The science behind skin care: Moisturizers. *J Cosmet Dermatol.* 2018;17(2):138–144. | مبنای ارزیابی مرطوب‌کننده‌ها |
-| ۵ | Loden M. Effect of moisturizers on epidermal barrier function. *Clin Dermatol.* 2012;30(3):286–296. | اثر مرطوب‌کننده‌ها بر کارکرد سد |
-| ۶ | Loden M, Maibach HI, eds. *Dry Skin and Moisturizers: Chemistry and Function.* | مبنای علمی فصل امولینت و کاهش از دست رفتن آب |
+## ۱۷-۵ کتاب‌های تخصصی
 
-## ۱۷-۵ منابع درونی مجموعه (بدون تکرار محتوا)
+26. **Harry's Cosmeticology**, 9th ed. — مرجع فرمولاسیون و فناوری محصولات آرایشی (موم‌ها،
+    امولینت‌ها، رنگ‌دانه‌ها، فرآیند رژلب).
+27. **Schlossman ML (ed.).** The Chemistry and Manufacture of Cosmetics. Allured Publishing. —
+    شیمی و تولید محصولات آرایشی.
+28. **Frankel EN.** Lipid Oxidation. 2nd ed. Oily Press, 2005. — اکسیداسیون چربی‌ها و
+    پایداری روغن‌ها (فصل ۴ و ۱۲).
+29. **CIE 15:2004** — Colorimetry. Commission Internationale de l'Éclairage. — مبانی
+    کالریمتری و فضای CIELAB.
 
-| # | کتاب مجموعه | استفاده در این کتاب |
-|---|---|---|
-| ۱ | کرم شب — مجموعهٔ همین پروژه | مبنای فصل امولینت‌ها و مراقبت شبانه |
-| ۲ | کتاب #۳۳ (آرایش ضد آب و ماندگار) | تفکیک ماندگاری در محصول چشم و لب |
-| ۳ | کتاب #۳۵ (آرایش در هوای گرم و مرطوب) | تنظیم ساختار در گرما |
-| ۴ | کتاب #۱۶ (پوست حساس) | چارچوب محصول حساس و فهرست کوتاه |
-| ۵ | کتاب #۱۸ (اصول فرمولاسیون) | مبانی عمومی (پیش‌نیاز این کتاب) |
+## ۱۷-۶ مستندات فنی تأمین‌کنندگان
 
-> **یادآوری:** کتاب‌های مجموعه، تکمیل‌کنندهٔ یکدیگرند؛ هر موضوع، در کتاب متخصص خودش شرح داده
-> شده و این کتاب به آن ارجاع می‌دهد، نه تکرار.
+30. گواهی‌های آنالیز (COA) و مشخصات فنی مواد اولیهٔ مصرفی (موم‌ها، روغن‌ها، رزین‌ها،
+    پیگمنت‌ها) — برای هر بچ، پروندهٔ جداگانه در پروندهٔ فنی محصول نگهداری شود.
+
+## ۱۷-۷ یادداشت دربارهٔ DOIها
+
+در این نسخه، DOI فقط برای منابعی درج شده است که مستقیماً در نشریه یا پایگاه ناشر تأیید
+شده‌اند (منابع ۲۴ و ۲۵). برای سایر منابع (کتاب‌ها، استانداردها، اسناد مقرراتی) شمارهٔ
+استاندارد یا مرجع قانونی جایگزین DOI است. از درج DOI حدسی یا غیرقابل راستی‌آزمایی خودداری
+شده است.
