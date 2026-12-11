@@ -225,3 +225,14 @@ figure.illustration img {
 h2, h3 { break-after: avoid; page-break-after: avoid; }
 figure, table { break-inside: avoid; page-break-inside: avoid; }
 li { break-inside: avoid; page-break-inside: avoid; }
+
+/* ── اطلاعات نشر و زندگی‌نامهٔ ابتدایی ───────────── */
+.mentions-legales, .author-bio {
+  min-height: 240mm; padding: 24mm 18mm; page-break-after: always; break-after: page;
+}
+.mentions-legales h1, .author-bio h1 {
+  color:#12261f; font-size:18pt; border-bottom:2.4pt solid #8a5a12;
+  padding-bottom:4mm; margin-bottom:8mm;
+}
+.author-bio img { width:46mm; height:auto; float:left; margin:4mm 0 8mm 8mm; border-radius:2mm; }
+.author-bio h2 { color:#12261f; font-size:15pt; }
