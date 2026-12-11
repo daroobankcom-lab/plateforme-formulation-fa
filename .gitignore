@@ -51,5 +51,5 @@ content/books/*/*.zip
 dist/
 content/books/*/*.pdf
 
-# PDFهای نامزد QA کتاب‌ها، تا پیش از تصویب جایگزینی نسخهٔ مشتری
-qa-artifacts/
+# Environnement Python local (scripts de construction)
+.venv/
