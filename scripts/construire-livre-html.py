@@ -53,6 +53,15 @@ def split_row(line):
 
 NUM = r'(?:[۰-۹0-9]+)[.)]'
 
+def li_dir(text):
+    """Une entrée surtout latine (référence bibliographique) doit être composée
+    de gauche à droite, sinon le rendu rogne la fin de ligne."""
+    plain = re.sub(r'<[^>]+>', '', text)
+    latin = len(re.findall(r'[A-Za-z]', plain))
+    rtl = len(re.findall(r'[\u0600-\u06ff]', plain))
+    return ' dir="ltr" class="li-ltr"' if latin > rtl else ''
+
+
 def md_to_html(md):
     # Preserve bold spans that were wrapped across editorial source lines.
     md = re.sub(r'\*\*([^*]+?)\*\*',
@@ -93,7 +102,7 @@ def md_to_html(md):
             out.append('<ul>')
             while i < n and re.match(r'^[-*]\s+', lines[i].strip()):
                 item = re.match(r'^[-*]\s+(.*)$', lines[i].strip()).group(1)
-                out.append(f'<li>{inline(item)}</li>')
+                out.append(f'<li{li_dir(item)}>{inline(item)}</li>')
                 i += 1
             out.append('</ul>')
             continue
@@ -102,7 +111,7 @@ def md_to_html(md):
             out.append('<ol>')
             while i < n and re.match(rf'^{NUM}\s+', lines[i].strip()):
                 item = re.match(rf'^{NUM}\s+(.*)$', lines[i].strip()).group(1)
-                out.append(f'<li>{inline(item)}</li>')
+                out.append(f'<li{li_dir(item)}>{inline(item)}</li>')
                 i += 1
             out.append('</ol>')
             continue
@@ -133,8 +142,14 @@ def slugify(s, idx):
     return f'c{idx}-{s}'[:80]
 
 # ── متن پیشین و فصل‌ها
-chapters = meta['chapitres']
-front_matter = meta.get('frontMatter', [])
+chapters = meta.get('chapitres') or [p['chapter'] for p in meta.get('parts', [])]
+# frontMatter est une liste de chapitres pour certains livres, un dict de
+# métadonnées (préface, copyright…) pour d'autres : on n'itère que les listes.
+_fm = meta.get('frontMatter', [])
+front_matter = _fm if isinstance(_fm, list) else []
+# frontMatter sous forme de dict : pages de droits / d'identification /
+# « à propos de l'auteur » + préface, à rendre comme sections dédiées.
+fm_dict = _fm if isinstance(_fm, dict) else {}
 toc_entries = []
 front_html = []
 chapter_html = []
@@ -149,10 +164,86 @@ def render_chapter(rel, idx, destination):
     toc_entries.append((sid, title))
     destination.append(f'<section class="chapter" id="{sid}"><h1>{inline(title)}</h1>\n{md_to_html(body_md)}</section>')
 
+# la page « à propos de l'auteur » est rendue depuis frontMatter.about :
+# on ne la compte pas deux fois dans les chapitres
+_about = fm_dict.get('about')
+if _about:
+    chapters = [c for c in chapters if c != _about]
+# la préface n'est pas listée dans `chapitres` : on la place en tête
+if fm_dict.get('preface') and fm_dict['preface'] not in front_matter:
+    front_matter = [fm_dict['preface']] + front_matter
+
 for idx, rel in enumerate(front_matter):
     render_chapter(rel, idx, front_html)
+# séparateurs de parties (comme les pages de partie du PDF)
+_parts = meta.get('parts') or []
+_part_par_chapitre = {}
+for _i, _p in enumerate(_parts):
+    if _p.get('chapter'):
+        _part_par_chapitre.setdefault(_p['chapter'], (_i, _p))
+_parts_html = []
+
 for idx, rel in enumerate(chapters, start=len(front_matter)):
+    if rel in _part_par_chapitre:
+        _pi, _p = _part_par_chapitre[rel]
+        _pid = f'partie-{_pi + 1}'
+        _parts_html.append(
+            f'<section class="page-partie" id="{_pid}">\n'
+            f'  <p class="pa-label">بخش</p>\n'
+            f'  <h1>{inline(_p.get("title", ""))}</h1>\n'
+            f'  <p class="pa-sub">{inline(_p.get("subtitle", ""))}</p>\n'
+            f'  <p class="pa-ch">{esc(_p.get("chapters", ""))}</p>\n'
+            f'</section>')
+        toc_entries.append((_pid, _p.get('title', '')))
+        chapter_html.append(_parts_html[-1])
     render_chapter(rel, idx, chapter_html)
+
+# ── pages de droits, d'identification et « à propos de l'auteur » ──
+fm_pages = ''
+if fm_dict:
+    _droit = ''.join(f'<p>{esc(l)}</p>\n' for l in fm_dict.get('copyright') or [])
+    fm_pages += f'''<section class="page-copyright">
+  <div class="cr-rule"></div>
+  <h2>{esc(titre)}</h2>
+  <p class="cr-sub">{esc(sous)}</p>
+  <p class="cr-author">{esc(auteur)}</p>
+  <p class="cr-col">{esc(meta.get('edition', ''))}</p>
+{_droit}</section>
+'''
+    _ident = fm_dict.get('identification') or []
+    if _ident:
+        _rows = ''.join(f'<tr><td class="k">{esc(k)}</td><td class="v">{esc(v)}</td></tr>\n'
+                        for k, v in _ident)
+        fm_pages += f'''<section class="page-identification">
+  <h2>شناسنامهٔ کتاب</h2>
+  <div class="id-rule"></div>
+  <table>
+{_rows}</table>
+  <p class="id-foot">این شناسنامه برای فهرست‌نویسی کتابخانه‌ای و ارجاع دقیق به نسخهٔ چاپی/دیجیتال تدوین شده است. شمارهٔ استاندارد بین‌المللی کتاب (ISBN) تنها پس از تخصیص رسمی توسط ناشر درج می‌شود و در این نسخه، عددی جایگزین آن نشده است.</p>
+</section>
+'''
+    if _about:
+        _aphoto = ''
+        _pr = fm_dict.get('photo', '')
+        if _pr:
+            _base = os.path.basename(_pr)
+            _local = os.path.join(BOOK_DIR, 'images', 'auteur', _base)
+            if not os.path.exists(_local) and os.path.exists(_pr):
+                os.makedirs(os.path.dirname(_local), exist_ok=True)
+                with open(_pr, 'rb') as _fi, open(_local, 'wb') as _fo:
+                    _fo.write(_fi.read())
+            if os.path.exists(_local):
+                _aphoto = f'  <img alt="تصویر نویسنده" src="images/auteur/{esc(_base)}" />\n'
+        _amd = open(os.path.join(BOOK_DIR, _about), encoding='utf-8').read().strip()
+        _amd = re.sub(r'^#\s+.+\n', '', _amd, count=1)
+        _abio = md_to_html(_amd)
+        fm_pages += f'''<section class="page-auteur">
+  <h2>دربارهٔ نویسنده</h2>
+{_aphoto}  <p class="au-name">{esc(auteur)}</p>
+  <p class="au-role">{esc(meta.get('auteurTitre', ''))}</p>
+  <div class="au-rule"></div>
+{_abio}</section>
+'''
 
 # ── فهرست
 toc_items = ''.join(f'<li><a href="#{sid}">{esc(title)}</a></li>\n' for sid, title in toc_entries)
@@ -204,7 +295,7 @@ if pa:
 '''
 
 # ترتیب: جلد ← صفحهٔ عنوان ← (حقوق ← نویسنده) ← متن پیشین ← پیش‌گفتار ← فهرست ← بقیه
-_head = ([pa_sections] if pa_sections else [])
+_head = ([pa_sections] if pa_sections else []) + ([fm_pages] if fm_pages else [])
 if front_html:
     body_parts = _head + [chr(10).join(front_html), toc_section, chr(10).join(chapter_html)]
 else:

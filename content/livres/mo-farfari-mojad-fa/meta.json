@@ -1,63 +1,153 @@
 {
   "slug": "mo-farfari-mojad-fa",
   "titre": "مراقبت از موهای فرفری و مجعد",
-  "sousTitre": "از ساختار پیچش تا رطوبت، کنترل وز، تعریف فریز و فرمول‌های قابل دفاع",
+  "sousTitre": "علم ساختار مو، شناخت الگوهای فر، مراقبت تخصصی، مواد اولیه و فرمولاسیون محصولات حرفه‌ای",
+  "titreEn": "Curly and Coily Hair Care: Hair Science, Formulation, Conditioning and Professional Care",
   "auteur": "دکتر آریا مرادخانی",
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن، ۱۶ شکل و ۶ تصویر آموزشی و طرح جلد — ۸۸ صفحه (اندازه‌گیری‌شده)",
+  "edition": "نسخهٔ اول",
+  "numeroVolume": "۲۷",
+  "statut": "نسخهٔ کامل، ۲۰ فصل در ۵ بخش، ۱۷ فرمول کامل با مجموع ۱۰۰٫۰۰ درصد، ۲۰ پیوست، واژه‌نامه و منابع",
   "cible": "فرمولاتورها، تولیدکنندگان محصولات مو، آرایشگران و سالن‌های تخصصی موی مجعد، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "objectifPages": "۳۰۰ تا ۳۵۰ صفحهٔ واقعی A4",
+  "keywords": "موی فرفری, موی مجعد, فرمولاسیون شامپو, نرم‌کننده, ژل فر, تخلخل مو, کراتین, موی کویلی",
   "protection": {
     "filigrane": false,
     "accesProtege": false
   },
+  "miseEnPage": "avancee",
+  "frontMatter": {
+    "preface": "chapitres/00-pishgoftar.md",
+    "about": "chapitres/99-darbareh-nevisande.md",
+    "photo": "public/images/auteur/dr-aria-moradkhani.jpg",
+    "copyright": [
+      "© ۲۰۲۶، مجموعهٔ علمی فرمولاسیون و بهداشت. تمام حقوق محفوظ است.",
+      "این اثر برای استفادهٔ آموزشی و حرفه‌ای تدوین شده است. بازتولید، توزیع یا انتشار بخش‌های آن، به هر شکل و در هر رسانه، بدون اجازهٔ کتبی ناشر مجاز نیست.",
+      "نقل مطالب برای نقد، آموزش یا پژوهش، با ذکر کامل منبع و شمارهٔ صفحهٔ نسخهٔ اصلی مجاز است.",
+      "مسئولیت محتوا: محتوای علمی این کتاب بر پایهٔ منابع داوری‌شده و اسناد رسمی تدوین شده و در تاریخ انتشار صحیح است. کاربرد فرمول‌ها، مواد و توصیه‌ها در نهایت بر عهدهٔ کاربر و بر پایهٔ مقررات بازار هدف و برگهٔ فنی روز تأمین‌کننده است.",
+      "یادآوری ایمنی: این کتاب راهنمای پزشکی نیست. در نشانه‌های پوستی پایدار، ریزش ناگهانی یا ناحیه‌ای، درد، التهاب یا عفونت، ارزیابی متخصص پوست ضروری است.",
+      "تصویر جلد و شکل‌های کتاب، آثاری تازه و اختصاصی برای همین مجموعه‌اند. تصاویر آموزشی عکاسانه با رندر رایانه‌ای ساخته شده‌اند و در شرح خود به این موضوع تصریح شده است؛ هیچ‌کدام سند آزمایشگاهی نیستند.",
+      "چاپ اول، دسامبر ۲۰۲۶",
+      "ناشر: مجموعهٔ علمی فرمولاسیون و بهداشت (Zeology Scientific Publishing)",
+      "شمارهٔ استاندارد بین‌المللی کتاب (ISBN): پس از تخصیص رسمی، توسط ناشر درج و در شناسنامهٔ کتاب ثبت می‌شود."
+    ],
+    "identification": [
+      [
+        "عنوان",
+        "مراقبت از موهای فرفری و مجعد"
+      ],
+      [
+        "عنوان انگلیسی",
+        "Curly and Coily Hair Care: Hair Science, Formulation, Conditioning and Professional Care"
+      ],
+      [
+        "زیرعنوان",
+        "علم ساختار مو، شناخت الگوهای فر، مراقبت تخصصی، مواد اولیه و فرمولاسیون محصولات حرفه‌ای"
+      ],
+      [
+        "نویسنده",
+        "دکتر آریا مرادخانی (Dr. Aria Moradkhani), PharmD, University of Tehran"
+      ],
+      [
+        "تخصص",
+        "متخصص فرمولاسیون محصولات مراقبت شخصی (Cosmetic & Personal-Care Formulation Specialist)"
+      ],
+      [
+        "مجموعه",
+        "مجموعهٔ علمی فرمولاسیون و بهداشت، جلد ۲۷"
+      ],
+      [
+        "نوع اثر",
+        "مرجع علمی و عملی (Monograph)"
+      ],
+      [
+        "مخاطب",
+        "فرمولاتور، تولیدکننده، آرایشگر و سالن تخصصی، دانشجو، مشاور و مصرف‌کنندهٔ آگاه"
+      ],
+      [
+        "زبان",
+        "فارسی"
+      ],
+      [
+        "ساختار",
+        "۵ بخش، ۲۰ فصل، ۱۷ فرمول کامل، ۲۰ پیوست، واژه‌نامه و فهرست منابع"
+      ],
+      [
+        "قطع",
+        "A4 (۲۱۰ × ۲۹۷ میلی‌متر)"
+      ],
+      [
+        "نسخه",
+        "چاپ اول، دسامبر ۲۰۲۶"
+      ],
+      [
+        "شناسهٔ دیجیتال",
+        "mo-farfari-mojad-fa (شناسهٔ داخلی ناشر)"
+      ],
+      [
+        "وضعیت استناد",
+        "DOI و ISBN تنها پس از تخصیص رسمی درج می‌شوند؛ در این نسخه عدد جایگزین نشده است."
+      ]
+    ]
+  },
+  "parts": [
+    {
+      "title": "بخش اول — علم و ساختار موهای فرفری",
+      "subtitle": "از هندسهٔ ساقه تا فیزیولوژی فولیکول و رفتار الیاف",
+      "chapters": "فصل‌های ۱ تا ۴",
+      "chapter": "chapitres/01-shenakht-olgohaye-far.md"
+    },
+    {
+      "title": "بخش دوم — شناخت مشکلات و نیازهای موهای فر",
+      "subtitle": "خشکی، گره، پوست سر و آسیب‌های حرارتی و شیمیایی",
+      "chapters": "فصل‌های ۵ تا ۷",
+      "chapter": "chapitres/05-khoshki-vaz-shekastegi.md"
+    },
+    {
+      "title": "بخش سوم — اصول مراقبت و مدیریت موهای فرفری",
+      "subtitle": "شست‌وشو، نرم‌کنندگی، آبرسانی، حالت‌دهی و برنامه‌های انتخاب",
+      "chapters": "فصل‌های ۸ تا ۱۲",
+      "chapter": "chapitres/08-shusteshu-paksazi.md"
+    },
+    {
+      "title": "بخش چهارم — مواد اولیه تخصصی",
+      "subtitle": "سورفکتانت‌ها، کاتیونیک‌ها، روغن‌ها، پلیمرها و مواد فعال",
+      "chapters": "فصل‌های ۱۳ تا ۱۵",
+      "chapter": "chapitres/13-mavad-pakkonande-conditioning.md"
+    },
+    {
+      "title": "بخش پنجم — فرمولاسیون، تولید و عیب‌یابی",
+      "subtitle": "پانزده فرمول کامل، فرآیند ساخت، کنترل کیفیت و مطالعات موردی",
+      "chapters": "فصل‌های ۱۶ تا ۲۰",
+      "chapter": "chapitres/16-tarahi-formol-pakkonande.md"
+    }
+  ],
   "chapitres": [
-    "chapitres/00-pishgoftar.md",
-    "chapitres/01-mo-farfari-panj-porsesh.md",
-    "chapitres/02-sakhtar-pich-mo-farfari.md",
-    "chapitres/03-olgohaye-farfari.md",
-    "chapitres/04-shushteshu-basamad-ravash.md",
-    "chapitres/05-abresani-glycerin-betaine.md",
-    "chapitres/06-protein-tavazon.md",
-    "chapitres/07-narmkonandeh-slip.md",
-    "chapitres/08-controle-vaz-estatik.md",
-    "chapitres/09-tarif-farif-jel-film.md",
-    "chapitres/10-ph-rang-hararat.md",
-    "chapitres/11-kargah-panj-formool-farfari.md",
-    "chapitres/12-imani-avar-e-erja.md",
-    "chapitres/13-edaa-barchasb-moghararat.md",
-    "chapitres/14-natije-giri.md",
-    "chapitres/15-vazhenameh.md",
-    "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
+    "chapitres/01-shenakht-olgohaye-far.md",
+    "chapitres/02-anatomi-fiziologi-mo.md",
+    "chapitres/03-vizhegihaye-fiziki-mekaniki.md",
+    "chapitres/04-takholkol-rotubat-sad.md",
+    "chapitres/05-khoshki-vaz-shekastegi.md",
+    "chapitres/06-post-sar-moraghebat.md",
+    "chapitres/07-asib-hararati-shimiai-mekaniki.md",
+    "chapitres/08-shusteshu-paksazi.md",
+    "chapitres/09-narmkonandegi-bazkardan-gereh.md",
+    "chapitres/10-abresani-rotubat.md",
+    "chapitres/11-halatdahi-hefz-olgou.md",
+    "chapitres/12-barnamehaye-moraghebat.md",
+    "chapitres/13-mavad-pakkonande-conditioning.md",
+    "chapitres/14-roghanha-kareha-emolient.md",
+    "chapitres/15-proteinha-polimerha-mavad-faal.md",
+    "chapitres/16-tarahi-formol-pakkonande.md",
+    "chapitres/17-tarahi-narmkonande-mask.md",
+    "chapitres/18-tarahi-mahsoolat-halatdahe.md",
+    "chapitres/19-farayand-tolid-kontrol-keifiat.md",
+    "chapitres/20-motaleat-moredi-eibyabi.md",
+    "chapitres/21-vazhenameh.md",
+    "chapitres/22-manabe.md",
+    "chapitres/23-pivashtha.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
-  "avancement": {
-    "redige": [
-      "طرح ساختار (00-plan.md)",
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۴",
-      "واژه‌نامه",
-      "منابع",
-      "پیوست‌ها",
-      "دربارهٔ نویسنده",
-      "۱۶ شکل SVG",
-      "۶ تصویر آموزشی",
-      "طرح جلد"
-    ],
-    "a_completer": [],
-    "plan": "content/livres/mo-farfari-mojad-fa/00-plan.md"
-  },
-  "notesImages": "۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر آموزشی (شبیه‌سازی‌شده، با ذکر در شرح)؛ جلد «کتاب بیست و هفتم» با نگارهٔ تار فرفری و بسته‌بندی بدون برچسب.",
-  "couverture": "images/couverture/couverture-mo-farfari-mojad-fa.jpg",
-  "stats": {
-    "mots": 21549,
-    "tableaux": 130,
-    "svg": 16,
-    "photos": 6,
-    "pagesReelles": 88,
-    "pagesReellesPdf": 88
-  }
+  "couverture": "images/couverture/couverture-mo-farfari-mojad-fa.jpg"
 }
