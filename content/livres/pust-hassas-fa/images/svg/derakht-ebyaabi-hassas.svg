@@ -1,60 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>درخت عیب‌یابی: سوزش، قرمزی، خارش، بدتر شدن</title>
-  <rect width="900" height="520" fill="#faf7f2"/>
-  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">عیب‌یابی پوست حساس: سه پرسش، سه مسیر</text>
-  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">«محصول جدید؟» · «ناحیهٔ مصرف؟» · «زمان شروع؟»</text>
-
-  <!-- Racine -->
-  <rect x="330" y="80" width="240" height="42" rx="10" fill="#2f6b45"/>
-  <text direction="rtl" x="558" y="108" font-size="13" text-anchor="start" fill="#ffffff">نشانهٔ پوستی تازه ظاهر شد</text>
-
-  <!-- Trois branches -->
-  <g stroke="#8a8377" stroke-width="2" fill="none">
-    <path d="M450 122 L450 146"/>
-    <path d="M180 146 L720 146"/>
-    <path d="M180 146 L180 176"/>
-    <path d="M450 146 L450 176"/>
-    <path d="M720 146 L720 176"/>
-  </g>
-
-  <!-- Branche 1 -->
-  <rect x="620" y="176" width="240" height="160" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="846" y="202" font-size="12" text-anchor="start" fill="#2f6b45">با محصول جدید شروع شد</text>
-  <text direction="rtl" x="846" y="228" font-size="10.5" text-anchor="start" fill="#3f5a4d">۱) حذف همان محصول</text>
-  <text direction="rtl" x="846" y="250" font-size="10.5" text-anchor="start" fill="#3f5a4d">۲) بازگشت به روتین پیشین</text>
-  <text direction="rtl" x="846" y="272" font-size="10.5" text-anchor="start" fill="#3f5a4d">۳) پچ تست و مصرف تدریجی بعدی</text>
-  <text direction="rtl" x="846" y="300" font-size="10.5" text-anchor="start" fill="#8a5a4c">اگر تکرار: ارزیابی آلرژی</text>
-  <text direction="rtl" x="846" y="324" font-size="10.5" text-anchor="start" fill="#5b6b64">در تداوم: ارجاع پزشکی</text>
-
-  <!-- Branche 2 -->
-  <rect x="330" y="176" width="240" height="160" rx="12" fill="#fbf3e6" stroke="#d7bb8a"/>
-  <text direction="rtl" x="558" y="202" font-size="12" text-anchor="start" fill="#8a6224">بدون محصول جدید</text>
-  <text direction="rtl" x="558" y="228" font-size="10.5" text-anchor="start" fill="#6b5638">۱) تغییر فصل، آب، خواب، دارو</text>
-  <text direction="rtl" x="558" y="250" font-size="10.5" text-anchor="start" fill="#6b5638">۲) نقشهٔ بار تحریکی هفته</text>
-  <text direction="rtl" x="558" y="272" font-size="10.5" text-anchor="start" fill="#6b5638">۳) ساده‌سازی روتین به سه گام</text>
-  <text direction="rtl" x="558" y="300" font-size="10.5" text-anchor="start" fill="#8a6224">الیگویی فلاش؟ ثبت دو هفته‌ای</text>
-  <text direction="rtl" x="558" y="324" font-size="10.5" text-anchor="start" fill="#5b6b64">در تداوم: ارجاع پزشکی</text>
-
-  <!-- Branche 3 -->
-  <rect x="40" y="176" width="240" height="160" rx="12" fill="#f7ece8" stroke="#d9a79a"/>
-  <text direction="rtl" x="264" y="202" font-size="12" text-anchor="start" fill="#a4432c">خارج از ناحیهٔ مصرف / منتشر</text>
-  <text direction="rtl" x="264" y="228" font-size="10.5" text-anchor="start" fill="#8a5a4c">۱) بررسی تماس غیرمستقیم (دست، حوله)</text>
-  <text direction="rtl" x="264" y="250" font-size="10.5" text-anchor="start" fill="#8a5a4c">۲) بررسی آلرژی به عطر/فلز/نگهدارنده</text>
-  <text direction="rtl" x="264" y="272" font-size="10.5" text-anchor="start" fill="#8a5a4c">۳) احتمال وضعیت داخلی</text>
-  <text direction="rtl" x="264" y="300" font-size="10.5" text-anchor="start" fill="#7d3b28">گستردگی و پیشروندگی = فوریت</text>
-  <text direction="rtl" x="264" y="324" font-size="10.5" text-anchor="start" fill="#7d3b28">ارجاع پزشکی</text>
-
-  <!-- Bloc produits -->
-  <rect x="40" y="356" width="820" height="140" rx="14" fill="#fffdf9" stroke="#cfc6b4"/>
-  <text direction="rtl" x="846" y="382" font-size="12.5" text-anchor="start" fill="#22302b">عیب‌یابی محصول: پنج علت پرتکرار</text>
-  <g font-size="10.5" fill="#3f5a4d">
-    <text direction="rtl" x="846" y="410" text-anchor="start">۱) pH نامناسب یا ناپایدار</text>
-    <text direction="rtl" x="846" y="434" text-anchor="start">۲) سورفکتانت قوی یا درصد بالا</text>
-    <text direction="rtl" x="846" y="458" text-anchor="start">۳) عطر/اسانس یا نگهدارندهٔ محرک</text>
-    <text direction="rtl" x="846" y="482" text-anchor="start">۴) امولسیفایر نامناسب و جدایش فاز</text>
-    <text direction="rtl" x="400" y="410" text-anchor="start">۵) سیستم نگهدارندهٔ ضعیف و تغییر بوی محصول</text>
-  </g>
-  <text direction="rtl" x="400" y="436" font-size="10.5" text-anchor="start" fill="#5b6b64">هر شکایت را ثبت کنید: محصول، بچ، ناحیه، زمان، روتین همراه</text>
-  <text direction="rtl" x="400" y="460" font-size="10.5" text-anchor="start" fill="#8a5a4c">الگوی تکرارشوندهٔ شکایت = ورودی اصلاح فرمول</text>
-  <text direction="rtl" x="400" y="484" font-size="10.5" text-anchor="start" fill="#2f6b45">پنج نشانهٔ توقف فوری: تاول · ترشح · تورم · سوزش شدید · بدتر شدن سریع</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Vazirmatn, Tahoma, sans-serif">
+<title>درخت تصمیم: از نشانه تا ارجاع با مسیرهای فوری و غیرفوری</title>
+<rect width="900" height="580" fill="#faf7f2"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d7d75"/></marker></defs>
+<text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#1f2f28" font-weight="bold">درخت عیب‌یابی و ارجاع</text>
+<text direction="rtl" x="450" y="57" font-size="12" text-anchor="middle" fill="#6d7d75">شش پرسش، سه خروجی: خودمراقبتی، ارجاع غیرفوری، ارجاع فوری</text>
+<rect x="340" y="92" width="220" height="38" rx="19.0" fill="#ffffff" stroke="#1f2f28" stroke-width="1"/>
+<text direction="rtl" x="450.0" y="115.32" font-size="12" text-anchor="middle" fill="#1f2f28" font-weight="normal" line-height="17.4">شکایت اصلی چیست؟</text>
+<line x1="450" y1="130" x2="450.0" y2="146.5" stroke="#1f2f28" stroke-width="1.6"/>
+<polygon points="450.0,152.0 447.3,146.0 452.7,146.0" fill="#1f2f28" stroke="#1f2f28" stroke-width="0.5"/>
+<rect x="640" y="160" width="170" height="70" rx="10" fill="#ffffff" stroke="#2f6b45" stroke-width="1"/>
+<text direction="rtl" x="725" y="190" font-size="9.8" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.2">سوزش و قرمزی فوری؟</text>
+<line x1="725" y1="230" x2="725.0" y2="248.5" stroke="#2f6b45" stroke-width="1.2"/>
+<polygon points="725.0,254.0 722.3,248.0 727.7,248.0" fill="#2f6b45" stroke="#2f6b45" stroke-width="0.5"/>
+<rect x="640" y="256" width="170" height="56" rx="10" fill="#e8f1ea" stroke="#2f6b45" stroke-width="1"/>
+<text direction="rtl" x="725" y="288" font-size="11" text-anchor="middle" fill="#2f6b45" font-weight="bold" line-height="15.9">پوست حساس / تحریک</text>
+<path d="M450 188 L450 200 L725 200 L725 158" fill="none" stroke="#2f6b45" stroke-width="1" stroke-dasharray="2 2"/>
+<rect x="450" y="160" width="170" height="70" rx="10" fill="#ffffff" stroke="#2d5b7a" stroke-width="1"/>
+<text direction="rtl" x="535" y="190" font-size="9.8" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.2">خارش و پوستهٔ شبانه؟</text>
+<line x1="535" y1="230" x2="535.0" y2="248.5" stroke="#2d5b7a" stroke-width="1.2"/>
+<polygon points="535.0,254.0 532.3,248.0 537.7,248.0" fill="#2d5b7a" stroke="#2d5b7a" stroke-width="0.5"/>
+<rect x="450" y="256" width="170" height="56" rx="10" fill="#eaf0f5" stroke="#2d5b7a" stroke-width="1"/>
+<text direction="rtl" x="535" y="288" font-size="11" text-anchor="middle" fill="#2d5b7a" font-weight="bold" line-height="15.9">اگزما</text>
+<path d="M450 188 L450 200 L535 200 L535 158" fill="none" stroke="#2d5b7a" stroke-width="1" stroke-dasharray="2 2"/>
+<rect x="260" y="160" width="170" height="70" rx="10" fill="#ffffff" stroke="#a4432c" stroke-width="1"/>
+<text direction="rtl" x="345" y="190" font-size="9.8" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.2">ضایعهٔ جدید پس از محصول؟</text>
+<line x1="345" y1="230" x2="345.0" y2="248.5" stroke="#a4432c" stroke-width="1.2"/>
+<polygon points="345.0,254.0 342.3,248.0 347.7,248.0" fill="#a4432c" stroke="#a4432c" stroke-width="0.5"/>
+<rect x="260" y="256" width="170" height="56" rx="10" fill="#f8ece7" stroke="#a4432c" stroke-width="1"/>
+<text direction="rtl" x="345" y="288" font-size="11" text-anchor="middle" fill="#a4432c" font-weight="bold" line-height="15.9">آلرژی تماسی</text>
+<path d="M450 188 L450 200 L345 200 L345 158" fill="none" stroke="#a4432c" stroke-width="1" stroke-dasharray="2 2"/>
+<rect x="70" y="160" width="170" height="70" rx="10" fill="#ffffff" stroke="#6b3f5e" stroke-width="1"/>
+<text direction="rtl" x="155" y="190" font-size="9.8" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="14.2">تورم، تاول، تب؟</text>
+<line x1="155" y1="230" x2="155.0" y2="248.5" stroke="#6b3f5e" stroke-width="1.2"/>
+<polygon points="155.0,254.0 152.3,248.0 157.7,248.0" fill="#6b3f5e" stroke="#6b3f5e" stroke-width="0.5"/>
+<rect x="70" y="256" width="170" height="56" rx="10" fill="#f3ecf1" stroke="#6b3f5e" stroke-width="1"/>
+<text direction="rtl" x="155" y="288" font-size="11" text-anchor="middle" fill="#6b3f5e" font-weight="bold" line-height="15.9">ارجاع فوری</text>
+<path d="M450 188 L450 200 L155 200 L155 158" fill="none" stroke="#6b3f5e" stroke-width="1" stroke-dasharray="2 2"/>
+<rect x="70" y="344" width="760" height="76" rx="10" fill="#e8f1ea" stroke="#2f6b45" stroke-width="1"/>
+<text direction="rtl" x="806" y="372" font-size="11.5" text-anchor="start" fill="#2f6b45" font-weight="bold" line-height="16.7">خودمراقبتی (۲–۴ هفته)</text>
+<text direction="rtl" x="806" y="398" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• روتین کمینه</text>
+<text direction="rtl" x="626" y="398" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• حذف محرک</text>
+<text direction="rtl" x="446" y="398" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• ضدآفتاب</text>
+<text direction="rtl" x="266" y="398" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• ثبت روزانه</text>
+<rect x="70" y="432" width="760" height="66" rx="10" fill="#f6efdd" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="806" y="458" font-size="11.5" text-anchor="start" fill="#8a5a12" font-weight="bold" line-height="16.7">ارجاع غیرفوری (۱–۲ هفته)</text>
+<text direction="rtl" x="806" y="482" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• قرمزی پایدار</text>
+<text direction="rtl" x="626" y="482" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• بدون پاسخ به پرهیز</text>
+<text direction="rtl" x="446" y="482" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• نیاز به پچ تست</text>
+<text direction="rtl" x="266" y="482" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• خارش مقاوم</text>
+<rect x="70" y="510" width="760" height="56" rx="10" fill="#f8ece7" stroke="#a4432c" stroke-width="1"/>
+<text direction="rtl" x="806" y="534" font-size="11.5" text-anchor="start" fill="#a4432c" font-weight="bold" line-height="16.7">ارجاع فوری (همان روز)</text>
+<text direction="rtl" x="806" y="554" font-size="9.8" text-anchor="start" fill="#a4432c" font-weight="normal" line-height="14.2">• تورم صورت  • تاول و زخم  • درگیری چشم  • تب</text>
 </svg>
