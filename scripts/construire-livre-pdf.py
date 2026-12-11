@@ -233,9 +233,10 @@ img{max-width:100%}
 class Paginator:
     """Pose des blocs mesurés sur des pages A4, avec report automatique."""
 
-    def __init__(self, doc: pymupdf.Document, archive: pymupdf.Archive):
+    def __init__(self, doc: pymupdf.Document, archive: pymupdf.Archive, css: str = CSS):
         self.doc = doc
         self.archive = archive
+        self.css = css
         self.page = None
         self.y = TOP
         self.scratch_doc = pymupdf.open()
@@ -255,7 +256,7 @@ class Paginator:
         scratch = self.scratch_doc.new_page(width=MARGIN_X1 + 10, height=2400)
         try:
             rect = pymupdf.Rect(MARGIN_X0, 0, MARGIN_X1, 2400)
-            spare, _ = scratch.insert_htmlbox(rect, html, css=CSS, archive=self.archive,
+            spare, _ = scratch.insert_htmlbox(rect, html, css=self.css, archive=self.archive,
                                               scale_low=1)
             used = 2400 - spare
         finally:
@@ -299,7 +300,7 @@ class Paginator:
         if self.page is None:
             self.new_page()
         rect = pymupdf.Rect(MARGIN_X0, self.y, MARGIN_X1, self.y + h + 1.2)
-        self.page.insert_htmlbox(rect, html, css=CSS, archive=self.archive, scale_low=0.86)
+        self.page.insert_htmlbox(rect, html, css=self.css, archive=self.archive, scale_low=0.86)
         self.y += h
 
     def place_shrunk_together(self, html: str, room: float) -> bool:
@@ -539,7 +540,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
       <div class="t-sub">{htmlmod.escape(sous)}</div>
       <div class="t-rule"></div>
       <div class="t-author">{htmlmod.escape(auteur)}
-        <small>داروساز، متخصص لوازم آرایشی و بهداشتی</small></div>
+        <small>داروسازی، دانشگاه علوم پزشکی تهران · متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی</small></div>
       <div class="t-ed">{htmlmod.escape(meta.get('edition', ''))}</div>
     </div>"""
     tcss = CSS + """
@@ -570,12 +571,13 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
 
     # ---- زندگینامهٔ نویسنده پیش از فهرست -----------------------------
     bio_page = doc.new_page(width=PAGE_W, height=PAGE_H)
+    author_bio_page = doc.page_count
     author_photo = REPO / "public/images/auteur/dr-aria-moradkhani.jpg"
     bio_html = """
     <div style="padding-top:13mm;color:#20352c;line-height:1.9">
       <h1 style="font-size:20pt;margin-bottom:8mm">دربارهٔ نویسنده</h1>
       <p style="font-size:15pt;font-weight:bold">Dr. Aria Moradkhani</p>
-      <p><b>PharmD, University of Tehran</b><br/>Cosmetic &amp; Personal-Care Formulation Specialist</p>
+      <p><b>PharmD, Tehran University of Medical Sciences</b><br/>Cosmetic &amp; Personal-Care Formulation Specialist</p>
       <p>دکتر آریا مرادخانی داروساز و متخصص فرمولاسیون محصولات مراقبت شخصی و آرایشی است. این کتاب با رویکردی آموزشی و محتاطانه، زبان فرمولاسیون، ارزیابی عملکرد و مسئولیت ایمنی را به هم پیوند می‌دهد.</p>
       <p>در این اثر، ادعاهای عملکردی از داده‌های آزمون تفکیک شده‌اند و فرمول‌های آموزشی به‌عنوان نقطهٔ شروع توسعه معرفی می‌شوند؛ هیچ نتیجهٔ آزمایشگاهیِ انجام‌نشده‌ای به‌عنوان دادهٔ واقعی گزارش نشده است.</p>
     </div>"""
@@ -585,15 +587,51 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         bio_page.insert_htmlbox(pymupdf.Rect(64, 470, 350, 650),
           "<p style='font-size:10pt;color:#52635b'>تصویر نویسنده</p>", css=CSS, archive=archive, scale_low=1)
 
+    # ---- ادامهٔ معرفی نویسنده و مجموعه (از فایل مرجعِ کتاب) ------------
+    author_start_page = None
+    author_rel = next((rel for rel in meta.get("chapitres", [])
+                       if Path(rel).name == "29-darbareh-nevisande.md"), None)
+    if author_rel and (root / author_rel).exists():
+        author_start_page = doc.page_count + 1
+        author_md = (root / author_rel).read_text(encoding="utf-8").strip()
+        author_md = re.sub(r"^#\s+", "## ", author_md, count=1)
+        author_sections = re.split(r"(?m)^## مجموعهٔ فرمولاسیون و بهداشت\s*$", author_md, maxsplit=1)
+        if len(author_sections) == 2:
+            author_md = "## مجموعهٔ فرمولاسیون و بهداشت\n\n" + author_sections[1]
+        author_blocks = md_to_blocks(author_md)
+        author_css = CSS + """
+        body{font-size:9.4pt;line-height:1.45}
+        h2{font-size:11.5pt;line-height:1.35;margin:3mm 0 1.2mm}
+        h3{font-size:10.2pt;line-height:1.3;margin:2.5mm 0 1mm}
+        p{margin:0 0 1.3mm}
+        table{font-size:7.7pt;line-height:1.3}
+        th,td{padding:1mm 1.3mm}
+        """
+        author_pag = Paginator(doc, archive, author_css)
+        author_pag.new_page()
+        for block in author_blocks:
+            h = author_pag.measure(block["html"])
+            if h > author_pag.room() and author_pag.y > TOP:
+                author_pag.new_page()
+            if block["kind"] == "figure" and block.get("src", "").lower().endswith(".svg"):
+                author_pag.place_figure(block["src"], block.get("alt", ""), root / "chapitres", BODY_W)
+            elif block["kind"] == "figure" and block.get("src", "").lower().endswith((".jpg", ".jpeg", ".png")):
+                author_pag.place_photo(block["src"], root / "chapitres", BODY_W)
+            else:
+                author_pag.place(block["html"], h)
+        author_pag.close()
+        doc = author_pag.doc
+
     # ---- sommaire (2 pages réservées avant pagination du corps) --------
+    toc_page_indices = [doc.page_count, doc.page_count + 1]
     doc.new_page(width=PAGE_W, height=PAGE_H)
     doc.new_page(width=PAGE_W, height=PAGE_H)
 
     # ---- corps --------------------------------------------------------
     chapters = []
     for rel in meta["chapitres"]:
-        if Path(rel).name == "99-darbareh-nevisande.md":
-            continue  # زندگینامه در صفحات ابتدایی درج شده است
+        if Path(rel).name in {"99-darbareh-nevisande.md", "29-darbareh-nevisande.md"}:
+            continue  # زندگینامه در صفحات آغازین درج شده است
         md = (root / rel).read_text(encoding="utf-8")
         # صفحهٔ شناسنامه/دربارهٔ نویسنده، عنوان فصل ندارد و در فهرست نمی‌آید
         if "00a-" in rel:
@@ -826,10 +864,12 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
 
     # فهرست در دو صفحهٔ رزروشده توزیع می‌شود تا صفحات آغازین پر و
     # شماره‌های صفحه با صفحه‌آرایی نهایی کتاب تطبیق داشته باشند.
-    toc_pages = [doc[4], doc[5]]
+    toc_pages = [doc[i] for i in toc_page_indices]
     toc_box = pymupdf.Rect(56, 52, 539, 800)
-    midpoint = (len(starts) + 1) // 2
-    for toc_page, items in zip(toc_pages, (starts[:midpoint], starts[midpoint:])):
+    toc_starts = [("دربارهٔ نویسنده و مجموعه", author_bio_page), *starts]
+    midpoint = (len(toc_starts) + 1) // 2
+    toc_splits = (toc_starts[:midpoint], toc_starts[midpoint:])
+    for toc_page, items in zip(toc_pages, toc_splits):
         toc_html = (
             f'<div class="toc"><h1>فهرست مطالب</h1>'
             f'<table class="toctab"><tbody>{_toc_rows(items)}</tbody></table></div>'
@@ -853,6 +893,22 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         if not _toc_done:
             print("WARN: بخشی از فهرست مطالب درج نشد (سرریز محتوا)")
 
+    # پیوندهای داخلیِ سطرهای فهرست به صفحهٔ آغاز هر بخش؛ نشانک‌های ساختاری نیز جداگانه ثبت می‌شوند.
+    toc_link_count = 0
+    for toc_page, items in zip(toc_pages, toc_splits):
+        row_blocks = [b for b in toc_page.get_text("blocks")
+                      if b[1] >= 90 and b[3] < 810 and b[4].strip()]
+        row_blocks.sort(key=lambda b: (b[1], b[0]))
+        if len(row_blocks) != len(items):
+            print(f"WARN: پیوند فهرست این صفحه ساخته نشد؛ سطرها={len(row_blocks)}، مقصدها={len(items)}")
+            continue
+        for block, (_, target_page) in zip(row_blocks, items):
+            rect = pymupdf.Rect(54, max(88, block[1] - 2), 541, min(808, block[3] + 6))
+            toc_page.insert_link({"kind": pymupdf.LINK_GOTO, "from": rect,
+                                  "page": target_page - 1,
+                                  "to": pymupdf.Point(0, TOP)})
+            toc_link_count += 1
+
     # ---- folios --------------------------------------------------------
     total = doc.page_count
     for n, page in enumerate(doc, start=1):
@@ -868,6 +924,8 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     # ---- signets + métadonnées ----------------------------------------
     # نشان‌ها: سطح ۱ = فصل‌ها، سطح ۲ = بخش‌ها (از متن هر صفحه استخراج می‌شود)
     bookmarks = [(1, titre, 1)]
+    if author_bio_page is not None:
+        bookmarks.append((1, "دربارهٔ نویسنده و مجموعه", author_bio_page))
     bounds = [p for _, p in starts] + [doc.page_count + 1]
     for k, (t, p) in enumerate(starts):
         bookmarks.append((1, t, p))
@@ -880,7 +938,8 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     out.parent.mkdir(parents=True, exist_ok=True)
     doc.save(str(out), deflate=True, garbage=4)
     doc.close()
-    return {"pages": total, "bookmarks": len(bookmarks), "chapters": len(chapters)}
+    return {"pages": total, "bookmarks": len(bookmarks), "chapters": len(chapters),
+            "internalLinks": toc_link_count}
 
 
 def main() -> None:
@@ -892,7 +951,7 @@ def main() -> None:
     out = Path(args.out) if args.out else REPO / "content/books" / slug / f"{slug}.pdf"
     cover = REPO / "content/livres" / slug / "images/couverture" / f"couverture-{slug}.jpg"
     info = build_pdf(slug, out, cover if cover.exists() else None)
-    print(f"{slug}: {info['pages']} صفحه، {info['bookmarks']} نشان، {info['chapters']} فصل → {out}")
+    print(f"{slug}: {info['pages']} صفحه، {info['bookmarks']} نشان، {info['internalLinks']} پیوند داخلی، {info['chapters']} بخش → {out}")
 
 
 if __name__ == "__main__":
