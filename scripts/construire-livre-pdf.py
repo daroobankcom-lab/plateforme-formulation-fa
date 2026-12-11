@@ -629,9 +629,14 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         shifted.append((t, p + n_toc if idx >= _toc_after else p))
 
     for i, chunk in enumerate(chunks):
+        # les numéros imprimés dans le sommaire sont ceux d'après décalage :
+        # sans ça le sommaire indique l'ancien folio (ex. « 12 » alors que le
+        # chapitre 1 est réellement page 13, la page du sommaire étant la 12).
+        _off = sum(len(c) for c in chunks[:i])
+        _rows = shifted[_off:_off + len(chunk)]
         fs, pad, lh, low = st
         head = '<div class="toc"><h1>فهرست مطالب</h1>' if i == 0 else '<div class="toc">'
-        html = (head + f'<table class="toctab"><tbody>{_toc_rows(chunk)}</tbody>'
+        html = (head + f'<table class="toctab"><tbody>{_toc_rows(_rows)}</tbody>'
                 f'</table></div>')
         pg = doc[ins_index + i]
         res = pg.insert_htmlbox(pymupdf.Rect(56, 52, 539, 800), html,
