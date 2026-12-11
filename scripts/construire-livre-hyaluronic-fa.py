@@ -6,10 +6,10 @@ mise à jour du catalogue est faite par un script distinct, après contrôle.
 
 Deux sorties, à partir des mêmes sources (chapitres Markdown + meta.json) :
 
-  • `content/livres/pust-charb-akne-fa/livre.html` — HTML autonome (polices,
+  • `content/livres/hyaluronic-fa/livre.html` — HTML autonome (polices,
     couverture et figures encodées en base64, RTL, sommaire cliquable, CSS
     d'impression).
-  • `content/livres/pust-charb-akne-fa/pust-charb-akne-fa.pdf` — PDF A4 avec
+  • `content/livres/hyaluronic-fa/hyaluronic-fa.pdf` — PDF A4 avec
     couverture, page de titre, page de mentions légales, page de l'auteur,
     préface, sommaire paginé (numéros réels), corps, en-têtes courants, folios
     et signets.
@@ -781,7 +781,7 @@ class BookBuilder:
             "subject": self.meta.get("sousTitre", ""),
             "keywords": self.meta.get("motsCles", ""),
             "creator": self.meta.get("editeur", ""),
-            "producer": "PyMuPDF — chaîne pust-charb-akne-fa",
+            "producer": f"PyMuPDF — chaîne {SLUG}",
         })
         out_pdf.parent.mkdir(parents=True, exist_ok=True)
         doc.save(str(out_pdf), deflate=True, garbage=4)
