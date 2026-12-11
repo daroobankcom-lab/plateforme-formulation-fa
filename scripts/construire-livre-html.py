@@ -24,7 +24,7 @@ def inline(s):
 
 def img_html(alt, src):
     src = src.replace('../images/', 'images/')
-    return f'<figure class="illustration">\n  <img alt="{esc(alt)}" src="{esc(src)}" />\n</figure>'
+    return f'<figure class="book-figure">\n  <img alt="{esc(alt)}" src="{esc(src)}" />\n</figure>'
 
 def table_html(rows):
     # rows: list of list of cell strings (row separator حذف شده)
@@ -47,6 +47,10 @@ def split_row(line):
 NUM = r'(?:[۰-۹0-9]+)[.)]'
 
 def md_to_html(md):
+    # Repair emphasis markers split by editorial line wrapping before block parsing.
+    md = re.sub(r'\*\*([^*]+?)\*\*',
+                lambda m: '**' + re.sub(r'\s*\n\s*', ' ', m.group(1)) + '**',
+                md, flags=re.S)
     lines = md.splitlines()
     out = []
     i = 0
@@ -113,7 +117,11 @@ def md_to_html(md):
             else:
                 text = (text + '\n' + p) if text else p
         # پاراگراف چندخطی: خطوط را با <br> در جای زاویهٔ ادامه نگه می‌داریم؟ ساده: فقط متن
-        out.append(f'<p>{inline(text)}</p>')
+        rendered = inline(text)
+        # متن چندخطی قدیمی گاهی نشانگر Markdown را در مرز خط می‌شکند؛
+        # پس از ادغام خطوط، بولدهای باقی‌مانده را به HTML تبدیل می‌کنیم.
+        rendered = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', rendered)
+        out.append(f'<p>{rendered}</p>')
     return '\n'.join(out)
 
 def slugify(s, idx):
@@ -126,6 +134,8 @@ chapters = meta['chapitres']
 toc_entries = []
 chapter_html = []
 for idx, rel in enumerate(chapters):
+    if os.path.basename(rel) == '29-darbareh-nevisande.md':
+        continue  # زندگینامه و بخش «دربارهٔ مجموعه» در صفحات ابتدایی درج می‌شود.
     path = os.path.join(BOOK_DIR, rel)
     md = open(path, encoding='utf-8').read()
     md = md.strip()
@@ -134,16 +144,39 @@ for idx, rel in enumerate(chapters):
     title = re.sub(r'^#\s+', '', first).strip()
     body_md = '\n'.join(md.splitlines()[1:])
     sid = slugify(title, idx)
+    if os.path.basename(rel) == '99-darbareh-nevisande.md':
+        continue  # زندگینامه در صفحات ابتدایی پیش از فهرست نمایش داده می‌شود
     toc_entries.append((sid, title))
-    chapter_html.append(f'<h1 id="{sid}">{inline(title)}</h1>\n{md_to_html(body_md)}')
+    section_class = 'book-section appendix-section' if title.startswith('پیوست') else 'book-section'
+    chapter_html.append(
+        f'<section class="{section_class}"><h1 class="chapter-h1" id="{sid}">{inline(title)}</h1>'
+        f'\n{md_to_html(body_md)}</section>'
+    )
+
+# متن کاملِ معرفی نویسنده و مجموعه در صفحات آغازین می‌آید و در پایان کتاب تکرار نمی‌شود.
+author_rel = next((x for x in chapters if os.path.basename(x) == '29-darbareh-nevisande.md'), None)
+author_extra_html = ''
+if author_rel:
+    author_md = open(os.path.join(BOOK_DIR, author_rel), encoding='utf-8').read().strip()
+    author_body = '\n'.join(author_md.splitlines()[1:])
+    author_sections = re.split(r'(?m)^## مجموعهٔ فرمولاسیون و بهداشت\s*$', author_body, maxsplit=1)
+    if len(author_sections) == 2:
+        author_body = '## مجموعهٔ فرمولاسیون و بهداشت\n\n' + author_sections[1]
+    author_extra_html = md_to_html(author_body)
 
 # ── فهرست
-toc_items = ''.join(f'<li><a href="#{sid}">{esc(title)}</a></li>\n' for sid, title in toc_entries)
+toc_items = '<li><a href="#about-author"><span>دربارهٔ نویسنده و مجموعه</span></a></li>\n' + ''.join(
+    f'<li><a href="#{sid}"><span>{esc(title)}</span></a></li>\n' for sid, title in toc_entries
+)
 
 css = open(STYLE_PATH, encoding='utf-8').read()
 # فونت بدنه: وزیرمتن برای فارسی
 css = css.replace("body { font-family: Georgia, 'Times New Roman', serif;",
                   "body { font-family: Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', serif;")
+css += """
+@font-face{font-family:Vazirmatn;src:url('../../../public/fonts/vazirmatn-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url('../../../public/fonts/vazirmatn-800.woff2') format('woff2');font-weight:700 900;font-display:swap}
+"""
 
 html_doc = f'''<!DOCTYPE html>
 <html lang="fa" dir="rtl">
@@ -162,20 +195,46 @@ html_doc = f'''<!DOCTYPE html>
 </style>
 </head>
 <body>
-<section class="couverture">
-  <img alt="جلد کتاب" src="{esc(couverture)}" />
-  <h1>{esc(titre)}</h1>
-  <p class="sous">{esc(sous)}</p>
-  <p class="auteur">{esc(auteur)}</p>
+<section class="fm-cover">
+  <img alt="جلد کتاب مراقبت از پوست دست، پا و ناخن" src="{esc(couverture)}" />
 </section>
-<section class="page-titre">
-  <h1>{esc(titre)}</h1>
-  <p class="sous">{esc(sous)}</p>
-  <p class="auteur">{esc(auteur)}</p>
+<section class="fm-half-title">
+  <div class="fm-series-tag">مجموعهٔ فرمولاسیون و بهداشت · زیبولوژی</div>
+  <h1 class="fm-main-title">{esc(titre)}</h1>
+  <p class="fm-subtitle">{esc(sous)}</p>
+  <div class="fm-author-block">
+    <div class="fm-author-name">{esc(auteur)}</div>
+    <div class="fm-author-cred">داروسازی، دانشگاه علوم پزشکی تهران · متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی</div>
+  </div>
+  <div class="fm-imprint">نسخهٔ علمی فارسی · ۱۴۰۵ / ۲۰۲۶</div>
 </section>
-<section class="toc">
-  <h1>فهرست مطالب</h1>
-  <ol>
+<section class="fm-colophon">
+  <h2>اطلاعات نشر و استفاده</h2>
+  <table class="colophon-table"><tbody>
+    <tr><th>عنوان</th><td>{esc(titre)}</td></tr>
+    <tr><th>زیرعنوان</th><td>{esc(sous)}</td></tr>
+    <tr><th>نویسنده</th><td>{esc(auteur)}</td></tr>
+    <tr><th>شناسهٔ کتاب</th><td>{esc(meta.get('slug', ''))}</td></tr>
+  </tbody></table>
+  <div class="disclaimer-box">این اثر آموزشی است؛ فرمول‌ها نقطهٔ شروع تحقیق و توسعه‌اند، نه دستور تولید یا تأیید ایمنی برای عرضه. ارزیابی ایمنی، آزمون پایداری، بررسی مقررات و تأیید مسئول فنی پیش از عرضه الزامی است.</div>
+  <p>© مجموعهٔ فرمولاسیون و بهداشت. حقوق نشر محفوظ است. ISBN برای این نسخه تخصیص داده نشده است.</p>
+</section>
+<section class="fm-author-bio" id="about-author">
+  <h2>دربارهٔ نویسنده</h2>
+  <div class="author-card">
+    <div class="author-photo-wrap"><img src="../../../public/images/auteur/dr-aria-moradkhani.jpg" alt="تصویر نویسنده، دکتر آریا مرادخانی" /></div>
+    <div class="author-bio-text">
+      <h3>{esc(auteur)}</h3>
+      <p class="author-tagline">داروسازی، دانشگاه علوم پزشکی تهران<br />متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی</p>
+      <p>این کتاب با رویکردی آموزشی و محتاطانه، آناتومی پوست و ناخن را به مراقبت روزمره، فرمولاسیون، ارزیابی عملکرد و مسئولیت ایمنی پیوند می‌دهد.</p>
+      <p>فرمول‌ها در این اثر نمونه‌های آموزشی برای آغاز تحقیق و توسعه‌اند؛ هیچ نتیجهٔ آزمایشگاهیِ انجام‌نشده‌ای به‌عنوان دادهٔ واقعی گزارش نشده است.</p>
+    </div>
+  </div>
+  {author_extra_html}
+</section>
+<section class="fm-toc">
+  <h1 class="toc-main-heading">فهرست مطالب</h1>
+  <ol class="toc-list">
 {toc_items}</ol>
 </section>
 {chr(10).join(chapter_html)}
@@ -185,4 +244,4 @@ html_doc = f'''<!DOCTYPE html>
 
 out_path = os.path.join(BOOK_DIR, 'livre.html')
 open(out_path, 'w', encoding='utf-8').write(html_doc)
-print(f'livre.html ساخته شد: {out_path} ({len(html_doc):,} بایت، {len(chapters)} فصل)')
+print(f'livre.html ساخته شد: {out_path} ({len(html_doc):,} بایت، {len(toc_entries)} بخش فهرست‌دار)')

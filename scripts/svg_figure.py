@@ -91,7 +91,7 @@ def _opacity_fill(fill, opacity):
 
 
 class SvgRenderer:
-    def __init__(self, svg_path: Path, width_pt: float):
+    def __init__(self, svg_path: Path, width_pt: float, rtl_align: bool = False):
         self.path = svg_path
         self.tree = ET.parse(svg_path)
         self.root = self.tree.getroot()
@@ -104,6 +104,10 @@ class SvgRenderer:
             self.vh = _num(self.root.get("height"), 540)
         self.scale = width_pt / self.vw
         self.width_pt = width_pt
+        # Mode « figures de collection » : un libellé par boîte, calé à gauche
+        # dans une boîte d'une ligne. Les figures produites par
+        # `figures-pust-hassas-fa.py` utilisent ce mode (anchor=start, texte RTL).
+        self.rtl_align = rtl_align
         self.height_pt = self.vh * self.scale
         self.archive = pymupdf.Archive(str(FONTS))
         # Mesure de largeur réelle (Vazirmatn) — plus fiable qu'une moyenne
@@ -195,13 +199,28 @@ class SvgRenderer:
         room = max(12.0, cx1 - cx0)
         est = min(est, room)
 
-        if anchor == "middle":
+        if self.rtl_align:
+            # Une boîte par libellé : la ligne est calée sur `x` et ne doit pas
+            # descendre sous son ancre (`y` reste le repère visuel).
+            if anchor == "middle":
+                left = min(max(cx0, x - est / 2), cx1 - est)
+                w = est
+            elif anchor == "end":
+                left = max(cx0, x - est)
+                w = est
+            else:
+                left = min(max(cx0, x - est), cx1 - est)
+                w = est
+            cy1 = (cont[3] - self.vy) * self.scale if cont else self.height_pt
+            h = min(size * 1.60, max(size * 1.4, cy1 - (y - size * 1.02)))
+            top = y - size * 1.02
+        elif anchor == "middle":
             left = min(max(cx0, x - est / 2), cx1 - est)
         elif anchor == "end":
             left = min(max(cx0, x), cx1 - est)
         else:  # start : la ligne s'étend vers la gauche depuis x
             left = max(cx0, min(x - est, cx1 - est))
-        w = est
+        w = est if not self.rtl_align else w
 
         color = "#%02x%02x%02x" % tuple(int(round(c * 255)) for c in (fill or (0, 0, 0)))
         # NOTE : sous direction:rtl, le moteur HTML de MuPDF inverse les
@@ -346,8 +365,8 @@ def _esc(s: str) -> str:
 _CACHE: dict[tuple[str, int], pymupdf.Document] = {}
 
 
-def svg_page(svg_path: Path, width_pt: float) -> pymupdf.Document:
-    key = (str(svg_path), int(width_pt))
+def svg_page(svg_path: Path, width_pt: float, rtl_align: bool = False) -> pymupdf.Document:
+    key = (str(svg_path), int(width_pt), bool(rtl_align))
     if key not in _CACHE:
-        _CACHE[key] = SvgRenderer(svg_path, width_pt).render()
+        _CACHE[key] = SvgRenderer(svg_path, width_pt, rtl_align=rtl_align).render()
     return _CACHE[key]
