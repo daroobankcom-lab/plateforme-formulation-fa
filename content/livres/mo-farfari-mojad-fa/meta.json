@@ -71,7 +71,7 @@
       ],
       [
         "ساختار",
-        "۵ بخش، ۲۰ فصل، ۲۰ پیوست، واژه‌نامه و فهرست منابع"
+        "۵ بخش، ۲۰ فصل، ۱۷ فرمول کامل، ۲۰ پیوست، واژه‌نامه و فهرست منابع"
       ],
       [
         "قطع",
@@ -148,5 +148,6 @@
     "chapitres/22-manabe.md",
     "chapitres/23-pivashtha.md",
     "chapitres/99-darbareh-nevisande.md"
-  ]
+  ],
+  "couverture": "images/couverture/couverture-mo-farfari-mojad-fa.jpg"
 }

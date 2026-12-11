@@ -8,241 +8,14 @@
 <meta property="og:type" content="book" />
 <meta property="og:title" content="مراقبت از موهای فرفری و مجعد" />
 <meta property="og:description" content="علم ساختار مو، شناخت الگوهای فر، مراقبت تخصصی، مواد اولیه و فرمولاسیون محصولات حرفه‌ای" />
-<meta property="og:image" content="" />
+<meta property="og:image" content="images/couverture/couverture-mo-farfari-mojad-fa.jpg" />
+<meta name="book:title:english" content="" />
 <meta name="robots" content="index, follow" />
-<style>
-/* livre-style.css — مراقبت از موهای فرفری و مجعد
-   هم‌ساخت با scripts/construire-livre-html.py و خروجی scripts/livre_avance.py
-   پالت: سبز تیره #12261f، مسی #8a5a12، کرم #f7f5ee، زیتونی #4a5a44
-   این نسخه با کتاب «آرایش ضد آب و ماندگار» هم‌خانواده است تا پلتفرم یکدست بماند. */
-
-@page {
-  size: A4;
-  margin: 22mm 20mm 24mm 20mm;
-}
-@page :first {
-  margin: 0;
-}
-* { box-sizing: border-box; }
-html { font-size: 10.5pt; }
-body {
-  font-family: Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', serif;
-  margin: 0;
-  padding: 0;
-  color: #1c2b25;
-  background: #ffffff;
-  line-height: 1.92;
-  direction: rtl;
-  text-align: justify;
-  font-feature-settings: "kern" 1, "liga" 1;
-}
-
-/* ── جلد ─────────────────────────────────────────── */
-.couverture {
-  width: 210mm;
-  min-height: 297mm;
-  margin: 0;
-  padding: 0;
-  page-break-after: always;
-  break-after: page;
-  overflow: hidden;
-  background: #0b131e;
-}
-.couverture img {
-  width: 210mm;
-  height: 297mm;
-  object-fit: cover;
-  display: block;
-  margin: 0;
-}
-/* متن جلد در تصویر طراحی شده است */
-.couverture h1,
-.couverture .sous,
-.couverture .auteur { display: none; }
-
-/* ── صفحهٔ عنوان ─────────────────────────────────── */
-.page-titre {
-  min-height: 240mm;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  text-align: center;
-  padding: 30mm 14mm;
-  page-break-after: always;
-  break-after: page;
-}
-.page-titre h1 {
-  font-size: 24pt;
-  font-weight: 800;
-  color: #12261f;
-  line-height: 1.5;
-  margin: 0 0 10mm;
-  border: none;
-  padding: 0;
-}
-.page-titre .sous {
-  font-size: 13pt;
-  font-weight: 500;
-  color: #3d5a4d;
-  line-height: 1.9;
-  max-width: 140mm;
-  margin: 0 auto;
-}
-.page-titre .auteur {
-  margin-top: 24mm;
-  padding-top: 8mm;
-  border-top: 2.4pt solid #8a5a12;
-  width: 70mm;
-  margin-left: auto;
-  margin-right: auto;
-  font-size: 12pt;
-  font-weight: 800;
-  color: #12261f;
-}
-
-/* ── فهرست مطالب ─────────────────────────────────── */
-.toc {
-  page-break-after: always;
-  break-after: page;
-  padding-top: 6mm;
-}
-.toc h1 {
-  font-size: 19pt;
-  font-weight: 800;
-  color: #12261f;
-  margin: 0 0 8mm;
-  border: none;
-  padding: 0 0 4mm;
-  border-bottom: 2.6pt solid #8a5a12;
-}
-.toc ol {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.toc li {
-  margin: 0;
-  padding: 2.4mm 0;
-  border-bottom: 0.4pt dotted #c9d4cc;
-}
-.toc a {
-  color: #1c2b25;
-  text-decoration: none;
-}
-.toc a:hover { color: #8a5a12; }
-
-/* ── سرفصل‌های فصل (h1 مستقیم body) ─────────────── */
-body > h1 {
-  font-size: 19pt;
-  font-weight: 800;
-  line-height: 1.55;
-  color: #12261f;
-  margin: 0 0 7mm;
-  padding: 0 0 4mm;
-  border-bottom: 2.6pt solid #8a5a12;
-  break-before: page;
-  page-break-before: always;
-}
-body > h1:first-of-type { break-before: auto; page-break-before: auto; }
-
-/* ── عناوین داخلی ────────────────────────────────── */
-h2 {
-  font-size: 14pt;
-  font-weight: 800;
-  color: #12261f;
-  line-height: 1.6;
-  margin: 7mm 0 2.5mm;
-}
-h3 {
-  font-size: 11.6pt;
-  font-weight: 800;
-  color: #24463a;
-  margin: 5mm 0 2mm;
-}
-
-/* ── متن ─────────────────────────────────────────── */
-p { margin: 0 0 2.6mm; }
-strong { font-weight: 800; color: #12261f; }
-em { font-style: normal; color: #3d5a4d; }
-code {
-  font-family: "Vazirmatn", Tahoma, sans-serif;
-  font-size: 9.4pt;
-  background: #eef2ee;
-  padding: 0 1mm;
-  border-radius: 2px;
-}
-hr {
-  border: none;
-  border-top: 1pt solid #b9c6bd;
-  margin: 6mm auto;
-  width: 40%;
-}
-
-/* ── فهرست‌ها ────────────────────────────────────── */
-ul, ol { margin: 2.5mm 0 3.6mm; padding-right: 8mm; }
-li { margin: 0 0 1.6mm; }
-ol { list-style: none; padding-right: 9mm; }
-ol li { counter-increment: item; }
-ol li::before {
-  content: counter(item) "٫ ";
-  color: #8a5a12;
-  font-weight: 800;
-}
-ul { list-style: none; padding-right: 7mm; }
-ul li::before {
-  content: "◆ ";
-  color: #8a5a12;
-  font-size: 0.7em;
-  vertical-align: 0.15em;
-}
-
-/* ── جدول‌ها ─────────────────────────────────────── */
-.table-scroll {
-  overflow-x: auto;
-  margin: 4mm 0 5mm;
-}
-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 9pt;
-  line-height: 1.65;
-}
-th {
-  background: #eef2ee;
-  color: #12261f;
-  font-weight: 800;
-  text-align: right;
-  padding: 2mm 2.4mm;
-  border: 0.5pt solid #b9c6bd;
-}
-td {
-  padding: 1.8mm 2.4mm;
-  border: 0.5pt solid #cfd8d1;
-  vertical-align: top;
-  text-align: right;
-}
-tr:nth-child(even) td { background: #fafbf9; }
-
-/* ── تصاویر ──────────────────────────────────────── */
-figure.illustration {
-  margin: 4mm 0;
-  text-align: center;
-}
-figure.illustration img {
-  max-width: 100%;
-  height: auto;
-}
-
-/* ── صفحه‌بندی چاپ ──────────────────────────────── */
-h2, h3 { break-after: avoid; page-break-after: avoid; }
-figure, table { break-inside: avoid; page-break-inside: avoid; }
-li { break-inside: avoid; page-break-inside: avoid; }
-
-</style>
+<link rel="stylesheet" href="livre-style.css" />
 </head>
 <body>
 <section class="couverture">
-  <img alt="جلد کتاب" src="" />
+  <img alt="جلد کتاب مراقبت از موهای فرفری و مجعد" src="images/couverture/couverture-mo-farfari-mojad-fa.jpg" />
   <h1>مراقبت از موهای فرفری و مجعد</h1>
   <p class="sous">علم ساختار مو، شناخت الگوهای فر، مراقبت تخصصی، مواد اولیه و فرمولاسیون محصولات حرفه‌ای</p>
   <p class="auteur">دکتر آریا مرادخانی</p>
@@ -250,38 +23,191 @@ li { break-inside: avoid; page-break-inside: avoid; }
 <section class="page-titre">
   <h1>مراقبت از موهای فرفری و مجعد</h1>
   <p class="sous">علم ساختار مو، شناخت الگوهای فر، مراقبت تخصصی، مواد اولیه و فرمولاسیون محصولات حرفه‌ای</p>
+  <p class="titre-en"></p>
   <p class="auteur">دکتر آریا مرادخانی</p>
+  <p class="auteur-titre">داروساز، متخصص لوازم آرایشی و بهداشتی</p>
 </section>
-<section class="toc">
+<section class="page-copyright">
+  <div class="cr-rule"></div>
+  <h2>مراقبت از موهای فرفری و مجعد</h2>
+  <p class="cr-sub">علم ساختار مو، شناخت الگوهای فر، مراقبت تخصصی، مواد اولیه و فرمولاسیون محصولات حرفه‌ای</p>
+  <p class="cr-author">دکتر آریا مرادخانی</p>
+  <p class="cr-col">نسخهٔ اول</p>
+<p>© ۲۰۲۶، مجموعهٔ علمی فرمولاسیون و بهداشت. تمام حقوق محفوظ است.</p>
+<p>این اثر برای استفادهٔ آموزشی و حرفه‌ای تدوین شده است. بازتولید، توزیع یا انتشار بخش‌های آن، به هر شکل و در هر رسانه، بدون اجازهٔ کتبی ناشر مجاز نیست.</p>
+<p>نقل مطالب برای نقد، آموزش یا پژوهش، با ذکر کامل منبع و شمارهٔ صفحهٔ نسخهٔ اصلی مجاز است.</p>
+<p>مسئولیت محتوا: محتوای علمی این کتاب بر پایهٔ منابع داوری‌شده و اسناد رسمی تدوین شده و در تاریخ انتشار صحیح است. کاربرد فرمول‌ها، مواد و توصیه‌ها در نهایت بر عهدهٔ کاربر و بر پایهٔ مقررات بازار هدف و برگهٔ فنی روز تأمین‌کننده است.</p>
+<p>یادآوری ایمنی: این کتاب راهنمای پزشکی نیست. در نشانه‌های پوستی پایدار، ریزش ناگهانی یا ناحیه‌ای، درد، التهاب یا عفونت، ارزیابی متخصص پوست ضروری است.</p>
+<p>تصویر جلد و شکل‌های کتاب، آثاری تازه و اختصاصی برای همین مجموعه‌اند. تصاویر آموزشی عکاسانه با رندر رایانه‌ای ساخته شده‌اند و در شرح خود به این موضوع تصریح شده است؛ هیچ‌کدام سند آزمایشگاهی نیستند.</p>
+<p>چاپ اول، دسامبر ۲۰۲۶</p>
+<p>ناشر: مجموعهٔ علمی فرمولاسیون و بهداشت (Zeology Scientific Publishing)</p>
+<p>شمارهٔ استاندارد بین‌المللی کتاب (ISBN): پس از تخصیص رسمی، توسط ناشر درج و در شناسنامهٔ کتاب ثبت می‌شود.</p>
+</section>
+<section class="page-identification">
+  <h2>شناسنامهٔ کتاب</h2>
+  <div class="id-rule"></div>
+  <table>
+<tr><td class="k">عنوان</td><td class="v">مراقبت از موهای فرفری و مجعد</td></tr>
+<tr><td class="k">عنوان انگلیسی</td><td class="v">Curly and Coily Hair Care: Hair Science, Formulation, Conditioning and Professional Care</td></tr>
+<tr><td class="k">زیرعنوان</td><td class="v">علم ساختار مو، شناخت الگوهای فر، مراقبت تخصصی، مواد اولیه و فرمولاسیون محصولات حرفه‌ای</td></tr>
+<tr><td class="k">نویسنده</td><td class="v">دکتر آریا مرادخانی (Dr. Aria Moradkhani), PharmD, University of Tehran</td></tr>
+<tr><td class="k">تخصص</td><td class="v">متخصص فرمولاسیون محصولات مراقبت شخصی (Cosmetic &amp; Personal-Care Formulation Specialist)</td></tr>
+<tr><td class="k">مجموعه</td><td class="v">مجموعهٔ علمی فرمولاسیون و بهداشت، جلد ۲۷</td></tr>
+<tr><td class="k">نوع اثر</td><td class="v">مرجع علمی و عملی (Monograph)</td></tr>
+<tr><td class="k">مخاطب</td><td class="v">فرمولاتور، تولیدکننده، آرایشگر و سالن تخصصی، دانشجو، مشاور و مصرف‌کنندهٔ آگاه</td></tr>
+<tr><td class="k">زبان</td><td class="v">فارسی</td></tr>
+<tr><td class="k">ساختار</td><td class="v">۵ بخش، ۲۰ فصل، ۱۷ فرمول کامل، ۲۰ پیوست، واژه‌نامه و فهرست منابع</td></tr>
+<tr><td class="k">قطع</td><td class="v">A4 (۲۱۰ × ۲۹۷ میلی‌متر)</td></tr>
+<tr><td class="k">نسخه</td><td class="v">چاپ اول، دسامبر ۲۰۲۶</td></tr>
+<tr><td class="k">شناسهٔ دیجیتال</td><td class="v">mo-farfari-mojad-fa (شناسهٔ داخلی ناشر)</td></tr>
+<tr><td class="k">وضعیت استناد</td><td class="v">DOI و ISBN تنها پس از تخصیص رسمی درج می‌شوند؛ در این نسخه عدد جایگزین نشده است.</td></tr>
+</table>
+  <p class="id-foot">این شناسنامه برای فهرست‌نویسی کتابخانه‌ای و ارجاع دقیق به نسخهٔ چاپی/دیجیتال تدوین شده است. شمارهٔ استاندارد بین‌المللی کتاب (ISBN) تنها پس از تخصیص رسمی توسط ناشر درج می‌شود و در این نسخه، عددی جایگزین آن نشده است.</p>
+</section>
+<section class="page-auteur">
+  <h2>دربارهٔ نویسنده</h2>
+  <img alt="تصویر نویسنده" src="images/auteur/dr-aria-moradkhani.jpg" />
+  <p class="au-name">دکتر آریا مرادخانی</p>
+  <p class="au-role">داروساز، متخصص لوازم آرایشی و بهداشتی</p>
+  <div class="au-rule"></div>
+<p><strong>دکتر آریا مرادخانی</strong> داروساز (PharmD، دانشگاه تهران) و متخصص فرمولاسیون محصولات مراقبت شخصی است. کار او بر سه اصل استوار است: آموزش گام‌به‌گام، شفافیت شواهد و مسئولیت ایمنی.</p>
+<p>او سال‌ها با تولیدکنندگان محصولات موی فرفری و مجعد و با سالن‌های تخصصی کار کرده است. این تجربه به او نشان داد که این بازار، پرسروصداترین بازار <strong>وعده</strong> است: محصولاتی که به‌جای «کاهش اصطکاک و لیزخوری»، «ترمیم ساختاری» وعده می‌دهند و به‌جای «کمک به تعریف حلقه‌ها»، «تغییر الگوی فر». این کتاب، تلاش می‌کند فاصلهٔ میان وعده و واقعیت را با زبانی ساده پر کند: زبان تفکیک شواهد.</p>
+<p>او در کارگاه‌های خود، سه قاعده را تکرار می‌کند. <strong>نخست، ساختار را ببین، نه برچسب را:</strong> تصمیم درست، از مشاهدهٔ ساقه و پوست آغاز می‌شود، نه از شمارهٔ الگوی فر. <strong>دوم، هر ادعا یک سنجه می‌خواهد:</strong> اگر محصولی می‌گوید «کاهش شکستگی»، باید آزمون شکستگی داشته باشد. <strong>سوم، فرمول بدون پایداری، محصول نیست:</strong> زیبایی یک چیدمان درصدی، تا زمانی که در آزمون پایداری و چالشی تأیید نشود، ارزش تجاری ندارد.</p>
+<p>علاقهٔ اصلی او، طراحی محصولاتی است که در اقلیم‌های مختلف (خشک، مرطوب، گرم و سرد) رفتار قابل پیش‌بینی داشته باشند و ادعایشان از آزمون بیرون بیاید، نه از رقابت تبلیغاتی. این کتاب، حاصل همان رویکرد است و هدف آن، آموزش کاربردی برای فارسی‌زبانان در ایران، افغانستان، تاجیکستان و دیگر جوامع فارسی‌زبان جهان است.</p>
+<p><strong>تخصص‌های اعلام‌شده:</strong> فرمولاسیون محصولات پوست و مو، ارزیابی پایداری و سازگاری، طراحی ادعای قابل دفاع، آموزش کارگاهی.</p>
+<p><strong>حوزهٔ تمرکز در این جلد:</strong> موی موج‌دار، فرفری، فرفری تنگ و زیگزاگ؛ از ساختار ساقه تا فرمول محصول.</p>
+<p><strong>پیش‌نیاز مطالعه:</strong> آشنایی مقدماتی با ساختار مو؛ بدون نیاز به دانش شیمی پیشرفته.</p>
+<p><strong>جلدهای مرتبط مجموعه:</strong> شامپوی بدون SLS و SLES؛ سرم مو و آمینواسیدها؛ روغن‌های گیاهی مو؛ ماسک ترمیم‌کننده برای موی رنگ‌شده؛ آسیب شیمیایی و بازسازی مو.</p>
+<h2>دربارهٔ مجموعهٔ فرمولاسیون و بهداشت</h2>
+<p>مجموعهٔ «فرمولاسیون و بهداشت»، مجموعه‌ای آموزشی و هدف‌مند است که هر جلد آن به یک موضوع مشخص می‌پردازد: از محصولات مراقبت پوست و مو تا آرایش، گیاه‌درمانی، فرمولاسیون عمومی و کسب‌وکار صنعت زیبایی. هر کتاب ساختار یکسان دارد: پیش‌گفتار، بخش‌های آموزشی با جدول‌ها و شکل‌های شماره‌گذاری‌شده، خلاصهٔ فصل، پرسش‌های خودآزمایی، منابع، واژه‌نامه، پیوست‌ها و پیام‌های ایمنی.</p>
+<h2>یادداشت پایانی</h2>
+<p>سه قاعده را در سراسر این کتاب تکرار کردیم، چون ارزش تکرار دارند:</p>
+<p><strong>نخست، موی مجعد ساختار متفاوتی دارد، نه نقصی.</strong> پیچش، توزیع نامتقارن پیوندها و سطح ناهموارتر، سه واقعیت فیزیکی‌اند که همهٔ تصمیم‌های روتین را تعیین می‌کنند.</p>
+<p><strong>دوم، رطوبت یک تعادل است، نه یک عدد.</strong> هومکتانت، امولینت و فیلم، سه جزء یک معادلهٔ واحدند؛ افزودن یکی بدون توجه به دو دیگر، مسئله را جابه‌جا می‌کند، نه حل.</p>
+<p><strong>سوم، ادعای صادقانه، ماندگارترین محصول است.</strong> در بازاری که هر هفته وعدهٔ تازه می‌دهد، برند می‌تواند با همین یک قاعده، از رقابت پرسروصدا پیش بیفتد: کمتر وعده، بیشتر آزمون.</p></section>
+
+<section class="chapter" id="c0-پیشگفتار"><h1>پیش‌گفتار</h1>
+<p>سال‌ها، موی فرفری و مجعد را «موی مشکل‌دار» می‌نامیدند: مویی که شانه نمی‌شود، وز می‌کند، خشک است و به‌سختی شکل می‌گیرد. امروز می‌دانیم که این توصیف، نادرست است. موی فرفری مویی است با <strong>ساختار متفاوت</strong>؛ و بیشتر مشکلات آن، نتیجهٔ رفتار ما با آن است، نه نقصِ خودِ مو.</p>
+<p>این کتاب برای پاسخ به یک پرسش نوشته شده است: <strong>چگونه موی فرفری و مجعد را با محصولات درست، مراقبت کنیم و چنین محصولاتی بسازیم؟</strong> پاسخ، پنج بخش دارد: ساختار، مشکلات، مراقبت، مواد اولیه و فرمولاسیون.</p>
+<h2>چرا این کتاب، با کتاب‌های دیگر موی فر متفاوت است؟</h2>
+<p>سه دلیل. <strong>نخست، تفکیک شواهد:</strong> در سراسر کتاب، ادعاهای «تثبیت‌شده»، «نوظهور» و «روند تجاری» از هم جدا شده‌اند. هرجا شواهد کافی نبوده، به‌جای پرکردن شکاف با عبارت‌های قاطع، شکاف نشان داده شده است.</p>
+<p><strong>دوم، تفکیک ساقه از پوست:</strong> محصولی که روی ساقه می‌ماند، نمی‌تواند چرخهٔ رشد را تغییر دهد؛ و مشکل پوست سر، با محصول ساقه حل نمی‌شود. این کتاب، هر دو قلمرو را جدا می‌کند و مرز ارجاع پزشکی را روشن می‌گوید.</p>
+<p><strong>سوم، فرمول‌های کامل:</strong> هفده فرمول، هر یک با درصد دقیق، مجموع ۱۰۰٫۰۰ درصد، فازبندی، ترتیب افزودن، شرایط ساخت، pH، کنترل کیفیت، بسته‌بندی، محدودیت پایداری و مسیر عیب‌یابی. این فرمول‌ها «چیدمان مفهوم» نیستند؛ چارچوب ساخت‌اند که پیش از تولید، به آزمون واقعی نیاز دارند.</p>
+<h2>برای چه کسی نوشته شده است؟</h2>
+<p><strong>فرمولاتور تازه‌کار:</strong> مسیر کامل از شناخت ساختار تا ساخت نرم‌کننده، ژل و ماسک.</p>
+<p><strong>فرمولاتور باتجربه:</strong> جدول‌های تطبیق اقلیم، معیار سنجش لیزخوری، تعادل رطوبت و پروتئین، و چارچوب ادعای قابل دفاع.</p>
+<p><strong>تولیدکننده و برند:</strong> تفکیک ادعای مجاز و ممنوع، چک‌لیست پیش از عرضه، و پروتکل‌های آزمون.</p>
+<p><strong>آرایشگر و سالن:</strong> انتخاب محصول بر پایهٔ وضعیت واقعی مو و آموزش روش درست به مشتری.</p>
+<p><strong>دانشجو و مدرس:</strong> مرجع آموزشی با شکل‌های شماره‌گذاری‌شده، جدول‌های تصمیم و منابع قابل رجوع.</p>
+<p><strong>مصرف‌کنندهٔ آگاه:</strong> شناخت انتظارهای واقعی از محصول و حذف هزینه‌های بی‌اثر.</p>
+<h2>ساختار کتاب</h2>
+<p><strong>بخش اول — علم و ساختار:</strong> الگوهای فر، آناتومی فولیکول، رفتار مکانیکی و تخلخل.</p>
+<p><strong>بخش دوم — مشکلات و نیازها:</strong> خشکی و شکستگی، پوست سر، آسیب حرارتی و شیمیایی.</p>
+<p><strong>بخش سوم — مراقبت:</strong> شست‌وشو، نرم‌کنندگی، آبرسانی، حالت‌دهی و برنامه‌های انتخاب.</p>
+<p><strong>بخش چهارم — مواد اولیه:</strong> سورفکتانت‌ها، کاتیونیک‌ها، روغن‌ها، پلیمرها و مواد فعال.</p>
+<p><strong>بخش پنجم — فرمولاسیون و تولید:</strong> شش فصل فرمول کامل، فرآیند ساخت، کنترل کیفیت و عیب‌یابی.</p>
+<h2>پنج هشدار ابتدایی</h2>
+<ol>
+<li>هیچ محصولی، <strong>الگوی فرفری را به‌طور دائمی تغییر نمی‌دهد</strong>؛ محصول، شکل موقت می‌دهد.</li>
+</ol>
+<ol>
+<li>در نشانه‌های پوستی (قرمزی پایدار، خارش مداوم، شورهٔ چرب، ریزش ناحیه‌ای)، محصول آرایشی جای ارزیابی پزشکی را نمی‌گیرد (فصل ۶).</li>
+</ol>
+<ol>
+<li><strong>پچ تست ۲۴ ساعته</strong> پیش از مصرف فرمول تازه، ساده‌ترین اقدام احتیاطی است.</li>
+</ol>
+<ol>
+<li><strong>سقف مقرراتی هر ماده را از مرجع رسمی بازار خود بگیرید</strong>؛ جدول‌های این کتاب چارچوب طراحی‌اند، نه مجوز مصرف.</li>
+</ol>
+<ol>
+<li><strong>هیچ آزمونی در این کتاب انجام نشده است.</strong> نتایج پایداری، میکروبی، حسی و اثربخشی، «نیازمند آزمون واقعی» هستند و در متن به این موضوع تصریح شده است.</li>
+</ol>
+<h2>چگونه این کتاب را بخوانیم</h2>
+<p>این کتاب سه مسیر خواندن دارد و خواننده می‌تواند بر پایهٔ هدف خود یکی را انتخاب کند.</p>
+<p><strong>مسیر اول، خواندن کامل:</strong> از فصل ۱ تا ۲۰ به‌ترتیب. این مسیر، برای دانشجو، مدرس و فرمولاتور تازه‌کار مناسب است، زیرا هر فصل بر فصل پیشین سوار می‌شود: ساختار، سپس مشکل، سپس مراقبت، سپس مواد، و در پایان فرمول.</p>
+<p><strong>مسیر دوم، مسیر مسئله:</strong> اگر مسئلهٔ مشخصی دارید (شکستگی، وز، شوره، افت تعریف)، از فصل ۲۰ (عیب‌یابی) یا فصل ۱۲ (برنامهٔ مراقبت) شروع کنید و سپس به فصل مرتبط برگردید. جدول «مسیر مسئله» در ادامه، این راه را کوتاه می‌کند.</p>
+<p><strong>مسیر سوم، مسیر فرمولاتور:</strong> فصل ۴ (تخلخل و سد)، فصل ۱۳ تا ۱۵ (مواد)، و فصل ۱۶ تا ۱۹ (فرمول و تولید). این مسیر، برای کسی است که می‌خواهد از مواد به فرمول برسد و آزمون طراحی کند.</p>
+<h2>مسیر مسئله: راهنمای سریع</h2>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>مسئلهٔ خواننده</th>
+<th>فصل‌های پیشنهادی</th>
+<th>محصول مرتبط</th>
+</tr></thead>
+<tbody>
+<tr><td>موی من وز می‌کند</td><td>۵، ۱۰، ۱۱، ۱۸</td><td>F-12، F-15</td></tr>
+<tr><td>موهایم می‌شکند</td><td>۳، ۵، ۷</td><td>F-06، F-15</td></tr>
+<tr><td>موهایم خشک است</td><td>۴، ۱۰، ۱۷</td><td>F-04، F-06، F-07</td></tr>
+<tr><td>تعریف فر نمی‌ماند</td><td>۱۱، ۱۸</td><td>F-09، F-10، F-11</td></tr>
+<tr><td>پوست سرم شوره دارد</td><td>۶</td><td>F-17</td></tr>
+<tr><td>مویم رنگ‌شده است</td><td>۷، ۱۲، ۱۷</td><td>F-14</td></tr>
+<tr><td>می‌خواهم شامپو بسازم</td><td>۸، ۱۳، ۱۶</td><td>F-01، F-02، F-03</td></tr>
+<tr><td>می‌خواهم تولید کنم</td><td>۱۹</td><td>همه</td></tr>
+<tr><td>محصولم مشکل دارد</td><td>۲۰</td><td>همه</td></tr>
+</tbody></table></div>
+<h2>قراردادهای متن</h2>
+<p>سه قرارداد نگارشی در سراسر کتاب رعایت شده است. <strong>اول، اعداد:</strong> درصدها با یک یا دو رقم اعشار و با ممیز فارسی؛ مجموع هر ستون فرمول، دقیقاً ۱۰۰٫۰۰ درصد. <strong>دوم، نام مواد:</strong> در متن فارسی، نام رایج و در جدول‌ها، در صورت لزوم نام INCI. <strong>سوم، ادعاها:</strong> هر ادعا با یکی از سه برچسب «تثبیت‌شده»، «نوظهور» یا «روند تجاری» همراه است یا با ارجاع به فصل آزمون.</p>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>قرارداد</th>
+<th>نمونه</th>
+<th>دلیل</th>
+</tr></thead>
+<tbody>
+<tr><td>اعداد</td><td>۱۴٫۵۰ درصد</td><td>خوانایی و دقت</td></tr>
+<tr><td>نام ماده</td><td>BTMS (Behentrimonium Methosulfate)</td><td>دقت فنی</td></tr>
+<tr><td>ادعا</td><td>«تثبیت‌شده» یا «نوظهور»</td><td>تفکیک شواهد</td></tr>
+<tr><td>واحد pH</td><td>بدون واحد</td><td>قاعدهٔ شیمیایی</td></tr>
+<tr><td>فرمول</td><td>جدول با ستون درصد</td><td>بازتولیدپذیری</td></tr>
+</tbody></table></div>
+<h2>آنچه این کتاب نیست</h2>
+<p>برای پرهیز از انتظار نادرست، سه نکته را صریح می‌گوییم. <strong>این کتاب، نسخهٔ پزشکی نیست:</strong> هیچ تشخیص، درمان یا تجویز دارویی در آن ارائه نشده و در نشانه‌های پوستی، ارجاع پزشکی توصیه می‌شود. <strong>این کتاب، کاتالوگ محصول نیست:</strong> نام تجاری خاصی توصیه نمی‌شود و فرمول‌ها، چارچوب طراحی‌اند. <strong>این کتاب، مجموعهٔ نتایج آزمون نیست:</strong> هیچ آزمون پایداری، میکروبی، حسی یا اثربخشی در آن انجام نشده و هر عدد آزمون، «نیازمند آزمون واقعی» است.</p>
+<h2>سپاسگزاری</h2>
+<p>از فرمولاتورها و آرایشگرانی که پرسش‌هایشان، ساختار این کتاب را شکل داد؛ از داوران و همکارانی که در بازبینی منابع و جدول‌ها کمک کردند؛ و از خوانندگانی که با دقت خود، نسخهٔ بعدی را بهتر خواهند کرد.</p>
+<p><strong>دکتر آریا مرادخانی</strong> دسامبر ۲۰۲۶</p></section>
+<section class="toc fm-toc">
   <h1>فهرست مطالب</h1>
   <ol>
-<li><a href="#c0-۱-شناخت-موهای-موجدار،-فرفری-و-مجعد">۱. شناخت موهای موج‌دار، فرفری و مجعد</a></li>
-<li><a href="#c1-۲-آناتومی-و-فیزیولوژی-مو">۲. آناتومی و فیزیولوژی مو</a></li>
-<li><a href="#c2-۳-ویژگیهای-فیزیکی-و-مکانیکی-موهای-فرفری">۳. ویژگی‌های فیزیکی و مکانیکی موهای فرفری</a></li>
-<li><a href="#c3-۴-تخلخل،-رطوبت-و-سد-محافظ-مو">۴. تخلخل، رطوبت و سد محافظ مو</a></li>
-<li><a href="#c4-۵-خشکی،-وزشدگی-و-شکستگی">۵. خشکی، وزشدگی و شکستگی</a></li>
-<li><a href="#c5-۶-پوست-سر-و-مراقبت-اختصاصی">۶. پوست سر و مراقبت اختصاصی</a></li>
-<li><a href="#c6-۷-آسیبهای-حرارتی،-شیمیایی-و-مکانیکی">۷. آسیب‌های حرارتی، شیمیایی و مکانیکی</a></li>
-<li><a href="#c7-۸-شستوشو-و-پاکسازی">۸. شست‌وشو و پاک‌سازی</a></li>
-<li><a href="#c8-۹-نرمکنندگی-و-بازکردن-گرهها">۹. نرم‌کنندگی و بازکردن گره‌ها</a></li>
-<li><a href="#c9-۱۰-آبرسانی،-نرمکنندگی-و-حفظ-رطوبت">۱۰. آبرسانی، نرم‌کنندگی و حفظ رطوبت</a></li>
-<li><a href="#c10-۱۱-حالتدهی-و-حفظ-الگوی-فر">۱۱. حالت‌دهی و حفظ الگوی فر</a></li>
-<li><a href="#c11-۱۲-برنامههای-مراقبتی-برای-نیازهای-متفاوت">۱۲. برنامه‌های مراقبتی برای نیازهای متفاوت</a></li>
-<li><a href="#c12-۱۳-مواد-پاککننده-و-Conditioning">۱۳. مواد پاک‌کننده و Conditioning</a></li>
-<li><a href="#c13-۱۴-روغنها،-کرهها-و-امولینتها">۱۴. روغن‌ها، کره‌ها و امولینت‌ها</a></li>
-<li><a href="#c14-۱۵-پروتئینها،-پلیمرها-و-مواد-فعال">۱۵. پروتئین‌ها، پلیمرها و مواد فعال</a></li>
-<li><a href="#c15-۱۶-طراحی-فرمول-محصولات-پاککننده">۱۶. طراحی فرمول محصولات پاک‌کننده</a></li>
-<li><a href="#c16-۱۷-طراحی-نرمکنندهها-و-ماسکها">۱۷. طراحی نرم‌کننده‌ها و ماسک‌ها</a></li>
-<li><a href="#c17-۱۸-طراحی-محصولات-حالتدهنده">۱۸. طراحی محصولات حالت‌دهنده</a></li>
-<li><a href="#c18-۱۹-فرآیند-تولید-و-کنترل-کیفیت">۱۹. فرآیند تولید و کنترل کیفیت</a></li>
-<li><a href="#c19-۲۰-مطالعات-موردی-و-عیبیابی">۲۰. مطالعات موردی و عیب‌یابی</a></li>
-<li><a href="#c20-۲۱-واژهنامه">۲۱. واژه‌نامه</a></li>
-<li><a href="#c21-۲۲-منابع">۲۲. منابع</a></li>
-<li><a href="#c22-۲۳-پیوستها">۲۳. پیوست‌ها</a></li>
-<li><a href="#c23-دربارهٔ-نویسنده">دربارهٔ نویسنده</a></li>
+<li><a href="#c0-پیشگفتار">پیش‌گفتار</a></li>
+<li><a href="#partie-1">بخش اول — علم و ساختار موهای فرفری</a></li>
+<li><a href="#c1-۱-شناخت-موهای-موجدار،-فرفری-و-مجعد">۱. شناخت موهای موج‌دار، فرفری و مجعد</a></li>
+<li><a href="#c2-۲-آناتومی-و-فیزیولوژی-مو">۲. آناتومی و فیزیولوژی مو</a></li>
+<li><a href="#c3-۳-ویژگیهای-فیزیکی-و-مکانیکی-موهای-فرفری">۳. ویژگی‌های فیزیکی و مکانیکی موهای فرفری</a></li>
+<li><a href="#c4-۴-تخلخل،-رطوبت-و-سد-محافظ-مو">۴. تخلخل، رطوبت و سد محافظ مو</a></li>
+<li><a href="#partie-2">بخش دوم — شناخت مشکلات و نیازهای موهای فر</a></li>
+<li><a href="#c5-۵-خشکی،-وزشدگی-و-شکستگی">۵. خشکی، وزشدگی و شکستگی</a></li>
+<li><a href="#c6-۶-پوست-سر-و-مراقبت-اختصاصی">۶. پوست سر و مراقبت اختصاصی</a></li>
+<li><a href="#c7-۷-آسیبهای-حرارتی،-شیمیایی-و-مکانیکی">۷. آسیب‌های حرارتی، شیمیایی و مکانیکی</a></li>
+<li><a href="#partie-3">بخش سوم — اصول مراقبت و مدیریت موهای فرفری</a></li>
+<li><a href="#c8-۸-شستوشو-و-پاکسازی">۸. شست‌وشو و پاک‌سازی</a></li>
+<li><a href="#c9-۹-نرمکنندگی-و-بازکردن-گرهها">۹. نرم‌کنندگی و بازکردن گره‌ها</a></li>
+<li><a href="#c10-۱۰-آبرسانی،-نرمکنندگی-و-حفظ-رطوبت">۱۰. آبرسانی، نرم‌کنندگی و حفظ رطوبت</a></li>
+<li><a href="#c11-۱۱-حالتدهی-و-حفظ-الگوی-فر">۱۱. حالت‌دهی و حفظ الگوی فر</a></li>
+<li><a href="#c12-۱۲-برنامههای-مراقبتی-برای-نیازهای-متفاوت">۱۲. برنامه‌های مراقبتی برای نیازهای متفاوت</a></li>
+<li><a href="#partie-4">بخش چهارم — مواد اولیه تخصصی</a></li>
+<li><a href="#c13-۱۳-مواد-پاککننده-و-Conditioning">۱۳. مواد پاک‌کننده و Conditioning</a></li>
+<li><a href="#c14-۱۴-روغنها،-کرهها-و-امولینتها">۱۴. روغن‌ها، کره‌ها و امولینت‌ها</a></li>
+<li><a href="#c15-۱۵-پروتئینها،-پلیمرها-و-مواد-فعال">۱۵. پروتئین‌ها، پلیمرها و مواد فعال</a></li>
+<li><a href="#partie-5">بخش پنجم — فرمولاسیون، تولید و عیب‌یابی</a></li>
+<li><a href="#c16-۱۶-طراحی-فرمول-محصولات-پاککننده">۱۶. طراحی فرمول محصولات پاک‌کننده</a></li>
+<li><a href="#c17-۱۷-طراحی-نرمکنندهها-و-ماسکها">۱۷. طراحی نرم‌کننده‌ها و ماسک‌ها</a></li>
+<li><a href="#c18-۱۸-طراحی-محصولات-حالتدهنده">۱۸. طراحی محصولات حالت‌دهنده</a></li>
+<li><a href="#c19-۱۹-فرآیند-تولید-و-کنترل-کیفیت">۱۹. فرآیند تولید و کنترل کیفیت</a></li>
+<li><a href="#c20-۲۰-مطالعات-موردی-و-عیبیابی">۲۰. مطالعات موردی و عیب‌یابی</a></li>
+<li><a href="#c21-۲۱-واژهنامه">۲۱. واژه‌نامه</a></li>
+<li><a href="#c22-۲۲-منابع">۲۲. منابع</a></li>
+<li><a href="#c23-۲۳-پیوستها">۲۳. پیوست‌ها</a></li>
 </ol>
 </section>
-<h1 id="c0-۱-شناخت-موهای-موجدار،-فرفری-و-مجعد">۱. شناخت موهای موج‌دار، فرفری و مجعد</h1>
+<section class="page-partie" id="partie-1">
+  <p class="pa-label">بخش</p>
+  <h1>بخش اول — علم و ساختار موهای فرفری</h1>
+  <p class="pa-sub">از هندسهٔ ساقه تا فیزیولوژی فولیکول و رفتار الیاف</p>
+  <p class="pa-ch">فصل‌های ۱ تا ۴</p>
+</section>
+<section class="chapter" id="c1-۱-شناخت-موهای-موجدار،-فرفری-و-مجعد"><h1>۱. شناخت موهای موج‌دار، فرفری و مجعد</h1>
 <p>هر تصمیم درست در مراقبت از موی فرفری، از یک مشاهدهٔ دقیق آغاز می‌شود: مشاهدهٔ شکل ساقه، توزیع تراکم، رفتار سطح و تاریخچهٔ آسیب. این فصل، زبان مشترکی می‌سازد که در سراسر کتاب به آن بازمی‌گردیم؛ زبانی توصیفی که از دسته‌بندی‌های تبلیغاتی فاصله می‌گیرد و به جای آن، سه پرسش را پیش می‌گذارد: ساقه چه شکلی دارد؟ سطح آن چه وضعیتی دارد؟ و چه چیزی در گذشته بر آن گذشته است؟</p>
 <p>پیش از ورود به جزئیات، یک هشدار روش‌شناختی لازم است. در بازار، «نوع ۳C» یا «فر ۴A» به‌سرعت به برچسب هویت تبدیل می‌شود؛ در حالی که این نشانه‌ها ابزار گفت‌وگوی آرایشگری‌اند، نه طبقه‌بندی علمی با اعتبار تشخیصی. هیچ مطالعهٔ داوری‌شده‌ای نشان نداده است که تقسیم‌بندی عددی رایج بتواند تخلخل، استحکام، آب‌گریزی سطح یا نیاز پروتئینی یک ساقهٔ مشخص را پیش‌بینی کند. آنچه در پژوهش‌های الیاف مو تکرار می‌شود، پیوستگی طیفی انحناست: از موج باز تا زیگزاگ، با تغییرات تدریجی در شعاع انحنا، قطر مقطع و توزیع پیوندها.</p>
 <h2>اهداف یادگیری</h2>
@@ -665,12 +591,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Bouillon C, Wilkinson J, eds. <em>The Science of Hair Care.</em> 2nd ed. Boca Raton: CRC Press; 2005.</li>
-<li>Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology.</em> Amsterdam: Elsevier; 2017.</li>
-<li>Wolfram LJ. Human hair: a unique physicochemical composite. <em>J Am Acad Dermatol.</em> 2003;48(6 Suppl):S106–S114.</li>
-</ul>
-<h1 id="c1-۲-آناتومی-و-فیزیولوژی-مو">۲. آناتومی و فیزیولوژی مو</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Bouillon C, Wilkinson J, eds. <em>The Science of Hair Care.</em> 2nd ed. Boca Raton: CRC Press; 2005.</li>
+<li dir="ltr" class="li-ltr">Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology.</em> Amsterdam: Elsevier; 2017.</li>
+<li dir="ltr" class="li-ltr">Wolfram LJ. Human hair: a unique physicochemical composite. <em>J Am Acad Dermatol.</em> 2003;48(6 Suppl):S106–S114.</li>
+</ul></section>
+<section class="chapter" id="c2-۲-آناتومی-و-فیزیولوژی-مو"><h1>۲. آناتومی و فیزیولوژی مو</h1>
 <p>فولیکول مو یک اندام کوچک و مستقل است که در پوست سر کار می‌کند؛ ساقهٔ مو رشته‌ای مرده است که از آن بیرون می‌آید. این تفکیک، ساده به نظر می‌رسد اما بیشتر اشتباه‌های فرمولی از نادیده‌گرفتن آن سرچشمه می‌گیرد: محصولی که روی ساقه می‌ماند، نمی‌تواند چرخهٔ رشد را تغییر دهد؛ و محصولی که روی پوست سر اثر می‌گذارد، همیشه به ساقه نمی‌رسد. در این فصل، ساختار را از درون به بیرون می‌خوانیم و در هر گام می‌پرسیم: این ساختار چه چیزی را ممکن می‌کند و چه چیزی را ناممکن؟</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -1062,12 +988,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Bouillon C, Wilkinson J, eds. <em>The Science of Hair Care.</em> 2nd ed. Boca Raton: CRC Press; 2005.</li>
-<li>Wolfram LJ. Human hair: a unique physicochemical composite. <em>J Am Acad Dermatol.</em> 2003;48(6 Suppl):S106–S114.</li>
-<li>Buffoli B, Rinaldi F, Labanca M, et al. The human hair: from anatomy to physiology. <em>Int J Dermatol.</em> 2014;53(3):331–341.</li>
-</ul>
-<h1 id="c2-۳-ویژگیهای-فیزیکی-و-مکانیکی-موهای-فرفری">۳. ویژگی‌های فیزیکی و مکانیکی موهای فرفری</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Bouillon C, Wilkinson J, eds. <em>The Science of Hair Care.</em> 2nd ed. Boca Raton: CRC Press; 2005.</li>
+<li dir="ltr" class="li-ltr">Wolfram LJ. Human hair: a unique physicochemical composite. <em>J Am Acad Dermatol.</em> 2003;48(6 Suppl):S106–S114.</li>
+<li dir="ltr" class="li-ltr">Buffoli B, Rinaldi F, Labanca M, et al. The human hair: from anatomy to physiology. <em>Int J Dermatol.</em> 2014;53(3):331–341.</li>
+</ul></section>
+<section class="chapter" id="c3-۳-ویژگیهای-فیزیکی-و-مکانیکی-موهای-فرفری"><h1>۳. ویژگی‌های فیزیکی و مکانیکی موهای فرفری</h1>
 <p>ساقهٔ مو را می‌توان مانند یک رشتهٔ مهندسی خواند: کشسان است، در برابر کشش مقاومت می‌کند، در برابر خمش نرم و در برابر فشار عرضی حساس است. تفاوت موی فرفری با موی صاف، در جنس ماده نیست؛ در هندسه، تاریخچهٔ تنش و الگوی تماس میان تارهاست. این فصل، رفتار مکانیکی را از سطح تا حجم بررسی می‌کند و در هر بخش، به یک تصمیم عملی می‌رسد: کدام آزمون، کدام محصول، کدام روش.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -1463,12 +1389,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Evans TA. Measuring the influence of fibre type, conditioner and comb on hair friction. <em>Int J Cosmet Sci.</em> 2013;35(3):280–288.</li>
-<li>Bhushan B. Nanoscale characterization of human hair and hair conditioners. <em>Prog Mater Sci.</em> 2008;53(4):585–710.</li>
-<li>Tate ML, Kamath YK, Ruetsch SB, Weigmann HD. Quantification and prevention of hair damage. <em>J Soc Cosmet Chem.</em> 1993;44:347–371.</li>
-</ul>
-<h1 id="c3-۴-تخلخل،-رطوبت-و-سد-محافظ-مو">۴. تخلخل، رطوبت و سد محافظ مو</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Evans TA. Measuring the influence of fibre type, conditioner and comb on hair friction. <em>Int J Cosmet Sci.</em> 2013;35(3):280–288.</li>
+<li dir="ltr" class="li-ltr">Bhushan B. Nanoscale characterization of human hair and hair conditioners. <em>Prog Mater Sci.</em> 2008;53(4):585–710.</li>
+<li dir="ltr" class="li-ltr">Tate ML, Kamath YK, Ruetsch SB, Weigmann HD. Quantification and prevention of hair damage. <em>J Soc Cosmet Chem.</em> 1993;44:347–371.</li>
+</ul></section>
+<section class="chapter" id="c4-۴-تخلخل،-رطوبت-و-سد-محافظ-مو"><h1>۴. تخلخل، رطوبت و سد محافظ مو</h1>
 <p>«تخلخل مو» یکی از پرتکرارترین اصطلاحات بازار موی فرفری است و یکی از کم‌دقت‌ترین آن‌ها. مصرف‌کننده می‌شنود که موی او «تخلخل بالا» دارد، پس باید محصول سنگین‌تر بخرد؛ فرمولاتور می‌شنود که باید «آب بیشتری برساند»؛ و هر دو، اغلب از یک خطای مفهومی آغاز می‌کنند: تخلخل، یک ویژگی کیفی سطح است، نه یک عدد قابل اندازه‌گیری با آزمون شناورشدن در لیوان آب. این فصل، مفهوم را از توضیح بازاری جدا می‌کند و به رفتار واقعی آب در ساقه می‌رسد.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -1826,12 +1752,18 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Bouillon C, Wilkinson J, eds. <em>The Science of Hair Care.</em> 2nd ed. Boca Raton: CRC Press; 2005.</li>
-<li>Breakspear S, Smith JR, Luengo G. Effect of the covalently linked fatty acid 18-MEA on the nanotribology of hair's outermost surface. <em>J Struct Biol.</em> 2005;149(3):235–242.</li>
-<li>Tanamachi H, Tokunaga S, Tanji N, Oguri M, Inoue S. In vitro evaluation of dehydration effects on human hair. <em>J Cosmet Sci.</em> 2004;55(6):537–545.</li>
-</ul>
-<h1 id="c4-۵-خشکی،-وزشدگی-و-شکستگی">۵. خشکی، وزشدگی و شکستگی</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Bouillon C, Wilkinson J, eds. <em>The Science of Hair Care.</em> 2nd ed. Boca Raton: CRC Press; 2005.</li>
+<li dir="ltr" class="li-ltr">Breakspear S, Smith JR, Luengo G. Effect of the covalently linked fatty acid 18-MEA on the nanotribology of hair's outermost surface. <em>J Struct Biol.</em> 2005;149(3):235–242.</li>
+<li dir="ltr" class="li-ltr">Tanamachi H, Tokunaga S, Tanji N, Oguri M, Inoue S. In vitro evaluation of dehydration effects on human hair. <em>J Cosmet Sci.</em> 2004;55(6):537–545.</li>
+</ul></section>
+<section class="page-partie" id="partie-2">
+  <p class="pa-label">بخش</p>
+  <h1>بخش دوم — شناخت مشکلات و نیازهای موهای فر</h1>
+  <p class="pa-sub">خشکی، گره، پوست سر و آسیب‌های حرارتی و شیمیایی</p>
+  <p class="pa-ch">فصل‌های ۵ تا ۷</p>
+</section>
+<section class="chapter" id="c5-۵-خشکی،-وزشدگی-و-شکستگی"><h1>۵. خشکی، وزشدگی و شکستگی</h1>
 <p>موی فرفری در گفت‌وگوی روزمره، «موی خشک» نامیده می‌شود. این توصیف، راحت اما گمراه‌کننده است، چون سه پدیدهٔ متفاوت را زیر یک واژه جمع می‌کند: کمبود آب در ساقه، نبود چربی در سطح، و کاهش کشسانی ساختاری. هر سه، نشانهٔ ظاهری مشابهی می‌سازند — زبری، مات بودن، وز — اما درمان‌های متفاوتی می‌خواهند. در این فصل، این سه پدیده را از هم جدا می‌کنیم، سپس به دو پیامد مهم آن‌ها می‌رسیم: موخوره و شکستگی.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -2304,12 +2236,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Evans TA. Measuring the influence of fibre type, conditioner and comb on hair friction. <em>Int J Cosmet Sci.</em> 2013;35(3):280–288.</li>
-<li>Sinclair R. Healthy hair: what is it? <em>J Investig Dermatol Symp Proc.</em> 2007;12(2):2–5.</li>
-<li>Draelos ZD. <em>Cosmetics and Dermatologic Problems and Solutions.</em> 3rd ed. Boca Raton: CRC Press; 2011.</li>
-</ul>
-<h1 id="c5-۶-پوست-سر-و-مراقبت-اختصاصی">۶. پوست سر و مراقبت اختصاصی</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Evans TA. Measuring the influence of fibre type, conditioner and comb on hair friction. <em>Int J Cosmet Sci.</em> 2013;35(3):280–288.</li>
+<li dir="ltr" class="li-ltr">Sinclair R. Healthy hair: what is it? <em>J Investig Dermatol Symp Proc.</em> 2007;12(2):2–5.</li>
+<li dir="ltr" class="li-ltr">Draelos ZD. <em>Cosmetics and Dermatologic Problems and Solutions.</em> 3rd ed. Boca Raton: CRC Press; 2011.</li>
+</ul></section>
+<section class="chapter" id="c6-۶-پوست-سر-و-مراقبت-اختصاصی"><h1>۶. پوست سر و مراقبت اختصاصی</h1>
 <p>مراقبت از موی فرفری، در بسیاری از روتین‌ها با پوست سر آغاز می‌شود و به آن بازمی‌گردد. پوست سر، بستر رشد و منبع چربی طبیعی است؛ اما در موی فرفری، همین بستر با مجموعه‌ای از چالش‌های خاص روبه‌روست: توزیع ناهموار سبوم، دشواری دسترسی به پوست با تراکم بالا، تجمع مواد در ناحیهٔ ریشه، و مرز باریک میان «مشکل آرایشی» و «بیماری پوست». این فصل، این مرز را روشن می‌کند.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -2784,12 +2716,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Borda LJ, Wikramanayake TC. Seborrheic dermatitis and dandruff: a comprehensive review. <em>J Clin Investig Dermatol.</em> 2015;3(2):10.</li>
-<li>Clavaud C, Jourdain R, Bar-Hen A, et al. Dandruff is associated with disequilibrium in the proportion of the major bacterial and fungal populations colonizing the scalp. <em>PLoS One.</em> 2013;8(3):e58203.</li>
-<li>Draelos ZD. <em>Cosmetics and Dermatologic Problems and Solutions.</em> 3rd ed. Boca Raton: CRC Press; 2011.</li>
-<li>Schwartz JR, Messenger AG, Tosti A, et al. A comprehensive pathophysiology of dandruff and seborrheic dermatitis. <em>Acta Derm Venereol.</em> 2013;93(2):131–137.</li>
-</ul>
-<h1 id="c6-۷-آسیبهای-حرارتی،-شیمیایی-و-مکانیکی">۷. آسیب‌های حرارتی، شیمیایی و مکانیکی</h1>
+<li dir="ltr" class="li-ltr">Borda LJ, Wikramanayake TC. Seborrheic dermatitis and dandruff: a comprehensive review. <em>J Clin Investig Dermatol.</em> 2015;3(2):10.</li>
+<li dir="ltr" class="li-ltr">Clavaud C, Jourdain R, Bar-Hen A, et al. Dandruff is associated with disequilibrium in the proportion of the major bacterial and fungal populations colonizing the scalp. <em>PLoS One.</em> 2013;8(3):e58203.</li>
+<li dir="ltr" class="li-ltr">Draelos ZD. <em>Cosmetics and Dermatologic Problems and Solutions.</em> 3rd ed. Boca Raton: CRC Press; 2011.</li>
+<li dir="ltr" class="li-ltr">Schwartz JR, Messenger AG, Tosti A, et al. A comprehensive pathophysiology of dandruff and seborrheic dermatitis. <em>Acta Derm Venereol.</em> 2013;93(2):131–137.</li>
+</ul></section>
+<section class="chapter" id="c7-۷-آسیبهای-حرارتی،-شیمیایی-و-مکانیکی"><h1>۷. آسیب‌های حرارتی، شیمیایی و مکانیکی</h1>
 <p>سه نوع آسیب، بیشترین سهم را در فرسودگی موی فرفری دارند: حرارت، مواد شیمیایی و نیروی مکانیکی. هر سه، از یک الگوی مشترک پیروی می‌کنند: آسیب تجمعی است، آستانه‌ای دارد و اثر آن اغلب با تأخیر ظاهر می‌شود. به همین دلیل، مصرف‌کننده معمولاً علت را نمی‌بیند و محصول را متهم می‌کند. این فصل، سازوکار هر آسیب را توضیح می‌دهد و در پایان، مرز ادعاهای «ترمیم» را روشن می‌کند.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -3261,12 +3193,18 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>McMullen R, Jachowicz J. Thermal degradation of hair. <em>J Cosmet Sci.</em> 2003;54(4):335–350.</li>
-<li>Lee Y, Kim YD, Hyun HJ, et al. Hair shaft damage from heat and mechanical stress. <em>Ann Dermatol.</em> 2011;23(4):455–462.</li>
-<li>Gavazzoni Dias MF. Hair cosmetics: an overview. <em>Int J Trichology.</em> 2015;7(1):2–15.</li>
-</ul>
-<h1 id="c7-۸-شستوشو-و-پاکسازی">۸. شست‌وشو و پاک‌سازی</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">McMullen R, Jachowicz J. Thermal degradation of hair. <em>J Cosmet Sci.</em> 2003;54(4):335–350.</li>
+<li dir="ltr" class="li-ltr">Lee Y, Kim YD, Hyun HJ, et al. Hair shaft damage from heat and mechanical stress. <em>Ann Dermatol.</em> 2011;23(4):455–462.</li>
+<li dir="ltr" class="li-ltr">Gavazzoni Dias MF. Hair cosmetics: an overview. <em>Int J Trichology.</em> 2015;7(1):2–15.</li>
+</ul></section>
+<section class="page-partie" id="partie-3">
+  <p class="pa-label">بخش</p>
+  <h1>بخش سوم — اصول مراقبت و مدیریت موهای فرفری</h1>
+  <p class="pa-sub">شست‌وشو، نرم‌کنندگی، آبرسانی، حالت‌دهی و برنامه‌های انتخاب</p>
+  <p class="pa-ch">فصل‌های ۸ تا ۱۲</p>
+</section>
+<section class="chapter" id="c8-۸-شستوشو-و-پاکسازی"><h1>۸. شست‌وشو و پاک‌سازی</h1>
 <p>شست‌وشو، پرتکرارترین تعامل مصرف‌کننده با محصول است و بیشترین اثر تجمعی را دارد. یک شامپوی نامناسب، در یک بار مصرف مشکلی نمی‌سازد؛ در پنجاه بار مصرف، سد سطحی را فرسوده می‌کند. برای موی فرفری، این موضوع پیچیده‌تر است، چون شست‌وشو باید دو هدف متضاد را هم‌زمان برآورده کند: پاک‌سازی پوست سر و حفظ چربی ساقه.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -3725,12 +3663,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Ananthapadmanabhan KP, Moore DJ, Subramanyan K, Misra M, Meyer F. Cleansing without compromise: the impact of cleansers on the skin barrier. <em>Dermatol Ther.</em> 2004;17(Suppl 1):16–25.</li>
-<li>Draelos ZD. The science behind skin care: cleansers. <em>J Cosmet Dermatol.</em> 2018;17(1):8–14.</li>
-<li>Gavazzoni Dias MF. Hair cosmetics: an overview. <em>Int J Trichology.</em> 2015;7(1):2–15.</li>
-</ul>
-<h1 id="c8-۹-نرمکنندگی-و-بازکردن-گرهها">۹. نرم‌کنندگی و بازکردن گره‌ها</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Ananthapadmanabhan KP, Moore DJ, Subramanyan K, Misra M, Meyer F. Cleansing without compromise: the impact of cleansers on the skin barrier. <em>Dermatol Ther.</em> 2004;17(Suppl 1):16–25.</li>
+<li dir="ltr" class="li-ltr">Draelos ZD. The science behind skin care: cleansers. <em>J Cosmet Dermatol.</em> 2018;17(1):8–14.</li>
+<li dir="ltr" class="li-ltr">Gavazzoni Dias MF. Hair cosmetics: an overview. <em>Int J Trichology.</em> 2015;7(1):2–15.</li>
+</ul></section>
+<section class="chapter" id="c9-۹-نرمکنندگی-و-بازکردن-گرهها"><h1>۹. نرم‌کنندگی و بازکردن گره‌ها</h1>
 <p>نرم‌کننده، پرکاربردترین و کم‌شناخته‌شده‌ترین محصول مراقبت مو است. مصرف‌کننده اثر آن را با «حس نرمی» می‌سنجد؛ فرمولاتور آن را با ضریب اصطکاک، توانایی بازکردن گره و پایداری فیلم می‌سنجد. برای موی فرفری، نرم‌کننده نقش دوگانه دارد: کاهش آسیب مکانیکی در حین بازکردن گره، و ایجاد بستر مناسب برای حالت‌دهی. این فصل، از شیمی کاتیونیک‌ها تا پروتکل عملی بازکردن گره را پوشش می‌دهد.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -4171,12 +4109,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Bouillon C, Wilkinson J, eds. <em>The Science of Hair Care.</em> 2nd ed. Boca Raton: CRC Press; 2005.</li>
-<li>Evans TA. Measuring the influence of fibre type, conditioner and comb on hair friction. <em>Int J Cosmet Sci.</em> 2013;35(3):280–288.</li>
-<li>Schueller R, Romanowski P, eds. <em>Multifunctional Cosmetics.</em> New York: Marcel Dekker; 2002.</li>
-</ul>
-<h1 id="c9-۱۰-آبرسانی،-نرمکنندگی-و-حفظ-رطوبت">۱۰. آبرسانی، نرم‌کنندگی و حفظ رطوبت</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Bouillon C, Wilkinson J, eds. <em>The Science of Hair Care.</em> 2nd ed. Boca Raton: CRC Press; 2005.</li>
+<li dir="ltr" class="li-ltr">Evans TA. Measuring the influence of fibre type, conditioner and comb on hair friction. <em>Int J Cosmet Sci.</em> 2013;35(3):280–288.</li>
+<li dir="ltr" class="li-ltr">Schueller R, Romanowski P, eds. <em>Multifunctional Cosmetics.</em> New York: Marcel Dekker; 2002.</li>
+</ul></section>
+<section class="chapter" id="c10-۱۰-آبرسانی،-نرمکنندگی-و-حفظ-رطوبت"><h1>۱۰. آبرسانی، نرم‌کنندگی و حفظ رطوبت</h1>
 <p>«آبرسانی» در بازار موی فرفری، واژه‌ای است که همه‌چیز و هیچ‌چیز را توصیف می‌کند. در این فصل، این واژه را به سه سازوکار قابل تعریف تجزیه می‌کنیم: هومکتانت‌ها که آب را می‌گیرند، امولینت‌ها که سطح را نرم می‌کنند، و اکلوزیوها که تبخیر را کند می‌کنند. سپس می‌بینیم که چرا تعادل میان این سه، مهم‌تر از قدرت هر یک است.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -4650,12 +4588,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology.</em> Amsterdam: Elsevier; 2017.</li>
-<li>Rele AS, Mohile RB. Effect of mineral oil, sunflower oil, and coconut oil on prevention of hair damage. <em>J Cosmet Sci.</em> 2003;54(2):175–192.</li>
-<li>Ruetsch SB, Kamath YK, Rele AS, Mohile RB. Secondary ion mass spectrometric investigation of penetration of coconut and mineral oils into human hair fibers. <em>J Cosmet Sci.</em> 2001;52(3):169–184.</li>
-</ul>
-<h1 id="c10-۱۱-حالتدهی-و-حفظ-الگوی-فر">۱۱. حالت‌دهی و حفظ الگوی فر</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology.</em> Amsterdam: Elsevier; 2017.</li>
+<li dir="ltr" class="li-ltr">Rele AS, Mohile RB. Effect of mineral oil, sunflower oil, and coconut oil on prevention of hair damage. <em>J Cosmet Sci.</em> 2003;54(2):175–192.</li>
+<li dir="ltr" class="li-ltr">Ruetsch SB, Kamath YK, Rele AS, Mohile RB. Secondary ion mass spectrometric investigation of penetration of coconut and mineral oils into human hair fibers. <em>J Cosmet Sci.</em> 2001;52(3):169–184.</li>
+</ul></section>
+<section class="chapter" id="c11-۱۱-حالتدهی-و-حفظ-الگوی-فر"><h1>۱۱. حالت‌دهی و حفظ الگوی فر</h1>
 <p>حالت‌دهی، هنر تثبیت شکلی است که مو به‌طور طبیعی دارد. برخلاف تصور رایج، محصول حالت‌دهنده «فر نمی‌سازد»؛ حلقه‌ها را در کنار هم نگه می‌دارد، آب اضافی را در زمان خشک‌شدن کنترل می‌کند و شکل را در برابر رطوبت و حرکت محافظت می‌کند. این فصل، از شیمی فیلم‌ها تا روش خشک‌کردن و پدیدهٔ Cast را پوشش می‌دهد.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -5206,12 +5144,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology.</em> Amsterdam: Elsevier; 2017.</li>
-<li>Lochhead RY. The role of polymers in hair styling. In: <em>Polymers for Personal Care.</em> 2019.</li>
-<li>Tadros TF. <em>Emulsions: Formation, Stability, Industrial Applications.</em> Berlin: De Gruyter; 2016.</li>
-</ul>
-<h1 id="c11-۱۲-برنامههای-مراقبتی-برای-نیازهای-متفاوت">۱۲. برنامه‌های مراقبتی برای نیازهای متفاوت</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology.</em> Amsterdam: Elsevier; 2017.</li>
+<li dir="ltr" class="li-ltr">Lochhead RY. The role of polymers in hair styling. In: <em>Polymers for Personal Care.</em> 2019.</li>
+<li dir="ltr" class="li-ltr">Tadros TF. <em>Emulsions: Formation, Stability, Industrial Applications.</em> Berlin: De Gruyter; 2016.</li>
+</ul></section>
+<section class="chapter" id="c12-۱۲-برنامههای-مراقبتی-برای-نیازهای-متفاوت"><h1>۱۲. برنامه‌های مراقبتی برای نیازهای متفاوت</h1>
 <p>تا اینجا، ابزارها را شناختیم: شست‌وشو، نرم‌کنندگی، آبرسانی و حالت‌دهی. اکنون این ابزارها را به برنامه تبدیل می‌کنیم. یک برنامهٔ خوب، سه ویژگی دارد: با وضعیت واقعی فرد آغاز می‌شود، قابل اجرا در زندگی روزمره است، و سنجهٔ پیگیری دارد. در این فصل، ده پروفایل رایج را با برنامهٔ مشخص بررسی می‌کنیم و در پایان، اثر اقلیم را می‌سنجیم.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -5833,12 +5771,18 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Draelos ZD. <em>Cosmetics and Dermatologic Problems and Solutions.</em> 3rd ed. Boca Raton: CRC Press; 2011.</li>
-<li>Gavazzoni Dias MF. Hair cosmetics: an overview. <em>Int J Trichology.</em> 2015;7(1):2–15.</li>
-<li>Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology.</em> Amsterdam: Elsevier; 2017.</li>
-</ul>
-<h1 id="c12-۱۳-مواد-پاککننده-و-Conditioning">۱۳. مواد پاک‌کننده و Conditioning</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Draelos ZD. <em>Cosmetics and Dermatologic Problems and Solutions.</em> 3rd ed. Boca Raton: CRC Press; 2011.</li>
+<li dir="ltr" class="li-ltr">Gavazzoni Dias MF. Hair cosmetics: an overview. <em>Int J Trichology.</em> 2015;7(1):2–15.</li>
+<li dir="ltr" class="li-ltr">Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology.</em> Amsterdam: Elsevier; 2017.</li>
+</ul></section>
+<section class="page-partie" id="partie-4">
+  <p class="pa-label">بخش</p>
+  <h1>بخش چهارم — مواد اولیه تخصصی</h1>
+  <p class="pa-sub">سورفکتانت‌ها، کاتیونیک‌ها، روغن‌ها، پلیمرها و مواد فعال</p>
+  <p class="pa-ch">فصل‌های ۱۳ تا ۱۵</p>
+</section>
+<section class="chapter" id="c13-۱۳-مواد-پاککننده-و-Conditioning"><h1>۱۳. مواد پاک‌کننده و Conditioning</h1>
 <p>این فصل، مواد اولیه را با نگاه فرمولاتور بررسی می‌کند: چه می‌کنند، چه مقدار به کار می‌روند، با چه موادی ناسازگارند و چه محدودیت مقرراتی دارند. هدف، فهرست‌کردن نام تجاری نیست؛ ساختن جدول تصمیم است تا هنگام نوشتن فرمول، انتخاب بر پایهٔ عملکرد باشد، نه بر پایهٔ تبلیغ.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -6323,12 +6267,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Schueller R, Romanowski P, eds. <em>Multifunctional Cosmetics.</em> New York: Marcel Dekker; 2002.</li>
-<li>Tadros TF. <em>Emulsions: Formation, Stability, Industrial Applications.</em> Berlin: De Gruyter; 2016.</li>
-<li>Ananthapadmanabhan KP, et al. Cleansing without compromise. <em>Dermatol Ther.</em> 2004;17(Suppl 1):16–25.</li>
-</ul>
-<h1 id="c13-۱۴-روغنها،-کرهها-و-امولینتها">۱۴. روغن‌ها، کره‌ها و امولینت‌ها</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Schueller R, Romanowski P, eds. <em>Multifunctional Cosmetics.</em> New York: Marcel Dekker; 2002.</li>
+<li dir="ltr" class="li-ltr">Tadros TF. <em>Emulsions: Formation, Stability, Industrial Applications.</em> Berlin: De Gruyter; 2016.</li>
+<li dir="ltr" class="li-ltr">Ananthapadmanabhan KP, et al. Cleansing without compromise. <em>Dermatol Ther.</em> 2004;17(Suppl 1):16–25.</li>
+</ul></section>
+<section class="chapter" id="c14-۱۴-روغنها،-کرهها-و-امولینتها"><h1>۱۴. روغن‌ها، کره‌ها و امولینت‌ها</h1>
 <p>روغن‌ها، پرکشش‌ترین مواد در بازار موی فرفری‌اند: از «روغن معجزه‌آسا» تا «روغن ممنوعه». واقعیت، ساده‌تر و مفیدتر است: هر روغن، ترکیبی از اسیدهای چرب با طول و اشباع متفاوت است و رفتار آن را می‌توان از همین ترکیب پیش‌بینی کرد. این فصل، روغن‌ها را با معیار شیمیایی مقایسه می‌کند و به شواهد واقعی نفوذ می‌رسد.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -6877,12 +6821,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Ruetsch SB, Kamath YK, Rele AS, Mohile RB. Secondary ion mass spectrometric investigation of penetration of coconut and mineral oils into human hair fibers. <em>J Cosmet Sci.</em> 2001;52(3):169–184.</li>
-<li>Rele AS, Mohile RB. Effect of mineral oil, sunflower oil, and coconut oil on prevention of hair damage. <em>J Cosmet Sci.</em> 2003;54(2):175–192.</li>
-<li>Sharifi N, Hamedeyazdan S, Shokri J, Monajjemzadeh F. Argan oil as a pretreatment of human hair before exposure to oxidative damage. <em>J Cosmet Dermatol.</em> 2022;21(10):5010–5017.</li>
-<li>Phong C, Lee V, Yale K, Sung C, Mesinkovska N. Coconut, castor, and argan oil for hair: a systematic review. <em>J Drugs Dermatol.</em> 2022;21(7):751–757.</li>
-</ul>
-<h1 id="c14-۱۵-پروتئینها،-پلیمرها-و-مواد-فعال">۱۵. پروتئین‌ها، پلیمرها و مواد فعال</h1>
+<li dir="ltr" class="li-ltr">Ruetsch SB, Kamath YK, Rele AS, Mohile RB. Secondary ion mass spectrometric investigation of penetration of coconut and mineral oils into human hair fibers. <em>J Cosmet Sci.</em> 2001;52(3):169–184.</li>
+<li dir="ltr" class="li-ltr">Rele AS, Mohile RB. Effect of mineral oil, sunflower oil, and coconut oil on prevention of hair damage. <em>J Cosmet Sci.</em> 2003;54(2):175–192.</li>
+<li dir="ltr" class="li-ltr">Sharifi N, Hamedeyazdan S, Shokri J, Monajjemzadeh F. Argan oil as a pretreatment of human hair before exposure to oxidative damage. <em>J Cosmet Dermatol.</em> 2022;21(10):5010–5017.</li>
+<li dir="ltr" class="li-ltr">Phong C, Lee V, Yale K, Sung C, Mesinkovska N. Coconut, castor, and argan oil for hair: a systematic review. <em>J Drugs Dermatol.</em> 2022;21(7):751–757.</li>
+</ul></section>
+<section class="chapter" id="c15-۱۵-پروتئینها،-پلیمرها-و-مواد-فعال"><h1>۱۵. پروتئین‌ها، پلیمرها و مواد فعال</h1>
 <p>مواد فعال، ارزش افزودهٔ فرمول را می‌سازند و هم‌زمان، بیشترین ادعاهای بی‌پشتوانه را. این فصل، سه خانواده را بررسی می‌کند: پروتئین‌ها و آمینواسیدها، پلیمرهای عملکردی، و مواد فعال پوست سر و ساقه. در پایان، معیار دقیق تفکیک ادعای مجاز از ادعای ممنوع را می‌آوریم.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -7403,12 +7347,18 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology.</em> Amsterdam: Elsevier; 2017.</li>
-<li>Draelos ZD. <em>Cosmetics and Dermatologic Problems and Solutions.</em> 3rd ed. Boca Raton: CRC Press; 2011.</li>
-<li>Commission Regulation (EU) No 655/2013 on common criteria for claims.</li>
-</ul>
-<h1 id="c15-۱۶-طراحی-فرمول-محصولات-پاککننده">۱۶. طراحی فرمول محصولات پاک‌کننده</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology.</em> Amsterdam: Elsevier; 2017.</li>
+<li dir="ltr" class="li-ltr">Draelos ZD. <em>Cosmetics and Dermatologic Problems and Solutions.</em> 3rd ed. Boca Raton: CRC Press; 2011.</li>
+<li dir="ltr" class="li-ltr">Commission Regulation (EU) No 655/2013 on common criteria for claims.</li>
+</ul></section>
+<section class="page-partie" id="partie-5">
+  <p class="pa-label">بخش</p>
+  <h1>بخش پنجم — فرمولاسیون، تولید و عیب‌یابی</h1>
+  <p class="pa-sub">پانزده فرمول کامل، فرآیند ساخت، کنترل کیفیت و مطالعات موردی</p>
+  <p class="pa-ch">فصل‌های ۱۶ تا ۲۰</p>
+</section>
+<section class="chapter" id="c16-۱۶-طراحی-فرمول-محصولات-پاککننده"><h1>۱۶. طراحی فرمول محصولات پاک‌کننده</h1>
 <p>فرمول پاک‌کننده، ساده‌ترین فرمول از نظر تعداد مواد و دشوارترین از نظر تعادل است. هر تصمیم در آن، دو پیامد هم‌زمان دارد: پاک‌سازی بیشتر، اما تحریک بیشتر؛ کف بیشتر، اما حس خشک‌تر. در این فصل، سه فرمول کامل ارائه می‌شود: شامپوی ملایم موی فرفری، شامپوی پاک‌کنندهٔ تجمع و Co-wash. هر فرمول با درصد دقیق، مجموع ۱۰۰٪، نقش هر ماده، ترتیب افزودن، شرایط ساخت، pH، کنترل کیفیت، بسته‌بندی، محدودیت پایداری و راه‌حل مشکلات احتمالی آمده است.</p>
 <p>&gt; <strong>قاعدهٔ خواندن فرمول‌ها:</strong> درصدها چارچوب طراحی‌اند. پیش از ساخت، سقف مقرراتی هر ماده را از مرجع رسمی بازار خود بگیرید و با برگهٔ فنی روز تأمین‌کننده تطبیق دهید. هیچ فرمولی در این کتاب، جای ارزیابی ایمنی و آزمون پایداری واقعی را نمی‌گیرد.</p>
 <h2>اهداف یادگیری</h2>
@@ -8007,12 +7957,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Ananthapadmanabhan KP, Moore DJ, Subramanyan K, Misra M, Meyer F. Cleansing without compromise. <em>Dermatol Ther.</em> 2004;17(Suppl 1):16–25.</li>
-<li>ISO 11930 — Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a cosmetic product.</li>
-<li>ISO 22716 — Cosmetics — Good Manufacturing Practices (GMP).</li>
-</ul>
-<h1 id="c16-۱۷-طراحی-نرمکنندهها-و-ماسکها">۱۷. طراحی نرم‌کننده‌ها و ماسک‌ها</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Ananthapadmanabhan KP, Moore DJ, Subramanyan K, Misra M, Meyer F. Cleansing without compromise. <em>Dermatol Ther.</em> 2004;17(Suppl 1):16–25.</li>
+<li dir="ltr" class="li-ltr">ISO 11930 — Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a cosmetic product.</li>
+<li dir="ltr" class="li-ltr">ISO 22716 — Cosmetics — Good Manufacturing Practices (GMP).</li>
+</ul></section>
+<section class="chapter" id="c17-۱۷-طراحی-نرمکنندهها-و-ماسکها"><h1>۱۷. طراحی نرم‌کننده‌ها و ماسک‌ها</h1>
 <p>نرم‌کننده، بیشترین اثر حسی را با کمترین تغییر در معماری فرمول می‌سازد: یک امولسیون سادهٔ آب در روغن با کاتیونیک، الکل چرب و امولینت. اما همین سادگی، خطاها را پنهان می‌کند: نسبت نادرست کاتیونیک به الکل چرب، حس سنگین؛ pH نامناسب، رسوب؛ و دوز بالای پلیمر، تجمع. در این فصل، هشت فرمول کامل ارائه می‌شود: از نرم‌کنندهٔ روزانه تا مراقبت موی رنگ‌شده، محافظ حرارتی و لوسیون پوست سر.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -8766,12 +8716,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Bouillon C, Wilkinson J, eds. <em>The Science of Hair Care.</em> 2nd ed. Boca Raton: CRC Press; 2005.</li>
-<li>Tadros TF. <em>Emulsions: Formation, Stability, Industrial Applications.</em> Berlin: De Gruyter; 2016.</li>
-<li>ISO/TR 18811 — Cosmetics — Guidelines for the stability testing of cosmetic products.</li>
-<li>Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology.</em> Amsterdam: Elsevier; 2017.</li>
-</ul>
-<h1 id="c17-۱۸-طراحی-محصولات-حالتدهنده">۱۸. طراحی محصولات حالت‌دهنده</h1>
+<li dir="ltr" class="li-ltr">Bouillon C, Wilkinson J, eds. <em>The Science of Hair Care.</em> 2nd ed. Boca Raton: CRC Press; 2005.</li>
+<li dir="ltr" class="li-ltr">Tadros TF. <em>Emulsions: Formation, Stability, Industrial Applications.</em> Berlin: De Gruyter; 2016.</li>
+<li dir="ltr" class="li-ltr">ISO/TR 18811 — Cosmetics — Guidelines for the stability testing of cosmetic products.</li>
+<li dir="ltr" class="li-ltr">Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology.</em> Amsterdam: Elsevier; 2017.</li>
+</ul></section>
+<section class="chapter" id="c18-۱۸-طراحی-محصولات-حالتدهنده"><h1>۱۸. طراحی محصولات حالت‌دهنده</h1>
 <p>حالت‌دهنده خوب، سه کار می‌کند: شکل را تثبیت می‌کند، در برابر رطوبت محافظت می‌کند و حس سنگین نمی‌دهد. این سه هدف، در تضاد نسبی با هم‌اند: تثبیت بیشتر معمولاً به فیلم سخت‌تر و حس سنگین‌تر می‌انجامد. در این فصل، چهار فرمول کامل ارائه می‌شود: کرم فر، ژل فر، فوم فر و سرم ضدوز.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -9381,12 +9331,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Lochhead RY. The role of polymers in hair styling. In: <em>Polymers for Personal Care.</em> 2019.</li>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology.</em> Amsterdam: Elsevier; 2017.</li>
-<li>Tadros TF. <em>Emulsions: Formation, Stability, Industrial Applications.</em> Berlin: De Gruyter; 2016.</li>
-</ul>
-<h1 id="c18-۱۹-فرآیند-تولید-و-کنترل-کیفیت">۱۹. فرآیند تولید و کنترل کیفیت</h1>
+<li dir="ltr" class="li-ltr">Lochhead RY. The role of polymers in hair styling. In: <em>Polymers for Personal Care.</em> 2019.</li>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology.</em> Amsterdam: Elsevier; 2017.</li>
+<li dir="ltr" class="li-ltr">Tadros TF. <em>Emulsions: Formation, Stability, Industrial Applications.</em> Berlin: De Gruyter; 2016.</li>
+</ul></section>
+<section class="chapter" id="c19-۱۹-فرآیند-تولید-و-کنترل-کیفیت"><h1>۱۹. فرآیند تولید و کنترل کیفیت</h1>
 <p>فرمول خوب، بدون فرآیند کنترل‌شده، محصول بد می‌سازد. این فصل، مسیر ساخت را از توزین تا آزادسازی بچ دنبال می‌کند و در هر گام، نقطهٔ کنترل بحرانی را مشخص می‌کند. هدف، ارائهٔ یک سیستم ساده اما کامل است که در کارگاه کوچک هم قابل اجرا باشد.</p>
 <h2>اهداف یادگیری</h2>
 <p>در پایان این فصل، خواننده می‌تواند:</p>
@@ -10077,13 +10027,13 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>ISO 22716 — Cosmetics — Good Manufacturing Practices (GMP).</li>
-<li>ISO 11930 — Evaluation of the antimicrobial protection of a cosmetic product.</li>
-<li>ISO/TR 18811 — Guidelines for the stability testing of cosmetic products.</li>
-<li>ISO 21149 / ISO 16212 — Methods for microbiological enumeration.</li>
-<li>Regulation (EC) No 1223/2009 on cosmetic products.</li>
-</ul>
-<h1 id="c19-۲۰-مطالعات-موردی-و-عیبیابی">۲۰. مطالعات موردی و عیب‌یابی</h1>
+<li dir="ltr" class="li-ltr">ISO 22716 — Cosmetics — Good Manufacturing Practices (GMP).</li>
+<li dir="ltr" class="li-ltr">ISO 11930 — Evaluation of the antimicrobial protection of a cosmetic product.</li>
+<li dir="ltr" class="li-ltr">ISO/TR 18811 — Guidelines for the stability testing of cosmetic products.</li>
+<li dir="ltr" class="li-ltr">ISO 21149 / ISO 16212 — Methods for microbiological enumeration.</li>
+<li dir="ltr" class="li-ltr">Regulation (EC) No 1223/2009 on cosmetic products.</li>
+</ul></section>
+<section class="chapter" id="c20-۲۰-مطالعات-موردی-و-عیبیابی"><h1>۲۰. مطالعات موردی و عیب‌یابی</h1>
 <p>فرمولاتور خوب، با مشاهدهٔ نشانه آغاز می‌کند، نه با تغییر فرمول. این فصل، ده مطالعهٔ موردی را از کارگاه واقعی بازسازی می‌کند: نشانه، فرضیه‌های ممکن، آزمون تشخیصی، تصمیم و نتیجه. در هر مورد، دو نکته مهم است: <strong>یک متغیر در هر نسخه</strong>، و <strong>ثبت دقیق</strong>، تا دفعهٔ بعد بتوان از تجربه استفاده کرد.</p>
 <p>&gt; <strong>یادداشت روش‌شناختی:</strong> مطالعات این فصل، سناریوهای آموزشی مبتنی بر خطاهای شناخته‌شدهٔ فرمولاسیون‌اند. نتایج گزارش‌شده، «مشاهدهٔ فرضی» نیستند؛ آن‌ها الگوی «اگر این تغییر داده شود، این اثر انتظار می‌رود» را نشان می‌دهند. هیچ آزمون واقعی در این کتاب انجام نشده و هیچ داده‌ای جعل نشده است.</p>
 <h2>۲۰-۱ محصولی که فر را سنگین می‌کند</h2>
@@ -10477,12 +10427,12 @@ li { break-inside: avoid; page-break-inside: avoid; }
 </ol>
 <h2>منابع فصل</h2>
 <ul>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
-<li>Tadros TF. <em>Emulsions: Formation, Stability, Industrial Applications.</em> Berlin: De Gruyter; 2016.</li>
-<li>ISO/TR 18811 — Guidelines for the stability testing of cosmetic products.</li>
-<li>Draelos ZD. <em>Cosmetics and Dermatologic Problems and Solutions.</em> 3rd ed. Boca Raton: CRC Press; 2011.</li>
-</ul>
-<h1 id="c20-۲۱-واژهنامه">۲۱. واژه‌نامه</h1>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012.</li>
+<li dir="ltr" class="li-ltr">Tadros TF. <em>Emulsions: Formation, Stability, Industrial Applications.</em> Berlin: De Gruyter; 2016.</li>
+<li dir="ltr" class="li-ltr">ISO/TR 18811 — Guidelines for the stability testing of cosmetic products.</li>
+<li dir="ltr" class="li-ltr">Draelos ZD. <em>Cosmetics and Dermatologic Problems and Solutions.</em> 3rd ed. Boca Raton: CRC Press; 2011.</li>
+</ul></section>
+<section class="chapter" id="c21-۲۱-واژهنامه"><h1>۲۱. واژه‌نامه</h1>
 <p>این واژه‌نامه، اصطلاحات پرکاربرد کتاب را به ترتیب الفبای فارسی و با معادل انگلیسی توضیح می‌دهد. تعریف‌ها کوتاه و عملی‌اند: هدف، کمک به خواندن فصل‌ها و گفت‌وگوی دقیق با تأمین‌کننده و همکار است.</p>
 <div class="table-scroll">
 <table>
@@ -10730,68 +10680,68 @@ li { break-inside: avoid; page-break-inside: avoid; }
 <li>واژه‌نامه، برای هم‌زبانی فنی است، نه تعریف جامع.</li>
 <li>در نوشتن برچسب و ادعا، از اصطلاح دقیق استفاده کنید.</li>
 <li>معادل انگلیسی، برای جست‌وجوی منابع و گفت‌وگو با تأمین‌کننده ضروری است.</li>
-</ul>
-<h1 id="c21-۲۲-منابع">۲۲. منابع</h1>
+</ul></section>
+<section class="chapter" id="c22-۲۲-منابع"><h1>۲۲. منابع</h1>
 <p>منابع در هفت گروه دسته‌بندی شده‌اند: کتاب‌های مرجع، مقالات ساختار و رفتار ساقه، مقالات مراقبت و آزمون، پوست سر و درماتولوژی، استانداردها، مقررات و ارزیابی ایمنی، و یادداشت روش‌شناسی. تنها منابعی فهرست شده‌اند که در متن به آن‌ها ارجاع داده شده است. جایی که DOI یا PMID در دسترس و قابل تأیید بوده، ذکر شده؛ هیچ شناسهٔ ساختگی در این فهرست نیست.</p>
 <h2>۲۲-۱ کتاب‌های مرجع</h2>
 <ol>
-<li>Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012. ISBN 978-3-642-25610-3.</li>
-<li>Bouillon C, Wilkinson J, eds. <em>The Science of Hair Care.</em> 2nd ed. Boca Raton: CRC Press; 2005. ISBN 978-0-8247-5487-5.</li>
-<li>Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology: Theoretical Principles and Applications.</em> Amsterdam: Elsevier; 2017. ISBN 978-0-12-802005-0.</li>
-<li>Draelos ZD. <em>Cosmetics and Dermatologic Problems and Solutions.</em> 3rd ed. Boca Raton: CRC Press; 2011.</li>
-<li>Tadros TF. <em>Emulsions: Formation, Stability, Industrial Applications.</em> Berlin: De Gruyter; 2016.</li>
-<li>Schueller R, Romanowski P, eds. <em>Multifunctional Cosmetics.</em> New York: Marcel Dekker; 2002. ISBN 0-8247-0865-2.</li>
-<li>Barel AO, Paye M, Maibach HI, eds. <em>Handbook of Cosmetic Science and Technology.</em> 4th ed. Boca Raton: CRC Press; 2014.</li>
+<li dir="ltr" class="li-ltr">Robbins CR. <em>Chemical and Physical Behavior of Human Hair.</em> 5th ed. Berlin: Springer; 2012. ISBN 978-3-642-25610-3.</li>
+<li dir="ltr" class="li-ltr">Bouillon C, Wilkinson J, eds. <em>The Science of Hair Care.</em> 2nd ed. Boca Raton: CRC Press; 2005. ISBN 978-0-8247-5487-5.</li>
+<li dir="ltr" class="li-ltr">Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. <em>Cosmetic Science and Technology: Theoretical Principles and Applications.</em> Amsterdam: Elsevier; 2017. ISBN 978-0-12-802005-0.</li>
+<li dir="ltr" class="li-ltr">Draelos ZD. <em>Cosmetics and Dermatologic Problems and Solutions.</em> 3rd ed. Boca Raton: CRC Press; 2011.</li>
+<li dir="ltr" class="li-ltr">Tadros TF. <em>Emulsions: Formation, Stability, Industrial Applications.</em> Berlin: De Gruyter; 2016.</li>
+<li dir="ltr" class="li-ltr">Schueller R, Romanowski P, eds. <em>Multifunctional Cosmetics.</em> New York: Marcel Dekker; 2002. ISBN 0-8247-0865-2.</li>
+<li dir="ltr" class="li-ltr">Barel AO, Paye M, Maibach HI, eds. <em>Handbook of Cosmetic Science and Technology.</em> 4th ed. Boca Raton: CRC Press; 2014.</li>
 </ol>
 <h2>۲۲-۲ مقالات: ساختار، شکل و مکانیک ساقه</h2>
 <ol>
-<li>Wolfram LJ. Human hair: a unique physicochemical composite. <em>J Am Acad Dermatol.</em> 2003;48(6 Suppl):S106–S114.</li>
-<li>Buffoli B, Rinaldi F, Labanca M, et al. The human hair: from anatomy to physiology. <em>Int J Dermatol.</em> 2014;53(3):331–341.</li>
-<li>Breakspear S, Smith JR, Luengo G. Effect of the covalently linked fatty acid 18-MEA on the nanotribology of hair's outermost surface. <em>J Struct Biol.</em> 2005;149(3):235–242.</li>
-<li>Bhushan B. Nanoscale characterization of human hair and hair conditioners. <em>Prog Mater Sci.</em> 2008;53(4):585–710.</li>
-<li>Evans TA. Measuring the influence of fibre type, conditioner and comb on hair friction. <em>Int J Cosmet Sci.</em> 2013;35(3):280–288.</li>
-<li>Tanamachi H, Tokunaga S, Tanji N, Oguri M, Inoue S. In vitro evaluation of dehydration effects on human hair. <em>J Cosmet Sci.</em> 2004;55(6):537–545.</li>
+<li dir="ltr" class="li-ltr">Wolfram LJ. Human hair: a unique physicochemical composite. <em>J Am Acad Dermatol.</em> 2003;48(6 Suppl):S106–S114.</li>
+<li dir="ltr" class="li-ltr">Buffoli B, Rinaldi F, Labanca M, et al. The human hair: from anatomy to physiology. <em>Int J Dermatol.</em> 2014;53(3):331–341.</li>
+<li dir="ltr" class="li-ltr">Breakspear S, Smith JR, Luengo G. Effect of the covalently linked fatty acid 18-MEA on the nanotribology of hair's outermost surface. <em>J Struct Biol.</em> 2005;149(3):235–242.</li>
+<li dir="ltr" class="li-ltr">Bhushan B. Nanoscale characterization of human hair and hair conditioners. <em>Prog Mater Sci.</em> 2008;53(4):585–710.</li>
+<li dir="ltr" class="li-ltr">Evans TA. Measuring the influence of fibre type, conditioner and comb on hair friction. <em>Int J Cosmet Sci.</em> 2013;35(3):280–288.</li>
+<li dir="ltr" class="li-ltr">Tanamachi H, Tokunaga S, Tanji N, Oguri M, Inoue S. In vitro evaluation of dehydration effects on human hair. <em>J Cosmet Sci.</em> 2004;55(6):537–545.</li>
 </ol>
 <h2>۲۲-۳ مقالات: آسیب، حرارت و شیمی</h2>
 <ol>
-<li>Tate ML, Kamath YK, Ruetsch SB, Weigmann HD. Quantification and prevention of hair damage. <em>J Soc Cosmet Chem.</em> 1993;44:347–371.</li>
-<li>McMullen R, Jachowicz J. Thermal degradation of hair. <em>J Cosmet Sci.</em> 2003;54(4):335–350.</li>
-<li>Lee Y, Kim YD, Hyun HJ, et al. Hair shaft damage from heat and mechanical stress. <em>Ann Dermatol.</em> 2011;23(4):455–462.</li>
-<li>Gavazzoni Dias MF. Hair cosmetics: an overview. <em>Int J Trichology.</em> 2015;7(1):2–15.</li>
-<li>Sinclair R. Healthy hair: what is it? <em>J Investig Dermatol Symp Proc.</em> 2007;12(2):2–5.</li>
+<li dir="ltr" class="li-ltr">Tate ML, Kamath YK, Ruetsch SB, Weigmann HD. Quantification and prevention of hair damage. <em>J Soc Cosmet Chem.</em> 1993;44:347–371.</li>
+<li dir="ltr" class="li-ltr">McMullen R, Jachowicz J. Thermal degradation of hair. <em>J Cosmet Sci.</em> 2003;54(4):335–350.</li>
+<li dir="ltr" class="li-ltr">Lee Y, Kim YD, Hyun HJ, et al. Hair shaft damage from heat and mechanical stress. <em>Ann Dermatol.</em> 2011;23(4):455–462.</li>
+<li dir="ltr" class="li-ltr">Gavazzoni Dias MF. Hair cosmetics: an overview. <em>Int J Trichology.</em> 2015;7(1):2–15.</li>
+<li dir="ltr" class="li-ltr">Sinclair R. Healthy hair: what is it? <em>J Investig Dermatol Symp Proc.</em> 2007;12(2):2–5.</li>
 </ol>
 <h2>۲۲-۴ روغن‌ها، پروتئین و مواد فعال</h2>
 <ol>
-<li>Ruetsch SB, Kamath YK, Rele AS, Mohile RB. Secondary ion mass spectrometric investigation of penetration of coconut and mineral oils into human hair fibers. <em>J Cosmet Sci.</em> 2001;52(3):169–184.</li>
-<li>Rele AS, Mohile RB. Effect of mineral oil, sunflower oil, and coconut oil on prevention of hair damage. <em>J Cosmet Sci.</em> 2003;54(2):175–192.</li>
-<li>Sharifi N, Hamedeyazdan S, Shokri J, Monajjemzadeh F. Argan oil as a pretreatment of human hair before exposure to oxidative damage. <em>J Cosmet Dermatol.</em> 2022;21(10):5010–5017. doi:10.1111/jocd.14885.</li>
-<li>Phong C, Lee V, Yale K, Sung C, Mesinkovska N. Coconut, castor, and argan oil for hair: a systematic review. <em>J Drugs Dermatol.</em> 2022;21(7):751–757. doi:10.36849/JDD.6972.</li>
+<li dir="ltr" class="li-ltr">Ruetsch SB, Kamath YK, Rele AS, Mohile RB. Secondary ion mass spectrometric investigation of penetration of coconut and mineral oils into human hair fibers. <em>J Cosmet Sci.</em> 2001;52(3):169–184.</li>
+<li dir="ltr" class="li-ltr">Rele AS, Mohile RB. Effect of mineral oil, sunflower oil, and coconut oil on prevention of hair damage. <em>J Cosmet Sci.</em> 2003;54(2):175–192.</li>
+<li dir="ltr" class="li-ltr">Sharifi N, Hamedeyazdan S, Shokri J, Monajjemzadeh F. Argan oil as a pretreatment of human hair before exposure to oxidative damage. <em>J Cosmet Dermatol.</em> 2022;21(10):5010–5017. doi:10.1111/jocd.14885.</li>
+<li dir="ltr" class="li-ltr">Phong C, Lee V, Yale K, Sung C, Mesinkovska N. Coconut, castor, and argan oil for hair: a systematic review. <em>J Drugs Dermatol.</em> 2022;21(7):751–757. doi:10.36849/JDD.6972.</li>
 </ol>
 <h2>۲۲-۵ پوست سر و درماتولوژی</h2>
 <ol>
-<li>Borda LJ, Wikramanayake TC. Seborrheic dermatitis and dandruff: a comprehensive review. <em>J Clin Investig Dermatol.</em> 2015;3(2):10.</li>
-<li>Clavaud C, Jourdain R, Bar-Hen A, et al. Dandruff is associated with disequilibrium in the proportion of the major bacterial and fungal populations colonizing the scalp. <em>PLoS One.</em> 2013;8(3):e58203. doi:10.1371/journal.pone.0058203.</li>
-<li>Schwartz JR, Messenger AG, Tosti A, et al. A comprehensive pathophysiology of dandruff and seborrheic dermatitis. <em>Acta Derm Venereol.</em> 2013;93(2):131–137.</li>
-<li>Ananthapadmanabhan KP, Moore DJ, Subramanyan K, Misra M, Meyer F. Cleansing without compromise: the impact of cleansers on the skin barrier and the technology of mild cleansing. <em>Dermatol Ther.</em> 2004;17(Suppl 1):16–25.</li>
-<li>Draelos ZD. The science behind skin care: cleansers. <em>J Cosmet Dermatol.</em> 2018;17(1):8–14.</li>
-<li>Almohanna HM, Ahmed AA, Tsatalis JP, Tosti A. The role of vitamins and minerals in hair loss: a review. <em>Dermatol Ther (Heidelb).</em> 2019;9(1):51–70.</li>
+<li dir="ltr" class="li-ltr">Borda LJ, Wikramanayake TC. Seborrheic dermatitis and dandruff: a comprehensive review. <em>J Clin Investig Dermatol.</em> 2015;3(2):10.</li>
+<li dir="ltr" class="li-ltr">Clavaud C, Jourdain R, Bar-Hen A, et al. Dandruff is associated with disequilibrium in the proportion of the major bacterial and fungal populations colonizing the scalp. <em>PLoS One.</em> 2013;8(3):e58203. doi:10.1371/journal.pone.0058203.</li>
+<li dir="ltr" class="li-ltr">Schwartz JR, Messenger AG, Tosti A, et al. A comprehensive pathophysiology of dandruff and seborrheic dermatitis. <em>Acta Derm Venereol.</em> 2013;93(2):131–137.</li>
+<li dir="ltr" class="li-ltr">Ananthapadmanabhan KP, Moore DJ, Subramanyan K, Misra M, Meyer F. Cleansing without compromise: the impact of cleansers on the skin barrier and the technology of mild cleansing. <em>Dermatol Ther.</em> 2004;17(Suppl 1):16–25.</li>
+<li dir="ltr" class="li-ltr">Draelos ZD. The science behind skin care: cleansers. <em>J Cosmet Dermatol.</em> 2018;17(1):8–14.</li>
+<li dir="ltr" class="li-ltr">Almohanna HM, Ahmed AA, Tsatalis JP, Tosti A. The role of vitamins and minerals in hair loss: a review. <em>Dermatol Ther (Heidelb).</em> 2019;9(1):51–70.</li>
 </ol>
 <h2>۲۲-۶ استانداردها</h2>
 <ol>
-<li>ISO 11930 — <em>Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a cosmetic product.</em></li>
-<li>ISO 22716 — <em>Cosmetics — Good Manufacturing Practices (GMP).</em></li>
-<li>ISO/TR 18811 — <em>Cosmetics — Guidelines for the stability testing of cosmetic products.</em></li>
-<li>ISO 21149 — <em>Cosmetics — Microbiology — Enumeration and detection of aerobic mesophilic bacteria.</em></li>
-<li>ISO 16212 — <em>Cosmetics — Microbiology — Enumeration of yeast and mould.</em></li>
-<li>ISO 3960 — <em>Animal and vegetable fats and oils — Determination of peroxide value.</em></li>
+<li dir="ltr" class="li-ltr">ISO 11930 — <em>Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a cosmetic product.</em></li>
+<li dir="ltr" class="li-ltr">ISO 22716 — <em>Cosmetics — Good Manufacturing Practices (GMP).</em></li>
+<li dir="ltr" class="li-ltr">ISO/TR 18811 — <em>Cosmetics — Guidelines for the stability testing of cosmetic products.</em></li>
+<li dir="ltr" class="li-ltr">ISO 21149 — <em>Cosmetics — Microbiology — Enumeration and detection of aerobic mesophilic bacteria.</em></li>
+<li dir="ltr" class="li-ltr">ISO 16212 — <em>Cosmetics — Microbiology — Enumeration of yeast and mould.</em></li>
+<li dir="ltr" class="li-ltr">ISO 3960 — <em>Animal and vegetable fats and oils — Determination of peroxide value.</em></li>
 </ol>
 <h2>۲۲-۷ مقررات و ارزیابی ایمنی</h2>
 <ol>
-<li>Regulation (EC) No 1223/2009 of the European Parliament and of the Council on cosmetic products (consolidated text). <em>Official Journal of the European Union.</em></li>
-<li>Commission Regulation (EU) No 655/2013 laying down common criteria for the justification of claims used in relation to cosmetic products.</li>
-<li>Commission Regulation (EU) 2023/1545 amending Regulation (EC) No 1223/2009 as regards labelling of fragrance allergens.</li>
-<li>US Food and Drug Administration. Modernization of Cosmetics Regulation Act (MoCRA, 2022) and related guidance documents. Silver Spring: FDA.</li>
-<li>Cosmetic Ingredient Review (CIR). Safety assessments of ingredients used in cosmetics. Washington: CIR.</li>
+<li dir="ltr" class="li-ltr">Regulation (EC) No 1223/2009 of the European Parliament and of the Council on cosmetic products (consolidated text). <em>Official Journal of the European Union.</em></li>
+<li dir="ltr" class="li-ltr">Commission Regulation (EU) No 655/2013 laying down common criteria for the justification of claims used in relation to cosmetic products.</li>
+<li dir="ltr" class="li-ltr">Commission Regulation (EU) 2023/1545 amending Regulation (EC) No 1223/2009 as regards labelling of fragrance allergens.</li>
+<li dir="ltr" class="li-ltr">US Food and Drug Administration. Modernization of Cosmetics Regulation Act (MoCRA, 2022) and related guidance documents. Silver Spring: FDA.</li>
+<li dir="ltr" class="li-ltr">Cosmetic Ingredient Review (CIR). Safety assessments of ingredients used in cosmetics. Washington: CIR.</li>
 <li>سازمان غذا و دارو — ضوابط پروانه، برچسب و مواد مجاز محصولات آرایشی و بهداشتی (مرجع رسمی ایران).</li>
 </ol>
 <h2>۲۲-۸ یادداشت روش‌شناسی</h2>
@@ -10805,7 +10755,7 @@ li { break-inside: avoid; page-break-inside: avoid; }
 <p><strong>دربارهٔ گروه ۳ (آسیب، حرارت و شیمی).</strong> مقالهٔ Tate و همکاران، چارچوب کمّی‌سازی آسیب را می‌دهد و پایهٔ گفتار ما دربارهٔ «بار تجمعی» در فصل ۷ است. مقالهٔ McMullen و Jachowicz دربارهٔ تخریب حرارتی، مبنای جدول‌های دما در همان فصل است. مقالهٔ Lee و همکاران، اثر ترکیبی حرارت و تنش مکانیکی را نشان می‌دهد؛ همان چیزی که در بخش «آسیب ترکیبی» به آن استناد شده است.</p>
 <p><strong>دربارهٔ گروه ۴ (روغن، پروتئین و مواد فعال).</strong> دو مقالهٔ Ruetsch و Rele، پایهٔ بحث «نفوذ محدود روغن» در فصل ۱۴ هستند و به ما امکان دادند ادعای «نفوذ به کورتکس» را محدود و مشروط بنویسیم. مرور سیستماتیک Phong و همکاران دربارهٔ روغن نارگیل، کاستی شواهد انسانی را نشان می‌دهد؛ به همین دلیل در متن، ادعای روغن نارگیل را به «کاهش پروتئین‌زدایی در شرایط آزمایشگاهی» محدود کردیم.</p>
 <p><strong>دربارهٔ گروه ۵ (پوست سر و درماتولوژی).</strong> مقالهٔ Clavaud و همکاران، پیوند میان عدم تعادل میکروبی و شوره را نشان می‌دهد و پایهٔ تفکیک سه نوع شوره در فصل ۶ است. مقالهٔ Ananthapadmanabhan، منطق «پاک‌سازی ملایم» را می‌سازد و در فصل ۸ به کار رفته است. مقالهٔ Almohanna دربارهٔ ویتامین‌ها و ریزش، پایهٔ هشدار ما دربارهٔ «محصول آرایشی جای کمبود تغذیه‌ای را نمی‌گیرد» است.</p>
-<p><strong>دربارهٔ گروه ۶ (استانداردها).</strong> استانداردها، چارچوب آزمون را می‌دهند، نه نتیجهٔ آزمون. ISO 11930 برای ارزیابی حفاظت ضدمیکروبی، ISO 22716 برای GMP، ISO/TR 18811 برای پایداری، و ISO 3960 برای عدد پراکسید. در متن، هرجا به «آزمون استاندارد» اشاره شده، این چارچوب مدنظر بوده است؛ اما هیچ نتیجهٔ آزمونی در این کتاب گزارش نشده است.</p>
+<p><strong>دربارهٔ گروه ۶ (استانداردها).</strong> استانداردها، چارچوب آزمون را می‌دهند، نه نتیجهٔ آزمون. ISO 11930 برای ارزیابی حفاظت ضدمیکروبی، ISO 22716 برای GMP، ISO/TR 18811 برای پایداری، و ISO 3960 برای عدد پراکسید. در متن، هرجا به «آزمون استاندارد» اشاره شده، همین چارچوب مدنظر بوده است. هیچ نتیجهٔ آزمونی در این کتاب گزارش نشده و هیچ عددی از این استانداردها نقل نشده است.</p>
 <p><strong>دربارهٔ گروه ۷ (مقررات و ایمنی).</strong> مقررات اروپا (1223/2009) و معیارهای مشترک ادعا (655/2013) و مقررات برچسب آلرژن‌ها (2023/1545) انتخاب شدند چون چارچوب صریحی برای ادعا و برچسب می‌دهند. MoCRA و ارزیابی‌های CIR، نمایندهٔ رویکرد آمریکای شمالی‌اند. مرجع رسمی ایران نیز آورده شد تا خوانندهٔ فارسی‌زبان بداند سقف‌های مقرراتی را از کدام مرجع باید بگیرد. این کتاب، هیچ سقف عددی را به‌عنوان مجوز مصرف اعلام نمی‌کند.</p>
 <h2>۲۲-۱۰ منابع پیشنهادی برای مطالعهٔ بیشتر</h2>
 <div class="table-scroll">
@@ -10844,8 +10794,8 @@ li { break-inside: avoid; page-break-inside: avoid; }
 <li>سه سطح شواهد، در سراسر کتاب رعایت شده است.</li>
 <li>هیچ شناسه یا دادهٔ آزمایشگاهی جعل نشده است.</li>
 <li>برای به‌روزرسانی، نسخهٔ روز استانداردها و مقررات را از مرجع رسمی بگیرید.</li>
-</ul>
-<h1 id="c22-۲۳-پیوستها">۲۳. پیوست‌ها</h1>
+</ul></section>
+<section class="chapter" id="c23-۲۳-پیوستها"><h1>۲۳. پیوست‌ها</h1>
 <p>دوازده پیوست کاربردی: کارت ارزیابی، جدول‌های تصمیم، فرم‌های کارگاهی، پروتکل‌های آزمون و چک‌لیست‌های ادعا و ایمنی. هر پیوست برای استفادهٔ مستقیم در کارگاه طراحی شده است.</p>
 <h2>پیوست ۱ — کارت ارزیابی وضعیت مو</h2>
 <p>این کارت، در اولین جلسهٔ مشاوره پر می‌شود و مبنای برنامه است.</p>
@@ -11207,22 +11157,6 @@ li { break-inside: avoid; page-break-inside: avoid; }
 <li>کارت ارزیابی، مبنای هر تصمیم است.</li>
 <li>پروتکل‌های آزمون، ادعا را از حس به سنجه تبدیل می‌کنند.</li>
 <li>چک‌لیست‌ها، خطاهای پرهزینه را کاهش می‌دهند.</li>
-</ul>
-<h1 id="c23-دربارهٔ-نویسنده">دربارهٔ نویسنده</h1>
-<p><strong>دکتر آریا مرادخانی</strong> داروساز (PharmD، دانشگاه تهران) و متخصص فرمولاسیون محصولات مراقبت شخصی است. کار او بر سه اصل استوار است: آموزش گام‌به‌گام، شفافیت شواهد و مسئولیت ایمنی.</p>
-<p>او سال‌ها با تولیدکنندگان محصولات موی فرفری و مجعد و با سالن‌های تخصصی کار کرده است. این تجربه به او نشان داد که این بازار، پرسروصداترین بازار <strong>وعده</strong> است: محصولاتی که به‌جای «کاهش اصطکاک و لیزخوری»، «ترمیم ساختاری» وعده می‌دهند و به‌جای «کمک به تعریف حلقه‌ها»، «تغییر الگوی فر». این کتاب، تلاش می‌کند فاصلهٔ میان وعده و واقعیت را با زبانی ساده پر کند: زبان تفکیک شواهد.</p>
-<p>او در کارگاه‌های خود، سه قاعده را تکرار می‌کند. <strong>نخست، ساختار را ببین، نه برچسب را:</strong> تصمیم درست، از مشاهدهٔ ساقه و پوست آغاز می‌شود، نه از شمارهٔ الگوی فر. <strong>دوم، هر ادعا یک سنجه می‌خواهد:</strong> اگر محصولی می‌گوید «کاهش شکستگی»، باید آزمون شکستگی داشته باشد. <strong>سوم، فرمول بدون پایداری، محصول نیست:</strong> زیبایی یک چیدمان درصدی، تا زمانی که در آزمون پایداری و چالشی تأیید نشود، ارزش تجاری ندارد.</p>
-<p>علاقهٔ اصلی او، طراحی محصولاتی است که در اقلیم‌های مختلف (خشک، مرطوب، گرم و سرد) رفتار قابل پیش‌بینی داشته باشند و ادعایشان از آزمون بیرون بیاید، نه از رقابت تبلیغاتی. این کتاب، حاصل همان رویکرد است و هدف آن، آموزش کاربردی برای فارسی‌زبانان در ایران، افغانستان، تاجیکستان و دیگر جوامع فارسی‌زبان جهان است.</p>
-<p><strong>تخصص‌های اعلام‌شده:</strong> فرمولاسیون محصولات پوست و مو، ارزیابی پایداری و سازگاری، طراحی ادعای قابل دفاع، آموزش کارگاهی.</p>
-<p><strong>حوزهٔ تمرکز در این جلد:</strong> موی موج‌دار، فرفری، فرفری تنگ و زیگزاگ؛ از ساختار ساقه تا فرمول محصول.</p>
-<p><strong>پیش‌نیاز مطالعه:</strong> آشنایی مقدماتی با ساختار مو؛ بدون نیاز به دانش شیمی پیشرفته.</p>
-<p><strong>جلدهای مرتبط مجموعه:</strong> شامپوی بدون SLS و SLES؛ سرم مو و آمینواسیدها؛ روغن‌های گیاهی مو؛ ماسک ترمیم‌کننده برای موی رنگ‌شده؛ آسیب شیمیایی و بازسازی مو.</p>
-<h2>دربارهٔ مجموعهٔ فرمولاسیون و بهداشت</h2>
-<p>مجموعهٔ «فرمولاسیون و بهداشت»، مجموعه‌ای آموزشی و هدف‌مند است که هر جلد آن به یک موضوع مشخص می‌پردازد: از محصولات مراقبت پوست و مو تا آرایش، گیاه‌درمانی، فرمولاسیون عمومی و کسب‌وکار صنعت زیبایی. هر کتاب ساختار یکسان دارد: پیش‌گفتار، بخش‌های آموزشی با جدول‌ها و شکل‌های شماره‌گذاری‌شده، خلاصهٔ فصل، پرسش‌های خودآزمایی، منابع، واژه‌نامه، پیوست‌ها و پیام‌های ایمنی.</p>
-<h2>یادداشت پایانی</h2>
-<p>سه قاعده را در سراسر این کتاب تکرار کردیم، چون ارزش تکرار دارند:</p>
-<p><strong>نخست، موی مجعد ساختار متفاوتی دارد، نه نقصی.</strong> پیچش، توزیع نامتقارن پیوندها و سطح ناهموارتر، سه واقعیت فیزیکی‌اند که همهٔ تصمیم‌های روتین را تعیین می‌کنند.</p>
-<p><strong>دوم، رطوبت یک تعادل است، نه یک عدد.</strong> هومکتانت، امولینت و فیلم، سه جزء یک معادلهٔ واحدند؛ افزودن یکی بدون توجه به دو دیگر، مسئله را جابه‌جا می‌کند، نه حل.</p>
-<p><strong>سوم، ادعای صادقانه، ماندگارترین محصول است.</strong> در بازاری که هر هفته وعدهٔ تازه می‌دهد، برند می‌تواند با همین یک قاعده، از رقابت پرسروصدا پیش بیفتد: کمتر وعده، بیشتر آزمون.</p>
+</ul></section>
 </body>
 </html>

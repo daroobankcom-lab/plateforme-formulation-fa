@@ -87,6 +87,126 @@ body {
   color: #12261f;
 }
 
+/* ── صفحهٔ حقوق ──────────────────────────────────── */
+.page-copyright {
+  min-height: 240mm;
+  padding: 26mm 20mm;
+  page-break-after: always;
+  break-after: page;
+  font-size: 9.6pt;
+  line-height: 2.1;
+  color: #33443c;
+  text-align: justify;
+}
+.page-copyright .cr-rule {
+  width: 34mm;
+  height: 2.4pt;
+  background: #8a5a12;
+  margin-bottom: 8mm;
+}
+.page-copyright h2 {
+  font-size: 15pt;
+  color: #12261f;
+  margin: 0 0 3mm;
+  border: none;
+  padding: 0;
+  text-align: right;
+}
+.page-copyright .cr-sub { font-size: 10.4pt; color: #3d5a4d; margin-bottom: 6mm; }
+.page-copyright .cr-author { font-size: 11pt; font-weight: 800; color: #12261f; margin-bottom: 2mm; }
+.page-copyright .cr-col { font-size: 9.4pt; color: #7a8a82; margin-bottom: 9mm; }
+.page-copyright p { margin: 0 0 5mm; max-width: 135mm; }
+
+/* ── شناسنامهٔ کتاب ──────────────────────────────── */
+.page-identification {
+  min-height: 240mm;
+  padding: 24mm 20mm;
+  page-break-after: always;
+  break-after: page;
+}
+.page-identification h2 {
+  font-size: 15pt;
+  font-weight: 800;
+  color: #12261f;
+  margin: 0 0 3mm;
+  border: none;
+  padding: 0;
+}
+.page-identification .id-rule {
+  width: 24mm;
+  height: 2pt;
+  background: #8a5a12;
+  margin-bottom: 7mm;
+}
+.page-identification table { width: 100%; border-collapse: collapse; font-size: 9.7pt; }
+.page-identification td { padding: 2.1mm 2.6mm; border-bottom: 0.4pt solid #d8d1c4; vertical-align: top; }
+.page-identification td.k { width: 33%; color: #5b6b63; }
+.page-identification td.v { color: #1c2b25; }
+.page-identification .id-foot {
+  margin-top: 10mm;
+  font-size: 8.6pt;
+  color: #7a8a82;
+  line-height: 1.8;
+}
+
+/* ── صفحهٔ نویسنده ───────────────────────────────── */
+.page-auteur {
+  min-height: 240mm;
+  padding: 22mm 20mm;
+  text-align: center;
+  page-break-after: always;
+  break-after: page;
+}
+.page-auteur h2 {
+  font-size: 16pt;
+  font-weight: 800;
+  color: #12261f;
+  margin: 5mm 0 9mm;
+  border: none;
+  padding: 0;
+}
+.page-auteur img {
+  width: 65mm;
+  height: 81mm;
+  object-fit: cover;
+  border: 0.6pt solid #d8c39a;
+  display: block;
+  margin: 0 auto;
+}
+.page-auteur .au-name { font-size: 15pt; font-weight: 800; color: #12261f; margin-top: 7mm; }
+.page-auteur .au-role { font-size: 9.8pt; color: #5b6b63; margin-top: 2mm; line-height: 1.9; }
+.page-auteur .au-rule { width: 26mm; height: 2pt; background: #8a5a12; margin: 7mm auto 6mm; }
+.page-auteur p:not([class]) {
+  font-size: 10.4pt;
+  line-height: 2.1;
+  color: #33443c;
+  max-width: 130mm;
+  margin: 0 auto 4mm;
+  text-align: justify;
+}
+
+/* ── صفحهٔ بخش ───────────────────────────────────── */
+.page-partie {
+  min-height: 240mm;
+  padding: 150mm 20mm 30mm;
+  page-break-before: always;
+  break-before: page;
+  page-break-after: always;
+  break-after: page;
+}
+.page-partie .pa-label { font-size: 9.6pt; color: #8a5a12; letter-spacing: 0.3pt; margin: 0; }
+.page-partie h1 {
+  font-size: 22pt;
+  font-weight: 800;
+  color: #12261f;
+  line-height: 1.5;
+  margin: 4mm 0 0;
+  border: none;
+  padding: 0;
+}
+.page-partie .pa-sub { font-size: 11pt; color: #3d5a4d; line-height: 1.9; margin: 7mm 0 0; }
+.page-partie .pa-ch { font-size: 9pt; color: #7a8a82; margin-top: 10mm; }
+
 /* ── فهرست مطالب ─────────────────────────────────── */
 .toc {
   page-break-after: always;
@@ -224,3 +344,6 @@ figure.illustration img {
 h2, h3 { break-after: avoid; page-break-after: avoid; }
 figure, table { break-inside: avoid; page-break-inside: avoid; }
 li { break-inside: avoid; page-break-inside: avoid; }
+.toc li { text-align: right; }
+li[dir="ltr"] { direction: ltr; text-align: left; }
+li[dir="ltr"]::marker { direction: ltr; }

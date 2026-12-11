@@ -130,6 +130,12 @@ class Paginator:
         self.y += h
 
     def flowing(self, html: str, h: float) -> bool:
+        """Pose un paragraphe, en le coupant aux phrases sur plusieurs pages.
+
+        La découpe se fait sur le texte réellement mesuré : on ajoute une
+        phrase tant que la hauteur reste dans la place disponible, sinon on
+        change de page. C'est ce qui évite tout débordement sous la marge.
+        """
         if h <= self.room():
             self.place(html, h)
             return True
@@ -141,6 +147,10 @@ class Paginator:
             trial = buf + [chunks[0]]
             th = self.measure("<p>" + " ".join(trial) + "</p>")
             if th <= self.room() or not buf:
+                if not buf and th > self.room() and self.room() < 40:
+                    # pas même une phrase ne tient : page suivante
+                    self.new_page()
+                    continue
                 buf = trial
                 chunks.pop(0)
                 continue
@@ -167,6 +177,13 @@ class Paginator:
         head, rows = _table_parts(html)
         if not rows:
             return False
+        # Pas de place pour l'entête + la première ligne : on change de page
+        # avant de commencer, sinon la première ligne est posée hors marge.
+        if self.measure(_table_html(head, rows[:1])) > self.room():
+            if self.y > TOP:
+                self.new_page()
+            else:
+                return False
         buf: list[str] = []
         while rows:
             trial = buf + [rows[0]]
@@ -390,9 +407,23 @@ def build_avance(slug: str, out: Path, cover: Path | None = None) -> dict:
         front_entries.append((m.group(1).strip() if m else "پیش‌گفتار", premier + 1))
         for b in blocs_chapitre(md):
             b["h"] = pag.measure(b["html"])
+            # la préface doit se répartir sur plusieurs pages : sans ce test
+            # les derniers paragraphes sortaient sous la marge basse
+            if b["h"] > pag.room():
+                if b["kind"] == "p" and pag.flowing(b["html"], b["h"]):
+                    continue
+                if pag.y > TOP:
+                    pag.new_page()
+                if b["h"] > pag.room() and b["kind"] == "table" \
+                        and pag.table_flow(b["html"], b["h"]):
+                    continue
             pag.place(b["html"], b["h"])
 
     # ۷ جای فهرست مطالب (پر می‌شود در پایان)
+    # on repère cette page par un marqueur : son index change dès que la
+    # préface ou un chapitre insère des pages avant elle.
+    # Les pages suivantes sont toujours ajoutées en fin de document : cet
+    # index reste donc valable pendant toute la composition.
     doc.new_page(width=PAGE_W, height=PAGE_H)
     toc_index = doc.page_count - 1
 
@@ -448,7 +479,14 @@ def build_avance(slug: str, out: Path, cover: Path | None = None) -> dict:
             if b["kind"] in ("h1", "h2", "h3") and i + 1 < len(blocks):
                 group.append(blocks[i + 1])
             gh = sum(g["h"] for g in group)
-            if gh > pag.room() and pag.y > TOP:
+            # Un groupe plus haut qu'une page pleine (titre + long paragraphe,
+            # table longue) doit être découpé même en haut de page, sinon il
+            # déborde sous la marge basse.
+            if gh > pag.room() and (pag.y > TOP or gh > BOTTOM - TOP - 6):
+                if (len(group) == 1 and b["kind"] == "p"
+                        and pag.flowing(b["html"], b["h"])):
+                    i += 1
+                    continue
                 if (len(group) == 1 and b["kind"] == "p"
                         and pag.flowing(b["html"], b["h"])):
                     i += 1
@@ -458,6 +496,10 @@ def build_avance(slug: str, out: Path, cover: Path | None = None) -> dict:
                     i += 1
                     continue
                 if (len(group) == 2 and group[1]["kind"] == "table"):
+                    # le titre ne doit pas être posé hors marge : s'il ne
+                    # tient pas, on tourne la page avant lui
+                    if b["h"] > pag.room():
+                        pag.new_page()
                     pag.place(b["html"], b["h"])
                     if pag.table_flow(group[1]["html"], group[1]["h"]):
                         i += 2
@@ -500,13 +542,27 @@ def build_avance(slug: str, out: Path, cover: Path | None = None) -> dict:
     tr.ch td{color:#1c2b25}
     td.tn{text-align:right;width:87%} td.tp{text-align:left;width:13%;color:#5b6b63}
     """
+    # Le sommaire doit tenir sur une seule page : on efface la page à chaque
+    # essai raté, sinon l'essai suivant s'empile sur le texte du précédent et
+    # les dernières lignes finissent sous la marge.
     ok = False
-    for fs, pad in ((9.3, "1.45mm"), (8.7, "1.05mm"), (8.1, "0.75mm"), (7.4, "0.5mm")):
+    for fs, pad in ((9.3, "1.45mm"), (8.7, "1.05mm"), (8.1, "0.75mm"),
+                    (7.4, "0.5mm"), (6.9, "0.35mm"), (6.4, "0.25mm")):
         css = toc_css.replace("9.3pt", f"{fs}pt").replace("1.45mm", pad)
+        # page blanche propre, puis on l'insère à la place du sommaire
+        _blank = pymupdf.open()
+        _blank.new_page(width=PAGE_W, height=PAGE_H)
+        pag.doc.delete_page(toc_index)
+        pag.doc.insert_pdf(_blank, start_at=toc_index)
+        _blank.close()
         page = pag.doc[toc_index]
-        res = page.insert_htmlbox(pymupdf.Rect(56, 50, 539, 806), toc_html,
+        res = page.insert_htmlbox(pymupdf.Rect(56, 50, 539, 812), toc_html,
                                   css=css, archive=archive, scale_low=0.5)
-        if (res[0] if isinstance(res, tuple) else res) >= 0:
+        # insert_htmlbox renvoie (reste, échelle) ; le texte peut être rogné
+        # alors que le reste est positif -> on vérifie aussi le bas réel.
+        _last = max([b["bbox"][3] for b in page.get_text("dict")["blocks"]
+                     if b["type"] == 0] or [0])
+        if (res[0] if isinstance(res, tuple) else res) >= 0 and _last <= 806:
             ok = True
             break
     if not ok:
