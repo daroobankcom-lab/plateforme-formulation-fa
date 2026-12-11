@@ -9,507 +9,54 @@
 <meta property="og:title" content="لایه‌برداری ملایم در خانه" />
 <meta property="og:description" content="علم لایه‌برداری، شناخت اسیدها و مواد فعال، انتخاب محصولات و اصول مراقبت ایمن از پوست" />
 <meta property="og:image" content="images/couverture/couverture-piling-molayem-fa.jpg" />
+<meta name="book:title:english" content="" />
 <meta name="robots" content="index, follow" />
-<style>
-
-
-
-  @page {
-    size: A4;
-    margin: 22mm 20mm 24mm 20mm;
-  }
-  @page :first {
-    margin: 0;
-  }
-  * { box-sizing: border-box; }
-  html {
-    font-size: 10.5pt;
-  }
-  body {
-    margin: 0;
-    padding: 0;
-    font-family: "Vazirmatn", Tahoma, sans-serif;
-    color: #16202a;
-    background: #ffffff;
-    line-height: 1.92;
-    direction: rtl;
-    text-align: justify;
-    font-feature-settings: "kern" 1, "liga" 1;
-  }
-  /* Cover Page - Full Bleed First Page */
-  .fm-cover {
-    width: 210mm;
-    height: 297mm;
-    margin: 0;
-    padding: 0;
-    page-break-after: always;
-    break-after: page;
-    overflow: hidden;
-    background: #0b131e;
-  }
-  .fm-cover img {
-    width: 210mm;
-    height: 297mm;
-    object-fit: cover;
-    display: block;
-    margin: 0;
-  }
-  /* Internal Title Page */
-  .fm-half-title {
-    min-height: 235mm;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 24mm 12mm;
-    border: 1.5px solid #cbd5e1;
-    border-top: 6px solid #0f2942;
-    background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
-    page-break-after: always;
-    break-after: page;
-  }
-  .fm-series-tag {
-    font-size: 9pt;
-    font-weight: 700;
-    color: #1d4ed8;
-    letter-spacing: 0.4px;
-    margin-bottom: 18px;
-    padding: 5px 14px;
-    background: #eff6ff;
-    border-radius: 4px;
-    border: 1px solid #bfdbfe;
-  }
-  .fm-main-title {
-    font-size: 22pt;
-    font-weight: 800;
-    color: #0f172a;
-    line-height: 1.4;
-    margin: 0 0 16px 0;
-    border: none;
-    padding: 0;
-    page-break-before: auto !important;
-    break-before: auto !important;
-  }
-  .fm-subtitle {
-    font-size: 12.5pt;
-    font-weight: 500;
-    color: #334155;
-    line-height: 1.65;
-    max-width: 145mm;
-    margin: 0 0 14px 0;
-  }
-  .fm-en-title {
-    font-size: 10pt;
-    color: #64748b;
-    margin: 0 0 36px 0;
-    font-weight: 500;
-  }
-  .fm-author-block {
-    margin-top: 20px;
-    padding-top: 20px;
-    border-top: 1px solid #cbd5e1;
-    width: 120mm;
-  }
-  .fm-author-name {
-    font-size: 14pt;
-    font-weight: 800;
-    color: #0f2942;
-    margin-bottom: 6px;
-  }
-  .fm-author-cred {
-    font-size: 9.5pt;
-    color: #475569;
-    line-height: 1.6;
-  }
-  .fm-imprint {
-    margin-top: auto;
-    padding-top: 28px;
-    font-size: 9.5pt;
-    font-weight: 700;
-    color: #0f2942;
-    letter-spacing: 0.5px;
-  }
-  /* Colophon / Book Specs Page */
-  .fm-colophon {
-    page-break-after: always;
-    break-after: page;
-    padding-top: 6mm;
-  }
-  .fm-colophon h2, .fm-author-bio h2, .toc-main-heading {
-    font-size: 15pt;
-    font-weight: 800;
-    color: #0f2942;
-    border-bottom: 2px solid #0f2942;
-    padding-bottom: 8px;
-    margin-top: 0;
-    margin-bottom: 16px;
-  }
-  .colophon-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-bottom: 18px;
-    font-size: 9.5pt;
-  }
-  .colophon-table th {
-    width: 28%;
-    background: #f1f5f9;
-    color: #0f2942;
-    font-weight: 700;
-    padding: 8px 10px;
-    border: 1px solid #cbd5e1;
-    text-align: right;
-  }
-  .colophon-table td {
-    padding: 8px 10px;
-    border: 1px solid #cbd5e1;
-    color: #1e293b;
-  }
-  .disclaimer-box {
-    background: #f8fafc;
-    border: 1px solid #cbd5e1;
-    border-right: 4px solid #0f2942;
-    padding: 12px 14px;
-    font-size: 9pt;
-    line-height: 1.75;
-    color: #334155;
-    border-radius: 3px;
-  }
-  /* Upfront Author Bio Page */
-  .fm-author-bio {
-    page-break-after: always;
-    break-after: page;
-    padding-top: 6mm;
-  }
-  .author-card {
-    display: flex;
-    flex-direction: row;
-    gap: 20px;
-    align-items: flex-start;
-    background: #f8fafc;
-    border: 1px solid #cbd5e1;
-    border-radius: 6px;
-    padding: 18px;
-  }
-  .author-photo-wrap {
-    flex: 0 0 42mm;
-  }
-  .author-photo-wrap img {
-    width: 42mm;
-    height: auto;
-    border-radius: 6px;
-    border: 2px solid #0f2942;
-    display: block;
-  }
-  .author-bio-text {
-    flex: 1;
-  }
-  .author-bio-text h3 {
-    margin: 0 0 4px 0;
-    font-size: 14pt;
-    font-weight: 800;
-    color: #0f2942;
-  }
-  .author-tagline {
-    margin: 0 0 12px 0;
-    font-size: 9.5pt;
-    font-weight: 700;
-    color: #1d4ed8;
-  }
-  .author-bio-text p {
-    margin: 0 0 10px 0;
-    font-size: 10pt;
-    line-height: 1.85;
-  }
-  /* Table of Contents */
-  .fm-toc {
-    page-break-after: always;
-    break-after: page;
-    padding-top: 4mm;
-  }
-  .toc-group {
-    margin-bottom: 12px;
-  }
-  .toc-group-title {
-    font-size: 10.5pt;
-    font-weight: 800;
-    color: #1e3a8a;
-    background: #eff6ff;
-    padding: 5px 10px;
-    border-right: 3px solid #1d4ed8;
-    margin-bottom: 8px;
-  }
-  .toc-list {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-  }
-  .toc-list li {
-    padding: 4px 8px;
-    border-bottom: 1px dotted #cbd5e1;
-    font-size: 9.4pt;
-    line-height: 1.52;
-  }
-  .toc-list li a {
-    color: #0f172a;
-    text-decoration: none;
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 10px;
-  }
-  .toc-page-num {
-    font-weight: 700;
-    color: #1d4ed8;
-    white-space: nowrap;
-    font-size: 9.2pt;
-  }
-  /* Book Body Sections */
-  .book-section {
-    page-break-before: always;
-    break-before: page;
-  }
-  h1.chapter-h1 {
-    font-size: 17pt;
-    font-weight: 800;
-    color: #0f2942;
-    background: #f1f5f9;
-    padding: 12px 16px;
-    border-right: 5px solid #0f2942;
-    border-radius: 3px;
-    margin-top: 0;
-    margin-bottom: 18px;
-    line-height: 1.45;
-    page-break-after: avoid;
-    break-after: avoid;
-  }
-  .appendix-section h1.chapter-h1 {
-    background: #eff6ff;
-    border-right-color: #1d4ed8;
-  }
-  h2 {
-    font-size: 13pt;
-    font-weight: 700;
-    color: #0f2942;
-    margin-top: 22px;
-    margin-bottom: 8px;
-    padding-bottom: 4px;
-    border-bottom: 1px solid #e2e8f0;
-    page-break-after: avoid;
-    break-after: avoid;
-  }
-  h3 {
-    font-size: 11.2pt;
-    font-weight: 700;
-    color: #1e3a8a;
-    margin-top: 16px;
-    margin-bottom: 6px;
-    page-break-after: avoid;
-    break-after: avoid;
-  }
-  h4 {
-    font-size: 10.5pt;
-    font-weight: 700;
-    color: #334155;
-    margin-top: 12px;
-    margin-bottom: 4px;
-    page-break-after: avoid;
-    break-after: avoid;
-  }
-  p {
-    margin: 0 0 10px 0;
-    orphans: 3;
-    widows: 3;
-  }
-  ul, ol {
-    margin: 6px 0 12px 0;
-    padding-right: 22px;
-  }
-  li {
-    margin-bottom: 4px;
-  }
-  blockquote {
-    margin: 12px 0;
-    padding: 10px 14px;
-    background: #f8fafc;
-    border-right: 4px solid #2563eb;
-    color: #1e293b;
-    border-radius: 3px;
-    page-break-inside: avoid;
-    break-inside: avoid;
-  }
-  blockquote p:last-child { margin-bottom: 0; }
-  .table-wrap {
-    margin: 12px 0 16px 0;
-    overflow-x: visible;
-  }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 8.8pt;
-    line-height: 1.55;
-  }
-  thead {
-    display: table-header-group;
-  }
-  tr {
-    page-break-inside: avoid;
-    break-inside: avoid;
-  }
-  th {
-    white-space: normal;
-    background: #0f2942;
-    color: #ffffff;
-    font-weight: 700;
-    padding: 6px 8px;
-    border: 1px solid #0f2942;
-    text-align: right;
-  }
-  td:first-child, th:first-child { white-space: nowrap; }
-  td {
-    padding: 5px 8px;
-    border: 1px solid #cbd5e1;
-    vertical-align: top;
-    text-align: right;
-    overflow-wrap: break-word;
-    word-break: normal;
-  }
-  tbody tr:nth-child(even) td {
-    background: #f8fafc;
-  }
-  figure.book-figure {
-    margin: 16px auto;
-    text-align: center;
-    page-break-inside: avoid;
-    break-inside: avoid;
-  }
-  figure.book-figure img {
-    max-width: 100%;
-    max-height: 115mm;
-    height: auto;
-    border-radius: 4px;
-    border: 1px solid #e2e8f0;
-  }
-  figure.book-figure figcaption {
-    margin-top: 6px;
-    font-size: 8.8pt;
-    color: #475569;
-    font-style: italic;
-  }
-  code {
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 8.8pt;
-    background: #f1f5f9;
-    padding: 1px 4px;
-    border-radius: 3px;
-    direction: ltr;
-    unicode-bidi: embed;
-  }
-  pre.code-block {
-    background: #0f172a;
-    color: #f8fafc;
-    padding: 10px 12px;
-    border-radius: 4px;
-    font-size: 8.4pt;
-    line-height: 1.5;
-    overflow-x: auto;
-    white-space: pre-wrap;
-    page-break-inside: avoid;
-    break-inside: avoid;
-  }
-  pre.code-block code {
-    background: none;
-    color: inherit;
-    padding: 0;
-  }
-  hr.sec-divider {
-    border: none;
-    border-top: 1px solid #cbd5e1;
-    margin: 20px 0;
-  }
-  .ext-link {
-    color: #1d4ed8;
-    text-decoration: underline;
-  }
-  .math-expr {
-    font-family: "Times New Roman", Georgia, serif;
-    unicode-bidi: isolate;
-  }
-
-
-
-@font-face{font-family:Vazirmatn;src:url('../../../public/fonts/vazirmatn-400.woff2') format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:Vazirmatn;src:url('../../../public/fonts/vazirmatn-800.woff2') format('woff2');font-weight:700 900;font-display:swap}
-
-</style>
+<link rel="stylesheet" href="livre-style.css" />
 </head>
 <body>
-<section class="fm-cover">
+<section class="couverture">
   <img alt="جلد کتاب لایه‌برداری ملایم در خانه" src="images/couverture/couverture-piling-molayem-fa.jpg" />
+  <h1>لایه‌برداری ملایم در خانه</h1>
+  <p class="sous">علم لایه‌برداری، شناخت اسیدها و مواد فعال، انتخاب محصولات و اصول مراقبت ایمن از پوست</p>
+  <p class="auteur">دکتر آریا مرادخانی</p>
 </section>
-<section class="fm-half-title">
-  <div class="fm-series-tag">مجموعهٔ فرمولاسیون و بهداشت · زیبولوژی</div>
-  <h1 class="fm-main-title">لایه‌برداری ملایم در خانه</h1>
-  <p class="fm-subtitle">علم لایه‌برداری، شناخت اسیدها و مواد فعال، انتخاب محصولات و اصول مراقبت ایمن از پوست</p>
-  <div class="fm-author-block">
-    <div class="fm-author-name">دکتر آریا مرادخانی</div>
-    <div class="fm-author-cred">داروسازی، دانشگاه علوم پزشکی تهران · متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی</div>
-  </div>
-  <div class="fm-imprint">نسخهٔ علمی فارسی · ۱۴۰۵ / ۲۰۲۶</div>
+<section class="page-titre">
+  <h1>لایه‌برداری ملایم در خانه</h1>
+  <p class="sous">علم لایه‌برداری، شناخت اسیدها و مواد فعال، انتخاب محصولات و اصول مراقبت ایمن از پوست</p>
+  <p class="titre-en"></p>
+  <p class="auteur">دکتر آریا مرادخانی</p>
+  <p class="auteur-titre">PharmD، دانشگاه علوم پزشکی تهران — متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی</p>
 </section>
-<section class="fm-colophon">
-  <h2>اطلاعات نشر و استفاده</h2>
-  <table class="colophon-table"><tbody>
-    <tr><th>عنوان</th><td>لایه‌برداری ملایم در خانه</td></tr>
-    <tr><th>زیرعنوان</th><td>علم لایه‌برداری، شناخت اسیدها و مواد فعال، انتخاب محصولات و اصول مراقبت ایمن از پوست</td></tr>
-    <tr><th>نویسنده</th><td>دکتر آریا مرادخانی</td></tr>
-    <tr><th>شناسهٔ کتاب</th><td>piling-molayem-fa</td></tr>
-  </tbody></table>
-  <div class="disclaimer-box">این اثر آموزشی است؛ فرمول‌ها نقطهٔ شروع تحقیق و توسعه‌اند، نه دستور تولید یا تأیید ایمنی برای عرضه. ارزیابی ایمنی، آزمون پایداری، بررسی مقررات و تأیید مسئول فنی پیش از عرضه الزامی است.</div>
-  <p>© مجموعهٔ فرمولاسیون و بهداشت. حقوق نشر محفوظ است. ISBN برای این نسخه تخصیص داده نشده است.</p>
-</section>
-<section class="fm-author-bio" id="about-author">
-  <h2>دربارهٔ نویسنده</h2>
-  <div class="author-card">
-    <div class="author-photo-wrap"><img src="../../../public/images/auteur/dr-aria-moradkhani.jpg" alt="تصویر نویسنده، دکتر آریا مرادخانی" /></div>
-    <div class="author-bio-text">
-      <h3>دکتر آریا مرادخانی</h3>
-      <p class="author-tagline">داروسازی، دانشگاه علوم پزشکی تهران<br />متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی</p>
-      <p>این کتاب با رویکردی آموزشی و محتاطانه، ساختار و سد دفاعی پوست را به مراقبت روزمره، فرمولاسیون، ارزیابی اثر و مسئولیت ایمنی پیوند می‌دهد.</p>
-      <p>فرمول‌ها در این اثر نمونه‌های آموزشی برای آغاز تحقیق و توسعه‌اند؛ هیچ نتیجهٔ آزمایشگاهیِ انجام‌نشده‌ای به‌عنوان دادهٔ واقعی گزارش نشده است.</p>
-    </div>
-  </div>
 
-</section>
 <section class="toc fm-toc">
-  <h1 class="toc-main-heading">فهرست مطالب</h1>
-  <ol class="toc-list">
-<li><a href="#about-author"><span>دربارهٔ نویسنده و مجموعه</span></a></li>
-<li><a href="#c0-پیشگفتار"><span>پیش‌گفتار</span></a></li>
-<li><a href="#c1-۱-ساختار-پوست،-سد-دفاعی-و-چرخهٔ-نوسازی"><span>۱. ساختار پوست، سد دفاعی و چرخهٔ نوسازی</span></a></li>
-<li><a href="#c2-۲-لایهبرداری-چیست؟-تعریف-علمی-و-مرز-اثر"><span>۲. لایه‌برداری چیست؟ تعریف علمی و مرز اثر</span></a></li>
-<li><a href="#c3-۳-سه-سطح-لایهبرداری-ملایم،-متوسط،-عمیق"><span>۳. سه سطح لایه‌برداری: ملایم، متوسط، عمیق</span></a></li>
-<li><a href="#c4-۴-شیمی-لایهبردارها-غلظت،-pH،-pKa-و-اسید-آزاد"><span>۴. شیمی لایه‌بردارها: غلظت، pH، pKa و اسید آزاد</span></a></li>
-<li><a href="#c5-۵-اسیدهای-لایهبردار-AHA،-BHA،-PHA-و-آنزیمها"><span>۵. اسیدهای لایه‌بردار: AHA، BHA، PHA و آنزیم‌ها</span></a></li>
-<li><a href="#c6-۶-غلظت-اسمی،-pH،-اسیدیتهٔ-قابل-تیتر-و-حامل"><span>۶. غلظت اسمی، pH، اسیدیتهٔ قابل تیتر و حامل</span></a></li>
-<li><a href="#c7-۷-انتخاب-محصول-بر-اساس-نوع-و-وضعیت-پوست"><span>۷. انتخاب محصول بر اساس نوع و وضعیت پوست</span></a></li>
-<li><a href="#c8-۸-روتین-ایمن-آمادهسازی،-دفعات،-ترتیب-محصولات"><span>۸. روتین ایمن: آماده‌سازی، دفعات، ترتیب محصولات</span></a></li>
-<li><a href="#c9-۹-ترکیب-با-مواد-فعال-و-محصولات-دیگر"><span>۹. ترکیب با مواد فعال و محصولات دیگر</span></a></li>
-<li><a href="#c10-۱۰-عوارض،-اختلال-سد-دفاعی-و-نشانههای-هشدار"><span>۱۰. عوارض، اختلال سد دفاعی و نشانه‌های هشدار</span></a></li>
-<li><a href="#c11-۱۱-اصول-فرمولاسیون،-فرمها،-فرمولها-و-کنترل-کیفیت"><span>۱۱. اصول فرمولاسیون، فرم‌ها، فرمول‌ها و کنترل کیفیت</span></a></li>
-<li><a href="#c12-۱۲-روتینهای-نمونه-و-مطالعات-موردی"><span>۱۲. روتین‌های نمونه و مطالعات موردی</span></a></li>
-<li><a href="#c13-۱۳-چکلیست-انتخاب،-سنجش-اثر-و-تصمیم-توقف-یا-ادامه"><span>۱۳. چک‌لیست انتخاب، سنجش اثر و تصمیم توقف یا ادامه</span></a></li>
-<li><a href="#c14-۱۴-پوست-و-محیط-اقلیم،-تابش،-رطوبت-و-آلودگی"><span>۱۴. پوست و محیط: اقلیم، تابش، رطوبت و آلودگی</span></a></li>
-<li><a href="#c15-۱۵-لک،-اسکار-و-بازسازی-پوست-پس-از-آسیب"><span>۱۵. لک، اسکار و بازسازی پوست پس از آسیب</span></a></li>
-<li><a href="#c16-۱۶-لایهبرداری-بدن-پا،-پشت،-بازو-و-ناحیهٔ-ریش"><span>۱۶. لایه‌برداری بدن: پا، پشت، بازو و ناحیهٔ ریش</span></a></li>
-<li><a href="#c17-۱۷-برچسب،-ادعا-و-سواد-مصرفکننده"><span>۱۷. برچسب، ادعا و سواد مصرف‌کننده</span></a></li>
-<li><a href="#c18-پایانبخش-نقشهٔ-تصمیم-لایهبرداری"><span>پایان‌بخش: نقشهٔ تصمیم لایه‌برداری</span></a></li>
-<li><a href="#c19-واژهنامهٔ-دوزبانه"><span>واژه‌نامهٔ دوزبانه</span></a></li>
-<li><a href="#c20-منابع"><span>منابع</span></a></li>
-<li><a href="#c21-پیوستها-راهنمای-همراه"><span>پیوست‌ها: راهنمای همراه</span></a></li>
+  <h1>فهرست مطالب</h1>
+  <ol>
+<li><a href="#c0-پیشگفتار">پیش‌گفتار</a></li>
+<li><a href="#c1-۱-ساختار-پوست،-سد-دفاعی-و-چرخهٔ-نوسازی">۱. ساختار پوست، سد دفاعی و چرخهٔ نوسازی</a></li>
+<li><a href="#c2-۲-لایهبرداری-چیست؟-تعریف-علمی-و-مرز-اثر">۲. لایه‌برداری چیست؟ تعریف علمی و مرز اثر</a></li>
+<li><a href="#c3-۳-سه-سطح-لایهبرداری-ملایم،-متوسط،-عمیق">۳. سه سطح لایه‌برداری: ملایم، متوسط، عمیق</a></li>
+<li><a href="#c4-۴-شیمی-لایهبردارها-غلظت،-pH،-pKa-و-اسید-آزاد">۴. شیمی لایه‌بردارها: غلظت، pH، pKa و اسید آزاد</a></li>
+<li><a href="#c5-۵-اسیدهای-لایهبردار-AHA،-BHA،-PHA-و-آنزیمها">۵. اسیدهای لایه‌بردار: AHA، BHA، PHA و آنزیم‌ها</a></li>
+<li><a href="#c6-۶-غلظت-اسمی،-pH،-اسیدیتهٔ-قابل-تیتر-و-حامل">۶. غلظت اسمی، pH، اسیدیتهٔ قابل تیتر و حامل</a></li>
+<li><a href="#c7-۷-انتخاب-محصول-بر-اساس-نوع-و-وضعیت-پوست">۷. انتخاب محصول بر اساس نوع و وضعیت پوست</a></li>
+<li><a href="#c8-۸-روتین-ایمن-آمادهسازی،-دفعات،-ترتیب-محصولات">۸. روتین ایمن: آماده‌سازی، دفعات، ترتیب محصولات</a></li>
+<li><a href="#c9-۹-ترکیب-با-مواد-فعال-و-محصولات-دیگر">۹. ترکیب با مواد فعال و محصولات دیگر</a></li>
+<li><a href="#c10-۱۰-عوارض،-اختلال-سد-دفاعی-و-نشانههای-هشدار">۱۰. عوارض، اختلال سد دفاعی و نشانه‌های هشدار</a></li>
+<li><a href="#c11-۱۱-اصول-فرمولاسیون،-فرمها،-فرمولها-و-کنترل-کیفیت">۱۱. اصول فرمولاسیون، فرم‌ها، فرمول‌ها و کنترل کیفیت</a></li>
+<li><a href="#c12-۱۲-روتینهای-نمونه-و-مطالعات-موردی">۱۲. روتین‌های نمونه و مطالعات موردی</a></li>
+<li><a href="#c13-۱۳-چکلیست-انتخاب،-سنجش-اثر-و-تصمیم-توقف-یا-ادامه">۱۳. چک‌لیست انتخاب، سنجش اثر و تصمیم توقف یا ادامه</a></li>
+<li><a href="#c14-۱۴-پوست-و-محیط-اقلیم،-تابش،-رطوبت-و-آلودگی">۱۴. پوست و محیط: اقلیم، تابش، رطوبت و آلودگی</a></li>
+<li><a href="#c15-۱۵-لک،-اسکار-و-بازسازی-پوست-پس-از-آسیب">۱۵. لک، اسکار و بازسازی پوست پس از آسیب</a></li>
+<li><a href="#c16-۱۶-لایهبرداری-بدن-پا،-پشت،-بازو-و-ناحیهٔ-ریش">۱۶. لایه‌برداری بدن: پا، پشت، بازو و ناحیهٔ ریش</a></li>
+<li><a href="#c17-۱۷-برچسب،-ادعا-و-سواد-مصرفکننده">۱۷. برچسب، ادعا و سواد مصرف‌کننده</a></li>
+<li><a href="#c18-پایانبخش-نقشهٔ-تصمیم-لایهبرداری">پایان‌بخش: نقشهٔ تصمیم لایه‌برداری</a></li>
+<li><a href="#c19-واژهنامهٔ-دوزبانه">واژه‌نامهٔ دوزبانه</a></li>
+<li><a href="#c20-منابع">منابع</a></li>
+<li><a href="#c21-پیوستها-راهنمای-همراه">پیوست‌ها: راهنمای همراه</a></li>
+<li><a href="#c22-دربارهٔ-نویسنده-و-مجموعه">دربارهٔ نویسنده و مجموعه</a></li>
 </ol>
 </section>
-<section class="book-section"><h1 class="chapter-h1" id="c0-پیشگفتار">پیش‌گفتار</h1>
+<section class="chapter" id="c0-پیشگفتار"><h1>پیش‌گفتار</h1>
 <p>لایه‌برداری، پرسروصداترین واژهٔ قفسهٔ مراقبت پوست است. از یک سو، «پوست تازه و یکنواخت» وعده داده می‌شود؛ از سوی دیگر، پوستی که قرمز، سوزان و پوسته‌پوسته شده، نتیجهٔ رایج مصرف بی‌قاعده است. فاصلهٔ میان این دو، نه در برند است و نه در قیمت؛ در شناخت سطح اثر، انتخاب خانوادهٔ درست مواد و نظم مصرف است.</p>
 <p>این کتاب دربارهٔ همان فاصله است. موضوع آن، آموزش <strong>لایه‌برداری ملایم و ایمن در خانه</strong> است: شناخت روش‌ها و مواد لایه‌بردار، انتخاب محصول مناسب، حفظ سد دفاعی پوست و تشخیص زمانی که باید متوقف شد. کتاب، راهنمای انجام پیلینگ حرفه‌ای یا پزشکی در خانه نیست؛ بلکه مرز میان «مراقبت خانگی مؤثر» و «آسیب قابل پیشگیری» را با زبان علمی روشن می‌کند.</p>
 <h2>سه ستون این کتاب</h2>
@@ -701,7 +248,7 @@
 <p>اگر پس از این کتاب، به دنبال منابع تخصصی‌تر هستید، فصل «منابع» نقشهٔ مراجعه دارد. اما یک توصیه: پیش از رفتن به منابع تخصصی، فصل‌های ۵، ۱۱ و ۱۴ را دو بار بخوانید؛ بیشتر خطاهای مصرف، ریشه در همین سه فصل دارد.</p>
 <p><strong>و یک توصیهٔ آخر:</strong> هیچ کتابی، جای مشاهدهٔ پوست خودتان را نمی‌گیرد.
 پوست شما، تنها مرجع نهایی تحمل است؛ به آن گوش کنید.</p></section>
-<section class="book-section"><h1 class="chapter-h1" id="c1-۱-ساختار-پوست،-سد-دفاعی-و-چرخهٔ-نوسازی">۱. ساختار پوست، سد دفاعی و چرخهٔ نوسازی</h1>
+<section class="chapter" id="c1-۱-ساختار-پوست،-سد-دفاعی-و-چرخهٔ-نوسازی"><h1>۱. ساختار پوست، سد دفاعی و چرخهٔ نوسازی</h1>
 <h2>۱-۱ پوست: سه لایه، سه وظیفه</h2>
 <p>پوست بدن انسان، بزرگ‌ترین اندام آن است و سه لایهٔ اصلی دارد:</p>
 <div class="table-scroll">
@@ -736,7 +283,7 @@
 </tbody></table></div>
 <p>حرکت سلولی از لایهٔ بازال تا لایهٔ شاخی، در پوست نرمال صورت، تقریباً <strong>محدودهٔ ۲۸ روز</strong> را طی می‌کند؛ اما این عدد قطعی نیست. مطالعات بالینی نشان داده‌اند که این مدت با سن، ناحیهٔ بدن، بیماری پوستی و مصرف لایه‌بردارها تغییر می‌کند.</p>
 <p>&gt; <strong>هشدار:</strong> «۲۸ روز» یک میانگین برای پوست جوان سالم است، نه قانون. در پوست &gt; بالغ، این مدت طولانی‌تر می‌شود؛ در پوست آکنه‌دار و پس از لایه‌برداری، کوتاه‌تر &gt; و بی‌نظم‌تر می‌شود. استفاده از این عدد به‌عنوان «جدول دقیق» برای زمان‌بندی &gt; مصرف، منبع اصلی اشتباه مصرف‌کننده است.</p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="چرخهٔ نوسازی اپیدرم: حرکت کراتینوسیت از لایهٔ بازال تا ریزش سلول‌های سطحی، و محل اثر لایه‌برداری ملایم." src="images/svg/charkhe-nosazi-epidderm.svg" />
 </figure>
 <p><em>شکل ۱-۱ — چرخهٔ نوسازی اپیدرم و محل دقیق اثر لایه‌برداری ملایم: فقط لایهٔ شاخی.</em></p>
@@ -757,11 +304,11 @@
 <tr><td>دیگر لیپیدها (استرها، Waxes)</td><td>باقیمانده</td><td>تکمیل ساختار</td><td>—</td></tr>
 </tbody></table></div>
 <p>عددهای این جدول، درصد <strong>تقریبی</strong> از مطالعات ترکیب لیپیدی‌اند؛ تفاوت ناحیهٔ بدن و روش اندازه‌گیری، بازهٔ گزارش‌شده را جابه‌جا می‌کند. در سندرم‌هایی مانند اگزما، نسبت سرامیدها به کل لیپید کاهش می‌یابد و همین، بخشی از توضیح خشکی و نفوذپذیری افزایش‌یافته است.</p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="ساختار «آجر و ملات» لایهٔ شاخی و اثر سه‌گانهٔ لایه‌برداری افراطی بر سد." src="images/svg/sad-defaii-ajr-melat.svg" />
 </figure>
 <p><em>شکل ۱-۲ — ساختار لایهٔ شاخی به‌صورت «آجر و ملات» و سه پیامد لایه‌برداری افراطی.</em></p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="لایه‌های پوست و حد اثر هر سطح لایه‌برداری." src="images/svg/layehaye-pust-had-asar.svg" />
 </figure>
 <p><em>شکل ۱-۳ — لایه‌های پوست و حد اثر؛ مرز خانگی، لایهٔ شاخی است.</em></p>
@@ -1177,7 +724,7 @@
 <tr><td>نقش آب در فعال‌سازی آنزیم‌های ریزش</td><td><strong>قطعی</strong></td><td>بیوشیمی پوست</td></tr>
 <tr><td>«لایه‌برداری خانگی، اپیدرم را ضخیم می‌کند»</td><td><strong>بدون شواهد کافی</strong></td><td>اثر وابسته به دوز و شرایط است</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c2-۲-لایهبرداری-چیست؟-تعریف-علمی-و-مرز-اثر">۲. لایه‌برداری چیست؟ تعریف علمی و مرز اثر</h1>
+<section class="chapter" id="c2-۲-لایهبرداری-چیست؟-تعریف-علمی-و-مرز-اثر"><h1>۲. لایه‌برداری چیست؟ تعریف علمی و مرز اثر</h1>
 <h2>۲-۱ تعریف عملیاتی</h2>
 <p>سه شرط لازم برای آنکه یک اقدام «لایه‌برداری» نامیده شود:</p>
 <div class="table-scroll">
@@ -1575,7 +1122,7 @@
 <tr><td>ادعای «سم‌زدایی»</td><td><strong>ردشده</strong></td><td>بدون تعریف علمی</td></tr>
 <tr><td>«محصول خانگی = بازسازی»</td><td><strong>ردشده</strong></td><td>مرز فیزیولوژیک و مقرراتی</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c3-۳-سه-سطح-لایهبرداری-ملایم،-متوسط،-عمیق">۳. سه سطح لایه‌برداری: ملایم، متوسط، عمیق</h1>
+<section class="chapter" id="c3-۳-سه-سطح-لایهبرداری-ملایم،-متوسط،-عمیق"><h1>۳. سه سطح لایه‌برداری: ملایم، متوسط، عمیق</h1>
 <h2>۳-۱ طبقه‌بندی سه‌سطحی: مبنا</h2>
 <p>طبقه‌بندی رایج در درماتولوژی، بر پایهٔ <strong>لایهٔ هدف</strong> است:</p>
 <div class="table-scroll">
@@ -1593,7 +1140,7 @@
 <tr><td>عمیق (Deep)</td><td>تا لایهٔ خاردار و درم سطحی</td><td>لایه‌برداری شیمیایی با کنترل کامل</td><td>فرمول‌های تخصصی (مثل فنول)</td><td>صرفاً پزشک، با مانیتورینگ</td></tr>
 </tbody></table></div>
 <p><strong>قاعدهٔ تثبیت‌شدهٔ این کتاب:</strong> محصولات خانگی، فقط در سطح <strong>ملایم</strong> مجازند. هر محصول یا روشی که به «متوسط» یا «عمیق» تعالی یابد، از حوزهٔ خودمراقبتی خارج است.</p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="مکانیک سایش: نیرو، سطح تماس و ریسک." src="images/svg/mekanik-sayesh.svg" />
 </figure>
 <p><em>شکل ۳-۱ — مکانیک سایش؛ نیرو و سطح تماس، دو متغیر مستقل.</em></p>
@@ -1674,7 +1221,7 @@ pH پایین‌تر با زمان بالاتر، جمع می‌شود.</p>
 <p><strong>الگوی دوم، دستورهای «طبیعی» شبکه‌های اجتماعی:</strong> لیمو، سرکه، جوش‌شیرین و اسیدهای صنعتی با مقیاس آشپزخانه. این دسته، هم از نظر شیمیایی و هم از نظر میکروبی، کنترل‌نشده است (فصل ۵).</p>
 <p><strong>الگوی سوم، محصولات آرایشگاهی با فروش آزاد:</strong> محصولاتی که برای استفادهٔ حرفه‌ای طراحی شده‌اند اما بدون آموزش فروخته می‌شوند. مرز این کتاب: <strong>محصول آرایشگاهی، محصول خانگی نیست.</strong></p>
 <h2>۳-۸ تصمیم در ۶۰ ثانیه: شکل عملی</h2>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="درخت تصمیم سه‌سطحی: از وضعیت پوست تا تعیین سطح مجاز مصرف." src="images/svg/derakht-tasmim-se-sath.svg" />
 </figure>
 <p><em>شکل ۳-۲ — درخت تصمیم سه‌سطحی؛ سه پرسش اول، هر نوع مصرف را از سطح متوسط جدا می‌کند.</em></p>
@@ -1854,11 +1401,11 @@ pH پایین‌تر با زمان بالاتر، جمع می‌شود.</p>
 <tr><td>پاییز</td><td>متوسط</td><td>معمول</td><td>فقط تخصصی</td></tr>
 <tr><td>زمستان</td><td>کم</td><td>معمول، با مرطوب‌کننده</td><td>فقط تخصصی</td></tr>
 </tbody></table></div>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="سه لایهٔ محافظت نوری و ترتیب صحیح استفاده." src="images/svg/se-layeh-zed-aftab.svg" />
 </figure>
 <p><em>شکل ۳-۳ — لایه‌های محافظت نوری؛ ترتیب، به‌اندازهٔ محصول مهم است.</em></p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="خانوادهٔ محصولات لایه‌بردار و جای هر یک در سلسله‌مراتب سطح." src="images/svg/char-khanevadeh-piling.svg" />
 </figure>
 <p><em>شکل ۳-۴ — خانوادهٔ پیلینگ؛ جای هر محصول، تعیین‌کنندهٔ ریسک است.</em></p>
@@ -1884,7 +1431,7 @@ pH پایین‌تر با زمان بالاتر، جمع می‌شود.</p>
 <li>[ ] برای مصرف‌کنندهٔ عادی طراحی شده است.</li>
 </ul>
 <p>اگر یکی از موارد «خیر» است، محصول، خانگی نیست یا مرزی است.</p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="نقشهٔ ضخامت پوست نواحی بدن و سطح تحمل هر ناحیه." src="images/svg/naghsheh-badan-zakhamat.svg" />
 </figure>
 <p><em>شکل ۳-۵ — ضخامت و تحمل نواحی، مبنای انتخاب سطح و ناحیه.</em></p>
@@ -1992,7 +1539,7 @@ pH پایین‌تر با زمان بالاتر، جمع می‌شود.</p>
 <tr><td>ابزار وکیوم/مکش</td><td>متوسط تا زیاد</td><td>زیاد</td><td>کبودی، آسیب عروق سطحی</td></tr>
 <tr><td>تیغ/کورت سطحی (در خانه)</td><td>عمیق</td><td>بسیار زیاد</td><td><strong>خارج از حوزهٔ این کتاب</strong></td></tr>
 </tbody></table></div>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="نقشهٔ ابزارهای لایه‌برداری مکانیکی: از ملایم تا پرخطر، با ریسک اصلی هر ابزار." src="images/svg/naghshe-abzar-mekaniki.svg" />
 </figure>
 <p><em>شکل ۳-۶ — نقشهٔ ابزارهای مکانیکی بر پایهٔ نیرو، سطح تماس و ریسک.</em></p>
@@ -2447,7 +1994,7 @@ pH پایین‌تر با زمان بالاتر، جمع می‌شود.</p>
 <tr><td>ریسک التهاب فولیکول با اسکراب پیش از اصلاح</td><td><strong>قطعی</strong></td><td>گزارش‌های بالینی</td></tr>
 <tr><td>«منفذ باز/بسته می‌شود»</td><td><strong>ردشده</strong></td><td>ساختار منفذ</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c4-۴-شیمی-لایهبردارها-غلظت،-pH،-pKa-و-اسید-آزاد">۴. شیمی لایه‌بردارها: غلظت، pH، pKa و اسید آزاد</h1>
+<section class="chapter" id="c4-۴-شیمی-لایهبردارها-غلظت،-pH،-pKa-و-اسید-آزاد"><h1>۴. شیمی لایه‌بردارها: غلظت، pH، pKa و اسید آزاد</h1>
 <h2>۴-۱ سه عدد که همه‌چیز را تعیین می‌کنند</h2>
 <div class="table-scroll">
 <table>
@@ -2483,7 +2030,7 @@ pH پایین‌تر با زمان بالاتر، جمع می‌شود.</p>
 <tr><td>۴</td><td>۴٫۵۴</td><td>~۷۸٪</td><td>هنوز بالا</td></tr>
 </tbody></table></div>
 <p><strong>توجه:</strong> عددهای جدول، تقریب‌اند و اثر بافرینگ پوست، ماتریکس فرمول و فعالیت آب را شامل نمی‌شوند. اما روند، کلیدی است: <strong>کاهش pH، سهم اسید آزاد را به‌سرعت بالا می‌برد؛ کاهش ۰٫۵ واحد pH می‌تواند اثر را چند برابر کند.</strong></p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="منحنی نسبی اسید آزاد بر پایهٔ pH و pKa؛ روند مشترک سه AHA رایج." src="images/svg/monhani-asid-azad.svg" />
 </figure>
 <p><em>شکل ۴-۱ — روند اسید آزاد با pH برای سه AHA؛ مقایسه، تقریبی و برای درک روند است.</em></p>
@@ -2510,7 +2057,7 @@ pH پایین‌تر با زمان بالاتر، جمع می‌شود.</p>
 <p>دو فرمول با pH یکسان، می‌توانند ظرفیت اسیدی کاملاً متفاوتی داشته باشند: فرمول با بافر ضعیف، پس از تماس با پوست، pH خود را زود از دست می‌دهد؛ فرمول با ظرفیت اسیدی بالا، مدت بیشتری اسیدی می‌ماند و اثر و تحریک بیشتری دارد.</p>
 <p><strong>پیامد عملی:</strong> «pH ۳٫۵» به‌تنهایی تضمین نمی‌کند که محصول «ملایم» است؛ و «pH ۴»
 تضمین نمی‌کند که «بی‌اثر» است. ظرفیت اسیدی، متغیر پنهان است.</p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="نقشهٔ pH و قدرت اسیدها: درصد، معیار قدرت نیست." src="images/svg/naghsheh-ph-ghodrat.svg" />
 </figure>
 <p><em>شکل ۴-۲ — نقشهٔ pH و قدرت؛ یک تصویر، به‌جای یک فصل محاسبه.</em></p>
@@ -2528,7 +2075,7 @@ pH پایین‌تر با زمان بالاتر، جمع می‌شود.</p>
 <tr><td>«چه درصدی خوب است؟»</td><td>چه غلظتی از اسید آزاد در سطح پوست، تحمل‌پذیر است؟</td><td>دوز مؤثر / آستانهٔ فرد</td></tr>
 <tr><td>«هر چند وقت؟»</td><td>چه تناوبی، سد را بازسازی می‌کند؟</td><td>زمان ترمیم</td></tr>
 </tbody></table></div>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="اندازهٔ مولکول اسیدها و اثر آن بر نفوذ." src="images/svg/andazeh-molokol.svg" />
 </figure>
 <p><em>شکل ۴-۳ — اندازهٔ مولکول، تعیین‌کنندهٔ نفوذ و تحریک.</em></p>
@@ -3119,7 +2666,7 @@ pH محصول اسیدی، پس از تماس، به‌سمت pH پوست حرک
 <tr><td>اثر pH بر پایداری آنتی‌اکسیدان</td><td><strong>قطعی</strong></td><td>شیمی مواد</td></tr>
 <tr><td>«pH بالا بی‌خطر است»</td><td><strong>ردشده</strong></td><td>اختلال سد</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c5-۵-اسیدهای-لایهبردار-AHA،-BHA،-PHA-و-آنزیمها">۵. اسیدهای لایه‌بردار: AHA، BHA، PHA و آنزیم‌ها</h1>
+<section class="chapter" id="c5-۵-اسیدهای-لایهبردار-AHA،-BHA،-PHA-و-آنزیمها"><h1>۵. اسیدهای لایه‌بردار: AHA، BHA، PHA و آنزیم‌ها</h1>
 <h2>۵-۱ خانوادهٔ AHA: نگاه کلی</h2>
 <div class="table-scroll">
 <table>
@@ -3139,15 +2686,15 @@ pH محصول اسیدی، پس از تماس، به‌سمت pH پوست حرک
 <tr><td>سیتریک</td><td>C₆H₈O₇</td><td>~۱۹۲</td><td>۳٫۱۳</td><td>بخش چرخهٔ کربس، نفوذ کمتر</td></tr>
 </tbody></table></div>
 <p><strong>نکته:</strong> عددهای جرم مولکولی و pKa تقریبی‌اند و در منابع مرجع شیمی، مقادیر مشابه گزارش شده است. مقایسهٔ آن‌ها، مبنای درک تفاوت رفتار است.</p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="نقشهٔ AHAها: اندازهٔ مولکول، pKa و نمایهٔ تحمل." src="images/svg/naghsheha-aha.svg" />
 </figure>
 <p><em>شکل ۵-۱ — نقشهٔ AHAها؛ جای هر اسید، تعیین‌کنندهٔ انتخاب برای نوع پوست است.</em></p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="معماری ژل PHA و توزیع مولکول در فاز آبی." src="images/svg/memari-zhel-pha.svg" />
 </figure>
 <p><em>شکل ۵-۲ — معماری ژل PHA؛ حامل، سرعت تحویل را تعیین می‌کند.</em></p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="سازوکار اثر آنزیم بر پیوند کورنئودسموزوم." src="images/svg/sazokar-anzim.svg" />
 </figure>
 <p><em>شکل ۵-۳ — سازوکار آنزیم؛ هدف، پروتئین پیوند است.</em></p>
@@ -3218,7 +2765,7 @@ pH محصول اسیدی، پس از تماس، به‌سمت pH پوست حرک
 <tr><td>ریسک PIH</td><td>متوسط تا بالا</td><td>متوسط</td><td>کم‌تر</td></tr>
 <tr><td>سرعت اثر</td><td>سریع‌تر</td><td>متوسط</td><td>آهسته</td></tr>
 </tbody></table></div>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="مقایسهٔ سه AHA در چهار محور: نفوذ، تحمل، آبرسانی و ریسک PIH." src="images/svg/moghayese-aha-chahar-mehvar.svg" />
 </figure>
 <p><em>شکل ۵-۴ — مقایسهٔ گلیکولیک، لاکتیک و ماندلیک؛ بیشترین تفاوت، در تحمل و ریسک PIH است.</em></p>
@@ -3654,7 +3201,7 @@ pH ۳٫۵–۴ امن‌تر است.</p>
 <tr><td>مناسب پوست چرب</td><td>متوسط</td><td>خوب (گلیکولیک)</td></tr>
 <tr><td>مناسب شروع در خانه</td><td><strong>بله</strong></td><td>بله با غلظت کم</td></tr>
 </tbody></table></div>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="مقایسهٔ PHA و AHA بر پایهٔ ملایمت، نفوذ و آبرسانی." src="images/svg/moghayese-pha-aha.svg" />
 </figure>
 <p><em>شکل ۵-۵ — PHA و AHA: تفاوت اصلی در نفوذ و ملایمت، نه در «اثر» یا «بی‌اثری».</em></p>
@@ -4068,7 +3615,7 @@ pH ۳٫۵–۴ امن‌تر است.</p>
 <tr><td>اثر پاک‌کنندهٔ قلیایی بر اثر BHA</td><td><strong>قطعی</strong></td><td>شیمی pH</td></tr>
 <tr><td>«PHA جایگزین درمان آکنه»</td><td><strong>بدون شواهد کافی</strong></td><td>برای آکنهٔ چرب، BHA مناسب‌تر است</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c6-۶-غلظت-اسمی،-pH،-اسیدیتهٔ-قابل-تیتر-و-حامل">۶. غلظت اسمی، pH، اسیدیتهٔ قابل تیتر و حامل</h1>
+<section class="chapter" id="c6-۶-غلظت-اسمی،-pH،-اسیدیتهٔ-قابل-تیتر-و-حامل"><h1>۶. غلظت اسمی، pH، اسیدیتهٔ قابل تیتر و حامل</h1>
 <h2>۶-۱ غلظت اسمی: عدد روی بسته، چه می‌گوید و چه نمی‌گوید؟</h2>
 <p>«۱۰٪ گلیکولیک» یعنی در ۱۰۰ گرم فرمول، ۱۰ گرم گلیکولیک اسید (معمولاً به‌صورت محلول آبی) وجود دارد. این عدد:</p>
 <ul>
@@ -4109,7 +3656,7 @@ pH ۳٫۵–۴ امن‌تر است.</p>
 <tr><td>ظرف نفوذپذیر به CO₂</td><td>pH را بالا می‌برد</td><td>انتخاب ظرف مناسب</td></tr>
 <tr><td>آب قلیایی</td><td>pH را بالا می‌برد</td><td>استفاده از آب تصفیه</td></tr>
 </tbody></table></div>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="پروتکل سه‌پلهٔ ساخت تحمل، با معیار عبور هر پله." src="images/svg/protokol-tahamol.svg" />
 </figure>
 <p><em>شکل ۶-۱ — پروتکل ساخت تحمل؛ سه پله، سه معیار.</em></p>
@@ -4562,7 +4109,7 @@ pH ۳٫۵–۴ امن‌تر است.</p>
 <tr><td>اثر ترکیب محرک‌ها</td><td><strong>قطعی</strong></td><td>اصول ایمنی</td></tr>
 <tr><td>«عدد بسته، تجربه را تعیین می‌کند»</td><td><strong>ردشده</strong></td><td>متغیرهای پنهان</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c7-۷-انتخاب-محصول-بر-اساس-نوع-و-وضعیت-پوست">۷. انتخاب محصول بر اساس نوع و وضعیت پوست</h1>
+<section class="chapter" id="c7-۷-انتخاب-محصول-بر-اساس-نوع-و-وضعیت-پوست"><h1>۷. انتخاب محصول بر اساس نوع و وضعیت پوست</h1>
 <h2>۷-۱ اول: نوع پوست یا وضعیت پوست؟</h2>
 <p>این تفکیک، پایهٔ انتخاب است:</p>
 <div class="table-scroll">
@@ -4690,7 +4237,7 @@ pH ۳٫۵–۴ امن‌تر است.</p>
 <p><strong>«همان محصولی که دوستم استفاده می‌کند»:</strong> پوست دو نفر، دو وضعیت است.</p>
 <p><strong>«محصولی که سال‌ها استفاده کرده‌ام، حتماً خوب است»:</strong> تحمل می‌تواند با سن، دارو و اقلیم تغییر کند.</p>
 <h2>۷-۹ تصمیم در قفسه: شکل عملی</h2>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="فلوچارت انتخاب محصول: از وضعیت سد تا فرم و تناوب." src="images/svg/folochart-entehkhab-mahsul.svg" />
 </figure>
 <p><em>شکل ۷-۱ — فلوچارت انتخاب مسیر: سه پرسش اول، ۹۰٪ تصمیم را می‌سازند.</em></p>
@@ -4981,7 +4528,7 @@ pH ۳٫۵–۴ امن‌تر است.</p>
 <tr><td>تفاوت تناوب بر اساس تحمل</td><td><strong>قطعی (اصل)</strong></td><td>اجماع</td></tr>
 <tr><td>جدول فصلی</td><td><strong>محدود</strong></td><td>منطق UV و خشکی</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c8-۸-روتین-ایمن-آمادهسازی،-دفعات،-ترتیب-محصولات">۸. روتین ایمن: آماده‌سازی، دفعات، ترتیب محصولات</h1>
+<section class="chapter" id="c8-۸-روتین-ایمن-آمادهسازی،-دفعات،-ترتیب-محصولات"><h1>۸. روتین ایمن: آماده‌سازی، دفعات، ترتیب محصولات</h1>
 <h2>۸-۱ آماده‌سازی: پیش از هر لایه‌برداری</h2>
 <p><strong>روز لایه‌برداری:</strong> پوست تمیز، بدون آرایش، خشک و بدون التهاب فعال.</p>
 <p><strong>پرهیزهای ۲۴ ساعته قبل:</strong> رتینوئید، بنزوئیل پروکساید، محصولات اسیدی دیگر، سایش مکانیکی، ماسک کششی، اصلاح تیغی روی ناحیه.</p>
@@ -5000,7 +4547,7 @@ pH ۳٫۵–۴ امن‌تر است.</p>
 <tr><td>زخم یا ترک</td><td>پرهیز کامل</td></tr>
 <tr><td>سالم و آرام</td><td>مجاز (مطابق دستورالعمل)</td></tr>
 </tbody></table></div>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="تقویم هفتگی نمونه: یک روز لایه‌بردار، شش روز مراقبت." src="images/svg/taghvim-haftegi-piling.svg" />
 </figure>
 <p><em>شکل ۸-۱ — تقویم هفتگی؛ فاصله، بخشی از دوز است.</em></p>
@@ -5475,7 +5022,7 @@ pH ۳٫۵–۴ امن‌تر است.</p>
 <tr><td>اثر ترمیم بین جلسات</td><td><strong>محدود</strong></td><td>مطالعات سد</td></tr>
 <tr><td>«روتین بدن، مثل صورت»</td><td><strong>ردشده</strong></td><td>ضخامت و تحمل متفاوت</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c9-۹-ترکیب-با-مواد-فعال-و-محصولات-دیگر">۹. ترکیب با مواد فعال و محصولات دیگر</h1>
+<section class="chapter" id="c9-۹-ترکیب-با-مواد-فعال-و-محصولات-دیگر"><h1>۹. ترکیب با مواد فعال و محصولات دیگر</h1>
 <h2>۹-۱ قانون بنیادی: یک محرک در یک شب</h2>
 <div class="table-scroll">
 <table>
@@ -5494,7 +5041,7 @@ pH ۳٫۵–۴ امن‌تر است.</p>
 <tr><td>AHA + BHA</td><td>ترکیب اسیدی</td><td>ریسک جمع‌شونده</td><td>فقط پوست مقاوم</td></tr>
 </tbody></table></div>
 <p><strong>قاعدهٔ عملی:</strong> اگر شب اول لایه‌بردار است، رتینوئید شب دوم. اگر پوست واکنش داد، هر دو متوقف.</p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="ترتیب و فاصلهٔ استفاده از رتینول و لایه‌بردار." src="images/svg/tartib-ratinol-piling.svg" />
 </figure>
 <p><em>شکل ۹-۱ — ترتیب رتینول و لایه‌بردار؛ هم‌زمانی، ممنوع.</em></p>
@@ -5563,7 +5110,7 @@ pH ۳٫۵–۴ امن‌تر است.</p>
 <tr><td>علامت تحریک</td><td>توقف هر دو</td></tr>
 </tbody></table></div>
 <h2>۹-۷ محافظت نوری: سه لایه</h2>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="سه لایهٔ محافظت نوری: ضدآفتاب، پوشش فیزیکی و رفتار." src="images/svg/se-layeh-zed-aftab.svg" />
 </figure>
 <p><em>شکل ۹-۲ — محافظت نوری سه‌لایه؛ ضدآفتاب، تنها لایه نیست.</em></p>
@@ -6288,7 +5835,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>ریسک هیدرولیز نیاسینامید</td><td><strong>محدود</strong></td><td>مطالعات فرمولاسیون</td></tr>
 <tr><td>اثر ترکیب ویتامین C و AHA</td><td><strong>محدود</strong></td><td>مطالعات کم</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c10-۱۰-عوارض،-اختلال-سد-دفاعی-و-نشانههای-هشدار">۱۰. عوارض، اختلال سد دفاعی و نشانه‌های هشدار</h1>
+<section class="chapter" id="c10-۱۰-عوارض،-اختلال-سد-دفاعی-و-نشانههای-هشدار"><h1>۱۰. عوارض، اختلال سد دفاعی و نشانه‌های هشدار</h1>
 <h2>۱۰-۱ طیف عوارض</h2>
 <div class="table-scroll">
 <table>
@@ -6333,7 +5880,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>افزایش حساسیت به محصولات سابقاً بی‌مشکل</td><td>کاهش آستانه</td></tr>
 </tbody></table></div>
 <p><strong>مدیریت:</strong> توقف کامل لایه‌بردار؛ مرطوب‌کننده با سرامید؛ پرهیز از عطر و اسانس؛ ضدآفتاب؛ ترمیم کامل پیش از بازگشت.</p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="مسیر اختلال سد: از سایش/اسید تا التهاب مزمن و حساسیت پایدار." src="images/svg/masir-ekhtelal-sad.svg" />
 </figure>
 <p><em>شکل ۱۰-۱ — مسیر اختلال سد و نقطه‌های قابل مداخله.</em></p>
@@ -6410,7 +5957,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 </tbody></table></div>
 <p><strong>قاعدهٔ نهایی:</strong> هر علامتی که پس از ۲۴–۴۸ ساعت بدتر شود، دلیل کافی برای مراجعهٔ پزشکی است.</p>
 <h2>۱۰-۸ جدول تصمیم: ادامه یا توقف؟</h2>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="فلوچارت تصمیم: ادامه، کاهش یا توقف مصرف بر اساس علائم." src="images/svg/folochart-tasmim-tavaghof.svg" />
 </figure>
 <p><em>شکل ۱۰-۲ — فلوچارت تصمیم؛ سه گرهٔ «توقف»، «کاهش» و «ادامه».</em></p>
@@ -6694,7 +6241,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>آلرژی تأخیری به اسانس</td><td><strong>قطعی</strong></td><td>مطالعات تماس</td></tr>
 <tr><td>«تحریک = اثر»</td><td><strong>ردشده</strong></td><td>سازوکار متفاوت</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c11-۱۱-اصول-فرمولاسیون،-فرمها،-فرمولها-و-کنترل-کیفیت">۱۱. اصول فرمولاسیون، فرم‌ها، فرمول‌ها و کنترل کیفیت</h1>
+<section class="chapter" id="c11-۱۱-اصول-فرمولاسیون،-فرمها،-فرمولها-و-کنترل-کیفیت"><h1>۱۱. اصول فرمولاسیون، فرم‌ها، فرمول‌ها و کنترل کیفیت</h1>
 <h2>۱۱-۱ نقشهٔ تصمیم فرمولاسیون</h2>
 <div class="table-scroll">
 <table>
@@ -6712,11 +6259,11 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>۶</td><td>بسته‌بندی؟</td><td>جدول ۱۵-۱۱</td></tr>
 <tr><td>۷</td><td>آزمون‌ها؟</td><td>جدول ۱۵-۱۰</td></tr>
 </tbody></table></div>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="هفت فرمول پایه و روابط فازبندی آن‌ها." src="images/svg/haft-formool-formulasion.svg" />
 </figure>
 <p><em>شکل ۱۱-۱ — هفت فرمول پایه؛ نقشهٔ فازبندی.</em></p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="معماری پودر آنزیمی و نقش حامل خشک." src="images/svg/memari-poodr-anzimi.svg" />
 </figure>
 <p><em>شکل ۱۱-۲ — معماری پودر آنزیمی؛ آب، فعال‌کنندهٔ واکنش است.</em></p>
@@ -6740,7 +6287,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>بروملائین</td><td>۰٫۱–۱٪</td><td>۵–۷</td><td>پودر، ژل</td></tr>
 </tbody></table></div>
 <p><strong>هشدار:</strong> در محصولات AHA، pH زیر ۳٫۵ با غلظت بالای ۱۰٪، از محدودهٔ محصول آرایشی خانگی خارج می‌شود.</p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="کارگاه پنج فرمول مکمل و جایگاه هر یک در روتین." src="images/svg/kargah-panj-formool.svg" />
 </figure>
 <p><em>شکل ۱۱-۳ — کارگاه فرمول‌های مکمل؛ پنج نقش، پنج فرم.</em></p>
@@ -7527,7 +7074,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <h2>جمع‌بندی</h2>
 <h3>جمع‌بندی بخش ۱</h3>
 <h3>جمع‌بندی هفت فرمول</h3>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="معماری هفت فرمول: پایه، فاز فعال، فاز چربی، نگهدارنده و pH." src="images/svg/haft-formool-formulasion.svg" />
 </figure>
 <p><em>شکل ۱۱-۴ — معماری مشترک هفت فرمول؛ تفاوت، در فاز فعال و pH است.</em></p>
@@ -7595,7 +7142,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>سازگاری سرامید با پترولاتوم</td><td><strong>قطعی</strong></td><td>فرمولاسیون</td></tr>
 <tr><td>کارایی بالینی فرمول‌ها</td><td><strong>بدون شواهد کافی</strong></td><td>آزمون‌نشده</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c12-۱۲-روتینهای-نمونه-و-مطالعات-موردی">۱۲. روتین‌های نمونه و مطالعات موردی</h1>
+<section class="chapter" id="c12-۱۲-روتینهای-نمونه-و-مطالعات-موردی"><h1>۱۲. روتین‌های نمونه و مطالعات موردی</h1>
 <h2>۱۲-۱ قالب روتین: ده قلم</h2>
 <p>هر روتین این فصل، ده قلم دارد:</p>
 <div class="table-scroll">
@@ -8041,7 +7588,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>اثر خطاهای توصیف‌شده</td><td><strong>قطعی</strong></td><td>هم‌خوان با سازوکارهای شناخته‌شده</td></tr>
 <tr><td>«روتین منتشرشده، توصیهٔ پزشکی»</td><td><strong>ردشده</strong></td><td>نمونهٔ آموزشی</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c13-۱۳-چکلیست-انتخاب،-سنجش-اثر-و-تصمیم-توقف-یا-ادامه">۱۳. چک‌لیست انتخاب، سنجش اثر و تصمیم توقف یا ادامه</h1>
+<section class="chapter" id="c13-۱۳-چکلیست-انتخاب،-سنجش-اثر-و-تصمیم-توقف-یا-ادامه"><h1>۱۳. چک‌لیست انتخاب، سنجش اثر و تصمیم توقف یا ادامه</h1>
 <h2>۱۳-۱ چک‌لیست انتخاب محصول (۱۲ پرسش)</h2>
 <div class="table-scroll">
 <table>
@@ -8065,7 +7612,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>۱۲</td><td>معیار توقف من مشخص است؟</td><td>بله</td></tr>
 </tbody></table></div>
 <p><strong>قاعده:</strong> اگر پاسخ سه پرسش یا بیشتر «خیر» یا «نمی‌دانم» است، خرید را به تعویق بیندازید.</p>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="یک محرک در هفته: مدل صندوق دوز." src="images/svg/yek-moharek-dar-hafte.svg" />
 </figure>
 <p><em>شکل ۱۳-۱ — یک محرک در هفته؛ نمودار سادهٔ بودجهٔ تحریک.</em></p>
@@ -8102,7 +7649,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>۱۴ روز</td><td>پوست به وضعیت پایه بازگشت؟</td><td>اگر نه: ارجاع</td></tr>
 </tbody></table></div>
 <h2>۱۳-۴ فلوچارت تصمیم نهایی</h2>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="فلوچارت تصمیم نهایی: ادامه، کاهش یا توقف." src="images/svg/folochart-final-tasmim.svg" />
 </figure>
 <p><em>شکل ۱۳-۲ — فلوچارت تصمیم نهایی؛ هر مسیر، معیار توقف خود را دارد.</em></p>
@@ -8666,7 +8213,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>اعتبار اپلیکیشن‌های تحلیل پوست</td><td><strong>بدون شواهد کافی</strong></td><td>اعتبارسنجی محدود</td></tr>
 <tr><td>ارزش ثبت هفتگی</td><td><strong>محدود</strong></td><td>ابزار آموزشی</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c14-۱۴-پوست-و-محیط-اقلیم،-تابش،-رطوبت-و-آلودگی">۱۴. پوست و محیط: اقلیم، تابش، رطوبت و آلودگی</h1>
+<section class="chapter" id="c14-۱۴-پوست-و-محیط-اقلیم،-تابش،-رطوبت-و-آلودگی"><h1>۱۴. پوست و محیط: اقلیم، تابش، رطوبت و آلودگی</h1>
 <h2>۱۴-۱ تابش: عددی که همه‌چیز را تغییر می‌دهد</h2>
 <p>شاخص UV (UVI) در بسیاری از شهرهای ایران، در تابستان، از ۸ تا ۱۲ می‌رسد؛
 یعنی «بسیار بالا» تا «افراطی». این عدد، پیامدهای مستقیم برای لایه‌برداری دارد:</p>
@@ -9020,7 +8567,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>«لایه‌برداری، آلودگی را پاک می‌کند»</td><td><strong>ردشده</strong></td><td>شست‌وشو کافی است</td></tr>
 <tr><td>«اقلیم، تناوب را تعیین می‌کند»</td><td><strong>محدود</strong></td><td>منطق، نه مطالعهٔ مستقیم</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c15-۱۵-لک،-اسکار-و-بازسازی-پوست-پس-از-آسیب">۱۵. لک، اسکار و بازسازی پوست پس از آسیب</h1>
+<section class="chapter" id="c15-۱۵-لک،-اسکار-و-بازسازی-پوست-پس-از-آسیب"><h1>۱۵. لک، اسکار و بازسازی پوست پس از آسیب</h1>
 <h2>۱۵-۱ سه نوع «جای جوش»</h2>
 <div class="table-scroll">
 <table>
@@ -9497,7 +9044,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>اثر آب داغ بر چربی سطح</td><td><strong>قطعی</strong></td><td>فیزیولوژی</td></tr>
 <tr><td>«ترمیم سریع با محصول جدید»</td><td><strong>بدون شواهد کافی</strong></td><td>—</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c16-۱۶-لایهبرداری-بدن-پا،-پشت،-بازو-و-ناحیهٔ-ریش">۱۶. لایه‌برداری بدن: پا، پشت، بازو و ناحیهٔ ریش</h1>
+<section class="chapter" id="c16-۱۶-لایهبرداری-بدن-پا،-پشت،-بازو-و-ناحیهٔ-ریش"><h1>۱۶. لایه‌برداری بدن: پا، پشت، بازو و ناحیهٔ ریش</h1>
 <h2>۱۶-۱ ضخامت و تحمل</h2>
 <div class="table-scroll">
 <table>
@@ -9517,7 +9064,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>زیربغل</td><td>نازک</td><td>پایین</td><td>بدون لایه‌بردار</td></tr>
 <tr><td>کشالهٔ ران</td><td>نازک</td><td>پایین</td><td>بدون لایه‌بردار</td></tr>
 </tbody></table></div>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="مواد خانگی در سه دستهٔ ایمن، مشروط و ممنوع." src="images/svg/mavad-khanegi-se-daste.svg" />
 </figure>
 <p><em>شکل ۱۶-۱ — مواد خانگی؛ سه دسته، سه تصمیم.</em></p>
@@ -9746,7 +9293,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>«لایه‌برداری زیربغل، ایمن است»</td><td><strong>ردشده</strong></td><td>تحمل پایین</td></tr>
 <tr><td>پروتکل کراتوز پیلاریس</td><td><strong>محدود</strong></td><td>تجربهٔ بالینی</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c17-۱۷-برچسب،-ادعا-و-سواد-مصرفکننده">۱۷. برچسب، ادعا و سواد مصرف‌کننده</h1>
+<section class="chapter" id="c17-۱۷-برچسب،-ادعا-و-سواد-مصرفکننده"><h1>۱۷. برچسب، ادعا و سواد مصرف‌کننده</h1>
 <h2>۱۷-۱ اجزای برچسب معتبر</h2>
 <div class="table-scroll">
 <table>
@@ -9766,7 +9313,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>pH و غلظت</td><td>نه، اما مهم</td><td>اغلب ناقص</td></tr>
 <tr><td>شرایط نگهداری</td><td>توصیه</td><td>—</td></tr>
 </tbody></table></div>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="منحنی سهم اسید آزاد بر حسب pH برای سه اسید رایج." src="images/svg/monhani-asid-azad.svg" />
 </figure>
 <p><em>شکل ۱۷-۱ — منحنی اسید آزاد؛ عدد روی برچسب، بدون pH معنا ندارد.</em></p>
@@ -9787,7 +9334,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>«pH متعادل»</td><td>چه عددی؟</td></tr>
 <tr><td>«اثر در ۳ روز»</td><td>غیرواقعی برای PIH</td></tr>
 </tbody></table></div>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="زنجیرهٔ سایش تا لک پس از التهاب (PIH)." src="images/svg/zanjireh-sayesh-pih.svg" />
 </figure>
 <p><em>شکل ۱۷-۲ — زنجیرهٔ سایش به PIH؛ هر حلقه، یک نقطهٔ مداخله.</em></p>
@@ -10076,7 +9623,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>ایمنی نگهدارنده‌های مجاز</td><td><strong>قطعی</strong></td><td>ارزیابی مراجع</td></tr>
 <tr><td>«بدون نگهدارنده، بهتر»</td><td><strong>ردشده</strong></td><td>ریسک میکروبی</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c18-پایانبخش-نقشهٔ-تصمیم-لایهبرداری">پایان‌بخش: نقشهٔ تصمیم لایه‌برداری</h1>
+<section class="chapter" id="c18-پایانبخش-نقشهٔ-تصمیم-لایهبرداری"><h1>پایان‌بخش: نقشهٔ تصمیم لایه‌برداری</h1>
 <p>این پایان‌بخش، خلاصهٔ کتاب در یک نقشهٔ تصمیم است. اگر فقط چند دقیقه وقت دارید، همین چند صفحه را بخوانید؛ اگر تصمیم می‌گیرید، جدول‌ها را نگه دارید.</p>
 <h2>نقشهٔ یک: «آیا امروز؟»</h2>
 <div class="table-scroll">
@@ -10225,7 +9772,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <p>این کتاب، با یک جمله شروع شد: لایه‌برداری، پرسروصداترین واژهٔ قفسهٔ مراقبت پوست است. حالا، در پایان، می‌توانیم آن جمله را کامل کنیم: این واژه، پرسروصدا است چون آسان‌تر از «علم» به‌نظر می‌رسد؛
 اما در واقع، لایه‌برداری به‌اندازهٔ هر مداخلهٔ پوستی دیگر، به دانش، صبر و احتیاط نیاز دارد.</p>
 <p>اگر از این کتاب چیزی برداشته‌اید، امیدوارم این باشد: <strong>پوست شما، یک سامانهٔ زنده است، نه یک سطح برای پرداخت.</strong> هر تصمیمی که می‌گیرید، از او بپرسید؛ او همیشه پاسخ می‌دهد — با حس، با رنگ، با بافت. کافی است گوش دهید، پیش از آنکه مجبورتان کند.</p></section>
-<section class="book-section"><h1 class="chapter-h1" id="c19-واژهنامهٔ-دوزبانه">واژه‌نامهٔ دوزبانه</h1>
+<section class="chapter" id="c19-واژهنامهٔ-دوزبانه"><h1>واژه‌نامهٔ دوزبانه</h1>
 <p>این واژه‌نامه، اصطلاح‌های کلیدی کتاب را به فارسی و انگلیسی، با تعریف کوتاه و ارجاع فصل، فهرست می‌کند. ترتیب، الفبایی فارسی است.</p>
 <h2>آ–الف</h2>
 <div class="table-scroll">
@@ -10498,7 +10045,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>توکوفرول</td><td>Tocopherol</td></tr>
 <tr><td>فنوکسی‌اتانول</td><td>Phenoxyethanol</td></tr>
 </tbody></table></div></section>
-<section class="book-section"><h1 class="chapter-h1" id="c20-منابع">منابع</h1>
+<section class="chapter" id="c20-منابع"><h1>منابع</h1>
 <p>این فصل، منابعی را فهرست می‌کند که ادعاهای کتاب بر آن‌ها استوار است. قاعدهٔ کتاب، <strong>صداقت منبعی</strong> است: هیچ DOI، شمارهٔ صفحه یا عنوان مقاله‌ای جعل نشده است. جایی که جزئیات کتاب‌شناختی کامل نیست، مشخص شده است؛ جایی که منبع، کتاب مرجع یا استاندارد است، به همین صورت آمده است.</p>
 <p>&gt; <strong>یادداشت روش‌شناختی:</strong> این فهرست، منابع «قابل بررسی» است، نه فهرست «همهٔ &gt; مطالعات موجود». برای هر ادعای عددی، مبنای بازار/فرمولاسیون یا سطح شواهد &gt; در متن ذکر شده است. مستندسازی کامل هر جمله، خارج از دامنهٔ این کتاب است.</p>
 <h2>الف. کتاب‌های مرجع درماتولوژی و علوم پوست</h2>
@@ -10801,7 +10348,7 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>فرمولاسیون</td><td>cosmetic emulsion stability testing</td></tr>
 </tbody></table></div>
 <p><strong>نکته:</strong> در جست‌وجو، به «نوع مقاله» توجه کنید: مرور نظام‌مند &gt; کارآزمایی تصادفی &gt; مطالعهٔ مشاهده‌ای &gt; گزارش موردی &gt; نظر شخصی.</p></section>
-<section class="book-section appendix-section"><h1 class="chapter-h1" id="c21-پیوستها-راهنمای-همراه">پیوست‌ها: راهنمای همراه</h1>
+<section class="chapter" id="c21-پیوستها-راهنمای-همراه"><h1>پیوست‌ها: راهنمای همراه</h1>
 <p>پیوست‌های این کتاب، ورقه‌های مرجع قابل جدا شدن‌اند: جدول، چک‌لیست و برگهٔ کار. هر پیوست با ارجاع فصل آمده است.</p>
 <h2>پیوست ۱ — جدول انتخاب سریع خانوادهٔ لایه‌بردار</h2>
 <div class="table-scroll">
@@ -10910,22 +10457,22 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>PHA + همهٔ مرطوب‌کننده‌ها</td><td>✅</td><td>سازگار</td></tr>
 </tbody></table></div>
 <h2>پیوست ۷ — فلوچارت انتخاب روش لایه‌برداری</h2>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="فلوچارت انتخاب روش: از نوع پوست تا فرم و تناوب." src="images/svg/folochart-entehkhab-rosh.svg" />
 </figure>
 <p><em>شکل پ-۱ — فلوچارت انتخاب روش؛ سه پرسش اول، مسیر را تعیین می‌کنند.</em></p>
 <h2>پیوست ۸ — فلوچارت تشخیص زمان توقف</h2>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="فلوچارت توقف: از علامت تا تصمیم." src="images/svg/folochart-tavaghof-mokhtasar.svg" />
 </figure>
 <p><em>شکل پ-۲ — فلوچارت کوتاه توقف؛ برای مراجعهٔ سریع.</em></p>
 <h2>پیوست ۹ — نمودار سد دفاعی پوست</h2>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="نمودار سد: آجر و ملات و سه پیامد آسیب." src="images/svg/sad-defaii-ajr-melat.svg" />
 </figure>
 <p><em>شکل پ-۳ — نمودار سد لایهٔ شاخی (تکرار شکل ۱-۲ برای مرجع همراه).</em></p>
 <h2>پیوست ۱۰ — چرخهٔ نوسازی اپیدرم</h2>
-<figure class="book-figure">
+<figure class="illustration">
   <img alt="چرخهٔ نوسازی: از بازال تا سطح." src="images/svg/charkhe-nosazi-epidderm.svg" />
 </figure>
 <p><em>شکل پ-۴ — چرخهٔ نوسازی اپیدرم (تکرار شکل ۱-۱ برای مرجع همراه).</em></p>
@@ -11616,5 +11163,31 @@ pH قلیایی، تورم لایهٔ شاخی و اختلال سد ایجاد �
 <tr><td>شواهد بالینی</td><td>PubMed، مرورهای نظام‌مند</td></tr>
 </tbody></table></div>
 <p><strong>جملهٔ آخر:</strong> این کتاب، نقطهٔ شروع است، نه پایان. مسیر یادگیری، با مشاهدهٔ پوست خودتان و مطالعهٔ منابع معتبر ادامه می‌یابد.</p></section>
+<section class="chapter" id="c22-دربارهٔ-نویسنده-و-مجموعه"><h1>دربارهٔ نویسنده و مجموعه</h1>
+<h2>دربارهٔ نویسنده</h2>
+<p><strong>دکتر آریا مرادخانی</strong>، داروساز (PharmD) از دانشگاه علوم پزشکی تهران و متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی است. کار او بر سه اصل استوار است:
+آموزش گام‌به‌گام، شفافیت شواهد و مسئولیت ایمنی.</p>
+<p>سال‌ها کار روی محصولات لایه‌بردار، یک نکتهٔ تکرارشونده را نشان داده است: بیشتر شکایت‌های «لایه‌برداری جواب نداد» از <strong>انتظار نادرست</strong> می‌آید، نه از فرمول.
+پوستی که هر شب با اسید غلیظ لایه‌برداری شده، در ظاهر «براق» است اما سد او شکسته است؛ و پوستی که هفته‌ای یک بار با محصول ملایم لایه‌برداری شده، در چهار هفته بافت یکنواخت‌تری دارد. همین تفاوت، دلیل وجود این کتاب است.</p>
+<h2>دربارهٔ مجموعهٔ فرمولاسیون و بهداشت</h2>
+<p>مجموعهٔ «فرمولاسیون و بهداشت»، مجموعه‌ای آموزشی و هدف‌مند است که هر جلد آن به یک موضوع مشخص می‌پردازد: از محصولات مراقبت پوست و مو تا ایمنی، فرمولاسیون و کنترل کیفیت. هر کتاب ساختار یکسان دارد: پیش‌گفتار، فصل‌های آموزشی با جدول‌ها و شکل‌های شماره‌گذاری‌شده، خلاصهٔ فصل، منابع، واژه‌نامه، پیوست‌ها و پیام‌های ایمنی.</p>
+<h2>جایگاه این جلد در مجموعه</h2>
+<p><strong>موضوع:</strong> لایه‌برداری ملایم در خانه — از ساختار پوست و سد دفاعی تا شیمی اسیدها، انتخاب محصول، روتین ایمن، عوارض و هفت فرمول.</p>
+<p><strong>مخاطب:</strong> مصرف‌کنندهٔ آگاه، مشاور پوست، فرمولاتور، دانشجوی علوم آرایشی.</p>
+<p><strong>پیش‌نیاز:</strong> بدون نیاز به دانش پزشکی؛ آشنایی مقدماتی با pH و درصد، مفید است.</p>
+<p><strong>جلدهای مرتبط:</strong> پیلینگ‌های اسیدی (AHA و BHA)، پوست حساس، پوست چرب و آکنه، لک و پیگمنتاسیون، pH محصولات مراقبتی.</p>
+<h2>ساختار کتاب</h2>
+<ul>
+<li><strong>بخش یک — مبانی (فصل ۱–۳):</strong> ساختار پوست، تعریف لایه‌برداری، سه سطح.</li>
+<li><strong>بخش دو — مواد (فصل ۴–۱۰):</strong> مکانیکی، شیمی اسیدها، AHA، BHA، PHA، آنزیم،</li>
+</ul>
+<p>دوز واقعی.</p>
+<ul>
+<li><strong>بخش سه — تصمیم (فصل ۱۱–۱۴):</strong> انتخاب محصول، روتین، ترکیب، عوارض.</li>
+<li><strong>بخش چهار — ساخت و اجرا (فصل ۱۵–۱۷):</strong> فرمولاسیون، روتین نمونه، چک‌لیست.</li>
+</ul>
+<h2>یادداشت تولید</h2>
+<p>این جلد، بر پایهٔ ساختار کتاب‌های تکمیل‌شدهٔ مجموعه و با اسکریپت‌های استاندارد <code>scripts/construire-livre-html.py</code> و <code>scripts/construire-livre-pdf.py</code> ساخته می‌شود. شمارهٔ صفحه‌های PDF، فهرست مطالب و نشان‌ها (bookmarks) به‌صورت خودکار از ساختار واقعی PDF استخراج می‌شوند. جلد اختصاصی، با اسکریپت <code>scripts/couverture/piling-molayem-fa.py</code> تولید شده است. عکس نویسنده، از فایل موجود در <code>public/images/auteur/</code> استفاده می‌کند.</p>
+<p><strong>هیچ دادهٔ آزمایشگاهی، نتیجهٔ پایداری یا ارزیابی بالینی در این کتاب انجام‌نشده است؛ هر عدد، از منابع یا بازه‌های رایج صنعتی است.</strong></p></section>
 </body>
 </html>
