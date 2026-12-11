@@ -17,9 +17,6 @@
     "accesProtege": false
   },
   "chapitres": [
-    "chapitres/90-shenasnameh.md",
-    "chapitres/99-darbareh-nevisande.md",
-    "chapitres/00-pishgoftar.md",
     "chapitres/01-pust-mokhtalet-chist.md",
     "chapitres/02-sebum-ab-navaahi.md",
     "chapitres/03-tashkhis-afraghi.md",
@@ -74,5 +71,9 @@
     "images": 37
   },
   "couverture": "images/couverture/couverture-pust-mokhtalet-fa.jpg",
-  "frontMatterAvantSommaire": 3
+  "frontMatter": [
+    "chapitres/90-shenasnameh.md",
+    "chapitres/99-darbareh-nevisande.md",
+    "chapitres/00-pishgoftar.md"
+  ]
 }

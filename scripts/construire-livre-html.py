@@ -6,7 +6,7 @@
 import json, re, sys, html, os, glob
 
 BOOK_DIR = sys.argv[1] if len(sys.argv) > 1 else 'content/livres/emulsionha-paedari-fa'
-STYLE_PATH = sys.argv[2] if len(sys.argv) > 2 else '/tmp/livre-style.css'
+STYLE_PATH = sys.argv[2] if len(sys.argv) > 2 else os.path.join(BOOK_DIR, 'livre-style.css')
 
 meta = json.load(open(os.path.join(BOOK_DIR, 'meta.json'), encoding='utf-8'))
 titre = meta['titre']; sous = meta.get('sousTitre', ''); auteur = meta.get('auteur', '')
@@ -54,6 +54,10 @@ def split_row(line):
 NUM = r'(?:[۰-۹0-9]+)[.)]'
 
 def md_to_html(md):
+    # Preserve bold spans that were wrapped across editorial source lines.
+    md = re.sub(r'\*\*([^*]+?)\*\*',
+                lambda m: '**' + re.sub(r'\s*\n\s*', ' ', m.group(1)) + '**',
+                md, flags=re.S)
     lines = md.splitlines()
     out = []
     i = 0
@@ -128,24 +132,84 @@ def slugify(s, idx):
     s = re.sub(r'[\s_]+', '-', s).strip('-')
     return f'c{idx}-{s}'[:80]
 
-# ── ساخت فصل‌ها
+# ── متن پیشین و فصل‌ها
 chapters = meta['chapitres']
+front_matter = meta.get('frontMatter', [])
 toc_entries = []
+front_html = []
 chapter_html = []
-for idx, rel in enumerate(chapters):
+
+def render_chapter(rel, idx, destination):
     path = os.path.join(BOOK_DIR, rel)
-    md = open(path, encoding='utf-8').read()
-    md = md.strip()
-    # عنوان فصل = خط اول h1
-    first = md.splitlines()[0]
-    title = re.sub(r'^#\s+', '', first).strip()
-    body_md = '\n'.join(md.splitlines()[1:])
+    md = open(path, encoding='utf-8').read().strip()
+    lines = md.splitlines()
+    title = re.sub(r'^#\s+', '', lines[0]).strip()
+    body_md = '\n'.join(lines[1:])
     sid = slugify(title, idx)
     toc_entries.append((sid, title))
-    chapter_html.append(f'<h1 id="{sid}">{inline(title)}</h1>\n{md_to_html(body_md)}')
+    destination.append(f'<section class="chapter" id="{sid}"><h1>{inline(title)}</h1>\n{md_to_html(body_md)}</section>')
+
+for idx, rel in enumerate(front_matter):
+    render_chapter(rel, idx, front_html)
+for idx, rel in enumerate(chapters, start=len(front_matter)):
+    render_chapter(rel, idx, chapter_html)
 
 # ── فهرست
 toc_items = ''.join(f'<li><a href="#{sid}">{esc(title)}</a></li>\n' for sid, title in toc_entries)
+toc_section = f'''<section class="toc fm-toc">
+  <h1>فهرست مطالب</h1>
+  <ol>
+{toc_items}</ol>
+</section>'''
+
+# ── صفحات پیش‌گفتار (در صورت وجود pageAuteur در meta) ──
+pa = meta.get('pageAuteur') or {}
+pa_sections = ''
+if pa:
+    edition = meta.get('edition', '')
+    droit = ('تمامی حقوق مادی و معنوی این اثر متعلق به نویسنده است. هیچ بخشی از این کتاب '
+             'بدون اجازهٔ کتبی نویسنده، به هر شکلی قابل بازتولید یا توزیع نیست.')
+    mention = ('فرمول‌ها و روش‌های این کتاب جنبهٔ آموزشی دارند و پیش از عرضهٔ تجاری، باید '
+               'از نظر ایمنی، پایداری و انطباق با مقررات بازار هدف ارزیابی شوند. این کتاب '
+               'جایگزین مشورت پزشکی نیست.')
+    photo_html = ''
+    photo_rel = pa.get('photo', '')
+    if photo_rel:
+        base = os.path.basename(photo_rel)
+        local = os.path.join(BOOK_DIR, 'images', 'auteur', base)
+        if not os.path.exists(local) and os.path.exists(photo_rel):
+            os.makedirs(os.path.dirname(local), exist_ok=True)
+            with open(photo_rel, 'rb') as fi, open(local, 'wb') as fo:
+                fo.write(fi.read())
+        if os.path.exists(local):
+            photo_html = f'  <img alt="تصویر نویسنده" src="images/auteur/{esc(base)}" />\n'
+    bio_html = ''.join(f'  <p class="au-bio">{esc(b)}</p>\n' for b in pa.get('bio') or [])
+    pa_sections = f'''<section class="page-copyright">
+  <div class="cr-rule"></div>
+  <h2>{esc(titre)}</h2>
+  <p class="cr-sub">{esc(sous)}</p>
+  <p class="cr-author">{esc(auteur)}</p>
+  <p class="cr-col">{esc(edition)}</p>
+  <p>{esc(droit)}</p>
+  <p>{esc(mention)}</p>
+  <p class="cr-foot">{esc(pa.get('collection', ''))}</p>
+</section>
+<section class="page-auteur">
+  <p class="au-series">{esc(pa.get('collection', ''))}</p>
+  <h2>دربارهٔ نویسنده</h2>
+{photo_html}  <p class="au-name">{esc(auteur)}</p>
+  <p class="au-role">{esc(meta.get('auteurTitre', ''))}</p>
+  <div class="au-rule"></div>
+{bio_html}</section>
+'''
+
+# ترتیب: جلد ← صفحهٔ عنوان ← (حقوق ← نویسنده) ← متن پیشین ← پیش‌گفتار ← فهرست ← بقیه
+_head = ([pa_sections] if pa_sections else [])
+if front_html:
+    body_parts = _head + [chr(10).join(front_html), toc_section, chr(10).join(chapter_html)]
+else:
+    body_parts = (_head + chapter_html[:1] + [toc_section] + chapter_html[1:]
+                  if chapter_html else _head + [toc_section])
 
 # ── front matter éventuel placé AVANT le sommaire (meta.frontMatterAvantSommaire)
 n_fm = int(meta.get('frontMatterAvantSommaire', 0) or 0)
@@ -169,14 +233,13 @@ html_doc = f'''<!DOCTYPE html>
 <meta property="og:title" content="{esc(titre)}" />
 <meta property="og:description" content="{esc((sous or titre)[:157])}" />
 <meta property="og:image" content="{esc(couverture)}" />
+<meta name="book:title:english" content="{esc(meta.get('titreAnglais', ''))}" />
 <meta name="robots" content="index, follow" />
-<style>
-{css}
-</style>
+<link rel="stylesheet" href="livre-style.css" />
 </head>
 <body>
 <section class="couverture">
-  <img alt="جلد کتاب" src="{esc(couverture)}" />
+  <img alt="جلد کتاب {esc(titre)}" src="{esc(couverture)}" />
   <h1>{esc(titre)}</h1>
   <p class="sous">{esc(sous)}</p>
   <p class="auteur">{esc(auteur)}</p>
@@ -184,19 +247,16 @@ html_doc = f'''<!DOCTYPE html>
 <section class="page-titre">
   <h1>{esc(titre)}</h1>
   <p class="sous">{esc(sous)}</p>
+  <p class="titre-en">{esc(meta.get('titreAnglais', ''))}</p>
   <p class="auteur">{esc(auteur)}</p>
+  <p class="auteur-titre">{esc(meta.get('auteurTitre', ''))}</p>
 </section>
-{fm_html}
-<section class="toc">
-  <h1>فهرست مطالب</h1>
-  <ol>
-{toc_items}</ol>
-</section>
-{rest_html}
+{chr(10).join(body_parts)}
 </body>
 </html>
 '''
 
 out_path = os.path.join(BOOK_DIR, 'livre.html')
+html_doc = '\n'.join(line.rstrip() for line in html_doc.split('\n'))
 open(out_path, 'w', encoding='utf-8').write(html_doc)
 print(f'livre.html ساخته شد: {out_path} ({len(html_doc):,} بایت، {len(chapters)} فصل)')

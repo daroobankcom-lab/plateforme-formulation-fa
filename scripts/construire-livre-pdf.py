@@ -409,31 +409,102 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     title_page.insert_htmlbox(pymupdf.Rect(56, 40, 539, 800), title_html, css=tcss,
                               archive=archive, scale_low=1)
 
-    # ---- front matter avant sommaire (option meta) --------------------
-    n_fm = int(meta.get("frontMatterAvantSommaire", 0) or 0)
-    if n_fm <= 0:
-        # ---- sommaire (rempli après pagination) -----------------------
-        doc.new_page(width=PAGE_W, height=PAGE_H)
-        toc_index = 2
-    else:
-        toc_index = None
+    # Pages de garde supplémentaires (copyright + auteur) : uniquement si
+    # meta.json définit « pageAuteur ». Les autres livres gardent leur
+    # pagination d'origine.
+    pa = meta.get("pageAuteur") or {}
+
+    # ---- page de copyright -------------------------------------------
+    ed = htmlmod.escape(meta.get("edition", ""))
+    droit_auteur = htmlmod.escape(
+        "تمامی حقوق مادی و معنوی این اثر متعلق به نویسنده است. هیچ بخشی از این کتاب "
+        "بدون اجازهٔ کتبی نویسنده، به هر شکلی قابل بازتولید یا توزیع نیست.")
+    mention = htmlmod.escape(
+        "فرمول‌ها و روش‌های این کتاب جنبهٔ آموزشی دارند و پیش از عرضهٔ تجاری، باید از نظر "
+        "ایمنی، پایداری و انطباق با مقررات بازار هدف ارزیابی شوند. این کتاب جایگزین مشورت "
+        "پزشکی نیست.")
+    copy_html = f"""
+    <div class="cpage">
+      <div class="c-rule"></div>
+      <div class="c-title">{htmlmod.escape(titre)}</div>
+      <div class="c-sub">{htmlmod.escape(sous)}</div>
+      <div class="c-author">{htmlmod.escape(auteur)}</div>
+      <div class="c-col">{ed}</div>
+      <div class="c-body">{droit_auteur}</div>
+      <div class="c-body">{mention}</div>
+      <div class="c-foot">مجموعهٔ فرمولاسیون و بهداشت</div>
+    </div>"""
+    ccss = CSS + """
+    .cpage{padding-top:30mm}
+    .c-rule{width:34mm;height:2.4pt;background:#8a5a12;margin:0 0 8mm}
+    .c-title{font-size:15pt;font-weight:800;color:#12261f;line-height:1.6}
+    .c-sub{font-size:10.4pt;color:#3d5a4d;margin-top:3mm;line-height:1.9}
+    .c-author{font-size:11pt;font-weight:800;margin-top:6mm}
+    .c-col{font-size:9.4pt;color:#7a8a82;margin-top:2mm}
+    .c-body{font-size:9.6pt;line-height:2.1;color:#33443c;margin-top:9mm;max-width:120mm}
+    .c-foot{font-size:9.4pt;color:#7a8a82;margin-top:26mm}
+    """
+    if pa:
+        copy_page = doc.new_page(width=PAGE_W, height=PAGE_H)
+        copy_page.insert_htmlbox(pymupdf.Rect(56, 40, 539, 800), copy_html, css=ccss,
+                                 archive=archive, scale_low=1)
+
+    # ---- page de l'auteur (photo + biographie) ------------------------
+    photo_rel = pa.get("photo", "")
+    photo_path = (REPO / photo_rel) if photo_rel else None
+    bio = pa.get("bio") or []
+    bio_html = "".join(
+        f'<p class="a-bio">{htmlmod.escape(b)}</p>' for b in bio)
+    photo_html = ""
+    if photo_path and photo_path.exists():
+        import base64
+        b64 = base64.b64encode(photo_path.read_bytes()).decode("ascii")
+        photo_html = (f'<div class="a-photo"><img src="data:image/jpeg;base64,{b64}"'
+                      f' width="184"/></div>')
+    author_html = f"""
+    <div class="apage">
+      <div class="a-series">{htmlmod.escape(pa.get("collection", ""))}</div>
+      <div class="a-label">دربارهٔ نویسنده</div>
+      {photo_html}
+      <div class="a-name">{htmlmod.escape(auteur)}</div>
+      <div class="a-role">{htmlmod.escape(meta.get("auteurTitre", ""))}</div>
+      <div class="a-rule"></div>
+      {bio_html}
+    </div>"""
+    acss = CSS + """
+    .apage{padding-top:16mm}
+    .a-series{font-size:10pt;color:#5b6b63}
+    .a-label{font-size:16pt;font-weight:800;color:#12261f;margin-top:5mm}
+    .a-photo{margin-top:9mm;text-align:center}
+    .a-photo img{width:184px;height:230px;object-fit:cover;border:0.6pt solid #d8c39a}
+    .a-name{font-size:15pt;font-weight:800;text-align:center;margin-top:7mm;color:#12261f}
+    .a-role{font-size:9.8pt;text-align:center;color:#5b6b63;margin-top:2mm;line-height:1.9}
+    .a-rule{width:26mm;height:2pt;background:#8a5a12;margin:7mm auto 6mm}
+    .a-bio{font-size:10.4pt;line-height:2.15;color:#33443c;text-align:justify;
+      margin:0 0 4mm;max-width:130mm;margin-inline:auto}
+    """
+    if pa:
+        author_page = doc.new_page(width=PAGE_W, height=PAGE_H)
+        author_page.insert_htmlbox(pymupdf.Rect(56, 40, 539, 800), author_html, css=acss,
+                                   archive=archive, scale_low=1)
+
+    # pages de garde : couverture, titre, copyright, auteur
+    front_pages = doc.page_count
 
     # ---- corps --------------------------------------------------------
+    # «frontMatter» (pages liminaires éditoriales) précède les chapitres.
+    front = list(meta.get("frontMatter") or [])
     chapters = []
-    for rel in meta["chapitres"]:
+    for rel in front + list(meta["chapitres"]):
         md = (root / rel).read_text(encoding="utf-8")
         m = re.search(r"^#\s+(.+)$", md, re.M)
         chapters.append((rel, m.group(1).strip() if m else Path(rel).stem, md))
 
     pag = Paginator(doc, archive)
     starts: list[tuple[str, int]] = []
-    fm_done = 0
     for rel, chapter_title, md in chapters:
-        is_fm = fm_done < n_fm
         pag.new_page()
         starts.append((chapter_title, pag.doc.page_count))
-        if is_fm:
-            fm_done += 1
         blocks = md_to_blocks(md)
 
         # supprime les légendes en italique qui répètent le texte interne du SVG
@@ -486,23 +557,11 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                 else:
                     pag.place(g["html"], g["h"])
             i += len(group)
-        if is_fm and toc_index is None and fm_done >= n_fm:
-            # la page du sommaire suit le front matter
-            pag.doc.new_page(width=PAGE_W, height=PAGE_H)
-            toc_index = pag.doc.page_count - 1
-    if toc_index is None:
-        # sécurité : le front matter est incomplet, on pose le sommaire à la fin
-        pag.doc.new_page(width=PAGE_W, height=PAGE_H)
-        toc_index = pag.doc.page_count - 1
     pag.close()
     # compact() peut avoir remplacé l'objet Document : on récupère la référence
     doc = pag.doc
 
-    # ---- sommaire paginé ----------------------------------------------
-    rows = "".join(
-        f'<tr><td class="tn">{htmlmod.escape(t)}</td><td class="tp">{fa_num(p)}</td></tr>'
-        for t, p in starts
-    )
+    # ---- sommaire paginé (après la préface) ---------------------------
     def _toc_css(fs, pad, lh):
         return CSS + f"""
         .toc h1{{font-size:17pt;font-weight:800;margin:0 0 6mm;color:#12261f}}
@@ -513,37 +572,113 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         .toctab td.tp{{text-align:left;width:14%;color:#8a5a12;font-weight:800}}
         """
 
-    toc_html = (
-        f'<div class="toc"><h1>فهرست مطالب</h1>'
-        f'<table class="toctab"><tbody>{rows}</tbody></table></div>'
-    )
-    toc_box = pymupdf.Rect(56, 52, 539, 800)
-    toc_page = doc[toc_index]
-    # درج فهرست: اگر محتوا جا نشود، insert_htmlbox بی‌صدا انجام نمی‌شود؛
-    # بنابراین با چیدمان‌های تدریجاً جمع‌وجورتر و مقیاس مجاز دوباره تلاش می‌شود.
-    _toc_done = False
-    for _fs, _pad, _lh, _low in ((9.4, "1.35mm", "1.6", 1.0),
-                                 (8.6, "1.0mm", "1.45", 0.9),
-                                 (8.0, "0.7mm", "1.35", 0.75),
-                                 (7.4, "0.5mm", "1.25", 0.6)):
-        _res = toc_page.insert_htmlbox(
-            toc_box, toc_html, css=_toc_css(_fs, _pad, _lh),
-            archive=archive, scale_low=_low,
-        )
-        _spare = _res[0] if isinstance(_res, tuple) else _res
-        if isinstance(_spare, (int, float)) and _spare >= 0:
-            _toc_done = True
+    def _toc_rows(entries):
+        return "".join(
+            f'<tr><td class="tn">{htmlmod.escape(t)}</td>'
+            f'<td class="tp">{fa_num(p)}</td></tr>' for t, p in entries)
+
+    _toc_settings = ((9.4, "1.35mm", "1.6", 1.0), (8.6, "1.0mm", "1.45", 0.9),
+                     (8.0, "0.7mm", "1.35", 0.75), (7.4, "0.5mm", "1.25", 0.6))
+
+    def _toc_fits(entries, st, title=True):
+        fs, pad, lh, low = st
+        head = '<div class="toc"><h1>فهرست مطالب</h1>' if title else '<div class="toc">'
+        html = (head + f'<table class="toctab"><tbody>{_toc_rows(entries)}</tbody>'
+                f'</table></div>')
+        tmp = pymupdf.open()
+        pg = tmp.new_page(width=PAGE_W, height=PAGE_H)
+        res = pg.insert_htmlbox(pymupdf.Rect(56, 52, 539, 800), html,
+                                css=_toc_css(fs, pad, lh), archive=archive,
+                                scale_low=low)
+        spare = res[0] if isinstance(res, tuple) else res
+        tmp.close()
+        return isinstance(spare, (int, float)) and spare >= 0
+
+    def _toc_chunks(entries, st):
+        if _toc_fits(entries, st):
+            return [entries]
+        if len(entries) <= 1:
+            return [entries]
+        mid = len(entries) // 2
+        return (_toc_chunks(entries[:mid], st) + _toc_chunks(entries[mid:], st))
+
+    # la préface (chapitre 00) reste devant le sommaire
+    # Le sommaire vient après les pages liminaires (frontMatter) puis, à défaut,
+    # après le premier chapitre (préface) : la table des matières n'est jamais en tête.
+    _toc_after = max(len(front), 1)
+    ins0 = (starts[_toc_after][1] - 1) if len(starts) > _toc_after else doc.page_count
+    chosen = None
+    for st in _toc_settings:
+        if _toc_fits(starts, st):
+            chosen = ([starts], st)
             break
-        if toc_page.get_text().strip():
-            _toc_done = True
-            break
-    if not _toc_done:
-        print("WARN: فهرست مطالب درج نشد (سرریز محتوا)")
+    if chosen is None:
+        chosen = (_toc_chunks(starts, _toc_settings[-1]), _toc_settings[-1])
+    chunks, st = chosen
+    n_toc = len(chunks)
+    ins_index = min(ins0, doc.page_count)
+
+    for i in range(n_toc):
+        doc.new_page(pno=ins_index + i)
+
+    # les pages du sommaire déplacent tout ce qui suit
+    shifted = []
+    for idx, (t, p) in enumerate(starts):
+        # seules les pages à partir du point d'insertion du sommaire
+        # sont décalées (les pages liminaires avant le sommaire ne bougent pas)
+        shifted.append((t, p + n_toc if idx >= _toc_after else p))
+
+    for i, chunk in enumerate(chunks):
+        fs, pad, lh, low = st
+        head = '<div class="toc"><h1>فهرست مطالب</h1>' if i == 0 else '<div class="toc">'
+        html = (head + f'<table class="toctab"><tbody>{_toc_rows(chunk)}</tbody>'
+                f'</table></div>')
+        pg = doc[ins_index + i]
+        res = pg.insert_htmlbox(pymupdf.Rect(56, 52, 539, 800), html,
+                                css=_toc_css(fs, pad, lh), archive=archive,
+                                scale_low=low)
+        spare = res[0] if isinstance(res, tuple) else res
+        if not (isinstance(spare, (int, float)) and spare >= 0):
+            print("WARN: فهرست مطالب سرریز کرد")
+    toc_pages = set(range(ins_index, ins_index + n_toc))
+    starts = shifted
+
+    # پیوندهای داخلی سطرهای فهرست (متن PDF در فرم ارائه‌ای است و search_for
+    # با عنوان منطقی کار نمی‌کند؛ سطرها را هندسی با آیتم‌ها هم‌تراز می‌کنیم).
+    toc_link_count = 0
+    try:
+      _offset = 0
+      for ci, chunk in enumerate(chunks):
+        toc_page = doc[ins_index + ci]
+        _row_blocks = [b for b in toc_page.get_text("blocks")
+                       if b[1] >= 90 and b[3] < 810 and b[4].strip()]
+        _row_blocks.sort(key=lambda b: (b[1], b[0]))
+        _merged_rows = []
+        for _b in _row_blocks:
+          if _merged_rows and _b[1] - _merged_rows[-1][3] < 4:
+              _pv = _merged_rows[-1]
+              _merged_rows[-1] = (_pv[0], _pv[1], max(_pv[2], _b[2]),
+                                  max(_pv[3], _b[3]), _pv[4])
+          else:
+              _merged_rows.append(_b)
+        # pages APRÈS décalage : cibles réelles des lignes de ce fragment
+        _targets = starts[_offset:_offset + len(chunk)]
+        _offset += len(chunk)
+        if len(_merged_rows) == len(_targets):
+          for _r, (_, pgo) in zip(_merged_rows, _targets):
+            _rect = pymupdf.Rect(54, max(88, _r[1] - 2), 541, min(808, _r[3] + 6))
+            toc_page.insert_link({"kind": pymupdf.LINK_GOTO, "from": _rect,
+                                  "page": pgo - 1, "to": pymupdf.Point(0, 60)})
+            toc_link_count += 1
+        else:
+          print(f"WARN: پیوند فهرست ساخته نشد؛ سطرها={len(_merged_rows)}، آیتم‌ها={len(_targets)}")
+    except Exception as exc:  # پیوند فهرست هرگز نباید ساخت PDF را متوقف کند
+        print(f"WARN: پیوند فهرست ساخته نشد ({exc})")
 
     # ---- folios --------------------------------------------------------
     total = doc.page_count
     for n, page in enumerate(doc, start=1):
-        if n <= toc_index + 1:
+        if n - 1 < front_pages or (n - 1) in toc_pages:
             continue
         page.insert_htmlbox(
             pymupdf.Rect(40, 816, 555, 834),
@@ -554,13 +689,16 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
 
     # ---- signets + métadonnées ----------------------------------------
     bookmarks = [(1, titre, 1)] + [(1, t, p) for t, p in starts]
+    # le signet du sommaire juste après les pages liminaires (ordre des pages)
+    bookmarks.insert(1 + len(front), (1, "فهرست مطالب", ins_index + 1))
     doc.set_toc(bookmarks)
     doc.set_metadata({"title": titre, "author": auteur, "subject": sous,
                       "creator": "مجموعهٔ فرمولاسیون و بهداشت", "producer": "PyMuPDF"})
     out.parent.mkdir(parents=True, exist_ok=True)
     doc.save(str(out), deflate=True, garbage=4)
     doc.close()
-    return {"pages": total, "bookmarks": len(bookmarks), "chapters": len(chapters)}
+    return {"pages": total, "bookmarks": len(bookmarks), "chapters": len(chapters),
+            "links": toc_link_count}
 
 
 def main() -> None:
@@ -572,7 +710,8 @@ def main() -> None:
     out = Path(args.out) if args.out else REPO / "content/books" / slug / f"{slug}.pdf"
     cover = REPO / "content/livres" / slug / "images/couverture" / f"couverture-{slug}.jpg"
     info = build_pdf(slug, out, cover if cover.exists() else None)
-    print(f"{slug}: {info['pages']} صفحه، {info['bookmarks']} نشان، {info['chapters']} فصل → {out}")
+    print(f"{slug}: {info['pages']} صفحه، {info['bookmarks']} نشان، "
+          f"{info.get('links', 0)} پیوند، {info['chapters']} فصل → {out}")
 
 
 if __name__ == "__main__":

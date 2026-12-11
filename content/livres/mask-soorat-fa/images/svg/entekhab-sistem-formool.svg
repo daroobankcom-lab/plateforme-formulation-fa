@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>فلوچارت انتخاب سیستم فرمولاسیون ماسک</title>
+  <rect width="900" height="560" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">فلوچارت انتخاب سیستم فرمولاسیون ماسک</text>
+  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">از کارکرد و نوع پوست تا فاز غالب و بافت نهایی</text>
+  <rect x="330" y="84" width="240" height="46" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="450" y="113" font-size="13.5" text-anchor="middle" fill="#2f6b45">کارکرد + نوع پوست + زمان مصرف</text>
+  <line x1="450" y1="130" x2="450" y2="158" stroke="#8a9a92" stroke-width="2"/>
+  <rect x="545" y="158" width="190" height="44" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="640" y="185" font-size="12.5" text-anchor="middle" fill="#2f6b45">فقط آب و آبرسانی</text>
+  <line x1="640" y1="202" x2="640" y2="230" stroke="#8a9a92" stroke-width="2"/>
+  <rect x="545" y="230" width="190" height="44" rx="14" fill="#ffffff" stroke="#9dc4ab"/>
+  <text direction="rtl" x="640" y="257" font-size="12.5" text-anchor="middle" fill="#22302b">ژل یا سرم ورقه‌ای</text>
+  <text direction="rtl" x="640" y="296" font-size="10.5" text-anchor="middle" fill="#5b6b64">بدون روغن؛ حس خنک</text>
+  <rect x="355" y="158" width="190" height="44" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
+  <text direction="rtl" x="450" y="185" font-size="12.5" text-anchor="middle" fill="#8a6a2f">آب + چربی هم‌زمان</text>
+  <line x1="450" y1="202" x2="450" y2="230" stroke="#8a9a92" stroke-width="2"/>
+  <rect x="355" y="230" width="190" height="44" rx="14" fill="#ffffff" stroke="#d8c39a"/>
+  <text direction="rtl" x="450" y="257" font-size="12.5" text-anchor="middle" fill="#22302b">امولسیون O/W یا W/O</text>
+  <text direction="rtl" x="450" y="296" font-size="10.5" text-anchor="middle" fill="#5b6b64">سبک تا غنی بر پایهٔ پوست</text>
+  <rect x="165" y="158" width="190" height="44" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
+  <text direction="rtl" x="260" y="185" font-size="12.5" text-anchor="middle" fill="#3d5a7a">ذرات معلق و جذب</text>
+  <line x1="260" y1="202" x2="260" y2="230" stroke="#8a9a92" stroke-width="2"/>
+  <rect x="165" y="230" width="190" height="44" rx="14" fill="#ffffff" stroke="#a9bcd0"/>
+  <text direction="rtl" x="260" y="257" font-size="12.5" text-anchor="middle" fill="#22302b">سوسپانسیون رس/پودر</text>
+  <text direction="rtl" x="260" y="296" font-size="10.5" text-anchor="middle" fill="#5b6b64">کنترل pH و ته‌نشینی</text>
+  <line x1="450" y1="316" x2="450" y2="344" stroke="#8a9a92" stroke-width="2"/>
+  <rect x="300" y="344" width="300" height="46" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="450" y="373" font-size="12.5" text-anchor="middle" fill="#a1563f">آیا ماسک ماندنی (شبانه) است؟</text>
+  <line x1="300" y1="367" x2="165" y2="367" stroke="#8a9a92" stroke-width="2"/>
+  <line x1="600" y1="367" x2="735" y2="367" stroke="#8a9a92" stroke-width="2"/>
+  <rect x="40" y="344" width="130" height="46" rx="14" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="105" y="373" font-size="12" text-anchor="middle" fill="#a1563f">بله</text>
+  <rect x="730" y="344" width="130" height="46" rx="14" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="795" y="373" font-size="12" text-anchor="middle" fill="#a1563f">خیر</text>
+  <line x1="105" y1="390" x2="105" y2="424" stroke="#8a9a92" stroke-width="2"/>
+  <line x1="795" y1="390" x2="795" y2="424" stroke="#8a9a92" stroke-width="2"/>
+  <rect x="25" y="424" width="160" height="66" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
+  <text direction="rtl" x="105" y="450" font-size="11.5" text-anchor="middle" fill="#a1563f">نگهدارندهٔ محصول</text>
+  <text direction="rtl" x="105" y="470" font-size="11.5" text-anchor="middle" fill="#a1563f">ماندنی + پایداری بلند</text>
+  <rect x="715" y="424" width="160" height="66" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="795" y="450" font-size="11.5" text-anchor="middle" fill="#2f6b45">نگهدارندهٔ معمولی</text>
+  <text direction="rtl" x="795" y="470" font-size="11.5" text-anchor="middle" fill="#2f6b45">+ بافت پخش‌شونده</text>
+  <rect x="240" y="510" width="420" height="34" rx="8" fill="#f0f2ee" stroke="#b9c6bd"/>
+  <text direction="rtl" x="450" y="532" font-size="11.5" text-anchor="middle" fill="#4d5b46">pH هدف و ویسکوزیته در فصل ۱۵ تنظیم می‌شوند</text>
+</svg>
