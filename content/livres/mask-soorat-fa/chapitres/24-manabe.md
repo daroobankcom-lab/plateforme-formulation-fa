@@ -142,6 +142,28 @@
     impairment/disability. *J Am Acad Dermatol*. 2005;53(2):303–313.
 ۵۰. مرجع رسمی مقررات بازار هدف (فهرست مواد مجاز، سقف مصرف، pH مجاز و شرایط ادعا).
 
+## بخش ۹ — منابع تکمیلی (بازنگری شده برای نسخهٔ جامع)
+
+۵۱. Proksch E, Brandner JM, Jensen JM. The skin: an indispensable barrier. *Exp
+    Dermatol*. 2008;17(12):1063–1072.
+۵۲. Elias PM. Skin barrier function. *Curr Allergy Asthma Rep*. 2008;8(4):291–297.
+۵۳. Coderch L, López O, de la Maza A, Parra JL. Ceramides and skin function. *Am J
+    Clin Dermatol*. 2003;4(2):107–129.
+۵۴. Misery L, Ständer S, Szepietowski JC, et al. Definition of sensitive skin: an
+    expert position report from the Special Interest Group on Sensitive Skin of the
+    International Forum for the Study of Itch. *J Eur Acad Dermatol Venereol*.
+    2017;31(1):74–81.
+۵۵. European Commission. *CosIng — Database on cosmetic ingredients and substances*
+    (فهرست رسمی مواد، کاربردها و محدودیت‌های اتحادیهٔ اروپا). بروکسل: DG GROW.
+۵۶. International Fragrance Association (IFRA). *IFRA Standards* (استانداردهای مصرف
+    عطر و مواد معطر). نسخهٔ جاری در تاریخ نگارش.
+۵۷. Personal Care Products Council (PCPC). *International Nomenclature of Cosmetic
+    Ingredients (INCI)*. واشنگتن.
+۵۸. US Food and Drug Administration. *Modernization of Cosmetics Regulation Act of
+    2022 (MoCRA)*. Washington DC: FDA.
+۵۹. Scientific Committee on Consumer Safety (SCCS). *Opinions on cosmetic
+    ingredients published in the Official Journal of the European Union*.
+    Luxembourg: European Commission.
 ## یادداشت روش‌شناختی
 
 **یک) انتخاب منابع.** در این کتاب، سه دسته منبع به‌کار رفته است: کتاب‌های مرجع
@@ -165,3 +187,18 @@ ISO. صفحه‌های تجاری، بروشور برندها و محتوای ب
 
 **شش) تاریخ مرور.** منابع تا تاریخ نگارش این نسخه بررسی شده‌اند. در نسخه‌های بعدی،
 بازبینی سالانه — به‌ویژه در بخش مقررات و حدود مجاز مواد — انجام می‌شود.
+
+## بخش ۱۰ — راهنمای خوانش ارجاع‌ها و سطوح شواهد
+
+برای استفادهٔ عملی از فهرست منابع، هر ارجاع را در یکی از چهار سطح بخوانید:
+
+| سطح | نوع منبع | وزن برای ادعا |
+|---|---|---|
+| ۱ | کتاب مرجع پوست/فرمولاسیون (چاپ‌های معتبر) | پایهٔ مفاهیم و تعاریف |
+| ۲ | مقالهٔ بازبینی‌شدهٔ مروری | جمع‌بندی شواهد یک حوزه |
+| ۳ | مطالعهٔ بالینی/آزمایشگاهی اصلی | اثر در شرایط خاص همان مطالعه |
+| ۴ | مستندات مقرراتی (EU، FDA، ...) | الزامات ادعا و برچسب |
+
+**قاعدهٔ عملی این کتاب:** هر ادعای «قوی» حداقل به سطوح ۱ تا ۳ تکیه دارد؛ ادعاهای فاقد پشتوانه، حذف یا با احتیاط نوشته شده‌اند. خوانندهٔ حرفه‌ای می‌تواند هر بخش را با همین ارجاع‌ها بازبینی کند.
+
+**نکتهٔ روش‌شناختی تکمیلی:** برای محصولات مصرفی، همیشه بین «اثر در مطالعه» و «اثر در محصول نهایی شما» فرق بگذارید؛ فرمول، دوز و شرایط مصرف، نتیجه را تعیین می‌کنند.

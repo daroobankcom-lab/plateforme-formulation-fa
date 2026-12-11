@@ -340,7 +340,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
       <div class="t-sub">{htmlmod.escape(sous)}</div>
       <div class="t-rule"></div>
       <div class="t-author">{htmlmod.escape(auteur)}
-        <small>داروساز، متخصص لوازم آرایشی و بهداشتی</small></div>
+        <small>{htmlmod.escape(meta.get('auteurTitre', 'داروساز، متخصص لوازم آرایشی و بهداشتی'))}</small></div>
       <div class="t-ed">{htmlmod.escape(meta.get('edition', ''))}</div>
     </div>"""
     tcss = CSS + """
@@ -356,8 +356,89 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     title_page.insert_htmlbox(pymupdf.Rect(56, 40, 539, 800), title_html, css=tcss,
                               archive=archive, scale_low=1)
 
-    # ---- sommaire (rempli après pagination) ---------------------------
-    doc.new_page(width=PAGE_W, height=PAGE_H)
+    # ---- pages liminaires optionnelles (droits + auteur) --------------
+    # Ordre imposé : couverture, titre, droits, auteur, préface, sommaire, corps.
+    pd = meta.get("pageDroits")
+    if pd:
+        page = doc.new_page(width=PAGE_W, height=PAGE_H)
+        mentions = "".join(
+            f"<li>{htmlmod.escape(x)}</li>" for x in pd.get("mention", []))
+        rows_rd = "".join(
+            f'<div class="rd-row"><span>{htmlmod.escape(k)}</span>'
+            f'<b>{htmlmod.escape(v)}</b></div>'
+            for k, v in (
+                ("عنوان", pd.get("titre", titre)),
+                ("نویسنده", pd.get("auteur", auteur)),
+                ("مجموعه", pd.get("collection", "")),
+                ("زبان", pd.get("langue", "")),
+                ("ویرایش", pd.get("edition", meta.get("edition", ""))),
+            ))
+        rights_html = f"""
+        <div class="rpage">
+          <div class="rd-title">صفحهٔ حقوق نشر و اطلاعات کتاب</div>
+          <div class="rd-rule"></div>
+          <div class="rd-block">{rows_rd}</div>
+          <ul class="rd-list">{mentions}</ul>
+          <div class="rd-foot">{htmlmod.escape(pd.get('conception', ''))}<br>
+            {htmlmod.escape(pd.get('copyright', ''))}</div>
+        </div>"""
+        rcss = CSS + """
+        .rpage{padding-top:24mm}
+        .rd-title{font-size:15pt;font-weight:800;color:#12261f;margin-bottom:4mm}
+        .rd-rule{width:30mm;height:2.2pt;background:#8a5a12;margin-bottom:8mm}
+        .rd-block{margin-bottom:8mm}
+        .rd-row{display:flex;justify-content:space-between;padding:2.2mm 0;
+          border-bottom:0.4pt dotted #c9d4cc;font-size:10.4pt}
+        .rd-row span{color:#5b6b63}
+        .rd-row b{color:#1c2b25;font-weight:800}
+        .rd-list{margin:0 0 8mm;padding-right:6mm;font-size:10.2pt;line-height:2.0}
+        .rd-list li{margin-bottom:2mm}
+        .rd-foot{font-size:9.4pt;color:#7a8a82;line-height:1.9;
+          border-top:0.5pt solid #cfd8d1;padding-top:4mm}
+        """
+        page.insert_htmlbox(pymupdf.Rect(56, 40, 539, 800), rights_html,
+                            css=rcss, archive=archive, scale_low=1)
+
+    pa = meta.get("pageAuteur")
+    if pa:
+        page = doc.new_page(width=PAGE_W, height=PAGE_H)
+        photo = REPO / pa.get("photo", "")
+        if photo.exists():
+            # 4:5 — 110 x 137.5 pt, centré
+            page.insert_image(pymupdf.Rect(242.5, 78, 352.5, 215.5),
+                              filename=str(photo))
+        bio = "".join(
+            f"<p>{htmlmod.escape(b)}</p>" for b in pa.get("bio", []))
+        author_html = f"""
+        <div class="apage">
+          <div class="au-title">دربارهٔ نویسنده</div>
+          <div class="au-rule"></div>
+          <div class="au-name">{htmlmod.escape(pa.get('nom', auteur))}</div>
+          <div class="au-role">{htmlmod.escape(pa.get('titre', ''))}</div>
+          <div class="au-spec">{htmlmod.escape(pa.get('specialite', ''))}</div>
+          <div class="au-bio">{bio}</div>
+        </div>"""
+        acss = CSS + """
+        .apage{padding-top:6mm;text-align:center}
+        .au-title{font-size:15pt;font-weight:800;color:#12261f}
+        .au-rule{width:26mm;height:2.2pt;background:#8a5a12;margin:3mm auto 5mm}
+        .au-name{font-size:14pt;font-weight:800;color:#12261f}
+        .au-role{font-size:10.6pt;color:#3d5a4d;margin-top:2mm}
+        .au-spec{font-size:10pt;color:#5b6b63;margin-top:1mm}
+        .au-bio{margin-top:7mm;text-align:justify;font-size:10.4pt;
+          line-height:2.0;color:#1c2b25}
+        .au-bio p{margin:0 0 3mm}
+        """
+        page.insert_htmlbox(pymupdf.Rect(56, 40, 539, 800), author_html,
+                            css=acss, archive=archive, scale_low=1)
+
+    front_end = doc.page_count  # pages liminaires (couverture comprise)
+    toc_after_preface = bool(pd or pa)
+    toc_idx: int | None = None
+    if not toc_after_preface:
+        # ancien comportement : placeholder juste après les pages liminaires
+        doc.new_page(width=PAGE_W, height=PAGE_H)
+        toc_idx = doc.page_count - 1
 
     # ---- corps --------------------------------------------------------
     chapters = []
@@ -368,7 +449,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
 
     pag = Paginator(doc, archive)
     starts: list[tuple[str, int]] = []
-    for rel, chapter_title, md in chapters:
+    for ci, (rel, chapter_title, md) in enumerate(chapters):
         pag.new_page()
         starts.append((chapter_title, pag.doc.page_count))
         blocks = md_to_blocks(md)
@@ -410,6 +491,10 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                 else:
                     pag.place(g["html"], g["h"])
             i += len(group)
+        if toc_after_preface and ci == 0:
+            # place de sommaire juste après la préface (ordre imposé)
+            pag.new_page()
+            toc_idx = pag.doc.page_count - 1
     pag.close()
     # compact() peut avoir remplacé l'objet Document : on récupère la référence
     doc = pag.doc
@@ -434,7 +519,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         f'<table class="toctab"><tbody>{rows}</tbody></table></div>'
     )
     toc_box = pymupdf.Rect(56, 52, 539, 800)
-    toc_page = doc[2]
+    toc_page = doc[toc_idx if toc_idx is not None else 2]
     # درج فهرست: اگر محتوا جا نشود، insert_htmlbox بی‌صدا انجام نمی‌شود؛
     # بنابراین با چیدمان‌های تدریجاً جمع‌وجورتر و مقیاس مجاز دوباره تلاش می‌شود.
     _toc_done = False
@@ -456,10 +541,22 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     if not _toc_done:
         print("WARN: فهرست مطالب درج نشد (سرریز محتوا)")
 
+    # liens cliquables : chaque entrée pointe vers le début du chapitre
+    if toc_idx is not None:
+        for t, pgo in starts:
+            for rect in toc_page.search_for(t):
+                try:
+                    toc_page.insert_link({"kind": pymupdf.LINK_GOTO,
+                                          "from": rect, "page": pgo - 1})
+                except Exception:
+                    pass
+
     # ---- folios --------------------------------------------------------
     total = doc.page_count
     for n, page in enumerate(doc, start=1):
-        if n <= 3:
+        if n <= front_end:
+            continue
+        if toc_idx is not None and n - 1 == toc_idx:
             continue
         page.insert_htmlbox(
             pymupdf.Rect(40, 816, 555, 834),

@@ -1,65 +1,98 @@
 {
   "slug": "mask-soorat-fa",
   "titre": "ماسک صورت: انتخاب و ساخت ایمن",
-  "sousTitre": "از رس‌ها، ژل‌ها و ماسک‌های ورقه‌ای تا ماسک خواب، ماسک‌های خانگی و کارگاه پنج فرمول",
+  "sousTitre": "شناخت انواع ماسک، انتخاب بر اساس نیاز پوست، اصول فرمولاسیون، تولید و کنترل کیفیت",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "PharmD، دانشگاه علوم پزشکی تهران — متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی",
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد — ۱۱۳ صفحه (اندازه‌گیری‌شده)",
-  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "edition": "نسخهٔ دوم — بازنگری علمی و گسترش کامل",
+  "statut": "نسخهٔ کامل بازسازی‌شده — ۲۰ فصل اصلی، ۱۶ فرمول کامل با جمع دقیق ۱۰۰٪ (۶ فرمول پودری آموزشی تکمیلی)، ۲۵ شکل SVG، ۶ عکس، ۱۵ پیوست، جلد اختصاصی و معرفی نویسنده در ابتدای کتاب؛ ۲۴۷ صفحه واقعی",
+  "cible": "فرمولاتورها، تولیدکنندگان، کارشناسان کنترل کیفیت، دانشجویان، مشاوران پوست و مصرف‌کنندگان آگاه",
+  "objectifPages": "۳۰۰ تا ۳۵۰ صفحهٔ A4 (هدف: حدود ۳۲۰ صفحه — اندازه‌گیری با PyMuPDF/pypdf)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
   },
+  "pageDroits": {
+    "copyright": "© ۲۰۲۶ دکتر آریا مرادخانی. تمام حقوق محفوظ است.",
+    "titre": "ماسک صورت: انتخاب و ساخت ایمن",
+    "auteur": "دکتر آریا مرادخانی",
+    "collection": "مجموعهٔ فرمولاسیون و بهداشت",
+    "langue": "فارسی",
+    "edition": "نسخهٔ دوم — بازنگری علمی و گسترش کامل",
+    "mention": [
+      "این کتاب اثری آموزشی است و جایگزین تشخیص، توصیه یا درمان پزشکی نیست.",
+      "هیچ فرمول این کتاب، بدون آزمون‌های پایداری، میکروبی و تحمل پوستی، محصول قابل عرضه نیست.",
+      "بازتولید یا انتقال بخش‌هایی از این اثر تنها با اجازهٔ کتبی ناشر مجاز است."
+    ],
+    "conception": "طراحی و تولید: مجموعهٔ فرمولاسیون و بهداشت"
+  },
+  "pageAuteur": {
+    "nom": "دکتر آریا مرادخانی",
+    "titre": "PharmD، دانشگاه علوم پزشکی تهران",
+    "specialite": "متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی",
+    "photo": "public/images/auteur/dr-aria-moradkhani.jpg",
+    "bio": [
+      "دکتر آریا مرادخانی، داروساز (PharmD) از دانشگاه علوم پزشکی تهران و متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی است. تمرکز کاری او، ساختن پل میان شواهد علمی و کار عملی کارگاه و مشاوره است: فرمول‌هایی که فرمولاتور بتواند با آن‌ها توزین کند، کارشناس بتواند بر پایهٔ آن‌ها برنامه بنویسد و مصرف‌کننده بتواند انتظار واقع‌بینانه‌ای داشته باشد.",
+      "کتاب‌های این مجموعه بر سه اصل بنا شده‌اند: بی‌طرفی نسبت به ادعا؛ تفکیک سطوح شواهد (تثبیت‌شده، نوظهور و تجاری)؛ و ایمنی پیش از اثربخشی — با پچ تست، سقف مقرراتی و هشدارهای مصرف به‌عنوان بخش ثابت متن."
+    ]
+  },
   "chapitres": [
     "chapitres/00-pishgoftar.md",
-    "chapitres/01-mask-chist.md",
-    "chapitres/02-dah-khanevadeh-mask.md",
-    "chapitres/03-res-ha.md",
-    "chapitres/04-mask-abresan-varaghei.md",
-    "chapitres/05-pil-af.md",
-    "chapitres/06-mask-khab.md",
-    "chapitres/07-mavad-dar-mask.md",
-    "chapitres/08-mask-khanegi.md",
-    "chapitres/09-ziyade-ravi.md",
-    "chapitres/10-formoolasion-mask.md",
-    "chapitres/11-sanjesh-edaa.md",
-    "chapitres/12-barnameh-mask.md",
-    "chapitres/13-kargah-panj-formool.md",
-    "chapitres/14-natije-giri.md",
-    "chapitres/15-vazhenameh.md",
-    "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/01-pust-va-sedd.md",
+    "chapitres/02-noe-pust.md",
+    "chapitres/03-mask-chist.md",
+    "chapitres/04-tasnif-khanevadeh.md",
+    "chapitres/05-kremi-emulsioni.md",
+    "chapitres/06-jeli-hydrogel.md",
+    "chapitres/07-res-jazb.md",
+    "chapitres/08-varaghei-serom.md",
+    "chapitres/09-shastani-shabane.md",
+    "chapitres/10-poodri.md",
+    "chapitres/11-pilaf-anzimi.md",
+    "chapitres/12-entekhab-pust.md",
+    "chapitres/13-mavad-fael.md",
+    "chapitres/14-mavad-sakhtar.md",
+    "chapitres/15-tarahaie-formool.md",
+    "chapitres/16-sakht-o-tolid.md",
+    "chapitres/17-negahdar-paydari.md",
+    "chapitres/18-imeni-kontrol.md",
+    "chapitres/19-masraf-karbordi.md",
+    "chapitres/20-morajeat-checklist.md",
+    "chapitres/21-natijegiri.md",
+    "chapitres/22-vazhenameh.md",
+    "chapitres/24-manabe.md",
+    "chapitres/23-pivastha.md"
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار (00-plan.md)",
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۳",
-      "نتیجه‌گیری",
-      "واژه‌نامه (۷ بخش)",
-      "منابع (۸ بخش، ۵۰ مدخل)",
-      "۱۰ پیوست کاربردی",
-      "دربارهٔ نویسنده",
-      "۱۶ شکل SVG",
+      "پیشگفتار بازنویسی‌شده + روش نگارش و مرزهای علمی",
+      "۲۰ فصل اصلی (مبانی، انواع، انتخاب، مواد، فرمولاسیون، ایمنی/QC، مصرف)",
+      "۱۶ فرمول کامل جدولی با جمع دقیق ۱۰۰٫۰ + ۶ فرمول پودری آموزشی (جمع = ۱۰۰)",
+      "نتیجه‌گیری (ده گزاره + محدودیت‌ها)",
+      "واژه‌نامهٔ ۹ بخشی",
+      "منابع (۱۰ بخش، ۵۹ مدخل + راهنمای سطوح شواهد)",
+      "۱۵ پیوست کاربردی (شامل واژه‌نامهٔ INCI و فرم یک‌صفحه‌ای)",
+      "معرفی نویسنده در ابتدای کتاب با عکس",
+      "۲۵ شکل SVG با برچسب فارسی",
       "۶ عکس آموزشی",
-      "طرح جلد «کتاب پانزدهم»",
-      "یادداشت‌های تولید (NOTES.md)"
+      "جلد اختصاصی",
+      "۲۴۷ صفحه واقعی A4 (PyMuPDF)"
     ],
-    "a_completer": [],
-    "plan": "content/livres/mask-soorat-fa/00-plan.md"
+    "a_completer": [
+      "رسیدن به بازهٔ هدف ۳۰۰–۳۵۰ صفحه: ۲۴۷ فعلی — نیازمند حدود ۵۰ صفحه محتوای علمی جدید دیگر (بدون پرکردن مصنوعی)"
+    ],
+    "plan": "گسترش ادامه‌دار فصل‌ها با محتوای جدید؛ اندازه‌گیری صفحه با PyMuPDF پس از هر بارسازی"
   },
-  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب پانزدهم».",
+  "notesImages": "۲۵ شکل SVG با برچسب فارسی بدون CDN (۶ شکل در این نسخه: لایه‌های پوست، امولسیون، فرآیند پودر، مکانیسم آنزیم، نقشهٔ مواد مؤثر، درخت نگهدارنده)؛ عکس‌ها آموزشی؛ جلد اختصاصی با تایپوگرافی فارسی.",
   "stats": {
-    "mots": 26400,
-    "tableaux": 165,
-    "svg": 16,
+    "mots": 67467,
+    "tableaux": 281,
+    "svg": 25,
     "photos": 6,
-    "pagesReelles": 113,
-    "pagesReellesPdf": 113
+    "formules": 16,
+    "pagesReelles": 247,
+    "pagesReellesPdf": 247
   },
-  "couverture": "images/couverture/couverture.jpg"
+  "couverture": "images/couverture/couverture-mask-soorat-fa.jpg"
 }

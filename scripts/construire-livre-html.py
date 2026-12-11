@@ -137,6 +137,40 @@ for idx, rel in enumerate(chapters):
     toc_entries.append((sid, title))
     chapter_html.append(f'<h1 id="{sid}">{inline(title)}</h1>\n{md_to_html(body_md)}')
 
+# ── صفحات ابتدایی اختیاری (حقوق نشر + معرفی نویسنده) از meta
+liminaires = []
+if meta.get('pageDroits'):
+    pd = meta['pageDroits']
+    rows = ''.join(
+        f'<div class="lim-row"><span>{esc(k)}</span><b>{esc(v)}</b></div>'
+        for k, v in (
+            ('عنوان', pd.get('titre', titre)),
+            ('نویسنده', pd.get('auteur', auteur)),
+            ('مجموعه', pd.get('collection', '')),
+            ('زبان', pd.get('langue', '')),
+            ('ویرایش', pd.get('edition', meta.get('edition', ''))),
+        ))
+    mentions = ''.join(f'<li>{esc(m)}</li>' for m in pd.get('mention', []))
+    liminaires.append(f'''<section class="page-droits">
+  <h1>صفحهٔ حقوق نشر و اطلاعات کتاب</h1>
+  <div class="lim-block">{rows}</div>
+  <ul class="lim-list">{mentions}</ul>
+  <p class="lim-foot">{esc(pd.get('conception', ''))} — {esc(pd.get('copyright', ''))}</p>
+</section>''')
+if meta.get('pageAuteur'):
+    pa = meta['pageAuteur']
+    bio = ''.join(f'<p>{esc(b)}</p>' for b in pa.get('bio', []))
+    photo = pa.get('photo', '')
+    photo_html = f'<img class="au-photo" alt="{esc(pa.get("nom", auteur))}" src="/{esc(photo)}" />' if photo else ''
+    liminaires.append(f'''<section class="page-auteur">
+  <h1>دربارهٔ نویسنده</h1>
+  {photo_html}
+  <p class="au-name">{esc(pa.get('nom', auteur))}</p>
+  <p class="au-role">{esc(pa.get('titre', ''))}</p>
+  <p class="au-spec">{esc(pa.get('specialite', ''))}</p>
+  <div class="au-bio">{bio}</div>
+</section>''')
+
 # ── فهرست
 toc_items = ''.join(f'<li><a href="#{sid}">{esc(title)}</a></li>\n' for sid, title in toc_entries)
 
@@ -159,6 +193,26 @@ html_doc = f'''<!DOCTYPE html>
 <meta name="robots" content="index, follow" />
 <style>
 {css}
+/* ── صفحات ابتدایی اختیاری ── */
+.page-droits,.page-auteur{{page-break-after:always;break-after:page;padding:18mm 6mm}}
+.page-droits h1,.page-auteur h1{{font-size:17pt;color:#12261f;margin:0 0 6mm;
+  border-bottom:2.4pt solid #8a5a12;padding-bottom:3mm}}
+.lim-row{{display:flex;justify-content:space-between;padding:2.4mm 0;
+  border-bottom:0.4pt dotted #c9d4cc;font-size:11pt}}
+.lim-row span{{color:#5b6b63}}.lim-row b{{color:#1c2b25}}
+.lim-list{{font-size:10.6pt;line-height:2;padding-right:7mm}}
+.lim-foot{{font-size:9.6pt;color:#7a8a82;border-top:0.5pt solid #cfd8d1;
+  padding-top:4mm;margin-top:8mm}}
+.page-auteur{{text-align:center}}
+.page-auteur h1{{text-align:center}}
+.au-photo{{width:150px;height:187.5px;object-fit:cover;border-radius:6px;
+  margin:6mm auto 4mm;display:block;border:1px solid #cfd8d1}}
+.au-name{{font-size:16pt;font-weight:800;color:#12261f;margin:2mm 0 1mm}}
+.au-role{{font-size:11.5pt;color:#3d5a4d;margin:0}}
+.au-spec{{font-size:10.5pt;color:#5b6b63;margin:1mm 0 0}}
+.au-bio{{max-width:150mm;margin:7mm auto 0;text-align:justify;font-size:11pt;
+  line-height:2.1}}
+.au-bio p{{margin:0 0 3.5mm}}
 </style>
 </head>
 <body>
@@ -173,12 +227,14 @@ html_doc = f'''<!DOCTYPE html>
   <p class="sous">{esc(sous)}</p>
   <p class="auteur">{esc(auteur)}</p>
 </section>
+{chr(10).join(liminaires)}
+{chr(10).join(chapter_html[:1])}
 <section class="toc">
   <h1>فهرست مطالب</h1>
   <ol>
 {toc_items}</ol>
 </section>
-{chr(10).join(chapter_html)}
+{chr(10).join(chapter_html[1:])}
 </body>
 </html>
 '''

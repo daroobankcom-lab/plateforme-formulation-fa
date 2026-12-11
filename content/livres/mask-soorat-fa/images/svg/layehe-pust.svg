@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Vazirmatn, Tahoma, sans-serif">
+<rect width="900" height="520" fill="#faf7f2"/>
+<text x="450" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#22302b">نقشهٔ لایه‌های پوست و مرز کار ماسک</text>
+
+<rect x="120" y="70" width="660" height="80" rx="10" fill="#e8ddd0" stroke="#8a6a2f" stroke-width="2"/>
+<text x="450" y="105" text-anchor="middle" font-size="20" fill="#22302b">اپیدرم (لایهٔ شاخی در بالا)</text>
+<text x="450" y="132" text-anchor="middle" font-size="16" fill="#5b6b64">سد اصلی: کرنئوسیت + لیپید میان‌سلولی + NMF — محل کار ماسک</text>
+<rect x="120" y="160" width="660" height="90" rx="10" fill="#dfe9df" stroke="#2f6b45" stroke-width="2"/>
+<text x="450" y="200" text-anchor="middle" font-size="20" fill="#22302b">درم</text>
+<text x="450" y="230" text-anchor="middle" font-size="16" fill="#5b6b64">کلاژن، الاستین، عروق — ماسک به این عمق نمی‌رسد</text>
+<rect x="120" y="260" width="660" height="80" rx="10" fill="#e5e0d5" stroke="#5b6b64" stroke-width="2"/>
+<text x="450" y="295" text-anchor="middle" font-size="20" fill="#22302b">هیپودرم (بافت چربی زیرین)</text>
+<text x="450" y="322" text-anchor="middle" font-size="16" fill="#5b6b64">ذخیرهٔ انرژی و عایق</text>
+<rect x="120" y="365" width="660" height="60" rx="10" fill="#ffffff" stroke="#3d5a7a" stroke-width="2"/>
+<text x="450" y="392" text-anchor="middle" font-size="18" fill="#3d5a7a">TEWL: تبخیر آب از سطح — شاخص استحکام سد</text>
+<text x="450" y="415" text-anchor="middle" font-size="15" fill="#5b6b64">ماسک خوب بعد از شست‌وشو، TEWL را بالا نمی‌برد</text>
+<text x="450" y="470" text-anchor="middle" font-size="15" fill="#a1563f">ماسک روی اپیدرم کار می‌کند؛ ادعای نفوذ به درم بدون مدرک، پذیرفتنی نیست</text>
+
+</svg>
