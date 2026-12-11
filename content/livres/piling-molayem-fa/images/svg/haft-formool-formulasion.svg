@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <rect width="900" height="460" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="34" font-size="21" text-anchor="middle" fill="#22302b" font-weight="700">معماری هفت فرمول</text>
+  <text direction="rtl" x="450.0" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64" font-weight="400">پایه، فاز فعال، فاز چربی، نگهدارنده، pH</text>
+  <rect x="180" y="100" width="540" height="56" rx="8" fill="#eef1f5" stroke="#a9bcd0" stroke-width="1.2"/>
+  <text direction="rtl" x="704" y="123" font-size="12" text-anchor="start" fill="#3d5a7a" font-weight="700">فاز پایه</text>
+  <text direction="rtl" x="704" y="143" font-size="9.2" text-anchor="start" fill="#5b6b64" font-weight="400">آب، گلیسرین، پروپان‌دیول</text>
+  <text direction="rtl" x="166" y="123" font-size="14" text-anchor="end" fill="#3d5a7a" font-weight="400">•</text>
+  <rect x="180" y="166" width="540" height="56" rx="8" fill="#fbeef0" stroke="#dba9b4" stroke-width="1.2"/>
+  <text direction="rtl" x="704" y="189" font-size="12" text-anchor="start" fill="#8a3d4a" font-weight="700">فاز فعال</text>
+  <text direction="rtl" x="704" y="209" font-size="9.2" text-anchor="start" fill="#5b6b64" font-weight="400">AHA / BHA / PHA / آنزیم</text>
+  <text direction="rtl" x="166" y="189" font-size="14" text-anchor="end" fill="#8a3d4a" font-weight="400">•</text>
+  <rect x="180" y="232" width="540" height="56" rx="8" fill="#fdf3e6" stroke="#e0c39a" stroke-width="1.2"/>
+  <text direction="rtl" x="704" y="255" font-size="12" text-anchor="start" fill="#8a6a2f" font-weight="700">فاز چربی (در صورت وجود)</text>
+  <text direction="rtl" x="704" y="275" font-size="9.2" text-anchor="start" fill="#5b6b64" font-weight="400">روغن، امولسیفایر، قوام‌دهنده</text>
+  <text direction="rtl" x="166" y="255" font-size="14" text-anchor="end" fill="#8a6a2f" font-weight="400">•</text>
+  <rect x="180" y="298" width="540" height="56" rx="8" fill="#f1eef8" stroke="#c3a9d0" stroke-width="1.2"/>
+  <text direction="rtl" x="704" y="321" font-size="12" text-anchor="start" fill="#6a3d7a" font-weight="700">نگهدارنده</text>
+  <text direction="rtl" x="704" y="341" font-size="9.2" text-anchor="start" fill="#5b6b64" font-weight="400">سازگار با pH ۳–۴/۳٫۵–۴٫۵</text>
+  <text direction="rtl" x="166" y="321" font-size="14" text-anchor="end" fill="#6a3d7a" font-weight="400">•</text>
+  <rect x="180" y="364" width="540" height="56" rx="8" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1.2"/>
+  <text direction="rtl" x="704" y="387" font-size="12" text-anchor="start" fill="#2f6b45" font-weight="700">pH نهایی</text>
+  <text direction="rtl" x="704" y="407" font-size="9.2" text-anchor="start" fill="#5b6b64" font-weight="400">اندازه‌گیری و ثبت</text>
+  <text direction="rtl" x="166" y="387" font-size="14" text-anchor="end" fill="#2f6b45" font-weight="400">•</text>
+  <text direction="rtl" x="450" y="430" font-size="11" text-anchor="middle" fill="#8a5a12" font-weight="400">جمع درصد همهٔ مواد = ۱۰۰٪؛ آب، باقیماندهٔ محاسبه‌شده است.</text>
+</svg>

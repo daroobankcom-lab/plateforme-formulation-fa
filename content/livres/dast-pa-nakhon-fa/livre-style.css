@@ -222,8 +222,9 @@ body {
 }
 .toc a:hover { color: #8a5a12; }
 
-/* ── سرفصل‌های فصل (h1 مستقیم body) ─────────────── */
-body > h1 {
+/* ── سرفصل‌های فصل (section.chapter) ─────────────── */
+section.chapter { break-before: page; page-break-before: always; }
+section.chapter > h1 {
   font-size: 19pt;
   font-weight: 800;
   line-height: 1.55;
@@ -231,10 +232,7 @@ body > h1 {
   margin: 0 0 7mm;
   padding: 0 0 4mm;
   border-bottom: 2.6pt solid #8a5a12;
-  break-before: page;
-  page-break-before: always;
 }
-body > h1:first-of-type { break-before: auto; page-break-before: auto; }
 
 /* ── عناوین داخلی ────────────────────────────────── */
 h2 {

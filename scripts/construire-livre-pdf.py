@@ -439,8 +439,10 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     front_pages = doc.page_count
 
     # ---- corps --------------------------------------------------------
+    # «frontMatter» (pages liminaires éditoriales) précède les chapitres.
+    front = list(meta.get("frontMatter") or [])
     chapters = []
-    for rel in meta["chapitres"]:
+    for rel in front + list(meta["chapitres"]):
         md = (root / rel).read_text(encoding="utf-8")
         m = re.search(r"^#\s+(.+)$", md, re.M)
         chapters.append((rel, m.group(1).strip() if m else Path(rel).stem, md))
@@ -535,7 +537,10 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         return (_toc_chunks(entries[:mid], st) + _toc_chunks(entries[mid:], st))
 
     # la préface (chapitre 00) reste devant le sommaire
-    ins0 = (starts[1][1] - 1) if len(starts) > 1 else doc.page_count
+    # Le sommaire vient après les pages liminaires (frontMatter) puis, à défaut,
+    # après le premier chapitre (préface) : la table des matières n'est jamais en tête.
+    _toc_after = max(len(front), 1)
+    ins0 = (starts[_toc_after][1] - 1) if len(starts) > _toc_after else doc.page_count
     chosen = None
     for st in _toc_settings:
         if _toc_fits(starts, st):

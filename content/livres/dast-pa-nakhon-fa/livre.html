@@ -9,355 +9,13 @@
 <meta property="og:title" content="مراقبت از پوست دست، پا و ناخن" />
 <meta property="og:description" content="از فیزیولوژی پوست و بهداشت ناخن تا فرمولاسیون محصولات تخصصی و طراحی روتین مراقبتی" />
 <meta property="og:image" content="images/couverture/couverture-dast-pa-nakhon-fa.jpg" />
+<meta name="book:title:english" content="" />
 <meta name="robots" content="index, follow" />
-<style>
-/* livre-style.css — مراقبت از پوست دست، پا و ناخن
-   متناسب با خروجی scripts/construire-livre-html.py:
-   .couverture / .page-titre / .page-copyright / .page-auteur / .toc + h1های مستقیمِ body
-   + h2/h3/p/ul/ol/.table-scroll>table + figure.illustration + hr/code/strong/em
-   پالت: سبز تیره #12261f، طلایی #8a5a12، کرم #f7f5ee */
-
-@page {
-  size: A4;
-  margin: 22mm 20mm 24mm 20mm;
-}
-@page :first {
-  margin: 0;
-}
-* { box-sizing: border-box; }
-html { font-size: 10.5pt; }
-body {
-  font-family: Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', serif;
-  margin: 0;
-  padding: 0;
-  color: #1c2b25;
-  background: #ffffff;
-  line-height: 1.92;
-  direction: rtl;
-  text-align: justify;
-  font-feature-settings: "kern" 1, "liga" 1;
-}
-
-/* ── جلد ─────────────────────────────────────────── */
-.couverture {
-  width: 210mm;
-  min-height: 297mm;
-  margin: 0;
-  padding: 0;
-  page-break-after: always;
-  break-after: page;
-  overflow: hidden;
-  background: #0e2420;
-}
-.couverture img {
-  width: 210mm;
-  height: 297mm;
-  object-fit: cover;
-  display: block;
-  margin: 0;
-}
-.couverture h1,
-.couverture .sous,
-.couverture .auteur { display: none; }
-
-/* ── صفحهٔ عنوان ─────────────────────────────────── */
-.page-titre {
-  min-height: 240mm;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  text-align: center;
-  padding: 30mm 14mm;
-  page-break-after: always;
-  break-after: page;
-}
-.page-titre h1 {
-  font-size: 24pt;
-  font-weight: 800;
-  color: #12261f;
-  line-height: 1.5;
-  margin: 0 0 10mm;
-  border: none;
-  padding: 0;
-}
-.page-titre .sous {
-  font-size: 13pt;
-  font-weight: 500;
-  color: #3d5a4d;
-  line-height: 1.9;
-  max-width: 140mm;
-  margin: 0 auto;
-}
-.page-titre .auteur {
-  margin-top: 24mm;
-  padding-top: 8mm;
-  border-top: 2.4pt solid #8a5a12;
-  width: 70mm;
-  margin-left: auto;
-  margin-right: auto;
-  font-size: 12pt;
-  font-weight: 800;
-  color: #12261f;
-}
-
-/* ── صفحهٔ حقوق ──────────────────────────────────── */
-.page-copyright {
-  min-height: 240mm;
-  padding: 26mm 20mm;
-  page-break-after: always;
-  break-after: page;
-  font-size: 9.6pt;
-  line-height: 2.1;
-  color: #33443c;
-  text-align: justify;
-}
-.page-copyright .cr-rule {
-  width: 34mm;
-  height: 2.4pt;
-  background: #8a5a12;
-  margin-bottom: 8mm;
-}
-.page-copyright h2 {
-  font-size: 15pt;
-  color: #12261f;
-  margin: 0 0 3mm;
-  border: none;
-  padding: 0;
-  text-align: right;
-}
-.page-copyright .cr-sub {
-  font-size: 10.4pt;
-  color: #3d5a4d;
-  line-height: 1.9;
-  margin-bottom: 6mm;
-}
-.page-copyright .cr-author {
-  font-size: 11pt;
-  font-weight: 800;
-  color: #12261f;
-  margin-bottom: 2mm;
-}
-.page-copyright .cr-col {
-  font-size: 9.4pt;
-  color: #7a8a82;
-  margin-bottom: 9mm;
-}
-.page-copyright p { margin: 0 0 9mm; max-width: 120mm; }
-.page-copyright .cr-foot {
-  font-size: 9.4pt;
-  color: #7a8a82;
-  margin-top: 26mm;
-}
-
-/* ── صفحهٔ نویسنده ───────────────────────────────── */
-.page-auteur {
-  min-height: 240mm;
-  padding: 22mm 20mm;
-  text-align: center;
-  page-break-after: always;
-  break-after: page;
-}
-.page-auteur .au-series {
-  font-size: 10pt;
-  color: #5b6b63;
-}
-.page-auteur h2 {
-  font-size: 16pt;
-  font-weight: 800;
-  color: #12261f;
-  margin: 5mm 0 9mm;
-  border: none;
-  padding: 0;
-}
-.page-auteur img {
-  width: 65mm;
-  height: 81mm;
-  object-fit: cover;
-  border: 0.6pt solid #d8c39a;
-  display: block;
-  margin: 0 auto;
-}
-.page-auteur .au-name {
-  font-size: 15pt;
-  font-weight: 800;
-  color: #12261f;
-  margin-top: 7mm;
-}
-.page-auteur .au-role {
-  font-size: 9.8pt;
-  color: #5b6b63;
-  margin-top: 2mm;
-  line-height: 1.9;
-}
-.page-auteur .au-rule {
-  width: 26mm;
-  height: 2pt;
-  background: #8a5a12;
-  margin: 7mm auto 6mm;
-}
-.page-auteur .au-bio {
-  font-size: 10.4pt;
-  line-height: 2.15;
-  color: #33443c;
-  max-width: 130mm;
-  margin: 0 auto 4mm;
-  text-align: justify;
-}
-
-/* ── فهرست مطالب ─────────────────────────────────── */
-.toc {
-  page-break-after: always;
-  break-after: page;
-  padding-top: 6mm;
-}
-.toc h1 {
-  font-size: 19pt;
-  font-weight: 800;
-  color: #12261f;
-  margin: 0 0 8mm;
-  border: none;
-  padding: 0 0 4mm;
-  border-bottom: 2.6pt solid #8a5a12;
-}
-.toc ol {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.toc li {
-  margin: 0;
-  padding: 2.4mm 0;
-  border-bottom: 0.4pt dotted #c9d4cc;
-}
-.toc a {
-  color: #1c2b25;
-  text-decoration: none;
-}
-.toc a:hover { color: #8a5a12; }
-
-/* ── سرفصل‌های فصل (h1 مستقیم body) ─────────────── */
-body > h1 {
-  font-size: 19pt;
-  font-weight: 800;
-  line-height: 1.55;
-  color: #12261f;
-  margin: 0 0 7mm;
-  padding: 0 0 4mm;
-  border-bottom: 2.6pt solid #8a5a12;
-  break-before: page;
-  page-break-before: always;
-}
-body > h1:first-of-type { break-before: auto; page-break-before: auto; }
-
-/* ── عناوین داخلی ────────────────────────────────── */
-h2 {
-  font-size: 14pt;
-  font-weight: 800;
-  color: #12261f;
-  line-height: 1.6;
-  margin: 7mm 0 2.5mm;
-}
-h3 {
-  font-size: 11.6pt;
-  font-weight: 800;
-  color: #24463a;
-  margin: 5mm 0 2mm;
-}
-
-/* ── متن ─────────────────────────────────────────── */
-p { margin: 0 0 2.6mm; }
-strong { font-weight: 800; color: #12261f; }
-em { font-style: normal; color: #3d5a4d; }
-code {
-  font-family: "Vazirmatn", Tahoma, sans-serif;
-  font-size: 9.4pt;
-  background: #eef2ee;
-  padding: 0 1mm;
-  border-radius: 2px;
-}
-hr {
-  border: none;
-  border-top: 1pt solid #b9c6bd;
-  margin: 6mm auto;
-  width: 40%;
-}
-
-/* ── فهرست‌ها ────────────────────────────────────── */
-ul, ol { margin: 2.5mm 0 3.6mm; padding-right: 8mm; }
-li { margin: 0 0 1.6mm; }
-ol { list-style: none; padding-right: 9mm; }
-ol li { counter-increment: item; }
-ol li::before {
-  content: counter(item) "٫ ";
-  color: #8a5a12;
-  font-weight: 800;
-}
-ul { list-style: none; padding-right: 7mm; }
-ul li::before {
-  content: "◆ ";
-  color: #8a5a12;
-  font-size: 0.7em;
-  vertical-align: 0.15em;
-}
-
-/* ── جدول‌ها ─────────────────────────────────────── */
-.table-scroll {
-  overflow-x: auto;
-  margin: 4mm 0 5mm;
-}
-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 9pt;
-  line-height: 1.65;
-}
-th {
-  background: #eef2ee;
-  color: #12261f;
-  font-weight: 800;
-  text-align: right;
-  padding: 2mm 2.4mm;
-  border: 0.5pt solid #b9c6bd;
-}
-td {
-  padding: 1.8mm 2.4mm;
-  border: 0.5pt solid #cfd8d1;
-  vertical-align: top;
-  text-align: right;
-}
-tr:nth-child(even) td { background: #fafbf9; }
-
-/* ── تصاویر و زیرنویس ────────────────────────────── */
-figure.illustration {
-  margin: 5mm 0 2mm;
-  text-align: center;
-}
-figure.illustration img {
-  max-width: 100%;
-  height: auto;
-}
-figure.illustration + p {
-  text-align: center;
-  font-size: 9.2pt;
-  color: #5b6b63;
-  line-height: 1.8;
-  margin: 0 0 5mm;
-}
-figure.illustration + p em {
-  color: #5b6b63;
-  font-weight: 800;
-}
-
-/* ── صفحه‌بندی چاپ ──────────────────────────────── */
-h2, h3 { break-after: avoid; page-break-after: avoid; }
-figure, table { break-inside: avoid; page-break-inside: avoid; }
-li { break-inside: avoid; page-break-inside: avoid; }
-
-</style>
+<link rel="stylesheet" href="livre-style.css" />
 </head>
 <body>
 <section class="couverture">
-  <img alt="جلد کتاب" src="images/couverture/couverture-dast-pa-nakhon-fa.jpg" />
+  <img alt="جلد کتاب مراقبت از پوست دست، پا و ناخن" src="images/couverture/couverture-dast-pa-nakhon-fa.jpg" />
   <h1>مراقبت از پوست دست، پا و ناخن</h1>
   <p class="sous">از فیزیولوژی پوست و بهداشت ناخن تا فرمولاسیون محصولات تخصصی و طراحی روتین مراقبتی</p>
   <p class="auteur">دکتر آریا مرادخانی</p>
@@ -365,7 +23,9 @@ li { break-inside: avoid; page-break-inside: avoid; }
 <section class="page-titre">
   <h1>مراقبت از پوست دست، پا و ناخن</h1>
   <p class="sous">از فیزیولوژی پوست و بهداشت ناخن تا فرمولاسیون محصولات تخصصی و طراحی روتین مراقبتی</p>
+  <p class="titre-en"></p>
   <p class="auteur">دکتر آریا مرادخانی</p>
+  <p class="auteur-titre">داروساز (PharmD)، دانشگاه علوم پزشکی تهران؛ متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی</p>
 </section>
 <section class="page-copyright">
   <div class="cr-rule"></div>
@@ -389,7 +49,7 @@ li { break-inside: avoid; page-break-inside: avoid; }
   <p class="au-bio">او نویسندهٔ جلدهای مجموعهٔ فرمولاسیون و بهداشت است و در این جلد، تجربهٔ فرمولاسیون را با مبانی پوست‌شناسی و بهداشت ناخن پیوند می‌دهد.</p>
 </section>
 
-<h1 id="c0-پیشگفتار">پیش‌گفتار</h1>
+<section class="chapter" id="c0-پیشگفتار"><h1>پیش‌گفتار</h1>
 <p>پوست دست، پوست پا و ناخن، سه سطح متفاوت از یک بدن‌اند؛ اما در عمل مراقبت، اغلب مثل هم دیده می‌شوند. یک کرم دست، همان کرمی است که روی پاشنه مالیده می‌شود؛ و همان کرم، گاهی جایگزینِ هر نوع مراقبت از ناخن می‌شود. نتیجه، ناامیدی است: پوستی که هنوز خشک می‌ماند، پاشنه‌ای که باز ترک می‌خورد و ناخنی که شکننده باقی می‌ماند.</p>
 <p>این کتاب از یک فرض ساده شروع می‌کند: <strong>تفاوت، ریشهٔ ساختاری دارد.</strong> کف دست و کف پا، لایهٔ شاخی بسیار ضخیمی دارند، غدد چربی ندارند، خطوط و شیار عمیق دارند و در معرض فشار و اصطکاک مداوم‌اند. پشت دست، پوستی نازک با غدد چربی کم است و به سرخشدن و ترک‌خوردن می‌انجامد. ناخن هم اصلاً پوست نیست: ساختاری کراتینی از جنس صفحهٔ ناخن، ماتریکس و کوتیکول است که هم رشد می‌کند و هم آسیب‌پذیری‌های خاص خودش را دارد. وقتی ساختار فرق می‌کند، شوینده، نرم‌کننده، لایه‌بردار و بسته‌بندی هم باید فرق کنند.</p>
 <h2>چرا این کتاب نوشته شد</h2>
@@ -598,8 +258,8 @@ li { break-inside: avoid; page-break-inside: avoid; }
 <p><strong>عدم قطعیت را پنهان نکردن، بخشی از صداقت علمی است.</strong></p>
 <h2>خلاصه</h2>
 <p>این کتاب می‌گوید: مراقبت از دست، پا و ناخن باید بر پایهٔ ساختار طراحی شود؛ فرمول باید عددی و قابل دفاع باشد؛ و مرز میان مراقبت و درمان باید روشن بماند. بیست فصل، از فیزیولوژی شروع می‌شود، به فرمولاسیون و کارگاه می‌رسد، و با ارزیابی، ایمنی و مطالعات موردی تمام می‌شود.</p>
-<p>در فصل بعد، می‌بینیم چرا سه ناحیهٔ دست، پا و ناخن به سه مسیر مراقبتی جداگانه نیاز دارند.</p>
-<section class="toc">
+<p>در فصل بعد، می‌بینیم چرا سه ناحیهٔ دست، پا و ناخن به سه مسیر مراقبتی جداگانه نیاز دارند.</p></section>
+<section class="toc fm-toc">
   <h1>فهرست مطالب</h1>
   <ol>
 <li><a href="#c0-پیشگفتار">پیش‌گفتار</a></li>
@@ -630,7 +290,7 @@ li { break-inside: avoid; page-break-inside: avoid; }
 <li><a href="#c25-پرسشها-و-پاسخهای-فنی">پرسش‌ها و پاسخ‌های فنی</a></li>
 </ol>
 </section>
-<h1 id="c1-۱-چرا-دست،-پا-و-ناخن،-مراقبت-جدا-میخواهند؟">۱. چرا دست، پا و ناخن، مراقبت جدا می‌خواهند؟</h1>
+<section class="chapter" id="c1-۱-چرا-دست،-پا-و-ناخن،-مراقبت-جدا-میخواهند؟"><h1>۱. چرا دست، پا و ناخن، مراقبت جدا می‌خواهند؟</h1>
 <p>پاسخ کوتاه این است: چون ساختارشان فرق دارد و آسیبی که می‌بینند فرق دارد. پاسخ کامل‌تر این است که این تفاوت‌ها، مستقیماً روی انتخاب شوینده، نرم‌کننده، لایه‌بردار، بسته‌بندی و حتی زمان مصرف محصول اثر می‌گذارند. این فصل، نقشهٔ کلی کتاب است و پایهٔ هر تصمیم بعدی.</p>
 <h2>۱-۱ پنج تفاوت کلیدی</h2>
 <div class="table-scroll">
@@ -917,8 +577,8 @@ li { break-inside: avoid; page-break-inside: avoid; }
 <ol>
 <li>Marks JG, Miller JJ. <em>Lookingbill and Marks' Principles of Dermatology</em>. 6th ed.</li>
 </ol>
-<p>Amsterdam: Elsevier; 2018.</p>
-<h1 id="c2-۲-ساختار-و-فیزیولوژی-پوست-دست-و-پا">۲. ساختار و فیزیولوژی پوست دست و پا</h1>
+<p>Amsterdam: Elsevier; 2018.</p></section>
+<section class="chapter" id="c2-۲-ساختار-و-فیزیولوژی-پوست-دست-و-پا"><h1>۲. ساختار و فیزیولوژی پوست دست و پا</h1>
 <p>پوست دست و پا در یک نگاه شبیه هم‌اند: هر دو از همان لایه‌ها تشکیل شده‌اند. اما در نگاه فرمولاسیون، دو محیط کاملاً متفاوت‌اند. این فصل، ساختار را لایه به لایه مرور می‌کند و در پایان، هر ویژگی ساختاری را به یک تصمیم عملی تبدیل می‌کند. بدون این فصل، فصل‌های بعد توصیه‌های بی‌ربط می‌شوند.</p>
 <h2>۲-۱ لایه‌های پوست و نقش هر لایه</h2>
 <div class="table-scroll">
@@ -1232,8 +892,8 @@ li { break-inside: avoid; page-break-inside: avoid; }
 <ol>
 <li>Elias PM, Feingold KR. Lipids and the epidermal water barrier: metabolism, regulation,</li>
 </ol>
-<p>and pathophysiology. In: Elias PM, Feingold KR, eds. <em>Skin Barrier</em>. New York: Informa Healthcare; 2006.</p>
-<h1 id="c3-۳-سد-دفاعی-پوست-آب،-لیپیدها-و-عوامل-مرطوبکنندهٔ-طبیعی">۳. سد دفاعی پوست: آب، لیپیدها و عوامل مرطوب‌کنندهٔ طبیعی</h1>
+<p>and pathophysiology. In: Elias PM, Feingold KR, eds. <em>Skin Barrier</em>. New York: Informa Healthcare; 2006.</p></section>
+<section class="chapter" id="c3-۳-سد-دفاعی-پوست-آب،-لیپیدها-و-عوامل-مرطوبکنندهٔ-طبیعی"><h1>۳. سد دفاعی پوست: آب، لیپیدها و عوامل مرطوب‌کنندهٔ طبیعی</h1>
 <p>«سد پوستی» در بازار محصولات مراقبتی بسیار به کار می‌رود، اما اغلب بدون تعریف. در این فصل مشخص می‌کنیم سد چیست، از چه ساخته شده، چگونه خراب می‌شود، چگونه اندازه گرفته می‌شود و هر یک از سه خانوادهٔ محصول مراقبتی دقیقاً چه می‌کنند. این فصل، مرجع اصلی انتخاب مواد در فصل‌های فرمولاسیون است.</p>
 <h2>۳-۱ سد چیست و چرا اهمیت دارد</h2>
 <p>سد پوستی یعنی توانایی پوست در <strong>نگه‌داشتن آب در داخل و نگه‌داشتن محرک‌ها در خارج.</strong> این دو وظیفه به هم گره خورده‌اند: وقتی سد ضعیف می‌شود، هم آب بیشتری از دست می‌رود (تبخیر آب از پوست بالا می‌رود) و هم محرک‌ها، آلرژن‌ها و میکروب‌ها راحت‌تر وارد می‌شوند.</p>
@@ -1561,8 +1221,8 @@ li { break-inside: avoid; page-break-inside: avoid; }
 <ol>
 <li>Coderch L, López O, de la Maza A, Parra JL. Ceramides and skin function. *Am J Clin</li>
 </ol>
-<p>Dermatol*. 2003;4(2):107–129.</p>
-<h1 id="c4-۴-ضخامت،-فشار-مکانیکی،-اصطکاک،-سن-و-عوامل-محیطی">۴. ضخامت، فشار مکانیکی، اصطکاک، سن و عوامل محیطی</h1>
+<p>Dermatol*. 2003;4(2):107–129.</p></section>
+<section class="chapter" id="c4-۴-ضخامت،-فشار-مکانیکی،-اصطکاک،-سن-و-عوامل-محیطی"><h1>۴. ضخامت، فشار مکانیکی، اصطکاک، سن و عوامل محیطی</h1>
 <p>پوست دست و پا در معرض چهار نیروی دائمی است: ضخامت خودِ بافت، فشار ناشی از وزن و کار، اصطکاک سطوح و شرایط محیطی. این فصل نشان می‌دهد هر یک از این چهار نیرو چگونه سطح پوست را شکل می‌دهد و پاسخ مراقبتی هر کدام چیست.</p>
 <h2>۴-۱ ضخامت: یک عدد، چند پیامد</h2>
 <p>لایهٔ شاخی در نواحی مختلف بدن از حدود ۱۰ میکرومتر تا چند صد میکرومتر متغیر است. برای کاربرد، این عدد را به سه دستهٔ عملی تبدیل می‌کنیم:</p>
@@ -1888,8 +1548,8 @@ li { break-inside: avoid; page-break-inside: avoid; }
 <p>irritation. <em>J Investig Dermatol Symp Proc</em>. 1998;3(2):121–127. doi:10.1038/jidsymp.1998.25</p>
 <ol>
 <li>Fluhr JW (ed). <em>Practical Aspects of Cosmetic Testing</em>. Cham: Springer; 2011.</li>
-</ol>
-<h1 id="c5-۵-خشکی،-زبری،-ترک-و-اختلال-سد-پوست-دست">۵. خشکی، زبری، ترک و اختلال سد پوست دست</h1>
+</ol></section>
+<section class="chapter" id="c5-۵-خشکی،-زبری،-ترک-و-اختلال-سد-پوست-دست"><h1>۵. خشکی، زبری، ترک و اختلال سد پوست دست</h1>
 <p>خشکی دست، شکایت شماره یک دربارهٔ پوست دست است و در عین حال ساده‌ترین موردی است که با یک برنامهٔ منظم بهبود می‌یابد. مشکل اینجاست که اغلب «خشکی» با «درماتیت»، «اگزما» و «حساسیت» اشتباه گرفته می‌شود. این فصل، ابتدا تفکیک می‌کند، بعد درجه‌بندی می‌کند و در پایان یک پروتکل چهارهفته‌ای ارائه می‌دهد.</p>
 <h2>۵-۱ تفکیک چهار مفهوم</h2>
 <div class="table-scroll">
@@ -2251,8 +1911,8 @@ doi:10.1080/09546634.2019.1607024</p>
 <ol>
 <li>Marks JG, Miller JJ. <em>Lookingbill and Marks' Principles of Dermatology</em>. 6th ed.</li>
 </ol>
-<p>Amsterdam: Elsevier; 2018.</p>
-<h1 id="c6-۶-شستوشوی-صحیح،-پاککنندهها-و-انتخاب-سورفکتانت">۶. شست‌وشوی صحیح، پاک‌کننده‌ها و انتخاب سورفکتانت</h1>
+<p>Amsterdam: Elsevier; 2018.</p></section>
+<section class="chapter" id="c6-۶-شستوشوی-صحیح،-پاککنندهها-و-انتخاب-سورفکتانت"><h1>۶. شست‌وشوی صحیح، پاک‌کننده‌ها و انتخاب سورفکتانت</h1>
 <p>شست‌وشو، پرتکرارترین عمل مراقبتی و در عین حال پرتکرارترین عامل آسیب به پوست دست است.
 این فصل نشان می‌دهد شست‌وشوی درست چگونه انجام می‌شود، سورفکتانت چه می‌کند، چرا یک شوینده «ملایم» واقعاً چه معنایی دارد و فرمولاتور برای انتخاب شوینده باید به چه معیارهایی نگاه کند.</p>
 <h2>۶-۱ چرا شست‌وشو، نقطهٔ شروع است</h2>
@@ -2579,8 +2239,8 @@ doi:10.1080/09546634.2019.1607024</p>
 <ol>
 <li>Barel AO, Paye M, Maibach HI, eds. <em>Handbook of Cosmetic Science and Technology</em>. 4th</li>
 </ol>
-<p>ed. Boca Raton: CRC Press; 2014.</p>
-<h1 id="c7-۷-دست-در-برابر-شویندهها،-مواد-شیمیایی-و-عوامل-محیطی">۷. دست در برابر شوینده‌ها، مواد شیمیایی و عوامل محیطی</h1>
+<p>ed. Boca Raton: CRC Press; 2014.</p></section>
+<section class="chapter" id="c7-۷-دست-در-برابر-شویندهها،-مواد-شیمیایی-و-عوامل-محیطی"><h1>۷. دست در برابر شوینده‌ها، مواد شیمیایی و عوامل محیطی</h1>
 <p>در محیط کار، مراقبت از دست فقط یک موضوع زیبایی نیست؛ موضوعی است از جنس بهداشت حرفه‌ای.
 خشکی و ترک دست در مشاغل پرخطر، اغلب نخستین نشانهٔ آسیب شغلی پوست است و اگر جدی گرفته نشود، به درماتیت تبدیل می‌شود. این فصل، مکانیزم آسیب، ابزارهای حفاظت و یک برنامهٔ اجرایی ارائه می‌دهد.</p>
 <h2>۷-۱ سه منبع اصلی آسیب</h2>
@@ -2975,8 +2635,8 @@ doi:10.1080/09546634.2019.1607024</p>
 <li>Belsito D, Bickers D, Bruze M, et al. A toxicologic and dermatologic assessment of cyclic and non-cyclic terpene alcohols when</li>
 </ol>
 <p>used as fragrance ingredients. <em>Food Chem Toxicol</em>. 2008;46(11):S1–S71.
-doi:10.1016/j.fct.2008.06.085</p>
-<h1 id="c8-۸-کرم-دست،-بالم-و-محصولات-ترمیمکنندهٔ-سد-پوستی">۸. کرم دست، بالم و محصولات ترمیم‌کنندهٔ سد پوستی</h1>
+doi:10.1016/j.fct.2008.06.085</p></section>
+<section class="chapter" id="c8-۸-کرم-دست،-بالم-و-محصولات-ترمیمکنندهٔ-سد-پوستی"><h1>۸. کرم دست، بالم و محصولات ترمیم‌کنندهٔ سد پوستی</h1>
 <p>بازار محصولات دست گسترده است و همین گستردگی، گیج‌کننده. این فصل خانواده‌های محصول را تعریف می‌کند، معماری یک کرم دست را باز می‌کند، سقف و کف عملکرد هر ماده را نشان می‌دهد و در پایان یک جدول تصمیم بر اساس وضعیت پوست ارائه می‌دهد.</p>
 <h2>۸-۱ خانوادهٔ محصولات دست</h2>
 <div class="table-scroll">
@@ -3323,8 +2983,8 @@ doi:10.1016/j.fct.2008.06.085</p>
 <ol>
 <li>Commission Regulation (EU) No 655/2013. Common criteria for the justification of claims</li>
 </ol>
-<p>used in relation to cosmetic products.</p>
-<h1 id="c9-۹-طراحی-روتین-مراقبت-روزانه-و-شبانهٔ-پوست-دست">۹. طراحی روتین مراقبت روزانه و شبانهٔ پوست دست</h1>
+<p>used in relation to cosmetic products.</p></section>
+<section class="chapter" id="c9-۹-طراحی-روتین-مراقبت-روزانه-و-شبانهٔ-پوست-دست"><h1>۹. طراحی روتین مراقبت روزانه و شبانهٔ پوست دست</h1>
 <p>روتین خوب، روتین پر نیست؛ روتینی است که واقعاً اجرا شود. این فصل یک روتین پایه، چهار روتین تخصصی، یک فلوچارت تصمیم و یک شیوهٔ سنجش پیشرفت ارائه می‌دهد. هدف، کمینه‌کردن تعداد گام‌ها و بیشینه‌کردن پایبندی است.</p>
 <h2>۹-۱ منطق روتین: کمتر، دقیق‌تر، منظم‌تر</h2>
 <p>سه اصل:</p>
@@ -3634,8 +3294,8 @@ doi:10.1080/09546634.2019.1607024</p>
 <p>Dermatol*. 2008;49(1):1–11.</p>
 <ol>
 <li>Fluhr JW (ed). <em>Practical Aspects of Cosmetic Testing</em>. Cham: Springer; 2011.</li>
-</ol>
-<h1 id="c10-۱۰-ساختار-پوست-کف-پا،-پینه-و-ضخیمشدن-پوست">۱۰. ساختار پوست کف پا، پینه و ضخیم‌شدن پوست</h1>
+</ol></section>
+<section class="chapter" id="c10-۱۰-ساختار-پوست-کف-پا،-پینه-و-ضخیمشدن-پوست"><h1>۱۰. ساختار پوست کف پا، پینه و ضخیم‌شدن پوست</h1>
 <p>کف پا زیر بیشترین فشار بدن است و در پاسخ، ضخیم‌ترین لایهٔ شاخی بدن را می‌سازد. همین ضخیم‌شدن، هم حفاظت است و هم منبع مشکل. این فصل نشان می‌دهد ضخیم‌شدن چگونه شکل می‌گیرد، کجا از کنترل خارج می‌شود، چگونه درجه‌بندی می‌شود و مسیر اقدام ایمن چیست.</p>
 <h2>۱۰-۱ کف پا: ساختاری برای تحمل</h2>
 <p>کف پا سه ویژگی ساختاری دارد:</p>
@@ -3989,8 +3649,8 @@ doi:10.1080/09546634.2019.1607024</p>
 <ol>
 <li>Marks JG, Miller JJ. <em>Lookingbill and Marks' Principles of Dermatology</em>. 6th ed.</li>
 </ol>
-<p>Amsterdam: Elsevier; 2018.</p>
-<h1 id="c11-۱۱-خشکی،-ترک-پاشنه-و-مراقبت-از-پوست-مستعد-ترک">۱۱. خشکی، ترک پاشنه و مراقبت از پوست مستعد ترک</h1>
+<p>Amsterdam: Elsevier; 2018.</p></section>
+<section class="chapter" id="c11-۱۱-خشکی،-ترک-پاشنه-و-مراقبت-از-پوست-مستعد-ترک"><h1>۱۱. خشکی، ترک پاشنه و مراقبت از پوست مستعد ترک</h1>
 <p>ترک پاشنه، شکایت شماره یک ناحیهٔ پا است: دردناک، آزاردهنده و اغلب عودکننده. خبر خوب این است که در اکثر موارد، با یک برنامهٔ سه‌عاملی (کاهش خشکی + اکلوزیو + کاهش فشار) بهبود می‌یابد. خبر مهم این است که ترکِ عمیق، دردناک یا خونریزی‌دهنده ادامهٔ یک مشکل ساده نیست.</p>
 <h2>۱۱-۱ مکانیزم ترک: سه شرط لازم</h2>
 <p>ترک پاشنه زمانی رخ می‌دهد که سه شرط هم‌زمان باشد:</p>
@@ -4340,8 +4000,8 @@ doi:10.1080/09546634.2019.1607024</p>
 <ol>
 <li>Proksch E, Brandner JM, Jensen JM. The skin: an indispensable barrier. <em>Exp Dermatol</em>.</li>
 </ol>
-<p>2008;17(12):1063–1072.</p>
-<h1 id="c12-۱۲-لایهبرداری-ایمن-و-مدیریت-پوست-ضخیمشده">۱۲. لایه‌برداری ایمن و مدیریت پوست ضخیم‌شده</h1>
+<p>2008;17(12):1063–1072.</p></section>
+<section class="chapter" id="c12-۱۲-لایهبرداری-ایمن-و-مدیریت-پوست-ضخیمشده"><h1>۱۲. لایه‌برداری ایمن و مدیریت پوست ضخیم‌شده</h1>
 <p>لایه‌برداری، پرکاربردترین و پرخطاترین بخش مراقبت از پوست ضخیم است. هدف درست، «برداشتن بیشتر» نیست؛ هدف، <strong>برداشتن به‌اندازه و در زمان درست</strong> است. این فصل دو روش شیمیایی و مکانیکی را مقایسه می‌کند، دوز و فرکانس ایمن را مشخص می‌کند و فهرست ممنوعیت‌ها را می‌نویسد.</p>
 <h2>۱۲-۱ لایه‌برداری یعنی چه</h2>
 <p>لایه‌برداری یعنی کمک به جداشدن کنترل‌شدهٔ لایه‌های فوقانی لایهٔ شاخی. دو مسیر اصلی:</p>
@@ -4687,8 +4347,8 @@ doi:10.1080/09546634.2019.1607024</p>
 <li>Fluhr JW (ed). <em>Practical Aspects of Cosmetic Testing</em>. Cham: Springer; 2011.</li>
 <li>Barel AO, Paye M, Maibach HI, eds. <em>Handbook of Cosmetic Science and Technology</em>. 4th</li>
 </ol>
-<p>ed. Boca Raton: CRC Press; 2014.</p>
-<h1 id="c13-۱۳-تعریق،-اصطکاک-و-کفش؛-طراحی-روتین-مراقبت-از-پا">۱۳. تعریق، اصطکاک و کفش؛ طراحی روتین مراقبت از پا</h1>
+<p>ed. Boca Raton: CRC Press; 2014.</p></section>
+<section class="chapter" id="c13-۱۳-تعریق،-اصطکاک-و-کفش؛-طراحی-روتین-مراقبت-از-پا"><h1>۱۳. تعریق، اصطکاک و کفش؛ طراحی روتین مراقبت از پا</h1>
 <p>پا در محیطی زندگی می‌کند که هیچ‌وقت دیده نمی‌شود: تاریک، گرم، مرطوب و پرفشار. همین شرایط، سه مسئلهٔ اصلی پا را می‌سازد: تعریق و بو، آسیب ناشی از اصطکاک، و اثر کفش. این فصل، مکانیزم هر سه را توضیح می‌دهد و در پایان یک روتین کامل مراقبت از پا ارائه می‌دهد.</p>
 <h2>۱۳-۱ چرا پا بیشتر تعرق می‌کند</h2>
 <p>کف پا و کف دست بیشترین تراکم غدد عرق اکرین را دارند. عرق، آب و الکترولیت است و خودش «بو» ندارد؛ بو محصول فعالیت میکروبی روی ترکیبات عرق و سلول‌های مرده است.</p>
@@ -5026,8 +4686,8 @@ doi:10.1080/09546634.2019.1607024</p>
 <ol>
 <li>Proksch E, Brandner JM, Jensen JM. The skin: an indispensable barrier. <em>Exp Dermatol</em>.</li>
 </ol>
-<p>2008;17(12):1063–1072.</p>
-<h1 id="c14-۱۴-آناتومی-و-فیزیولوژی-ناخن-و-واحد-ناخنی">۱۴. آناتومی و فیزیولوژی ناخن و واحد ناخنی</h1>
+<p>2008;17(12):1063–1072.</p></section>
+<section class="chapter" id="c14-۱۴-آناتومی-و-فیزیولوژی-ناخن-و-واحد-ناخنی"><h1>۱۴. آناتومی و فیزیولوژی ناخن و واحد ناخنی</h1>
 <p>ناخن، پوست نیست؛ یک ساختار کراتینی است که در یک واحد زیستی به نام «واحد ناخنی» ساخته می‌شود، رشد می‌کند و به آسیب‌ها پاسخ می‌دهد. بدون شناخت این واحد، هر توصیهٔ مراقبت از ناخن ناقص می‌ماند. این فصل، اجزا، ترکیب، رشد و مرز تشخیصی ناخن را می‌نویسد.</p>
 <h2>۱۴-۱ اجزای واحد ناخنی</h2>
 <div class="table-scroll">
@@ -5393,8 +5053,8 @@ doi:10.1046/j.1365-2133.2000.03246.x</p>
 <ol>
 <li>Lipner SR, Scher RK. Onychomycosis. <em>J Am Acad Dermatol</em>. 2019;80(4):835–851.</li>
 </ol>
-<p>doi:10.1016/j.jaad.2018.03.062</p>
-<h1 id="c15-۱۵-رشد-ناخن،-استحکام-و-شکنندگی">۱۵. رشد ناخن، استحکام و شکنندگی</h1>
+<p>doi:10.1016/j.jaad.2018.03.062</p></section>
+<section class="chapter" id="c15-۱۵-رشد-ناخن،-استحکام-و-شکنندگی"><h1>۱۵. رشد ناخن، استحکام و شکنندگی</h1>
 <p>ناخن شکننده، شکایت شماره یک ناحیهٔ ناخن است. این فصل نشان می‌دهد استحکام ناخن از کجا می‌آید، چه چیزی آن را تضعیف می‌کند، کدام راهکارها شواهد معقول دارند و کدام فقط بازاری‌اند.</p>
 <h2>۱۵-۱ استحکام از کجا می‌آید</h2>
 <p>سه لایهٔ مؤثر بر استحکام:</p>
@@ -5738,8 +5398,8 @@ doi:10.1046/j.1365-2133.2000.03246.x</p>
 <ol>
 <li>Barel AO, Paye M, Maibach HI, eds. <em>Handbook of Cosmetic Science and Technology</em>. 4th</li>
 </ol>
-<p>ed. Boca Raton: CRC Press; 2014.</p>
-<h1 id="c16-۱۶-کوتیکول،-پوست-اطراف-ناخن-و-بهداشت-ابزار-مانیکور-و-پدیکور">۱۶. کوتیکول، پوست اطراف ناخن و بهداشت ابزار مانیکور و پدیکور</h1>
+<p>ed. Boca Raton: CRC Press; 2014.</p></section>
+<section class="chapter" id="c16-۱۶-کوتیکول،-پوست-اطراف-ناخن-و-بهداشت-ابزار-مانیکور-و-پدیکور"><h1>۱۶. کوتیکول، پوست اطراف ناخن و بهداشت ابزار مانیکور و پدیکور</h1>
 <p>کوتیکول، مرز میان ناخن و پوست است؛ نقطه‌ای که هم بیشترین مراقبت را می‌طلبد و هم بیشترین آسیب را می‌بیند. در همین فصل، بهداشت ابزار را هم بررسی می‌کنیم، چون مانیکور و پدیکور بدون پاک‌سازی درست، یک مسیر عفونت است.</p>
 <h2>۱۶-۱ کوتیکول چیست و چه می‌کند</h2>
 <p>کوتیکول لایه‌ای نازک از بافت مرده در مرز ریشهٔ ناخن است که <strong>مانند یک مهر و موم</strong> بین صفحهٔ ناخن و پوست ریشه عمل می‌کند. این مهر و موم از ورود آب، میکروب و محرک‌ها به فضای زیر ناخن جلوگیری می‌کند.</p>
@@ -6113,8 +5773,8 @@ doi:10.1046/j.1365-2133.2000.03246.x</p>
 <ol>
 <li>Barel AO, Paye M, Maibach HI, eds. <em>Handbook of Cosmetic Science and Technology</em>. 4th</li>
 </ol>
-<p>ed. Boca Raton: CRC Press; 2014.</p>
-<h1 id="c17-۱۷-مواد-مؤثره-و-اصول-فرمولاسیون-محصولات-دست،-پا-و-ناخن">۱۷. مواد مؤثره و اصول فرمولاسیون محصولات دست، پا و ناخن</h1>
+<p>ed. Boca Raton: CRC Press; 2014.</p></section>
+<section class="chapter" id="c17-۱۷-مواد-مؤثره-و-اصول-فرمولاسیون-محصولات-دست،-پا-و-ناخن"><h1>۱۷. مواد مؤثره و اصول فرمولاسیون محصولات دست، پا و ناخن</h1>
 <p>این فصل، مرجع انتخاب مواد برای فصل ۱۸ (کارگاه فرمول‌ها) است. مواد را بر پایهٔ نقش عملکردی دسته‌بندی می‌کنیم، بازهٔ رایج کاربرد هر کدام را می‌نویسیم، سازگاری و ملاحظات ایمنی را بررسی می‌کنیم و در پایان، اصول چیدمان فرمول و روش ساخت را مرور می‌کنیم.</p>
 <h2>۱۷-۱ نقشهٔ مواد بر پایهٔ نقش</h2>
 <figure class="illustration">
@@ -6527,8 +6187,8 @@ doi:10.1046/j.1365-2133.2000.03246.x</p>
 <p>Wiley; 2015.</p>
 <ol>
 <li>ISO 22716:2007. Cosmetics — Good Manufacturing Practices (GMP). Geneva: ISO.</li>
-</ol>
-<h1 id="c18-۱۸-کارگاه-فرمولاسیون-فرمولهای-کامل-و-روش-ساخت">۱۸. کارگاه فرمولاسیون: فرمول‌های کامل و روش ساخت</h1>
+</ol></section>
+<section class="chapter" id="c18-۱۸-کارگاه-فرمولاسیون-فرمولهای-کامل-و-روش-ساخت"><h1>۱۸. کارگاه فرمولاسیون: فرمول‌های کامل و روش ساخت</h1>
 <p>این فصل دوازده فرمول کامل ارائه می‌دهد: چهار فرمول دست، پنج فرمول پا، دو فرمول ناخن و کوتیکول و یک شویندهٔ ملایم. قواعد کارگاه ساده و غیرقابل مذاکره است: <strong>جمع درصد هر فرمول دقیقاً ۱۰۰ درصد است، نقش هر ماده روشن است و هیچ مقدار نامشخصی با عدد پر نشده است.</strong></p>
 <p>&gt; <strong>هشدار ایمنی کارگاه:</strong> پودرها (اوره، آلانتوئین، سدیم PCA) را در محیط با تهویهٔ مناسب &gt; وزن کنید و از ماسک گرد و غبار استفاده نمایید. تمام ظروف، هم‌زن‌ها و بسته‌ها پیش از کار &gt; شسته و ضدعفونی شوند. پیش از تولید تجاری، آزمون پایداری، چالش میکروبی و ارزیابی ایمنی &gt; الزامی است.</p>
 <h2>۱۸-۱ فرمول ۱ — کرم دست روزانه (سبک، جذب سریع)</h2>
@@ -7123,8 +6783,8 @@ doi:10.1046/j.1365-2133.2000.03246.x</p>
 <ol>
 <li>Pan M, Heinecke G, Bernardo S, Tsui C, Levitt J. Urea: a comprehensive review of the</li>
 </ol>
-<p>clinical literature. <em>Dermatol Online J</em>. 2013;19(11):20392.</p>
-<h1 id="c19-۱۹-ارزیابی،-آزمونها،-کنترل-کیفیت-و-ایمنی">۱۹. ارزیابی، آزمون‌ها، کنترل کیفیت و ایمنی</h1>
+<p>clinical literature. <em>Dermatol Online J</em>. 2013;19(11):20392.</p></section>
+<section class="chapter" id="c19-۱۹-ارزیابی،-آزمونها،-کنترل-کیفیت-و-ایمنی"><h1>۱۹. ارزیابی، آزمون‌ها، کنترل کیفیت و ایمنی</h1>
 <p>یک فرمول بدون آزمون، فقط یک ایده است. این فصل چهار سطح ارزیابی (فیزیکی، شیمیایی، میکروبی و پایداری) را تعریف می‌کند، روش‌های استاندارد را مرور می‌کند، نقشهٔ فرآیند تولید و کنترل کیفیت را می‌کشد و صریحاً اعلام می‌کند کدام آزمون‌ها در این پروژه انجام نشده‌اند.</p>
 <h2>۱۹-۱ چهار سطح ارزیابی</h2>
 <div class="table-scroll">
@@ -7525,8 +7185,8 @@ doi:10.1046/j.1365-2133.2000.03246.x</p>
 <p>Safety Evaluation*. 12th revision. Luxembourg: European Commission; 2023.</p>
 <ol>
 <li>Regulation (EC) No 1223/2009 on cosmetic products (consolidated text).</li>
-</ol>
-<h1 id="c20-۲۰-مرز-پزشکی،-مطالعات-موردی-و-کاربرد-حرفهای">۲۰. مرز پزشکی، مطالعات موردی و کاربرد حرفه‌ای</h1>
+</ol></section>
+<section class="chapter" id="c20-۲۰-مرز-پزشکی،-مطالعات-موردی-و-کاربرد-حرفهای"><h1>۲۰. مرز پزشکی، مطالعات موردی و کاربرد حرفه‌ای</h1>
 <p>این فصل، مرز نهایی کتاب است: کجا مراقبت آرایشی تمام می‌شود و تشخیص و درمان پزشکی شروع می‌شود. در پایان، چند مطالعهٔ موردی فرضی و چک‌لیست‌های اجرایی برای تولیدکنندگان و متخصصان ارائه می‌دهیم.</p>
 <h2>۲۰-۱ چهار وضعیت پزشکی شایع در این نواحی</h2>
 <div class="table-scroll">
@@ -7853,8 +7513,8 @@ doi:10.1046/j.1365-2133.2000.03246.x</p>
 <li>Regulation (EC) No 1223/2009 on cosmetic products (consolidated text).</li>
 <li>SCCS. *The SCCS Notes of Guidance for the Testing of Cosmetic Ingredients and their</li>
 </ol>
-<p>Safety Evaluation*. 12th revision. Luxembourg: European Commission; 2023.</p>
-<h1 id="c21-نتیجهگیری">نتیجه‌گیری</h1>
+<p>Safety Evaluation*. 12th revision. Luxembourg: European Commission; 2023.</p></section>
+<section class="chapter" id="c21-نتیجهگیری"><h1>نتیجه‌گیری</h1>
 <p>این کتاب از ساختار شروع شد، به فرمولاسیون رسید و با ایمنی تمام شد. در این بخش، آنچه آموخته شده را در یک چارچوب واحد جمع می‌بندیم و نقشهٔ تصمیم را برای دو مخاطب اصلی کتاب — مصرف‌کننده و تولیدکننده — می‌نویسیم.</p>
 <h2>نتیجهٔ اول: ساختار، محصول را می‌سازد</h2>
 <p>تفاوت پشت دست، کف دست، کف پا و ناخن، یک تفاوت ظاهری نیست. ضخامت لایهٔ شاخی، وجود یا نبود غدد چربی، تراکم غدد عرق، بار مکانیکی و سرعت نوسازی، پنج متغیری‌اند که محصول، فرکانس مصرف و مرز ادعا را تعیین می‌کنند. هر توصیهٔ مراقبتی بدون توجه به این پنج متغیر، کلی می‌ماند.</p>
@@ -8148,8 +7808,8 @@ doi:10.1046/j.1365-2133.2000.03246.x</p>
 <li>ISO 22716:2007. Cosmetics — Good Manufacturing Practices (GMP). Geneva: ISO.</li>
 <li>Commission Regulation (EU) No 655/2013. Common criteria for the justification of claims</li>
 </ol>
-<p>used in relation to cosmetic products.</p>
-<h1 id="c22-۲۲-واژهنامه">۲۲. واژه‌نامه</h1>
+<p>used in relation to cosmetic products.</p></section>
+<section class="chapter" id="c22-۲۲-واژهنامه"><h1>۲۲. واژه‌نامه</h1>
 <p>این واژه‌نامه، سه بخش دارد: اصطلاحات فارسی، معادل‌های INCI و اصطلاحات فنی آزمون و مقررات. هنگام مطالعهٔ فصل‌ها، هر واژهٔ ناآشنا را نخست اینجا بجویید.</p>
 <h2>۲۲-۱ اصطلاحات پوست، دست، پا و ناخن</h2>
 <p><strong>لایهٔ شاخی (Stratum Corneum)</strong>: بیرونی‌ترین لایهٔ پوست؛ سد اصلی.</p>
@@ -8592,8 +8252,8 @@ doi:10.1046/j.1365-2133.2000.03246.x</p>
 <p>Amsterdam: Elsevier; 2018.</p>
 <ol>
 <li>مرجع رسمی مقررات مواد و نام‌گذاری در بازار هدف.</li>
-</ol>
-<h1 id="c23-۲۳-منابع">۲۳. منابع</h1>
+</ol></section>
+<section class="chapter" id="c23-۲۳-منابع"><h1>۲۳. منابع</h1>
 <p>این فهرست، منابعی است که در نوشتن این کتاب به آن‌ها تکیه شده است: کتاب‌های مرجع، مقالات داوری‌شده، استانداردهای فنی و متون مقرراتی. در پایان هر فصل نیز منابع همان فصل، به‌صورت کوتاه آمده است.</p>
 <p>قاعدهٔ این فهرست ساده است: هیچ شناسهٔ دیجیتال (DOI) بدون تأیید درج نشده است. هر DOI این صفحه پیش از انتشار با پایگاه Crossref تطبیق داده شده و با عنوان مقاله، نام مجله، سال، جلد و صفحات همان رکورد تطبیق یافته است. جایی که شناسهٔ قابل تأیید وجود نداشت، بدون شناسه و با مشخصات کامل ناشر آمده است.</p>
 <h2>۲۳-۱ کتاب‌های مرجع</h2>
@@ -8826,8 +8486,8 @@ SCCS/1647/22. Luxembourg: European Commission; 2023.</p>
 <p>این فهرست کامل نیست و نباید باشد؛ منابع باید با پیشرفت علم و مقررات به‌روز شوند. معیار انتخاب، کیفیت و قابل راستی‌آزمایی بودن است، نه تعداد. شناسه‌های دیجیتال این نسخه فقط زمانی درج شده‌اند که با پایگاه رسمی تطبیق یافته باشند؛ در غیر این صورت، نام نویسنده، عنوان، ناشر و سال به‌عنوان مرجع آورده شده است.</p>
 <h2>خلاصه</h2>
 <p>این فصل ۳۹ منبع را در هفت دسته آورده است: کتاب‌های مرجع، مقالات سد پوستی، مقالات شست‌وشو و تحریک، مقالات ناخن، مقالات پا و اوره، استانداردها و اسناد فنی، و مقررات.
-سه قاعدهٔ این فهرست: منبع باید قابل راستی‌آزمایی باشد، شناسهٔ دیجیتال فقط پس از تطبیق درج می‌شود، و هر عدد در متن باید یا منبع داشته باشد یا صریحاً «دامنهٔ رایج» خوانده شود. این فهرست کامل نیست و باید با پیشرفت علم و مقررات به‌روز شود.</p>
-<h1 id="c24-۲۴-پیوستها">۲۴. پیوست‌ها</h1>
+سه قاعدهٔ این فهرست: منبع باید قابل راستی‌آزمایی باشد، شناسهٔ دیجیتال فقط پس از تطبیق درج می‌شود، و هر عدد در متن باید یا منبع داشته باشد یا صریحاً «دامنهٔ رایج» خوانده شود. این فهرست کامل نیست و باید با پیشرفت علم و مقررات به‌روز شود.</p></section>
+<section class="chapter" id="c24-۲۴-پیوستها"><h1>۲۴. پیوست‌ها</h1>
 <p>پیوست‌های این کتاب، ابزار کارند: برای مصرف‌کننده، چک‌لیست‌های روزمره؛ برای فرمولاتور، کارت فرمول و فرم ثبت دسته؛ و برای هر دو، جدول‌های تفکیک مرز آرایشی و پزشکی.</p>
 <h2>پیوست ۱ — چک‌لیست روزانهٔ دست</h2>
 <div class="table-scroll">
@@ -9437,8 +9097,8 @@ SCCS/1647/22. Luxembourg: European Commission; 2023.</p>
 <p><em>Dermatol Online J</em>. 2013;19(11):20392.</p>
 <ol>
 <li>مرجع رسمی راهنماهای بهداشت دست، پا و ناخن در بازار هدف.</li>
-</ol>
-<h1 id="c25-پرسشها-و-پاسخهای-فنی">پرسش‌ها و پاسخ‌های فنی</h1>
+</ol></section>
+<section class="chapter" id="c25-پرسشها-و-پاسخهای-فنی"><h1>پرسش‌ها و پاسخ‌های فنی</h1>
 <p>این فصل، پاسخ پرتکرارترین پرسش‌های دو مخاطب اصلی کتاب — مصرف‌کننده و تولیدکننده — را در یک جا جمع می‌کند. پاسخ‌ها کوتاه‌اند و به فصل مربوط ارجاع می‌دهند.</p>
 <h2>۲۵-۱ پرسش‌های مصرف‌کننده دربارهٔ پوست دست</h2>
 <p><strong>پرسش:</strong> چرا دست‌های من بعد از هر شست‌وشو خشک می‌شوند؟ <strong>پاسخ:</strong> شوینده چربی‌های سد را می‌شوید. اگر مرطوب‌کننده بلافاصله پس از شست‌وشو زده نشود، این چربی‌ها جایگزین نمی‌شوند. (فصل ۶ و ۹)</p>
@@ -9644,6 +9304,6 @@ SCCS/1647/22. Luxembourg: European Commission; 2023.</p>
 <h2>خلاصه</h2>
 <p>این فصل ۶۰ پرسش پرتکرار را در شش دسته پاسخ داد: پوست دست، پا، ناخن، فرمول تولیدی، کار حرفه‌ای و مرز پزشکی. سه ویژگی اصلی پاسخ‌ها: کوتاهی، ارجاع به فصل مربوط و پذیرش صریح عدم قطعیت در مواردی که شواهد کافی نیست. پرسش‌های بدون پاسخ قطعی، بخش مهمی از صداقت علمی یک کتاب است.</p>
 <h2>منابع فصل</h2>
-<p>این فصل بر پایهٔ مطالب فصل‌های پیشین این کتاب تنظیم شده است و منبع مستقل جدیدی نیافزاید. منابع هر پرسش، در فصل ارجاع‌داده‌شده آمده است.</p>
+<p>این فصل بر پایهٔ مطالب فصل‌های پیشین این کتاب تنظیم شده است و منبع مستقل جدیدی نیافزاید. منابع هر پرسش، در فصل ارجاع‌داده‌شده آمده است.</p></section>
 </body>
 </html>
