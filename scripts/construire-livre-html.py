@@ -172,7 +172,7 @@ html_doc = f'''<!DOCTYPE html>
 </head>
 <body>
 <section class="couverture">
-  <img alt="جلد کتاب" src="{esc(couverture)}" />
+  <img alt="جلد کتاب {esc(titre)}" src="{esc(couverture)}" />
   <h1>{esc(titre)}</h1>
   <p class="sous">{esc(sous)}</p>
   <p class="auteur">{esc(auteur)}</p>
@@ -185,7 +185,7 @@ html_doc = f'''<!DOCTYPE html>
   <p class="auteur-titre">{esc(meta.get('auteurTitre', ''))}</p>
 </section>
 {chr(10).join(front_html)}
-<section class="toc">
+<section class="toc fm-toc">
   <h1>فهرست مطالب</h1>
   <ol>
 {toc_items}</ol>
@@ -196,5 +196,6 @@ html_doc = f'''<!DOCTYPE html>
 '''
 
 out_path = os.path.join(BOOK_DIR, 'livre.html')
+html_doc = '\n'.join(line.rstrip() for line in html_doc.split('\n'))
 open(out_path, 'w', encoding='utf-8').write(html_doc)
 print(f'livre.html ساخته شد: {out_path} ({len(html_doc):,} بایت، {len(chapters)} فصل)')
