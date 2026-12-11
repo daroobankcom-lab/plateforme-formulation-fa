@@ -159,8 +159,17 @@ def md_to_blocks(md: str) -> list[dict]:
         m = re.fullmatch(r"!\[([^\]]*)\]\(([^)]+)\)", line.strip())
         if m:
             flush_list()
-            blocks.append({"kind": "figure", "src": m.group(2), "alt": m.group(1),
-                           "html": f'<figure><img src="{m.group(2)}" alt="{m.group(1)}"></figure>'})
+            src = m.group(2).strip()
+            # Marqueur de largeur « …jpg =240 » (syntaxe partagée avec le
+            # build HTML) : sans ce détachement, le chemin contient « =240 »,
+            # l'image ne se trouve pas et la page d'auteur sort sans photo.
+            w_m = re.match(r"^(.*?)\s+=(\d+)$", src)
+            width = None
+            if w_m:
+                src, width = w_m.group(1).strip(), w_m.group(2)
+            wattr = f' width="{width}"' if width else ""
+            blocks.append({"kind": "figure", "src": src, "alt": m.group(1),
+                           "html": f'<figure><img src="{src}" alt="{m.group(1)}"{wattr}></figure>'})
             i += 1
             continue
 
