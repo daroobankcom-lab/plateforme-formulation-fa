@@ -39,7 +39,7 @@ PERSIAN = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
 
 PAGE_W, PAGE_H = 595, 842
 MARGIN_X0, MARGIN_X1 = 48, 547
-TOP, BOTTOM = 40, 812
+TOP, BOTTOM = 40, 800
 BODY_W = MARGIN_X1 - MARGIN_X0
 
 
@@ -94,6 +94,11 @@ def md_to_blocks(md: str) -> list[dict]:
             blocks.append({"kind": "h3", "html": f"<h3>{inline(line[4:].strip())}</h3>"})
             i += 1
             continue
+        if line.startswith("#### "):
+            flush_list()
+            blocks.append({"kind": "h4", "html": f"<h4>{inline(line[5:].strip())}</h4>"})
+            i += 1
+            continue
 
         if line.lstrip().startswith("|") and i + 1 < len(lines) and re.match(r"^\s*\|?[\s:|-]+\|?\s*$", lines[i + 1]):
             flush_list()
@@ -109,7 +114,7 @@ def md_to_blocks(md: str) -> list[dict]:
             for r in rows:
                 html.append("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>")
             html.append("</tbody></table></div>")
-            blocks.append({"kind": "table", "html": "".join(html)})
+            blocks.append({"kind": "table", "html": "".join(html), "head": head, "rows": rows})
             continue
 
         if re.match(r"^\s*[-*]\s+", line):
@@ -179,6 +184,7 @@ h1.chapter-title{font-size:18.6pt;font-weight:800;line-height:1.5;color:#12261f;
   margin:0 0 6mm;padding:0 0 4mm;border-bottom:2.6pt solid #8a5a12}
 h2{font-size:13.2pt;font-weight:800;color:#12261f;margin:5.4mm 0 2mm;line-height:1.55}
 h3{font-size:11.4pt;font-weight:800;color:#24463a;margin:4.6mm 0 1.8mm}
+h4{font-size:10.6pt;font-weight:800;color:#7a5434;margin:4mm 0 1.6mm}
 p{margin:0 0 2.2mm}
 ul,ol{margin:2mm 0 3.4mm;padding-right:7mm}
 li{margin:0 0 1.2mm}
@@ -265,10 +271,17 @@ class Paginator:
         return BOTTOM - self.y - 8
 
     def place(self, html: str, h: float):
+        # لایهٔ محافظ نهایی: فقط وقتی فعال میشود که محتوا واقعاً از صفحه
+        # بیرون میزند (آستانهٔ ۸۳۰ که زیر شمارهٔ صفحهٔ ۸۱۶–۸۳۴ است).
+        if self.y + h > 830 and self.y > TOP:
+            self.new_page()
         if self.page is None:
             self.new_page()
-        rect = pymupdf.Rect(MARGIN_X0, self.y, MARGIN_X1, self.y + h + 1.2)
-        self.page.insert_htmlbox(rect, html, css=CSS, archive=self.archive, scale_low=1)
+        rect = pymupdf.Rect(MARGIN_X0, self.y, MARGIN_X1, min(self.y + h + 1.2, PAGE_H))
+        res = self.page.insert_htmlbox(rect, html, css=CSS, archive=self.archive, scale_low=1)
+        spare = res[0] if isinstance(res, tuple) else res
+        if isinstance(spare, (int, float)) and spare < 0:
+            print(f"  ! رندر ناموفق در صفحه {self.doc.page_count} (h={h:.0f})", flush=True)
         self.y += h
 
     def place_flowing(self, html: str, h: float) -> bool:
@@ -311,6 +324,21 @@ class Paginator:
             return h
         return 0.0
 
+    def place_photo(self, src: Path, width: float) -> float:
+        """تصویر رسمی نویسنده را در جریان متن قرار میدهد."""
+        if not src.exists():
+            return 0.0
+        pix = pymupdf.Pixmap(str(src))
+        h = width * pix.height / pix.width
+        if h > self.room() and self.y > TOP:
+            self.new_page()
+        if self.page is None:
+            self.new_page()
+        rect = pymupdf.Rect(MARGIN_X0, self.y, MARGIN_X0 + width, self.y + h)
+        self.page.insert_image(rect, filename=str(src))
+        self.y += h
+        return h
+
     def close(self):
         self.scratch_doc.close()
 
@@ -331,49 +359,66 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     # ---- page de titre ------------------------------------------------
     titre = meta.get("titre", slug)
     sous = meta.get("sousTitre", "")
-    auteur = meta.get("auteur", "دکتر آریا مرادخانی")
+    auteur = meta.get("auteur", "Dr. Aria Moradkhani")
+    auteur_titre = meta.get("auteurTitre", "")
     title_page = doc.new_page(width=PAGE_W, height=PAGE_H)
     title_html = f"""
     <div class="tpage">
-      <div class="t-series">مجموعهٔ فرمولاسیون و بهداشت</div>
+      <div class="t-series">Zeology Scientific Publishing · مجموعهٔ فرمولاسیون و بهداشت</div>
       <div class="t-title">{htmlmod.escape(titre)}</div>
       <div class="t-sub">{htmlmod.escape(sous)}</div>
       <div class="t-rule"></div>
       <div class="t-author">{htmlmod.escape(auteur)}
-        <small>داروساز، متخصص لوازم آرایشی و بهداشتی</small></div>
+        <small>{htmlmod.escape(auteur_titre)}</small></div>
       <div class="t-ed">{htmlmod.escape(meta.get('edition', ''))}</div>
     </div>"""
     tcss = CSS + """
-    .tpage{padding-top:86mm}
-    .t-series{font-size:11pt;color:#5b6b63;margin-bottom:9mm}
-    .t-title{font-size:26pt;font-weight:800;line-height:1.5;color:#12261f}
-    .t-sub{font-size:12pt;line-height:1.9;color:#3d5a4d;margin-top:7mm}
-    .t-rule{width:34mm;height:2.4pt;background:#8a5a12;margin:12mm 0 9mm}
-    .t-author{font-size:13pt;font-weight:800}
-    .t-author small{display:block;font-weight:400;font-size:10pt;color:#5b6b63;margin-top:2mm}
+    .tpage{padding-top:76mm}
+    .t-series{font-size:9.4pt;color:#5b6b63;margin-bottom:10mm;direction:rtl}
+    .t-title{font-size:24pt;font-weight:800;line-height:1.5;color:#344E36}
+    .t-sub{font-size:11.4pt;line-height:1.9;color:#4F6551;margin-top:7mm}
+    .t-rule{width:34mm;height:2.4pt;background:#B8914A;margin:12mm 0 9mm}
+    .t-author{font-size:13pt;font-weight:800;direction:rtl}
+    .t-author small{display:block;font-weight:400;font-size:9pt;color:#5b6b63;margin-top:2mm;direction:ltr;text-align:right}
     .t-ed{margin-top:22mm;font-size:9.4pt;color:#7a8a82}
     """
     title_page.insert_htmlbox(pymupdf.Rect(56, 40, 539, 800), title_html, css=tcss,
                               archive=archive, scale_low=1)
 
-    # ---- sommaire (rempli après pagination) ---------------------------
-    doc.new_page(width=PAGE_W, height=PAGE_H)
-
-    # ---- corps --------------------------------------------------------
-    chapters = []
-    for rel in meta["chapitres"]:
-        md = (root / rel).read_text(encoding="utf-8")
-        m = re.search(r"^#\s+(.+)$", md, re.M)
-        chapters.append((rel, m.group(1).strip() if m else Path(rel).stem, md))
+    # ---- Préparation des sections -------------------------------------
+    preliminaires = meta.get("pagesPreliminaires", [])
+    preface_rel = meta.get("preface", "chapitres/00-pishgoftar.md")
+    photo_rel = meta.get("photoAuteur", "")
+    photo = REPO / photo_rel if photo_rel else None
+    corps_rel = [r for r in meta["chapitres"] if r != preface_rel]
 
     pag = Paginator(doc, archive)
     starts: list[tuple[str, int]] = []
-    for rel, chapter_title, md in chapters:
+
+    def _md_parts(rel: str):
+        md = (root / rel).read_text(encoding="utf-8")
+        m = re.search(r"^#\s+(.+)$", md, re.M)
+        return (m.group(1).strip() if m else Path(rel).stem), md
+
+    def _table_html(head, rows):
+        html = ['<div class="tw"><table><thead><tr>']
+        html += [f"<th>{inline(c)}</th>" for c in head]
+        html.append("</tr></thead><tbody>")
+        for r in rows:
+            html.append("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>")
+        html.append("</tbody></table></div>")
+        return "".join(html)
+
+    def paginate_md(rel: str, with_photo: bool = False):
+        chapter_title, md = _md_parts(rel)
         pag.new_page()
         starts.append((chapter_title, pag.doc.page_count))
         blocks = md_to_blocks(md)
-
-        # supprime les légendes en italique qui répètent le texte interne du SVG
+        if with_photo and photo and photo.exists():
+            blocks.insert(1, {"kind": "photo", "src": str(photo), "html": "<p></p>"})
+            blocks.insert(2, {"kind": "quote",
+                              "html": "<blockquote>تصویر رسمی نویسنده، پروندهٔ موجود در مخزن ناشر.</blockquote>"})
+        # حذف زیرنویسهای تکراری که دقیقاً متن درون SVG باشند
         kept = []
         for idx, b in enumerate(blocks):
             if b["kind"] == "p" and idx > 0 and blocks[idx - 1]["kind"] == "figure":
@@ -386,17 +431,68 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                         if plain and plain[:28] in inner:
                             continue
             kept.append(b)
-        blocks = kept
-
-        for b in blocks:
-            b["h"] = pag.measure(b["html"])
+        for b in kept:
+            b["h"] = pag.measure(b["html"]) if b["kind"] != "photo" else 0.0
+        def place_block(bb: dict) -> None:
+            """قرار دادن یک بلوک؛ فهرست و جدول بلند را در صورت نیاز میشکند."""
+            # فهرستهای بلند (مانند فهرست منابع هر فصل) را آیتمبهآیتم پخش میکنیم
+            if bb["kind"] == "list":
+                items = re.findall(r"<li>.*?</li>", bb["html"], flags=re.S)
+                if not items:
+                    pag.place(bb["html"], bb["h"])
+                    return
+                tag = "ol" if "<ol>" in bb["html"] else "ul"
+                while items:
+                    if pag.y > TOP and pag.measure(f"<{tag}>{items[0]}</{tag}>") > pag.room():
+                        pag.new_page()
+                    take = 1
+                    for k in range(2, len(items) + 1):
+                        cand = f"<{tag}>" + "".join(items[:k]) + f"</{tag}>"
+                        if pag.measure(cand) <= pag.room():
+                            take = k
+                        else:
+                            break
+                    chunk = f"<{tag}>" + "".join(items[:take]) + f"</{tag}>"
+                    pag.place(chunk, pag.measure(chunk))
+                    items = items[take:]
+                    if items:
+                        pag.new_page()
+                return
+            # جدولهای بلند را ردیفبهردیف در چند صفحه پخش میکنیم
+            if bb["kind"] == "table" and bb.get("head") and bb.get("rows"):
+                rows = list(bb["rows"])
+                head = bb["head"]
+                while rows:
+                    # اگر حتی یک ردیف در فضای باقی جا نمیشود، صفحهٔ تازه باز میکنیم
+                    th1 = pag.measure(_table_html(head, rows[:1]))
+                    if th1 > pag.room() and pag.y > TOP:
+                        pag.new_page()
+                    # بزرگترین پیشوندی که در فضای باقی جا میشود (حداقل یک ردیف)
+                    take = 1
+                    for k in range(2, len(rows) + 1):
+                        if pag.measure(_table_html(head, rows[:k])) <= pag.room():
+                            take = k
+                        else:
+                            break
+                    chunk = _table_html(head, rows[:take])
+                    pag.place(chunk, pag.measure(chunk))
+                    rows = rows[take:]
+                    if rows:
+                        pag.new_page()
+                return
+            if bb["kind"] == "photo":
+                pag.place_photo(Path(bb["src"]), 112.0)
+            elif bb["kind"] == "figure" and bb.get("src", "").lower().endswith(".svg"):
+                pag.place_figure(bb["src"], bb.get("alt", ""), root / "chapitres", BODY_W)
+            else:
+                pag.place(bb["html"], bb["h"])
 
         i = 0
-        while i < len(blocks):
-            b = blocks[i]
+        while i < len(kept):
+            b = kept[i]
             group = [b]
-            if b["kind"] in ("h1", "h2", "h3") and i + 1 < len(blocks):
-                group.append(blocks[i + 1])
+            if b["kind"] in ("h1", "h2", "h3", "h4") and i + 1 < len(kept):
+                group.append(kept[i + 1])
             gh = sum(g["h"] for g in group)
             if gh > pag.room() and pag.y > TOP:
                 if (len(group) == 1 and b["kind"] == "p"
@@ -405,61 +501,74 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                     continue
                 pag.new_page()
             for g in group:
-                if g["kind"] == "figure" and g.get("src", "").lower().endswith(".svg"):
-                    pag.place_figure(g["src"], g.get("alt", ""), root / "chapitres", BODY_W)
-                else:
-                    pag.place(g["html"], g["h"])
+                place_block(g)
             i += len(group)
+
+    # صفحات آغازین به ترتیب خواستهشده
+    for p in preliminaires:
+        paginate_md(p["fichier"], with_photo=(p.get("type") == "auteur"))
+    # پیشگفتار / مقدمه پیش از فهرست
+    paginate_md(preface_rel)
+
+    # ---- صفحات فهرست (رزرو پیش از متن اصلی) ---------------------------
+    toc_entries_count = len(starts) + len(corps_rel) + 3
+    toc_pages = 2 if toc_entries_count > 28 else 1
+    toc_start = pag.doc.page_count  # index 0-based نخستین صفحهٔ فهرست
+    for _ in range(toc_pages):
+        pag.doc.new_page(width=PAGE_W, height=PAGE_H)
+
+    # ---- corps --------------------------------------------------------
+    for rel in corps_rel:
+        paginate_md(rel)
     pag.close()
-    # compact() peut avoir remplacé l'objet Document : on récupère la référence
     doc = pag.doc
 
-    # ---- sommaire paginé ----------------------------------------------
-    rows = "".join(
-        f'<tr><td class="tn">{htmlmod.escape(t)}</td><td class="tp">{fa_num(p)}</td></tr>'
-        for t, p in starts
-    )
+    # ---- فهرست صفحهدار -----------------------------------------------
+    entries = [("جلد", 1), ("صفحهٔ عنوان", 2)] + list(starts) + [
+        ("فهرست مطالب", toc_start + 1)]
+    # متن اصلی در starts اضافه شده است؛ ترتیب بر اساس شمارهٔ صفحه حفظ میشود
+    entries = sorted({t: p for t, p in entries}.items(), key=lambda x: x[1])
+    # جداسازی صفحات فهرست
+    half = (len(entries) + toc_pages - 1) // toc_pages
+    chunks = [entries[i * half:(i + 1) * half] for i in range(toc_pages)]
+
     def _toc_css(fs, pad, lh):
         return CSS + f"""
-        .toc h1{{font-size:17pt;font-weight:800;margin:0 0 6mm;color:#12261f}}
+        .toc h1{{font-size:16pt;font-weight:800;margin:0 0 5mm;color:#344E36}}
         .toctab{{width:100%;border-collapse:collapse}}
         .toctab td{{padding:{pad} 0;border:0;border-bottom:0.4pt dotted #c9d4cc;
           font-size:{fs}pt;line-height:{lh};vertical-align:bottom}}
-        .toctab td.tn{{text-align:right;width:86%}}
-        .toctab td.tp{{text-align:left;width:14%;color:#8a5a12;font-weight:800}}
+        .toctab td.tn{{text-align:right;width:88%}}
+        .toctab td.tp{{text-align:left;width:12%;color:#B8914A;font-weight:800}}
         """
 
-    toc_html = (
-        f'<div class="toc"><h1>فهرست مطالب</h1>'
-        f'<table class="toctab"><tbody>{rows}</tbody></table></div>'
-    )
-    toc_box = pymupdf.Rect(56, 52, 539, 800)
-    toc_page = doc[2]
-    # درج فهرست: اگر محتوا جا نشود، insert_htmlbox بی‌صدا انجام نمی‌شود؛
-    # بنابراین با چیدمان‌های تدریجاً جمع‌وجورتر و مقیاس مجاز دوباره تلاش می‌شود.
-    _toc_done = False
-    for _fs, _pad, _lh, _low in ((9.4, "1.35mm", "1.6", 1.0),
-                                 (8.6, "1.0mm", "1.45", 0.9),
-                                 (8.0, "0.7mm", "1.35", 0.75),
-                                 (7.4, "0.5mm", "1.25", 0.6)):
-        _res = toc_page.insert_htmlbox(
-            toc_box, toc_html, css=_toc_css(_fs, _pad, _lh),
-            archive=archive, scale_low=_low,
+    toc_box = pymupdf.Rect(56, 48, 539, 798)
+    for k, chunk in enumerate(chunks):
+        rows = "".join(
+            f'<tr><td class="tn">{htmlmod.escape(t)}</td><td class="tp">{fa_num(p)}</td></tr>'
+            for t, p in chunk
         )
-        _spare = _res[0] if isinstance(_res, tuple) else _res
-        if isinstance(_spare, (int, float)) and _spare >= 0:
-            _toc_done = True
-            break
-        if toc_page.get_text().strip():
-            _toc_done = True
-            break
-    if not _toc_done:
-        print("WARN: فهرست مطالب درج نشد (سرریز محتوا)")
+        heading = "فهرست مطالب" if k == 0 else "ادامهٔ فهرست مطالب"
+        toc_html = f'<div class="toc"><h1>{heading}</h1><table class="toctab"><tbody>{rows}</tbody></table></div>'
+        toc_page = doc[toc_start + k]
+        for _fs, _pad, _lh, _low in ((8.8, "1.0mm", "1.45", 1.0),
+                                     (8.2, "0.8mm", "1.35", 0.9),
+                                     (7.6, "0.6mm", "1.25", 0.8),
+                                     (7.0, "0.5mm", "1.18", 0.7)):
+            res = toc_page.insert_htmlbox(
+                toc_box, toc_html, css=_toc_css(_fs, _pad, _lh),
+                archive=archive, scale_low=_low,
+            )
+            spare = res[0] if isinstance(res, tuple) else res
+            if isinstance(spare, (int, float)) and spare >= 0:
+                break
+            if toc_page.get_text().strip():
+                break
 
     # ---- folios --------------------------------------------------------
     total = doc.page_count
     for n, page in enumerate(doc, start=1):
-        if n <= 3:
+        if n <= 2:
             continue
         page.insert_htmlbox(
             pymupdf.Rect(40, 816, 555, 834),
@@ -469,14 +578,19 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         )
 
     # ---- signets + métadonnées ----------------------------------------
-    bookmarks = [(1, titre, 1)] + [(1, t, p) for t, p in starts]
+    bookmarks = [(1, titre, 1), (1, "صفحهٔ عنوان", 2),
+                 (1, "فهرست مطالب", toc_start + 1)]
+    bookmarks += [(1, t, p) for t, p in starts]
     doc.set_toc(bookmarks)
     doc.set_metadata({"title": titre, "author": auteur, "subject": sous,
-                      "creator": "مجموعهٔ فرمولاسیون و بهداشت", "producer": "PyMuPDF"})
+                      "keywords": "روغن زیتون؛ روغن آرگان؛ جوجوبا؛ فرمولاسیون آرایشی؛ شیمی لیپیدها",
+                      "creator": "Zeology Scientific Publishing", "producer": "PyMuPDF"})
     out.parent.mkdir(parents=True, exist_ok=True)
     doc.save(str(out), deflate=True, garbage=4)
     doc.close()
-    return {"pages": total, "bookmarks": len(bookmarks), "chapters": len(chapters)}
+    return {"pages": total, "bookmarks": len(bookmarks),
+            "chapters": len(corps_rel), "toc_pages": toc_pages,
+            "front_pages": len(preliminaires) + 1}
 
 
 def main() -> None:
@@ -486,7 +600,9 @@ def main() -> None:
     args = ap.parse_args()
     slug = args.slug
     out = Path(args.out) if args.out else REPO / "content/books" / slug / f"{slug}.pdf"
-    cover = REPO / "content/livres" / slug / "images/couverture" / f"couverture-{slug}.jpg"
+    meta = json.loads((REPO / "content/livres" / slug / "meta.json").read_text(encoding="utf-8"))
+    cover = REPO / "content/livres" / slug / meta.get(
+        "couverture", f"images/couverture/couverture-{slug}.jpg")
     info = build_pdf(slug, out, cover if cover.exists() else None)
     print(f"{slug}: {info['pages']} صفحه، {info['bookmarks']} نشان، {info['chapters']} فصل → {out}")
 

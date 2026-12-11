@@ -1,0 +1,270 @@
+/* livre-style.css — ریمل و مژه: ایمنی و فرمولاسیون
+   متناسب با خروجی scripts/construire-livre-html.py:
+   .couverture / .page-titre / .toc + h1های مستقیمِ body + h2/h3/p/ul/ol/
+   .table-scroll>table + figure.illustration + hr/code/strong/em
+   پالت همان PDF: سبز زیتونی #344E36، طلایی مات #B8914A، کرم #F8F5EC */
+
+@page {
+  size: A4;
+  margin: 22mm 20mm 24mm 20mm;
+}
+@page :first {
+  margin: 0;
+}
+* { box-sizing: border-box; }
+html { font-size: 10.5pt; }
+body {
+  font-family: Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', serif;
+  margin: 0;
+  padding: 0;
+  color: #1c2b25;
+  background: #ffffff;
+  line-height: 1.92;
+  direction: rtl;
+  text-align: justify;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+
+/* ── جلد ─────────────────────────────────────────── */
+.couverture {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 0;
+  padding: 0;
+  page-break-after: always;
+  break-after: page;
+  overflow: hidden;
+  background: #344E36;
+}
+.couverture img {
+  width: 210mm;
+  height: 297mm;
+  object-fit: cover;
+  display: block;
+  margin: 0;
+}
+/* متن جلد در تصویر طراحی شده است */
+.couverture h1,
+.couverture .sous,
+.couverture .auteur { display: none; }
+
+/* ── صفحهٔ عنوان ─────────────────────────────────── */
+.page-titre {
+  min-height: 240mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding: 30mm 14mm;
+  page-break-after: always;
+  break-after: page;
+}
+.page-titre h1 {
+  font-size: 24pt;
+  font-weight: 800;
+  color: #344E36;
+  line-height: 1.5;
+  margin: 0 0 10mm;
+  border: none;
+  padding: 0;
+}
+.page-titre .sous {
+  font-size: 13pt;
+  font-weight: 500;
+  color: #4F6551;
+  line-height: 1.9;
+  max-width: 140mm;
+  margin: 0 auto;
+}
+.page-titre .auteur {
+  margin-top: 24mm;
+  padding-top: 8mm;
+  border-top: 2.4pt solid #B8914A;
+  width: 70mm;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 12pt;
+  font-weight: 800;
+  color: #344E36;
+}
+
+/* ── فهرست مطالب ─────────────────────────────────── */
+.toc {
+  page-break-after: always;
+  break-after: page;
+  padding-top: 6mm;
+}
+.toc h1 {
+  font-size: 19pt;
+  font-weight: 800;
+  color: #344E36;
+  margin: 0 0 8mm;
+  border: none;
+  padding: 0 0 4mm;
+  border-bottom: 2.6pt solid #B8914A;
+}
+.toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.toc li {
+  margin: 0;
+  padding: 2.4mm 0;
+  border-bottom: 0.4pt dotted #c9d4cc;
+}
+.toc a {
+  color: #1c2b25;
+  text-decoration: none;
+}
+.toc a:hover { color: #B8914A; }
+
+/* ── سرفصل‌های فصل (h1 مستقیم body) ─────────────── */
+section.chapter > h1 {
+  font-size: 19pt;
+  font-weight: 800;
+  line-height: 1.55;
+  color: #344E36;
+  margin: 0 0 7mm;
+  padding: 0 0 4mm;
+  border-bottom: 2.6pt solid #B8914A;
+  break-before: page;
+  page-break-before: always;
+}
+section.chapter > h1:first-of-type { break-before: auto; page-break-before: auto; }
+
+/* ── عناوین داخلی ────────────────────────────────── */
+h2 {
+  font-size: 14pt;
+  font-weight: 800;
+  color: #344E36;
+  line-height: 1.6;
+  margin: 7mm 0 2.5mm;
+}
+h3 {
+  font-size: 11.6pt;
+  font-weight: 800;
+  color: #344E36;
+  margin: 5mm 0 2mm;
+}
+
+/* ── متن ─────────────────────────────────────────── */
+p { margin: 0 0 2.6mm; }
+strong { font-weight: 800; color: #344E36; }
+em { font-style: normal; color: #4F6551; }
+code {
+  font-family: "Vazirmatn", Tahoma, sans-serif;
+  font-size: 9.4pt;
+  background: #EDF1E7;
+  padding: 0 1mm;
+  border-radius: 2px;
+}
+hr {
+  border: none;
+  border-top: 1pt solid #B9C6BD;
+  margin: 6mm auto;
+  width: 40%;
+}
+
+/* ── فهرست‌ها ────────────────────────────────────── */
+ul, ol { margin: 2.5mm 0 3.6mm; padding-right: 8mm; }
+li { margin: 0 0 1.6mm; }
+ol { list-style: none; padding-right: 9mm; }
+ol li { counter-increment: item; }
+ol li::before {
+  content: counter(item) "٫ ";
+  color: #B8914A;
+  font-weight: 800;
+}
+ul { list-style: none; padding-right: 7mm; }
+ul li::before {
+  content: "◆ ";
+  color: #B8914A;
+  font-size: 0.7em;
+  vertical-align: 0.15em;
+}
+
+/* ── جدول‌ها ─────────────────────────────────────── */
+.table-scroll {
+  overflow-x: auto;
+  margin: 4mm 0 5mm;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9pt;
+  line-height: 1.65;
+}
+th {
+  background: #EDF1E7;
+  color: #344E36;
+  font-weight: 800;
+  text-align: right;
+  padding: 2mm 2.4mm;
+  border: 0.5pt solid #B9C6BD;
+}
+td {
+  padding: 1.8mm 2.4mm;
+  border: 0.5pt solid #C9D4CC;
+  vertical-align: top;
+  text-align: right;
+}
+tr:nth-child(even) td { background: #FAFBF8; }
+
+/* ── تصاویر ──────────────────────────────────────── */
+figure.illustration {
+  margin: 4mm 0;
+  text-align: center;
+}
+figure.illustration img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ── صفحه‌بندی چاپ ──────────────────────────────── */
+h2, h3 { break-after: avoid; page-break-after: avoid; }
+figure, table { break-inside: avoid; page-break-inside: avoid; }
+li { break-inside: avoid; page-break-inside: avoid; }
+
+/* ── صفحات آغازین ویراست علمی دوم ─────────────────── */
+.front-matter {
+  break-before: page;
+  page-break-before: always;
+  padding: 10mm 0 6mm;
+}
+.front-matter > h1 {
+  font-size: 17pt;
+  color: #344E36;
+  border-bottom: 2pt solid #B8914A;
+  margin: 0 0 7mm;
+  padding-bottom: 3mm;
+  break-before: auto;
+  page-break-before: auto;
+}
+.front-matter p { font-size: 10.2pt; line-height: 1.95; }
+.front-matter h3 { color: #7A5434; }
+.front-matter .table-scroll table { font-size: 8.8pt; }
+figure.portrait {
+  float: left;
+  width: 38mm;
+  margin: 1mm 6mm 3mm 0;
+  padding: 1.2mm;
+  border: 0.6pt solid #B8914A;
+  background: #F8F5EC;
+}
+figure.portrait img { width: 100%; height: auto; display: block; }
+figure.portrait figcaption {
+  font-size: 7.6pt;
+  color: #5b6b63;
+  text-align: center;
+  line-height: 1.5;
+  margin-top: 1mm;
+}
+.toc li { padding: 1.5mm 0; font-size: 9.6pt; }
+.toc .group-label {
+  color: #7A5434;
+  font-weight: 800;
+  font-size: 9pt;
+  padding-top: 3mm;
+  border: none;
+}

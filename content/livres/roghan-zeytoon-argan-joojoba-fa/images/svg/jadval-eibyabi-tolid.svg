@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="520" viewBox="0 0 940 520" role="img" aria-label="جدول عیبیابی تولید و پایداری">
+<rect width="940" height="520" fill="#F8F5EC"/>
+<text x="470" y="28" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="18" font-weight="700" fill="#344E36">جدول عیبیابی تولید و پایداری</text>
+<text x="470" y="44" text-anchor="middle" font-size="10.5" fill="#2F3231">هیچ نتیجهٔ آزمایشگاهی واقعی در جدول درج نشده است</text>
+<line x1="55" y1="57" x2="885" y2="57" stroke="#B8914A" stroke-width="1.4"/>
+<rect x="55" y="85" width="830" height="350" rx="8" fill="#FFFFFF" stroke="#344E36"/>
+<rect x="55" y="85" width="250" height="42" fill="#344E36"/>
+<text x="180.0" y="112" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">عیب</text>
+<rect x="305" y="85" width="320" height="42" fill="#344E36"/>
+<text x="465.0" y="112" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">علت محتمل</text>
+<rect x="625" y="85" width="260" height="42" fill="#344E36"/>
+<text x="755.0" y="112" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">نخستین آزمون</text>
+<rect x="55" y="127" width="830" height="44" fill="#F8F5EC" opacity="0.7"/>
+<text x="180.0" y="155" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">جدایش فاز</text>
+<text x="465.0" y="155" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">rHLB، دما، ساختاردهنده</text>
+<text x="755.0" y="155" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">میکروسکوپ قطرات و ویسکوزیته</text>
+<rect x="55" y="171" width="830" height="44" fill="#E5EAD9" opacity="0.7"/>
+<text x="180.0" y="199" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">بوی کهنگی</text>
+<text x="465.0" y="199" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">اکسیداسیون فاز روغنی</text>
+<text x="755.0" y="199" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">PV و AnV، ارزیابی بوی کور</text>
+<rect x="55" y="215" width="830" height="44" fill="#F8F5EC" opacity="0.7"/>
+<text x="180.0" y="243" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">کاهش ویسکوزیته</text>
+<text x="465.0" y="243" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">شکست شبکه یا pH</text>
+<text x="755.0" y="243" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">منحنی جریان و pH</text>
+<rect x="55" y="259" width="830" height="44" fill="#E5EAD9" opacity="0.7"/>
+<text x="180.0" y="287" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">دانهدانهدشدن</text>
+<text x="465.0" y="287" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">تبلور موم در سردکردن</text>
+<text x="755.0" y="287" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">بازبینی شیب دما</text>
+<rect x="55" y="303" width="830" height="44" fill="#F8F5EC" opacity="0.7"/>
+<text x="180.0" y="331" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">تغییر رنگ</text>
+<text x="465.0" y="331" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">فنولها، یون فلزی، نور</text>
+<text x="755.0" y="331" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">ΔE و مقایسهٔ ظرف تیره/شفاف</text>
+<rect x="55" y="347" width="830" height="44" fill="#E5EAD9" opacity="0.7"/>
+<text x="180.0" y="375" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">کف پایدار</text>
+<text x="465.0" y="375" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">هوادهی هنگام هموژنایز</text>
+<text x="755.0" y="375" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">پرهزنی و استراحت</text>
+<rect x="55" y="391" width="830" height="44" fill="#F8F5EC" opacity="0.7"/>
+<text x="180.0" y="419" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">نشت درپوش</text>
+<text x="465.0" y="419" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">ناسازگاری واشر</text>
+<text x="755.0" y="419" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">آزمون تماس بسته</text>
+<text x="470" y="470" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#7A5434">چارچوب عیبیابی آموزشی؛ جزئیات در فصلهای ۱۶ و ۱۸ و پیوست ۶.</text><text x="55" y="500" font-family="Vazirmatn, Tahoma, sans-serif" font-size="9.5" fill="#2F3231">منابع: [R003]، [R053]، [R056]، [R062]، [R064].</text>
+<text x="885" y="500" text-anchor="end" font-size="9.5" fill="#2F3231">Zeology Scientific Publishing</text>
+</svg>
