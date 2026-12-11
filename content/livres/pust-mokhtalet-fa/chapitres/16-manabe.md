@@ -1,8 +1,13 @@
 # منابع
 
-منابع در هشت بخش آمده است: کتاب‌های مرجع؛ ساختار و سد پوستی؛ سبوم و پوست چرب؛
-پاک‌سازی؛ آبرسانی و اقلیم؛ سنجش و آزمون؛ بالینی و ایمنی؛ و مقررات و کنترل کیفیت.
-شماره‌گذاری مداوم است و در پایان فصل‌ها، منابع همان فصل فهرست شده‌اند.
+منابع در نه بخش آمده است: کتاب‌های مرجع؛ ساختار و سد پوستی؛ سبوم و پوست چرب؛
+پاک‌سازی؛ آبرسانی و اقلیم؛ سنجش و آزمون؛ بالینی و ایمنی؛ مقررات و کنترل کیفیت؛ و
+حفاظت UV و ضدآفتاب. شماره‌گذاری مداوم است و در پایان فصل‌ها، منابع همان فصل فهرست
+شده‌اند.
+
+> **یادداشت دربارهٔ منابع:** شماره‌گذاری، مداوم است و برای ارجاع داخلی به کار می‌رود؛
+> در ویرایش‌های بعدی، DOI هر مدخل افزوده خواهد شد. در مورد مقررات، همیشه نسخهٔ
+> جاری مرجع رسمی بازار خود را مبنا بگیرید.
 
 ## بخش ۱ — کتاب‌های مرجع
 
@@ -39,6 +44,10 @@
 ۱۷. Grice EA, Segre JA. The skin microbiome. *Nat Rev Microbiol*. 2011;9(4):244–253.
 ۱۸. Proksch E, Brandner JM, Jensen JM. The skin: an indispensable barrier.
     *Exp Dermatol*. 2008;17(12):1063–1072.
+۶۹. Harding CR, Watkinson A, Rawlings AV, Scott IR. Corneocyte structure, mechanics and
+    function. *Int J Cosmet Sci*. 2000;22(2):91–112.
+۷۰. Coderch L, López O, de la Maza A, Parra JL. Ceramides and skin function. *Am J Clin
+    Dermatol*. 2003;4(2):107–129.
 
 ## بخش ۳ — سبوم و پوست چرب
 
@@ -55,6 +64,8 @@
 ۲۴. Bissett DL. Common cosmeceuticals. *Clin Dermatol*. 2009;27(5):435–445.
 ۲۵. Endly DC, Miller RA. Oily skin: a review of treatment options. *J Clin Aesthet
     Dermatol*. 2017;10(8):49–55.
+۷۱. Bissett DL, Oblong JE, Bell AM, et al. Niacinamide: a B vitamin that improves aging
+    facial skin appearance. *Dermatol Surg*. 2005;31(7 Pt 2):860–865.
 
 ## بخش ۴ — پاک‌سازی
 
@@ -160,6 +171,15 @@
 ۶۸. Barel AO, Paye M, Maibach HI. *Handbook of Cosmetic Science and Technology* —
     chapters on quality control and stability testing. 4th ed. CRC Press; 2014.
 
-> **یادداشت دربارهٔ منابع:** شماره‌گذاری، مداوم است و برای ارجاع داخلی به کار می‌رود؛
-> در ویرایش‌های بعدی، DOI هر مدخل افزوده خواهد شد. در مورد مقررات، همیشه نسخهٔ
-> جاری مرجع رسمی بازار خود را مبنا بگیرید.
+## بخش ۹ — حفاظت UV و ضدآفتاب
+
+۷۲. Fitzpatrick TB. The validity and practicality of sun-reactive skin types I through VI.
+    *Arch Dermatol*. 1988;124(6):869–871.
+۷۳. Narayanan NK, Saladi RN, Fox JL. Ultraviolet radiation and skin cancer. *Int J
+    Dermatol*. 2010;49(9):978–986.
+۷۴. International Organization for Standardization. ISO 24444:2019. *Cosmetics — Sunscreen
+    products — Determination of sun protection factor (SPF) — In vivo method*. Geneva: ISO.
+۷۵. International Organization for Standardization. ISO 24442:2011. *Cosmetics — Sunscreen
+    products — Determination of UVA protection — In vivo method*. Geneva: ISO.
+۷۶. World Health Organization. *Global solar UV index: a practical guide*. Geneva: WHO;
+    2002.

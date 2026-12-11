@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پروتکل عکس قبل و بعد: چهار قاب ثابت با شرایط نور و ساعت یکسان</title>
+  <rect width="900" height="400" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#22302b">پروتکل عکس: چهار قاب، یک شرایط</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">مقایسه فقط وقتی معتبر است که نور، زاویه و ساعت ثابت مانده باشند</text>
+
+  <g font-size="12.5">
+    <rect x="40" y="86" width="195" height="150" rx="10" fill="#fffdf9" stroke="#cfc6b4"/>
+    <rect x="70" y="106" width="60" height="80" rx="6" fill="none" stroke="#8a5a12" stroke-width="2"/>
+    <text direction="rtl" x="225" y="130" text-anchor="start" fill="#22302b" font-size="13">قاب ۱: رخ راست</text>
+    <text direction="rtl" x="225" y="156" text-anchor="start" fill="#5b6b64">نیم‌رخ، بدون لبخند</text>
+    <text direction="rtl" x="225" y="180" text-anchor="start" fill="#5b6b64">فاصلهٔ یک متری ثابت</text>
+    <text direction="rtl" x="225" y="216" text-anchor="start" fill="#8a6224">همهٔ عکس‌ها با این قاعده</text>
+
+    <rect x="248" y="86" width="195" height="150" rx="10" fill="#fffdf9" stroke="#cfc6b4"/>
+    <rect x="278" y="106" width="60" height="80" rx="6" fill="none" stroke="#8a5a12" stroke-width="2"/>
+    <text direction="rtl" x="433" y="130" text-anchor="start" fill="#22302b" font-size="13">قاب ۲: رخ چپ</text>
+    <text direction="rtl" x="433" y="156" text-anchor="start" fill="#5b6b64">آینهٔ قاب ۱</text>
+    <text direction="rtl" x="433" y="180" text-anchor="start" fill="#5b6b64">نور از همان جهت</text>
+
+    <rect x="456" y="86" width="195" height="150" rx="10" fill="#fffdf9" stroke="#cfc6b4"/>
+    <rect x="486" y="106" width="60" height="80" rx="6" fill="none" stroke="#8a5a12" stroke-width="2"/>
+    <text direction="rtl" x="641" y="130" text-anchor="start" fill="#22302b" font-size="13">قاب ۳: تمام‌رخ</text>
+    <text direction="rtl" x="641" y="156" text-anchor="start" fill="#5b6b64">حالت خنثی صورت</text>
+    <text direction="rtl" x="641" y="180" text-anchor="start" fill="#5b6b64">بدون اخم/لبخند</text>
+
+    <rect x="664" y="86" width="196" height="150" rx="10" fill="#fffdf9" stroke="#cfc6b4"/>
+    <rect x="694" y="106" width="60" height="80" rx="6" fill="none" stroke="#8a5a12" stroke-width="2"/>
+    <text direction="rtl" x="850" y="130" text-anchor="start" fill="#22302b" font-size="13">قاب ۴: ناحیهٔ هدف</text>
+    <text direction="rtl" x="850" y="156" text-anchor="start" fill="#5b6b64">جزئیات T یا گونه</text>
+    <text direction="rtl" x="850" y="180" text-anchor="start" fill="#5b6b64">همان فاصلهٔ همیشگی</text>
+  </g>
+
+  <rect x="40" y="254" width="400" height="116" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="428" y="284" font-size="13" text-anchor="start" fill="#2f6b45">شرایط ثابت (همیشه)</text>
+  <text direction="rtl" x="428" y="310" font-size="12.5" text-anchor="start" fill="#22302b">نور طبیعی غیرمستقیم · همان ساعت روز</text>
+  <text direction="rtl" x="428" y="336" font-size="12.5" text-anchor="start" fill="#22302b">بدون آرایش · پیش از شست‌وشوی صبح</text>
+  <text direction="rtl" x="428" y="360" font-size="12" text-anchor="start" fill="#5b6b64">نام فایل با تاریخ: 1404-03-12-r.jpg</text>
+
+  <rect x="460" y="254" width="400" height="116" rx="12" fill="#fbf3e6" stroke="#d7bb8a"/>
+  <text direction="rtl" x="848" y="284" font-size="13" text-anchor="start" fill="#8a6224">عکس چه چیزی را نشان نمی‌دهد</text>
+  <text direction="rtl" x="848" y="310" font-size="12.5" text-anchor="start" fill="#6b5638">TEWL، تولید سبوم و بافت زیرپوستی</text>
+  <text direction="rtl" x="848" y="336" font-size="12.5" text-anchor="start" fill="#6b5638">عکس مکمل دو سنجهٔ ثبتی است، جایگزین آن‌ها نه</text>
+  <text direction="rtl" x="848" y="360" font-size="12" text-anchor="start" fill="#6b5638">قضاوت نهایی: هفتهٔ چهارم، نه روز دوم</text>
+</svg>
