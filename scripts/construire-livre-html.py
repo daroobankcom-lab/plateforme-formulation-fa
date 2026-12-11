@@ -6,7 +6,7 @@
 import json, re, sys, html, os, glob
 
 BOOK_DIR = sys.argv[1] if len(sys.argv) > 1 else 'content/livres/emulsionha-paedari-fa'
-STYLE_PATH = sys.argv[2] if len(sys.argv) > 2 else '/tmp/livre-style.css'
+STYLE_PATH = sys.argv[2] if len(sys.argv) > 2 else os.path.join(BOOK_DIR, 'livre-style.css')
 
 meta = json.load(open(os.path.join(BOOK_DIR, 'meta.json'), encoding='utf-8'))
 titre = meta['titre']; sous = meta.get('sousTitre', ''); auteur = meta.get('auteur', '')
@@ -23,8 +23,15 @@ def inline(s):
     return s
 
 def img_html(alt, src):
+    src = src.strip()
+    w = ''
+    if ' =' in src:
+        s2, wpart = src.rsplit(' =', 1)
+        if wpart.strip().isdigit():
+            src, w = s2.strip(), f' width="{wpart.strip()}"'
     src = src.replace('../images/', 'images/')
-    return f'<figure class="illustration">\n  <img alt="{esc(alt)}" src="{esc(src)}" />\n</figure>'
+    wattr = (w + ' ') if w else ''
+    return f'<figure class="illustration">\n  <img alt="{esc(alt)}" src="{esc(src)}" {wattr}/>\n</figure>'
 
 def table_html(rows):
     # rows: list of list of cell strings (row separator حذف شده)
@@ -47,6 +54,10 @@ def split_row(line):
 NUM = r'(?:[۰-۹0-9]+)[.)]'
 
 def md_to_html(md):
+    # Preserve bold spans that were wrapped across editorial source lines.
+    md = re.sub(r'\*\*([^*]+?)\*\*',
+                lambda m: '**' + re.sub(r'\s*\n\s*', ' ', m.group(1)) + '**',
+                md, flags=re.S)
     lines = md.splitlines()
     out = []
     i = 0
@@ -61,11 +72,6 @@ def md_to_html(md):
             lvl = len(m.group(1)); txt = m.group(2).strip()
             out.append(f'<h{lvl}>{inline(txt)}</h{lvl}>')
             i += 1; continue
-        # نقلقول
-        if line.strip().startswith('>'):
-            out.append('<blockquote>' + inline(line.strip().lstrip('> ').strip()) + '</blockquote>')
-            i += 1
-            continue
         # image (تنها در خط)
         m = re.match(r'^!\[([^\]]*)\]\(([^)]+)\)\s*$', line.strip())
         if m:
@@ -106,7 +112,7 @@ def md_to_html(md):
         # paragraph (خطوط پیوسته)
         para = [line.strip()]
         i += 1
-        while i < n and lines[i].strip() and not re.match(r'^(#{1,4}\s|\||>|\[|[-*]\s|' + NUM + r'\s)', lines[i].strip()):
+        while i < n and lines[i].strip() and not re.match(r'^(#{1,4}\s|\||!\[|[-*]\s|' + NUM + r'\s)', lines[i].strip()):
             # خط پیوسته: جملهٔ ادامه‌دار (شروع با «،» یا بدون نقطهٔ پایانی)
             para.append(lines[i].strip())
             i += 1
@@ -126,56 +132,90 @@ def slugify(s, idx):
     s = re.sub(r'[\s_]+', '-', s).strip('-')
     return f'c{idx}-{s}'[:80]
 
-# ── ساخت صفحات آغازین، پیشگفتار، فهرست و متن اصلی
-preliminaires = meta.get('pagesPreliminaires', [])
-preface_rel = meta.get('preface', 'chapitres/00-pishgoftar.md')
-photo_auteur = meta.get('photoAuteur', '')
-chapters = [c for c in meta['chapitres'] if c != preface_rel]
+# ── متن پیشین و فصل‌ها
+chapters = meta['chapitres']
+front_matter = meta.get('frontMatter', [])
 toc_entries = []
-sections_html = []
-idx = 0
+front_html = []
+chapter_html = []
 
-
-def render_section(rel, title, body_md, cls='', extra_top=''):
-    global idx
-    sid = slugify(title, idx)
-    idx += 1
-    toc_entries.append((sid, title))
-    return (f'<section class="{cls}" id="{sid}">\n'
-            f'<h1 id="{sid}-title">{inline(title)}</h1>\n'
-            f'{extra_top}{md_to_html(body_md)}\n</section>')
-
-
-for page in preliminaires:
-    rel = page.get('fichier', '')
-    md = open(os.path.join(BOOK_DIR, rel), encoding='utf-8').read().strip()
+def render_chapter(rel, idx, destination):
+    path = os.path.join(BOOK_DIR, rel)
+    md = open(path, encoding='utf-8').read().strip()
     lines = md.splitlines()
-    title = re.sub(r'^#\s+', '', lines[0]).strip() if lines else page.get('titre', '')
-    body = '\n'.join(lines[1:])
-    extra = ''
-    if page.get('type') == 'auteur' and photo_auteur:
-        src = '/' + photo_auteur if photo_auteur.startswith('public/') else photo_auteur
-        src = src.replace('public/', '', 1) if src.startswith('/public/') else src
-        extra = ('<figure class="portrait"><img alt="Dr. Aria Moradkhani" '
-                 f'src="{esc(src)}" /><figcaption>تصویر رسمی نویسنده</figcaption></figure>\n')
-    sections_html.append(render_section(rel, title, body, 'front-matter', extra))
+    title = re.sub(r'^#\s+', '', lines[0]).strip()
+    body_md = '\n'.join(lines[1:])
+    sid = slugify(title, idx)
+    toc_entries.append((sid, title))
+    destination.append(f'<section class="chapter" id="{sid}"><h1>{inline(title)}</h1>\n{md_to_html(body_md)}</section>')
 
-# پیشگفتار پیش از فهرست مطالب
-preface_md = open(os.path.join(BOOK_DIR, preface_rel), encoding='utf-8').read().strip()
-plines = preface_md.splitlines()
-ptitle = re.sub(r'^#\s+', '', plines[0]).strip() if plines else 'پیشگفتار'
-sections_html.append(render_section(preface_rel, ptitle, '\n'.join(plines[1:]), 'front-matter'))
+for idx, rel in enumerate(front_matter):
+    render_chapter(rel, idx, front_html)
+for idx, rel in enumerate(chapters, start=len(front_matter)):
+    render_chapter(rel, idx, chapter_html)
 
 # ── فهرست
 toc_items = ''.join(f'<li><a href="#{sid}">{esc(title)}</a></li>\n' for sid, title in toc_entries)
+toc_section = f'''<section class="toc fm-toc">
+  <h1>فهرست مطالب</h1>
+  <ol>
+{toc_items}</ol>
+</section>'''
 
-# ── متن اصلی
-for rel in chapters:
-    md = open(os.path.join(BOOK_DIR, rel), encoding='utf-8').read().strip()
-    lines = md.splitlines()
-    title = re.sub(r'^#\s+', '', lines[0]).strip()
-    body = '\n'.join(lines[1:])
-    sections_html.append(render_section(rel, title, body, 'chapter'))
+# ── صفحات پیش‌گفتار (در صورت وجود pageAuteur در meta) ──
+pa = meta.get('pageAuteur') or {}
+pa_sections = ''
+if pa:
+    edition = meta.get('edition', '')
+    droit = ('تمامی حقوق مادی و معنوی این اثر متعلق به نویسنده است. هیچ بخشی از این کتاب '
+             'بدون اجازهٔ کتبی نویسنده، به هر شکلی قابل بازتولید یا توزیع نیست.')
+    mention = ('فرمول‌ها و روش‌های این کتاب جنبهٔ آموزشی دارند و پیش از عرضهٔ تجاری، باید '
+               'از نظر ایمنی، پایداری و انطباق با مقررات بازار هدف ارزیابی شوند. این کتاب '
+               'جایگزین مشورت پزشکی نیست.')
+    photo_html = ''
+    photo_rel = pa.get('photo', '')
+    if photo_rel:
+        base = os.path.basename(photo_rel)
+        local = os.path.join(BOOK_DIR, 'images', 'auteur', base)
+        if not os.path.exists(local) and os.path.exists(photo_rel):
+            os.makedirs(os.path.dirname(local), exist_ok=True)
+            with open(photo_rel, 'rb') as fi, open(local, 'wb') as fo:
+                fo.write(fi.read())
+        if os.path.exists(local):
+            photo_html = f'  <img alt="تصویر نویسنده" src="images/auteur/{esc(base)}" />\n'
+    bio_html = ''.join(f'  <p class="au-bio">{esc(b)}</p>\n' for b in pa.get('bio') or [])
+    pa_sections = f'''<section class="page-copyright">
+  <div class="cr-rule"></div>
+  <h2>{esc(titre)}</h2>
+  <p class="cr-sub">{esc(sous)}</p>
+  <p class="cr-author">{esc(auteur)}</p>
+  <p class="cr-col">{esc(edition)}</p>
+  <p>{esc(droit)}</p>
+  <p>{esc(mention)}</p>
+  <p class="cr-foot">{esc(pa.get('collection', ''))}</p>
+</section>
+<section class="page-auteur">
+  <p class="au-series">{esc(pa.get('collection', ''))}</p>
+  <h2>دربارهٔ نویسنده</h2>
+{photo_html}  <p class="au-name">{esc(auteur)}</p>
+  <p class="au-role">{esc(meta.get('auteurTitre', ''))}</p>
+  <div class="au-rule"></div>
+{bio_html}</section>
+'''
+
+# ترتیب: جلد ← صفحهٔ عنوان ← (حقوق ← نویسنده) ← متن پیشین ← پیش‌گفتار ← فهرست ← بقیه
+_head = ([pa_sections] if pa_sections else [])
+if front_html:
+    body_parts = _head + [chr(10).join(front_html), toc_section, chr(10).join(chapter_html)]
+else:
+    body_parts = (_head + chapter_html[:1] + [toc_section] + chapter_html[1:]
+                  if chapter_html else _head + [toc_section])
+
+# ── front matter éventuel placé AVANT le sommaire (meta.frontMatterAvantSommaire)
+n_fm = int(meta.get('frontMatterAvantSommaire', 0) or 0)
+n_fm = max(0, min(n_fm, len(chapter_html)))
+fm_html = chr(10).join(chapter_html[:n_fm])
+rest_html = chr(10).join(chapter_html[n_fm:])
 
 css = open(STYLE_PATH, encoding='utf-8').read()
 # فونت بدنه: وزیرمتن برای فارسی
@@ -193,14 +233,13 @@ html_doc = f'''<!DOCTYPE html>
 <meta property="og:title" content="{esc(titre)}" />
 <meta property="og:description" content="{esc((sous or titre)[:157])}" />
 <meta property="og:image" content="{esc(couverture)}" />
+<meta name="book:title:english" content="{esc(meta.get('titreAnglais', ''))}" />
 <meta name="robots" content="index, follow" />
-<style>
-{css}
-</style>
+<link rel="stylesheet" href="livre-style.css" />
 </head>
 <body>
 <section class="couverture">
-  <img alt="جلد کتاب" src="{esc(couverture)}" />
+  <img alt="جلد کتاب {esc(titre)}" src="{esc(couverture)}" />
   <h1>{esc(titre)}</h1>
   <p class="sous">{esc(sous)}</p>
   <p class="auteur">{esc(auteur)}</p>
@@ -208,20 +247,16 @@ html_doc = f'''<!DOCTYPE html>
 <section class="page-titre">
   <h1>{esc(titre)}</h1>
   <p class="sous">{esc(sous)}</p>
+  <p class="titre-en">{esc(meta.get('titreAnglais', ''))}</p>
   <p class="auteur">{esc(auteur)}</p>
-  <p class="edition">{esc(meta.get('edition', ''))}</p>
+  <p class="auteur-titre">{esc(meta.get('auteurTitre', ''))}</p>
 </section>
-{chr(10).join(sections_html[:len(preliminaires)+1])}
-<section class="toc">
-  <h1>فهرست مطالب</h1>
-  <ol>
-{toc_items}</ol>
-</section>
-{chr(10).join(sections_html[len(preliminaires)+1:])}
+{chr(10).join(body_parts)}
 </body>
 </html>
 '''
 
 out_path = os.path.join(BOOK_DIR, 'livre.html')
+html_doc = '\n'.join(line.rstrip() for line in html_doc.split('\n'))
 open(out_path, 'w', encoding='utf-8').write(html_doc)
-print(f'livre.html ساخته شد: {out_path} ({len(html_doc):,} بایت، {len(chapters)} فصل، {len(preliminaires)} صفحهٔ آغازین)')
+print(f'livre.html ساخته شد: {out_path} ({len(html_doc):,} بایت، {len(chapters)} فصل)')

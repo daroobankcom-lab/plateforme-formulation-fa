@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, sans-serif">
+<title>نقشهٔ تصمیم انتخاب مواد اولیه برای پوست حساس</title>
+<rect width="900" height="520" fill="#faf7f2"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d7d75"/></marker></defs>
+<text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#1f2f28" font-weight="bold">نقشهٔ تصمیم: انتخاب مادهٔ اولیه</text>
+<text direction="rtl" x="450" y="57" font-size="12" text-anchor="middle" fill="#6d7d75">از کارکرد به گزینهٔ کم‌ریسک، با شرط آزمون</text>
+<rect x="60" y="110" width="150" height="250" rx="12" fill="#ffffff" stroke="#2f6b45" stroke-width="1"/>
+<rect x="60" y="110" width="150" height="40" rx="12" fill="#2f6b45" fill-opacity="0.14" stroke="#2f6b45" stroke-width="1"/>
+<text direction="rtl" x="135" y="137" font-size="11.2" text-anchor="middle" fill="#1f2f28" font-weight="bold" line-height="16.2">آبرسانی</text>
+<text direction="rtl" x="135" y="180" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">گلیسرین</text>
+<text direction="rtl" x="135" y="226" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">PCA سدیم</text>
+<text direction="rtl" x="135" y="272" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">بتائین</text>
+<line x1="135" y1="360" x2="135.0" y2="386.5" stroke="#6d7d75" stroke-width="1.4"/>
+<polygon points="135.0,392.0 132.3,386.0 137.7,386.0" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="224" y="110" width="150" height="250" rx="12" fill="#ffffff" stroke="#2d5b7a" stroke-width="1"/>
+<rect x="224" y="110" width="150" height="40" rx="12" fill="#2d5b7a" fill-opacity="0.14" stroke="#2d5b7a" stroke-width="1"/>
+<text direction="rtl" x="299" y="137" font-size="11.2" text-anchor="middle" fill="#1f2f28" font-weight="bold" line-height="16.2">امولینت</text>
+<text direction="rtl" x="299" y="180" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">اسکوالان</text>
+<text direction="rtl" x="299" y="226" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">تری‌گلیسرید</text>
+<text direction="rtl" x="299" y="272" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">روغن‌های سبک</text>
+<line x1="299" y1="360" x2="299.0" y2="386.5" stroke="#6d7d75" stroke-width="1.4"/>
+<polygon points="299.0,392.0 296.3,386.0 301.7,386.0" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="388" y="110" width="150" height="250" rx="12" fill="#ffffff" stroke="#8a5a12" stroke-width="1"/>
+<rect x="388" y="110" width="150" height="40" rx="12" fill="#8a5a12" fill-opacity="0.14" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="463" y="137" font-size="11.2" text-anchor="middle" fill="#1f2f28" font-weight="bold" line-height="16.2">ترمیم سد</text>
+<text direction="rtl" x="463" y="180" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">سرامید + کلسترول</text>
+<text direction="rtl" x="463" y="226" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">اسید چرب بلند</text>
+<text direction="rtl" x="463" y="272" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">فیتواسفنگوزین</text>
+<line x1="463" y1="360" x2="463.0" y2="386.5" stroke="#6d7d75" stroke-width="1.4"/>
+<polygon points="463.0,392.0 460.3,386.0 465.7,386.0" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="552" y="110" width="150" height="250" rx="12" fill="#ffffff" stroke="#6b3f5e" stroke-width="1"/>
+<rect x="552" y="110" width="150" height="40" rx="12" fill="#6b3f5e" fill-opacity="0.14" stroke="#6b3f5e" stroke-width="1"/>
+<text direction="rtl" x="627" y="137" font-size="11.2" text-anchor="middle" fill="#1f2f28" font-weight="bold" line-height="16.2">آرام‌سازی</text>
+<text direction="rtl" x="627" y="180" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">پانتنول</text>
+<text direction="rtl" x="627" y="226" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">بیزابولول</text>
+<text direction="rtl" x="627" y="272" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">مادکاسوزید</text>
+<line x1="627" y1="360" x2="627.0" y2="386.5" stroke="#6d7d75" stroke-width="1.4"/>
+<polygon points="627.0,392.0 624.3,386.0 629.7,386.0" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="716" y="110" width="150" height="250" rx="12" fill="#ffffff" stroke="#a4432c" stroke-width="1"/>
+<rect x="716" y="110" width="150" height="40" rx="12" fill="#a4432c" fill-opacity="0.14" stroke="#a4432c" stroke-width="1"/>
+<text direction="rtl" x="791" y="137" font-size="11.2" text-anchor="middle" fill="#1f2f28" font-weight="bold" line-height="16.2">نگهداری</text>
+<text direction="rtl" x="791" y="180" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">فنوکسی‌اتانول</text>
+<text direction="rtl" x="791" y="226" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">با اتیل‌هگزیل‌گلیسرین</text>
+<text direction="rtl" x="791" y="272" font-size="9.6" text-anchor="middle" fill="#4a5c54" font-weight="normal" line-height="13.9">بنزوات + سوربات</text>
+<line x1="791" y1="360" x2="791.0" y2="386.5" stroke="#6d7d75" stroke-width="1.4"/>
+<polygon points="791.0,392.0 788.3,386.0 793.7,386.0" fill="#6d7d75" stroke="#6d7d75" stroke-width="0.5"/>
+<rect x="60" y="396" width="780" height="96" rx="12" fill="#e8f1ea" stroke="#2f6b45" stroke-width="1"/>
+<text direction="rtl" x="820" y="422" font-size="11.4" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="16.5">سه شرط پذیرش هر ماده</text>
+<text direction="rtl" x="810" y="448" font-size="10.2" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.8">۱. کارکرد آزمون‌شده   ۲. سازگاری با pH و الکترولیت فرمول   ۳. انطباق مقرراتی و CoA</text>
+<text direction="rtl" x="810" y="472" font-size="10.2" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="14.8">ماده‌ای که یکی از این سه را ندارد، در فرمول پوست حساس جایگاه دفاع‌پذیر ندارد.</text>
+</svg>

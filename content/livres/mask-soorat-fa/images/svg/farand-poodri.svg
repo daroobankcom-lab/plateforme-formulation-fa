@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Vazirmatn, Tahoma, sans-serif">
+<rect width="900" height="520" fill="#faf7f2"/>
+<text x="450" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#22302b">فرآیند تولید ماسک پودری</text>
+
+<rect x="60" y="90" width="180" height="90" rx="12" fill="#ffffff" stroke="#2f6b45" stroke-width="2"/>
+<text x="150" y="128" text-anchor="middle" font-size="17" fill="#22302b">دریافت مواد</text>
+<text x="150" y="152" text-anchor="middle" font-size="14" fill="#5b6b64">COA + ظاهر</text>
+<rect x="280" y="90" width="180" height="90" rx="12" fill="#ffffff" stroke="#2f6b45" stroke-width="2"/>
+<text x="370" y="128" text-anchor="middle" font-size="17" fill="#22302b">الک و پیش‌مخلوط</text>
+<text x="370" y="152" text-anchor="middle" font-size="14" fill="#5b6b64">حذف گلوله و ناخالصی</text>
+<rect x="500" y="90" width="180" height="90" rx="12" fill="#ffffff" stroke="#2f6b45" stroke-width="2"/>
+<text x="590" y="128" text-anchor="middle" font-size="17" fill="#22302b">مخلوط نهایی</text>
+<text x="590" y="152" text-anchor="middle" font-size="14" fill="#5b6b64">ترتیب حجم‌بالا به جزئی</text>
+<rect x="720" y="90" width="130" height="90" rx="12" fill="#ffffff" stroke="#2f6b45" stroke-width="2"/>
+<text x="785" y="128" text-anchor="middle" font-size="17" fill="#22302b">بسته‌بندی</text>
+<text x="785" y="152" text-anchor="middle" font-size="14" fill="#5b6b64">ساشه/ظرف خشک</text>
+<rect x="60" y="240" width="790" height="80" rx="12" fill="#e8ddd0" stroke="#8a6a2f" stroke-width="2"/>
+<text x="455" y="275" text-anchor="middle" font-size="18" fill="#22302b">کنترل کیفیت: رطوبت، رنگ، pH محلول، بار میکروبی ورودی</text>
+<text x="455" y="303" text-anchor="middle" font-size="15" fill="#5b6b64">بدون آب = بدون رشد میکروبی — اما رطوبت اولیه، قاتل این مزیت است</text>
+<rect x="60" y="360" width="790" height="70" rx="12" fill="#ffffff" stroke="#3d5a7a" stroke-width="2"/>
+<text x="455" y="390" text-anchor="middle" font-size="17" fill="#3d5a7a">آزمون پایداری: رطوبت نسبی بالا (کلوخه‌شدن) + چرخهٔ حرارتی</text>
+<text x="455" y="415" text-anchor="middle" font-size="15" fill="#5b6b64">تاریخ انقضا بدون داده، ممنوع</text>
+<text x="450" y="480" text-anchor="middle" font-size="15" fill="#a1563f">مسیر یک دستهٔ ماسک پودری از مواد تا قفسه</text>
+
+</svg>

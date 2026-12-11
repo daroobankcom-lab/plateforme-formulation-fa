@@ -113,7 +113,7 @@ export default async function AdminBooksPage({
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr 1fr", gap: 16 }}>
             <label className="field">
               <span>قیمت (تومان) *</span>
-              <input type="number" name="prix" min="0" required defaultValue={enEdition?.prix ?? 190000} />
+              <input type="number" name="prix" min="0" defaultValue={enEdition?.prix ?? 190000} />
             </label>
             <label className="field">
               <span>تعداد صفحات</span>
@@ -195,7 +195,7 @@ export default async function AdminBooksPage({
                         /books/{l.urlSlug || l.slug} · {num(l.pages)} صفحه · {l.format}
                       </div>
                     </td>
-                    <td>{toman(l.prix)}</td>
+                    <td>{typeof l.prix === "number" ? toman(l.prix) : "—"}</td>
                     <td>{num(ventes[l.slug] || 0)}</td>
                     <td>
                       {l.fichier ? (

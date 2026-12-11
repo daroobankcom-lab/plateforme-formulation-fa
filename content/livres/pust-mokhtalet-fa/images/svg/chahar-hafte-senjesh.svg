@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پروتکل ارزیابی چهار هفته‌ای روتین با دو سنجهٔ ثابت و یک تغییر واحد</title>
+  <rect width="900" height="360" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#22302b">پروتکل ارزیابی چهار هفته‌ای روتین</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر بار فقط یک تغییر · دو سنجهٔ ثابت · قضاوت در هفتهٔ چهارم</text>
+
+  <line x1="70" y1="150" x2="830" y2="150" stroke="#cfc6b4" stroke-width="3"/>
+
+  <g font-size="12.5">
+    <circle cx="790" cy="150" r="16" fill="#12261f"/>
+    <text direction="rtl" x="790" y="155" text-anchor="middle" fill="#ffffff" font-size="13">۰</text>
+    <text direction="rtl" x="790" y="118" text-anchor="middle" fill="#22302b" font-size="13.5">هفتهٔ مبدأ</text>
+    <text direction="rtl" x="790" y="196" text-anchor="middle" fill="#5b6b64">ثبت دو سنجه + عکس</text>
+    <text direction="rtl" x="790" y="218" text-anchor="middle" fill="#5b6b64">ساعت براقی و دقیقهٔ کشش</text>
+
+    <circle cx="600" cy="150" r="16" fill="#2f6b45"/>
+    <text direction="rtl" x="600" y="155" text-anchor="middle" fill="#ffffff" font-size="13">۱</text>
+    <text direction="rtl" x="600" y="118" text-anchor="middle" fill="#22302b" font-size="13.5">هفتهٔ اول</text>
+    <text direction="rtl" x="600" y="196" text-anchor="middle" fill="#5b6b64">اعمال یک تغییر واحد</text>
+    <text direction="rtl" x="600" y="218" text-anchor="middle" fill="#5b6b64">ثبت روزانهٔ دو سنجه</text>
+
+    <circle cx="410" cy="150" r="16" fill="#2f6b45"/>
+    <text direction="rtl" x="410" y="155" text-anchor="middle" fill="#ffffff" font-size="13">۲</text>
+    <text direction="rtl" x="410" y="118" text-anchor="middle" fill="#22302b" font-size="13.5">هفتهٔ دوم</text>
+    <text direction="rtl" x="410" y="196" text-anchor="middle" fill="#5b6b64">ادامه بدون تغییر دوم</text>
+    <text direction="rtl" x="410" y="218" text-anchor="middle" fill="#5b6b64">همچنان ثبت</text>
+
+    <circle cx="220" cy="150" r="16" fill="#8a5a12"/>
+    <text direction="rtl" x="220" y="155" text-anchor="middle" fill="#ffffff" font-size="13">۳</text>
+    <text direction="rtl" x="220" y="118" text-anchor="middle" fill="#22302b" font-size="13.5">هفتهٔ سوم</text>
+    <text direction="rtl" x="220" y="196" text-anchor="middle" fill="#5b6b64">مقایسه با مبدأ</text>
+    <text direction="rtl" x="220" y="218" text-anchor="middle" fill="#5b6b64">بهتر / بدتر / بدون تغییر</text>
+
+    <circle cx="80" cy="150" r="16" fill="#8a5a12"/>
+    <text direction="rtl" x="80" y="155" text-anchor="middle" fill="#ffffff" font-size="13">۴</text>
+    <text direction="rtl" x="80" y="118" text-anchor="middle" fill="#22302b" font-size="13.5">هفتهٔ چهارم</text>
+    <text direction="rtl" x="80" y="196" text-anchor="middle" fill="#5b6b64">داوری نهایی</text>
+    <text direction="rtl" x="80" y="218" text-anchor="middle" fill="#5b6b64">حفظ یا برگشت تغییر</text>
+  </g>
+
+  <rect x="40" y="256" width="820" height="76" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+  <text direction="rtl" x="846" y="286" font-size="13" text-anchor="start" fill="#2f6b45">قاعدهٔ طلایی: اگر هر دو تغییر هم‌زمان اعمال شود، هیچ‌وقت نخواهید فهمید کدام مؤثر بوده است</text>
+  <text direction="rtl" x="846" y="314" font-size="12.5" text-anchor="start" fill="#22302b">بدتر شد ← برگشت تغییر · بهتر شد ← ماندگار · بدون تغییر ← یک هفته صبر، سپس قضاوت</text>
+</svg>

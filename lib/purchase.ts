@@ -67,7 +67,7 @@ export async function enregistrerAchat(
     const livre = lireLivre(slug);
     if (!livre || !livre.publie) return null;
     titre = livre.titre;
-    montant = livre.prix;
+    montant = livre.prix ?? 0;
   } else if (type === "formation") {
     const formation = trouverFormation(slug);
     if (!formation) return null;

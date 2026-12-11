@@ -51,3 +51,6 @@ content/books/*/*.zip
 # Archives de la version serveur (générées par scripts/preparer-version-serveur.*)
 dist/
 content/books/*/*.pdf
+
+# Environnement Python local (scripts de construction)
+.venv/

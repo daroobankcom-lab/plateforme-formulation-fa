@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Vazirmatn, Tahoma, sans-serif">
+<title>مقایسهٔ سد سالم و آسیب‌دیده و سهم سه‌گانهٔ لیپیدی در ترمیم</title>
+<rect width="900" height="540" fill="#faf7f2"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d7d75"/></marker></defs>
+<text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#1f2f28" font-weight="bold">سد سالم در برابر سد آسیب‌دیده</text>
+<text direction="rtl" x="450" y="57" font-size="12" text-anchor="middle" fill="#6d7d75">سه‌گانهٔ لیپیدی، فیزیولوژی سد را بازسازی می‌کند؛ فقط «چربی» کافی نیست</text>
+<rect x="60" y="92" width="380" height="200" rx="10" fill="#e8f1ea" stroke="#9dc4ab" stroke-width="1"/>
+<text direction="rtl" x="424" y="118" font-size="14" text-anchor="start" fill="#2f6b45" font-weight="bold" line-height="20.3">سد سالم</text>
+<rect x="78" y="140" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="84" y="174" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="78" y="208" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="129" y="140" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="135" y="174" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="129" y="208" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="180" y="140" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="186" y="174" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="180" y="208" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="231" y="140" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="237" y="174" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="231" y="208" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="282" y="140" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="288" y="174" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="282" y="208" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="333" y="140" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="339" y="174" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="333" y="208" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="384" y="140" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="390" y="174" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<rect x="384" y="208" width="44" height="30" rx="4" fill="#cfe3d3" stroke="#8ab39a" stroke-width="0.8"/>
+<line x1="100" y1="132" x2="100" y2="118" stroke="#2f6b45" stroke-width="1.2"/>
+<line x1="151" y1="132" x2="151" y2="118" stroke="#2f6b45" stroke-width="1.2"/>
+<line x1="202" y1="132" x2="202" y2="118" stroke="#2f6b45" stroke-width="1.2"/>
+<line x1="253" y1="132" x2="253" y2="118" stroke="#2f6b45" stroke-width="1.2"/>
+<line x1="304" y1="132" x2="304" y2="118" stroke="#2f6b45" stroke-width="1.2"/>
+<line x1="355" y1="132" x2="355" y2="118" stroke="#2f6b45" stroke-width="1.2"/>
+<text direction="rtl" x="424" y="268" font-size="10.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.7">TEWL ۵–۱۰ g/m²/h · pH ۴٫۸ · آب لایهٔ شاخی ۲۵٪</text>
+<rect x="460" y="92" width="380" height="200" rx="10" fill="#f8ece7" stroke="#d9a79a" stroke-width="1"/>
+<text direction="rtl" x="824" y="118" font-size="14" text-anchor="start" fill="#a4432c" font-weight="bold" line-height="20.3">سد آسیب‌دیده</text>
+<rect x="476" y="140" width="39.428554642117824" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="533.4285546421178" y="140" width="44.28235607661699" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="587.7109107187348" y="140" width="39.421987847194785" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="645.1328985659296" y="140" width="36.278824375688465" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="699.4117229416181" y="140" width="39.70915883450652" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="757.1208817761246" y="140" width="43.51572247023943" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="804.6366042463641" y="140" width="11.363395753635928" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="476" y="174" width="35.08804644990207" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="529.0880464499021" y="174" width="41.61343339460018" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="588.7014798445023" y="174" width="45.78632104958534" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="644.4878008940876" y="174" width="41.84707040240609" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="704.3348712964937" y="174" width="41.80085168696887" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="764.1357229834625" y="174" width="34.18000884339526" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="476" y="208" width="34.757979040701784" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="514.7579790407018" y="208" width="36.28249915357515" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="555.040478194277" y="208" width="41.1954170194342" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="606.2358952137112" y="208" width="37.915520230579176" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="662.1514154442904" y="208" width="44.10912554222239" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="724.2605409865128" y="208" width="36.803747651603075" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<rect x="771.0642886381158" y="208" width="39.9972778264815" height="28" rx="4" fill="#f0cfc2" stroke="#c98d7c" stroke-width="0.8"/>
+<line x1="520" y1="128" x2="520.0" y2="146.5" stroke="#a4432c" stroke-width="1.5"/>
+<polygon points="520.0,152.0 517.3,146.0 522.7,146.0" fill="#a4432c" stroke="#a4432c" stroke-width="0.5"/>
+<line x1="600" y1="128" x2="600.0" y2="146.5" stroke="#a4432c" stroke-width="1.5"/>
+<polygon points="600.0,152.0 597.3,146.0 602.7,146.0" fill="#a4432c" stroke="#a4432c" stroke-width="0.5"/>
+<line x1="690" y1="128" x2="690.0" y2="146.5" stroke="#a4432c" stroke-width="1.5"/>
+<polygon points="690.0,152.0 687.3,146.0 692.7,146.0" fill="#a4432c" stroke="#a4432c" stroke-width="0.5"/>
+<line x1="760" y1="128" x2="760.0" y2="146.5" stroke="#a4432c" stroke-width="1.5"/>
+<polygon points="760.0,152.0 757.3,146.0 762.7,146.0" fill="#a4432c" stroke="#a4432c" stroke-width="0.5"/>
+<text direction="rtl" x="824" y="268" font-size="10.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.7">TEWL ۲۵–۴۰ g/m²/h · pH ۵٫۸ · آب ۱۵٪</text>
+<text direction="rtl" x="450" y="330" font-size="13" text-anchor="middle" fill="#1f2f28" font-weight="bold" line-height="18.8">سهم هر جزء در بازسازی سد</text>
+<text direction="rtl" x="840" y="366" font-size="11.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="16.7">سرامید (NP/AP/EOP)</text>
+<rect x="180" y="354" width="620" height="20" rx="10" fill="#ffffff" stroke="#c9d4cc" stroke-width="0.5"/>
+<rect x="539.6" y="354" width="260.4" height="20" rx="10" fill="#2f6b45" fill-opacity="0.78" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="166" y="369" font-size="11.5" text-anchor="end" fill="#2f6b45" font-weight="bold" line-height="16.7">42٪</text>
+<text direction="rtl" x="840" y="406" font-size="11.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="16.7">کلسترول</text>
+<rect x="180" y="394" width="620" height="20" rx="10" fill="#ffffff" stroke="#c9d4cc" stroke-width="0.5"/>
+<rect x="626.4" y="394" width="173.60000000000002" height="20" rx="10" fill="#2d5b7a" fill-opacity="0.78" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="166" y="409" font-size="11.5" text-anchor="end" fill="#2d5b7a" font-weight="bold" line-height="16.7">28٪</text>
+<text direction="rtl" x="840" y="446" font-size="11.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="16.7">اسید چرب آزاد (لینولئیک)</text>
+<rect x="180" y="434" width="620" height="20" rx="10" fill="#ffffff" stroke="#c9d4cc" stroke-width="0.5"/>
+<rect x="676.0" y="434" width="124.0" height="20" rx="10" fill="#8a5a12" fill-opacity="0.78" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="166" y="449" font-size="11.5" text-anchor="end" fill="#8a5a12" font-weight="bold" line-height="16.7">20٪</text>
+<text direction="rtl" x="840" y="486" font-size="11.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="16.7">فیزیولوژیک باقی‌مانده (فسفولیپید، شیمیایی)</text>
+<rect x="180" y="474" width="620" height="20" rx="10" fill="#ffffff" stroke="#c9d4cc" stroke-width="0.5"/>
+<rect x="738.0" y="474" width="62.0" height="20" rx="10" fill="#6d7d75" fill-opacity="0.78" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="166" y="489" font-size="11.5" text-anchor="end" fill="#6d7d75" font-weight="bold" line-height="16.7">10٪</text>
+<text direction="rtl" x="60" y="520" font-size="10.5" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="15.2">بازسازی سد به نسبت نیاز دارد، نه به مقدار: افزودن یک جزء تنها، نسبت را بیشتر به هم می‌زند.</text>
+</svg>

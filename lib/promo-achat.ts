@@ -156,7 +156,7 @@ function versPromoLivre(l: Livre): ProduitPromo {
     slug: l.slug,
     titre: l.titre,
     sousTitre: l.sousTitre || "",
-    prix: l.prix,
+    prix: l.prix ?? 0,
     url: `${SITE}/books/${urlSlugLivre(l)}`,
     imageUrl: cover ? `${SITE}/api/covers/${cover}` : "",
     alt: `جلد کتاب ${l.titre}`,

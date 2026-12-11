@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>تفکیک سه مسیر پوسته‌ریزی: خشکی ساده، شوره و التهاب واقعی با پاسخ هرکدام</title>
+  <rect width="900" height="440" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#22302b">پوسته‌ریزی: سه مسیر، سه پاسخ</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">پوسته‌ریزیِ بدون پاسخ به مرطوب‌کننده، مسیر اول را رد می‌کند — قدم بعدی مراجعه است</text>
+
+  <g font-size="12.5">
+    <rect x="620" y="92" width="240" height="240" rx="12" fill="#fffdf9" stroke="#9dc4ab" stroke-width="1.6"/>
+    <text direction="rtl" x="846" y="124" text-anchor="start" fill="#2f6b45" font-size="14">مسیر ۱: خشکی ساده</text>
+    <text direction="rtl" x="846" y="152" text-anchor="start" fill="#5b6b64">پوستهٔ ریز و سفید</text>
+    <text direction="rtl" x="846" y="176" text-anchor="start" fill="#5b6b64">بدون قرمزی و التهاب</text>
+    <text direction="rtl" x="846" y="200" text-anchor="start" fill="#5b6b64">بیشتر: گونه و دور دهان</text>
+    <rect x="640" y="224" width="200" height="92" rx="8" fill="#eef4ef"/>
+    <text direction="rtl" x="826" y="252" text-anchor="start" fill="#2f6b45" font-size="12.5">پاسخ: آبرسانی + چربی‌رسانی</text>
+    <text direction="rtl" x="826" y="276" text-anchor="start" fill="#3f5a4d">حذف آب داغ و شویندهٔ قوی</text>
+    <text direction="rtl" x="826" y="300" text-anchor="start" fill="#3f5a4d">بهبود معمول: هفتهٔ اول</text>
+
+    <rect x="330" y="92" width="240" height="240" rx="12" fill="#fffdf9" stroke="#d7bb8a" stroke-width="1.6"/>
+    <text direction="rtl" x="556" y="124" text-anchor="start" fill="#8a6224" font-size="14">مسیر ۲: شوره</text>
+    <text direction="rtl" x="556" y="152" text-anchor="start" fill="#5b6b64">پوستهٔ چرب‌تر، زردتر</text>
+    <text direction="rtl" x="556" y="176" text-anchor="start" fill="#5b6b64">پوست سر، ابرو، پیشانی</text>
+    <text direction="rtl" x="556" y="200" text-anchor="start" fill="#5b6b64">خارش ممکن است همراه باشد</text>
+    <rect x="350" y="224" width="200" height="92" rx="8" fill="#fbf3e6"/>
+    <text direction="rtl" x="536" y="252" text-anchor="start" fill="#8a6224" font-size="12.5">پاسخ: شویندهٔ ضدشوره</text>
+    <text direction="rtl" x="536" y="276" text-anchor="start" fill="#6b5638">با توصیهٔ داروساز/پزشک</text>
+    <text direction="rtl" x="536" y="300" text-anchor="start" fill="#6b5638">مرطوب‌کننده به‌تنهایی کافی نیست</text>
+
+    <rect x="40" y="92" width="240" height="240" rx="12" fill="#fffdf9" stroke="#b4553f" stroke-width="1.6"/>
+    <text direction="rtl" x="266" y="124" text-anchor="start" fill="#8a3b28" font-size="14">مسیر ۳: التهاب واقعی</text>
+    <text direction="rtl" x="266" y="152" text-anchor="start" fill="#5b6b64">قرمزی، ضخیم شدن</text>
+    <text direction="rtl" x="266" y="176" text-anchor="start" fill="#5b6b64">خارش شبانه</text>
+    <text direction="rtl" x="266" y="200" text-anchor="start" fill="#5b6b64">پوستهٔ نقره‌ای یا تاول‌دار</text>
+    <rect x="60" y="224" width="200" height="92" rx="8" fill="#f9ece8"/>
+    <text direction="rtl" x="246" y="252" text-anchor="start" fill="#8a3b28" font-size="12.5">پاسخ: ارجاع به متخصص</text>
+    <text direction="rtl" x="246" y="276" text-anchor="start" fill="#7a4436">روتین، مکمل درمان است</text>
+    <text direction="rtl" x="246" y="300" text-anchor="start" fill="#7a4436">درماتیت/اگزما/پسوریازیس</text>
+
+    <rect x="40" y="360" width="820" height="56" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+    <text direction="rtl" x="846" y="394" font-size="13" text-anchor="start" fill="#2f6b45">قاعدهٔ ده روز: اگر مرطوب‌کنندهٔ ساده در ده روز جواب نداد، مسیر اول رد است — شویندهٔ قوی‌تر، پاسخ نیست</text>
+  </g>
+</svg>

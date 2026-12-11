@@ -1,20 +1,22 @@
 {
   "slug": "pust-mokhtalet-fa",
   "titre": "پوست مختلط در آب‌وهوای خشک",
-  "sousTitre": "راهبرد ناحیه‌ای: پاک‌سازی، آبرسانی، کنترل براقی و روتین فصلی",
+  "sousTitre": "شناخت فیزیولوژی پوست، تعادل چربی و رطوبت، تقویت سد پوستی و طراحی مراقبت تخصصی در اقلیم خشک",
   "auteur": "دکتر آریا مرادخانی",
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — ۱۳ فصل، پنج فرمول کارگاهی، ۱۸ شکل SVG، ۷ عکس آموزشی و طرح جلد؛ آمادهٔ بازبینی نهایی — ۱۱۹ صفحه (اندازه‌گیری‌شده)",
+  "statut": "بیست فصل آموزشی + ۱۶ سناریو + ۱۳ پیوست + ۱۳ فرمول — مخاطب: متخصصان، دانشجویان و مشاوران فرمولاسیون",
   "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران فروش، دانشجویان، مصرف‌کنندگان ساکن اقلیم خشک",
-  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "objectifPages": [
+    300,
+    350
+  ],
   "protection": {
     "filigrane": false,
     "accesProtege": false
   },
   "chapitres": [
-    "chapitres/00-pishgoftar.md",
     "chapitres/01-pust-mokhtalet-chist.md",
     "chapitres/02-sebum-ab-navaahi.md",
     "chapitres/03-tashkhis-afraghi.md",
@@ -27,40 +29,51 @@
     "chapitres/10-rotin-fasli.md",
     "chapitres/11-bokhari-safar-ab-sakht.md",
     "chapitres/12-bavarha-va-enteghab.md",
-    "chapitres/13-kargah-panj-formool.md",
+    "chapitres/13-sad-pusti.md",
+    "chapitres/14-mavad-moasser.md",
+    "chapitres/15-zedaftab-rooz-shab.md",
+    "chapitres/16-tasvin-formool.md",
+    "chapitres/17-kargah-formoolha.md",
+    "chapitres/18-nemune-sazi-batch.md",
+    "chapitres/19-motaleat-mordi.md",
+    "chapitres/20-mavad-kalidi.md",
     "chapitres/14-natije-giri.md",
     "chapitres/15-vazhenameh.md",
     "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/17-pivashtha.md"
   ],
   "avancement": {
     "redige": [
       "طرح ساختار (00-plan.md)",
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۳",
-      "نتیجه‌گیری",
-      "واژه‌نامه (۶ بخش)",
-      "منابع (۸ بخش، ۶۸ مدخل)",
-      "۱۰ پیوست",
+      "پیش‌گفتار و شناسنامه",
+      "۲۰ فصل آموزشی (۱ تا ۲۰)",
+      "۱۶ سناریوی آموزشی در فصل ۱۹",
+      "نتیجه‌گیری و واژه‌نامه (۱۱۳ مدخل)",
+      "منابع (۹ بخش، ۷۶ مدخل)",
+      "۱۳ پیوست",
       "دربارهٔ نویسنده",
-      "۱۸ شکل SVG + ۷ عکس آموزشی + طرح جلد"
+      "۲۸ شکل SVG + ۸ عکس آموزشی + طرح جلد",
+      "۱۳ فرمول کامل (جمع دقیقاً ۱۰۰٪)",
+      "PDF نهایی ۳۰۴ صفحه + HTML"
     ],
     "a_completer": [
       "بازبینی مستقل فارسی",
-      "تکمیل DOI منابع",
-      "تولید PDF نهایی"
+      "تکمیل DOI منابع"
     ],
     "plan": "content/livres/pust-mokhtalet-fa/00-plan.md"
   },
   "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
   "stats": {
-    "mots": 26948,
-    "tableaux": 161,
-    "svg": 18,
-    "photos": 7,
-    "pagesReelles": 119,
-    "pagesReellesPdf": 119
+    "mots": 69004,
+    "paragraphes": 1867,
+    "pagesPDF": 304,
+    "formules": 13,
+    "images": 37
   },
-  "couverture": "images/couverture/couverture.jpg"
+  "couverture": "images/couverture/couverture-pust-mokhtalet-fa.jpg",
+  "frontMatter": [
+    "chapitres/90-shenasnameh.md",
+    "chapitres/99-darbareh-nevisande.md",
+    "chapitres/00-pishgoftar.md"
+  ]
 }

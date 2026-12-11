@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>تصمیم انتخاب ضدآفتاب در شرایط خاص: کودکان، بارداری و بیماری‌های پوستی</title>
+  <rect width="900" height="420" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#22302b">ضدآفتاب در شرایط خاص: سه تصمیم</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">در هر سه مسیر، پوشش فیزیکی (سایه، پارچه) پایهٔ ثابت است</text>
+
+  <g font-size="12.5">
+    <rect x="620" y="92" width="240" height="230" rx="12" fill="#fffdf9" stroke="#cfc6b4"/>
+    <text direction="rtl" x="846" y="124" text-anchor="start" fill="#22302b" font-size="14">کودکان</text>
+    <text direction="rtl" x="846" y="154" text-anchor="start" fill="#5b6b64">زیر ۶ ماه: فقط پوشش و سایه</text>
+    <text direction="rtl" x="846" y="180" text-anchor="start" fill="#5b6b64">بالای ۶ ماه: ترجیح فیزیکی</text>
+    <text direction="rtl" x="846" y="206" text-anchor="start" fill="#5b6b64">(زینک/تیتانیوم)</text>
+    <text direction="rtl" x="846" y="240" text-anchor="start" fill="#8a6224">مرجع: اطفال و پوست</text>
+    <text direction="rtl" x="846" y="266" text-anchor="start" fill="#5b6b64">اولویت با کلاه و سایه</text>
+    <text direction="rtl" x="846" y="292" text-anchor="start" fill="#5b6b64">است؛ کرم مکمل است</text>
+
+    <rect x="330" y="92" width="240" height="230" rx="12" fill="#fffdf9" stroke="#cfc6b4"/>
+    <text direction="rtl" x="556" y="124" text-anchor="start" fill="#22302b" font-size="14">بارداری و شیردهی</text>
+    <text direction="rtl" x="556" y="154" text-anchor="start" fill="#5b6b64">ترجیح: فیزیکی ساده</text>
+    <text direction="rtl" x="556" y="180" text-anchor="start" fill="#5b6b64">پرهیز از مواد با دادهٔ محدود</text>
+    <text direction="rtl" x="556" y="214" text-anchor="start" fill="#8a6224">هر مکمل/دارو: با پزشک</text>
+    <text direction="rtl" x="556" y="248" text-anchor="start" fill="#5b6b64">ادعای مضر بودن قطعی</text>
+    <text direction="rtl" x="556" y="272" text-anchor="start" fill="#5b6b64">شیمیایی هم قطعی نیست —</text>
+    <text direction="rtl" x="556" y="296" text-anchor="start" fill="#5b6b64">گزینهٔ ساده‌تر کافی است</text>
+
+    <rect x="40" y="92" width="240" height="230" rx="12" fill="#fffdf9" stroke="#cfc6b4"/>
+    <text direction="rtl" x="266" y="124" text-anchor="start" fill="#22302b" font-size="14">بیماری پوستی فعال</text>
+    <text direction="rtl" x="266" y="154" text-anchor="start" fill="#5b6b64">درماتیت/اگزما/رزاسه</text>
+    <text direction="rtl" x="266" y="180" text-anchor="start" fill="#5b6b64">ملایم، فیزیکی، هماهنگ</text>
+    <text direction="rtl" x="266" y="206" text-anchor="start" fill="#5b6b64">با درمان تجویزی</text>
+    <text direction="rtl" x="266" y="240" text-anchor="start" fill="#8a3b28">داروها حساسیت به نور</text>
+    <text direction="rtl" x="266" y="264" text-anchor="start" fill="#8a3b28">می‌دهند: فقط پزشک</text>
+    <text direction="rtl" x="266" y="292" text-anchor="start" fill="#5b6b64">در تشدید: پوشش جایگزین</text>
+
+    <rect x="40" y="348" width="820" height="52" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+    <text direction="rtl" x="846" y="380" font-size="13" text-anchor="start" fill="#2f6b45">نکتهٔ مشترک: در شرایط خاص، «بدترین حالتِ قابل قبول» را انتخاب کنید نه «بهترین روی کاغذ» را</text>
+  </g>
+</svg>

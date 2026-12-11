@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>گردش کار نمونه‌سازی: از طرح فرمول تا ثبت بچ با حلقهٔ بازگشت در صورت شکست</title>
+  <rect width="900" height="420" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#22302b">گردش کار نمونه‌سازی: پنج گام و یک حلقهٔ بازگشت</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">تکرارپذیری مهم‌تر از «خوب بودنِ» یک بچ تصادفی است</text>
+
+  <g font-size="12.5">
+    <rect x="640" y="96" width="220" height="92" rx="12" fill="#fffdf9" stroke="#12261f" stroke-width="1.6"/>
+    <text direction="rtl" x="846" y="126" text-anchor="start" fill="#22302b" font-size="13.5">۱. طرح و توزین</text>
+    <text direction="rtl" x="846" y="152" text-anchor="start" fill="#5b6b64">نسخهٔ فرمول + ترازوی ۰٫۰۱</text>
+    <text direction="rtl" x="846" y="174" text-anchor="start" fill="#5b6b64">همهٔ اجزا وزنی، حتی آب</text>
+
+    <rect x="400" y="96" width="220" height="92" rx="12" fill="#fffdf9" stroke="#12261f" stroke-width="1.6"/>
+    <text direction="rtl" x="606" y="126" text-anchor="start" fill="#22302b" font-size="13.5">۲. ساخت کنترل‌شده</text>
+    <text direction="rtl" x="606" y="152" text-anchor="start" fill="#5b6b64">ترتیب فازها + دمای ثبت‌شده</text>
+    <text direction="rtl" x="606" y="174" text-anchor="start" fill="#5b6b64">سرعت و زمان اختلاط مشخص</text>
+
+    <rect x="160" y="96" width="220" height="92" rx="12" fill="#fffdf9" stroke="#12261f" stroke-width="1.6"/>
+    <text direction="rtl" x="366" y="126" text-anchor="start" fill="#22302b" font-size="13.5">۳. کنترل پس از ساخت</text>
+    <text direction="rtl" x="366" y="152" text-anchor="start" fill="#5b6b64">pH سرد · ظاهر · بو · قوام</text>
+    <text direction="rtl" x="366" y="174" text-anchor="start" fill="#5b6b64">مقایسه با نمونهٔ مرجع</text>
+
+    <rect x="40" y="96" width="100" height="92" rx="12" fill="#eef4ef" stroke="#2f6b45" stroke-width="1.6"/>
+    <text direction="rtl" x="126" y="132" text-anchor="start" fill="#2f6b45" font-size="13.5">۴. ثبت</text>
+    <text direction="rtl" x="126" y="158" text-anchor="start" fill="#2f6b45" font-size="12">برگهٔ بچ</text>
+
+    <path d="M 640 142 L 620 142" stroke="#8a5a12" stroke-width="2.4" fill="none"/>
+    <path d="M 400 142 L 380 142" stroke="#8a5a12" stroke-width="2.4" fill="none"/>
+    <path d="M 160 142 L 140 142" stroke="#8a5a12" stroke-width="2.4" fill="none"/>
+    <polygon points="632,136 644,142 632,148" fill="#8a5a12"/>
+    <polygon points="392,136 404,142 392,148" fill="#8a5a12"/>
+    <polygon points="152,136 164,142 152,148" fill="#8a5a12"/>
+
+    <rect x="40" y="236" width="820" height="88" rx="12" fill="#fbf3e6" stroke="#d7bb8a"/>
+    <text direction="rtl" x="846" y="266" font-size="13.5" text-anchor="start" fill="#8a6224">حلقهٔ بازگشت (وقتی کنترل رد کرد)</text>
+    <text direction="rtl" x="846" y="294" font-size="12.5" text-anchor="start" fill="#6b5638">فقط یک متغیر اصلاح می‌شود · بچ بعدی فقط با همان یک تغییر · تغییر سه‌گانه = شکست نامفهوم</text>
+    <text direction="rtl" x="846" y="316" font-size="12.5" text-anchor="start" fill="#6b5638">شکست مکرر ← بازنویسی برگهٔ ساخت، نه چهارمین تلاش پراکنده</text>
+
+    <rect x="40" y="344" width="820" height="52" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
+    <text direction="rtl" x="846" y="376" font-size="13" text-anchor="start" fill="#2f6b45">خروجی معتبر: دو بچ متوالی با اختلاف کمتر از ۵٪ در pH و ویسکوزیته — آن‌وقت نمونه به «تأیید موقت» می‌رسد</text>
+  </g>
+</svg>

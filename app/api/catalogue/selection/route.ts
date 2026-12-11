@@ -54,7 +54,7 @@ export async function GET(req: NextRequest) {
 
   const livres: ItemSelection[] = melanger(lireLivresPublies())
     .slice(0, 6)
-    .map((l) => ({ type: "book", slug: l.slug, titre: l.titre, sousTitre: l.sousTitre, prix: l.prix }));
+    .map((l) => ({ type: "book", slug: l.slug, titre: l.titre, sousTitre: l.sousTitre, prix: l.prix ?? 0 }));
 
   return NextResponse.json(
     { cours, formations, ateliers, livres },
