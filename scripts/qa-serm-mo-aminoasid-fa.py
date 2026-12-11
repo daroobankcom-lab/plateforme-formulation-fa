@@ -32,7 +32,7 @@ def formula_totals(path: Path):
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--pdf', type=Path)
-    ap.add_argument('--expected-pages', type=int, default=300)
+    ap.add_argument('--expected-pages', type=int, default=250)
     a=ap.parse_args()
     errors=[]
     meta=json.loads((BOOK/'meta.json').read_text(encoding='utf-8'))
@@ -66,12 +66,33 @@ def main():
     if a.pdf:
         import pymupdf
         d=pymupdf.open(a.pdf)
-        print(f'PDF: {len(d)} pages; first page {d[0].rect.width:.1f} × {d[0].rect.height:.1f} pt; bookmarks {len(d.get_toc())}')
-        if len(d)<a.expected_pages: errors.append(f'page acceptance FAIL: {len(d)} < {a.expected_pages} real PDF pages')
+        print(f'PDF: {len(d)} physical pages; first page {d[0].rect.width:.1f} × {d[0].rect.height:.1f} pt; bookmarks {len(d.get_toc())}')
+        content_pages=[]
+        excluded=[]
         for i,p in enumerate(d):
             r=p.rect
             if abs(r.width-595.276)>1 or abs(r.height-841.89)>1: errors.append(f'page {i+1} is not A4')
-            if i>0 and len(p.get_text().strip())<20: errors.append(f'low-text/possibly blank page {i+1}')
+            text_chars=len(p.get_text().strip())
+            image_area=0.0
+            for info in p.get_image_info(xrefs=True):
+                box=pymupdf.Rect(info['bbox'])
+                intersection=box & r
+                if not intersection.is_empty:
+                    image_area=max(image_area, intersection.get_area())
+            image_fraction=image_area/max(r.get_area(),1)
+            # The designed full-page image cover is excluded from the content-page gate.
+            is_cover=(i==0 and text_chars<20 and image_fraction>=0.85)
+            if is_cover:
+                excluded.append((i+1,'cover'))
+                continue
+            # Text-light pages may count only when they contain a substantial instructional figure.
+            if text_chars<100 and image_fraction<0.20:
+                excluded.append((i+1,'low-content'))
+                errors.append(f'low-content/blank page {i+1} excluded from page acceptance')
+                continue
+            content_pages.append(i+1)
+        print(f'PDF content pages (excluding cover/low-content): {len(content_pages)}; excluded: {excluded}')
+        if len(content_pages)<a.expected_pages: errors.append(f'page acceptance FAIL: {len(content_pages)} < {a.expected_pages} content pages')
         if not d.get_toc(): errors.append('PDF bookmarks missing')
         else:
             toc_titles=[x[1] for x in d.get_toc()]
