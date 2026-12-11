@@ -53,14 +53,14 @@
   },
   "notesImages": "شکل‌ها SVG اصیل با برچسب فارسی و بدون CDN؛ در PDF با موتور PyMuPDF و insert_htmlbox بازسازی می‌شوند.",
   "stats": {
-    "mots": 104966,
+    "mots": 106542,
     "chapitres": 20,
     "annexes": 1,
     "svg": 31,
     "photos": 7,
-    "pagesReelles": 310,
+    "pagesReelles": 314,
     "tableaux": 487,
-    "pagesReellesPdf": 310,
+    "pagesReellesPdf": 314,
     "formules": 16,
     "references": 535
   },
