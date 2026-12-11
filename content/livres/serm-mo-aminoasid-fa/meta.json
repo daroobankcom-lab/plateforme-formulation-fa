@@ -1,20 +1,19 @@
 {
   "slug": "serm-mo-aminoasid-fa",
   "titre": "سرم مو و آمینواسیدها",
-  "sousTitre": "از ساختار ساقه و اندازهٔ مولکول تا فرمول سرم آبی، صافی، آبرسانی و ادعای قابل دفاع",
-  "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "sousTitre": "شیمی پروتئین، ساختار کراتین، مواد عملکردی و فرمولاسیون تخصصی محصولات مراقبت از مو",
+  "auteur": "Dr. Aria Moradkhani",
+  "auteurTitre": "PharmD, University of Tehran — Cosmetic & Personal-Care Formulation Specialist",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن، ۱۶ شکل و ۶ تصویر آموزشی و طرح جلد — ۸۹ صفحه (اندازه‌گیری‌شده)",
+  "statut": "نسخهٔ بازنگری‌شده: ۲۰ فصل اصلی، پیش‌متن و ۱۵ فرمول توسعه‌ای؛ PDF بازبینی ۱۲۰ صفحهٔ واقعی A4 دارد و تا تکمیل حداقل ۳۰۰ صفحه منتشر نشده است.",
   "cible": "فرمولاتورها، تولیدکنندگان محصولات مو، آرایشگران و سالن‌ها، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۲۰)",
+  "objectifPages": "هدف انتشار: ۳۲۰ صفحهٔ واقعی A4؛ شمارش فقط پس از ساخت PDF نهایی معتبر است",
   "protection": {
     "filigrane": false,
     "accesProtege": false
   },
   "chapitres": [
-    "chapitres/00-pishgoftar.md",
     "chapitres/01-serm-mo-panj-porsesh.md",
     "chapitres/02-sakhtar-saghe-aminoasid.md",
     "chapitres/03-peptide-protein-hydrolyzed.md",
@@ -28,36 +27,74 @@
     "chapitres/11-kargah-panj-formool-serm.md",
     "chapitres/12-imani-avar-e-erja.md",
     "chapitres/13-edaa-barchasb-moghararat.md",
+    "chapitres/14-aminoacid-atlas.md",
+    "chapitres/15-protein-molecular-weight.md",
+    "chapitres/16-serum-architectures.md",
+    "chapitres/17-scaleup-records.md",
+    "chapitres/18-efficacy-qc.md",
+    "chapitres/19-troubleshooting.md",
     "chapitres/14-natije-giri.md",
+    "chapitres/18-15-formool-kamel.md",
     "chapitres/15-vazhenameh.md",
     "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/17-pivashtha.md"
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار (00-plan.md)",
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۴",
-      "واژه‌نامه",
-      "منابع",
-      "پیوست‌ها",
-      "دربارهٔ نویسنده",
-      "۱۶ شکل SVG",
-      "۶ تصویر آموزشی",
-      "طرح جلد"
+      "۲۰ فصل اصلی",
+      "شناسنامه و زندگی‌نامه در پیش‌متن",
+      "پانزده فرمول توسعه‌ای با موازنهٔ ۱۰۰٪",
+      "منابع و پیوست‌ها",
+      "جلد ۳۰۰ dpi"
     ],
-    "a_completer": [],
-    "plan": "content/livres/serm-mo-aminoasid-fa/00-plan.md"
+    "a_completer": [
+      "توسعهٔ محتوای علمی برای رسیدن به حداقل ۳۰۰ صفحهٔ واقعی A4؛ نسخهٔ فعلی ۱۲۰ صفحه است",
+      "آزمون‌های واقعی پایداری/چالشی/عملکردی برای نمونه‌فرمول‌ها؛ هیچ نتیجه‌ای جعل نشده است",
+      "تأیید نهایی مقررات هر بازار و QA نهایی پیش از جایگزینی PDF فروشگاه"
+    ],
+    "plan": "content/livres/serm-mo-aminoasid-fa/meta.json"
   },
-  "notesImages": "۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر آموزشی (شبیه‌سازی‌شده، با ذکر در شرح)؛ جلد «کتاب بیست و پنجم» با نگارهٔ قطرهٔ سرم، پیوند پپتیدی و تار مو.",
+  "notesImages": "۱۶ نمودار SVG، شش تصویر آموزشی موجود و تصویر رسمی نویسنده (فایل اصلی public/images/auteur/dr-aria-moradkhani.jpg)؛ جلد اختصاصی 2480×3508، 300 dpi.",
   "couverture": "images/couverture/couverture-serm-mo-aminoasid-fa.jpg",
   "stats": {
-    "mots": 21587,
-    "tableaux": 113,
+    "mots": 31028,
+    "tableaux": 64,
     "svg": 16,
-    "photos": 6,
-    "pagesReelles": 89,
-    "pagesReellesPdf": 89
-  }
+    "photos": 7,
+    "pagesReelles": 120,
+    "pagesReellesPdf": 120,
+    "pagesPDFReview": 120,
+    "pagesCibleAtteinte": false,
+    "sources": 37,
+    "doi": 7
+  },
+  "titreAnglais": "Hair Serums and Amino Acids: Hair Fiber Science, Functional Ingredients and Advanced Formulation",
+  "frontMatter": [
+    "chapitres/00-shenasname.md",
+    "chapitres/99-darbareh-nevisande.md",
+    "chapitres/00-pishgoftar.md"
+  ],
+  "chapitresPrincipaux": [
+    "chapitres/01-serm-mo-panj-porsesh.md",
+    "chapitres/02-sakhtar-saghe-aminoasid.md",
+    "chapitres/03-peptide-protein-hydrolyzed.md",
+    "chapitres/04-shimi-serm-abi.md",
+    "chapitres/05-mavad-safi-kationi.md",
+    "chapitres/06-abresanha-panthenol-glycerin.md",
+    "chapitres/07-mavad-faale-motakhases.md",
+    "chapitres/08-ph-bar-sathi.md",
+    "chapitres/09-paydari-negahdarande-basteh.md",
+    "chapitres/10-sakht-serm.md",
+    "chapitres/11-kargah-panj-formool-serm.md",
+    "chapitres/12-imani-avar-e-erja.md",
+    "chapitres/13-edaa-barchasb-moghararat.md",
+    "chapitres/14-aminoacid-atlas.md",
+    "chapitres/15-protein-molecular-weight.md",
+    "chapitres/16-serum-architectures.md",
+    "chapitres/17-scaleup-records.md",
+    "chapitres/18-efficacy-qc.md",
+    "chapitres/19-troubleshooting.md",
+    "chapitres/14-natije-giri.md"
+  ],
+  "pdfReview": "serm-mo-aminoasid-fa-review.pdf"
 }

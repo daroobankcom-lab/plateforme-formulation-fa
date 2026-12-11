@@ -309,6 +309,21 @@ class Paginator:
             self.page.show_pdf_page(rect, fig, 0)
             self.y += h
             return h
+        if svg.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp"} and svg.exists():
+            pix = pymupdf.Pixmap(str(svg))
+            max_w = min(width, 180 if "نویسنده" in alt else width)
+            max_h = 245 if "نویسنده" in alt else 300
+            scale = min(max_w / pix.width, max_h / pix.height)
+            w, h = pix.width * scale, pix.height * scale
+            if h > self.room() and self.y > TOP:
+                self.new_page()
+            if self.page is None:
+                self.new_page()
+            x0 = MARGIN_X0 + (width - w) / 2
+            rect = pymupdf.Rect(x0, self.y, x0 + w, self.y + h)
+            self.page.insert_image(rect, filename=str(svg), keep_proportion=True)
+            self.y += h + 4
+            return h + 4
         return 0.0
 
     def close(self):
@@ -336,11 +351,12 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     title_html = f"""
     <div class="tpage">
       <div class="t-series">مجموعهٔ فرمولاسیون و بهداشت</div>
-      <div class="t-title">{htmlmod.escape(titre)}</div>
+        <div class="t-title">{htmlmod.escape(titre)}</div>
       <div class="t-sub">{htmlmod.escape(sous)}</div>
+      <div class="t-en">{htmlmod.escape(meta.get('titreAnglais', ''))}</div>
       <div class="t-rule"></div>
       <div class="t-author">{htmlmod.escape(auteur)}
-        <small>داروساز، متخصص لوازم آرایشی و بهداشتی</small></div>
+        <small>{htmlmod.escape(meta.get('auteurTitre', ''))}</small></div>
       <div class="t-ed">{htmlmod.escape(meta.get('edition', ''))}</div>
     </div>"""
     tcss = CSS + """
@@ -348,6 +364,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     .t-series{font-size:11pt;color:#5b6b63;margin-bottom:9mm}
     .t-title{font-size:26pt;font-weight:800;line-height:1.5;color:#12261f}
     .t-sub{font-size:12pt;line-height:1.9;color:#3d5a4d;margin-top:7mm}
+    .t-en{font-size:8.7pt;line-height:1.5;color:#66766e;margin-top:3mm;direction:ltr;text-align:center}
     .t-rule{width:34mm;height:2.4pt;background:#8a5a12;margin:12mm 0 9mm}
     .t-author{font-size:13pt;font-weight:800}
     .t-author small{display:block;font-weight:400;font-size:10pt;color:#5b6b63;margin-top:2mm}
@@ -356,52 +373,22 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     title_page.insert_htmlbox(pymupdf.Rect(56, 40, 539, 800), title_html, css=tcss,
                               archive=archive, scale_low=1)
 
-    # ---- mentions légales ---------------------------------------------
-    legal = doc.new_page(width=PAGE_W, height=PAGE_H)
-    legal_html = """
-    <div style="padding-top:90mm;line-height:2.0;color:#25362f">
-      <h2 style="font-size:15pt">اطلاعات نشر و استفاده</h2>
-      <p>رژلب بدون خشکی — علم فرمولاسیون، انتخاب مواد اولیه، آبرسانی، ماندگاری و کنترل کیفیت</p>
-      <p>نسخهٔ بازسازی‌شده، ۱۴۰۵ / ۲۰۲۶</p>
-      <p>© مجموعهٔ فرمولاسیون و بهداشت. حقوق نشر محفوظ است. بازنشر یا توزیع تجاری تمام یا بخشی از این اثر، جز در موارد مجاز قانونی، نیازمند اجازهٔ کتبی صاحب حق است.</p>
-      <p>این اثر آموزشی است؛ فرمول‌ها نقطهٔ شروع تحقیق و توسعه‌اند، نه دستور تولید یا تأیید ایمنی برای عرضه. ارزیابی ایمنی، آزمون پایداری، بررسی مقررات و تأیید مسئول فنی پیش از عرضه الزامی است.</p>
-      <p>ISBN: برای این نسخه تخصیص داده نشده است.</p>
-    </div>"""
-    legal.insert_htmlbox(pymupdf.Rect(64, 50, 531, 790), legal_html, css=CSS, archive=archive, scale_low=1)
+    # ---- front matter: copyright, biography, preface -------------------
+    def load_chapters(paths):
+        result = []
+        for rel in paths:
+            md = (root / rel).read_text(encoding="utf-8")
+            m = re.search(r"^#\s+(.+)$", md, re.M)
+            result.append((rel, m.group(1).strip() if m else Path(rel).stem, md))
+        return result
 
-    # ---- زندگینامهٔ نویسنده پیش از فهرست -----------------------------
-    bio_page = doc.new_page(width=PAGE_W, height=PAGE_H)
-    author_photo = REPO / "public/images/auteur/dr-aria-moradkhani.jpg"
-    bio_html = """
-    <div style="padding-top:13mm;color:#20352c;line-height:1.9">
-      <h1 style="font-size:20pt;margin-bottom:8mm">دربارهٔ نویسنده</h1>
-      <p style="font-size:15pt;font-weight:bold">Dr. Aria Moradkhani</p>
-      <p><b>PharmD, University of Tehran</b><br/>Cosmetic &amp; Personal-Care Formulation Specialist</p>
-      <p>دکتر آریا مرادخانی داروساز و متخصص فرمولاسیون محصولات مراقبت شخصی و آرایشی است. این کتاب با رویکردی آموزشی و محتاطانه، زبان فرمولاسیون، ارزیابی عملکرد و مسئولیت ایمنی را به هم پیوند می‌دهد.</p>
-      <p>در این اثر، ادعاهای عملکردی از داده‌های آزمون تفکیک شده‌اند و فرمول‌های آموزشی به‌عنوان نقطهٔ شروع توسعه معرفی می‌شوند؛ هیچ نتیجهٔ آزمایشگاهیِ انجام‌نشده‌ای به‌عنوان دادهٔ واقعی گزارش نشده است.</p>
-    </div>"""
-    bio_page.insert_htmlbox(pymupdf.Rect(64, 52, 531, 420), bio_html, css=CSS, archive=archive, scale_low=1)
-    if author_photo.exists():
-        bio_page.insert_image(pymupdf.Rect(360, 455, 505, 648), filename=str(author_photo), keep_proportion=True)
-        bio_page.insert_htmlbox(pymupdf.Rect(64, 470, 350, 650),
-          "<p style='font-size:10pt;color:#52635b'>تصویر نویسنده</p>", css=CSS, archive=archive, scale_low=1)
-
-    # ---- sommaire (2 pages réservées avant pagination du corps) --------
-    doc.new_page(width=PAGE_W, height=PAGE_H)
-    doc.new_page(width=PAGE_W, height=PAGE_H)
-
-    # ---- corps --------------------------------------------------------
-    chapters = []
-    for rel in meta["chapitres"]:
-        if Path(rel).name == "99-darbareh-nevisande.md":
-            continue  # زندگینامه در صفحات ابتدایی درج شده است
-        md = (root / rel).read_text(encoding="utf-8")
-        m = re.search(r"^#\s+(.+)$", md, re.M)
-        chapters.append((rel, m.group(1).strip() if m else Path(rel).stem, md))
-
+    front = load_chapters(meta.get("frontMatter", []))
+    chapters = load_chapters(meta["chapitres"])
     pag = Paginator(doc, archive)
     starts: list[tuple[str, int]] = []
-    for rel, chapter_title, md in chapters:
+
+    def place_chapters(items):
+      for rel, chapter_title, md in items:
         pag.new_page()
         starts.append((chapter_title, pag.doc.page_count))
         blocks = md_to_blocks(md)
@@ -438,21 +425,27 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                     continue
                 pag.new_page()
             for g in group:
-                if g["kind"] == "figure" and g.get("src", "").lower().endswith(".svg"):
+                if g["kind"] == "figure":
                     pag.place_figure(g["src"], g.get("alt", ""), root / "chapitres", BODY_W)
                 else:
                     pag.place(g["html"], g["h"])
             i += len(group)
+
+    # Front matter precedes the contents page; the page index is retained while
+    # the main text is paginated, so the TOC can be filled with final page numbers.
+    place_chapters(front)
+    toc_index = pag.doc.page_count
+    pag.new_page()
+    place_chapters(chapters)
     pag.close()
     # compact() peut avoir remplacé l'objet Document : on récupère la référence
     doc = pag.doc
 
     # ---- sommaire paginé ----------------------------------------------
-    def _toc_rows(items):
-        return "".join(
-            f'<tr><td class="tn">{htmlmod.escape(t)}</td><td class="tp">{fa_num(p)}</td></tr>'
-            for t, p in items
-        )
+    rows = "".join(
+        f'<tr><td class="tn">{htmlmod.escape(t)}</td><td class="tp">{fa_num(p)}</td></tr>'
+        for t, p in starts
+    )
     def _toc_css(fs, pad, lh):
         return CSS + f"""
         .toc h1{{font-size:17pt;font-weight:800;margin:0 0 6mm;color:#12261f}}
@@ -463,39 +456,37 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         .toctab td.tp{{text-align:left;width:14%;color:#8a5a12;font-weight:800}}
         """
 
-    # فهرست در دو صفحهٔ رزروشده توزیع می‌شود تا صفحات آغازین پر و
-    # شماره‌های صفحه با صفحه‌آرایی نهایی کتاب تطبیق داشته باشند.
-    toc_pages = [doc[4], doc[5]]
+    toc_html = (
+        f'<div class="toc"><h1>فهرست مطالب</h1>'
+        f'<table class="toctab"><tbody>{rows}</tbody></table></div>'
+    )
     toc_box = pymupdf.Rect(56, 52, 539, 800)
-    midpoint = (len(starts) + 1) // 2
-    for toc_page, items in zip(toc_pages, (starts[:midpoint], starts[midpoint:])):
-        toc_html = (
-            f'<div class="toc"><h1>فهرست مطالب</h1>'
-            f'<table class="toctab"><tbody>{_toc_rows(items)}</tbody></table></div>'
+    toc_page = doc[toc_index]
+    # درج فهرست: اگر محتوا جا نشود، insert_htmlbox بی‌صدا انجام نمی‌شود؛
+    # بنابراین با چیدمان‌های تدریجاً جمع‌وجورتر و مقیاس مجاز دوباره تلاش می‌شود.
+    _toc_done = False
+    for _fs, _pad, _lh, _low in ((9.4, "1.35mm", "1.6", 1.0),
+                                 (8.6, "1.0mm", "1.45", 0.9),
+                                 (8.0, "0.7mm", "1.35", 0.75),
+                                 (7.4, "0.5mm", "1.25", 0.6)):
+        _res = toc_page.insert_htmlbox(
+            toc_box, toc_html, css=_toc_css(_fs, _pad, _lh),
+            archive=archive, scale_low=_low,
         )
-        _toc_done = False
-        for _fs, _pad, _lh, _low in ((9.4, "1.35mm", "1.6", 1.0),
-                                     (8.6, "1.0mm", "1.45", 0.9),
-                                     (8.0, "0.7mm", "1.35", 0.75),
-                                     (7.4, "0.5mm", "1.25", 0.6)):
-            _res = toc_page.insert_htmlbox(
-                toc_box, toc_html, css=_toc_css(_fs, _pad, _lh),
-                archive=archive, scale_low=_low,
-            )
-            _spare = _res[0] if isinstance(_res, tuple) else _res
-            if isinstance(_spare, (int, float)) and _spare >= 0:
-                _toc_done = True
-                break
-            if toc_page.get_text().strip():
-                _toc_done = True
-                break
-        if not _toc_done:
-            print("WARN: بخشی از فهرست مطالب درج نشد (سرریز محتوا)")
+        _spare = _res[0] if isinstance(_res, tuple) else _res
+        if isinstance(_spare, (int, float)) and _spare >= 0:
+            _toc_done = True
+            break
+        if toc_page.get_text().strip():
+            _toc_done = True
+            break
+    if not _toc_done:
+        print("WARN: فهرست مطالب درج نشد (سرریز محتوا)")
 
     # ---- folios --------------------------------------------------------
     total = doc.page_count
     for n, page in enumerate(doc, start=1):
-        if n <= 6:
+        if n <= 2:
             continue
         page.insert_htmlbox(
             pymupdf.Rect(40, 816, 555, 834),

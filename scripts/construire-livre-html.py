@@ -6,7 +6,7 @@
 import json, re, sys, html, os, glob
 
 BOOK_DIR = sys.argv[1] if len(sys.argv) > 1 else 'content/livres/emulsionha-paedari-fa'
-STYLE_PATH = sys.argv[2] if len(sys.argv) > 2 else '/tmp/livre-style.css'
+STYLE_PATH = sys.argv[2] if len(sys.argv) > 2 else os.path.join(BOOK_DIR, 'livre-style.css')
 
 meta = json.load(open(os.path.join(BOOK_DIR, 'meta.json'), encoding='utf-8'))
 titre = meta['titre']; sous = meta.get('sousTitre', ''); auteur = meta.get('auteur', '')
@@ -47,10 +47,6 @@ def split_row(line):
 NUM = r'(?:[۰-۹0-9]+)[.)]'
 
 def md_to_html(md):
-    # Repair emphasis markers split by editorial line wrapping before block parsing.
-    md = re.sub(r'\*\*([^*]+?)\*\*',
-                lambda m: '**' + re.sub(r'\s*\n\s*', ' ', m.group(1)) + '**',
-                md, flags=re.S)
     lines = md.splitlines()
     out = []
     i = 0
@@ -117,11 +113,7 @@ def md_to_html(md):
             else:
                 text = (text + '\n' + p) if text else p
         # پاراگراف چندخطی: خطوط را با <br> در جای زاویهٔ ادامه نگه می‌داریم؟ ساده: فقط متن
-        rendered = inline(text)
-        # متن چندخطی قدیمی گاهی نشانگر Markdown را در مرز خط می‌شکند؛
-        # پس از ادغام خطوط، بولدهای باقی‌مانده را به HTML تبدیل می‌کنیم.
-        rendered = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', rendered)
-        out.append(f'<p>{rendered}</p>')
+        out.append(f'<p>{inline(text)}</p>')
     return '\n'.join(out)
 
 def slugify(s, idx):
@@ -129,23 +121,27 @@ def slugify(s, idx):
     s = re.sub(r'[\s_]+', '-', s).strip('-')
     return f'c{idx}-{s}'[:80]
 
-# ── ساخت فصل‌ها
+# ── متن پیشین و فصل‌ها
 chapters = meta['chapitres']
+front_matter = meta.get('frontMatter', [])
 toc_entries = []
+front_html = []
 chapter_html = []
-for idx, rel in enumerate(chapters):
+
+def render_chapter(rel, idx, destination):
     path = os.path.join(BOOK_DIR, rel)
-    md = open(path, encoding='utf-8').read()
-    md = md.strip()
-    # عنوان فصل = خط اول h1
-    first = md.splitlines()[0]
-    title = re.sub(r'^#\s+', '', first).strip()
-    body_md = '\n'.join(md.splitlines()[1:])
+    md = open(path, encoding='utf-8').read().strip()
+    lines = md.splitlines()
+    title = re.sub(r'^#\s+', '', lines[0]).strip()
+    body_md = '\n'.join(lines[1:])
     sid = slugify(title, idx)
-    if os.path.basename(rel) == '99-darbareh-nevisande.md':
-        continue  # زندگینامه در صفحات ابتدایی پیش از فهرست نمایش داده می‌شود
     toc_entries.append((sid, title))
-    chapter_html.append(f'<h1 id="{sid}">{inline(title)}</h1>\n{md_to_html(body_md)}')
+    destination.append(f'<section class="chapter" id="{sid}"><h1>{inline(title)}</h1>\n{md_to_html(body_md)}</section>')
+
+for idx, rel in enumerate(front_matter):
+    render_chapter(rel, idx, front_html)
+for idx, rel in enumerate(chapters, start=len(front_matter)):
+    render_chapter(rel, idx, chapter_html)
 
 # ── فهرست
 toc_items = ''.join(f'<li><a href="#{sid}">{esc(title)}</a></li>\n' for sid, title in toc_entries)
@@ -166,10 +162,9 @@ html_doc = f'''<!DOCTYPE html>
 <meta property="og:title" content="{esc(titre)}" />
 <meta property="og:description" content="{esc((sous or titre)[:157])}" />
 <meta property="og:image" content="{esc(couverture)}" />
+<meta name="book:title:english" content="{esc(meta.get('titreAnglais', ''))}" />
 <meta name="robots" content="index, follow" />
-<style>
-{css}
-</style>
+<link rel="stylesheet" href="livre-style.css" />
 </head>
 <body>
 <section class="couverture">
@@ -181,23 +176,11 @@ html_doc = f'''<!DOCTYPE html>
 <section class="page-titre">
   <h1>{esc(titre)}</h1>
   <p class="sous">{esc(sous)}</p>
+  <p class="titre-en">{esc(meta.get('titreAnglais', ''))}</p>
   <p class="auteur">{esc(auteur)}</p>
+  <p class="auteur-titre">{esc(meta.get('auteurTitre', ''))}</p>
 </section>
-<section class="mentions-legales">
-  <h1>اطلاعات نشر و استفاده</h1>
-  <p>نسخهٔ بازسازی‌شده، ۱۴۰۵ / ۲۰۲۶</p>
-  <p>© مجموعهٔ فرمولاسیون و بهداشت. حقوق نشر محفوظ است. بازنشر یا توزیع تجاری تمام یا بخشی از این اثر، جز در موارد مجاز قانونی، نیازمند اجازهٔ کتبی صاحب حق است.</p>
-  <p>این اثر آموزشی است؛ فرمول‌ها نقطهٔ شروع تحقیق و توسعه‌اند، نه دستور تولید یا تأیید ایمنی برای عرضه. ارزیابی ایمنی، آزمون پایداری، بررسی مقررات و تأیید مسئول فنی پیش از عرضه الزامی است.</p>
-  <p>ISBN: برای این نسخه تخصیص داده نشده است.</p>
-</section>
-<section class="author-bio">
-  <h1>دربارهٔ نویسنده</h1>
-  <img src="../../../public/images/auteur/dr-aria-moradkhani.jpg" alt="Dr. Aria Moradkhani" />
-  <h2>Dr. Aria Moradkhani</h2>
-  <p><strong>PharmD, University of Tehran</strong><br/>Cosmetic &amp; Personal-Care Formulation Specialist</p>
-  <p>دکتر آریا مرادخانی داروساز و متخصص فرمولاسیون محصولات مراقبت شخصی و آرایشی است. این کتاب با رویکردی آموزشی و محتاطانه، زبان فرمولاسیون، ارزیابی عملکرد و مسئولیت ایمنی را به هم پیوند می‌دهد.</p>
-  <p>در این اثر، ادعاهای عملکردی از داده‌های آزمون تفکیک شده‌اند و فرمول‌های آموزشی به‌عنوان نقطهٔ شروع توسعه معرفی می‌شوند؛ هیچ نتیجهٔ آزمایشگاهیِ انجام‌نشده‌ای به‌عنوان دادهٔ واقعی گزارش نشده است.</p>
-</section>
+{chr(10).join(front_html)}
 <section class="toc">
   <h1>فهرست مطالب</h1>
   <ol>
