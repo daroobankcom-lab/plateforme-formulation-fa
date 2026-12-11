@@ -95,21 +95,37 @@ def md_to_blocks(md: str) -> list[dict]:
             i += 1
             continue
 
-        if line.lstrip().startswith("|") and i + 1 < len(lines) and re.match(r"^\s*\|?[\s:|-]+\|?\s*$", lines[i + 1]):
+        if (line.lstrip().startswith("|") and i + 1 < len(lines)
+                and (re.match(r"^\s*\|?[\s:|-]+\|?\s*$", lines[i + 1])
+                     or lines[i + 1].lstrip().startswith("|"))):
             flush_list()
             block = []
             while i < len(lines) and lines[i].lstrip().startswith("|"):
                 block.append(lines[i].strip())
                 i += 1
             head = [c.strip() for c in block[0].strip("|").split("|")]
-            rows = [[c.strip() for c in r.strip("|").split("|")] for r in block[2:]]
+            body_rows = block[1:]
+            if body_rows and re.match(r"^\|?[\s:|-]+\|?$", body_rows[0].lstrip("-|: ").replace("-", "-") + "-") and set(body_rows[0].replace("|", "").replace(" ", "")) <= set("-:"):
+                body_rows = body_rows[1:]
+            elif body_rows and set(body_rows[0].replace("|", "").replace(" ", "")) <= set("-:"):
+                body_rows = body_rows[1:]
+            ncol = len(head)
+            rows = []
+            for r in body_rows:
+                cells = [c.strip() for c in r.strip("|").split("|")]
+                if len(cells) < ncol:
+                    cells += [""] * (ncol - len(cells))
+                elif len(cells) > ncol:
+                    cells = cells[:ncol - 1] + [" | ".join(cells[ncol - 1:])]
+                rows.append(cells)
             html = ['<div class="tw"><table><thead><tr>']
             html += [f"<th>{inline(c)}</th>" for c in head]
             html.append("</tr></thead><tbody>")
             for r in rows:
                 html.append("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>")
             html.append("</tbody></table></div>")
-            blocks.append({"kind": "table", "html": "".join(html)})
+            blocks.append({"kind": "table", "html": "".join(html),
+                           "head": head, "rows": rows})
             continue
 
         if re.match(r"^\s*[-*]\s+", line):
@@ -133,8 +149,12 @@ def md_to_blocks(md: str) -> list[dict]:
 
         if line.startswith(">"):
             flush_list()
-            blocks.append({"kind": "quote", "html": f"<blockquote>{inline(line.lstrip('> ').strip())}</blockquote>"})
-            i += 1
+            qlines = []
+            while i < len(lines) and lines[i].startswith(">"):
+                qlines.append(lines[i].lstrip(">").strip())
+                i += 1
+            qtext = " ".join(q for q in qlines if q)
+            blocks.append({"kind": "quote", "html": f"<blockquote>{inline(qtext)}</blockquote>"})
             continue
 
         m = re.fullmatch(r"!\[([^\]]*)\]\(([^)]+)\)", line.strip())
@@ -296,6 +316,56 @@ class Paginator:
             self.place(body, self.measure(body))
         return True
 
+    def place_table(self, block: dict) -> None:
+        """Pose un tableau en le paginant sur des frontières de lignes.
+
+        Évite qu'une ligne isolée reste seule en haut d'une page : la coupure
+        se fait toujours entre deux lignes, en répétant l'en-tête.
+        """
+        head = block.get("head") or []
+        rows = list(block.get("rows") or [])
+        if not rows:
+            self.place(block["html"], block["h"])
+            return
+
+        def render(part):
+            return ('<div class="tw"><table><thead><tr>' +
+                    "".join(f"<th>{inline(c)}</th>" for c in head) +
+                    "</tr></thead><tbody>" +
+                    "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>"
+                            for r in part) +
+                    "</tbody></table></div>")
+
+        while rows:
+            # combien de lignes tiennent dans l'espace restant ?
+            fit = 0
+            while fit < len(rows):
+                if self.measure(render(rows[:fit + 1])) + 3 > self.room():
+                    break
+                fit += 1
+            # Une seule ligne ne remplit pas une page : on préfère commencer
+            # le tableau sur une page neuve plutôt que d'isoler une ligne.
+            if fit <= 1 and len(rows) > 2 and self.y > TOP:
+                self.new_page()
+                continue
+            if fit == 0:
+                if self.y > TOP:
+                    self.new_page()
+                    continue
+                # page entière : au moins une ligne, sinon boucle infinie
+                fit = 1
+            # ne jamais laisser une seule ligne pour la page suivante
+            if len(rows) - fit == 1 and fit >= 2:
+                fit -= 1
+            part, rows = rows[:fit], rows[fit:]
+            html = render(part)
+            h = self.measure(html)
+            # arrondi : la mesure peut être légèrement optimiste sur une page
+            # brouillon très haute, ce qui ferait déborder la dernière ligne.
+            self.place(html, h + 3)
+            if rows:
+                self.new_page()
+
     def place_figure(self, src: str, alt: str, base: Path, width: float) -> float:
         svg = (base / src).resolve() if not Path(src).is_absolute() else Path(src)
         if svg.suffix.lower() == ".svg" and svg.exists():
@@ -313,6 +383,147 @@ class Paginator:
 
     def close(self):
         self.scratch_doc.close()
+
+
+def _p(path: Path) -> str:
+    """Chemin utilisable dans une URL CSS/HTML (insert_htmlbox résout file://)."""
+    try:
+        return path.resolve().as_uri()
+    except ValueError:  # pragma: no cover
+        return str(path)
+
+
+def _mm(x: float) -> float:
+    return x * 72 / 25.4
+
+
+# ---- pages liminaires (licence, auteur, note de lecture) ---------------
+# Un bloc `preamble` du meta.json décrit ce qui doit précéder le corps :
+#   {"kind": "copyright" | "author" | "note", ...}
+# Absent → comportement historique strictement inchangé (aucune page ajoutée).
+
+COPYRIGHT_TXT = (
+    "© ۲۰۲۶ دکتر آریا مرادخانی. تمام حقوق محفوظ است.\n"
+    "این کتاب فقط برای آموزش، مطالعهٔ شخصی و مرجع حرفه‌ای ارائه می‌شود. "
+    "هیچ بخشی از آن، مجوز انجام پیلینگ حرفه‌ای، نسخه‌نویسی یا تشخیص پزشکی نیست.\n"
+    "محتوای این کتاب جایگزین مشاوره، تشخیص یا درمان پزشکی نیست. "
+    "برای هر وضعیت پوستی پایدار، دردناک یا مشکوک، به متخصص پوست مراجعه کنید.\n"
+    "هیچ ادعای آزمایشگاهی، بالینی یا پایداری در این کتاب بدون ذکر منبع ارائه نشده است؛ "
+    "جایی که شواهد محدود یا متناقض است، این موضوع در متن تصریح شده است.\n"
+    "نام تجاری و نام سازندگان محصولات، فقط برای شناخت عمومی و با ذکر منبع آمده است و "
+    "به معنی تأیید یا توصیه نیست.\n"
+    "ویرایش: نسخهٔ اول — ۲۰۲۶\n"
+    "ISBN: در انتظار تخصیص (این فیلد تا دریافت شناسهٔ رسمی خالی می‌ماند)\n"
+    "ناشر/مجموعه: مجموعهٔ فرمولاسیون و بهداشت\n"
+    "زبان: فارسی\n"
+    "چاپ و بازتولید، ترجمه یا توزیع دیجیتال بدون اجازهٔ کتبی ممنوع است.\n"
+    "یادداشت تولید: این PDF با اسکریپت scripts/construire-livre-pdf.py از فایل‌های "
+    "Markdown همان پوشه ساخته می‌شود؛ شمارهٔ صفحه‌ها و فهرست مطالب به‌صورت خودکار "
+    "از ساختار PDF استخراج می‌شوند."
+)
+
+
+def _front_page_licence(doc: pymupdf.Document, archive: pymupdf.Archive, meta: dict) -> None:
+    page = doc.new_page(width=PAGE_W, height=PAGE_H)
+    titre = htmlmod.escape(meta.get("titre", ""))
+    auteur = htmlmod.escape(meta.get("auteur", ""))
+    corps = "".join(f"<p>{htmlmod.escape(l)}</p>" for l in COPYRIGHT_TXT.split("\n") if l.strip())
+    html = (
+        f'<div class="lic"><div class="lic-kicker">اطلاعات نشر و حقوق</div>'
+        f'<h1>{titre}</h1><div class="lic-author">{auteur}</div>'
+        f'<div class="lic-rule"></div>{corps}'
+        f'<div class="lic-foot">مجموعهٔ فرمولاسیون و بهداشت · نسخهٔ اول · ۲۰۲۶</div></div>'
+    )
+    css = CSS + """
+    .lic{padding-top:16mm}
+    .lic .lic-kicker{font-size:9.4pt;color:#8a5a12;font-weight:800;margin-bottom:4mm}
+    .lic h1{font-size:17pt;font-weight:800;line-height:1.5;color:#12261f;margin:0 0 3mm}
+    .lic .lic-author{font-size:11pt;color:#3d5a4d;margin-bottom:5mm}
+    .lic .lic-rule{width:30mm;height:2pt;background:#8a5a12;margin:0 0 6mm}
+    .lic p{font-size:9.3pt;line-height:1.95;color:#2b3a33;margin:0 0 2.6mm;
+      text-align:justify;direction:rtl}
+    .lic .lic-foot{margin-top:8mm;padding-top:3mm;border-top:0.6pt solid #c9d4cc;
+      font-size:8.6pt;color:#5b6b63}
+    """
+    page.insert_htmlbox(pymupdf.Rect(56, 40, 539, 800), html, css=css, archive=archive, scale_low=1)
+
+
+def _front_page_auteur(doc: pymupdf.Document, archive: pymupdf.Archive, meta: dict,
+                       bloc: dict) -> None:
+    """Page de présentation de l'auteur, placée AVANT le sommaire.
+
+    La photo est posée avec insert_image (rendu garanti, contrairement aux
+    balises <img> de insert_htmlbox) dans un cadre réservé, puis le texte est
+    coulé dans l'espace restant. Aucune génération d'image de visage : si le
+    fichier manque, un cadre pointillé le signale.
+    """
+    page = doc.new_page(width=PAGE_W, height=PAGE_H)
+    photo = REPO / bloc.get("photo", "")
+    nom = htmlmod.escape(bloc.get("nom", meta.get("auteur", "")))
+    titre = htmlmod.escape(bloc.get("titre", meta.get("auteurTitre", "")))
+    paras = [htmlmod.escape(p.strip()) for p in bloc.get("paragraphes", []) if p.strip()]
+    corps = "".join(f"<p>{p}</p>" for p in paras)
+
+    # --- en-tête -------------------------------------------------------
+    head = (f'<div class="auth-head"><div class="auth-kicker">دربارهٔ نویسنده</div>'
+            f'<h1>{nom}</h1><div class="auth-role">{titre}</div></div>')
+    css_head = CSS + """
+    .auth-kicker{font-size:9.4pt;color:#8a5a12;font-weight:800;margin-bottom:3mm}
+    .auth-head h1{font-size:20pt;font-weight:800;line-height:1.4;color:#12261f;margin:0 0 2mm;
+      border:none;padding:0}
+    .auth-role{font-size:10.6pt;color:#3d5a4d}
+    """
+    page.insert_htmlbox(pymupdf.Rect(56, 40, 539, 170), head, css=css_head,
+                        archive=archive, scale_low=0.9)
+
+    # --- photo (cadre fixe : 46 mm x 57 mm) ----------------------------
+    w, h = _mm(46), _mm(57)
+    cx = (56 + 539) / 2
+    top = 176
+    rect = pymupdf.Rect(cx - w / 2, top, cx + w / 2, top + h)
+    if photo.exists():
+        try:
+            page.insert_image(rect, filename=str(photo.resolve()), keep_proportion=True)
+        except Exception:  # pragma: no cover - fallback silencieux
+            page.draw_rect(rect, color=(0.72, 0.76, 0.73), width=0.6)
+        page.draw_rect(rect, color=(0.72, 0.76, 0.73), width=0.8)
+        page.insert_textbox(pymupdf.Rect(56, rect.y1 + 2, 539, rect.y1 + 16),
+                            "دکتر آریا مرادخانی — عکس نویسنده",
+                            fontsize=8, color=(0.36, 0.42, 0.39),
+                            fontfile=str(FONTS / "vazirmatn-400.ttf"),
+                            fontname="vazir", align=pymupdf.TEXT_ALIGN_CENTER)
+    else:
+        page.draw_rect(rect, color=(0.72, 0.76, 0.73), width=0.8, dashes="[2 2] 0")
+        page.insert_textbox(pymupdf.Rect(rect.x0, rect.y0, rect.x1, rect.y1),
+                            "جایگاه عکس نویسنده\nفایل در مخزن موجود نبود",
+                            fontsize=8.4, color=(0.48, 0.54, 0.51),
+                            fontfile=str(FONTS / "vazirmatn-400.ttf"),
+                            fontname="vazir", align=pymupdf.TEXT_ALIGN_CENTER)
+
+    # --- corps ---------------------------------------------------------
+    css_body = CSS + """
+    .auth p{font-size:10.1pt;line-height:1.85;color:#2b3a33;margin:0 0 2.6mm;
+      text-align:justify;direction:rtl}
+    """
+    page.insert_htmlbox(pymupdf.Rect(56, rect.y1 + 22, 539, 800), corps,
+                        css=css_body, archive=archive, scale_low=0.85)
+
+
+def _front_page_note(doc: pymupdf.Document, archive: pymupdf.Archive, meta: dict,
+                     bloc: dict) -> None:
+    page = doc.new_page(width=PAGE_W, height=PAGE_H)
+    titre = htmlmod.escape(bloc.get("titre", "چگونه از این کتاب استفاده کنیم"))
+    paras = [htmlmod.escape(p.strip()) for p in bloc.get("paragraphes", []) if p.strip()]
+    html = f'<div class="note"><h1>{titre}</h1>' + "".join(f"<p>{p}</p>" for p in paras) + "</div>"
+    css = CSS + """
+    .note{padding-top:10mm}
+    .note h1{font-size:18pt;font-weight:800;line-height:1.5;color:#12261f;margin:0 0 6mm;
+      padding-bottom:4mm;border-bottom:2.2pt solid #8a5a12}
+    .note p{font-size:10.1pt;line-height:1.9;color:#2b3a33;margin:0 0 3mm;
+      text-align:justify;direction:rtl}
+    """
+    page.insert_htmlbox(pymupdf.Rect(56, 40, 539, 800), html, css=css, archive=archive,
+                        scale_low=0.9)
 
 
 def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
@@ -356,8 +567,28 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     title_page.insert_htmlbox(pymupdf.Rect(56, 40, 539, 800), title_html, css=tcss,
                               archive=archive, scale_low=1)
 
+    # ---- pages liminaires optionnelles (meta["preamble"]) -------------
+    # Ordre imposé par la collection : licence → auteur → note de lecture.
+    # Aucune page n'est ajoutée si le bloc est absent (compatibilité).
+    preamble = meta.get("preamble") or []
+    preamble_pages: dict[str, int] = {}
+    for bloc in preamble:
+        if not isinstance(bloc, dict):
+            continue
+        kind = bloc.get("kind")
+        if kind == "copyright":
+            _front_page_licence(doc, archive, meta)
+        elif kind == "author":
+            _front_page_auteur(doc, archive, meta, bloc)
+        elif kind == "note":
+            _front_page_note(doc, archive, meta, bloc)
+        else:
+            continue
+        preamble_pages[kind] = doc.page_count
+
     # ---- sommaire (rempli après pagination) ---------------------------
     doc.new_page(width=PAGE_W, height=PAGE_H)
+    toc_page_no = doc.page_count
 
     # ---- corps --------------------------------------------------------
     chapters = []
@@ -398,6 +629,13 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
             if b["kind"] in ("h1", "h2", "h3") and i + 1 < len(blocks):
                 group.append(blocks[i + 1])
             gh = sum(g["h"] for g in group)
+            # Tableau : jamais de ligne orpheline. Un tableau dont la hauteur
+            # tient sur une page entière est posé atomiquement ; s'il ne tient
+            # pas dans l'espace restant, il commence sur une page neuve.
+            if b["kind"] == "table" and pag.y > TOP:
+                fits_alone = b["h"] <= (BOTTOM - TOP - 12)
+                if fits_alone and b["h"] > pag.room():
+                    pag.new_page()
             if gh > pag.room() and pag.y > TOP:
                 if (len(group) == 1 and b["kind"] == "p"
                         and pag.place_flowing(b["html"], b["h"])):
@@ -407,6 +645,8 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
             for g in group:
                 if g["kind"] == "figure" and g.get("src", "").lower().endswith(".svg"):
                     pag.place_figure(g["src"], g.get("alt", ""), root / "chapitres", BODY_W)
+                elif g["kind"] == "table":
+                    pag.place_table(g)
                 else:
                     pag.place(g["html"], g["h"])
             i += len(group)
@@ -434,7 +674,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         f'<table class="toctab"><tbody>{rows}</tbody></table></div>'
     )
     toc_box = pymupdf.Rect(56, 52, 539, 800)
-    toc_page = doc[2]
+    toc_page = doc[toc_page_no - 1]
     # درج فهرست: اگر محتوا جا نشود، insert_htmlbox بی‌صدا انجام نمی‌شود؛
     # بنابراین با چیدمان‌های تدریجاً جمع‌وجورتر و مقیاس مجاز دوباره تلاش می‌شود.
     _toc_done = False
@@ -459,7 +699,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     # ---- folios --------------------------------------------------------
     total = doc.page_count
     for n, page in enumerate(doc, start=1):
-        if n <= 3:
+        if n <= toc_page_no:
             continue
         page.insert_htmlbox(
             pymupdf.Rect(40, 816, 555, 834),
@@ -469,14 +709,24 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         )
 
     # ---- signets + métadonnées ----------------------------------------
-    bookmarks = [(1, titre, 1)] + [(1, t, p) for t, p in starts]
+    bookmarks = [(1, titre, 1)]
+    _kind_titles = {
+        "copyright": "اطلاعات نشر و حقوق",
+        "author": "دربارهٔ نویسنده",
+        "note": "چگونه از این کتاب استفاده کنیم",
+    }
+    for kind, pno in preamble_pages.items():
+        bookmarks.append((1, _kind_titles.get(kind, kind), pno))
+    bookmarks.append((1, "فهرست مطالب", toc_page_no))
+    bookmarks += [(1, t, p) for t, p in starts]
     doc.set_toc(bookmarks)
     doc.set_metadata({"title": titre, "author": auteur, "subject": sous,
                       "creator": "مجموعهٔ فرمولاسیون و بهداشت", "producer": "PyMuPDF"})
     out.parent.mkdir(parents=True, exist_ok=True)
     doc.save(str(out), deflate=True, garbage=4)
     doc.close()
-    return {"pages": total, "bookmarks": len(bookmarks), "chapters": len(chapters)}
+    return {"pages": total, "bookmarks": len(bookmarks), "chapters": len(chapters),
+            "preamble": preamble_pages, "tocPage": toc_page_no}
 
 
 def main() -> None:
@@ -488,7 +738,8 @@ def main() -> None:
     out = Path(args.out) if args.out else REPO / "content/books" / slug / f"{slug}.pdf"
     cover = REPO / "content/livres" / slug / "images/couverture" / f"couverture-{slug}.jpg"
     info = build_pdf(slug, out, cover if cover.exists() else None)
-    print(f"{slug}: {info['pages']} صفحه، {info['bookmarks']} نشان، {info['chapters']} فصل → {out}")
+    print(f"{slug}: {info['pages']} صفحه، {info['bookmarks']} نشان، {info['chapters']} فصل، "
+          f"صفحات آغازین={info['preamble']} → {out}")
 
 
 if __name__ == "__main__":
