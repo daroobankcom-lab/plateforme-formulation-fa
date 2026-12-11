@@ -32,7 +32,7 @@
       ]
     }
   ],
-  "statut": "نسخهٔ بازنویسی‌شده — ۱۷ فصل + ۴۳ پیوست، ۳۰۳ صفحهٔ واقعی PDF، جلد اختصاصی، فهرست پیوندی، QA نهایی",
+  "statut": "نسخهٔ منتشرشده — ۱۷ فصل اصلی + ۴۳ پیوست، ۳۰۳ صفحهٔ واقعی PDF، جلد سفید/سرمه‌ای با «۱۷ فصل»، QA نهایی",
   "cible": "مصرف‌کنندهٔ آگاه، مشاور پوست، فرمولاتور، دانشجوی علوم آرایشی",
   "objectifPages": "۳۰۰ تا ۳۵۰ صفحهٔ A4 (هدف مطلوب: ~۳۲۰)",
   "protection": {
@@ -67,14 +67,18 @@
   "couverture": "images/couverture/couverture-piling-molayem-fa.jpg",
   "stats": {
     "mots": 73186,
-    "tableaux": 506,
+    "tableaux": 552,
     "svg": 32,
     "photos": 1,
     "pagesReelles": 303,
     "pagesReellesPdf": 303,
     "sections": 649,
     "chapitres": 17,
-    "caracteres": 363579
+    "caracteres": 363579,
+    "chapitresFichiers": 23,
+    "appendices": 43,
+    "bookmarksPdf": 663,
+    "liensInternesPdf": 23
   },
   "pages": 303
 }

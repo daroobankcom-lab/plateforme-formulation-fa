@@ -196,7 +196,7 @@ html_doc = f'''<!DOCTYPE html>
 </head>
 <body>
 <section class="fm-cover">
-  <img alt="جلد کتاب مراقبت از پوست دست، پا و ناخن" src="{esc(couverture)}" />
+  <img alt="جلد کتاب {esc(titre)}" src="{esc(couverture)}" />
 </section>
 <section class="fm-half-title">
   <div class="fm-series-tag">مجموعهٔ فرمولاسیون و بهداشت · زیبولوژی</div>
@@ -226,13 +226,13 @@ html_doc = f'''<!DOCTYPE html>
     <div class="author-bio-text">
       <h3>{esc(auteur)}</h3>
       <p class="author-tagline">داروسازی، دانشگاه علوم پزشکی تهران<br />متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی</p>
-      <p>این کتاب با رویکردی آموزشی و محتاطانه، آناتومی پوست و ناخن را به مراقبت روزمره، فرمولاسیون، ارزیابی عملکرد و مسئولیت ایمنی پیوند می‌دهد.</p>
+      <p>این کتاب با رویکردی آموزشی و محتاطانه، ساختار و سد دفاعی پوست را به مراقبت روزمره، فرمولاسیون، ارزیابی اثر و مسئولیت ایمنی پیوند می‌دهد.</p>
       <p>فرمول‌ها در این اثر نمونه‌های آموزشی برای آغاز تحقیق و توسعه‌اند؛ هیچ نتیجهٔ آزمایشگاهیِ انجام‌نشده‌ای به‌عنوان دادهٔ واقعی گزارش نشده است.</p>
     </div>
   </div>
   {author_extra_html}
 </section>
-<section class="fm-toc">
+<section class="toc fm-toc">
   <h1 class="toc-main-heading">فهرست مطالب</h1>
   <ol class="toc-list">
 {toc_items}</ol>
@@ -243,5 +243,7 @@ html_doc = f'''<!DOCTYPE html>
 '''
 
 out_path = os.path.join(BOOK_DIR, 'livre.html')
+# پاک‌سازی فاصله‌های انتهایی سطرها (خروجی تمیز برای git diff --check)
+html_doc = '\n'.join(line.rstrip() for line in html_doc.split('\n'))
 open(out_path, 'w', encoding='utf-8').write(html_doc)
 print(f'livre.html ساخته شد: {out_path} ({len(html_doc):,} بایت، {len(toc_entries)} بخش فهرست‌دار)')

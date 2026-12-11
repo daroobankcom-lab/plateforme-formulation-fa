@@ -141,7 +141,7 @@ def draw(out: Path) -> Path:
     page.draw_rect(pymupdf.Rect(92, y0, W - 92, y0 + 1.4), color=None, fill=_rgb(GRIS_CLAIR))
     data = [
         ("۱۲", "فرمول کامل با کنترل ۱۰۰٪"),
-        ("۲۰", "فصل علمی و کاربردی"),
+        ("۱۷", "فصل علمی و کاربردی"),
         ("۴۳", "پیوست مرجع"),
     ]
     colw = (W - 184) / 3
