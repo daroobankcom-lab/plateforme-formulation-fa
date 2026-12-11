@@ -483,6 +483,32 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     if not _toc_done:
         print("WARN: فهرست مطالب درج نشد (سرریز محتوا)")
 
+    # پیوندهای داخلی سطرهای فهرست (متن PDF در فرم ارائه‌ای است و search_for
+    # با عنوان منطقی کار نمی‌کند؛ سطرها را هندسی با آیتم‌ها هم‌تراز می‌کنیم).
+    toc_link_count = 0
+    try:
+      _row_blocks = [b for b in toc_page.get_text("blocks")
+                   if b[1] >= 90 and b[3] < 810 and b[4].strip()]
+      _row_blocks.sort(key=lambda b: (b[1], b[0]))
+      _merged_rows = []
+      for _b in _row_blocks:
+        if _merged_rows and _b[1] - _merged_rows[-1][3] < 4:
+            _pv = _merged_rows[-1]
+            _merged_rows[-1] = (_pv[0], _pv[1], max(_pv[2], _b[2]),
+                                max(_pv[3], _b[3]), _pv[4])
+        else:
+            _merged_rows.append(_b)
+      if len(_merged_rows) == len(starts):
+        for _r, (_, pgo) in zip(_merged_rows, starts):
+            _rect = pymupdf.Rect(54, max(88, _r[1] - 2), 541, min(808, _r[3] + 6))
+            toc_page.insert_link({"kind": pymupdf.LINK_GOTO, "from": _rect,
+                                  "page": pgo - 1, "to": pymupdf.Point(0, 60)})
+            toc_link_count += 1
+      else:
+        print(f"WARN: پیوند فهرست ساخته نشد؛ سطرها={len(_merged_rows)}، آیتم‌ها={len(starts)}")
+    except Exception as exc:  # پیوند فهرست هرگز نباید ساخت PDF را متوقف کند
+        print(f"WARN: پیوند فهرست ساخته نشد ({exc})")
+
     # ---- folios --------------------------------------------------------
     total = doc.page_count
     for n, page in enumerate(doc, start=1):
@@ -503,7 +529,8 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     out.parent.mkdir(parents=True, exist_ok=True)
     doc.save(str(out), deflate=True, garbage=4)
     doc.close()
-    return {"pages": total, "bookmarks": len(bookmarks), "chapters": len(chapters)}
+    return {"pages": total, "bookmarks": len(bookmarks), "chapters": len(chapters),
+            "links": toc_link_count}
 
 
 def main() -> None:
@@ -515,7 +542,8 @@ def main() -> None:
     out = Path(args.out) if args.out else REPO / "content/books" / slug / f"{slug}.pdf"
     cover = REPO / "content/livres" / slug / "images/couverture" / f"couverture-{slug}.jpg"
     info = build_pdf(slug, out, cover if cover.exists() else None)
-    print(f"{slug}: {info['pages']} صفحه، {info['bookmarks']} نشان، {info['chapters']} فصل → {out}")
+    print(f"{slug}: {info['pages']} صفحه، {info['bookmarks']} نشان، "
+          f"{info.get('links', 0)} پیوند، {info['chapters']} فصل → {out}")
 
 
 if __name__ == "__main__":

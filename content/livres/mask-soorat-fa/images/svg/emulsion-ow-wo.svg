@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Vazirmatn, Tahoma, sans-serif">
+<rect width="900" height="520" fill="#faf7f2"/>
+<text x="450" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#22302b">دو خانوادهٔ امولسیون: حس و کاربرد</text>
+
+<rect x="60" y="70" width="370" height="330" rx="12" fill="#ffffff" stroke="#3d5a7a" stroke-width="2"/>
+<text x="245" y="105" text-anchor="middle" font-size="22" font-weight="bold" fill="#3d5a7a">O/W — روغن در آب</text>
+<circle cx="170" cy="200" r="34" fill="#e8ddd0" stroke="#8a6a2f" stroke-width="2"/>
+<circle cx="300" cy="250" r="42" fill="#e8ddd0" stroke="#8a6a2f" stroke-width="2"/>
+<circle cx="210" cy="320" r="28" fill="#e8ddd0" stroke="#8a6a2f" stroke-width="2"/>
+<rect x="60" y="130" width="370" height="270" fill="none"/>
+<text x="245" y="425" text-anchor="middle" font-size="16" fill="#22302b">قطرات روغن در فاز پیوستهٔ آبی</text>
+<text x="245" y="450" text-anchor="middle" font-size="15" fill="#5b6b64">سبک، خنک، زودپخش — ماسک روزمره</text>
+<rect x="470" y="70" width="370" height="330" rx="12" fill="#ffffff" stroke="#a1563f" stroke-width="2"/>
+<text x="655" y="105" text-anchor="middle" font-size="22" font-weight="bold" fill="#a1563f">W/O — آب در روغن</text>
+<circle cx="575" cy="210" r="36" fill="#dfe9df" stroke="#2f6b45" stroke-width="2"/>
+<circle cx="700" cy="260" r="30" fill="#dfe9df" stroke="#2f6b45" stroke-width="2"/>
+<circle cx="620" cy="330" r="26" fill="#dfe9df" stroke="#2f6b45" stroke-width="2"/>
+<text x="655" y="425" text-anchor="middle" font-size="16" fill="#22302b">قطرات آب در فاز پیوستهٔ روغنی</text>
+<text x="655" y="450" text-anchor="middle" font-size="15" fill="#5b6b64">غنی، دیرپخش، انسدادی — ماسک شب خشک</text>
+<text x="450" y="495" text-anchor="middle" font-size="15" fill="#5b6b64">نوع امولسیون ← حس نهایی ← انتخاب پوست</text>
+
+</svg>
