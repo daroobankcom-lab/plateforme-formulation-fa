@@ -122,7 +122,7 @@ def slugify(s, idx):
     return f'c{idx}-{s}'[:80]
 
 # ── ساخت فصل‌ها
-chapters = meta['chapitres']
+chapters = meta.get('chapitres') or [p['chapter'] for p in meta['parts']]
 toc_entries = []
 chapter_html = []
 for idx, rel in enumerate(chapters):

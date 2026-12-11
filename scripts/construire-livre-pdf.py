@@ -50,6 +50,11 @@ def fa_num(n: int) -> str:
 # ------------------------------------------------------------------ markdown
 def inline(text: str) -> str:
     text = htmlmod.escape(text)
+    # Le moteur HTML de PyMuPDF (fonte Vazirmatn) ne sait pas composer les
+    # tirets cadratin/demi-cadratin : ils sortent en blanc et en \x00 dans le
+    # texte. On les ramène au trait d'union simple, qui s'affiche.
+    text = (text.replace("\u2014", "-").replace("\u2013", "-")
+            .replace("\u2012", "-").replace("\u00b7", "،"))
     text = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", r'<img src="\2" alt="\1">', text)
     text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r"<b>\1</b>", text)
     text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
@@ -67,8 +72,18 @@ def md_to_blocks(md: str) -> list[dict]:
 
     def flush_list():
         nonlocal list_buf, list_tag
-        if list_tag:
-            blocks.append({"kind": "list", "html": f"<{list_tag}>{''.join(list_buf)}</{list_tag}>"})
+        for marker, text in list_buf:
+            # Une entrée surtout latine (référence bibliographique) doit être
+            # composée de gauche à droite, sinon le moteur rogne la fin de ligne.
+            plain = re.sub(r"<[^>]+>", "", text)
+            latin = len(re.findall(r"[A-Za-z]", plain))
+            rtl = len(re.findall(r"[\u0600-\u06ff]", plain))
+            if latin > rtl:
+                blocks.append({"kind": "list", "html": (
+                    f'<p class="li ltr" dir="ltr"><b>{marker}</b> {text}</p>')})
+            else:
+                blocks.append({"kind": "list", "html": (
+                    f'<p class="li"><b>{marker}</b> {text}</p>')})
         list_buf = []
         list_tag = None
 
@@ -117,7 +132,7 @@ def md_to_blocks(md: str) -> list[dict]:
                 flush_list()
                 list_tag = "ul"
             item = re.sub(r"^\s*[-*]\s+", "", line)
-            list_buf.append(f"<li>{inline(item)}</li>")
+            list_buf.append(("\u2022", inline(item)))
             i += 1
             continue
 
@@ -127,7 +142,7 @@ def md_to_blocks(md: str) -> list[dict]:
                 list_tag = "ol"
             mnum = re.match(r"^\s*(\d+)[.)]\s+", line)
             item = re.sub(r"^\s*\d+[.)]\s+", "", line)
-            list_buf.append(f'<li><span class="n">{mnum.group(1)}.</span> {inline(item)}</li>')
+            list_buf.append((mnum.group(1).translate(PERSIAN) + ".", inline(item)))
             i += 1
             continue
 
@@ -180,10 +195,9 @@ h1.chapter-title{font-size:18.6pt;font-weight:800;line-height:1.5;color:#12261f;
 h2{font-size:13.2pt;font-weight:800;color:#12261f;margin:5.4mm 0 2mm;line-height:1.55}
 h3{font-size:11.4pt;font-weight:800;color:#24463a;margin:4.6mm 0 1.8mm}
 p{margin:0 0 2.2mm}
-ul,ol{margin:2mm 0 3.4mm;padding-right:7mm}
-li{margin:0 0 1.2mm}
-ol{list-style:none;padding-right:8mm}
-ol .n{display:inline-block;min-width:5.4mm;color:#8a5a12;font-weight:800}
+p.li{margin:0 0 1.15mm;text-align:right;padding-right:1.2mm}
+p.li.ltr{text-align:left;direction:ltr;padding-right:0;padding-left:1.2mm}
+p.li b{color:#8a5a12;font-weight:800}
 strong{font-weight:800}
 em{font-style:normal;color:#3d5a4d}
 .tw{margin:3.2mm 0 4.4mm}
