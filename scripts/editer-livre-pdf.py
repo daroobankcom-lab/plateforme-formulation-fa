@@ -41,6 +41,7 @@ from svg_figure import svg_page  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[1]
 FONTS = REPO / "public/fonts"
+FA_DIGITS = "۰۱۲۳۴۵۶۷۸۹"
 PERSIAN = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
 
 PAGE_W, PAGE_H = 595, 842
@@ -130,14 +131,48 @@ def md_to_blocks(md: str) -> list[dict]:
             i += 1
             continue
 
-        if re.match(r"^\s*\d+[.)]\s+", line):
+        # numérotation arabe/persane (۱. ۲. …) autant qu'ASCII : les ouvrages
+        # persans numérotent leurs listes et leurs références en chiffres persans.
+        mnum = re.match(r"^\s*([\d\u06F0-\u06F9]+)[.)]\s+", line)
+        if mnum:
             flush_list()
-            mnum = re.match(r"^\s*(\d+)[.)]\s+", line)
-            item = re.sub(r"^\s*\d+[.)]\s+", "", line)
-            num = str(int(mnum.group(1))).translate(PERSIAN)
+            raw = mnum.group(1).translate({ord(c): str(k) for k, c in enumerate(FA_DIGITS)})
+            try:
+                num = str(int(raw)).translate(PERSIAN)
+            except ValueError:                      # « ۱٬۲ » ou autre : on garde tel quel
+                num = mnum.group(1)
+            item = line[mnum.end():]
+            i += 1
+            # Lignes de continuation : une référence coupée sur plusieurs lignes
+            # doit rester UN bloc, sinon la fin (date, pages) se détache et se
+            # retrouve seule en haut d'une page. On joint tant que la citation
+            # accumulée ne se termine pas par une année (fin de référence) et que
+            # la ligne suivante n'ouvre pas un nouvel item.
+            cont: list[str] = []
+            j = i
+            DONE = re.compile(
+                r"(?:19|20)\d{2}(?:\s*[;:,]\s*[\d\u06F0-\u06F9\u2013\-]+)*\s*\.\s*$")
+            while j < len(lines):
+                nxt = lines[j]
+                if not nxt.strip():
+                    break
+                if re.match(r"^\s*[\d\u06F0-\u06F9]+[.)]\s+", nxt):
+                    break
+                # « *Italique* » n'est pas une puce : une puce est « - » ou « * »
+                # suivis d'une espace, hors emphase markdown.
+                if re.match(r"^\s*(#|\|)", nxt):
+                    break
+                if re.match(r"^\s*[-*]\s+", nxt) and not re.match(r"^\s*\*[^\s*]", nxt):
+                    break
+                if DONE.search(" ".join([item, *cont]).rstrip()):
+                    break                     # la référence est finie
+                cont.append(nxt.strip())
+                j += 1
+            if cont:
+                item = " ".join([item, *cont])
             blocks.append({"kind": "li",
                            "html": f'<div class="li">{num}. {inline(item)}</div>'})
-            i += 1
+            i = j if cont else i
             continue
 
         if line.startswith(">"):
@@ -455,7 +490,7 @@ def front_matter(doc, meta: dict, root: Path, archive, toc_rows, chunks=None, to
         <tr><td style="padding:1.6mm 2mm;border-bottom:.4pt solid #d8ded9">زبان</td>
             <td style="padding:1.6mm 2mm;border-bottom:.4pt solid #d8ded9">فارسی</td></tr>
         <tr><td style="padding:1.6mm 2mm;border-bottom:.4pt solid #d8ded9">شناسهٔ محصول</td>
-            <td style="padding:1.6mm 2mm;border-bottom:.4pt solid #d8ded9">dast-pa-nakhon-fa</td></tr>
+            <td style="padding:1.6mm 2mm;border-bottom:.4pt solid #d8ded9">{htmlmod.escape(meta.get("slug", ""))}</td></tr>
         <tr><td style="padding:1.6mm 2mm;border-bottom:.4pt solid #d8ded9">سال انتشار</td>
             <td style="padding:1.6mm 2mm;border-bottom:.4pt solid #d8ded9">۲۰۲۶</td></tr>
       </table>
@@ -467,8 +502,7 @@ def front_matter(doc, meta: dict, root: Path, archive, toc_rows, chunks=None, to
       ذکر کامل منبع، مجاز و مورد استقبال است.</p>
       <p>این کتاب یک مرجع آموزشی و علمی در حوزهٔ مراقبت و فرمولاسیون محصولات آرایشی و
       بهداشتی است. محتوای آن جایگزین معاینه، تشخیص یا درمان پزشکی نیست. تشخیص و درمان
-      بیماری‌های پوست و ناخن، از جمله عفونت، بیماری قارچی، پسوریازیس، اگزما و ضایعات
-      مشکوک، در حوزهٔ پزشک متخصص است.</p>
+      {meta.get("noteMedicale", "بیماری‌های پوست و ناخن، از جمله عفونت، بیماری قارچی، پسوریازیس، اگزما و ضایعات مشکوک، در حوزهٔ پزشک متخصص است.")}</p>
       <p>فرمول‌های این کتاب برای آموزش و ارزیابی طراحی شده‌اند. پیش از عرضهٔ هر محصول در هر
       بازار، سازگاری با مقررات همان بازار، سقف مجاز مواد، الزامات برچسب‌گذاری و ارزیابی
       ایمنی باید به‌صورت مستقل بررسی و مستند شود. ارقام پایداری و اثربخشی که در متن به
@@ -500,41 +534,38 @@ def front_matter(doc, meta: dict, root: Path, archive, toc_rows, chunks=None, to
         page.insert_htmlbox(
             pymupdf.Rect(MARGIN_X0, 160, bio_x1, 160 + photo_h),
             f"""<div style="font-size:9.6pt;line-height:2.0;text-align:justify;direction:rtl">
-            <b style="font-size:12.4pt">دکتر آریا مرادخانی</b><br>
-            دکترای داروسازی (PharmD) از دانشگاه علوم پزشکی تهران و متخصص فرمولاسیون
-            محصولات آرایشی و مراقبت شخصی است. کار او بر طراحی فرمول بر پایهٔ ساختار و
-            فیزیولوژی پوست، انتخاب مواد مؤثره با شواهد قابل بررسی، و استحکام بخشیدن به
-            مرز میان محصول آرایشی و درمان پزشکی استوار است.</div>""",
+            <b style="font-size:12.4pt">{htmlmod.escape(meta.get("auteur", "دکتر آریا مرادخانی"))}</b><br>
+            {meta.get("auteurBioCourt", "دکترای داروسازی (PharmD) از دانشگاه علوم پزشکی تهران و متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی است.")}</div>""",
             css=TITLE_CSS, archive=archive, scale_low=1)
         y_after = max(160 + photo_h + 10, 170)
     else:
         y_after = 170
+    bio = meta.get("bioAuteur")
+    if not bio and meta.get("slug") == "dast-pa-nakhon-fa":
+        bio = (
+            "<p>دست، پا و ناخن، سه ناحیه‌ای که هر روز کار می‌کنند و کمترین سهم را از بحث‌های "
+            "مراقبت پوست دارند، محور این کتاب‌اند. رویکرد نویسنده در این جلد، ساختن پلی است "
+            "میان سه حوزه‌ای که معمولاً جدا آموزش داده می‌شوند: فیزیولوژی پوست و ناخن، "
+            "مراقبت روزمره و ایمن، و فرمولاسیون محصولات تخصصی.</p>"
+            "<p>در تدوین این کتاب، سه اصل رعایت شده است. نخست، دقت ساختاری: هر تصمیم فرمولی "
+            "به ویژگی مشخصی از بافت هدف گره خورده است — ضخامت لایهٔ شاخی، نبود غدهٔ چربی در "
+            "کف دست و پا، آرایش ویژهٔ کراتین ناخن. دوم، شفافیت شواهد: آنجا که شواهد قوی است "
+            "با اطمینان نوشته شده، و آنجا که شواهد محدود یا متناقض است، محدودیت آن صریح "
+            "بیان شده است. سوم، مسئولیت ایمنی: مرز میان مراقبت آرایشی و درمان پزشکی در تمام "
+            "فصل‌ها روشن نگه داشته شده و نشانه‌های ارجاع به متخصص، جداگانه فهرست شده‌اند.</p>")
+    if not bio:
+        bio = (
+            "<p>این کتاب، مرجع آموزشی حوزهٔ فرمولاسیون و مراقبت از پوست است. رویکرد آن، "
+            "ساختن پلی است میان فیزیولوژی پوست، شیمی مواد مؤثره و تصمیم‌های عملی "
+            "فرمولاسیون.</p>"
+            "<p>در تدوین آن، سه اصل رعایت شده است: دقت ساختاری (هر تصمیم فرمولی به "
+            "ویژگی مشخصی از بافت هدف گره خورده)، شفافیت شواهد (تفکیک صریح آزمون "
+            "آزمایشگاهی از مطالعهٔ انسانی) و مسئولیت ایمنی (روشن نگه‌داشتن مرز میان "
+            "محصول آرایشی و درمان پزشکی).</p>")
     page.insert_htmlbox(
         pymupdf.Rect(MARGIN_X0, y_after, MARGIN_X1, 790),
         f"""<div style="font-size:9.6pt;line-height:2.05;text-align:justify;direction:rtl">
-        <p>دست، پا و ناخن، سه ناحیه‌ای که هر روز کار می‌کنند و کمترین سهم را از بحث‌های
-        مراقبت پوست دارند، محور این کتاب‌اند. رویکرد نویسنده در این جلد، ساختن پلی است
-        میان سه حوزه‌ای که معمولاً جدا آموزش داده می‌شوند: فیزیولوژی پوست و ناخن،
-        مراقبت روزمره و ایمن، و فرمولاسیون محصولات تخصصی.</p>
-
-        <p>در تدوین این کتاب، سه اصل رعایت شده است. نخست، دقت ساختاری: هر تصمیم فرمولی
-        به ویژگی مشخصی از بافت هدف گره خورده است — ضخامت لایهٔ شاخی، نبود غدهٔ چربی در
-        کف دست و پا، آرایش ویژهٔ کراتین ناخن. دوم، شفافیت شواهد: آنجا که شواهد قوی است
-        با اطمینان نوشته شده، و آنجا که شواهد محدود یا متناقض است، محدودیت آن صریح
-        بیان شده است. سوم، مسئولیت ایمنی: مرز میان مراقبت آرایشی و درمان پزشکی در تمام
-        فصل‌ها روشن نگه داشته شده و نشانه‌های ارجاع به متخصص، جداگانه فهرست شده‌اند.</p>
-
-        <p>این کتاب برای فرمولاتورهایی نوشته شده که می‌خواهند از روی منطق علمی فرمول
-        بسازند، برای کارشناسان بهداشت حرفه‌ای و ایمنی که با آسیب‌های شغلی دست سر و کار
-        دارند، برای متخصصان ناخن که باید مرز کار خود را بشناسند، و برای دانشجویان و
-        مصرف‌کنندگان آگاهی که می‌خواهند تفاوت ادعا و شاهد را تشخیص دهند.</p>
-
-        <div style="margin-top:6mm;padding:3.4mm 4mm;background:#f7f5ee;
-          border-right:2.4pt solid {ACCENT};font-size:9pt;line-height:1.95">
-          <b>یادداشت روش‌شناسی:</b> در سراسر کتاب، «مرطوب‌کننده» به ماده‌ای گفته می‌شود که
-          آب را در لایهٔ شاخی نگه می‌دارد، «نرم‌کننده» به ماده‌ای که انعطاف لایهٔ شاخی را
-          افزایش می‌دهد، و «پوشاننده» به ماده‌ای که تبخیر آب را کاهش می‌دهد. این تفکیک در
-          فصل‌های مواد مؤثره و فرمولاسیون، مبنای انتخاب هر جزء است.</div>
+        {bio}
         </div>""",
         css=TITLE_CSS, archive=archive, scale_low=1)
 
@@ -717,8 +748,8 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     toc_css = TITLE_CSS + """
     .toc h1{font-size:17pt;font-weight:800;margin:0 0 6mm;color:#12261f}
     .toctab{width:100%;border-collapse:collapse}
-    .toctab td{padding:1.9mm 0;border:0;
-      font-size:9.4pt;line-height:1.55;vertical-align:bottom}
+    .toctab td{padding:1.45mm 0;border:0;
+      font-size:9.1pt;line-height:1.5;vertical-align:bottom}
     .toctab td.tn{text-align:right;width:86%}
     .toctab td.tp{text-align:left;width:14%;color:#8a5a12;font-weight:800}
     """
