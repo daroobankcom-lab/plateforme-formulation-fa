@@ -179,3 +179,74 @@ Q10 و کاروتنوئیدها؛ پلی‌فنول‌ها و عصاره‌ها�
 > **یادداشت کتاب‌شناختی:** منابع با نام نویسنده، سال، مجله و شمارهٔ صفحات آمده است.
 > تکمیل شناسهٔ دیجیتال (DOI) در ویرایش نهایی انجام می‌شود. سقف درصدها و مقررات، وابسته
 > به بازار هدف‌اند و پیش از تولید باید از **مرجع رسمی همان بازار** تأیید شوند.
+
+## بخش ۹ — فرمولاسیون، فرآیند و بسته‌بندی
+
+۱. Aulton ME, Taylor KMG, eds. *Aulton's Pharmaceutics: The Design and Manufacture of
+Medicines*. 5th ed. Amsterdam: Elsevier; 2018.
+
+۲. Tadros TF. *Emulsions: Formation, Stability, Industrial Applications*. Berlin: De
+Gruyter; 2016.
+
+۳. Brummer H. *Rheology Essentials of Cosmetic and Food Emulsions*. Berlin: Springer;
+2006.
+
+۴. Schmitt WH, ed. *Cosmetic Formulation: Principles and Practice*. Boca Raton: CRC
+Press; 2019.
+
+۵. Barel AO, Paye M, Maibach HI, eds. *Handbook of Cosmetic Science and Technology*.
+4th ed. Boca Raton: CRC Press; 2014.
+
+۶. Sahota A, ed. *Sustainability: How the Cosmetics Industry is Greening Up*.
+Hoboken: Wiley; 2014.
+
+۷. ISO 22716:2007. Cosmetics — Good Manufacturing Practices (GMP).
+
+## بخش ۱۰ — انکپسولاسیون و سامانه‌های حمل
+
+۱. Souto EB, Müller RH. Lipid nanoparticles (SLN, NLC) in cosmetic and pharmaceutical
+dermal products. *International Journal of Pharmaceutics*. 2009;376(1-2):1-8.
+
+۲. Goyal A, Singh G, Sharma S, et al. Liposomal drug delivery systems: clinical
+applications. *Acta Pharmaceutica Sinica B*. 2021;11(9):2773-2785.
+
+۳. Sahoo CK, Nayak PK, Sarangi DK, et al. Cyclodextrin-based drug delivery systems.
+*Journal of Drug Delivery Science and Technology*. 2021;63:102502.
+
+۴. Lademann J, Richter H, Teichmann A, et al. Nanoparticles — an efficient carrier for
+drug delivery into the hair follicles. *European Journal of Pharmaceutics and
+Biopharmaceutics*. 2007;66(2):159-164.
+
+۵. Schneider M, Stracke F, Hansen S, et al. Nanoparticles and their interactions with
+the dermal barrier. *Dermato-Endocrinology*. 2009;1(4):197-206.
+
+## بخش ۱۱ — ایمنی، مقررات و ادعا
+
+۱. EU Regulation 1223/2009 on cosmetic products (consolidated version — verify current
+status at time of use).
+
+۲. ISO 11930:2019. Cosmetics — Microbiology — Evaluation of the antimicrobial
+protection of a cosmetic product.
+
+۳. ISO 17516:2014. Cosmetics — Microbiology — Microbiological limits.
+
+۴. Draelos ZD. *Cosmetic Dermatology: Products and Procedures*. 3rd ed. Hoboken:
+Wiley-Blackwell; 2022.
+
+۵. Katz LM, Nisar N, editors. *Cosmeceuticals and Active Cosmetics*. 3rd ed. Boca
+Raton: CRC Press; 2015.
+
+## بخش ۱۲ — روش‌شناسی و خواندن شواهد
+
+۱. Sackett DL, Rosenberg WMC, Gray JAM, et al. Evidence based medicine: what it is and
+what it isn't. *BMJ*. 1996;312(7023):71-72.
+
+۲. Guyatt GH, Oxman AD, Vist GE, et al. GRADE: an emerging consensus on rating quality
+of evidence. *BMJ*. 2008;336(7650):924-926.
+
+۳. Ioannidis JPA. Why most published research findings are false. *PLoS Medicine*.
+2005;2(8):e124.
+
+۴. Siontis KCM, Ioannidis JPA. Replication, variation and the assessment of
+reproducibility in biomedical research. *European Journal of Clinical Investigation*.
+2018;48(1):e12869.

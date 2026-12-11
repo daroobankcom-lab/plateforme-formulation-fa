@@ -25,46 +25,59 @@ entries = [(t, p) for lvl, t, p in doc.get_toc() if lvl == 1]
 HEAD = N('فهرست مطالب')[:8]
 toc_pages = [i for i in range(doc.page_count) if N(doc[i].get_text())[:9].startswith(HEAD)]
 
-# ---- بازسازی مدخل‌ها: بافر تا رسیدن به خطی با شمارهٔ صفحهٔ معتبر -------------
-rows, buf = [], None
+# ---- جمع‌آوری خطوط فهرست (به ترتیب ظهور) ---------------------------------
+lines = []                      # (bbox, text) — titre de page retiré
 for pno in toc_pages:
     for blk in doc[pno].get_text('dict')['blocks']:
         for ln in blk.get('lines', []):
             txt = ''.join(sp['text'] for sp in ln['spans']).strip()
-            if not txt:
-                continue
-            if buf is None:
-                buf = [pno, list(ln['bbox']), txt]
-            else:
-                buf[2] += txt
-                b = buf[1]
-                buf[1] = [min(b[0], ln['bbox'][0]), min(b[1], ln['bbox'][1]),
-                          max(b[2], ln['bbox'][2]), max(b[3], ln['bbox'][3])]
-            m = re.match(r'^(.*?)([۰-۹]{1,3})$', buf[2])
-            if m and len(re.sub(r'\s+', '', m.group(1))) >= 6:
-                rows.append((buf[0], tuple(buf[1]), to_int(m.group(2))))
-                buf = None
+            if txt and N(txt) != N('فهرست مطالب'):
+                lines.append((pno, list(ln['bbox']), txt))
 
 # ---- هم‌ترازی ترتیبی با نشانک‌ها -------------------------------------------
-# سه نشانک نخست (عنوان کتاب، پیش‌گفتار، مقدمه) در فهرست ردیف تک‌خطی ندارند
-FIRST = 3
+# متن استخراج‌شده از فونت زیرمجموعه قابل‌اعتماد نیست، و عنوان‌ها خودشان عدد
+# دارند («۲۶ فرمول»، «۱۰۰ درصد»). پس به ترتیب نشانک‌ها پیش می‌رویم: نخستین
+# جایی که متن انباشته با «شمارهٔ همان نشانک» تمام شود، انتهای آن مدخل است.
+# نشانک‌های «مادر» (که صفحه‌شان با نشانک بعدی یکی است) ردیف مستقل ندارند.
+def first_row(entries):
+    for i in range(len(entries) - 1):
+        if entries[i][1] > 1 and entries[i + 1][1] != entries[i][1]:
+            return i
+    return 0
+
+FIRST = first_row(entries)
 added, miss = 0, []
-first_page = entries[FIRST][1]
-rows = [r for r in rows if r[2] >= first_page]
-i = FIRST
-for pno, bbox, n in rows:
-    while i < len(entries) and entries[i][1] < n:
-        miss.append((entries[i][0], entries[i][1]))
-        i += 1
-    if i < len(entries) and entries[i][1] == n:
+k = 0
+for idx in range(FIRST, len(entries)):
+    title, page = entries[idx]
+    target = str(page)                      # texte extrait ramené en ASCII
+    buf, bbox, start_k = "", None, k
+    found = None
+    while k < len(lines):
+        pno, bb, txt = lines[k]
+        buf += txt
+        bbox = bb if bbox is None else [min(bbox[0], bb[0]), min(bbox[1], bb[1]),
+                                        max(bbox[2], bb[2]), max(bbox[3], bb[3])]
+        k += 1
+        flat = re.sub(r'\s+', '', buf).translate(
+            {ord(c): str(i) for i, c in enumerate(FA)})
+        if flat.endswith(target) and len(flat) - len(target) >= 4:
+            found = (pno, bbox, page)
+            break
+        if len(flat) > 400:      # garde-fou : on a dépassé la ligne
+            break
+    if found:
+        pno, bbox, page = found
         if not dry:
             doc[pno].insert_link({'kind': pymupdf.LINK_GOTO,
                                   'from': pymupdf.Rect(56, bbox[1] - 1.8, 539, bbox[3] + 1.8),
-                                  'page': n - 1, 'to': pymupdf.Point(56, 60)})
+                                  'page': page - 1, 'to': pymupdf.Point(56, 60)})
         added += 1
-        i += 1
+    else:
+        miss.append((title, page))
+        k = start_k           # on retente au même endroit pour le suivant
 
 if not dry:
     doc.saveIncr()
-print(f'{added}/{len(entries)} پیوند روی {len(toc_pages)} صفحهٔ فهرست؛ '
+print(f'{added}/{len(entries) - FIRST} پیوند روی {len(toc_pages)} صفحهٔ فهرست؛ '
       f'جامانده: {[(t, p) for t, p in miss]}')
