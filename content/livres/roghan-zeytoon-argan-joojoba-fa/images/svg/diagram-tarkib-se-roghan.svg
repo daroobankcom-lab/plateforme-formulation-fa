@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="520" viewBox="0 0 940 520" role="img" aria-label="مثلث تصمیم ترکیب سه روغن">
+<rect width="940" height="520" fill="#F8F5EC"/>
+<text x="470" y="28" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="18" font-weight="700" fill="#344E36">مثلث تصمیم ترکیب سه روغن</text>
+<text x="470" y="44" text-anchor="middle" font-size="10.5" fill="#2F3231">نمودار کیفی طراحی؛ هیچ درصد تجربی اندازهگیری نشده است</text>
+<line x1="55" y1="57" x2="885" y2="57" stroke="#B8914A" stroke-width="1.4"/>
+<path d="M470,100 L160,400 L780,400 Z" fill="#F8F5EC" stroke="#344E36" stroke-width="1.6"/>
+<text x="470" y="90" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#7A5434">پایداری و پخش (جوجوبا)</text>
+<text x="145" y="420" text-anchor="end" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#344E36">پوشانندگی (زیتون)</text>
+<text x="795" y="420" text-anchor="start" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#B8914A">حس مخملی (آرگان)</text>
+<circle cx="470" cy="300" r="34" fill="#E5EAD9" stroke="#344E36"/>
+<text x="470" y="305" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#344E36">تعادل</text>
+<text x="470" y="462" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#7A5434">نسبتهای درون مثلث، الگوهای آموزشی فصل ۱۳اند و نتیجهٔ بهینهسازی آزمایشگاهی نیستند.</text><text x="55" y="500" font-family="Vazirmatn, Tahoma, sans-serif" font-size="9.5" fill="#2F3231">منابع: [R019]، [R024]، [R047]، [R049].</text>
+<text x="885" y="500" text-anchor="end" font-size="9.5" fill="#2F3231">Zeology Scientific Publishing</text>
+</svg>

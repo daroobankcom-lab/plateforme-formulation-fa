@@ -105,6 +105,11 @@ def md_to_blocks(md: str) -> list[dict]:
             blocks.append({"kind": "h3", "html": f"<h3>{inline(line[4:].strip())}</h3>"})
             i += 1
             continue
+        if line.startswith("#### "):
+            flush_list()
+            blocks.append({"kind": "h4", "html": f"<h4>{inline(line[5:].strip())}</h4>"})
+            i += 1
+            continue
 
         if line.lstrip().startswith("|") and i + 1 < len(lines) and re.match(r"^\s*\|?[\s:|-]+\|?\s*$", lines[i + 1]):
             flush_list()
@@ -120,7 +125,9 @@ def md_to_blocks(md: str) -> list[dict]:
             for r in rows:
                 html.append("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>")
             html.append("</tbody></table></div>")
-            blocks.append({"kind": "table", "html": "".join(html)})
+            # head/rows نگه داشته میشوند تا جدول بلند در چند صفحه پخش شود
+            blocks.append({"kind": "table", "html": "".join(html),
+                           "head": head, "rows": rows})
             continue
 
         if re.match(r"^\s*[-*]\s+", line):
@@ -220,7 +227,7 @@ def _para_chunks(html: str) -> list[str] | None:
     return parts if len(parts) > 1 else None
 
 
-CSS = """
+CSS_BASE = """
 @font-face{font-family:V;src:url(vazirmatn-400.ttf);font-weight:400}
 @font-face{font-family:V;src:url(vazirmatn-800.ttf);font-weight:800}
 @page{size:A4;margin:0}
@@ -230,6 +237,7 @@ h1.chapter-title{font-size:19.5pt;font-weight:800;line-height:1.5;color:#12261f;
   margin:0 0 6mm;padding:0 0 4mm;border-bottom:2.6pt solid #8a5a12}
 h2{font-size:14pt;font-weight:800;color:#12261f;margin:5.8mm 0 2.2mm;line-height:1.55}
 h3{font-size:12pt;font-weight:800;color:#24463a;margin:4.8mm 0 2mm}
+h4{font-size:11pt;font-weight:800;color:#5b6b63;margin:4mm 0 1.6mm; line-height:1.55}
 p{margin:0 0 2.4mm}
 ul,ol{margin:2mm 0 3.4mm;padding-right:7mm}
 li{margin:0 0 1.2mm}
@@ -249,6 +257,9 @@ figure{margin:3.2mm 0;text-align:center}
 img{max-width:100%}
 .cap{font-size:9pt;color:#5b6b63;text-align:center;direction:rtl;margin:1.2mm 0 4mm}
 """
+
+# نسخهٔ پایه؛ هر کتاب میتواند با «cssPdf» در meta.json تیپ‌آرایی خودش را داشته باشد
+CSS = CSS_BASE
 
 
 class Paginator:
@@ -316,10 +327,19 @@ class Paginator:
         return BOTTOM - self.y - 8
 
     def place(self, html: str, h: float):
+        # محافظ: محتوایی که از کف صفحه رد میشود به صفحهٔ تازه میرود
+        if self.y + h > 830 and self.y > TOP:
+            self.new_page()
         if self.page is None:
             self.new_page()
-        rect = pymupdf.Rect(MARGIN_X0, self.y, MARGIN_X1, self.y + h + 1.2)
-        self.page.insert_htmlbox(rect, html, css=CSS, archive=self.archive, scale_low=1)
+        rect = pymupdf.Rect(MARGIN_X0, self.y, MARGIN_X1,
+                            min(self.y + h + 1.2, PAGE_H))
+        res = self.page.insert_htmlbox(rect, html, css=CSS, archive=self.archive,
+                                       scale_low=1)
+        spare = res[0] if isinstance(res, tuple) else res
+        if isinstance(spare, (int, float)) and spare < 0:
+            print(f"  ! رندر ناموفق در صفحه {self.doc.page_count} (h={h:.0f})",
+                  flush=True)
         self.y += h
 
     def place_flowing(self, html: str, h: float) -> bool:
@@ -378,8 +398,11 @@ class Paginator:
 
 
 def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
+    global CSS
     root = REPO / "content/livres" / slug
     meta = json.loads((root / "meta.json").read_text(encoding="utf-8"))
+    # تیپ‌آرایی اختصاصی کتاب (بدون اثر بر کتابهای دیگر)
+    CSS = CSS_BASE + "\n" + (meta.get("cssPdf") or "")
     archive = pymupdf.Archive(str(FONTS))
     archive.add(str(root))
 
@@ -537,11 +560,71 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
             else:
                 b["h"] = pag.measure(b["html"])
 
+        def _table_html(head, rows):
+            out = ['<div class="tw"><table><thead><tr>']
+            out += [f"<th>{inline(c)}</th>" for c in head]
+            out.append("</tr></thead><tbody>")
+            for r in rows:
+                out.append("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r)
+                           + "</tr>")
+            out.append("</tbody></table></div>")
+            return "".join(out)
+
+        def place_block(bb: dict) -> None:
+            """قرار دادن یک بلوک؛ فهرست و جدول بلند را در چند صفحه میشکند."""
+            if bb["kind"] == "list":
+                items = re.findall(r"<li>.*?</li>", bb["html"], flags=re.S)
+                if not items:
+                    pag.place(bb["html"], bb["h"])
+                    return
+                tag = "ol" if "<ol>" in bb["html"] else "ul"
+                while items:
+                    if (pag.y > TOP
+                            and pag.measure(f"<{tag}>{items[0]}</{tag}>") > pag.room()):
+                        pag.new_page()
+                    take = 1
+                    for k in range(2, len(items) + 1):
+                        cand = f"<{tag}>" + "".join(items[:k]) + f"</{tag}>"
+                        if pag.measure(cand) <= pag.room():
+                            take = k
+                        else:
+                            break
+                    chunk = f"<{tag}>" + "".join(items[:take]) + f"</{tag}>"
+                    pag.place(chunk, pag.measure(chunk))
+                    items = items[take:]
+                    if items:
+                        pag.new_page()
+                return
+            if bb["kind"] == "table" and bb.get("head") and bb.get("rows"):
+                rows = list(bb["rows"])
+                head = bb["head"]
+                while rows:
+                    th1 = pag.measure(_table_html(head, rows[:1]))
+                    if th1 > pag.room() and pag.y > TOP:
+                        pag.new_page()
+                    take = 1
+                    for k in range(2, len(rows) + 1):
+                        if pag.measure(_table_html(head, rows[:k])) <= pag.room():
+                            take = k
+                        else:
+                            break
+                    pag.place(_table_html(head, rows[:take]),
+                              pag.measure(_table_html(head, rows[:take])))
+                    rows = rows[take:]
+                    if rows:
+                        pag.new_page()
+                return
+            if bb["kind"] == "figure" and bb.get("src", "").lower().endswith(".svg"):
+                pag.place_figure(bb["src"], bb.get("alt", ""), root / "chapitres",
+                                 BODY_W)
+            else:
+                pag.place(bb["html"], bb["h"])
+
         i = 0
         while i < len(blocks):
             b = blocks[i]
             group = [b]
-            if b["kind"] in ("h1", "h2", "h3") and i + 1 < len(blocks):
+            if b["kind"] in ("h1", "h2", "h3", "h4") and i + 1 < len(blocks):
                 group.append(blocks[i + 1])
             elif (b["kind"] == "figure" and i + 1 < len(blocks)
                   and blocks[i + 1]["kind"] == "p" and blocks[i + 1]["h"] <= 64):
@@ -561,10 +644,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                     continue
                 pag.new_page()
             for g in group:
-                if g["kind"] == "figure" and g.get("src", "").lower().endswith(".svg"):
-                    pag.place_figure(g["src"], g.get("alt", ""), root / "chapitres", BODY_W)
-                else:
-                    pag.place(g["html"], g["h"])
+                place_block(g)
             i += len(group)
     pag.close()
     # compact() peut avoir remplacé l'objet Document : on récupère la référence
@@ -637,6 +717,14 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         # sont décalées (les pages liminaires avant le sommaire ne bougent pas)
         shifted.append((t, p + n_toc if idx >= _toc_after else p))
 
+    # les numéros affichés dans le sommaire doivent être les numéros RÉELS
+    # (après décalage) : on remappe les fragments sur la liste décalée.
+    _off, _remapped = 0, []
+    for _c in chunks:
+        _remapped.append(shifted[_off:_off + len(_c)])
+        _off += len(_c)
+    chunks = _remapped
+
     for i, chunk in enumerate(chunks):
         fs, pad, lh, low = st
         head = '<div class="toc"><h1>فهرست مطالب</h1>' if i == 0 else '<div class="toc">'
@@ -664,7 +752,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         _row_blocks.sort(key=lambda b: (b[1], b[0]))
         _merged_rows = []
         for _b in _row_blocks:
-          if _merged_rows and _b[1] - _merged_rows[-1][3] < 4:
+          if _merged_rows and _b[1] - _merged_rows[-1][3] < 1:
               _pv = _merged_rows[-1]
               _merged_rows[-1] = (_pv[0], _pv[1], max(_pv[2], _b[2]),
                                   max(_pv[3], _b[3]), _pv[4])
@@ -702,7 +790,10 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     bookmarks.insert(1 + len(front), (1, "فهرست مطالب", ins_index + 1))
     doc.set_toc(bookmarks)
     doc.set_metadata({"title": titre, "author": auteur, "subject": sous,
-                      "creator": "مجموعهٔ فرمولاسیون و بهداشت", "producer": "PyMuPDF"})
+                      "keywords": meta.get("keywordsPdf")
+                      or "روغن زیتون؛ روغن آرگان؛ جوجوبا؛ فرمولاسیون آرایشی؛ شیمی لیپیدها",
+                      "creator": "مجموعهٔ فرمولاسیون و بهداشت",
+                      "producer": "PyMuPDF"})
     out.parent.mkdir(parents=True, exist_ok=True)
     doc.save(str(out), deflate=True, garbage=4)
     doc.close()

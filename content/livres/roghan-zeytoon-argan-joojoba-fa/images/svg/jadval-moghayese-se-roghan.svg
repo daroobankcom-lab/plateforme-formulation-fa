@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="520" viewBox="0 0 940 520" role="img" aria-label="جدول مقایسهای سه روغن">
+<rect width="940" height="520" fill="#F8F5EC"/>
+<text x="470" y="28" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="18" font-weight="700" fill="#344E36">جدول مقایسهای سه روغن</text>
+<text x="470" y="44" text-anchor="middle" font-size="10.5" fill="#2F3231">اعداد تقریبی یا کیفی؛ مقادیر دقیق باید از COA همان بچ گرفته شود</text>
+<line x1="55" y1="57" x2="885" y2="57" stroke="#B8914A" stroke-width="1.4"/>
+<rect x="55" y="85" width="830" height="350" rx="8" fill="#FFFFFF" stroke="#344E36"/>
+<rect x="55" y="85" width="200" height="42" fill="#344E36"/>
+<text x="155.0" y="112" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">ویژگی</text>
+<rect x="255" y="85" width="200" height="42" fill="#344E36"/>
+<text x="355.0" y="112" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">زیتون</text>
+<rect x="455" y="85" width="200" height="42" fill="#344E36"/>
+<text x="555.0" y="112" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">آرگان</text>
+<rect x="655" y="85" width="230" height="42" fill="#344E36"/>
+<text x="770.0" y="112" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">جوجوبا</text>
+<rect x="55" y="127" width="830" height="44" fill="#F8F5EC" opacity="0.65"/>
+<text x="155.0" y="155" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">کلاس لیپیدی</text>
+<text x="355.0" y="155" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">تریگلیسرید</text>
+<text x="555.0" y="155" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">تریگلیسرید</text>
+<text x="770.0" y="155" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">استر مومی</text>
+<rect x="55" y="171" width="830" height="44" fill="#E5EAD9" opacity="0.65"/>
+<text x="155.0" y="199" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">زنجیر غالب</text>
+<text x="355.0" y="199" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">C18:1</text>
+<text x="555.0" y="199" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">C18:1 / C18:2</text>
+<text x="770.0" y="199" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">C20:1 / C22:1</text>
+<rect x="55" y="215" width="830" height="44" fill="#F8F5EC" opacity="0.65"/>
+<text x="155.0" y="243" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">توکوفرول غالب</text>
+<text x="355.0" y="243" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">آلفا</text>
+<text x="555.0" y="243" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">گاما</text>
+<text x="770.0" y="243" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">اندک</text>
+<rect x="55" y="259" width="830" height="44" fill="#E5EAD9" opacity="0.65"/>
+<text x="155.0" y="287" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">پایداری</text>
+<text x="355.0" y="287" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">متوسط تا خوب</text>
+<text x="555.0" y="287" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">متوسط</text>
+<text x="770.0" y="287" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">بسیار بالا</text>
+<rect x="55" y="303" width="830" height="44" fill="#F8F5EC" opacity="0.65"/>
+<text x="155.0" y="331" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">حس</text>
+<text x="355.0" y="331" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">ماندگار</text>
+<text x="555.0" y="331" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">مخملی</text>
+<text x="770.0" y="331" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">سبک و خشک</text>
+<rect x="55" y="347" width="830" height="44" fill="#E5EAD9" opacity="0.65"/>
+<text x="155.0" y="375" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">نشانگر اصالت</text>
+<text x="355.0" y="375" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">فنول / استرول</text>
+<text x="555.0" y="375" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">کمپسترول پایین</text>
+<text x="770.0" y="375" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">استرهای C40/C42</text>
+<rect x="55" y="391" width="830" height="44" fill="#F8F5EC" opacity="0.65"/>
+<text x="155.0" y="419" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">عدد صابونی</text>
+<text x="355.0" y="419" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">نزدیک ۱۸۴–۱۹۶</text>
+<text x="555.0" y="419" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">نزدیک ۱۸۵–۱۹۵</text>
+<text x="770.0" y="419" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">پایینتر</text>
+<line x1="255" y1="85" x2="255" y2="435" stroke="#344E36" stroke-width="0.8"/>
+<line x1="455" y1="85" x2="455" y2="435" stroke="#344E36" stroke-width="0.8"/>
+<line x1="655" y1="85" x2="655" y2="435" stroke="#344E36" stroke-width="0.8"/>
+<text x="470" y="470" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#7A5434">جدول کیفی و بازههای مرجع؛ جایگزین برگهٔ آنالیز بچ نیست.</text><text x="55" y="500" font-family="Vazirmatn, Tahoma, sans-serif" font-size="9.5" fill="#2F3231">منابع: [R019]، [R024]، [R038]، [R049]، [R050]، [R055].</text>
+<text x="885" y="500" text-anchor="end" font-size="9.5" fill="#2F3231">Zeology Scientific Publishing</text>
+</svg>

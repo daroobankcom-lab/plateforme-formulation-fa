@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="520" viewBox="0 0 940 520" role="img" aria-label="مقایسهٔ کیفی پایداری اکسیداتیو">
+<rect width="940" height="520" fill="#F8F5EC"/>
+<text x="470" y="28" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="18" font-weight="700" fill="#344E36">مقایسهٔ کیفی پایداری اکسیداتیو</text>
+<text x="470" y="44" text-anchor="middle" font-size="10.5" fill="#2F3231">طول میلهها نمایشگر رتبهٔ کیفی است، نه زمان القا یا عدد اندازهگیریشده</text>
+<line x1="55" y1="57" x2="885" y2="57" stroke="#B8914A" stroke-width="1.4"/>
+<text x="470" y="88" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#7A5434">رتبهبندی کیفی برآمده از ساختار مولکولی — نمودار بدون دادهٔ آزمایشگاهی</text>
+<text x="190" y="145" text-anchor="end" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#2F3231">جوجوبا</text>
+<rect x="210" y="125" width="760" height="26" rx="6" fill="#344E36" opacity="0.88"/>
+<text x="215" y="173" text-anchor="start" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">استر مومی C40/C42؛ زنجیر بلند تکغیراشباع</text>
+<text x="190" y="227" text-anchor="end" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#2F3231">زیتون تصفیهشده</text>
+<rect x="210" y="207" width="540" height="26" rx="6" fill="#9CAE88" opacity="0.88"/>
+<text x="215" y="255" text-anchor="start" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">تریگلیسرید اولئیکبالا؛ فنول کمتر</text>
+<text x="190" y="309" text-anchor="end" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#2F3231">زیتون بکر</text>
+<rect x="210" y="289" width="470" height="26" rx="6" fill="#B8914A" opacity="0.88"/>
+<text x="215" y="337" text-anchor="start" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">اولئیکبالا؛ فنول و کلروفیل</text>
+<text x="190" y="391" text-anchor="end" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#2F3231">آرگان</text>
+<rect x="210" y="371" width="380" height="26" rx="6" fill="#7A5434" opacity="0.88"/>
+<text x="215" y="419" text-anchor="start" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#2F3231">لینولئیک ۲۹–۳۷٪؛ گاماتوکوفرول</text>
+<line x1="210" y1="450" x2="860" y2="450" stroke="#2F3231" stroke-width="1"/>
+<text x="210" y="470" text-anchor="start" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">پایداری کمتر</text>
+<text x="860" y="470" text-anchor="end" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10" font-weight="400" fill="#2F3231">پایداری بیشتر</text><text x="55" y="500" font-family="Vazirmatn, Tahoma, sans-serif" font-size="9.5" fill="#2F3231">منابع: [R024]، [R025]، [R026]، [R028]، [R049]، [R019]. مقیاس، رتبهای و کیفی است.</text>
+<text x="885" y="500" text-anchor="end" font-size="9.5" fill="#2F3231">Zeology Scientific Publishing</text>
+</svg>
