@@ -6,7 +6,7 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "نسخهٔ دوم — بازنویسی کامل: ۲۳ فصل اصلی، ۱۶ پیوست، واژه‌نامه و فهرست منابع (در حال بازسازی خروجی)",
+  "statut": "نسخهٔ دوم — بازنویسی کامل: ۲۰ فصل اصلی، ۱۶ پیوست، واژه‌نامه و فهرست منابع",
   "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، متخصصان آرایش و زیبایی، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
   "objectifPages": "۳۰۰ تا ۳۵۰ صفحه A4",
   "protection": {
@@ -14,6 +14,7 @@
     "accesProtege": false
   },
   "chapitres": [
+    "chapitres/00a-shenasnameh.md",
     "chapitres/00-pishgoftar.md",
     "chapitres/01-jaygah-do-mahsul.md",
     "chapitres/02-post-soorat-noahi-toon.md",
@@ -31,17 +32,13 @@
     "chapitres/14-reoloji-masraf-mandegari.md",
     "chapitres/15-sakht-tolid.md",
     "chapitres/16-kontrol-keyfiat-azmayesh.md",
-    "chapitres/17-paydari-bastebandi.md",
-    "chapitres/18-imani-moghararat.md",
-    "chapitres/19-edaa-barchasb.md",
-    "chapitres/20-kargah-poodr.md",
-    "chapitres/21-kargah-kansiler.md",
-    "chapitres/22-kargah-range-tone.md",
-    "chapitres/23-natijegiri-naghsheh.md",
+    "chapitres/17-imani-moghararat.md",
+    "chapitres/18-edaa-barchasb.md",
+    "chapitres/19-kargah-formol.md",
+    "chapitres/20-natijegiri-naghsheh.md",
     "chapitres/24-vazhehnameh.md",
     "chapitres/25-manabe.md",
-    "chapitres/26-payvastha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/26-payvastha.md"
   ],
   "avancement": {
     "redige": [

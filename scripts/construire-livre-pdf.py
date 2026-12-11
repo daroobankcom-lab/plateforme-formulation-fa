@@ -285,6 +285,20 @@ class Paginator:
         self.page.insert_htmlbox(rect, html, css=CSS, archive=self.archive, scale_low=0.86)
         self.y += h
 
+    def place_shrunk(self, html: str, room: float) -> bool:
+        """بلوک را با کوچک‌کردن تدریجی فونت در فضای باقی‌مانده جای می‌دهد."""
+        for scale in (0.94, 0.88, 0.82, 0.76):
+            if room / scale < 34:
+                continue
+            h = self.measure(html) * scale
+            if h <= room - 2:
+                rect = pymupdf.Rect(MARGIN_X0, self.y, MARGIN_X1, self.y + room)
+                self.page.insert_htmlbox(rect, html, css=CSS, archive=self.archive,
+                                         scale_low=scale)
+                self.y += h
+                return True
+        return False
+
     def place_tight(self, html: str):
         """بلوک کوتاه را در همان فضای باقی‌ماندهٔ پایین صفحه جای می‌دهد."""
         rect = pymupdf.Rect(MARGIN_X0, self.y, MARGIN_X1, BOTTOM)
@@ -438,6 +452,16 @@ def _split_table_html(html: str, block: dict, pag, limit: float | None = None) -
             cur = []
     if cur:
         out.append(make(cur))
+    # توزیع متوازن: اگر قطعهٔ آخر کوچک باشد، سطرها به‌طور مساوی بازتوزیع می‌شوند
+    if len(out) > 1:
+        k = len(out)
+        per = (len(rows) + k - 1) // k
+        cand, i = [], 0
+        while i < len(rows):
+            cand.append(make(rows[i:i + per]))
+            i += per
+        if all(pag.measure(c["html"]) <= limit for c in cand):
+            out = cand
     for b in out:
         b["h"] = pag.measure(b["html"])
     return out
@@ -491,6 +515,11 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     chapters = []
     for rel in meta["chapitres"]:
         md = (root / rel).read_text(encoding="utf-8")
+        # صفحهٔ شناسنامه/دربارهٔ نویسنده، عنوان فصل ندارد و در فهرست نمی‌آید
+        if "00a-" in rel:
+            md = re.sub(r"^#\s+.+$", "", md, count=1, flags=re.M)
+            chapters.append((rel, "", md))
+            continue
         m = re.search(r"^#\s+(.+)$", md, re.M)
         chapters.append((rel, m.group(1).strip() if m else Path(rel).stem, md))
 
@@ -499,7 +528,8 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     submarks: list[tuple[str, int]] = []
     for rel, chapter_title, md in chapters:
         pag.new_page()
-        starts.append((chapter_title, pag.doc.page_count))
+        if chapter_title:
+            starts.append((chapter_title, pag.doc.page_count))
         blocks = md_to_blocks(md)
 
         # supprime les légendes en italique qui répètent le texte interne du SVG
@@ -539,7 +569,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         for b in blocks:
             if b["kind"] == "p" and 'class="li"' in b["html"]:
                 run.append(b)
-                if sum(x["h"] for x in run) > 250:
+                if sum(x["h"] for x in run) > 600:
                     last = run.pop()
                     flush_run()
                     run.append(last)
@@ -572,7 +602,56 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                 if len(parts) > 1:
                     blocks[i:i + 1] = parts
                     continue
+            if (gh > pag.room() and pag.y > TOP and len(group) == 2
+                    and b["kind"] in ("h1", "h2", "h3")
+                    and group[1].get("items") and pag.room() > 34):
+                head_h = b["h"]
+                room = pag.room() - head_h - 6
+                if room > 40:
+                    pag.place(b["html"], head_h)
+                    items = group[1]["items"]
+                    take, rest = [], items[:]
+                    while rest:
+                        trial = take + [rest[0]]
+                        if pag.measure("".join(trial)) > room:
+                            break
+                        take = trial
+                        rest.pop(0)
+                    if rest and len(rest) < 2 and len(take) >= 2:
+                        rest.insert(0, take.pop())   # قلم تنها در صفحهٔ بعد نمی‌ماند
+                    if take:
+                        pag.place("".join(take), pag.measure("".join(take)))
+                    if rest:
+                        blocks[i:i + 2] = [{"kind": "list", "items": rest,
+                                            "html": "".join(rest),
+                                            "h": pag.measure("".join(rest))}]
+                    else:
+                        i += 1
+                    pag.new_page()
+                    continue
+            if (gh > pag.room() and pag.y > TOP and len(group) == 1
+                    and b["kind"] == "p" and pag.room() > 120):
+                # پاراگراف بلند: بخشی در همین صفحه، بقیه در صفحهٔ بعد
+                remainder = pag.flow_split(b["html"], pag.room())
+                if remainder:
+                    blocks[i:i + 1] = [
+                        {"kind": "p", "html": remainder, "h": pag.measure(remainder)}]
+                    pag.new_page()
+                    continue
+            if (gh > pag.room() and pag.y > TOP and len(group) == 2
+                    and b["kind"] == "h2" and group[1].get("items")
+                    and pag.room() < 130):
+                # سرفصل با فهرست در پایین صفحه تنها نمی‌ماند
+                pag.new_page()
+                continue
             if gh > pag.room() and pag.y > TOP:
+                # بلوک‌های کوتاه (فهرست چندقلمی) با فونت کمی کوچک‌تر در همان صفحه جا می‌شوند
+                if len(group) == 1 and pag.room() > 40 and (
+                        b["h"] <= 150 and b.get("items") or b["h"] <= 60):
+                    ok = pag.place_shrunk(b["html"], pag.room())
+                    if ok:
+                        i += 1
+                        continue
                 # بلوک کوتاه (یک سطر یا یک بند فهرست) به صفحهٔ تازه نمی‌رود
                 if len(group) == 1 and b["h"] <= 38 and pag.room() > 10:
                     pag.place_tight(b["html"])
@@ -589,6 +668,8 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                             break
                         head = trial
                         tail.pop(0)
+                    if tail and len(tail) < 2 and len(head) >= 2:
+                        tail.insert(0, head.pop())
                     if head and tail:
                         pag.place("".join(head), pag.measure("".join(head)))
                         blocks[i:i + 1] = [{"kind": "list", "items": tail,
