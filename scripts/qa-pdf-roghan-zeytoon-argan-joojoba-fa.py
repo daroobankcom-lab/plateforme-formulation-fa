@@ -7,6 +7,7 @@ import argparse
 import collections
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 import fitz
@@ -44,6 +45,12 @@ def main() -> None:
     footer_errors = []
     for i in range(2, len(doc)):
         page = doc[i]
+        full = page.get_text("text").strip()
+        # صفحه(های) فهرست مطالب طبق قرارداد سازنده شمارهٔ صفحه ندارند.
+        # متن استخراجشده ممکن است در شکلهای ارائهای عربی باشد → NFKC.
+        first = unicodedata.normalize("NFKC", full.split("\n")[0]).strip()
+        if first.startswith("فهرست مطالب"):
+            continue
         footer = page.get_text("text", clip=fitz.Rect(0, page.rect.height - 45, page.rect.width, page.rect.height)).strip()
         expected = str(i + 1).translate(DIGITS)
         if expected not in footer:
@@ -84,6 +91,30 @@ def main() -> None:
     check("فهرست مطالب پس از پیشگفتار قرار دارد", bool(toc_pages) and toc_pages[0] > 5, toc_pages)
     check("نشانها به صفحات معتبر اشاره میکنند", all(1 <= p <= len(doc) for _, _, p in toc), toc[:5])
 
+    # شمارههای نمایشدادهشده در فهرست مطالب باید با صفحهٔ واقعی هر فصل یکی باشند
+    # (هر سطر فهرست یک بلوک متنی جداگانه است؛ شمارهٔ صفحهٔ انتهای سطر است)
+    expected_pages = [pg for _, t, pg in toc
+                      if t != "فهرست مطالب" and pg != 1]
+    displayed = []
+    for i in range(len(doc)):
+        lines = doc[i].get_text("text").strip().split("\n")
+        if not (lines and unicodedata.normalize("NFKC", lines[0]).strip()
+                .startswith("فهرست مطالب")):
+            continue
+        rows = [b for b in doc[i].get_text("blocks")
+                if b[1] >= 90 and b[3] < 810 and b[4].strip()]
+        rows.sort(key=lambda b: b[1])
+        for b in rows:
+            digits = re.findall(r"[۰-۹]+", b[4])
+            if digits:
+                displayed.append(int(digits[-1].translate(
+                    str.maketrans("۰۱۲۳۴۵۶۷۸۹", "0123456789"))))
+    bad = [{"انتظار": e, "نمایش": d}
+           for e, d in zip(expected_pages, displayed) if e != d]
+    check("شمارههای فهرست مطالب با صفحهٔ واقعی فصلها یکی است",
+          bool(expected_pages) and len(displayed) == len(expected_pages) and not bad,
+          {"انتظار": len(expected_pages), "نمایش": len(displayed), "mismatch": bad[:6]})
+
     md = doc.metadata
     check("متادیتای عنوان و نویسنده درست است", md.get("title") == meta["titre"] and md.get("author") == meta["auteur"], md)
     check("کلیدواژههای علمی در متادیتا ثبت شده است", "روغن زیتون" in (md.get("keywords") or ""), md.get("keywords"))
@@ -96,7 +127,8 @@ def main() -> None:
     check("هر ۱۲ فرمول دقیقاً ۱۰۰٫۰۰٪ جمع میشوند", len(sums) == 12 and all(x["ok"] for x in sums), sums)
 
     # ارجاعها: همهٔ شناسههای [R…] در فهرست منابع وجود دارند
-    all_md = "\n".join((BOOK / p).read_text(encoding="utf-8") for p in meta["chapitres"])
+    all_md = "\n".join((BOOK / p).read_text(encoding="utf-8")
+                        for p in list(meta.get("frontMatter") or []) + list(meta["chapitres"]))
     cited = set(re.findall(r"\[R([0-9۰-۹]{3})\]", all_md))
     cited = {c.translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹", "0123456789")) for c in cited}
     import biblio

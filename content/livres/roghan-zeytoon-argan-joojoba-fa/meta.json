@@ -13,26 +13,8 @@
     "filigrane": false,
     "accesProtege": false
   },
-  "pagesPreliminaires": [
-    {
-      "titre": "حقوق نشر و اطلاعات انتشار",
-      "fichier": "preliminaires/01-hoghogh.md",
-      "type": "droits"
-    },
-    {
-      "titre": "شناسنامهٔ کتاب",
-      "fichier": "preliminaires/02-shenasnameh.md",
-      "type": "colophon"
-    },
-    {
-      "titre": "دربارهٔ نویسنده",
-      "fichier": "preliminaires/03-darbareh-nevisande.md",
-      "type": "auteur"
-    }
-  ],
   "photoAuteur": "public/images/auteur/dr-aria-moradkhani.jpg",
   "chapitres": [
-    "chapitres/00-pishgoftar.md",
     "chapitres/01-mabani-roghanhaye-giahi.md",
     "chapitres/02-shimi-lipid-va-esid-charb.md",
     "chapitres/03-roghan-zeytoon.md",
@@ -66,7 +48,6 @@
     "chapitres/11-khodazmayi.md",
     "chapitres/12-kholaseh-ejraei.md"
   ],
-  "preface": "chapitres/00-pishgoftar.md",
   "couverture": "images/couverture/couverture-roghan-zeytoon-argan-joojoba-fa.jpg",
   "notesImages": "همهٔ شکلهای SVG و جدولها، طراحی اختصاصی مجموعه بر پایهٔ منابع کتابشناختی کتاباند؛ هیچ تصویر دارای حق نشر ثالث استفاده نشده است. تصویر نویسنده، پروندهٔ رسمی موجود در public/images/auteur است.",
   "stats": {
@@ -78,9 +59,14 @@
     "formulesCompletes": 12,
     "annexes": 12,
     "references": 110,
-    "pagesReelles": 0,
-    "pagesReellesPdf": 0
+    "pagesReelles": 339,
+    "pagesReellesPdf": 339
   },
-  "pagesReelles": 325,
-  "pagesReellesPdf": 325
+  "frontMatter": [
+    "preliminaires/01-hoghogh.md",
+    "preliminaires/02-shenasnameh.md",
+    "preliminaires/03-darbareh-nevisande.md",
+    "chapitres/00-pishgoftar.md"
+  ],
+  "cssPdf": "body{font-size:10.3pt;line-height:1.75}\nh1.chapter-title{font-size:18.6pt}\nh2{font-size:13.2pt;margin:5.4mm 0 2mm}\nh3{font-size:11.4pt;margin:4.6mm 0 1.8mm}\nh4{font-size:10.6pt}\np{margin:0 0 2.2mm}\ntable{font-size:8.5pt;line-height:1.62}\nth{padding:1.7mm 2mm}\ntd{padding:1.5mm 2mm}\nblockquote{font-size:10.1pt;margin:3mm 0;padding:2.4mm 3.4mm}\n.cap{font-size:8.6pt}"
 }
