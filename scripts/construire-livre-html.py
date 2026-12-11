@@ -76,7 +76,7 @@ def md_to_html(md):
         if not line.strip():
             i += 1; continue
         # heading
-        m = re.match(r'^(#{1,3})\s+(.*)$', line)
+        m = re.match(r'^(#{1,4})\s+(.*)$', line)
         if m:
             lvl = len(m.group(1)); txt = m.group(2).strip()
             out.append(f'<h{lvl}>{inline(txt)}</h{lvl}>')
@@ -121,7 +121,7 @@ def md_to_html(md):
         # paragraph (خطوط پیوسته)
         para = [line.strip()]
         i += 1
-        while i < n and lines[i].strip() and not re.match(r'^(#{1,3}\s|\||!\[|[-*]\s|' + NUM + r'\s)', lines[i].strip()):
+        while i < n and lines[i].strip() and not re.match(r'^(#{1,4}\s|\||!\[|[-*]\s|' + NUM + r'\s)', lines[i].strip()):
             # خط پیوسته: جملهٔ ادامه‌دار (شروع با «،» یا بدون نقطهٔ پایانی)
             para.append(lines[i].strip())
             i += 1
