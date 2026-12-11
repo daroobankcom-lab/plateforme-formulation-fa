@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="520" viewBox="0 0 940 520" role="img" aria-label="دیاگرام استخراج و تصفیه روغنهای گیاهی">
+<rect width="940" height="520" fill="#F8F5EC"/>
+<text x="470" y="28" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="18" font-weight="700" fill="#344E36">دیاگرام استخراج و تصفیه روغنهای گیاهی</text>
+<text x="470" y="44" text-anchor="middle" font-size="10.5" fill="#2F3231">دیاگرام فرایندی آموزشی؛ شرایط دما در متن فصل ۷ آمده است</text>
+<line x1="55" y1="57" x2="885" y2="57" stroke="#B8914A" stroke-width="1.4"/>
+<rect x="60" y="105" width="185" height="82" rx="8" fill="#FFFFFF" stroke="#344E36" stroke-width="1.3"/>
+<text x="152.5" y="142.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">میوه / دانه</text>
+<text x="152.5" y="160.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">کیفیت باغ، برداشت، خشککردن</text>
+<line x1="248" y1="146" x2="270" y2="146" stroke="#344E36" stroke-width="1.8" marker-end="url(#ar)"/><defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#344E36"/></marker></defs>
+<rect x="275" y="105" width="185" height="82" rx="8" fill="#FFFFFF" stroke="#344E36" stroke-width="1.3"/>
+<text x="367.5" y="142.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">خردکردن و مالش</text>
+<text x="367.5" y="160.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">دمای خروجی ثبت شود</text>
+<line x1="463" y1="146" x2="485" y2="146" stroke="#344E36" stroke-width="1.8" marker-end="url(#ar)"/><defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#344E36"/></marker></defs>
+<rect x="490" y="105" width="185" height="82" rx="8" fill="#FFFFFF" stroke="#344E36" stroke-width="1.3"/>
+<text x="582.5" y="142.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">پرس مکانیکی</text>
+<text x="582.5" y="160.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">روغن خام + بخش جزئی</text>
+<line x1="678" y1="146" x2="700" y2="146" stroke="#344E36" stroke-width="1.8" marker-end="url(#ar)"/><defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#344E36"/></marker></defs>
+<rect x="705" y="105" width="185" height="82" rx="8" fill="#FFFFFF" stroke="#344E36" stroke-width="1.3"/>
+<text x="797.5" y="142.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">صاف کردن</text>
+<text x="797.5" y="160.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">حذف ذرات و رطوبت</text>
+<text x="470" y="220" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#7A5434">مسیر تصفیه (در صورت نیاز)</text>
+<rect x="60" y="250" width="185" height="82" rx="8" fill="#E5EAD9" stroke="#B8914A" stroke-width="1.3"/>
+<text x="152.5" y="287.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">خنثیسازی</text>
+<text x="152.5" y="305.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">حذف اسید آزاد</text>
+<line x1="248" y1="291" x2="270" y2="291" stroke="#344E36" stroke-width="1.8" marker-end="url(#ar)"/><defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#344E36"/></marker></defs>
+<rect x="275" y="250" width="185" height="82" rx="8" fill="#E5EAD9" stroke="#B8914A" stroke-width="1.3"/>
+<text x="367.5" y="287.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">رنگبری</text>
+<text x="367.5" y="305.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">حذف رنگدانه</text>
+<line x1="463" y1="291" x2="485" y2="291" stroke="#344E36" stroke-width="1.8" marker-end="url(#ar)"/><defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#344E36"/></marker></defs>
+<rect x="490" y="250" width="185" height="82" rx="8" fill="#E5EAD9" stroke="#B8914A" stroke-width="1.3"/>
+<text x="582.5" y="287.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">بوگیری</text>
+<text x="582.5" y="305.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">کاهش ترکیبات فرّار</text>
+<line x1="678" y1="291" x2="700" y2="291" stroke="#344E36" stroke-width="1.8" marker-end="url(#ar)"/><defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#344E36"/></marker></defs>
+<rect x="705" y="250" width="185" height="82" rx="8" fill="#E5EAD9" stroke="#B8914A" stroke-width="1.3"/>
+<text x="797.5" y="287.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">فیلتراسیون</text>
+<text x="797.5" y="305.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="400" fill="#2F3231">شفافیت</text>
+<rect x="250" y="370" width="440" height="70" rx="8" fill="#DCE6CF" stroke="#344E36" stroke-width="1.3"/>
+<text x="470.0" y="401.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#344E36">بستهبندی مادهٔ اولیه</text>
+<text x="470.0" y="419.0" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#344E36">ظرف تیره، کمترین هوا، کد بچ و COA</text>
+<line x1="470" y1="335" x2="470" y2="365" stroke="#344E36" stroke-width="1.8" marker-end="url(#ar)"/><defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#344E36"/></marker></defs>
+<text x="470" y="472" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="10.5" font-weight="400" fill="#7A5434">تصفیه عدد اسیدی و بو را بهبود میدهد، ولی فنولها و توکوفرولها را کاهش میدهد.</text><text x="55" y="500" font-family="Vazirmatn, Tahoma, sans-serif" font-size="9.5" fill="#2F3231">منابع: [R009]، [R020]، [R050]، [R096]، [R097].</text>
+<text x="885" y="500" text-anchor="end" font-size="9.5" fill="#2F3231">Zeology Scientific Publishing</text>
+</svg>
