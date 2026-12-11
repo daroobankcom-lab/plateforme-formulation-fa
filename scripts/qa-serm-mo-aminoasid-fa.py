@@ -40,6 +40,8 @@ def main():
     entry=next((b for b in catalog if b.get('slug')=='serm-mo-aminoasid-fa'),None)
     if not entry: errors.append('catalog record missing')
     files=meta.get('frontMatter',[])+meta.get('chapitres',[])
+    if len(meta.get('chapitres',[])) != len(set(meta.get('chapitres',[]))):
+        errors.append('duplicate chapter paths in manuscript order')
     missing=[x for x in files if not (BOOK/x).is_file()]
     if missing: errors.append(f'missing source files: {missing}')
     main_chapters=meta.get('chapitresPrincipaux',[])
@@ -47,8 +49,17 @@ def main():
     formula=BOOK/'chapitres/18-15-formool-kamel.md'
     totals=formula_totals(formula)
     if len(totals)!=15: errors.append(f'expected 15 complete formula tables, got {len(totals)}')
+    formula_parts = re.split(r'(?=^## فرمول \d+)', formula.read_text(encoding='utf-8'), flags=re.M)[1:]
     for title,total,n in totals:
         if abs(total-100)>0.0001: errors.append(f'formula sum != 100%: {title}: {total} ({n} numeric entries)')
+    for i,part in enumerate(formula_parts[:15],1):
+        if not re.search(r'^\| فاز \| ماده \(INCI\) \|', part, re.M): errors.append(f'formula {i:02}: INCI/phase table missing')
+        if not re.search(r'^\|.*\| نقش(?: و ملاحظه)? \|', part, re.M): errors.append(f'formula {i:02}: ingredient roles missing')
+        if not re.search(r'ساخت', part): errors.append(f'formula {i:02}: manufacturing method missing')
+        if not re.search(r'(کنترل|QC|معیار تصمیم)', part, re.I): errors.append(f'formula {i:02}: QC criteria missing')
+        if not re.search(r'(بسته|بطری|پمپ|ظرف)', part): errors.append(f'formula {i:02}: packaging guidance missing')
+    if not all(token in formula.read_text(encoding='utf-8') for token in ('آزمایش نشده', 'نمونهٔ آغاز توسعه', 'عرضه')):
+        errors.append('global validation status/disclaimer for prototype formulas incomplete')
     for rel in files:
         if not (BOOK/rel).is_file(): continue
         text=(BOOK/rel).read_text(encoding='utf-8')
@@ -59,6 +70,19 @@ def main():
     if not html.exists() or not css.exists(): errors.append('HTML or external stylesheet missing')
     elif 'فهرست مطالب' not in html.read_text(encoding='utf-8') or 'livre-style.css' not in html.read_text(encoding='utf-8'):
         errors.append('generated HTML missing TOC or stylesheet link')
+    else:
+        h=html.read_text(encoding='utf-8')
+        anchors=set(re.findall(r'\bid=["\']([^"\']+)["\']',h))
+        broken=[target for target in re.findall(r'href=["\']#([^"\']+)["\']',h) if target not in anchors]
+        if broken: errors.append(f'broken HTML TOC anchors: {broken[:10]}')
+        missing_images=[]
+        for src in re.findall(r'<img[^>]+src=["\']([^"\']+)["\']',h,re.I):
+            if src.startswith(('http://','https://','data:')): continue
+            if not (BOOK/src).is_file(): missing_images.append(src)
+        if missing_images: errors.append(f'missing HTML images: {missing_images[:10]}')
+        toc_count=len(re.findall(r"href=[\"']#[^\"']+[\"']",h))
+        image_count=len(re.findall(r'<img\b',h,re.I))
+        print(f'HTML: {toc_count} internal TOC links, {len(anchors)} anchors, {image_count} images; broken links/images {len(broken)}/{len(missing_images)}')
     cover=BOOK/'images/couverture/couverture-serm-mo-aminoasid-fa.jpg'
     if not cover.exists(): errors.append('print cover missing')
     print(f'Manuscript: {meta.get("stats",{}).get("mots")} whitespace words in source; {len(main_chapters)} main chapters; {len(totals)} formula sheets')
@@ -67,6 +91,7 @@ def main():
         import pymupdf
         d=pymupdf.open(a.pdf)
         print(f'PDF: {len(d)} physical pages; first page {d[0].rect.width:.1f} × {d[0].rect.height:.1f} pt; bookmarks {len(d.get_toc())}')
+        if meta.get('stats',{}).get('pagesFisicasReview') != len(d): errors.append('metadata physical-page count does not match review PDF')
         content_pages=[]
         excluded=[]
         for i,p in enumerate(d):
@@ -92,6 +117,7 @@ def main():
                 continue
             content_pages.append(i+1)
         print(f'PDF content pages (excluding cover/low-content): {len(content_pages)}; excluded: {excluded}')
+        if meta.get('stats',{}).get('pagesReelles') != len(content_pages): errors.append('metadata content-page count does not match review PDF')
         if len(content_pages)<a.expected_pages: errors.append(f'page acceptance FAIL: {len(content_pages)} < {a.expected_pages} content pages')
         if not d.get_toc(): errors.append('PDF bookmarks missing')
         else:

@@ -15,7 +15,7 @@
 
 ۵. Ruetsch SB, Kamath YK, Rele AS, Mohile RB. Secondary ion mass spectrometric investigation of penetration of coconut and mineral oils into human hair fibers. *J Cosmet Sci.* 2001;52(3):169–184. PMID 11413497.
 ۶. Rele AS, Mohile RB. Effect of mineral oil, sunflower oil, and coconut oil on prevention of hair damage. *J Cosmet Sci.* 2003;54(2):175–192. PMID 12715094.
-۷. Sharifi N, Hamedeyazdan S, Shokri J, Monajjemzadeh F. Argan oil as a pretreatment of human hair before exposure to oxidative damage. *J Cosmet Dermatol.* 2022;21(10):5010–5017. doi:10.1111/jocd.14885.
+۷. Sharifi N, Hamedeyazdan S, Shokri J, Monajjemzadeh F. Argan oil as a pretreatment of human hair before exposure to oxidative damage: Attenuated total reflectance and protein loss studies. *J Cosmet Dermatol.* 2022;21(10):5010–5017. doi:10.1111/jocd.14885.
 ۸. Phong C, Lee V, Yale K, Sung C, Mesinkovska N. Coconut, castor, and argan oil for hair in skin of color patients: a systematic review. *J Drugs Dermatol.* 2022;21(7):751–757. doi:10.36849/JDD.6972. PMID:35816075.
 ۹. Borda LJ, Wikramanayake TC. Seborrheic dermatitis and dandruff: a comprehensive review. *J Clin Investig Dermatol.* 2015;3(2):10.
 ۱۰. Clavaud C, Jourdain R, Bar-Hen A, et al. Dandruff is associated with disequilibrium in the proportion of the major bacterial and fungal populations colonizing the scalp. *PLoS One.* 2013;8(3):e58203. doi:10.1371/journal.pone.0058203.
@@ -72,5 +72,9 @@
 ۳۵. ISO 11930:2019. *Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a cosmetic product.* روش/نسخهٔ جاری را پیش از آزمون از کاتالوگ رسمی ISO تأیید کنید.
 ۳۶. ISO 22716:2007. *Cosmetics — Good Manufacturing Practices (GMP) — Guidelines on Good Manufacturing Practices.* وضعیت جاری و اصلاحیه‌ها باید پیش از استفاده از کاتالوگ رسمی ISO بررسی شود.
 ۳۷. Commission Regulation (EU) 2026/78 of 12 January 2026 amending Regulation (EC) No 1223/2009 as regards the use in cosmetic products of certain substances classified as carcinogenic, mutagenic or toxic for reproduction. اتحادیهٔ اروپا؛ applies from 1 May 2026; EUR-Lex.
+۳۸. Commission Regulation (EU) 2026/909 of 27 April 2026 amending Regulation (EC) No 1223/2009 as regards the use of specified substances in cosmetic products. EUR-Lex, OJ L 909, 28 April 2026; in force. برخی محدودیت‌های مواد زمان‌بندی انتقالی دارند؛ پیوست و تاریخ‌های اعمال برای هر ماده و بازار مقصد جداگانه بررسی شود.
+۳۹. Corrigenda to Commission Regulation (EU) 2026/909, OJ L 2026/90354 (5 May 2026) and OJ L 2026/90369 (8 May 2026), EUR-Lex. هنگام استفاده از نسخهٔ تلفیقی، اصلاحیه‌های رسمی را نیز تطبیق دهید.
 
-**روش بررسی DOI:** شناسه‌های DOI درج‌شده در منابع مقاله‌ای بالا با جست‌وجوی رکورد عنوان/نویسنده در ناشر یا نمایهٔ علمی تطبیق داده شده‌اند. وجود DOI به معنی تأیید مستقل همهٔ یافته‌های مقاله نیست؛ برای هر گزاره، متن مقاله و محدودیت روش آن باید بررسی شود. هیچ نتیجهٔ آزمایشگاهی برای فرمول‌های این کتاب از این منابع استنتاج یا جعل نشده است.
+**روش بررسی DOI:** شناسه‌های DOI مقاله‌ای این فهرست، از جمله 10.1111/jocd.14885، 10.36849/JDD.6972، 10.1371/journal.pone.0058203، 10.1159/000481141، 10.1155/2014/549721، 10.4103/0974-7753.153450 و 10.1039/B604537P، با رکورد ناشر یا نمایهٔ علمی تطبیق داده شدند. این بررسی فقط هویت/عنوان و شناسه را می‌سنجد؛ به معنی تأیید مستقل همهٔ یافته‌ها نیست. برای هر گزاره، متن مقاله و محدودیت روش آن باید بررسی شود. هیچ نتیجهٔ آزمایشگاهی برای فرمول‌های این کتاب از این منابع استنتاج یا جعل نشده است.
+
+**به‌روزرسانی مقررات:** نسخهٔ تلفیقی Regulation (EC) No 1223/2009 که در این بازنگری بررسی شد مورخ ۱۸ مه ۲۰۲۶ است و ابزار مستندسازی است، نه متن دارای اثر حقوقی مستقل. اصلاحیه‌ها و corrigenda منتشرشده پس از آن، از جمله Regulation (EU) 2026/909 و دو corrigendum بالا، باید جداگانه با متن رسمی روزنامهٔ رسمی اتحادیه تطبیق شوند. برای عرضهٔ واقعی، نسخهٔ جاری و تاریخ اجرای ماده در بازار مقصد را همان روز از EUR-Lex/مرجع ذی‌صلاح بررسی کنید.

@@ -47,6 +47,10 @@ def split_row(line):
 NUM = r'(?:[۰-۹0-9]+)[.)]'
 
 def md_to_html(md):
+    # Preserve bold spans that were wrapped across editorial source lines.
+    md = re.sub(r'\*\*([^*]+?)\*\*',
+                lambda m: '**' + re.sub(r'\s*\n\s*', ' ', m.group(1)) + '**',
+                md, flags=re.S)
     lines = md.splitlines()
     out = []
     i = 0
