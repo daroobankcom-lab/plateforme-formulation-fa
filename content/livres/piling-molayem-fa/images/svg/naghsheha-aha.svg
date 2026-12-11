@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <rect width="900" height="520" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="34" font-size="21" text-anchor="middle" fill="#22302b" font-weight="700">نقشهٔ AHAها</text>
+  <text direction="rtl" x="450.0" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64" font-weight="400">اندازهٔ مولکول، pKa و نمایهٔ تحمل</text>
+  <rect x="70" y="110" width="250" height="56" rx="8" fill="#fbeef0" stroke="#dba9b4" stroke-width="1.2"/>
+  <text direction="rtl" x="306" y="134" font-size="12" text-anchor="start" fill="#8a3d4a" font-weight="700">گلیکولیک</text>
+  <text direction="rtl" x="306" y="154" font-size="9.5" text-anchor="start" fill="#5b6b64" font-weight="400">جرم ۷۶ Da · pKa ۳٫۸۳</text>
+  <text direction="rtl" x="84" y="142" font-size="9.5" text-anchor="end" fill="#22302b" font-weight="400">نفوذ بالا / تحمل متوسط</text>
+  <rect x="338" y="110" width="250" height="56" rx="8" fill="#fdf3e6" stroke="#e0c39a" stroke-width="1.2"/>
+  <text direction="rtl" x="574" y="134" font-size="12" text-anchor="start" fill="#8a6a2f" font-weight="700">لاکتیک</text>
+  <text direction="rtl" x="574" y="154" font-size="9.5" text-anchor="start" fill="#5b6b64" font-weight="400">جرم ۹۰ Da · pKa ۳٫۸۶</text>
+  <text direction="rtl" x="352" y="142" font-size="9.5" text-anchor="end" fill="#22302b" font-weight="400">آبرسان / تحمل خوب</text>
+  <rect x="70" y="178" width="250" height="56" rx="8" fill="#f4f6e8" stroke="#c9d27a" stroke-width="1.2"/>
+  <text direction="rtl" x="306" y="202" font-size="12" text-anchor="start" fill="#6b6b2f" font-weight="700">مالیک</text>
+  <text direction="rtl" x="306" y="222" font-size="9.5" text-anchor="start" fill="#5b6b64" font-weight="400">جرم ۱۳۴ Da · pKa ۳٫۴۰</text>
+  <text direction="rtl" x="84" y="210" font-size="9.5" text-anchor="end" fill="#22302b" font-weight="400">فرعی / کمتر رایج</text>
+  <rect x="338" y="178" width="250" height="56" rx="8" fill="#f4f6e8" stroke="#c9d27a" stroke-width="1.2"/>
+  <text direction="rtl" x="574" y="202" font-size="12" text-anchor="start" fill="#6b6b2f" font-weight="700">تارتاریک</text>
+  <text direction="rtl" x="574" y="222" font-size="9.5" text-anchor="start" fill="#5b6b64" font-weight="400">جرم ۱۵۰ Da · pKa ۳٫۰۴</text>
+  <text direction="rtl" x="352" y="210" font-size="9.5" text-anchor="end" fill="#22302b" font-weight="400">فرعی / کمتر رایج</text>
+  <rect x="70" y="246" width="250" height="56" rx="8" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1.2"/>
+  <text direction="rtl" x="306" y="270" font-size="12" text-anchor="start" fill="#2f6b45" font-weight="700">ماندلیک</text>
+  <text direction="rtl" x="306" y="290" font-size="9.5" text-anchor="start" fill="#5b6b64" font-weight="400">جرم ۱۵۲ Da · pKa ۳٫۴۱</text>
+  <text direction="rtl" x="84" y="278" font-size="9.5" text-anchor="end" fill="#22302b" font-weight="400">درشت / تحمل خوب</text>
+  <rect x="338" y="246" width="250" height="56" rx="8" fill="#eef1f5" stroke="#a9bcd0" stroke-width="1.2"/>
+  <text direction="rtl" x="574" y="270" font-size="12" text-anchor="start" fill="#3d5a7a" font-weight="700">سیتریک</text>
+  <text direction="rtl" x="574" y="290" font-size="9.5" text-anchor="start" fill="#5b6b64" font-weight="400">جرم ۱۹۲ Da · pKa ۳٫۱۳</text>
+  <text direction="rtl" x="352" y="278" font-size="9.5" text-anchor="end" fill="#22302b" font-weight="400">نفوذ کم</text>
+  <text direction="rtl" x="450" y="470" font-size="11" text-anchor="middle" fill="#8a5a12" font-weight="400">هر چه سبک‌تر (جرم کمتر)، نفوذ بیشتر و تحمل کمتر — به‌جز استثناهای ساختاری.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <rect width="900" height="540" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="34" font-size="21" text-anchor="middle" fill="#22302b" font-weight="700">چرخهٔ نوسازی اپیدرم</text>
+  <text direction="rtl" x="450.0" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64" font-weight="400">از لایهٔ بازال تا ریزش سطحی — محل اثر لایه‌برداری ملایم</text>
+  <rect x="90" y="100" width="720" height="78" rx="8" fill="#f4f0e8" stroke="#d8c39a" stroke-width="1.2"/>
+  <text direction="rtl" x="794" y="130" font-size="13.5" text-anchor="end" fill="#8a6a2f" font-weight="700">لایهٔ شاخی</text>
+  <text direction="rtl" x="794" y="152" font-size="10.5" text-anchor="end" fill="#5b6b64" font-weight="400">کورنئوسیت مرده + لیپید</text>
+  <text direction="rtl" x="106" y="130" font-size="10.5" text-anchor="end" fill="#8a6a2f" font-weight="400">محل اثر لایه‌برداری</text>
+  <line x1="816" y1="139.0" x2="850" y2="139.0" stroke="#d8c39a" stroke-width="2" stroke-dasharray="4 3"/>
+  <rect x="90" y="194" width="720" height="78" rx="8" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1.2"/>
+  <text direction="rtl" x="794" y="224" font-size="13.5" text-anchor="end" fill="#2f6b45" font-weight="700">لایهٔ دانه‌دار</text>
+  <text direction="rtl" x="794" y="246" font-size="10.5" text-anchor="end" fill="#5b6b64" font-weight="400">دانه‌های کراتوهیالین</text>
+  <text direction="rtl" x="106" y="224" font-size="10.5" text-anchor="end" fill="#2f6b45" font-weight="400">تشکیل سد لیپیدی</text>
+  <line x1="816" y1="233.0" x2="850" y2="233.0" stroke="#9dc4ab" stroke-width="2" stroke-dasharray="4 3"/>
+  <rect x="90" y="288" width="720" height="78" rx="8" fill="#eef1f5" stroke="#a9bcd0" stroke-width="1.2"/>
+  <text direction="rtl" x="794" y="318" font-size="13.5" text-anchor="end" fill="#3d5a7a" font-weight="700">لایهٔ خاردار</text>
+  <text direction="rtl" x="794" y="340" font-size="10.5" text-anchor="end" fill="#5b6b64" font-weight="400">کراتینوسیت در حال تمایز</text>
+  <text direction="rtl" x="106" y="318" font-size="10.5" text-anchor="end" fill="#3d5a7a" font-weight="400">اتصال سلولی</text>
+  <line x1="816" y1="327.0" x2="850" y2="327.0" stroke="#a9bcd0" stroke-width="2" stroke-dasharray="4 3"/>
+  <rect x="90" y="382" width="720" height="78" rx="8" fill="#f4eef5" stroke="#c3a9d0" stroke-width="1.2"/>
+  <text direction="rtl" x="794" y="412" font-size="13.5" text-anchor="end" fill="#6a3d7a" font-weight="700">لایهٔ بازال</text>
+  <text direction="rtl" x="794" y="434" font-size="10.5" text-anchor="end" fill="#5b6b64" font-weight="400">تقسیم سلول بنیادی</text>
+  <text direction="rtl" x="106" y="412" font-size="10.5" text-anchor="end" fill="#6a3d7a" font-weight="400">منبع نوسازی</text>
+  <line x1="816" y1="421.0" x2="850" y2="421.0" stroke="#c3a9d0" stroke-width="2" stroke-dasharray="4 3"/>
+  <text direction="rtl" x="450" y="494" font-size="11.5" text-anchor="middle" fill="#5b6b64" font-weight="400">مسیر حرکت: از پایین به بالا (~۲۸ روز در پوست جوان سالم؛ دامنهٔ فردی دارد)</text>
+  <rect x="120" y="96" width="14" height="76" rx="4" fill="#d8c39a"/>
+  <text direction="rtl" x="127" y="90" font-size="13" text-anchor="middle" fill="#8a6a2f" font-weight="400">▲</text>
+  <text direction="rtl" x="556" y="470" font-size="11" text-anchor="middle" fill="#8a5a12" font-weight="400">لایه‌برداری ملایم، فقط لایهٔ شاخی را متعادل می‌کند؛ سه لایهٔ زیرین خارج از حوزهٔ آن‌اند.</text>
+</svg>
