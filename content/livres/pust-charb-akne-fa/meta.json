@@ -1,68 +1,125 @@
 {
   "slug": "pust-charb-akne-fa",
-  "titre": "پوست چرب و آکنه: مراقبت علمی بدون خشکی",
-  "sousTitre": "سبوم، منافذ، باکتری و التهاب — فرمولاسیون، روتین و کارگاه",
+  "titre": "پوست چرب و آکنه",
+  "titreCourt": "پوست چرب و آکنه",
+  "sousTitre": "شناخت فیزیولوژی پوست، مکانیسم‌های آکنه، مواد مؤثره، مراقبت تخصصی و اصول فرمولاسیون محصولات",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurEn": "Dr. Aria Moradkhani",
+  "auteurTitre": "PharmD, University of Tehran — Cosmetic & Personal-Care Formulation Specialist",
+  "auteurTitreFa": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
+  "auteurBio1": "دکتر آریا مرادخانی داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی است. کار حرفه‌ای او بر طراحی سامانه‌های موضعی برای پوست چرب و مستعد آکنه، ارزیابی تحمل و پایداری فرآورده، و آموزش فنی فرمولاتورها متمرکز است.",
+  "auteurBio2": "او در سال‌ها فعالیت در داروخانه و آزمایشگاه فرمولاسیون با پرسش‌های تکراری مصرف‌کنندگان و فرمولاتورها روبه‌رو بوده است: چرا پوست چرب با شست‌وشوی بیشتر چرب‌تر می‌شود، چرا محصولی که در آزمایشگاه پایدار است در قفسهٔ فروشگاه تغییر می‌کند، و چگونه می‌توان ادعای یک برچسب را به شاهد علمی برگرداند. این کتاب از همان پرسش‌ها زاده شده است.",
+  "auteurBio3": "رویکرد او در این کتاب سه لایه دارد: فیزیولوژی پوست و پاتوفیزیولوژی آکنه؛ شواهد کارآزمایی‌ها برای هر مادهٔ مؤثره؛ و مهندسی فرمولاسیون، از درصد وزنی و pH تا کنترل کیفیت و بسته‌بندی.",
+  "auteurBio4": "فرمولاسیون ژل و امولسیون سبک، سامانه‌های ضدآفتاب، کنترل کیفیت و پایداری، مستندسازی ادعا و آموزش فنی.",
+  "auteurNote": "این کتاب، اثر آموزشی و مرجع فنی است و جایگزین مشاورهٔ پزشک متخصص پوست نمی‌شود.",
+  "collection": "مجموعهٔ فرمولاسیون و بهداشت — دانش تخصصی پوست",
+  "editeur": "زیبولوژی — انتشارات آموزشی",
+  "edition": "ویراست یکم — بازنویسی و بازسازی کامل",
+  "annee": "۱۴۰۵ / ۲۰۲۶",
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — ۱۳ فصل، نتیجه‌گیری، واژه‌نامهٔ ۶ بخش، ۸ بخش منابع، ۱۰ پیوست، طرح جلد؛ PDF اندازه‌گیری‌شده: ۱۱۵ صفحه",
-  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان، کارشناسان فروش، مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵) — برآورد فعلی ۱۳۷ صفحه",
+  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان داروسازی و علوم آرایشی، کارشناسان پوست و مصرف‌کنندگان آگاه",
+  "motsCles": "پوست چرب، آکنه، سبوم، Cutibacterium acnes، سالیسیلیک اسید، رتینوئید، نیاسین‌امید، فرمولاسیون، کنترل کیفیت",
+  "statut": "نسخهٔ بازسازی‌شده و ویرایش‌شده — ۲۰ فصل در پنج بخش، واژه‌نامه، منابع و پیوست‌ها",
+  "couverture": "images/couverture/couverture-pust-charb-akne-fa.jpg",
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-sakhtar-va-fiziologi-pust.md",
+    "chapitres/02-ghodad-sebase-va-sebum.md",
+    "chapitres/03-avamel-genetic-hormoni-mohiti.md",
+    "chapitres/04-tafkik-anva-pust.md",
+    "chapitres/05-pato-fiziologi-akne.md",
+    "chapitres/06-komedon-va-zbayat.md",
+    "chapitres/07-mikrobiom-va-cutibacterium.md",
+    "chapitres/08-taghzie-sabk-zendegi-va-stress.md",
+    "chapitres/09-tashkhis-tafreghi.md",
+    "chapitres/10-asidhaye-layebardar.md",
+    "chapitres/11-niacinamide-zinc-va-sebum.md",
+    "chapitres/12-retinoidha.md",
+    "chapitres/13-azelaic-bpo-va-mavad-martabot.md",
+    "chapitres/14-tarmim-sad-va-taskeen.md",
+    "chapitres/15-mavad-komedogenik-va-nasazgar.md",
+    "chapitres/16-tarahi-shuyande-toner-serm-va-marotubkonande.md",
+    "chapitres/17-formulasion-zed-akne-va-kontrol-charbi.md",
+    "chapitres/18-zedaftab-arayesh-va-moraghebat-ruzane.md",
+    "chapitres/19-tolid-kontrol-keyfiyat-va-erzyabi.md",
+    "chapitres/20-rotin-motalat-moredi-va-rahnamaye-entekhab.md",
+    "chapitres/90-natije-giri.md",
+    "chapitres/91-vazhenameh.md",
+    "chapitres/92-manabe.md",
+    "chapitres/93-payvastha.md"
+  ],
+  "parties": [
+    {
+      "numero": "یکم",
+      "titre": "شناخت علمی پوست چرب",
+      "description": "پوست چرب یک «نوع پوست» نیست؛ یک وضعیت زیست‌شناختی است که از ساختار لایه‌ها، رفتار غدد سباسه، تنظیم هورمونی و تعادل سد پوستی ساخته می‌شود. بخش نخست، واژگان و مبانی لازم برای همهٔ فصل‌های بعدی را می‌سازد: از آناتومی واحد پیلوسباسه تا تفکیک دقیق پوست چرب، مختلط، دهیدراته و حساس.",
+      "chapitres": [
+        "chapitres/01-sakhtar-va-fiziologi-pust.md",
+        "chapitres/02-ghodad-sebase-va-sebum.md",
+        "chapitres/03-avamel-genetic-hormoni-mohiti.md",
+        "chapitres/04-tafkik-anva-pust.md"
+      ]
+    },
+    {
+      "numero": "دوم",
+      "titre": "شناخت آکنه",
+      "description": "آکنه نتیجهٔ هم‌زمانی چهار فرآیند است: افزایش تولید سبوم، اختلال کراتینیزاسیون مجرا، تکثیر Cutibacterium acnes و التهاب. این بخش، مسیر شکل‌گیری ضایعه را گام‌به‌گام دنبال می‌کند و مرز آکنه با تشخیص‌های افتراقی مهم را روشن می‌سازد.",
+      "chapitres": [
+        "chapitres/05-pato-fiziologi-akne.md",
+        "chapitres/06-komedon-va-zbayat.md",
+        "chapitres/07-mikrobiom-va-cutibacterium.md",
+        "chapitres/08-taghzie-sabk-zendegi-va-stress.md",
+        "chapitres/09-tashkhis-tafreghi.md"
+      ]
+    },
+    {
+      "numero": "سوم",
+      "titre": "مواد مؤثره و ترکیب‌های تخصصی",
+      "description": "هر مادهٔ مؤثره یک پروفایل دارد: سازوکار، سطح شواهد، پنجرهٔ غلظت، pH کاری، تحمل و ناسازگاری. این بخش، نقشهٔ کامل مواد کلیدی پوست چرب و مستعد آکنه را می‌دهد و منطق ترکیب و جداسازی آن‌ها را می‌آموزد.",
+      "chapitres": [
+        "chapitres/10-asidhaye-layebardar.md",
+        "chapitres/11-niacinamide-zinc-va-sebum.md",
+        "chapitres/12-retinoidha.md",
+        "chapitres/13-azelaic-bpo-va-mavad-martabot.md",
+        "chapitres/14-tarmim-sad-va-taskeen.md",
+        "chapitres/15-mavad-komedogenik-va-nasazgar.md"
+      ]
+    },
+    {
+      "numero": "چهارم",
+      "titre": "انتخاب و طراحی محصولات",
+      "description": "از مادهٔ مؤثره تا فرمول قابل ساخت: انتخاب پایه، سامانهٔ سورفکتانتی، رئولوژی، نگهدارنده و بسته‌بندی. هر فرمول با جدول درصد وزنی کامل (جمع دقیقاً ۱۰۰٪)، pH هدف، روش ساخت و نقاط کنترل کیفیت ارائه می‌شود.",
+      "chapitres": [
+        "chapitres/16-tarahi-shuyande-toner-serm-va-marotubkonande.md",
+        "chapitres/17-formulasion-zed-akne-va-kontrol-charbi.md",
+        "chapitres/18-zedaftab-arayesh-va-moraghebat-ruzane.md"
+      ]
+    },
+    {
+      "numero": "پنجم",
+      "titre": "تولید، ارزیابی، ایمنی و کاربرد",
+      "description": "فرمول خوب، محصول خوب نیست. این بخش، پایداری، آزمون میکروبی، کنترل کیفیت بچ، بسته‌بندی، ارزیابی عملکرد و مستندسازی ادعا را می‌سازد و در پایان، روتین واقعی، مطالعات موردی و راهنمای انتخاب محصول را در یک چارچوب عملی جمع می‌کند.",
+      "chapitres": [
+        "chapitres/19-tolid-kontrol-keyfiyat-va-erzyabi.md",
+        "chapitres/20-rotin-motalat-moredi-va-rahnamaye-entekhab.md"
+      ]
+    }
+  ],
   "protection": {
     "filigrane": false,
     "accesProtege": false
   },
-  "chapitres": [
-    "chapitres/00-pishgoftar.md",
-    "chapitres/01-sebum-va-manafez.md",
-    "chapitres/02-akne-az-mikrokomedon.md",
-    "chapitres/03-bakteri-eltehab-mikrobiom.md",
-    "chapitres/04-mavad-moaser.md",
-    "chapitres/05-tarkib-mavad.md",
-    "chapitres/06-shuandeha.md",
-    "chapitres/07-formulasion-zhel.md",
-    "chapitres/08-aftab-pust-charb.md",
-    "chapitres/09-pas-az-darman-jaye-jush.md",
-    "chapitres/10-rotin-akhne.md",
-    "chapitres/11-ghalim-garm-martub.md",
-    "chapitres/12-eybyabi-akhne.md",
-    "chapitres/13-kargah-panj-formol.md",
-    "chapitres/14-natije-giri.md",
-    "chapitres/15-vazhenameh.md",
-    "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
-    "chapitres/99-darbareh-nevisande.md"
-  ],
-  "avancement": {
-    "redige": [
-      "طرح ساختار",
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۳",
-      "نتیجه‌گیری",
-      "واژه‌نامه (۶ بخش)",
-      "منابع (۸ بخش)",
-      "۱۰ پیوست",
-      "دربارهٔ نویسنده",
-      "۱۸ شکل SVG + ۷ عکس + طرح جلد"
-    ],
-    "a_completer": [
-      "بازبینی مستقل فارسی",
-      "تکمیل DOI منابع"
-    ],
-    "plan": "00-plan.md",
-    "cible": "۱۳۰ تا ۱۴۵ صفحه (هدف ۱۳۵) — برآورد فعلی ۱۳۲ صفحه"
-  },
-  "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
-  "couverture": "images/couverture/couverture.jpg",
+  "notesImages": "جلد اختصاصی (پس‌زمینهٔ علمی بازتولیدشده + تایپوگرافی مستقل فارسی)؛ ۲۰ شکل SVG اصیل با برچسب فارسی؛ عکس نویسنده از فایل اصلی پروژه.",
   "stats": {
-    "mots": 29419,
-    "tableaux": 132,
-    "svg": 18,
-    "photos": 7,
-    "pagesReelles": 115,
-    "pagesReellesPdf": 115,
-    "sections": 190,
-    "chapitres": 13
+    "pages": 300,
+    "mots": 73216,
+    "chapitres": 20,
+    "parties": 5,
+    "formules": 18,
+    "figures": 20,
+    "tableaux": 46,
+    "langue": "fa",
+    "maj": "2026-12-11",
+    "note": "نسخهٔ کامل ۳۰۰ صفحه‌ای شامل جلد، فهرست، ۲۰ فصل، واژه‌نامه، منابع و چهار پیوست."
   }
 }
