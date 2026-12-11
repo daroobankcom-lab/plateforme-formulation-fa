@@ -156,7 +156,8 @@ export async function enregistrerLivreAdmin(fd: FormData): Promise<void> {
       .split("\n")
       .map((l) => l.replace(/^[-•]\s*/, "").trim())
       .filter((l) => l.length > 0),
-    prix: nombre(fd, "prix", 0),
+    // Prix facultatif : un champ vide ne crée pas un prix à 0.
+    ...(texte(fd, "prix").trim() ? { prix: nombre(fd, "prix", 0) } : {}),
     pages: nombre(fd, "pages", 0),
     format: texte(fd, "format") || "PDF",
     couleur: texte(fd, "couleur") || "laiton",

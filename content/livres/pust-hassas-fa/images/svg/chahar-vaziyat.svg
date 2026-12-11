@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, sans-serif">
+<title>چهار وضعیت: حساس، خشک، آسیب‌دیده، آلرژیک</title>
+<rect width="900" height="520" fill="#faf7f2"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d7d75"/></marker></defs>
+<text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#1f2f28" font-weight="bold">چهار وضعیت که یک نام گرفته‌اند</text>
+<text direction="rtl" x="450" y="57" font-size="12" text-anchor="middle" fill="#6d7d75">مکانیسم، زمان و مسیر مداخله در هر یک متفاوت است</text>
+<rect x="70" y="100" width="360" height="170" rx="14" fill="#e8f1ea" stroke="#2f6b45" stroke-width="1"/>
+<text direction="rtl" x="410" y="138" font-size="14" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="20.3">پوست حساس</text>
+<text direction="rtl" x="410" y="170" font-size="10.6" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.4">آستانهٔ پایین عصبی و سدی</text>
+<text direction="rtl" x="410" y="198" font-size="10.6" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.4">سوزش، کشیدگی</text>
+<text direction="rtl" x="410" y="232" font-size="10.4" text-anchor="start" fill="#2f6b45" font-weight="normal" line-height="15.1">مداخله: محصول ملایم + ترمیم</text>
+<rect x="470" y="100" width="360" height="170" rx="14" fill="#f6efdd" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="810" y="138" font-size="14" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="20.3">پوست خشک</text>
+<text direction="rtl" x="810" y="170" font-size="10.6" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.4">کاهش آب و لیپید سطحی</text>
+<text direction="rtl" x="810" y="198" font-size="10.6" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.4">زبری، پوستهٔ ریز</text>
+<text direction="rtl" x="810" y="232" font-size="10.4" text-anchor="start" fill="#8a5a12" font-weight="normal" line-height="15.1">مداخله: آبرسانی و اکلوسیو</text>
+<rect x="70" y="300" width="360" height="170" rx="14" fill="#f8ece7" stroke="#a4432c" stroke-width="1"/>
+<text direction="rtl" x="410" y="338" font-size="14" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="20.3">پوست آسیب‌دیده</text>
+<text direction="rtl" x="410" y="370" font-size="10.6" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.4">نقص سد اکتسابی</text>
+<text direction="rtl" x="410" y="398" font-size="10.6" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.4">ترک، سوزش، قرمزی</text>
+<text direction="rtl" x="410" y="432" font-size="10.4" text-anchor="start" fill="#a4432c" font-weight="normal" line-height="15.1">مداخله: توقف محرک + ترمیم</text>
+<rect x="470" y="300" width="360" height="170" rx="14" fill="#eaf0f5" stroke="#2d5b7a" stroke-width="1"/>
+<text direction="rtl" x="810" y="338" font-size="14" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="20.3">پوست آلرژیک</text>
+<text direction="rtl" x="810" y="370" font-size="10.6" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.4">حساسیت ایمنی نوع چهارم</text>
+<text direction="rtl" x="810" y="398" font-size="10.6" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.4">اگزمای دیررس</text>
+<text direction="rtl" x="810" y="432" font-size="10.4" text-anchor="start" fill="#2d5b7a" font-weight="normal" line-height="15.1">مداخله: پچ تست + پرهیز</text>
+<text direction="rtl" x="70" y="500" font-size="10.3" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="14.9">یک محصول نمی‌تواند هر چهار وضعیت را با یک فرمول پوشش دهد؛ برچسب «پوست حساس» نباید جای تشخیص را بگیرد.</text>
+</svg>

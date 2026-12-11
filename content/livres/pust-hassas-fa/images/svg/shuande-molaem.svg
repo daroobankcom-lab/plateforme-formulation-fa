@@ -1,55 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>مقایسهٔ ملایمی خانواده‌های سورفکتانت در پوست حساس</title>
-  <rect width="900" height="500" fill="#faf7f2"/>
-  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">خانوادهٔ سورفکتانت، تعیین‌کنندهٔ سختی شوینده است</text>
-  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">هرچه به سمت راست، ملایم‌تر برای پوست حساس؛ فرمول خوب، ترکیبی از ستون سمت راست است</text>
-
-  <!-- Axe -->
-  <line x1="60" y1="452" x2="850" y2="452" stroke="#8a8377" stroke-width="2"/>
-  <text direction="rtl" x="850" y="478" font-size="11" text-anchor="start" fill="#8a5a4c">پتانسیل تحریک: بالا</text>
-  <text direction="rtl" x="60" y="478" font-size="11" text-anchor="start" fill="#2f6b45">ملایم‌تر</text>
-
-  <!-- Barres : de la plus irritante (gauche) a la plus douce (droite) -->
-  <g>
-    <rect x="60" y="96" width="90" height="330" rx="8" fill="#e0b3a6" stroke="#c78e7d"/>
-    <text direction="rtl" x="146" y="126" font-size="12" text-anchor="start" fill="#7d3b28">SLS</text>
-    <text direction="rtl" x="146" y="148" font-size="10.5" text-anchor="start" fill="#7d3b28">قدرت بالا</text>
-    <text direction="rtl" x="146" y="168" font-size="10.5" text-anchor="start" fill="#7d3b28">پرهیز در</text>
-    <text direction="rtl" x="146" y="188" font-size="10.5" text-anchor="start" fill="#7d3b28">پوست حساس</text>
-  </g>
-  <g>
-    <rect x="196" y="136" width="90" height="290" rx="8" fill="#e6cdb2" stroke="#d0ab84"/>
-    <text direction="rtl" x="282" y="166" font-size="12" text-anchor="start" fill="#7a5a2f">SLES</text>
-    <text direction="rtl" x="282" y="188" font-size="10.5" text-anchor="start" fill="#7a5a2f">متوسط</text>
-    <text direction="rtl" x="282" y="208" font-size="10.5" text-anchor="start" fill="#7a5a2f">با کمک‌شویندهٔ</text>
-    <text direction="rtl" x="282" y="228" font-size="10.5" text-anchor="start" fill="#7a5a2f">ملایم قابل بررسی</text>
-  </g>
-  <g>
-    <rect x="332" y="186" width="90" height="240" rx="8" fill="#dfe6d5" stroke="#b6c4a6"/>
-    <text direction="rtl" x="418" y="216" font-size="12" text-anchor="start" fill="#4e6136">سارکوزینات</text>
-    <text direction="rtl" x="418" y="238" font-size="10.5" text-anchor="start" fill="#4e6136">ملایم</text>
-    <text direction="rtl" x="418" y="258" font-size="10.5" text-anchor="start" fill="#4e6136">حس موجه</text>
-  </g>
-  <g>
-    <rect x="468" y="216" width="90" height="210" rx="8" fill="#d6e6d8" stroke="#9dc4ab"/>
-    <text direction="rtl" x="554" y="246" font-size="12" text-anchor="start" fill="#2f6b45">ایزتیونات</text>
-    <text direction="rtl" x="554" y="268" font-size="10.5" text-anchor="start" fill="#2f6b45">ستون جامد</text>
-    <text direction="rtl" x="554" y="288" font-size="10.5" text-anchor="start" fill="#2f6b45">و ژل ملایم</text>
-  </g>
-  <g>
-    <rect x="604" y="246" width="90" height="180" rx="8" fill="#cfe3d3" stroke="#8ab39a"/>
-    <text direction="rtl" x="690" y="276" font-size="12" text-anchor="start" fill="#2f6b45">بتائین / گلوتامات</text>
-    <text direction="rtl" x="690" y="298" font-size="10.5" text-anchor="start" fill="#2f6b45">پایهٔ رایج</text>
-    <text direction="rtl" x="690" y="318" font-size="10.5" text-anchor="start" fill="#2f6b45">پوست حساس</text>
-  </g>
-  <g>
-    <rect x="740" y="286" width="110" height="140" rx="8" fill="#bcd9c4" stroke="#6f9d80"/>
-    <text direction="rtl" x="846" y="316" font-size="12" text-anchor="start" fill="#244f36">گلوکوزید (غیریونی)</text>
-    <text direction="rtl" x="846" y="338" font-size="10.5" text-anchor="start" fill="#244f36">ملایم‌ترین کلاس</text>
-    <text direction="rtl" x="846" y="358" font-size="10.5" text-anchor="start" fill="#244f36">کودکان و پوست بسیار حساس</text>
-  </g>
-
-  <!-- Bandeau d'application -->
-  <rect x="60" y="404" width="380" height="34" rx="8" fill="#fffdf9" stroke="#cfc6b4"/>
-  <text direction="rtl" x="428" y="426" font-size="11.5" text-anchor="start" fill="#22302b">pH هدف صورت: ۵ تا ۵٫۵ · بدون اسانس · بدون الکل دناتوره</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Vazirmatn, Tahoma, sans-serif">
+<title>مقایسهٔ ملایمی خانواده‌های سورفکتانت با شاخص‌های TEWL، اریتم و امتیاز حسی</title>
+<rect width="900" height="540" fill="#faf7f2"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d7d75"/></marker></defs>
+<text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#1f2f28" font-weight="bold">ملایمی سورفکتانت را چطور بسنجیم؟</text>
+<text direction="rtl" x="450" y="57" font-size="12" text-anchor="middle" fill="#6d7d75">سه شاخص مستقل: TEWL، اریتم و امتیاز حسی؛ هیچ‌کدام تنها کافی نیست</text>
+<text direction="rtl" x="800" y="108" font-size="11" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="15.9">خانواده</text>
+<text direction="rtl" x="600" y="108" font-size="11" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="15.9">مثال</text>
+<text direction="rtl" x="430" y="108" font-size="10" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="14.5">TEWL نسبی</text>
+<text direction="rtl" x="280" y="108" font-size="10" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="14.5">اریتم</text>
+<text direction="rtl" x="130" y="108" font-size="10" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="14.5">حسی</text>
+<rect x="60" y="122" width="780" height="66" rx="6" fill="#ffffff" stroke="#c9d4cc" stroke-width="0.5"/>
+<text direction="rtl" x="800" y="160" font-size="11.5" text-anchor="start" fill="#a4432c" font-weight="bold" line-height="16.7">آنیونی قوی</text>
+<text direction="rtl" x="600" y="160" font-size="10.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.2">SLS</text>
+<rect x="396" y="146" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="401.44" y="146" width="62.56" height="12" rx="6" fill="#a4432c" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="430" y="172" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">92</text>
+<rect x="246" y="146" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="254.16" y="146" width="59.84" height="12" rx="6" fill="#a4432c" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="280" y="172" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">88</text>
+<rect x="96" y="146" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="109.6" y="146" width="54.400000000000006" height="12" rx="6" fill="#a4432c" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="130" y="172" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">80</text>
+<rect x="60" y="188" width="780" height="66" rx="6" fill="#ffffff" stroke="#c9d4cc" stroke-width="0.5"/>
+<text direction="rtl" x="800" y="226" font-size="11.5" text-anchor="start" fill="#8a5a12" font-weight="bold" line-height="16.7">آنیونی ملایم</text>
+<text direction="rtl" x="600" y="226" font-size="10.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.2">اسیل ایزتیونات</text>
+<rect x="396" y="212" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="421.84000000000003" y="212" width="42.16" height="12" rx="6" fill="#8a5a12" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="430" y="238" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">62</text>
+<rect x="246" y="212" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="276.6" y="212" width="37.400000000000006" height="12" rx="6" fill="#8a5a12" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="280" y="238" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">55</text>
+<rect x="96" y="212" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="131.36" y="212" width="32.64" height="12" rx="6" fill="#8a5a12" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="130" y="238" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">48</text>
+<rect x="60" y="254" width="780" height="66" rx="6" fill="#ffffff" stroke="#c9d4cc" stroke-width="0.5"/>
+<text direction="rtl" x="800" y="292" font-size="11.5" text-anchor="start" fill="#2d5b7a" font-weight="bold" line-height="16.7">آمفوتریک</text>
+<text direction="rtl" x="600" y="292" font-size="10.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.2">کوكوآمفودی‌استات</text>
+<rect x="396" y="278" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="438.16" y="278" width="25.84" height="12" rx="6" fill="#2d5b7a" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="430" y="304" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">38</text>
+<rect x="246" y="278" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="290.88" y="278" width="23.12" height="12" rx="6" fill="#2d5b7a" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="280" y="304" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">34</text>
+<rect x="96" y="278" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="143.6" y="278" width="20.4" height="12" rx="6" fill="#2d5b7a" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="130" y="304" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">30</text>
+<rect x="60" y="320" width="780" height="66" rx="6" fill="#ffffff" stroke="#c9d4cc" stroke-width="0.5"/>
+<text direction="rtl" x="800" y="358" font-size="11.5" text-anchor="start" fill="#2f6b45" font-weight="bold" line-height="16.7">غیرآنیونی</text>
+<text direction="rtl" x="600" y="358" font-size="10.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.2">آلکیل پلی‌گلوکوزید</text>
+<rect x="396" y="344" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="444.96" y="344" width="19.040000000000003" height="12" rx="6" fill="#2f6b45" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="430" y="370" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">28</text>
+<rect x="246" y="344" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="296.32" y="344" width="17.68" height="12" rx="6" fill="#2f6b45" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="280" y="370" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">26</text>
+<rect x="96" y="344" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="149.04" y="344" width="14.96" height="12" rx="6" fill="#2f6b45" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="130" y="370" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">22</text>
+<rect x="60" y="386" width="780" height="66" rx="6" fill="#ffffff" stroke="#c9d4cc" stroke-width="0.5"/>
+<text direction="rtl" x="800" y="424" font-size="11.5" text-anchor="start" fill="#6b3f5e" font-weight="bold" line-height="16.7">آمینواسیدی</text>
+<text direction="rtl" x="600" y="424" font-size="10.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.2">سدیم کوكوئیل گلیسینات</text>
+<rect x="396" y="410" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="451.76" y="410" width="12.24" height="12" rx="6" fill="#6b3f5e" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="430" y="436" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">18</text>
+<rect x="246" y="410" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="303.12" y="410" width="10.88" height="12" rx="6" fill="#6b3f5e" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="280" y="436" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">16</text>
+<rect x="96" y="410" width="68" height="12" rx="6" fill="#f1f3f1" stroke="none" stroke-width="1"/>
+<rect x="154.48" y="410" width="9.520000000000001" height="12" rx="6" fill="#6b3f5e" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="130" y="436" font-size="8.8" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="12.8">14</text>
+<rect x="60" y="452" width="780" height="66" rx="10" fill="#f6efdd" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="820" y="476" font-size="11.5" text-anchor="start" fill="#8a5a12" font-weight="bold" line-height="16.7">تفسیر درست</text>
+<text direction="rtl" x="820" y="500" font-size="10" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.5">TEWL بالا با اریتم کم = آسیب سد بدون التهاب آشکار؛ باید در فرمول اصلاح شود، نه در ادعا.</text>
+<text direction="rtl" x="60" y="534" font-size="9.6" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="13.9">مقادیر نسبی و شماتیک‌اند؛ رتبه‌بندی نهایی به غلظت، pH، میسل و زمان تماس بستگی دارد.</text>
 </svg>

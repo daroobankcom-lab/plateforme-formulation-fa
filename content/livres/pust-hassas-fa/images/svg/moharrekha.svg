@@ -1,56 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>نقشهٔ چهار خانوادهٔ محرک پوست حساس</title>
-  <rect width="900" height="520" fill="#faf7f2"/>
-  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">چهار خانوادهٔ محرک و بار تحریکی جمع‌شونده</text>
-  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">هر منبع به‌تنهایی تحمل‌شدنی است؛ مجموع آن‌ها پوست را به واکنش می‌رساند</text>
-
-  <!-- Carte 1 : chimique -->
-  <rect x="620" y="84" width="240" height="180" rx="14" fill="#f7ece8" stroke="#d9a79a"/>
-  <text direction="rtl" x="846" y="112" font-size="13.5" text-anchor="start" fill="#a4432c">شیمیایی</text>
-  <text direction="rtl" x="846" y="140" font-size="11" text-anchor="start" fill="#8a5a4c">سورفکتانت قوی · عطر و اسانس</text>
-  <text direction="rtl" x="846" y="162" font-size="11" text-anchor="start" fill="#8a5a4c">الکل دناتوره · اسید و رتینوئید</text>
-  <text direction="rtl" x="846" y="184" font-size="11" text-anchor="start" fill="#8a5a4c">نگهدارنده‌های آزادکنندهٔ فرمالدهید</text>
-  <text direction="rtl" x="846" y="212" font-size="11" text-anchor="start" fill="#7d3b28">شاخص: واکنش در ناحیهٔ مصرف</text>
-  <text direction="rtl" x="846" y="240" font-size="11" text-anchor="start" fill="#7d3b28">اقدام: حذف یا ملایم‌سازی</text>
-
-  <!-- Carte 2 : physique -->
-  <rect x="356" y="84" width="232" height="180" rx="14" fill="#fbf3e6" stroke="#d7bb8a"/>
-  <text direction="rtl" x="574" y="112" font-size="13.5" text-anchor="start" fill="#8a6224">فیزیکی</text>
-  <text direction="rtl" x="574" y="140" font-size="11" text-anchor="start" fill="#6b5638">اسکراب · لیف · براش</text>
-  <text direction="rtl" x="574" y="162" font-size="11" text-anchor="start" fill="#6b5638">ماسک چسبنده · وکس و اصلاح</text>
-  <text direction="rtl" x="574" y="184" font-size="11" text-anchor="start" fill="#6b5638">حرارت، سونا، بخار، آب داغ</text>
-  <text direction="rtl" x="574" y="212" font-size="11" text-anchor="start" fill="#8a6224">شاخص: الگوی مکانیکی (خطی)</text>
-  <text direction="rtl" x="574" y="240" font-size="11" text-anchor="start" fill="#8a6224">اقدام: توقف موقت کامل</text>
-
-  <!-- Carte 3 : environnement -->
-  <rect x="92" y="84" width="232" height="180" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="310" y="112" font-size="13.5" text-anchor="start" fill="#2f6b45">محیطی</text>
-  <text direction="rtl" x="310" y="140" font-size="11" text-anchor="start" fill="#3f5a4d">پرتو فرابنفش · سرما و باد</text>
-  <text direction="rtl" x="310" y="162" font-size="11" text-anchor="start" fill="#3f5a4d">آلودگی و غبار · آب سخت</text>
-  <text direction="rtl" x="310" y="184" font-size="11" text-anchor="start" fill="#3f5a4d">گرمای خشک و کولر · تغییر فصل</text>
-  <text direction="rtl" x="310" y="212" font-size="11" text-anchor="start" fill="#2f6b45">شاخص: فصلی و منطقه‌ای</text>
-  <text direction="rtl" x="310" y="240" font-size="11" text-anchor="start" fill="#2f6b45">اقدام: محافظت و سازگاری</text>
-
-  <!-- Carte 4 : interne -->
-  <rect x="40" y="288" width="284" height="180" rx="14" fill="#f0f0f4" stroke="#b6b7c4"/>
-  <text direction="rtl" x="310" y="316" font-size="13.5" text-anchor="start" fill="#4b4c60">درونی</text>
-  <text direction="rtl" x="310" y="344" font-size="11" text-anchor="start" fill="#5b5c70">استرس · کم‌خوابی · چرخهٔ هورمونی</text>
-  <text direction="rtl" x="310" y="366" font-size="11" text-anchor="start" fill="#5b5c70">رژیم تند و پرادویه · نوشیدنی الکلی</text>
-  <text direction="rtl" x="310" y="388" font-size="11" text-anchor="start" fill="#5b5c70">داروهای خشک‌کننده · بیماری زمینه‌ای</text>
-  <text direction="rtl" x="310" y="414" font-size="11" text-anchor="start" fill="#4b4c60">شاخص: نوسان بدون تغییر محصول</text>
-  <text direction="rtl" x="310" y="442" font-size="11" text-anchor="start" fill="#4b4c60">اقدام: مدیریت سبک زندگی</text>
-
-  <!-- Jauge cumulative -->
-  <rect x="352" y="288" width="508" height="180" rx="14" fill="#fffdf9" stroke="#cfc6b4"/>
-  <text direction="rtl" x="846" y="316" font-size="13" text-anchor="start" fill="#22302b">بار تحریکی: یک هفته با روتین چندمحصولی</text>
-
-  <text direction="rtl" x="846" y="348" font-size="11" text-anchor="start" fill="#3f5a4d">شویندهٔ متوسط (۲ بار/روز)</text>
-  <rect x="520" y="336" width="120" height="14" rx="4" fill="#8ab39a"/>
-  <text direction="rtl" x="846" y="376" font-size="11" text-anchor="start" fill="#3f5a4d">اسید ۳ شب + رتینوئید ۳ شب + ویتامین C</text>
-  <rect x="400" y="364" width="240" height="14" rx="4" fill="#c3a15e"/>
-  <text direction="rtl" x="846" y="404" font-size="11" text-anchor="start" fill="#3f5a4d">تونیک معطر با الکل + عطر در کرم</text>
-  <rect x="520" y="392" width="120" height="14" rx="4" fill="#b88d51"/>
-  <text direction="rtl" x="846" y="432" font-size="11" text-anchor="start" fill="#3f5a4d">آب گرم و شست‌وشوی مکرر</text>
-  <rect x="440" y="420" width="200" height="14" rx="4" fill="#a4432c"/>
-  <text direction="rtl" x="846" y="458" font-size="11.5" text-anchor="start" fill="#7d3b28">جمع: عبور از آستانهٔ تحمل پوست حساس</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Vazirmatn, Tahoma, sans-serif">
+<title>نقشهٔ چهار خانوادهٔ محرک پوست حساس</title>
+<rect width="900" height="540" fill="#faf7f2"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d7d75"/></marker></defs>
+<text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#1f2f28" font-weight="bold">چهار خانوادهٔ محرک</text>
+<text direction="rtl" x="450" y="57" font-size="12" text-anchor="middle" fill="#6d7d75">مسیر اثر، نشانهٔ غالب و راه حذف یا جایگزینی</text>
+<rect x="62" y="110" width="190" height="300" rx="12" fill="#f8ece7" stroke="#a4432c" stroke-width="1"/>
+<text direction="rtl" x="232" y="140" font-size="14" text-anchor="start" fill="#a4432c" font-weight="bold" line-height="20.3">شیمیایی</text>
+<text direction="rtl" x="232" y="170" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">سورفکتانت، اسید، الکل، نگهدارنده</text>
+<line x1="74" y1="184" x2="240" y2="184" stroke="#a4432c" stroke-width="0.7"/>
+<text direction="rtl" x="232" y="206" font-size="9.6" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="13.9">نشانهٔ غالب</text>
+<text direction="rtl" x="232" y="224" font-size="10.2" text-anchor="start" fill="#a4432c" font-weight="normal" line-height="14.8">سوزش و خشکی فوری</text>
+<text direction="rtl" x="232" y="258" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• شویندهٔ قوی (SLS)</text>
+<text direction="rtl" x="232" y="282" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• AHA/BHA با pH پایین</text>
+<text direction="rtl" x="232" y="306" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• الکل denat</text>
+<rect x="76" y="350" width="162" height="34" rx="8" fill="#ffffff" stroke="#a4432c" stroke-width="0.8"/>
+<text direction="rtl" x="157" y="372" font-size="9.8" text-anchor="middle" fill="#a4432c" font-weight="normal" line-height="14.2">حذف / جایگزینی</text>
+<rect x="270" y="110" width="190" height="300" rx="12" fill="#f6efdd" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="440" y="140" font-size="14" text-anchor="start" fill="#8a5a12" font-weight="bold" line-height="20.3">فیزیکی</text>
+<text direction="rtl" x="440" y="170" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">مالش، لیف، حرارت، آب گرم</text>
+<line x1="282" y1="184" x2="448" y2="184" stroke="#8a5a12" stroke-width="0.7"/>
+<text direction="rtl" x="440" y="206" font-size="9.6" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="13.9">نشانهٔ غالب</text>
+<text direction="rtl" x="440" y="224" font-size="10.2" text-anchor="start" fill="#8a5a12" font-weight="normal" line-height="14.8">قرمزی و سوزش مکانیکی</text>
+<text direction="rtl" x="440" y="258" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• اسکراب دانه‌ای</text>
+<text direction="rtl" x="440" y="282" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• برس و لیف</text>
+<text direction="rtl" x="440" y="306" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• ماسک حرارتی</text>
+<rect x="284" y="350" width="162" height="34" rx="8" fill="#ffffff" stroke="#8a5a12" stroke-width="0.8"/>
+<text direction="rtl" x="365" y="372" font-size="9.8" text-anchor="middle" fill="#8a5a12" font-weight="normal" line-height="14.2">حذف / جایگزینی</text>
+<rect x="478" y="110" width="190" height="300" rx="12" fill="#f3ecf1" stroke="#6b3f5e" stroke-width="1"/>
+<text direction="rtl" x="648" y="140" font-size="14" text-anchor="start" fill="#6b3f5e" font-weight="bold" line-height="20.3">ایمنی</text>
+<text direction="rtl" x="648" y="170" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">آلرژن تماسی: عطر، نیکل، لانولین</text>
+<line x1="490" y1="184" x2="656" y2="184" stroke="#6b3f5e" stroke-width="0.7"/>
+<text direction="rtl" x="648" y="206" font-size="9.6" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="13.9">نشانهٔ غالب</text>
+<text direction="rtl" x="648" y="224" font-size="10.2" text-anchor="start" fill="#6b3f5e" font-weight="normal" line-height="14.8">تأخیری ۲۴–۷۲ ساعت</text>
+<text direction="rtl" x="648" y="258" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• عطر و اسانس</text>
+<text direction="rtl" x="648" y="282" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• نگهدارندهٔ آزادکنندهٔ فرمالدهید</text>
+<text direction="rtl" x="648" y="306" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• رنگ‌ها</text>
+<rect x="492" y="350" width="162" height="34" rx="8" fill="#ffffff" stroke="#6b3f5e" stroke-width="0.8"/>
+<text direction="rtl" x="573" y="372" font-size="9.8" text-anchor="middle" fill="#6b3f5e" font-weight="normal" line-height="14.2">حذف / جایگزینی</text>
+<rect x="686" y="110" width="190" height="300" rx="12" fill="#eaf0f5" stroke="#2d5b7a" stroke-width="1"/>
+<text direction="rtl" x="856" y="140" font-size="14" text-anchor="start" fill="#2d5b7a" font-weight="bold" line-height="20.3">زیستی</text>
+<text direction="rtl" x="856" y="170" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">میکروبیوم نامتعادل، pH بالا</text>
+<line x1="698" y1="184" x2="864" y2="184" stroke="#2d5b7a" stroke-width="0.7"/>
+<text direction="rtl" x="856" y="206" font-size="9.6" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="13.9">نشانهٔ غالب</text>
+<text direction="rtl" x="856" y="224" font-size="10.2" text-anchor="start" fill="#2d5b7a" font-weight="normal" line-height="14.8">تشدید التهاب پایدار</text>
+<text direction="rtl" x="856" y="258" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• شویندهٔ pH بالا</text>
+<text direction="rtl" x="856" y="282" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• استفادهٔ طولانی از آنتی‌بیوتیک موضعی</text>
+<text direction="rtl" x="856" y="306" font-size="9.8" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="14.2">• آب سخت</text>
+<rect x="700" y="350" width="162" height="34" rx="8" fill="#ffffff" stroke="#2d5b7a" stroke-width="0.8"/>
+<text direction="rtl" x="781" y="372" font-size="9.8" text-anchor="middle" fill="#2d5b7a" font-weight="normal" line-height="14.2">حذف / جایگزینی</text>
+<text direction="rtl" x="450" y="450" font-size="11" text-anchor="middle" fill="#1f2f28" font-weight="normal" line-height="15.9">بار محرک تجمعی است: چهار محرک کوچک هم‌زمان، بیشتر از یک محرک بزرگ سد را می‌شکنند.</text>
+<text direction="rtl" x="450" y="500" font-size="10.2" text-anchor="middle" fill="#6d7d75" font-weight="normal" line-height="14.8">هر بار فقط یک متغیر را عوض کنید؛ وگرنه نمی‌دانید کدام حذف، اثر داد.</text>
 </svg>

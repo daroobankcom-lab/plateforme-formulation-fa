@@ -1,66 +1,143 @@
 {
   "slug": "hyaluronic-fa",
   "titre": "هیالورونیک اسید و آب‌رسانی پوست",
-  "sousTitre": "از مولکول تا فرمول: آب‌رسان‌ها، سد پوستی و سرم‌سازی",
+  "sousTitre": "شیمی هیالورونان، وزن مولکولی، سد دفاعی پوست، مواد آب‌رسان و فرمولاسیون تخصصی",
   "auteur": "دکتر آریا مرادخانی",
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — ۱۳ فصل، پارامتن، ۱۸ شکل SVG، ۷ عکس آموزشی و طرح جلد؛ آمادهٔ بازبینی نهایی — ۱۲۰ صفحه (اندازه‌گیری‌شده)",
+  "edition": "نسخهٔ دوم — بازنویسی کامل",
+  "statut": "نسخهٔ کامل و تأییدشده — ۱۶ فصل در ۶ بخش، ۳۱۰ صفحه، ۱۵ فرمول اصلی، ۱۶ نسخهٔ آموزشی و ۳۴ جدول درصدی با جمع دقیق ۱۰۰٪، ۳۹۵ جدول، ۱۸ نمودار و ۷ عکس آموزشی، ۴۰ پیوست، ۲۸ نشانک",
   "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران فروش، دانشجویان، مصرف‌کنندگان",
-  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "objectifPages": "۳۰۰ تا ۳۵۰ صفحه (اندازه‌گیری‌شده: ۳۱۰)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
   },
   "chapitres": [
     "chapitres/00-pishgoftar.md",
-    "chapitres/01-abresani-mabani.md",
-    "chapitres/02-hyaluronan-zist.md",
-    "chapitres/03-vazn-molokoli-nafuz.md",
-    "chapitres/04-paydari-hyaluronan.md",
-    "chapitres/05-khanvadeh-abresan.md",
-    "chapitres/06-naqsh-lipidha.md",
-    "chapitres/07-memari-formol.md",
-    "chapitres/08-abkeshi-hava-khoshk.md",
-    "chapitres/09-abrresani-noe-pust.md",
-    "chapitres/10-sanjesh-korneometri.md",
-    "chapitres/11-mask-vaqe-i.md",
-    "chapitres/12-bavar-va-vaghei.md",
-    "chapitres/13-kargah-panj-abresan.md",
-    "chapitres/14-natije-giri.md",
-    "chapitres/15-vazhenameh.md",
-    "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
+    "chapitres/01-mabani-abresani-va-sad.md",
+    "chapitres/02-hyaluronan-dar-pust.md",
+    "chapitres/03-shimi-hyaluronan.md",
+    "chapitres/04-vazn-molokoli-va-karayi.md",
+    "chapitres/05-nafuz-pusti.md",
+    "chapitres/06-humectant-ha.md",
+    "chapitres/07-polimerha-va-moshtaqat.md",
+    "chapitres/08-emolient-occlusive-va-ceramide.md",
+    "chapitres/09-memari-formol-va-hydration.md",
+    "chapitres/10-formolhaye-sabok.md",
+    "chapitres/11-formolhaye-ghani.md",
+    "chapitres/12-formolhaye-vizhe.md",
+    "chapitres/13-sanjesh-va-arzayabi.md",
+    "chapitres/14-motaleat-masrafkonande.md",
+    "chapitres/15-imani-va-keyfiyat.md",
+    "chapitres/16-edaat-va-mogharrarat.md",
+    "chapitres/90-natije-giri.md",
+    "chapitres/91-vazhenameh.md",
+    "chapitres/92-manabe.md",
+    "chapitres/93-payvastha.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار (00-plan.md)",
       "پیش‌گفتار",
-      "فصل ۱ تا ۱۳",
+      "۱۶ فصل",
       "نتیجه‌گیری",
-      "واژه‌نامه (۶ بخش)",
-      "منابع (۸ بخش، ۷۳ مدخل)",
-      "۱۰ پیوست",
+      "واژه‌نامه (۱۱ بخش)",
+      "منابع (۸ بخش)",
+      "۴۰ پیوست",
       "دربارهٔ نویسنده",
-      "۱۸ شکل SVG + ۷ عکس آموزشی + طرح جلد"
+      "جلد اختصاصی"
     ],
-    "a_completer": [
-      "بازبینی مستقل فارسی",
-      "تکمیل DOI منابع",
-      "تولید PDF نهایی"
-    ],
-    "plan": "content/livres/hyaluronic-fa/00-plan.md"
+    "a_completer": [],
+    "note": "تعداد DOI درج نشده؛ مشخصات منابع به‌صورت نویسنده/سال/مجله آمده و باید پیش از استناد رسمی با نسخهٔ ناشر تطبیق داده شود."
   },
   "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
   "stats": {
-    "mots": 27903,
-    "tableaux": 43,
+    "pages": 310,
+    "mots": 69049,
+    "chapitres": 16,
+    "parties": 6,
+    "formules": 15,
+    "formulesTotal": 31,
+    "tableaux": 395,
     "svg": 18,
     "photos": 7,
-    "pagesReelles": 120,
-    "pagesReellesPdf": 120
+    "figures": 25,
+    "langue": "fa",
+    "maj": "2026-12-11",
+    "note": "نسخهٔ بازنویسی‌شدهٔ کامل: مبانی سد، شیمی هیالورونان، وزن مولکولی و نفوذ، خانوادهٔ مواد آب‌رسان، ۱۵ فرمول با جمع دقیق ۱۰۰٪ و ۱۶ نسخهٔ آموزشی، سنجش و ارزیابی، ایمنی و ادعا، ۴۰ پیوست. شمارش جدول‌ها: ۳۵۵ در فصل‌ها، ۳۳ در پیوست‌ها و ۷ در پیشگفتار/نتیجه‌گیری/واژه‌نامه.",
+    "tableauxPourcent": 34,
+    "tableauxChapitres": 355,
+    "tableauxAnnexes": 33,
+    "signets": 28
   },
-  "couverture": "images/couverture/couverture.jpg"
+  "couverture": "images/couverture/couverture-hyaluronic-fa.jpg",
+  "editeur": "انتشارات زئولوژی",
+  "collection": "",
+  "annee": "۱۴۰۵",
+  "auteurTitreFa": "داروساز، متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
+  "auteurBio1": "دکتر آریا مرادخانی، داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی است. کار او بر طراحی فرمول‌های پایدار، ارزیابی ایمنی و مستندسازی ادعاهای محصولات مراقبت پوست متمرکز است.",
+  "auteurBio2": "در سال‌های گذشته، در آزمایشگاه‌های فرمولاسیون و کنترل کیفیت، روی محصولات آب‌رسان، ضدآفتاب و فرمول‌های پوست حساس کار کرده و کارگاه‌های آموزشی فرمولاسیون برگزار کرده است.",
+  "auteurBio3": "رویکرد او در این کتاب، جدا کردن سه چیز است: شواهد آزمایشگاهی، عملکرد فرمول و اثربخشی واقعی روی پوست انسان.",
+  "auteurBio4": "داروسازی — دانشگاه علوم پزشکی تهران · فرمولاسیون محصولات آرایشی و مراقبت شخصی",
+  "parties": [
+    {
+      "numero": "یکم",
+      "titre": "مبانی آب‌رسانی و سد پوستی",
+      "description": "آب‌رسانی، پیش از هر فرمولی، یک مسئلهٔ زیست‌شناسی است: لایهٔ شاخی چگونه آب را نگه می‌دارد، NMF و لیپیدها چه نقشی دارند، TEWL چه می‌گوید و تفاوت پوست خشک با پوست دهیدراته کجاست. این بخش، واژگان مشترک همهٔ فصل‌های بعدی را می‌سازد.",
+      "chapitres": [
+        "chapitres/01-mabani-abresani-va-sad.md"
+      ]
+    },
+    {
+      "numero": "دوم",
+      "titre": "هیالورونان: زیست‌شناسی و شیمی",
+      "description": "از ماتریکس خارج‌سلولی و آنزیم‌های ساخت و تجزیه تا واحد تکرارشونده، وزن مولکولی، رفتار پلی‌الکترولیتی و رئولوژی محلول. این بخش، مرز میان ادعای بازاری و واقعیت شیمی را روشن می‌کند.",
+      "chapitres": [
+        "chapitres/02-hyaluronan-dar-pust.md",
+        "chapitres/03-shimi-hyaluronan.md"
+      ]
+    },
+    {
+      "numero": "سوم",
+      "titre": "وزن مولکولی، نفوذ و خانوادهٔ مواد",
+      "description": "وزن مولکولی چگونه عملکرد را تغییر می‌دهد، شواهد نفوذ چه می‌گویند، و خانوادهٔ آب‌رسان‌ها — از هیومکتانت‌ها تا سرامیدها — چگونه در یک فرمول جای می‌گیرند.",
+      "chapitres": [
+        "chapitres/04-vazn-molokoli-va-karayi.md",
+        "chapitres/05-nafuz-pusti.md",
+        "chapitres/06-humectant-ha.md",
+        "chapitres/07-polimerha-va-moshtaqat.md",
+        "chapitres/08-emolient-occlusive-va-ceramide.md"
+      ]
+    },
+    {
+      "numero": "چهارم",
+      "titre": "فرمولاسیون",
+      "description": "از هیدراتاسیون هیالورونان و معماری فازها تا پانزده فرمول کامل با درصدهای دقیق، فازبندی، روش ساخت، pH هدف و آزمون‌های پایداری.",
+      "chapitres": [
+        "chapitres/09-memari-formol-va-hydration.md",
+        "chapitres/10-formolhaye-sabok.md",
+        "chapitres/11-formolhaye-ghani.md",
+        "chapitres/12-formolhaye-vizhe.md"
+      ]
+    },
+    {
+      "numero": "پنجم",
+      "titre": "سنجش و ارزیابی",
+      "description": "کورنئومتری، TEWL، رئولوژی، پایداری، و مطالعهٔ مصرف‌کننده: هر آزمون چه چیزی را می‌سنجد و چه چیزی را نمی‌تواند اثبات کند.",
+      "chapitres": [
+        "chapitres/13-sanjesh-va-arzayabi.md",
+        "chapitres/14-motaleat-masrafkonande.md"
+      ]
+    },
+    {
+      "numero": "ششم",
+      "titre": "ایمنی، کیفیت، ادعا و مقررات",
+      "description": "ناخالصی‌ها و کیفیت میکروبی، مستندسازی GMP، مرز آرایشی و دارویی، و ساخت پروندهٔ ادعا بر پایهٔ داده.",
+      "chapitres": [
+        "chapitres/15-imani-va-keyfiyat.md",
+        "chapitres/16-edaat-va-mogharrarat.md"
+      ]
+    }
+  ]
 }

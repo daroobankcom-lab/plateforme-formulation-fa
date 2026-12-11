@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>مقایسهٔ تقریبی pH شوینده‌های رایج با محدودهٔ طبیعی سطح پوست</title>
+  <rect width="900" height="420" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#22302b">pH شوینده‌ها در مقایسه با سطح پوست</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">اعداد تقریبی‌اند؛ مهم فاصلهٔ هر ستون از نوار سبز است</text>
+
+  <g font-size="12.5">
+    <rect x="40" y="86" width="820" height="46" rx="8" fill="#eef4ef" stroke="#9dc4ab"/>
+    <text direction="rtl" x="846" y="115" text-anchor="start" fill="#2f6b45">محدودهٔ طبیعی سطح پوست: pH ≈ ۴٫۵ تا ۵٫۵</text>
+
+    <rect x="640" y="152" width="220" height="180" rx="10" fill="#fffdf9" stroke="#cfc6b4"/>
+    <rect x="700" y="270" width="100" height="46" fill="#b4553f"/>
+    <text direction="rtl" x="750" y="262" text-anchor="middle" fill="#8a3b28" font-size="15">≈ ۹ تا ۱۰</text>
+    <text direction="rtl" x="750" y="348" text-anchor="middle" fill="#22302b" font-size="13">صابون سنتی</text>
+    <text direction="rtl" x="750" y="372" text-anchor="middle" fill="#5b6b64" font-size="11.5">فاصلهٔ زیاد از پوست</text>
+
+    <rect x="400" y="152" width="220" height="180" rx="10" fill="#fffdf9" stroke="#cfc6b4"/>
+    <rect x="460" y="238" width="100" height="78" fill="#d8b978"/>
+    <text direction="rtl" x="510" y="230" text-anchor="middle" fill="#7a5a1e" font-size="15">≈ ۷</text>
+    <text direction="rtl" x="510" y="348" text-anchor="middle" fill="#22302b" font-size="13">شویندهٔ متعادل بازار</text>
+    <text direction="rtl" x="510" y="372" text-anchor="middle" fill="#5b6b64" font-size="11.5">قابل قبول برای پوست مقاوم</text>
+
+    <rect x="160" y="152" width="220" height="180" rx="10" fill="#fffdf9" stroke="#cfc6b4"/>
+    <rect x="220" y="262" width="100" height="54" fill="#9dc4ab"/>
+    <text direction="rtl" x="270" y="254" text-anchor="middle" fill="#2f6b45" font-size="15">≈ ۵ تا ۵٫۵</text>
+    <text direction="rtl" x="270" y="348" text-anchor="middle" fill="#22302b" font-size="13">شویندهٔ سندت</text>
+    <text direction="rtl" x="270" y="372" text-anchor="middle" fill="#5b6b64" font-size="11.5">نزدیک‌ترین به پوست</text>
+
+    <rect x="40" y="152" width="100" height="180" rx="10" fill="#eef4ef" stroke="#9dc4ab"/>
+    <text direction="rtl" x="126" y="246" text-anchor="middle" fill="#2f6b45" font-size="13">آب</text>
+    <text direction="rtl" x="126" y="272" text-anchor="middle" fill="#2f6b45" font-size="15">≈ ۷</text>
+    <text direction="rtl" x="126" y="348" text-anchor="middle" fill="#5b6b64" font-size="11.5">خنثی</text>
+
+    <rect x="40" y="366" width="820" height="38" rx="10" fill="#fbf3e6" stroke="#d7bb8a"/>
+    <text direction="rtl" x="846" y="391" text-anchor="start" fill="#8a6224" font-size="12.5">قرمزیِ فاصله: هرچه ستون از نوار سبز دورتر، احتمال کشش و خشکی پس از شست‌وشو بیشتر</text>
+  </g>
+</svg>

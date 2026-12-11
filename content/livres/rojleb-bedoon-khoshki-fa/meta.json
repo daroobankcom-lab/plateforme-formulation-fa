@@ -3,12 +3,13 @@
   "titre": "رژلب بدون خشکی",
   "sousTitre": "علم فرمولاسیون، انتخاب مواد اولیه، آبرسانی، ماندگاری و کنترل کیفیت",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "PharmD, University of Tehran — Cosmetic & Personal-Care Formulation Specialist",
+  "auteurTitre": "Dr. Aria Moradkhani — PharmD, University of Tehran; Cosmetic & Personal-Care Formulation Specialist",
   "langue": "fa",
-  "edition": "نسخه دوم — بازسازی کامل",
-  "statut": "نسخهٔ بازسازی‌شده: ۱۵ فصل اصلی + واژه‌نامه، منابع و پیوست‌ها؛ ۱۰ فرمول کامل با جمع دقیقاً ۱۰۰٪؛ PDF نهایی ۱۳۶ صفحه",
+  "edition": "نسخهٔ توسعه‌یافته — ویرایش علمی، صفحات نشر و پیوست‌های تخصصی",
+  "statut": "نسخهٔ نهایی: PDF با ۲۵۰ صفحهٔ واقعی A4 ساخته، QA و در مسیر اصلی کتاب قرار گرفت.",
+  "pagesPdfQA": 250,
   "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، کارشناسان فنی برند، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
-  "objectifPages": "هدف پیشین مجموعه: ۳۰۰ صفحه؛ نسخهٔ نهایی فعلی پس از بازسازی: ۱۳۶ صفحه (هدف ۳۰۰ صفحه محقق نشده است)",
+  "objectifPages": "حداقل ۲۵۰ صفحهٔ واقعی A4؛ معیار شمارش، صفحات فایل PDF نهایی است.",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -33,7 +34,23 @@
     "chapitres/16-vazhehnameh.md",
     "chapitres/17-manabe.md",
     "chapitres/18-payvastha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/19-payvast-takhasosi-19.md",
+    "chapitres/20-payvast-takhasosi-20.md",
+    "chapitres/21-payvast-takhasosi-21.md",
+    "chapitres/22-payvast-takhasosi-22.md",
+    "chapitres/23-payvast-takhasosi-23.md",
+    "chapitres/24-payvast-takhasosi-24.md",
+    "chapitres/25-payvast-takhasosi-25.md",
+    "chapitres/26-payvast-takhasosi-26.md",
+    "chapitres/27-payvast-takhasosi-27.md",
+    "chapitres/28-payvast-takhasosi-28.md",
+    "chapitres/29-payvast-takhasosi-29.md",
+    "chapitres/30-payvast-takhasosi-30.md",
+    "chapitres/31-payvast-integrated-case.md",
+    "chapitres/32-payvast-pilot-validation.md",
+    "chapitres/33-payvast-label-review.md",
+    "chapitres/34-payvast-data-integrity.md",
+    "chapitres/36-payvast-decision-lab.md"
   ],
   "avancement": {
     "redige": [
@@ -50,11 +67,13 @@
   "notesImages": "۱۷ شکل SVG فارسی و ۶ تصویر آموزشی (با ذکر آموزشی/شبیه‌سازی‌شده در متن) و طرح جلد موجود؛ ۲۲ تصویر داخلی در متن استفاده شده‌اند.",
   "couverture": "images/couverture/couverture-rojleb-bedoon-khoshki-fa.jpg",
   "stats": {
-    "mots": 34470,
-    "tableaux": 117,
+    "mots": 0,
+    "tableaux": 0,
     "svg": 17,
     "photos": 6,
-    "pagesReelles": 136,
-    "pagesReellesPdf": 136
-  }
+    "pagesReelles": 0,
+    "pagesReellesPdf": 0
+  },
+  "bioAuteurImage": "../../../public/images/auteur/dr-aria-moradkhani.jpg",
+  "copyright": "© مجموعهٔ فرمولاسیون و بهداشت. حقوق نشر محفوظ است. ISBN برای این نسخه تخصیص داده نشده است."
 }

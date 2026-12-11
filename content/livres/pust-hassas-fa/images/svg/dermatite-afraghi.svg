@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, sans-serif">
+<title>مقایسهٔ تحریک، حساسیت، اگزما و رزاسه بر پایهٔ زمان پاسخ و دوز</title>
+<rect width="900" height="520" fill="#faf7f2"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d7d75"/></marker></defs>
+<text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#1f2f28" font-weight="bold">چهار وضعیت، سه محور تفکیک</text>
+<text direction="rtl" x="450" y="57" font-size="12" text-anchor="middle" fill="#6d7d75">زمان پاسخ، رابطه با دوز و نیاز به آزمون تشخیصی</text>
+<rect x="60" y="110" width="780" height="86" rx="10" fill="#f6efdd" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="818" y="140" font-size="13" text-anchor="start" fill="#8a5a12" font-weight="bold" line-height="18.8">تحریک تماسی</text>
+<text direction="rtl" x="818" y="164" font-size="10.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.2">زمان: دقیقه تا ساعت</text>
+<text direction="rtl" x="818" y="182" font-size="10.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.2">دوز: خطی و آستانه‌ای</text>
+<rect x="200" y="136" width="440" height="12" rx="6" fill="#ffffff" stroke="#c9d4cc" stroke-width="0.6"/>
+<rect x="323.2" y="136" width="123.20000000000002" height="12" rx="6" fill="#8a5a12" fill-opacity="0.55" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="190" y="147" font-size="9.5" text-anchor="end" fill="#6d7d75" font-weight="normal" line-height="13.8">۰</text>
+<text direction="rtl" x="650" y="147" font-size="9.5" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="13.8">زمان</text>
+<rect x="120" y="162" width="150" height="26" rx="13.0" fill="#ffffff" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="195.0" y="178.456" font-size="9.6" text-anchor="middle" fill="#8a5a12" font-weight="normal" line-height="13.9">تست مصرف باز</text>
+<rect x="60" y="206" width="780" height="86" rx="10" fill="#f8ece7" stroke="#a4432c" stroke-width="1"/>
+<text direction="rtl" x="818" y="236" font-size="13" text-anchor="start" fill="#a4432c" font-weight="bold" line-height="18.8">حساسیت تماسی</text>
+<text direction="rtl" x="818" y="260" font-size="10.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.2">زمان: ۲۴–۷۲ ساعت</text>
+<text direction="rtl" x="818" y="278" font-size="10.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.2">دوز: غیرخطی، حتی مقدار کم</text>
+<rect x="200" y="232" width="440" height="12" rx="6" fill="#ffffff" stroke="#c9d4cc" stroke-width="0.6"/>
+<rect x="472.8" y="232" width="272.8" height="12" rx="6" fill="#a4432c" fill-opacity="0.55" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="190" y="243" font-size="9.5" text-anchor="end" fill="#6d7d75" font-weight="normal" line-height="13.8">۰</text>
+<text direction="rtl" x="650" y="243" font-size="9.5" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="13.8">زمان</text>
+<rect x="120" y="258" width="150" height="26" rx="13.0" fill="#ffffff" stroke="#a4432c" stroke-width="1"/>
+<text direction="rtl" x="195.0" y="274.456" font-size="9.6" text-anchor="middle" fill="#a4432c" font-weight="normal" line-height="13.9">پچ تست</text>
+<rect x="60" y="302" width="780" height="86" rx="10" fill="#eaf0f5" stroke="#2d5b7a" stroke-width="1"/>
+<text direction="rtl" x="818" y="332" font-size="13" text-anchor="start" fill="#2d5b7a" font-weight="bold" line-height="18.8">اگزما / درماتیت آتوپیک</text>
+<text direction="rtl" x="818" y="356" font-size="10.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.2">زمان: روز تا هفته</text>
+<text direction="rtl" x="818" y="374" font-size="10.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.2">دوز: وابسته به وضعیت سد</text>
+<rect x="200" y="328" width="440" height="12" rx="6" fill="#ffffff" stroke="#c9d4cc" stroke-width="0.6"/>
+<rect x="398.0" y="328" width="198.0" height="12" rx="6" fill="#2d5b7a" fill-opacity="0.55" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="190" y="339" font-size="9.5" text-anchor="end" fill="#6d7d75" font-weight="normal" line-height="13.8">۰</text>
+<text direction="rtl" x="650" y="339" font-size="9.5" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="13.8">زمان</text>
+<rect x="120" y="354" width="150" height="26" rx="13.0" fill="#ffffff" stroke="#2d5b7a" stroke-width="1"/>
+<text direction="rtl" x="195.0" y="370.456" font-size="9.6" text-anchor="middle" fill="#2d5b7a" font-weight="normal" line-height="13.9">معاینه + سابقه</text>
+<rect x="60" y="398" width="780" height="86" rx="10" fill="#f3ecf1" stroke="#6b3f5e" stroke-width="1"/>
+<text direction="rtl" x="818" y="428" font-size="13" text-anchor="start" fill="#6b3f5e" font-weight="bold" line-height="18.8">رزاسه</text>
+<text direction="rtl" x="818" y="452" font-size="10.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.2">زمان: دقیقه (فلاش)</text>
+<text direction="rtl" x="818" y="470" font-size="10.5" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.2">دوز: وابسته به محرک</text>
+<rect x="200" y="424" width="440" height="12" rx="6" fill="#ffffff" stroke="#c9d4cc" stroke-width="0.6"/>
+<rect x="552.0" y="424" width="352.0" height="12" rx="6" fill="#6b3f5e" fill-opacity="0.55" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="190" y="435" font-size="9.5" text-anchor="end" fill="#6d7d75" font-weight="normal" line-height="13.8">۰</text>
+<text direction="rtl" x="650" y="435" font-size="9.5" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="13.8">زمان</text>
+<rect x="120" y="450" width="150" height="26" rx="13.0" fill="#ffffff" stroke="#6b3f5e" stroke-width="1"/>
+<text direction="rtl" x="195.0" y="466.456" font-size="9.6" text-anchor="middle" fill="#6b3f5e" font-weight="normal" line-height="13.9">معاینهٔ بالینی</text>
+<text direction="rtl" x="60" y="494" font-size="10.5" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="15.2">اگر پاسخ با مقدار بسیار کم و با تأخیر رخ دهد، به حساسیت فکر کنید و پچ تست بخواهید.</text>
+</svg>

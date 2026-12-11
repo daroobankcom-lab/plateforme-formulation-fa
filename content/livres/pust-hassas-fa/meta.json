@@ -1,67 +1,68 @@
 {
   "slug": "pust-hassas-fa",
-  "titre": "پوست حساس و قرمزی: شناخت و مراقبت",
-  "sousTitre": "سد پوستی، محرک‌ها، مواد آرام‌کننده و فرمولاسیون ملایم",
+  "titre": "پوست حساس و قرمزی",
+  "sousTitre": "شناخت سد پوستی، مکانیسم‌های التهاب و قرمزی، مواد آرام‌کننده و اصول فرمولاسیون ملایم",
   "auteur": "دکتر آریا مرادخانی",
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — ۱۳ فصل، پارامتن، ۱۸ شکل SVG، ۷ عکس آموزشی و طرح جلد؛ آمادهٔ بازبینی نهایی — ۱۲۴ صفحه (اندازه‌گیری‌شده)",
+  "edition": "نسخهٔ دوم",
+  "statut": "نسخهٔ بازبینی‌شدهٔ علمی — ۱۹ فصل + پیوست، ۲۲ شکل آموزشی، ۷ عکس، طرح جلد تازه؛ آمادهٔ انتشار",
   "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران فروش، دانشجویان، مصرف‌کنندگان با پوست حساس",
-  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "objectifPages": "۳۰۰ تا ۳۲۰ صفحه نسخهٔ دوم (هدف: ۳۱۰)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
   },
   "chapitres": [
-    "chapitres/00-pishgoftar.md",
-    "chapitres/01-pust-hassas-chist.md",
-    "chapitres/02-tashkhis-afraghi.md",
-    "chapitres/03-moharrekha.md",
-    "chapitres/04-paksazi-molaem.md",
-    "chapitres/05-teramim-sad.md",
-    "chapitres/06-mavad-aram.md",
-    "chapitres/07-aftab-pust-hassas.md",
-    "chapitres/08-mavad-faalin-ba-ehtiyat.md",
-    "chapitres/09-ghormezi-rosacea.md",
-    "chapitres/10-rutin-kamine.md",
-    "chapitres/11-pachtest-tahamol.md",
-    "chapitres/12-eybyabi.md",
-    "chapitres/13-kargah-panj-formol.md",
-    "chapitres/14-natije-giri.md",
-    "chapitres/15-vazhenameh.md",
-    "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/01-pishgoftar.md",
+    "chapitres/02-sakhtar.md",
+    "chapitres/03-pust-hassas.md",
+    "chapitres/04-asab-hassi.md",
+    "chapitres/05-sad-lipid.md",
+    "chapitres/06-rotubat-ph.md",
+    "chapitres/07-ghormezi.md",
+    "chapitres/08-eltehab.md",
+    "chapitres/09-mohit.md",
+    "chapitres/10-moharrek.md",
+    "chapitres/11-mavad-faalin.md",
+    "chapitres/12-rosacea.md",
+    "chapitres/13-dermatite.md",
+    "chapitres/14-eczema.md",
+    "chapitres/15-tafkik.md",
+    "chapitres/16-arzyabi.md",
+    "chapitres/17-modiriat.md",
+    "chapitres/18-formulation.md",
+    "chapitres/19-kargah.md",
+    "chapitres/20-kontrol.md",
+    "chapitres/21-parvandeh.md",
+    "chapitres/22-payvast.md"
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار",
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۳",
-      "نتیجه‌گیری",
-      "واژه‌نامه (۶ بخش)",
-      "منابع (۸ بخش، ۹۰ مدخل)",
-      "۱۰ پیوست",
+      "پیش‌گفتار و ۲۰ فصل در نه بخش",
+      "پیوست (واژه‌نامه، شاخص‌ها، چک‌لیست، درس‌نامه)",
+      "۳۱ شکل SVG اصیل",
+      "شانزده فرمول کارگاه با مجموع ۱۰۰٫۰۰٪",
       "دربارهٔ نویسنده",
-      "۱۸ شکل SVG + ۷ عکس آموزشی + طرح جلد"
+      "جلد"
     ],
     "a_completer": [
       "بازبینی مستقل فارسی",
-      "تکمیل DOI منابع",
-      "تولید PDF نهایی"
-    ],
-    "plan": "00-plan.md",
-    "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵) — برآورد فعلی ۱۳۹ صفحه"
+      "اعتبارسنجی آزمایشگاهی فرمول‌ها پیش از هر ادعای تولید"
+    ]
   },
-  "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+  "notesImages": "شکل‌ها SVG اصیل با برچسب فارسی و بدون CDN؛ در PDF با موتور PyMuPDF و insert_htmlbox بازسازی می‌شوند.",
   "stats": {
-    "mots": 30383,
-    "tableaux": 133,
-    "svg": 18,
+    "mots": 106542,
+    "chapitres": 20,
+    "annexes": 1,
+    "svg": 31,
     "photos": 7,
-    "pagesReelles": 124,
-    "pagesReellesPdf": 124
+    "pagesReelles": 314,
+    "tableaux": 487,
+    "pagesReellesPdf": 314,
+    "formules": 16,
+    "references": 535
   },
-  "couverture": "images/couverture/couverture.jpg"
+  "couverture": "images/couverture/couverture-pust-hassas-fa.jpg"
 }

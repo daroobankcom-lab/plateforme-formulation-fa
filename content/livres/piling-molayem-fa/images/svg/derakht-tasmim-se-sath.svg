@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <rect width="900" height="560" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="34" font-size="21" text-anchor="middle" fill="#22302b" font-weight="700">درخت تصمیم سه‌سطحی</text>
+  <text direction="rtl" x="450.0" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64" font-weight="400">سه پرسش اول، مصرف خانگی را از سطح متوسط/عمیق جدا می‌کند</text>
+  <rect x="300" y="90" width="300" height="58" rx="8" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1.2"/>
+  <text direction="rtl" x="450.0" y="123.0" font-size="12.5" text-anchor="middle" fill="#22302b" font-weight="400">آیا پوست امروز سالم است؟</text>
+  <text direction="rtl" x="450" y="172" font-size="11" text-anchor="middle" fill="#2f6b45" font-weight="400">بله</text>
+  <text direction="rtl" x="230" y="132" font-size="10.5" text-anchor="end" fill="#8a3d4a" font-weight="400">خیر → توقف</text>
+  <rect x="300" y="180" width="300" height="58" rx="8" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1.2"/>
+  <text direction="rtl" x="450.0" y="213.0" font-size="12.5" text-anchor="middle" fill="#22302b" font-weight="400">آیا محصول، سطح مشخص دارد؟</text>
+  <text direction="rtl" x="450" y="262" font-size="11" text-anchor="middle" fill="#2f6b45" font-weight="400">بله</text>
+  <text direction="rtl" x="230" y="222" font-size="10.5" text-anchor="end" fill="#8a3d4a" font-weight="400">خیر → محصول جدید</text>
+  <rect x="300" y="270" width="300" height="58" rx="8" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1.2"/>
+  <text direction="rtl" x="450.0" y="303.0" font-size="12.5" text-anchor="middle" fill="#22302b" font-weight="400">آیا درصد و pH خانگی است؟</text>
+  <text direction="rtl" x="450" y="352" font-size="11" text-anchor="middle" fill="#2f6b45" font-weight="400">بله</text>
+  <text direction="rtl" x="230" y="312" font-size="10.5" text-anchor="end" fill="#8a3d4a" font-weight="400">خیر → متخصص</text>
+  <rect x="170" y="380" width="260" height="86" rx="8" fill="#f4faf6" stroke="#7fbf94" stroke-width="1.2"/>
+  <text direction="rtl" x="300" y="410" font-size="13" text-anchor="middle" fill="#2f6b45" font-weight="700">سطح ملایم</text>
+  <text direction="rtl" x="300" y="432" font-size="9.8" text-anchor="middle" fill="#5b6b64" font-weight="400">AHA/BHA/PHA کم‌غلظت، آنزیم، سایش نرم</text>
+  <text direction="rtl" x="300" y="450" font-size="9.8" text-anchor="middle" fill="#5b6b64" font-weight="400">تناوب: هفته‌ای ۱ بار در شروع</text>
+  <rect x="470" y="380" width="260" height="86" rx="8" fill="#fdf3e6" stroke="#e0c39a" stroke-width="1.2"/>
+  <text direction="rtl" x="600" y="410" font-size="13" text-anchor="middle" fill="#8a6a2f" font-weight="700">سطح متوسط/عمیق</text>
+  <text direction="rtl" x="600" y="432" font-size="9.8" text-anchor="middle" fill="#5b6b64" font-weight="400">خنثی‌ساز، پوشش، کنترل بالینی</text>
+  <text direction="rtl" x="600" y="450" font-size="9.8" text-anchor="middle" fill="#8a3d4a" font-weight="400">خارج از حوزهٔ این کتاب</text>
+  <text direction="rtl" x="450" y="510" font-size="11" text-anchor="middle" fill="#8a5a12" font-weight="400">هر پاسخ «خیر»، تصمیم را به توقف یا ارجاع تغییر می‌دهد؛ نه به «ادامه با احتیاط».</text>
+</svg>

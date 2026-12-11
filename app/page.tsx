@@ -503,9 +503,15 @@ export default function HomePage() {
                     <h3 className="acc-livre__titre">{l.titre}</h3>
                     <p className="acc-livre__sous">{l.sousTitre}</p>
                     <div className="acc-livre__pied">
-                      <span className="price">{toman(l.prix)}</span>
+                      {typeof l.prix === "number" && l.prix > 0 ? (
+                        <span className="price">{toman(l.prix)}</span>
+                      ) : (
+                        <span className="price">{l.format}</span>
+                      )}
                       <span className="meta">
-                        {num(l.pages)} صفحه · {l.format}
+                        {typeof l.pages === "number" && l.pages > 0
+                          ? `${num(l.pages)} صفحه`
+                          : l.niveau ?? "همه سطوح"}
                       </span>
                     </div>
                   </div>
@@ -515,8 +521,9 @@ export default function HomePage() {
           </div>
 
           <p className="acc-note">
-            در هر بازدید، سه عنوان از میان {num(livres.length)} کتاب نمایش داده می‌شود. قیمت هر کتاب
-            همان مبلغی است که در صفحهٔ آن و در سبد خرید ثبت می‌شود.
+            در هر بازدید، سه عنوان از میان {num(livres.length)} کتاب نمایش داده می‌شود. برای هر کتاب،
+            مبلغی که در صفحهٔ آن و در سبد خرید ثبت می‌شود نمایش داده می‌شود؛ اگر کتابی بدون
+            قیمت منتشر شده باشد، به‌جای مبلغ، تعداد صفحه و قالب آن دیده می‌شود.
           </p>
         </div>
       </section>

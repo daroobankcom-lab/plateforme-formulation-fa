@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, sans-serif">
+<title>نسبت سه‌گانهٔ لیپید و سرعت ترمیم سد</title>
+<rect width="900" height="520" fill="#faf7f2"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d7d75"/></marker></defs>
+<text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#1f2f28" font-weight="bold">نسبت سرامید، کلسترول و اسید چرب: چرا فقط سرامید کافی نیست</text>
+<text direction="rtl" x="450" y="57" font-size="12" text-anchor="middle" fill="#6d7d75">سرعت بازگشت سد در چهار نسبت متفاوت</text>
+<text direction="rtl" x="830" y="140" font-size="12" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="17.4">۱ : ۱ : ۱</text>
+<rect x="150" y="120" width="600" height="30" rx="8" fill="#ffffff" stroke="#c9d4cc" stroke-width="1"/>
+<rect x="150.0" y="120" width="600.0" height="30" rx="8" fill="#2f6b45" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="162.0" y="140" font-size="10.6" text-anchor="start" fill="#ffffff" font-weight="bold" line-height="15.4">بهینه</text>
+<text direction="rtl" x="830" y="192" font-size="12" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="17.4">۳ : ۱ : ۱</text>
+<rect x="150" y="172" width="600" height="30" rx="8" fill="#ffffff" stroke="#c9d4cc" stroke-width="1"/>
+<rect x="378.0" y="172" width="372.0" height="30" rx="8" fill="#8a5a12" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="390.0" y="192" font-size="10.6" text-anchor="start" fill="#ffffff" font-weight="bold" line-height="15.4">کندتر</text>
+<text direction="rtl" x="830" y="244" font-size="12" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="17.4">۱ : ۱ : ۳</text>
+<rect x="150" y="224" width="600" height="30" rx="8" fill="#ffffff" stroke="#c9d4cc" stroke-width="1"/>
+<rect x="420.0" y="224" width="330.0" height="30" rx="8" fill="#8a5a12" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="432.0" y="244" font-size="10.6" text-anchor="start" fill="#ffffff" font-weight="bold" line-height="15.4">کندتر و ناپایدار</text>
+<text direction="rtl" x="830" y="296" font-size="12" text-anchor="start" fill="#1f2f28" font-weight="bold" line-height="17.4">سرامید تنها</text>
+<rect x="150" y="276" width="600" height="30" rx="8" fill="#ffffff" stroke="#c9d4cc" stroke-width="1"/>
+<rect x="582.0" y="276" width="168.0" height="30" rx="8" fill="#a4432c" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<text direction="rtl" x="594.0" y="296" font-size="10.6" text-anchor="start" fill="#ffffff" font-weight="bold" line-height="15.4">کم‌اثر</text>
+<rect x="150" y="338" width="600" height="110" rx="10" fill="#f6efdd" stroke="#8a5a12" stroke-width="1"/>
+<text direction="rtl" x="740" y="368" font-size="11.6" text-anchor="start" fill="#8a5a12" font-weight="bold" line-height="16.8">قاعدهٔ فرمول</text>
+<text direction="rtl" x="730" y="394" font-size="10.4" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.1">سرامید بدون کلسترول و اسید چرب بلندزنجیره، لاملار منظم نمی‌سازد.</text>
+<text direction="rtl" x="730" y="418" font-size="10.4" text-anchor="start" fill="#4a5c54" font-weight="normal" line-height="15.1">معادل تقریبی وزنی: ۲٪ سرامید، ۱٪ کلسترول، ۱٪ اسید چرب C18 تا C20.</text>
+<text direction="rtl" x="60" y="416" font-size="10" text-anchor="start" fill="#6d7d75" font-weight="normal" line-height="14.5">درصد ترمیم</text>
+<line x1="60" y1="120" x2="60" y2="318" stroke="#c9d4cc" stroke-width="1"/>
+</svg>

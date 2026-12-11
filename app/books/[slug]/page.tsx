@@ -151,7 +151,9 @@ export default async function BookDetailPage({ params }: Props) {
           alumniOf: { "@type": "CollegeOrUniversity", name: "دانشگاه تهران" },
         },
         publisher: { "@type": "Organization", name: "زیبولوژی", url: SITE_URL },
-        offers: offreCatalogue(livre.prix, urlLivre),
+        // Sans prix, on n'émet pas d'"Offer" : un prix à 0 serait une fausse
+        // information commerciale (ni gratuit, ni offert).
+        offers: typeof livre.prix === "number" ? offreCatalogue(livre.prix, urlLivre) : undefined,
       },
       {
         "@type": "BreadcrumbList",
@@ -238,7 +240,9 @@ export default async function BookDetailPage({ params }: Props) {
               {!dejaAchete ? (
                 <div className="panel price-box book-buy__panel">
                   <div className="book-buy__prix">
-                    <span className="price price--lg">{toman(livre.prix)}</span>
+                    {typeof livre.prix === "number" ? (
+                      <span className="price price--lg">{toman(livre.prix)}</span>
+                    ) : null}
                     <span className="meta">کتاب دیجیتال · دانلود فوری</span>
                   </div>
                   <AjouterPanier type="book" slug={livre.slug} titre={livre.titre} />
@@ -466,7 +470,9 @@ export default async function BookDetailPage({ params }: Props) {
                     <span className="book-related__body">
                       <strong>{l.titre}</strong>
                       <span className="meta">{categorieDeLivre(l).titre}</span>
-                      <span className="price">{toman(l.prix)}</span>
+                      {typeof l.prix === "number" ? (
+                        <span className="price">{toman(l.prix)}</span>
+                      ) : null}
                     </span>
                   </Link>
                 ))}

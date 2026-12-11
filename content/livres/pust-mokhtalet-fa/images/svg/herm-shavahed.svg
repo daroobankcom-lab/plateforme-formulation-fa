@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>هرم شواهد مواد مؤثر موضعی: از شواهد پراکنده تا شواهد نسبتاً خوب</title>
+  <rect width="900" height="430" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="21" text-anchor="middle" fill="#22302b">هرم شواهد مواد مؤثر (مرور کلی این کتاب)</text>
+  <text direction="rtl" x="450" y="57" font-size="12.5" text-anchor="middle" fill="#5b6b64">جایگاه هر لایه، خلاصهٔ صادقانهٔ آنچه در فصل‌های ۱۴ و ۱۰ آمده است</text>
+
+  <g font-size="12.5">
+    <polygon points="450,90 545,160 355,160" fill="#2f6b45"/>
+    <text direction="rtl" x="450" y="140" text-anchor="middle" fill="#ffffff" font-size="13">ضدآفتاب</text>
+
+    <polygon points="355,166 545,166 600,236 300,236" fill="#4f8a63"/>
+    <text direction="rtl" x="450" y="212" text-anchor="middle" fill="#ffffff" font-size="13">نیاسینامید · رتینول‌ها (با احتیاط)</text>
+
+    <polygon points="300,242 600,242 655,312 245,312" fill="#8a5a12"/>
+    <text direction="rtl" x="450" y="288" text-anchor="middle" fill="#ffffff" font-size="13">ویتامین C · پانتنول · اسیدها</text>
+
+    <polygon points="245,318 655,318 710,388 190,388" fill="#a98a56"/>
+    <text direction="rtl" x="450" y="364" text-anchor="middle" fill="#ffffff" font-size="13">آنچه شواهدش پراکنده یا کوچک است</text>
+
+    <rect x="726" y="318" width="140" height="70" rx="10" fill="#fffdf9" stroke="#cfc6b4"/>
+    <text direction="rtl" x="852" y="346" text-anchor="start" fill="#5b6b64" font-size="11.5">جایگاه را بخوانید،</text>
+    <text direction="rtl" x="852" y="368" text-anchor="start" fill="#5b6b64" font-size="11.5">نه وعدهٔ مطلق را</text>
+
+    <rect x="40" y="90" width="150" height="146" rx="10" fill="#eef4ef" stroke="#9dc4ab"/>
+    <text direction="rtl" x="176" y="122" text-anchor="start" fill="#2f6b45" font-size="12.5">قاعدهٔ کلی</text>
+    <text direction="rtl" x="176" y="148" text-anchor="start" fill="#22302b" font-size="11.5">پایه اول:</text>
+    <text direction="rtl" x="176" y="170" text-anchor="start" fill="#5b6b64" font-size="11.5">شست‌وشوی ملایم</text>
+    <text direction="rtl" x="176" y="192" text-anchor="start" fill="#5b6b64" font-size="11.5">مرطوب‌کننده</text>
+    <text direction="rtl" x="176" y="214" text-anchor="start" fill="#5b6b64" font-size="11.5">ضدآفتاب</text>
+  </g>
+</svg>
