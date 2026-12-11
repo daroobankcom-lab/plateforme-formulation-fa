@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="880" height="480" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <rect width="880" height="480" fill="#faf7f2"/>
+  <text direction="rtl" x="440.0" y="34" font-size="21" text-anchor="middle" fill="#22302b" font-weight="700">گلیکولیک، لاکتیک، ماندلیک</text>
+  <text direction="rtl" x="440.0" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64" font-weight="400">چهار محور: نفوذ، تحمل، آبرسانی، ریسک PIH</text>
+  <text direction="rtl" x="760" y="128" font-size="13" text-anchor="end" fill="#22302b" font-weight="700">نفوذ</text>
+  <rect x="180" y="110" width="504.0" height="12" rx="3" fill="#8a3d4a" opacity="0.82"/>
+  <text direction="rtl" x="165" y="120" font-size="9.8" text-anchor="end" fill="#22302b" font-weight="400">گلیکولیک</text>
+  <rect x="180" y="130" width="336.0" height="12" rx="3" fill="#8a6a2f" opacity="0.82"/>
+  <text direction="rtl" x="165" y="140" font-size="9.8" text-anchor="end" fill="#22302b" font-weight="400">لاکتیک</text>
+  <rect x="180" y="150" width="224.0" height="12" rx="3" fill="#2f6b45" opacity="0.82"/>
+  <text direction="rtl" x="165" y="160" font-size="9.8" text-anchor="end" fill="#22302b" font-weight="400">ماندلیک</text>
+  <text direction="rtl" x="760" y="208" font-size="13" text-anchor="end" fill="#22302b" font-weight="700">تحمل</text>
+  <rect x="180" y="190" width="252.0" height="12" rx="3" fill="#8a3d4a" opacity="0.82"/>
+  <text direction="rtl" x="165" y="200" font-size="9.8" text-anchor="end" fill="#22302b" font-weight="400">گلیکولیک</text>
+  <rect x="180" y="210" width="392.0" height="12" rx="3" fill="#8a6a2f" opacity="0.82"/>
+  <text direction="rtl" x="165" y="220" font-size="9.8" text-anchor="end" fill="#22302b" font-weight="400">لاکتیک</text>
+  <rect x="180" y="230" width="504.0" height="12" rx="3" fill="#2f6b45" opacity="0.82"/>
+  <text direction="rtl" x="165" y="240" font-size="9.8" text-anchor="end" fill="#22302b" font-weight="400">ماندلیک</text>
+  <text direction="rtl" x="760" y="288" font-size="13" text-anchor="end" fill="#22302b" font-weight="700">آبرسانی</text>
+  <rect x="180" y="270" width="196.0" height="12" rx="3" fill="#8a3d4a" opacity="0.82"/>
+  <text direction="rtl" x="165" y="280" font-size="9.8" text-anchor="end" fill="#22302b" font-weight="400">گلیکولیک</text>
+  <rect x="180" y="290" width="504.0" height="12" rx="3" fill="#8a6a2f" opacity="0.82"/>
+  <text direction="rtl" x="165" y="300" font-size="9.8" text-anchor="end" fill="#22302b" font-weight="400">لاکتیک</text>
+  <rect x="180" y="310" width="364.0" height="12" rx="3" fill="#2f6b45" opacity="0.82"/>
+  <text direction="rtl" x="165" y="320" font-size="9.8" text-anchor="end" fill="#22302b" font-weight="400">ماندلیک</text>
+  <text direction="rtl" x="760" y="368" font-size="13" text-anchor="end" fill="#22302b" font-weight="700">ریسک PIH</text>
+  <rect x="180" y="350" width="448.0" height="12" rx="3" fill="#8a3d4a" opacity="0.82"/>
+  <text direction="rtl" x="165" y="360" font-size="9.8" text-anchor="end" fill="#22302b" font-weight="400">گلیکولیک</text>
+  <rect x="180" y="370" width="308.0" height="12" rx="3" fill="#8a6a2f" opacity="0.82"/>
+  <text direction="rtl" x="165" y="380" font-size="9.8" text-anchor="end" fill="#22302b" font-weight="400">لاکتیک</text>
+  <rect x="180" y="390" width="168.0" height="12" rx="3" fill="#2f6b45" opacity="0.82"/>
+  <text direction="rtl" x="165" y="400" font-size="9.8" text-anchor="end" fill="#22302b" font-weight="400">ماندلیک</text>
+  <text direction="rtl" x="440" y="440" font-size="11" text-anchor="middle" fill="#8a5a12" font-weight="400">مقادیر، نمایه‌ای نسبی‌اند (نه درصد اثر)؛ برای انتخاب، فصل ۶ و ۱۱ را ببینید.</text>
+</svg>

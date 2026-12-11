@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <rect width="900" height="560" fill="#faf7f2"/>
+  <text direction="rtl" x="450.0" y="34" font-size="21" text-anchor="middle" fill="#22302b" font-weight="700">فلوچارت تصمیم: ادامه، کاهش یا توقف</text>
+  <text direction="rtl" x="450.0" y="58" font-size="12.5" text-anchor="middle" fill="#5b6b64" font-weight="400">سه گرهٔ تصمیم — بر پایهٔ علامت</text>
+  <rect x="300" y="86" width="300" height="54" rx="8" fill="#eef2ee" stroke="#b9c6bd" stroke-width="1.2"/>
+  <text direction="rtl" x="450.0" y="117.0" font-size="12" text-anchor="middle" fill="#22302b" font-weight="400">علامت پس از مصرف؟</text>
+  <rect x="90" y="92" width="300" height="56" rx="8" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1.2"/>
+  <text direction="rtl" x="240" y="125" font-size="11.5" text-anchor="middle" fill="#22302b" font-weight="400">سوزش خفیف گذرا</text>
+  <text direction="rtl" x="420" y="125" font-size="18" text-anchor="middle" fill="#2f6b45" font-weight="400">←</text>
+  <rect x="470" y="92" width="330" height="56" rx="8" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1.2"/>
+  <text direction="rtl" x="635" y="125" font-size="11.5" text-anchor="middle" fill="#2f6b45" font-weight="700">ادامهٔ محتاطانه</text>
+  <rect x="90" y="176" width="300" height="56" rx="8" fill="#fdf3e6" stroke="#e0c39a" stroke-width="1.2"/>
+  <text direction="rtl" x="240" y="209" font-size="11.5" text-anchor="middle" fill="#22302b" font-weight="400">سوزش > ۱ دقیقه</text>
+  <text direction="rtl" x="420" y="209" font-size="18" text-anchor="middle" fill="#8a6a2f" font-weight="400">←</text>
+  <rect x="470" y="176" width="330" height="56" rx="8" fill="#fdf3e6" stroke="#e0c39a" stroke-width="1.2"/>
+  <text direction="rtl" x="635" y="209" font-size="11.5" text-anchor="middle" fill="#8a6a2f" font-weight="700">کاهش تناوب/غلظت</text>
+  <rect x="90" y="260" width="300" height="56" rx="8" fill="#fbeadf" stroke="#d9a06a" stroke-width="1.2"/>
+  <text direction="rtl" x="240" y="293" font-size="11.5" text-anchor="middle" fill="#22302b" font-weight="400">قرمزی چند ساعته</text>
+  <text direction="rtl" x="420" y="293" font-size="18" text-anchor="middle" fill="#8a4a2f" font-weight="400">←</text>
+  <rect x="470" y="260" width="330" height="56" rx="8" fill="#fbeadf" stroke="#d9a06a" stroke-width="1.2"/>
+  <text direction="rtl" x="635" y="293" font-size="11.5" text-anchor="middle" fill="#8a4a2f" font-weight="700">توقف ۱–۲ هفته</text>
+  <rect x="90" y="344" width="300" height="56" rx="8" fill="#fbeef0" stroke="#dba9b4" stroke-width="1.2"/>
+  <text direction="rtl" x="240" y="377" font-size="11.5" text-anchor="middle" fill="#22302b" font-weight="400">پوسته‌ریزی ۲–۳ روز</text>
+  <text direction="rtl" x="420" y="377" font-size="18" text-anchor="middle" fill="#7a2f3a" font-weight="400">←</text>
+  <rect x="470" y="344" width="330" height="56" rx="8" fill="#fbeef0" stroke="#dba9b4" stroke-width="1.2"/>
+  <text direction="rtl" x="635" y="377" font-size="11.5" text-anchor="middle" fill="#7a2f3a" font-weight="700">توقف تا ترمیم</text>
+  <rect x="90" y="428" width="300" height="56" rx="8" fill="#f6e0e4" stroke="#c47f8c" stroke-width="1.2"/>
+  <text direction="rtl" x="240" y="461" font-size="11.5" text-anchor="middle" fill="#22302b" font-weight="400">تورم / تاول / ترشح</text>
+  <text direction="rtl" x="420" y="461" font-size="18" text-anchor="middle" fill="#7a2f3a" font-weight="400">←</text>
+  <rect x="470" y="428" width="330" height="56" rx="8" fill="#f6e0e4" stroke="#c47f8c" stroke-width="1.2"/>
+  <text direction="rtl" x="635" y="461" font-size="11.5" text-anchor="middle" fill="#7a2f3a" font-weight="700">ارزیابی پزشکی</text>
+  <text direction="rtl" x="450" y="530" font-size="11" text-anchor="middle" fill="#8a5a12" font-weight="400">قاعدهٔ طلایی: هر علامتی که پس از ۲۴–۴۸ ساعت بدتر شود، دلیل مراجعه است.</text>
+</svg>

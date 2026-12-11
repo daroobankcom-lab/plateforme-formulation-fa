@@ -95,14 +95,27 @@ def md_to_blocks(md: str) -> list[dict]:
             i += 1
             continue
 
-        if line.lstrip().startswith("|") and i + 1 < len(lines) and re.match(r"^\s*\|?[\s:|-]+\|?\s*$", lines[i + 1]):
+        if line.lstrip().startswith("|") and i + 1 < len(lines) and (
+                re.match(r"^\s*\|?[\s:|-]+\|?\s*$", lines[i + 1])
+                or lines[i + 1].lstrip().startswith("|")):
             flush_list()
             block = []
             while i < len(lines) and lines[i].lstrip().startswith("|"):
                 block.append(lines[i].strip())
                 i += 1
             head = [c.strip() for c in block[0].strip("|").split("|")]
-            rows = [[c.strip() for c in r.strip("|").split("|")] for r in block[2:]]
+            body_rows = block[1:]
+            if body_rows and set(body_rows[0].replace("|", "").replace(" ", "")) <= set("-:"):
+                body_rows = body_rows[1:]
+            ncol = len(head)
+            rows = []
+            for r in body_rows:
+                cells = [c.strip() for c in r.strip("|").split("|")]
+                if len(cells) < ncol:
+                    cells += [""] * (ncol - len(cells))
+                elif len(cells) > ncol:
+                    cells = cells[:ncol - 1] + [" | ".join(cells[ncol - 1:])]
+                rows.append(cells)
             ncols = max([len(head)] + [len(r) for r in rows]) if rows else len(head)
             fs = 8.5 if ncols <= 4 else (7.8 if ncols == 5 else (7.2 if ncols == 6 else 6.5))
             html = [f'<div class="tw"><table style="font-size:{fs}pt"><thead><tr>']
@@ -148,8 +161,12 @@ def md_to_blocks(md: str) -> list[dict]:
 
         if line.startswith(">"):
             flush_list()
-            blocks.append({"kind": "quote", "html": f"<blockquote>{inline(line.lstrip('> ').strip())}</blockquote>"})
-            i += 1
+            qlines = []
+            while i < len(lines) and lines[i].startswith(">"):
+                qlines.append(lines[i].lstrip(">").strip())
+                i += 1
+            qtext = " ".join(q for q in qlines if q)
+            blocks.append({"kind": "quote", "html": f"<blockquote>{inline(qtext)}</blockquote>"})
             continue
 
         m = re.fullmatch(r"!\[([^\]]*)\]\(([^)]+)\)", line.strip())
@@ -545,7 +562,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     <div style="padding-top:90mm;line-height:2.0;color:#25362f">
       <h2 style="font-size:15pt">اطلاعات نشر و استفاده</h2>
       <p>{htmlmod.escape(titre)} — {htmlmod.escape(sous)}</p>
-      <p>نسخهٔ بازسازی‌شده، ۱۴۰۵ / ۲۰۲۶</p>
+      <p>{htmlmod.escape(meta.get('edition', 'نسخهٔ اول'))}</p>
       <p>© مجموعهٔ فرمولاسیون و بهداشت. حقوق نشر محفوظ است. بازنشر یا توزیع تجاری تمام یا بخشی از این اثر، جز در موارد مجاز قانونی، نیازمند اجازهٔ کتبی صاحب حق است.</p>
       <p>این اثر آموزشی است؛ فرمول‌ها نقطهٔ شروع تحقیق و توسعه‌اند، نه دستور تولید یا تأیید ایمنی برای عرضه. ارزیابی ایمنی، آزمون پایداری، بررسی مقررات و تأیید مسئول فنی پیش از عرضه الزامی است.</p>
       <p>ISBN: برای این نسخه تخصیص داده نشده است.</p>
@@ -606,8 +623,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         doc = author_pag.doc
 
     # ---- sommaire (2 pages réservées avant pagination du corps) --------
-    toc_page_indices = [doc.page_count, doc.page_count + 1]
-    doc.new_page(width=PAGE_W, height=PAGE_H)
+    toc_page_indices = [doc.page_count]
     doc.new_page(width=PAGE_W, height=PAGE_H)
 
     # ---- corps --------------------------------------------------------
@@ -831,10 +847,14 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
 
     # ---- sommaire paginé ----------------------------------------------
     def _toc_rows(items):
-        return "".join(
-            f'<tr><td class="tn">{htmlmod.escape(t)}</td><td class="tp">{fa_num(p)}</td></tr>'
-            for t, p in items
-        )
+        out = []
+        for it in items:
+            t, p = it[0], it[1]
+            sub = it[2] if len(it) > 2 else False
+            cls = "tn tnsub" if sub else "tn"
+            out.append(f'<tr><td class="{cls}">{htmlmod.escape(t)}</td>'
+                       f'<td class="tp">{fa_num(p)}</td></tr>')
+        return "".join(out)
     def _toc_css(fs, pad, lh):
         return CSS + f"""
         .toc h1{{font-size:17pt;font-weight:800;margin:0 0 6mm;color:#12261f}}
@@ -842,6 +862,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         .toctab td{{padding:{pad} 0;border:0;border-bottom:0.4pt dotted #c9d4cc;
           font-size:{fs}pt;line-height:{lh};vertical-align:bottom}}
         .toctab td.tn{{text-align:right;width:86%}}
+        .toctab td.tnsub{{padding-right:11mm;color:#4a5f55;font-size:{max(fs-1.1,6.4)}pt}}
         .toctab td.tp{{text-align:left;width:14%;color:#8a5a12;font-weight:800}}
         """
 
@@ -849,35 +870,66 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     # شماره‌های صفحه با صفحه‌آرایی نهایی کتاب تطبیق داشته باشند.
     toc_pages = [doc[i] for i in toc_page_indices]
     toc_box = pymupdf.Rect(56, 52, 539, 800)
-    toc_starts = [("دربارهٔ نویسنده و مجموعه", author_bio_page), *starts]
-    midpoint = (len(toc_starts) + 1) // 2
-    toc_splits = (toc_starts[:midpoint], toc_starts[midpoint:])
-    for toc_page, items in zip(toc_pages, toc_splits):
-        toc_html = (
-            f'<div class="toc"><h1>فهرست مطالب</h1>'
-            f'<table class="toctab"><tbody>{_toc_rows(items)}</tbody></table></div>'
-        )
-        _toc_done = False
-        for _fs, _pad, _lh, _low in ((9.4, "1.35mm", "1.6", 1.0),
-                                     (8.6, "1.0mm", "1.45", 0.9),
-                                     (8.0, "0.7mm", "1.35", 0.75),
-                                     (7.4, "0.5mm", "1.25", 0.6)):
-            _res = toc_page.insert_htmlbox(
-                toc_box, toc_html, css=_toc_css(_fs, _pad, _lh),
-                archive=archive, scale_low=_low,
+    base_toc = []
+    if author_bio_page is not None:
+        base_toc.append(("دربارهٔ نویسنده و مجموعه", author_bio_page, False))
+    for t, p in starts:
+        base_toc.append((t, p, False))
+    # نسخهٔ کامل با بخش‌های سطح ۲؛ اگر در دو صفحه جا نشود، به سطح ۱ برمی‌گردد
+    bounds_all = [p for _, p in starts] + [doc.page_count + 1]
+    full_toc = []
+    if author_bio_page is not None:
+        full_toc.append(("دربارهٔ نویسنده و مجموعه", author_bio_page, False))
+    for k, (t, p) in enumerate(starts):
+        full_toc.append((t, p, False))
+        for st, sp in submarks:
+            if p <= sp < bounds_all[k + 1]:
+                full_toc.append((st, sp, True))
+
+    _used_splits = {"v": None}
+
+    def _render_toc(items, strict):
+        splits = (items,)
+        ok_all = True
+        for toc_page, part in zip(toc_pages, splits):
+            toc_html = (
+                f'<div class="toc"><h1>فهرست مطالب</h1>'
+                f'<table class="toctab"><tbody>{_toc_rows(part)}</tbody></table></div>'
             )
-            _spare = _res[0] if isinstance(_res, tuple) else _res
-            if isinstance(_spare, (int, float)) and _spare >= 0:
-                _toc_done = True
+            done = False
+            for _fs, _pad, _lh, _low in ((9.4, "1.3mm", "1.55", 1.0),
+                                         (8.6, "0.95mm", "1.4", 0.9),
+                                         (8.0, "0.7mm", "1.3", 0.75)):
+                _res = toc_page.insert_htmlbox(
+                    toc_box, toc_html, css=_toc_css(_fs, _pad, _lh),
+                    archive=archive, scale_low=_low,
+                )
+                _spare = _res[0] if isinstance(_res, tuple) else _res
+                if isinstance(_spare, (int, float)) and _spare >= 0:
+                    done = True
+                    break
+                if toc_page.get_text().strip():
+                    done = True
+                    break
+            if not done:
+                ok_all = False
                 break
-            if toc_page.get_text().strip():
-                _toc_done = True
-                break
-        if not _toc_done:
+        if ok_all:
+            _used_splits["v"] = splits
+        return ok_all
+
+    if not _render_toc(full_toc, strict=True):
+        # پاک کردن صفحه‌های فهرست و تلاش دوباره با نسخهٔ کوتاه
+        for tp in toc_pages:
+            tp.clean_contents()
+            tp.add_redact_annot(tp.rect)
+            tp.apply_redactions()
+        if not _render_toc(base_toc, strict=True):
             print("WARN: بخشی از فهرست مطالب درج نشد (سرریز محتوا)")
 
     # پیوندهای داخلیِ سطرهای فهرست به صفحهٔ آغاز هر بخش؛ نشانک‌های ساختاری نیز جداگانه ثبت می‌شوند.
     toc_link_count = 0
+    toc_splits = _used_splits["v"] or (base_toc[:1], base_toc[1:])
     for toc_page, items in zip(toc_pages, toc_splits):
         row_blocks = [b for b in toc_page.get_text("blocks")
                       if b[1] >= 90 and b[3] < 810 and b[4].strip()]
@@ -885,7 +937,8 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         if len(row_blocks) != len(items):
             print(f"WARN: پیوند فهرست این صفحه ساخته نشد؛ سطرها={len(row_blocks)}، مقصدها={len(items)}")
             continue
-        for block, (_, target_page) in zip(row_blocks, items):
+        for block, item in zip(row_blocks, items):
+            target_page = item[1]
             rect = pymupdf.Rect(54, max(88, block[1] - 2), 541, min(808, block[3] + 6))
             toc_page.insert_link({"kind": pymupdf.LINK_GOTO, "from": rect,
                                   "page": target_page - 1,

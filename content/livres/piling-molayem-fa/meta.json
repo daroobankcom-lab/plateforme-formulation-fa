@@ -1,67 +1,80 @@
 {
   "slug": "piling-molayem-fa",
-  "titre": "لایه‌برداری ملایم در خانه: مرز ایمنی و اثر",
-  "sousTitre": "از آنزیم‌ها و PHA تا ابزارهای خانگی و عادت‌های هفتگی؛ با ترسیم مرز میان لایه‌برداری ایمن و آسیب سد",
+  "titre": "لایه‌برداری ملایم در خانه",
+  "sousTitre": "علم لایه‌برداری، شناخت اسیدها و مواد فعال، انتخاب محصولات و اصول مراقبت ایمن از پوست",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "PharmD، دانشگاه علوم پزشکی تهران — متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی",
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد؛ PDF اندازه‌گیری‌شده: ۱۱۰ صفحه",
-  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "edition": "نسخه اول — ۲۰۲۶",
+  "preamble": [
+    {
+      "kind": "copyright"
+    },
+    {
+      "kind": "author",
+      "nom": "دکتر آریا مرادخانی",
+      "titre": "PharmD، دانشگاه علوم پزشکی تهران — متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی",
+      "photo": "public/images/auteur/dr-aria-moradkhani.jpg",
+      "paragraphes": [
+        "دکتر آریا مرادخانی، داروساز (PharmD) از دانشگاه علوم پزشکی تهران و متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی است. کار او بر آموزش گام‌به‌گام، شفافیت شواهد و مسئولیت ایمنی استوار است.",
+        "این کتاب از پرسشی عملی زاده شد که در سال‌های کار روی محصولات لایه‌بردار، بارها تکرار شد: چرا بیشتر مصرف‌کنندگان، از لایه‌برداری خانگی نتیجهٔ پایدار نمی‌گیرند و گاه با آسیب سد دفاعی روبه‌رو می‌شوند؟ پاسخ، نه در برند و نه در قیمت، بلکه در شناخت سطح اثر، دوز واقعی و مرزهای ایمنی است.",
+        "کتاب حاضر، مرجع آموزشی لایه‌برداری ملایم و ایمن در خانه است و جایگزین مشاوره، تشخیص یا درمان پزشکی نیست. هیچ ادعای آزمایشگاهی، بالینی یا پایداری در آن، بدون ذکر منبع یا برچسب سطح شواهد ارائه نشده است."
+      ]
+    },
+    {
+      "kind": "note",
+      "titre": "چگونه از این کتاب استفاده کنیم",
+      "paragraphes": [
+        "این کتاب، یک مرجع کاربردی است، نه یک دستور پخت. سه مسیر مطالعه دارد: مسیر مصرف‌کننده (فصل ۱ تا ۱۴)، مسیر فرمولاتور (فصل ۵، ۱۰، ۱۵) و مسیر مشاور (فصل ۳، ۱۱ تا ۱۴، ۱۶ و ۱۷).",
+        "هر فصل با «پرسش این فصل» آغاز می‌شود و با «خلاصه» و جدول «سه سطح شواهد» بسته می‌شود. جدول‌های انتخاب و فلوچارت‌های تصمیم، مستقل از متن قابل استفاده‌اند و برای مراجعهٔ سریع طراحی شده‌اند.",
+        "کادرهای هشدار را جدی بگیرید: هر کادر هشدار، خلاصهٔ یک ریسک واقعی است. اگر پوست شما در وضعیت فعال بیماری، آفتاب‌سوختگی، زخم یا دورهٔ ترمیم است، لایه‌برداری را متوقف کنید و با متخصص مشورت کنید.",
+        "این کتاب، لایه‌برداری خانگی را برای همه و در همهٔ شرایط توصیه نمی‌کند. هدف آن، آموزش تشخیص مرز میان «مراقبت خانگی مؤثر» و «آسیب قابل پیشگیری» است."
+      ]
+    }
+  ],
+  "statut": "نسخهٔ بازنویسی‌شده — ۱۷ فصل + ۴۳ پیوست، ۳۰۳ صفحهٔ واقعی PDF، جلد اختصاصی، فهرست پیوندی، QA نهایی",
+  "cible": "مصرف‌کنندهٔ آگاه، مشاور پوست، فرمولاتور، دانشجوی علوم آرایشی",
+  "objectifPages": "۳۰۰ تا ۳۵۰ صفحهٔ A4 (هدف مطلوب: ~۳۲۰)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
   },
   "chapitres": [
     "chapitres/00-pishgoftar.md",
-    "chapitres/01-piling-chist.md",
-    "chapitres/02-char-khanevadeh.md",
-    "chapitres/03-anzim-ha.md",
-    "chapitres/04-asid-haye-molayem.md",
-    "chapitres/05-mekaniki-abzar.md",
-    "chapitres/06-mavad-khanegi.md",
-    "chapitres/07-badan-pa-ris.md",
-    "chapitres/08-sharayet-vizheh.md",
-    "chapitres/09-aftab-pih.md",
-    "chapitres/10-barnameh.md",
-    "chapitres/11-tarkib-rooutine.md",
-    "chapitres/12-sanjesh-edaa.md",
-    "chapitres/13-kargah-panj-formool.md",
-    "chapitres/14-natije-giri.md",
-    "chapitres/15-vazhenameh.md",
-    "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
+    "chapitres/ch01.md",
+    "chapitres/ch02.md",
+    "chapitres/ch03.md",
+    "chapitres/ch04.md",
+    "chapitres/ch05.md",
+    "chapitres/ch06.md",
+    "chapitres/ch07.md",
+    "chapitres/ch08.md",
+    "chapitres/ch09.md",
+    "chapitres/ch10.md",
+    "chapitres/ch11.md",
+    "chapitres/ch12.md",
+    "chapitres/ch13.md",
+    "chapitres/ch14.md",
+    "chapitres/ch15.md",
+    "chapitres/ch16.md",
+    "chapitres/ch17.md",
+    "chapitres/40-payanbakhsh.md",
+    "chapitres/41-vazhehnameh.md",
+    "chapitres/42-manabe.md",
+    "chapitres/43-payvastha.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
-  "avancement": {
-    "redige": [
-      "طرح ساختار (00-plan.md)",
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۳",
-      "نتیجه‌گیری",
-      "واژه‌نامه (۷ بخش)",
-      "منابع (۸ بخش، ۵۰ مدخل)",
-      "۱۰ پیوست کاربردی",
-      "دربارهٔ نویسنده",
-      "۱۶ شکل SVG",
-      "۶ عکس آموزشی",
-      "طرح جلد «کتاب شانزدهم»",
-      "یادداشت‌های تولید (NOTES.md)"
-    ],
-    "a_completer": [],
-    "plan": "content/livres/piling-molayem-fa/00-plan.md"
-  },
-  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب شانزدهم».",
+  "couverture": "images/couverture/couverture-piling-molayem-fa.jpg",
   "stats": {
-    "mots": 25601,
-    "tableaux": 176,
-    "svg": 16,
-    "photos": 6,
-    "pagesReelles": 110,
-    "pagesReellesPdf": 110,
-    "sections": 202,
-    "chapitres": 13
+    "mots": 73186,
+    "tableaux": 506,
+    "svg": 32,
+    "photos": 1,
+    "pagesReelles": 303,
+    "pagesReellesPdf": 303,
+    "sections": 649,
+    "chapitres": 17,
+    "caracteres": 363579
   },
-  "couverture": "images/couverture/couverture.jpg"
+  "pages": 303
 }
