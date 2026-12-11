@@ -68,8 +68,13 @@ def _opacity_fill(fill, opacity):
 
 
 class SvgRenderer:
-    def __init__(self, svg_path: Path, width_pt: float):
+    def __init__(self, svg_path: Path, width_pt: float, rtl_align: bool = False):
         self.path = svg_path
+        # MuPDF traduit `text-align:right` en « fin de ligne » logique : en
+        # direction RTL, le texte se colle alors au bord GAUCHE de la boîte et
+        # tous les libellés d'une même boîte se superposent. `rtl_align=True`
+        # demande l'alignement physique à droite (bord d'ancrage de `x`).
+        self.rtl_align = rtl_align
         self.tree = ET.parse(svg_path)
         self.root = self.tree.getroot()
         vb = (self.root.get("viewBox") or "").replace(",", " ").split()
@@ -146,11 +151,19 @@ class SvgRenderer:
             left = cx0
             w = x - left
         w = max(24.0, w)
-        h = min(size * 2.7, max(size * 1.4, cy1 - (y - size * 1.02)))
+        # Le texte est calé en BAS de sa boîte : avec le facteur historique 2.7,
+        # un libellé d'une ligne descend de ~1,5 ligne sous son ancre `y`. En mode
+        # `rtl_align` (figures de ce livre, un libellé par boîte), la boîte est
+        # ramenée à une ligne pour que `y` reste le repère visuel.
+        factor = 1.60 if self.rtl_align else 2.7
+        h = min(size * factor, max(size * 1.4, cy1 - (y - size * 1.02)))
         top = y - size * 1.02
 
         color = "#%02x%02x%02x" % tuple(int(round(c * 255)) for c in (fill or (0, 0, 0)))
-        align = "center" if anchor == "middle" else "right"
+        if anchor == "middle":
+            align = "center"
+        else:
+            align = "left" if self.rtl_align else "right"
         html = (f'<div style="font-size:{size:.2f}pt;font-weight:{weight};color:{color};'
                 f'text-align:{align};direction:rtl">{_esc(content)}</div>')
         return html, left, top, w, h
@@ -246,11 +259,11 @@ def _esc(s: str) -> str:
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-_CACHE: dict[tuple[str, int], pymupdf.Document] = {}
+_CACHE: dict[tuple[str, int, bool], pymupdf.Document] = {}
 
 
-def svg_page(svg_path: Path, width_pt: float) -> pymupdf.Document:
-    key = (str(svg_path), int(width_pt))
+def svg_page(svg_path: Path, width_pt: float, rtl_align: bool = False) -> pymupdf.Document:
+    key = (str(svg_path), int(width_pt), bool(rtl_align))
     if key not in _CACHE:
-        _CACHE[key] = SvgRenderer(svg_path, width_pt).render()
+        _CACHE[key] = SvgRenderer(svg_path, width_pt, rtl_align=rtl_align).render()
     return _CACHE[key]

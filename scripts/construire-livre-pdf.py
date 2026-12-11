@@ -309,6 +309,21 @@ class Paginator:
             self.page.show_pdf_page(rect, fig, 0)
             self.y += h
             return h
+        if svg.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp"} and svg.exists():
+            pix = pymupdf.Pixmap(str(svg))
+            max_w = min(width, 180 if "نویسنده" in alt else width)
+            max_h = 245 if "نویسنده" in alt else 300
+            scale = min(max_w / pix.width, max_h / pix.height)
+            w, h = pix.width * scale, pix.height * scale
+            if h > self.room() and self.y > TOP:
+                self.new_page()
+            if self.page is None:
+                self.new_page()
+            x0 = MARGIN_X0 + (width - w) / 2
+            rect = pymupdf.Rect(x0, self.y, x0 + w, self.y + h)
+            self.page.insert_image(rect, filename=str(svg), keep_proportion=True)
+            self.y += h + 4
+            return h + 4
         return 0.0
 
     def close(self):
@@ -336,11 +351,12 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     title_html = f"""
     <div class="tpage">
       <div class="t-series">مجموعهٔ فرمولاسیون و بهداشت</div>
-      <div class="t-title">{htmlmod.escape(titre)}</div>
+        <div class="t-title">{htmlmod.escape(titre)}</div>
       <div class="t-sub">{htmlmod.escape(sous)}</div>
+      <div class="t-en">{htmlmod.escape(meta.get('titreAnglais', ''))}</div>
       <div class="t-rule"></div>
       <div class="t-author">{htmlmod.escape(auteur)}
-        <small>داروساز، متخصص لوازم آرایشی و بهداشتی</small></div>
+        <small>{htmlmod.escape(meta.get('auteurTitre', ''))}</small></div>
       <div class="t-ed">{htmlmod.escape(meta.get('edition', ''))}</div>
     </div>"""
     tcss = CSS + """
@@ -348,6 +364,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     .t-series{font-size:11pt;color:#5b6b63;margin-bottom:9mm}
     .t-title{font-size:26pt;font-weight:800;line-height:1.5;color:#12261f}
     .t-sub{font-size:12pt;line-height:1.9;color:#3d5a4d;margin-top:7mm}
+    .t-en{font-size:8.7pt;line-height:1.5;color:#66766e;margin-top:3mm;direction:ltr;text-align:center}
     .t-rule{width:34mm;height:2.4pt;background:#8a5a12;margin:12mm 0 9mm}
     .t-author{font-size:13pt;font-weight:800}
     .t-author small{display:block;font-weight:400;font-size:10pt;color:#5b6b63;margin-top:2mm}
@@ -356,19 +373,22 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     title_page.insert_htmlbox(pymupdf.Rect(56, 40, 539, 800), title_html, css=tcss,
                               archive=archive, scale_low=1)
 
-    # ---- sommaire (rempli après pagination) ---------------------------
-    doc.new_page(width=PAGE_W, height=PAGE_H)
+    # ---- front matter: copyright, biography, preface -------------------
+    def load_chapters(paths):
+        result = []
+        for rel in paths:
+            md = (root / rel).read_text(encoding="utf-8")
+            m = re.search(r"^#\s+(.+)$", md, re.M)
+            result.append((rel, m.group(1).strip() if m else Path(rel).stem, md))
+        return result
 
-    # ---- corps --------------------------------------------------------
-    chapters = []
-    for rel in meta["chapitres"]:
-        md = (root / rel).read_text(encoding="utf-8")
-        m = re.search(r"^#\s+(.+)$", md, re.M)
-        chapters.append((rel, m.group(1).strip() if m else Path(rel).stem, md))
-
+    front = load_chapters(meta.get("frontMatter", []))
+    chapters = load_chapters(meta["chapitres"])
     pag = Paginator(doc, archive)
     starts: list[tuple[str, int]] = []
-    for rel, chapter_title, md in chapters:
+
+    def place_chapters(items):
+      for rel, chapter_title, md in items:
         pag.new_page()
         starts.append((chapter_title, pag.doc.page_count))
         blocks = md_to_blocks(md)
@@ -405,11 +425,18 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                     continue
                 pag.new_page()
             for g in group:
-                if g["kind"] == "figure" and g.get("src", "").lower().endswith(".svg"):
+                if g["kind"] == "figure":
                     pag.place_figure(g["src"], g.get("alt", ""), root / "chapitres", BODY_W)
                 else:
                     pag.place(g["html"], g["h"])
             i += len(group)
+
+    # Front matter precedes the contents page; the page index is retained while
+    # the main text is paginated, so the TOC can be filled with final page numbers.
+    place_chapters(front)
+    toc_index = pag.doc.page_count
+    pag.new_page()
+    place_chapters(chapters)
     pag.close()
     # compact() peut avoir remplacé l'objet Document : on récupère la référence
     doc = pag.doc
@@ -434,7 +461,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
         f'<table class="toctab"><tbody>{rows}</tbody></table></div>'
     )
     toc_box = pymupdf.Rect(56, 52, 539, 800)
-    toc_page = doc[2]
+    toc_page = doc[toc_index]
     # درج فهرست: اگر محتوا جا نشود، insert_htmlbox بی‌صدا انجام نمی‌شود؛
     # بنابراین با چیدمان‌های تدریجاً جمع‌وجورتر و مقیاس مجاز دوباره تلاش می‌شود.
     _toc_done = False
@@ -459,7 +486,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
     # ---- folios --------------------------------------------------------
     total = doc.page_count
     for n, page in enumerate(doc, start=1):
-        if n <= 3:
+        if n <= 2:
             continue
         page.insert_htmlbox(
             pymupdf.Rect(40, 816, 555, 834),

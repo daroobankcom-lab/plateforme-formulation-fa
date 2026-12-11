@@ -50,3 +50,6 @@ content/books/*/*.zip
 # Archives de la version serveur (générées par scripts/preparer-version-serveur.*)
 dist/
 content/books/*/*.pdf
+
+# PDFهای نامزد QA کتاب‌ها، تا پیش از تصویب جایگزینی نسخهٔ مشتری
+qa-artifacts/
