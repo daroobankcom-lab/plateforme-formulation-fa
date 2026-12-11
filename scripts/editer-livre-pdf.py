@@ -41,6 +41,7 @@ from svg_figure import svg_page  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[1]
 FONTS = REPO / "public/fonts"
+FA_DIGITS = "۰۱۲۳۴۵۶۷۸۹"
 PERSIAN = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
 
 PAGE_W, PAGE_H = 595, 842
@@ -130,14 +131,48 @@ def md_to_blocks(md: str) -> list[dict]:
             i += 1
             continue
 
-        if re.match(r"^\s*\d+[.)]\s+", line):
+        # numérotation arabe/persane (۱. ۲. …) autant qu'ASCII : les ouvrages
+        # persans numérotent leurs listes et leurs références en chiffres persans.
+        mnum = re.match(r"^\s*([\d\u06F0-\u06F9]+)[.)]\s+", line)
+        if mnum:
             flush_list()
-            mnum = re.match(r"^\s*(\d+)[.)]\s+", line)
-            item = re.sub(r"^\s*\d+[.)]\s+", "", line)
-            num = str(int(mnum.group(1))).translate(PERSIAN)
+            raw = mnum.group(1).translate({ord(c): str(k) for k, c in enumerate(FA_DIGITS)})
+            try:
+                num = str(int(raw)).translate(PERSIAN)
+            except ValueError:                      # « ۱٬۲ » ou autre : on garde tel quel
+                num = mnum.group(1)
+            item = line[mnum.end():]
+            i += 1
+            # Lignes de continuation : une référence coupée sur plusieurs lignes
+            # doit rester UN bloc, sinon la fin (date, pages) se détache et se
+            # retrouve seule en haut d'une page. On joint tant que la citation
+            # accumulée ne se termine pas par une année (fin de référence) et que
+            # la ligne suivante n'ouvre pas un nouvel item.
+            cont: list[str] = []
+            j = i
+            DONE = re.compile(
+                r"(?:19|20)\d{2}(?:\s*[;:,]\s*[\d\u06F0-\u06F9\u2013\-]+)*\s*\.\s*$")
+            while j < len(lines):
+                nxt = lines[j]
+                if not nxt.strip():
+                    break
+                if re.match(r"^\s*[\d\u06F0-\u06F9]+[.)]\s+", nxt):
+                    break
+                # « *Italique* » n'est pas une puce : une puce est « - » ou « * »
+                # suivis d'une espace, hors emphase markdown.
+                if re.match(r"^\s*(#|\|)", nxt):
+                    break
+                if re.match(r"^\s*[-*]\s+", nxt) and not re.match(r"^\s*\*[^\s*]", nxt):
+                    break
+                if DONE.search(" ".join([item, *cont]).rstrip()):
+                    break                     # la référence est finie
+                cont.append(nxt.strip())
+                j += 1
+            if cont:
+                item = " ".join([item, *cont])
             blocks.append({"kind": "li",
                            "html": f'<div class="li">{num}. {inline(item)}</div>'})
-            i += 1
+            i = j if cont else i
             continue
 
         if line.startswith(">"):
