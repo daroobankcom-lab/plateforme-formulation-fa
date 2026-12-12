@@ -390,5 +390,4 @@ Cast، فیلم سخت و یکپارچه‌ای است که پس از خشک‌�
 
 - Robbins CR. *Chemical and Physical Behavior of Human Hair.* 5th ed. Berlin: Springer; 2012.
 - Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.* Amsterdam: Elsevier; 2017.
-- Lochhead RY. The role of polymers in hair styling. In: *Polymers for Personal Care.* 2019.
 - Tadros TF. *Emulsions: Formation, Stability, Industrial Applications.* Berlin: De Gruyter; 2016.
