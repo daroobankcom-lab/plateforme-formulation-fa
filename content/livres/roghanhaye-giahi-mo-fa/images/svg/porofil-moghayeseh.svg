@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 580" width="940" height="580">
+<rect x="0" y="0" width="940" height="580" fill="#FAF7F2"/>
+<text x="470.0" y="34" font-size="21" text-anchor="middle" fill="#22302B">پروفایل مقایسه‌ای اسیدهای چرب (درصد تقریبی)</text>
+<text x="470.0" y="60" font-size="14.5" text-anchor="middle" fill="#5B6B64">درصدهای اشباع/MUFA/PUFA گرد شده‌اند؛ عدد یدی بازهٔ مرجع است</text>
+<line x1="40" y1="76" x2="900" y2="76" stroke="#A8761F" stroke-width="1.2"/>
+<rect x="50" y="96" width="840" height="42" rx="9" fill="#F3E9D6" stroke="#A8761F" stroke-width="1.1"/>
+<text x="130" y="124" font-size="12" text-anchor="middle" fill="#6E4B2A" font-weight="700">روغن</text>
+<text x="330" y="124" font-size="12" text-anchor="middle" fill="#6E4B2A" font-weight="700">اشباع</text>
+<text x="450" y="124" font-size="12" text-anchor="middle" fill="#6E4B2A" font-weight="700">MUFA</text>
+<text x="570" y="124" font-size="12" text-anchor="middle" fill="#6E4B2A" font-weight="700">PUFA</text>
+<text x="720" y="124" font-size="12" text-anchor="middle" fill="#6E4B2A" font-weight="700">عدد یدی</text>
+<rect x="50" y="148" width="840" height="36" rx="9" fill="#EEF4EF" stroke="#DDD8CB" stroke-width="1.1"/>
+<text x="130" y="172" font-size="12" text-anchor="middle" fill="#22302B" font-weight="700">نارگیل</text>
+<text x="330" y="172" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۹۰</text>
+<text x="450" y="172" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۸</text>
+<text x="570" y="172" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۲</text>
+<text x="720" y="172" font-size="12.0" text-anchor="middle" fill="#A8761F" font-weight="400">۶–۱۱</text>
+<rect x="50" y="188" width="840" height="36" rx="9" fill="#FAF7F2" stroke="#DDD8CB" stroke-width="1.1"/>
+<text x="130" y="212" font-size="12" text-anchor="middle" fill="#22302B" font-weight="700">زیتون</text>
+<text x="330" y="212" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۱۵</text>
+<text x="450" y="212" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۷۵</text>
+<text x="570" y="212" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۱۰</text>
+<text x="720" y="212" font-size="12.0" text-anchor="middle" fill="#A8761F" font-weight="400">۷۵–۹۴</text>
+<rect x="50" y="228" width="840" height="36" rx="9" fill="#EEF4EF" stroke="#DDD8CB" stroke-width="1.1"/>
+<text x="130" y="252" font-size="12" text-anchor="middle" fill="#22302B" font-weight="700">آرگان</text>
+<text x="330" y="252" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۱۸</text>
+<text x="450" y="252" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۴۵</text>
+<text x="570" y="252" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۳۵</text>
+<text x="720" y="252" font-size="12.0" text-anchor="middle" fill="#A8761F" font-weight="400">۹۰–۱۱۰</text>
+<rect x="50" y="268" width="840" height="36" rx="9" fill="#FAF7F2" stroke="#DDD8CB" stroke-width="1.1"/>
+<text x="130" y="292" font-size="12" text-anchor="middle" fill="#22302B" font-weight="700">بادام شیرین</text>
+<text x="330" y="292" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۸</text>
+<text x="450" y="292" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۷۰</text>
+<text x="570" y="292" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۲۰</text>
+<text x="720" y="292" font-size="12.0" text-anchor="middle" fill="#A8761F" font-weight="400">۹۳–۱۰۵</text>
+<rect x="50" y="308" width="840" height="36" rx="9" fill="#EEF4EF" stroke="#DDD8CB" stroke-width="1.1"/>
+<text x="130" y="332" font-size="12" text-anchor="middle" fill="#22302B" font-weight="700">کنجد</text>
+<text x="330" y="332" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۱۵</text>
+<text x="450" y="332" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۴۲</text>
+<text x="570" y="332" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۴۲</text>
+<text x="720" y="332" font-size="12.0" text-anchor="middle" fill="#A8761F" font-weight="400">۱۰۴–۱۲۰</text>
+<rect x="50" y="348" width="840" height="36" rx="9" fill="#FAF7F2" stroke="#DDD8CB" stroke-width="1.1"/>
+<text x="130" y="372" font-size="12" text-anchor="middle" fill="#22302B" font-weight="700">آووکادو</text>
+<text x="330" y="372" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۲۰</text>
+<text x="450" y="372" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۶۰</text>
+<text x="570" y="372" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۱۵</text>
+<text x="720" y="372" font-size="12.0" text-anchor="middle" fill="#A8761F" font-weight="400">۷۵–۹۵</text>
+<rect x="50" y="388" width="840" height="36" rx="9" fill="#EEF4EF" stroke="#DDD8CB" stroke-width="1.1"/>
+<text x="130" y="412" font-size="12" text-anchor="middle" fill="#22302B" font-weight="700">آفتابگردان</text>
+<text x="330" y="412" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۱۱</text>
+<text x="450" y="412" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۲۵</text>
+<text x="570" y="412" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۶۴</text>
+<text x="720" y="412" font-size="12.0" text-anchor="middle" fill="#A8761F" font-weight="400">۱۱۰–۱۴۳</text>
+<rect x="50" y="428" width="840" height="36" rx="9" fill="#FAF7F2" stroke="#DDD8CB" stroke-width="1.1"/>
+<text x="130" y="452" font-size="12" text-anchor="middle" fill="#22302B" font-weight="700">انگور</text>
+<text x="330" y="452" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۱۲</text>
+<text x="450" y="452" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۱۸</text>
+<text x="570" y="452" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۷۰</text>
+<text x="720" y="452" font-size="12.0" text-anchor="middle" fill="#A8761F" font-weight="400">۱۲۶–۱۴۰</text>
+<rect x="50" y="468" width="840" height="36" rx="9" fill="#EEF4EF" stroke="#DDD8CB" stroke-width="1.1"/>
+<text x="130" y="492" font-size="12" text-anchor="middle" fill="#22302B" font-weight="700">کرچک</text>
+<text x="330" y="492" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۳</text>
+<text x="450" y="492" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۵</text>
+<text x="570" y="492" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">۵</text>
+<text x="720" y="492" font-size="12.0" text-anchor="middle" fill="#A8761F" font-weight="400">۸۲–۹۰</text>
+<line x1="40" y1="534" x2="900" y2="534" stroke="#D8D2C4" stroke-width="0.8"/>
+<text x="470.0" y="556" font-size="13.0" text-anchor="middle" fill="#5B6B64">بر پایهٔ استانداردهای کدکس و مراجع ترکیب روغن [R075]، [R077]؛ اعداد نمایشی و گردشده‌اند.</text>
+</svg>

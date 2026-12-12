@@ -226,8 +226,13 @@ class SvgRenderer:
         # NOTE : sous direction:rtl, le moteur HTML de MuPDF inverse les
         # valeurs de text-align ; « left » produit donc un alignement à droite.
         align = {"middle": "center", "end": "left"}.get(anchor, "left")
+        # Ancrage explicite : un libellé « middle » ne doit pas être décalé par
+        # un conteneur voisin (la boîte est déjà centrée sur x).
+        if anchor == "middle":
+            html_align = "center"
         html = (f'<div style="font-size:{size:.2f}pt;font-weight:{weight};color:{color};'
-                f'text-align:{align};direction:rtl;white-space:nowrap;">{_fix_punct(_esc(content))}</div>')
+                f'text-align:{html_align if anchor == "middle" else align};direction:rtl;'
+                f'white-space:nowrap;">{_fix_punct(_esc(content))}</div>')
         return html, left, top, w, h
 
     # -- rendu ----------------------------------------------------------
@@ -244,6 +249,12 @@ class SvgRenderer:
         for html, left, top, w, h in texts:
             if w <= 4 or html == "":
                 continue
+            # La détection de « conteneur » peut décaler un libellé hors de la
+            # page (x négatif) : on le ramène dans la zone imprimable.
+            if left < 2.0:
+                left = 2.0
+            if left + w > self.width_pt - 2.0:
+                left = max(2.0, self.width_pt - 2.0 - w)
             rect = pymupdf.Rect(left, max(0.0, top), left + w, min(self.height_pt, top + h))
             if rect.is_empty:
                 continue

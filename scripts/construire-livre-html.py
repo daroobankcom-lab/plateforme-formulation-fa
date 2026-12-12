@@ -308,7 +308,8 @@ n_fm = max(0, min(n_fm, len(chapter_html)))
 fm_html = chr(10).join(chapter_html[:n_fm])
 rest_html = chr(10).join(chapter_html[n_fm:])
 
-css = open(STYLE_PATH, encoding='utf-8').read()
+css = (open(STYLE_PATH, encoding='utf-8').read()
+       if os.path.exists(STYLE_PATH) else '')
 # فونت بدنه: وزیرمتن برای فارسی
 css = css.replace("body { font-family: Georgia, 'Times New Roman', serif;",
                   "body { font-family: Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', serif;")
