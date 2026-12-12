@@ -1,66 +1,38 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>panj-formool-goli.svg</title>
-  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
-  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">پنج فرمول گلی و گونهٔ مشتق</text>
-  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">سامانه، pH و تصمیم نگه‌دارنده</text>
-  <rect x="722.0" y="100.0" width="152.0" height="250.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="822.6" y="128.0" font-size="12.0" text-anchor="middle" fill="#2f6b45">تونر گلاب</text>
-  <rect x="734.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="811.7" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">سامانهٔ آبی</text>
-  <rect x="734.0" y="207.3" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="801.5" y="227.7" font-size="10.0" text-anchor="middle" fill="#22302b">pH ≈ ۴٫۸ تا ۵٫۲</text>
-  <rect x="734.0" y="272.7" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="814.0" y="286.5" font-size="9.2" text-anchor="middle" fill="#22302b">نگه‌دارندهٔ</text>
-  <text direction="rtl" x="834.8" y="297.3" font-size="9.2" text-anchor="middle" fill="#22302b">اسیدی</text>
-  <line x1="718.0" y1="225.0" x2="704.0" y2="225.0" stroke="#b88d51" stroke-width="1.6"/>
-  <line x1="704.0" y1="225.0" x2="712.6" y2="227.7" stroke="#b88d51" stroke-width="1.6"/>
-  <line x1="704.0" y1="225.0" x2="712.6" y2="222.3" stroke="#b88d51" stroke-width="1.6"/>
-  <rect x="548.0" y="100.0" width="152.0" height="250.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
-  <text direction="rtl" x="644.1" y="128.0" font-size="12.0" text-anchor="middle" fill="#8a6a2f">لوسیون سبک</text>
-  <rect x="560.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="634.0" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">امولسیون آبی</text>
-  <rect x="560.0" y="207.3" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="635.0" y="227.7" font-size="10.0" text-anchor="middle" fill="#22302b">pH ≈ ۵ تا ۵٫۵</text>
-  <rect x="560.0" y="272.7" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="634.9" y="286.5" font-size="9.2" text-anchor="middle" fill="#22302b">عصاره در دمای</text>
-  <text direction="rtl" x="660.8" y="297.3" font-size="9.2" text-anchor="middle" fill="#22302b">پایین</text>
-  <line x1="544.0" y1="225.0" x2="530.0" y2="225.0" stroke="#b88d51" stroke-width="1.6"/>
-  <line x1="530.0" y1="225.0" x2="538.6" y2="227.7" stroke="#b88d51" stroke-width="1.6"/>
-  <line x1="530.0" y1="225.0" x2="538.6" y2="222.3" stroke="#b88d51" stroke-width="1.6"/>
-  <rect x="374.0" y="100.0" width="152.0" height="250.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
-  <text direction="rtl" x="483.6" y="128.0" font-size="12.0" text-anchor="middle" fill="#3d5a7a">سرم ژلی</text>
-  <rect x="386.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="478.7" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">ژل شفاف</text>
-  <rect x="386.0" y="207.3" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="460.9" y="227.7" font-size="10.0" text-anchor="middle" fill="#22302b">pH ≈ ۵ تا ۵٫۵</text>
-  <rect x="386.0" y="272.7" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="473.8" y="286.5" font-size="9.2" text-anchor="middle" fill="#22302b">بستهٔ پمپ</text>
-  <text direction="rtl" x="483.3" y="297.3" font-size="9.2" text-anchor="middle" fill="#22302b">بی‌هوا</text>
-  <line x1="370.0" y1="225.0" x2="356.0" y2="225.0" stroke="#b88d51" stroke-width="1.6"/>
-  <line x1="356.0" y1="225.0" x2="364.6" y2="227.7" stroke="#b88d51" stroke-width="1.6"/>
-  <line x1="356.0" y1="225.0" x2="364.6" y2="222.3" stroke="#b88d51" stroke-width="1.6"/>
-  <rect x="200.0" y="100.0" width="152.0" height="250.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
-  <text direction="rtl" x="305.1" y="128.0" font-size="12.0" text-anchor="middle" fill="#a1563f">ماسک ژلی</text>
-  <rect x="212.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="304.7" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">ژل غلیظ</text>
-  <rect x="212.0" y="207.3" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="286.9" y="227.7" font-size="10.0" text-anchor="middle" fill="#22302b">pH ≈ ۵ تا ۵٫۵</text>
-  <rect x="212.0" y="272.7" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="285.9" y="293.1" font-size="10.0" text-anchor="middle" fill="#22302b">مصرف بی‌درنگ</text>
-  <line x1="196.0" y1="225.0" x2="182.0" y2="225.0" stroke="#b88d51" stroke-width="1.6"/>
-  <line x1="182.0" y1="225.0" x2="190.6" y2="227.7" stroke="#b88d51" stroke-width="1.6"/>
-  <line x1="182.0" y1="225.0" x2="190.6" y2="222.3" stroke="#b88d51" stroke-width="1.6"/>
-  <rect x="26.0" y="100.0" width="152.0" height="250.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
-  <text direction="rtl" x="122.1" y="128.0" font-size="12.0" text-anchor="middle" fill="#6a4f8a">بالم بی‌آب</text>
-  <rect x="38.0" y="142.0" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="108.2" y="162.4" font-size="10.0" text-anchor="middle" fill="#22302b">سامانهٔ بی‌آب</text>
-  <rect x="38.0" y="207.3" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="118.5" y="227.7" font-size="10.0" text-anchor="middle" fill="#22302b">بدون pH آبی</text>
-  <rect x="38.0" y="272.7" width="128.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="120.7" y="286.5" font-size="9.2" text-anchor="middle" fill="#22302b">سقف اسانس +</text>
-  <text direction="rtl" x="131.8" y="297.3" font-size="9.2" text-anchor="middle" fill="#22302b">پراکسید</text>
-  <rect x="40.0" y="380.0" width="820.0" height="96.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="553.6" y="406.0" font-size="10.8" text-anchor="middle" fill="#22302b">گونهٔ مشتق: روغن صورت با روغن عصاره‌گیری‌شدهٔ گل؛ همان منطق، سامانهٔ دیگر.</text>
-  <text direction="rtl" x="582.8" y="462.0" font-size="10.6" text-anchor="middle" fill="#b88d51">در همهٔ پنج فرمول: پچ تست ۲۴ ساعته روی بازوی داخلی، نه صورت و نه پلک.</text>
+<title>panj-formool-goli.svg</title>
+<rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+<text direction="rtl" x="450.0" y="38" font-size="22" text-anchor="middle" fill="#22302b">پنج فرمول گلی در یک نگاه</text>
+<text direction="rtl" x="450.0" y="62" font-size="12.5" text-anchor="middle" fill="#5b6b64">F1 تا F5: از پایهٔ آبی تا امولسیون</text>
+<rect x="60.0" y="88.0" width="780.0" height="32.0" rx="8" fill="#eef1f5" stroke="#a9bcd0" stroke-width="1"/>
+<text direction="rtl" x="793.2" y="109.0" font-size="11.2" text-anchor="middle" fill="#3d5a7a">فرمول</text>
+<text direction="rtl" x="660.6" y="109.0" font-size="11.2" text-anchor="middle" fill="#3d5a7a">نوع</text>
+<text direction="rtl" x="426.6" y="109.0" font-size="11.2" text-anchor="middle" fill="#3d5a7a">ستارهٔ فرمول</text>
+<text direction="rtl" x="169.2" y="109.0" font-size="11.2" text-anchor="middle" fill="#3d5a7a">حساسیت ایمنی</text>
+<rect x="60.0" y="124.0" width="780.0" height="48.0" rx="6" fill="#ffffff" stroke="#e2dcd2" stroke-width="1"/>
+<text direction="rtl" x="793.2" y="152.0" font-size="10.4" text-anchor="middle" fill="#22302b">F1</text>
+<text direction="rtl" x="660.6" y="152.0" font-size="10.4" text-anchor="middle" fill="#22302b">محلول نگهداری‌شده</text>
+<text direction="rtl" x="426.6" y="152.0" font-size="10.4" text-anchor="middle" fill="#22302b">گلاب ۹۶٫۱۵٪ + PE/EHG</text>
+<text direction="rtl" x="169.2" y="152.0" font-size="10.4" text-anchor="middle" fill="#22302b">کم</text>
+<rect x="60.0" y="176.0" width="780.0" height="48.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2" stroke-width="1"/>
+<text direction="rtl" x="793.2" y="204.0" font-size="10.4" text-anchor="middle" fill="#22302b">F2</text>
+<text direction="rtl" x="660.6" y="204.0" font-size="10.4" text-anchor="middle" fill="#22302b">تونر</text>
+<text direction="rtl" x="426.6" y="204.0" font-size="10.4" text-anchor="middle" fill="#22302b">گلاب + پانتنول/NaPCA</text>
+<text direction="rtl" x="169.2" y="204.0" font-size="10.4" text-anchor="middle" fill="#22302b">کم</text>
+<rect x="60.0" y="228.0" width="780.0" height="48.0" rx="6" fill="#ffffff" stroke="#e2dcd2" stroke-width="1"/>
+<text direction="rtl" x="793.2" y="256.0" font-size="10.4" text-anchor="middle" fill="#22302b">F3</text>
+<text direction="rtl" x="660.6" y="256.0" font-size="10.4" text-anchor="middle" fill="#22302b">میست</text>
+<text direction="rtl" x="426.6" y="256.0" font-size="10.4" text-anchor="middle" fill="#22302b">ابسولوت ۰٫۰۲٪ + PS20</text>
+<text direction="rtl" x="169.2" y="256.0" font-size="10.4" text-anchor="middle" fill="#22302b">متوسط (حل‌ساز)</text>
+<rect x="60.0" y="280.0" width="780.0" height="48.0" rx="6" fill="#f6f2ea" stroke="#e2dcd2" stroke-width="1"/>
+<text direction="rtl" x="793.2" y="308.0" font-size="10.4" text-anchor="middle" fill="#22302b">F4</text>
+<text direction="rtl" x="660.6" y="308.0" font-size="10.4" text-anchor="middle" fill="#22302b">سرم آبی</text>
+<text direction="rtl" x="426.6" y="308.0" font-size="10.4" text-anchor="middle" fill="#22302b">نیاسینامید + HA + زانتان</text>
+<text direction="rtl" x="169.2" y="308.0" font-size="10.4" text-anchor="middle" fill="#22302b">کم</text>
+<rect x="60.0" y="332.0" width="780.0" height="48.0" rx="6" fill="#ffffff" stroke="#e2dcd2" stroke-width="1"/>
+<text direction="rtl" x="793.2" y="360.0" font-size="10.4" text-anchor="middle" fill="#22302b">F5</text>
+<text direction="rtl" x="660.6" y="360.0" font-size="10.4" text-anchor="middle" fill="#22302b">کرم O/W</text>
+<text direction="rtl" x="426.6" y="360.0" font-size="10.4" text-anchor="middle" fill="#22302b">اسانس کم‌ME ۰٫۰۵٪</text>
+<text direction="rtl" x="169.2" y="360.0" font-size="10.4" text-anchor="middle" fill="#22302b">بالا (محاسبهٔ IFRA)</text>
+<text direction="rtl" x="450.0" y="420.0" font-size="11" text-anchor="middle" fill="#a1563f">همهٔ فرمول‌ها جمع دقیق ۱۰۰٫۰۰٪ دارند و تا پیش از آزمون، «تئوریک» محسوب می‌شوند</text>
+<text direction="rtl" x="450.0" y="452.0" font-size="10" text-anchor="middle" fill="#5b6b64">جزئیات کامل: فصل ۱۸ — F6 (روغن عطر) و F7 (مقایسه) نیز در همان فصل</text>
 </svg>

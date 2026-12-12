@@ -2422,7 +2422,7 @@
       "دربارهٔ نویسنده و مجموعه"
     ],
     "prix": 190000,
-    "pages": 90,
+    "pages": 227,
     "format": "PDF",
     "couleur": "argile",
     "fichier": "golab-gol-mohammadi-fa.pdf",
@@ -2447,7 +2447,11 @@
     ],
     "coursAssocies": [
       "humectants-hydratation-cutanee"
-    ]
+    ],
+    "chapters": 22,
+    "words": 41394,
+    "tables": 280,
+    "images": 44
   },
   {
     "slug": "giyahan-darouei-mahsoolat-arayeshi-fa",
