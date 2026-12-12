@@ -191,7 +191,7 @@ def md_to_blocks(md: str) -> list[dict]:
                 src, width = w_m.group(1).strip(), w_m.group(2)
             wattr = f' width="{width}"' if width else ""
             blocks.append({"kind": "figure", "src": src, "alt": m.group(1),
-                           "html": f'<figure><img src="{src}" alt="{m.group(1)}"{wattr}></figure>'})
+                           "width": width, "html": f'<figure><img src="{src}" alt="{m.group(1)}"{wattr}></figure>'})
             i += 1
             continue
 
@@ -228,6 +228,21 @@ def _svg_height(path: Path, width: float) -> float:
         return 0.0
     vw, vh = float(m.group(3)), float(m.group(4))
     return width * vh / vw if vw > 0 else 0.0
+
+
+def _raster_height(path: Path, width: float) -> float:
+    """Hauteur réelle d'une image matricielle à largeur donnée.
+
+    insert_htmlbox n'embarque pas les JPEG du disque : sans ce calcul, les
+    figures raster étaient mesurées à 2401 pt puis jamais posées. On lit les
+    dimensions réelles et on pose l'image avec ``insert_image``.
+    """
+    try:
+        pix = pymupdf.Pixmap(str(path))
+        vw, vh = pix.width, pix.height
+    except Exception:
+        return 0.0
+    return width * vh / vw if vw else 0.0
 
 
 def _para_chunks(html: str) -> list[str] | None:
@@ -407,6 +422,27 @@ class Paginator:
             return h
         return 0.0
 
+    def place_raster(self, src: str, base: Path, width: float) -> float:
+        """Pose une image matricielle (JPEG/PNG) centrée, à largeur fixe."""
+        path = (base / src).resolve() if not Path(src).is_absolute() else Path(src)
+        if not path.exists() or path.suffix.lower() not in (".jpg", ".jpeg", ".png"):
+            return 0.0
+        h = _raster_height(path, width)
+        if h <= 0:
+            return 0.0
+        if h > self.room() and self.y > TOP:
+            self.new_page()
+        if self.page is None:
+            self.new_page()
+        x0 = MARGIN_X0 + (BODY_W - width) / 2
+        rect = pymupdf.Rect(x0, self.y, x0 + width, self.y + h)
+        try:
+            self.page.insert_image(rect, filename=str(path), keep_proportion=True)
+        except Exception:
+            return 0.0
+        self.y += h
+        return h
+
     def close(self):
         self.scratch_doc.close()
 
@@ -570,7 +606,11 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
 
         for b in blocks:
             if b["kind"] == "figure" and b.get("src", "").lower().endswith(".svg"):
-                b["h"] = _svg_height(root / "chapitres" / b["src"], BODY_W)
+                b["h"] = _svg_height((root / "chapitres" / b["src"]).resolve(), BODY_W)
+            elif b["kind"] == "figure":
+                b["h"] = _raster_height(
+                    (root / "chapitres" / b["src"]).resolve(),
+                    float(b.get("width") or BODY_W * 0.62))
             else:
                 b["h"] = pag.measure(b["html"])
 
@@ -631,6 +671,9 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
             if bb["kind"] == "figure" and bb.get("src", "").lower().endswith(".svg"):
                 pag.place_figure(bb["src"], bb.get("alt", ""), root / "chapitres",
                                  BODY_W)
+            elif bb["kind"] == "figure":
+                fig_w = float(bb.get("width") or BODY_W * 0.62)
+                pag.place_raster(bb["src"], root / "chapitres", fig_w)
             else:
                 pag.place(bb["html"], bb["h"])
 
