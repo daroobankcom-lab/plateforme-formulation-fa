@@ -1,42 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>سرم سه‌گانهٔ آنتی‌اکسیدانی</title>
-  <rect width="900" height="500" fill="#faf7f2"/>
-  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">سرم سه‌گانه: ویتامین C، ویتامین E، فرولیک‌اسید</text>
-  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">سه جزء، سه نقش، یک هدف: پایدارتر کردن ویتامین C و افزایش محافظت نوری</text>
-
-  <g direction="rtl" font-size="12.5" fill="#22302b">
-    <rect x="600" y="86" width="260" height="112" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
-    <text x="844" y="112" font-size="13">اسید آسکوربیک (فاز آبی)</text>
-    <text x="844" y="136" font-size="11.5" fill="#1f3a76">آنتی‌اکسیدان فعال در آب</text>
-    <text x="844" y="158" font-size="11.5" fill="#1f3a76">۱۰ تا ۱۵٪ · pH ۳ تا ۳٫۵</text>
-    <text x="844" y="182" font-size="11.5" fill="#8f3f22">ضعف: ناپایداری در حضور اکسیژن و فلز</text>
-
-    <rect x="320" y="220" width="260" height="112" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
-    <text x="564" y="246" font-size="13">توکوفرول / ویتامین E</text>
-    <text x="564" y="270" font-size="11.5" fill="#7d4a12">آنتی‌اکسیدان فاز چرب</text>
-    <text x="564" y="292" font-size="11.5" fill="#7d4a12">حدود ۱٪ · در آب نامحلول</text>
-    <text x="564" y="316" font-size="11.5" fill="#8f3f22">نیازمند حلال/سورفکتانت کمکی</text>
-
-    <rect x="40" y="220" width="240" height="112" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
-    <text x="264" y="246" font-size="13">فرولیک‌اسید</text>
-    <text x="264" y="270" font-size="11.5" fill="#2f6b45">پل میان دو فاز، پایدارکننده</text>
-    <text x="264" y="292" font-size="11.5" fill="#2f6b45">حدود ۰٫۵٪</text>
-    <text x="264" y="316" font-size="11.5" fill="#2f6b45">افزایش پایداری و محافظت نوری</text>
-  </g>
-
-  <g stroke="#9fb0a8" stroke-width="2" fill="none">
-    <line x1="730" y1="198" x2="600" y2="222"/>
-    <line x1="732" y1="120" x2="480" y2="250"/>
-    <line x1="320" y1="276" x2="282" y2="276"/>
-  </g>
-
-  <!-- résultats -->
-  <rect x="40" y="352" width="820" height="120" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
-  <text direction="rtl" x="844" y="378" font-size="13" fill="#22302b">سه نتیجهٔ مطالعهٔ کلاسیک (Lin و همکاران، ۲۰۰۵)</text>
-  <g direction="rtl" font-size="11.5" fill="#2f6b45">
-    <text x="844" y="404">۱. فرولیک‌اسید، پایداری محلول ویتامین C و E را بالا می‌برد.</text>
-    <text x="844" y="426">۲. محافظت نوری محلول سه‌گانه، در برابر محلول دوجزئی، حدود دو برابر گزارش شد.</text>
-    <text x="844" y="448">۳. محافظت، مربوط به اعمال موضعی و پیش از تابش بود، نه به مصرف خوراکی.</text>
-  </g>
-  <text direction="rtl" x="844" y="470" font-size="11" fill="#8f3f22">هشدار: محافظت نوری آزمایشگاهی، جایگزین ضدآفتاب نیست.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="465" viewBox="0 0 960 465" font-family="Vazirmatn, Tahoma, sans-serif">
+<rect x="25" y="15" width="910" height="435" rx="22" fill="#e2f4f3"/>
+<circle cx="312" cy="229" r="199" fill="#b34d12"/>
+<circle cx="312" cy="229" r="193" fill="#fff1dd"/>
+<text x="285" y="174" font-size="30" font-weight="800" text-anchor="middle" direction="rtl" fill="#b34d12">فاز روغنی</text>
+<text x="285" y="233" font-size="32" font-weight="800" text-anchor="middle" direction="rtl" fill="#b34d12">آلفا‌توکوفرول</text>
+<text x="285" y="285" font-size="26" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">محیط چرب</text>
+<text x="718" y="74" font-size="31" font-weight="800" text-anchor="middle" direction="rtl" fill="#00776f">محیط آبی</text>
+<text x="736" y="140" font-size="29" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">اسید اسکوربیک</text>
+<text x="751" y="348" font-size="29" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">فرولیک اسید</text>
+<text x="751" y="391" font-size="24" font-weight="400" text-anchor="middle" direction="rtl" fill="#00776f">توزیع وابسته به محیط</text>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M670 163L531 210"/>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M543.274 196.349L531 210"/>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M549.04 213.401L531 210"/>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M649 323L526 264"/>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M544.319 262.805L526 264"/>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M536.534 279.035L526 264"/>
+<circle cx="506" cy="235" r="33" fill="white"/>
+<text x="506" y="244" font-size="32" font-weight="800" text-anchor="middle" direction="rtl" fill="#b34d12">؟</text>
 </svg>

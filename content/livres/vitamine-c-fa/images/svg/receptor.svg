@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="495" viewBox="0 0 960 495" font-family="Vazirmatn, Tahoma, sans-serif">
+<rect x="110" y="85" width="800" height="310" rx="0" fill="#f6faf9"/>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 85L110 395"/>
+<text x="110" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">0</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M210 85L210 395"/>
+<text x="210" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">1</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M310 85L310 395"/>
+<text x="310" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">2</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M510 85L510 395"/>
+<text x="510" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">4</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M710 85L710 395"/>
+<text x="710" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">6</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M910 85L910 395"/>
+<text x="910" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">8</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 395L910 395"/>
+<text x="94" y="403" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">0</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 317.5L910 317.5"/>
+<text x="94" y="325.5" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">5</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 240L910 240"/>
+<text x="94" y="248" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">10</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 162.5L910 162.5"/>
+<text x="94" y="170.5" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">15</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 85L910 85"/>
+<text x="94" y="93" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">20</text>
+<path fill="none" stroke="#0a393f" stroke-width="2" stroke-dasharray="none" d="M110 395L910 395"/>
+<path fill="none" stroke="#0a393f" stroke-width="2" stroke-dasharray="none" d="M110 85L110 395"/>
+<text x="520" y="476" font-size="28" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">زمان بر حسب ساعت</text>
+<text x="110" y="47" font-size="27" font-weight="800" text-anchor="start" direction="ltr" fill="#0a393f">Q (µg)</text>
+<polyline fill="none" stroke-width="5" points="110.0,395.0 210.0,357.8 310.0,298.9 510.0,216.8 710.0,147.0 910.0,109.8" stroke-linejoin="round" stroke-dasharray="none" stroke="#00776f"/>
+<circle cx="110" cy="395" r="7" fill="#00776f"/>
+<circle cx="210" cy="357.8" r="7" fill="#00776f"/>
+<circle cx="310" cy="298.9" r="7" fill="#00776f"/>
+<circle cx="510" cy="216.75" r="7" fill="#00776f"/>
+<circle cx="710" cy="147" r="7" fill="#00776f"/>
+<circle cx="910" cy="109.8" r="7" fill="#00776f"/>
+<text x="910" y="47" font-size="24" font-weight="800" text-anchor="end" direction="ltr" fill="#00776f">corrected</text>
+<path fill="none" stroke="#00776f" stroke-width="5" stroke-dasharray="none" d="M721 39L769 39"/>
+<polyline fill="none" stroke-width="5" points="110.0,395.0 210.0,357.8 310.0,302.0 510.0,227.6 710.0,171.8 910.0,153.2" stroke-linejoin="round" stroke-dasharray="13 7" stroke="#b34d12"/>
+<circle cx="110" cy="395" r="7" fill="#b34d12"/>
+<circle cx="210" cy="357.8" r="7" fill="#b34d12"/>
+<circle cx="310" cy="302" r="7" fill="#b34d12"/>
+<circle cx="510" cy="227.6" r="7" fill="#b34d12"/>
+<circle cx="710" cy="171.8" r="7" fill="#b34d12"/>
+<circle cx="910" cy="153.2" r="7" fill="#b34d12"/>
+<text x="679" y="47" font-size="24" font-weight="800" text-anchor="end" direction="ltr" fill="#b34d12">V × C</text>
+<path fill="none" stroke="#b34d12" stroke-width="5" stroke-dasharray="13 7" d="M546 39L594 39"/>
+</svg>
