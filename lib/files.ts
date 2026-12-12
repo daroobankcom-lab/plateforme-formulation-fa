@@ -26,6 +26,15 @@ function extAutorisee(nom: string): boolean {
 /** مسیر مطلق فایل کتاب یا null */
 export function cheminFichier(slug: string, fichier: string | null): string | null {
   if (!fichier || !/^[a-z0-9-]+$/.test(slug) || !extAutorisee(fichier)) return null;
+
+  // This title has one canonical, versioned release. Never let an uploaded or
+  // stale generated copy in content/books shadow the approved published PDF.
+  if (slug === "handmade-soap-making") {
+    if (fichier !== "handmade-soap-making.pdf") return null;
+    const officiel = path.join(/*turbopackIgnore: true*/ process.cwd(), "content", "livres", "handmade-soap-making", "handmade-soap-making.pdf");
+    return fs.existsSync(officiel) ? officiel : null;
+  }
+
   for (const racine of [racineFichiers(), racineFichiersPublies()]) {
     const base = path.join(racine, slug);
     const cible = path.join(base, fichier);
