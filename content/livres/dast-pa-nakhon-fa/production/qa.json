@@ -1,0 +1,85 @@
+{
+  "status": "EDITORIAL_CANDIDATE_NOT_RELEASED",
+  "customer_pdf_sha256": "f723dbe9f9c2d1e5d8049fba5fa8da76cef3de3fe10fb68a5e1d8068a1a86100",
+  "customer_pdf_unchanged": true,
+  "candidate_pdf_sha256": "eaf9f78e16b9f1ee66c9817c54e7b939209b8549e6d71875f684b0c67c40be13",
+  "pages": 115,
+  "a4": true,
+  "empty_pages_structural": [],
+  "bookmarks": 20,
+  "word_count_whitespace": 24106,
+  "formulas": [
+    {
+      "id": "F01",
+      "sum": "100.00",
+      "tested": false
+    },
+    {
+      "id": "F02",
+      "sum": "100.00",
+      "tested": false
+    },
+    {
+      "id": "F03",
+      "sum": "100.00",
+      "tested": false
+    },
+    {
+      "id": "F04",
+      "sum": "100.0",
+      "tested": false
+    },
+    {
+      "id": "F05",
+      "sum": "100.00",
+      "tested": false
+    },
+    {
+      "id": "F06",
+      "sum": "100.00",
+      "tested": false
+    },
+    {
+      "id": "F07",
+      "sum": "100.00",
+      "tested": false
+    },
+    {
+      "id": "F08",
+      "sum": "100.0",
+      "tested": false
+    },
+    {
+      "id": "F09",
+      "sum": "100.00",
+      "tested": false
+    },
+    {
+      "id": "F10",
+      "sum": "100.0",
+      "tested": false
+    },
+    {
+      "id": "F11",
+      "sum": "100.0",
+      "tested": false
+    },
+    {
+      "id": "F12",
+      "sum": "100.00",
+      "tested": false
+    }
+  ],
+  "page_target_pass": false,
+  "portrait_source": "public/images/auteur/dr-aria-moradkhani.jpg",
+  "external_reference_verification": false,
+  "independent_scientific_review": false,
+  "visual_qa": false,
+  "laboratory_validation": false,
+  "publication_allowed": false,
+  "renderer": {
+    "pages": 115,
+    "bookmarks": 20,
+    "chapters": 19
+  }
+}
