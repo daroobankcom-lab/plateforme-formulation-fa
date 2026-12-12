@@ -1,0 +1,144 @@
+:root {
+  --ink:#132f39; --sea:#006b67; --rule:#b6d0cc; --rust:#9f411f;
+  --tint:#edf6f4; --soft:#536872; --paper:#fff;
+  font:400 12.5pt/1.88 Vazirmatn, sans-serif;
+  color:var(--ink); background:#e7eff0;
+}
+@page { size:A4; margin:0 }
+* { box-sizing:border-box; print-color-adjust:exact; }
+body,main,p,figure,blockquote,h1,h2,h3,table { margin:0 }
+.sheet {
+  position:relative; background:white; margin:12mm auto;
+  width:210mm; height:296.8mm; padding:23mm 22mm 24mm;
+  break-after:page; box-shadow:0 2px 18px #12343a14;
+}
+.sheet:last-child { break-after:auto }
+header, footer {
+  position:absolute; right:22mm; left:22mm; display:flex; align-items:center;
+  justify-content:space-between; color:var(--soft); font-size:9pt;
+}
+header { top:10mm; padding-bottom:2mm; border-bottom:.35mm solid var(--rule) }
+header b {color:var(--sea); font-weight:800}
+footer { bottom:9mm; border-top:.25mm solid var(--rule); padding-top:1.6mm }
+footer b { color:var(--ink); font-size:11pt }
+.sheet:nth-child(even) footer { flex-direction:row-reverse }
+a { text-decoration:none; color:var(--sea) }
+a:focus-visible, a:hover { text-decoration:underline; text-underline-offset:4px }
+:target { scroll-margin-top:14mm }
+.cover {padding:0 .25mm; background:#052f34}
+.cover img {width:100%; height:100%; display:block}
+.titlepage {background:#f3f8f6; border-top:4mm solid var(--sea); padding-top:30mm}
+.titlepage h1 {font-size:30pt; padding:1mm 0; margin-top:17mm; margin-bottom:7mm; color:var(--ink); max-width:155mm; line-height:1.45}
+.titlepage h2 {text-wrap:balance; font-size:16pt; color:var(--sea); max-width:132mm; padding:0}
+.titlepage .by {border-top:1px solid var(--rule); padding:7mm 0; margin-top:18mm; font-size:13pt}
+.titlepage aside {margin-top:10mm; font-size:11.5pt; color:#783118; line-height:1.9}
+.titlepage small {font-size:11pt; color:var(--soft)}
+.titlepage a {display:block; margin-top:7mm; font-weight:800}
+.block { display:flow-root; padding-bottom:3.3mm; break-inside:avoid }
+.block.open {padding-bottom:5mm}
+.open small {font-weight:800; display:block; color:var(--rust); font-size:10.5pt; margin-bottom:2.4mm}
+h1,h2,h3,b,strong,th {font-weight:800}
+h1 {color:var(--ink); font-size:22pt; line-height:1.58}
+.open h1 { border-bottom:1.1mm solid var(--sea); padding-bottom:4mm }
+h2 { color:var(--sea); font-size:16pt; line-height:1.63; padding-top:2.4mm }
+h3 { color:var(--rust); font-size:13.5pt; line-height:1.7; padding-top:1.8mm }
+bdi, .latin {direction:ltr; unicode-bidi:isolate}
+p {text-align:justify}
+strong {color:#0d5354}
+.cite {display:inline-block; font-size:9.5pt; font-weight:800; line-height:1.5; padding:0 1.1mm; border-radius:1mm; background:var(--tint); white-space:nowrap; direction:ltr; unicode-bidi:isolate}
+blockquote {padding:3.5mm 4.5mm; background:var(--tint); border-right:1.1mm solid var(--sea); font-size:11.8pt; line-height:1.86}
+blockquote.warning {background:#fff4eb; border-color:#b44d25}
+.warning strong {color:#813316}
+figure {padding:2mm 0 1.5mm}
+figure img { display:block; width:100%; height:auto; border-radius:2mm }
+figure svg { display:block; width:100%; height:auto; direction:ltr }
+figcaption {color:#40565d; font-size:10.4pt; line-height:1.76; margin-top:2.2mm}
+figcaption b {color:var(--sea)}
+.portrait { display:flex; align-items:center; background:#f0f6f5; gap:7mm; padding:4mm; border-radius:2mm }
+.portrait img {width:43mm; max-height:52mm; object-fit:cover; object-position:center 24%; border-radius:1.5mm}
+.portrait p {font-size:14pt; text-align:start}
+table {border-spacing:0; width:100%; font-size:11.2pt; line-height:1.72; table-layout:fixed; border-bottom:1px solid var(--rule)}
+th,td {text-align:right; padding:2.15mm 2.6mm; vertical-align:top; border-inline-end:1px solid #ccdeda; overflow-wrap:anywhere}
+th {background:#0a424a; color:white; border-color:#45666c}
+th:first-child { border-radius:0 1.3mm 0 0 }
+th:last-child { border-radius:1.3mm 0 0 0 }
+td:first-child {color:#064d4c; font-weight:800; border-inline-start:1px solid #ccdeda}
+tr:nth-child(even) td {background:#edf5f4}
+tr:nth-child(odd) td {background:#f9fbfb}
+td.latin, th.latin {text-align:left}
+.num {text-align:center; direction:ltr; unicode-bidi:isolate; white-space:nowrap}
+.dense table {font-size:10.3pt; line-height:1.55}
+.dense th,.dense td {padding:1.55mm 1.7mm}
+.recipe table {font-size:10.6pt; line-height:1.55}
+.recipe th,.recipe td {padding:1.6mm 1.8mm}
+.recipe td:nth-child(2) {text-align:left; direction:ltr; color:#143741; font-weight:800}
+.recipe tbody tr:last-child td {background:#d4ede7; color:#073c40; font-weight:800}
+.biblio {padding-bottom:4mm}
+.biblio h3 {padding:0; font-size:12.5pt}
+.biblio p {font-size:11.3pt; line-height:1.77; text-align:start}
+.biblio .latin {background:#f1f6f6; padding:2.5mm 3mm; font-size:10.4pt; line-height:1.6; margin:1.5mm 0}
+.biblio a {font-weight:800; display:inline-block; font-size:10pt}
+.contents h1 {font-size:20pt; margin-bottom:3mm; color:var(--sea)}
+.entry a {display:flex; align-items:baseline; gap:2mm; color:var(--ink); font-size:11.6pt; line-height:1.55; padding:1.1mm 0}
+.entry a:after {content:""; flex-grow:1; border-bottom:1px dotted #8da9a7}
+.entry .folio {order:2; flex-shrink:0; min-width:10mm; font-weight:800; color:var(--sea); text-align:left}
+.entry {padding-bottom:0}
+.major a {color:var(--sea); font-size:12pt; font-weight:800; padding:1.6mm 2.5mm; background:var(--tint)}
+.major {padding-top:2.2mm}
+@media print {
+  :root {background:white}
+  .sheet {margin:0; box-shadow:none}
+}
+@media screen and (max-width:830px) {
+  :root {font-size:17px; background:white}
+  .sheet {padding:3vw 5vw; margin:0 auto; height:auto; width:auto; max-width:700px; box-shadow:none}
+  header,footer {position:static; margin:1em 0; font-size:13px; gap:1em}
+  .cover {padding:0}
+  .cover img {height:auto}
+  .portrait {gap:4vw}
+  .portrait img {width:29%}
+  .portrait p {font-size:16px}
+  .titlepage h1 {font-size:31px; margin-top:1em}
+  h1 {font-size:25px}
+  h2 {font-size:22px}
+  p {text-align:start}
+  .grid, .diagram {overflow-x:auto; scrollbar-color:var(--sea) var(--tint)}
+  .grid table {min-width:550px}
+  .recipe table {min-width:0}
+  .figure svg {min-width:550px}
+  .figure figcaption {max-width:88vw}
+  .biblio a {overflow-wrap:anywhere; max-width:100%}
+  .entry a {font-size:15px}
+}
+/* Keep the formula's dosage and grade together even on a phone. */
+@media screen and (max-width:700px) {
+  .recipe table, .recipe tbody {display:block}
+  .recipe thead {position:absolute; width:90%; height:1px; overflow:hidden; clip-path:inset(50%)}
+  .recipe thead tr {display:flex; flex-direction:column}
+  .recipe th {min-width:max-content}
+  .recipe tbody tr {
+    display:grid; grid-template-columns:14% 45% 41%;
+    grid-template-areas:"phase inci inci" "phase grade grade" "phase pct grams";
+    border-top:1px solid var(--rule);
+  }
+  .recipe td {padding:4px 7px; border:0; font-size:14px; align-content:center}
+  .recipe td:first-child {grid-area:phase; text-align:center; font-weight:800; border-inline:1px solid var(--rule)}
+  .recipe td:nth-child(2) {grid-area:inci; padding-top:9px; font-size:15px}
+  .recipe td:nth-child(3) {grid-area:pct}
+  .recipe td:nth-child(4) {grid-area:grams}
+  .recipe td:nth-child(5) {grid-area:grade; padding-top:0; font-size:13px; color:var(--soft)}
+  .recipe td.num {display:flex; align-items:baseline; gap:7px; direction:rtl; padding-bottom:9px; font-weight:800}
+  .recipe tr:not(:last-child) td:first-child::before, .recipe td.num::before {
+    content:attr(data-label); display:block; font-size:12px; font-weight:400; color:var(--sea);
+  }
+  .recipe td.num::before {content:attr(data-label) ":"}
+  .recipe tr:last-child td:nth-child(2) {display:none}
+  .recipe tr:last-child td:nth-child(5) {padding-top:6px; font-weight:800}
+}
+@media screen and (max-width:610px) {
+  .grid:not(.recipe)::before, .diagram::before {
+    content:"برای دیدن ادامهٔ جدول، آن را افقی حرکت دهید.";
+    position:sticky; right:0; display:block; margin-bottom:6px; color:var(--sea); font-size:13px;
+  }
+  .diagram::before {content:"برای دیدن ادامهٔ شکل، آن را افقی حرکت دهید."}
+}

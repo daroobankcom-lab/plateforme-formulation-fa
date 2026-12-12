@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 470" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>پخش اشک در برابر انتقال مادهٔ خارجی</title>
+<defs><marker id="a-masir-ashk" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="470" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">پخش اشک در برابر انتقال مادهٔ خارجی</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<g transform="translate(205 85) scale(0.96)">
+<path d="M65 176 Q95 155 126 136 Q277 40 470 171 Q408 194 373 219 Q222 307 65 176Z" fill="#ffffff" stroke="#073540" stroke-width="5"/>
+<circle cx="267" cy="176" r="77" fill="#e4f3f0" stroke="#00756e" stroke-width="3"/>
+<circle cx="267" cy="176" r="55" fill="#a3c8c1" stroke="#00756e" stroke-width="2"/>
+<circle cx="267" cy="176" r="32" fill="#073540" stroke="none" stroke-width="2"/>
+<circle cx="250" cy="159" r="10" fill="#ffffff" stroke="none" stroke-width="2"/>
+<path d="M88 132 Q243 -9 452 126" fill="none" stroke="#00756e" stroke-width="3"/>
+<path d="M136 259Q257 322 411 246" fill="none" stroke="#a94624" stroke-width="2"/>
+<path d="M474 145l43 -24M480 170l45 -4M468 198l44 18" fill="none" stroke="#a94624" stroke-width="3"/>
+</g>
+<path d="M590 260Q460 360 280 264L237 291V392" fill="none" stroke="#296099" stroke-width="6"/>
+<circle cx="278" cy="263" r="9" fill="#ffffff" stroke="#296099" stroke-width="4"/>
+<text x="153" y="289" text-anchor="middle" font-size="22" font-weight="800" fill="#296099" direction="rtl">نقطهٔ اشکی</text>
+<text x="167" y="421" text-anchor="middle" font-size="21" font-weight="400" fill="#296099" direction="rtl">به مسیر تخلیه</text>
+<rect x="620" y="104" width="144" height="51" rx="8" fill="#f9e6d7" stroke="none" stroke-width="1"/>
+<text x="692" y="136" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">تماس دست</text>
+<path d="M700 170 Q680 221 608 243" fill="none" stroke="#00756e" stroke-width="4" stroke-dasharray="7 6" marker-end="url(#a-masir-ashk)"/>
+<text x="782" y="252" text-anchor="middle" font-size="21" font-weight="400" fill="#00756e" direction="rtl">انتقال احتمالی</text>
+<path d="M506 330 q-29 37 0 39q29 -2 0 -39Z" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<path d="M505 330Q524 280 554 273" fill="none" stroke="#00756e" stroke-width="4" stroke-dasharray="7 6" marker-end="url(#a-masir-ashk)"/>
+<text x="557" y="406" text-anchor="middle" font-size="21" font-weight="800" fill="#00756e" direction="rtl">مهاجرت از پوست</text>
+<text x="470" y="113" text-anchor="middle" font-size="21" font-weight="800" fill="#296099" direction="rtl">پخش با پلک زدن</text>
+</svg>

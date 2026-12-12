@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 425" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>سلسله‌مراتب نمونه‌برداری و خوانش</title>
+<defs><marker id="a-sample-tree" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="425" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">سلسله‌مراتب نمونه‌برداری و خوانش</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="800" y="121" text-anchor="middle" font-size="24" font-weight="800" fill="#073540" direction="rtl">ساخت</text>
+<text x="800" y="241" text-anchor="middle" font-size="24" font-weight="800" fill="#073540" direction="rtl">ظرف</text>
+<text x="800" y="361" text-anchor="middle" font-size="24" font-weight="800" fill="#073540" direction="rtl">خوانش</text>
+<rect x="142" y="93" width="142" height="48" rx="8" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="213" y="126" text-anchor="middle" font-size="24" font-weight="800" fill="#ffffff" direction="rtl">بچ ۱</text>
+<path d="M213 142L135 204" fill="none" stroke="#00756e" stroke-width="3"/>
+<rect x="81" y="203" width="108" height="54" rx="8" fill="#e4f3f0" stroke="#00756e" stroke-width="2"/>
+<text x="135" y="239" text-anchor="middle" font-size="22" font-weight="800" fill="#00756e" direction="rtl">ظرف ۱</text>
+<path d="M135 258L93 342" fill="none" stroke="#3b5264" stroke-width="2"/>
+<circle cx="93" cy="349" r="13" fill="#df9751" stroke="none" stroke-width="2"/>
+<path d="M135 258L135 342" fill="none" stroke="#3b5264" stroke-width="2"/>
+<circle cx="135" cy="349" r="13" fill="#df9751" stroke="none" stroke-width="2"/>
+<path d="M135 258L177 342" fill="none" stroke="#3b5264" stroke-width="2"/>
+<circle cx="177" cy="349" r="13" fill="#df9751" stroke="none" stroke-width="2"/>
+<path d="M213 142L291 204" fill="none" stroke="#00756e" stroke-width="3"/>
+<rect x="237" y="203" width="108" height="54" rx="8" fill="#e4f3f0" stroke="#00756e" stroke-width="2"/>
+<text x="291" y="239" text-anchor="middle" font-size="22" font-weight="800" fill="#00756e" direction="rtl">ظرف ۲</text>
+<path d="M291 258L249 342" fill="none" stroke="#3b5264" stroke-width="2"/>
+<circle cx="249" cy="349" r="13" fill="#df9751" stroke="none" stroke-width="2"/>
+<path d="M291 258L291 342" fill="none" stroke="#3b5264" stroke-width="2"/>
+<circle cx="291" cy="349" r="13" fill="#df9751" stroke="none" stroke-width="2"/>
+<path d="M291 258L333 342" fill="none" stroke="#3b5264" stroke-width="2"/>
+<circle cx="333" cy="349" r="13" fill="#df9751" stroke="none" stroke-width="2"/>
+<rect x="482" y="93" width="142" height="48" rx="8" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="553" y="126" text-anchor="middle" font-size="24" font-weight="800" fill="#ffffff" direction="rtl">بچ ۲</text>
+<path d="M553 142L475 204" fill="none" stroke="#00756e" stroke-width="3"/>
+<rect x="421" y="203" width="108" height="54" rx="8" fill="#e4f3f0" stroke="#00756e" stroke-width="2"/>
+<text x="475" y="239" text-anchor="middle" font-size="22" font-weight="800" fill="#00756e" direction="rtl">ظرف ۱</text>
+<path d="M475 258L433 342" fill="none" stroke="#3b5264" stroke-width="2"/>
+<circle cx="433" cy="349" r="13" fill="#df9751" stroke="none" stroke-width="2"/>
+<path d="M475 258L475 342" fill="none" stroke="#3b5264" stroke-width="2"/>
+<circle cx="475" cy="349" r="13" fill="#df9751" stroke="none" stroke-width="2"/>
+<path d="M475 258L517 342" fill="none" stroke="#3b5264" stroke-width="2"/>
+<circle cx="517" cy="349" r="13" fill="#df9751" stroke="none" stroke-width="2"/>
+<path d="M553 142L631 204" fill="none" stroke="#00756e" stroke-width="3"/>
+<rect x="577" y="203" width="108" height="54" rx="8" fill="#e4f3f0" stroke="#00756e" stroke-width="2"/>
+<text x="631" y="239" text-anchor="middle" font-size="22" font-weight="800" fill="#00756e" direction="rtl">ظرف ۲</text>
+<path d="M631 258L589 342" fill="none" stroke="#3b5264" stroke-width="2"/>
+<circle cx="589" cy="349" r="13" fill="#df9751" stroke="none" stroke-width="2"/>
+<path d="M631 258L631 342" fill="none" stroke="#3b5264" stroke-width="2"/>
+<circle cx="631" cy="349" r="13" fill="#df9751" stroke="none" stroke-width="2"/>
+<path d="M631 258L673 342" fill="none" stroke="#3b5264" stroke-width="2"/>
+<circle cx="673" cy="349" r="13" fill="#df9751" stroke="none" stroke-width="2"/>
+</svg>

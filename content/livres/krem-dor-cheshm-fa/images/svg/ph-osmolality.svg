@@ -1,46 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>pH و اسمولاریته: دو پارامتر راحتی این ناحیه</title>
-  <rect width="900" height="520" fill="#faf7f2"/>
-  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">pH و اسمولاریته: دو پارامتر راحتی این ناحیه</text>
-  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">محصول اسیدی یا بسیار شور، سوزش و اشک‌ریزش می‌سازد</text>
-  <rect x="668" y="86" width="192" height="310" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="846" y="114" font-size="13.5" text-anchor="start" fill="#2f6b45">pH محصول</text>
-  <rect x="680" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="840" y="140" font-size="11" text-anchor="start" fill="#22302b">محدودهٔ راحت: ۵٫۵ تا ۷٫۰</text>
-  <rect x="680" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="840" y="170" font-size="11" text-anchor="start" fill="#22302b">ژل سبک: ۶٫۰ تا ۷٫۰</text>
-  <rect x="680" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="840" y="200" font-size="11" text-anchor="start" fill="#22302b">پرهیز از pH اسیدی</text>
-  <text direction="rtl" x="846" y="382" font-size="10" text-anchor="start" fill="#5b6b64">کاهش سوزش چشم</text>
-  <rect x="459" y="86" width="192" height="310" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
-  <text direction="rtl" x="636" y="114" font-size="13.5" text-anchor="start" fill="#8a6a2f">اسمولاریته</text>
-  <rect x="471" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="630" y="140" font-size="11" text-anchor="start" fill="#22302b">اشک: حدود ۳۰۰ میلی‌اسمول</text>
-  <rect x="471" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="630" y="170" font-size="11" text-anchor="start" fill="#22302b">محدودهٔ راحت: ۲۵۰ تا ۳۵۰</text>
-  <rect x="471" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="630" y="200" font-size="11" text-anchor="start" fill="#22302b">پرهیز از محلول بسیار غلیظ</text>
-  <text direction="rtl" x="636" y="382" font-size="10" text-anchor="start" fill="#5b6b64">کاهش حس کشش</text>
-  <rect x="250" y="86" width="192" height="310" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
-  <text direction="rtl" x="427" y="114" font-size="13.5" text-anchor="start" fill="#3d5a7a">حس مصرف</text>
-  <rect x="262" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="421" y="140" font-size="11" text-anchor="start" fill="#22302b">جذب سریع و بدون چسبندگی</text>
-  <rect x="262" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="421" y="170" font-size="11" text-anchor="start" fill="#22302b">بدون حس گرمی و سوزش</text>
-  <rect x="262" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="421" y="200" font-size="11" text-anchor="start" fill="#22302b">بدون براقی زیاد</text>
-  <text direction="rtl" x="427" y="382" font-size="10" text-anchor="start" fill="#5b6b64">تداوم مصرف</text>
-  <rect x="40" y="86" width="192" height="310" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
-  <text direction="rtl" x="218" y="114" font-size="13.5" text-anchor="start" fill="#a1563f">سه پیامد فرمولی</text>
-  <rect x="52" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="212" y="140" font-size="11" text-anchor="start" fill="#22302b">سورفکتانت ملایم</text>
-  <rect x="52" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="212" y="170" font-size="11" text-anchor="start" fill="#22302b">گلیسرین متعادل</text>
-  <rect x="52" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="212" y="200" font-size="11" text-anchor="start" fill="#22302b">بدون الکل خشک‌کننده</text>
-  <text direction="rtl" x="218" y="382" font-size="10" text-anchor="start" fill="#5b6b64">فرمول کوتاه</text>
-  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="start" fill="#22302b">محصول with pH اسیدی برای «نفوذ بهتر» در این ناحیه مناسب نیست؛ سوزش چشم، شکایت اول است.</text>
-  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="start" fill="#5b6b64">در طرح پایداری، pH و اسمولاریته را در چند نقطهٔ زمان بسنجید، نه فقط روز تولید.</text>
-  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="start" fill="#b88d51">سطح شواهد: ارتباط راحتی مصرف با pH و اسمولاریتهٔ نزدیک به اشک، در متون فرمولاسیون پذیرفته است.</text>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 506" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>افزودن تدریجی محلول در دو نمونهٔ فرضی</title>
+<defs><marker id="a-ph-osmolality" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="506" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">افزودن تدریجی محلول در دو نمونهٔ فرضی</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<path d="M89 377L862 377" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="385" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۰</text>
+<path d="M89 344.571L862 344.571" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="352.571" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۱</text>
+<path d="M89 312.143L862 312.143" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="320.143" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۲</text>
+<path d="M89 279.714L862 279.714" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="287.714" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۳</text>
+<path d="M89 247.286L862 247.286" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="255.286" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۴</text>
+<path d="M89 214.857L862 214.857" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="222.857" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۵</text>
+<path d="M89 182.429L862 182.429" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="190.429" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۶</text>
+<path d="M89 150L862 150" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="158" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۷</text>
+<path d="M95 377L95 384" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="95" y="409" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۰</text>
+<path d="M285 377L285 384" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="285" y="409" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۱</text>
+<path d="M475 377L475 384" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="475" y="409" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۲</text>
+<path d="M665 377L665 384" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="665" y="409" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۳</text>
+<path d="M855 377L855 384" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="855" y="409" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۴</text>
+<path d="M845 110L868 110" fill="none" stroke="#00756e" stroke-width="6"/>
+<text x="831" y="117" text-anchor="start" font-size="21" font-weight="800" fill="#00756e" direction="rtl">پاسخ تندتر</text>
+<path d="M95.00 214.86 L285.00 201.89 L475.00 182.43 L665.00 161.35 L855.00 150.00" fill="none" stroke="#00756e" stroke-width="3.5"/>
+<circle cx="95" cy="214.857" r="7" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<circle cx="285" cy="201.886" r="7" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<circle cx="475" cy="182.429" r="7" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<circle cx="665" cy="161.35" r="7" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<circle cx="855" cy="150" r="7" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<path d="M445 110L468 110" fill="none" stroke="#a94624" stroke-width="6"/>
+<text x="431" y="117" text-anchor="start" font-size="21" font-weight="800" fill="#a94624" direction="rtl">ظرفیت بافری بیشتر</text>
+<path d="M95.00 214.86 L285.00 209.99 L475.00 206.75 L665.00 198.64 L855.00 185.67" fill="none" stroke="#a94624" stroke-width="3.5" stroke-dasharray="9 5"/>
+<circle cx="95" cy="214.857" r="7" fill="#ffffff" stroke="#a94624" stroke-width="2"/>
+<circle cx="285" cy="209.993" r="7" fill="#ffffff" stroke="#a94624" stroke-width="2"/>
+<circle cx="475" cy="206.75" r="7" fill="#ffffff" stroke="#a94624" stroke-width="2"/>
+<circle cx="665" cy="198.643" r="7" fill="#ffffff" stroke="#a94624" stroke-width="2"/>
+<circle cx="855" cy="185.671" r="7" fill="#ffffff" stroke="#a94624" stroke-width="2"/>
+<text x="467" y="446" text-anchor="middle" font-size="21" font-weight="400" fill="#3b5264" direction="rtl">واحدهای یکسان افزودن باز  /  محور عمودی: پی‌اچ</text>
+<text x="460" y="482" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">دو نمونه از یک مقدار آغاز می‌شوند، اما شیب تغییر یکسان نیست.</text>
 </svg>

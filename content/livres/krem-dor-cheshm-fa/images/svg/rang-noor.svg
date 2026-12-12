@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 431" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>رنگ مشاهده‌شده؛ حاصل چند مسیر نوری</title>
+<defs><marker id="a-rang-noor" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="431" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">رنگ مشاهده‌شده؛ حاصل چند مسیر نوری</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<rect x="55" y="214" width="807" height="158" rx="6" fill="#f9e6d7" stroke="none" stroke-width="1"/>
+<rect x="55" y="214" width="807" height="36" rx="6" fill="#ebba85" stroke="none" stroke-width="1"/>
+<circle cx="95" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="135" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="175" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="215" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="255" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="295" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="335" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="375" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="415" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="455" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="495" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="535" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="575" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="615" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="655" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="695" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="735" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="775" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<circle cx="815" cy="232" r="6" fill="#895233" stroke="none" stroke-width="2"/>
+<path d="M76 343Q207 289 453 327T834 319" fill="none" stroke="#a94624" stroke-width="16"/>
+<path d="M96 109L226 211L323 99" fill="none" stroke="#00756e" stroke-width="4" marker-end="url(#a-rang-noor)"/>
+<path d="M355 112L419 248L514 291L491 212L565 114" fill="none" stroke="#00756e" stroke-width="4" marker-end="url(#a-rang-noor)"/>
+<path d="M640 105L653 299L757 338L715 221L831 111" fill="none" stroke="#00756e" stroke-width="4" marker-end="url(#a-rang-noor)"/>
+<text x="201" y="144" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">سطح</text>
+<text x="452" y="154" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">پراکندگی</text>
+<text x="738" y="137" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="rtl">عمق بیشتر</text>
+<text x="460" y="408" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">جذب در طول مسیر: رنگدانه و خون هر دو می‌توانند نقش داشته باشند.</text>
+</svg>

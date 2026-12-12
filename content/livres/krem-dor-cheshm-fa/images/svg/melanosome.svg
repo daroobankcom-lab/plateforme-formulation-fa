@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 417" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>ساختن رنگدانه با رساندن آن یکی نیست</title>
+<defs><marker id="a-melanosome" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="417" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">ساختن رنگدانه با رساندن آن یکی نیست</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<circle cx="712" cy="223" r="85" fill="#f9e6d7" stroke="#a94624" stroke-width="3"/>
+<circle cx="690" cy="237" r="29" fill="#df9751" stroke="none" stroke-width="2"/>
+<circle cx="211" cy="223" r="104" fill="#e4f3f0" stroke="#00756e" stroke-width="3"/>
+<circle cx="176" cy="231" r="34" fill="#a3c8c1" stroke="none" stroke-width="2"/>
+<circle cx="718" cy="278" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="778.974" cy="221.394" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="714.439" cy="168.094" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="657.234" cy="227.812" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="725.11" cy="277.625" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="778.351" cy="214.997" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="707.366" cy="168.842" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="658.27" cy="234.165" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="732.122" cy="276.506" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="776.905" cy="208.71" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="238" cy="273" r="8" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="267.987" cy="222.569" r="8" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="236.249" cy="175.084" r="8" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="208.115" cy="228.287" r="8" fill="#a94624" stroke="none" stroke-width="2"/>
+<path d="M593 223L344 223" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-melanosome)"/>
+<circle cx="393" cy="196" r="8" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="442" cy="196" r="8" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="491" cy="196" r="8" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="540" cy="196" r="8" fill="#a94624" stroke="none" stroke-width="2"/>
+<text x="458" y="156" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">انتقال ملانوزوم</text>
+<text x="715" y="360" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">ملانوسیت</text>
+<text x="216" y="360" text-anchor="middle" font-size="22" font-weight="800" fill="#00756e" direction="rtl">کراتینوسیت</text>
+</svg>

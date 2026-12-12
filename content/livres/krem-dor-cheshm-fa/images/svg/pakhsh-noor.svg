@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 410" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>سه الگوی بازگشت نور از سطح</title>
+<defs><marker id="a-pakhsh-noor" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="410" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">سه الگوی بازگشت نور از سطح</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<g transform="translate(20 94) scale(1)">
+<rect x="12" y="156" width="259" height="36" rx="4" fill="#3b5264" stroke="none" stroke-width="1"/>
+<path d="M56 29L139 151" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-pakhsh-noor)"/>
+<path d="M141 153L169 106" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-pakhsh-noor)"/>
+<circle cx="140" cy="173" r="12" fill="#df9751" stroke="none" stroke-width="2"/>
+<text x="144" y="253" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">پوشش جاذب</text>
+</g>
+<g transform="translate(315 94) scale(1)">
+<rect x="12" y="156" width="259" height="36" rx="4" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<path d="M56 29L139 151" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-pakhsh-noor)"/>
+<path d="M141 153L15 81" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-pakhsh-noor)"/>
+<path d="M141 153L80 39" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-pakhsh-noor)"/>
+<path d="M141 153L162 9" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-pakhsh-noor)"/>
+<path d="M141 153L219 35" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-pakhsh-noor)"/>
+<path d="M141 153L266 104" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-pakhsh-noor)"/>
+<text x="144" y="253" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">پراکندگی</text>
+</g>
+<g transform="translate(610 94) scale(1)">
+<rect x="12" y="156" width="259" height="36" rx="4" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<path d="M56 29L139 151" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-pakhsh-noor)"/>
+<path d="M141 153L222 29" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-pakhsh-noor)"/>
+<text x="144" y="253" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">بازتاب جهت‌دار</text>
+</g>
+</svg>

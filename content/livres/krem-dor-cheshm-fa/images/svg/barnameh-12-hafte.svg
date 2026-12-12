@@ -1,52 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>برنامهٔ دوازده‌هفته‌ای ناحیهٔ دور چشم</title>
-  <rect width="900" height="520" fill="#faf7f2"/>
-  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">برنامهٔ دوازده‌هفته‌ای ناحیهٔ دور چشم</text>
-  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">افزودن تدریجی، ارزیابی منظم، تصمیم مستند</text>
-  <rect x="668" y="86" width="192" height="310" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="846" y="114" font-size="13.5" text-anchor="start" fill="#2f6b45">هفتهٔ ۱ و ۲</text>
-  <rect x="680" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="840" y="140" font-size="11" text-anchor="start" fill="#22302b">شویندهٔ ملایم</text>
-  <rect x="680" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="840" y="170" font-size="11" text-anchor="start" fill="#22302b">مرطوب‌کنندهٔ سبک</text>
-  <rect x="680" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="840" y="200" font-size="11" text-anchor="start" fill="#22302b">محافظت نوری و عینک</text>
-  <rect x="680" y="213" width="168" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="840" y="230" font-size="11" text-anchor="start" fill="#22302b">آموزش پرهیز از مالش</text>
-  <text direction="rtl" x="846" y="382" font-size="10" text-anchor="start" fill="#5b6b64">پایه‌سازی</text>
-  <rect x="459" y="86" width="192" height="310" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
-  <text direction="rtl" x="636" y="114" font-size="13.5" text-anchor="start" fill="#8a6a2f">هفتهٔ ۳ تا ۶</text>
-  <rect x="471" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="630" y="140" font-size="11" text-anchor="start" fill="#22302b">افزودن مادهٔ اول</text>
-  <rect x="471" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="630" y="170" font-size="11" text-anchor="start" fill="#22302b">کافئین یا نیاسین‌آمید</text>
-  <rect x="471" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="630" y="200" font-size="11" text-anchor="start" fill="#22302b">سپس مادهٔ دوم در نوبت جدا</text>
-  <rect x="471" y="213" width="168" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="630" y="230" font-size="11" text-anchor="start" fill="#22302b">پایش تحمل دو هفته‌ای</text>
-  <text direction="rtl" x="636" y="382" font-size="10" text-anchor="start" fill="#5b6b64">یک متغیر در زمان</text>
-  <rect x="250" y="86" width="192" height="310" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
-  <text direction="rtl" x="427" y="114" font-size="13.5" text-anchor="start" fill="#3d5a7a">هفتهٔ ۷ تا ۹</text>
-  <rect x="262" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="421" y="140" font-size="11" text-anchor="start" fill="#22302b">بدون تغییر</text>
-  <rect x="262" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="421" y="170" font-size="11" text-anchor="start" fill="#22302b">عکس استاندارد ماهانه</text>
-  <rect x="262" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="421" y="200" font-size="11" text-anchor="start" fill="#22302b">پرسش‌نامهٔ کوتاه</text>
-  <rect x="262" y="213" width="168" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="421" y="230" font-size="11" text-anchor="start" fill="#22302b">بررسی تحمل</text>
-  <text direction="rtl" x="427" y="382" font-size="10" text-anchor="start" fill="#5b6b64">تثبیت</text>
-  <rect x="40" y="86" width="192" height="310" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
-  <text direction="rtl" x="218" y="114" font-size="13.5" text-anchor="start" fill="#a1563f">هفتهٔ ۱۰ تا ۱۲</text>
-  <rect x="52" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="212" y="140" font-size="11" text-anchor="start" fill="#22302b">تداوم یا تعدیل</text>
-  <rect x="52" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="212" y="170" font-size="8.0" text-anchor="start" fill="#22302b">رتینول کم‌درصد فقط در نمایهٔ مناسب</text>
-  <rect x="52" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="212" y="200" font-size="11" text-anchor="start" fill="#22302b">تصمیم: تداوم، تعدیل، ارجاع</text>
-  <text direction="rtl" x="218" y="382" font-size="10" text-anchor="start" fill="#5b6b64">ارزیابی و تصمیم</text>
-  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="start" fill="#22302b">در ماه‌های پرتابش، محافظت نوری مکرر و عینک استاندارد، مؤثرترین اقدام است.</text>
-  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="start" fill="#5b6b64">پس از دوازده هفته، برنامه سبک می‌شود، نه حذف؛ محافظت نوری دائمی است.</text>
-  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="start" fill="#b88d51">نشانهٔ توقف: سرخی پایدار تا روز بعد، سوزش مداوم یا پوسته‌ریزی گسترده.</text>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 384" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>بازهٔ اختیاری برای ثبت تصمیم و تجربه</title>
+<defs><marker id="a-barnameh-12-hafte" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="384" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">بازهٔ اختیاری برای ثبت تصمیم و تجربه</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<rect x="685.5" y="106" width="186.5" height="197" rx="13" fill="#ffffff" stroke="#a3c8c1" stroke-width="1"/>
+<rect x="685.5" y="106" width="186.5" height="64" rx="12" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="778.75" y="147" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">هفتهٔ ۱ و ۲</text>
+<text x="778.75" y="212" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">ثبت وضعیت عادی</text>
+<path d="M702.5 236L855 236" fill="none" stroke="#a3c8c1" stroke-width="1"/>
+<text x="778.75" y="276" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">نور و زمان</text>
+<rect x="473" y="106" width="186.5" height="197" rx="13" fill="#ffffff" stroke="#a3c8c1" stroke-width="1"/>
+<rect x="473" y="106" width="186.5" height="64" rx="12" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="566.25" y="147" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">هفتهٔ ۳ و ۴</text>
+<path d="M680.5 200.5L663.5 200.5" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-barnameh-12-hafte)"/>
+<text x="566.25" y="212" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">یک تغییرِ لازم</text>
+<path d="M490 236L642.5 236" fill="none" stroke="#a3c8c1" stroke-width="1"/>
+<text x="566.25" y="276" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">تحمل و کاربرد</text>
+<rect x="260.5" y="106" width="186.5" height="197" rx="13" fill="#ffffff" stroke="#a3c8c1" stroke-width="1"/>
+<rect x="260.5" y="106" width="186.5" height="64" rx="12" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="353.75" y="147" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">هفتهٔ ۵ تا ۸</text>
+<path d="M468 200.5L451 200.5" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-barnameh-12-hafte)"/>
+<text x="353.75" y="212" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">ثبت وقفه‌ها</text>
+<path d="M277.5 236L430 236" fill="none" stroke="#a3c8c1" stroke-width="1"/>
+<text x="353.75" y="276" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">کنترل زمینه</text>
+<rect x="48" y="106" width="186.5" height="197" rx="13" fill="#ffffff" stroke="#a3c8c1" stroke-width="1"/>
+<rect x="48" y="106" width="186.5" height="64" rx="12" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="141.25" y="147" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">هفتهٔ ۹ تا ۱۲</text>
+<path d="M255.5 200.5L238.5 200.5" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-barnameh-12-hafte)"/>
+<text x="141.25" y="212" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">مقایسه با هدف</text>
+<path d="M65 236L217.5 236" fill="none" stroke="#a3c8c1" stroke-width="1"/>
+<text x="141.25" y="276" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">تداوم یا حذف</text>
+<text x="460" y="352" text-anchor="middle" font-size="23" font-weight="800" fill="#00756e" direction="rtl">در صورت ناراحتی منتظر پایان دوره نمانید.</text>
 </svg>

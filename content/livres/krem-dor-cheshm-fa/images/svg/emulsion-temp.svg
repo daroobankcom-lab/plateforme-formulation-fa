@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 441" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>مسیر نمونهٔ دمای دو فاز در کرم سبک</title>
+<defs><marker id="a-emulsion-temp" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="441" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">مسیر نمونهٔ دمای دو فاز در کرم سبک</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<path d="M96 345L850 345" fill="none" stroke="#a3c8c1" stroke-width="1" stroke-dasharray="3 8"/>
+<text x="55" y="350" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۲۵</text>
+<path d="M96 293L850 293" fill="none" stroke="#a3c8c1" stroke-width="1" stroke-dasharray="3 8"/>
+<text x="55" y="298" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۳۸</text>
+<path d="M96 157L850 157" fill="none" stroke="#a3c8c1" stroke-width="1" stroke-dasharray="3 8"/>
+<text x="55" y="162" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۷۲</text>
+<path d="M96 145L850 145" fill="none" stroke="#a3c8c1" stroke-width="1" stroke-dasharray="3 8"/>
+<text x="55" y="138" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۷۵</text>
+<path d="M105 345L311 149H432L752 295L837 345" fill="none" stroke="#00756e" stroke-width="4"/>
+<path d="M214 345L361 152H432" fill="none" stroke="#a94624" stroke-width="4" stroke-dasharray="9 6"/>
+<circle cx="432" cy="149" r="7" fill="#073540" stroke="none" stroke-width="2"/>
+<circle cx="752" cy="295" r="8" fill="#a94624" stroke="none" stroke-width="2"/>
+<text x="427" y="113" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">امولسیون‌سازی</text>
+<text x="743" y="251" text-anchor="middle" font-size="21" font-weight="800" fill="#a94624" direction="rtl">افزودن بخش سرد</text>
+<text x="175" y="213" text-anchor="middle" font-size="22" font-weight="800" fill="#00756e" direction="rtl">آب</text>
+<text x="359" y="287" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">چربی</text>
+<text x="459" y="400" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">ترتیب مراحل از چپ به راست، دما بر حسب درجهٔ سلسیوس</text>
+</svg>

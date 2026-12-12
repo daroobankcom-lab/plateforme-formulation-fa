@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 458" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>نقشهٔ مواجهه برای شرح حال پلک</title>
+<defs><marker id="a-tamas" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="458" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">نقشهٔ مواجهه برای شرح حال پلک</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<g transform="translate(255 116) scale(0.78)">
+<path d="M65 176 Q95 155 126 136 Q277 40 470 171 Q408 194 373 219 Q222 307 65 176Z" fill="#ffffff" stroke="#073540" stroke-width="5"/>
+<circle cx="267" cy="176" r="77" fill="#e4f3f0" stroke="#00756e" stroke-width="3"/>
+<circle cx="267" cy="176" r="55" fill="#a3c8c1" stroke="#00756e" stroke-width="2"/>
+<circle cx="267" cy="176" r="32" fill="#073540" stroke="none" stroke-width="2"/>
+<circle cx="250" cy="159" r="10" fill="#ffffff" stroke="none" stroke-width="2"/>
+<path d="M88 132 Q243 -9 452 126" fill="none" stroke="#00756e" stroke-width="3"/>
+<path d="M136 259Q257 322 411 246" fill="none" stroke="#a94624" stroke-width="2"/>
+<path d="M474 145l43 -24M480 170l45 -4M468 198l44 18" fill="none" stroke="#a94624" stroke-width="3"/>
+</g>
+<path d="M744 118L567 177" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-tamas)"/>
+<rect x="654" y="92" width="180" height="52" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="744" y="126" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">کرم صورت</text>
+<path d="M765 244L619 250" fill="none" stroke="#00756e" stroke-width="3" stroke-dasharray="7 7" marker-end="url(#a-tamas)"/>
+<rect x="675" y="218" width="180" height="52" rx="8" fill="#f9e6d7" stroke="none" stroke-width="1"/>
+<text x="765" y="252" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">ناخن و انگشت</text>
+<path d="M729 378L562 315" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-tamas)"/>
+<rect x="639" y="352" width="180" height="52" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="729" y="386" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">ابزار آرایش</text>
+<path d="M176 372L351 322" fill="none" stroke="#00756e" stroke-width="3" stroke-dasharray="7 7" marker-end="url(#a-tamas)"/>
+<rect x="86" y="346" width="180" height="52" rx="8" fill="#f9e6d7" stroke="none" stroke-width="1"/>
+<text x="176" y="380" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">شامپو</text>
+<path d="M129 229L280 234" fill="none" stroke="#00756e" stroke-width="3" stroke-dasharray="7 7" marker-end="url(#a-tamas)"/>
+<rect x="39" y="203" width="180" height="52" rx="8" fill="#f9e6d7" stroke="none" stroke-width="1"/>
+<text x="129" y="237" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">اسپری مو</text>
+<path d="M193 118L341 187" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-tamas)"/>
+<rect x="103" y="92" width="180" height="52" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="193" y="126" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">قطرهٔ تجویزی</text>
+</svg>

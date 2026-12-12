@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 465" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>بازثبت و تغییر هدف؛ نقش دو مرجع</title>
+<defs><marker id="a-calibration" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="465" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">بازثبت و تغییر هدف؛ نقش دو مرجع</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="687" y="109" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">دادهٔ خام</text>
+<text x="261" y="109" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">پس از هم‌ترازی</text>
+<text x="863" y="173" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="rtl">آغاز</text>
+<path d="M529 168L789 168" fill="none" stroke="#a3c8c1" stroke-width="7"/>
+<circle cx="646" cy="168" r="9" fill="#00756e" stroke="none" stroke-width="2"/>
+<text x="646" y="152" text-anchor="middle" font-size="21" font-weight="800" fill="#00756e" direction="rtl">۱۱۰</text>
+<text x="529" y="196" text-anchor="middle" font-size="19" font-weight="400" fill="#073540" direction="rtl">۲۰</text>
+<text x="789" y="196" text-anchor="middle" font-size="19" font-weight="400" fill="#073540" direction="rtl">۲۲۰</text>
+<path d="M90 168L393 168" fill="none" stroke="#a3c8c1" stroke-width="7"/>
+<circle cx="226.35" cy="168" r="9" fill="#00756e" stroke="none" stroke-width="2"/>
+<text x="226.35" y="152" text-anchor="middle" font-size="21" font-weight="800" fill="#00756e" direction="rtl">۰٫۴۵</text>
+<text x="90" y="196" text-anchor="middle" font-size="19" font-weight="400" fill="#073540" direction="rtl">۰</text>
+<text x="393" y="196" text-anchor="middle" font-size="19" font-weight="400" fill="#073540" direction="rtl">۱</text>
+<text x="863" y="258" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="rtl">بازثبت</text>
+<path d="M542 253L750 253" fill="none" stroke="#a3c8c1" stroke-width="7"/>
+<circle cx="635.6" cy="253" r="9" fill="#00756e" stroke="none" stroke-width="2"/>
+<text x="635.6" y="237" text-anchor="middle" font-size="21" font-weight="800" fill="#00756e" direction="rtl">۱۰۲</text>
+<text x="542" y="281" text-anchor="middle" font-size="19" font-weight="400" fill="#073540" direction="rtl">۳۰</text>
+<text x="750" y="281" text-anchor="middle" font-size="19" font-weight="400" fill="#073540" direction="rtl">۱۹۰</text>
+<path d="M90 253L393 253" fill="none" stroke="#a3c8c1" stroke-width="7"/>
+<circle cx="226.35" cy="253" r="9" fill="#00756e" stroke="none" stroke-width="2"/>
+<text x="226.35" y="237" text-anchor="middle" font-size="21" font-weight="800" fill="#00756e" direction="rtl">۰٫۴۵</text>
+<text x="90" y="281" text-anchor="middle" font-size="19" font-weight="400" fill="#073540" direction="rtl">۰</text>
+<text x="393" y="281" text-anchor="middle" font-size="19" font-weight="400" fill="#073540" direction="rtl">۱</text>
+<text x="863" y="343" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="rtl">ثبت سوم</text>
+<path d="M542 338L750 338" fill="none" stroke="#a3c8c1" stroke-width="7"/>
+<circle cx="646" cy="338" r="9" fill="#a94624" stroke="none" stroke-width="2"/>
+<text x="646" y="322" text-anchor="middle" font-size="21" font-weight="800" fill="#a94624" direction="rtl">۱۱۰</text>
+<text x="542" y="366" text-anchor="middle" font-size="19" font-weight="400" fill="#073540" direction="rtl">۳۰</text>
+<text x="750" y="366" text-anchor="middle" font-size="19" font-weight="400" fill="#073540" direction="rtl">۱۹۰</text>
+<path d="M90 338L393 338" fill="none" stroke="#a3c8c1" stroke-width="7"/>
+<circle cx="241.5" cy="338" r="9" fill="#a94624" stroke="none" stroke-width="2"/>
+<text x="241.5" y="322" text-anchor="middle" font-size="21" font-weight="800" fill="#a94624" direction="rtl">۰٫۵۰</text>
+<text x="90" y="366" text-anchor="middle" font-size="19" font-weight="400" fill="#073540" direction="rtl">۰</text>
+<text x="393" y="366" text-anchor="middle" font-size="19" font-weight="400" fill="#073540" direction="rtl">۱</text>
+<text x="460" y="427" text-anchor="middle" font-size="22" font-weight="800" fill="#00756e" direction="rtl">دو خوانش خام برابر می‌توانند به دو نسبت متفاوت برسند.</text>
+</svg>

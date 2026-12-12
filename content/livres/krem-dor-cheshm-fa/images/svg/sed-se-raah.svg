@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 426" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>سه مسیر تغییر رفتار سطح</title>
+<defs><marker id="a-sed-se-raah" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="426" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">سه مسیر تغییر رفتار سطح</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<rect x="76" y="200" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="185" y="200" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="294" y="200" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="403" y="200" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="512" y="200" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="621" y="200" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="730" y="200" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="89" y="248" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="198" y="248" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="307" y="248" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="416" y="248" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="525" y="248" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="634" y="248" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="743" y="248" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="76" y="296" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="185" y="296" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="294" y="296" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="403" y="296" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="512" y="296" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="621" y="296" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<rect x="730" y="296" width="101" height="44" rx="12" fill="#f9e6d7" stroke="#df9751" stroke-width="1"/>
+<circle cx="108" cy="226" r="10" fill="#296099" stroke="none" stroke-width="2"/>
+<circle cx="181" cy="226" r="10" fill="#296099" stroke="none" stroke-width="2"/>
+<circle cx="254" cy="226" r="10" fill="#296099" stroke="none" stroke-width="2"/>
+<circle cx="120" cy="273" r="10" fill="#296099" stroke="none" stroke-width="2"/>
+<circle cx="193" cy="273" r="10" fill="#296099" stroke="none" stroke-width="2"/>
+<circle cx="266" cy="273" r="10" fill="#296099" stroke="none" stroke-width="2"/>
+<circle cx="132" cy="320" r="10" fill="#296099" stroke="none" stroke-width="2"/>
+<circle cx="205" cy="320" r="10" fill="#296099" stroke="none" stroke-width="2"/>
+<circle cx="404" cy="198" r="16" fill="#df9751" stroke="none" stroke-width="2"/>
+<circle cx="443" cy="198" r="16" fill="#df9751" stroke="none" stroke-width="2"/>
+<circle cx="482" cy="198" r="16" fill="#df9751" stroke="none" stroke-width="2"/>
+<circle cx="521" cy="198" r="16" fill="#df9751" stroke="none" stroke-width="2"/>
+<circle cx="560" cy="198" r="16" fill="#df9751" stroke="none" stroke-width="2"/>
+<circle cx="599" cy="198" r="16" fill="#df9751" stroke="none" stroke-width="2"/>
+<rect x="616" y="177" width="209" height="19" rx="8" fill="#00756e" stroke="none" stroke-width="1"/>
+<path d="M660 162L660 134" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-sed-se-raah)"/>
+<path d="M751 162L751 134" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-sed-se-raah)"/>
+<text x="721" y="116" text-anchor="middle" font-size="22" font-weight="800" fill="#00756e" direction="rtl">فیلم پوشاننده</text>
+<text x="495" y="142" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">لغزش سطحی</text>
+<text x="214" y="148" text-anchor="middle" font-size="22" font-weight="800" fill="#296099" direction="rtl">نگهداشت آب</text>
+<text x="460" y="392" text-anchor="middle" font-size="22" font-weight="400" fill="#073540" direction="rtl">در مدل، آب با نقطهٔ آبی و نرم‌کننده با ناحیهٔ طلایی نمایش داده شده است.</text>
+</svg>
