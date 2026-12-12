@@ -54,3 +54,8 @@ content/books/*/*.pdf
 
 # Environnement Python local (scripts de construction)
 .venv/
+
+# Brouillons de recherche d'images (non livrés)
+image-search/
+# Sources lourdes de couverture (seule la couverture finale est livrée)
+content/livres/*/images/couverture/art-cover.png

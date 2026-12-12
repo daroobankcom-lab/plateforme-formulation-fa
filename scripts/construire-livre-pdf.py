@@ -42,6 +42,10 @@ PAGE_W, PAGE_H = 595, 842
 MARGIN_X0, MARGIN_X1 = 56, 539
 TOP, BOTTOM = 56, 795
 BODY_W = MARGIN_X1 - MARGIN_X0
+# Tolérance de bas de page : le folio est posé vers y=818 ; on accepte un
+# débordement de quelques points plutôt que de laisser une puce seule sur une
+# page neuve (« checklist » de fin de chapitre).
+SLACK = 22.0
 
 
 def fa_num(n: int) -> str:
@@ -250,8 +254,10 @@ body{font-family:V;font-size:11pt;line-height:1.9;color:#1c2b25;direction:rtl;
   text-align:justify;hyphens:none;margin:0}
 h1.chapter-title{font-size:19.5pt;font-weight:800;line-height:1.5;color:#12261f;
   margin:0 0 6mm;padding:0 0 4mm;border-bottom:2.6pt solid #8a5a12}
-h2{font-size:14pt;font-weight:800;color:#12261f;margin:5.8mm 0 2.2mm;line-height:1.55}
-h3{font-size:12pt;font-weight:800;color:#24463a;margin:4.8mm 0 2mm}
+h2{font-size:14pt;font-weight:800;color:#12261f;margin:5.8mm 0 2.2mm;line-height:1.55;
+  break-inside:avoid;page-break-after:avoid}
+h3{font-size:12pt;font-weight:800;color:#24463a;margin:4.8mm 0 2mm;
+  break-inside:avoid;page-break-after:avoid}
 h4{font-size:11pt;font-weight:800;color:#5b6b63;margin:4mm 0 1.6mm; line-height:1.55}
 p{margin:0 0 2.4mm}
 p.li{margin:0 0 1.15mm;text-align:right;padding-right:1.2mm}
@@ -338,7 +344,9 @@ class Paginator:
         path.unlink(missing_ok=True)
 
     def room(self) -> float:
-        return BOTTOM - self.y - 8
+        # Réserve de pied de page : les numéros de page sont posés vers
+        # PAGE_H-24 ; sans cette marge le texte venait buter sur le folio.
+        return BOTTOM - self.y - 16
 
     def place(self, html: str, h: float):
         # محافظ: محتوایی که از کف صفحه رد میشود به صفحهٔ تازه میرود
@@ -589,12 +597,20 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
             if bb["kind"] == "list":
                 items = re.findall(r"<li>.*?</li>", bb["html"], flags=re.S)
                 if not items:
-                    pag.place(bb["html"], bb["h"])
-                    return
-                tag = "ol" if "<ol>" in bb["html"] else "ul"
+                    # md_to_blocks pose une puce comme un <p class="li"> : sans
+                    # ce cas, chaque puce d'une liste à puces était mesurée à
+                    # 24 pt puis, trop haute pour la page, expédiée seule sur
+                    # une page neuve (pages blanches en fin de chapitre).
+                    items = [bb["html"]]
+                    tag = "p"
+                else:
+                    tag = "ol" if "<ol>" in bb["html"] else "ul"
+                # Tolérance : une puce de fin de page (24 pt) est posée dans la
+                # réserve de pied de page plutôt que seule sur une page neuve.
+                tol = SLACK if tag == "p" else 0.0
                 while items:
                     if (pag.y > TOP
-                            and pag.measure(f"<{tag}>{items[0]}</{tag}>") > pag.room()):
+                            and pag.measure(f"<{tag}>{items[0]}</{tag}>") > pag.room() + tol):
                         pag.new_page()
                     take = 1
                     for k in range(2, len(items) + 1):
@@ -603,7 +619,22 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                             take = k
                         else:
                             break
-                    chunk = f"<{tag}>" + "".join(items[:take]) + f"</{tag}>"
+                    # Pas de reliquat orphelin : si ce qui reste tiendrait en une
+                    # ou deux lignes, on essaie d'en absorber un item de plus
+                    # (pages blanches en fin de chapitre), sinon on laisse tel quel.
+                    if take < len(items):
+                        rest = pag.measure(f"<{tag}>" + "".join(items[take:]) + f"</{tag}>")
+                        if rest < 200:
+                            while take < len(items):
+                                cand = f"<{tag}>" + "".join(items[:take + 1]) + f"</{tag}>"
+                                if pag.measure(cand) <= pag.room() + SLACK:
+                                    take += 1
+                                else:
+                                    break
+                    if tag == "p":
+                        chunk = items[0]
+                    else:
+                        chunk = f"<{tag}>" + "".join(items[:take]) + f"</{tag}>"
                     pag.place(chunk, pag.measure(chunk))
                     items = items[take:]
                     if items:
@@ -641,7 +672,7 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
             if b["kind"] in ("h1", "h2", "h3", "h4") and i + 1 < len(blocks):
                 group.append(blocks[i + 1])
             elif (b["kind"] == "figure" and i + 1 < len(blocks)
-                  and blocks[i + 1]["kind"] == "p" and blocks[i + 1]["h"] <= 64):
+                  and blocks[i + 1]["kind"] == "list" and blocks[i + 1]["h"] <= 64):
                 # legende collée à sa figure (sinon elle peut partir seule
                 # en haut d'une page suivante)
                 group.append(blocks[i + 1])
@@ -650,8 +681,13 @@ def build_pdf(slug: str, out: Path, cover: Path | None = None) -> dict:
                 # numéro de référence collé à sa continuation (sinon la
                 # dernière ligne d'une référence part seule sur une page)
                 group.append(blocks[i + 1])
+            # Le groupe titre + suite est mesuré avant découpe ; pour un tableau
+            # ou une liste, seul le titre compte ici : place_block découpe
+            # lui-même le contenu et remplit la page courante.
             gh = sum(g["h"] for g in group)
-            if gh > pag.room() and pag.y > TOP:
+            if b["kind"] in ("table", "list"):
+                gh = b["h"] if b["kind"] == "table" else group[0]["h"]
+            if gh > pag.room() and pag.y > TOP and b["kind"] not in ("table", "list"):
                 if (len(group) == 1 and b["kind"] == "p"
                         and pag.place_flowing(b["html"], b["h"])):
                     i += 1
