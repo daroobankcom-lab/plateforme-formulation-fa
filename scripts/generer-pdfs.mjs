@@ -99,12 +99,12 @@ async function main() {
   let generes = 0;
   for (let i = 0; i < slugs.length; i++) {
     const slug = slugs[i];
-    if (slug === "saboon-sard-sonati-fa") {
+    if (slug === "saboon-sard-sonati-fa" || slug === "grooming-mardane-fa") {
       const officiel = path.join(LIVRES_DIR, slug, `${slug}.pdf`);
       if (fs.existsSync(officiel)) {
         console.log(`  ✓ ${i + 1}/${slugs.length} ${slug} (édition officielle versionnée ; générateur dédié)`);
       } else {
-        console.log(`  ✗ ${i + 1}/${slugs.length} ${slug} (édition officielle absente ; utiliser scripts/generer-livre-saboon-sard-sonati-fa.mjs)`);
+        console.log(`  ✗ ${i + 1}/${slugs.length} ${slug} (édition officielle absente ; générer et valider un candidat dédié)`);
       }
       continue;
     }

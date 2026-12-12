@@ -30,7 +30,11 @@ export async function GET(
   if (refusGlobal) return refusGlobal;
 
   const { slug: requestedSlug } = await params;
-  const slug = requestedSlug === "cold-process-and-traditional-soapmaking" ? "saboon-sard-sonati-fa" : requestedSlug;
+  const slug = requestedSlug === "cold-process-and-traditional-soapmaking"
+    ? "saboon-sard-sonati-fa"
+    : requestedSlug === "mens-grooming-and-skincare"
+      ? "grooming-mardane-fa"
+      : requestedSlug;
 
   if (!SLUG_VALIDE.test(slug)) {
     return NextResponse.json({ error: "شناسه نامعتبر است." }, { status: 400 });

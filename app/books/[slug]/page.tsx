@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: Props) {
     base.length >= 120
       ? base
       : descriptionSeo(`${base.replace(/\.$/, "")}؛ خرید و دانلود فوری PDF از زیبولوژی.`);
-  const image = livre?.slug === "saboon-sard-sonati-fa" && livre.couverture
+  const image = livre && ["saboon-sard-sonati-fa", "grooming-mardane-fa"].includes(livre.slug) && livre.couverture
     ? livre.couverture
     : "/images/hero-lab.jpg";
   return {
@@ -66,7 +66,12 @@ export async function generateMetadata({ params }: Props) {
           siteName: "زیبولوژی",
           title: `${livre.titre} | زیبولوژی`,
           description,
-          images: [{ url: image, width: livre.slug === "saboon-sard-sonati-fa" ? 1024 : 1200, height: livre.slug === "saboon-sard-sonati-fa" ? 1024 : 630, alt: livre.titre }],
+          images: [{
+            url: image,
+            width: livre.slug === "grooming-mardane-fa" ? 768 : livre.slug === "saboon-sard-sonati-fa" ? 1024 : 1200,
+            height: livre.slug === "grooming-mardane-fa" ? 1376 : livre.slug === "saboon-sard-sonati-fa" ? 1024 : 630,
+            alt: livre.titre,
+          }],
         }
       : undefined,
     twitter: livre
@@ -140,7 +145,9 @@ export default async function BookDetailPage({ params }: Props) {
         url: urlLivre,
         inLanguage: "fa-IR",
         bookFormat: "https://schema.org/EBook",
-        image: livre.slug === "saboon-sard-sonati-fa" && livre.couverture ? livre.couverture : undefined,
+        image: ["saboon-sard-sonati-fa", "grooming-mardane-fa"].includes(livre.slug) && livre.couverture
+          ? livre.couverture
+          : undefined,
         numberOfPages: livre.pages,
         genre: categorie.titre,
         about: categorie.titre,

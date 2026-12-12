@@ -195,6 +195,12 @@ async function main() {
     console.log(`  ✓ ${requestedSlug} (édition officielle versionnée ; aucun doublon ni catalogue modifié)`);
     return;
   }
+  if (requestedSlug === "grooming-mardane-fa") {
+    const officiel = path.join(LIVRES_DIR, requestedSlug, `${requestedSlug}.pdf`);
+    if (!fs.existsSync(officiel)) throw new Error(`édition officielle absente ; générer et valider un candidat avec content/livres/${requestedSlug}/build.py`);
+    console.log(`  ✓ ${requestedSlug} (édition scientifique versionnée ; générateur générique désactivé)`);
+    return;
+  }
 
   const browser = await puppeteer.launch({
     executablePath: process.env.CHROME_EXECUTABLE_PATH || process.env.PUPPETEER_EXECUTABLE_PATH || undefined,
@@ -207,13 +213,13 @@ async function main() {
 
   for (let i = 0; i < slugs.length; i++) {
     const slug = slugs[i];
-    if (slug === "saboon-sard-sonati-fa") {
+    if (slug === "saboon-sard-sonati-fa" || slug === "grooming-mardane-fa") {
       const officiel = path.join(LIVRES_DIR, slug, `${slug}.pdf`);
       if (fs.existsSync(officiel)) {
         console.log(`  ✓ ${i + 1}/${slugs.length} ${slug} (édition officielle versionnée)`);
         generes++;
       } else {
-        console.log(`  ✗ ${i + 1}/${slugs.length} ${slug} (édition officielle absente ; utiliser scripts/generer-livre-saboon-sard-sonati-fa.mjs)`);
+        console.log(`  ✗ ${i + 1}/${slugs.length} ${slug} (édition officielle absente ; génération candidate requise)`);
         erreurs++;
       }
       continue;

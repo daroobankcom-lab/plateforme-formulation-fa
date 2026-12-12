@@ -25,7 +25,9 @@ function extAutorisee(nom: string): boolean {
 
 /** The Persian scientific edition has a public alias but only one file source. */
 export function slugContenuLivre(slug: string): string {
-  return slug === "cold-process-and-traditional-soapmaking" ? "saboon-sard-sonati-fa" : slug;
+  if (slug === "cold-process-and-traditional-soapmaking") return "saboon-sard-sonati-fa";
+  if (slug === "mens-grooming-and-skincare") return "grooming-mardane-fa";
+  return slug;
 }
 
 /** مسیر مطلق فایل کتاب یا null */
@@ -38,6 +40,14 @@ export function cheminFichier(slug: string, fichier: string | null): string | nu
   if (slug === "handmade-soap-making") {
     if (fichier !== "handmade-soap-making.pdf") return null;
     const officiel = path.join(/*turbopackIgnore: true*/ process.cwd(), "content", "livres", "handmade-soap-making", "handmade-soap-making.pdf");
+    return fs.existsSync(officiel) ? officiel : null;
+  }
+
+  // The grooming monograph is a versioned release. Never let an older PDF
+  // uploaded or generated under content/books shadow the approved edition.
+  if (slug === "grooming-mardane-fa") {
+    if (fichier !== "grooming-mardane-fa.pdf") return null;
+    const officiel = path.join(/*turbopackIgnore: true*/ process.cwd(), "content", "livres", "grooming-mardane-fa", "grooming-mardane-fa.pdf");
     return fs.existsSync(officiel) ? officiel : null;
   }
 
