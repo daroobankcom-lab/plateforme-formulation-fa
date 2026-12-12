@@ -1,46 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>سطح شواهد مواد پرکاربرد ناحیهٔ دور چشم</title>
-  <rect width="900" height="520" fill="#faf7f2"/>
-  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">سطح شواهد مواد پرکاربرد ناحیهٔ دور چشم</text>
-  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">انتخاب بر پایهٔ شواهد، نه بر پایهٔ تبلیغ</text>
-  <rect x="668" y="86" width="192" height="310" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="846" y="114" font-size="13.5" text-anchor="start" fill="#2f6b45">شواهد خوب</text>
-  <rect x="680" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="840" y="140" font-size="9.0" text-anchor="start" fill="#22302b">آبرسان‌ها: گلیسرین، هیالورونیک</text>
-  <rect x="680" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="840" y="170" font-size="10.5" text-anchor="start" fill="#22302b">سرامید و کلسترول (ترمیم سد)</text>
-  <rect x="680" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="840" y="200" font-size="11" text-anchor="start" fill="#22302b">رتینول کم‌درصد (خطوط ریز)</text>
-  <text direction="rtl" x="846" y="382" font-size="10" text-anchor="start" fill="#5b6b64">پایهٔ برنامه</text>
-  <rect x="459" y="86" width="192" height="310" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
-  <text direction="rtl" x="636" y="114" font-size="13.5" text-anchor="start" fill="#8a6a2f">شواهد متوسط تا محدود</text>
-  <rect x="471" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="630" y="140" font-size="11" text-anchor="start" fill="#22302b">کافئین (ظاهر پف)</text>
-  <rect x="471" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="630" y="170" font-size="11" text-anchor="start" fill="#22302b">نیاسین‌آمید (رنگ و سد)</text>
-  <rect x="471" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="630" y="200" font-size="11" text-anchor="start" fill="#22302b">مشتق‌های پایدار ویتامین C</text>
-  <text direction="rtl" x="636" y="382" font-size="10" text-anchor="start" fill="#5b6b64">با انتظار محدود</text>
-  <rect x="250" y="86" width="192" height="310" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
-  <text direction="rtl" x="427" y="114" font-size="13.5" text-anchor="start" fill="#3d5a7a">شواهد ضعیف</text>
-  <rect x="262" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="421" y="140" font-size="11" text-anchor="start" fill="#22302b">ویتامین K (تیرگی عروقی)</text>
-  <rect x="262" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="421" y="170" font-size="11" text-anchor="start" fill="#22302b">آرنیکا و بسیاری عصاره‌ها</text>
-  <rect x="262" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="421" y="200" font-size="11" text-anchor="start" fill="#22302b">ترکیب‌های چندجزئی نامشخص</text>
-  <text direction="rtl" x="427" y="382" font-size="10" text-anchor="start" fill="#5b6b64">با احتیاط و مستندسازی</text>
-  <rect x="40" y="86" width="192" height="310" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
-  <text direction="rtl" x="218" y="114" font-size="13.5" text-anchor="start" fill="#a1563f">نوظهور</text>
-  <rect x="52" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="212" y="140" font-size="11" text-anchor="start" fill="#22302b">پپتیدهای مخصوص این ناحیه</text>
-  <rect x="52" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="212" y="170" font-size="10.0" text-anchor="start" fill="#22302b">حامل‌های نانویی و وزیکول‌ها</text>
-  <rect x="52" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="212" y="200" font-size="11" text-anchor="start" fill="#22302b">پیش‌سازهای NAD+ موضعی</text>
-  <text direction="rtl" x="218" y="382" font-size="10" text-anchor="start" fill="#5b6b64">منبع و روش مطالعه بخواهید</text>
-  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="start" fill="#22302b">«درصد پپتید» روی برچسب، اغلب درصد محلول تجاری است، نه مادهٔ خالص؛ گواهی تحلیل بخواهید.</text>
-  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="start" fill="#5b6b64">در این ناحیه، تحمل ماده بر اثر آن مقدم است؛ مادهٔ محرک، با التهاب، تیرگی را بدتر می‌کند.</text>
-  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="start" fill="#b88d51">سطح شواهد: شواهد رتینول و آبرسان‌ها مستندتر از پپتیدها و عصاره‌های «ویژهٔ دور چشم» است.</text>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 439" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>انتخاب پیامد به جای رتبه‌بندی نام ماده</title>
+<defs><marker id="a-shavahed-mavad" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="439" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">انتخاب پیامد به جای رتبه‌بندی نام ماده</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<rect x="643" y="91" width="239" height="58" rx="8" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="762.5" y="128" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">ژل کافئین</text>
+<rect x="335" y="91" width="302" height="58" rx="8" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="486" y="128" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">مقایسه با پایهٔ ژل</text>
+<rect x="38" y="91" width="291" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="183.5" y="128" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">ظاهر پف</text>
+<rect x="643" y="158" width="239" height="58" rx="8" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="762.5" y="195" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">پد ترکیبی</text>
+<rect x="335" y="158" width="302" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="486" y="195" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">مقایسه با پد آب</text>
+<rect x="38" y="158" width="291" height="58" rx="8" fill="#f9e6d7" stroke="none" stroke-width="1"/>
+<text x="183.5" y="195" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">خطوط و تیرگی</text>
+<rect x="643" y="225" width="239" height="58" rx="8" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="762.5" y="262" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">پالمیتوئیل پپتید</text>
+<rect x="335" y="225" width="302" height="58" rx="8" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="486" y="262" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">پایهٔ مشترک نیم‌صورت</text>
+<rect x="38" y="225" width="291" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="183.5" y="262" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">خطوط صورت</text>
+<rect x="643" y="292" width="239" height="58" rx="8" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="762.5" y="329" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">سرم هگزاپپتید</text>
+<rect x="335" y="292" width="302" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="486" y="329" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">وجود یا نبود پپتید</text>
+<rect x="38" y="292" width="291" height="58" rx="8" fill="#f9e6d7" stroke="none" stroke-width="1"/>
+<text x="183.5" y="329" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">چین در تصویر</text>
+<text x="460" y="409" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">هر تفاوت در شاهد یا پیامد، مسیر تعمیم نتیجه را تغییر می‌دهد.</text>
 </svg>

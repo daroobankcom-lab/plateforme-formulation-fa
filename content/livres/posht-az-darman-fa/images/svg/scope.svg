@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 421" role="img" aria-label="هم‌خوانی سه شرط برای ارزیابی ادعا">
+<rect width="960" height="421" rx="16" fill="#f2f7f6"/>
+<rect x="693" y="42" width="219" height="87" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="802" y="94" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#fff">ترکیب</text>
+<rect x="360" y="42" width="313" height="87" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="516" y="93" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">ورودی‌ها و محدودیت‌ها</text>
+<path d="M353 86L285.8445989382101 210.71717340046695" fill="none" stroke="#1a4e65" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M296 207L283 216L283 200Z" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="693" y="163" width="219" height="87" rx="12" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="802" y="215" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#fff">کاربرد</text>
+<rect x="360" y="163" width="313" height="87" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="516" y="214" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">مخاطب، زمان و محل</text>
+<path d="M353 207L288.95101465184456 215.23486954476283" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M298 221L283 216L296 207Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="693" y="284" width="219" height="87" rx="12" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="802" y="336" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#fff">شاهد</text>
+<rect x="360" y="284" width="313" height="87" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="516" y="335" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">روش، نمونه و پیامد</text>
+<path d="M353 328L286.17999364001906 221.08798982403053" fill="none" stroke="#ad442a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M284 232L283 216L296 224Z" fill="#ad442a" stroke="#ad442a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="36" y="120" width="233" height="194" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="152" y="206" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#fff">بررسی امکان</text>
+<text x="152" y="244" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#fff">طرح ادعا</text>
+</svg>

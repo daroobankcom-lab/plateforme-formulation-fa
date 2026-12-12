@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 415" role="img" aria-label="تفاوت تغییر سد در کاربردهای همراه یا بدون انرژی">
+<rect width="960" height="415" rx="16" fill="#f2f7f6"/>
+<text x="166" y="65" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">مسیر با گرمای عمقی</text>
+<rect x="26" y="149" width="285" height="221" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="26" y="149" width="285" height="102" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="26.0" y="149.0" width="70.25" height="14.785714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="97.25" y="149.0" width="70.25" height="14.785714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="168.5" y="149.0" width="70.25" height="14.785714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="239.75" y="149.0" width="70.25" height="14.785714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="26.0" y="164.78571428571428" width="70.25" height="14.785714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="97.25" y="164.78571428571428" width="70.25" height="14.785714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="168.5" y="164.78571428571428" width="70.25" height="14.785714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="239.75" y="164.78571428571428" width="70.25" height="14.785714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M26 250.66000000000003L311 250.66000000000003" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="108" cy="305" r="39" fill="#e99062" stroke="#ad442a" stroke-width="4"/>
+<path d="M95 145l13 165l13 -165" fill="#f2f7f6" stroke="#ad442a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="84" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="108" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="132" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="108" cy="175" r="6" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="108" cy="204" r="5" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="228" cy="305" r="39" fill="#e99062" stroke="#ad442a" stroke-width="4"/>
+<path d="M215 145l13 165l13 -165" fill="#f2f7f6" stroke="#ad442a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="204" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="228" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="252" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="228" cy="175" r="6" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="228" cy="204" r="5" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="476" y="65" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">مسیر مکانیکی</text>
+<rect x="336" y="149" width="285" height="221" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="336" y="149" width="285" height="102" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="336.0" y="149.0" width="70.25" height="14.785714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="407.25" y="149.0" width="70.25" height="14.785714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="478.5" y="149.0" width="70.25" height="14.785714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="549.75" y="149.0" width="70.25" height="14.785714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="336.0" y="164.78571428571428" width="70.25" height="14.785714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="407.25" y="164.78571428571428" width="70.25" height="14.785714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="478.5" y="164.78571428571428" width="70.25" height="14.785714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="549.75" y="164.78571428571428" width="70.25" height="14.785714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M336 250.66000000000003L621 250.66000000000003" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M405 145l13 165l13 -165" fill="#f2f7f6" stroke="#ad442a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="394" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="418" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="442" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="418" cy="175" r="6" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="418" cy="204" r="5" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<path d="M525 145l13 165l13 -165" fill="#f2f7f6" stroke="#ad442a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="514" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="538" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="562" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="538" cy="175" r="6" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="538" cy="204" r="5" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="786" y="65" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">پوشش پیوسته</text>
+<rect x="646" y="149" width="285" height="221" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="646" y="149" width="285" height="102" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="646.0" y="149.0" width="70.25" height="14.785714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="717.25" y="149.0" width="70.25" height="14.785714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="788.5" y="149.0" width="70.25" height="14.785714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="859.75" y="149.0" width="70.25" height="14.785714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="646.0" y="164.78571428571428" width="70.25" height="14.785714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="717.25" y="164.78571428571428" width="70.25" height="14.785714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="788.5" y="164.78571428571428" width="70.25" height="14.785714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="859.75" y="164.78571428571428" width="70.25" height="14.785714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M646 250.66000000000003L931 250.66000000000003" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="704" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="728" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="752" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="824" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="848" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="872" cy="121" r="7" fill="#1a4e65" stroke="none" stroke-width="2"/>
+</svg>

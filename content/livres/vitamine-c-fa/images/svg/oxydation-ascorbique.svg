@@ -1,29 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" font-family="Vazirmatn, Tahoma, 'DejaVu Sans', sans-serif">
-  <title>مسیر اکسیداسیون ویتامین C</title>
-  <rect width="900" height="380" fill="#faf7f2"/>
-  <text x="450" y="40" font-size="22" text-anchor="middle" direction="rtl" fill="#22302b">مسیر اکسیداسیون ویتامین C</text>
-  <g stroke="#1e5c4f" stroke-width="2" fill="#e7f0e8">
-    <rect x="90" y="130" width="200" height="90" rx="12"/>
-    <rect x="350" y="130" width="200" height="90" rx="12"/>
-    <rect x="610" y="130" width="200" height="90" rx="12" fill="#f6e3c4" stroke="#a67c34"/>
-  </g>
-  <g text-anchor="middle" direction="rtl" fill="#22302b">
-    <text x="190" y="165" font-size="18" font-weight="bold">L-آسکوربیک اسید</text>
-    <text x="190" y="193" font-size="14">شکل فعال (احیاکننده)</text>
-    <text x="450" y="165" font-size="18" font-weight="bold">دهیدروآسکوربیک اسید</text>
-    <text x="450" y="193" font-size="14">اثر آنتی‌اکسیدانی کمتر</text>
-    <text x="710" y="165" font-size="18" font-weight="bold">محصولات تجزیه</text>
-    <text x="710" y="193" font-size="14">تغییر رنگ و کاهش اثر</text>
-  </g>
-  <g stroke="#1e5c4f" stroke-width="3" fill="#1e5c4f">
-    <line x1="296" y1="175" x2="344" y2="175"/><polygon points="344,175 332,169 332,181"/>
-    <line x1="556" y1="175" x2="604" y2="175"/><polygon points="604,175 592,169 592,181"/>
-  </g>
-  <g text-anchor="middle" direction="rtl" font-size="14" fill="#5b6b64">
-    <text x="320" y="152">اکسیژن، نور، گرما</text>
-    <text x="580" y="152">ادامه تجزیه</text>
-    <text x="320" y="240">فلزات (آهن، مس) تسریع می‌کنند</text>
-    <text x="580" y="240">pH بالا تسریع می‌کند</text>
-  </g>
-  <text x="450" y="320" font-size="14" text-anchor="middle" direction="rtl" fill="#5b6b64">نمودار آموزشی ساده‌شده؛ مراحل و محصولات واقعی به شرایط بستگی دارند.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="406" viewBox="0 0 960 406" font-family="Vazirmatn, Tahoma, sans-serif">
+<rect x="22" y="48" width="222" height="107" rx="8" fill="#edf6f4"/>
+<text x="133" y="93" font-size="31" font-weight="800" text-anchor="middle" direction="ltr" fill="#00776f">AscH−</text>
+<text x="133" y="133" font-size="24" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">احیاشده</text>
+<rect x="357" y="48" width="222" height="107" rx="8" fill="#edf6f4"/>
+<text x="468" y="93" font-size="31" font-weight="800" text-anchor="middle" direction="ltr" fill="#00776f">Asc•−</text>
+<text x="468" y="133" font-size="24" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">رادیکال</text>
+<rect x="697" y="48" width="222" height="107" rx="8" fill="#edf6f4"/>
+<text x="808" y="93" font-size="31" font-weight="800" text-anchor="middle" direction="ltr" fill="#00776f">DHA</text>
+<text x="808" y="133" font-size="24" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">اکسیدشده</text>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M250 99L352 99"/>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M336 108L352 99"/>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M336 90L352 99"/>
+<text x="302" y="80" font-size="25" font-weight="400" text-anchor="middle" direction="ltr" fill="#00776f">− e−</text>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M585 99L687 99"/>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M671 108L687 99"/>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M671 90L687 99"/>
+<text x="637" y="80" font-size="25" font-weight="400" text-anchor="middle" direction="ltr" fill="#00776f">− e−</text>
+<path fill="none" stroke="#486268" stroke-width="2" stroke-dasharray="none" d="M808 158L808 214"/>
+<path fill="none" stroke="#486268" stroke-width="2" stroke-dasharray="none" d="M808 214L133 214"/>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M133 214L133 161"/>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M142 177L133 161"/>
+<path fill="none" stroke="#00776f" stroke-width="4" stroke-dasharray="none" d="M124 177L133 161"/>
+<rect x="281" y="187" width="380" height="50" rx="8" fill="white"/>
+<text x="471" y="219" font-size="25" font-weight="800" text-anchor="middle" direction="rtl" fill="#0a393f">بازگشت با سامانهٔ کاهنده</text>
+<path fill="none" stroke="#b34d12" stroke-width="4" stroke-dasharray="none" d="M808 218L808 281"/>
+<path fill="none" stroke="#b34d12" stroke-width="4" stroke-dasharray="none" d="M799 265L808 281"/>
+<path fill="none" stroke="#b34d12" stroke-width="4" stroke-dasharray="none" d="M817 265L808 281"/>
+<rect x="678" y="289" width="259" height="84" rx="8" fill="#fff1dd"/>
+<text x="807" y="341" font-size="30" font-weight="800" text-anchor="middle" direction="ltr" fill="#b34d12">2,3-DKG</text>
+<path fill="none" stroke="#b34d12" stroke-width="4" stroke-dasharray="none" d="M670 331L516 331"/>
+<path fill="none" stroke="#b34d12" stroke-width="4" stroke-dasharray="none" d="M532 322L516 331"/>
+<path fill="none" stroke="#b34d12" stroke-width="4" stroke-dasharray="none" d="M532 340L516 331"/>
+<rect x="43" y="289" width="461" height="84" rx="8" fill="#fff1dd"/>
+<text x="273" y="341" font-size="25" font-weight="800" text-anchor="middle" direction="rtl" fill="#b34d12">شکست اسکلت و محصولات ثانویه</text>
 </svg>

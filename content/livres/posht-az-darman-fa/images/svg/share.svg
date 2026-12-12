@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" role="img" aria-label="مخرج متغیر و تعداد ثابت گروه مشخص">
+<rect width="960" height="410" rx="16" fill="#f2f7f6"/>
+<text x="673" y="62" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="28" font-weight="700" fill="#103e46">۳۰ از ۱۰۰</text>
+<rect x="518" y="90" width="310" height="234" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<circle cx="563" cy="125" r="18" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="618" cy="125" r="18" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="673" cy="125" r="18" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="728" cy="125" r="18" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="783" cy="125" r="18" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="563" cy="178" r="18" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="618" cy="178" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="673" cy="178" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="728" cy="178" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="783" cy="178" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="563" cy="231" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="618" cy="231" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="673" cy="231" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="728" cy="231" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="783" cy="231" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="563" cy="284" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="618" cy="284" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="673" cy="284" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="728" cy="284" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="783" cy="284" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<text x="673" y="375" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#1a4e65">سهم سی درصدی</text>
+<text x="278" y="62" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="28" font-weight="700" fill="#103e46">۳۰ از ۶۰</text>
+<rect x="123" y="90" width="310" height="234" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<circle cx="168" cy="125" r="18" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="223" cy="125" r="18" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="278" cy="125" r="18" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="333" cy="125" r="18" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="388" cy="125" r="18" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="168" cy="178" r="18" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="223" cy="178" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="278" cy="178" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="333" cy="178" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="388" cy="178" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="168" cy="231" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="223" cy="231" r="18" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<text x="278" y="375" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#1a4e65">سهم پنجاه درصدی</text>
+<path d="M507 211L454.0 211.0" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M462 218L448 211L462 204Z" fill="#103e46" stroke="#103e46" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</svg>

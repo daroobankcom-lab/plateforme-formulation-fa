@@ -1,16 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="Vazirmatn, Tahoma, 'DejaVu Sans', sans-serif">
-  <title>pH و پایداری ویتامین C</title>
-  <rect width="900" height="460" fill="#faf7f2"/>
-  <text x="450" y="40" font-size="22" text-anchor="middle" direction="rtl" fill="#22302b">رابطه تقریبی pH با پایداری و نفوذ L-AA</text>
-  <line x1="120" y1="380" x2="800" y2="380" stroke="#22302b" stroke-width="2"/>
-  <line x1="120" y1="380" x2="120" y2="90" stroke="#22302b" stroke-width="2"/>
-  <path d="M 150 120 C 260 130, 330 230, 430 300 S 650 360, 780 370" fill="none" stroke="#1e5c4f" stroke-width="4"/>
-  <path d="M 150 300 C 260 290, 360 250, 460 200 S 650 130, 780 110" fill="none" stroke="#a67c34" stroke-width="4" stroke-dasharray="10 6"/>
-  <g font-size="15" direction="rtl" text-anchor="middle" fill="#22302b">
-    <text x="450" y="415">pH (از اسیدی به خنثی)</text>
-    <text x="150" y="405">۲</text><text x="300" y="405">۴</text><text x="450" y="405">۶</text><text x="600" y="405">۸</text><text x="750" y="405">۱۰</text>
-  </g>
-  <g font-size="15" direction="rtl" fill="#1e5c4f"><text x="520" y="290">پایداری (خط پیوسته)</text></g>
-  <g font-size="15" direction="rtl" fill="#a67c34"><text x="520" y="180">نفوذ L-AA (خط خط‌چین)</text></g>
-  <text x="450" y="450" font-size="13" text-anchor="middle" direction="rtl" fill="#5b6b64">شکل تقریبی و آموزشی؛ این نمودار داده تجربی نیست و نقطه‌های دقیق باید از آزمون‌ها به دست آیند.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="495" viewBox="0 0 960 495" font-family="Vazirmatn, Tahoma, sans-serif">
+<rect x="110" y="85" width="800" height="310" rx="0" fill="#f6faf9"/>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 85L110 395"/>
+<text x="110" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">2</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M224.286 85L224.286 395"/>
+<text x="224.286" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">3</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M338.571 85L338.571 395"/>
+<text x="338.571" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">4</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M452.857 85L452.857 395"/>
+<text x="452.857" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">5</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M567.143 85L567.143 395"/>
+<text x="567.143" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">6</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M681.429 85L681.429 395"/>
+<text x="681.429" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">7</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M795.714 85L795.714 395"/>
+<text x="795.714" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">8</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M910 85L910 395"/>
+<text x="910" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">9</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 395L910 395"/>
+<text x="94" y="403" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">0</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 333L910 333"/>
+<text x="94" y="341" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">20</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 271L910 271"/>
+<text x="94" y="279" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">40</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 209L910 209"/>
+<text x="94" y="217" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">60</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 147L910 147"/>
+<text x="94" y="155" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">80</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 85L910 85"/>
+<text x="94" y="93" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">100</text>
+<path fill="none" stroke="#0a393f" stroke-width="2" stroke-dasharray="none" d="M110 395L910 395"/>
+<path fill="none" stroke="#0a393f" stroke-width="2" stroke-dasharray="none" d="M110 85L110 395"/>
+<text x="520" y="476" font-size="28" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">اسیدیتهٔ محیط بر مقیاس پی‌اچ</text>
+<text x="110" y="47" font-size="27" font-weight="800" text-anchor="start" direction="ltr" fill="#0a393f">HA (%)</text>
+<polyline fill="none" stroke-width="5" points="110.0,86.9 116.4,87.2 122.8,87.5 129.2,87.9 135.6,88.2 142.0,88.7 148.4,89.2 154.8,89.7 161.2,90.4 167.6,91.1 174.0,91.9 180.4,92.9 186.8,93.9 193.2,95.1 199.6,96.5 206.0,98.0 212.4,99.7 218.8,101.6 225.2,103.7 231.6,106.1 238.0,108.8 244.4,111.8 250.8,115.1 257.2,118.8 263.6,122.9 270.0,127.4 276.4,132.4 282.8,137.8 289.2,143.7 295.6,150.0 302.0,156.9 308.4,164.3 314.8,172.1 321.2,180.4 327.6,189.1 334.0,198.2 340.4,207.6 346.8,217.3 353.2,227.2 359.6,237.1 366.0,247.1 372.4,257.1 378.8,266.9 385.2,276.4 391.6,285.7 398.0,294.7 404.4,303.2 410.8,311.3 417.2,318.9 423.6,326.1 430.0,332.8 436.4,338.9 442.8,344.6 449.2,349.8 455.6,354.6 462.0,358.9 468.4,362.8 474.8,366.3 481.2,369.5 487.6,372.4 494.0,374.9 500.4,377.2 506.8,379.3 513.2,381.1 519.6,382.7 526.0,384.1 532.4,385.4 538.8,386.5 545.2,387.5 551.6,388.4 558.0,389.2 564.4,389.9 570.8,390.5 577.2,391.0 583.6,391.5 590.0,391.9 596.4,392.3 602.8,392.6 609.2,392.9 615.6,393.2 622.0,393.4 628.4,393.6 634.8,393.7 641.2,393.9 647.6,394.0 654.0,394.1 660.4,394.3 666.8,394.3 673.2,394.4 679.6,394.5 686.0,394.6 692.4,394.6 698.8,394.7 705.2,394.7 711.6,394.7 718.0,394.8 724.4,394.8 730.8,394.8 737.2,394.8 743.6,394.9 750.0,394.9 756.4,394.9 762.8,394.9 769.2,394.9 775.6,394.9 782.0,394.9 788.4,394.9 794.8,394.9 801.2,395.0 807.6,395.0 814.0,395.0 820.4,395.0 826.8,395.0 833.2,395.0 839.6,395.0 846.0,395.0 852.4,395.0 858.8,395.0 865.2,395.0 871.6,395.0 878.0,395.0 884.4,395.0 890.8,395.0 897.2,395.0 903.6,395.0 910.0,395.0" stroke-linejoin="round" stroke-dasharray="none" stroke="#00776f"/>
+<text x="910" y="47" font-size="24" font-weight="800" text-anchor="end" direction="ltr" fill="#00776f">pKa 4.2</text>
+<path fill="none" stroke="#00776f" stroke-width="5" stroke-dasharray="none" d="M749 39L797 39"/>
+<polyline fill="none" stroke-width="5" points="110.0,88.1 116.4,88.5 122.8,89.0 129.2,89.5 135.6,90.1 142.0,90.8 148.4,91.6 154.8,92.5 161.2,93.5 167.6,94.6 174.0,95.9 180.4,97.3 186.8,98.9 193.2,100.7 199.6,102.8 206.0,105.1 212.4,107.6 218.8,110.5 225.2,113.7 231.6,117.2 238.0,121.1 244.4,125.4 250.8,130.2 257.2,135.4 263.6,141.1 270.0,147.2 276.4,153.9 282.8,161.1 289.2,168.7 295.6,176.8 302.0,185.3 308.4,194.3 314.8,203.6 321.2,213.1 327.6,222.9 334.0,232.9 340.4,242.9 346.8,252.8 353.2,262.7 359.6,272.4 366.0,281.8 372.4,290.9 378.8,299.6 385.2,307.9 391.6,315.7 398.0,323.1 404.4,330.0 410.8,336.3 417.2,342.2 423.6,347.6 430.0,352.6 436.4,357.1 442.8,361.2 449.2,364.9 455.6,368.2 462.0,371.2 468.4,373.9 474.8,376.3 481.2,378.4 487.6,380.3 494.0,382.0 500.4,383.5 506.8,384.9 513.2,386.1 519.6,387.1 526.0,388.1 532.4,388.9 538.8,389.6 545.2,390.3 551.6,390.8 558.0,391.3 564.4,391.8 570.8,392.1 577.2,392.5 583.6,392.8 590.0,393.1 596.4,393.3 602.8,393.5 609.2,393.7 615.6,393.8 622.0,394.0 628.4,394.1 634.8,394.2 641.2,394.3 647.6,394.4 654.0,394.5 660.4,394.5 666.8,394.6 673.2,394.6 679.6,394.7 686.0,394.7 692.4,394.8 698.8,394.8 705.2,394.8 711.6,394.8 718.0,394.9 724.4,394.9 730.8,394.9 737.2,394.9 743.6,394.9 750.0,394.9 756.4,394.9 762.8,394.9 769.2,394.9 775.6,395.0 782.0,395.0 788.4,395.0 794.8,395.0 801.2,395.0 807.6,395.0 814.0,395.0 820.4,395.0 826.8,395.0 833.2,395.0 839.6,395.0 846.0,395.0 852.4,395.0 858.8,395.0 865.2,395.0 871.6,395.0 878.0,395.0 884.4,395.0 890.8,395.0 897.2,395.0 903.6,395.0 910.0,395.0" stroke-linejoin="round" stroke-dasharray="13 7" stroke="#b34d12"/>
+<text x="707" y="47" font-size="24" font-weight="800" text-anchor="end" direction="ltr" fill="#b34d12">pKa 4.0</text>
+<path fill="none" stroke="#b34d12" stroke-width="5" stroke-dasharray="13 7" d="M546 39L594 39"/>
+<polyline fill="none" stroke-width="5" points="110.0,85.0 116.4,85.0 122.8,85.0 129.2,85.0 135.6,85.0 142.0,85.0 148.4,85.0 154.8,85.0 161.2,85.0 167.6,85.0 174.0,85.0 180.4,85.0 186.8,85.0 193.2,85.0 199.6,85.0 206.0,85.0 212.4,85.0 218.8,85.0 225.2,85.0 231.6,85.0 238.0,85.0 244.4,85.0 250.8,85.0 257.2,85.0 263.6,85.0 270.0,85.0 276.4,85.0 282.8,85.0 289.2,85.0 295.6,85.0 302.0,85.0 308.4,85.0 314.8,85.0 321.2,85.0 327.6,85.0 334.0,85.1 340.4,85.1 346.8,85.1 353.2,85.1 359.6,85.1 366.0,85.1 372.4,85.1 378.8,85.1 385.2,85.2 391.6,85.2 398.0,85.2 404.4,85.2 410.8,85.3 417.2,85.3 423.6,85.3 430.0,85.4 436.4,85.4 442.8,85.5 449.2,85.5 455.6,85.6 462.0,85.7 468.4,85.8 474.8,85.9 481.2,86.0 487.6,86.2 494.0,86.3 500.4,86.5 506.8,86.7 513.2,87.0 519.6,87.3 526.0,87.6 532.4,87.9 538.8,88.3 545.2,88.8 551.6,89.3 558.0,89.8 564.4,90.5 570.8,91.2 577.2,92.1 583.6,93.0 590.0,94.1 596.4,95.3 602.8,96.7 609.2,98.2 615.6,99.9 622.0,101.9 628.4,104.0 634.8,106.5 641.2,109.2 647.6,112.3 654.0,115.6 660.4,119.4 666.8,123.5 673.2,128.1 679.6,133.1 686.0,138.6 692.4,144.5 698.8,151.0 705.2,157.9 711.6,165.4 718.0,173.3 724.4,181.6 730.8,190.4 737.2,199.6 743.6,209.0 750.0,218.7 756.4,228.6 762.8,238.6 769.2,248.6 775.6,258.5 782.0,268.2 788.4,277.8 794.8,287.0 801.2,295.9 807.6,304.4 814.0,312.4 820.4,320.0 826.8,327.1 833.2,333.7 839.6,339.8 846.0,345.4 852.4,350.5 858.8,355.2 865.2,359.5 871.6,363.3 878.0,366.8 884.4,370.0 890.8,372.8 897.2,375.3 903.6,377.5 910.0,379.5" stroke-linejoin="round" stroke-dasharray="4 7" stroke="#435981"/>
+<text x="504" y="47" font-size="24" font-weight="800" text-anchor="end" direction="ltr" fill="#435981">pKa 7.72</text>
+<path fill="none" stroke="#435981" stroke-width="5" stroke-dasharray="4 7" d="M329 39L377 39"/>
 </svg>

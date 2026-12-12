@@ -6,58 +6,70 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن، ۱۶ شکل و ۶ تصویر آموزشی و طرح جلد — ۹۲ صفحه (اندازه‌گیری‌شده)",
+  "statut": "نسخهٔ کامل بازنویسی‌شده: ۲۰ فصل اصلی، ۲۹ پیوست، ۹ فرمول با جمع دقیق ۱۰۰٫۰۰٪، ۳۳ شکل SVG، ۴۶۷ جدول — ۳۰۲ صفحهٔ واقعی A4 (اندازه‌گیری‌شده)",
   "cible": "فرمولاتورها، تولیدکنندگان محصولات مو، آرایشگران و سالن‌های رنگ و احیا، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۲)",
+  "objectifPages": "حداقل ۲۵۰ صفحهٔ واقعی A4؛ هدف کاری ۳۰۰ تا ۳۵۰. تعداد اندازه‌گیری‌شدهٔ کنونی: ۳۰۲ صفحه.",
   "protection": {
     "filigrane": false,
     "accesProtege": false
   },
   "chapitres": [
-    "chapitres/00-pishgoftar.md",
-    "chapitres/01-asib-shimiai-panj-porsesh.md",
-    "chapitres/02-anatomi-asib-kotikol-korteks.md",
-    "chapitres/03-chahar-masir-asib.md",
-    "chapitres/04-rangbari-mekanizm.md",
-    "chapitres/05-rang-daim-oksidan-ph.md",
-    "chapitres/06-ehyakonandehaye-gholiyayi.md",
-    "chapitres/07-safkonandeh-keratin-formaldehyde.md",
-    "chapitres/08-hararat-shishei-hababi.md",
-    "chapitres/09-sanjesh-asib-hasht-azmoon.md",
-    "chapitres/10-bazsazi-sathi-peyvand.md",
-    "chapitres/11-kargah-panj-formool-pas-asib.md",
-    "chapitres/12-imani-mavad-shimiai-erja.md",
-    "chapitres/13-edaa-barchasb-moghararat.md",
-    "chapitres/14-natije-giri.md",
-    "chapitres/15-vazhenameh.md",
-    "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/01-tarif-damneh-meyar.md",
+    "chapitres/02-sakhtar-saghe-kotikol-korteks.md",
+    "chapitres/03-tarkib-protein-shabakeh-payvand.md",
+    "chapitres/04-chahar-masir-asib.md",
+    "chapitres/05-melanin-rangbari.md",
+    "chapitres/06-rang-daim-nimedaim-mostaghim.md",
+    "chapitres/07-ehya-gholiyayi-safkonandeh.md",
+    "chapitres/08-formaldehyde-moghararat.md",
+    "chapitres/09-hararat-tanesh-mekaniki.md",
+    "chapitres/10-tarh-azmoon-tafsir.md",
+    "chapitres/11-azmoonhaye-sath-tasvir-takrarpaziri.md",
+    "chapitres/12-mavad-moraghebati-kationi-polimer.md",
+    "chapitres/13-bond-builder-marz-shavahed.md",
+    "chapitres/14-tarahi-mahsool-pos-az-rang.md",
+    "chapitres/15-formoolasi-paydari-tolid.md",
+    "chapitres/16-imani-moshtarif-arayeshgar.md",
+    "chapitres/17-edaa-barchasb-moghararat.md",
+    "chapitres/18-kargah-formool-1-8.md",
+    "chapitres/19-pervand-haye-karbordi.md",
+    "chapitres/20-morze-bazsazi-kholase-natije.md",
+    "chapitres/21-vazhenameh.md",
+    "chapitres/22-manabe.md",
+    "chapitres/23-pivashtha.md"
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار (00-plan.md)",
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۴",
-      "واژه‌نامه",
-      "منابع",
-      "پیوست‌ها",
-      "دربارهٔ نویسنده",
-      "۱۶ شکل SVG",
-      "۶ تصویر آموزشی",
-      "طرح جلد"
+      "۲۰ فصل اصلی",
+      "۲۹ پیوست کاربردی",
+      "واژه‌نامهٔ سه‌زبانه",
+      "منابع (۵۱ مرجع)",
+      "۹ فرمول کامل با جمع ۱۰۰٫۰۰٪",
+      "۳۳ شکل SVG",
+      "طرح جلد",
+      "صفحهٔ نویسنده"
     ],
-    "a_completer": [],
-    "plan": "content/livres/asib-shimiai-mo-bazsazi-fa/00-plan.md"
+    "a_completer": [
+      "بازبینی انسانی مستقل منابع و مقررات هر بازار هدف",
+      "آزمون‌های واقعی پایداری/چالش/اثربخشی روی فرمول‌ها (هیچ نتیجه‌ای جعل نشده است)"
+    ]
   },
-  "notesImages": "۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر آموزشی (شبیه‌سازی‌شده، با ذکر در شرح)؛ جلد «کتاب بیست و هشتم» با نگارهٔ رشتهٔ مو در گذار از سلامت به آسیب.",
+  "notesImages": "۳۳ شکل SVG فارسی بدون CDN در images/svg؛ ۶ تصویر آموزشی؛ جلد اختصاصی ۲۴۸۰×۳۵۰۸.",
   "couverture": "images/couverture/couverture-asib-shimiai-mo-bazsazi-fa.jpg",
   "stats": {
-    "mots": 21734,
-    "tableaux": 121,
-    "svg": 16,
+    "mots": 68755,
+    "tableaux": 467,
+    "svg": 33,
     "photos": 6,
-    "pagesReelles": 92,
-    "pagesReellesPdf": 92
-  }
+    "pagesReelles": 302,
+    "pagesReellesPdf": 302,
+    "sources": 51,
+    "formulesCompletes": 9
+  },
+  "frontMatter": [
+    "chapitres/00-shenasname.md",
+    "chapitres/99-darbareh-nevisande.md",
+    "chapitres/00-pishgoftar.md"
+  ],
+  "chapitresPrincipaux": 20
 }

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 451" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>برهم‌کنش دو عامل در امتیاز فرضی رگه</title>
+<defs><marker id="a-factorial" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="451" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">برهم‌کنش دو عامل در امتیاز فرضی رگه</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<path d="M94 362L824 362" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="68" y="370" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۰</text>
+<path d="M94 300L824 300" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="68" y="308" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۲</text>
+<path d="M94 238L824 238" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="68" y="246" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۴</text>
+<path d="M94 176L824 176" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="68" y="184" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۶</text>
+<path d="M94 114L824 114" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="68" y="122" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۸</text>
+<path d="M201 176L683 238" fill="none" stroke="#00756e" stroke-width="4"/>
+<circle cx="201" cy="176" r="9" fill="#00756e" stroke="none" stroke-width="2"/>
+<circle cx="683" cy="238" r="9" fill="#00756e" stroke="none" stroke-width="2"/>
+<text x="754" y="245" text-anchor="middle" font-size="22" font-weight="800" fill="#00756e" direction="rtl">آهسته</text>
+<path d="M201 207L683 114" fill="none" stroke="#a94624" stroke-width="4"/>
+<circle cx="201" cy="207" r="9" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="683" cy="114" r="9" fill="#a94624" stroke="none" stroke-width="2"/>
+<text x="754" y="121" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">سریع‌تر</text>
+<text x="201" y="412" text-anchor="middle" font-size="22" font-weight="400" fill="#073540" direction="rtl">ساختاردهندهٔ کمتر</text>
+<text x="683" y="412" text-anchor="middle" font-size="22" font-weight="400" fill="#073540" direction="rtl">ساختاردهندهٔ بیشتر</text>
+</svg>

@@ -1,38 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>مسیرهای ورود اکسیژن به محصول</title>
-  <rect width="900" height="500" fill="#faf7f2"/>
-  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">چهار مسیر ورود اکسیژن</text>
-
-  <!-- Recipient -->
-  <g>
-    <rect x="560" y="90" width="200" height="260" rx="12" fill="#ffffff" stroke="#9fb0a8" stroke-width="2"/>
-    <rect x="580" y="112" width="160" height="46" rx="6" fill="#eef4f0" stroke="#cdd8d1" stroke-dasharray="4 3"/>
-    <text direction="rtl" x="740" y="140" font-size="11.5" fill="#5b6b64">فضای سرِ ظرف</text>
-    <rect x="580" y="170" width="160" height="160" rx="6" fill="#e6f2ea" stroke="#9dc4ab"/>
-    <text direction="rtl" x="740" y="256" font-size="11.5" fill="#2f6b45">سرم ویتامین C</text>
-    <text direction="rtl" x="740" y="278" font-size="11" fill="#2f6b45">اکسیژن حل‌شده در فاز آبی</text>
-    <text direction="rtl" x="660" y="82" font-size="11.5" fill="#8f3f22">۱. هوای سرِ ظرف</text>
-  </g>
-
-  <g direction="rtl" font-size="11.5" fill="#22302b">
-    <rect x="60" y="90" width="460" height="74" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
-    <text x="504" y="116" font-size="12.5">۱. هوای باقی‌مانده در فضای سرِ ظرف</text>
-    <text x="504" y="140" fill="#8f3f22">راه‌حل: پرکردن کامل ظرف · بستهٔ پمپ بدون هوا · جایگزینی هوا با گاز بی‌اثر در تولید صنعتی</text>
-
-    <rect x="60" y="176" width="460" height="74" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
-    <text x="504" y="202" font-size="12.5">۲. اکسیژن حل‌شده در آب</text>
-    <text x="504" y="226" fill="#7d4a12">راه‌حل: گاززدایی ملایم، پرهیز از هم‌زدن شدید، استفاده از آب تازهٔ دیونیزه</text>
-
-    <rect x="60" y="262" width="460" height="74" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
-    <text x="504" y="288" font-size="12.5">۳. نفوذ از جنس بسته</text>
-    <text x="504" y="312" fill="#1f3a76">راه‌حل: شیشه، تیوب چندلایه؛ آزمون مهاجرت و بازبینی سازگاری بسته</text>
-
-    <rect x="60" y="348" width="460" height="74" rx="10" fill="#f0e6f4" stroke="#b99ccb"/>
-    <text x="504" y="374" font-size="12.5">۴. تماس مکرر با هوا در مصرف</text>
-    <text x="504" y="398" fill="#5b3f7a">راه‌حل: پمپ به‌جای جار و قطره‌چکان سنتی · بستن سریع درب · دست‌کاری کمتر</text>
-  </g>
-
-  <rect x="60" y="438" width="800" height="48" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
-  <text direction="rtl" x="844" y="462" font-size="11.5" fill="#22302b">قاعده: کاهش اکسیژن در دسترس، مؤثرتر از افزودن آنتی‌اکسیدان بیشتر است؛ نخست بسته، سپس فرمول.</text>
-  <text direction="rtl" x="844" y="480" font-size="11" fill="#5b6b64">هر تصمیم بسته‌بندی، در آزمون پایداری فصل ۸ خودش را نشان می‌دهد.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="515" viewBox="0 0 960 515" font-family="Vazirmatn, Tahoma, sans-serif">
+<rect x="253" y="116" width="401" height="362" rx="43" fill="#d7ece6"/>
+<rect x="269" y="133" width="369" height="330" rx="30" fill="#ffffff"/>
+<rect x="269" y="247" width="369" height="217" rx="26" fill="#bfdfdb"/>
+<rect x="269" y="247" width="369" height="55" rx="0" fill="#bfdfdb"/>
+<rect x="344" y="78" width="216" height="69" rx="8" fill="#0a393f"/>
+<rect x="413" y="27" width="360" height="36" rx="8" fill="#0a393f"/>
+<rect x="430" y="50" width="39" height="70" rx="8" fill="#0a393f"/>
+<text x="453" y="190" font-size="26" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">فضای بالای مایع</text>
+<text x="460" y="388" font-size="26" font-weight="800" text-anchor="middle" direction="rtl" fill="#0a393f">اکسیژن حل‌شده</text>
+<path fill="none" stroke="#00776f" stroke-width="5" stroke-dasharray="none" d="M387 211L387 322"/>
+<path fill="none" stroke="#00776f" stroke-width="5" stroke-dasharray="none" d="M378 306L387 322"/>
+<path fill="none" stroke="#00776f" stroke-width="5" stroke-dasharray="none" d="M396 306L387 322"/>
+<path fill="none" stroke="#00776f" stroke-width="5" stroke-dasharray="none" d="M526 317L526 207"/>
+<path fill="none" stroke="#00776f" stroke-width="5" stroke-dasharray="none" d="M535 223L526 207"/>
+<path fill="none" stroke="#00776f" stroke-width="5" stroke-dasharray="none" d="M517 223L526 207"/>
+<path fill="none" stroke="#b34d12" stroke-width="5" stroke-dasharray="none" d="M157 322L315 322"/>
+<path fill="none" stroke="#b34d12" stroke-width="5" stroke-dasharray="none" d="M299 331L315 322"/>
+<path fill="none" stroke="#b34d12" stroke-width="5" stroke-dasharray="none" d="M299 313L315 322"/>
+<text x="126" y="277" font-size="26" font-weight="800" text-anchor="middle" direction="rtl" fill="#b34d12">از دیواره</text>
+<path fill="none" stroke="#b34d12" stroke-width="5" stroke-dasharray="none" d="M134 95L336 95"/>
+<path fill="none" stroke="#b34d12" stroke-width="5" stroke-dasharray="none" d="M320 104L336 95"/>
+<path fill="none" stroke="#b34d12" stroke-width="5" stroke-dasharray="none" d="M320 86L336 95"/>
+<text x="152" y="54" font-size="26" font-weight="800" text-anchor="middle" direction="rtl" fill="#b34d12">از درزبندی</text>
+<path fill="none" stroke="#b34d12" stroke-width="5" stroke-dasharray="none" d="M794 165L592 165"/>
+<path fill="none" stroke="#b34d12" stroke-width="5" stroke-dasharray="none" d="M608 156L592 165"/>
+<path fill="none" stroke="#b34d12" stroke-width="5" stroke-dasharray="none" d="M608 174L592 165"/>
+<text x="822" y="124" font-size="26" font-weight="800" text-anchor="middle" direction="rtl" fill="#b34d12">با مکش هوا</text>
+<path fill="none" stroke="#0a393f" stroke-width="4" stroke-dasharray="none" d="M708 258L708 386"/>
+<path fill="none" stroke="#0a393f" stroke-width="4" stroke-dasharray="none" d="M699 370L708 386"/>
+<path fill="none" stroke="#0a393f" stroke-width="4" stroke-dasharray="none" d="M717 370L708 386"/>
+<text x="821" y="311" font-size="25" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">مصرف در</text>
+<text x="821" y="348" font-size="25" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">واکنش</text>
 </svg>

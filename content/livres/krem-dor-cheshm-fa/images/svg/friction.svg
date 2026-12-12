@@ -1,0 +1,24 @@
+<svg dir="ltr" font-family="Vazirmatn, sans-serif" role="img" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 920 470" xmlns="http://www.w3.org/2000/svg">
+<title>نیروی آغاز حرکت در مقایسه با لغزش پایدار</title>
+<defs><marker id="a-friction" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3"><path d="M0 0L6 3L0 6Z" fill="#00756e"></path></marker></defs>
+<rect fill="#f5f9f8" height="470" rx="14" stroke="none" stroke-width="1" width="920" x="0" y="0"></rect>
+<rect fill="#a94624" height="29" rx="3" stroke="none" stroke-width="1" width="9" x="874" y="24"></rect>
+<text direction="rtl" fill="#073540" font-size="27" font-weight="800" text-anchor="start" x="854" y="47">نیروی آغاز حرکت در مقایسه با لغزش پایدار</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"></path>
+<path d="M100 348L838 348" fill="none" stroke="#a3c8c1" stroke-width="2"></path>
+<text direction="rtl" fill="#073540" font-size="19" font-weight="400" text-anchor="middle" x="59" y="354">۰٫۰</text>
+<path d="M100 293L838 293" fill="none" stroke="#a3c8c1" stroke-width="2"></path>
+<text direction="rtl" fill="#073540" font-size="19" font-weight="400" text-anchor="middle" x="59" y="299">۰٫۲</text>
+<path d="M100 238L838 238" fill="none" stroke="#a3c8c1" stroke-width="2"></path>
+<text direction="rtl" fill="#073540" font-size="19" font-weight="400" text-anchor="middle" x="59" y="244">۰٫۴</text>
+<path d="M100 183L838 183" fill="none" stroke="#a3c8c1" stroke-width="2"></path>
+<text direction="rtl" fill="#073540" font-size="19" font-weight="400" text-anchor="middle" x="59" y="189">۰٫۶</text>
+<path d="M100 128L838 128" fill="none" stroke="#a3c8c1" stroke-width="2"></path>
+<text direction="rtl" fill="#073540" font-size="19" font-weight="400" text-anchor="middle" x="59" y="134">۰٫۸</text>
+<path d="M101 348L185 128C232 156 230 293 337 293L818 293" fill="none" stroke="#00756e" stroke-width="4"></path>
+<path d="M101 348L184 252Q250 278 330 279L818 279" fill="none" stroke="#a94624" stroke-dasharray="11 7" stroke-width="4"></path>
+<text direction="rtl" fill="#00756e" font-size="23" font-weight="800" text-anchor="middle" x="436" y="163">الف: شروع دشوارتر</text>
+<text direction="rtl" fill="#a94624" font-size="23" font-weight="800" text-anchor="middle" x="571" y="219">ب: شروع آسان‌تر</text>
+<text direction="rtl" fill="#073540" font-size="22" font-weight="800" text-anchor="middle" x="469" y="394">محور قائم: نیروی افقی بر حسب نیوتن</text>
+<text direction="rtl" fill="#3b5264" font-size="21" font-weight="400" text-anchor="middle" x="469" y="434">محور افقی: زمان در یک حرکت از چپ به راست</text>
+</svg>

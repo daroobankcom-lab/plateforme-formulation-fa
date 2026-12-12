@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 421" role="img" aria-label="تفاوت در مسیر حرارتی دو نمونهٔ هم‌فرمول">
+<rect width="960" height="421" rx="16" fill="#f2f7f6"/>
+<path d="M93 357L93.0 45.0" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M86 53L93 39L100 53Z" fill="#103e46" stroke="#103e46" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M93 357L878.0 357.0" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M870 350L884 357L870 364Z" fill="#103e46" stroke="#103e46" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="182" y="63" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">دما</text>
+<text x="667" y="391" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">زمان بعد از ذوب</text>
+<path d="M130 100Q170 120 241 203T826 313" fill="none" stroke="#1a4e65" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M130 100Q633 163 674 239T826 313" fill="none" stroke="#05786f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="130" cy="100" r="9" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="826" cy="313" r="10" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="677" y="78" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#05786f">کاهش آهسته‌تر</text>
+<text x="326" y="314" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#1a4e65">کاهش تندتر</text>
+</svg>

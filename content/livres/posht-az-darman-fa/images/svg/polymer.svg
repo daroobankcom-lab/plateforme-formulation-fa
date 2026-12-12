@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 427" role="img" aria-label="رفتارهای متفاوت سامانهٔ پلیمری بر بستر">
+<rect width="960" height="427" rx="16" fill="#f2f7f6"/>
+<rect x="27" y="55" width="210" height="253" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="39" y="260" width="186" height="34" rx="10" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<text x="132" y="371" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">گلوله‌شدن</text>
+<circle cx="66" cy="237" r="23" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="90" cy="203" r="23" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="114" cy="237" r="23" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="138" cy="203" r="23" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="162" cy="237" r="23" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="186" cy="203" r="23" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<rect x="259" y="55" width="210" height="253" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="271" y="260" width="186" height="34" rx="10" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<text x="364" y="371" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">ترک</text>
+<rect x="271" y="217" width="52" height="43" rx="5" fill="#ad442a" stroke="none" stroke-width="2"/>
+<rect x="337" y="217" width="52" height="43" rx="5" fill="#ad442a" stroke="none" stroke-width="2"/>
+<rect x="403" y="217" width="52" height="43" rx="5" fill="#ad442a" stroke="none" stroke-width="2"/>
+<rect x="491" y="55" width="210" height="253" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="503" y="260" width="186" height="34" rx="10" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<text x="596" y="371" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">پیوسته</text>
+<rect x="504" y="217" width="184" height="43" rx="10" fill="#05786f" stroke="none" stroke-width="2"/>
+<rect x="723" y="55" width="210" height="253" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="735" y="260" width="186" height="34" rx="10" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<text x="828" y="371" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">پخش اولیه</text>
+<circle cx="761" cy="136" r="20" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="806" cy="136" r="20" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="851" cy="136" r="20" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="896" cy="136" r="20" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="761" cy="185" r="20" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="806" cy="185" r="20" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="851" cy="185" r="20" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="896" cy="185" r="20" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="761" cy="234" r="20" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="806" cy="234" r="20" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="851" cy="234" r="20" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="896" cy="234" r="20" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<path d="M777 114L777.0 78.0" fill="none" stroke="#1a4e65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M770 86L777 72L784 86Z" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M827 114L827.0 78.0" fill="none" stroke="#1a4e65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M820 86L827 72L834 86Z" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M877 114L877.0 78.0" fill="none" stroke="#1a4e65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M870 86L877 72L884 86Z" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</svg>

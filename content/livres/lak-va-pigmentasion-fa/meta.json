@@ -1,61 +1,121 @@
 {
   "slug": "lak-va-pigmentasion-fa",
   "titre": "لک و هیپرپیگمانتاسیون",
-  "sousTitre": "از مسیر ساخت ملانین تا روشن‌کننده‌های علمی، محافظت از نور و کارگاه پنج فرمول",
+  "sousTitre": "زیست‌شناسی رنگ پوست، تشخیص افتراقی، محافظت نوری و کارگاه هشت فرمول",
+  "titreAnglais": "Hyperpigmentation: Biology, Differential Diagnosis, Photoprotection and Formulation",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه علوم پزشکی تهران — متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی",
+  "collection": "مجموعهٔ فرمولاسیون و بهداشت",
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد — ۱۲۰ صفحه (اندازه‌گیری‌شده)",
-  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "edition": "ویرایش دوم",
+  "annee": "۱۴۰۴",
+  "statut": "ویرایش دوم — بازنویسی علمی کامل: ۲۰ فصل اصلی در ۶ بخش + پیش‌گفتار، نتیجه‌گیری، واژه‌نامه، منابع و پیوست‌ها",
+  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان علوم آرایشی، مصرف‌کنندگان آگاه",
+  "objectifPages": "۲۵۰ تا ۴۰۰ صفحهٔ واقعی A4 (هدف: ۳۰۰ تا ۳۵۰)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
   },
-  "chapitres": [
+  "frontMatterFiles": [
     "chapitres/00-pishgoftar.md",
-    "chapitres/01-masir-melanin.md",
-    "chapitres/02-anvae-lak.md",
-    "chapitres/03-mohafezat-nour.md",
-    "chapitres/04-roshan-konandeha.md",
-    "chapitres/05-tarikibha-sinerji.md",
-    "chapitres/06-formoolasion-roshan.md",
-    "chapitres/07-sanjesh-natije.md",
-    "chapitres/08-melasma.md",
-    "chapitres/09-pih-pust-tire.md",
-    "chapitres/10-lak-daroui-hormoni.md",
-    "chapitres/11-barnameh-chandmahe.md",
-    "chapitres/12-edaa-mogharrarat.md",
-    "chapitres/13-kargah-panj-formool.md",
-    "chapitres/14-natije-giri.md",
-    "chapitres/15-vazhenameh.md",
-    "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
+    "chapitres/98-chegoneh-bekhanim.md",
     "chapitres/99-darbareh-nevisande.md"
+  ],
+  "pageAuteurFichier": "chapitres/99-darbareh-nevisande.md",
+  "photoAuteur": "images/auteur/dr-aria-moradkhani.jpg",
+  "couverture": "images/couverture/couverture.jpg",
+  "parts": [
+    {
+      "titre": "بخش یکم — زیست‌شناسی رنگ پوست",
+      "sousTitre": "از ملانوسیت تا پاسخ نوری؛ چرا پوست رنگ دارد و چه چیزی آن را تغییر می‌دهد",
+      "ligne": "فصل ۱ تا ۴",
+      "chapitres": [
+        "chapitres/01-rang-pust.md",
+        "chapitres/02-melanosyt-melanozom.md",
+        "chapitres/03-enteghal-melanozom.md",
+        "chapitres/04-nour-va-pust.md"
+      ]
+    },
+    {
+      "titre": "بخش دوم — تشخیص افتراقی",
+      "sousTitre": "هفت خانوادهٔ تیرگی و مرزهای ارجاع پزشکی",
+      "ligne": "فصل ۵ تا ۹",
+      "chapitres": [
+        "chapitres/05-naghsheh-tashkhis.md",
+        "chapitres/06-melasma.md",
+        "chapitres/07-pih.md",
+        "chapitres/08-lak-aftabi-kakomak.md",
+        "chapitres/09-lak-darouei-hormoni.md"
+      ]
+    },
+    {
+      "titre": "بخش سوم — محافظت نوری",
+      "sousTitre": "از فیزیک طیف خورشیدی تا طراحی واقع‌بینانهٔ محافظت روزانه",
+      "ligne": "فصل ۱۰ و ۱۱",
+      "chapitres": [
+        "chapitres/10-mohafezat-nouri.md",
+        "chapitres/11-gharardad-e-roozaneh-nour.md"
+      ]
+    },
+    {
+      "titre": "بخش چهارم — مواد روشن‌کننده و شواهد",
+      "sousTitre": "چه چیزی بررسی شده است، با چه غلظتی و با چه محدودیتی",
+      "ligne": "فصل ۱۲ تا ۱۴",
+      "chapitres": [
+        "chapitres/12-niacinamide-vitc.md",
+        "chapitres/13-azelaic-retinoid-digar.md",
+        "chapitres/14-arbutin-kojic-aha.md"
+      ]
+    },
+    {
+      "titre": "بخش پنجم — برنامه، فرمولاسیون و آزمون",
+      "sousTitre": "از روتین روزانه تا هشت فرمول کامل، پایداری و آزمون میکروبی",
+      "ligne": "فصل ۱۵ تا ۱۹",
+      "chapitres": [
+        "chapitres/15-barnameh-care.md",
+        "chapitres/16-formool-serm-niacinamide-vitc.md",
+        "chapitres/17-formool-azelaic-multi-aha.md",
+        "chapitres/18-formool-pih-barrier-sunscreen.md",
+        "chapitres/19-azmoon-paydari-micro.md"
+      ]
+    },
+    {
+      "titre": "بخش ششم — سنجش، ادعا و منابع",
+      "sousTitre": "اندازه‌گیری نتیجه، چارچوب ادعا، جمع‌بندی و پیوست‌های کاری",
+      "ligne": "فصل ۲۰ تا ۲۴",
+      "chapitres": [
+        "chapitres/20-sanjesh-natije-va-edaa.md"
+      ]
+    }
+  ],
+  "chapitres": [
+    "chapitres/21-natije-giri.md",
+    "chapitres/22-vazhenameh.md",
+    "chapitres/23-manabe.md",
+    "chapitres/24-pivashtha.md"
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار (00-plan.md)",
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۳",
-      "نتیجه‌گیری، واژه‌نامه، منابع، ۱۰ پیوست، دربارهٔ نویسنده",
-      "۸ بخش تکمیلی",
-      "۱۶ شکل SVG",
-      "۶ عکس آموزشی",
-      "طرح جلد"
+      "طرح ساختار در ۶ بخش و ۲۰ فصل",
+      "پیش‌گفتار و راهنمای خواندن",
+      "دربارهٔ نویسنده",
+      "فصل ۱ تا ۲۰",
+      "نتیجه‌گیری، واژه‌نامه، منابع، ۲۴ پیوست",
+      "۸ فرمول کامل (جمع ۱۰۰٫۰۰٪ با ممیزی مستقل)",
+      "۱۶ شکل SVG و ۶ تصویر آموزشی",
+      "جلد مینیمال"
     ],
-    "a_completer": [],
-    "plan": "content/livres/lak-va-pigmentasion-fa/00-plan.md"
+    "a_completer": []
   },
-  "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+  "notesImages": "۱۶ شکل SVG برداری با برچسب فارسی و بدون CDN؛ ۶ تصویر آموزشی شبیه‌سازی‌شده با ذکر صریح در شرح؛ جلد مینیمال علمی با عنوان فارسی.",
   "stats": {
-    "mots": 28155,
-    "tableaux": 148,
+    "mots": 39950,
+    "tableaux": 115,
+    "figures": 22,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 120,
-    "pagesReellesPdf": 120
+    "pagesReelles": 311,
+    "pagesReellesPdf": 311
   },
-  "couverture": "images/couverture/couverture.jpg"
+  "status": "ویرایش دوم — بازنویسی علمی کامل: ۲۰ فصل اصلی در ۶ بخش + پیش‌گفتار، نتیجه‌گیری، واژه‌نامه، منابع و ۱۲ پیوست"
 }
