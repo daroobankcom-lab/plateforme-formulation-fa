@@ -1,0 +1,63 @@
+{
+  "slug": "shampoo-bedoone-sls-sles-fa",
+  "titre": "شامپوی بدون SLS و SLES",
+  "sousTitre": "از شیمی چهار خانوادهٔ شوینده تا فرمول ملایم، کف مطلوب، پوست سر آرام و ادعای قابل دفاع",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل و بازبینی‌شده — ۱۹ فصل، ۵ فرمول، ۵ پیوست، متن ۲۹٬۱۱۸ واژه و PDF نهایی ۱۱۴ صفحه (هدف ۱۲۱)",
+  "cible": "فرمولاتورها، تولیدکنندگان محصولات مو و شوینده، آرایشگران و سالن‌ها، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۲۱)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-shampoo-bedoun-solfat-panj-porsesh.md",
+    "chapitres/02-shimi-shuyandeh-chahar-khanevadeh.md",
+    "chapitres/03-sls-sles-vagheiyat-moghararat.md",
+    "chapitres/04-jaygozinha-molayem.md",
+    "chapitres/05-memari-shampoo-bedoun-solfat.md",
+    "chapitres/06-kaf-entezar-va-vagheiyat.md",
+    "chapitres/07-eslahkonandeh-kationi.md",
+    "chapitres/08-ph-pust-sar-rang-mikrobiyota.md",
+    "chapitres/09-viskozite-paydari-negahdarandeh.md",
+    "chapitres/10-formool-pust-hassas-rangshode-mojad.md",
+    "chapitres/11-kargah-panj-formool-shampoo.md",
+    "chapitres/12-imani-avar-e-erja.md",
+    "chapitres/13-edaa-barchasb-moghararat.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۴",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "a_completer": [],
+    "plan": "content/livres/shampoo-bedoone-sls-sles-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر آموزشی (شبیه‌سازی‌شده، با ذکر در شرح)؛ جلد «کتاب بیست و ششم» با نگارهٔ بطری شامپو، حباب و تار مو.",
+  "couverture": "images/couverture/couverture-shampoo-bedoone-sls-sles-fa.jpg",
+  "stats": {
+    "mots": 29118,
+    "tableaux": 129,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 114,
+    "pagesFinales": 114
+  }
+}
