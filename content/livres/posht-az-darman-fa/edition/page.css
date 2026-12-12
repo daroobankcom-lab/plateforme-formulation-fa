@@ -1,0 +1,66 @@
+@font-face{font-family:Vazir;src:url(../../../public/fonts/vazirmatn-400.woff2);font-weight:400}
+@font-face{font-family:Vazir;src:url(../../../public/fonts/vazirmatn-800.woff2);font-weight:700 900}
+@font-face{font-family:Latin;src:url(../../../public/fonts/dejavu-sans.ttf)}
+:root{--ink:#162e3b;--sea:#086862;--deep:#103e46;--wash:#edf6f4;--rule:#c5d9d7;--rust:#9a4326;--muted:#435c66}
+*{box-sizing:border-box}
+body{font-synthesis:none;margin:0;color:var(--ink);font:12.7pt/1.9 Vazir,Latin,sans-serif;overflow-wrap:anywhere}
+main{margin:auto}h1,h2,h3,p,figure,blockquote,table{margin:0}
+h1,h2,h3,.kicker{break-after:avoid;break-inside:avoid;line-height:1.55;text-wrap:pretty}
+h1{font-size:23pt;color:var(--deep);margin:.22em 0 .75em;border-bottom:1.3pt solid var(--sea);padding-bottom:.34em}
+h2{font-size:16.2pt;color:var(--sea);margin:1.05em 0 .45em;padding-right:11px;border-right:3pt solid var(--sea)}
+h3{font-size:13.5pt;color:var(--rust);margin:1em 0 .35em}
+.kicker{font-size:11pt;font-weight:bold;color:var(--rust)}
+p{margin:0 0 .65em;orphans:3;widows:3;text-align:justify;text-align-last:start}
+p strong{color:var(--deep)}
+a{color:var(--sea);text-decoration:none}a:focus-visible{outline:2px solid var(--rust)}
+bdi,code{font-family:Latin,sans-serif;font-size:.88em;unicode-bidi:isolate;direction:ltr}
+.cite{display:inline;white-space:nowrap;color:var(--sea);font-size:.81em}
+.cite a{font-weight:bold}
+blockquote{background:var(--wash);border-radius:5px;border-right:3pt solid var(--sea);margin:.55em 0 .95em;padding:10px 15px;color:var(--deep);font-size:11.5pt;line-height:1.85;break-inside:avoid}
+blockquote p{margin:0;text-align:start}blockquote p strong:first-of-type{color:var(--sea)}
+.danger{background:#fff0e9;color:#642a20;border-color:#b53f21}.danger p strong:first-of-type{color:#9b3017}
+table{width:100%;border-spacing:0;font-size:11pt;line-height:1.7;margin:.6em 0 1.1em;border-bottom:1px solid var(--rule);table-layout:fixed}
+tr{break-inside:avoid}th,td{padding:6px 9px;vertical-align:top;text-align:start;border-left:1px solid var(--rule);border-top:1px solid var(--rule)}
+th:first-child,td:first-child{border-right:1px solid var(--rule)}th{background:var(--deep);color:white;border-color:#41676b;font-weight:bold}
+thead{display:table-header-group;break-after:avoid}tr:nth-child(even) td{background:#f2f7f7}td:first-child{color:var(--deep);font-weight:bold}
+.cols3 :first-child:is(th,td){width:24%}.cols2 :first-child:is(th,td){width:35%}
+#vazhe :is(th,td):first-child{width:21%}#vazhe :is(th,td):nth-child(2){width:24%}#vazhe td:nth-child(2){direction:ltr;text-align:left}
+#vazhe td code{font-size:.86em}
+.formula{font-size:10.2pt;line-height:1.58}.formula :is(th,td){padding:5px 7px}.formula :is(th,td):first-child{width:8%;text-align:center}
+.formula :is(th,td):nth-child(2){width:30%;direction:ltr;text-align:left}.formula :is(th,td):nth-child(3){width:13%;text-align:center;white-space:nowrap}
+.formula :is(th,td):nth-child(4){width:19%}.formula tbody tr:last-child td{background:#d4ede8;color:#08413c;font-weight:bold}
+figure{break-inside:avoid;margin:1.15em auto;width:100%;border-top:1px solid var(--rule);padding-top:.5em}
+figure img,figure svg{width:100%;height:auto;display:block;margin:auto}figure svg text{font-family:Vazir,sans-serif}
+figcaption{margin:.5em 0;color:var(--muted);font-size:10.6pt;line-height:1.75;text-align:start}
+figcaption strong{color:var(--sea)}
+#cover img{display:block;width:100%}#person{display:flex;align-items:center;gap:8mm;background:var(--wash);border-radius:6px;padding:5mm;margin-bottom:6mm}
+#person img{width:36mm;height:auto;border-radius:4px}#person p{margin:0;text-align:start}#person .by{font-size:17pt;font-weight:800;color:var(--deep)}
+#author{font-size:11.8pt;line-height:1.82}#author h2{font-size:14.5pt;margin:.7em 0 .4em}
+#toc a{display:flex;align-items:baseline;gap:.55em;font-size:11.7pt;line-height:1.94;padding:1px 0;color:var(--ink);break-inside:avoid}
+#toc i.builder{flex:1;border-bottom:1px dotted #90a9a8}#toc b{color:var(--sea);min-width:2.2em}#toc .num{font-weight:bold;color:var(--rust)}
+#toc h1{margin-bottom:.35em}.ref{break-inside:avoid;border-top:1px solid var(--rule);padding:5px 0 6px}
+.ref p{font-size:10.5pt;line-height:1.55;text-align:start;margin:0}.ref p:first-child strong{color:var(--sea);font-size:11pt}
+.ref p[dir]{font:9.3pt/1.45 Latin,sans-serif}.ref a[dir]{display:block;font:8.7pt/1.45 Latin,sans-serif;text-align:left;margin:.05em 0 .2em;text-decoration:underline;text-underline-offset:2px}
+@page{size:A4;margin:23mm 23mm 24mm;@top-left{content:'مراقبت پوستی پس از درمان‌های زیبایی';font:9pt Vazir;color:#536e77;direction:rtl}@bottom-left{content:counter(page,persian);font:bold 12pt Vazir;color:#106962}@bottom-right{content:'دکتر آریا مرادخانی     /     زیبولوژی';font:9pt Vazir;color:#536e77;direction:rtl}}
+@page front{margin:0;@top-left{content:none}@bottom-left{content:none}@bottom-right{content:none}}
+@media print{
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  #cover{page:front}#cover img{width:100%;height:296.9mm}
+  .screen{display:none}
+  article,nav{break-before:page}
+  .grid:has(.formula){break-inside:avoid}
+  .formula:has(tbody tr:nth-child(20)){line-height:1.44}
+  .formula:has(tbody tr:nth-child(20)) :is(th,td){padding:2px 6px}
+  #toc a{line-height:1.8}
+}
+@media screen{
+ html{background:#e4efed;scroll-padding-top:4.5em}
+ body{font-size:1.1rem}main{max-width:51rem;box-shadow:0 1em 3em #08363314;background:white}
+ article,nav{padding:clamp(1.25rem,6vw,4rem);border-bottom:solid .45rem var(--wash)}
+ .screen{position:sticky;z-index:2;top:0;display:flex;flex-wrap:wrap;justify-content:center;gap:1em;background:var(--deep);padding:.55rem 1rem}
+ .screen a{color:#fff;font-size:.96rem}.screen a:nth-child(2){color:#ffc3a8}
+ a:hover,#toc a:hover{text-decoration:underline;text-underline-offset:.25em}#toc a{line-height:1.65;padding:.42em 0}
+ article:target h1,.ref:target,h2:target{background:#ffedd9}figure:has(svg),.grid{overflow-x:auto}figure svg{min-width:33rem}
+ table{min-width:32rem}.formula{min-width:38rem}table.cols2{min-width:min(100%,25rem)}
+ @media(max-width:36rem){#person{flex-direction:column}h1{font-size:1.55em}h2{font-size:1.24em}p{text-align:start}.num{display:none}}
+}

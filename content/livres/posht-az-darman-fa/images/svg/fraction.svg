@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 438" role="img" aria-label="تغییر مطلق شاخص در سه نقطهٔ زمانی مثال">
+<rect width="960" height="438" rx="16" fill="#f2f7f6"/>
+<rect x="75" y="181" width="216" height="160" rx="10" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="183" y="155" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="27" font-weight="700" fill="#05786f">۲۰</text>
+<text x="184" y="397" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">پیگیری</text>
+<rect x="373" y="85" width="216" height="256" rx="10" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="481" y="59" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="27" font-weight="700" fill="#ad442a">۳۲</text>
+<text x="482" y="397" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">بعد از تغییر</text>
+<rect x="671" y="245" width="216" height="96" rx="10" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="779" y="219" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="27" font-weight="700" fill="#1a4e65">۱۲</text>
+<text x="780" y="397" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">پایه</text>
+<path d="M57 341L903 341" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M57 245L903 245" fill="none" stroke="#c09142" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 9"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 412" role="img" aria-label="سه تفاوت میان ادعا و سؤال پژوهش">
+<rect width="960" height="412" rx="16" fill="#f2f7f6"/>
+<text x="780" y="69" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="28" font-weight="700" fill="#05786f">وسیله</text>
+<rect x="635" y="102" width="290" height="83" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="780" y="151" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#fff">ورق تخصصی</text>
+<text x="780" y="250" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="48" font-weight="700" fill="#ad442a">≠</text>
+<rect x="635" y="288" width="290" height="83" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="780" y="337" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">کرم حاوی سیلیکون</text>
+<text x="473" y="69" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="28" font-weight="700" fill="#05786f">وضع بافت</text>
+<rect x="328" y="102" width="290" height="83" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="473" y="151" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#fff">اسکار موجود</text>
+<text x="473" y="250" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="48" font-weight="700" fill="#ad442a">≠</text>
+<rect x="328" y="288" width="290" height="83" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="473" y="337" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">پوست پیش از تشکیل اسکار</text>
+<text x="166" y="69" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="28" font-weight="700" fill="#05786f">هدف مطالعه</text>
+<rect x="21" y="102" width="290" height="83" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="166" y="151" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#fff">تغییر شدت</text>
+<text x="166" y="250" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="48" font-weight="700" fill="#ad442a">≠</text>
+<rect x="21" y="288" width="290" height="83" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="166" y="337" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">پیشگیری از بروز</text>
+</svg>

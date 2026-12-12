@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 424" role="img" aria-label="سه دسته عامل مؤثر بر مواجههٔ بافت با اسید">
+<rect width="960" height="424" rx="16" fill="#f2f7f6"/>
+<rect x="645" y="36" width="282" height="62" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="786" y="76" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#fff">فرمول</text>
+<rect x="645" y="112" width="282" height="124" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="786" y="164" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">نوع اسید و حلال</text>
+<text x="786" y="198" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">سهم آزاد و ظرفیت بافری</text>
+<path d="M786 254L630.6448773769666 309.9664416902853" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M641 314L625 312L636 301Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="333" y="36" width="282" height="62" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="474" y="76" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#fff">تماس</text>
+<rect x="333" y="112" width="282" height="124" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="474" y="164" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">وسعت درگیری</text>
+<text x="474" y="198" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">هم‌پوشانی با سایش</text>
+<path d="M474 254L479.382605093487 306.0318492370407" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M486 297L480 312L472 299Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="21" y="36" width="282" height="62" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="162" y="76" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#fff">پوست</text>
+<rect x="21" y="112" width="282" height="124" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="162" y="164" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">سلامت قبلی سطح</text>
+<text x="162" y="198" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">تفاوت‌های موضعی</text>
+<path d="M162 254L329.3111970855808 310.09277127724675" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M324 301L335 312L320 314Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="165" y="322" width="630" height="68" rx="12" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="480" y="364" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#fff">شدت مواجهه را با درصد کل یکسان نگیریم</text>
+</svg>

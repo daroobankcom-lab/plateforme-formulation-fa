@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 422" role="img" aria-label="نیروی تماس و انتقال ماده از استیک به بستر مدل">
+<rect width="960" height="422" rx="16" fill="#f2f7f6"/>
+<rect x="56" y="332" width="841" height="57" rx="10" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<rect x="86" y="311" width="515" height="19" rx="10" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="560" y="177" width="130" height="153" rx="18" fill="#f4ddb3" stroke="#c09142" stroke-width="3"/>
+<rect x="538" y="98" width="174" height="151" rx="10" fill="#05786f" stroke="none" stroke-width="2"/>
+<rect x="538" y="206" width="174" height="43" rx="10" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<path d="M625 34L625.0 78.0" fill="none" stroke="#ad442a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M632 70L625 84L618 70Z" fill="#ad442a" stroke="#ad442a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M258 174L484.0 174.0" fill="none" stroke="#05786f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M476 167L490 174L476 181Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="329" y="115" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="21" font-weight="700" fill="#103e46">حرکت روی بستر</text>
+<text x="791" y="67" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">نیروی عمودی</text>
+<text x="252" y="279" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">رد انتقال ماده</text>
+<text x="809" y="226" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">غلاف</text>
+</svg>

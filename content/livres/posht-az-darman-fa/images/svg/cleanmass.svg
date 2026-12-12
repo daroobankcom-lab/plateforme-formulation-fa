@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 417" role="img" aria-label="تراز جرم مواد تحویلی و بار واقعی در مثال شوینده">
+<rect width="960" height="417" rx="16" fill="#f2f7f6"/>
+<text x="823" y="74" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">دو مادهٔ تجاری</text>
+<rect x="326" y="38" width="380" height="55" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="326" y="38" width="380" height="55" rx="6" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="191" y="76" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">۱۰ گرم</text>
+<text x="823" y="169" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">نمک همراه</text>
+<rect x="326" y="133" width="380" height="55" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="688.52" y="133" width="17.48" height="55" rx="6" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="191" y="171" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">۰٫۴۶ گرم</text>
+<text x="823" y="264" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">آب همراه</text>
+<rect x="326" y="228" width="380" height="55" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="462.03999999999996" y="228" width="243.96" height="55" rx="6" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<text x="191" y="266" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">۶٫۴۲ گرم</text>
+<text x="823" y="359" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">سطح‌فعال</text>
+<rect x="326" y="323" width="380" height="55" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="587.44" y="323" width="118.56" height="55" rx="6" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="191" y="361" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">۳٫۱۲ گرم</text>
+</svg>

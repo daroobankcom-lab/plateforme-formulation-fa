@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 416" role="img" aria-label="خلاصهٔ یافته‌های گزارش شده در مطالعهٔ کیم با نشانه‌های کیفی">
+<rect width="960" height="416" rx="16" fill="#f2f7f6"/>
+<text x="682" y="59" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">پیش از سایش</text>
+<rect x="604" y="87" width="156" height="65" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<path d="M655 119L709 119" fill="none" stroke="#05786f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="604" y="166" width="156" height="65" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<path d="M655 198L709 198" fill="none" stroke="#05786f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="604" y="245" width="156" height="65" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<path d="M655 277L709 277" fill="none" stroke="#05786f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="502" y="59" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">بلافاصله</text>
+<rect x="424" y="87" width="156" height="65" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<path d="M502 141L502.0 103.0" fill="none" stroke="#ad442a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M495 111L502 97L509 111Z" fill="#ad442a" stroke="#ad442a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="424" y="166" width="156" height="65" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<path d="M502 220L502.0 182.0" fill="none" stroke="#ad442a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M495 190L502 176L509 190Z" fill="#ad442a" stroke="#ad442a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="424" y="245" width="156" height="65" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<path d="M502 299L502.0 261.0" fill="none" stroke="#ad442a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M495 269L502 255L509 269Z" fill="#ad442a" stroke="#ad442a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="322" y="59" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">روز اول</text>
+<rect x="244" y="87" width="156" height="65" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<path d="M322 141L322.0 103.0" fill="none" stroke="#ad442a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M315 111L322 97L329 111Z" fill="#ad442a" stroke="#ad442a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="244" y="166" width="156" height="65" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<path d="M295 198L349 198" fill="none" stroke="#05786f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="244" y="245" width="156" height="65" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<path d="M295 277L349 277" fill="none" stroke="#05786f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="142" y="59" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">روز دوم</text>
+<rect x="64" y="87" width="156" height="65" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<path d="M115 119L169 119" fill="none" stroke="#05786f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="64" y="166" width="156" height="65" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="142" y="205" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="20" font-weight="400" fill="#1a4e65">ذکر نشده</text>
+<rect x="64" y="245" width="156" height="65" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="142" y="284" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="20" font-weight="400" fill="#1a4e65">ذکر نشده</text>
+<text x="861" y="129" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">اتلاف آب</text>
+<text x="861" y="208" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">سرخی</text>
+<text x="861" y="287" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">آب‌گیری</text>
+<path d="M640 364L686 364" fill="none" stroke="#05786f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="782" y="372" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">سطح پایه</text>
+<path d="M193 385L193.0 349.0" fill="none" stroke="#ad442a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M186 357L193 343L200 357Z" fill="#ad442a" stroke="#ad442a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="338" y="373" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">افزایش نسبت به پایه</text>
+</svg>

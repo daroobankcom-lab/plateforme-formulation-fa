@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-label="سه جایگاه آب در سطح و سد">
+<rect width="960" height="400" rx="16" fill="#f2f7f6"/>
+<rect x="25" y="30" width="288" height="339" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="169" y="77" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">آب آزاد</text>
+<rect x="46" y="207" width="245" height="125" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="46" y="207" width="245" height="58" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="46.0" y="207.0" width="60.25" height="7.928571428571429" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="107.25" y="207.0" width="60.25" height="7.928571428571429" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="168.5" y="207.0" width="60.25" height="7.928571428571429" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="229.75" y="207.0" width="60.25" height="7.928571428571429" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="46.0" y="215.92857142857142" width="60.25" height="7.928571428571429" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="107.25" y="215.92857142857142" width="60.25" height="7.928571428571429" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="168.5" y="215.92857142857142" width="60.25" height="7.928571428571429" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="229.75" y="215.92857142857142" width="60.25" height="7.928571428571429" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M46 264.5L291 264.5" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M105 141q-26 27.3 -13 39a18.2 18.2 0 0 0 26 0q13 -11.700000000000001 -13 -39" fill="#87b5c9" stroke="#87b5c9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M165 141q-26 27.3 -13 39a18.2 18.2 0 0 0 26 0q13 -11.700000000000001 -13 -39" fill="#87b5c9" stroke="#87b5c9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M225 141q-26 27.3 -13 39a18.2 18.2 0 0 0 26 0q13 -11.700000000000001 -13 -39" fill="#87b5c9" stroke="#87b5c9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="336" y="30" width="288" height="339" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="480" y="77" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">شار بخار</text>
+<rect x="357" y="207" width="245" height="125" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="357" y="207" width="245" height="58" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="357.0" y="207.0" width="60.25" height="7.928571428571429" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="418.25" y="207.0" width="60.25" height="7.928571428571429" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="479.5" y="207.0" width="60.25" height="7.928571428571429" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="540.75" y="207.0" width="60.25" height="7.928571428571429" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="357.0" y="215.92857142857142" width="60.25" height="7.928571428571429" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="418.25" y="215.92857142857142" width="60.25" height="7.928571428571429" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="479.5" y="215.92857142857142" width="60.25" height="7.928571428571429" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="540.75" y="215.92857142857142" width="60.25" height="7.928571428571429" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M357 264.5L602 264.5" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M418 241L418.0 120.0" fill="none" stroke="#1a4e65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 10"/>
+<path d="M411 128L418 114L425 128Z" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M472 241L472.0 120.0" fill="none" stroke="#1a4e65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 10"/>
+<path d="M465 128L472 114L479 128Z" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M526 241L526.0 120.0" fill="none" stroke="#1a4e65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 10"/>
+<path d="M519 128L526 114L533 128Z" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="647" y="30" width="288" height="339" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="791" y="77" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">آب پیوندی</text>
+<rect x="668" y="207" width="245" height="125" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="668" y="207" width="245" height="58" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="668.0" y="207.0" width="60.25" height="7.928571428571429" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="729.25" y="207.0" width="60.25" height="7.928571428571429" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="790.5" y="207.0" width="60.25" height="7.928571428571429" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="851.75" y="207.0" width="60.25" height="7.928571428571429" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="668.0" y="215.92857142857142" width="60.25" height="7.928571428571429" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="729.25" y="215.92857142857142" width="60.25" height="7.928571428571429" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="790.5" y="215.92857142857142" width="60.25" height="7.928571428571429" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="851.75" y="215.92857142857142" width="60.25" height="7.928571428571429" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M668 264.5L913 264.5" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M737 212q-20 21.0 -10 30a14.0 14.0 0 0 0 20 0q10 -9.0 -10 -30" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M737 210L737 167" fill="none" stroke="#1a4e65" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M789 212q-20 21.0 -10 30a14.0 14.0 0 0 0 20 0q10 -9.0 -10 -30" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M789 210L789 167" fill="none" stroke="#1a4e65" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M841 212q-20 21.0 -10 30a14.0 14.0 0 0 0 20 0q10 -9.0 -10 -30" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M841 210L841 167" fill="none" stroke="#1a4e65" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="791" y="149" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="400" fill="#1a4e65">داخل سلول شاخی</text>
+</svg>

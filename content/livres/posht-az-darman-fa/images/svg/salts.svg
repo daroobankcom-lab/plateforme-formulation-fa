@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 474" role="img" aria-label="تغییرهای جرمی پس از فرض ثابت ماندن سهم فعال">
+<rect width="960" height="474" rx="16" fill="#f2f7f6"/>
+<text x="177" y="69" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">نمک همراه</text>
+<rect x="124" y="125" width="106" height="92" rx="3" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="177" y="371" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#1a4e65">۱۴۸ بیشتر</text>
+<text x="481" y="69" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">آب کل</text>
+<rect x="428" y="217" width="106" height="92" rx="3" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="481" y="371" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#ad442a">۱۴۸ کمتر</text>
+<text x="785" y="69" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">فعال کل</text>
+<rect x="732" y="217" width="106" height="5" rx="3" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="785" y="371" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#05786f">بدون تغییر</text>
+<path d="M49 217L909 217" fill="none" stroke="#103e46" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="481" y="434" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">تغییر به میلی‌گرم در صد گرم محصول</text>
+</svg>
