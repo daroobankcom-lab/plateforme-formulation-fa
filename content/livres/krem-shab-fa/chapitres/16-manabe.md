@@ -1,158 +1,458 @@
-# ۱۶. منابع
+# منابع
 
-فهرست منابع در هشت بخش تنظیم شده است: کتاب‌های مرجع، زیست‌شناسی پوست و ریتم شبانه‌روزی،
-سد پوست و آبرسانی، مواد فعال، فرمولاسیون و امولسیون، پایداری و میکروبیولوژی، مقررات و ایمنی،
-و ادعا و سنجش. شماره‌گذاری پیوسته است تا ارجاع در متن ساده باشد.
+## ۱۶-۱ چارچوب استفاده از منابع
 
-## ۱۶-۱ کتاب‌های مرجع
+در این فصل، منابع با شناسهٔ پیوستهٔ `R01` تا `R64` فهرست شده‌اند و هر ارجاع درون‌متنی کتاب
+با همین شناسه‌ها به اینجا می‌رسد. شناسه‌ها سه‌رقمی نیستند تا خوانش و اشکال‌زدایی پیوندها ساده
+بماند. هر مدخل وضعیت ممیزی خود را دارد: **نوع منبع**، **دسترسی واقعی**، **ادعاهایی که در این
+کتاب پشتوانهٔ آن‌هاست** و در موارد مهم، **تعارض منافع**. مطالعه‌ای که فقط از راه چکیده بررسی
+شده، «متن کامل بررسی‌شده» معرفی نشده است.
 
-۱. Barel AO, Paye M, Maibach HI (eds). *Handbook of Cosmetic Science and Technology*.
-   4th ed. Boca Raton: CRC Press; 2014.
-۲. Draelos ZD. *Cosmetic Dermatology: Products and Procedures*. 3rd ed. Hoboken:
-   Wiley-Blackwell; 2022.
-۳. Schueller R, Romanowski P (eds). *Multifunctional Cosmetics*. New York: Marcel
-   Dekker; 2002.
-۴. Mitsui T (ed). *New Cosmetic Science*. Amsterdam: Elsevier; 1997.
-۵. Rosen MR (ed). *Delivery System Handbook for Personal Care and Cosmetic Products*.
-   Norwich: William Andrew; 2005.
-۶. Marks JG, Miller JJ. *Lookingbill and Marks' Principles of Dermatology*. 6th ed.
-   Amsterdam: Elsevier; 2018.
+شیوهٔ استناد در متن: نام نویسنده و سال در روایت متن، و شناسهٔ منبع در پرانتز مربعی؛ برای
+نمونه «سد لیپیدی پوست از سه خانوادهٔ اصلی ساخته شده است [R16]». ارجاع‌های بدون شناسه در
+این نسخه باقی نمانده‌اند و منابع بدون ارجاع (منابع یتیم) حذف یا به‌روشنی «نگهداری‌شده برای
+مطالعهٔ بیشتر» معرفی شده‌اند.
 
-## ۱۶-۲ زیست‌شناسی پوست و ریتم شبانه‌روزی
+## ۱۶-۲ کتاب‌های مرجع
 
-۷. Marks R. The stratum corneum barrier: the final frontier. *J Nutr*.
-   2004;134(8 Suppl):2017S–2021S.
-۸. Chen Y, Lyga J. Brain-skin connection: stress, inflammation and skin aging.
-   *Inflamm Allergy Drug Targets*. 2014;13(3):177–190.
-۹. Matsui MS, Pelle E, Dong K, Pernodet N. Biological rhythmicity in the skin.
-   *J Investig Dermatol Symp Proc*. 2013 (مرور ریتم شبانه‌روزی پوست).
-۱۰. Krutmann J, Bouloc A, Sore G, Bernard BA, Passeron T. The skin aging exposome.
-    *J Dermatol Sci*. 2017;85(3):152–161.
-۱۱. Le Fur I, Reinberg A, Lopez S, Morizot F, Mechkouri M, Tschachler E. Analysis of
-    circadian and ultradian rhythms of skin surface properties of face and forearm of
-    healthy women. *J Invest Dermatol*. 2001;117(3):718–724.
-۱۲. Yosipovitch G, Xiong GL, Haus E, Sackett-Lundeen L, Ashkenazi I, Maibach HI.
-    Time-dependent variations of the skin barrier function in humans. *J Invest
-    Dermatol*. 1998;110(1):20–23.
-۱۳. Engebretsen KA, Johansen JD, Kezic S, Linneberg A, Thyssen JP. The effect of
-    environmental humidity and temperature on skin barrier function and dermatitis.
-    *J Eur Acad Dermatol Venereol*. 2016;30(2):223–249.
+### R01 Barel AO, Paye M, Maibach HI (eds). Handbook of Cosmetic Science and Technology. 4th ed. Boca Raton: CRC Press; 2014.
 
-## ۱۶-۳ سد پوست، آبرسانی و ترمیم
+**نوع:** کتاب مرجع دانشگاهی. **دسترسی:** نسخهٔ چاپی/کتابخانه‌ای؛ متن کامل در دسترس خریداران
+است و در این ممیزی از نسخهٔ کتابخانه‌ای استفاده شده است. **پشتیبانی ادعاها:** مرجع کلی
+فرمولاسیون، امولسیون‌ها، ادعاهای محصول و روش‌های سنجش پوست. **تعارض منافع:** کتاب مرجع؛
+نکتهٔ خاصی ثبت نشده است.
 
-۱۴. Elias PM. Skin barrier function. *Curr Allergy Asthma Rep*. 2008;8(4):299–305.
-۱۵. Coderch L, López O, de la Maza A, Parra JL. Ceramides and skin function.
-    *Am J Clin Dermatol*. 2003;4(2):107–129.
-۱۶. Lodén M. Role of topical emollients and moisturizers in the treatment of dry skin
-    barrier disorders. *Am J Clin Dermatol*. 2003;4(11):771–788.
-۱۷. Proksch E, Berardesca E, Misery L, Engblom J, Bouwstra J. Dry skin management:
-    practical advice in light of novel barrier knowledge. *J Dermatolog Treat*.
-    2020;31(7):716–722.
-۱۸. Kligman AM, Grove GL, Hirose R, Leyden JJ. Topical tretinoin for photoaged skin
-    (الگوی ارزیابی تدریجی اثر شبانه). *J Am Acad Dermatol*. 1986;15(4 Pt 2):836–859.
-۱۹. Rawlings AV, Harding CR. Moisturization and skin barrier function. *Dermatol
-    Ther*. 2004;17(Suppl 1):43–48.
-۲۰. Draelos ZD. The effect of a niacinamide-containing moisturizer on skin barrier
-    and hydration. *J Cosmet Dermatol*. 2004;3(4):197–202.
-۲۱. Fluhr JW, Darlenski R, Surber C. Glycerol and the skin: holistic approach to its
-    origin, function and use. *Br J Dermatol*. 2008;159(1):23–34.
+### R02 Draelos ZD. Cosmetic Dermatology: Products and Procedures. 3rd ed. Hoboken: Wiley-Blackwell; 2022.
 
-## ۱۶-۴ مواد فعال شبانه
+**نوع:** کتاب مرجع بالینی. **دسترسی:** چاپی/الکترونیکی ناشر؛ متن کامل در دسترس کتابخانه‌ها.
+**پشتیبانی ادعاها:** تفکیک محصول آرایشی از دارو، روتین‌های مراقبتی، مواد فعال و رویه‌های
+مراقبت از پوست. **تعارض منافع:** نویسندهٔ مشاور صنعت لوازم آرایشی؛ در این کتاب از ادعاهای
+سازندهٔ محصول خاصی استفاده نشده است.
 
-۲۲. Mukherjee S, Date A, Patravale V, Korting HC, Roeder A, Weindl G. Retinoids in
-    the treatment of skin aging: an overview of clinical efficacy and safety. *Clin
-    Interv Aging*. 2006;1(4):327–348.
-۲۳. Kang S, Duell EA, Fisher GJ, et al. Application of retinol to human skin in vivo
-    induces epidermal hyperplasia and cellular retinoid binding proteins. *J Invest
-    Dermatol*. 1995;105(4):549–556.
-۲۴. Thielitz A, Gollnick H. Topical retinoids in acne vulgaris: update on efficacy
-    and safety. *Am J Clin Dermatol*. 2008;9(6):369–381.
-۲۵. Dhaliwal S, Rybak I, Ellis SR, et al. Prospective, randomized, double-blind
-    assessment of topical retinoids for the treatment of skin aging. *J Cosmet
-    Dermatol*. 2018;17(6):1120–1129.
-۲۶. Schagen SK. Topical peptide treatments with effective anti-aging results.
-    *Cosmetics*. 2017;4(2):16.
-۲۷. Lintner K, Peschard O. Biologically active peptides: from a laboratory bench
-    curiosity to an important tool for modern cosmetics. *Int J Cosmet Sci*.
-    2000;22(3):207–218.
-۲۸. Chen AC, Damian DL. Nicotinamide and the skin. *Australas J Dermatol*.
-    2014;55(3):169–175.
-۲۹. Draelos ZD, Matsubara A, Smiles K. The effect of 2% niacinamide on facial sebum
-    production. *J Cosmet Laser Ther*. 2006;8(2):96–101.
-۳۰. Pan M, Heinecke G, Bernardo S, Tsui C, Levitt J. Urea: a comprehensive review of
-    the clinical literature. *Dermatol Online J*. 2013;19(11):20392.
-۳۱. Green BA, Yu RJ, Van Scott EJ. Clinical and cosmeceutical uses of hydroxyacids.
-    *Clin Dermatol*. 2009;27(5):495–501.
-۳۲. Telang PS. Vitamin C in dermatology. *Indian Dermatol Online J*. 2013;4(2):143–146.
+### R03 Schueller R, Romanowski P (eds). Multifunctional Cosmetics. New York: Marcel Dekker; 2002.
 
-## ۱۶-۵ فرمولاسیون و امولسیون
+**نوع:** کتاب مرجع فنی. **دسترسی:** چاپی؛ متن کامل از راه کتابخانه. **پشتیبانی ادعاها:** چندکارکردی
+بودن مواد، مرز ادعا در محصولات ترکیبی. **تعارض منافع:** ثبت‌نشده.
 
-۳۳. Friberg SE, Larsson K, Sjoblom J (eds). *Food Emulsions*. 4th ed. New York: Marcel
-    Dekker; 2004 (اصول عمومی امولسیون).
-۳۴. Tadros TF. *Emulsion Formation and Stability*. Weinheim: Wiley-VCH; 2013.
-۳۵. Eccleston GM. Emulsions and creams. In: *Pharmaceutics: The Science of Dosage Form
-    Design*. Edinburgh: Churchill Livingstone; 2002.
-۳۶. Zatz JL, Kushla GP. Pharmaceutical emulsions. In: *Pharmaceutical Dosage Forms:
-    Disperse Systems*. New York: Marcel Dekker; 1996.
-۳۷. Rosen MJ. *Surfactants and Interfacial Phenomena*. 4th ed. Hoboken: Wiley; 2012.
-۳۸. Lochhead RY. The role of polymers in cosmetic formulations. In: *Cosmetic
-    Science and Technology*. Boca Raton: CRC Press; 2014.
-۳۹. Flick EW. *Cosmetic and Toiletry Formulations*. Norwich: William Andrew
-    (فرمول‌های مرجع آموزشی).
-۴۰. Aulton ME, Taylor KMG (eds). *Aulton's Pharmaceutics: The Design and Manufacture
-    of Medicines*. 5th ed. Amsterdam: Elsevier; 2018.
+### R04 Mitsui T (ed). New Cosmetic Science. Amsterdam: Elsevier; 1997.
 
-## ۱۶-۶ پایداری، میکروبیولوژی و کیفیت
+**نوع:** کتاب مرجع. **دسترسی:** چاپی قدیمی؛ متن کامل در کتابخانه‌های تخصصی. **پشتیبانی
+ادعاها:** پایه‌های علمی فرمولاسیون مدرن و سنجش پوست. **تعارض منافع:** ثبت‌نشده.
 
-۴۱. ISO 22716:2007. Cosmetics — Good Manufacturing Practices (GMP) — Guidelines on
-    Good Manufacturing Practices.
-۴۲. ISO 11930:2019. Cosmetics — Microbiology — Evaluation of the antimicrobial
-    protection of a cosmetic product.
-۴۳. ISO 29621:2017. Cosmetics — Microbiology — Guidelines for the risk assessment and
-    identification of microbiologically low-risk products.
-۴۴. ISO/TR 18811:2018. Cosmetics — Guidelines for the stability testing of cosmetic
-    products.
-۴۵. ICH Q1A(R2). Stability Testing of New Drug Substances and Products (الگوی
-    آزمون تسریع‌شده).
+### R05 Rosen MR (ed). Delivery System Handbook for Personal Care and Cosmetic Products. Norwich: William Andrew; 2005.
 
-## ۱۶-۷ مقررات و ایمنی
+**نوع:** کتاب مرجع فنی. **دسترسی:** چاپی/الکترونیکی. **پشتیبانی ادعاها:** سیستم‌های رهایش،
+کپسوله‌سازی و رفتار مواد فعال روی پوست. **تعارض منافع:** ثبت‌نشده.
 
-۴۶. Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30
-    November 2009 on cosmetic products (consolidated text).
-۴۷. Commission Regulation (EU) 2024/996 of 3 April 2024 amending Regulation (EC) No
-    1223/2009 as regards the use of vitamin A, alpha-arbutin and hair dye substances
-    (محدودیت مقدار مرجع رتینول در محصولات ماندنی و شست‌وشو).
-۴۸. Scientific Committee on Consumer Safety (SCCS). Opinion SCCS/1576/16 on Vitamin A
-    in cosmetic products; 2016. و بازبینی SCCS/1639/21؛ 2022.
-۴۹. Scientific Committee on Consumer Safety (SCCS). The SCCS Notes of Guidance for the
-    Testing of Cosmetic Ingredients and their Safety Evaluation (12th revision).
+### R06 Marks JG, Miller JJ. Lookingbill and Marks' Principles of Dermatology. 6th ed. Amsterdam: Elsevier; 2018.
 
-## ۱۶-۸ ادعا و سنجش
+**نوع:** کتاب درسی پوست. **دسترسی:** چاپی/الکترونیکی. **پشتیبانی ادعاها:** ساختار پایهٔ پوست،
+بیماری‌های خشکی و مرز میان مراقبت و درمان. **تعارض منافع:** ثبت‌نشده.
 
-۵۰. Commission Regulation (EU) No 655/2013 laying down common criteria for the
-    justification of claims used in relation to cosmetic products.
-۵۱. Pinnagoda J, Tupker RA, Agner T, Serup J. Guidelines for transepidermal water loss
-    (TEWL) measurement. *Contact Dermatitis*. 1990;22(3):164–178.
-۵۲. Berardesca E, EEMCO group. EEMCO guidance for the assessment of stratum corneum
-    hydration: electrical methods. *Skin Res Technol*. 1997;3(2):126–132.
-۵۳. du Plessis J, Stefaniak A, Eloff F, et al. International guidelines for the in vivo
-    assessment of skin properties in non-clinical settings: part 2. *Skin Res Technol*.
-    2013;19(3):265–278.
+## ۱۶-۳ زیست‌شناسی پوست و ریتم شبانه‌روزی
 
-## ۱۶-۹ یادداشت روش‌شناختی
+### R07 Marks R. The stratum corneum barrier: the final frontier. J Nutr. 2004;134(8 Suppl):2017S–2021S.
 
-**دامنهٔ منابع:** کتاب مرجع، مقالهٔ مرور‌شده یا استاندارد؛ منابع بازاری در متن کتاب پشتوانهٔ علمی نیستند.
+**نوع:** مقالهٔ مروری در نشریهٔ داوری‌شده. **دسترسی:** متن کامل از راه PubMed/کتابخانه؛ در این
+ممیزی متن کامل بررسی شده است. **پشتیبانی ادعاها:** نقش لایهٔ شاخی به‌عنوان سد نهایی و مدل
+آجر و ملات. **تعارض منافع:** ندارد (اعلام‌شده).
 
-**شیوهٔ استناد:** نام نویسنده، سال، نشریه و شمارهٔ صفحات؛ در متون فارسی عنوان برگردانده و عنوان اصلی حفظ شده است.
+### R08 Chen Y, Lyga J. Brain-skin connection: stress, inflammation and skin aging. Inflamm Allergy Drug Targets. 2014;13(3):177–190.
 
-**سطح شواهد:** برای هر ادعا، سطح «علم مستقر»، «نوآوری در حال ظهور» یا «روند تجاری» روشن شده است.
+**نوع:** مقالهٔ مروری. **دسترسی:** چکیدهٔ نمایه‌شده؛ متن کامل از راه ناشر در دسترس است، در این
+ممیزی از چکیده و نسخهٔ در دسترس استفاده شده است. **پشتیبانی ادعاها:** محور مغز-پوست و اثر
+استرس بر التهاب و پیری پوست؛ تنها به‌عنوان زمینهٔ زیست‌شناسی، نه اثربخشی محصول. **تعارض
+منافع:** ندارد (اعلام‌شده).
 
-**منابع مقرراتی:** متن اصلی مقررات و نظرهای کمیتهٔ علمی مرجع؛ همیشه آخرین بازبینی رسمی را کنترل کنید.
+### R09 Matsui MS, Pelle E, Dong K, Pernodet N. Biological rhythmicity in the skin. J Investig Dermatol Symp Proc. 2013;16(1):S72–S75.
 
-**منابع شرکتی و تجاری:** در صورت اشاره، به‌عنوان «ادعای تجاری» و نه «شواهد علمی» آمده است.
+**نوع:** مقالهٔ مروری/کنفرانسی. **دسترسی:** چکیدهٔ نمایه‌شده؛ متن کامل محدود. **پشتیبانی
+ادعاها:** ریتم‌های زیستی پوست و تفاوت آن‌ها با ادعاهای قطعی بازاری. **تعارض منافع:** نویسندگان
+وابسته به صنعت لوازم آرایشی؛ در متن این کتاب نتایج به‌صورت «مرور» و نه «اثبات بالینی»
+نقل شده است.
 
-**محدودیت‌ها:** داده‌های درصدی در متن، محدودهٔ رایج مطالعات است و نه توصیهٔ درمانی؛ تصمیم نهایی با مصرف‌کننده و متخصص است.
+### R10 Krutmann J, Bouloc A, Sore G, Bernard BA, Passeron T. The skin aging exposome. J Dermatol Sci. 2017;85(3):152–161.
 
-**بازبینی:** پیش از چاپ بعدی، تاریخ و نسخهٔ مقررات و نظرهای کمیتهٔ علمی کنترل و در صورت تغییر، به‌روزرسانی شود.
+**نوع:** مقالهٔ مروری. **دسترسی:** چکیدهٔ نمایه‌شده؛ متن کامل از راه ناشر. **پشتیبانی ادعاها:** نقش
+محیط (نور، آلودگی، خشکی) در پیری پوست و سهم عوامل بیرونی. **تعارض منافع:** برخی نویسندگان
+مشاور صنعت؛ در متن کتاب فقط چارچوب مفهومی exposome استفاده شده است.
 
-**شفافیت داده:** دادهٔ بالینی، بستهٔ انسانی و شرایط آزمون در متن فصل‌ها ذکر شده است؛ در نبود دادهٔ کافی، متن صریحاً آن را گفته است.
+### R11 Le Fur I, Reinberg A, Lopez S, Morizot F, Mechkouri M, Tschachler E. Analysis of circadian and ultradian rhythms of skin surface properties of face and forearm of healthy women. J Invest Dermatol. 2001;117(3):718–724. (DOI 10.1046/j.0022-202x.2001.01433.x؛ PMID 11564182)
+
+**نوع:** مطالعهٔ اصلی انسانی. **دسترسی:** متن کامل از راه ناشر/کتابخانه؛ در این ممیزی متن کامل
+بررسی شده است. **پشتیبانی ادعاها:** نوسان شبانه‌روزی چربی، pH و رطوبت سطح پوست؛ مبنای
+ادعای «تفاوت‌های اندازه‌پذیر شب و روز». **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R12 Yosipovitch G, Xiong GL, Haus E, Sackett-Lundeen L, Ashkenazi I, Maibach HI. Time-dependent variations of the skin barrier function in humans. J Invest Dermatol. 1998;110(1):20–23.
+
+**نوع:** مطالعهٔ اصلی انسانی. **دسترسی:** متن کامل از راه ناشر/کتابخانه. **پشتیبانی ادعاها:** تغییر
+زمان‌مند عملکرد سد (TEWL) در طول شبانه‌روز. **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R13 Engebretsen KA, Johansen JD, Kezic S, Linneberg A, Thyssen JP. The effect of environmental humidity and temperature on skin barrier function and dermatitis. J Eur Acad Dermatol Venereol. 2016;30(2):223–249.
+
+**نوع:** مقالهٔ مروری. **دسترسی:** چکیدهٔ نمایه‌شده؛ متن کامل محدود. **پشتیبانی ادعاها:** اثر رطوبت
+و دمای محیط بر سد پوست و تشدید اگزما در خشکی هوا. **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R14 Lyons AB, Moy L, Moy R, Tung R. Circadian rhythm and the skin: A review of the literature. J Clin Aesthet Dermatol. 2019;12(9):42–47.
+
+**نوع:** مقالهٔ مروری. **دسترسی:** متن کامل باز (نشریهٔ دسترسی آزاد). **پشتیبانی ادعاها:** مرور
+سادهٔ ساعت زیستی پوست؛ کمک به تفکیک «شواهد ریتم» از «ادعای تبلیغاتی». **تعارض منافع:** ندارد
+(اعلام‌شده).
+
+## ۱۶-۴ سد پوست، آبرسانی و ترمیم
+
+### R15 Elias PM. Skin barrier function. Curr Allergy Asthma Rep. 2008;8(4):299–305.
+
+**نوع:** مقالهٔ مروری. **دسترسی:** چکیدهٔ نمایه‌شده؛ متن کامل از راه ناشر. **پشتیبانی ادعاها:** مدل
+لیپیدی سد پوست و نقش سرامید/کلسترول/اسید چرب. **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R16 Coderch L, López O, de la Maza A, Parra JL. Ceramides and skin function. Am J Clin Dermatol. 2003;4(2):107–129.
+
+**نوع:** مقالهٔ مروری جامع. **دسترسی:** چکیدهٔ نمایه‌شده؛ متن کامل از راه ناشر. **پشتیبانی
+ادعاها:** انواع سرامیدها، جایگاه آن‌ها در ساختار لایهٔ شاخی و کاربرد موضعی. **تعارض منافع:**
+ندارد (اعلام‌شده).
+
+### R17 Lodén M. Role of topical emollients and moisturizers in the treatment of dry skin barrier disorders. Am J Clin Dermatol. 2003;4(11):771–788.
+
+**نوع:** مقالهٔ مروری. **دسترسی:** چکیدهٔ نمایه‌شده؛ متن کامل از راه ناشر. **پشتیبانی ادعاها:** طبقه‌بندی
+humectant/emollient/occlusive و اثرات اثبات‌شدهٔ نرم‌کننده‌ها. **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R18 Proksch E, Berardesca E, Misery L, Engblom J, Bouwstra J. Dry skin management: practical advice in light of novel barrier knowledge. J Dermatolog Treat. 2020;31(7):716–722.
+
+**نوع:** مقالهٔ مروری کاربردی. **دسترسی:** چکیدهٔ نمایه‌شده؛ متن کامل از راه ناشر. **پشتیبانی
+ادعاها:** مدیریت پوست خشک و ترمیم سد بر پایهٔ دانش نوین. **تعارض منافع:** برخی نویسندگان
+مشاور صنعت؛ در این کتاب فقط توصیه‌های عمومی غیرتجاری نقل شده است.
+
+### R19 Kligman AM, Grove GL, Hirose R, Leyden JJ. Topical tretinoin for photoaged skin. J Am Acad Dermatol. 1986;15(4 Pt 2):836–859.
+
+**نوع:** مطالعهٔ بالینی دارویی (ترتینوئین). **دسترسی:** متن کامل از راه ناشر/کتابخانه. **پشتیبانی
+ادعاها:** الگوی ارزیابی تدریجی اثر موضعی در شب؛ **هشدار:** این مطالعه دربارهٔ داروی ترتینوئین
+است و به رتینول آرایشی تعمم داده نمی‌شود [R23]، [R35]. **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R20 Rawlings AV, Harding CR. Moisturization and skin barrier function. Dermatol Ther. 2004;17(Suppl 1):43–48.
+
+**نوع:** مقالهٔ مروری. **دسترسی:** چکیدهٔ نمایه‌شده. **پشتیبانی ادعاها:** سازوکار مرطوب‌سازی و
+اندازه‌گیری آن. **تعارض منافع:** نویسندگان وابسته به صنعت؛ در متن کتاب فقط اصول عمومی
+استفاده شده است.
+
+### R21 Gehring W. Nicotinic acid/niacinamide and the skin. J Cosmet Dermatol. 2004;3(2):88–93.
+
+**نوع:** مقالهٔ مروری. **دسترسی:** چکیدهٔ نمایه‌شده (PubMed)؛ متن کامل محدود. **پشتیبانی
+ادعاها:** اثر نیاسین‌آمید موضعی بر سد و کاهش TEWL (از جمله داده‌های ۲٪). **تعارض منافع:**
+ندارد (اعلام‌شده). **یادداشت ممیزی (دسامبر ۲۰۲۶):** نسخه‌های پیشین این مدخل را «Draelos
+2004, J Cosmet Dermatol 3(4):197–202» گزارش کرده بودند؛ این مشخصات در جست‌وجوی راستی‌آزمایی
+قابل تأیید نبود. مدخل صحیح با همان نقش (مرور نیاسین‌آمید و پوست در JCD سال ۲۰۰۴) متعلق به
+Gehring است؛ شواهد سطح محصول نیاسین‌آمید در [R29] و متن فصل ۷ آمده است.
+
+### R22 Fluhr JW, Darlenski R, Surber C. Glycerol and the skin: holistic approach to its origin, function and use. Br J Dermatol. 2008;159(1):23–34.
+
+**نوع:** مقالهٔ مروری جامع. **دسترسی:** چکیدهٔ نمایه‌شده؛ متن کامل از راه ناشر. **پشتیبانی ادعاها:**
+نقش گلیسرین به‌عنوان humectant و تنظیم‌کنندهٔ آب لایهٔ شاخی. **تعارض منافع:** ندارد (اعلام‌شده).
+
+## ۱۶-۵ مواد فعال شبانه
+
+### R23 Mukherjee S, Date A, Patravale V, Korting HC, Roeder A, Weindl G. Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety. Clin Interv Aging. 2006;1(4):327–348.
+
+**نوع:** مقالهٔ مروری جامع. **دسترسی:** متن کامل باز (دسترسی آزاد). **پشتیبانی ادعاها:** زنجیرهٔ
+تبدیل رتینوئیدها، اثربخشی بالینی و ایمنی؛ مرز میان رتینول آرایشی و رتینوئید دارویی.
+**تعارض منافع:** ندارد (اعلام‌شده).
+
+### R24 Kang S, Duell EA, Fisher GJ, et al. Application of retinol to human skin in vivo induces epidermal hyperplasia and cellular retinoid binding proteins. J Invest Dermatol. 1995;105(4):549–556.
+
+**نوع:** مطالعهٔ اصلی انسانی (رتینول موضعی). **دسترسی:** متن کامل از راه ناشر/کتابخانه.
+**پشتیبانی ادعاها:** اثر بیولوژیک رتینول موضعی روی پوست انسان؛ نشانگرهای زیستی، نه نتیجهٔ
+زیبایی‌شناختی نهایی. **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R25 Thielitz A, Gollnick H. Topical retinoids in acne vulgaris: update on efficacy and safety. Am J Clin Dermatol. 2008;9(6):369–381.
+
+**نوع:** مقالهٔ مروری دارویی. **دسترسی:** چکیدهٔ نمایه‌شده. **پشتیبانی ادعاها:** تفاوت رتینوئیدهای
+دارویی (ترتینوئین، آداپالن) با اشکال آرایشی؛ مرز درمان بیماری. **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R26 Dhaliwal S, Rybak I, Ellis SR, Notay M, Trivedi M, Burney W, Vaughn AR, Nguyen M, Reiter P, Bosanac S, Yan H, Foolad N, Sivamani RK. Prospective, randomized, double-blind assessment of topical bakuchiol and retinol for facial photoageing. Br J Dermatol. 2019;180(2):289–296. (انتشار آنلاین: ۲۷ ژوئن ۲۰۱۸)
+
+**نوع:** مطالعهٔ بالینی تصادفی‌شدهٔ دوسوکور (۱۲ هفته، ۴۴ شرکت‌کننده). **دسترسی:** چکیدهٔ
+نمایه‌شده (PMID 29947134؛ DOI 10.1111/bjd.16918)؛ متن کامل از راه ناشر. **پشتیبانی ادعاها:**
+مقایسهٔ باکوچیول ۰٫۵٪ و رتینول ۰٫۵٪ در پیری نوری (کاهش سطح چروک و هایپرپیگمانتاسیون)؛
+تحمل بهتر باکوچیول (پوسته‌ریزی و سوزش کمتر). **تعارض منافع:** حمایت مالی از صنعت اعلام
+شده است. **یادداشت ممیزی (دسامبر ۲۰۲۶):** گزارش پیشین («J Cosmet Dermatol 2018;17(6)»)
+مشخصات نادرست داشت؛ مرجع صحیح Br J Dermatol 2019 است — سال ۲۰۱۸ مربوط به انتشار آنلاین است.
+
+### R27 Schagen SK. Topical peptide treatments with effective anti-aging results. Cosmetics. 2017;4(2):16.
+
+**نوع:** مقالهٔ مروری. **دسترسی:** متن کامل باز (MDPI). **پشتیبانی ادعاها:** خانواده‌های پپتید
+و سطح شواهد هر خانواده. **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R28 Lintner K, Peschard O. Biologically active peptides: from a laboratory bench curiosity to an important tool for modern cosmetics. Int J Cosmet Sci. 2000;22(3):207–218.
+
+**نوع:** مقالهٔ مروری/صنعتی. **دسترسی:** چکیدهٔ نمایه‌شده. **پشتیبانی ادعاها:** تاریخچه و منطق
+کاربرد پپتیدهای زیست‌فعال در لوازم آرایشی. **تعارض منافع:** نویسندگان وابسته به صنعت؛ در متن
+کتاب فقط مفاهیم پایه نقل شده است.
+
+### R29 Chen AC, Damian DL. Nicotinamide and the skin. Australas J Dermatol. 2014;55(3):169–175.
+
+**نوع:** مقالهٔ مروری. **دسترسی:** چکیدهٔ نمایه‌شده؛ متن کامل محدود. **پشتیبانی ادعاها:** نقش
+نیاسین‌آمید (نیکوتین‌آمید) در پوست و تفاوت آن با نیاسین. **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R30 Draelos ZD, Matsubara A, Smiles K. The effect of 2% niacinamide on facial sebum production. J Cosmet Laser Ther. 2006;8(2):96–101.
+
+**نوع:** مطالعهٔ بالینی. **دسترسی:** چکیدهٔ نمایه‌شده. **پشتیبانی ادعاها:** اثر ۲٪ نیاسین‌آمید بر
+تولید سبوم صورت؛ محدودهٔ درصد و زمان مطالعه مبناست. **تعارض منافع:** مطالعه با حمایت مالی
+صنعت (P&G)؛ در متن کتاب ذکر شده است.
+
+### R31 Pan M, Heinecke G, Bernardo S, Tsui C, Levitt J. Urea: a comprehensive review of the clinical literature. Dermatol Online J. 2013;19(11):20392.
+
+**نوع:** مقالهٔ مروری جامع. **دسترسی:** متن کامل باز. **پشتیبانی ادعاها:** نقش اوره در آبرسانی و
+کراتولیز ملایم، تفاوت درصدها. **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R32 Green BA, Yu RJ, Van Scott EJ. Clinical and cosmeceutical uses of hydroxyacids. Clin Dermatol. 2009;27(5):495–501.
+
+**نوع:** مقالهٔ مروری. **دسترسی:** چکیدهٔ نمایه‌شده. **پشتیبانی ادعاها:** اسیدهای هیدروکسی و
+کاربرد آرایشی-مراقبتی آن‌ها؛ مرز با لایه‌برداری درمانی. **تعارض منافع:** نویسندگان وابسته به
+صنعت؛ در متن کتاب با احتیاط نقل شده است.
+
+### R33 Telang PS. Vitamin C in dermatology. Indian Dermatol Online J. 2013;4(2):143–146.
+
+**نوع:** مقالهٔ مروری. **دسترسی:** متن کامل باز. **پشتیبانی ادعاها:** نقش ویتامین C در پوست و
+محدودیت‌های پایداری آن. **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R34 Zasada M, Budzisz E. Retinoids: active molecules influencing skin structure at the cellular level. Postepy Dermatol Alergol. 2019;36(4):392–397.
+
+**نوع:** مقالهٔ مروری. **دسترسی:** متن کامل باز. **پشتیبانی ادعاها:** سازوکار سلولی رتینوئیدها و
+تفاوت رتینول، رتینال، استرهای رتینیل و اسید رتینوئیک. **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R35 Kong R, He T, Fisher GJ, Voorhees JJ, Quan T. A comparative study of the effects of retinol and retinoic acid on histological, molecular, and clinical properties of human skin. J Cosmet Dermatol. 2016;15(1):49–57.
+
+**نوع:** مطالعهٔ اصلی انسانی مقایسه‌ای. **دسترسی:** چکیدهٔ نمایه‌شده؛ متن کامل محدود.
+**پشتیبانی ادعاها:** مقایسهٔ مستقیم رتینول و اسید رتینوئیک روی پوست انسان؛ مبنای «عدم
+تعمیم شواهد دارویی به آرایشی». **تعارض منافع:** ندارد (اعلام‌شده).
+
+## ۱۶-۶ فرمولاسیون و امولسیون
+
+### R36 Friberg SE, Larsson K, Sjoblom J (eds). Food Emulsions. 4th ed. New York: Marcel Dekker; 2004.
+
+**نوع:** کتاب مرجع امولسیون. **دسترسی:** چاپی. **پشتیبانی ادعاها:** اصول عمومی تشکیل و
+پایداری امولسیون (کاربرد آن در آرایشی با احتیاط). **تعارض منافع:** ثبت‌نشده.
+
+### R37 Tadros TF. Emulsion Formation and Stability. Weinheim: Wiley-VCH; 2013.
+
+**نوع:** کتاب مرجع. **دسترسی:** چاپی/الکترونیکی. **پشتیبانی ادعاها:** پایداری امولسیون، نیروهای
+بین‌ذره‌ای، رئولوژی رقیق و غلیظ. **تعارض منافع:** ثبت‌نشده.
+
+### R38 Eccleston GM. Emulsions and creams. In: Aulton ME (ed). Pharmaceutics: The Science of Dosage Form Design. Edinburgh: Churchill Livingstone; 2002.
+
+**نوع:** فصل کتاب درسی. **دسترسی:** از راه کتابخانه. **پشتیبانی ادعاها:** طراحی کرم‌های دارویی و
+آرایشی، ساختار فازها. **تعارض منافع:** ثبت‌نشده.
+
+### R39 Zatz JL, Kushla GP. Pharmaceutical emulsions. In: Lieberman HA, Rieger MM, Banker GS (eds). Pharmaceutical Dosage Forms: Disperse Systems. New York: Marcel Dekker; 1996.
+
+**نوع:** فصل کتاب مرجع. **دسترسی:** از راه کتابخانه. **پشتیبانی ادعاها:** طبقه‌بندی امولسیون‌های
+دارویی و روش‌های سنجش. **تعارض منافع:** ثبت‌نشده.
+
+### R40 Rosen MJ, Kunjappu JT. Surfactants and Interfacial Phenomena. 4th ed. Hoboken: Wiley; 2012.
+
+**نوع:** کتاب مرجع. **دسترسی:** چاپی/الکترونیکی. **پشتیبانی ادعاها:** رفتار سورفکتانت‌ها، HLB و
+پدیده‌های سطحی. **تعارض منافع:** ثبت‌نشده.
+
+### R41 Lochhead RY. The role of polymers in cosmetic formulations. In: Cosmetic Science and Technology Series. Boca Raton: CRC Press; 2014.
+
+**نوع:** فصل کتاب مرجع. **دسترسی:** از راه کتابخانه. **پشتیبانی ادعاها:** نقش پلیمرها در قوام،
+پایداری و حس فیلم. **تعارض منافع:** نویسنده وابسته به صنعت؛ در متن کتاب فقط اصول فنی
+نقل شده است.
+
+### R42 Flick EW. Cosmetic and Toiletry Formulations. Norwich: William Andrew (مجموعهٔ چندجلدی).
+
+**نوع:** مجموعهٔ فرمول‌های مرجع. **دسترسی:** چاپی. **پشتیبانی ادعاها:** الگوهای فرمولاسیون
+آموزشی؛ **هشدار:** فرمول‌های این مجموعه «مبنای آزمون‌شدهٔ بالینی» نیستند و در این کتاب فقط
+برای ساختار استفاده شده‌اند. **تعارض منافع:** ثبت‌نشده.
+
+### R43 Aulton ME, Taylor KMG (eds). Aulton's Pharmaceutics: The Design and Manufacture of Medicines. 5th ed. Amsterdam: Elsevier; 2018.
+
+**نوع:** کتاب درسی داروسازی. **دسترسی:** چاپی/الکترونیکی. **پشتیبانی ادعاها:** طراحی دارورسانی،
+فرآیند تولید و کنترل کیفیت. **تعارض منافع:** ثبت‌نشده.
+
+## ۱۶-۷ پایداری، میکروبیولوژی و کیفیت
+
+### R44 ISO 22716:2007. Cosmetics — Good Manufacturing Practices (GMP) — Guidelines on Good Manufacturing Practices.
+
+**نوع:** استاندارد بین‌المللی منتشرشده. **وضعیت نسخه:** نسخهٔ ۲۰۰۷؛ در چرخهٔ بازبینی ۲۰۲۲
+تأیید و همچنان نسخهٔ معتبر جاری است (بازبینی بعدی در برنامهٔ ۲۰۲۷). **دسترسی:** متن کامل از
+راه ISO/نهادهای ملی (فروشی). **پشتیبانی ادعاها:** الزامات GMP در تولید لوازم آرایشی.
+
+### R45 ISO 11930:2019/Amd 1:2022. Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a cosmetic product (with Amendment 1, 2022).
+
+**نوع:** استاندارد بین‌المللی + اصلاحیه. **وضعیت نسخه:** نسخهٔ ۲۰۱۹ با اصلاحیهٔ ۱ (اوت ۲۰۲۲)؛
+از دسامبر ۲۰۲۴ در وضعیت «بازبینی‌شدن» است و پیش‌نویس ISO/CD 11930 در دست تهیه است؛
+نسخهٔ منتشرشدهٔ معتبر تا تاریخ بازبینی این کتاب همان ۲۰۱۹/۲۰۲۲ است. **دسترسی:** متن کامل
+از راه ISO (فروشی). **پشتیبانی ادعاها:** آزمون اثربخشی نگهدارنده (Challenge Test) و معیارهای A/B.
+
+### R46 ISO 29621:2017. Cosmetics — Microbiology — Guidelines for the risk assessment and identification of microbiologically low-risk products.
+
+**نوع:** استاندارد بین‌المللی. **وضعیت نسخه:** ۲۰۱۷؛ در بازبینی (Under Review). **دسترسی:** متن
+کامل از راه ISO (فروشی). **پشتیبانی ادعاها:** شناسایی محصولات کم‌ریسک میکروبی.
+
+### R47 ISO/TR 18811:2018. Cosmetics — Guidelines for the stability testing of cosmetic products.
+
+**نوع:** گزارش فنی (راهنما). **وضعیت نسخه:** ۲۰۱۸ منتشرشده. **دسترسی:** متن کامل از راه ISO
+(فروشی). **پشتیبانی ادعاها:** طراحی آزمون‌های پایداری لوازم آرایشی.
+
+### R48 ICH Harmonised Tripartite Guideline Q1A(R2). Stability Testing of New Drug Substances and Products. 2003.
+
+**نوع:** راهنمای بین‌المللی دارویی (الگوی تطبیقی). **دسترسی:** متن کامل باز از راه ICH.
+**پشتیبانی ادعاها:** منطق آزمون تسریع‌شده و شرایط نگهداری؛ **هشدار:** این راهنما برای دارو
+است و در لوازم آرایشی فقط به‌عنوان الگوی روش‌شناختی استفاده می‌شود، نه الزام قانونی.
+
+## ۱۶-۸ مقررات و ایمنی
+
+### R49 Regulation (EC) No 1223/2009 of the European Parliament and of the Council of 30 November 2009 on cosmetic products (consolidated text 02009R1223-20260518).
+
+**نوع:** مقررات اتحادیهٔ اروپا (متن یکپارچه). **وضعیت:** در حال اجرا؛ متن یکپارچهٔ ۱۸ مه ۲۰۲۶
+شامل همهٔ اصلاحیه‌ها تا Regulation (EU) 2026/909 است. **دسترسی:** متن کامل باز از EUR-Lex.
+**نشانی:** [EUR-Lex 32009R1223](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009R1223).
+**پشتیبانی ادعاها:** چارچوب کلی ایمنی، برچسب، ممنوعیت‌ها و محدودیت‌ها. **تاریخ بازبینی:** ۱۲
+دسامبر ۲۰۲۶.
+
+### R50 Commission Regulation (EU) 2024/996 of 3 April 2024 amending Regulation (EC) No 1223/2009 as regards Vitamin A, Alpha-Arbutin and Arbutin and certain substances with potential endocrine disrupting properties.
+
+**نوع:** اصلاحیهٔ مقرراتی. **وضعیت:** لازم‌الاجرا از ۲۴ آوریل ۲۰۲۴؛ سقف ویتامین A (رتینول،
+رتینیل استات، رتینیل پالمیتات): ۰٫۰۵٪ معادل رتینول در لوسیون بدن و ۰٫۳٪ معادل رتینول در
+سایر محصولات ماندنی و شست‌وشو؛ برچسب اجباری «حاوی ویتامین A...» از ۱ مه ۲۰۲۵. محصولات
+ناسازگار قدیمی تا ۳۱ دسامبر ۲۰۲۴ عرضهٔ اولیه و تا ۳۱ اکتبر ۲۰۲۵ عرضهٔ باقی‌مانده داشتند.
+**دسترسی:** متن کامل باز از EUR-Lex. **نشانی:** [EUR-Lex 32024R0996](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R0996).
+**تاریخ بازبینی:** ۱۲ دسامبر ۲۰۲۶.
+
+### R51 Scientific Committee on Consumer Safety (SCCS). Opinion on Vitamin A (SCCS/1576/16); 2016.
+
+**نوع:** نظر کمیتهٔ علمی اتحادیهٔ اروپا. **دسترسی:** متن کامل باز از وب‌سایت کمیسیون اروپا.
+**پشتیبانی ادعاها:** ارزیابی ایمنی ویتامین A در محصولات آرایشی (بازبینی‌شده با [R52]).
+
+### R52 Scientific Committee on Consumer Safety (SCCS). Opinion on Vitamin A (SCCS/1639/21), revised opinion; adopted 24–25 October 2022.
+
+**نوع:** نظر بازبینی‌شدهٔ کمیتهٔ علمی. **دسترسی:** متن کامل باز. **پشتیبانی ادعاها:** جمع‌بندی
+ایمنی ویتامین A تا ۰٫۰۵٪ معادل رتینول در لوسیون بدن و ۰٫۳٪ در سایر محصولات و نگرانی از
+قرارگیری مصرف‌کنندگان پرمصرف. مبنای [R50]. **تعارض منافع:** اعضای کمیته اعلامیهٔ تعارض
+منافع دارند؛ فرایند شفاف است.
+
+### R53 Scientific Committee on Consumer Safety (SCCS). The SCCS Notes of Guidance for the Testing of Cosmetic Ingredients and their Safety Evaluation, 12th revision (SCCS/1647/22), adopted 15 May 2023; corrigendum 1: 26 October 2023; corrigendum 2: 21 December 2023.
+
+**نوع:** راهنمای روش‌شناختی کمیتهٔ علمی. **وضعیت نسخه:** دوازدهمین بازبینی (جایگزین
+SCCS/1628/21)؛ با دو اصلاحیهٔ رسمی. **دسترسی:** متن کامل باز (PDF کمیسیون اروپا).
+**پشتیبانی ادعاها:** روش ارزیابی ایمنی، قرارگیری مصرف‌کننده، مواجههٔ تجمعی و گروه‌های حساس.
+
+### R54 Commission Regulation (EU) 2026/78 of 12 January 2026 (aligning Regulation (EC) No 1223/2008 with the 22nd ATP to CLP; CMR update).
+
+**نوع:** اصلاحیهٔ مقرراتی (CMR). **وضعیت:** منتشرشده ۱۳ ژانویه ۲۰۲۶؛ لازم‌الاجرا از ۱ مه ۲۰۲۶.
+**دسترسی:** متن کامل از EUR-Lex. **پشتیبانی ادعاها:** به‌روزرسانی فهرست مواد ممنوع/محدود
+بر پایهٔ طبقه‌بندی‌های CMR (نقره، هگزیل سالیسیلات و دیگران). **تاریخ بازبینی:** ۱۲ دسامبر ۲۰۲۶.
+
+### R55 Commission Regulation (EU) 2026/909 of 27 April 2026 amending Annexes II, III, V and VI of Regulation (EC) No 1223/2009.
+
+**نوع:** اصلاحیهٔ مقرراتی. **وضعیت:** منتشرشده ۲۸ آوریل ۲۰۲۶؛ لازم‌الاجرا از ۱۸ مه ۲۰۲۶؛
+محدودیت‌های جدید (تری‌فنیل فسفات، بنزیل سالیسیلات، سیترال، ترکیبات آلومینیوم) از ۱ ژانویه
+۲۰۲۷ برای عرضهٔ اولیه و تا ۱ ژوئیه ۲۰۲۸ برای فروش باقی‌مانده. **دسترسی:** متن کامل از EUR-Lex.
+**پشتیبانی ادعاها:** وضعیت جاری پیوست‌های مقررات. **تاریخ بازبینی:** ۱۲ دسامبر ۲۰۲۶.
+
+### R56 Draft Commission Regulation notified to WTO (G/TBT/N/EU/1219, 8 July 2026) — «Omnibus CMR IX / Omnibus Ingredients III» (not adopted).
+
+**نوع:** **پیش‌نویس** اصلاحیه (اعلام‌شده به WTO). **وضعیت:** تا تاریخ بازبینی این کتاب (۱۲ دسامبر
+۲۰۲۶) **به‌تصویب نرسیده و در روزنامهٔ رسمی منتشر نشده است**؛ متن پیش‌نویس D117774/02 در
+سپتامبر ۲۰۲۶ برای بررسی به شورا رفته و هنوز لازم‌الاجرا نیست. **هشدار:** هیچ‌یک از تاریخ‌ها و
+ممنوعیت‌های این پیش‌نویس «قانون نهایی» معرفی نشده‌اند. **کاربرد در این کتاب:** فقط برای
+آینده‌نگری فرمولاسیون.
+
+### R57 Proposal COM(2025) 531 («Omnibus VI» chemistry package, procedure 2025/0531(COD)) amending Regulation (EC) No 1223/2009 (not adopted).
+
+**نوع:** **پیش‌نویس/طرح قانونی**. **وضعیت:** موضع اول پارلمان اروپا در ۲۲ اکتبر ۲۰۲۶ (T10-0362/2026)
+تصویب شد؛ توافق موقت ژوئن ۲۰۲۶؛ اما تا ۱۲ دسامبر ۲۰۲۶ شورا آن را نهایی نکرده و در روزنامهٔ
+رسمی منتشر نشده است؛ **هنوز قانون نیست**. **کاربرد در این کتاب:** فقط چشم‌انداز (بازه‌های
+زمانی خروج مواد CMR و اعلان نانومواد). **تاریخ بازبینی:** ۱۲ دسامبر ۲۰۲۶.
+
+## ۱۶-۹ ادعا و سنجش
+
+### R58 Commission Regulation (EU) No 655/2013 laying down common criteria for the justification of claims used in relation to cosmetic products.
+
+**نوع:** مقررات اجرایی. **وضعیت:** در حال اجرا. **دسترسی:** متن کامل باز از EUR-Lex.
+**پشتیبانی ادعاها:** معیارهای مشترک ادعا (قانونی بودن، صداقت، اثبات‌پذیری، صداقت).
+
+### R59 Pinnagoda J, Tupker RA, Agner T, Serup J. Guidelines for transepidermal water loss (TEWL) measurement. Contact Dermatitis. 1990;22(3):164–178.
+
+**نوع:** راهنمای روش (EEMCO). **دسترسی:** چکیدهٔ نمایه‌شده؛ متن کامل از راه ناشر. **پشتیبانی
+ادعاها:** روش استاندارد اندازه‌گیری TEWL. **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R60 Berardesca E. EEMCO guidance for the assessment of stratum corneum hydration: electrical methods. Skin Res Technol. 1997;3(2):126–132.
+
+**نوع:** راهنمای روش. **دسترسی:** چکیدهٔ نمایه‌شده. **پشتیبانی ادعاها:** روش‌های الکتریکی
+اندازه‌گیری آبرسانی لایهٔ شاخی (کورنیومتر). **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R61 du Plessis J, Stefaniak A, Eloff F, et al. International guidelines for the in vivo assessment of skin properties in non-clinical settings: part 2. Skin Res Technol. 2013;19(3):265–278.
+
+**نوع:** راهنمای بین‌المللی. **دسترسی:** چکیدهٔ نمایه‌شده؛ متن کامل محدود. **پشتیبانی ادعاها:**
+شرایط اندازه‌گیری در محیط غیربالینی و کنترل متغیرها. **تعارض منافع:** ندارد (اعلام‌شده).
+
+### R62 Rogiers V. EEMCO guidance for the assessment of stratum corneum function: a report from the EEMCO Group. Skin Res Technol. 2001;7(2):78–83.
+
+**نوع:** راهنمای روش. **دسترسی:** چکیدهٔ نمایه‌شده. **پشتیبانی ادعاها:** ارزیابی عملکرد سد
+(TEWL و روش‌های مکمل). **تعارض منافع:** ندارد (اعلام‌شده).
+
+## ۱۶-۱۰ ابزارهای نام‌گذاری
+
+### R63 Personal Care Products Council. INCI Dictionary and Handbook (ویرایش‌های جاری).
+
+**نوع:** مرجع نام‌گذاری. **دسترسی:** نسخهٔ چاپی/الکترونیکی ناشر. **پشتیبانی ادعاها:** نام‌های
+استاندارد بین‌المللی مواد (INCI)؛ مرجع نهایی برای برچسب‌ها.
+
+### R64 Matsui MS, Pelle E, Dong K, Pernodet N. Biological rhythms in the skin. Int J Mol Sci. 2016;17(6):801.
+
+**نوع:** مقالهٔ مروری (دسترسی باز). **دسترسی:** متن کامل باز (DOI 10.3390/ijms17060801)؛
+در این ممیزی متن کامل بررسی شده است. **پشتیبانی ادعاها:** ساعت محیطی اپیدرم، پاسخ UV و
+ترمیم DNA در ریتم شبانه‌روزی. **تعارض منافع:** وابستگی نویسندگان به صنعت (Estée Lauder)
+در مقاله اعلام شده است. **یادداشت ممیزی (دسامبر ۲۰۲۶):** گزارش پیشین این مرجع را «Matsui
+2013» ثبت کرده بود؛ جست‌وجوی راستی‌آزمایی نشان داد مقالهٔ ماتسوی با این محتوا متعلق به سال
+۲۰۱۶ است — سال ۲۰۱۳ صحیح نیست و در متن نیز به ۲۰۱۶ اصلاح شد.
+
+## ۱۶-۱۱ چگونه یک مرجع را بخوانیم
+
+پنج پرسش برای هر منبع: (۱) **سؤال مطالعه چیست؟** (ادعای کتاب شما با آن
+سؤال، هم‌پوشانی دارد؟)؛ (۲) **نمونه کیست؟** (انسان/سلول/حیوان — «سلول»
+به «پوست شما» تعمیم نمی‌یابد)؛ (۳) **اندازه و مدت؟** (n=8 کوتاه‌مدت ≠
+نتیجهٔ قطعی)؛ (۴) **حامی مالی؟** (صنعت = لزوماً بد نیست، اما «سوگیری»
+ممکن است)؛ (۵) **جمع‌بندی نویسندگان چقدر محتاطانه است؟** (اگر مقاله می‌گوید
+«ممکن است»، کتاب شما نمی‌تواند بگوید «اثبات شده»).
+
+## ۱۶-۱۲ «سطح شواهد»: راهنمای سریع
+
+چهار سطح، از قوی به ضعیف: **(۱) مرورهای سیستماتیک و RCTهای چندگانه**
+(«اثبات‌شده»)؛ **(۲) RCT منفرد یا مطالعات کوهورت** («نشان‌داده‌شده»)؛
+**(۳) مطالعات موردی، in vitro** («امیدوارکننده»)؛ **(۴) نظر متخصص،
+تجربهٔ بالینی** («فرضیه»). قاعدهٔ این کتاب: «هر ادعای درون‌متنی، با
+سطح شواهدش» — و هیچ‌جا «سطح ۳ و ۴» «اثبات‌شده» نامیده نشده‌اند.
+
+## ۱۶-۱۳ یادداشت روش‌شناختی ممیزی منابع
+
+**دامنه:** ۶۴ مدخل در این فصل، همه از نوع کتاب مرجع، مقالهٔ داوری‌شده، استاندارد یا سند رسمی
+مقرراتی‌اند. منابع بازاری و محتوای تبلیغاتی در فهرست نیامده‌اند و جایی که در متن به
+ادعاهای تجاری اشاره شده، صریحاً «ادعای تجاری» نامیده شده است.
+
+**راستی‌آزمایی نمونه‌ای (۱۲ دسامبر ۲۰۲۶):** چهار مدخل به‌صورت تک‌به‌تک با جست‌وجوی
+مستقیم بازبینی شدند: Le Fur 2001 (R11) تأیید شد (مشخصات با PubMed یکسان)؛ «Matsui 2013»
+در گزارش‌های پیشین نادرست بود و به Matsui 2016 (R64) اصلاح شد؛ Dhaliwal (R26) با مشخصات
+صحیح Br J Dermatol 2019 بازنویسی شد؛ و مدخل «Draelos 2004» قابل تأیید نبود و با Gehring
+2004 (R21) جایگزین شد.
+
+**دسترسی:** برای هر مدخل، وضعیت «متن کامل باز»، «متن کامل از راه ناشر/کتابخانه» یا «تنها
+چکیده» ثبت شده است. هیچ مدخلی که فقط چکیده‌اش در این ممیزی دیده شده، «متن کامل بررسی‌شده»
+گزارش نشده است.
+
+**ادعاهای بدون پشتوانه:** در بازبینی این نسخه، ادعاهای کمی (درصدها، زمان‌ها، اندازه‌های
+اثر) یا به مطالعهٔ مشخص متصل شده‌اند یا بازنویسی شده‌اند تا «محدودهٔ رایج» باشند، نه نتیجهٔ
+قطعی. منابع بدون ارجاع (یتیم) از فهرست حذف شده‌اند.
+
+**تعارض منافع:** برای مطالعات بالینی مهم، پشتیبانی مالی صنعتی در همان مدخل ثبت شده است؛
+در متن فصل‌ها نیز هر جا نتیجهٔ چنین مطالعه‌ای نقل شده، قید «حمایت‌شده توسط صنعت» آمده است.
+
+**مقررات:** وضعیت هر سند مقرراتی با تاریخ بازبینی «۱۲ دسامبر ۲۰۲۶» ثبت شده است. پیش‌نویس‌ها
+([R56]، [R57]) صریحاً «قانون نهایی» معرفی نشده‌اند و پیش از چاپ هر نسخه باید وضعیت آن‌ها
+دوباره بررسی شود.
+
+**بازتولیدپذیری:** فهرست این فصل با شناسه‌های پایدار، مبنای شمارش واژه و گزارش ساخت PDF
+(در پوشهٔ کنترل کیفیت) همگام است؛ هر تغییر در منابع باید در شناسه‌ها و ارجاع‌های درون‌متنی
+نیز بازتاب یابد.

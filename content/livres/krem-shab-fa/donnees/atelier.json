@@ -1,0 +1,185 @@
+{
+  "livre": "krem-shab-fa",
+  "chapitre": "chapitres/13-kargah-panj-formool.md",
+  "batch_g": 1000,
+  "unite": "درصد وزنی (w/w)؛ گرم در بچ = درصد × 10",
+  "statut": "پیشنهادی و آزمون‌نشده — هیچ دسته‌ای ساخته یا آزموده نشده است",
+  "regle_complement": "هر مادهٔ اختیاری حذف‌شده → جرم آن به آب (F1 تا F7) یا پترولاتوم (F8) اضافه می‌شود تا جمع 100.00 بماند. تنظیم‌کنندهٔ pH (سدیم هیدروکسید 10٪) به‌صورت q.s. و با کسر از آب.",
+  "stocks": {
+    "محلول P1": { "Acetyl Hexapeptide-8": "0.05", "Glycerin": "49.95", "Aqua": "50" },
+    "محلول P2": { "Palmitoyl Pentapeptide-4": "0.005", "Butylene Glycol": "49.995", "Aqua": "50" },
+    "محلول رتینول": { "Retinol": "10", "Caprylic/Capric Triglyceride": "88", "Tocopherol": "2" }
+  },
+  "designs": [
+    {
+      "id": "F1",
+      "section": "۱۴-۲ فرمول ۱ — کرم شب پایهٔ آبرسان (O/W)",
+      "title": "کرم شب پایهٔ آبرسان",
+      "focus": "Glycerin",
+      "rows": [
+        { "material": "Aqua", "pct": "72.40" },
+        { "material": "Glycerin", "pct": "6.00" },
+        { "material": "Butylene Glycol", "pct": "3.00" },
+        { "material": "Sodium Hyaluronate", "pct": "0.10" },
+        { "material": "Panthenol", "pct": "1.00" },
+        { "material": "Carbomer", "pct": "0.30" },
+        { "material": "Caprylic/Capric Triglyceride", "pct": "6.00" },
+        { "material": "Squalane", "pct": "3.00" },
+        { "material": "Cetearyl Alcohol", "pct": "2.50" },
+        { "material": "Glyceryl Stearate (and) PEG-100 Stearate", "pct": "3.50" },
+        { "material": "Dimethicone", "pct": "1.00" },
+        { "material": "Tocopherol", "pct": "0.20" },
+        { "material": "Phenoxyethanol (and) Ethylhexylglycerin", "pct": "1.00" }
+      ]
+    },
+    {
+      "id": "F2",
+      "section": "۱۴-۳ فرمول ۲ — کرم شب تقویت‌کنندهٔ سد پوستی",
+      "title": "کرم شب تقویت‌کنندهٔ سد پوستی",
+      "focus": "Ceramide NP",
+      "rows": [
+        { "material": "Aqua", "pct": "74.55" },
+        { "material": "Glycerin", "pct": "5.00" },
+        { "material": "Butylene Glycol", "pct": "2.00" },
+        { "material": "Panthenol", "pct": "2.00" },
+        { "material": "Carbomer", "pct": "0.25" },
+        { "material": "Caprylic/Capric Triglyceride", "pct": "5.00" },
+        { "material": "Squalane", "pct": "3.00" },
+        { "material": "Cetearyl Alcohol", "pct": "2.50" },
+        { "material": "Glyceryl Stearate (and) PEG-100 Stearate", "pct": "3.00" },
+        { "material": "Ceramide NP", "pct": "0.30" },
+        { "material": "Cholesterol", "pct": "0.20" },
+        { "material": "Dimethicone", "pct": "1.00" },
+        { "material": "Tocopherol", "pct": "0.20" },
+        { "material": "Phenoxyethanol (and) Ethylhexylglycerin", "pct": "1.00" }
+      ]
+    },
+    {
+      "id": "F3",
+      "section": "۱۴-۴ فرمول ۳ — امولسیون غنی W/O برای پوست خشک شدید",
+      "title": "امولسیون غنی W/O برای پوست خشک شدید",
+      "focus": "Petrolatum",
+      "rows": [
+        { "material": "Aqua", "pct": "58.10" },
+        { "material": "Glycerin", "pct": "4.00" },
+        { "material": "Magnesium Sulfate", "pct": "0.70" },
+        { "material": "Panthenol", "pct": "1.00" },
+        { "material": "Caprylic/Capric Triglyceride", "pct": "8.00" },
+        { "material": "Coco-Caprylate", "pct": "4.00" },
+        { "material": "Squalane", "pct": "4.00" },
+        { "material": "Paraffinum Liquidum", "pct": "5.00" },
+        { "material": "Petrolatum", "pct": "3.00" },
+        { "material": "Butyrospermum Parkii Butter", "pct": "2.00" },
+        { "material": "Cera Alba", "pct": "2.00" },
+        { "material": "Sorbitan Oleate", "pct": "2.00" },
+        { "material": "PEG-30 Dipolyhydroxystearate", "pct": "3.00" },
+        { "material": "Dimethicone", "pct": "2.00" },
+        { "material": "Tocopherol", "pct": "0.20" },
+        { "material": "Phenoxyethanol (and) Ethylhexylglycerin", "pct": "1.00" }
+      ]
+    },
+    {
+      "id": "F4",
+      "section": "۱۴-۵ فرمول ۴ — ژل‌کرم سبک برای پوست مختلط یا چرب",
+      "title": "ژل‌کرم سبک برای پوست مختلط یا چرب",
+      "focus": "Niacinamide-free light base",
+      "rows": [
+        { "material": "Aqua", "pct": "84.37" },
+        { "material": "Glycerin", "pct": "3.00" },
+        { "material": "Butylene Glycol", "pct": "2.00" },
+        { "material": "Sodium Hyaluronate", "pct": "0.08" },
+        { "material": "Carbomer", "pct": "0.35" },
+        { "material": "Coco-Caprylate", "pct": "3.00" },
+        { "material": "Dimethicone", "pct": "2.00" },
+        { "material": "Cetearyl Alcohol", "pct": "1.00" },
+        { "material": "Glyceryl Stearate (and) PEG-100 Stearate", "pct": "1.50" },
+        { "material": "Squalane", "pct": "1.50" },
+        { "material": "Allantoin", "pct": "0.20" },
+        { "material": "Phenoxyethanol (and) Ethylhexylglycerin", "pct": "1.00" }
+      ]
+    },
+    {
+      "id": "F5",
+      "section": "۱۴-۶ فرمول ۵ — کرم شب نیاسین‌آمید ۴٪",
+      "title": "کرم شب نیاسین‌آمید ۴٪",
+      "focus": "Niacinamide",
+      "rows": [
+        { "material": "Aqua", "pct": "75.77" },
+        { "material": "Niacinamide", "pct": "4.00" },
+        { "material": "Glycerin", "pct": "4.00" },
+        { "material": "Butylene Glycol", "pct": "2.00" },
+        { "material": "Panthenol", "pct": "1.00" },
+        { "material": "Sodium Hyaluronate", "pct": "0.08" },
+        { "material": "Carbomer", "pct": "0.30" },
+        { "material": "Caprylic/Capric Triglyceride", "pct": "4.00" },
+        { "material": "Squalane", "pct": "2.00" },
+        { "material": "Cetearyl Alcohol", "pct": "2.00" },
+        { "material": "Glyceryl Stearate (and) PEG-100 Stearate", "pct": "2.50" },
+        { "material": "Dimethicone", "pct": "1.00" },
+        { "material": "Allantoin", "pct": "0.20" },
+        { "material": "Tocopherol", "pct": "0.15" },
+        { "material": "Phenoxyethanol (and) Ethylhexylglycerin", "pct": "1.00" }
+      ]
+    },
+    {
+      "id": "F6",
+      "section": "۱۴-۷ فرمول ۶ — سرم‌کرم پپتیدی",
+      "title": "سرم‌کرم پپتیدی",
+      "focus": "Acetyl Hexapeptide-8",
+      "rows": [
+        { "material": "Aqua", "pct": "73.00" },
+        { "material": "Glycerin", "pct": "4.00" },
+        { "material": "Butylene Glycol", "pct": "3.00" },
+        { "material": "Panthenol", "pct": "1.00" },
+        { "material": "Sodium Hyaluronate", "pct": "0.10" },
+        { "material": "Carbomer", "pct": "0.25" },
+        { "material": "محلول P1 — Acetyl Hexapeptide-8 (عیار ۰٫۰۵٪ در Glycerin and Aqua)", "pct": "4.00" },
+        { "material": "محلول P2 — Palmitoyl Pentapeptide-4 (عیار ۰٫۰۰۵٪ در Butylene Glycol and Aqua)", "pct": "3.00" },
+        { "material": "Caprylic/Capric Triglyceride", "pct": "4.00" },
+        { "material": "Squalane", "pct": "2.00" },
+        { "material": "Cetearyl Alcohol", "pct": "1.50" },
+        { "material": "Glyceryl Stearate (and) PEG-100 Stearate", "pct": "2.00" },
+        { "material": "Dimethicone", "pct": "1.00" },
+        { "material": "Tocopherol", "pct": "0.15" },
+        { "material": "Phenoxyethanol (and) Ethylhexylglycerin", "pct": "1.00" }
+      ]
+    },
+    {
+      "id": "F7",
+      "section": "۱۴-۸ فرمول ۷ — کرم شب رتینول‌دار (محاسبهٔ مادهٔ فعال)",
+      "title": "کرم شب رتینول‌دار",
+      "focus": "Retinol",
+      "rows": [
+        { "material": "Aqua", "pct": "77.55" },
+        { "material": "Glycerin", "pct": "4.00" },
+        { "material": "Butylene Glycol", "pct": "2.00" },
+        { "material": "Panthenol", "pct": "1.00" },
+        { "material": "Carbomer", "pct": "0.25" },
+        { "material": "Caprylic/Capric Triglyceride", "pct": "5.00" },
+        { "material": "Squalane", "pct": "3.00" },
+        { "material": "Cetearyl Alcohol", "pct": "2.00" },
+        { "material": "Glyceryl Stearate (and) PEG-100 Stearate", "pct": "2.50" },
+        { "material": "Dimethicone", "pct": "1.00" },
+        { "material": "محلول رتینول — Retinol (عیار ۱۰٪ در Caprylic/Capric Triglyceride and Tocopherol)", "pct": "0.50" },
+        { "material": "Tocopherol", "pct": "0.20" },
+        { "material": "Phenoxyethanol (and) Ethylhexylglycerin", "pct": "1.00" }
+      ]
+    },
+    {
+      "id": "F8",
+      "section": "۱۴-۹ فرمول ۸ — بالم بی‌آب شب (Anhydrous Night Balm)",
+      "title": "بالم بی‌آب شب",
+      "focus": "Petrolatum",
+      "rows": [
+        { "material": "Petrolatum", "pct": "44.80" },
+        { "material": "Caprylic/Capric Triglyceride", "pct": "24.00" },
+        { "material": "Butyrospermum Parkii Butter", "pct": "12.00" },
+        { "material": "Cera Alba", "pct": "8.00" },
+        { "material": "Squalane", "pct": "10.00" },
+        { "material": "Tocopherol", "pct": "0.80" },
+        { "material": "Bisabolol", "pct": "0.20" },
+        { "material": "Ceramide NP", "pct": "0.20" }
+      ]
+    }
+  ]
+}
