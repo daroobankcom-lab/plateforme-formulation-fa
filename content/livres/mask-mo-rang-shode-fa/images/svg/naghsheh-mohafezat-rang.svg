@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
   <title>naghsheh-mohafezat-rang.svg</title>
   <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
   <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">نقشهٔ محافظت از رنگ</text>
@@ -34,14 +34,13 @@
   <text direction="rtl" x="279.3" y="268.0" font-size="10.6" text-anchor="start" fill="#22302b">زمان: کوتاه</text>
   <rect x="52.0" y="307.5" width="237.3" height="25.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
   <text direction="rtl" x="279.3" y="324.5" font-size="10.6" text-anchor="start" fill="#22302b">پس از استخر: آبکشی فوری</text>
-  <rect x="40.0" y="388.0" width="820.0" height="74.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
+  <rect x="40.0" y="388.0" width="820.0" height="100.0" rx="12" fill="#f7efec" stroke="#dfbdb4"/>
   <text direction="rtl" x="848.0" y="416.0" font-size="12.0" text-anchor="start" fill="#a1563f">تناژهای پرخطر برای افت</text>
-  <rect x="52.0" y="430.0" width="796.0" height="14.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="838.0" y="439.5" font-size="10.2" text-anchor="start" fill="#22302b">قرمز و مسی: سریع‌ترین افت — شرابی و بنفش: متوسط تا سریع</text>
-  <rect x="52.0" y="440.0" width="796.0" height="14.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="838.0" y="449.5" font-size="10.2" text-anchor="start" fill="#22302b">قهوه‌ای: متوسط — بلوند: کند در رنگ، سریع در افت — مشکی و سرمه‌ای: کند</text>
-  <rect x="40.0" y="470.0" width="820.0" height="44.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840.0" y="500.0" font-size="12.2" text-anchor="start" fill="#22302b">پرتو فرابنفش، دشمن نامرئی رنگ است؛ محافظت ساده، عمر رنگ را زیاد می‌کند.</text>
-  <text direction="rtl" x="840.0" y="500.0" font-size="11.4" text-anchor="start" fill="#5b6b64">pH اسیدی، پولک را می‌بندد و مسیر خروج پیگمنت را تنگ می‌کند.</text>
-  <text direction="rtl" x="840.0" y="500.0" font-size="11.4" text-anchor="start" fill="#b88d51">تار شاهد در پوشهٔ کاغذی، ابزار سادهٔ ارزیابی افت رنگ است.</text>
+  <rect x="52.0" y="424.0" width="796.0" height="52.0" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
+  <text direction="rtl" x="838.0" y="443.0" font-size="10.6" text-anchor="start" fill="#22302b">قرمز و مسی: سریع‌ترین افت — شرابی و بنفش: متوسط تا سریع</text>
+  <text direction="rtl" x="838.0" y="462.0" font-size="10.6" text-anchor="start" fill="#22302b">قهوه‌ای: متوسط — بلوند: کند در رنگ، سریع در افت — مشکی و سرمه‌ای: کند</text>
+  <rect x="40.0" y="500.0" width="820.0" height="80.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
+  <text direction="rtl" x="840.0" y="528.0" font-size="11.6" text-anchor="start" fill="#22302b">پرتو فرابنفش، رنگ را می‌پراند؛ محافظت ساده عمر رنگ را زیاد می‌کند.</text>
+  <text direction="rtl" x="840.0" y="551.0" font-size="11.0" text-anchor="start" fill="#5b6b64">pH اسیدی، پولک را می‌بندد و خروج پیگمنت را کند می‌کند.</text>
+  <text direction="rtl" x="840.0" y="572.0" font-size="11.0" text-anchor="start" fill="#b88d51">تار شاهد در پوشهٔ کاغذی، ابزار سادهٔ سنجش افت رنگ است.</text>
 </svg>

@@ -5,60 +5,70 @@
   "auteur": "دکتر آریا مرادخانی",
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن، ۱۶ شکل و ۶ تصویر آموزشی و طرح جلد — ۱۰۳ صفحه (اندازه‌گیری‌شده)",
+  "edition": "نسخهٔ دوم",
+  "statut": "نسخهٔ دوم — بازنویسی علمی کامل، ۲۳ فصل، ۱۰ فرمول با جمع ۱۰۰٫۰۰٪، ۱۶ شکل و ۶ تصویر آموزشی — ۱۱۷ صفحه (اندازه‌گیری‌شده)",
   "cible": "فرمولاتورها، آرایشگران و سالن‌ها، دانشجویان، مشاوران فروش و مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "objectifPages": "۱۱۵ تا ۱۳۰ صفحه (هدف: ۱۲۰)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
   },
   "chapitres": [
     "chapitres/00-pishgoftar.md",
-    "chapitres/01-panj-porsesh-mo-rang-shode.md",
-    "chapitres/02-shimi-rang-mo.md",
-    "chapitres/03-asib-rang-chahar-layeh.md",
-    "chapitres/04-aryabi-asib-khaneh-salon.md",
-    "chapitres/05-shampoo-mo-rang-shode.md",
-    "chapitres/06-anatomi-mask-tarmimi.md",
-    "chapitres/07-mavad-tarmimkonandeh.md",
-    "chapitres/08-protein-marz-tarmim.md",
-    "chapitres/09-silikonha-va-safi.md",
-    "chapitres/10-rangbari-safi-asib-shadid.md",
-    "chapitres/11-ph-negahdari-rang-parto.md",
-    "chapitres/12-maskhaye-khaneghi.md",
-    "chapitres/13-kargah-panj-formool-mask.md",
-    "chapitres/14-natije-giri.md",
-    "chapitres/15-vazhenameh.md",
-    "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/01-charchub-tasmim.md",
+    "chapitres/02-sakhtar-saghe.md",
+    "chapitres/03-shimi-rang.md",
+    "chapitres/04-asib-tajomi.md",
+    "chapitres/05-aryabi-mo.md",
+    "chapitres/06-emulsion-kationi.md",
+    "chapitres/07-kationikha-polymerha.md",
+    "chapitres/08-roghan-silicone-emolient.md",
+    "chapitres/09-protein-aminosasid.md",
+    "chapitres/10-lipid-ceramide-acid.md",
+    "chapitres/11-formatha-formt.md",
+    "chapitres/12-ph-negahdari-sazegari.md",
+    "chapitres/13-aryabi-karayi.md",
+    "chapitres/14-tolid-kontrol.md",
+    "chapitres/15-imeni-risks.md",
+    "chapitres/16-claim-shavahed.md",
+    "chapitres/17-kargah-formoolha.md",
+    "chapitres/18-barnameh-moraghebat.md",
+    "chapitres/19-ertebat-natije.md",
+    "chapitres/20-vajenameh.md",
+    "chapitres/21-manabe.md",
+    "chapitres/22-pivashtha.md"
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار (00-plan.md)",
       "پیش‌گفتار",
-      "فصل ۱ تا ۱۳ (کامل)",
-      "نتیجه‌گیری",
-      "واژه‌نامه",
-      "منابع",
-      "پیوست‌ها",
-      "دربارهٔ نویسنده",
+      "دربارهٔ نویسنده (meta.json)",
+      "فصل ۱ تا ۲۲",
+      "۱۰ فرمول کارگاهی (F01–F10)",
       "۱۶ شکل SVG",
       "۶ عکس آموزشی",
       "طرح جلد"
     ],
     "a_completer": [],
-    "plan": "content/livres/mask-mo-rang-shode-fa/00-plan.md"
+    "plan": "content/livres/mask-mo-rang-shode-fa/references/bank.txt"
   },
   "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیست و سوم» با نگارهٔ تار مو، قطرهٔ رنگ، قطرهٔ ماسک و برگ.",
   "couverture": "images/couverture/couverture-mask-mo-rang-shode.jpg",
   "stats": {
-    "mots": 21723,
-    "tableaux": 147,
+    "mots": 27422,
+    "tableaux": 68,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 103,
-    "pagesReellesPdf": 103
-  }
+    "pagesReelles": 117,
+    "pagesReellesPdf": 117
+  },
+  "pageAuteur": {
+    "photo": "public/images/auteur/dr-aria-moradkhani-sans-logo.jpg",
+    "collection": "مجموعهٔ فرمولاسیون و بهداشت",
+    "bio": [
+      "دکتر آریا مرادخانی، PharmD دانشگاه تهران، متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی.",
+      "این کتاب، بازبینی نظام‌مند نسخهٔ پیشین بر پایهٔ منابع داوری‌شده و مشخصات گریدهای تجاری است. اصل راهنمای نویسنده در این نسخه سه چیز است: تفکیک «بهبود ظاهر و عملکرد» از «بازسازی ساختار»، گره‌زدن هر عدد به منبع و هر ادعا به آزمون، و پذیرش صریح محدودیت شواهد.",
+      "هر فرمول این کتاب «پیشنهادی و آزمون‌نشده» است و پیش از عرضه به پایداری، میکروبیولوژی، ایمنی و آزمون عملکرد نیاز دارد."
+    ]
+  },
+  "keywordsPdf": "ماسک مو؛ موی رنگ‌شده؛ شیمی رنگ؛ کاندیشنینگ کاتیونی؛ سرامید؛ پروتئین هیدرولیزه؛ pH؛ ارزیابی کارایی"
 }

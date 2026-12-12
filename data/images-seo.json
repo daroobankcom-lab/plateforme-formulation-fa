@@ -100,7 +100,7 @@
   "marque": "Zibology | zibology.ir"
  },
  "/content/livres/mask-mo-rang-shode-fa/images/couverture/couverture-mask-mo-rang-shode.jpg": {
-  "description": "جلد کتاب «ماسک ترمیم‌کننده برای موهای رنگ‌شده» — Zibology | zibology.ir",
+  "description": "جلد کتاب «ماسک ترمیم‌کننده برای موهای رنگ‌شده» — ده فرمول ماسک و کرم برای موی رنگ‌شده، با مرز روشن میان ترمیم ظاهری و بازسازی ساختار | Zibology",
   "marque": "Zibology | zibology.ir"
  },
  "/content/livres/mask-soorat-fa/images/couverture/couverture.jpg": {
@@ -2537,6 +2537,26 @@
  },
  "/content/livres/piling-molayem-fa/images/couverture/couverture-piling-molayem-fa.jpg": {
   "description": "جلد کتاب «لایه‌برداری ملایم در خانه: مرز ایمنی و اثر» — Zibology | zibology.ir",
+  "marque": "Zibology | zibology.ir"
+ },
+ "/content/livres/mask-mo-rang-shode-fa/images/svg/se-khanevadeh-rang.svg": {
+  "description": "شکل ۱-۱ کتاب «ماسک ترمیم‌کننده برای موهای رنگ‌شده»: سه خانوادهٔ رنگ مو و اثر هر یک بر ساقه | Zibology",
+  "marque": "Zibology | zibology.ir"
+ },
+ "/content/livres/mask-mo-rang-shode-fa/images/svg/chahar-sath-asib.svg": {
+  "description": "شکل ۱-۲ کتاب «ماسک ترمیم‌کننده برای موهای رنگ‌شده»: چهار سطح آسیب و تصمیم مراقبتی متناظر | Zibology",
+  "marque": "Zibology | zibology.ir"
+ },
+ "/content/livres/mask-mo-rang-shode-fa/images/svg/saghe-salem-asibdideh.svg": {
+  "description": "شکل ۲-۱ کتاب «ماسک ترمیم‌کننده برای موهای رنگ‌شده»: پولک، لیپید سطحی و کورتکس در ساقهٔ سالم و آسیب‌دیده | Zibology",
+  "marque": "Zibology | zibology.ir"
+ },
+ "/content/livres/mask-mo-rang-shode-fa/images/svg/poolak-baz-basteh-ph.svg": {
+  "description": "شکل ۳-۲ کتاب «ماسک ترمیم‌کننده برای موهای رنگ‌شده»: رابطهٔ pH با وضعیت پولک و افت رنگ | Zibology",
+  "marque": "Zibology | zibology.ir"
+ },
+ "/content/livres/mask-mo-rang-shode-fa/images/svg/safi-bedo-silikon.svg": {
+  "description": "شکل ۱۰-۱ کتاب «ماسک ترمیم‌کننده برای موهای رنگ‌شده»: اسید و کاتیونی، صافی بدون سیلیکون | Zibology",
   "marque": "Zibology | zibology.ir"
  }
 }
