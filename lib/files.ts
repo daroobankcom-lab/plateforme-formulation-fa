@@ -23,8 +23,14 @@ function extAutorisee(nom: string): boolean {
   return /\.(pdf|epub|zip)$/i.test(nom);
 }
 
+/** The Persian scientific edition has a public alias but only one file source. */
+export function slugContenuLivre(slug: string): string {
+  return slug === "cold-process-and-traditional-soapmaking" ? "saboon-sard-sonati-fa" : slug;
+}
+
 /** مسیر مطلق فایل کتاب یا null */
 export function cheminFichier(slug: string, fichier: string | null): string | null {
+  slug = slugContenuLivre(slug);
   if (!fichier || !/^[a-z0-9-]+$/.test(slug) || !extAutorisee(fichier)) return null;
 
   // This title has one canonical, versioned release. Never let an uploaded or
@@ -32,6 +38,13 @@ export function cheminFichier(slug: string, fichier: string | null): string | nu
   if (slug === "handmade-soap-making") {
     if (fichier !== "handmade-soap-making.pdf") return null;
     const officiel = path.join(/*turbopackIgnore: true*/ process.cwd(), "content", "livres", "handmade-soap-making", "handmade-soap-making.pdf");
+    return fs.existsSync(officiel) ? officiel : null;
+  }
+
+  // The Persian scientific edition is versioned and never uses an upload/demo fallback.
+  if (slug === "saboon-sard-sonati-fa") {
+    if (fichier !== "saboon-sard-sonati-fa.pdf") return null;
+    const officiel = path.join(/*turbopackIgnore: true*/ process.cwd(), "content", "livres", "saboon-sard-sonati-fa", "saboon-sard-sonati-fa.pdf");
     return fs.existsSync(officiel) ? officiel : null;
   }
 

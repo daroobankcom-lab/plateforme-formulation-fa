@@ -51,6 +51,9 @@ export async function generateMetadata({ params }: Props) {
     base.length >= 120
       ? base
       : descriptionSeo(`${base.replace(/\.$/, "")}؛ خرید و دانلود فوری PDF از زیبولوژی.`);
+  const image = livre?.slug === "saboon-sard-sonati-fa" && livre.couverture
+    ? livre.couverture
+    : "/images/hero-lab.jpg";
   return {
     title: titreSeoMarque(livre?.titre, "زیبولوژی"),
     description,
@@ -63,7 +66,7 @@ export async function generateMetadata({ params }: Props) {
           siteName: "زیبولوژی",
           title: `${livre.titre} | زیبولوژی`,
           description,
-          images: [{ url: "/images/hero-lab.jpg", width: 1200, height: 630, alt: livre.titre }],
+          images: [{ url: image, width: livre.slug === "saboon-sard-sonati-fa" ? 1024 : 1200, height: livre.slug === "saboon-sard-sonati-fa" ? 1024 : 630, alt: livre.titre }],
         }
       : undefined,
     twitter: livre
@@ -71,7 +74,7 @@ export async function generateMetadata({ params }: Props) {
           card: "summary_large_image",
           title: `${livre.titre} | زیبولوژی`,
           description,
-          images: ["/images/hero-lab.jpg"],
+          images: [image],
         }
       : undefined,
   };
@@ -137,6 +140,7 @@ export default async function BookDetailPage({ params }: Props) {
         url: urlLivre,
         inLanguage: "fa-IR",
         bookFormat: "https://schema.org/EBook",
+        image: livre.slug === "saboon-sard-sonati-fa" && livre.couverture ? livre.couverture : undefined,
         numberOfPages: livre.pages,
         genre: categorie.titre,
         about: categorie.titre,

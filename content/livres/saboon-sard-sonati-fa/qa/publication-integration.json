@@ -1,0 +1,325 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "name": "Exactly one target catalog record, published and 302 pages",
+      "pass": true,
+      "detail": {
+        "pages": 302,
+        "file": "saboon-sard-sonati-fa.pdf",
+        "cover": "/api/covers/saboon-sard-sonati-fa"
+      }
+    },
+    {
+      "name": "Official metadata and catalog chapter manifest synchronized",
+      "pass": true,
+      "detail": {
+        "pages": 302,
+        "sections": 20,
+        "chapters": 15,
+        "appendices": 3,
+        "formulas": 8,
+        "sources": 41
+      }
+    },
+    {
+      "name": "Official PDF/HTML hashes match metadata",
+      "pass": true,
+      "detail": {
+        "pdf": "d51d151be135c6be5529b63b270fb4dba91c66b97ed02af2ad3610f113b5bed9",
+        "html": "906e6b8eccdf13868767d2357fca6c95ab5b39577d9722330c8cbd1d3dc0155a"
+      }
+    },
+    {
+      "name": "Historical candidate artifacts unchanged",
+      "pass": true,
+      "detail": {
+        "pdf": "8dd5ae49df840846765698356a7f6a5c0f423ad42d3dca35b505b28b898c4215",
+        "html": "270895cb584dae5430fa19e1b8a69fd9d16e3bacd275fc68adcbf4fadd841dbb"
+      }
+    },
+    {
+      "name": "No target upload shadow in checkout",
+      "pass": true,
+      "detail": "content/books/saboon-sard-sonati-fa/saboon-sard-sonati-fa.pdf"
+    },
+    {
+      "name": "All unrelated catalog records and independent handmade-soap-making artifacts unchanged",
+      "pass": true,
+      "detail": {
+        "handmadePdf": "6e30b99945fac6d6460db0eea85070ac7fbd0b17aaa678a735c98097e7d456bb",
+        "handmadeHtml": "75eeb80e9ade3820f95bced7b266d75a9b83385abd854050b626f0ddb6dd8e3c"
+      }
+    },
+    {
+      "name": "Official HTML: RTL, 15 chapters, 3 appendices, 8 formulas and 41 sources",
+      "pass": true,
+      "detail": {
+        "sections": 20,
+        "formulas": 8,
+        "sources": 41
+      }
+    },
+    {
+      "name": "Official HTML: tables, images, anchors and embedded assets",
+      "pass": true,
+      "detail": {
+        "tables": 61,
+        "figures": 23,
+        "images": 24,
+        "missing": []
+      }
+    },
+    {
+      "name": "Official HTML labels and safety disclaimer",
+      "pass": true
+    },
+    {
+      "name": "Fallback: official target wins over shadow for canonical and public alias",
+      "pass": true
+    },
+    {
+      "name": "Fallback: independent handmade-soap-making retains its own published priority",
+      "pass": true
+    },
+    {
+      "name": "Fallback: stale upload alone cannot serve the target",
+      "pass": true
+    },
+    {
+      "name": "Persistent volume sync updates only the target catalog record",
+      "pass": true,
+      "detail": {
+        "status": 0,
+        "records": 55
+      }
+    },
+    {
+      "name": "Persistent volume sync refreshes official PDF/HTML without touching other book or upload",
+      "pass": true
+    },
+    {
+      "name": "Persistent volume sync is idempotent",
+      "pass": true
+    },
+    {
+      "name": "Canonical product URL redirects to public alias",
+      "pass": true,
+      "detail": {
+        "status": 308,
+        "location": "/books/cold-process-and-traditional-soapmaking"
+      }
+    },
+    {
+      "name": "Product page: 200, title, 302, 20 TOC entries and cover",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "toc": 20,
+        "cover": "/api/covers/saboon-sard-sonati-fa"
+      }
+    },
+    {
+      "name": "Product JSON-LD and Open Graph use 302 and the target cover",
+      "pass": true,
+      "detail": {
+        "pages": 302,
+        "image": "/api/covers/saboon-sard-sonati-fa"
+      }
+    },
+    {
+      "name": "Cover API saboon-sard-sonati-fa: exact JPEG bytes",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "sha256": "c6c60cf46ccd2f3f367632f4a8da662eb8d95dbbce7d3f4ded13e7cac7f47b64",
+        "bytes": 161865
+      }
+    },
+    {
+      "name": "Cover API cold-process-and-traditional-soapmaking: exact JPEG bytes",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "sha256": "c6c60cf46ccd2f3f367632f4a8da662eb8d95dbbce7d3f4ded13e7cac7f47b64",
+        "bytes": 161865
+      }
+    },
+    {
+      "name": "Download anonymous: forbidden",
+      "pass": true,
+      "detail": {
+        "status": 403
+      }
+    },
+    {
+      "name": "Download non-owner: forbidden",
+      "pass": true,
+      "detail": {
+        "status": 403
+      }
+    },
+    {
+      "name": "Buyer canonical status and exact official bytes",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "sha256": "d51d151be135c6be5529b63b270fb4dba91c66b97ed02af2ad3610f113b5bed9",
+        "bytes": 4149534,
+        "headers": {
+          "content-type": "application/pdf",
+          "content-disposition": "attachment; filename=\"saboon-sard-sonati-fa.pdf\"",
+          "content-length": null,
+          "transfer-encoding": "chunked",
+          "cache-control": "private, no-store",
+          "x-content-type-options": "nosniff"
+        }
+      }
+    },
+    {
+      "name": "Buyer canonical protected attachment headers",
+      "pass": true,
+      "detail": {
+        "content-type": "application/pdf",
+        "content-disposition": "attachment; filename=\"saboon-sard-sonati-fa.pdf\"",
+        "content-length": null,
+        "transfer-encoding": "chunked",
+        "cache-control": "private, no-store",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "name": "Buyer public alias status and exact official bytes",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "sha256": "d51d151be135c6be5529b63b270fb4dba91c66b97ed02af2ad3610f113b5bed9",
+        "bytes": 4149534,
+        "headers": {
+          "content-type": "application/pdf",
+          "content-disposition": "attachment; filename=\"saboon-sard-sonati-fa.pdf\"",
+          "content-length": null,
+          "transfer-encoding": "chunked",
+          "cache-control": "private, no-store",
+          "x-content-type-options": "nosniff"
+        }
+      }
+    },
+    {
+      "name": "Buyer public alias protected attachment headers",
+      "pass": true,
+      "detail": {
+        "content-type": "application/pdf",
+        "content-disposition": "attachment; filename=\"saboon-sard-sonati-fa.pdf\"",
+        "content-length": null,
+        "transfer-encoding": "chunked",
+        "cache-control": "private, no-store",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "name": "Admin canonical status and exact official bytes",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "sha256": "d51d151be135c6be5529b63b270fb4dba91c66b97ed02af2ad3610f113b5bed9",
+        "bytes": 4149534,
+        "headers": {
+          "content-type": "application/pdf",
+          "content-disposition": "attachment; filename=\"saboon-sard-sonati-fa.pdf\"",
+          "content-length": null,
+          "transfer-encoding": "chunked",
+          "cache-control": "private, no-store",
+          "x-content-type-options": "nosniff"
+        }
+      }
+    },
+    {
+      "name": "Admin canonical protected attachment headers",
+      "pass": true,
+      "detail": {
+        "content-type": "application/pdf",
+        "content-disposition": "attachment; filename=\"saboon-sard-sonati-fa.pdf\"",
+        "content-length": null,
+        "transfer-encoding": "chunked",
+        "cache-control": "private, no-store",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "name": "Admin public alias status and exact official bytes",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "sha256": "d51d151be135c6be5529b63b270fb4dba91c66b97ed02af2ad3610f113b5bed9",
+        "bytes": 4149534,
+        "headers": {
+          "content-type": "application/pdf",
+          "content-disposition": "attachment; filename=\"saboon-sard-sonati-fa.pdf\"",
+          "content-length": null,
+          "transfer-encoding": "chunked",
+          "cache-control": "private, no-store",
+          "x-content-type-options": "nosniff"
+        }
+      }
+    },
+    {
+      "name": "Admin public alias protected attachment headers",
+      "pass": true,
+      "detail": {
+        "content-type": "application/pdf",
+        "content-disposition": "attachment; filename=\"saboon-sard-sonati-fa.pdf\"",
+        "content-length": null,
+        "transfer-encoding": "chunked",
+        "cache-control": "private, no-store",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "name": "Downloaded API bytes are a real 302-page A4 PDF",
+      "pass": true,
+      "detail": {
+        "pages": 302,
+        "sizes": [
+          [
+            594.96,
+            841.92
+          ]
+        ],
+        "bookmarks": 29
+      }
+    },
+    {
+      "name": "Chromium product page renders title, 302, 20 entries and loaded cover",
+      "pass": true,
+      "detail": {
+        "title": "صابون سرد و صابون سنتی: آموزش ایمن",
+        "badge": "شوینده، صابون و بهداشتسطح: مبتدی۳۰۲ صفحه",
+        "toc": 20,
+        "cover": "/api/covers/saboon-sard-sonati-fa",
+        "width": 1024,
+        "height": 1024,
+        "disclaimer": true,
+        "stale": false
+      }
+    }
+  ],
+  "passed": 32,
+  "failed": 0,
+  "official": {
+    "pdf": "saboon-sard-sonati-fa.pdf",
+    "html": "livre.html",
+    "pdfSha256": "d51d151be135c6be5529b63b270fb4dba91c66b97ed02af2ad3610f113b5bed9",
+    "htmlSha256": "906e6b8eccdf13868767d2357fca6c95ab5b39577d9722330c8cbd1d3dc0155a",
+    "cover": "images/couverture/couverture-saboon-sard-sonati-fa.jpg",
+    "coverSha256": "c6c60cf46ccd2f3f367632f4a8da662eb8d95dbbce7d3f4ded13e7cac7f47b64",
+    "pages": 302,
+    "bytes": 4149534
+  },
+  "endpoints": {
+    "product": "/books/cold-process-and-traditional-soapmaking",
+    "canonicalRedirect": "/books/saboon-sard-sonati-fa",
+    "cover": "/api/covers/saboon-sard-sonati-fa",
+    "download": "/api/books/download/saboon-sard-sonati-fa"
+  }
+}
