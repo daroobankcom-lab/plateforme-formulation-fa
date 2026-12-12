@@ -1,0 +1,64 @@
+{
+  "slug": "rimel-mozheh-imani-fa",
+  "titre": "ریمل و مژه: ایمنی و فرمولاسیون",
+  "sousTitre": "از موم و فیلم‌ساز تا مرز چشم، ماندگاری و ادعاهای قابل دفاع",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "در حال بازبینی علمی و ایمنی — طرح‌های فرمولاسیون ناقص؛ آمادهٔ انتشار نیست",
+  "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، متخصصان زیبایی و مژه، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-rimel-mozheh-panj-porsesh.md",
+    "chapitres/02-cheshm-mozheh-anatomi-marz.md",
+    "chapitres/03-moomha-sotoon-fiziki.md",
+    "chapitres/04-se-memari-rimel.md",
+    "chapitres/05-pigment-rang-nazdik-cheshm.md",
+    "chapitres/06-polimerha-film-mandegari.md",
+    "chapitres/07-hajm-bolandi-far.md",
+    "chapitres/08-zedab-zedashk-marz-adah.md",
+    "chapitres/09-aloodegi-microbi.md",
+    "chapitres/10-post-hassas-cheshm-khoshk-lenz.md",
+    "chapitres/11-limozhe-ekstenshen-chasb.md",
+    "chapitres/12-kargah-panj-formool-rimel.md",
+    "chapitres/13-edaa-barchasb-moghararat.md",
+    "chapitres/14-natije-giri.md",
+    "chapitres/15-vazhenameh.md",
+    "chapitres/16-manabe.md",
+    "chapitres/17-pivashtha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۴",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها",
+      "دربارهٔ نویسنده",
+      "۶ تصویر آموزشی",
+      "طرح جلد",
+      "1 شکل SVG استفاده‌شده در متن"
+    ],
+    "a_completer": [
+      "تکمیل و مستندسازی گریدها، مقادیر و فرایند طرح‌های فصل ۱۲ و بررسی منابع تخصصی مرتبط",
+      "بازبینی بصری و ویرایش نهایی خروجی‌ها",
+      "ارزیابی ایمنی تخصصی و آزمون‌های تجربی محصول نهایی پیش از انتشار"
+    ]
+  },
+  "notesImages": "1 شکل SVG استفاده‌شده و 6 تصویر آموزشی شبیه‌سازی‌شده در متن؛ جلد موجود. شکل‌های کنارگذاشته‌شده در پوشه حفظ شده‌اند و نیازمند بازبینی‌اند.",
+  "couverture": "images/couverture/couverture-rimel-mozheh-imani-fa.jpg",
+  "stats": {
+    "mots": 23302,
+    "tableaux": 43,
+    "svg": 1,
+    "photos": 6,
+    "pagesEstimees": 82
+  }
+}
