@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+<title>charkh-bastebandi.svg</title>
+<rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+<text direction="rtl" x="450.0" y="38" font-size="22" text-anchor="middle" fill="#22302b">چرخهٔ پایداری: چهار عامل، چهار نشانه</text>
+<text direction="rtl" x="450.0" y="62" font-size="12.5" text-anchor="middle" fill="#5b6b64">تشخیص عامل از روی نشانه، نیمی از راه‌حل است</text>
+<rect x="605.0" y="110.0" width="190.0" height="160.0" rx="14" fill="#ffffff" stroke="#9dc4ab" stroke-width="1"/>
+<rect x="605.0" y="110.0" width="190.0" height="40.0" rx="14" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1"/>
+<text direction="rtl" x="700.0" y="137.0" font-size="13" text-anchor="middle" fill="#22302b" font-weight="bold">دما</text>
+<text direction="rtl" x="700.0" y="182.0" font-size="9.4" text-anchor="middle" fill="#5b6b64">نشانه:</text>
+<text direction="rtl" x="700.0" y="202.0" font-size="9.2" text-anchor="middle" fill="#22302b">تغییر تدریجی</text>
+<text direction="rtl" x="700.0" y="215.0" font-size="9.2" text-anchor="middle" fill="#22302b">بو/رنگ</text>
+<text direction="rtl" x="700.0" y="248.0" font-size="8.8" text-anchor="middle" fill="#a1563f">درمان: کاهش دما، انبار &lt;۲۵°C</text>
+<rect x="425.0" y="110.0" width="190.0" height="160.0" rx="14" fill="#ffffff" stroke="#9dc4ab" stroke-width="1"/>
+<rect x="425.0" y="110.0" width="190.0" height="40.0" rx="14" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1"/>
+<text direction="rtl" x="520.0" y="137.0" font-size="13" text-anchor="middle" fill="#22302b" font-weight="bold">اکسیژن</text>
+<text direction="rtl" x="520.0" y="182.0" font-size="9.4" text-anchor="middle" fill="#5b6b64">نشانه:</text>
+<text direction="rtl" x="520.0" y="202.0" font-size="9.2" text-anchor="middle" fill="#22302b">پراکسید، تیزی بو</text>
+<text direction="rtl" x="520.0" y="248.0" font-size="8.8" text-anchor="middle" fill="#a1563f">درمان: نیتروژن، ظرف کوچک</text>
+<rect x="245.0" y="110.0" width="190.0" height="160.0" rx="14" fill="#ffffff" stroke="#9dc4ab" stroke-width="1"/>
+<rect x="245.0" y="110.0" width="190.0" height="40.0" rx="14" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1"/>
+<text direction="rtl" x="340.0" y="137.0" font-size="13" text-anchor="middle" fill="#22302b" font-weight="bold">نور</text>
+<text direction="rtl" x="340.0" y="182.0" font-size="9.4" text-anchor="middle" fill="#5b6b64">نشانه:</text>
+<text direction="rtl" x="340.0" y="202.0" font-size="9.2" text-anchor="middle" fill="#22302b">تیرگی،</text>
+<text direction="rtl" x="340.0" y="215.0" font-size="9.2" text-anchor="middle" fill="#22302b">فتواکسیداسیون</text>
+<text direction="rtl" x="340.0" y="248.0" font-size="8.8" text-anchor="middle" fill="#a1563f">درمان: شیشهٔ کهربایی، جعبه</text>
+<rect x="65.0" y="110.0" width="190.0" height="160.0" rx="14" fill="#ffffff" stroke="#9dc4ab" stroke-width="1"/>
+<rect x="65.0" y="110.0" width="190.0" height="40.0" rx="14" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1"/>
+<text direction="rtl" x="160.0" y="137.0" font-size="13" text-anchor="middle" fill="#22302b" font-weight="bold">میکروب</text>
+<text direction="rtl" x="160.0" y="182.0" font-size="9.4" text-anchor="middle" fill="#5b6b64">نشانه:</text>
+<text direction="rtl" x="160.0" y="202.0" font-size="9.2" text-anchor="middle" fill="#22302b">کدورت، تورم، بوی</text>
+<text direction="rtl" x="160.0" y="215.0" font-size="9.2" text-anchor="middle" fill="#22302b">تخمیر</text>
+<text direction="rtl" x="160.0" y="248.0" font-size="8.8" text-anchor="middle" fill="#a1563f">درمان: نگهدارنده، بهداشت</text>
+<rect x="150.0" y="310.0" width="600.0" height="110.0" rx="8" fill="#f4f0e8" stroke="#d8c39a" stroke-width="1"/>
+<text direction="rtl" x="450.0" y="346.0" font-size="11" text-anchor="middle" fill="#22302b">در عمل، عوامل با هم می‌آیند: گرما + نور + اکسیژن = سقوط سریع کیفیت</text>
+<text direction="rtl" x="450.0" y="376.0" font-size="11" text-anchor="middle" fill="#22302b">برنامهٔ پایداری (پیوست ۱۶) دقیقاً همین چهار عامل را می‌پاید</text>
+</svg>

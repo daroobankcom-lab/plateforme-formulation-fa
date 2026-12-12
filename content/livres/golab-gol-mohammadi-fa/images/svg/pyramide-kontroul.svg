@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+<title>pyramide-kontroul.svg</title>
+<rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+<text direction="rtl" x="450.0" y="38" font-size="22" text-anchor="middle" fill="#22302b">هرم چندلایهٔ کنترل: عمق آزمون بر اساس ریسک</text>
+<text direction="rtl" x="450.0" y="62" font-size="12.5" text-anchor="middle" fill="#5b6b64">همه چیز برای همه، نه لازم است و نه اقتصادی</text>
+<rect x="120.0" y="120.0" width="660.0" height="52.0" rx="10" fill="#f7efec" stroke="#dfbdb4" stroke-width="1"/>
+<text direction="rtl" x="450.0" y="152.0" font-size="11" text-anchor="middle" fill="#22302b">لایهٔ ۴ — روش‌های قطعی (کایرال/ایزوتوپ) در شکایت و ریسک بالا</text>
+<rect x="180.0" y="190.0" width="540.0" height="52.0" rx="10" fill="#f4f0e8" stroke="#d8c39a" stroke-width="1"/>
+<text direction="rtl" x="450.0" y="222.0" font-size="11" text-anchor="middle" fill="#22302b">لایهٔ ۳ — آزمون کامل فصلی (GC-MS + فیزیکی + میکروب)</text>
+<rect x="240.0" y="260.0" width="420.0" height="52.0" rx="10" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1"/>
+<text direction="rtl" x="450.0" y="292.0" font-size="11" text-anchor="middle" fill="#22302b">لایهٔ ۲ — غربالگری هر بچ (GC ساده/FT-IR + pH + ظاهر)</text>
+<rect x="300.0" y="330.0" width="300.0" height="52.0" rx="10" fill="#eef1f5" stroke="#a9bcd0" stroke-width="1"/>
+<text direction="rtl" x="450.0" y="362.0" font-size="11" text-anchor="middle" fill="#22302b">لایههٔ ۱ — سند (COA، شناسنامه، قیمت، منطق)</text>
+<text direction="rtl" x="450.0" y="440.0" font-size="10.6" text-anchor="middle" fill="#a1563f">ریسک بالاتر ← آزمون عمیق‌تر؛ منطق فصل ۱۲ و ۱۰</text>
+</svg>

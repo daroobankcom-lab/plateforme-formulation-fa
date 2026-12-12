@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+<title>flouchart-tolid.svg</title>
+<rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+<text direction="rtl" x="450.0" y="38" font-size="22" text-anchor="middle" fill="#22302b">فلوچارت تولید صنعتی گلاب و فرمول گلی</text>
+<text direction="rtl" x="450.0" y="62" font-size="12.5" text-anchor="middle" fill="#5b6b64">از تحویل گل تا آزادسازی بچ؛ نقاط کنترلی با نشان ستاره</text>
+<rect x="520.0" y="92.0" width="330.0" height="46.0" rx="8" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1"/>
+<text direction="rtl" x="685.0" y="120.0" font-size="10.8" text-anchor="middle" fill="#22302b">تحویل و نمونه‌برداری گل ★</text>
+<rect x="50.0" y="92.0" width="330.0" height="46.0" rx="8" fill="#f4f0e8" stroke="#d8c39a" stroke-width="1"/>
+<text direction="rtl" x="215.0" y="120.0" font-size="10.8" text-anchor="middle" fill="#22302b">آزادسازی بچ (COA + بچ رکورد) ★</text>
+<line x1="685.0" y1="138.0" x2="685.0" y2="154.0" stroke="#8a978f" stroke-width="1.4"/>
+<polygon points="685.0,154.0 682.0,147.7 688.0,147.7" fill="#8a978f"/>
+<line x1="215.0" y1="154.0" x2="215.0" y2="138.0" stroke="#8a978f" stroke-width="1.4"/>
+<polygon points="215.0,138.0 218.0,144.3 212.0,144.3" fill="#8a978f"/>
+<rect x="520.0" y="160.0" width="330.0" height="46.0" rx="8" fill="#ffffff" stroke="#9dc4ab" stroke-width="1"/>
+<text direction="rtl" x="685.0" y="188.0" font-size="10.8" text-anchor="middle" fill="#22302b">قرنطینهٔ گلاب/اسانس ★</text>
+<rect x="50.0" y="160.0" width="330.0" height="46.0" rx="8" fill="#ffffff" stroke="#d8c39a" stroke-width="1"/>
+<text direction="rtl" x="215.0" y="188.0" font-size="10.8" text-anchor="middle" fill="#22302b">پرکردن و بسته‌بندی ★</text>
+<line x1="685.0" y1="206.0" x2="685.0" y2="222.0" stroke="#8a978f" stroke-width="1.4"/>
+<polygon points="685.0,222.0 682.0,215.7 688.0,215.7" fill="#8a978f"/>
+<line x1="215.0" y1="222.0" x2="215.0" y2="206.0" stroke="#8a978f" stroke-width="1.4"/>
+<polygon points="215.0,206.0 218.0,212.3 212.0,212.3" fill="#8a978f"/>
+<rect x="520.0" y="228.0" width="330.0" height="46.0" rx="8" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1"/>
+<text direction="rtl" x="685.0" y="256.0" font-size="10.8" text-anchor="middle" fill="#22302b">تقطیر (کنترل نسبت و زمان) ★</text>
+<rect x="50.0" y="228.0" width="330.0" height="46.0" rx="8" fill="#f4f0e8" stroke="#d8c39a" stroke-width="1"/>
+<text direction="rtl" x="215.0" y="256.0" font-size="10.8" text-anchor="middle" fill="#22302b">انبارش &lt; ۲۵°C</text>
+<line x1="685.0" y1="274.0" x2="685.0" y2="290.0" stroke="#8a978f" stroke-width="1.4"/>
+<polygon points="685.0,290.0 682.0,283.7 688.0,283.7" fill="#8a978f"/>
+<line x1="215.0" y1="290.0" x2="215.0" y2="274.0" stroke="#8a978f" stroke-width="1.4"/>
+<polygon points="215.0,274.0 218.0,280.3 212.0,280.3" fill="#8a978f"/>
+<rect x="520.0" y="296.0" width="330.0" height="46.0" rx="8" fill="#ffffff" stroke="#9dc4ab" stroke-width="1"/>
+<text direction="rtl" x="685.0" y="324.0" font-size="10.8" text-anchor="middle" fill="#22302b">استقرار فرمول (A/B/C) ★</text>
+<rect x="50.0" y="296.0" width="330.0" height="46.0" rx="8" fill="#ffffff" stroke="#d8c39a" stroke-width="1"/>
+<text direction="rtl" x="215.0" y="324.0" font-size="10.8" text-anchor="middle" fill="#22302b">توزیع با ردیابی</text>
+<line x1="685.0" y1="342.0" x2="685.0" y2="358.0" stroke="#8a978f" stroke-width="1.4"/>
+<polygon points="685.0,358.0 682.0,351.7 688.0,351.7" fill="#8a978f"/>
+<line x1="215.0" y1="358.0" x2="215.0" y2="342.0" stroke="#8a978f" stroke-width="1.4"/>
+<polygon points="215.0,342.0 218.0,348.3 212.0,348.3" fill="#8a978f"/>
+<rect x="520.0" y="364.0" width="330.0" height="46.0" rx="8" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1"/>
+<text direction="rtl" x="685.0" y="392.0" font-size="10.8" text-anchor="middle" fill="#22302b">کنترل حین تولید: pH/ظاهر ★</text>
+<rect x="50.0" y="364.0" width="330.0" height="46.0" rx="8" fill="#f4f0e8" stroke="#d8c39a" stroke-width="1"/>
+<text direction="rtl" x="215.0" y="392.0" font-size="10.8" text-anchor="middle" fill="#22302b">بازخورد بازار و شکایت</text>
+<line x1="520.0" y1="115.0" x2="430.0" y2="115.0" stroke="#8a978f" stroke-width="1.4"/>
+<polygon points="430.0,115.0 436.3,112.0 436.3,118.0" fill="#8a978f"/>
+<line x1="430.0" y1="331.0" x2="520.0" y2="331.0" stroke="#8a978f" stroke-width="1.4"/>
+<polygon points="520.0,331.0 513.7,334.0 513.7,328.0" fill="#8a978f"/>
+<text direction="rtl" x="450.0" y="110.0" font-size="9.4" text-anchor="middle" fill="#5b6b64">نقطهٔ تحویل بین تولید</text>
+<text direction="rtl" x="450.0" y="480.0" font-size="10.5" text-anchor="middle" fill="#a1563f">★ = نقطهٔ کنترلی بحرانی (CCP) یا کنترلی؛ ثبت در بچ رکورد الزامی است</text>
+</svg>

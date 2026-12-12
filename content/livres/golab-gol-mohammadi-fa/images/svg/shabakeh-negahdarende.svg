@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+<title>shabakeh-negahdarende.svg</title>
+<rect x="0" y="0" width="900" height="520" fill="#faf7f2"/>
+<text direction="rtl" x="450.0" y="38" font-size="22" text-anchor="middle" fill="#22302b">شبکهٔ نگهداری: چهار بازوی محافظت</text>
+<text direction="rtl" x="450.0" y="62" font-size="12.5" text-anchor="middle" fill="#5b6b64">نگهدارنده فقط یکی از چهار بازوست</text>
+<rect x="605.0" y="115.0" width="190.0" height="130.0" rx="14" fill="#eef4ef" stroke="#9dc4ab" stroke-width="1"/>
+<text direction="rtl" x="700.0" y="152.0" font-size="12.5" text-anchor="middle" fill="#22302b" font-weight="bold">فرمول</text>
+<text direction="rtl" x="700.0" y="185.0" font-size="9.6" text-anchor="middle" fill="#5b6b64">pH، شلات‌ساز،</text>
+<text direction="rtl" x="700.0" y="200.0" font-size="9.6" text-anchor="middle" fill="#5b6b64">سطح</text>
+<rect x="425.0" y="115.0" width="190.0" height="130.0" rx="14" fill="#f4f0e8" stroke="#d8c39a" stroke-width="1"/>
+<text direction="rtl" x="520.0" y="152.0" font-size="12.5" text-anchor="middle" fill="#22302b" font-weight="bold">بسته‌بندی</text>
+<text direction="rtl" x="520.0" y="185.0" font-size="9.6" text-anchor="middle" fill="#5b6b64">پمپ/ایرلس، ظرف</text>
+<text direction="rtl" x="520.0" y="200.0" font-size="9.6" text-anchor="middle" fill="#5b6b64">تمیز</text>
+<rect x="245.0" y="115.0" width="190.0" height="130.0" rx="14" fill="#eef1f5" stroke="#a9bcd0" stroke-width="1"/>
+<text direction="rtl" x="340.0" y="152.0" font-size="12.5" text-anchor="middle" fill="#22302b" font-weight="bold">فرایند</text>
+<text direction="rtl" x="340.0" y="185.0" font-size="9.6" text-anchor="middle" fill="#5b6b64">بهداشت، تصفیهٔ</text>
+<text direction="rtl" x="340.0" y="200.0" font-size="9.6" text-anchor="middle" fill="#5b6b64">خط</text>
+<rect x="65.0" y="115.0" width="190.0" height="130.0" rx="14" fill="#f7efec" stroke="#dfbdb4" stroke-width="1"/>
+<text direction="rtl" x="160.0" y="152.0" font-size="12.5" text-anchor="middle" fill="#22302b" font-weight="bold">انبار</text>
+<text direction="rtl" x="160.0" y="185.0" font-size="9.6" text-anchor="middle" fill="#5b6b64">دما، نور، گردش</text>
+<text direction="rtl" x="160.0" y="200.0" font-size="9.6" text-anchor="middle" fill="#5b6b64">FIFO</text>
+<rect x="150.0" y="290.0" width="600.0" height="120.0" rx="8" fill="#ffffff" stroke="#e2dcd2" stroke-width="1"/>
+<text direction="rtl" x="450.0" y="326.0" font-size="11" text-anchor="middle" fill="#22302b">شکست آزمون چالش؟ فقط «سطح نگهدارنده» را زیاد نکنید؛</text>
+<text direction="rtl" x="450.0" y="356.0" font-size="11" text-anchor="middle" fill="#22302b">هر چهار بازو را بازبینی کنید (مطالعهٔ موردی بخش ۱۳-۱۳)</text>
+</svg>
