@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 720 326" font-family="Vazir,Latin, sans-serif">
+<title>Lemon oil (%) / Bergamot oil (%)</title>
+<rect width="720" height="326" fill="#f8fbfa"/>
+<text x="66" y="25" fill="#103d41" text-anchor="start" font-size="13" direction="ltr">Lemon oil (%)</text>
+<text x="395" y="317" fill="#103d41" text-anchor="middle" font-size="14" direction="ltr">Bergamot oil (%)</text>
+<path d="M78.0 47L78.0 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="78.0" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">0</text>
+<path d="M230.25 47L230.25 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="230.25" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">0.1</text>
+<path d="M382.5 47L382.5 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="382.5" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">0.2</text>
+<path d="M534.75 47L534.75 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="534.75" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">0.3</text>
+<path d="M687.0 47L687.0 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="687.0" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">0.4</text>
+<path d="M78 258.0L687 258.0" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="263.0" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">0</text>
+<path d="M78 205.25L687 205.25" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="210.25" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">0.5</text>
+<path d="M78 152.5L687 152.5" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="157.5" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">1</text>
+<path d="M78 99.75L687 99.75" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="104.75" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">1.5</text>
+<path d="M78 47.0L687 47.0" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="52.0" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">2</text>
+<path d="M270 20L294 20" stroke="#0a7168" stroke-width="3"/>
+<text x="300" y="25" fill="#0a7168" text-anchor="start" font-size="14" direction="ltr">Sum = 1</text>
+<polyline fill="none" stroke="#0a7168" stroke-width="3" points="78.0,47.0 687.0,258.0"/>
+</svg>

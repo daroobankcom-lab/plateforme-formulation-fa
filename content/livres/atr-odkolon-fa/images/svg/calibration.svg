@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 720 326" font-family="Vazir,Latin, sans-serif">
+<title>Area ratio / Concentration (mg/L)</title>
+<rect width="720" height="326" fill="#f8fbfa"/>
+<text x="66" y="25" fill="#103d41" text-anchor="start" font-size="13" direction="ltr">Area ratio</text>
+<text x="395" y="317" fill="#103d41" text-anchor="middle" font-size="14" direction="ltr">Concentration (mg/L)</text>
+<path d="M78.0 47L78.0 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="78.0" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">0</text>
+<path d="M199.8 47L199.8 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="199.8" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">2</text>
+<path d="M321.6 47L321.6 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="321.6" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">4</text>
+<path d="M443.4 47L443.4 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="443.4" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">6</text>
+<path d="M565.2 47L565.2 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="565.2" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">8</text>
+<path d="M687.0 47L687.0 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="687.0" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">10</text>
+<path d="M78 258.0L687 258.0" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="263.0" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">0</text>
+<path d="M78 215.8L687 215.8" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="220.8" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">0.5</text>
+<path d="M78 173.6L687 173.6" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="178.6" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">1</text>
+<path d="M78 131.4L687 131.4" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="136.4" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">1.5</text>
+<path d="M78 89.2L687 89.2" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="94.2" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">2</text>
+<path d="M78 47.0L687 47.0" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="52.0" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">2.5</text>
+<path d="M270 20L294 20" stroke="#0a7168" stroke-width="3"/>
+<text x="300" y="25" fill="#0a7168" text-anchor="start" font-size="14" direction="ltr">Calibrators</text>
+<circle cx="138.9" cy="239.43" r="4" fill="#0a7168" opacity=".69"/>
+<circle cx="199.8" cy="222.55" r="4" fill="#0a7168" opacity=".69"/>
+<circle cx="321.6" cy="188.79" r="4" fill="#0a7168" opacity=".69"/>
+<circle cx="443.4" cy="155.03" r="4" fill="#0a7168" opacity=".69"/>
+<circle cx="565.2" cy="121.27" r="4" fill="#0a7168" opacity=".69"/>
+<circle cx="687.0" cy="87.51" r="4" fill="#0a7168" opacity=".69"/>
+<path d="M420 20L444 20" stroke="#a95023" stroke-width="3"/>
+<text x="450" y="25" fill="#a95023" text-anchor="start" font-size="14" direction="ltr">Sample</text>
+<circle cx="382.5" cy="171.91" r="4" fill="#a95023" opacity=".69"/>
+</svg>

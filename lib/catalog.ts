@@ -49,6 +49,8 @@ export type Livre = {
   couverture: string | null;
   publie: boolean;
   maj: string;
+  /** Édition éditoriale, lorsqu'elle est renseignée dans le catalogue. */
+  edition?: string;
   /* --- Enrichissements éditoriaux (facultatifs : les anciens JSON restent valides) --- */
   categorie?: CategorieLivreId;
   niveau?: NiveauLivre;

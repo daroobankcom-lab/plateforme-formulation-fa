@@ -1,306 +1,41 @@
 {
+  "basis": "w/w %, nominal neat substances; the only binary stock is E96. Educational designs, no physical tests. Not for skin use or sale.",
+  "status": "پیشنهادی و نیازمند بررسی اسناد ایمنی",
   "batch_g": 1000,
-  "basis": "w/w; hypothetical neat materials except explicit binary ethanol stock; no batch manufactured or tested",
-  "stock": {
-    "name": "Alcohol (and) Aqua",
-    "components_pct": {
-      "Alcohol": "96",
-      "Aqua": "4"
-    }
+  "assessment_date": "2026-12-12",
+  "ifra_corpus": 51,
+  "ingredients": {
+    "PE": {"name": "Phenethyl Alcohol", "cas": "60-12-8", "role": "بدنهٔ گل‌سرخ", "ifra": null},
+    "MJ": {"name": "Methyl Dihydrojasmonate", "cas": "24851-98-7", "role": "شفافیت یاسی", "ifra": null},
+    "BA": {"name": "Benzyl Acetate", "cas": "140-11-4", "role": "گل سفید و میوه", "ifra": null},
+    "EB": {"name": "Ethylene Brassylate", "cas": "105-95-3", "role": "زمینهٔ مشکی", "ifra": null},
+    "LA": {"name": "Linalyl Acetate", "cas": "115-95-7", "role": "پیوند گیاهی و گل", "ifra": null, "annex_III": 337},
+    "VA": {"name": "Vanillin", "cas": "121-33-5", "role": "شیرینی پودری", "ifra": null, "annex_III": 346},
+    "LL": {"name": "Linalool", "cas": "78-70-6", "role": "بالای گلی", "ifra": {"std": "187", "amendment": 38, "pv_lt_mmol_L": "20"}, "annex_III": 84},
+    "LM": {"name": "Limonene", "cas": "5989-27-5", "role": "پوست مرکبات؛ نوع راست‌گرد", "ifra": {"std": "186", "amendment": 29, "pv_lt_mmol_L": "20"}, "annex_III": 88},
+    "CT": {"name": "Citral", "cas": "5392-40-5", "role": "تیزی لیمویی", "ifra": {"std": "021", "amendment": 49, "max_pct": {"2": "0.032", "4": "0.60", "7B": "0.20", "5A": "0.15", "9": "1.2"}}, "annex_III": 70},
+    "GE": {"name": "Geraniol", "cas": "106-24-1", "role": "گلبرگ رز", "ifra": {"std": "037", "amendment": 51, "max_pct": {"2": "0.25", "4": "4.7", "7B": "0.78", "5A": "1.2", "9": "2.8"}}, "annex_III": 78},
+    "CO": {"name": "Coumarin", "cas": "91-64-5", "role": "خشکی یونجه", "ifra": {"std": "023", "amendment": 49, "max_pct": {"2": "0.080", "4": "1.5", "7B": "0.18", "5A": "0.38", "9": "0.52"}}, "annex_III": 77},
+    "OT": {"name": "Tetramethyl Acetyloctahydronaphthalenes", "cas": "54464-57-2", "role": "سایهٔ چوبی؛ OTNE", "ifra": {"std": "068", "amendment": 49, "max_pct": {"2": "1.1", "4": "20", "7B": "0.67", "5A": "5.1", "9": "2.4"}}, "annex_III": 344},
+    "E96": {"name": "Alcohol (and) Aqua", "cas": "64-17-5 + 7732-18-5", "role": "ذخیرهٔ دوجزئی ۹۶ جرمی", "components_pct": {"Alcohol": 96, "Aqua": 4}},
+    "W": {"name": "Aqua", "cas": "7732-18-5", "role": "آب افزوده"},
+    "TEC": {"name": "Triethyl Citrate", "cas": "77-93-0", "role": "کمک‌حلال"},
+    "PG": {"name": "Propanediol", "cas": "504-63-2", "role": "پروپان‌دی‌ال یک و سه"},
+    "SOL": {"name": "PEG-40 Hydrogenated Castor Oil", "cas": "61788-85-0", "role": "حل‌یار غیریونی"},
+    "PH": {"name": "Phenoxyethanol", "cas": "122-99-6", "role": "نگهدارندهٔ پیشنهادی", "annex_V": 29, "eu_max_pct": "1.0"},
+    "CCT": {"name": "Caprylic/Capric Triglyceride", "cas": "73398-61-5", "role": "حامل روغنی"},
+    "SQ": {"name": "Squalane", "cas": "111-01-3", "role": "حامل هیدروکربنی"},
+    "WX": {"name": "Cera Alba", "cas": "8012-89-3", "role": "موم ساختاردهنده"}
   },
   "forms": [
-    {
-      "id": "F1",
-      "title": "کلن با آکورد مرکباتی",
-      "rows": [
-        {
-          "phase": "A",
-          "material": "Linalyl Acetate",
-          "pct": "1.8"
-        },
-        {
-          "phase": "A",
-          "material": "Linalool",
-          "pct": "1"
-        },
-        {
-          "phase": "A",
-          "material": "Limonene",
-          "pct": "1"
-        },
-        {
-          "phase": "A",
-          "material": "Citral",
-          "pct": "0.2"
-        },
-        {
-          "phase": "B",
-          "material": "Alcohol (and) Aqua",
-          "pct": "85"
-        },
-        {
-          "phase": "B",
-          "material": "Triethyl Citrate",
-          "pct": "2"
-        },
-        {
-          "phase": "B",
-          "material": "Aqua",
-          "pct": "9"
-        }
-      ],
-      "method": "اجزای A را در ظرف سازگار و برچسب‌دار به جرم ثبت کنید. با تری‌اتیل سیترات و محلول الکلی مخلوط و سپس آب وزن‌شده را به‌تدریج وارد کنید. نمونهٔ بدون آب افزوده را برای مقایسهٔ کدری جداگانه طراحی کنید.",
-      "decision": "این آکورد به روغن برگاموت متکی نیست؛ این ویژگی مجوز ادعای «بدون آلرژن» یا نبود هر ناخالصی نیست. برای لینالول و لیمونن شرایط اکسیداسیون و مدخل مقرراتی ملاک است."
-    },
-    {
-      "id": "F2",
-      "title": "ادوتوالت گلی با ته‌بوی چوبی",
-      "rows": [
-        {
-          "phase": "A",
-          "material": "Phenethyl Alcohol",
-          "pct": "4"
-        },
-        {
-          "phase": "A",
-          "material": "Methyl Dihydrojasmonate",
-          "pct": "3"
-        },
-        {
-          "phase": "A",
-          "material": "Linalyl Acetate",
-          "pct": "1.5"
-        },
-        {
-          "phase": "A",
-          "material": "Beta-Ionone",
-          "pct": "0.5"
-        },
-        {
-          "phase": "A",
-          "material": "Cedryl Acetate",
-          "pct": "1"
-        },
-        {
-          "phase": "B",
-          "material": "Alcohol (and) Aqua",
-          "pct": "82"
-        },
-        {
-          "phase": "B",
-          "material": "Triethyl Citrate",
-          "pct": "2"
-        },
-        {
-          "phase": "B",
-          "material": "Aqua",
-          "pct": "6"
-        }
-      ],
-      "method": "آکورد A را با کمک‌حلال یکنواخت کنید. حلال الکلی و سپس آب را با کنترل ظاهر وارد کنید. پروفایل بویایی هدف صرفاً فرضیهٔ طراحی است؛ شدت یا ماندگاری از درصدها به دست نمی‌آید.",
-      "decision": "برای مقایسهٔ نمونه با نسخهٔ فاقد جزء چوبی، جرم حذف‌شده را جبران و نوع جایگزین را ثبت کنید. تفاوت دو بلاتر هم‌جرم قابل تفسیرتر از دو پاف نامساوی است."
-    },
-    {
-      "id": "F3",
-      "title": "ادوپرفیوم با آکورد گرم",
-      "rows": [
-        {
-          "phase": "A",
-          "material": "Methyl Dihydrojasmonate",
-          "pct": "7"
-        },
-        {
-          "phase": "A",
-          "material": "Phenethyl Alcohol",
-          "pct": "4"
-        },
-        {
-          "phase": "A",
-          "material": "Benzyl Benzoate",
-          "pct": "3"
-        },
-        {
-          "phase": "A",
-          "material": "Vanillin",
-          "pct": "1"
-        },
-        {
-          "phase": "A",
-          "material": "Linalyl Acetate",
-          "pct": "2"
-        },
-        {
-          "phase": "A",
-          "material": "Beta-Ionone",
-          "pct": "1"
-        },
-        {
-          "phase": "B",
-          "material": "Alcohol (and) Aqua",
-          "pct": "75"
-        },
-        {
-          "phase": "B",
-          "material": "Triethyl Citrate",
-          "pct": "3"
-        },
-        {
-          "phase": "B",
-          "material": "Aqua",
-          "pct": "4"
-        }
-      ],
-      "method": "حل‌شدن وانیلین را در بخش توزین‌شده‌ای از حلال و اجزای سازگار بررسی کنید. در صورت باقی‌ماندن جامد، آن را با حرارت‌دادن اتانول در ظرف باز برطرف نکنید. در برنامهٔ پایلوت، پس از اختلاط و افزودن آب، برگشت بلور را نیز بررسی کنید.",
-      "decision": "بنزیل بنزوات را یک‌بار در جرم کل می‌شماریم، ولو دو نقش معطر و حلال داشته باشد. رسوب پس از سردشدن می‌تواند نشانهٔ محدودیت حلالیت باشد؛ فیلترکردن بدون سنجش غلظت، نسخه را تغییر می‌دهد."
-    },
-    {
-      "id": "F4",
-      "title": "میست آبی بدن",
-      "rows": [
-        {
-          "phase": "A",
-          "material": "Phenethyl Alcohol",
-          "pct": "0.3"
-        },
-        {
-          "phase": "A",
-          "material": "Linalyl Acetate",
-          "pct": "0.15"
-        },
-        {
-          "phase": "A",
-          "material": "Linalool",
-          "pct": "0.05"
-        },
-        {
-          "phase": "B",
-          "material": "Alcohol (and) Aqua",
-          "pct": "10"
-        },
-        {
-          "phase": "B",
-          "material": "PEG-40 Hydrogenated Castor Oil",
-          "pct": "2"
-        },
-        {
-          "phase": "B",
-          "material": "Propanediol",
-          "pct": "3"
-        },
-        {
-          "phase": "B",
-          "material": "Phenoxyethanol",
-          "pct": "0.8"
-        },
-        {
-          "phase": "B",
-          "material": "Ethylhexylglycerin",
-          "pct": "0.2"
-        },
-        {
-          "phase": "B",
-          "material": "Aqua",
-          "pct": "83.5"
-        }
-      ],
-      "method": "عطرمایه را با حل‌کنندهٔ سطح‌فعال پیش‌مخلوط کنید. اجزای نگهدارنده و حلال‌ها را مطابق مشخصات گرید در مسیر مناسب وارد و آب را مرحله‌ای اضافه کنید. جرم و ترتیب هر برداشت از جدول بیاید.",
-      "decision": "شفافیت تضمین‌شده نیست. اثر سورفکتانت بر پخش رایحه و دسترسی نگهدارنده، پایداری بسته و ارزیابی میکروبی باید جدا بررسی شود. نام میست دربارهٔ تحمل پوست یا ایمنی تنفسی چیزی ثابت نمی‌کند."
-    },
-    {
-      "id": "F5",
-      "title": "عطر جامد بی‌آب",
-      "rows": [
-        {
-          "phase": "A",
-          "material": "Phenethyl Alcohol",
-          "pct": "1"
-        },
-        {
-          "phase": "A",
-          "material": "Linalyl Acetate",
-          "pct": "2"
-        },
-        {
-          "phase": "A",
-          "material": "Methyl Dihydrojasmonate",
-          "pct": "2"
-        },
-        {
-          "phase": "B",
-          "material": "Caprylic/Capric Triglyceride",
-          "pct": "62.8"
-        },
-        {
-          "phase": "B",
-          "material": "Squalane",
-          "pct": "17"
-        },
-        {
-          "phase": "B",
-          "material": "Cera Alba",
-          "pct": "15"
-        },
-        {
-          "phase": "B",
-          "material": "Tocopherol",
-          "pct": "0.2"
-        }
-      ],
-      "method": "موم و روغن‌های پایه را در تجهیز مناسب، جدا از محل کار با اتانول، در بازهٔ ذوب گرید یکدست کنید. توکوفرول و عطرمایه را در دمای سازگار با مواد و امکان پرکردن اضافه کنید. دمای پرکردن و سردشدن را ثبت کنید.",
-      "decision": "تغییر سختی، عرق‌کردن روغن، انتقال جرم و تماس انگشت با بسته بررسی شوند. توکوفرول آنتی‌اکسیدان است، نه نگهدارندهٔ ضدمیکروبی؛ بی‌آب بودن به‌تنهایی پروندهٔ میکروبی را نمی‌بندد."
-    },
-    {
-      "id": "F6",
-      "title": "میست موی بدون پیشرانه",
-      "rows": [
-        {
-          "phase": "A",
-          "material": "Methyl Dihydrojasmonate",
-          "pct": "0.6"
-        },
-        {
-          "phase": "A",
-          "material": "Phenethyl Alcohol",
-          "pct": "0.3"
-        },
-        {
-          "phase": "A",
-          "material": "Linalyl Acetate",
-          "pct": "0.1"
-        },
-        {
-          "phase": "B",
-          "material": "Alcohol (and) Aqua",
-          "pct": "30"
-        },
-        {
-          "phase": "B",
-          "material": "PEG-40 Hydrogenated Castor Oil",
-          "pct": "2"
-        },
-        {
-          "phase": "B",
-          "material": "Propanediol",
-          "pct": "1"
-        },
-        {
-          "phase": "B",
-          "material": "Phenoxyethanol",
-          "pct": "0.8"
-        },
-        {
-          "phase": "B",
-          "material": "Ethylhexylglycerin",
-          "pct": "0.2"
-        },
-        {
-          "phase": "B",
-          "material": "Aqua",
-          "pct": "65"
-        }
-      ],
-      "method": "ابتدا A و حل‌کننده را پیش‌مخلوط کنید. حلال الکلی و اجزای دیگر را طبق سازگاری گریدها اضافه و آب وزن‌شده را مرحله‌ای وارد کنید. برای آزمون بسته، محلول را با پمپ منتخب و شاهد بسته مقایسه کنید.",
-      "decision": "مواجههٔ پوست سر، دست، چشم و هوا در ارزیابی محصول مو مهم است. آزمون روی دسته‌موی استاندارد با رضایت یا ایمنی فرد برابر نیست. نسخهٔ پارچه محصولی جدا با طبقه‌بندی و آزمون لکهٔ جداست."
-    }
+    {"id": "F1", "title": "ادوکلن؛ پوست نارنج و برگ تازه", "category": "4", "use": "عطر هیدروالکلی نقطه‌ای بزرگسال با افشانهٔ مکانیکی، نه زیر بغل", "concentrate": {"LA": "32", "LM": "19", "MJ": "18", "LL": "14", "PE": "9", "GE": "5", "CT": "3"}, "product": {"A": "5", "E96": "86", "TEC": "2", "W": "7"}},
+    {"id": "F2", "title": "ادوتوالت چوبی؛ بافت خشک", "category": "4", "use": "عطر ظریف پمپی بزرگسال، مصرف محدود بر پوست و دور از صورت", "concentrate": {"OT": "38", "MJ": "24", "EB": "17", "LA": "9", "LL": "6", "CO": "4", "VA": "2"}, "product": {"A": "10", "E96": "82", "TEC": "3", "W": "5"}},
+    {"id": "F3", "title": "ادوتوالت گلی؛ رز و یاس", "category": "4", "use": "عطر ظریف غیرپاششی بزرگسال با دهانهٔ محدودکننده", "concentrate": {"PE": "31", "MJ": "27", "BA": "13", "GE": "10", "LA": "8", "EB": "7", "LL": "4"}, "product": {"A": "9", "E96": "85", "TEC": "2", "W": "4"}},
+    {"id": "F4", "title": "ادوپرفیوم؛ کهربای روشن", "category": "4", "use": "عطر ظریف هیدروالکلی بزرگسال، پمپ ظریف‌پاش", "concentrate": {"MJ": "25", "OT": "21", "EB": "15", "PE": "11", "LA": "8", "BA": "6", "GE": "5", "CO": "4", "VA": "3", "LL": "1.5", "CT": "0.5"}, "product": {"A": "18", "E96": "76", "TEC": "4", "W": "2"}},
+    {"id": "F5", "title": "میست بدن؛ شکوفهٔ سبک", "category": "2", "use": "اسپری بدن بزرگسال با احتمال مصرف زیر بغل؛ بدون ادعای ضدتعریق", "concentrate": {"MJ": "32", "PE": "28", "LA": "16", "BA": "9", "LL": "7", "GE": "5", "CO": "2", "CT": "1"}, "product": {"A": "0.5", "SOL": "2", "E96": "12", "PG": "2", "PH": "0.8", "W": "82.7"}},
+    {"id": "F6", "title": "عطر روغنی؛ چوب و مشک", "category": "4", "use": "رول نقطه‌ای عطر ظریف بزرگسال، نه روغن ماساژ یا دئودورانت", "concentrate": {"EB": "33", "MJ": "25", "OT": "22", "LA": "11", "BA": "6", "CO": "3"}, "product": {"A": "8", "CCT": "72", "SQ": "20"}},
+    {"id": "F7", "title": "عطر مو؛ گلبرگ سرد", "category": "7B", "use": "فرآوردهٔ معطر ماندنی ساقهٔ مو برای بزرگسال؛ پمپ بدون پیشرانه", "concentrate": {"MJ": "35", "PE": "24", "LA": "16", "OT": "10", "BA": "7", "GE": "5", "LL": "2", "CT": "1"}, "product": {"A": "1", "SOL": "2.5", "E96": "30", "PG": "1", "PH": "0.8", "W": "64.7"}},
+    {"id": "F8", "title": "شاهد الکلی؛ جابه‌جایی حامل", "category": "4", "use": "نسخهٔ هم‌بار عطر نقطه‌ای بزرگسال با انتقال غیرافشانه‌ای", "concentrate": {"EB": "33", "MJ": "25", "OT": "22", "LA": "11", "BA": "6", "CO": "3"}, "product": {"A": "8", "E96": "87", "TEC": "2", "W": "3"}},
+    {"id": "F9", "title": "عطر جامد؛ ردّ نرم گل", "category": "4", "use": "عطر ظریف استیکی بزرگسال در نقطهٔ محدود پوست؛ نه بالم لب، کرم یا محصول زیر بغل", "concentrate": {"MJ": "34", "EB": "24", "PE": "16", "LA": "12", "GE": "7", "BA": "5", "VA": "2"}, "product": {"A": "5", "CCT": "58", "SQ": "19", "WX": "18"}}
   ]
 }
