@@ -1,20 +1,45 @@
 {
   "slug": "krem-shab-fa",
   "titre": "کرم شب: ساختار و کاربرد",
-  "sousTitre": "از زیست‌شناسی شب پوست و معماری امولسیون تا رتینوئیدها، پپتیدها و کارگاه پنج فرمول شبانه",
+  "sousTitre": "از زیست‌شناسی شب پوست و معماری امولسیون تا رتینوئیدها، پپتیدها و کارگاه هشت فرمول شبانه",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "PharmD، متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی",
+  "bioAuteur": {
+    "texte": "دکتر آریا مرادخانی، دکترای حرفه‌ای داروسازی (PharmD) از دانشگاه تهران و متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی است. تمرکز پژوهشی و حرفه‌ای او بر طراحی امولسیون‌های پایدار، سیستم‌های رهایش مواد فعال، مطالعات پایداری و ایمنی محصولات مراقبت پوست و ترجمهٔ شواهد علمی به فرمول‌های قابل‌اجراست.",
+    "photo": "images/auteur/dr-aria-moradkhani.jpg",
+    "legende": "پرترهٔ نویسنده — تصویر استاندارد مجموعه."
+  },
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد — ۱۱۶ صفحه (اندازه‌گیری‌شده)",
-  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
-  "protection": {
-    "filigrane": false,
-    "accesProtege": false
+  "direction": "rtl",
+  "format": "A4",
+  "edition": "ویرایش جامع تخصصی · ۲۰۲۶",
+  "objectifPages": 320,
+  "cible": "داروسازان، فرمولاتورها، دانشجویان فرمولاسیون، مراقبان پوست و علاقه‌مندان علمی",
+  "couverture": "images/couverture/couverture-krem-shab-fa.jpg",
+  "protection": "محتوای آموزشی؛ بازنشر با ذکر منبع مجاز است. فرمول‌های کارگاه پیشنهادی و آزمون‌نشده‌اند.",
+  "noteMedicale": "این کتاب آموزشی است و جایگزین مشاورهٔ پزشکی نیست.",
+  "statut": "publie",
+  "avancement": "بازبینی علمی و ساختاری کامل (دسامبر ۲۰۲۶): منابع بازسازی‌شده (R01–R63 با ممیزی تک‌به‌تک)، کارگاه هشت فرمول کامل با مجموع دقیق ۱۰۰٫۰۰٪، وضعیت مقررات تا ۱۲ دسامبر ۲۰۲۶، پیوست واژه‌شماری و ممیزی بازتولیدپذیر.",
+  "seo": {
+    "title": "کرم شب: ساختار و کاربرد — راهنمای علمی فرمولاسیون کرم شب",
+    "description": "کتاب تخصصی فارسی دربارهٔ کرم شب: زیست‌شناسی شبانهٔ پوست، معماری امولسیون، سد پوستی، رتینوئیدها و پپتیدها، پایداری و مقررات، با کارگاه هشت فرمول کامل و بازتولیدپذیر.",
+    "keywords": [
+      "کرم شب",
+      "فرمولاسیون",
+      "رتینول",
+      "نیاسین‌آمید",
+      "پپتید",
+      "امولسیون",
+      "سد پوستی",
+      "TEWL",
+      "پایداری",
+      "ISO 22716",
+      "مقررات آرایشی"
+    ]
   },
   "chapitres": [
     "chapitres/00-pishgoftar.md",
+    "chapitres/00b-nevisande.md",
     "chapitres/01-krem-shab-chist.md",
     "chapitres/02-zist-shenasi-shab.md",
     "chapitres/03-memari-emolasion.md",
@@ -27,39 +52,25 @@
     "chapitres/10-paydari-azmoon.md",
     "chapitres/11-sanjesh-shab.md",
     "chapitres/12-barnameh-shab.md",
+    "chapitres/12b-anvae-pust.md",
     "chapitres/13-kargah-panj-formool.md",
+    "chapitres/13b-moqarrat-estandarha.md",
     "chapitres/14-natije-giri.md",
+    "chapitres/14a-17-harfeh-formoolator.md",
+    "chapitres/14b-18-kasb-formoolasion.md",
+    "chapitres/14c-19-chashmandaz.md",
     "chapitres/15-vazhenameh.md",
     "chapitres/16-manabe.md",
     "chapitres/17-pivashtha.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
-  "avancement": {
-    "redige": [
-      "طرح ساختار (00-plan.md)",
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۳",
-      "نتیجه‌گیری",
-      "واژه‌نامه (۷ بخش + اختصارات برچسب)",
-      "منابع (۹ بخش، ۵۳ مدخل + یادداشت روش‌شناختی)",
-      "۱۰ پیوست کاربردی",
-      "دربارهٔ نویسنده و جدول ۱۷ جلد مجموعه",
-      "۱۶ شکل SVG",
-      "۶ عکس آموزشی",
-      "طرح جلد «کتاب هفدهم»",
-      "یادداشت‌های تولید (NOTES.md)"
-    ],
-    "a_completer": [],
-    "plan": "content/livres/krem-shab-fa/00-plan.md"
-  },
-  "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب هفدهم».",
   "stats": {
-    "mots": 25447,
-    "tableaux": 167,
-    "svg": 16,
+    "mots": 64438,
+    "tableaux": 155,
+    "svg": 30,
     "photos": 6,
-    "pagesReelles": 116,
-    "pagesReellesPdf": 116
+    "portrait": 1
   },
-  "couverture": "images/couverture/couverture.jpg"
+  "sourceFormules": "donnees/atelier.json",
+  "notesImages": "۱۶ نمودار SVG استاندارد مجموعه + ۶ تصویر آموزشی شبیه‌سازی‌شده (تولید هوش مصنوعی) + ۱ پرتره. رندر متن فارسی در SVGها گاه نیازمند اصلاح است. تصاویر برای درک بهتر مفاهیم آموزشی‌اند و سند آزمایشگاهی محسوب نمی‌شوند."
 }
