@@ -1,0 +1,645 @@
+{
+  "basis": "w/w as supplied",
+  "batch_g": 1000,
+  "validated": false,
+  "stocks": {
+    "Aqua, Acetyl Hexapeptide-8, Caprylyl Glycol": {
+      "Aqua": "99.450",
+      "Acetyl Hexapeptide-8": "0.050",
+      "Caprylyl Glycol": "0.500"
+    },
+    "Aqua, Sodium Hydroxide": {
+      "Aqua": "90.00",
+      "Sodium Hydroxide": "10.00"
+    }
+  },
+  "mass_balance": {
+    "reserve_from_direct_aqua_g": "10.00",
+    "extra_adjuster_at_reference_g": "0.00",
+    "adjustment": "Replace direct Aqua gram for gram with the full mass of an approved 10% (w/w) aqueous Citric Acid OR Sodium Hydroxide solution. F07 already includes the reference base stock. Count only the change from reference once. Retitrate and revalidate any change.",
+    "optional_ingredients": [],
+    "redesign": "Recalculate direct Aqua as batch mass less all other as-supplied inputs, including adjustments. Allocate reserve from this mass; no additions outside the balance."
+  },
+  "designs": [
+    {
+      "id": "F01",
+      "title": "ژل آبرسان هیالورونات",
+      "ph_target": "۵٫۵ تا ۶٫۱",
+      "rows": [
+        {
+          "phase": "A",
+          "inci": "Aqua",
+          "pct": "91.08",
+          "grade": "حلال، تصفیه‌شدهٔ پایش‌شده"
+        },
+        {
+          "phase": "A",
+          "inci": "Disodium EDTA",
+          "pct": "0.05",
+          "grade": "کلات‌کننده، دی‌هیدرات"
+        },
+        {
+          "phase": "A",
+          "inci": "Sodium Citrate",
+          "pct": "0.10",
+          "grade": "بافر، تری‌سدیم دی‌هیدرات"
+        },
+        {
+          "phase": "A",
+          "inci": "Citric Acid",
+          "pct": "0.02",
+          "grade": "بافر، پودر بی‌آب"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "pct": "3.50",
+          "grade": "رطوبت‌گیر، تصفیه‌شدهٔ غلیظ"
+        },
+        {
+          "phase": "A",
+          "inci": "Hydroxyethylcellulose",
+          "pct": "0.80",
+          "grade": "ژل‌ساز، غیریونی پرقوام"
+        },
+        {
+          "phase": "A",
+          "inci": "Betaine",
+          "pct": "1.50",
+          "grade": "رطوبت‌گیر، پودر بی‌آب"
+        },
+        {
+          "phase": "B",
+          "inci": "Propanediol",
+          "pct": "2.00",
+          "grade": "کمک‌حلال، نوع ۱ و ۳ خالص"
+        },
+        {
+          "phase": "B",
+          "inci": "Sodium Hyaluronate",
+          "pct": "0.09",
+          "grade": "فیلم آب‌دوست، پودر درشت‌مولکول"
+        },
+        {
+          "phase": "C",
+          "inci": "Phenoxyethanol",
+          "pct": "0.80",
+          "grade": "نگهدارنده، تک‌جزئی آرایشی"
+        },
+        {
+          "phase": "C",
+          "inci": "Ethylhexylglycerin",
+          "pct": "0.06",
+          "grade": "پشتیبان، مایع تک‌جزئی"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "title": "کرم سبک روغن در آب",
+      "ph_target": "۵٫۵ تا ۶٫۱",
+      "rows": [
+        {
+          "phase": "A",
+          "inci": "Aqua",
+          "pct": "85.81",
+          "grade": "حلال، تصفیه‌شدهٔ پایش‌شده"
+        },
+        {
+          "phase": "A",
+          "inci": "Disodium EDTA",
+          "pct": "0.05",
+          "grade": "کلات‌کننده، دی‌هیدرات"
+        },
+        {
+          "phase": "A",
+          "inci": "Sodium Citrate",
+          "pct": "0.10",
+          "grade": "بافر، تری‌سدیم دی‌هیدرات"
+        },
+        {
+          "phase": "A",
+          "inci": "Citric Acid",
+          "pct": "0.02",
+          "grade": "بافر، پودر بی‌آب"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "pct": "3.00",
+          "grade": "رطوبت‌گیر، تصفیه‌شدهٔ غلیظ"
+        },
+        {
+          "phase": "A",
+          "inci": "Xanthan Gum",
+          "pct": "0.15",
+          "grade": "پایدارکننده، کم‌کدورت"
+        },
+        {
+          "phase": "B",
+          "inci": "Caprylic/Capric Triglyceride",
+          "pct": "4.00",
+          "grade": "روغن حامل، کم‌بو و پالوده"
+        },
+        {
+          "phase": "B",
+          "inci": "Squalane",
+          "pct": "2.00",
+          "grade": "نرم‌کننده، هیدروژنهٔ تصفیه‌شده"
+        },
+        {
+          "phase": "B",
+          "inci": "PEG-100 Stearate",
+          "pct": "1.50",
+          "grade": "امولسیفایر، گرید منفرد غیریونی"
+        },
+        {
+          "phase": "B",
+          "inci": "Glyceryl Stearate",
+          "pct": "1.50",
+          "grade": "هم‌امولسیفایر، بدون صابون"
+        },
+        {
+          "phase": "B",
+          "inci": "Cetyl Alcohol",
+          "pct": "1.00",
+          "grade": "ساختاردهنده، گرید خالص جامد"
+        },
+        {
+          "phase": "C",
+          "inci": "Phenoxyethanol",
+          "pct": "0.75",
+          "grade": "نگهدارنده، تک‌جزئی آرایشی"
+        },
+        {
+          "phase": "C",
+          "inci": "Ethylhexylglycerin",
+          "pct": "0.12",
+          "grade": "پشتیبان، مایع تک‌جزئی"
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "title": "کرم غنی برای خشکی اطراف چشم",
+      "ph_target": "۵٫۴ تا ۶٫۰",
+      "rows": [
+        {
+          "phase": "A",
+          "inci": "Aqua",
+          "pct": "72.18",
+          "grade": "حلال، تصفیه‌شدهٔ پایش‌شده"
+        },
+        {
+          "phase": "A",
+          "inci": "Disodium EDTA",
+          "pct": "0.05",
+          "grade": "کلات‌کننده، دی‌هیدرات"
+        },
+        {
+          "phase": "A",
+          "inci": "Sodium Citrate",
+          "pct": "0.10",
+          "grade": "بافر، تری‌سدیم دی‌هیدرات"
+        },
+        {
+          "phase": "A",
+          "inci": "Citric Acid",
+          "pct": "0.02",
+          "grade": "بافر، پودر بی‌آب"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "pct": "4.50",
+          "grade": "رطوبت‌گیر، تصفیه‌شدهٔ غلیظ"
+        },
+        {
+          "phase": "A",
+          "inci": "Xanthan Gum",
+          "pct": "0.20",
+          "grade": "پایدارکننده، کم‌کدورت"
+        },
+        {
+          "phase": "B",
+          "inci": "Caprylic/Capric Triglyceride",
+          "pct": "6.00",
+          "grade": "روغن حامل، کم‌بو و پالوده"
+        },
+        {
+          "phase": "B",
+          "inci": "Squalane",
+          "pct": "4.00",
+          "grade": "نرم‌کننده، هیدروژنهٔ تصفیه‌شده"
+        },
+        {
+          "phase": "B",
+          "inci": "Petrolatum",
+          "pct": "4.00",
+          "grade": "پوشاننده، سفید کاملاً پالوده"
+        },
+        {
+          "phase": "B",
+          "inci": "Dimethicone",
+          "pct": "1.50",
+          "grade": "لغزش، گرید ۱۰۰ سانتی‌استوکس"
+        },
+        {
+          "phase": "B",
+          "inci": "PEG-100 Stearate",
+          "pct": "2.00",
+          "grade": "امولسیفایر، گرید منفرد غیریونی"
+        },
+        {
+          "phase": "B",
+          "inci": "Glyceryl Stearate",
+          "pct": "2.00",
+          "grade": "هم‌امولسیفایر، بدون صابون"
+        },
+        {
+          "phase": "B",
+          "inci": "Cetearyl Alcohol",
+          "pct": "2.50",
+          "grade": "شبکه‌ساز، نسبت زنجیرهٔ ثابت"
+        },
+        {
+          "phase": "C",
+          "inci": "Phenoxyethanol",
+          "pct": "0.80",
+          "grade": "نگهدارنده، تک‌جزئی آرایشی"
+        },
+        {
+          "phase": "C",
+          "inci": "Ethylhexylglycerin",
+          "pct": "0.15",
+          "grade": "پشتیبان، مایع تک‌جزئی"
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "title": "سرم آبی سادهٔ پانتنول",
+      "ph_target": "۵٫۴ تا ۶٫۲",
+      "rows": [
+        {
+          "phase": "A",
+          "inci": "Aqua",
+          "pct": "95.30",
+          "grade": "حلال، تصفیه‌شدهٔ پایش‌شده"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "pct": "2.50",
+          "grade": "رطوبت‌گیر، تصفیه‌شدهٔ غلیظ"
+        },
+        {
+          "phase": "A",
+          "inci": "Hydroxyethylcellulose",
+          "pct": "0.35",
+          "grade": "قوام‌دهنده، گرید متوسط"
+        },
+        {
+          "phase": "B",
+          "inci": "Panthenol",
+          "pct": "1.00",
+          "grade": "رطوبت‌گیر، پودر دی‌ال"
+        },
+        {
+          "phase": "C",
+          "inci": "Phenoxyethanol",
+          "pct": "0.80",
+          "grade": "نگهدارنده، تک‌جزئی آرایشی"
+        },
+        {
+          "phase": "C",
+          "inci": "Ethylhexylglycerin",
+          "pct": "0.05",
+          "grade": "پشتیبان، مایع تک‌جزئی"
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "title": "ژل کافئین و آزمون تبلور",
+      "ph_target": "۵٫۵ تا ۶٫۱",
+      "rows": [
+        {
+          "phase": "A",
+          "inci": "Aqua",
+          "pct": "92.32",
+          "grade": "حلال، تصفیه‌شدهٔ پایش‌شده"
+        },
+        {
+          "phase": "A",
+          "inci": "Disodium EDTA",
+          "pct": "0.05",
+          "grade": "کلات‌کننده، دی‌هیدرات"
+        },
+        {
+          "phase": "A",
+          "inci": "Sodium Citrate",
+          "pct": "0.10",
+          "grade": "بافر، تری‌سدیم دی‌هیدرات"
+        },
+        {
+          "phase": "A",
+          "inci": "Citric Acid",
+          "pct": "0.02",
+          "grade": "بافر، پودر بی‌آب"
+        },
+        {
+          "phase": "A",
+          "inci": "Caffeine",
+          "pct": "0.50",
+          "grade": "مادهٔ بررسی، پودر بی‌آب"
+        },
+        {
+          "phase": "B",
+          "inci": "Glycerin",
+          "pct": "3.00",
+          "grade": "رطوبت‌گیر، تصفیه‌شدهٔ غلیظ"
+        },
+        {
+          "phase": "B",
+          "inci": "Hydroxyethylcellulose",
+          "pct": "0.65",
+          "grade": "ژل‌ساز، غیریونی پرقوام"
+        },
+        {
+          "phase": "B",
+          "inci": "Propanediol",
+          "pct": "2.50",
+          "grade": "کمک‌حلال، نوع ۱ و ۳ خالص"
+        },
+        {
+          "phase": "C",
+          "inci": "Phenoxyethanol",
+          "pct": "0.80",
+          "grade": "نگهدارنده، تک‌جزئی آرایشی"
+        },
+        {
+          "phase": "C",
+          "inci": "Ethylhexylglycerin",
+          "pct": "0.06",
+          "grade": "پشتیبان، مایع تک‌جزئی"
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "title": "ژل‌سرم پپتیدی با محلول مشخص",
+      "ph_target": "۵٫۵ تا ۶٫۱",
+      "rows": [
+        {
+          "phase": "A",
+          "inci": "Aqua",
+          "pct": "88.47",
+          "grade": "حلال، تصفیه‌شدهٔ پایش‌شده"
+        },
+        {
+          "phase": "A",
+          "inci": "Disodium EDTA",
+          "pct": "0.05",
+          "grade": "کلات‌کننده، دی‌هیدرات"
+        },
+        {
+          "phase": "A",
+          "inci": "Sodium Citrate",
+          "pct": "0.10",
+          "grade": "بافر، تری‌سدیم دی‌هیدرات"
+        },
+        {
+          "phase": "A",
+          "inci": "Citric Acid",
+          "pct": "0.02",
+          "grade": "بافر، پودر بی‌آب"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "pct": "3.00",
+          "grade": "رطوبت‌گیر، تصفیه‌شدهٔ غلیظ"
+        },
+        {
+          "phase": "A",
+          "inci": "Hydroxyethylcellulose",
+          "pct": "0.55",
+          "grade": "قوام‌دهنده، گرید متوسط"
+        },
+        {
+          "phase": "A",
+          "inci": "Betaine",
+          "pct": "1.00",
+          "grade": "رطوبت‌گیر، پودر بی‌آب"
+        },
+        {
+          "phase": "B",
+          "inci": "Propanediol",
+          "pct": "2.00",
+          "grade": "کمک‌حلال، نوع ۱ و ۳ خالص"
+        },
+        {
+          "phase": "B",
+          "inci": "Phenoxyethanol",
+          "pct": "0.75",
+          "grade": "نگهدارنده، تک‌جزئی آرایشی"
+        },
+        {
+          "phase": "B",
+          "inci": "Ethylhexylglycerin",
+          "pct": "0.06",
+          "grade": "پشتیبان، مایع تک‌جزئی"
+        },
+        {
+          "phase": "C",
+          "inci": "Aqua, Acetyl Hexapeptide-8, Caprylyl Glycol",
+          "pct": "4.00",
+          "grade": "محلول پپتید، گیناما ۱۸۰۵"
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "title": "سرم حاوی آسکوربیل گلوکوزید",
+      "ph_target": "۶٫۰ تا ۶٫۵",
+      "rows": [
+        {
+          "phase": "A",
+          "inci": "Aqua",
+          "pct": "90.69",
+          "grade": "حلال، تصفیه‌شدهٔ پایش‌شده"
+        },
+        {
+          "phase": "A",
+          "inci": "Disodium EDTA",
+          "pct": "0.05",
+          "grade": "کلات‌کننده، دی‌هیدرات"
+        },
+        {
+          "phase": "A",
+          "inci": "Sodium Citrate",
+          "pct": "0.10",
+          "grade": "بافر، تری‌سدیم دی‌هیدرات"
+        },
+        {
+          "phase": "A",
+          "inci": "Citric Acid",
+          "pct": "0.02",
+          "grade": "بافر، پودر بی‌آب"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "pct": "3.00",
+          "grade": "رطوبت‌گیر، تصفیه‌شدهٔ غلیظ"
+        },
+        {
+          "phase": "A",
+          "inci": "Hydroxyethylcellulose",
+          "pct": "0.60",
+          "grade": "قوام‌دهنده، گرید متوسط"
+        },
+        {
+          "phase": "B",
+          "inci": "Ascorbyl Glucoside",
+          "pct": "1.00",
+          "grade": "مشتق ویتامین سی، پودر خالص"
+        },
+        {
+          "phase": "C",
+          "inci": "Aqua, Sodium Hydroxide",
+          "pct": "1.18",
+          "grade": "تنظیم، محلول استاندارد ۱۰٪ وزنی"
+        },
+        {
+          "phase": "D",
+          "inci": "Propanediol",
+          "pct": "2.50",
+          "grade": "کمک‌حلال، نوع ۱ و ۳ خالص"
+        },
+        {
+          "phase": "D",
+          "inci": "Phenoxyethanol",
+          "pct": "0.80",
+          "grade": "نگهدارنده، تک‌جزئی آرایشی"
+        },
+        {
+          "phase": "D",
+          "inci": "Ethylhexylglycerin",
+          "pct": "0.06",
+          "grade": "پشتیبان، مایع تک‌جزئی"
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "title": "کرم خطوط سطحی با فیلم انعطاف‌پذیر",
+      "ph_target": "۵٫۶ تا ۶٫۲",
+      "rows": [
+        {
+          "phase": "A",
+          "inci": "Aqua",
+          "pct": "81.51",
+          "grade": "حلال، تصفیه‌شدهٔ پایش‌شده"
+        },
+        {
+          "phase": "A",
+          "inci": "Disodium EDTA",
+          "pct": "0.05",
+          "grade": "کلات‌کننده، دی‌هیدرات"
+        },
+        {
+          "phase": "A",
+          "inci": "Sodium Citrate",
+          "pct": "0.10",
+          "grade": "بافر، تری‌سدیم دی‌هیدرات"
+        },
+        {
+          "phase": "A",
+          "inci": "Citric Acid",
+          "pct": "0.02",
+          "grade": "بافر، پودر بی‌آب"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "pct": "3.50",
+          "grade": "رطوبت‌گیر، تصفیه‌شدهٔ غلیظ"
+        },
+        {
+          "phase": "A",
+          "inci": "Xanthan Gum",
+          "pct": "0.12",
+          "grade": "پایدارکننده، کم‌کدورت"
+        },
+        {
+          "phase": "B",
+          "inci": "Caprylic/Capric Triglyceride",
+          "pct": "4.00",
+          "grade": "روغن حامل، کم‌بو و پالوده"
+        },
+        {
+          "phase": "B",
+          "inci": "Squalane",
+          "pct": "2.00",
+          "grade": "نرم‌کننده، هیدروژنهٔ تصفیه‌شده"
+        },
+        {
+          "phase": "B",
+          "inci": "Dimethicone",
+          "pct": "1.00",
+          "grade": "لغزش، گرید ۱۰۰ سانتی‌استوکس"
+        },
+        {
+          "phase": "B",
+          "inci": "PEG-100 Stearate",
+          "pct": "1.50",
+          "grade": "امولسیفایر، گرید منفرد غیریونی"
+        },
+        {
+          "phase": "B",
+          "inci": "Glyceryl Stearate",
+          "pct": "1.50",
+          "grade": "هم‌امولسیفایر، بدون صابون"
+        },
+        {
+          "phase": "B",
+          "inci": "Cetyl Alcohol",
+          "pct": "1.25",
+          "grade": "ساختاردهنده، گرید خالص جامد"
+        },
+        {
+          "phase": "C",
+          "inci": "Niacinamide",
+          "pct": "2.00",
+          "grade": "جزء محلول، گرید کم‌اسید آزاد"
+        },
+        {
+          "phase": "C",
+          "inci": "Pullulan",
+          "pct": "0.50",
+          "grade": "فیلم‌ساز، پودر محلول در آب"
+        },
+        {
+          "phase": "C",
+          "inci": "Sodium Hyaluronate",
+          "pct": "0.08",
+          "grade": "جاذب آب، پودر میان‌مولکول"
+        },
+        {
+          "phase": "D",
+          "inci": "Phenoxyethanol",
+          "pct": "0.75",
+          "grade": "نگهدارنده، تک‌جزئی آرایشی"
+        },
+        {
+          "phase": "D",
+          "inci": "Ethylhexylglycerin",
+          "pct": "0.12",
+          "grade": "پشتیبان، مایع تک‌جزئی"
+        }
+      ]
+    }
+  ]
+}

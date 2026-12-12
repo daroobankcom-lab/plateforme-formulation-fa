@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 479" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>جرم مخزن بر حسب گرم؛ از گرم‌کردن تا تکمیل</title>
+<defs><marker id="a-vessel" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="479" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">جرم مخزن بر حسب گرم؛ از گرم‌کردن تا تکمیل</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<rect x="184" y="95" width="550" height="41" rx="4" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<rect x="184" y="95" width="375.65" height="41" rx="4" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="95" y="123" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="rtl">پایهٔ گرم</text>
+<text x="832" y="123" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">۶۸۳٫۰۰</text>
+<rect x="184" y="149" width="550" height="41" rx="4" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<rect x="184" y="149" width="437.525" height="41" rx="4" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="95" y="177" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="rtl">با چربی</text>
+<text x="832" y="177" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">۷۹۵٫۵۰</text>
+<rect x="184" y="203" width="550" height="41" rx="4" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<rect x="184" y="203" width="506.275" height="41" rx="4" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="95" y="231" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="rtl">محلول نخست</text>
+<text x="832" y="231" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">۹۲۰٫۵۰</text>
+<rect x="184" y="257" width="550" height="41" rx="4" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<rect x="184" y="257" width="539.715" height="41" rx="4" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="95" y="285" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="rtl">پیش‌ژل</text>
+<text x="832" y="285" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">۹۸۱٫۳۰</text>
+<rect x="184" y="311" width="550" height="41" rx="4" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<rect x="184" y="311" width="544.5" height="41" rx="4" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="95" y="339" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="rtl">سامانهٔ حفاظت</text>
+<text x="832" y="339" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">۹۹۰٫۰۰</text>
+<rect x="184" y="365" width="550" height="41" rx="4" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<rect x="184" y="365" width="550" height="41" rx="4" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="95" y="393" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="rtl">تکمیل</text>
+<text x="832" y="393" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">۱۰۰۰٫۰۰</text>
+<text x="459" y="451" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">بدون کسری، با بازگرداندن کامل ذخیرهٔ ده گرمی در پایان</text>
+</svg>

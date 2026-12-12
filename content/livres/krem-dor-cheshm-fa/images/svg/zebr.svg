@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 413" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>چرا زبری میانگین، عمیق‌ترین شیار نیست؟</title>
+<defs><marker id="a-zebr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="413" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">چرا زبری میانگین، عمیق‌ترین شیار نیست؟</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<g transform="translate(68 92) scale(1)">
+<path d="M10 108L343 108" fill="none" stroke="#3b5264" stroke-width="2" stroke-dasharray="8 4"/>
+<path d="M45 196L125 108L205 108L285 20" fill="none" stroke="#00756e" stroke-width="4"/>
+<circle cx="45" cy="196" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<text x="45" y="178" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="ltr">-4</text>
+<circle cx="125" cy="108" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<text x="125" y="143" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="ltr">0</text>
+<circle cx="205" cy="108" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<text x="205" y="143" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="ltr">0</text>
+<circle cx="285" cy="20" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<text x="285" y="55" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="ltr">4</text>
+<text x="168" y="257" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">ب، دامنهٔ ۸</text>
+</g>
+<g transform="translate(498 92) scale(1)">
+<path d="M10 108L343 108" fill="none" stroke="#3b5264" stroke-width="2" stroke-dasharray="8 4"/>
+<path d="M45 152L125 64L205 152L285 64" fill="none" stroke="#00756e" stroke-width="4"/>
+<circle cx="45" cy="152" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<text x="45" y="134" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="ltr">-2</text>
+<circle cx="125" cy="64" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<text x="125" y="99" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="ltr">2</text>
+<circle cx="205" cy="152" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<text x="205" y="134" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="ltr">-2</text>
+<circle cx="285" cy="64" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<text x="285" y="99" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="ltr">2</text>
+<text x="168" y="257" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">الف، دامنهٔ ۴</text>
+</g>
+<text x="460" y="392" text-anchor="middle" font-size="21" font-weight="400" fill="#00756e" direction="rtl">میانگین قدر مطلق هر دو پروفیل: ۲ واحد فرضی</text>
+</svg>

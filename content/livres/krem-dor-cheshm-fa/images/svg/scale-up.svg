@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 439" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>در افزایش سه‌برابری طول‌ها با سرعت نوک ثابت</title>
+<defs><marker id="a-scale-up" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="439" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">در افزایش سه‌برابری طول‌ها با سرعت نوک ثابت</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<rect x="643" y="91" width="239" height="58" rx="8" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="762.5" y="128" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">قطر پروانه</text>
+<rect x="335" y="91" width="302" height="58" rx="8" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="486" y="128" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">سه برابر</text>
+<rect x="38" y="91" width="291" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="183.5" y="128" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">سرعت دورانی یک سوم</text>
+<rect x="643" y="158" width="239" height="58" rx="8" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="762.5" y="195" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">حجم مشابه</text>
+<rect x="335" y="158" width="302" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="486" y="195" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">بیست‌وهفت برابر</text>
+<rect x="38" y="158" width="291" height="58" rx="8" fill="#f9e6d7" stroke="none" stroke-width="1"/>
+<text x="183.5" y="195" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">سطح دیواره نه برابر</text>
+<rect x="643" y="225" width="239" height="58" rx="8" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="762.5" y="262" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">توان در مدل</text>
+<rect x="335" y="225" width="302" height="58" rx="8" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="486" y="262" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">نه برابر</text>
+<rect x="38" y="225" width="291" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="183.5" y="262" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">توان حجمی یک سوم</text>
+<rect x="643" y="292" width="239" height="58" rx="8" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="762.5" y="329" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">سطح بر حجم</text>
+<rect x="335" y="292" width="302" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="486" y="329" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">یک سوم</text>
+<rect x="38" y="292" width="291" height="58" rx="8" fill="#f9e6d7" stroke="none" stroke-width="1"/>
+<text x="183.5" y="329" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">مسیر سرد شدن متفاوت</text>
+<text x="460" y="409" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">با تغییر رژیم جریان یا هندسه، فرض عدد توان ثابت را بازبینی کنید.</text>
+</svg>

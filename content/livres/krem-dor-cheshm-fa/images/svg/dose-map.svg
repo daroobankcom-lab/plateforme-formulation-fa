@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 418" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>بار موضعی برای یک خروجی فرضی یکسان</title>
+<defs><marker id="a-dose-map" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="418" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">بار موضعی برای یک خروجی فرضی یکسان</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<g transform="translate(48 116) scale(1)">
+<rect x="0" y="0" width="72" height="57" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="36" y="36" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۱٫۲۵</text>
+<rect x="77" y="0" width="72" height="57" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="113" y="36" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۱٫۲۵</text>
+<rect x="154" y="0" width="72" height="57" rx="8" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="190" y="36" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">۵</text>
+<rect x="231" y="0" width="72" height="57" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="267" y="36" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۱٫۲۵</text>
+<rect x="308" y="0" width="72" height="57" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="344" y="36" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۱٫۲۵</text>
+<rect x="0" y="62" width="72" height="57" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="36" y="98" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۱٫۲۵</text>
+<rect x="77" y="62" width="72" height="57" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="113" y="98" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۱٫۲۵</text>
+<rect x="154" y="62" width="72" height="57" rx="8" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="190" y="98" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">۵</text>
+<rect x="231" y="62" width="72" height="57" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="267" y="98" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۱٫۲۵</text>
+<rect x="308" y="62" width="72" height="57" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="344" y="98" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۱٫۲۵</text>
+<rect x="0" y="124" width="72" height="57" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="36" y="160" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۱٫۲۵</text>
+<rect x="77" y="124" width="72" height="57" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="113" y="160" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۱٫۲۵</text>
+<rect x="154" y="124" width="72" height="57" rx="8" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="190" y="160" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">۵</text>
+<rect x="231" y="124" width="72" height="57" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="267" y="160" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۱٫۲۵</text>
+<rect x="308" y="124" width="72" height="57" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="344" y="160" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۱٫۲۵</text>
+<text x="188" y="244" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">تجمع روی نوار میانی</text>
+</g>
+<g transform="translate(489 116) scale(1)">
+<rect x="0" y="0" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="36" y="36" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<rect x="77" y="0" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="113" y="36" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<rect x="154" y="0" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="190" y="36" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<rect x="231" y="0" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="267" y="36" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<rect x="308" y="0" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="344" y="36" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<rect x="0" y="62" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="36" y="98" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<rect x="77" y="62" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="113" y="98" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<rect x="154" y="62" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="190" y="98" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<rect x="231" y="62" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="267" y="98" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<rect x="308" y="62" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="344" y="98" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<rect x="0" y="124" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="36" y="160" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<rect x="77" y="124" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="113" y="160" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<rect x="154" y="124" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="190" y="160" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<rect x="231" y="124" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="267" y="160" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<rect x="308" y="124" width="72" height="57" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<text x="344" y="160" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<text x="188" y="244" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">توزیع یکنواخت</text>
+</g>
+</svg>

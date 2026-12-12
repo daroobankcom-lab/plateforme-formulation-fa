@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 418" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>تغییر حجم در یک شبکهٔ فرضی</title>
+<defs><marker id="a-depth-grid" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="418" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">تغییر حجم در یک شبکهٔ فرضی</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<rect x="570" y="109" width="138" height="131" rx="8" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="639" y="182" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">مثبت ۰٫۴</text>
+<rect x="715" y="109" width="138" height="131" rx="8" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="784" y="182" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">مثبت ۰٫۲</text>
+<rect x="570" y="248" width="138" height="131" rx="8" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="639" y="321" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">منفی ۰٫۱</text>
+<rect x="715" y="248" width="138" height="131" rx="8" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="784" y="321" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">منفی ۰٫۳</text>
+<text x="269" y="154" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">مساحت هر خانه</text>
+<text x="269" y="198" text-anchor="middle" font-size="23" font-weight="400" fill="#3b5264" direction="rtl">۰٫۲۵ میلی‌متر مربع</text>
+<text x="269" y="278" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">ارتفاع‌ها بر حسب میلی‌متر</text>
+<text x="269" y="324" text-anchor="middle" font-size="21" font-weight="400" fill="#3b5264" direction="rtl">رنگ نشان‌دهندهٔ علامت اختلاف است.</text>
+</svg>

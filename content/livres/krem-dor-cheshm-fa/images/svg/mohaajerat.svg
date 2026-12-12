@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 405" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>دو آزمون متفاوت روی ورق، نه روی چشم</title>
+<defs><marker id="a-mohaajerat" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="405" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">دو آزمون متفاوت روی ورق، نه روی چشم</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<path d="M460 92L460 361" fill="none" stroke="#a3c8c1" stroke-width="2"/>
+<path d="M562 294L858 168" fill="none" stroke="#073540" stroke-width="9"/>
+<path d="M626 261L768 200Q703 193 626 261Z" fill="#aed3ea" stroke="#296099" stroke-width="3"/>
+<path d="M706 178L590 228" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-mohaajerat)"/>
+<path d="M578 318L750 318" fill="none" stroke="#a94624" stroke-width="3"/>
+<text x="687" y="366" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">مسافت جابه‌جایی روی شیب</text>
+<rect x="84" y="283" width="297" height="20" rx="8" fill="#073540" stroke="none" stroke-width="1"/>
+<rect x="142" y="265" width="152" height="17" rx="8" fill="#296099" stroke="none" stroke-width="1"/>
+<rect x="159" y="150" width="164" height="54" rx="8" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<rect x="196" y="205" width="92" height="11" rx="8" fill="#296099" stroke="none" stroke-width="1"/>
+<path d="M123 243L123 171" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-mohaajerat)"/>
+<text x="246" y="120" text-anchor="middle" font-size="22" font-weight="800" fill="#296099" direction="rtl">گیرنده</text>
+<text x="224" y="366" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">جرم منتقل‌شده پس از جدایی</text>
+</svg>

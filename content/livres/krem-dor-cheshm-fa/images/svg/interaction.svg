@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 506" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>بررسی برهم‌کنش بسته و دما در افت قوام</title>
+<defs><marker id="a-interaction" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="506" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">بررسی برهم‌کنش بسته و دما در افت قوام</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<path d="M89 377L862 377" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="385" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۰</text>
+<path d="M89 331.6L862 331.6" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="339.6" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۱</text>
+<path d="M89 286.2L862 286.2" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="294.2" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۲</text>
+<path d="M89 240.8L862 240.8" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="248.8" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۳</text>
+<path d="M89 195.4L862 195.4" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="203.4" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۴</text>
+<path d="M89 150L862 150" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="158" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۵</text>
+<path d="M95 377L95 384" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="95" y="409" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۰</text>
+<path d="M285 377L285 384" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="285" y="409" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۲</text>
+<path d="M475 377L475 384" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="475" y="409" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۴</text>
+<path d="M855 377L855 384" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="855" y="409" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۸</text>
+<path d="M845 110L868 110" fill="none" stroke="#00756e" stroke-width="6"/>
+<text x="831" y="117" text-anchor="start" font-size="21" font-weight="800" fill="#00756e" direction="rtl">مرجع اتاق</text>
+<path d="M95.00 195.40 L285.00 190.86 L475.00 195.40 L855.00 195.40" fill="none" stroke="#00756e" stroke-width="3.5"/>
+<circle cx="95" cy="195.4" r="7" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<circle cx="285" cy="190.86" r="7" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<circle cx="475" cy="195.4" r="7" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<circle cx="855" cy="195.4" r="7" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<path d="M645 110L668 110" fill="none" stroke="#a94624" stroke-width="6"/>
+<text x="631" y="117" text-anchor="start" font-size="21" font-weight="800" fill="#a94624" direction="rtl">پمپ اتاق</text>
+<path d="M95.00 195.40 L285.00 199.94 L475.00 204.48 L855.00 204.48" fill="none" stroke="#a94624" stroke-width="3.5" stroke-dasharray="9 5"/>
+<circle cx="95" cy="195.4" r="7" fill="#ffffff" stroke="#a94624" stroke-width="2"/>
+<circle cx="285" cy="199.94" r="7" fill="#ffffff" stroke="#a94624" stroke-width="2"/>
+<circle cx="475" cy="204.48" r="7" fill="#ffffff" stroke="#a94624" stroke-width="2"/>
+<circle cx="855" cy="204.48" r="7" fill="#ffffff" stroke="#a94624" stroke-width="2"/>
+<path d="M445 110L468 110" fill="none" stroke="#296099" stroke-width="6"/>
+<text x="431" y="117" text-anchor="start" font-size="21" font-weight="800" fill="#296099" direction="rtl">مرجع گرم</text>
+<path d="M95.00 195.40 L285.00 209.02 L475.00 222.64 L855.00 231.72" fill="none" stroke="#296099" stroke-width="3.5"/>
+<circle cx="95" cy="195.4" r="7" fill="#296099" stroke="#296099" stroke-width="2"/>
+<circle cx="285" cy="209.02" r="7" fill="#296099" stroke="#296099" stroke-width="2"/>
+<circle cx="475" cy="222.64" r="7" fill="#296099" stroke="#296099" stroke-width="2"/>
+<circle cx="855" cy="231.72" r="7" fill="#296099" stroke="#296099" stroke-width="2"/>
+<path d="M245 110L268 110" fill="none" stroke="#3b5264" stroke-width="6"/>
+<text x="231" y="117" text-anchor="start" font-size="21" font-weight="800" fill="#3b5264" direction="rtl">پمپ گرم</text>
+<path d="M95.00 195.40 L285.00 222.64 L475.00 254.42 L855.00 277.12" fill="none" stroke="#3b5264" stroke-width="3.5" stroke-dasharray="9 5"/>
+<circle cx="95" cy="195.4" r="7" fill="#ffffff" stroke="#3b5264" stroke-width="2"/>
+<circle cx="285" cy="222.64" r="7" fill="#ffffff" stroke="#3b5264" stroke-width="2"/>
+<circle cx="475" cy="254.42" r="7" fill="#ffffff" stroke="#3b5264" stroke-width="2"/>
+<circle cx="855" cy="277.12" r="7" fill="#ffffff" stroke="#3b5264" stroke-width="2"/>
+<text x="467" y="446" text-anchor="middle" font-size="21" font-weight="400" fill="#3b5264" direction="rtl">هفتهٔ مقایسه / محور عمودی: پاسکال ثانیه</text>
+<text x="460" y="482" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">داده‌های ساختگی؛ صفر آغاز مقایسه در روز اول است.</text>
+</svg>
