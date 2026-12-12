@@ -1,0 +1,90 @@
+{
+  "schema": "saboon-sard-sonati-fa/educational-formulas-v1",
+  "status": "educational_unmanufactured_untested_not_for_sale",
+  "oilBasisGrams": 1000,
+  "molarMasses": {
+    "NaOH": 39.997,
+    "KOH": 56.1056
+  },
+  "formulas": [
+    {
+      "id": "P1",
+      "alkali": "NaOH",
+      "assay": 0.98,
+      "discount": 0.05,
+      "waterPerPureDiscountedAlkali": 2.0,
+      "expected": { "N0": 144.6, "N1": 137.37, "alkaliToWeigh": 140.1734693877551, "water": 274.74, "wetMass": 1414.913469387755, "displayAlkali": 140.17, "displayWater": 274.74, "displayWetMassFromRoundedInputs": 1414.91 },
+      "oils": [
+        { "name": "olive", "percent": 50, "grams": 500, "sap": 0.134 },
+        { "name": "coconut", "percent": 20, "grams": 200, "sap": 0.183 },
+        { "name": "palm", "percent": 20, "grams": 200, "sap": 0.141 },
+        { "name": "castor", "percent": 10, "grams": 100, "sap": 0.128 }
+      ]
+    },
+    {
+      "id": "P2",
+      "alkali": "NaOH",
+      "assay": 0.98,
+      "discount": 0.05,
+      "waterPerPureDiscountedAlkali": 2.0,
+      "expected": { "N0": 149.75, "N1": 142.2625, "alkaliToWeigh": 145.1658163265306, "water": 284.525, "wetMass": 1429.6908163265305, "displayAlkali": 145.17, "displayWater": 284.53, "displayWetMassFromRoundedInputs": 1429.7 },
+      "oils": [
+        { "name": "tallow", "percent": 45, "grams": 450, "sap": 0.14 },
+        { "name": "coconut", "percent": 25, "grams": 250, "sap": 0.183 },
+        { "name": "palm", "percent": 20, "grams": 200, "sap": 0.141 },
+        { "name": "castor", "percent": 10, "grams": 100, "sap": 0.128 }
+      ]
+    },
+    {
+      "id": "P3",
+      "alkali": "NaOH",
+      "assay": 0.98,
+      "discount": 0.05,
+      "waterPerPureDiscountedAlkali": 2.0,
+      "expected": { "N0": 133.1, "N1": 126.445, "alkaliToWeigh": 129.02551020408163, "water": 252.89, "wetMass": 1381.9155102040817, "displayAlkali": 129.03, "displayWater": 252.89, "displayWetMassFromRoundedInputs": 1381.92 },
+      "oils": [
+        { "name": "olive", "percent": 60, "grams": 600, "sap": 0.134 },
+        { "name": "shea", "percent": 15, "grams": 150, "sap": 0.128 },
+        { "name": "cocoa_butter", "percent": 10, "grams": 100, "sap": 0.137 },
+        { "name": "sunflower", "percent": 10, "grams": 100, "sap": 0.134 },
+        { "name": "castor", "percent": 5, "grams": 50, "sap": 0.128 }
+      ]
+    },
+    {
+      "id": "P4",
+      "alkali": "NaOH",
+      "assay": 0.98,
+      "discount": 0.05,
+      "waterPerPureDiscountedAlkali": 2.0,
+      "expected": { "N0": 142, "N1": 134.9, "alkaliToWeigh": 137.6530612244898, "water": 269.8, "wetMass": 1407.4530612244898, "displayAlkali": 137.65, "displayWater": 269.8, "displayWetMassFromRoundedInputs": 1407.45 },
+      "oils": [
+        { "name": "olive", "percent": 40, "grams": 400, "sap": 0.134 },
+        { "name": "rice_bran", "percent": 20, "grams": 200, "sap": 0.128 },
+        { "name": "coconut", "percent": 20, "grams": 200, "sap": 0.183 },
+        { "name": "sunflower", "percent": 10, "grams": 100, "sap": 0.134 },
+        { "name": "castor", "percent": 10, "grams": 100, "sap": 0.128 }
+      ]
+    },
+    {
+      "id": "P5",
+      "alkali": "KOH",
+      "assay": 0.9,
+      "discount": 0,
+      "waterPerPureDiscountedAlkali": 2.0,
+      "expected": { "N0": 202.4, "N1": 202.4, "alkaliToWeigh": 224.8888888888889, "water": 404.8, "wetMass": 1629.688888888889, "displayAlkali": 224.89, "displayWater": 404.8, "displayWetMassFromRoundedInputs": 1629.69 },
+      "oils": [
+        { "name": "olive_independent_koh_basis", "percent": 70, "grams": 700, "sap": 0.19 },
+        { "name": "coconut_independent_koh_basis", "percent": 20, "grams": 200, "sap": 0.257 },
+        { "name": "castor_independent_koh_basis", "percent": 10, "grams": 100, "sap": 0.18 }
+      ]
+    }
+  ],
+  "workedExamples": {
+    "chapter03": { "oliveGrams": 400, "oliveSap": 0.134, "coconutGrams": 100, "coconutSap": 0.183, "discount": 0.05, "assay": 0.98, "waterRatio": 2, "expected": { "N0": 71.9, "N1": 68.305, "alkaliToWeigh": 69.69897959183673, "water": 136.61, "wetMassFromRoundedInputs": 706.31, "alternativeWaterRatio": 2.4156357514091207, "alternativeConcentrationPercent": 29.27712650821886 } },
+    "chapter04": { "initialN0": 71.9, "dosedPureNaOH": 68.305, "addedOliveGrams": 25, "oliveSap": 0.134, "expectedNewN0": 75.25, "expectedEffectiveDiscountPercent": 9.229235880398667 },
+    "acidEquivalent": { "citricMonohydrateGrams": 5, "molarMass": 210.14, "acidicProtons": 3, "naohMolarMass": 39.997, "expectedNaOH": 2.8550252212810507 },
+    "fragrance": { "finishedMass": 1200, "hypotheticalLimitFraction": 0.008, "expectedMaximumGrams": 9.6, "fragrancePercent": 1, "linaloolInFragrancePercent": 1.2, "expectedLinaloolFinishedPercent": 0.012 },
+    "solution": { "commercialSolutionGrams": 5, "activeFraction": 0.6, "expectedActiveGrams": 3, "expectedWaterGrams": 2 },
+    "substitution": { "grams": 100, "oliveSap": 0.134, "palmKernelSap": 0.156, "almondSap": 0.136, "expectedPalmKernelDelta": 2.2, "expectedPalmKernelDeltaAfterFivePercentDiscount": 2.09, "expectedAlmondDelta": 0.2 }
+  }
+}

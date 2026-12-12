@@ -1,0 +1,64 @@
+{
+  "slug": "aloe-vera-fa",
+  "titre": "آلوئه‌ورا: کاربرد و هشدارها",
+  "sousTitre": "از شیمی ژل و تفکیک ژل از لاتکس تا فرمول، پایداری، ایمنی میکروبی، ادعا و پنج فرمول",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل — متن (۲۰ بخش)، ۱۶ شکل SVG، ۶ تصویر آموزشی و طرح جلد",
+  "cible": "فرمولاتورها، تولیدکنندگان کوچک‌مقیاس، داروسازان آرایشی، مشاوران فروش، دانشجویان و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-aloe-dar-yek-nega.md",
+    "chapitres/02-shimi-zhel.md",
+    "chapitres/03-zhel-ya-latex.md",
+    "chapitres/04-shavahed-poost.md",
+    "chapitres/05-shavahed-mo.md",
+    "chapitres/06-esklhaye-tejari.md",
+    "chapitres/07-formoolasion-1.md",
+    "chapitres/08-formoolasion-2.md",
+    "chapitres/09-zhel-khaneghi-iman.md",
+    "chapitres/10-aloe-dar-samanehha.md",
+    "chapitres/11-imani-1.md",
+    "chapitres/12-imani-2-mikrobi.md",
+    "chapitres/13-kargah-panj-formool.md",
+    "chapitres/14-barchasb-edaa.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها (۱۸ برگهٔ کار)",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "a_completer": [],
+    "plan": "content/livres/aloe-vera-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG فارسی و بدون CDN (برگ و دو فراورده، آناتومی برگ، پلی‌ساکاریدهای ژل، ژل شسته‌شده در برابر عصارهٔ کامل برگ، چهار شکل تجاری، نقشهٔ شواهد پوست، ادعاهای ممنوع، نقشهٔ فرمول ژل، سازگاری یونی و pH، نشانه‌های ناپایداری، پروتکل ژل خانگی، نقشهٔ خطر میکروبی، آلوئه‌ورا در سامانه‌ها، سقف و برچسب، ژل پس از آفتاب، نقشهٔ تصمیم)؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح (برگ تازه و برش عرضی، ظرف ژل شسته‌شده، pH‌سنج و کاغذ pH، نمونه‌های پایداری در یخچال و دمای اتاق، قفسهٔ مقایسهٔ رنگ و بو، بطری‌های برچسب‌دار)؛ جلد «کتاب چهلم» با برگ آلوئه‌ورا، برش عرضی روی مرمر روشن، ظرف ژل شفاف، بطری برچسب‌دار و pH‌سنج، بدون متن.",
+  "couverture": "images/couverture/couverture-aloe-vera-fa.jpg",
+  "stats": {
+    "mots": 20189,
+    "tableaux": 179,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 89,
+    "pagesFinales": 89
+  }
+}

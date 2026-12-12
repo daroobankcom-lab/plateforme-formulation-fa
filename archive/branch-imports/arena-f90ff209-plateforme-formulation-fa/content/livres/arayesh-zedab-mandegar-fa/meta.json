@@ -1,0 +1,64 @@
+{
+  "slug": "arayesh-zedab-mandegar-fa",
+  "titre": "آرایش ضد آب و ماندگار",
+  "sousTitre": "از فیلم‌ساز و آب‌گریزی تا انتقال، پاک‌سازی ایمن و ادعاهای قابل دفاع",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "langue": "fa",
+  "edition": "نسخه اول",
+  "statut": "نسخهٔ کامل و بازبینی‌شده — ۲۰ فصل، ۵ فرمول، پیوست‌ها، متن 22,109 واژه و PDF نهایی 91 صفحه",
+  "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، متخصصان آرایش و زیبایی، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
+  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "protection": {
+    "filigrane": false,
+    "accesProtege": false
+  },
+  "chapitres": [
+    "chapitres/00-pishgoftar.md",
+    "chapitres/01-zedab-chahar-vijegi.md",
+    "chapitres/02-se-sazokar-mandegari.md",
+    "chapitres/03-filmsazha.md",
+    "chapitres/04-abgorizkonandeha-silikon.md",
+    "chapitres/05-halal-farar-memari-khoshk.md",
+    "chapitres/06-pigment-paedari-rang.md",
+    "chapitres/07-mahsoolat-cheshm-marz-imani.md",
+    "chapitres/08-entegal-forushgah-mask-balish.md",
+    "chapitres/09-taarogh-rotubat-aghalim-garm.md",
+    "chapitres/10-paksazi-imen.md",
+    "chapitres/11-tahamol-post-cheshm.md",
+    "chapitres/12-kargah-panj-formool.md",
+    "chapitres/13-edaa-barchasb-moghararat.md",
+    "chapitres/14-rahnam-masrafkonandeh.md",
+    "chapitres/15-natijegiri.md",
+    "chapitres/16-vazhehnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-payvastha.md",
+    "chapitres/99-darbareh-nevisande.md"
+  ],
+  "avancement": {
+    "redige": [
+      "طرح ساختار (00-plan.md)",
+      "پیش‌گفتار",
+      "فصل ۱ تا ۱۵",
+      "واژه‌نامه",
+      "منابع",
+      "پیوست‌ها (۱۲ پیوست)",
+      "دربارهٔ نویسنده",
+      "۱۶ شکل SVG",
+      "۶ تصویر آموزشی",
+      "طرح جلد"
+    ],
+    "a_completer": [],
+    "plan": "content/livres/arayesh-zedab-mandegar-fa/00-plan.md"
+  },
+  "notesImages": "۱۶ شکل SVG فارسی و بدون CDN (چهار ویژگی، سه سازوکار ماندگاری، خانواده‌های فیلم‌ساز، سیلیکون و آب‌گریزی، معماری خشک‌شونده، پایداری رنگ در آب و چربی، مرزهای ایمنی ناحیهٔ چشم، سه نوع انتقال، تعریق و افت ماندگاری، سامانه‌های پاک‌سازی، عوامل تحمل، چارچوب مقرراتی، مقایسهٔ پنج فرمول، زمان‌بندی ارزیابی، نقشهٔ تصمیم، حلقهٔ تنظیم ماندگاری و تحمل)؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح؛ جلد «کتاب سی‌وسوم» با نگارهٔ مژه‌قلم، قطره‌های آب روی سواچ، پیگمنت سیاه و قرمز و فیلم ماندگار، بدون برچسب.",
+  "couverture": "images/couverture/couverture-arayesh-zedab-mandegar-fa.jpg",
+  "stats": {
+    "mots": 22167,
+    "tableaux": 141,
+    "svg": 16,
+    "photos": 6,
+    "pagesEstimees": 91,
+    "pagesFinales": 91
+  }
+}

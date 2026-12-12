@@ -1,0 +1,306 @@
+{
+  "batch_g": 1000,
+  "basis": "w/w; hypothetical neat materials except explicit binary ethanol stock; no batch manufactured or tested",
+  "stock": {
+    "name": "Alcohol (and) Aqua",
+    "components_pct": {
+      "Alcohol": "96",
+      "Aqua": "4"
+    }
+  },
+  "forms": [
+    {
+      "id": "F1",
+      "title": "کلن با آکورد مرکباتی",
+      "rows": [
+        {
+          "phase": "A",
+          "material": "Linalyl Acetate",
+          "pct": "1.8"
+        },
+        {
+          "phase": "A",
+          "material": "Linalool",
+          "pct": "1"
+        },
+        {
+          "phase": "A",
+          "material": "Limonene",
+          "pct": "1"
+        },
+        {
+          "phase": "A",
+          "material": "Citral",
+          "pct": "0.2"
+        },
+        {
+          "phase": "B",
+          "material": "Alcohol (and) Aqua",
+          "pct": "85"
+        },
+        {
+          "phase": "B",
+          "material": "Triethyl Citrate",
+          "pct": "2"
+        },
+        {
+          "phase": "B",
+          "material": "Aqua",
+          "pct": "9"
+        }
+      ],
+      "method": "اجزای A را در ظرف سازگار و برچسب‌دار به جرم ثبت کنید. با تری‌اتیل سیترات و محلول الکلی مخلوط و سپس آب وزن‌شده را به‌تدریج وارد کنید. نمونهٔ بدون آب افزوده را برای مقایسهٔ کدری جداگانه طراحی کنید.",
+      "decision": "این آکورد به روغن برگاموت متکی نیست؛ این ویژگی مجوز ادعای «بدون آلرژن» یا نبود هر ناخالصی نیست. برای لینالول و لیمونن شرایط اکسیداسیون و مدخل مقرراتی ملاک است."
+    },
+    {
+      "id": "F2",
+      "title": "ادوتوالت گلی با ته‌بوی چوبی",
+      "rows": [
+        {
+          "phase": "A",
+          "material": "Phenethyl Alcohol",
+          "pct": "4"
+        },
+        {
+          "phase": "A",
+          "material": "Methyl Dihydrojasmonate",
+          "pct": "3"
+        },
+        {
+          "phase": "A",
+          "material": "Linalyl Acetate",
+          "pct": "1.5"
+        },
+        {
+          "phase": "A",
+          "material": "Beta-Ionone",
+          "pct": "0.5"
+        },
+        {
+          "phase": "A",
+          "material": "Cedryl Acetate",
+          "pct": "1"
+        },
+        {
+          "phase": "B",
+          "material": "Alcohol (and) Aqua",
+          "pct": "82"
+        },
+        {
+          "phase": "B",
+          "material": "Triethyl Citrate",
+          "pct": "2"
+        },
+        {
+          "phase": "B",
+          "material": "Aqua",
+          "pct": "6"
+        }
+      ],
+      "method": "آکورد A را با کمک‌حلال یکنواخت کنید. حلال الکلی و سپس آب را با کنترل ظاهر وارد کنید. پروفایل بویایی هدف صرفاً فرضیهٔ طراحی است؛ شدت یا ماندگاری از درصدها به دست نمی‌آید.",
+      "decision": "برای مقایسهٔ نمونه با نسخهٔ فاقد جزء چوبی، جرم حذف‌شده را جبران و نوع جایگزین را ثبت کنید. تفاوت دو بلاتر هم‌جرم قابل تفسیرتر از دو پاف نامساوی است."
+    },
+    {
+      "id": "F3",
+      "title": "ادوپرفیوم با آکورد گرم",
+      "rows": [
+        {
+          "phase": "A",
+          "material": "Methyl Dihydrojasmonate",
+          "pct": "7"
+        },
+        {
+          "phase": "A",
+          "material": "Phenethyl Alcohol",
+          "pct": "4"
+        },
+        {
+          "phase": "A",
+          "material": "Benzyl Benzoate",
+          "pct": "3"
+        },
+        {
+          "phase": "A",
+          "material": "Vanillin",
+          "pct": "1"
+        },
+        {
+          "phase": "A",
+          "material": "Linalyl Acetate",
+          "pct": "2"
+        },
+        {
+          "phase": "A",
+          "material": "Beta-Ionone",
+          "pct": "1"
+        },
+        {
+          "phase": "B",
+          "material": "Alcohol (and) Aqua",
+          "pct": "75"
+        },
+        {
+          "phase": "B",
+          "material": "Triethyl Citrate",
+          "pct": "3"
+        },
+        {
+          "phase": "B",
+          "material": "Aqua",
+          "pct": "4"
+        }
+      ],
+      "method": "حل‌شدن وانیلین را در بخش توزین‌شده‌ای از حلال و اجزای سازگار بررسی کنید. در صورت باقی‌ماندن جامد، آن را با حرارت‌دادن اتانول در ظرف باز برطرف نکنید. در برنامهٔ پایلوت، پس از اختلاط و افزودن آب، برگشت بلور را نیز بررسی کنید.",
+      "decision": "بنزیل بنزوات را یک‌بار در جرم کل می‌شماریم، ولو دو نقش معطر و حلال داشته باشد. رسوب پس از سردشدن می‌تواند نشانهٔ محدودیت حلالیت باشد؛ فیلترکردن بدون سنجش غلظت، نسخه را تغییر می‌دهد."
+    },
+    {
+      "id": "F4",
+      "title": "میست آبی بدن",
+      "rows": [
+        {
+          "phase": "A",
+          "material": "Phenethyl Alcohol",
+          "pct": "0.3"
+        },
+        {
+          "phase": "A",
+          "material": "Linalyl Acetate",
+          "pct": "0.15"
+        },
+        {
+          "phase": "A",
+          "material": "Linalool",
+          "pct": "0.05"
+        },
+        {
+          "phase": "B",
+          "material": "Alcohol (and) Aqua",
+          "pct": "10"
+        },
+        {
+          "phase": "B",
+          "material": "PEG-40 Hydrogenated Castor Oil",
+          "pct": "2"
+        },
+        {
+          "phase": "B",
+          "material": "Propanediol",
+          "pct": "3"
+        },
+        {
+          "phase": "B",
+          "material": "Phenoxyethanol",
+          "pct": "0.8"
+        },
+        {
+          "phase": "B",
+          "material": "Ethylhexylglycerin",
+          "pct": "0.2"
+        },
+        {
+          "phase": "B",
+          "material": "Aqua",
+          "pct": "83.5"
+        }
+      ],
+      "method": "عطرمایه را با حل‌کنندهٔ سطح‌فعال پیش‌مخلوط کنید. اجزای نگهدارنده و حلال‌ها را مطابق مشخصات گرید در مسیر مناسب وارد و آب را مرحله‌ای اضافه کنید. جرم و ترتیب هر برداشت از جدول بیاید.",
+      "decision": "شفافیت تضمین‌شده نیست. اثر سورفکتانت بر پخش رایحه و دسترسی نگهدارنده، پایداری بسته و ارزیابی میکروبی باید جدا بررسی شود. نام میست دربارهٔ تحمل پوست یا ایمنی تنفسی چیزی ثابت نمی‌کند."
+    },
+    {
+      "id": "F5",
+      "title": "عطر جامد بی‌آب",
+      "rows": [
+        {
+          "phase": "A",
+          "material": "Phenethyl Alcohol",
+          "pct": "1"
+        },
+        {
+          "phase": "A",
+          "material": "Linalyl Acetate",
+          "pct": "2"
+        },
+        {
+          "phase": "A",
+          "material": "Methyl Dihydrojasmonate",
+          "pct": "2"
+        },
+        {
+          "phase": "B",
+          "material": "Caprylic/Capric Triglyceride",
+          "pct": "62.8"
+        },
+        {
+          "phase": "B",
+          "material": "Squalane",
+          "pct": "17"
+        },
+        {
+          "phase": "B",
+          "material": "Cera Alba",
+          "pct": "15"
+        },
+        {
+          "phase": "B",
+          "material": "Tocopherol",
+          "pct": "0.2"
+        }
+      ],
+      "method": "موم و روغن‌های پایه را در تجهیز مناسب، جدا از محل کار با اتانول، در بازهٔ ذوب گرید یکدست کنید. توکوفرول و عطرمایه را در دمای سازگار با مواد و امکان پرکردن اضافه کنید. دمای پرکردن و سردشدن را ثبت کنید.",
+      "decision": "تغییر سختی، عرق‌کردن روغن، انتقال جرم و تماس انگشت با بسته بررسی شوند. توکوفرول آنتی‌اکسیدان است، نه نگهدارندهٔ ضدمیکروبی؛ بی‌آب بودن به‌تنهایی پروندهٔ میکروبی را نمی‌بندد."
+    },
+    {
+      "id": "F6",
+      "title": "میست موی بدون پیشرانه",
+      "rows": [
+        {
+          "phase": "A",
+          "material": "Methyl Dihydrojasmonate",
+          "pct": "0.6"
+        },
+        {
+          "phase": "A",
+          "material": "Phenethyl Alcohol",
+          "pct": "0.3"
+        },
+        {
+          "phase": "A",
+          "material": "Linalyl Acetate",
+          "pct": "0.1"
+        },
+        {
+          "phase": "B",
+          "material": "Alcohol (and) Aqua",
+          "pct": "30"
+        },
+        {
+          "phase": "B",
+          "material": "PEG-40 Hydrogenated Castor Oil",
+          "pct": "2"
+        },
+        {
+          "phase": "B",
+          "material": "Propanediol",
+          "pct": "1"
+        },
+        {
+          "phase": "B",
+          "material": "Phenoxyethanol",
+          "pct": "0.8"
+        },
+        {
+          "phase": "B",
+          "material": "Ethylhexylglycerin",
+          "pct": "0.2"
+        },
+        {
+          "phase": "B",
+          "material": "Aqua",
+          "pct": "65"
+        }
+      ],
+      "method": "ابتدا A و حل‌کننده را پیش‌مخلوط کنید. حلال الکلی و اجزای دیگر را طبق سازگاری گریدها اضافه و آب وزن‌شده را مرحله‌ای وارد کنید. برای آزمون بسته، محلول را با پمپ منتخب و شاهد بسته مقایسه کنید.",
+      "decision": "مواجههٔ پوست سر، دست، چشم و هوا در ارزیابی محصول مو مهم است. آزمون روی دسته‌موی استاندارد با رضایت یا ایمنی فرد برابر نیست. نسخهٔ پارچه محصولی جدا با طبقه‌بندی و آزمون لکهٔ جداست."
+    }
+  ]
+}
