@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 397" role="img" aria-label="تفکیک دو بخش بافتی و بالینی مطالعهٔ ضدآفتاب">
+<rect width="960" height="397" rx="16" fill="#f2f7f6"/>
+<rect x="503" y="31" width="425" height="67" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="715" y="73" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#fff">بافت‌شناسی</text>
+<text x="716" y="147" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">یک داوطلب</text>
+<rect x="619" y="177" width="192" height="87" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="619" y="177" width="192" height="40" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="619.0" y="177.0" width="47.0" height="5.214285714285714" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="667.0" y="177.0" width="47.0" height="5.214285714285714" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="715.0" y="177.0" width="47.0" height="5.214285714285714" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="763.0" y="177.0" width="47.0" height="5.214285714285714" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="619.0" y="183.21428571428572" width="47.0" height="5.214285714285714" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="667.0" y="183.21428571428572" width="47.0" height="5.214285714285714" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="715.0" y="183.21428571428572" width="47.0" height="5.214285714285714" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="763.0" y="183.21428571428572" width="47.0" height="5.214285714285714" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M619 217.02L811 217.02" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="710" cy="195" r="6" fill="#103e46" stroke="none" stroke-width="2"/>
+<circle cx="723" cy="224" r="6" fill="#103e46" stroke="none" stroke-width="2"/>
+<text x="715" y="316" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#05786f">توزیع نشانگر رنگی</text>
+<text x="715" y="352" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#05786f">در نمونهٔ پوست شکم</text>
+<rect x="33" y="31" width="425" height="67" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="245" y="73" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#fff">پیگیری واکنش</text>
+<text x="246" y="147" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">سی داوطلب در سه گروه</text>
+<circle cx="87" cy="197" r="9" fill="#c09142" stroke="none" stroke-width="2"/>
+<circle cx="109" cy="197" r="9" fill="#c09142" stroke="none" stroke-width="2"/>
+<circle cx="131" cy="197" r="9" fill="#c09142" stroke="none" stroke-width="2"/>
+<circle cx="153" cy="197" r="9" fill="#c09142" stroke="none" stroke-width="2"/>
+<circle cx="175" cy="197" r="9" fill="#c09142" stroke="none" stroke-width="2"/>
+<circle cx="87" cy="229" r="9" fill="#c09142" stroke="none" stroke-width="2"/>
+<circle cx="109" cy="229" r="9" fill="#c09142" stroke="none" stroke-width="2"/>
+<circle cx="131" cy="229" r="9" fill="#c09142" stroke="none" stroke-width="2"/>
+<circle cx="153" cy="229" r="9" fill="#c09142" stroke="none" stroke-width="2"/>
+<circle cx="175" cy="229" r="9" fill="#c09142" stroke="none" stroke-width="2"/>
+<circle cx="191" cy="197" r="9" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="213" cy="197" r="9" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="235" cy="197" r="9" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="257" cy="197" r="9" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="279" cy="197" r="9" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="191" cy="229" r="9" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="213" cy="229" r="9" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="235" cy="229" r="9" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="257" cy="229" r="9" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="279" cy="229" r="9" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="295" cy="197" r="9" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="317" cy="197" r="9" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="339" cy="197" r="9" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="361" cy="197" r="9" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="383" cy="197" r="9" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="295" cy="229" r="9" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="317" cy="229" r="9" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="339" cy="229" r="9" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="361" cy="229" r="9" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="383" cy="229" r="9" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="245" y="316" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#05786f">تحمل مشاهده‌شده</text>
+<text x="245" y="352" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#05786f">برای یک نوع محصول</text>
+</svg>

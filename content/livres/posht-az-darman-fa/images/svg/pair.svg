@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 426" role="img" aria-label="اختلاف میزان تغییر هر دو سمت">
+<rect width="960" height="426" rx="16" fill="#f2f7f6"/>
+<path d="M250 325L763 325" fill="none" stroke="#d7e8e5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 7"/>
+<text x="794" y="333" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">۱۵</text>
+<path d="M250 207L763 207" fill="none" stroke="#d7e8e5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 7"/>
+<text x="794" y="215" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">۲۲</text>
+<path d="M250 89L763 89" fill="none" stroke="#d7e8e5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 7"/>
+<text x="794" y="97" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">۲۹</text>
+<path d="M706 106L289 308" fill="none" stroke="#05786f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="706" cy="106" r="9" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="740" y="116" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#05786f">۲۸</text>
+<circle cx="289" cy="308" r="9" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="255" y="328" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#05786f">۱۶</text>
+<text x="144" y="315" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#05786f">محصول</text>
+<path d="M706 140L289 291" fill="none" stroke="#ad442a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="706" cy="140" r="9" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="740" y="150" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#ad442a">۲۶</text>
+<circle cx="289" cy="291" r="9" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="255" y="282" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#ad442a">۱۷</text>
+<text x="144" y="268" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#ad442a">مرجع</text>
+<text x="700" y="395" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">پایه</text>
+<text x="300" y="395" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">پایان</text>
+<text x="480" y="54" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">شار آب، میانگین فرضی</text>
+</svg>

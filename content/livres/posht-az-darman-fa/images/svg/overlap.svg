@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 398" role="img" aria-label="هم‌پوشانی مکانی در برابر مجاورت و جدایی">
+<rect width="960" height="398" rx="16" fill="#f2f7f6"/>
+<rect x="29" y="42" width="282" height="254" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<circle cx="127" cy="169" r="57" fill="#f4c4ad" stroke="#ad442a" stroke-width="3"/>
+<circle cx="213" cy="169" r="57" fill="#58b6a898" stroke="#05786f" stroke-width="4"/>
+<text x="170" y="355" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">هم‌پوشان</text>
+<rect x="337" y="42" width="282" height="254" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<circle cx="421" cy="169" r="57" fill="#f4c4ad" stroke="#ad442a" stroke-width="3"/>
+<circle cx="535" cy="169" r="57" fill="#58b6a898" stroke="#05786f" stroke-width="4"/>
+<text x="478" y="355" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">مجاور</text>
+<rect x="645" y="42" width="282" height="254" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<circle cx="715" cy="169" r="57" fill="#f4c4ad" stroke="#ad442a" stroke-width="3"/>
+<circle cx="857" cy="169" r="57" fill="#58b6a898" stroke="#05786f" stroke-width="4"/>
+<text x="786" y="355" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">مجزا</text>
+</svg>

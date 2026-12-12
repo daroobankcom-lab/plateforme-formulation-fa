@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-label="استقلال ارجاع پزشکی از بررسی فنی">
+<rect width="960" height="420" rx="16" fill="#f2f7f6"/>
+<rect x="41" y="40" width="417" height="65" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="249" y="81" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#fff">مسیر فنی</text>
+<rect x="41" y="115" width="417" height="118" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="249" y="165" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">شناسهٔ محصول</text>
+<text x="249" y="198" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">پیگیری کیفیت و گزارش الزامی</text>
+<path d="M250 250L442.2188925422204 303.3941368172834" fill="none" stroke="#1a4e65" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M436 295L448 305L433 308Z" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="499" y="40" width="417" height="65" rx="12" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="707" y="81" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#fff">مسیر سلامت</text>
+<rect x="499" y="115" width="417" height="118" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="707" y="165" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">رسیدگی به خطر اکنون</text>
+<text x="707" y="198" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">تداوم مراقبت و پیگیری فرد</text>
+<path d="M708 250L507.79694231084784 303.4522726839969" fill="none" stroke="#ad442a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M517 308L502 305L514 295Z" fill="#ad442a" stroke="#ad442a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="135" y="319" width="690" height="68" rx="12" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="480" y="361" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#fff">اطلاع‌رسانی مسئولانه بدون انتظار برای اثبات علت</text>
+</svg>

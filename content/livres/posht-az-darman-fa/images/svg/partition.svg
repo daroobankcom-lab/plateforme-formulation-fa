@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" role="img" aria-label="مثال توزیع جزء قابل انتقال درون فرمول و ظرف">
+<rect width="960" height="410" rx="16" fill="#f2f7f6"/>
+<rect x="47" y="39" width="591" height="322" rx="12" fill="#a4d7c9" stroke="#1a4e65" stroke-width="10"/>
+<circle cx="154" cy="192" r="79" fill="#fff" stroke="#05786f" stroke-width="4"/>
+<circle cx="351" cy="192" r="79" fill="#fff" stroke="#05786f" stroke-width="4"/>
+<circle cx="548" cy="192" r="79" fill="#fff" stroke="#05786f" stroke-width="4"/>
+<circle cx="89" cy="110" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="101" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="118" cy="130" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="130" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="147" cy="150" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="159" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="176" cy="170" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="188" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="205" cy="190" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="217" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="234" cy="110" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="246" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="263" cy="130" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="275" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="292" cy="150" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="304" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="321" cy="170" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="333" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="350" cy="190" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="362" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="379" cy="110" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="391" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="408" cy="130" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="420" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="437" cy="150" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="449" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="466" cy="170" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="478" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="495" cy="190" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="507" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="524" cy="110" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="536" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="553" cy="130" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="565" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="582" cy="150" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="594" cy="315" r="7" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="116" cy="42" r="8" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="213" cy="42" r="8" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="310" cy="42" r="8" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="407" cy="42" r="8" fill="#ad442a" stroke="none" stroke-width="2"/>
+<circle cx="504" cy="42" r="8" fill="#ad442a" stroke="none" stroke-width="2"/>
+<path d="M510 39L676 65" fill="none" stroke="#1a4e65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="803" y="76" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">مادهٔ بسته</text>
+<path d="M554 189L676 189" fill="none" stroke="#1a4e65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="803" y="200" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">فاز روغنی</text>
+<path d="M575 315L676 322" fill="none" stroke="#1a4e65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="803" y="333" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">فاز آبی</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 398" role="img" aria-label="حد میان نتیجهٔ سلولی و یافتهٔ انسانی">
+<rect width="960" height="398" rx="16" fill="#f2f7f6"/>
+<rect x="671" y="39" width="270" height="93" rx="12" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="806" y="93" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#fff">کراتینوسیت در کشت</text>
+<rect x="443" y="39" width="212" height="93" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="549" y="93" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">سرعت ساخت سرامید</text>
+<rect x="22" y="39" width="404" height="93" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="224" y="93" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#05786f">۴٫۱ تا ۵٫۵ برابر شاهد در روز ششم</text>
+<rect x="671" y="161" width="270" height="93" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="806" y="215" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#fff">پوست خشک</text>
+<rect x="443" y="161" width="212" height="93" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="549" y="215" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">اتلاف آب</text>
+<rect x="22" y="161" width="404" height="93" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="224" y="215" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#1a4e65">کاهش گزارش‌شده در بخش انسانی</text>
+<rect x="671" y="283" width="270" height="93" rx="12" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="806" y="337" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#fff">پوست پس از مداخله</text>
+<rect x="443" y="283" width="212" height="93" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="549" y="337" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">آغاز ایمن مصرف</text>
+<rect x="22" y="283" width="404" height="93" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="224" y="337" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#ad442a">پرسشِ بی‌پاسخ در این مطالعه</text>
+</svg>

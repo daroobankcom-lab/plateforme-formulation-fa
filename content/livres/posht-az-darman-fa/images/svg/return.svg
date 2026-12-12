@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 509" role="img" aria-label="مسیر دارو در برابر محصول اختیاری بعد از بررسی فوریت">
+<rect width="960" height="509" rx="16" fill="#f2f7f6"/>
+<rect x="556" y="33" width="365" height="67" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="738" y="75" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#fff">محصول انتخابی</text>
+<rect x="38" y="33" width="387" height="67" rx="12" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="231" y="75" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#fff">داروی تجویزی</text>
+<rect x="556" y="125" width="365" height="69" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="738" y="167" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">سطح پیوسته و مجاز؟</text>
+<path d="M546 159L456.0 159.0" fill="none" stroke="#ad442a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M464 166L450 159L464 152Z" fill="#ad442a" stroke="#ad442a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="499" y="146" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="18" font-weight="700" fill="#ad442a">خیر</text>
+<path d="M731 194L731.0 209.0" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M738 201L731 215L724 201Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="556" y="217" width="365" height="69" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="738" y="259" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">روتین پایه قابل تحمل؟</text>
+<path d="M546 251L456.0 251.0" fill="none" stroke="#ad442a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M464 258L450 251L464 244Z" fill="#ad442a" stroke="#ad442a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="499" y="238" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="18" font-weight="700" fill="#ad442a">خیر</text>
+<path d="M731 286L731.0 301.0" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M738 293L731 307L724 293Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="556" y="309" width="365" height="69" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="738" y="351" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">فرصت مشاهدهٔ پاسخ؟</text>
+<path d="M546 343L456.0 343.0" fill="none" stroke="#ad442a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M464 350L450 343L464 336Z" fill="#ad442a" stroke="#ad442a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="499" y="330" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="18" font-weight="700" fill="#ad442a">خیر</text>
+<path d="M731 378L731.0 393.0" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M738 385L731 399L724 385Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="38" y="128" width="390" height="247" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="233" y="241" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#fff">پرسش از مسئول درمان</text>
+<text x="233" y="280" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#fff">پیش از تغییر برنامه</text>
+<rect x="556" y="404" width="365" height="70" rx="12" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="738" y="447" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#fff">بله به همه: یک تغییر مجاز</text>
+<path d="M229 98L229.0 118.0" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M236 110L229 124L222 110Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</svg>

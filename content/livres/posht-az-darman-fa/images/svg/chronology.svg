@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 427" role="img" aria-label="نگهداری دو سابقهٔ زمانی مستقل از آغاز علامت">
+<rect width="960" height="427" rx="16" fill="#f2f7f6"/>
+<text x="827" y="104" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">پرکنندهٔ قبلی</text>
+<path d="M708 97L59 97" fill="none" stroke="#d7e8e5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="645" cy="97" r="16" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<path d="M645 118L645 357" fill="none" stroke="#1a4e65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="827" y="209" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">اقدام تازه</text>
+<path d="M708 202L59 202" fill="none" stroke="#d7e8e5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="337" cy="202" r="16" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M337 223L337 357" fill="none" stroke="#05786f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="827" y="314" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">آغاز علامت</text>
+<path d="M708 307L59 307" fill="none" stroke="#d7e8e5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="190" cy="307" r="16" fill="#ad442a" stroke="none" stroke-width="2"/>
+<path d="M190 328L190 357" fill="none" stroke="#ad442a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<path d="M708 374L49.0 374.0" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M57 381L43 374L57 367Z" fill="#103e46" stroke="#103e46" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="840" y="381" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">زمان ثبت</text>
+</svg>

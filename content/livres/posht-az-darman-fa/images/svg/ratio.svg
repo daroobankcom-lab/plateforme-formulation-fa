@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 371" role="img" aria-label="مقایسهٔ نسبت مولی و وزنی مواد فرضی">
+<rect width="960" height="371" rx="16" fill="#f2f7f6"/>
+<text x="859" y="163" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">مولی</text>
+<rect x="66" y="121" width="420" height="71" rx="12" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="276" y="164" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">۶۰٪</text>
+<rect x="486" y="121" width="140" height="71" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="556" y="164" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">۲۰٪</text>
+<rect x="626" y="121" width="140" height="71" rx="12" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="696" y="164" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">۲۰٪</text>
+<text x="859" y="295" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">وزنی</text>
+<rect x="66" y="253" width="504" height="71" rx="12" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="318" y="296" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">۷۲٪</text>
+<rect x="570" y="253" width="112" height="71" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="626" y="296" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">۱۶٪</text>
+<rect x="682" y="253" width="84" height="71" rx="12" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="724" y="296" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">۱۲٪</text>
+<circle cx="283" cy="51" r="16" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="222" y="59" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">الف</text>
+<circle cx="492" cy="51" r="16" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="431" y="59" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">ب</text>
+<circle cx="701" cy="51" r="16" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="640" y="59" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">پ</text>
+</svg>
