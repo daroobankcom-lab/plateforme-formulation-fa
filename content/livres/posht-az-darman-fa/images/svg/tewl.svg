@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 426" role="img" aria-label="مقایسهٔ دو الگوی برآورد خروج آب">
+<rect width="960" height="426" rx="16" fill="#f2f7f6"/>
+<text x="248" y="51" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">محفظهٔ بسته</text>
+<rect x="33" y="320" width="429" height="74" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="33" y="320" width="429" height="34" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="33.0" y="320.0" width="106.25" height="4.285714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="140.25" y="320.0" width="106.25" height="4.285714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="247.5" y="320.0" width="106.25" height="4.285714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="354.75" y="320.0" width="106.25" height="4.285714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="33.0" y="325.2857142857143" width="106.25" height="4.285714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="140.25" y="325.2857142857143" width="106.25" height="4.285714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="247.5" y="325.2857142857143" width="106.25" height="4.285714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="354.75" y="325.2857142857143" width="106.25" height="4.285714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M33 354.04L462 354.04" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="91" y="118" width="13" height="202" rx="10" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<rect x="387" y="118" width="13" height="202" rx="10" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<rect x="91" y="108" width="309" height="14" rx="10" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="238" cy="172" r="18" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="248" y="240" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">تغییر در زمان</text>
+<circle cx="146" cy="267" r="5" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="185" cy="267" r="5" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="224" cy="267" r="5" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="263" cy="267" r="5" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="302" cy="267" r="5" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="341" cy="267" r="5" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="146" cy="294" r="5" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="185" cy="294" r="5" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="224" cy="294" r="5" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="263" cy="294" r="5" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="302" cy="294" r="5" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<circle cx="341" cy="294" r="5" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<text x="707" y="51" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">محفظهٔ باز</text>
+<rect x="492" y="320" width="429" height="74" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="492" y="320" width="429" height="34" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="492.0" y="320.0" width="106.25" height="4.285714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="599.25" y="320.0" width="106.25" height="4.285714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="706.5" y="320.0" width="106.25" height="4.285714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="813.75" y="320.0" width="106.25" height="4.285714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="492.0" y="325.2857142857143" width="106.25" height="4.285714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="599.25" y="325.2857142857143" width="106.25" height="4.285714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="706.5" y="325.2857142857143" width="106.25" height="4.285714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="813.75" y="325.2857142857143" width="106.25" height="4.285714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M492 354.04L921 354.04" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="550" y="118" width="13" height="202" rx="10" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<rect x="846" y="118" width="13" height="202" rx="10" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<path d="M701 297L701.0 82.0" fill="none" stroke="#87b5c9" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M694 90L701 76L708 90Z" fill="#87b5c9" stroke="#87b5c9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M561 158h75m-75 105h75" fill="none" stroke="#103e46" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="654" cy="158" r="15" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="654" cy="263" r="15" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="780" y="221" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="20" font-weight="700" fill="#103e46">دو تراز</text>
+</svg>

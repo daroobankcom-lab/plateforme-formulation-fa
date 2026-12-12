@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 375" role="img" aria-label="مسیر گزارش به مرکز و دریافت کمک فوری">
+<rect width="960" height="375" fill="#f2f7f6" rx="15"/>
+<path d="M755 85H235 M235 268H748 M793 143V212 M308 304Q470 383 637 304" stroke="#197970" stroke-width="5" fill="none"/>
+<path d="M793 227l-14-25h28z M577 85l28-15v30z M330 268l-23-13v26z M475 344l24-12v25z" fill="#197970"/>
+<path d="M600 85H260" stroke="#a54026" stroke-width="5"/><path d="M262 85l25-14v28z" fill="#a54026"/>
+<g fill="#103e46"><rect x="663" y="32" width="260" height="110" rx="12"/><rect x="638" y="225" width="285" height="86" rx="12"/><rect x="33" y="225" width="270" height="86" rx="12"/></g>
+<rect x="33" y="32" width="227" height="110" rx="12" fill="#96391e"/>
+<g text-anchor="middle" direction="rtl" font-size="26" font-family="Tahoma,sans-serif" font-weight="bold" fill="#fff"><text x="793" y="79">گزارش نشانه</text><text x="793" y="113">و نوع اقدام</text><text x="146" y="79">اورژانس</text><text x="146" y="113">همین حالا</text><text x="780" y="278">تماس با مسئول</text><text x="168" y="278">تعیین مسیر بعدی</text></g>
+<g text-anchor="middle" direction="rtl" font-size="24" font-family="Tahoma,sans-serif" fill="#103e46"><text x="460" y="63" fill="#96391e">خطر زمان‌حساس</text><text x="640" y="190">موضوع غیراورژانسی</text><text x="475" y="249">پاسخ روشن</text><text x="472" y="318">بازگویی تصمیم</text></g>
+</svg>

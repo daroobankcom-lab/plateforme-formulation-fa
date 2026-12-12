@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 448" role="img" aria-label="تغییر مواجهه با عادت‌های شستن حتی در یک محصول">
+<rect width="960" height="448" rx="16" fill="#f2f7f6"/>
+<circle cx="136" cy="157" r="94" fill="#fff" stroke="#1a4e65" stroke-width="4"/>
+<text x="136" y="166" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">نیروی تماس</text>
+<path d="M136 270L378.1847041952154 331.5227272753975" fill="none" stroke="#1a4e65" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M372 323L384 333L369 336Z" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="366" cy="157" r="94" fill="#fff" stroke="#ad442a" stroke-width="4"/>
+<text x="366" y="166" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">تکرار</text>
+<path d="M366 270L445.2 329.4" fill="none" stroke="#ad442a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M443 319L450 333L435 330Z" fill="#ad442a" stroke="#ad442a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="596" cy="157" r="94" fill="#fff" stroke="#05786f" stroke-width="4"/>
+<text x="596" y="166" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">مدت</text>
+<path d="M596 270L520.7138178880689 329.2878684131457" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M531 330L516 333L523 319Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="826" cy="157" r="94" fill="#fff" stroke="#c09142" stroke-width="4"/>
+<text x="826" y="166" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">فرمول</text>
+<path d="M826 270L587.8094780686635 331.50001181014017" fill="none" stroke="#c09142" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M597 336L582 333L594 323Z" fill="#c09142" stroke="#c09142" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="215" y="348" width="548" height="68" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="489" y="390" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#fff">مواجههٔ واقعی با شست‌وشو</text>
+</svg>

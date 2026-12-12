@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 384" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>تفکیک زمان‌های خوانش خطوط سطحی</title>
+<defs><marker id="a-film-study" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="384" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">تفکیک زمان‌های خوانش خطوط سطحی</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<rect x="685.5" y="106" width="186.5" height="197" rx="13" fill="#ffffff" stroke="#a3c8c1" stroke-width="1"/>
+<rect x="685.5" y="106" width="186.5" height="64" rx="12" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="778.75" y="147" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">مبنا</text>
+<text x="778.75" y="212" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">پوست پاک</text>
+<path d="M702.5 236L855 236" fill="none" stroke="#a3c8c1" stroke-width="1"/>
+<text x="778.75" y="276" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">آرام و لبخند</text>
+<rect x="473" y="106" width="186.5" height="197" rx="13" fill="#ffffff" stroke="#a3c8c1" stroke-width="1"/>
+<rect x="473" y="106" width="186.5" height="64" rx="12" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="566.25" y="147" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">پس از پخش</text>
+<path d="M680.5 200.5L663.5 200.5" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-film-study)"/>
+<text x="566.25" y="212" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">فیلم یکنواخت</text>
+<path d="M490 236L642.5 236" fill="none" stroke="#a3c8c1" stroke-width="1"/>
+<text x="566.25" y="276" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">تغییر بازتاب</text>
+<rect x="260.5" y="106" width="186.5" height="197" rx="13" fill="#ffffff" stroke="#a3c8c1" stroke-width="1"/>
+<rect x="260.5" y="106" width="186.5" height="64" rx="12" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="353.75" y="147" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">پس از خشک شدن</text>
+<path d="M468 200.5L451 200.5" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-film-study)"/>
+<text x="353.75" y="212" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">حرکت و ترک</text>
+<path d="M277.5 236L430 236" fill="none" stroke="#a3c8c1" stroke-width="1"/>
+<text x="353.75" y="276" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">خطوط در سکون</text>
+<rect x="48" y="106" width="186.5" height="197" rx="13" fill="#ffffff" stroke="#a3c8c1" stroke-width="1"/>
+<rect x="48" y="106" width="186.5" height="64" rx="12" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="141.25" y="147" text-anchor="middle" font-size="23" font-weight="800" fill="#ffffff" direction="rtl">پس از پاک شدن</text>
+<path d="M255.5 200.5L238.5 200.5" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-film-study)"/>
+<text x="141.25" y="212" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">روش همسان</text>
+<path d="M65 236L217.5 236" fill="none" stroke="#a3c8c1" stroke-width="1"/>
+<text x="141.25" y="276" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">اثر باقیمانده؟</text>
+<text x="460" y="352" text-anchor="middle" font-size="23" font-weight="800" fill="#00756e" direction="rtl">قابلیت دیدن خط با و بدون فیلم دو پیامد جداگانه است.</text>
+</svg>

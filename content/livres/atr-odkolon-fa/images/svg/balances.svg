@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 720 355" font-family="Vazir,Latin, sans-serif">
+<title>موازنهٔ محصول</title>
+<rect width="720" height="355" fill="#f8fbfa"/>
+<text x="360" y="30" fill="#103d41" text-anchor="middle" font-size="18" direction="ltr">Final composition   /   % w/w</text>
+<text x="46" y="65" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">F1</text>
+<rect x="80" y="52" width="30.0" height="16" fill="#0a7168"/>
+<rect x="110.0" y="52" width="495.36" height="16" fill="#a95023"/>
+<rect x="605.36" y="52" width="62.64" height="16" fill="#435991"/>
+<rect x="668.0" y="52" width="12.0" height="16" fill="#855a82"/>
+<text x="46" y="94" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">F2</text>
+<rect x="80" y="81" width="60.0" height="16" fill="#0a7168"/>
+<rect x="140.0" y="81" width="472.32" height="16" fill="#a95023"/>
+<rect x="612.3199999999999" y="81" width="49.68000000000001" height="16" fill="#435991"/>
+<rect x="662.0" y="81" width="18.0" height="16" fill="#855a82"/>
+<text x="46" y="123" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">F3</text>
+<rect x="80" y="110" width="54.0" height="16" fill="#0a7168"/>
+<rect x="134.0" y="110" width="489.59999999999997" height="16" fill="#a95023"/>
+<rect x="623.5999999999999" y="110" width="44.400000000000006" height="16" fill="#435991"/>
+<rect x="667.9999999999999" y="110" width="12.0" height="16" fill="#855a82"/>
+<text x="46" y="152" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">F4</text>
+<rect x="80" y="139" width="108.0" height="16" fill="#0a7168"/>
+<rect x="188.0" y="139" width="437.76" height="16" fill="#a95023"/>
+<rect x="625.76" y="139" width="30.240000000000002" height="16" fill="#435991"/>
+<rect x="656.0" y="139" width="24.0" height="16" fill="#855a82"/>
+<text x="46" y="181" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">F5</text>
+<rect x="80" y="168" width="3.0" height="16" fill="#0a7168"/>
+<rect x="83.0" y="168" width="69.12" height="16" fill="#a95023"/>
+<rect x="152.12" y="168" width="499.08000000000004" height="16" fill="#435991"/>
+<rect x="651.2" y="168" width="28.799999999999983" height="16" fill="#855a82"/>
+<text x="46" y="210" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">F6</text>
+<rect x="80" y="197" width="48.0" height="16" fill="#0a7168"/>
+<rect x="128.0" y="197" width="0.0" height="16" fill="#a95023"/>
+<rect x="128.0" y="197" width="0.0" height="16" fill="#435991"/>
+<rect x="128.0" y="197" width="552.0" height="16" fill="#855a82"/>
+<text x="46" y="239" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">F7</text>
+<rect x="80" y="226" width="6.0" height="16" fill="#0a7168"/>
+<rect x="86.0" y="226" width="172.79999999999998" height="16" fill="#a95023"/>
+<rect x="258.79999999999995" y="226" width="395.40000000000003" height="16" fill="#435991"/>
+<rect x="654.2" y="226" width="25.799999999999983" height="16" fill="#855a82"/>
+<text x="46" y="268" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">F8</text>
+<rect x="80" y="255" width="48.0" height="16" fill="#0a7168"/>
+<rect x="128.0" y="255" width="501.12" height="16" fill="#a95023"/>
+<rect x="629.12" y="255" width="38.88" height="16" fill="#435991"/>
+<rect x="668.0" y="255" width="12.0" height="16" fill="#855a82"/>
+<text x="46" y="297" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">F9</text>
+<rect x="80" y="284" width="30.0" height="16" fill="#0a7168"/>
+<rect x="110.0" y="284" width="0.0" height="16" fill="#a95023"/>
+<rect x="110.0" y="284" width="0.0" height="16" fill="#435991"/>
+<rect x="110.0" y="284" width="570.0" height="16" fill="#855a82"/>
+<path d="M84 333L106 333" stroke="#0a7168" stroke-width="9"/>
+<text x="114" y="338" fill="#103d41" text-anchor="start" font-size="15" direction="ltr">Accord</text>
+<path d="M244 333L266 333" stroke="#a95023" stroke-width="9"/>
+<text x="274" y="338" fill="#103d41" text-anchor="start" font-size="15" direction="ltr">Ethanol</text>
+<path d="M404 333L426 333" stroke="#435991" stroke-width="9"/>
+<text x="434" y="338" fill="#103d41" text-anchor="start" font-size="15" direction="ltr">Water</text>
+<path d="M564 333L586 333" stroke="#855a82" stroke-width="9"/>
+<text x="594" y="338" fill="#103d41" text-anchor="start" font-size="15" direction="ltr">Other</text>
+</svg>

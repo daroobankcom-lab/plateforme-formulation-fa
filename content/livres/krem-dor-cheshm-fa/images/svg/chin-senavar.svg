@@ -1,46 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>چین دینامیک، ساکن و خشکی در ناحیهٔ دور چشم</title>
-  <rect width="900" height="520" fill="#faf7f2"/>
-  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">چین دینامیک، ساکن و خشکی در ناحیهٔ دور چشم</text>
-  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">آزمون ساده: در حالت آرام نگاه کنید، سپس از مراجع بخواهید اخم کند</text>
-  <rect x="668" y="86" width="192" height="310" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="846" y="114" font-size="13.5" text-anchor="start" fill="#2f6b45">خط بیانی</text>
-  <rect x="680" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="840" y="140" font-size="11" text-anchor="start" fill="#22302b">فقط با حرکت پدیدار می‌شود</text>
-  <rect x="680" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="840" y="170" font-size="11" text-anchor="start" fill="#22302b">عضلهٔ اربیکولاریس</text>
-  <rect x="680" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="840" y="200" font-size="11" text-anchor="start" fill="#22302b">عمیق‌شدن تدریجی با سن</text>
-  <text direction="rtl" x="846" y="382" font-size="10" text-anchor="start" fill="#5b6b64">پاسخ محصولی محدود</text>
-  <rect x="459" y="86" width="192" height="310" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
-  <text direction="rtl" x="636" y="114" font-size="13.5" text-anchor="start" fill="#8a6a2f">خط ساکن</text>
-  <rect x="471" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="630" y="140" font-size="11" text-anchor="start" fill="#22302b">در استراحت هم دیده می‌شود</text>
-  <rect x="471" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="630" y="170" font-size="11" text-anchor="start" fill="#22302b">کاهش کلاژن و آسیب نور</text>
-  <rect x="471" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="630" y="200" font-size="11" text-anchor="start" fill="#22302b">خطوط ریز تدریجی</text>
-  <text direction="rtl" x="636" y="382" font-size="10" text-anchor="start" fill="#5b6b64">رتینول کم‌درصد</text>
-  <rect x="250" y="86" width="192" height="310" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
-  <text direction="rtl" x="427" y="114" font-size="13.5" text-anchor="start" fill="#3d5a7a">خط خشکی</text>
-  <rect x="262" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="421" y="140" font-size="11" text-anchor="start" fill="#22302b">نازک و سطحی</text>
-  <rect x="262" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="421" y="170" font-size="11" text-anchor="start" fill="#22302b">با آبرسانی کم‌رنگ‌تر</text>
-  <rect x="262" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="421" y="200" font-size="11" text-anchor="start" fill="#22302b">وابسته به سد پوستی</text>
-  <text direction="rtl" x="427" y="382" font-size="10" text-anchor="start" fill="#5b6b64">آبرسان و ترمیم سد</text>
-  <rect x="40" y="86" width="192" height="310" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
-  <text direction="rtl" x="218" y="114" font-size="13.5" text-anchor="start" fill="#a1563f">پنجهٔ کلاغ</text>
-  <rect x="52" y="123" width="168" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="212" y="140" font-size="11" text-anchor="start" fill="#22302b">خطوط شعاعی گوشهٔ چشم</text>
-  <rect x="52" y="153" width="168" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="212" y="170" font-size="11" text-anchor="start" fill="#22302b">ترکیب سه نوع بالا</text>
-  <rect x="52" y="183" width="168" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="212" y="200" font-size="10.0" text-anchor="start" fill="#22302b">آفتاب و خیره‌شدن، تشدیدکننده</text>
-  <text direction="rtl" x="218" y="382" font-size="10" text-anchor="start" fill="#5b6b64">پیشگیری و محافظت</text>
-  <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="437" font-size="12.5" text-anchor="start" fill="#22302b">خیرگی و اخمِ ناشی از عینک نامناسب، خطوط بیانی را تقویت می‌کند؛ اصلاح عینک، بخشی از برنامه است.</text>
-  <text direction="rtl" x="840" y="462" font-size="11.5" text-anchor="start" fill="#5b6b64">خط خشکی، پاسخ‌پذیرترین گروه است؛ اثر آبرسان موقت است و با تداوم حفظ می‌شود.</text>
-  <text direction="rtl" x="840" y="487" font-size="11.5" text-anchor="start" fill="#b88d51">افتادگی ناگهانی یا یک‌طرفهٔ پلک، همراه دوبینی، وضعیت اورژانسی است.</text>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 430" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>نماهای لازم برای جداسازی سهم حرکت از خط ساکن</title>
+<defs><marker id="a-chin-senavar" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="430" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">نماهای لازم برای جداسازی سهم حرکت از خط ساکن</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<g transform="translate(25 103) scale(1)">
+<path d="M15 92 Q100 3 194 92 Q108 208 15 92Z" fill="#ffffff" stroke="#073540" stroke-width="4"/>
+<circle cx="105" cy="86" r="28" fill="#e4f3f0" stroke="#00756e" stroke-width="3"/>
+<circle cx="105" cy="86" r="13" fill="#073540" stroke="none" stroke-width="2"/>
+<path d="M201 76q33 3 65 -33" fill="none" stroke="#a3c8c1" stroke-width="2"/>
+<path d="M201 94q33 5 65 -2" fill="none" stroke="#a3c8c1" stroke-width="2"/>
+<path d="M201 112q33 7 65 29" fill="none" stroke="#a3c8c1" stroke-width="2"/>
+<text x="132" y="222" text-anchor="middle" font-size="24" font-weight="800" fill="#073540" direction="rtl">بازگشت</text>
+<text x="132" y="263" text-anchor="middle" font-size="21" font-weight="400" fill="#00756e" direction="rtl">پس از فاصلهٔ ثابت</text>
+</g>
+<g transform="translate(325 103) scale(1)">
+<path d="M15 92 Q100 3 194 92 Q108 140 15 92Z" fill="#ffffff" stroke="#073540" stroke-width="4"/>
+<circle cx="105" cy="86" r="28" fill="#e4f3f0" stroke="#00756e" stroke-width="3"/>
+<circle cx="105" cy="86" r="13" fill="#073540" stroke="none" stroke-width="2"/>
+<path d="M201 76q33 4 65 -33" fill="none" stroke="#a94624" stroke-width="5"/>
+<path d="M201 94q33 6 65 -2" fill="none" stroke="#a94624" stroke-width="5"/>
+<path d="M201 112q33 8 65 29" fill="none" stroke="#a94624" stroke-width="5"/>
+<text x="132" y="222" text-anchor="middle" font-size="24" font-weight="800" fill="#073540" direction="rtl">لبخند</text>
+<text x="132" y="263" text-anchor="middle" font-size="21" font-weight="400" fill="#00756e" direction="rtl">دامنهٔ کنترل‌شده</text>
+</g>
+<g transform="translate(625 103) scale(1)">
+<path d="M15 92 Q100 3 194 92 Q108 208 15 92Z" fill="#ffffff" stroke="#073540" stroke-width="4"/>
+<circle cx="105" cy="86" r="28" fill="#e4f3f0" stroke="#00756e" stroke-width="3"/>
+<circle cx="105" cy="86" r="13" fill="#073540" stroke="none" stroke-width="2"/>
+<path d="M201 76q33 5 65 -33" fill="none" stroke="#a3c8c1" stroke-width="2"/>
+<path d="M201 94q33 7 65 -2" fill="none" stroke="#a3c8c1" stroke-width="2"/>
+<path d="M201 112q33 9 65 29" fill="none" stroke="#a3c8c1" stroke-width="2"/>
+<text x="132" y="222" text-anchor="middle" font-size="24" font-weight="800" fill="#073540" direction="rtl">آرام</text>
+<text x="132" y="263" text-anchor="middle" font-size="21" font-weight="400" fill="#00756e" direction="rtl">بدون جمع کردن چشم</text>
+</g>
 </svg>

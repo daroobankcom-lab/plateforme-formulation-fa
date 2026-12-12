@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 371" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>خط مرجع و برآورد مساحت برجستگی</title>
+<defs><marker id="a-pof-sath" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="371" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">خط مرجع و برآورد مساحت برجستگی</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<path d="M160 285L450 114L740 285Z" fill="#e4f3f0" stroke="#00756e" stroke-width="4"/>
+<path d="M105 285L815 285" fill="none" stroke="#073540" stroke-width="3"/>
+<path d="M105 242L815 242" fill="none" stroke="#a94624" stroke-width="3" stroke-dasharray="9 5"/>
+<path d="M450 117L450 284" fill="none" stroke="#073540" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="372" y="212" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۲</text>
+<text x="768" y="225" text-anchor="middle" font-size="21" font-weight="800" fill="#a94624" direction="rtl">مرجع دوم</text>
+<text x="455" y="329" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">پهنای انتخابی: ۱۲ میلی‌متر</text>
+</svg>

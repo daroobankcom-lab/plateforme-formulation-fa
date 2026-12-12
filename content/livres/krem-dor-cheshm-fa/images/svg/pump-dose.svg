@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 506" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>جرم هر خروجی در سه مقطع از عمر پمپ</title>
+<defs><marker id="a-pump-dose" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="506" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">جرم هر خروجی در سه مقطع از عمر پمپ</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<path d="M89 377L862 377" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="385" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۰</text>
+<path d="M89 331.6L862 331.6" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="339.6" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۲۰</text>
+<path d="M89 286.2L862 286.2" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="294.2" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۴۰</text>
+<path d="M89 240.8L862 240.8" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="248.8" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۶۰</text>
+<path d="M89 195.4L862 195.4" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="203.4" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۸۰</text>
+<path d="M89 150L862 150" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="51" y="158" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۱۰۰</text>
+<path d="M247 377L247 384" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="247" y="409" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۱</text>
+<path d="M399 377L399 384" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="399" y="409" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۲</text>
+<path d="M551 377L551 384" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="551" y="409" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۳</text>
+<path d="M703 377L703 384" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="703" y="409" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۴</text>
+<path d="M855 377L855 384" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="855" y="409" text-anchor="middle" font-size="21" font-weight="400" fill="#073540" direction="rtl">۵</text>
+<path d="M845 110L868 110" fill="none" stroke="#00756e" stroke-width="6"/>
+<text x="831" y="117" text-anchor="start" font-size="21" font-weight="800" fill="#00756e" direction="rtl">آغاز</text>
+<path d="M247.00 240.80 L399.00 245.34 L551.00 238.53 L703.00 243.07 L855.00 236.26" fill="none" stroke="#00756e" stroke-width="3.5"/>
+<circle cx="247" cy="240.8" r="7" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<circle cx="399" cy="245.34" r="7" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<circle cx="551" cy="238.53" r="7" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<circle cx="703" cy="243.07" r="7" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<circle cx="855" cy="236.26" r="7" fill="#00756e" stroke="#00756e" stroke-width="2"/>
+<path d="M578.333 110L601.333 110" fill="none" stroke="#a94624" stroke-width="6"/>
+<text x="564.333" y="117" text-anchor="start" font-size="21" font-weight="800" fill="#a94624" direction="rtl">میانه</text>
+<path d="M247.00 238.53 L399.00 240.80 L551.00 240.80 L703.00 236.26 L855.00 247.61" fill="none" stroke="#a94624" stroke-width="3.5" stroke-dasharray="9 5"/>
+<circle cx="247" cy="238.53" r="7" fill="#ffffff" stroke="#a94624" stroke-width="2"/>
+<circle cx="399" cy="240.8" r="7" fill="#ffffff" stroke="#a94624" stroke-width="2"/>
+<circle cx="551" cy="240.8" r="7" fill="#ffffff" stroke="#a94624" stroke-width="2"/>
+<circle cx="703" cy="236.26" r="7" fill="#ffffff" stroke="#a94624" stroke-width="2"/>
+<circle cx="855" cy="247.61" r="7" fill="#ffffff" stroke="#a94624" stroke-width="2"/>
+<path d="M311.667 110L334.667 110" fill="none" stroke="#296099" stroke-width="6"/>
+<text x="297.667" y="117" text-anchor="start" font-size="21" font-weight="800" fill="#296099" direction="rtl">پایان</text>
+<path d="M247.00 297.55 L399.00 184.05 L551.00 286.20 L703.00 195.40 L855.00 240.80" fill="none" stroke="#296099" stroke-width="3.5"/>
+<circle cx="247" cy="297.55" r="7" fill="#296099" stroke="#296099" stroke-width="2"/>
+<circle cx="399" cy="184.05" r="7" fill="#296099" stroke="#296099" stroke-width="2"/>
+<circle cx="551" cy="286.2" r="7" fill="#296099" stroke="#296099" stroke-width="2"/>
+<circle cx="703" cy="195.4" r="7" fill="#296099" stroke="#296099" stroke-width="2"/>
+<circle cx="855" cy="240.8" r="7" fill="#296099" stroke="#296099" stroke-width="2"/>
+<text x="467" y="446" text-anchor="middle" font-size="21" font-weight="400" fill="#3b5264" direction="rtl">شمارهٔ فشار در هر مقطع</text>
+<text x="460" y="482" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">دادهٔ مکانیکی ساختگی، هر سری پنج فشار، جرم به میلی‌گرم</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 431" role="img" aria-label="مدل سادهٔ تعادل سطح‌فعال در آب">
+<rect width="960" height="431" rx="16" fill="#f2f7f6"/>
+<path d="M716 321L716 258" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="716" cy="321" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M753 315L734 255" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="753" cy="315" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M787 298L750 247" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="787" cy="298" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M813 272L762 235" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="813" cy="272" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M830 238L770 219" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="830" cy="238" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M836 201L773 201" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="836" cy="201" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M830 164L770 183" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="830" cy="164" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M813 130L762 167" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="813" cy="130" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M787 104L750 155" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="787" cy="104" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M753 87L734 147" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="753" cy="87" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M716 81L716 144" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="716" cy="81" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M679 87L698 147" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="679" cy="87" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M645 104L682 155" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="645" cy="104" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M619 130L670 167" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="619" cy="130" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M602 164L662 183" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="602" cy="164" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M596 201L659 201" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="596" cy="201" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M602 238L662 219" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="602" cy="238" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M619 272L670 235" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="619" cy="272" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M645 298L682 247" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="645" cy="298" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M679 315L698 255" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="679" cy="315" r="14" fill="#05786f" stroke="none" stroke-width="2"/>
+<circle cx="716" cy="201" r="48" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<text x="716" y="209" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">چربی</text>
+<text x="716" y="388" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">تجمع در آب</text>
+<text x="230" y="388" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">مولکول‌های آزاد</text>
+<path d="M110 121L137 179" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="110" cy="121" r="15" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M193 212L220 270" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="193" cy="212" r="15" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M276 121L303 179" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="276" cy="121" r="15" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M359 212L386 270" fill="none" stroke="#c09142" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="359" cy="212" r="15" fill="#05786f" stroke="none" stroke-width="2"/>
+<path d="M404 176L548.0 176.0" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M540 169L554 176L540 183Z" fill="#103e46" stroke="#103e46" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M554 210L410.0 210.0" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M418 217L404 210L418 203Z" fill="#103e46" stroke="#103e46" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="229" y="67" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#05786f">سر آبدوست</text>
+<text x="245" y="319" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">بخش چربی‌دوست</text>
+</svg>

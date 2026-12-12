@@ -1,25 +1,42 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>zamanbandi-arzyabi-atr.svg</title>
-  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
-  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">زمان‌بندی ارزیابی محصول عطری</text>
-  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">از پچ تست تا پایداری ۱۲ هفته</text>
-  <rect x="40.0" y="88.0" width="820.0" height="58.7" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
-  <text direction="rtl" x="782.9" y="114.7" font-size="12.2" text-anchor="middle" fill="#3d5a7a">پچ تست ۲۴ ساعته</text>
-  <text direction="rtl" x="732.0" y="138.7" font-size="10.4" text-anchor="middle" fill="#22302b">بازوی داخلی، پیش از نخستین مصرف</text>
-  <rect x="40.0" y="154.7" width="820.0" height="58.7" rx="8" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="744.0" y="181.3" font-size="12.2" text-anchor="middle" fill="#3d5a7a">ارزیابی بویایی (پنل کور)</text>
-  <text direction="rtl" x="769.1" y="205.3" font-size="10.4" text-anchor="middle" fill="#22302b">مقایسه با نمونهٔ مرجع</text>
-  <rect x="40.0" y="221.3" width="820.0" height="58.7" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
-  <text direction="rtl" x="771.4" y="248.0" font-size="12.2" text-anchor="middle" fill="#3d5a7a">پایداری کوتاه‌مدت</text>
-  <text direction="rtl" x="778.8" y="272.0" font-size="10.4" text-anchor="middle" fill="#22302b">نقاط ۰، ۱، ۲، ۳ ماه</text>
-  <rect x="40.0" y="288.0" width="820.0" height="58.7" rx="8" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="769.1" y="314.7" font-size="12.2" text-anchor="middle" fill="#3d5a7a">چرخهٔ حرارتی و نور</text>
-  <text direction="rtl" x="744.7" y="338.7" font-size="10.4" text-anchor="middle" fill="#22302b">۴ تا ۴۵ درجه و نور استاندارد</text>
-  <rect x="40.0" y="354.7" width="820.0" height="58.7" rx="8" fill="#eef1f5" stroke="#a9bcd0"/>
-  <text direction="rtl" x="794.3" y="381.3" font-size="12.2" text-anchor="middle" fill="#3d5a7a">سازگاری بسته</text>
-  <text direction="rtl" x="770.1" y="405.3" font-size="10.4" text-anchor="middle" fill="#22302b">نشت، درزگیر، رنگ و بو</text>
-  <rect x="40.0" y="421.3" width="820.0" height="58.7" rx="8" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="733.7" y="448.0" font-size="12.2" text-anchor="middle" fill="#3d5a7a">پایداری ۱۲ هفته و تصمیم PAO</text>
-  <text direction="rtl" x="766.2" y="472.0" font-size="10.4" text-anchor="middle" fill="#22302b">تعیین عمر مفید و برچسب</text>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 720 326" font-family="Vazir,Latin, sans-serif">
+<title>Score / Time (min)</title>
+<rect width="720" height="326" fill="#f8fbfa"/>
+<text x="66" y="25" fill="#103d41" text-anchor="start" font-size="13" direction="ltr">Score</text>
+<text x="395" y="317" fill="#103d41" text-anchor="middle" font-size="14" direction="ltr">Time (min)</text>
+<path d="M78.0 47L78.0 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="78.0" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">0</text>
+<path d="M154.12 47L154.12 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="154.12" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">30</text>
+<path d="M230.25 47L230.25 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="230.25" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">60</text>
+<path d="M306.38 47L306.38 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="306.38" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">90</text>
+<path d="M382.5 47L382.5 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="382.5" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">120</text>
+<path d="M458.62 47L458.62 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="458.62" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">150</text>
+<path d="M534.75 47L534.75 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="534.75" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">180</text>
+<path d="M610.88 47L610.88 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="610.88" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">210</text>
+<path d="M687.0 47L687.0 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="687.0" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">240</text>
+<path d="M78 258.0L687 258.0" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="263.0" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">0</text>
+<path d="M78 215.8L687 215.8" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="220.8" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">1</text>
+<path d="M78 173.6L687 173.6" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="178.6" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">2</text>
+<path d="M78 131.4L687 131.4" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="136.4" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">3</text>
+<path d="M78 89.2L687 89.2" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="94.2" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">4</text>
+<path d="M78 47.0L687 47.0" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="52.0" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">5</text>
+<path d="M270 20L294 20" stroke="#0a7168" stroke-width="3"/>
+<text x="300" y="25" fill="#0a7168" text-anchor="start" font-size="14" direction="ltr">P</text>
+<polyline fill="none" stroke="#0a7168" stroke-width="3" points="78.0,47.0 116.06,89.2 230.25,173.6 382.5,215.8 687.0,258.0"/>
+<path d="M420 20L444 20" stroke="#a95023" stroke-width="3"/>
+<text x="450" y="25" fill="#a95023" text-anchor="start" font-size="14" direction="ltr">Q</text>
+<polyline fill="none" stroke="#a95023" stroke-width="3" points="78.0,131.4 116.06,131.4 230.25,152.5 382.5,173.6 687.0,215.8"/>
 </svg>

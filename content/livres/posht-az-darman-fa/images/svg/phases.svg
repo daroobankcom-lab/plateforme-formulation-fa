@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" role="img" aria-label="فازهای هم‌پوشان ترمیم؛ زمان از راست به چپ">
+<rect width="960" height="450" rx="16" fill="#f2f7f6"/>
+<rect x="660" y="74" width="167" height="38" rx="19" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="320" y="102" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#ad442a">مهار خون‌ریزی</text>
+<path d="M660 113L660 377" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 7"/>
+<rect x="450" y="152" width="356" height="38" rx="19" fill="#c09142" stroke="none" stroke-width="2"/>
+<text x="320" y="180" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">پاسخ التهابی</text>
+<path d="M450 191L450 377" fill="none" stroke="#c09142" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 7"/>
+<rect x="239" y="230" width="422" height="38" rx="19" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="776" y="258" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#05786f">تکثیر و پوشش</text>
+<path d="M239 269L239 377" fill="none" stroke="#05786f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 7"/>
+<rect x="70" y="308" width="392" height="38" rx="19" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="776" y="336" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#1a4e65">بازآرایی</text>
+<path d="M70 347L70 377" fill="none" stroke="#1a4e65" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 7"/>
+<path d="M880 384L59.0 384.0" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M67 391L53 384L67 377Z" fill="#103e46" stroke="#103e46" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="795" y="426" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">آغاز آسیب</text>
+<text x="175" y="426" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">گذشت زمان</text>
+</svg>

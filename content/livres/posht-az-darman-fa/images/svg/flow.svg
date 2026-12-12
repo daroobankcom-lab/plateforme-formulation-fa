@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 421" role="img" aria-label="پاسخ دو نمونهٔ فرضی در نرخ‌های متفاوت">
+<rect width="960" height="421" rx="16" fill="#f2f7f6"/>
+<path d="M110 334L110.0 48.0" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M103 56L110 42L117 56Z" fill="#103e46" stroke="#103e46" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M110 334L897.0 334.0" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M889 327L903 334L889 341Z" fill="#103e46" stroke="#103e46" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M118 62Q366 199 523 204T867 216" fill="none" stroke="#05786f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M118 137Q335 156 523 204T867 290" fill="none" stroke="#ad442a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="523" cy="204" r="12" fill="#fff" stroke="#1a4e65" stroke-width="4"/>
+<path d="M523 216L523 331" fill="none" stroke="#1a4e65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="242" y="48" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">گرانروی ظاهری</text>
+<text x="576" y="96" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">توافق در یک نرخ</text>
+<path d="M559 114L532.3537165720916 176.48094045164743" fill="none" stroke="#1a4e65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M542 172L530 182L529 166Z" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="812" y="390" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">نرخ برش</text>
+</svg>

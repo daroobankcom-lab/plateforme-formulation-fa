@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 372" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>سه محیط برای آزمون آنتی‌اکسیدان</title>
+<defs><marker id="a-antioxidant" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="372" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">سه محیط برای آزمون آنتی‌اکسیدان</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<rect x="643" y="91" width="239" height="58" rx="8" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="762.5" y="128" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">معرف شیمیایی</text>
+<rect x="335" y="91" width="302" height="58" rx="8" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="486" y="128" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">پاسخ در محلول</text>
+<rect x="38" y="91" width="291" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="183.5" y="128" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">کنترل رنگ و تداخل</text>
+<rect x="643" y="158" width="239" height="58" rx="8" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="762.5" y="195" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">محصول کامل</text>
+<rect x="335" y="158" width="302" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="486" y="195" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">بقای ماده یا کیفیت روغن</text>
+<rect x="38" y="158" width="291" height="58" rx="8" fill="#f9e6d7" stroke="none" stroke-width="1"/>
+<text x="183.5" y="195" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">شاهد همسان در بسته</text>
+<rect x="643" y="225" width="239" height="58" rx="8" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="762.5" y="262" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">پوست انسان</text>
+<rect x="335" y="225" width="302" height="58" rx="8" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="486" y="262" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">پیامد ظاهری معتبر</text>
+<rect x="38" y="225" width="291" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="183.5" y="262" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">تحمل و مقایسه با پایه</text>
+<text x="460" y="342" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">جهش از پاسخ یک معرف به حفاظت نوری پوست مجاز نیست.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 720 326" font-family="Vazir,Latin, sans-serif">
+<title>P(correct) / log10 (c / c50)</title>
+<rect width="720" height="326" fill="#f8fbfa"/>
+<text x="66" y="25" fill="#103d41" text-anchor="start" font-size="13" direction="ltr">P(correct)</text>
+<text x="395" y="317" fill="#103d41" text-anchor="middle" font-size="14" direction="ltr">log10 (c / c50)</text>
+<path d="M78.0 47L78.0 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="78.0" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">-3</text>
+<path d="M179.5 47L179.5 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="179.5" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">-2</text>
+<path d="M281.0 47L281.0 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="281.0" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">-1</text>
+<path d="M382.5 47L382.5 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="382.5" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">0</text>
+<path d="M484.0 47L484.0 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="484.0" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">1</text>
+<path d="M585.5 47L585.5 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="585.5" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">2</text>
+<path d="M687.0 47L687.0 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="687.0" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">3</text>
+<path d="M78 258.0L687 258.0" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="263.0" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">0</text>
+<path d="M78 215.8L687 215.8" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="220.8" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">0.2</text>
+<path d="M78 173.6L687 173.6" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="178.6" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">0.4</text>
+<path d="M78 131.4L687 131.4" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="136.4" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">0.6</text>
+<path d="M78 89.2L687 89.2" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="94.2" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">0.8</text>
+<path d="M78 47.0L687 47.0" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="52.0" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">1</text>
+<path d="M270 20L294 20" stroke="#0a7168" stroke-width="3"/>
+<text x="300" y="25" fill="#0a7168" text-anchor="start" font-size="14" direction="ltr">3-AFC</text>
+<polyline fill="none" stroke="#0a7168" stroke-width="3" points="78.0,187.53 83.07,187.51 88.15,187.49 93.22,187.47 98.3,187.44 103.38,187.42 108.45,187.39 113.53,187.35 118.6,187.31 123.68,187.27 128.75,187.22 133.82,187.17 138.9,187.11 143.97,187.04 149.05,186.97 154.12,186.88 159.2,186.78 164.28,186.68 169.35,186.56 174.43,186.42 179.5,186.27 184.57,186.11 189.65,185.92 194.72,185.71 199.8,185.47 204.88,185.21 209.95,184.91 215.03,184.59 220.1,184.22 225.17,183.81 230.25,183.35 235.33,182.85 240.4,182.28 245.47,181.65 250.55,180.95 255.62,180.18 260.7,179.32 265.77,178.37 270.85,177.32 275.92,176.16 281.0,174.88 286.07,173.48 291.15,171.94 296.23,170.26 301.3,168.42 306.38,166.43 311.45,164.27 316.52,161.94 321.6,159.43 326.68,156.74 331.75,153.87 336.82,150.83 341.9,147.61 346.97,144.23 352.05,140.7 357.12,137.04 362.2,133.25 367.28,129.36 372.35,125.4 377.43,121.38 382.5,117.33 387.57,113.29 392.65,109.27 397.72,105.31 402.8,101.42 407.88,97.63 412.95,93.96 418.03,90.43 423.1,87.05 428.18,83.84 433.25,80.8 438.32,77.93 443.4,75.24 448.47,72.73 453.55,70.4 458.62,68.24 463.7,66.24 468.78,64.41 473.85,62.73 478.93,61.19 484.0,59.79 489.07,58.51 494.15,57.35 499.23,56.3 504.3,55.35 509.38,54.49 514.45,53.71 519.52,53.01 524.6,52.39 529.67,51.82 534.75,51.31 539.83,50.86 544.9,50.45 549.98,50.08 555.05,49.75 560.12,49.46 565.2,49.19 570.27,48.96 575.35,48.75 580.42,48.56 585.5,48.39 590.57,48.24 595.65,48.11 600.73,47.99 605.8,47.88 610.88,47.79 615.95,47.7 621.02,47.63 626.1,47.56 631.18,47.5 636.25,47.44 641.32,47.4 646.4,47.35 651.48,47.31 656.55,47.28 661.62,47.25 666.7,47.22 671.77,47.2 676.85,47.18 681.93,47.16 687.0,47.14"/>
+<path d="M420 20L444 20" stroke="#a95023" stroke-width="3"/>
+<text x="450" y="25" fill="#a95023" text-anchor="start" font-size="14" direction="ltr">Chance</text>
+<polyline fill="none" stroke="#a95023" stroke-width="3" points="78.0,187.67 687.0,187.67"/>
+</svg>

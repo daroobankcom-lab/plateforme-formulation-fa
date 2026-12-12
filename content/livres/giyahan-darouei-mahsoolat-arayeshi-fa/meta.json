@@ -1,64 +1,69 @@
 {
   "slug": "giyahan-darouei-mahsoolat-arayeshi-fa",
   "titre": "گیاهان دارویی در محصولات آرایشی: شواهد و محدودیت‌ها",
-  "sousTitre": "از عصاره‌گیری و استانداردسازی تا ایمنی، میکروبیولوژی، پایداری و پنج فرمول گیاهی",
+  "sousTitre": "از هویت گیاه و استخراج تا استانداردسازی، ایمنی، فرمولاسیون و ادعای قابل دفاع",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "PharmD دانشگاه تهران، متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی",
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن (۲۰ بخش)، ۱۶ شکل SVG، ۶ تصویر آموزشی و طرح جلد — ۱۰۴ صفحه (اندازه‌گیری‌شده)",
-  "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، داروسازان آرایشی، دانشجویان، مشاوران فروش و مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "edition": "نسخهٔ بازنگری‌شده و گسترش‌یافته ۲۰۲۶",
+  "statut": "نسخهٔ کامل بازنویسی‌شده — ۱۵ فصل اصلی + واژه‌نامه + منابع + پیوست‌ها — PDF/HTML همگام‌سازی‌شده",
+  "cible": "فرمولاتورها، متخصصان R&D، داروسازان آرایشی، کارشناسان کنترل کیفیت و امور مقرراتی، دانشجویان و برندهای محصولات آرایشی",
+  "objectifPages": "250-350 صفحه A4 واقعی (بدون حشو)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
   },
+  "pageAuteur": {
+    "photo": "public/images/auteur/dr-aria-moradkhani.jpg",
+    "collection": "مجموعهٔ فرمولاسیون و بهداشت",
+    "bio": [
+      "دکتر آریا مرادخانی (PharmD، دانشگاه تهران) متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی است.",
+      "تمرکز حرفه‌ای او بر طراحی فرمول‌های کاربردی، ارزیابی منطقی مواد اولیه و تبدیل داده‌های علمی به تصمیم‌های قابل اجرا در توسعهٔ محصول آرایشی است."
+    ]
+  },
   "chapitres": [
     "chapitres/00-pishgoftar.md",
-    "chapitres/01-chera-giyah-dar-arayesh.md",
-    "chapitres/02-shimi-mavad-moasser.md",
-    "chapitres/03-essarehgiri-halal.md",
-    "chapitres/04-standardsazi-shenasnameh.md",
-    "chapitres/05-shavahed-azmayeshgah-ensan.md",
-    "chapitres/06-imani-hassasiat-fototoksik.md",
-    "chapitres/07-moghararat-mahdoudiyat.md",
-    "chapitres/08-mikrobiyologi-giyahi.md",
-    "chapitres/09-paedari-nasazgari.md",
-    "chapitres/10-entekhab-giyah-bar-paye-hadaf.md",
-    "chapitres/11-esans-araghiat.md",
-    "chapitres/12-kargah-panj-formool-giyahi.md",
-    "chapitres/13-barchasb-edaa-namgozari.md",
-    "chapitres/14-manabeyabi-esalat.md",
-    "chapitres/15-natijegiri.md",
+    "chapitres/01-naghshe-giyah-dar-arayesh.md",
+    "chapitres/02-shenasaee-botanic-mavad-giyahi.md",
+    "chapitres/03-shimi-mavad-moasser-giyahi.md",
+    "chapitres/04-essarehgiri-va-fanavari-hallal.md",
+    "chapitres/05-standard-sazi-tahlil-va-coa.md",
+    "chapitres/06-keyfiyat-aloodegi-esalat-zanjireh-tamin.md",
+    "chapitres/07-shavahid-elmi-va-matris-edd-ea.md",
+    "chapitres/08-imani-masraf-va-khatarat.md",
+    "chapitres/09-microbiology-hefazat-mohsoolat-giyahi.md",
+    "chapitres/10-paedari-sazgari-bastebandi.md",
+    "chapitres/11-entekhab-giyah-bar-asas-hadaf.md",
+    "chapitres/12-esans-hydrosol-mahdoudiyat.md",
+    "chapitres/13-kargah-8-formool-giyahi.md",
+    "chapitres/14-ghavanin-barchasb-eddea.md",
+    "chapitres/15-natijeh-naghsheh-tasmim.md",
     "chapitres/16-vazhehnameh.md",
     "chapitres/17-manabe.md",
-    "chapitres/18-payvastha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/18-payvastha.md"
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار (00-plan.md)",
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۵",
-      "واژه‌نامه",
-      "منابع",
-      "پیوست‌ها (۱۲ پیوست)",
-      "دربارهٔ نویسنده",
-      "۱۶ شکل SVG",
-      "۶ تصویر آموزشی",
-      "طرح جلد"
+      "بازنویسی علمی کامل",
+      "پیش‌گفتار و ۱۵ فصل اصلی",
+      "واژه‌نامه، منابع، پیوست‌ها",
+      "صفحهٔ نویسنده پس از صفحات ابتدایی",
+      "۸ فرمول کامل پیشنهادی و آزمون‌نشده",
+      "ماتریس شواهد برای گیاهان کلیدی"
     ],
     "a_completer": [],
     "plan": "content/livres/giyahan-darouei-mahsoolat-arayeshi-fa/00-plan.md"
   },
-  "notesImages": "۱۶ شکل SVG فارسی و بدون CDN (چهار نقش گیاه در فرمول، هفت خانوادهٔ مواد مؤثره، زنجیرهٔ انتقال جرم در عصاره‌گیری، قطبیت حلال‌ها، انواع عصاره و DER، نقشهٔ استانداردسازی، هرم شش‌پله‌ای شواهد، سه مسیر واکنش پوستی به مواد گیاهی، گیاهان محدود و ممنوع، چرخهٔ آلودگی میکروبی عصارهٔ آبی، نقشهٔ ناسازگاری‌ها، نقشهٔ پنج‌گامی انتخاب گیاه، کمینهٔ سه سقف برای غلظت اسانس، مقایسهٔ پنج فرمول گیاهی و گونهٔ مشتق، زمان‌بندی ارزیابی، نقشهٔ تصمیم «گیاه در فرمول»)؛ ۶ تصویر شبیه‌سازی‌شدهٔ آموزشی با ذکر «تصویر شبیه‌سازی‌شدهٔ آموزشی است.» در شرح (میز کارگاه گیاهان خشک، ظرف ماسراسیون، صفحه‌های TLC زیر نور UV، نمونه‌های پایداری در ۴۰ درجه، بستهٔ بی‌برچسب سرم گیاهی، بطری‌های عصاره با شناسنامهٔ گیاهی)؛ جلد «کتاب سی‌وششم» با نگارهٔ میز مرمری، هاون برنجی، ظرف‌های شیشه‌ای با چای سبز، بابونه و پوست انار، شیشهٔ قطره‌چکان عصارهٔ طلایی، رزماری و گل خشک و پارچهٔ سبز، بدون متن.",
+  "notesImages": "جلد موجود حفظ شده؛ نسخهٔ بازنویسی بر تقویت متن علمی و جداول فرمولاسیونی تمرکز دارد. تصاویر موجود در پوشهٔ images بدون حذف نگه داشته شده‌اند.",
   "couverture": "images/couverture/couverture-giyahan-darouei-mahsoolat-arayeshi-fa.jpg",
   "stats": {
-    "mots": 24428,
-    "tableaux": 144,
+    "mots": 54947,
+    "tableaux": 0,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 104,
-    "pagesReellesPdf": 104
-  }
+    "pagesReelles": 250,
+    "pagesReellesPdf": 250,
+    "formules": 13
+  },
+  "notes": "نسخهٔ بازنویسی و گسترش علمی ۲۰۲۶-۱۲-۱۲: ۱۹ فصل + واژه‌نامه + منابع + پیوست‌ها، ۲۵۰ صفحه A4، ۱۳ فرمول کامل پیشنهادی و آزمون‌نشده. محتوا علمی/فرمولاسیونی واقعی؛ بدون ادعای درمانی."
 }

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" font-family="Vazirmatn, Tahoma, sans-serif">
+<rect x="692" y="9" width="256" height="61" rx="8" fill="#0a393f"/>
+<text x="820" y="49" font-size="26" font-weight="800" text-anchor="middle" direction="rtl" fill="#fff">گام</text>
+<rect x="322" y="9" width="366" height="61" rx="8" fill="#0a393f"/>
+<text x="505" y="49" font-size="26" font-weight="800" text-anchor="middle" direction="rtl" fill="#fff">پرسش</text>
+<rect x="12" y="9" width="306" height="61" rx="8" fill="#0a393f"/>
+<text x="165" y="49" font-size="26" font-weight="800" text-anchor="middle" direction="rtl" fill="#fff">شاخهٔ تصمیم</text>
+<rect x="692" y="76" width="256" height="76" rx="8" fill="#d8eeea"/>
+<text x="820" y="124" font-size="24" font-weight="800" text-anchor="middle" direction="rtl" fill="#0a393f">تغییر رنگ</text>
+<rect x="322" y="76" width="366" height="76" rx="8" fill="#edf6f4"/>
+<text x="505" y="124" font-size="24" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">عیار افت کرده؟</text>
+<rect x="12" y="76" width="306" height="76" rx="8" fill="#edf6f4"/>
+<text x="165" y="124" font-size="24" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">اگر بله: اکسایش یا تخریب</text>
+<rect x="692" y="158" width="256" height="76" rx="8" fill="#d8eeea"/>
+<text x="820" y="206" font-size="24" font-weight="800" text-anchor="middle" direction="rtl" fill="#0a393f">نور و دما</text>
+<rect x="322" y="158" width="366" height="76" rx="8" fill="#edf6f4"/>
+<text x="505" y="206" font-size="24" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">شاهد در تاریکی</text>
+<rect x="12" y="158" width="306" height="76" rx="8" fill="#edf6f4"/>
+<text x="165" y="206" font-size="24" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">سهم محیط</text>
+<rect x="692" y="240" width="256" height="76" rx="8" fill="#d8eeea"/>
+<text x="820" y="288" font-size="24" font-weight="800" text-anchor="middle" direction="rtl" fill="#0a393f">فلز</text>
+<rect x="322" y="240" width="366" height="76" rx="8" fill="#edf6f4"/>
+<text x="505" y="288" font-size="24" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">آزمون فلز و شلات</text>
+<rect x="12" y="240" width="306" height="76" rx="8" fill="#edf6f4"/>
+<text x="165" y="288" font-size="24" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">مسیر کاتالیزوری</text>
+<rect x="692" y="322" width="256" height="76" rx="8" fill="#d8eeea"/>
+<text x="820" y="370" font-size="24" font-weight="800" text-anchor="middle" direction="ltr" fill="#0a393f">pH</text>
+<rect x="322" y="322" width="366" height="76" rx="8" fill="#edf6f4"/>
+<text x="505" y="370" font-size="24" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">تیتراسیون و بافر</text>
+<rect x="12" y="322" width="306" height="76" rx="8" fill="#edf6f4"/>
+<text x="165" y="370" font-size="24" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">تعادل و حلالیت</text>
+<rect x="692" y="404" width="256" height="76" rx="8" fill="#d8eeea"/>
+<text x="820" y="452" font-size="24" font-weight="800" text-anchor="middle" direction="rtl" fill="#0a393f">تصمیم</text>
+<rect x="322" y="404" width="366" height="76" rx="8" fill="#edf6f4"/>
+<text x="505" y="452" font-size="24" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">آزمون علت‌محور</text>
+<rect x="12" y="404" width="306" height="76" rx="8" fill="#edf6f4"/>
+<text x="165" y="452" font-size="24" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">اصلاح فرمول یا بسته</text>
+</svg>

@@ -1,53 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>نقش ویتامین C در سنتز کلاژن</title>
-  <defs>
-    <marker id="kc" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
-      <path d="M0,0 L6,3 L0,6 z" fill="#9fb0a8"/>
-    </marker>
-  </defs>
-  <rect width="900" height="500" fill="#faf7f2"/>
-  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">از ویتامین C تا رشتهٔ کلاژن پایدار</text>
-  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">نقش احیاکنندهٔ ویتامین C در نگه‌داشتن آهن آنزیم‌ها در حالت دوظرفیتی</text>
-
-  <g direction="rtl" font-size="12.5" fill="#22302b">
-    <rect x="600" y="88" width="260" height="72" rx="10" fill="#e6f2ea" stroke="#9dc4ab"/>
-    <text x="844" y="114" font-size="13">۱. ساخت پیش‌کلاژن</text>
-    <text x="844" y="138" font-size="11.5" fill="#2f6b45">ریبوزوم: زنجیرهٔ پرولین و لیزین</text>
-
-    <rect x="300" y="186" width="260" height="72" rx="10" fill="#f6ebd6" stroke="#e0c9a0"/>
-    <text x="544" y="212" font-size="13">۲. هیدروکسیلاسیون</text>
-    <text x="544" y="236" font-size="11.5" fill="#7d4a12">پرولیل و لیزیل هیدروکسیلاز + آهن دوظرفیتی</text>
-
-    <rect x="600" y="284" width="260" height="72" rx="10" fill="#e6ecf7" stroke="#9db2d6"/>
-    <text x="844" y="310" font-size="13">۳. پیچش سه‌رشته‌ای</text>
-    <text x="844" y="334" font-size="11.5" fill="#1f3a76">هیدروکسی‌پرولین، پیوند هیدروژنی و پایداری مارپیچ</text>
-
-    <rect x="300" y="382" width="260" height="72" rx="10" fill="#eaeee9" stroke="#cdd8d1"/>
-    <text x="544" y="408" font-size="13">۴. کلاژن بالغ در درم</text>
-    <text x="544" y="432" font-size="11.5" fill="#5b6b64">استحکام کششی و پشتیبانی از بافت</text>
-
-    <!-- Vitamine C box -->
-    <rect x="60" y="186" width="210" height="170" rx="10" fill="#f0e6f4" stroke="#b99ccb"/>
-    <text x="264" y="212" font-size="13" fill="#5b3f7a">ویتامین C</text>
-    <text x="264" y="238" font-size="11.5" fill="#5b3f7a">آهن Fe²⁺ را در حالت فعال</text>
-    <text x="264" y="258" font-size="11.5" fill="#5b3f7a">نگه می‌دارد و Fe³⁺ را</text>
-    <text x="264" y="278" font-size="11.5" fill="#5b3f7a">دوباره احیا می‌کند.</text>
-    <text x="264" y="306" font-size="11.5" fill="#8f3f22">بدون آن، هیدروکسیلاسیون</text>
-    <text x="264" y="326" font-size="11.5" fill="#8f3f22">ناقص و کلاژن بی‌ثبات است.</text>
-  </g>
-
-  <g stroke="#9fb0a8" stroke-width="2" marker-end="url(#kc)">
-    <line x1="596" y1="150" x2="566" y2="184"/>
-    <line x1="430" y1="256" x2="430" y2="184" />
-    <line x1="430" y1="256" x2="430" y2="184"/>
-    <line x1="560" y1="258" x2="596" y2="286"/>
-    <line x1="596" y1="356" x2="566" y2="380"/>
-  </g>
-  <path d="M270 271 C300 300 300 300 296 340" stroke="#b88d51" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
-  <text direction="rtl" x="250" y="370" font-size="11.5" fill="#b88d51">کمبود ویتامین C ← هیدروکسیلاسیون ناقص</text>
-
-  <rect x="60" y="420" width="800" height="60" rx="10" fill="#f6e7e2" stroke="#d6a9a9"/>
-  <text direction="rtl" x="460" y="440" font-size="10.8" text-anchor="middle" fill="#8f3f22">نکتهٔ ادعایی: «تقویت کلاژن» با کرم، ادعای بزرگی است؛</text>
-  <text direction="rtl" x="460" y="458" font-size="10.8" text-anchor="middle" fill="#8f3f22">«کمک به حفظ و پشتیبانی از ساخت طبیعی کلاژن» محتاطانه‌تر است، اما</text>
-  <text direction="rtl" x="460" y="476" font-size="10.8" text-anchor="middle" fill="#8f3f22">همین ادعا هم به مطالعه روی فرمول موضعی نیاز دارد؛ نقش زیستی قطعی است، نه نتیجهٔ پوستی.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="438" viewBox="0 0 960 438" font-family="Vazirmatn, Tahoma, sans-serif">
+<rect x="55" y="15" width="850" height="75" rx="8" fill="#edf6f4"/>
+<rect x="607" y="15" width="298" height="75" rx="8" fill="#00776f"/>
+<text x="756" y="63" font-size="25" font-weight="800" text-anchor="middle" direction="rtl" fill="#fff">تغییر پس از ترجمه</text>
+<text x="330" y="64" font-size="28" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">هیدروکسیلاسیون پرولین و لیزین</text>
+<path fill="none" stroke="#00776f" stroke-width="3" stroke-dasharray="none" d="M473 91L473 115"/>
+<path fill="none" stroke="#00776f" stroke-width="3" stroke-dasharray="none" d="M464 99L473 115"/>
+<path fill="none" stroke="#00776f" stroke-width="3" stroke-dasharray="none" d="M482 99L473 115"/>
+<rect x="55" y="116" width="850" height="75" rx="8" fill="#edf6f4"/>
+<rect x="607" y="116" width="298" height="75" rx="8" fill="#00776f"/>
+<text x="756" y="164" font-size="25" font-weight="800" text-anchor="middle" direction="rtl" fill="#fff">بلوغ و ترشح</text>
+<text x="330" y="165" font-size="28" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">پایداری مارپیچ و خروج پیش‌ساز</text>
+<path fill="none" stroke="#00776f" stroke-width="3" stroke-dasharray="none" d="M473 192L473 216"/>
+<path fill="none" stroke="#00776f" stroke-width="3" stroke-dasharray="none" d="M464 200L473 216"/>
+<path fill="none" stroke="#00776f" stroke-width="3" stroke-dasharray="none" d="M482 200L473 216"/>
+<rect x="55" y="217" width="850" height="75" rx="8" fill="#edf6f4"/>
+<rect x="607" y="217" width="298" height="75" rx="8" fill="#00776f"/>
+<text x="756" y="265" font-size="25" font-weight="800" text-anchor="middle" direction="rtl" fill="#fff">ماتریکس بافت</text>
+<text x="330" y="266" font-size="28" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">تشکیل رشته و گردش کلاژن</text>
+<path fill="none" stroke="#b34d12" stroke-width="3" stroke-dasharray="none" d="M473 293L473 317"/>
+<path fill="none" stroke="#b34d12" stroke-width="3" stroke-dasharray="none" d="M464 301L473 317"/>
+<path fill="none" stroke="#b34d12" stroke-width="3" stroke-dasharray="none" d="M482 301L473 317"/>
+<rect x="55" y="318" width="850" height="75" rx="8" fill="#fff1dd"/>
+<rect x="607" y="318" width="298" height="75" rx="8" fill="#b34d12"/>
+<text x="756" y="366" font-size="25" font-weight="800" text-anchor="middle" direction="rtl" fill="#fff">مشاهده در انسان</text>
+<text x="330" y="367" font-size="28" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">برجستگی و فرورفتگی سطح</text>
 </svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-label="نقش نوع ترمیم در تفکیک نواحی مراقبت">
+<rect width="960" height="400" rx="16" fill="#f2f7f6"/>
+<text x="171" y="77" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">بستر گیرنده</text>
+<rect x="28" y="166" width="285" height="180" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="28" y="166" width="285" height="83" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="28.0" y="166.0" width="70.25" height="11.857142857142858" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="99.25" y="166.0" width="70.25" height="11.857142857142858" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="170.5" y="166.0" width="70.25" height="11.857142857142858" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="241.75" y="166.0" width="70.25" height="11.857142857142858" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="28.0" y="178.85714285714286" width="70.25" height="11.857142857142858" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="99.25" y="178.85714285714286" width="70.25" height="11.857142857142858" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="170.5" y="178.85714285714286" width="70.25" height="11.857142857142858" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="241.75" y="178.85714285714286" width="70.25" height="11.857142857142858" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M28 248.8L313 248.8" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M100.0 160l35.0 81h70.0l35.0 -81" fill="#f2f7f6" stroke="#ad442a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M103 131l31 76h69l31 -76Z" fill="#a4d7c9" stroke="#1a4e65" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="102" y="126" width="132" height="12" rx="10" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="479" y="77" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">فاصلهٔ باز</text>
+<rect x="336" y="166" width="285" height="180" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="336" y="166" width="285" height="83" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="336.0" y="166.0" width="70.25" height="11.857142857142858" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="407.25" y="166.0" width="70.25" height="11.857142857142858" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="478.5" y="166.0" width="70.25" height="11.857142857142858" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="549.75" y="166.0" width="70.25" height="11.857142857142858" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="336.0" y="178.85714285714286" width="70.25" height="11.857142857142858" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="407.25" y="178.85714285714286" width="70.25" height="11.857142857142858" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="478.5" y="178.85714285714286" width="70.25" height="11.857142857142858" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="549.75" y="178.85714285714286" width="70.25" height="11.857142857142858" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M336 248.8L621 248.8" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M428.0 160l25.0 81h50.0l25.0 -81" fill="#f2f7f6" stroke="#ad442a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="787" y="77" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">لبه‌های نزدیک</text>
+<rect x="644" y="166" width="285" height="180" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="644" y="166" width="285" height="83" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="644.0" y="166.0" width="70.25" height="11.857142857142858" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="715.25" y="166.0" width="70.25" height="11.857142857142858" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="786.5" y="166.0" width="70.25" height="11.857142857142858" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="857.75" y="166.0" width="70.25" height="11.857142857142858" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="644.0" y="178.85714285714286" width="70.25" height="11.857142857142858" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="715.25" y="178.85714285714286" width="70.25" height="11.857142857142858" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="786.5" y="178.85714285714286" width="70.25" height="11.857142857142858" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="857.75" y="178.85714285714286" width="70.25" height="11.857142857142858" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M644 248.8L929 248.8" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M781.0 160l2.5 81h5.0l2.5 -81" fill="#f2f7f6" stroke="#ad442a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M680 126L764.0 126.0" fill="none" stroke="#1a4e65" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M756 119L770 126L756 133Z" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M892 126L808.0 126.0" fill="none" stroke="#1a4e65" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M816 133L802 126L816 119Z" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</svg>

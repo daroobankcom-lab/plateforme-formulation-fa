@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 720 326" font-family="Vazir,Latin, sans-serif">
+<title>P* (kPa) / Temperature (°C)</title>
+<rect width="720" height="326" fill="#f8fbfa"/>
+<text x="66" y="25" fill="#103d41" text-anchor="start" font-size="13" direction="ltr">P* (kPa)</text>
+<text x="395" y="317" fill="#103d41" text-anchor="middle" font-size="14" direction="ltr">Temperature (°C)</text>
+<path d="M78.0 47L78.0 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="78.0" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">15</text>
+<path d="M199.8 47L199.8 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="199.8" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">20</text>
+<path d="M321.6 47L321.6 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="321.6" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">25</text>
+<path d="M443.4 47L443.4 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="443.4" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">30</text>
+<path d="M565.2 47L565.2 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="565.2" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">35</text>
+<path d="M687.0 47L687.0 258" stroke="#cedcd8" stroke-width="1"/>
+<text x="687.0" y="282" fill="#103d41" text-anchor="middle" font-size="15" direction="ltr">40</text>
+<path d="M78 258.0L687 258.0" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="263.0" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">0</text>
+<path d="M78 215.8L687 215.8" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="220.8" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">4</text>
+<path d="M78 173.6L687 173.6" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="178.6" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">8</text>
+<path d="M78 131.4L687 131.4" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="136.4" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">12</text>
+<path d="M78 89.2L687 89.2" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="94.2" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">16</text>
+<path d="M78 47.0L687 47.0" stroke="#cedcd8" stroke-width="1"/>
+<text x="64" y="52.0" fill="#103d41" text-anchor="end" font-size="14" direction="ltr">20</text>
+<path d="M270 20L294 20" stroke="#0a7168" stroke-width="3"/>
+<text x="300" y="25" fill="#0a7168" text-anchor="start" font-size="14" direction="ltr">Ethanol</text>
+<polyline fill="none" stroke="#0a7168" stroke-width="3" points="78.0,212.53 102.36,209.6 126.72,206.51 151.08,203.24 175.44,199.8 199.8,196.16 224.16,192.34 248.52,188.31 272.88,184.06 297.24,179.6 321.6,174.9 345.96,169.97 370.32,164.78 394.68,159.33 419.04,153.6 443.4,147.59 467.76,141.29 492.12,134.67 516.48,127.74 540.84,120.48 565.2,112.86 589.56,104.89 613.92,96.55 638.28,87.81 662.64,78.68 687.0,69.13"/>
+<path d="M420 20L444 20" stroke="#a95023" stroke-width="3"/>
+<text x="450" y="25" fill="#a95023" text-anchor="start" font-size="14" direction="ltr">Water</text>
+<polyline fill="none" stroke="#a95023" stroke-width="3" points="78.0,239.98 102.36,238.78 126.72,237.51 151.08,236.17 175.44,234.76 199.8,233.26 224.16,231.69 248.52,230.02 272.88,228.27 297.24,226.41 321.6,224.46 345.96,222.41 370.32,220.25 394.68,217.97 419.04,215.58 443.4,213.06 467.76,210.42 492.12,207.64 516.48,204.72 540.84,201.66 565.2,198.45 589.56,195.08 613.92,191.54 638.28,187.84 662.64,183.96 687.0,179.89"/>
+</svg>

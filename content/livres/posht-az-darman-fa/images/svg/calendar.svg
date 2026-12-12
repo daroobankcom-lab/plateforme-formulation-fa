@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 423" role="img" aria-label="شمارش فاصله از زمان پایان به جای شمردن تاریخ‌ها">
+<rect width="960" height="423" rx="16" fill="#f2f7f6"/>
+<rect x="32" y="35" width="278" height="70" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="171" y="78" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#fff">ظهر جمعه</text>
+<rect x="32" y="105" width="278" height="188" rx="11" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="171" y="175" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="29" font-weight="700" fill="#103e46">۱۲:۰۰</text>
+<text x="171" y="242" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#05786f">۱۸ ساعت دیگر</text>
+<rect x="339" y="35" width="278" height="70" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="478" y="78" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#fff">پنج‌شنبه</text>
+<rect x="339" y="105" width="278" height="188" rx="11" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="478" y="175" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="29" font-weight="700" fill="#103e46">۱۸:۰۰</text>
+<text x="478" y="242" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#05786f">۲۴ ساعت</text>
+<rect x="646" y="35" width="278" height="70" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="785" y="78" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#fff">چهارشنبه</text>
+<rect x="646" y="105" width="278" height="188" rx="11" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="785" y="175" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="29" font-weight="700" fill="#103e46">۱۸:۰۰</text>
+<text x="785" y="242" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#05786f">مبدأ</text>
+<path d="M775 324L184.0 324.0" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M192 331L178 324L192 317Z" fill="#103e46" stroke="#103e46" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="479" y="386" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#ad442a">فاصلهٔ واقعی در مثال: ۴۲ ساعت</text>
+</svg>

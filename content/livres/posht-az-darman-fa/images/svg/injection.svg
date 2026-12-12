@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 403" role="img" aria-label="سه حیطهٔ مستقل ارزیابی پس از تزریق">
+<rect width="960" height="403" rx="16" fill="#f2f7f6"/>
+<rect x="23" y="39" width="290" height="71" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="168" y="82" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">کارکرد</text>
+<rect x="23" y="133" width="290" height="234" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<path d="M57 237Q165 112 278 237Q165 361 57 237Z" fill="none" stroke="#1a4e65" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="167" cy="237" r="52" fill="#a4d7c9" stroke="none" stroke-width="2"/>
+<circle cx="167" cy="237" r="24" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<circle cx="155" cy="224" r="9" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="166" y="337" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">برای نمونه دید</text>
+<rect x="334" y="39" width="290" height="71" rx="12" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="479" y="82" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">بافت زیرین</text>
+<rect x="334" y="133" width="290" height="234" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="356" y="185" width="248" height="141" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="356" y="185" width="248" height="65" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="356.0" y="185.0" width="61.0" height="9.071428571428571" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="418.0" y="185.0" width="61.0" height="9.071428571428571" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="480.0" y="185.0" width="61.0" height="9.071428571428571" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="542.0" y="185.0" width="61.0" height="9.071428571428571" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="356.0" y="195.07142857142858" width="61.0" height="9.071428571428571" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="418.0" y="195.07142857142858" width="61.0" height="9.071428571428571" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="480.0" y="195.07142857142858" width="61.0" height="9.071428571428571" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="542.0" y="195.07142857142858" width="61.0" height="9.071428571428571" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M356 249.86L604 249.86" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M373 288q38 -25 68 2t77 -3t50 3" fill="none" stroke="#1a4e65" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M436 206q50 45 110 5" fill="none" stroke="#ad442a" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="645" y="39" width="290" height="71" rx="12" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="790" y="82" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">سطح ورود</text>
+<rect x="645" y="133" width="290" height="234" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<rect x="667" y="185" width="248" height="141" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="667" y="185" width="248" height="65" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="667.0" y="185.0" width="61.0" height="9.071428571428571" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="729.0" y="185.0" width="61.0" height="9.071428571428571" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="791.0" y="185.0" width="61.0" height="9.071428571428571" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="853.0" y="185.0" width="61.0" height="9.071428571428571" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="667.0" y="195.07142857142858" width="61.0" height="9.071428571428571" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="729.0" y="195.07142857142858" width="61.0" height="9.071428571428571" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="791.0" y="195.07142857142858" width="61.0" height="9.071428571428571" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="853.0" y="195.07142857142858" width="61.0" height="9.071428571428571" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M667 249.86L915 249.86" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M776 184l9 62l10 -62" fill="#f2f7f6" stroke="#ad442a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="785" cy="184" r="9" fill="#ad442a" stroke="none" stroke-width="2"/>
+</svg>

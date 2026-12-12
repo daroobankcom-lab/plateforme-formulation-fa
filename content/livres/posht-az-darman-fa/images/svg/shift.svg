@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 427" role="img" aria-label="تماس‌های یک شبانه‌روز در شیفت فرضی">
+<rect width="960" height="427" rx="16" fill="#f2f7f6"/>
+<rect x="26" y="49" width="206" height="67" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="129" y="90" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#fff">۸ صبح</text>
+<text x="129" y="289" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">ژل و مسیر روز</text>
+<path d="M129 127L129 229" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="257" y="49" width="206" height="67" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="360" y="90" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#fff">۲ بامداد</text>
+<text x="360" y="289" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">تماس با پد</text>
+<path d="M360 127L360 229" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="488" y="49" width="206" height="67" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="591" y="90" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#fff">۱۸ عصر</text>
+<text x="591" y="289" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">برداشت آرایش</text>
+<path d="M591 127L591 229" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="719" y="49" width="206" height="67" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="822" y="90" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#fff">۱۴ بعدازظهر</text>
+<text x="822" y="289" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">شست‌وشو</text>
+<path d="M822 127L822 229" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M898 185L47.0 185.0" fill="none" stroke="#1a4e65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M55 192L41 185L55 178Z" fill="#1a4e65" stroke="#1a4e65" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="129" cy="185" r="13" fill="#fff" stroke="#05786f" stroke-width="5"/>
+<circle cx="360" cy="185" r="13" fill="#fff" stroke="#05786f" stroke-width="5"/>
+<circle cx="591" cy="185" r="13" fill="#fff" stroke="#05786f" stroke-width="5"/>
+<circle cx="822" cy="185" r="13" fill="#fff" stroke="#05786f" stroke-width="5"/>
+<text x="472" y="383" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#1a4e65">نوبت‌ها بر پایهٔ چرخهٔ بیداری تا خواب</text>
+</svg>
