@@ -6,9 +6,9 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "ویراست علمی دوم، دسامبر ۲۰۲۶",
-  "statut": "نسخهٔ کامل و آمادهٔ انتشار — ۳۰۶ صفحهٔ A4، ۳۷ فصل، ۱۲ شکل، ۶ تصویر آموزشی، ۴۰ پیوند فهرست و ۴۲ نشان",
+  "statut": "نسخهٔ کامل و آمادهٔ انتشار — ۳۱۲ صفحهٔ A4، ۳۷ فصل، ۱۸ شکل شماره‌گذاری‌شده، ۲۵ جدول فرمول با جمع ۱۰۰٫۰۰٪، ۴۰ پیوند فهرست و ۴۲ نشان",
   "cible": "فرمولاتورها، تولیدکنندگان محصولات گیاهی، آرایشگران و سالن‌ها، دانشجویان علوم آرایشی، مشاوران فروش و مصرف‌کنندگان آگاه",
-  "objectifPages": "۳۰۰ تا ۳۵۰ صفحه (هدف تحقق‌یافته: ۳۰۶ صفحهٔ قطع A4)",
+  "objectifPages": "۳۰۰ تا ۳۵۰ صفحه (هدف تحقق‌یافته: ۳۱۲ صفحهٔ قطع A4)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -71,12 +71,14 @@
   "notesImages": "۱۲ شکل SVG برداری با برچسب فارسی (بدون CDN) و ۶ تصویر آموزشی شبیه‌سازی‌شده که در شرح هر تصویر صریحاً «آموزشی شبیه‌سازی‌شده» ذکر شده است. تصویر نویسنده از public/images/auteur/dr-aria-moradkhani.jpg. جلد: نگارهٔ قطرهٔ روغن، برگ و تار مو با طرح علمی-مینیمال.",
   "couverture": "images/couverture/couverture-roghanhaye-giahi-mo-fa.jpg",
   "stats": {
-    "mots": 76600,
+    "mots": 77094,
     "tableaux": 200,
     "svg": 12,
     "photos": 6,
-    "pagesReelles": 306,
-    "formulesCompletes100": 21,
+    "figures": 18,
+    "pagesReelles": 312,
+    "pagesReellesPdf": 312,
+    "formulesCompletes100": 25,
     "sources": 105,
     "doiVerifies": 34,
     "pmid": 7
