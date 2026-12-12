@@ -1,90 +1,512 @@
 {
-  "schema": "saboon-sard-sonati-fa/educational-formulas-v1",
+  "schema": "saboon-sard-sonati-fa/educational-formulas-v2",
   "status": "educational_unmanufactured_untested_not_for_sale",
-  "oilBasisGrams": 1000,
   "molarMasses": {
-    "NaOH": 39.997,
-    "KOH": 56.1056
+    "NaOH": "39.997",
+    "KOH": "56.1056"
+  },
+  "reference": "R15",
+  "crossReferences": [
+    "R12",
+    "R13",
+    "R14",
+    "R16"
+  ],
+  "oils": {
+    "olive": {
+      "fa": "روغن زیتون (غیرتفاله، خوراکی یا آرایشی با COA)",
+      "naoh": "0.135",
+      "koh": "0.190",
+      "source": "R15",
+      "cross": "R13",
+      "profile": "اولئیک غالب؛ کف کرمی و ملایمت نسبی، سختی محدود"
+    },
+    "coconut": {
+      "fa": "روغن نارگیل ۷۶ درجه (جامد، نه کسری/فراکشنه)",
+      "naoh": "0.183",
+      "koh": "0.257",
+      "source": "R15",
+      "cross": "R14",
+      "profile": "لوریک و میریستیک؛ کف سریع، سختی و پاک‌کنندگی بیشتر"
+    },
+    "palm": {
+      "fa": "روغن پالم (گوشت میوه، نه هستهٔ پالم)",
+      "naoh": "0.142",
+      "koh": "0.199",
+      "source": "R15",
+      "cross": "R14",
+      "profile": "پالمیتیک؛ سختی و کف کرمی؛ منشأ و تأمین باید ثبت شود"
+    },
+    "castor": {
+      "fa": "روغن کرچک (روغن ثابت، نه اسانس)",
+      "naoh": "0.128",
+      "koh": "0.180",
+      "source": "R15",
+      "cross": "R16",
+      "profile": "ریسینولئیک؛ پایداری کف، سهم زیاد می‌تواند چسبندگی دهد"
+    },
+    "shea": {
+      "fa": "کرهٔ شی (غیرکسری، با COA)",
+      "naoh": "0.128",
+      "koh": "0.179",
+      "source": "R15",
+      "cross": null,
+      "profile": "اولئیک و استئاریک؛ ملایمت نسبی و کمک به ساختار"
+    },
+    "cocoa": {
+      "fa": "کرهٔ کاکائو (غیرکسری)",
+      "naoh": "0.138",
+      "koh": "0.194",
+      "source": "R15",
+      "cross": null,
+      "profile": "استئاریک و پالمیتیک؛ سختی و دوام، خطر ترک در سهم زیاد"
+    },
+    "sunflower": {
+      "fa": "روغن آفتابگردان (معمولی، نه high-oleic)",
+      "naoh": "0.135",
+      "koh": "0.189",
+      "source": "R15",
+      "cross": "R14",
+      "profile": "لینولئیک در نوع معمولی؛ نرم‌کنندگی نسبی و حساسیت به اکسیداسیون"
+    }
   },
   "formulas": [
     {
-      "id": "P1",
+      "id": "F1",
+      "title": "صابون پایهٔ تک‌روغنی زیتون",
+      "chapter": 13,
+      "oils": {
+        "olive": 1000
+      },
       "alkali": "NaOH",
-      "assay": 0.98,
-      "discount": 0.05,
-      "waterPerPureDiscountedAlkali": 2.0,
-      "expected": { "N0": 144.6, "N1": 137.37, "alkaliToWeigh": 140.1734693877551, "water": 274.74, "wetMass": 1414.913469387755, "displayAlkali": 140.17, "displayWater": 274.74, "displayWetMassFromRoundedInputs": 1414.91 },
-      "oils": [
-        { "name": "olive", "percent": 50, "grams": 500, "sap": 0.134 },
-        { "name": "coconut", "percent": 20, "grams": 200, "sap": 0.183 },
-        { "name": "palm", "percent": 20, "grams": 200, "sap": 0.141 },
-        { "name": "castor", "percent": 10, "grams": 100, "sap": 0.128 }
-      ]
+      "assay": "0.98",
+      "discount": "0.05",
+      "water": "330.00",
+      "method": "سرد؛ قالب کم‌عمق و عایق ملایم",
+      "temp": "روغن و لیم هر دو ۳۵–۴۵ °C؛ اختلاف کمتر از ۱۰ °C",
+      "cure": "۶ تا ۸ هفته برای پایش؛ روزهای ۱، ۷، ۱۴، ۲۸ و ۴۲ ثبت شود؛ زمان به‌تنهایی معیار پذیرش نیست",
+      "errors": "نرمی و ردیابی دیر در زیتون خالص؛ دما و آب را در بچ بعدی کنترل کنید؛ تغییر فرمول در همان بچ ممنوع",
+      "qc": "قلیای سوزآور آزاد، pH محلول، جرم، ظاهر و کف در آب سخت ثابت؛ نمونهٔ مرکز و لبه",
+      "focus": "پایهٔ شاهد برای مقایسهٔ روغن‌ها؛ کف کرمی نه حجیم",
+      "design": "زیتون به‌تنهایی برای آموزش اثر اولئیک انتخاب شد، نه برای ادعای پوست حساس. این فرمول فاقد اسانس، رنگ و پودر است.",
+      "oilTotal": "1000",
+      "n0": "135.000",
+      "n1": "128.25000",
+      "commercialExact": "130.8673469387755102040816327",
+      "commercial": "130.87",
+      "activeFromCommercial": "128.2526",
+      "waterToPure": "2.573099415204678362573099415",
+      "concentrationPure": "27.98690671031096563011456628",
+      "concentrationCommercial": "28.39629396576040965999088680",
+      "wetMass": "1460.87",
+      "oilPercent": {
+        "olive": "100"
+      },
+      "wholePercent": {
+        "olive": "68.45",
+        "naoh": "8.96",
+        "water": "22.59"
+      },
+      "masses": {
+        "olive": "1000",
+        "naoh": "130.87",
+        "water": "330.00"
+      }
     },
     {
-      "id": "P2",
+      "id": "F2",
+      "title": "صابون متعادل چندروغنی",
+      "chapter": 13,
+      "oils": {
+        "olive": 500,
+        "coconut": 200,
+        "palm": 200,
+        "castor": 100
+      },
       "alkali": "NaOH",
-      "assay": 0.98,
-      "discount": 0.05,
-      "waterPerPureDiscountedAlkali": 2.0,
-      "expected": { "N0": 149.75, "N1": 142.2625, "alkaliToWeigh": 145.1658163265306, "water": 284.525, "wetMass": 1429.6908163265305, "displayAlkali": 145.17, "displayWater": 284.53, "displayWetMassFromRoundedInputs": 1429.7 },
-      "oils": [
-        { "name": "tallow", "percent": 45, "grams": 450, "sap": 0.14 },
-        { "name": "coconut", "percent": 25, "grams": 250, "sap": 0.183 },
-        { "name": "palm", "percent": 20, "grams": 200, "sap": 0.141 },
-        { "name": "castor", "percent": 10, "grams": 100, "sap": 0.128 }
-      ]
+      "assay": "0.98",
+      "discount": "0.05",
+      "water": "300.00",
+      "method": "سرد؛ ذوب پالم در بن‌ماری ملایم؛ ردیابی سبک",
+      "temp": "روغن و لیم ۳۵–۴۵ °C؛ پالم کاملاً ذوب و یکنواخت",
+      "cure": "حداقل ۴ هفته پایش و معمولاً ۶ هفته برای ارزیابی؛ ادامه تا پایداری جرم و آزمون معتبر",
+      "errors": "اثر کرچک در درصد بالا و پالم در دمای پایین؛ برش و نشانه‌های چسبندگی ثبت شود",
+      "qc": "قلیای آزاد، pH، جرم، سختی، کف و ظاهر؛ نمونه از مرکز و لبه",
+      "focus": "تعادل کف، سختی و ملایمت نسبی؛ مرجع مقایسه برای جایگزینی پالم",
+      "design": "نارگیل برای کف و پالم برای سختی‌اند؛ کرچک سهم محدود دارد. نسبت‌ها در فاز روغنی انتخاب شده‌اند، نه در کل بچ.",
+      "oilTotal": "1000",
+      "n0": "145.300",
+      "n1": "138.03500",
+      "commercialExact": "140.8520408163265306122448980",
+      "commercial": "140.85",
+      "activeFromCommercial": "138.0330",
+      "waterToPure": "2.173361828521751729633788532",
+      "concentrationPure": "31.51232207472005661648041823",
+      "concentrationCommercial": "31.94964273562436202790064648",
+      "wetMass": "1440.85",
+      "oilPercent": {
+        "olive": "50.0",
+        "coconut": "20.0",
+        "palm": "20.0",
+        "castor": "10.0"
+      },
+      "wholePercent": {
+        "olive": "34.70",
+        "coconut": "13.88",
+        "palm": "13.88",
+        "castor": "6.94",
+        "naoh": "9.78",
+        "water": "20.82"
+      },
+      "masses": {
+        "olive": "500",
+        "coconut": "200",
+        "palm": "200",
+        "castor": "100",
+        "naoh": "140.85",
+        "water": "300.00"
+      }
     },
     {
-      "id": "P3",
+      "id": "F3",
+      "title": "کف بیشتر با کنترل خشکی",
+      "chapter": 13,
+      "oils": {
+        "olive": 400,
+        "coconut": 250,
+        "shea": 200,
+        "castor": 100,
+        "cocoa": 50
+      },
       "alkali": "NaOH",
-      "assay": 0.98,
-      "discount": 0.05,
-      "waterPerPureDiscountedAlkali": 2.0,
-      "expected": { "N0": 133.1, "N1": 126.445, "alkaliToWeigh": 129.02551020408163, "water": 252.89, "wetMass": 1381.9155102040817, "displayAlkali": 129.03, "displayWater": 252.89, "displayWetMassFromRoundedInputs": 1381.92 },
-      "oils": [
-        { "name": "olive", "percent": 60, "grams": 600, "sap": 0.134 },
-        { "name": "shea", "percent": 15, "grams": 150, "sap": 0.128 },
-        { "name": "cocoa_butter", "percent": 10, "grams": 100, "sap": 0.137 },
-        { "name": "sunflower", "percent": 10, "grams": 100, "sap": 0.134 },
-        { "name": "castor", "percent": 5, "grams": 50, "sap": 0.128 }
-      ]
+      "assay": "0.98",
+      "discount": "0.05",
+      "water": "300.00",
+      "method": "سرد؛ ذوب شی و کاکائو، ردیابی سبک و عایق ملایم",
+      "temp": "۳۵–۴۵ °C؛ کره‌ها کاملاً ذوب و دمای مخلوط کنترل شود",
+      "cure": "۴ تا ۶ هفته پایش؛ ادامه تا پایداری جرم و آزمون معتبر",
+      "errors": "نارگیل بالاتر می‌تواند خشک‌کننده باشد؛ ترک و دانه‌های کره بررسی شوند؛ بدون ادعای ملایمت بالینی",
+      "qc": "آزمون کف در آب ثابت، قلیای آزاد، pH، سختی و بو؛ ارزیابی خشکی فقط با آزمون محصول تأییدشده",
+      "focus": "افزایش کف سریع در مقایسه با F1؛ کنترل خشکی فقط فرض طراحی است",
+      "design": "شی و زیتون برای تعدیل حس انتخاب شدند؛ بدون دادهٔ مصرف‌کننده «کنترل خشکی» ادعای محصول نیست.",
+      "oilTotal": "1000",
+      "n0": "145.050",
+      "n1": "137.79750",
+      "commercialExact": "140.6096938775510204081632653",
+      "commercial": "140.61",
+      "activeFromCommercial": "137.7978",
+      "waterToPure": "2.177107712404071191422195613",
+      "concentrationPure": "31.47516831411782844808387439",
+      "concentrationCommercial": "31.91257574725948117382719412",
+      "wetMass": "1440.61",
+      "oilPercent": {
+        "olive": "40.0",
+        "coconut": "25.00",
+        "shea": "20.0",
+        "castor": "10.0",
+        "cocoa": "5.00"
+      },
+      "wholePercent": {
+        "olive": "27.77",
+        "coconut": "17.35",
+        "shea": "13.88",
+        "castor": "6.94",
+        "cocoa": "3.47",
+        "naoh": "9.76",
+        "water": "20.83"
+      },
+      "masses": {
+        "olive": "400",
+        "coconut": "250",
+        "shea": "200",
+        "castor": "100",
+        "cocoa": "50",
+        "naoh": "140.61",
+        "water": "300.00"
+      }
     },
     {
-      "id": "P4",
+      "id": "F4",
+      "title": "سختی و دوام بیشتر",
+      "chapter": 13,
+      "oils": {
+        "olive": 350,
+        "coconut": 200,
+        "palm": 250,
+        "cocoa": 150,
+        "castor": 50
+      },
       "alkali": "NaOH",
-      "assay": 0.98,
-      "discount": 0.05,
-      "waterPerPureDiscountedAlkali": 2.0,
-      "expected": { "N0": 142, "N1": 134.9, "alkaliToWeigh": 137.6530612244898, "water": 269.8, "wetMass": 1407.4530612244898, "displayAlkali": 137.65, "displayWater": 269.8, "displayWetMassFromRoundedInputs": 1407.45 },
-      "oils": [
-        { "name": "olive", "percent": 40, "grams": 400, "sap": 0.134 },
-        { "name": "rice_bran", "percent": 20, "grams": 200, "sap": 0.128 },
-        { "name": "coconut", "percent": 20, "grams": 200, "sap": 0.183 },
-        { "name": "sunflower", "percent": 10, "grams": 100, "sap": 0.134 },
-        { "name": "castor", "percent": 10, "grams": 100, "sap": 0.128 }
-      ]
+      "assay": "0.98",
+      "discount": "0.05",
+      "water": "280.00",
+      "method": "سرد؛ ذوب چربی‌های سخت؛ ردیابی سبک و قالب کم‌عمق",
+      "temp": "۴۰–۴۵ °C برای فاز روغنی و لیم؛ دمای فاز روغنی زیر دمای دود",
+      "cure": "۴ تا ۶ هفته پایش؛ ادامه اگر جرم ناپایدار یا ترک دارد",
+      "errors": "تبلور زودرس و ترک با کاکائو؛ دمای روغن و قالب را ثبت کنید؛ اصلاح در بچ بعدی",
+      "qc": "قلیای آزاد، سختی، سایش، ظاهر، جرم و کف در آب ثابت",
+      "focus": "ساختار سخت‌تر در طراحی؛ دوام واقعی باید در آزمون سایش سنجیده شود",
+      "design": "سهم پالم و کاکائو برای ساختار انتخاب شده است؛ مقدار کرچک پایین نگه داشته شد تا چسبندگی محدود شود.",
+      "oilTotal": "1000",
+      "n0": "146.450",
+      "n1": "139.12750",
+      "commercialExact": "141.9668367346938775510204082",
+      "commercial": "141.97",
+      "activeFromCommercial": "139.1306",
+      "waterToPure": "2.012542452067348295628110905",
+      "concentrationPure": "33.19455297015824540265193766",
+      "concentrationCommercial": "33.64457188899684811716472735",
+      "wetMass": "1421.97",
+      "oilPercent": {
+        "olive": "35.00",
+        "coconut": "20.0",
+        "palm": "25.00",
+        "cocoa": "15.00",
+        "castor": "5.00"
+      },
+      "wholePercent": {
+        "olive": "24.61",
+        "coconut": "14.07",
+        "palm": "17.58",
+        "cocoa": "10.55",
+        "castor": "3.52",
+        "naoh": "9.98",
+        "water": "19.69"
+      },
+      "masses": {
+        "olive": "350",
+        "coconut": "200",
+        "palm": "250",
+        "cocoa": "150",
+        "castor": "50",
+        "naoh": "141.97",
+        "water": "280.00"
+      }
     },
     {
-      "id": "P5",
+      "id": "F5",
+      "title": "فرمول بدون پالم و بدون هستهٔ پالم",
+      "chapter": 13,
+      "oils": {
+        "olive": 450,
+        "coconut": 200,
+        "shea": 200,
+        "sunflower": 100,
+        "castor": 50
+      },
+      "alkali": "NaOH",
+      "assay": "0.98",
+      "discount": "0.05",
+      "water": "320.00",
+      "method": "سرد؛ جایگزینی پالم با شی و تنظیم آب؛ عایق ملایم",
+      "temp": "۳۵–۴۵ °C؛ روغن آفتابگردان در پایان فاز روغنی",
+      "cure": "۶ تا ۸ هفته پایش؛ پایداری اکسیداسیون جداگانه بررسی شود",
+      "errors": "نرمی اولیه یا لکهٔ نارنجی؛ نسبت روغن حساس را در بچ بعدی کاهش دهید",
+      "qc": "قلیای آزاد، pH، جرم، ظاهر، بوی کهنگی و کف؛ بررسی روغن آفتابگردان ورودی",
+      "focus": "بدون روغن پالم؛ جایگزینی سختی باید با آزمون تأیید شود",
+      "design": "عدم پالم یک مشخصهٔ فرمول است، نه ادعای زیست‌محیطی یا سلامت. روغن نارگیل و شی جایگزین مستقیم پالم نیستند.",
+      "oilTotal": "1000",
+      "n0": "142.850",
+      "n1": "135.70750",
+      "commercialExact": "138.4770408163265306122448980",
+      "commercial": "138.48",
+      "activeFromCommercial": "135.7104",
+      "waterToPure": "2.358012637473978962106000037",
+      "concentrationPure": "29.77951866054431844988287443",
+      "concentrationCommercial": "30.20415285290525213749781888",
+      "wetMass": "1458.48",
+      "oilPercent": {
+        "olive": "45.00",
+        "coconut": "20.0",
+        "shea": "20.0",
+        "sunflower": "10.0",
+        "castor": "5.00"
+      },
+      "wholePercent": {
+        "olive": "30.85",
+        "coconut": "13.71",
+        "shea": "13.71",
+        "sunflower": "6.86",
+        "castor": "3.43",
+        "naoh": "9.50",
+        "water": "21.94"
+      },
+      "masses": {
+        "olive": "450",
+        "coconut": "200",
+        "shea": "200",
+        "sunflower": "100",
+        "castor": "50",
+        "naoh": "138.48",
+        "water": "320.00"
+      }
+    },
+    {
+      "id": "F6",
+      "title": "خمیر پتاسیمی آموزشی (نه صابون مایع آماده)",
+      "chapter": 13,
+      "oils": {
+        "olive": 700,
+        "coconut": 200,
+        "castor": 100
+      },
       "alkali": "KOH",
-      "assay": 0.9,
-      "discount": 0,
-      "waterPerPureDiscountedAlkali": 2.0,
-      "expected": { "N0": 202.4, "N1": 202.4, "alkaliToWeigh": 224.8888888888889, "water": 404.8, "wetMass": 1629.688888888889, "displayAlkali": 224.89, "displayWater": 404.8, "displayWetMassFromRoundedInputs": 1629.69 },
-      "oils": [
-        { "name": "olive_independent_koh_basis", "percent": 70, "grams": 700, "sap": 0.19 },
-        { "name": "coconut_independent_koh_basis", "percent": 20, "grams": 200, "sap": 0.257 },
-        { "name": "castor_independent_koh_basis", "percent": 10, "grams": 100, "sap": 0.18 }
-      ]
+      "assay": "0.90",
+      "discount": "0.00",
+      "water": "404.80",
+      "method": "گرم/خمیر؛ پخت کنترل‌شده و هم‌زدن تا همگنی؛ بدون رقیق‌سازی در جدول",
+      "temp": "ترکیب ۴۵–۵۵ °C؛ پخت با کنترل و بدون جوش شدید؛ ظرفیت و تهویه تأیید شود",
+      "cure": "خمیر بسته‌بندی‌نشده؛ استراحت پایش ۷ تا ۱۴ روز، سپس تصمیم بر مبنای آزمون؛ رقیق‌سازی و پایداری جداگانه",
+      "errors": "کدری یا چسبندگی خمیر، قلیای آزاد یا جدایش فاز؛ رقیق‌سازی خودسرانه یا فروش ممنوع",
+      "qc": "قلیای سوزآور آزاد، pH و همگنی؛ پیش از هر رقیق‌سازی، ارزیابی میکروبی و حفاظت لازم است",
+      "focus": "مقایسهٔ قلیای پتاسیمی و حل‌پذیری؛ صفر درصد تخفیف، نه دستور برای مصرف",
+      "design": "KOH جداگانه از ستون KOH منبع خوانده شده است. این خمیر محصول مایع آماده نیست و آب اضافه برای رقیق‌سازی در جدول نیست.",
+      "oilTotal": "1000",
+      "n0": "202.400",
+      "n1": "202.40000",
+      "commercialExact": "224.8888888888888888888888889",
+      "commercial": "224.89",
+      "activeFromCommercial": "202.4010",
+      "waterToPure": "2",
+      "concentrationPure": "33.33333333333333333333333333",
+      "concentrationCommercial": "35.71439914878749861042735314",
+      "wetMass": "1629.69",
+      "oilPercent": {
+        "olive": "70.0",
+        "coconut": "20.0",
+        "castor": "10.0"
+      },
+      "wholePercent": {
+        "olive": "42.95",
+        "coconut": "12.27",
+        "castor": "6.14",
+        "koh": "13.80",
+        "water": "24.84"
+      },
+      "masses": {
+        "olive": "700",
+        "coconut": "200",
+        "castor": "100",
+        "koh": "224.89",
+        "water": "404.80"
+      }
+    },
+    {
+      "id": "F7",
+      "title": "صابون معطر با کنترل اسانس",
+      "chapter": 13,
+      "oils": {
+        "olive": 500,
+        "coconut": 200,
+        "shea": 200,
+        "castor": 100
+      },
+      "alkali": "NaOH",
+      "assay": "0.98",
+      "discount": "0.05",
+      "water": "300.00",
+      "additives": [
+        {
+          "id": "fragrance",
+          "fa": "اسانس ترکیبیِ دارای گواهی دستهٔ ۹ (مادهٔ آموزشی فرضی؛ برند یا مجوزی ادعا نمی‌شود)",
+          "grams": "5.00"
+        }
+      ],
+      "method": "سرد؛ اسانس فقط پس از ردیابی سبک و با گواهی دستهٔ ۹",
+      "temp": "۳۵–۴۰ °C هنگام افزودن اسانس؛ از شعله و جرقه دور",
+      "cure": "۴ تا ۶ هفته پایش؛ ارزیابی بو و رنگ در روزهای ۱، ۱۴، ۲۸ و ۴۲",
+      "errors": "تغییر رنگ، تسریع ردیابی یا بو؛ گواهی و سازگاری را پیش از بچ بررسی کنید",
+      "qc": "قلیای آزاد، pH، بو، رنگ و سازگاری؛ آستانهٔ آلرژن و سقف IFRA بر اساس محصول نهایی",
+      "focus": "۵ گرم اسانس در ۱۰۰۰ گرم روغن؛ مثال محاسباتی با سقف فرضی ۰٫۸٪ محصول نهایی",
+      "design": "۵ گرم، ۰٫۵٪ روغن و حدود ۰٫۳۵٪ بچ مرطوب است؛ سقف واقعی از گواهی ماده و بازار تعیین می‌شود، نه از این مثال.",
+      "oilTotal": "1000",
+      "n0": "142.500",
+      "n1": "135.37500",
+      "commercialExact": "138.1377551020408163265306122",
+      "commercial": "138.14",
+      "activeFromCommercial": "135.3772",
+      "waterToPure": "2.216066481994459833795013850",
+      "concentrationPure": "31.09388458225667527993109388",
+      "concentrationCommercial": "31.52873510749988588122517917",
+      "wetMass": "1443.14",
+      "oilPercent": {
+        "olive": "50.0",
+        "coconut": "20.0",
+        "shea": "20.0",
+        "castor": "10.0"
+      },
+      "wholePercent": {
+        "olive": "34.65",
+        "coconut": "13.86",
+        "shea": "13.86",
+        "castor": "6.93",
+        "naoh": "9.57",
+        "water": "20.79",
+        "fragrance": "0.34"
+      },
+      "masses": {
+        "olive": "500",
+        "coconut": "200",
+        "shea": "200",
+        "castor": "100",
+        "naoh": "138.14",
+        "water": "300.00",
+        "fragrance": "5.00"
+      }
+    },
+    {
+      "id": "F8",
+      "title": "فرمول مقایسهٔ سرد و گرم (یک فرمول، دو فرآیند)",
+      "chapter": 13,
+      "oils": {
+        "olive": 600,
+        "coconut": 200,
+        "cocoa": 100,
+        "castor": 100
+      },
+      "alkali": "NaOH",
+      "assay": "0.98",
+      "discount": "0.05",
+      "water": "320.00",
+      "method": "دو بچ همسان: F8-C سرد و F8-H گرم؛ فرمول و مواد یکسان",
+      "temp": "سرد ۳۵–۴۵ °C؛ گرم ترکیب ۴۵–۵۵ °C و پخت کنترل‌شده بدون جوش شدید",
+      "cure": "سرد ۴ تا ۶ هفته پایش؛ گرم ۲ تا ۴ هفته پایش؛ پایان هر دو مشروط به آزمون",
+      "errors": "در گرم، تبخیر آب و چسبندگی؛ در سرد، ژل نامتقارن؛ ثبت جداگانهٔ تلفات و زمان",
+      "qc": "قلیای آزاد، pH، جرم، سختی، کف و ظاهر در دو بچ؛ جدول مقایسهٔ هم‌زمان",
+      "focus": "فقط فرآیند متغیر است؛ هیچ ادعای برتری بدون داده",
+      "design": "برای مقایسه، روغن، قلیا، آب و ابزار باید یکسان باشند. پخت گرم ممکن است به آب جبرانی نیاز داشته باشد؛ آن آب بخشی از فرمول اولیه نیست و باید ثبت شود.",
+      "oilTotal": "1000",
+      "n0": "144.200",
+      "n1": "136.99000",
+      "commercialExact": "139.7857142857142857142857143",
+      "commercial": "139.79",
+      "activeFromCommercial": "136.9942",
+      "waterToPure": "2.335936929702898021753412658",
+      "concentrationPure": "29.97658592091730672443598328",
+      "concentrationCommercial": "30.40301006981448052371734922",
+      "wetMass": "1459.79",
+      "oilPercent": {
+        "olive": "60.0",
+        "coconut": "20.0",
+        "cocoa": "10.0",
+        "castor": "10.0"
+      },
+      "wholePercent": {
+        "olive": "41.10",
+        "coconut": "13.70",
+        "cocoa": "6.85",
+        "castor": "6.85",
+        "naoh": "9.58",
+        "water": "21.92"
+      },
+      "masses": {
+        "olive": "600",
+        "coconut": "200",
+        "cocoa": "100",
+        "castor": "100",
+        "naoh": "139.79",
+        "water": "320.00"
+      }
     }
-  ],
-  "workedExamples": {
-    "chapter03": { "oliveGrams": 400, "oliveSap": 0.134, "coconutGrams": 100, "coconutSap": 0.183, "discount": 0.05, "assay": 0.98, "waterRatio": 2, "expected": { "N0": 71.9, "N1": 68.305, "alkaliToWeigh": 69.69897959183673, "water": 136.61, "wetMassFromRoundedInputs": 706.31, "alternativeWaterRatio": 2.4156357514091207, "alternativeConcentrationPercent": 29.27712650821886 } },
-    "chapter04": { "initialN0": 71.9, "dosedPureNaOH": 68.305, "addedOliveGrams": 25, "oliveSap": 0.134, "expectedNewN0": 75.25, "expectedEffectiveDiscountPercent": 9.229235880398667 },
-    "acidEquivalent": { "citricMonohydrateGrams": 5, "molarMass": 210.14, "acidicProtons": 3, "naohMolarMass": 39.997, "expectedNaOH": 2.8550252212810507 },
-    "fragrance": { "finishedMass": 1200, "hypotheticalLimitFraction": 0.008, "expectedMaximumGrams": 9.6, "fragrancePercent": 1, "linaloolInFragrancePercent": 1.2, "expectedLinaloolFinishedPercent": 0.012 },
-    "solution": { "commercialSolutionGrams": 5, "activeFraction": 0.6, "expectedActiveGrams": 3, "expectedWaterGrams": 2 },
-    "substitution": { "grams": 100, "oliveSap": 0.134, "palmKernelSap": 0.156, "almondSap": 0.136, "expectedPalmKernelDelta": 2.2, "expectedPalmKernelDeltaAfterFivePercentDiscount": 2.09, "expectedAlmondDelta": 0.2 }
-  }
+  ]
 }

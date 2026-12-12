@@ -1,0 +1,289 @@
+{
+  "R01": {
+    "title": "OpenStax, Organic Chemistry, 21.6 Chemistry of Esters; 27.1 Waxes, Fats, and Oils; 27.2 Soap",
+    "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+    "scope": "مکانیسم هیدرولیز قلیایی، تری‌گلیسرید، نمک اسید چرب و رفتار در آب سخت",
+    "note": "منبع آموزشی شیمی؛ نه روش آزمون محصول یا تأیید ایمنی فرمول",
+    "type": "chemistry"
+  },
+  "R02": {
+    "title": "Chemistry LibreTexts, 17.2: Fats and Oils",
+    "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/The_Basics_of_General_Organic_and_Biological_Chemistry_(Ball_et_al.)/17%3A_Lipids/17.02%3A_Fats_and_Oils",
+    "scope": "ترکیب تری‌گلیسرید، صابونی‌شدن، نمک سدیمی و میسل",
+    "note": "منبع دانشگاهی باز؛ فرآیند صنعتی توصیف‌شده به‌جای روش سردِ کارگاهی نیست",
+    "type": "chemistry"
+  },
+  "R03": {
+    "title": "NIH PubChem, Sodium Hydroxide (CID 14798)",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-Hydroxide",
+    "scope": "فرمول، جرم مولی و خطر خوردگی NaOH",
+    "note": "جرم مولی 39.997 g/mol؛ CAS 1310-73-2",
+    "type": "safety"
+  },
+  "R04": {
+    "title": "NIH PubChem, Potassium Hydroxide (CID 14797)",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Potassium-Hydroxide",
+    "scope": "فرمول، جرم مولی و خطر خوردگی KOH",
+    "note": "جرم مولی 56.106 g/mol در منبع؛ در محاسبات آموزشی 56.1056 برای سازگاری با دادهٔ مرجع به‌کار رفته است",
+    "type": "safety"
+  },
+  "R05": {
+    "title": "NIOSH, Pocket Guide to Chemical Hazards: Sodium hydroxide",
+    "url": "https://www.cdc.gov/niosh/npg/npgd0565.html",
+    "scope": "راه‌های تماس، ناسازگاری‌ها، شست‌وشو و حفاظت",
+    "note": "تهویه و PPE را جایگزین شست‌وشوی فوری نمی‌کند",
+    "type": "safety"
+  },
+  "R06": {
+    "title": "NIOSH, Pocket Guide to Chemical Hazards: Potassium hydroxide",
+    "url": "https://www.cdc.gov/niosh/npg/npgd0523.html",
+    "scope": "راه‌های تماس، خطر گرمای واکنش و حفاظت",
+    "note": "برای KOH توصیهٔ خاص تنفسی در این صفحه موجود نیست؛ SDS و ارزیابی خطر لازم است",
+    "type": "safety"
+  },
+  "R07": {
+    "title": "CDC/ATSDR, Sodium Hydroxide: Medical Management Guidelines",
+    "url": "https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=246&toxid=45",
+    "scope": "کمک‌های اولیه و پیشرفت آسیب قلیایی",
+    "note": "چشم حداقل ۳۰ دقیقه؛ پوست حداقل ۱۵ دقیقه در این راهنما؛ برای آموزش این کتاب ۳۰ دقیقه برای پوست هم به‌عنوان شیوهٔ محافظه‌کارانه و مطابق NJDOH",
+    "type": "safety"
+  },
+  "R08": {
+    "title": "New Jersey Department of Health, Sodium Hydroxide Hazardous Substance Fact Sheet (2010; revised 2015)",
+    "url": "https://nj.gov/health/eoh/rtkweb/documents/fs/1706.pdf",
+    "scope": "تماس چشمی و پوستی، شست‌وشو، PPE و ناسازگاری",
+    "note": "حداقل ۳۰ دقیقه برای چشم و پوست؛ به‌کارگیری منابع ایمنی شغلی رسمی",
+    "type": "safety"
+  },
+  "R09": {
+    "title": "New Jersey Department of Health, Potassium Hydroxide Hazardous Substance Fact Sheet (2001; revised 2010)",
+    "url": "https://nj.gov/health/eoh/rtkweb/documents/fs/1571.pdf",
+    "scope": "شست‌وشوی چشم و پوست و تجهیزات حفاظتی",
+    "note": "حداقل ۳۰ دقیقه برای چشم و پوست؛ پرهیز از لنز در کار با ماده",
+    "type": "safety"
+  },
+  "R10": {
+    "title": "OSHA, 29 CFR 1910.151(c), Medical services and first aid",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.151",
+    "scope": "دسترسی فوری به امکانات شست‌وشوی چشم و بدن در معرض مواد خورنده",
+    "note": "مرجع ایمنی شغلی آمریکا؛ معادل قانونی در سایر حوزه‌ها جداگانه بررسی شود",
+    "type": "safety"
+  },
+  "R11": {
+    "title": "OSHA, 29 CFR 1910.1200, Hazard Communication",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200",
+    "scope": "SDS شانزده‌بخشی، برچسب و آموزش",
+    "note": "الزام حقوقی آمریکا؛ الگوی خواندن SDS برای کارگاه",
+    "type": "safety"
+  },
+  "R12": {
+    "title": "ISO 3657:2023, Animal and vegetable fats and oils — Determination of saponification value",
+    "url": "https://www.iso.org/standard/85171.html",
+    "scope": "روش تعیین عدد صابونی در روغن‌ها و چربی‌های حیوانی و گیاهی؛ اسیدهای آزاد و استری",
+    "note": "نسخهٔ ۲۰۲۳؛ محاسبه از دادهٔ کروماتوگرافی در پیوست B با شرط نبود ناخالصی عمده یا تخریب حرارتی",
+    "type": "standard"
+  },
+  "R13": {
+    "title": "Codex Alimentarius CXS 33-1981, Standard for Olive Oils and Olive-Pomace Oils (2024 revision; reformatted 2026)",
+    "url": "https://openknowledge.fao.org/server/api/core/bitstreams/5f1da41a-8c28-4531-a565-d0df3a28f6c6/content",
+    "scope": "روغن زیتون و تفاله؛ SAP 184–196 mg KOH/g برای زیتون و 182–193 برای تفاله",
+    "note": "نسخهٔ بازنگری ۲۰۲۴، انتشار مجدد قالب‌بندی ۲۰۲۶؛ بازهٔ زیتون ۱۸۴ تا ۱۹۶ و تفاله ۱۸۲ تا ۱۹۳ mg KOH/g",
+    "type": "standard"
+  },
+  "R14": {
+    "title": "Codex Alimentarius CXS 210-1999, Standard for Named Vegetable Oils",
+    "url": "https://www.fao.org/4/y2774e/y2774e04.htm",
+    "scope": "روغن‌های خوراکی، ترکیب اسید چرب و روش‌های آزمون",
+    "note": "نسخهٔ HTML تاریخی FAO برای نام‌ها و بازه‌های ترکیب؛ اعداد محاسباتی از R15؛ در جدول تاریخی SAP نارگیل ۲۴۸–۲۶۵، پالم ۱۹۰–۲۰۹ و آفتابگردان ۱۸۸–۱۹۴ mg KOH/g؛ پیوست کاربرد داوطلبانه دارد و نسخهٔ جاری باید برای تصمیم بازار بررسی شود",
+    "type": "standard"
+  },
+  "R15": {
+    "title": "SoapCalc, Soap Making Oil Chart — SAP Values, Fatty Acids & Oil Properties",
+    "url": "https://soapcalc.net/oil-list",
+    "scope": "مبنای آموزشی اعداد SAP در فرمول‌ها؛ ستون KOH و NaOH مستقل",
+    "note": "مقادیر میانگین و گرد‌شده، نه گواهی دسته؛ اعداد هر دسته از COA/SAP آزمایشگاهی جایگزین می‌شوند",
+    "type": "sap"
+  },
+  "R16": {
+    "title": "The Soap Kitchen, Castor Oil BP, Certificate of Analysis KMO4610, 25 August 2021",
+    "url": "https://www.thesoapkitchen.co.uk/wp-content/uploads/saved_attachments/Castor%20Oil%20BP%20-%20KMO4610%20-%20The%20Soap%20Kitchen-26762.pdf",
+    "scope": "مثال واقعی COA: SAP 180.26 mg KOH/g؛ محدوده 176–187",
+    "note": "نمونهٔ تاریخی تأمین‌کننده، نه آنالیز مواد این کتاب؛ تاریخ بازآزمایی مه ۲۰۲۳",
+    "type": "sap"
+  },
+  "R17": {
+    "title": "ISO 456:1973, Surface active agents — Analysis of soaps — Determination of free caustic alkali",
+    "url": "https://www.iso.org/standard/4478.html",
+    "scope": "قلیای سوزآور آزاد؛ اتانول یا باریم‌کلرید",
+    "note": "نسخهٔ منتشرشده و تأیید ۲۰۲۲؛ روش اتانولی در خلاصه رسمی توضیح داده شده، متن کامل برای اجرای معتبر لازم است",
+    "type": "standard"
+  },
+  "R18": {
+    "title": "ISO 684:1974, Analysis of soaps — Determination of total free alkali",
+    "url": "https://www.iso.org/standard/4879.html",
+    "scope": "قلیای آزاد کل، نه فقط قلیای سوزآور",
+    "note": "افزودنی‌های قلیایی، سیلیکات و رنگ تداخل‌دهنده ممکن است روش را نامناسب کنند؛ اصلاح ۲۰۲۶-08 در کاتالوگ",
+    "type": "standard"
+  },
+  "R19": {
+    "title": "ISO 685:2020, Analysis of soaps — Determination of total alkali content and total fatty matter content",
+    "url": "https://www.iso.org/standard/69675.html",
+    "scope": "قلیای کل و مادهٔ چرب کل در صابون، شامل مایع؛ محصولات مرکب مستثنا",
+    "note": "نسخهٔ ۲۰۲۰ جایگزین ۱۹۷۵؛ قلیای کل را با قلیای آزاد اشتباه نگیرید",
+    "type": "standard"
+  },
+  "R20": {
+    "title": "ISO 672:1978, Soaps — Determination of moisture and volatile matter content — Oven method",
+    "url": "https://www.iso.org/standard/4837.html",
+    "scope": "رطوبت و مواد فرار؛ آون ۱۰۳ ± ۲ °C در خلاصه رسمی",
+    "note": "اندازه‌گیری مواد فرار با رطوبت خالص یکی نیست؛ نسخۀ ۱۹۷۸ تأیید ۲۰۲۲",
+    "type": "standard"
+  },
+  "R21": {
+    "title": "ISO 4316:1977, Surface active agents — Determination of pH of aqueous solutions — Potentiometric method",
+    "url": "https://www.iso.org/standard/10185.html",
+    "scope": "pH محلول آبی به روش پتانسیومتری",
+    "note": "فقط وقتی استاندارد اختصاصی محصول آن را تعیین کند؛ نسخهٔ ۱۹۷۷ منتشرشده و پیش‌نویس جایگزین در کاتالوگ",
+    "type": "standard"
+  },
+  "R22": {
+    "title": "ISO 1067:1974, Analysis of soaps — Determination of unsaponifiable, unsaponified and unsaponified saponifiable matter",
+    "url": "https://www.iso.org/standard/5560.html",
+    "scope": "مواد غیرصابونی‌شونده، صابونی‌نشده و قابل صابونی‌شدن",
+    "note": "استخراج هگزانی و تیتراسیون؛ تأیید ۲۰۲۶؛ روش آزمایشگاهی تخصصی، نه آزمون خانگی",
+    "type": "standard"
+  },
+  "R23": {
+    "title": "ISO 3960:2017, Animal and vegetable fats and oils — Determination of peroxide value — Iodometric (visual) endpoint determination",
+    "url": "https://www.iso.org/standard/71268.html",
+    "scope": "پراکسید روغن و چربی؛ ۰ تا ۳۰ meq/kg در دامنهٔ اعلام‌شده",
+    "note": "برای چربی شیر و لسیتین مناسب نیست؛ پراکسید کم به‌تنهایی تضمین پایداری نیست",
+    "type": "standard"
+  },
+  "R24": {
+    "title": "ISO 22716:2007, Cosmetics — Good Manufacturing Practices (GMP)",
+    "url": "https://www.iso.org/standard/36437.html",
+    "scope": "تولید، کنترل، نگهداری و حمل فرآوردهٔ آرایشی",
+    "note": "ایمنی کارکنان و محیط را به‌طور کلی پوشش نمی‌دهد؛ برای R&D و توزیع محصول نهایی کاربرد ندارد",
+    "type": "standard"
+  },
+  "R25": {
+    "title": "ISO 29621:2017, Cosmetics — Microbiology — Guidelines for the risk assessment and identification of microbiologically low-risk products",
+    "url": "https://www.iso.org/standard/68310.html",
+    "scope": "ارزیابی خطر میکروبی و امکان کم‌خطر بودن محصول",
+    "note": "فقط صابون جامد بودن دلیل کافی برای حذف آزمون نیست",
+    "type": "standard"
+  },
+  "R26": {
+    "title": "ISO 17516:2026, Cosmetics — Microbiology — Microbiological limits",
+    "url": "https://www.iso.org/standard/93634.html",
+    "scope": "حدود کمی و کیفی میکروبی در محصول نهایی آرایشی",
+    "note": "ویرایش دوم، نوامبر ۲۰۲۶؛ نسخهٔ ۲۰۱۴ در ۶ نوامبر ۲۰۲۶ منسوخ شد؛ ارزیابی خطر کم‌خطر از R25 جداست",
+    "type": "standard"
+  },
+  "R27": {
+    "title": "ISO 11930:2019/Amd 1:2022, Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a cosmetic product",
+    "url": "https://www.iso.org/standard/83708.html",
+    "scope": "ارزیابی حفاظت ضد میکروبی محصول آرایشی",
+    "note": "اصلاحیهٔ ۲۰۲۲ برای استاندارد ۲۰۱۹؛ برای محصولات با خطر میکروبی کم بر اساس ISO 29621 آزمون مرجع اعمال نمی‌شود؛ عمدتاً آب‌محلول/آب‌امتزاج‌پذیر؛ پیش‌نویس جایگزین در کاتالوگ است",
+    "type": "standard"
+  },
+  "R28": {
+    "title": "European Commission, Regulation (EC) No 1223/2009 on cosmetic products",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02009R1223-20260518",
+    "scope": "تعریف، مسئول محصول، ایمنی، پرونده، برچسب و اطلاع‌رسانی",
+    "note": "نسخهٔ تلفیقی ۱۸ مه ۲۰۲۶ برای ساختار اصلی؛ برای اجرای حقوقی، متن رسمی روز و اصلاحیه‌های جاری را بررسی کنید",
+    "type": "law"
+  },
+  "R29": {
+    "title": "European Commission, Regulation (EU) 2023/1545, fragrance allergens",
+    "url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng",
+    "scope": "آلرژن‌های عطری در آرایشی: آستانهٔ بیش از ۰٫۰۰۱٪ leave-on و بیش از ۰٫۰۱٪ rinse-off",
+    "note": "آستانهٔ بیش از ۰٫۰۰۱٪ leave-on و بیش از ۰٫۰۱٪ rinse-off؛ برای محصولات جدید ۳۱ ژوئیهٔ ۲۰۲۶ پایان دورهٔ انتقال عرضهٔ اولیه؛ برای محصولات پیشین، مهلت برداشت ۳۱ ژوئیهٔ ۲۰۲۸؛ متن و اصلاحیه‌ها مرجع‌اند",
+    "type": "law"
+  },
+  "R30": {
+    "title": "IFRA, Guidance for the use of IFRA Standards (51st Amendment, 30 June 2023)",
+    "url": "https://ifrafragrance.org/docs/default-source/51st-amendment/ifra-51st-amendment---guidance-for-the-use-of-ifra-standards.pdf?sfvrsn=79750005_2",
+    "scope": "رده‌بندی کاربرد، از جمله صابون میله‌ای دستهٔ ۹",
+    "note": "استاندارد داوطلبانه برای غیرعضو و الزامی برای اعضا؛ سقف مخصوص ماده و گواهی تأمین‌کننده را بررسی کنید",
+    "type": "law"
+  },
+  "R31": {
+    "title": "US FDA, Frequently Asked Questions on Soap",
+    "url": "https://www.fda.gov/cosmetics/cosmetic-products/frequently-asked-questions-soap",
+    "scope": "تعریف true soap و تفکیک CPSC، آرایشی و دارویی",
+    "note": "ادعای مرطوب‌کننده، بو یا ضدتعریق می‌تواند طبقه‌بندی را تغییر دهد؛ طبیعی بودن معافیت نیست",
+    "type": "law"
+  },
+  "R32": {
+    "title": "US CPSC, Soap",
+    "url": "https://www.cpsc.gov/FAQ/Soap",
+    "scope": "صابون حقیقی و خطرات خانگی/برچسب احتیاطی",
+    "note": "الزامات CPSC را با FDA یکسان نگیرید؛ کاربرد و ادعا تعیین‌کننده‌اند",
+    "type": "law"
+  },
+  "R33": {
+    "title": "European Commission, Guidelines to Commission Regulation (EU) No 655/2013",
+    "url": "https://webgate.ec.europa.eu/circabc-ewpp/rest/download/41347257-4d6c-464e-a601-c8a51e521438",
+    "scope": "انطباق قانونی، راست‌گویی، پشتیبانی شواهد، صداقت، انصاف و تصمیم آگاهانه در ادعا",
+    "note": "ادعای ماده خام به‌تنهایی مدرک اثر محصول نهایی نیست",
+    "type": "law"
+  },
+  "R34": {
+    "title": "European Commission, Regulation (EC) No 648/2004 on detergents (consolidated 1 June 2015)",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02004R0648-20150601",
+    "scope": "شوینده‌های خانگی، زیست‌تخریب‌پذیری و برچسب‌گذاری",
+    "note": "چارچوب جاری تا ۲۳ سپتامبر ۲۰۲۹، با استثناها در مقررهٔ ۲۰۲۶/۴۰۵؛ برای جزئیات انتقال به R41 مراجعه کنید",
+    "type": "law"
+  },
+  "R35": {
+    "title": "سازمان غذا و دارو ایران، دستورالعمل اجرایی نحوه صدور، اصلاح و تمدید پروانه بهداشتی ساخت (خرداد ۱۳۹۶)",
+    "url": "http://fda.gov.ir/item/3808",
+    "scope": "پروانه و برچسب فرآورده‌های خوراکی، آشامیدنی، آرایشی و بهداشتی",
+    "note": "صفحهٔ رسمی در جست‌وجو بررسی شد؛ دسترسی مستقیم در محیط بررسی خطای ۵۰۰ داد. نسخهٔ جاری و طبقه‌بندی صابون باید از مرجع صالح تأیید شود",
+    "type": "law"
+  },
+  "R36": {
+    "title": "NIOSH, Manual of Analytical Methods 7405, Alkali Metal Cations (Issue 1, 20 March 2018)",
+    "url": "https://www.cdc.gov/niosh/nmam/pdf/7405.pdf",
+    "scope": "نمونه‌برداری و تحلیل گرد قلیایی محل کار",
+    "note": "روش گرد قلیایی هوای محل کار، نه روش تعیین قلیای آزاد صابون؛ تفکیک هیدروکسید و نمک متناظر را نمی‌دهد اگر هر دو در هوا باشند؛ نمونه‌های صابون به ISO 456 مربوط‌اند",
+    "type": "safety"
+  },
+  "R37": {
+    "title": "ISO 660:2020, Animal and vegetable fats and oils — Determination of acid value and acidity",
+    "url": "https://www.iso.org/standard/75594.html",
+    "scope": "اسیدیته و اسیدهای چرب آزاد در روغن",
+    "note": "از اعداد SAP یا PV برای نتیجه‌گیری دربارهٔ اسیدیته استفاده نکنید",
+    "type": "standard"
+  },
+  "R38": {
+    "title": "OpenStax, Organic Chemistry, 21.6 Chemistry of Esters",
+    "url": "https://openstax.org/books/organic-chemistry/pages/21-6-chemistry-of-esters",
+    "scope": "حملهٔ هیدروکسید، حد واسط چهاروجهی و تولید کربوکسیلات",
+    "note": "منبع عمومی شیمی؛ توضیح مکانیسم، نه دستور تولید",
+    "type": "chemistry"
+  },
+  "R39": {
+    "title": "US FDA, Color Additives and Cosmetics",
+    "url": "https://www.fda.gov/industry/color-additives",
+    "scope": "رنگ‌های مجاز در حوزهٔ آمریکا و دامنهٔ کاربرد",
+    "note": "فهرست مجاز را برای بازار هدف بررسی کنید؛ رنگ خوراکی لزوماً برای پوست یا چشم مجاز نیست",
+    "type": "law"
+  },
+  "R40": {
+    "title": "IFRA, Regulatory FAQ and IFRA Standards",
+    "url": "https://ifrafragrance.org/regulatory-faq",
+    "scope": "تفاوت گواهی انطباق IFRA، قانون آلرژن‌ها و ارزیابی ایمنی",
+    "note": "گواهی IFRA جای ارزیابی ایمنی محصول نهایی را نمی‌گیرد",
+    "type": "law"
+  },
+  "R41": {
+    "title": "European Commission, Regulation (EU) 2026/405 on detergents and surfactants",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32026R0405",
+    "scope": "شوینده‌ها و سورفکتانت‌ها؛ جایگزینی مقررهٔ ۶۴۸/۲۰۰۴",
+    "note": "مقرره در ۲۲ مارس ۲۰۲۶ به نیرو درآمد؛ اعمال اصلی از ۲۳ سپتامبر ۲۰۲۹ با استثناهاست؛ ۶۴۸/۲۰۰۴ در فاصله جاری است؛ مقررات انتقالی محصولات پیش از اجرا و بازهٔ ۲۰۲۹–۲۰۳۰ باید بررسی شود",
+    "type": "law"
+  }
+}

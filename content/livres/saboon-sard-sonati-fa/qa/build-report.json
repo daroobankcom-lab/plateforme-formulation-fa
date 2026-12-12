@@ -1,0 +1,1431 @@
+{
+  "status": "pass",
+  "pages": 302,
+  "sizes": {
+    "(594.96, 841.92)": 302
+  },
+  "chapters": {
+    "00": 4,
+    "01": 6,
+    "02": 9,
+    "03": 24,
+    "04": 44,
+    "05": 62,
+    "06": 77,
+    "07": 93,
+    "08": 108,
+    "09": 123,
+    "10": 136,
+    "11": 150,
+    "12": 168,
+    "13": 186,
+    "14": 201,
+    "15": 240,
+    "16": 253,
+    "17": 267,
+    "18": 275,
+    "19": 286
+  },
+  "formulas": {
+    "01": 203,
+    "02": 207,
+    "03": 211,
+    "04": 215,
+    "05": 219,
+    "06": 223,
+    "07": 227,
+    "08": 231
+  },
+  "checks": [
+    {
+      "name": "All pages are A4",
+      "pass": true,
+      "detail": {
+        "(594.96, 841.92)": 302
+      }
+    },
+    {
+      "name": "At least 250 real A4 pages",
+      "pass": true,
+      "detail": 302
+    },
+    {
+      "name": "Target 300–350 pages",
+      "pass": true,
+      "detail": 302
+    },
+    {
+      "name": "Cover is page 1",
+      "pass": true,
+      "detail": {
+        "images": 1
+      }
+    },
+    {
+      "name": "Persian footer on every non-cover page",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "No unexpected blank pages",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "No text outside MediaBox",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "All chapter markers and formulas found",
+      "pass": true,
+      "detail": {
+        "chapters": {
+          "00": 4,
+          "01": 6,
+          "02": 9,
+          "03": 24,
+          "04": 44,
+          "05": 62,
+          "06": 77,
+          "07": 93,
+          "08": 108,
+          "09": 123,
+          "10": 136,
+          "11": 150,
+          "12": 168,
+          "13": 186,
+          "14": 201,
+          "15": 240,
+          "16": 253,
+          "17": 267,
+          "18": 275,
+          "19": 286
+        },
+        "formulas": {
+          "01": 203,
+          "02": 207,
+          "03": 211,
+          "04": 215,
+          "05": 219,
+          "06": 223,
+          "07": 227,
+          "08": 231
+        }
+      }
+    },
+    {
+      "name": "Chapter and formula bookmarks",
+      "pass": true,
+      "detail": {
+        "count": 29,
+        "first": [
+          [
+            1,
+            "صابون سرد و صابون سنتی: آموزش ایمن",
+            1
+          ],
+          [
+            1,
+            "دربارهٔ نویسنده",
+            4
+          ],
+          [
+            1,
+            "پیش‌گفتار: صابون، شیمی ساده با مسئولیت سنگین",
+            6
+          ],
+          [
+            1,
+            "۱. چرا صابون: تاریخ، شیمی، بازار و باورها",
+            9
+          ]
+        ],
+        "last": [
+          [
+            1,
+            "پیوست ۱. واژه‌نامهٔ فارسی و معادل‌های فنی",
+            267
+          ],
+          [
+            1,
+            "پیوست ۲. منابع و روش استناد",
+            275
+          ],
+          [
+            1,
+            "پیوست ۳. برگه‌های کار، جدول‌های مرجع و بازبینی",
+            286
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Internal citations and TOC links",
+      "pass": true,
+      "detail": 4177
+    },
+    {
+      "name": "External source links",
+      "pass": true,
+      "detail": 55
+    },
+    {
+      "name": "PDF metadata and language",
+      "pass": true,
+      "detail": {
+        "format": "PDF 1.7",
+        "title": "صابون سرد و صابون سنتی: آموزش ایمن",
+        "author": "دکتر آریا مرادخانی",
+        "subject": "نسخهٔ نامزد علمی؛ هشت فرمول آموزشی ساخته نشده، آزمون نشده و برای مصرف یا فروش تأیید نشده‌اند.",
+        "keywords": "صابون سرد، SAP، NaOH، KOH، ایمنی، کنترل کیفیت، آموزش فارسی",
+        "creator": "isolated saboon-sard-sonati-fa candidate pipeline",
+        "producer": "Chromium + PyMuPDF",
+        "creationDate": "",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    {
+      "name": "Official PDF unchanged",
+      "pass": true,
+      "detail": "7a1a07a8e84e90da674283952480705b726bac86a3cefce90d5b126b8abf5354"
+    },
+    {
+      "name": "Official HTML unchanged",
+      "pass": true,
+      "detail": "573ec7f273478275e6f4909025dbdc6af23fbcf22c2c1339ca63c858ab6ae73b"
+    },
+    {
+      "name": "Candidate metadata matches measured page/word/table counts",
+      "pass": true,
+      "detail": {
+        "pages": 302,
+        "words": 58466,
+        "tables": 61
+      }
+    }
+  ],
+  "links": {
+    "4": 4177,
+    "2": 55
+  },
+  "density": [
+    {
+      "page": 1,
+      "chars": 69
+    },
+    {
+      "page": 2,
+      "chars": 505
+    },
+    {
+      "page": 3,
+      "chars": 730
+    },
+    {
+      "page": 4,
+      "chars": 744
+    },
+    {
+      "page": 5,
+      "chars": 627
+    },
+    {
+      "page": 6,
+      "chars": 944
+    },
+    {
+      "page": 7,
+      "chars": 1135
+    },
+    {
+      "page": 8,
+      "chars": 1229
+    },
+    {
+      "page": 9,
+      "chars": 756
+    },
+    {
+      "page": 10,
+      "chars": 901
+    },
+    {
+      "page": 11,
+      "chars": 769
+    },
+    {
+      "page": 12,
+      "chars": 915
+    },
+    {
+      "page": 13,
+      "chars": 902
+    },
+    {
+      "page": 14,
+      "chars": 771
+    },
+    {
+      "page": 15,
+      "chars": 758
+    },
+    {
+      "page": 16,
+      "chars": 743
+    },
+    {
+      "page": 17,
+      "chars": 821
+    },
+    {
+      "page": 18,
+      "chars": 833
+    },
+    {
+      "page": 19,
+      "chars": 762
+    },
+    {
+      "page": 20,
+      "chars": 999
+    },
+    {
+      "page": 21,
+      "chars": 862
+    },
+    {
+      "page": 22,
+      "chars": 951
+    },
+    {
+      "page": 23,
+      "chars": 593
+    },
+    {
+      "page": 24,
+      "chars": 488
+    },
+    {
+      "page": 25,
+      "chars": 739
+    },
+    {
+      "page": 26,
+      "chars": 782
+    },
+    {
+      "page": 27,
+      "chars": 820
+    },
+    {
+      "page": 28,
+      "chars": 936
+    },
+    {
+      "page": 29,
+      "chars": 988
+    },
+    {
+      "page": 30,
+      "chars": 961
+    },
+    {
+      "page": 31,
+      "chars": 844
+    },
+    {
+      "page": 32,
+      "chars": 963
+    },
+    {
+      "page": 33,
+      "chars": 899
+    },
+    {
+      "page": 34,
+      "chars": 958
+    },
+    {
+      "page": 35,
+      "chars": 788
+    },
+    {
+      "page": 36,
+      "chars": 824
+    },
+    {
+      "page": 37,
+      "chars": 926
+    },
+    {
+      "page": 38,
+      "chars": 883
+    },
+    {
+      "page": 39,
+      "chars": 845
+    },
+    {
+      "page": 40,
+      "chars": 765
+    },
+    {
+      "page": 41,
+      "chars": 863
+    },
+    {
+      "page": 42,
+      "chars": 910
+    },
+    {
+      "page": 43,
+      "chars": 512
+    },
+    {
+      "page": 44,
+      "chars": 713
+    },
+    {
+      "page": 45,
+      "chars": 833
+    },
+    {
+      "page": 46,
+      "chars": 688
+    },
+    {
+      "page": 47,
+      "chars": 530
+    },
+    {
+      "page": 48,
+      "chars": 930
+    },
+    {
+      "page": 49,
+      "chars": 981
+    },
+    {
+      "page": 50,
+      "chars": 964
+    },
+    {
+      "page": 51,
+      "chars": 831
+    },
+    {
+      "page": 52,
+      "chars": 874
+    },
+    {
+      "page": 53,
+      "chars": 957
+    },
+    {
+      "page": 54,
+      "chars": 750
+    },
+    {
+      "page": 55,
+      "chars": 899
+    },
+    {
+      "page": 56,
+      "chars": 887
+    },
+    {
+      "page": 57,
+      "chars": 812
+    },
+    {
+      "page": 58,
+      "chars": 743
+    },
+    {
+      "page": 59,
+      "chars": 863
+    },
+    {
+      "page": 60,
+      "chars": 849
+    },
+    {
+      "page": 61,
+      "chars": 860
+    },
+    {
+      "page": 62,
+      "chars": 693
+    },
+    {
+      "page": 63,
+      "chars": 1009
+    },
+    {
+      "page": 64,
+      "chars": 769
+    },
+    {
+      "page": 65,
+      "chars": 905
+    },
+    {
+      "page": 66,
+      "chars": 863
+    },
+    {
+      "page": 67,
+      "chars": 874
+    },
+    {
+      "page": 68,
+      "chars": 909
+    },
+    {
+      "page": 69,
+      "chars": 981
+    },
+    {
+      "page": 70,
+      "chars": 773
+    },
+    {
+      "page": 71,
+      "chars": 913
+    },
+    {
+      "page": 72,
+      "chars": 816
+    },
+    {
+      "page": 73,
+      "chars": 729
+    },
+    {
+      "page": 74,
+      "chars": 868
+    },
+    {
+      "page": 75,
+      "chars": 847
+    },
+    {
+      "page": 76,
+      "chars": 684
+    },
+    {
+      "page": 77,
+      "chars": 569
+    },
+    {
+      "page": 78,
+      "chars": 791
+    },
+    {
+      "page": 79,
+      "chars": 403
+    },
+    {
+      "page": 80,
+      "chars": 484
+    },
+    {
+      "page": 81,
+      "chars": 791
+    },
+    {
+      "page": 82,
+      "chars": 884
+    },
+    {
+      "page": 83,
+      "chars": 848
+    },
+    {
+      "page": 84,
+      "chars": 894
+    },
+    {
+      "page": 85,
+      "chars": 918
+    },
+    {
+      "page": 86,
+      "chars": 868
+    },
+    {
+      "page": 87,
+      "chars": 853
+    },
+    {
+      "page": 88,
+      "chars": 997
+    },
+    {
+      "page": 89,
+      "chars": 844
+    },
+    {
+      "page": 90,
+      "chars": 840
+    },
+    {
+      "page": 91,
+      "chars": 913
+    },
+    {
+      "page": 92,
+      "chars": 752
+    },
+    {
+      "page": 93,
+      "chars": 758
+    },
+    {
+      "page": 94,
+      "chars": 783
+    },
+    {
+      "page": 95,
+      "chars": 733
+    },
+    {
+      "page": 96,
+      "chars": 840
+    },
+    {
+      "page": 97,
+      "chars": 922
+    },
+    {
+      "page": 98,
+      "chars": 793
+    },
+    {
+      "page": 99,
+      "chars": 951
+    },
+    {
+      "page": 100,
+      "chars": 849
+    },
+    {
+      "page": 101,
+      "chars": 847
+    },
+    {
+      "page": 102,
+      "chars": 931
+    },
+    {
+      "page": 103,
+      "chars": 879
+    },
+    {
+      "page": 104,
+      "chars": 866
+    },
+    {
+      "page": 105,
+      "chars": 840
+    },
+    {
+      "page": 106,
+      "chars": 783
+    },
+    {
+      "page": 107,
+      "chars": 998
+    },
+    {
+      "page": 108,
+      "chars": 701
+    },
+    {
+      "page": 109,
+      "chars": 711
+    },
+    {
+      "page": 110,
+      "chars": 866
+    },
+    {
+      "page": 111,
+      "chars": 878
+    },
+    {
+      "page": 112,
+      "chars": 854
+    },
+    {
+      "page": 113,
+      "chars": 771
+    },
+    {
+      "page": 114,
+      "chars": 873
+    },
+    {
+      "page": 115,
+      "chars": 799
+    },
+    {
+      "page": 116,
+      "chars": 842
+    },
+    {
+      "page": 117,
+      "chars": 811
+    },
+    {
+      "page": 118,
+      "chars": 758
+    },
+    {
+      "page": 119,
+      "chars": 871
+    },
+    {
+      "page": 120,
+      "chars": 880
+    },
+    {
+      "page": 121,
+      "chars": 854
+    },
+    {
+      "page": 122,
+      "chars": 806
+    },
+    {
+      "page": 123,
+      "chars": 638
+    },
+    {
+      "page": 124,
+      "chars": 748
+    },
+    {
+      "page": 125,
+      "chars": 882
+    },
+    {
+      "page": 126,
+      "chars": 875
+    },
+    {
+      "page": 127,
+      "chars": 909
+    },
+    {
+      "page": 128,
+      "chars": 927
+    },
+    {
+      "page": 129,
+      "chars": 948
+    },
+    {
+      "page": 130,
+      "chars": 709
+    },
+    {
+      "page": 131,
+      "chars": 982
+    },
+    {
+      "page": 132,
+      "chars": 853
+    },
+    {
+      "page": 133,
+      "chars": 809
+    },
+    {
+      "page": 134,
+      "chars": 945
+    },
+    {
+      "page": 135,
+      "chars": 522
+    },
+    {
+      "page": 136,
+      "chars": 757
+    },
+    {
+      "page": 137,
+      "chars": 414
+    },
+    {
+      "page": 138,
+      "chars": 635
+    },
+    {
+      "page": 139,
+      "chars": 408
+    },
+    {
+      "page": 140,
+      "chars": 854
+    },
+    {
+      "page": 141,
+      "chars": 942
+    },
+    {
+      "page": 142,
+      "chars": 757
+    },
+    {
+      "page": 143,
+      "chars": 880
+    },
+    {
+      "page": 144,
+      "chars": 875
+    },
+    {
+      "page": 145,
+      "chars": 950
+    },
+    {
+      "page": 146,
+      "chars": 940
+    },
+    {
+      "page": 147,
+      "chars": 822
+    },
+    {
+      "page": 148,
+      "chars": 890
+    },
+    {
+      "page": 149,
+      "chars": 673
+    },
+    {
+      "page": 150,
+      "chars": 778
+    },
+    {
+      "page": 151,
+      "chars": 1030
+    },
+    {
+      "page": 152,
+      "chars": 941
+    },
+    {
+      "page": 153,
+      "chars": 418
+    },
+    {
+      "page": 154,
+      "chars": 846
+    },
+    {
+      "page": 155,
+      "chars": 830
+    },
+    {
+      "page": 156,
+      "chars": 859
+    },
+    {
+      "page": 157,
+      "chars": 882
+    },
+    {
+      "page": 158,
+      "chars": 723
+    },
+    {
+      "page": 159,
+      "chars": 907
+    },
+    {
+      "page": 160,
+      "chars": 1017
+    },
+    {
+      "page": 161,
+      "chars": 963
+    },
+    {
+      "page": 162,
+      "chars": 897
+    },
+    {
+      "page": 163,
+      "chars": 870
+    },
+    {
+      "page": 164,
+      "chars": 798
+    },
+    {
+      "page": 165,
+      "chars": 796
+    },
+    {
+      "page": 166,
+      "chars": 801
+    },
+    {
+      "page": 167,
+      "chars": 495
+    },
+    {
+      "page": 168,
+      "chars": 727
+    },
+    {
+      "page": 169,
+      "chars": 881
+    },
+    {
+      "page": 170,
+      "chars": 916
+    },
+    {
+      "page": 171,
+      "chars": 948
+    },
+    {
+      "page": 172,
+      "chars": 778
+    },
+    {
+      "page": 173,
+      "chars": 842
+    },
+    {
+      "page": 174,
+      "chars": 779
+    },
+    {
+      "page": 175,
+      "chars": 824
+    },
+    {
+      "page": 176,
+      "chars": 792
+    },
+    {
+      "page": 177,
+      "chars": 914
+    },
+    {
+      "page": 178,
+      "chars": 765
+    },
+    {
+      "page": 179,
+      "chars": 786
+    },
+    {
+      "page": 180,
+      "chars": 889
+    },
+    {
+      "page": 181,
+      "chars": 923
+    },
+    {
+      "page": 182,
+      "chars": 812
+    },
+    {
+      "page": 183,
+      "chars": 907
+    },
+    {
+      "page": 184,
+      "chars": 623
+    },
+    {
+      "page": 185,
+      "chars": 457
+    },
+    {
+      "page": 186,
+      "chars": 714
+    },
+    {
+      "page": 187,
+      "chars": 444
+    },
+    {
+      "page": 188,
+      "chars": 678
+    },
+    {
+      "page": 189,
+      "chars": 746
+    },
+    {
+      "page": 190,
+      "chars": 913
+    },
+    {
+      "page": 191,
+      "chars": 913
+    },
+    {
+      "page": 192,
+      "chars": 693
+    },
+    {
+      "page": 193,
+      "chars": 801
+    },
+    {
+      "page": 194,
+      "chars": 778
+    },
+    {
+      "page": 195,
+      "chars": 830
+    },
+    {
+      "page": 196,
+      "chars": 937
+    },
+    {
+      "page": 197,
+      "chars": 925
+    },
+    {
+      "page": 198,
+      "chars": 718
+    },
+    {
+      "page": 199,
+      "chars": 879
+    },
+    {
+      "page": 200,
+      "chars": 399
+    },
+    {
+      "page": 201,
+      "chars": 799
+    },
+    {
+      "page": 202,
+      "chars": 577
+    },
+    {
+      "page": 203,
+      "chars": 766
+    },
+    {
+      "page": 204,
+      "chars": 1015
+    },
+    {
+      "page": 205,
+      "chars": 893
+    },
+    {
+      "page": 206,
+      "chars": 435
+    },
+    {
+      "page": 207,
+      "chars": 876
+    },
+    {
+      "page": 208,
+      "chars": 978
+    },
+    {
+      "page": 209,
+      "chars": 893
+    },
+    {
+      "page": 210,
+      "chars": 661
+    },
+    {
+      "page": 211,
+      "chars": 876
+    },
+    {
+      "page": 212,
+      "chars": 949
+    },
+    {
+      "page": 213,
+      "chars": 850
+    },
+    {
+      "page": 214,
+      "chars": 819
+    },
+    {
+      "page": 215,
+      "chars": 888
+    },
+    {
+      "page": 216,
+      "chars": 1003
+    },
+    {
+      "page": 217,
+      "chars": 886
+    },
+    {
+      "page": 218,
+      "chars": 562
+    },
+    {
+      "page": 219,
+      "chars": 829
+    },
+    {
+      "page": 220,
+      "chars": 859
+    },
+    {
+      "page": 221,
+      "chars": 948
+    },
+    {
+      "page": 222,
+      "chars": 779
+    },
+    {
+      "page": 223,
+      "chars": 849
+    },
+    {
+      "page": 224,
+      "chars": 961
+    },
+    {
+      "page": 225,
+      "chars": 886
+    },
+    {
+      "page": 226,
+      "chars": 567
+    },
+    {
+      "page": 227,
+      "chars": 903
+    },
+    {
+      "page": 228,
+      "chars": 990
+    },
+    {
+      "page": 229,
+      "chars": 681
+    },
+    {
+      "page": 230,
+      "chars": 816
+    },
+    {
+      "page": 231,
+      "chars": 858
+    },
+    {
+      "page": 232,
+      "chars": 1040
+    },
+    {
+      "page": 233,
+      "chars": 864
+    },
+    {
+      "page": 234,
+      "chars": 809
+    },
+    {
+      "page": 235,
+      "chars": 938
+    },
+    {
+      "page": 236,
+      "chars": 820
+    },
+    {
+      "page": 237,
+      "chars": 863
+    },
+    {
+      "page": 238,
+      "chars": 852
+    },
+    {
+      "page": 239,
+      "chars": 615
+    },
+    {
+      "page": 240,
+      "chars": 716
+    },
+    {
+      "page": 241,
+      "chars": 766
+    },
+    {
+      "page": 242,
+      "chars": 909
+    },
+    {
+      "page": 243,
+      "chars": 771
+    },
+    {
+      "page": 244,
+      "chars": 802
+    },
+    {
+      "page": 245,
+      "chars": 967
+    },
+    {
+      "page": 246,
+      "chars": 875
+    },
+    {
+      "page": 247,
+      "chars": 986
+    },
+    {
+      "page": 248,
+      "chars": 918
+    },
+    {
+      "page": 249,
+      "chars": 892
+    },
+    {
+      "page": 250,
+      "chars": 769
+    },
+    {
+      "page": 251,
+      "chars": 860
+    },
+    {
+      "page": 252,
+      "chars": 736
+    },
+    {
+      "page": 253,
+      "chars": 431
+    },
+    {
+      "page": 254,
+      "chars": 713
+    },
+    {
+      "page": 255,
+      "chars": 720
+    },
+    {
+      "page": 256,
+      "chars": 799
+    },
+    {
+      "page": 257,
+      "chars": 860
+    },
+    {
+      "page": 258,
+      "chars": 761
+    },
+    {
+      "page": 259,
+      "chars": 967
+    },
+    {
+      "page": 260,
+      "chars": 803
+    },
+    {
+      "page": 261,
+      "chars": 735
+    },
+    {
+      "page": 262,
+      "chars": 878
+    },
+    {
+      "page": 263,
+      "chars": 965
+    },
+    {
+      "page": 264,
+      "chars": 719
+    },
+    {
+      "page": 265,
+      "chars": 859
+    },
+    {
+      "page": 266,
+      "chars": 841
+    },
+    {
+      "page": 267,
+      "chars": 952
+    },
+    {
+      "page": 268,
+      "chars": 1050
+    },
+    {
+      "page": 269,
+      "chars": 1120
+    },
+    {
+      "page": 270,
+      "chars": 952
+    },
+    {
+      "page": 271,
+      "chars": 840
+    },
+    {
+      "page": 272,
+      "chars": 906
+    },
+    {
+      "page": 273,
+      "chars": 1016
+    },
+    {
+      "page": 274,
+      "chars": 698
+    },
+    {
+      "page": 275,
+      "chars": 1187
+    },
+    {
+      "page": 276,
+      "chars": 1058
+    },
+    {
+      "page": 277,
+      "chars": 1210
+    },
+    {
+      "page": 278,
+      "chars": 1080
+    },
+    {
+      "page": 279,
+      "chars": 1290
+    },
+    {
+      "page": 280,
+      "chars": 1125
+    },
+    {
+      "page": 281,
+      "chars": 1183
+    },
+    {
+      "page": 282,
+      "chars": 1003
+    },
+    {
+      "page": 283,
+      "chars": 1246
+    },
+    {
+      "page": 284,
+      "chars": 1175
+    },
+    {
+      "page": 285,
+      "chars": 884
+    },
+    {
+      "page": 286,
+      "chars": 554
+    },
+    {
+      "page": 287,
+      "chars": 477
+    },
+    {
+      "page": 288,
+      "chars": 628
+    },
+    {
+      "page": 289,
+      "chars": 633
+    },
+    {
+      "page": 290,
+      "chars": 769
+    },
+    {
+      "page": 291,
+      "chars": 652
+    },
+    {
+      "page": 292,
+      "chars": 862
+    },
+    {
+      "page": 293,
+      "chars": 367
+    },
+    {
+      "page": 294,
+      "chars": 568
+    },
+    {
+      "page": 295,
+      "chars": 722
+    },
+    {
+      "page": 296,
+      "chars": 785
+    },
+    {
+      "page": 297,
+      "chars": 745
+    },
+    {
+      "page": 298,
+      "chars": 542
+    },
+    {
+      "page": 299,
+      "chars": 609
+    },
+    {
+      "page": 300,
+      "chars": 539
+    },
+    {
+      "page": 301,
+      "chars": 852
+    },
+    {
+      "page": 302,
+      "chars": 773
+    }
+  ],
+  "candidate_sha256": "8dd5ae49df840846765698356a7f6a5c0f423ad42d3dca35b505b28b898c4215",
+  "official_sha256": "7a1a07a8e84e90da674283952480705b726bac86a3cefce90d5b126b8abf5354",
+  "official_html_sha256": "573ec7f273478275e6f4909025dbdc6af23fbcf22c2c1339ca63c858ab6ae73b",
+  "stats": {
+    "words": 58466,
+    "tables": 61
+  }
+}
