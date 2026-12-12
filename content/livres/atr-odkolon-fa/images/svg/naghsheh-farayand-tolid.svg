@@ -1,25 +1,37 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>naghsheh-farayand-tolid.svg</title>
-  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
-  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">نقشهٔ فرآیند تولید دسته‌ای عطر</text>
-  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">شش گام از کنترل مواد تا نمونهٔ مرجع</text>
-  <rect x="40.0" y="88.0" width="820.0" height="58.7" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
-  <text direction="rtl" x="765.7" y="114.7" font-size="12.2" text-anchor="middle" fill="#6a4f8a">۱. کنترل مواد ورودی</text>
-  <text direction="rtl" x="755.5" y="138.7" font-size="10.4" text-anchor="middle" fill="#22302b">CoA، ضریب شکست، GC، حلالیت</text>
-  <rect x="40.0" y="154.7" width="820.0" height="58.7" rx="8" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="734.8" y="181.3" font-size="12.2" text-anchor="middle" fill="#6a4f8a">۲. وزن‌کردن و ساخت عطرمایه</text>
-  <text direction="rtl" x="749.6" y="205.3" font-size="10.4" text-anchor="middle" fill="#22302b">ترازوی دقیق، نسخهٔ ثبت‌شده</text>
-  <rect x="40.0" y="221.3" width="820.0" height="58.7" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
-  <text direction="rtl" x="765.7" y="248.0" font-size="12.2" text-anchor="middle" fill="#6a4f8a">۳. حل‌کردن و اختلاط</text>
-  <text direction="rtl" x="738.9" y="272.0" font-size="10.4" text-anchor="middle" fill="#22302b">الکل، آب، کو‌حلال؛ ترتیب صحیح</text>
-  <rect x="40.0" y="288.0" width="820.0" height="58.7" rx="8" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="770.3" y="314.7" font-size="12.2" text-anchor="middle" fill="#6a4f8a">۴. بلوغ و صاف‌کردن</text>
-  <text direction="rtl" x="742.8" y="338.7" font-size="10.4" text-anchor="middle" fill="#22302b">ماستیشن و ماستوریشن؛ ثبت دما</text>
-  <rect x="40.0" y="354.7" width="820.0" height="58.7" rx="8" fill="#f2eef6" stroke="#c3b0d6"/>
-  <text direction="rtl" x="761.1" y="381.3" font-size="12.2" text-anchor="middle" fill="#6a4f8a">۵. پرشدن و بسته‌بندی</text>
-  <text direction="rtl" x="761.3" y="405.3" font-size="10.4" text-anchor="middle" fill="#22302b">شیشهٔ تیره؛ شمارهٔ دسته</text>
-  <rect x="40.0" y="421.3" width="820.0" height="58.7" rx="8" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="726.9" y="448.0" font-size="12.2" text-anchor="middle" fill="#6a4f8a">۶. کنترل نهایی و نمونهٔ مرجع</text>
-  <text direction="rtl" x="741.8" y="472.0" font-size="10.4" text-anchor="middle" fill="#22302b">بویایی، پایداری، انبار نمونه</text>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 720 274" font-family="Vazir,Latin, sans-serif">
+<title>سرنوشت بچ را کدام داده روشن می‌کند؟</title>
+<rect width="720" height="274" fill="#f8fbfa"/>
+<text x="360" y="32" fill="#103d41" text-anchor="middle" font-size="19" direction="rtl">سرنوشت بچ را کدام داده روشن می‌کند؟</text>
+<rect x="499" y="52" width="202" height="43" rx="4" fill="#0a7168" stroke="#0a7168"/>
+<text x="600" y="79" fill="white" text-anchor="middle" font-size="16" direction="rtl">ورودی</text>
+<path d="M492 74h-22l6 -5m-6 5l6 5" fill="none" stroke="#0a7168" stroke-width="2"/>
+<rect x="259" y="52" width="202" height="43" rx="4" fill="white" stroke="#0a7168"/>
+<text x="360" y="79" fill="#0a7168" text-anchor="middle" font-size="16" direction="rtl">هویت و سند گرید</text>
+<path d="M252 74h-22l6 -5m-6 5l6 5" fill="none" stroke="#0a7168" stroke-width="2"/>
+<rect x="19" y="52" width="202" height="43" rx="4" fill="white" stroke="#0a7168"/>
+<text x="120" y="79" fill="#0a7168" text-anchor="middle" font-size="16" direction="rtl">اجازهٔ توزین</text>
+<rect x="499" y="106" width="202" height="43" rx="4" fill="#a95023" stroke="#a95023"/>
+<text x="600" y="133" fill="white" text-anchor="middle" font-size="16" direction="rtl">بالک</text>
+<path d="M492 128h-22l6 -5m-6 5l6 5" fill="none" stroke="#a95023" stroke-width="2"/>
+<rect x="259" y="106" width="202" height="43" rx="4" fill="white" stroke="#a95023"/>
+<text x="360" y="133" fill="#a95023" text-anchor="middle" font-size="16" direction="rtl">موازنه و یکنواختی</text>
+<path d="M252 128h-22l6 -5m-6 5l6 5" fill="none" stroke="#a95023" stroke-width="2"/>
+<rect x="19" y="106" width="202" height="43" rx="4" fill="white" stroke="#a95023"/>
+<text x="120" y="133" fill="#a95023" text-anchor="middle" font-size="16" direction="rtl">اجازهٔ انتقال</text>
+<rect x="499" y="160" width="202" height="43" rx="4" fill="#435991" stroke="#435991"/>
+<text x="600" y="187" fill="white" text-anchor="middle" font-size="16" direction="rtl">پس از صافی</text>
+<path d="M492 182h-22l6 -5m-6 5l6 5" fill="none" stroke="#435991" stroke-width="2"/>
+<rect x="259" y="160" width="202" height="43" rx="4" fill="white" stroke="#435991"/>
+<text x="360" y="187" fill="#435991" text-anchor="middle" font-size="16" direction="rtl">بازیابی و ظاهر</text>
+<path d="M252 182h-22l6 -5m-6 5l6 5" fill="none" stroke="#435991" stroke-width="2"/>
+<rect x="19" y="160" width="202" height="43" rx="4" fill="white" stroke="#435991"/>
+<text x="120" y="187" fill="#435991" text-anchor="middle" font-size="16" direction="rtl">اجازهٔ پرکنی</text>
+<rect x="499" y="214" width="202" height="43" rx="4" fill="#855a82" stroke="#855a82"/>
+<text x="600" y="241" fill="white" text-anchor="middle" font-size="16" direction="rtl">بستهٔ پر</text>
+<path d="M492 236h-22l6 -5m-6 5l6 5" fill="none" stroke="#855a82" stroke-width="2"/>
+<rect x="259" y="214" width="202" height="43" rx="4" fill="white" stroke="#855a82"/>
+<text x="360" y="241" fill="#855a82" text-anchor="middle" font-size="16" direction="rtl">عملکرد و سوابق</text>
+<path d="M252 236h-22l6 -5m-6 5l6 5" fill="none" stroke="#855a82" stroke-width="2"/>
+<rect x="19" y="214" width="202" height="43" rx="4" fill="white" stroke="#855a82"/>
+<text x="120" y="241" fill="#855a82" text-anchor="middle" font-size="16" direction="rtl">تصمیم واحد کیفیت</text>
 </svg>
