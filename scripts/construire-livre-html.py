@@ -8,6 +8,9 @@ import json, re, sys, html, os, glob
 BOOK_DIR = sys.argv[1] if len(sys.argv) > 1 else 'content/livres/emulsionha-paedari-fa'
 STYLE_PATH = sys.argv[2] if len(sys.argv) > 2 else os.path.join(BOOK_DIR, 'livre-style.css')
 
+if os.path.basename(os.path.abspath(BOOK_DIR)) == 'grooming-mardane-fa':
+    raise SystemExit('این عنوان با build.py و خروجی نامزد کنترل‌شده ساخته می‌شود؛ از بازنویسی livre.html رسمی با سازندهٔ عمومی خودداری شد.')
+
 meta = json.load(open(os.path.join(BOOK_DIR, 'meta.json'), encoding='utf-8'))
 titre = meta['titre']; sous = meta.get('sousTitre', ''); auteur = meta.get('auteur', '')
 couverture = meta.get('couverture', '')

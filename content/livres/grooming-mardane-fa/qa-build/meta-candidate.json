@@ -1,0 +1,39 @@
+{
+  "slug": "grooming-mardane-fa",
+  "titre": "مراقبت و آراستگی مردانه",
+  "sousTitre": "راهنمای علمی انتخاب، مراقبت و فرمولاسیون پوست، ریش، مو و بهداشت فردی",
+  "auteur": "دکتر آریا مرادخانی",
+  "auteurTitre": "PharmD دانشگاه تهران، متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی.",
+  "langue": "fa",
+  "edition": "ویرایش علمی بازنگری‌شده · نسخهٔ دیجیتال",
+  "collection": "کتاب بیستم · مجموعهٔ فرمولاسیون و بهداشت",
+  "annee": "۲۰۲۶",
+  "dateEdition": "2026-12-12",
+  "couverture": "images/couverture/couverture.jpg",
+  "photoAuteur": "images/auteur/dr-aria-moradkhani.jpg",
+  "pageAuteurFichier": "chapitres/99-darbareh-nevisande.md",
+  "frontMatterFiles": [
+    "chapitres/99-darbareh-nevisande.md",
+    "chapitres/00-pishgoftar.md"
+  ],
+  "chapitres": [
+    "chapitres/01-asas-fizioloji-pust.md",
+    "chapitres/02-phenotype-pust-va-tolerance.md",
+    "chapitres/03-cleanser-moisturizer.md",
+    "chapitres/04-shaving-science.md",
+    "chapitres/05-rih-va-sibyl.md",
+    "chapitres/06-photoprotection.md",
+    "chapitres/07-mo-sar-va-shore.md",
+    "chapitres/08-hair-beard-styling.md",
+    "chapitres/09-taaraq-boo-deodorant.md",
+    "chapitres/10-body-hands-feet.md",
+    "chapitres/11-routine-individualisee.md",
+    "chapitres/12-active-ingredients-evidence.md",
+    "chapitres/13-formulation-development-quality.md",
+    "chapitres/14-workshop-formula.md",
+    "chapitres/15-natije-giri.md",
+    "chapitres/16-vazhnameh.md",
+    "chapitres/17-manabe.md",
+    "chapitres/18-pivashtha.md"
+  ]
+}
