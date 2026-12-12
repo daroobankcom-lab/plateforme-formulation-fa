@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Build an isolated, self-contained candidate; never overwrite the customer PDF/HTML."""
+"""Build the self-contained official edition; --candidate reproduces isolated QA evidence."""
 from pathlib import Path
-import argparse, base64, collections, hashlib, html, json, mimetypes, re, subprocess, sys
+import argparse, base64, collections, hashlib, html, json, mimetypes, re, subprocess
 from bs4 import BeautifulSoup, NavigableString
 from markdown_it import MarkdownIt
 import pymupdf as fitz
@@ -9,13 +9,22 @@ import pymupdf as fitz
 ROOT=Path(__file__).resolve().parents[1]
 REPO=ROOT.parents[2]
 QA=ROOT/'qa'
-HTML=QA/'candidate.html'
-PDF=QA/'candidate.pdf'
-REPORT=QA/'build-report.json'
 META=json.loads((ROOT/'meta.json').read_text(encoding='utf-8'))
 SOURCES=json.loads((ROOT/'donnees/sources.json').read_text(encoding='utf-8'))
 PERSIAN=str.maketrans('0123456789','۰۱۲۳۴۵۶۷۸۹')
 LATIN=str.maketrans('۰۱۲۳۴۵۶۷۸۹','0123456789')
+CANDIDATE=False
+HTML=ROOT/'livre.html'
+PDF=ROOT/'saboon-sard-sonati-fa.pdf'
+REPORT=QA/'publication-build-report.json'
+
+
+def configure(candidate=False):
+    global CANDIDATE,HTML,PDF,REPORT
+    CANDIDATE=candidate
+    HTML=QA/'candidate.html' if candidate else ROOT/'livre.html'
+    PDF=QA/'candidate.pdf' if candidate else ROOT/'saboon-sard-sonati-fa.pdf'
+    REPORT=QA/('build-report.json' if candidate else 'publication-build-report.json')
 
 
 def fa(value): return str(value).translate(PERSIAN)
@@ -107,9 +116,13 @@ def build_html(page_map=None):
         chapters.append(f'<section class="chapter{extra}" id="{ident}" data-source="{html.escape(relative)}">{marker}{chapter_html(relative,index)}</section>')
         number=page_map.get(f'{index:02}','···'); number=fa(number) if isinstance(number,int) else number
         toc.append(f'<li><a href="#{ident}"><span class="toc-title">{html.escape(title)}</span><span class="toc-page" data-page-for="{index:02}">{number}</span></a></li>')
-    title=f'''<section class="title-page" id="titre"><div class="eyebrow">مجموعهٔ فرمولاسیون و بهداشت · بازبینی علمی ۲۰۲۶</div><h1>{html.escape(META['titre'])}</h1><p class="subtitle">{html.escape(META['sousTitre'])}</p><div class="byline">دکتر آریا مرادخانی<small>PharmD دانشگاه تهران، متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی</small></div><div class="safety-notice"><strong>مرز آموزشی و ایمنی</strong>هشت فرمول آموزشی ساخته نشده‌اند، آزمون نشده‌اند و برای مصرف یا فروش تأیید نشده‌اند. کار با NaOH و KOH نیازمند SDS، PPE، تهویه و آب‌کشی اضطراری است. pH به‌تنهایی جای قلیای آزاد نیست.</div><div class="edition-note">نسخهٔ علمی ۱۲ دسامبر ۲۰۲۶ · ۱۵ فصل اصلی و سه پیوست · ۱۶ نقشهٔ علمی · ۶ عکس شبیه‌سازی‌شدهٔ آموزشی<br>فایل نامزد برای بازبینی؛ PDF مشتری تغییر نکرده است.</div></section>'''
-    toc_html='<nav class="toc" id="sommaire" aria-label="فهرست مطالب"><h1>فهرست مطالب</h1><ol>'+''.join(toc)+'</ol><p class="toc-note">شماره‌ها مطابق صفحات PDF نامزدند؛ عنوان‌ها و ارجاع‌های [R…] قابل کلیک‌اند. دربارهٔ نویسنده پس از جلد، عنوان و فهرست آمده است.</p></nav>'
-    source=f'<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(META["titre"])}</title><meta name="author" content="{html.escape(META["auteur"])}"><meta name="description" content="نسخهٔ علمی نامزد؛ هشت فرمول آموزشی ساخته و آزمون نشده‌اند."><style>{css()}</style></head><body><div class="screen-tools"><a href="#sommaire">فهرست مطالب</a><span>نسخهٔ خودکفا · تصاویر و فونت داخلی</span><button type="button" onclick="window.print()">چاپ / PDF</button></div>{cover_html()}<main class="paper">{title}{toc_html}{"".join(chapters)}<footer class="book-end">پایان نسخهٔ نامزد · saboon-sard-sonati-fa · ۲۰۲۶-۱۲-۱۲</footer></main></body></html>'
+    edition_line='فایل نامزد برای بازبینی؛ PDF مشتری تغییر نکرده است.' if CANDIDATE else 'فایل رسمی برای دانلود؛ فرمول‌ها صرفاً آموزشی‌اند.'
+    toc_line='شماره‌ها مطابق صفحات PDF نامزدند' if CANDIDATE else 'شماره‌ها مطابق صفحات PDF رسمی‌اند'
+    description='نسخهٔ علمی نامزد؛ هشت فرمول آموزشی ساخته و آزمون نشده‌اند.' if CANDIDATE else 'نسخهٔ علمی رسمی؛ هشت فرمول آموزشی ساخته و آزمون نشده‌اند.'
+    footer='پایان نسخهٔ نامزد' if CANDIDATE else 'پایان نسخهٔ رسمی'
+    title=f'''<section class="title-page" id="titre"><div class="eyebrow">مجموعهٔ فرمولاسیون و بهداشت · بازبینی علمی ۲۰۲۶</div><h1>{html.escape(META['titre'])}</h1><p class="subtitle">{html.escape(META['sousTitre'])}</p><div class="byline">دکتر آریا مرادخانی<small>PharmD دانشگاه تهران، متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی</small></div><div class="safety-notice"><strong>مرز آموزشی و ایمنی</strong>هشت فرمول آموزشی ساخته نشده‌اند، آزمون نشده‌اند و برای مصرف یا فروش تأیید نشده‌اند. کار با NaOH و KOH نیازمند SDS، PPE، تهویه و آب‌کشی اضطراری است. pH به‌تنهایی جای قلیای آزاد نیست.</div><div class="edition-note">نسخهٔ علمی ۱۲ دسامبر ۲۰۲۶ · ۱۵ فصل اصلی و سه پیوست · ۱۶ نقشهٔ علمی · ۶ عکس شبیه‌سازی‌شدهٔ آموزشی<br>{edition_line}</div></section>'''
+    toc_html='<nav class="toc" id="sommaire" aria-label="فهرست مطالب"><h1>فهرست مطالب</h1><ol>'+''.join(toc)+'</ol><p class="toc-note">'+toc_line+'؛ عنوان‌ها و ارجاع‌های [R…] قابل کلیک‌اند. دربارهٔ نویسنده پس از جلد، عنوان و فهرست آمده است.</p></nav>'
+    source=f'<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(META["titre"])}</title><meta name="author" content="{html.escape(META["auteur"])}"><meta name="description" content="{description}"><style>{css()}</style></head><body><div class="screen-tools"><a href="#sommaire">فهرست مطالب</a><span>نسخهٔ خودکفا · تصاویر و فونت داخلی</span><button type="button" onclick="window.print()">چاپ / PDF</button></div>{cover_html()}<main class="paper">{title}{toc_html}{"".join(chapters)}<footer class="book-end">{footer} · saboon-sard-sonati-fa · ۲۰۲۶-۱۲-۱۲</footer></main></body></html>'
     soup=BeautifulSoup(source,'html.parser'); citations(soup)
     for link in soup.select('a[href^="http"]'):
         link['target']='_blank'; link['rel']='noopener noreferrer'
@@ -133,7 +146,8 @@ def extract_map(path):
 
 
 def render(body,cover):
-    subprocess.run(['node',str(QA/'render.mjs'),str(HTML),str(body),str(cover)],cwd=REPO,check=True)
+    browser_report=QA/('browser-report.json' if CANDIDATE else 'publication-browser-report.json')
+    subprocess.run(['node',str(QA/'render.mjs'),str(HTML),str(body),str(cover),str(browser_report)],cwd=REPO,check=True)
 
 
 def merge(cover,body,chapters,formulas):
@@ -164,15 +178,38 @@ def merge(cover,body,chapters,formulas):
     # Place formula bookmarks immediately after chapter 13, rather than after appendices.
     chapter_index=next(i for i,p in enumerate(META['chapitres']) if p.endswith('13-kargah-panj-formool-saboon.md'))
     toc[chapter_index+2:chapter_index+2]=toc[-8:]; del toc[-8:]
-    output.set_toc(toc,collapse=0); output.set_metadata({'title':META['titre'],'author':META['auteur'],'subject':'نسخهٔ نامزد علمی؛ هشت فرمول آموزشی ساخته نشده، آزمون نشده و برای مصرف یا فروش تأیید نشده‌اند.','keywords':'صابون سرد، SAP، NaOH، KOH، ایمنی، کنترل کیفیت، آموزش فارسی','creator':'isolated saboon-sard-sonati-fa candidate pipeline','producer':'Chromium + PyMuPDF'}); output.set_language('fa'); output.set_pagemode('UseOutlines')
+    subject='نسخهٔ نامزد علمی؛ هشت فرمول آموزشی ساخته نشده، آزمون نشده و برای مصرف یا فروش تأیید نشده‌اند.' if CANDIDATE else 'نسخهٔ رسمی علمی؛ هشت فرمول آموزشی ساخته نشده، آزمون نشده و برای مصرف یا فروش تأیید نشده‌اند.'
+    creator='isolated saboon-sard-sonati-fa candidate pipeline' if CANDIDATE else 'saboon-sard-sonati-fa official edition pipeline'
+    output.set_toc(toc,collapse=0); output.set_metadata({'title':META['titre'],'author':META['auteur'],'subject':subject,'keywords':'صابون سرد، SAP، NaOH، KOH، ایمنی، کنترل کیفیت، آموزش فارسی','creator':creator,'producer':'Chromium + PyMuPDF'}); output.set_language('fa'); output.set_pagemode('UseOutlines')
     output.save(PDF,garbage=4,deflate=True); output.close(); cover_doc.close(); body_doc.close(); return dict(link_counts)
 
 
-def qa(chapters,formulas,links):
-    doc=fitz.open(PDF); sizes=collections.Counter((round(p.rect.width,2),round(p.rect.height,2)) for p in doc); pages=len(doc); checks=[]
+def compare_candidate(doc):
+    candidate=fitz.open(QA/'candidate.pdf'); text=[]; images=[]; links=[]; placements=0
+    def image_hashes(document,page):
+        return [hashlib.sha256(document.extract_image(item[0])['image']).hexdigest() for item in page.get_images(full=True)]
+    def link_data(page):
+        return sorted([(link.get('kind'),link.get('page'),link.get('uri'),tuple(round(value,2) for value in link.get('from',()))) for link in page.get_links()],key=str)
+    for index,(old,new) in enumerate(zip(candidate,doc),1):
+        old_text=old.get_text(); new_text=new.get_text()
+        if index==2:
+            old_text='\n'.join(line for line in old_text.splitlines() if 'فایل نامزد' not in line)
+            new_text='\n'.join(line for line in new_text.splitlines() if 'فایل رسمی' not in line)
+        if old_text!=new_text: text.append(index)
+        old_images=image_hashes(candidate,old); new_images=image_hashes(doc,new); placements+=len(new_images)
+        if old_images!=new_images: images.append(index)
+        if link_data(old)!=link_data(new): links.append(index)
+    old_html=(QA/'candidate.html').read_text(encoding='utf-8'); new_html=HTML.read_text(encoding='utf-8')
+    for old,new in {'فایل نامزد برای بازبینی؛ PDF مشتری تغییر نکرده است.':'فایل رسمی برای دانلود؛ فرمول‌ها صرفاً آموزشی‌اند.','شماره‌ها مطابق صفحات PDF نامزدند':'شماره‌ها مطابق صفحات PDF رسمی‌اند','نسخهٔ علمی نامزد؛ هشت فرمول آموزشی ساخته و آزمون نشده‌اند.':'نسخهٔ علمی رسمی؛ هشت فرمول آموزشی ساخته و آزمون نشده‌اند.','پایان نسخهٔ نامزد':'پایان نسخهٔ رسمی'}.items(): old_html=old_html.replace(old,new)
+    result={'pagesEqual':len(candidate)==len(doc),'textDifferencesAfterPublicationLabels':text,'imageDifferences':images,'linkDifferences':links,'bookmarksEqual':candidate.get_toc()==doc.get_toc(),'htmlIdenticalAfterFourPublicationLabels':old_html==new_html,'imagePlacements':placements}
+    candidate.close(); return result
+
+
+def qa(chapters,formulas,links,prepare=False):
+    doc=fitz.open(PDF); sizes=collections.Counter((round(p.rect.width,2),round(p.rect.height,2)) for p in doc); pages=len(doc); checks=[]; comparison=None
     def check(name,ok,detail=None): checks.append({'name':name,'pass':bool(ok),'detail':detail})
     check('All pages are A4',all(abs(w-595.28)<.8 and abs(h-841.89)<.8 for w,h in sizes),{str(k):v for k,v in sizes.items()})
-    check('At least 250 real A4 pages',pages>=250,pages); check('Target 300–350 pages',300<=pages<=350,pages)
+    check('At least 250 real A4 pages',pages>=250,pages); check('Target 300–350 pages',300<=pages<=350,pages); check('Exact 302-page edition',pages==302,pages)
     check('Cover is page 1',len(doc[0].get_images(full=True))>=1 and 'SABOONCHAPTER' not in doc[0].get_text(),{'images':len(doc[0].get_images(full=True))})
     footer=[]; blank=[]; outside=[]; density=[]
     for i,p in enumerate(doc):
@@ -195,12 +232,26 @@ def qa(chapters,formulas,links):
     check('PDF metadata and language',doc.metadata.get('title')==META['titre'] and doc.metadata.get('author')==META['auteur'] and doc.xref_get_key(doc.pdf_catalog(),'Lang')[1]=='fa' and 'آزمون نشده' in doc.metadata.get('subject',''),doc.metadata)
     official_pdf_hash=hashlib.sha256((ROOT/'saboon-sard-sonati-fa.pdf').read_bytes()).hexdigest()
     official_html_hash=hashlib.sha256((ROOT/'livre.html').read_bytes()).hexdigest()
-    check('Official PDF unchanged',official_pdf_hash==META.get('published',{}).get('sha256',''),official_pdf_hash)
-    check('Official HTML unchanged',official_html_hash==META.get('published',{}).get('htmlSha256',''),official_html_hash)
+    candidate_pdf_hash=hashlib.sha256((QA/'candidate.pdf').read_bytes()).hexdigest()
+    candidate_html_hash=hashlib.sha256((QA/'candidate.html').read_bytes()).hexdigest()
+    if prepare:
+        check('Publication hashes captured for metadata synchronization',bool(official_pdf_hash and official_html_hash),{'pdf':official_pdf_hash,'html':official_html_hash})
+    else:
+        check('Official PDF matches published metadata',official_pdf_hash==META.get('published',{}).get('sha256',''),official_pdf_hash)
+        check('Official HTML matches published metadata',official_html_hash==META.get('published',{}).get('htmlSha256',''),official_html_hash)
+    check('Historical candidate evidence unchanged',candidate_pdf_hash==META['candidate']['sha256'] and candidate_html_hash==META['candidate']['htmlSha256'],{'pdf':candidate_pdf_hash,'html':candidate_html_hash})
+    if not CANDIDATE:
+        soup=BeautifulSoup(HTML.read_text(encoding='utf-8'),'html.parser')
+        check('Official edition labels and educational safety',soup.select_one('.edition-note').get_text().find('فایل رسمی')>=0 and 'نامزد' not in soup.select_one('.edition-note').get_text() and 'نامزد' not in doc.metadata.get('subject','') and 'رسمی' in doc.metadata.get('subject','') and 'مصرف یا فروش' in soup.select_one('.safety-notice').get_text(),{'html':soup.select_one('.edition-note').get_text(),'pdf':doc.metadata.get('subject')})
+        comparison=compare_candidate(doc)
+        check('Scientific content, images, links and bookmarks identical to historical candidate except publication labels',comparison['pagesEqual'] and not comparison['textDifferencesAfterPublicationLabels'] and not comparison['imageDifferences'] and not comparison['linkDifferences'] and comparison['bookmarksEqual'] and comparison['htmlIdenticalAfterFourPublicationLabels'],comparison)
     texts=[(ROOT/relative).read_text(encoding='utf-8') for relative in META['chapitres']]
     stats={'words':sum(len(re.findall(r'\S+',text)) for text in texts),'tables':sum(len(re.findall(r'^\|\s*:?-{2,}',text,re.M)) for text in texts)}
-    check('Candidate metadata matches measured page/word/table counts',META['stats']['candidatePages']==pages and META['stats']['mots']==stats['words'] and META['stats']['tableaux']==stats['tables'],{'pages':pages,**stats})
-    report={'status':'pass' if all(x['pass'] for x in checks) else 'review','pages':pages,'sizes':{str(k):v for k,v in sizes.items()},'chapters':chapters,'formulas':formulas,'checks':checks,'links':links,'density':density,'candidate_sha256':hashlib.sha256(PDF.read_bytes()).hexdigest(),'official_sha256':official_pdf_hash,'official_html_sha256':official_html_hash,'stats':stats}
+    if not CANDIDATE:
+        check('Published metadata matches measured page/word/table counts',META['stats']['pagesReelles']==pages and META['stats']['pagesReellesPdf']==pages and META['published']['pages']==pages and META['stats']['mots']==stats['words'] and META['stats']['tableaux']==stats['tables'],{'pages':pages,**stats})
+    else:
+        check('Candidate metadata matches measured page/word/table counts',META['stats']['candidatePages']==pages and META['stats']['mots']==stats['words'] and META['stats']['tableaux']==stats['tables'],{'pages':pages,**stats})
+    report={'status':'pass' if all(x['pass'] for x in checks) else 'review','edition':'candidate' if CANDIDATE else 'official','pages':pages,'sizes':{str(k):v for k,v in sizes.items()},'chapters':chapters,'formulas':formulas,'checks':checks,'links':links,'density':density,'candidate_sha256':candidate_pdf_hash,'candidate_html_sha256':candidate_html_hash,'official_sha256':official_pdf_hash,'official_html_sha256':official_html_hash,'artifact_sha256':hashlib.sha256(PDF.read_bytes()).hexdigest(),'artifact_html_sha256':hashlib.sha256(HTML.read_bytes()).hexdigest(),'candidate_content_comparison':comparison,'stats':stats}
     REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     previews=QA/'previews'; previews.mkdir(exist_ok=True)
     selected={1,2,3,4,5,chapters['00'],chapters['01'],chapters['02'],chapters['13'],formulas['01'],formulas['08'],chapters['17'],pages}
@@ -210,9 +261,14 @@ def qa(chapters,formulas,links):
 
 
 def main():
-    parser=argparse.ArgumentParser(); parser.add_argument('--html-only',action='store_true'); parser.add_argument('--qa-only',action='store_true'); args=parser.parse_args()
+    parser=argparse.ArgumentParser(); parser.add_argument('--official',action='store_true',help='official paths (default)'); parser.add_argument('--candidate',action='store_true',help='historical isolated QA paths'); parser.add_argument('--html-only',action='store_true'); parser.add_argument('--qa-only',action='store_true'); parser.add_argument('--prepare',action='store_true',help='initial publication: capture hashes before synchronizing metadata'); args=parser.parse_args()
+    if args.official and args.candidate: parser.error('--official and --candidate are mutually exclusive')
+    if args.prepare and (args.candidate or args.qa_only): parser.error('--prepare is only for an initial official build')
+    configure(args.candidate)
     if args.qa_only:
-        report=json.loads(REPORT.read_text()); qa(report['chapters'],report['formulas'],report['links']); return
+        report=json.loads(REPORT.read_text()); result=qa(report['chapters'],report['formulas'],report['links']);
+        if not all(check['pass'] for check in result['checks']): raise SystemExit(2)
+        return
     build_html()
     if args.html_only: print(HTML); return
     tmp=QA/'tmp'; tmp.mkdir(exist_ok=True); body=tmp/'body.pdf'; cover=tmp/'cover.pdf'; previous=None
@@ -224,7 +280,7 @@ def main():
     else: raise RuntimeError('TOC pagination did not stabilize')
     render(body,cover); verified=extract_map(body)
     if verified!=(chapters,formulas): raise RuntimeError('Final pagination differs from serialized TOC')
-    links=merge(cover,body,chapters,formulas); report=qa(chapters,formulas,links)
+    links=merge(cover,body,chapters,formulas); report=qa(chapters,formulas,links,args.prepare)
     if not all(check['pass'] for check in report['checks']): raise SystemExit(2)
 
 if __name__=='__main__': main()

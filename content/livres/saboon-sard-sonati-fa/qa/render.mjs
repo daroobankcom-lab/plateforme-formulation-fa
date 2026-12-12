@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer-core';
 import chromium, { inflate } from '@sparticuz/chromium';
 
-const [htmlPath, bodyPath, coverPath] = process.argv.slice(2);
-if (!htmlPath || !bodyPath || !coverPath) throw new Error('Usage: node render.mjs candidate.html body.pdf cover.pdf');
+const [htmlPath, bodyPath, coverPath, reportPath] = process.argv.slice(2);
+if (!htmlPath || !bodyPath || !coverPath) throw new Error('Usage: node render.mjs book.html body.pdf cover.pdf [browser-report.json]');
 const libs = await inflate(path.resolve('node_modules/@sparticuz/chromium/bin/al2023.tar.br'));
 process.env.LD_LIBRARY_PATH = [path.join(libs, 'lib'), process.env.LD_LIBRARY_PATH].filter(Boolean).join(':');
 const browser = await puppeteer.launch({ executablePath: await chromium.executablePath(), args: chromium.args, headless: true });
@@ -36,7 +37,8 @@ try {
     font800: document.fonts.check('800 16px Vazirmatn'),
     externalResources: performance.getEntriesByType('resource').map(entry => entry.name).filter(url => /^https?:/.test(url)),
   }));
-  fs.writeFileSync(path.join(path.dirname(htmlPath), 'browser-report.json'), JSON.stringify(qa, null, 2) + '\n');
+  const defaultReport = path.join(path.dirname(fileURLToPath(import.meta.url)), path.basename(htmlPath) === 'candidate.html' ? 'browser-report.json' : 'publication-browser-report.json');
+  fs.writeFileSync(reportPath || defaultReport, JSON.stringify(qa, null, 2) + '\n');
   if (qa.chapters !== 20 || qa.formulas !== 8 || qa.figures !== 23 || qa.brokenImages.length || qa.missingAnchors.length || qa.externalResources.length || !qa.font400 || !qa.font800) throw new Error(`Browser QA failed: ${JSON.stringify(qa)}`);
   console.log(`Browser QA: ${qa.chapters} sections, ${qa.formulas} formulas, ${qa.figures} figures, ${qa.images} images`);
 } finally { await browser.close(); }

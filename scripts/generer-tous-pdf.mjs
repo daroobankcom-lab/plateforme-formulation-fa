@@ -189,6 +189,12 @@ async function main() {
   if (requestedSlug && slugs.length === 0) {
     throw new Error(`livre source introuvable : ${requestedSlug}`);
   }
+  if (requestedSlug === "saboon-sard-sonati-fa") {
+    const officiel = path.join(LIVRES_DIR, requestedSlug, `${requestedSlug}.pdf`);
+    if (!fs.existsSync(officiel)) throw new Error(`édition officielle absente ; utiliser scripts/generer-livre-saboon-sard-sonati-fa.mjs`);
+    console.log(`  ✓ ${requestedSlug} (édition officielle versionnée ; aucun doublon ni catalogue modifié)`);
+    return;
+  }
 
   const browser = await puppeteer.launch({
     executablePath: process.env.CHROME_EXECUTABLE_PATH || process.env.PUPPETEER_EXECUTABLE_PATH || undefined,
@@ -201,6 +207,17 @@ async function main() {
 
   for (let i = 0; i < slugs.length; i++) {
     const slug = slugs[i];
+    if (slug === "saboon-sard-sonati-fa") {
+      const officiel = path.join(LIVRES_DIR, slug, `${slug}.pdf`);
+      if (fs.existsSync(officiel)) {
+        console.log(`  ✓ ${i + 1}/${slugs.length} ${slug} (édition officielle versionnée)`);
+        generes++;
+      } else {
+        console.log(`  ✗ ${i + 1}/${slugs.length} ${slug} (édition officielle absente ; utiliser scripts/generer-livre-saboon-sard-sonati-fa.mjs)`);
+        erreurs++;
+      }
+      continue;
+    }
     const pdfPath = path.join(BOOKS_DIR, slug, `${slug}.pdf`);
 
     if (!Force && fs.existsSync(pdfPath) && fs.statSync(pdfPath).size > 50000) {

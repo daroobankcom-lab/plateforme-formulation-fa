@@ -29,7 +29,8 @@ export async function GET(
   const refusGlobal = appliquerLimiteGlobale(req);
   if (refusGlobal) return refusGlobal;
 
-  const { slug } = await params;
+  const { slug: requestedSlug } = await params;
+  const slug = requestedSlug === "cold-process-and-traditional-soapmaking" ? "saboon-sard-sonati-fa" : requestedSlug;
 
   if (!SLUG_VALIDE.test(slug)) {
     return NextResponse.json({ error: "شناسه نامعتبر است." }, { status: 400 });
@@ -45,14 +46,16 @@ export async function GET(
     return NextResponse.json({ error: "مسیر نامعتبر است." }, { status: 400 });
   }
 
-  const possibleNames = [
-    `couverture-${slug}.jpg`,
-    `couverture-${slug}.png`,
-    `couverture-${slug}.webp`,
-    "couverture.jpg",
-    "couverture.png",
-    "couverture.webp",
-  ];
+  const possibleNames = slug === "saboon-sard-sonati-fa"
+    ? ["couverture-saboon-sard-sonati-fa.jpg"]
+    : [
+        `couverture-${slug}.jpg`,
+        `couverture-${slug}.png`,
+        `couverture-${slug}.webp`,
+        "couverture.jpg",
+        "couverture.png",
+        "couverture.webp",
+      ];
 
   let coverPath: string | null = null;
   for (const name of possibleNames) {
@@ -63,7 +66,7 @@ export async function GET(
     }
   }
 
-  if (!coverPath && existsSync(attendu)) {
+  if (!coverPath && slug !== "saboon-sard-sonati-fa" && existsSync(attendu)) {
     const { readdirSync } = await import("fs");
     const fallback = readdirSync(attendu).find((f) => /\.(jpg|jpeg|png|webp)$/i.test(f));
     if (fallback) {

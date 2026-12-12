@@ -3,7 +3,7 @@
 from fractions import Fraction as F
 from pathlib import Path
 from decimal import Decimal, ROUND_HALF_UP
-import json,re,hashlib
+import argparse,json,re,hashlib
 
 ROOT=Path(__file__).resolve().parents[1]
 # Independent specification: source R15 rounded columns, not a conversion of one column to another.
@@ -25,6 +25,7 @@ def assert_eq(a,b,context):
  if d(a)!=d(b): raise AssertionError(f'{context}: {a} != {b}')
 
 def main():
+ parser=argparse.ArgumentParser(); parser.add_argument('--report',default='publication-formula-audit.json',help='output evidence filename inside qa/'); args=parser.parse_args()
  data=json.loads((ROOT/'donnees/formules-educatives.json').read_text()); sources=json.loads((ROOT/'donnees/sources.json').read_text())
  assert data['status']=='educational_unmanufactured_untested_not_for_sale'
  assert len(data['formulas'])==8
@@ -88,7 +89,7 @@ def main():
  assert official_pdf_sha256==meta['published']['sha256']
  assert official_html_sha256==meta['published']['htmlSha256']
  report={'status':'pass','method':'independent Fractions, not generator import; hardcoded expected values plus stored JSON checks','formulas':result,'sources':len(sources),'citation_ids':sorted(citations),'manufactured_or_tested':False,'official_pdf_sha256':official_pdf_sha256,'official_html_sha256':official_html_sha256}
- (ROOT/'qa/formula-audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+ (ROOT/'qa'/args.report).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
  print(json.dumps(report,ensure_ascii=False,indent=2))
 
 if __name__=='__main__': main()
