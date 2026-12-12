@@ -458,7 +458,6 @@ F-13، ترکیب Conditioning و Styling است: هم نرم می‌کند و �
 
 ## منابع فصل
 
-- Lochhead RY. The role of polymers in hair styling. In: *Polymers for Personal Care.* 2019.
 - Robbins CR. *Chemical and Physical Behavior of Human Hair.* 5th ed. Berlin: Springer; 2012.
 - Sakamoto K, Lochhead RY, Maibach HI, Yamashita Y, eds. *Cosmetic Science and Technology.* Amsterdam: Elsevier; 2017.
 - Tadros TF. *Emulsions: Formation, Stability, Industrial Applications.* Berlin: De Gruyter; 2016.
