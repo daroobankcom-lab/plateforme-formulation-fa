@@ -356,8 +356,8 @@ PREAMBULE = f"""// ═══════ ساخته‌شده به‌دست scrip
 }}
 
 #set document(
-  title: "{{TITRE}}",
-  author: "{{AUTEUR}}",
+  title: "__TITRE__",
+  author: "__AUTEUR__",
   keywords: ("هیپرپیگمانتاسیون", "ملاسما", "ملانین", "محافظت نوری", "فرمولاسیون", "روشن‌کننده"),
 )
 
@@ -593,8 +593,8 @@ REGLAGES = """#set text(size: 13.4pt, fill: ink, hyphenate: false, lang: "fa", d
 
 
 def build_typst(meta: dict, chapitres: list[Chapitre], front: list[Chapitre]) -> str:
-    pre = (PREAMBULE.replace("{{TITRE}}", meta["titre"])
-           .replace("{{AUTEUR}}", meta.get("auteur", "")))
+    pre = (PREAMBULE.replace("__TITRE__", meta["titre"])
+           .replace("__AUTEUR__", meta.get("auteur", "")))
     parts = [pre, page_couverture(meta), page_titre(meta), page_imprint(meta)]
 
     auteur_ch = next((c for c in front if c.fichier == meta.get("pageAuteurFichier")), None)
