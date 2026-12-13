@@ -51,6 +51,24 @@ try {
   env({ NODE_ENV: "production", PAYMENT_MODE: "zarinpal", NEXT_PUBLIC_SITE_URL: "https://zibology.ir" });
   check(payment.paiementDisponible().ok === false, "Zarinpal without merchant ID must be unavailable");
 
+  // Even valid sandbox credentials must never be allowed in production.
+  env({
+    NODE_ENV: "production",
+    PAYMENT_MODE: "zarinpal",
+    NEXT_PUBLIC_SITE_URL: "https://zibology.ir",
+    ZARINPAL_MERCHANT_ID: "test-merchant",
+    ZARINPAL_SANDBOX: "true",
+  });
+  check(payment.paiementDisponible().ok === false, "Zarinpal sandbox must be blocked in production");
+  env({
+    NODE_ENV: "production",
+    PAYMENT_MODE: "idpay",
+    NEXT_PUBLIC_SITE_URL: "https://zibology.ir",
+    IDPAY_API_KEY: "test-key",
+    IDPAY_SANDBOX: "true",
+  });
+  check(payment.paiementDisponible().ok === false, "IDPay sandbox must be blocked in production");
+
   // HTTPS is required in production so callbacks cannot leak over plain HTTP.
   env({
     NODE_ENV: "production",
@@ -147,13 +165,25 @@ try {
   check(idpayVerified.ok && idpayVerified.paymentRef === "998877", "IDPay server verification");
   check(capturedUrl === "https://api.idpay.ir/v1.1/payment/verify", "IDPay verify endpoint");
 
-  globalThis.fetch = async () => fakeResponse({ status: 100, order_id: order.ref, amount: 1250001 });
+  globalThis.fetch = async () => fakeResponse({ status: 100, id: "IDPAY-123", order_id: order.ref, amount: 1250001 });
   const wrongAmount = await payment.verifierPaiement(idpayOrder, {
     ref: order.ref, id: "IDPAY-123", order_id: order.ref,
   });
   check(!wrongAmount.ok, "IDPay amount mismatch must not grant access");
 
-  globalThis.fetch = async () => fakeResponse({ status: 200, order_id: order.ref, amount: 1250000 });
+  globalThis.fetch = async () => fakeResponse({ status: 100, id: "IDPAY-OTHER", order_id: order.ref, amount: 1250000 });
+  const wrongResponseId = await payment.verifierPaiement(idpayOrder, {
+    ref: order.ref, id: "IDPAY-123", order_id: order.ref,
+  });
+  check(!wrongResponseId.ok, "IDPay verify response ID mismatch must not grant access");
+
+  globalThis.fetch = async () => fakeResponse({ status: 101, id: "IDPAY-123", order_id: order.ref, amount: 1250000, track_id: 998877 });
+  const repeatedIdpay = await payment.verifierPaiement(idpayOrder, {
+    ref: order.ref, id: "IDPAY-123", order_id: order.ref,
+  });
+  check(repeatedIdpay.ok, "IDPay repeated verified status 101 must be idempotent");
+
+  globalThis.fetch = async () => fakeResponse({ status: 200, id: "IDPAY-123", order_id: order.ref, amount: 1250000 });
   const failedPayment = await payment.verifierPaiement(idpayOrder, {
     ref: order.ref, id: "IDPAY-123", order_id: order.ref,
   });
