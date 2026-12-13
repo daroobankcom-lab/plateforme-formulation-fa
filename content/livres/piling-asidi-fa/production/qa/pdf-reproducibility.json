@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "created_utc": "2026-12-12",
+  "passes_per_build": 3,
+  "independent_builds": [
+    {
+      "id": "A",
+      "cwd": "repository_root",
+      "PYTHONHASHSEED": "11",
+      "TZ": "UTC",
+      "SOURCE_DATE_EPOCH": "pipeline default (1797076800)"
+    },
+    {
+      "id": "B",
+      "cwd": "fresh_temporary_directory",
+      "PYTHONHASHSEED": "987654",
+      "TZ": "Pacific/Honolulu",
+      "SOURCE_DATE_EPOCH": "1797076800"
+    }
+  ],
+  "byte_identical": {
+    "pdf": true,
+    "pdf_build": true,
+    "pdf_layout_blocks": true,
+    "pdf_layout_lines": true
+  },
+  "pdf_sha256": "d801c94cf6d7253e5685b80039700f283ff9cd06d6ee72aa002a4ecb68c3f1be",
+  "pdf_bytes": 16284141,
+  "compared_sha256": {
+    "pdf": "d801c94cf6d7253e5685b80039700f283ff9cd06d6ee72aa002a4ecb68c3f1be",
+    "pdf_build": "7c50daccf03b050e725e82bd95c6448420c059b7ca9f269e51175e6c016471c1",
+    "pdf_layout_blocks": "924f086d5d33871490c532bcf26628acd65898f2d3cbd7e47044366f0691cfb6",
+    "pdf_layout_lines": "f71a5da9b79dab9bdba7567f3616d20e0bc4767fd0c94f2d05b9bdb87f39c632"
+  },
+  "pipeline_tree_sha256": "a3e26a7ead22f4d6923e0e776a0aa65529b04ce5909aaa64fee7ac64aee3a22f"
+}

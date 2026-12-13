@@ -1,0 +1,489 @@
+{
+  "status": "pass",
+  "pdf": "content/livres/piling-asidi-fa/production/piling-asidi-fa.pdf",
+  "pdf_sha256": "7e95951cb21a40cccd2c078d5d6047fdb463a41b1267b6783657875e89d58818",
+  "pdf_bytes": 18310352,
+  "source_date_epoch": 1797076800,
+  "pages": 302,
+  "page_size_pt": [
+    595.2756,
+    841.8898
+  ],
+  "tables": 113,
+  "figures": 22,
+  "catalog": {
+    "lang": "fa-IR",
+    "page_mode": "UseOutlines",
+    "page_layout": "OneColumn",
+    "display_doc_title": true
+  },
+  "navigation": {
+    "bookmarks": 604,
+    "printed_toc_links_checked": 264,
+    "figure_index_links_checked": 22,
+    "toc_pages": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "figure_index_pages": [
+      14
+    ],
+    "front_author_page": 4,
+    "bibliography_atomic_records": 148,
+    "citation_links_checked": 614,
+    "citation_tokens_intact": 369,
+    "split_citation_tokens": 0,
+    "unique_source_urls": 148,
+    "uri_annotations": 161,
+    "wrapped_url_annotations": 13
+  },
+  "images": {
+    "placements_checked": 23,
+    "scientific_pixel_exact": 22,
+    "author_pixel_exact": 1,
+    "placements": [
+      {
+        "id": "auteur",
+        "page": 4,
+        "xref": 6,
+        "pixels": [
+          960,
+          1200
+        ],
+        "rect": [
+          209.638,
+          212.0,
+          385.638,
+          432.0
+        ]
+      },
+      {
+        "id": "01-species-curves",
+        "page": 22,
+        "xref": 315,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          307.29,
+          523.276,
+          568.027
+        ]
+      },
+      {
+        "id": "02-skin-delivery",
+        "page": 27,
+        "xref": 328,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          77.89,
+          523.276,
+          338.627
+        ]
+      },
+      {
+        "id": "03-aha-structure",
+        "page": 44,
+        "xref": 395,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          128.89,
+          523.276,
+          389.627
+        ]
+      },
+      {
+        "id": "04-bha-follicle-solubility",
+        "page": 58,
+        "xref": 443,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          77.89,
+          523.276,
+          338.627
+        ]
+      },
+      {
+        "id": "05-gdl-azelaic-models",
+        "page": 75,
+        "xref": 499,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          128.89,
+          523.276,
+          389.627
+        ]
+      },
+      {
+        "id": "06-design-space",
+        "page": 85,
+        "xref": 520,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          276.49,
+          523.276,
+          537.227
+        ]
+      },
+      {
+        "id": "07-vehicle-map",
+        "page": 102,
+        "xref": 595,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          77.89,
+          523.276,
+          338.627
+        ]
+      },
+      {
+        "id": "photo-03-pads-audit",
+        "page": 105,
+        "xref": 599,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          77.89,
+          523.276,
+          338.627
+        ]
+      },
+      {
+        "id": "09-adaptive-tolerance",
+        "page": 124,
+        "xref": 652,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          77.89,
+          523.276,
+          338.627
+        ]
+      },
+      {
+        "id": "photo-05-barrier-pack",
+        "page": 126,
+        "xref": 657,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          128.89,
+          523.276,
+          389.627
+        ]
+      },
+      {
+        "id": "10-cumulative-exposure",
+        "page": 136,
+        "xref": 695,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          375.89,
+          523.276,
+          636.627
+        ]
+      },
+      {
+        "id": "photo-06-sun-storage",
+        "page": 138,
+        "xref": 703,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          194.89,
+          523.276,
+          455.627
+        ]
+      },
+      {
+        "id": "11-acne-pathways",
+        "page": 148,
+        "xref": 733,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          77.89,
+          523.276,
+          338.627
+        ]
+      },
+      {
+        "id": "12-pih-controls",
+        "page": 162,
+        "xref": 781,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          368.89,
+          523.276,
+          629.627
+        ]
+      },
+      {
+        "id": "13-adverse-triage",
+        "page": 177,
+        "xref": 837,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          128.89,
+          523.276,
+          389.627
+        ]
+      },
+      {
+        "id": "photo-04-dropper-hazard",
+        "page": 178,
+        "xref": 841,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          77.89,
+          523.276,
+          338.627
+        ]
+      },
+      {
+        "id": "16-evidence-ladder",
+        "page": 194,
+        "xref": 903,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          77.89,
+          523.276,
+          338.627
+        ]
+      },
+      {
+        "id": "14-release-gates",
+        "page": 210,
+        "xref": 946,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          77.89,
+          523.276,
+          338.627
+        ]
+      },
+      {
+        "id": "photo-01-weighing-audit",
+        "page": 212,
+        "xref": 949,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          77.89,
+          523.276,
+          338.627
+        ]
+      },
+      {
+        "id": "15-eight-formula-map",
+        "page": 214,
+        "xref": 954,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          77.89,
+          523.276,
+          338.627
+        ]
+      },
+      {
+        "id": "08-f2-f8-pair",
+        "page": 243,
+        "xref": 1025,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          77.89,
+          523.276,
+          338.627
+        ]
+      },
+      {
+        "id": "photo-02-phmeter-audit",
+        "page": 271,
+        "xref": 1152,
+        "pixels": [
+          1800,
+          1040
+        ],
+        "rect": [
+          72.0,
+          217.19,
+          523.276,
+          477.927
+        ]
+      }
+    ]
+  },
+  "fonts": {
+    "embedded_subsets": [
+      {
+        "name": "AAAAAA+AcidBookFA-Bold",
+        "type": "TrueType",
+        "glyphs": 291,
+        "bytes": 25708
+      },
+      {
+        "name": "AAAAAA+AcidBookFA-Regular",
+        "type": "TrueType",
+        "glyphs": 295,
+        "bytes": 25412
+      },
+      {
+        "name": "AAAAAB+AcidBookFA-Regular",
+        "type": "TrueType",
+        "glyphs": 89,
+        "bytes": 8120
+      }
+    ],
+    "unused_standard_resources": [
+      "Helvetica"
+    ]
+  },
+  "layout": {
+    "orphan_headings": []
+  },
+  "text_extraction": {
+    "qa_blocks": 2350,
+    "qa_lines": 10530,
+    "expected_token_instances": 96870,
+    "pages_checked_in_two_modes": 302,
+    "minimum_page_characters": {
+      "page": 174,
+      "characters": 368
+    },
+    "maximum_page_characters": {
+      "page": 301,
+      "characters": 3471
+    },
+    "raw_missing_tokens": 0,
+    "geometric_missing_tokens": 0,
+    "outside_page_words": 0,
+    "iso_access_dates": 148,
+    "reversed_iso_dates": 0
+  },
+  "visual": {
+    "thumbnail_pages": 302,
+    "contact_sheets": [
+      "contact-01-pages-001-036.jpg",
+      "contact-02-pages-037-072.jpg",
+      "contact-03-pages-073-108.jpg",
+      "contact-04-pages-109-144.jpg",
+      "contact-05-pages-145-180.jpg",
+      "contact-06-pages-181-216.jpg",
+      "contact-07-pages-217-252.jpg",
+      "contact-08-pages-253-288.jpg",
+      "contact-09-pages-289-302.jpg"
+    ],
+    "full_pages": [
+      "page-001-cover.png",
+      "page-002-title.png",
+      "page-003-legal.png",
+      "page-004-front-author.png",
+      "page-005-front-author-continuation.png",
+      "page-006-reading-guide.png",
+      "page-007-toc-first.png",
+      "page-013-toc-last.png",
+      "page-014-figure-index.png",
+      "page-019-chapter-01.png",
+      "page-021-species-table.png",
+      "page-022-figure-species.png",
+      "page-085-figure-design-space.png",
+      "page-113-ivrt-worked-example.png",
+      "page-138-photo-uv-storage.png",
+      "page-211-workshop-opening.png",
+      "page-215-formula-f1.png",
+      "page-243-figure-f2-f8.png",
+      "page-253-workshop-final-gate.png",
+      "page-295-reference-103.png",
+      "page-302-last-page.png"
+    ],
+    "ink_ratio_min": {
+      "page": 18,
+      "ratio": 0.0288
+    },
+    "ink_ratio_max": {
+      "page": 2,
+      "ratio": 0.914
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "edition_date": "2026-12-12",
+  "render": "Chromium, inline SVG, Vazirmatn regular/bold, 1800×1040 PNG",
+  "policy": "No fixed peel calendar, multiplicative power score, or untested human-use instruction. Staged photographs are explicitly not QC/GMP records.",
+  "count": 22,
+  "figures": [
+    {
+      "id": "01-species-curves",
+      "replaces": "svg/esid-azad-ph-pka.svg",
+      "svg": "images/svg/01-species-curves.svg",
+      "png": "images/figures/01-species-curves.png",
+      "svg_sha256": "ef4b81a5781402b37f1a8b220d884e288830d5417f3a03f2a0f8b184612bc7e1",
+      "sha256": "4eb84291fbb888660171fb66cc52359fd44167792ec780a1f759f461c7849dfe",
+      "bytes": 161043
+    },
+    {
+      "id": "02-skin-delivery",
+      "replaces": "svg/laye-shakhi-piling.svg",
+      "svg": "images/svg/02-skin-delivery.svg",
+      "png": "images/figures/02-skin-delivery.png",
+      "svg_sha256": "31288683b7b5a3351709169310a65d37d6aeaa1434ada70a915561905a8d7309",
+      "sha256": "4086e8a71d501e92365d571554ca4e72458a15bac1c6507672b3d44df44f3abb",
+      "bytes": 143475
+    },
+    {
+      "id": "03-aha-structure",
+      "replaces": "svg/khanvade-aha.svg",
+      "svg": "images/svg/03-aha-structure.svg",
+      "png": "images/figures/03-aha-structure.png",
+      "svg_sha256": "177cb349423bea0f3ae68f4d19a692ab37a4f2f9fc059720163b49a813ba1451",
+      "sha256": "ea369bd8b865cf6e223ef52796bf4cbc9134d7bc118263574b66c655e0f8104f",
+      "bytes": 150919
+    },
+    {
+      "id": "04-bha-follicle-solubility",
+      "replaces": "svg/bha-folicol.svg",
+      "svg": "images/svg/04-bha-follicle-solubility.svg",
+      "png": "images/figures/04-bha-follicle-solubility.png",
+      "svg_sha256": "6f69c563ad8c7f90dc7a693d480614820c7d4d5173aa2c300c04828e35486feb",
+      "sha256": "e4041a395ff5cd0043f277a678918274899ea3bcf310331f6fd76f8d2d772d0d",
+      "bytes": 161145
+    },
+    {
+      "id": "05-gdl-azelaic-models",
+      "replaces": "svg/pha-azelaic.svg",
+      "svg": "images/svg/05-gdl-azelaic-models.svg",
+      "png": "images/figures/05-gdl-azelaic-models.png",
+      "svg_sha256": "0cd253195f6ec4c7e86118717a1f40863d5bac4cebcd5cef3800a18c1472e8db",
+      "sha256": "4edbc98d96934166751c9e674d1a52860ffa026483f648f5d21258ba3b76eeb1",
+      "bytes": 160323
+    },
+    {
+      "id": "06-design-space",
+      "replaces": "svg/seganeh-ghodrat.svg",
+      "svg": "images/svg/06-design-space.svg",
+      "png": "images/figures/06-design-space.png",
+      "svg_sha256": "092b02a7a9ff2f0105a8982c88a7b8158c2021174f3f6589ee12bdb1a79d7536",
+      "sha256": "8fad114917340a4c86f3b85007dd366a9712fabcbfae45cf1b3387711de53aae",
+      "bytes": 153064
+    },
+    {
+      "id": "07-vehicle-map",
+      "replaces": "svg/formol-piling.svg",
+      "svg": "images/svg/07-vehicle-map.svg",
+      "png": "images/figures/07-vehicle-map.png",
+      "svg_sha256": "2c3daa43b5232ec0cb5441dc538ad855ca19590aa55b804b73c54f0b4873b1bf",
+      "sha256": "3427ee9fbee878f4a17c0092d50d7b2eaff93e70f7a4353e6eac5b9741f7d322",
+      "bytes": 166232
+    },
+    {
+      "id": "08-f2-f8-pair",
+      "replaces": "svg/gilikolik-nofuz.svg",
+      "svg": "images/svg/08-f2-f8-pair.svg",
+      "png": "images/figures/08-f2-f8-pair.png",
+      "svg_sha256": "0102bfdaac7faa5bb2913874cdc6f10d30669cee41765f1ea7c6f21d83cf0f37",
+      "sha256": "a8d5a565bc55f6713fbf25890f9364f08ae4d6f6633217a2bc1bcf945cc0f030",
+      "bytes": 141745
+    },
+    {
+      "id": "09-adaptive-tolerance",
+      "replaces": "svg/barnameh-tadriji.svg",
+      "svg": "images/svg/09-adaptive-tolerance.svg",
+      "png": "images/figures/09-adaptive-tolerance.png",
+      "svg_sha256": "f27e2cb6f1b4cdb0a2730224369747cc0df57186d38ca5dd567303b05c5cd41d",
+      "sha256": "bfabe0e0a1a11665808085eb2b414ed6f1b9566ba98078c5bccc5ca828d6a2d0",
+      "bytes": 158646
+    },
+    {
+      "id": "10-cumulative-exposure",
+      "replaces": "svg/piling-gholim-garm.svg",
+      "svg": "images/svg/10-cumulative-exposure.svg",
+      "png": "images/figures/10-cumulative-exposure.png",
+      "svg_sha256": "82813dc27122e3d3c01250dbfed7925a999dd037c3a575b04a75da520ecb6cd8",
+      "sha256": "bee92e3e29d44fe087be9afd6641f67080adfa0327d78a418b28389d174aa807",
+      "bytes": 129498
+    },
+    {
+      "id": "11-acne-pathways",
+      "replaces": "svg/masir-josh-manafez.svg",
+      "svg": "images/svg/11-acne-pathways.svg",
+      "png": "images/figures/11-acne-pathways.png",
+      "svg_sha256": "c1d08badebf5b1a2284820245082ee9995b9d176c424ddbfa2e203a834996fd0",
+      "sha256": "7283b5d329f2c20e486e60eb53080d47243cbabca15c743e561f153dd7215a6d",
+      "bytes": 185845
+    },
+    {
+      "id": "12-pih-controls",
+      "replaces": "svg/jadval-enteghab-piling.svg",
+      "svg": "images/svg/12-pih-controls.svg",
+      "png": "images/figures/12-pih-controls.png",
+      "svg_sha256": "79148ceadcc0c0c03a2739061011296253d58ecde6e9abe8edb93e1866980451",
+      "sha256": "7c2a7315f2d0cd23b05f068cad9e78c3ee9a1d350c99a0422a46f0c03ae46b39",
+      "bytes": 150574
+    },
+    {
+      "id": "13-adverse-triage",
+      "replaces": "svg/azmoon-tahamol.svg",
+      "svg": "images/svg/13-adverse-triage.svg",
+      "png": "images/figures/13-adverse-triage.png",
+      "svg_sha256": "a1129be7e34f6c26b0b2563cc20c413e796bf87191ce29cf26d7cb01100242ab",
+      "sha256": "e168975e9aeaeabe2d8893e2aeb422c00e95a2dbadbc790dad5ed51825c9f915",
+      "bytes": 180196
+    },
+    {
+      "id": "14-release-gates",
+      "replaces": "svg/chahar-ghanoon-piling.svg",
+      "svg": "images/svg/14-release-gates.svg",
+      "png": "images/figures/14-release-gates.png",
+      "svg_sha256": "718f28fe2f360437aaced304091ba3c1251bb6e2d86631c5aef03b8c96548cef",
+      "sha256": "3eaf3008a3bea82e3fc6e9cc6350461f4474d4d07c3017e305c7338848e9d55c",
+      "bytes": 164456
+    },
+    {
+      "id": "15-eight-formula-map",
+      "replaces": "svg/kargah-panj-piling.svg",
+      "svg": "images/svg/15-eight-formula-map.svg",
+      "png": "images/figures/15-eight-formula-map.png",
+      "svg_sha256": "6cbad99619c0322e898461af4054ae977f0e35cb2d42355ad27eaea72e77ebd1",
+      "sha256": "c740b9f8de971eaa0133311edea3d52cf2e10233311e4f37e09c596ca5b822d8",
+      "bytes": 158856
+    },
+    {
+      "id": "16-evidence-ladder",
+      "replaces": "svg/rotin-piling.svg",
+      "svg": "images/svg/16-evidence-ladder.svg",
+      "png": "images/figures/16-evidence-ladder.png",
+      "svg_sha256": "f7af54c1857cb2a15fea338b7269d0bb96160e69923cba8c4fe12119b0bb3575",
+      "sha256": "e2a4bd94fb61b50be7ced1bbf02b97d7d6d33ef8f8fe9df990ce6f9377f5803b",
+      "bytes": 166280
+    },
+    {
+      "id": "photo-01-weighing-audit",
+      "replaces": "baseline staged photograph",
+      "svg": "images/svg/photo-01-weighing-audit.svg",
+      "png": "images/figures/photo-01-weighing-audit.png",
+      "svg_sha256": "0f7669212b5651dedc0f7c7a1e66c471a62766ee91c265048f5eb77a6ae5c71b",
+      "sha256": "ef81d20eb1dbc36bba91a9deeefcd21eefddd51205035adfe6fef5884089b738",
+      "bytes": 692969
+    },
+    {
+      "id": "photo-02-phmeter-audit",
+      "replaces": "baseline staged photograph",
+      "svg": "images/svg/photo-02-phmeter-audit.svg",
+      "png": "images/figures/photo-02-phmeter-audit.png",
+      "svg_sha256": "7b55bca26d96c67b1ace9592078ef1cf04c0a5bf51c5c0b420a800e366419771",
+      "sha256": "8f7a261a9c1ceaa70c5334262fd31b16f94d5c1ffcd1bcdb337f96e856cd6e8d",
+      "bytes": 969264
+    },
+    {
+      "id": "photo-03-pads-audit",
+      "replaces": "baseline staged photograph",
+      "svg": "images/svg/photo-03-pads-audit.svg",
+      "png": "images/figures/photo-03-pads-audit.png",
+      "svg_sha256": "92a2e53c32e74df0276d42d87ef3dcfbdd3f261d2285794ee65b1f2ea921449d",
+      "sha256": "8b67909a934ced8830cd90ddf921a3747da26660c258432eebaa5ba895d3d283",
+      "bytes": 609032
+    },
+    {
+      "id": "photo-04-dropper-hazard",
+      "replaces": "baseline staged photograph",
+      "svg": "images/svg/photo-04-dropper-hazard.svg",
+      "png": "images/figures/photo-04-dropper-hazard.png",
+      "svg_sha256": "16124d7ec7d8b1ca1c633a9d14b083a2b997d70f9f64e00f4a019fb89becbd54",
+      "sha256": "c5e48548434630b6feb99178b826532617309ae05d378f02784e8ac8bb63c7eb",
+      "bytes": 649049
+    },
+    {
+      "id": "photo-05-barrier-pack",
+      "replaces": "baseline staged photograph",
+      "svg": "images/svg/photo-05-barrier-pack.svg",
+      "png": "images/figures/photo-05-barrier-pack.png",
+      "svg_sha256": "5f4197fd0708bc9691d0d345a7ea6c4dbdf07e1df0abe4f0f4cb8822e3512997",
+      "sha256": "cba32f10031cfb42d8529e549e7a9938846dd50d32066c9c7ac51f5453f962ab",
+      "bytes": 660255
+    },
+    {
+      "id": "photo-06-sun-storage",
+      "replaces": "baseline staged photograph",
+      "svg": "images/svg/photo-06-sun-storage.svg",
+      "png": "images/figures/photo-06-sun-storage.png",
+      "svg_sha256": "c75e62666d17f680bcd7b8a849d2a055b69953af7335c255583d85eec28a902b",
+      "sha256": "d795e0f6b26cc3a703f754a170cabe4537ec2d49d542d412e56b2f3fae2e1da4",
+      "bytes": 1003476
+    }
+  ]
+}

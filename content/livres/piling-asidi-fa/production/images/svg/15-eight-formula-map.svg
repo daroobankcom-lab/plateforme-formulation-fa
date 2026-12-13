@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+<title>نقشهٔ هشت فرمول کارگاه: هر فرمول یک مسئلهٔ کنترل کیفیت</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5B6B64"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A34838"/></marker></defs>
+<rect width="900" height="520" fill="#FAF7F2"/>
+<rect x="858" y="18" width="20" height="3" rx="1.5" fill="#B88D51"/>
+<text x="450.00" y="42.00" font-size="22" text-anchor="middle" fill="#22302B" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">نقشهٔ هشت فرمول کارگاه: هر فرمول یک مسئلهٔ کنترل کیفیت</text>
+<text x="450.00" y="66.00" font-size="12.5" text-anchor="middle" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">همهٔ فرمول‌ها پیشنهادی و آزمون‌نشده‌اند؛ تمرکز کارگاه بر محاسبه و طراحی آزمون است، نه نسخهٔ آمادهٔ فروش</text>
+<rect x="684" y="88" width="198" height="154" rx="12" fill="#FFFFFF" stroke="#245B47" stroke-width="1.2"/>
+<rect x="684" y="88" width="198" height="34" rx="12" fill="#E7F1EB" stroke="#245B47" stroke-width="1.2"/>
+<text x="864.00" y="111.00" font-size="12.5" text-anchor="start" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">⁦F1⁩ · آزمون‌نشده</text>
+<text x="864.00" y="145.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="698,129,166,48">لوسیون بدن لاکتیک ۵٪ فعال</text>
+<line x1="700" y1="187" x2="866" y2="187" stroke="#E8E1D6" stroke-width="0.8"/>
+<text x="864.00" y="207.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="698,192,166,40">⁦CQA⁩: معادل ⁦AHA⁩ + پایداری</text>
+<text x="864.00" y="224.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="698,192,166,40">امولسیون</text>
+<rect x="468" y="88" width="198" height="154" rx="12" fill="#FFFFFF" stroke="#245B47" stroke-width="1.2"/>
+<rect x="468" y="88" width="198" height="34" rx="12" fill="#E7F1EB" stroke="#245B47" stroke-width="1.2"/>
+<text x="648.00" y="111.00" font-size="12.5" text-anchor="start" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">⁦F2⁩ · آزمون‌نشده</text>
+<text x="648.00" y="145.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="482,129,166,48">ژل گلیکولیک ۵٪ — طراحی</text>
+<text x="648.00" y="165.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="482,129,166,48">⁦pH ۳٫۶⁩</text>
+<line x1="484" y1="187" x2="650" y2="187" stroke="#E8E1D6" stroke-width="0.8"/>
+<text x="648.00" y="207.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="482,192,166,40">⁦CQA⁩: زوج ⁦pH 3.6⁩ + رئولوژی</text>
+<rect x="252" y="88" width="198" height="154" rx="12" fill="#FFFFFF" stroke="#A34838" stroke-width="1.2"/>
+<rect x="252" y="88" width="198" height="34" rx="12" fill="#F8EAE5" stroke="#A34838" stroke-width="1.2"/>
+<text x="432.00" y="111.00" font-size="12.5" text-anchor="start" fill="#A34838" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">⁦F3⁩ · آزمون‌نشده</text>
+<text x="432.00" y="145.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="266,129,166,48">تونر هیدروالکلی سالیسیلیک</text>
+<text x="432.00" y="165.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="266,129,166,48">۱٪</text>
+<line x1="268" y1="187" x2="434" y2="187" stroke="#E8E1D6" stroke-width="0.8"/>
+<text x="432.00" y="207.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="266,192,166,40">⁦CQA⁩: تبخیر اتانول + بلور نوک</text>
+<rect x="36" y="88" width="198" height="154" rx="12" fill="#FFFFFF" stroke="#A97D3F" stroke-width="1.2"/>
+<rect x="36" y="88" width="198" height="34" rx="12" fill="#F3EBDD" stroke="#A97D3F" stroke-width="1.2"/>
+<text x="216.00" y="111.00" font-size="12.5" text-anchor="start" fill="#A97D3F" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">⁦F4⁩ · آزمون‌نشده</text>
+<text x="216.00" y="145.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="50,129,166,48">ژل‌سرم گلوکونولاکتون ۸٪</text>
+<line x1="52" y1="187" x2="218" y2="187" stroke="#E8E1D6" stroke-width="0.8"/>
+<text x="216.00" y="207.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="50,192,166,40">⁦CQA⁩: سینتیک هیدرولیز ⁦GDL⁩</text>
+<rect x="684" y="262" width="198" height="154" rx="12" fill="#FFFFFF" stroke="#725A86" stroke-width="1.2"/>
+<rect x="684" y="262" width="198" height="34" rx="12" fill="#F0EBF4" stroke="#725A86" stroke-width="1.2"/>
+<text x="864.00" y="285.00" font-size="12.5" text-anchor="start" fill="#725A86" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">⁦F5⁩ · آزمون‌نشده</text>
+<text x="864.00" y="319.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="698,303,166,48">کرم سوسپانسیون آزلائیک</text>
+<text x="864.00" y="339.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="698,303,166,48">اسید ۱۰٪</text>
+<line x1="700" y1="361" x2="866" y2="361" stroke="#E8E1D6" stroke-width="0.8"/>
+<text x="864.00" y="381.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="698,366,166,40">⁦CQA⁩: ⁦D90⁩ و یکنواختی ذره</text>
+<rect x="468" y="262" width="198" height="154" rx="12" fill="#FFFFFF" stroke="#3D6382" stroke-width="1.2"/>
+<rect x="468" y="262" width="198" height="34" rx="12" fill="#E9F0F5" stroke="#3D6382" stroke-width="1.2"/>
+<text x="648.00" y="285.00" font-size="12.5" text-anchor="start" fill="#3D6382" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">⁦F6⁩ · آزمون‌نشده</text>
+<text x="648.00" y="319.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="482,303,166,48">سرم ماندلیک اسید ۵٪</text>
+<line x1="484" y1="361" x2="650" y2="361" stroke="#E8E1D6" stroke-width="0.8"/>
+<text x="648.00" y="381.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="482,366,166,40">⁦CQA⁩: بلور پس از نگهداری + جرم</text>
+<text x="648.00" y="398.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="482,366,166,40">پمپ</text>
+<rect x="252" y="262" width="198" height="154" rx="12" fill="#FFFFFF" stroke="#245B47" stroke-width="1.2"/>
+<rect x="252" y="262" width="198" height="34" rx="12" fill="#E7F1EB" stroke="#245B47" stroke-width="1.2"/>
+<text x="432.00" y="285.00" font-size="12.5" text-anchor="start" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">⁦F7⁩ · آزمون‌نشده</text>
+<text x="432.00" y="319.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="266,303,166,48">ژل‌ماسک شستنی لاکتیک ۶٪</text>
+<line x1="268" y1="361" x2="434" y2="361" stroke="#E8E1D6" stroke-width="0.8"/>
+<text x="432.00" y="381.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="266,366,166,40">⁦CQA⁩: کائولن + شست‌وشو/زمان</text>
+<text x="432.00" y="398.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="266,366,166,40">تماس</text>
+<rect x="36" y="262" width="198" height="154" rx="12" fill="#FFFFFF" stroke="#3D6382" stroke-width="1.2"/>
+<rect x="36" y="262" width="198" height="34" rx="12" fill="#E9F0F5" stroke="#3D6382" stroke-width="1.2"/>
+<text x="216.00" y="285.00" font-size="12.5" text-anchor="start" fill="#3D6382" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">⁦F8⁩ · آزمون‌نشده</text>
+<text x="216.00" y="319.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="50,303,166,48">ژل گلیکولیک ۵٪ — طراحی</text>
+<text x="216.00" y="339.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="50,303,166,48">⁦pH ۴٫۰⁩</text>
+<line x1="52" y1="361" x2="218" y2="361" stroke="#E8E1D6" stroke-width="0.8"/>
+<text x="216.00" y="381.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="50,366,166,40">⁦CQA⁩: زوج ⁦pH 4.0⁩ + جرم پمپ</text>
+<rect x="24" y="455" width="852" height="48" rx="10" fill="#F8EAE5" stroke="#E4B9AE" stroke-width="1.2"/>
+<text x="858.00" y="476.00" font-size="11.5" text-anchor="start" fill="#A34838" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="36,461,828,36">دادهٔ مادرِ هشت فرمول — جمع هر فرمول ۱۰۰٫۰۰٪ و ⁦verifier⁩ مستقل پاس شده است. این کنترل ریاضی، اعتبارسنجی محصول نیست.</text>
+</svg>

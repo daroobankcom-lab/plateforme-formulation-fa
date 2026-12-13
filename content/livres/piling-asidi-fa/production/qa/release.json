@@ -1,0 +1,49 @@
+{
+  "status": "pass",
+  "scope": "Editorial and technical QA for candidate integration; not laboratory or market release.",
+  "edition_date": "2026-12-12",
+  "base_commit": "d3fced2e8f6096f455af750de3ba1f65ee9b1a9e",
+  "branch": "arena/1a84076b-plateforme-formulation-fa",
+  "deliverables": {
+    "piling-asidi-fa.pdf": "d801c94cf6d7253e5685b80039700f283ff9cd06d6ee72aa002a4ecb68c3f1be",
+    "piling-asidi-fa.html": "29a31affe2c6cb6098c94572b431909afad6f71f68ba0d2b174bc5cc029f2254",
+    "formules.json": "eb0a8f14bf62e5b86175db80eae623ca831654711ea0c6874b1fc2590eac73bb"
+  },
+  "metrics": {
+    "chapters": 18,
+    "blocks": 1378,
+    "pdf_pages": 223,
+    "pdf_tables": 87,
+    "manuscript_tables": 85,
+    "figures": 22,
+    "formulas": 8,
+    "sources": 123,
+    "citation_tokens": 240,
+    "printed_citation_links": 371,
+    "pdf_citation_tokens_intact": 240,
+    "html_responsive_layout_checks": 15
+  },
+  "gates": {
+    "baseline_unchanged": true,
+    "catalog_untouched": true,
+    "formula_verification": "PASS: 8 exact 100.00% formulas; assay, NaOH, water/reaction mass, coupled GDL, diprotic azelaic, pair F2/F8 and solubility screens",
+    "font_and_asset_check": "OK AcidBookFA-Regular.ttf: 5134 cmap entries",
+    "content_audit": "pass",
+    "html_browser_offline": "pass",
+    "pdf_document_independent_qa": "pass",
+    "pdf_two_independent_builds_byte_identical": true
+  },
+  "laboratory_release": {
+    "tested": false,
+    "human_use_allowed": false,
+    "sale_allowed": false
+  },
+  "commercial_release_prerequisites": [
+    "Complete formula-specific stability, microbiological/challenge, packaging and safety validation.",
+    "Repeat live market-specific regulatory checks on the actual commercial release date.",
+    "Update the platform catalog deliberately if this candidate is later promoted to the public edition."
+  ],
+  "production_tree_sha256": "bcbcef73c945223ad34efda66afa84ab864d421722c6f54bf15668f166ae2a16",
+  "pipeline_tree_sha256": "a3e26a7ead22f4d6923e0e776a0aa65529b04ce5909aaa64fee7ac64aee3a22f",
+  "source_audit_sha256": "45be8aa601656f96d5b25615e6bc2025b6739e9a2fd39a62da44b396460a65eb"
+}
