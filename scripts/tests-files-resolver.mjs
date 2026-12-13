@@ -73,7 +73,7 @@ try {
 
   assert.equal(filesModule.typeMime("book.pdf"), "application/pdf");
   assert.equal(filesModule.typeMime("book.epub"), "application/epub+zip");
-  console.log("✔ tests-files-resolver: 9 assertions passed");
+  console.log("✔ tests-files-resolver: 11 assertions passed");
 } finally {
   process.chdir(originalCwd);
   fs.rmSync(tempRoot, { recursive: true, force: true });
