@@ -6,9 +6,9 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن، ۱۶ شکل و ۶ تصویر آموزشی و طرح جلد — ۱۰۶ صفحه (اندازه‌گیری‌شده)",
+  "statut": "نسخهٔ کامل — متن، ۱۶ شکل و ۶ تصویر آموزشی و طرح جلد — ۱۰۴ صفحه (اندازه‌گیری‌شده)",
   "cible": "فرمولاتورها، آرایشگران و سالن‌ها، دانشجویان، مشاوران فروش و مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "objectifPages": "۱۰۴ صفحه A4 — نسخهٔ پذیرفتهٔ انتشار",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -65,11 +65,11 @@
   "notesImages": "۱۶ شکل SVG با برچسب فارسی بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیست و یکم» با نگارهٔ فولیکول، برگ رزماری، قطره و خط پوست سر.",
   "couverture": "images/couverture/couverture.jpg",
   "stats": {
-    "mots": 23612,
-    "tableaux": 138,
+    "mots": 22662,
+    "tableaux": 31,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 106,
-    "pagesReellesPdf": 106
+    "pagesReelles": 104,
+    "pagesReellesPdf": 104
   }
 }

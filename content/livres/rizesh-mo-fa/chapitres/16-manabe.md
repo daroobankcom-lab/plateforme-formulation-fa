@@ -59,7 +59,7 @@
 ۱۹. Dhurat R, Chitallia J, May TW, et al. An open-label randomized multicenter study
     assessing the noninferiority of a caffeine-based topical liquid 0.2% versus
     minoxidil 5% solution in male androgenetic alopecia. *Skin Pharmacol Physiol*.
-    2017;30(6):298–305. doi:10.1159/000480526
+    2017;30(6):298–305. doi:10.1159/000481141
 ۲۰. Caffeine as an active ingredient in cosmetic preparations against hair loss: a
     systematic review of available clinical evidence. *Healthcare (Basel)*.
     2025;13(4):395. doi:10.3390/healthcare13040395
@@ -67,6 +67,17 @@
     production. *J Cosmet Laser Ther*. 2006;8(2):96–101.
 ۲۲. Suchonwanit P, Thammarucha S, Leerunyakul K. Minoxidil and its use in hair
     disorders: a review. *Drug Des Devel Ther*. 2019;13:2777–2786.
+۲۲ب. Lueangarun S, Panchaprateep R. An herbal extract combination (biochanin A,
+    acetyl tetrapeptide-3, and ginseng extracts) versus 3% minoxidil solution for
+    the treatment of androgenetic alopecia: a 24-week, prospective, randomized,
+    triple-blind, controlled trial. *J Clin Aesthet Dermatol*.
+    2020;13(10):32–37. PMID: 33584955.
+۲۲ج. Joerg L, et al. Peptides for hair growth and treatment of hair loss and
+    alopecia: a systematic review. *J Drugs Dermatol*.
+    2026;25(11):1026–1032. doi:10.36849/JDD.9736
+۲۲د. Stamatiadis D, Bulteau-Portois MC, Mowszowicz I. Inhibition of 5
+    alpha-reductase activity in human skin by zinc and azelaic acid. *Br J
+    Dermatol*. 1988;119(5):627–632. doi:10.1111/j.1365-2133.1988.tb03474.x
 
 ## ۱۶-۵ مقالات: گیاهان، مکمل‌ها و تغذیه
 
@@ -135,6 +146,10 @@
 ۴۴. Regulation (EC) No 1223/2009 (consolidated text) — مقررات محصول آرایشی اروپا.
 ۴۵. Commission Regulation (EU) No 655/2013 — معیار مشترک ادعاها.
 ۴۶. Commission Regulation (EU) 2021/1902 — ممنوعیت Zinc Pyrithione.
+۴۶ب. Commission Regulation (EU) 2023/1545 — افزودن ۵۶ آلرژنِ عطریِ جدید به
+    پیوست III مقررات (EC) 1223/2009 (آستانهٔ برچسب‌گذاری: ۰٫۰۰۱٪ ماندنی،
+    ۰٫۰۱٪ شوینده؛ مهلتِ نوین: ۳۱ ژوئیهٔ ۲۰۲۶ برای عرضه، ۳۱ ژوئیهٔ ۲۰۲۸ برای
+    توزیعِ موجودی).
 ۴۷. مرجع رسمی مقررات مواد و ادعاها در بازار هدف.
 
 ## ۱۶-۹ یادداشت روش‌شناختی

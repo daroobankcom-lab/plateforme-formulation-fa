@@ -1,0 +1,1068 @@
+{
+  "schema_version": 1,
+  "generated_by": "scripts/piling-asidi-fa/build_formulas.py",
+  "batch_basis_g": 100,
+  "status": "پیشنهادی و آزمایش‌نشده",
+  "warning": "هیچ‌یک ساخته یا روی انسان آزمون نشده‌اند؛ جمع ۱۰۰٪ گواه ایمنی یا پایداری نیست.",
+  "formulas": [
+    {
+      "id": "F1",
+      "title": "لوسیون بدن لاکتیک ۵٪ فعال",
+      "format": "امولسیون O/W ماندگار روی بدن",
+      "ph_specification": "۳٫۹ تا ۴٫۱ در ۲۵ °C پس از ۲۴ ساعت؛ معیار آزمون، نه عدد اندازه‌گیری‌شده",
+      "ingredients": [
+        {
+          "phase": "A",
+          "inci": "Aqua (Water)",
+          "percent": "57.05",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "حلال و جبران جرم تا ۱۰۰٫۰۰٪؛ آب دی‌یونیزه"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "percent": "4.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "مرطوب‌کننده"
+        },
+        {
+          "phase": "A",
+          "inci": "Propanediol",
+          "percent": "4.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "هومکتانت و کمک‌حلال"
+        },
+        {
+          "phase": "A",
+          "inci": "Lactic Acid (محلول ۸۸٪)",
+          "percent": "5.68",
+          "assay_fraction": "0.88",
+          "known_water_fraction": "0.12",
+          "role": "اسید آلفا‌هیدروکسی؛ ورودی اسید فعال",
+          "active_key": "lactic"
+        },
+        {
+          "phase": "A",
+          "inci": "Panthenol",
+          "percent": "0.50",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "عامل مرطوب‌کننده/تسکین‌دهندهٔ کمکی"
+        },
+        {
+          "phase": "B",
+          "inci": "Caprylic/Capric Triglyceride",
+          "percent": "5.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "امولیانت"
+        },
+        {
+          "phase": "B",
+          "inci": "Squalane",
+          "percent": "3.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "امولیانت سبک"
+        },
+        {
+          "phase": "B",
+          "inci": "Cetearyl Alcohol",
+          "percent": "3.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "هم‌امولسیفیایر و سازندهٔ ساختار"
+        },
+        {
+          "phase": "B",
+          "inci": "Polysorbate 60",
+          "percent": "2.20",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "امولسیفیایر غیریونی"
+        },
+        {
+          "phase": "B",
+          "inci": "Sorbitan Stearate",
+          "percent": "1.30",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "هم‌امولسیفیایر غیریونی"
+        },
+        {
+          "phase": "C",
+          "inci": "Hydroxyethylcellulose",
+          "percent": "0.40",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "پایدارکنندهٔ رئولوژی غیریونی"
+        },
+        {
+          "phase": "D",
+          "inci": "Phenoxyethanol (and) Ethylhexylglycerin (ترکیب ۹۰/۱۰)",
+          "percent": "1.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "سامانهٔ نگهدارندهٔ نامزد؛ اثربخشی بدون چلنج‌تست اثبات نشده",
+          "note": "۰٫۹۰٪ فنوکسی‌اتانول در محصول نهایی؛ حدود بازار هدف جداگانه بررسی شود"
+        },
+        {
+          "phase": "D",
+          "inci": "Sodium Hydroxide (محلول ۱۰٪ وزنی/وزنی)",
+          "percent": "12.87",
+          "assay_fraction": "0.10",
+          "known_water_fraction": "0.90",
+          "role": "شارژ آغازین تنظیم pH؛ مقدار نهایی فقط با سند بازبینی‌شدهٔ بچ"
+        }
+      ],
+      "acid_model": {
+        "type": "ideal_monoprotic_hh",
+        "active_key": "lactic",
+        "molecular_weight_g_mol": 90.08,
+        "pKa_25C": 3.86,
+        "design_target_pH": 4.0,
+        "stoichiometric_estimate_pH_from_rounded_charge": 3.9999,
+        "active_input_g_per_100g": 4.9984,
+        "total_acid_mmol_per_100g": 55.488,
+        "unionized_fraction": 0.42015,
+        "unionized_acid_g_per_100g": 2.1001,
+        "neutralized_fraction": 0.57985,
+        "remaining_unionized_acid_mmol_per_100g": 23.313,
+        "incremental_buffer_mmol_NaOH_per_100g_per_pH": 31.127,
+        "reaction_water_g_per_100g": 0.5796,
+        "scope": "فعل‌وانفع‌ها یک، بدون یون‌های دیگر، بدون تصحیح قدرت یونی و چگالی؛ تخمین طراحی، نه نتیجهٔ دستگاه pH"
+      },
+      "mass_audit": {
+        "total_percent": "100.00",
+        "added_water_percent": "57.05",
+        "known_water_before_reaction_g_per_100g": 12.2646,
+        "reaction_water_g_per_100g": 0.5796,
+        "known_water_plus_net_reaction_g_per_100g": 12.8442,
+        "water_accounting_limit": "رطوبت نامعلوم پودرها و آب غیرآزاد لحاظ نشده؛ جایگزین Karl Fischer نیست"
+      },
+      "status": "پیشنهادی و آزمایش‌نشده",
+      "laboratory_release": {
+        "tested": false,
+        "human_use_allowed": false,
+        "sale_allowed": false,
+        "required": [
+          "اندازه‌گیری pH با روش و دمای معتبر",
+          "پایداری و سازگاری بسته‌بندی",
+          "ارزیابی حفاظت میکروبی و حدود میکروبی",
+          "کنترل رئولوژی/فاز/بلور",
+          "ارزیابی ایمنی محصول نهایی و اثبات ادعا",
+          "بازبینی مقررات بازار هدف"
+        ]
+      }
+    },
+    {
+      "id": "F2",
+      "title": "ژل گلیکولیک ۵٪ — طراحی pH ۳٫۶",
+      "format": "ژل‌سرم آبی ماندگار؛ عضو زوج کنترل‌شدهٔ گلیکولیک",
+      "controlled_pair": "F2/F8",
+      "ph_specification": "هدف طراحی 3.6؛ دامنهٔ آزمون ±۰٫۱۰ در ۲۵ °C پس از ۲۴ ساعت",
+      "ingredients": [
+        {
+          "phase": "A",
+          "inci": "Aqua (Water)",
+          "percent": "73.25",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "حلال و جبران جرم تا ۱۰۰٫۰۰٪؛ آب دی‌یونیزه"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "percent": "3.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "مرطوب‌کننده"
+        },
+        {
+          "phase": "A",
+          "inci": "Propanediol",
+          "percent": "5.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "هومکتانت و کمک‌حلال"
+        },
+        {
+          "phase": "A",
+          "inci": "Betaine",
+          "percent": "2.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "هومکتانت اسمولیت"
+        },
+        {
+          "phase": "A",
+          "inci": "Panthenol",
+          "percent": "0.50",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "مرطوب‌کنندهٔ کمکی"
+        },
+        {
+          "phase": "C",
+          "inci": "Hydroxyethylcellulose",
+          "percent": "0.45",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "ژل‌کنندهٔ غیریونی"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycolic Acid (خلوص ۹۹٪)",
+          "percent": "5.05",
+          "assay_fraction": "0.99",
+          "known_water_fraction": "0",
+          "role": "اسید آلفا‌هیدروکسی؛ ورودی یکسان در F2 و F8",
+          "active_key": "glycolic"
+        },
+        {
+          "phase": "D",
+          "inci": "Phenoxyethanol (and) Ethylhexylglycerin (ترکیب ۹۰/۱۰)",
+          "percent": "1.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "سامانهٔ نگهدارندهٔ نامزد؛ اثربخشی بدون چلنج‌تست اثبات نشده",
+          "note": "۰٫۹۰٪ فنوکسی‌اتانول در محصول نهایی؛ حدود بازار هدف جداگانه بررسی شود"
+        },
+        {
+          "phase": "D",
+          "inci": "Sodium Hydroxide (محلول ۱۰٪ وزنی/وزنی)",
+          "percent": "9.75",
+          "assay_fraction": "0.10",
+          "known_water_fraction": "0.90",
+          "role": "شارژ آغازین تنظیم pH؛ مقدار نهایی فقط با سند بازبینی‌شدهٔ بچ"
+        }
+      ],
+      "acid_model": {
+        "type": "ideal_monoprotic_hh",
+        "active_key": "glycolic",
+        "molecular_weight_g_mol": 76.05,
+        "pKa_25C": 3.83,
+        "design_target_pH": 3.6,
+        "stoichiometric_estimate_pH_from_rounded_charge": 3.6003,
+        "active_input_g_per_100g": 4.9995,
+        "total_acid_mmol_per_100g": 65.74,
+        "unionized_fraction": 0.62922,
+        "unionized_acid_g_per_100g": 3.1458,
+        "neutralized_fraction": 0.37078,
+        "remaining_unionized_acid_mmol_per_100g": 41.365,
+        "incremental_buffer_mmol_NaOH_per_100g_per_pH": 35.315,
+        "reaction_water_g_per_100g": 0.4391,
+        "scope": "فعل‌وانفع‌ها یک، بدون یون‌های دیگر، بدون تصحیح قدرت یونی و چگالی؛ تخمین طراحی، نه نتیجهٔ دستگاه pH"
+      },
+      "mass_audit": {
+        "total_percent": "100.00",
+        "added_water_percent": "73.25",
+        "known_water_before_reaction_g_per_100g": 8.775,
+        "reaction_water_g_per_100g": 0.4391,
+        "known_water_plus_net_reaction_g_per_100g": 9.2141,
+        "water_accounting_limit": "رطوبت نامعلوم پودرها و آب غیرآزاد لحاظ نشده؛ جایگزین Karl Fischer نیست"
+      },
+      "status": "پیشنهادی و آزمایش‌نشده",
+      "laboratory_release": {
+        "tested": false,
+        "human_use_allowed": false,
+        "sale_allowed": false,
+        "required": [
+          "اندازه‌گیری pH با روش و دمای معتبر",
+          "پایداری و سازگاری بسته‌بندی",
+          "ارزیابی حفاظت میکروبی و حدود میکروبی",
+          "کنترل رئولوژی/فاز/بلور",
+          "ارزیابی ایمنی محصول نهایی و اثبات ادعا",
+          "بازبینی مقررات بازار هدف"
+        ]
+      }
+    },
+    {
+      "id": "F3",
+      "title": "تونر هیدروالکلی سالیسیلیک ۱٪",
+      "format": "محلول ماندگار کم‌ویسکوز؛ درب Flip-top، هرگز اسپری مه‌پاش",
+      "ph_specification": "شارژ محاسبه‌شده برای pH آبی ۳٫۳؛ pH ظاهری محلول الکلی و روش رقیق‌سازی باید جداگانه اعتبارسنجی شود",
+      "ingredients": [
+        {
+          "phase": "A",
+          "inci": "Aqua (Water)",
+          "percent": "48.07",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "حلال و جبران جرم تا ۱۰۰٫۰۰٪؛ آب دی‌یونیزه"
+        },
+        {
+          "phase": "B",
+          "inci": "Alcohol Denat. (اتانول ۹۶٪ وزنی/وزنی)",
+          "percent": "36.46",
+          "assay_fraction": "0.96",
+          "known_water_fraction": "0.04",
+          "role": "هم‌حلال؛ ۳۵٫۰۰ گرم اتانول خالص در ۱۰۰ گرم"
+        },
+        {
+          "phase": "B",
+          "inci": "Propylene Glycol",
+          "percent": "8.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "هم‌حلال و هومکتانت"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "percent": "3.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "کاهش حس خشکی؛ تضمین‌کنندهٔ تحمل نیست"
+        },
+        {
+          "phase": "B",
+          "inci": "Salicylic Acid (خلوص ۹۹٫۵٪)",
+          "percent": "1.01",
+          "assay_fraction": "0.995",
+          "known_water_fraction": "0",
+          "role": "اورتوهیدروکسی‌بنزوئیک اسید؛ لایه‌بردار/کومدولیتیک نامزد",
+          "active_key": "salicylic"
+        },
+        {
+          "phase": "A",
+          "inci": "Panthenol",
+          "percent": "0.50",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "مرطوب‌کنندهٔ کمکی"
+        },
+        {
+          "phase": "D",
+          "inci": "Phenoxyethanol (and) Ethylhexylglycerin (ترکیب ۹۰/۱۰)",
+          "percent": "1.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "سامانهٔ نگهدارندهٔ نامزد؛ اثربخشی بدون چلنج‌تست اثبات نشده",
+          "note": "۰٫۹۰٪ فنوکسی‌اتانول در محصول نهایی؛ حدود بازار هدف جداگانه بررسی شود"
+        },
+        {
+          "phase": "D",
+          "inci": "Sodium Hydroxide (محلول ۱۰٪ وزنی/وزنی)",
+          "percent": "1.96",
+          "assay_fraction": "0.10",
+          "known_water_fraction": "0.90",
+          "role": "شارژ آغازین تنظیم pH؛ مقدار نهایی فقط با سند بازبینی‌شدهٔ بچ"
+        }
+      ],
+      "acid_model": {
+        "type": "ideal_monoprotic_hh",
+        "active_key": "salicylic",
+        "molecular_weight_g_mol": 138.12,
+        "pKa_25C": 2.985,
+        "design_target_pH": 3.3,
+        "stoichiometric_estimate_pH_from_rounded_charge": 3.2994,
+        "active_input_g_per_100g": 1.00495,
+        "total_acid_mmol_per_100g": 7.276,
+        "unionized_fraction": 0.32655,
+        "unionized_acid_g_per_100g": 0.3282,
+        "neutralized_fraction": 0.67345,
+        "remaining_unionized_acid_mmol_per_100g": 2.376,
+        "incremental_buffer_mmol_NaOH_per_100g_per_pH": 3.684,
+        "reaction_water_g_per_100g": 0.0883,
+        "scope": "شارژ اولیه بر پایهٔ pKa آبی؛ pKa و pH ظاهری در حدود ۳۵٪ اتانول تغییر می‌کند و مدل آبی برای ادعای FAV نهایی کافی نیست"
+      },
+      "solubility_screen": {
+        "reference": "Akay S et al. Int J Thermophys. 2023;44:121. DOI: 10.1007/s10765-023-03224-z",
+        "binary_reference_ethanol_mass_fraction": 0.4,
+        "experimental_mole_fraction_solubility_293_15K": 0.00446,
+        "experimental_mole_fraction_solubility_298_15K": 0.00526,
+        "final_unionized_acid_estimate_percent": 0.3282,
+        "caution": "پروپیلن‌گلیکول به‌صورت اعتبار حلالیت حساب نشده؛ رقت با آب، افت pH، تبخیر اتانول و سرما می‌توانند بلور بدهند",
+        "binary_mass_solubility_percent_20C": 2.532,
+        "binary_mass_solubility_percent_25C": 2.975,
+        "vant_Hoff_extrapolated_mass_solubility_percent_5C_NOT_MEASURED": 1.503,
+        "ideal_unionized_to_experimental_20C_ratio": 0.13,
+        "ideal_unionized_to_extrapolated_5C_ratio": 0.218
+      },
+      "mass_audit": {
+        "total_percent": "100.00",
+        "added_water_percent": "48.07",
+        "known_water_before_reaction_g_per_100g": 3.2224,
+        "reaction_water_g_per_100g": 0.0883,
+        "known_water_plus_net_reaction_g_per_100g": 3.3107,
+        "water_accounting_limit": "رطوبت نامعلوم پودرها و آب غیرآزاد لحاظ نشده؛ جایگزین Karl Fischer نیست"
+      },
+      "status": "پیشنهادی و آزمایش‌نشده",
+      "laboratory_release": {
+        "tested": false,
+        "human_use_allowed": false,
+        "sale_allowed": false,
+        "required": [
+          "اندازه‌گیری pH با روش و دمای معتبر",
+          "پایداری و سازگاری بسته‌بندی",
+          "ارزیابی حفاظت میکروبی و حدود میکروبی",
+          "کنترل رئولوژی/فاز/بلور",
+          "ارزیابی ایمنی محصول نهایی و اثبات ادعا",
+          "بازبینی مقررات بازار هدف"
+        ]
+      }
+    },
+    {
+      "id": "F4",
+      "title": "ژل‌سرم گلوکونولاکتون ۸٪",
+      "format": "ژل‌سرم آبی ماندگار با pH وابسته به زمان",
+      "ph_specification": "هدف ۳٫۸ ± ۰٫۱۵ در ۲۵ °C پس از ۷۲ ساعت؛ خواندن لحظه‌ای معیار آزادسازی نیست",
+      "ingredients": [
+        {
+          "phase": "A",
+          "inci": "Aqua (Water)",
+          "percent": "71.41",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "حلال و جبران جرم تا ۱۰۰٫۰۰٪؛ آب دی‌یونیزه"
+        },
+        {
+          "phase": "A",
+          "inci": "Gluconolactone (GDL، خلوص ۹۹٫۵٪)",
+          "percent": "8.04",
+          "assay_fraction": "0.995",
+          "known_water_fraction": "0",
+          "role": "لاکتون حلقوی؛ منبع دینامیک اسید گلوکونیک",
+          "active_key": "gdl"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "percent": "3.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "مرطوب‌کننده"
+        },
+        {
+          "phase": "A",
+          "inci": "Propanediol",
+          "percent": "4.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "هومکتانت"
+        },
+        {
+          "phase": "A",
+          "inci": "Betaine",
+          "percent": "2.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "اسمولیت"
+        },
+        {
+          "phase": "A",
+          "inci": "Panthenol",
+          "percent": "0.50",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "مرطوب‌کنندهٔ کمکی"
+        },
+        {
+          "phase": "C",
+          "inci": "Hydroxyethylcellulose",
+          "percent": "0.60",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "ژل‌کنندهٔ غیریونی؛ افت ویسکوزیته با نمک باید سنجیده شود"
+        },
+        {
+          "phase": "D",
+          "inci": "Phenoxyethanol (and) Ethylhexylglycerin (ترکیب ۹۰/۱۰)",
+          "percent": "1.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "سامانهٔ نگهدارندهٔ نامزد؛ اثربخشی بدون چلنج‌تست اثبات نشده",
+          "note": "۰٫۹۰٪ فنوکسی‌اتانول در محصول نهایی؛ حدود بازار هدف جداگانه بررسی شود"
+        },
+        {
+          "phase": "D",
+          "inci": "Sodium Hydroxide (محلول ۱۰٪ وزنی/وزنی)",
+          "percent": "9.45",
+          "assay_fraction": "0.10",
+          "known_water_fraction": "0.90",
+          "role": "شارژ آغازین تنظیم pH؛ مقدار نهایی فقط با سند بازبینی‌شدهٔ بچ"
+        }
+      ],
+      "acid_model": {
+        "type": "ideal_coupled_lactone_acid_salt_equilibrium",
+        "active_key": "gdl",
+        "constants_25C": {
+          "Kh_HA_over_L": 7.7,
+          "Ka": 0.000199,
+          "pKa": 3.7011
+        },
+        "molecular_weights_g_mol": {
+          "GDL": 178.14,
+          "gluconic_acid": 196.16,
+          "sodium_gluconate": 218.14
+        },
+        "design_target_pH": 3.8,
+        "stoichiometric_estimate_pH_from_rounded_charge": 3.7995,
+        "GDL_input_g_per_100g": 7.9998,
+        "total_GDL_equivalent_mmol_per_100g": 44.907,
+        "equilibrium_fraction_delta_lactone": 0.05447,
+        "equilibrium_fraction_unionized_gluconic_acid": 0.41944,
+        "equilibrium_fraction_gluconate_salt": 0.52608,
+        "unionized_gluconic_acid_g_per_100g": 3.6949,
+        "remaining_lactone_g_per_100g": 0.4358,
+        "slow_base_to_full_gluconate_mmol_per_100g": 21.282,
+        "incremental_buffer_mmol_NaOH_per_100g_per_pH": 25.78,
+        "net_reaction_water_g_per_100g": -0.3393,
+        "scope": "مدل تعادل کوپله در ۲۵ درجه؛ γ-لاکتون، فعل‌وانفع، املاح و سینتیک واقعی لحاظ نشده‌اند؛ FAV ثابت GDL نامعتبر است",
+        "primary_reference": "Sawyer DT, Bagger JB. J Am Chem Soc. 1959;81(20):5302–5306. DOI: 10.1021/ja01529a014"
+      },
+      "mass_audit": {
+        "total_percent": "100.00",
+        "added_water_percent": "71.41",
+        "known_water_before_reaction_g_per_100g": 8.505,
+        "reaction_water_g_per_100g": -0.3393,
+        "known_water_plus_net_reaction_g_per_100g": 8.1657,
+        "water_accounting_limit": "رطوبت نامعلوم پودرها و آب غیرآزاد لحاظ نشده؛ جایگزین Karl Fischer نیست"
+      },
+      "status": "پیشنهادی و آزمایش‌نشده",
+      "laboratory_release": {
+        "tested": false,
+        "human_use_allowed": false,
+        "sale_allowed": false,
+        "required": [
+          "اندازه‌گیری pH با روش و دمای معتبر",
+          "پایداری و سازگاری بسته‌بندی",
+          "ارزیابی حفاظت میکروبی و حدود میکروبی",
+          "کنترل رئولوژی/فاز/بلور",
+          "ارزیابی ایمنی محصول نهایی و اثبات ادعا",
+          "بازبینی مقررات بازار هدف"
+        ]
+      }
+    },
+    {
+      "id": "F5",
+      "title": "کرم سوسپانسیون آزلائیک اسید ۱۰٪",
+      "format": "امولسیون O/W ماندگار؛ سوسپانسیون کنترل‌شده، نه محلول شفاف",
+      "ph_specification": "هدف ۴٫۰ ± ۰٫۱۵ در ۲۵ °C پس از ۲۴ ساعت و پس از تعادل مجدد بلورها",
+      "ingredients": [
+        {
+          "phase": "A",
+          "inci": "Aqua (Water)",
+          "percent": "56.17",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "حلال و جبران جرم تا ۱۰۰٫۰۰٪؛ آب دی‌یونیزه"
+        },
+        {
+          "phase": "A",
+          "inci": "Azelaic Acid میکرونایز (خلوص ۹۹٪)",
+          "percent": "10.10",
+          "assay_fraction": "0.99",
+          "known_water_fraction": "0",
+          "role": "دی‌کربوکسیلیک اسید؛ فاز معلق غالب",
+          "active_key": "azelaic"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "percent": "4.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "مرطوب‌کننده"
+        },
+        {
+          "phase": "A",
+          "inci": "Propanediol",
+          "percent": "6.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "هومکتانت و تغییردهندهٔ حلالیت"
+        },
+        {
+          "phase": "B",
+          "inci": "Caprylic/Capric Triglyceride",
+          "percent": "5.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "امولیانت"
+        },
+        {
+          "phase": "B",
+          "inci": "Squalane",
+          "percent": "4.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "امولیانت"
+        },
+        {
+          "phase": "B",
+          "inci": "Cetearyl Alcohol",
+          "percent": "3.50",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "ساختاردهنده و هم‌امولسیفیایر"
+        },
+        {
+          "phase": "B",
+          "inci": "Polysorbate 60",
+          "percent": "2.40",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "امولسیفیایر غیریونی"
+        },
+        {
+          "phase": "B",
+          "inci": "Sorbitan Stearate",
+          "percent": "1.60",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "هم‌امولسیفیایر غیریونی"
+        },
+        {
+          "phase": "C",
+          "inci": "Hydroxyethylcellulose",
+          "percent": "0.80",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "افزایش ویسکوزیته و کمک به تعلیق"
+        },
+        {
+          "phase": "A",
+          "inci": "Panthenol",
+          "percent": "0.50",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "مرطوب‌کنندهٔ کمکی"
+        },
+        {
+          "phase": "D",
+          "inci": "Phenoxyethanol (and) Ethylhexylglycerin (ترکیب ۹۰/۱۰)",
+          "percent": "1.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "سامانهٔ نگهدارندهٔ نامزد؛ اثربخشی بدون چلنج‌تست اثبات نشده",
+          "note": "۰٫۹۰٪ فنوکسی‌اتانول در محصول نهایی؛ حدود بازار هدف جداگانه بررسی شود"
+        },
+        {
+          "phase": "D",
+          "inci": "Sodium Hydroxide (محلول ۱۰٪ وزنی/وزنی)",
+          "percent": "4.93",
+          "assay_fraction": "0.10",
+          "known_water_fraction": "0.90",
+          "role": "شارژ آغازین تنظیم pH؛ مقدار نهایی فقط با سند بازبینی‌شدهٔ بچ"
+        }
+      ],
+      "acid_model": {
+        "type": "ideal_diprotic_equilibrium",
+        "active_key": "azelaic",
+        "molecular_weight_g_mol": 188.22,
+        "pKa1_25C": 4.55,
+        "pKa2_25C": 5.5,
+        "design_target_pH": 4.0,
+        "stoichiometric_estimate_pH_from_rounded_charge": 3.9996,
+        "active_input_g_per_100g": 9.999,
+        "total_acid_mmol_per_100g": 53.124,
+        "species_fraction_H2A": 0.77489,
+        "species_fraction_HA_minus": 0.21821,
+        "species_fraction_A2_minus": 0.00689,
+        "neutral_H2A_g_per_100g_if_all_dissolved": 7.7481,
+        "mean_added_equivalents_per_mol": 0.232,
+        "incremental_buffer_mmol_NaOH_per_100g_per_pH": 23.482,
+        "reaction_water_g_per_100g": 0.222,
+        "scope": "مدل تعادلی ایده‌آل در آب؛ در سوسپانسیون واقعی، حل‌شدگی، اشباع نمک و فعالیت یونی تعیین‌کننده‌اند"
+      },
+      "solubility_screen": {
+        "intrinsic_neutral_water_solubility_g_L_20C": 2.4,
+        "ideal_ionization_multiplier_at_design_pH": 1.2905,
+        "ideal_water_only_total_dissolved_g_L": 3.097,
+        "approximate_dissolved_share_of_100_g_L_input": 3.1,
+        "interpretation": "بخش عمده معلق است؛ پروپاندیول حلالیت را تغییر می‌دهد، پس اندازه و رشد بلور باید با میکروسکوپ/گرانولومتری رصد شود"
+      },
+      "mass_audit": {
+        "total_percent": "100.00",
+        "added_water_percent": "56.17",
+        "known_water_before_reaction_g_per_100g": 4.437,
+        "reaction_water_g_per_100g": 0.222,
+        "known_water_plus_net_reaction_g_per_100g": 4.659,
+        "water_accounting_limit": "رطوبت نامعلوم پودرها و آب غیرآزاد لحاظ نشده؛ جایگزین Karl Fischer نیست"
+      },
+      "status": "پیشنهادی و آزمایش‌نشده",
+      "laboratory_release": {
+        "tested": false,
+        "human_use_allowed": false,
+        "sale_allowed": false,
+        "required": [
+          "اندازه‌گیری pH با روش و دمای معتبر",
+          "پایداری و سازگاری بسته‌بندی",
+          "ارزیابی حفاظت میکروبی و حدود میکروبی",
+          "کنترل رئولوژی/فاز/بلور",
+          "ارزیابی ایمنی محصول نهایی و اثبات ادعا",
+          "بازبینی مقررات بازار هدف"
+        ]
+      }
+    },
+    {
+      "id": "F6",
+      "title": "سرم ماندلیک اسید ۵٪",
+      "format": "ژل‌سرم آبی ماندگار",
+      "ph_specification": "هدف ۳٫۶ ± ۰٫۱۰ در ۲۵ °C پس از ۲۴ ساعت",
+      "ingredients": [
+        {
+          "phase": "A",
+          "inci": "Aqua (Water)",
+          "percent": "75.01",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "حلال و جبران جرم تا ۱۰۰٫۰۰٪؛ آب دی‌یونیزه"
+        },
+        {
+          "phase": "A",
+          "inci": "Mandelic Acid (خلوص ۹۹٪)",
+          "percent": "5.05",
+          "assay_fraction": "0.99",
+          "known_water_fraction": "0",
+          "role": "اسید آلفا‌هیدروکسی آروماتیک",
+          "active_key": "mandelic"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "percent": "3.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "مرطوب‌کننده"
+        },
+        {
+          "phase": "A",
+          "inci": "Propanediol",
+          "percent": "5.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "هومکتانت و کمک‌حلال"
+        },
+        {
+          "phase": "A",
+          "inci": "Betaine",
+          "percent": "2.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "اسمولیت"
+        },
+        {
+          "phase": "A",
+          "inci": "Panthenol",
+          "percent": "0.50",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "مرطوب‌کنندهٔ کمکی"
+        },
+        {
+          "phase": "C",
+          "inci": "Hydroxyethylcellulose",
+          "percent": "0.45",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "ژل‌کنندهٔ غیریونی"
+        },
+        {
+          "phase": "D",
+          "inci": "Phenoxyethanol (and) Ethylhexylglycerin (ترکیب ۹۰/۱۰)",
+          "percent": "1.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "سامانهٔ نگهدارندهٔ نامزد؛ اثربخشی بدون چلنج‌تست اثبات نشده",
+          "note": "۰٫۹۰٪ فنوکسی‌اتانول در محصول نهایی؛ حدود بازار هدف جداگانه بررسی شود"
+        },
+        {
+          "phase": "D",
+          "inci": "Sodium Hydroxide (محلول ۱۰٪ وزنی/وزنی)",
+          "percent": "7.99",
+          "assay_fraction": "0.10",
+          "known_water_fraction": "0.90",
+          "role": "شارژ آغازین تنظیم pH؛ مقدار نهایی فقط با سند بازبینی‌شدهٔ بچ"
+        }
+      ],
+      "acid_model": {
+        "type": "ideal_monoprotic_hh",
+        "active_key": "mandelic",
+        "molecular_weight_g_mol": 152.15,
+        "pKa_25C": 3.41,
+        "design_target_pH": 3.6,
+        "stoichiometric_estimate_pH_from_rounded_charge": 3.6004,
+        "active_input_g_per_100g": 4.9995,
+        "total_acid_mmol_per_100g": 32.859,
+        "unionized_fraction": 0.3921,
+        "unionized_acid_g_per_100g": 1.9603,
+        "neutralized_fraction": 0.6079,
+        "remaining_unionized_acid_mmol_per_100g": 12.884,
+        "incremental_buffer_mmol_NaOH_per_100g_per_pH": 18.034,
+        "reaction_water_g_per_100g": 0.3598,
+        "scope": "فعل‌وانفع‌ها یک، بدون یون‌های دیگر، بدون تصحیح قدرت یونی و چگالی؛ تخمین طراحی، نه نتیجهٔ دستگاه pH"
+      },
+      "mass_audit": {
+        "total_percent": "100.00",
+        "added_water_percent": "75.01",
+        "known_water_before_reaction_g_per_100g": 7.191,
+        "reaction_water_g_per_100g": 0.3598,
+        "known_water_plus_net_reaction_g_per_100g": 7.5508,
+        "water_accounting_limit": "رطوبت نامعلوم پودرها و آب غیرآزاد لحاظ نشده؛ جایگزین Karl Fischer نیست"
+      },
+      "status": "پیشنهادی و آزمایش‌نشده",
+      "laboratory_release": {
+        "tested": false,
+        "human_use_allowed": false,
+        "sale_allowed": false,
+        "required": [
+          "اندازه‌گیری pH با روش و دمای معتبر",
+          "پایداری و سازگاری بسته‌بندی",
+          "ارزیابی حفاظت میکروبی و حدود میکروبی",
+          "کنترل رئولوژی/فاز/بلور",
+          "ارزیابی ایمنی محصول نهایی و اثبات ادعا",
+          "بازبینی مقررات بازار هدف"
+        ]
+      }
+    },
+    {
+      "id": "F7",
+      "title": "ژل‌ماسک شستنی لاکتیک ۶٪",
+      "format": "ماسک ژل-خاک رس شستنی؛ پیلینگ حرفه‌ای نیست",
+      "ph_specification": "هدف ۳٫۸ ± ۰٫۱۰ در ۲۵ °C پس از ۲۴ ساعت؛ زمان تماس مجاز فقط پس از آزمون محصول تعیین شود",
+      "ingredients": [
+        {
+          "phase": "A",
+          "inci": "Aqua (Water)",
+          "percent": "63.17",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "حلال و جبران جرم تا ۱۰۰٫۰۰٪؛ آب دی‌یونیزه"
+        },
+        {
+          "phase": "A",
+          "inci": "Lactic Acid (محلول ۸۸٪)",
+          "percent": "6.82",
+          "assay_fraction": "0.88",
+          "known_water_fraction": "0.12",
+          "role": "اسید آلفا‌هیدروکسی؛ ورودی فعال حدود ۶٪",
+          "active_key": "lactic"
+        },
+        {
+          "phase": "C",
+          "inci": "Kaolin",
+          "percent": "5.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "پایهٔ خاک رس و تغییردهندهٔ بافت"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "percent": "5.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "مرطوب‌کننده"
+        },
+        {
+          "phase": "A",
+          "inci": "Propanediol",
+          "percent": "5.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "هومکتانت"
+        },
+        {
+          "phase": "C",
+          "inci": "Hydroxyethylcellulose",
+          "percent": "1.10",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "ژل‌کننده و پایدارکنندهٔ تعلیق خاک رس"
+        },
+        {
+          "phase": "A",
+          "inci": "Panthenol",
+          "percent": "0.50",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "مرطوب‌کنندهٔ کمکی"
+        },
+        {
+          "phase": "D",
+          "inci": "Phenoxyethanol (and) Ethylhexylglycerin (ترکیب ۹۰/۱۰)",
+          "percent": "1.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "سامانهٔ نگهدارندهٔ نامزد؛ اثربخشی بدون چلنج‌تست اثبات نشده",
+          "note": "۰٫۹۰٪ فنوکسی‌اتانول در محصول نهایی؛ حدود بازار هدف جداگانه بررسی شود"
+        },
+        {
+          "phase": "D",
+          "inci": "Sodium Hydroxide (محلول ۱۰٪ وزنی/وزنی)",
+          "percent": "12.41",
+          "assay_fraction": "0.10",
+          "known_water_fraction": "0.90",
+          "role": "شارژ آغازین تنظیم pH؛ مقدار نهایی فقط با سند بازبینی‌شدهٔ بچ"
+        }
+      ],
+      "acid_model": {
+        "type": "ideal_monoprotic_hh",
+        "active_key": "lactic",
+        "molecular_weight_g_mol": 90.08,
+        "pKa_25C": 3.86,
+        "design_target_pH": 3.8,
+        "stoichiometric_estimate_pH_from_rounded_charge": 3.8003,
+        "active_input_g_per_100g": 6.0016,
+        "total_acid_mmol_per_100g": 66.625,
+        "unionized_fraction": 0.53434,
+        "unionized_acid_g_per_100g": 3.2069,
+        "neutralized_fraction": 0.46566,
+        "remaining_unionized_acid_mmol_per_100g": 35.6,
+        "incremental_buffer_mmol_NaOH_per_100g_per_pH": 38.172,
+        "reaction_water_g_per_100g": 0.5589,
+        "scope": "فعل‌وانفع‌ها یک، بدون یون‌های دیگر، بدون تصحیح قدرت یونی و چگالی؛ تخمین طراحی، نه نتیجهٔ دستگاه pH"
+      },
+      "mass_audit": {
+        "total_percent": "100.00",
+        "added_water_percent": "63.17",
+        "known_water_before_reaction_g_per_100g": 11.9874,
+        "reaction_water_g_per_100g": 0.5589,
+        "known_water_plus_net_reaction_g_per_100g": 12.5463,
+        "water_accounting_limit": "رطوبت نامعلوم پودرها و آب غیرآزاد لحاظ نشده؛ جایگزین Karl Fischer نیست"
+      },
+      "status": "پیشنهادی و آزمایش‌نشده",
+      "laboratory_release": {
+        "tested": false,
+        "human_use_allowed": false,
+        "sale_allowed": false,
+        "required": [
+          "اندازه‌گیری pH با روش و دمای معتبر",
+          "پایداری و سازگاری بسته‌بندی",
+          "ارزیابی حفاظت میکروبی و حدود میکروبی",
+          "کنترل رئولوژی/فاز/بلور",
+          "ارزیابی ایمنی محصول نهایی و اثبات ادعا",
+          "بازبینی مقررات بازار هدف"
+        ]
+      }
+    },
+    {
+      "id": "F8",
+      "title": "ژل گلیکولیک ۵٪ — طراحی pH ۴٫۰",
+      "format": "ژل‌سرم آبی ماندگار؛ عضو زوج کنترل‌شدهٔ گلیکولیک",
+      "controlled_pair": "F2/F8",
+      "ph_specification": "هدف طراحی 4.0؛ دامنهٔ آزمون ±۰٫۱۰ در ۲۵ °C پس از ۲۴ ساعت",
+      "ingredients": [
+        {
+          "phase": "A",
+          "inci": "Aqua (Water)",
+          "percent": "67.31",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "حلال و جبران جرم تا ۱۰۰٫۰۰٪؛ آب دی‌یونیزه"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycerin",
+          "percent": "3.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "مرطوب‌کننده"
+        },
+        {
+          "phase": "A",
+          "inci": "Propanediol",
+          "percent": "5.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "هومکتانت و کمک‌حلال"
+        },
+        {
+          "phase": "A",
+          "inci": "Betaine",
+          "percent": "2.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "هومکتانت اسمولیت"
+        },
+        {
+          "phase": "A",
+          "inci": "Panthenol",
+          "percent": "0.50",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "مرطوب‌کنندهٔ کمکی"
+        },
+        {
+          "phase": "C",
+          "inci": "Hydroxyethylcellulose",
+          "percent": "0.45",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "ژل‌کنندهٔ غیریونی"
+        },
+        {
+          "phase": "A",
+          "inci": "Glycolic Acid (خلوص ۹۹٪)",
+          "percent": "5.05",
+          "assay_fraction": "0.99",
+          "known_water_fraction": "0",
+          "role": "اسید آلفا‌هیدروکسی؛ ورودی یکسان در F2 و F8",
+          "active_key": "glycolic"
+        },
+        {
+          "phase": "D",
+          "inci": "Phenoxyethanol (and) Ethylhexylglycerin (ترکیب ۹۰/۱۰)",
+          "percent": "1.00",
+          "assay_fraction": "1",
+          "known_water_fraction": "0",
+          "role": "سامانهٔ نگهدارندهٔ نامزد؛ اثربخشی بدون چلنج‌تست اثبات نشده",
+          "note": "۰٫۹۰٪ فنوکسی‌اتانول در محصول نهایی؛ حدود بازار هدف جداگانه بررسی شود"
+        },
+        {
+          "phase": "D",
+          "inci": "Sodium Hydroxide (محلول ۱۰٪ وزنی/وزنی)",
+          "percent": "15.69",
+          "assay_fraction": "0.10",
+          "known_water_fraction": "0.90",
+          "role": "شارژ آغازین تنظیم pH؛ مقدار نهایی فقط با سند بازبینی‌شدهٔ بچ"
+        }
+      ],
+      "acid_model": {
+        "type": "ideal_monoprotic_hh",
+        "active_key": "glycolic",
+        "molecular_weight_g_mol": 76.05,
+        "pKa_25C": 3.83,
+        "design_target_pH": 4.0,
+        "stoichiometric_estimate_pH_from_rounded_charge": 4.0001,
+        "active_input_g_per_100g": 4.9995,
+        "total_acid_mmol_per_100g": 65.74,
+        "unionized_fraction": 0.40333,
+        "unionized_acid_g_per_100g": 2.0164,
+        "neutralized_fraction": 0.59667,
+        "remaining_unionized_acid_mmol_per_100g": 26.515,
+        "incremental_buffer_mmol_NaOH_per_100g_per_pH": 36.428,
+        "reaction_water_g_per_100g": 0.7066,
+        "scope": "فعل‌وانفع‌ها یک، بدون یون‌های دیگر، بدون تصحیح قدرت یونی و چگالی؛ تخمین طراحی، نه نتیجهٔ دستگاه pH"
+      },
+      "mass_audit": {
+        "total_percent": "100.00",
+        "added_water_percent": "67.31",
+        "known_water_before_reaction_g_per_100g": 14.121,
+        "reaction_water_g_per_100g": 0.7066,
+        "known_water_plus_net_reaction_g_per_100g": 14.8276,
+        "water_accounting_limit": "رطوبت نامعلوم پودرها و آب غیرآزاد لحاظ نشده؛ جایگزین Karl Fischer نیست"
+      },
+      "status": "پیشنهادی و آزمایش‌نشده",
+      "laboratory_release": {
+        "tested": false,
+        "human_use_allowed": false,
+        "sale_allowed": false,
+        "required": [
+          "اندازه‌گیری pH با روش و دمای معتبر",
+          "پایداری و سازگاری بسته‌بندی",
+          "ارزیابی حفاظت میکروبی و حدود میکروبی",
+          "کنترل رئولوژی/فاز/بلور",
+          "ارزیابی ایمنی محصول نهایی و اثبات ادعا",
+          "بازبینی مقررات بازار هدف"
+        ]
+      }
+    }
+  ]
+}

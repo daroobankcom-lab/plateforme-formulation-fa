@@ -1,14 +1,15 @@
 {
   "slug": "piling-asidi-fa",
   "titre": "پیلینگ‌های اسیدی: AHA و BHA",
-  "sousTitre": "از pH و اسید آزاد تا فرمول، تحمل پوست و کارگاه پنج فرمول",
+  "sousTitre": "از شیمی گونه‌های اسیدی و مواجههٔ پوستی تا ایمنی، کنترل کیفیت و کارگاه هشت فرمول",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "داروساز (PharmD)، دانشگاه تهران — متخصص فرمولاسیون محصولات آرایشی و بهداشتی و مراقبت شخصی",
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — ۱۳ فصل، پارامتن، ۱۶ شکل SVG، ۶ عکس آموزشی و طرح جلد (کتاب یازدهم)؛ PDF اندازه‌گیری‌شده: ۱۱۶ صفحه",
-  "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، مشاوران پوست، دانشجویان، مصرف‌کنندگان آگاه پیلینگ",
-  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶",
+  "dateEdition": "2026-12-12",
+  "statut": "نسخهٔ کامل توسعه‌یافته — ۱۳ فصل اصلی، ۸ فرمول آموزشی پیشنهادی و آزمایش‌نشده، ۲۲ شکل و کارت آموزشی، ۱۴۸ منبع؛ PDF اندازه‌گیری‌شده: ۳۰۲ صفحهٔ A4",
+  "cible": "فرمولاتورها، کنترل کیفیت و امور مقررات، داروسازان، مشاوران پوست و مصرف‌کنندگان آگاه",
+  "objectifPages": "۳۰۰ تا ۳۵۰ صفحهٔ مفید A4 (نسخهٔ منتشرشده: ۳۰۲ صفحه)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -27,41 +28,63 @@
     "chapitres/10-piling-lak.md",
     "chapitres/11-avariz-modiriyat.md",
     "chapitres/12-imani-mogharrarat.md",
-    "chapitres/13-kargah-panj-formool.md",
-    "chapitres/14-natije-giri.md",
-    "chapitres/15-vazhenameh.md",
+    "chapitres/13-kargah-hasht-formool.md",
+    "chapitres/14-vazhenameh-takhasosi.md",
+    "chapitres/15-pivastha-abzar.md",
     "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
+  "tocPages": {
+    "00-pishgoftar": 15,
+    "01-esid-dar-pust": 19,
+    "02-khanvade-aha": 39,
+    "03-bha-salicylic": 56,
+    "04-pha-azelaic": 71,
+    "05-gholzat-ph-zaman": 84,
+    "06-formhaye-mahsol": 100,
+    "07-sakht-tahamol": 120,
+    "08-piling-gholim-garm": 135,
+    "09-piling-akne-manafez": 147,
+    "10-piling-lak": 161,
+    "11-avariz-modiriyat": 175,
+    "12-imani-mogharrarat": 190,
+    "13-kargah-hasht-formool": 211,
+    "14-vazhenameh-takhasosi": 254,
+    "15-pivastha-abzar": 266,
+    "16-manabe": 284,
+    "99-darbareh-nevisande": 4
+  },
   "avancement": {
     "redige": [
-      "طرح ساختار (00-plan.md)",
-      "پیش‌گفتار",
-      "فصل ۱ تا ۱۳",
-      "نتیجه‌گیری",
-      "واژه‌نامه (۷ بخش)",
-      "منابع (۸ بخش، ۶۲ مدخل)",
-      "۱۰ پیوست",
-      "دربارهٔ نویسنده",
-      "۱۶ شکل SVG + ۶ عکس آموزشی + طرح جلد"
+      "پیش‌گفتار، راهنمای خواندن و یادداشت حقوقی/ایمنی",
+      "۱۳ فصل اصلی توسعه‌یافته",
+      "کارگاه ۸ فرمول پیشنهادی و آزمایش‌نشده با زوج کنترل‌شدهٔ F2/F8",
+      "واژه‌نامه و ۱۲ پیوست کاربردی",
+      "کتاب‌نامهٔ ۱۴۸‌مدخلی با DOI/PMID/URL و دامنهٔ استناد",
+      "۲۲ شکل علمی و کارت ممیزی آموزشی با قلم تعبیه‌شده"
     ],
     "a_completer": [
-      "بازبینی مستقل فارسی",
-      "تکمیل DOI منابع"
-    ],
-    "plan": "content/livres/piling-asidi-fa/00-plan.md"
+      "اعتبارسنجی آزمایشگاهی مستقل هر فرمول پیش از هر استفادهٔ انسانی یا عرضهٔ تجاری؛ این مورد نقص متن کتاب نیست."
+    ]
   },
-  "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌ها شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
+  "notesImages": "شکل‌ها و کارت‌های عکسیِ شبیه‌سازی‌شدهٔ آموزشی، بدون CDN؛ شرح و مرز تفسیر کنار هر تصویر ثبت شده است.",
   "stats": {
-    "mots": 29196,
-    "tableaux": 140,
-    "svg": 16,
+    "mots": 87701,
+    "tableaux": 111,
+    "svg": 22,
     "photos": 6,
-    "pagesReelles": 116,
-    "pagesReellesPdf": 116,
-    "sections": 195,
-    "chapitres": 13
+    "pagesReelles": 302,
+    "pagesReellesPdf": 302,
+    "sections": 581,
+    "chapitres": 13,
+    "formules": 8,
+    "sources": 148,
+    "annexes": 12
   },
-  "couverture": "images/couverture/couverture.jpg"
+  "couverture": "images/couverture/couverture.jpg",
+  "laboratoryRelease": {
+    "tested": false,
+    "humanUseAllowed": false,
+    "saleAllowed": false
+  }
 }

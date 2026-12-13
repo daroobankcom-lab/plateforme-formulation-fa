@@ -169,6 +169,9 @@
 ۵. Hosking AM, Juhasz M, Mesinkovska NA. Complementary and alternative treatments
    for alopecia: a comprehensive review. *Skin Appendage Disord*. 2019;5(2):72–89.
 ۶. Regulation (EC) No 1223/2009، پیوست III — فهرست آلرژن‌های اجباری برچسب‌گذاری.
+۶ب. Commission Regulation (EU) 2023/1545 — الحاق ۵۶ آلرژنِ عطریِ جدید به
+    پیوست III (آستانهٔ ۰٫۰۰۱٪ در ماندنی و ۰٫۰۱٪ در شوینده؛ عرضهٔ محصولِ نامطابق
+    تا ۳۱ ژوئیهٔ ۲۰۲۶ مجاز بود).
 ۷. SCCS. Opinion on fragrance allergens in cosmetic products (2012).
 ۸. Draelos ZD. *Cosmetic Dermatology: Products and Procedures*. 3rd ed. Hoboken:
    Wiley-Blackwell; 2022.

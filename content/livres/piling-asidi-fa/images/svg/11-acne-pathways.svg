@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+<title>آکنه چندعاملی است: جای اسیدها کمکی و مشخص است</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5B6B64"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A34838"/></marker></defs>
+<rect width="900" height="520" fill="#FAF7F2"/>
+<rect x="858" y="18" width="20" height="3" rx="1.5" fill="#B88D51"/>
+<text x="450.00" y="42.00" font-size="22" text-anchor="middle" fill="#22302B" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">آکنه چندعاملی است: جای اسیدها کمکی و مشخص است</text>
+<text x="450.00" y="66.00" font-size="12.5" text-anchor="middle" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">اسیدها همهٔ مسیرهای آکنه را درمان نمی‌کنند و ادعای درمان می‌تواند محصول را به قلمرو دارو ببرد</text>
+<rect x="684" y="90" width="198" height="106" rx="12" fill="#F3EBDD" stroke="#A97D3F" stroke-width="1.2"/>
+<rect x="877" y="104" width="5" height="78" rx="2.5" fill="#A97D3F"/>
+<text x="864.00" y="119.00" font-size="13.8" text-anchor="start" fill="#A97D3F" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="696,99,171,27">سبوم و فولیکول</text>
+<text x="864.00" y="146.00" font-size="11.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="696,130,171,57">سبوم بیشتر و بستر</text>
+<text x="864.00" y="164.29" font-size="11.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="696,130,171,57">میکروکمدون</text>
+<line x1="783" y1="196" x2="450" y2="240" stroke="#A97D3F" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="468" y="90" width="198" height="106" rx="12" fill="#E7F1EB" stroke="#245B47" stroke-width="1.2"/>
+<rect x="661" y="104" width="5" height="78" rx="2.5" fill="#245B47"/>
+<text x="648.00" y="119.00" font-size="13.8" text-anchor="start" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="480,99,171,27">کراتین‌سازی</text>
+<text x="648.00" y="146.00" font-size="11.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="480,130,171,57">تجمع کراتین و انسداد</text>
+<text x="648.00" y="164.29" font-size="11.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="480,130,171,57">دهانهٔ فولیکول</text>
+<line x1="567" y1="196" x2="450" y2="240" stroke="#245B47" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="252" y="90" width="198" height="106" rx="12" fill="#E9F0F5" stroke="#3D6382" stroke-width="1.2"/>
+<rect x="445" y="104" width="5" height="78" rx="2.5" fill="#3D6382"/>
+<text x="432.00" y="119.00" font-size="13.8" text-anchor="start" fill="#3D6382" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="264,99,171,27">میکروبیوم / التهاب</text>
+<text x="432.00" y="146.00" font-size="11.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="264,130,171,57">⁦C. acnes⁩ و پاسخ التهابی</text>
+<line x1="351" y1="196" x2="450" y2="240" stroke="#3D6382" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="36" y="90" width="198" height="106" rx="12" fill="#F0EBF4" stroke="#725A86" stroke-width="1.2"/>
+<rect x="229" y="104" width="5" height="78" rx="2.5" fill="#725A86"/>
+<text x="216.00" y="119.00" font-size="13.8" text-anchor="start" fill="#725A86" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="48,99,171,27">زمینهٔ میزبان</text>
+<text x="216.00" y="146.00" font-size="11.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="48,130,171,57">هورمون، دارو، اصطکاک و</text>
+<text x="216.00" y="164.29" font-size="11.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="48,130,171,57">ژنتیک</text>
+<line x1="135" y1="196" x2="450" y2="240" stroke="#725A86" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="285" y="238" width="330" height="66" rx="12" fill="#FFFFFF" stroke="#22302B" stroke-width="1.2"/>
+<text x="450.00" y="261.00" font-size="16" text-anchor="middle" fill="#22302B" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">کمدون ↔ ضایعهٔ التهابی</text>
+<text x="450.00" y="280.00" font-size="10.5" text-anchor="middle" fill="#A34838" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="296,267,308,31">کمدون غیرالتهابی هم داریم؛ التهاب و دست‌کاری</text>
+<text x="450.00" y="294.00" font-size="10.5" text-anchor="middle" fill="#A34838" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="296,267,308,31">خطر ⁦PIH⁩ و اسکار را بیشتر می‌کنند</text>
+<line x1="450" y1="304" x2="450" y2="320" stroke="#5B6B64" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="604" y="323" width="268" height="113" rx="10" fill="#E7F1EB" stroke="#245B47" stroke-width="1.2"/>
+<text x="854.00" y="347.00" font-size="14" text-anchor="start" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">نقش معقول اسیدها</text>
+<text x="854.00" y="368.00" font-size="10.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• سالیسیلیک: اثر کمکی بر کمدون</text>
+<text x="854.00" y="390.00" font-size="10.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• ⁦AHA⁩: بافت و لایه‌برداری سطحی</text>
+<text x="854.00" y="412.00" font-size="10.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• آزلائیک: شواهد مجزا در آکنه/لک</text>
+<rect x="316" y="323" width="268" height="113" rx="10" fill="#E9F0F5" stroke="#3D6382" stroke-width="1.2"/>
+<text x="566.00" y="347.00" font-size="14" text-anchor="start" fill="#3D6382" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">درمان شواهدمحور</text>
+<text x="566.00" y="368.00" font-size="10.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• بنزوئیل‌پراکسید/رتینوئید: جایگاه درمانی</text>
+<text x="566.00" y="390.00" font-size="10.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• شدت، بارداری و مقاومت در انتخاب مهم‌اند</text>
+<text x="566.00" y="412.00" font-size="10.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• ترکیب با تحمل و قانون هماهنگ شود</text>
+<rect x="28" y="323" width="268" height="113" rx="10" fill="#F8EAE5" stroke="#A34838" stroke-width="1.2"/>
+<text x="278.00" y="347.00" font-size="14" text-anchor="start" fill="#A34838" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">آنچه نباید وعده داد</text>
+<text x="278.00" y="368.00" font-size="10.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• «سم‌زدایی منافذ» یا درمان قطعی با سرم</text>
+<text x="278.00" y="390.00" font-size="10.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• ریشه‌کنی ⁦C. acnes⁩ یا جایگزینی درمان</text>
+<text x="278.00" y="412.00" font-size="10.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• صفر بودن ⁦PIH⁩ در تمام فوتوتیپ‌ها</text>
+<rect x="24" y="455" width="852" height="48" rx="10" fill="#FFFFFF" stroke="#D8D0C3" stroke-width="1.2"/>
+<text x="858.00" y="476.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="36,461,828,36">راهنمای ⁦AAD 2024⁩ و اصلاحیهٔ ⁦2026⁩ مبنای موقعیت درمان‌هاست [۴۱، ۴۲]. کیفیت شواهد هر ماده، دوز و شدت بیماری متفاوت است.</text>
+</svg>
