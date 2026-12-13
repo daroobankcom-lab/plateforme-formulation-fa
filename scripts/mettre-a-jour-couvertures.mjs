@@ -29,7 +29,7 @@ function main() {
 
     // Vérifier si un PDF existe
     const pdfPath = path.join(LIVRES_DIR, slug, "exports", `${slug}.pdf`);
-    if (slug !== "saboon-sard-sonati-fa" && fs.existsSync(pdfPath)) {
+    if (slug !== "saboon-sard-sonati-fa" && slug !== "shampoo-zed-shure-fa" && fs.existsSync(pdfPath)) {
       // Copier le PDF vers content/books/[slug]/
       const destDir = path.join(BOOKS_DIR, slug);
       if (!fs.existsSync(destDir)) {

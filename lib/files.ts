@@ -60,6 +60,15 @@ export function cheminFichier(slug: string, fichier: string | null): string | nu
     return fs.existsSync(officiel) ? officiel : null;
   }
 
+  // The anti-dandruff shampoo monograph is a controlled scientific release
+  // (310-page edition, Dec 2026). Never let an uploaded or stale generated
+  // copy in content/books shadow the approved published PDF.
+  if (slug === "shampoo-zed-shure-fa") {
+    if (fichier !== "shampoo-zed-shure-fa.pdf") return null;
+    const officiel = path.join(/*turbopackIgnore: true*/ process.cwd(), "content", "livres", "shampoo-zed-shure-fa", "shampoo-zed-shure-fa.pdf");
+    return fs.existsSync(officiel) ? officiel : null;
+  }
+
   // The night-cream monograph is a versioned release (250-page edition, Dec
   // 2026). Never let an uploaded or stale generated copy in content/books
   // shadow the approved published PDF.

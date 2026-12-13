@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>پنج دروازهٔ انتقال از آزمایشگاه به تولید</title>
+  <rect width="900" height="360" fill="#f4f7f9"/>
+  <text direction="rtl" x="450" y="38" font-size="22" text-anchor="middle" fill="#17242e">پنج دروازهٔ انتقال از آزمایشگاه به تولید</text>
+  <text direction="rtl" x="450" y="62" font-size="12.5" text-anchor="middle" fill="#526775">از ۵۰۰ گرم تا ۵۰ کیلوگرم؛ بدون پرش از دروازه</text>
+  <rect x="40" y="120" width="156" height="160" rx="6" fill="#ffffff" stroke="#b8c9d6" stroke-width="1"/>
+  <text direction="rtl" x="118" y="144" font-size="13" font-weight="bold" text-anchor="middle" fill="#12324a">G1</text>
+  <text direction="rtl" x="118" y="168" font-size="11" text-anchor="middle" fill="#344b59">فرمول و مشخصات</text>
+  <text direction="rtl" x="118" y="189" font-size="11" text-anchor="middle" fill="#344b59">جمع ۱۰۰٪، pH، ویسکوزیته</text>
+  <text x="206" y="205" font-size="18" fill="#1d4e6f">←</text>
+  <rect x="208" y="120" width="156" height="160" rx="6" fill="#e8f1f6" stroke="#b8c9d6" stroke-width="1"/>
+  <text direction="rtl" x="286" y="144" font-size="13" font-weight="bold" text-anchor="middle" fill="#12324a">G2</text>
+  <text direction="rtl" x="286" y="168" font-size="11" text-anchor="middle" fill="#344b59">همزن و حرارت</text>
+  <text direction="rtl" x="286" y="189" font-size="11" text-anchor="middle" fill="#344b59">توان بر حجم، زمان رسیدن به دما</text>
+  <text x="374" y="205" font-size="18" fill="#1d4e6f">←</text>
+  <rect x="376" y="120" width="156" height="160" rx="6" fill="#ffffff" stroke="#b8c9d6" stroke-width="1"/>
+  <text direction="rtl" x="454" y="144" font-size="13" font-weight="bold" text-anchor="middle" fill="#12324a">G3</text>
+  <text direction="rtl" x="454" y="168" font-size="11" text-anchor="middle" fill="#344b59">هواگیری و پرکردن</text>
+  <text direction="rtl" x="454" y="189" font-size="11" text-anchor="middle" fill="#344b59">کف، افت مادهٔ فعال، دقت دوز</text>
+  <text x="542" y="205" font-size="18" fill="#1d4e6f">←</text>
+  <rect x="544" y="120" width="156" height="160" rx="6" fill="#e8f1f6" stroke="#b8c9d6" stroke-width="1"/>
+  <text direction="rtl" x="622" y="144" font-size="13" font-weight="bold" text-anchor="middle" fill="#12324a">G4</text>
+  <text direction="rtl" x="622" y="168" font-size="11" text-anchor="middle" fill="#344b59">دستهٔ آزمایشی</text>
+  <text direction="rtl" x="622" y="189" font-size="11" text-anchor="middle" fill="#344b59">نمونه‌برداری بالا/میانه/ته</text>
+  <text x="710" y="205" font-size="18" fill="#1d4e6f">←</text>
+  <rect x="712" y="120" width="156" height="160" rx="6" fill="#ffffff" stroke="#b8c9d6" stroke-width="1"/>
+  <text direction="rtl" x="790" y="144" font-size="13" font-weight="bold" text-anchor="middle" fill="#12324a">G5</text>
+  <text direction="rtl" x="790" y="168" font-size="11" text-anchor="middle" fill="#344b59">آزادسازی</text>
+  <text direction="rtl" x="790" y="189" font-size="11" text-anchor="middle" fill="#344b59">QC، میکروبی، پایداری، بسته</text>
+  <text direction="rtl" x="450" y="330" font-size="12.5" text-anchor="middle" fill="#344b59">هر دروازه، معیار پذیرش و امضای مسئول دارد؛ عبور مشروط، ثبت می‌شود.</text>
+</svg>

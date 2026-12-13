@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 445" width="900" height="445" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>درخت عیب‌یابی شامپوی ضدشوره</title>
+  <rect width="900" height="445" fill="#f4f7f9"/>
+  <text direction="rtl" x="450" y="38" font-size="22" text-anchor="middle" fill="#17242e">درخت عیب‌یابی شامپوی ضدشوره</text>
+  <text direction="rtl" x="450" y="62" font-size="12.5" text-anchor="middle" fill="#526775">از نشانه تا علت، آزمون و اقدام اصلاحی</text>
+  <rect x="40" y="100" width="260" height="120" rx="6" fill="#e8f1f6" stroke="#b8c9d6" stroke-width="1"/>
+  <text direction="rtl" x="170" y="124" font-size="14" font-weight="bold" text-anchor="middle" fill="#12324a">نشانهٔ مشاهده‌شده</text>
+  <text direction="rtl" x="170" y="148" font-size="12" text-anchor="middle" fill="#344b59">رسوب · افت ویسکوزیته</text>
+  <text direction="rtl" x="170" y="169" font-size="12" text-anchor="middle" fill="#344b59">تغییر بو · تغییر رنگ</text>
+  <rect x="330" y="100" width="260" height="120" rx="6" fill="#ffffff" stroke="#b8c9d6" stroke-width="1"/>
+  <text direction="rtl" x="460" y="124" font-size="14" font-weight="bold" text-anchor="middle" fill="#12324a">تفکیک منشأ</text>
+  <text direction="rtl" x="460" y="148" font-size="12" text-anchor="middle" fill="#344b59">مادهٔ فعال / پایه</text>
+  <text direction="rtl" x="460" y="169" font-size="12" text-anchor="middle" fill="#344b59">فرایند / بسته / نگهداری</text>
+  <rect x="620" y="100" width="240" height="120" rx="6" fill="#e8f1f6" stroke="#b8c9d6" stroke-width="1"/>
+  <text direction="rtl" x="740" y="124" font-size="14" font-weight="bold" text-anchor="middle" fill="#12324a">آزمون تأیید</text>
+  <text direction="rtl" x="740" y="148" font-size="12" text-anchor="middle" fill="#344b59">HPLC، pH، میکروسکوپ</text>
+  <text direction="rtl" x="740" y="169" font-size="12" text-anchor="middle" fill="#344b59">چرخهٔ دما، چالش</text>
+  <rect x="40" y="260" width="820" height="130" rx="6" fill="#fbfcfd" stroke="#b8c9d6" stroke-width="1"/>
+  <text direction="rtl" x="450" y="284" font-size="14" font-weight="bold" text-anchor="middle" fill="#12324a">اقدام اصلاحی مستند</text>
+  <text direction="rtl" x="450" y="308" font-size="12" text-anchor="middle" fill="#344b59">بازگشت به دستهٔ مرجع · تغییر ترتیب افزودن · تنظیم حلال/پلیمر · بازنگری مشخصات بسته</text>
+  <text direction="rtl" x="450" y="329" font-size="12" text-anchor="middle" fill="#344b59">هیچ اصلاحی بدون آزمون پایداری دوباره منتشر نمی‌شود</text>
+  <text direction="rtl" x="450" y="425" font-size="11.5" text-anchor="middle" fill="#6b7d89">نقشهٔ تصمیم فصل شانزدهم؛ جدول کامل علت‌ها در همان فصل.</text>
+</svg>

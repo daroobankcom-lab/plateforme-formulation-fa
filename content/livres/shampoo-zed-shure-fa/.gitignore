@@ -1,0 +1,9 @@
+# Reproducible candidate/render intermediates; keep them out of the published source.
+/build/*.typ
+/build/*.pdf
+/qa-build/*.typ
+/qa-build/*.pdf
+/qa-build/*.html
+/qa-build/*.png
+/qa-build/*.json
+/livre-candidate.html

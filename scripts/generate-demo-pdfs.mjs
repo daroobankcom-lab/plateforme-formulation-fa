@@ -80,7 +80,7 @@ function creerPdf(pages) {
 
 let generes = 0;
 for (const livre of livres) {
-  if (!livre.fichier || livre.slug === "saboon-sard-sonati-fa") continue;
+  if (!livre.fichier || livre.slug === "saboon-sard-sonati-fa" || livre.slug === "shampoo-zed-shure-fa") continue;
   const dossier = path.join(racineFichiers, livre.slug);
   const cible = path.join(dossier, livre.fichier);
   if (fs.existsSync(cible) && process.argv[2] !== "--force") continue;
