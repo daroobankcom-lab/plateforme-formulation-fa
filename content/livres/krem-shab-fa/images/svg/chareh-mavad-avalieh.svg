@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460">
+  <rect width="960" height="460" fill="#fffdf8"/>
+  <text x="480" y="36" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="21" font-weight="800" fill="#203040">چرخهٔ زندگی ماده در فرمول — حجم نقش در هر مرحله</text>
+  <g font-family="Vazirmatn, sans-serif" font-size="13">
+    <rect x="30" y="70" width="170" height="330" rx="12" fill="#f4f8fb" stroke="#c8d6e0"/>
+    <text x="115" y="100" text-anchor="middle" font-weight="800" font-size="15" fill="#203040">۱. انتخاب و خرید</text>
+    <rect x="60" y="130" width="110" height="120" fill="#5b8fb0" opacity="0.85" rx="8"/>
+    <text x="115" y="200" text-anchor="middle" fill="#fff" font-size="16">ریسک: زیاد</text>
+    <text x="115" y="290" text-anchor="middle" fill="#4a6572">تمرکز بر «مشخصات»</text>
+    <text x="115" y="315" text-anchor="middle" fill="#4a6572">CoA، خلوص، عیار</text>
+    <text x="115" y="340" text-anchor="middle" fill="#4a6572">تأمین‌کنندهٔ معتبر</text>
+  </g>
+  <g font-family="Vazirmatn, sans-serif" font-size="13">
+    <rect x="220" y="70" width="170" height="330" rx="12" fill="#eef6f1" stroke="#c6ddcc"/>
+    <text x="305" y="100" text-anchor="middle" font-weight="800" font-size="15" fill="#203040">۲. انبارداری</text>
+    <rect x="250" y="160" width="110" height="90" fill="#79a88c" opacity="0.85" rx="8"/>
+    <text x="305" y="215" text-anchor="middle" fill="#fff" font-size="16">ریسک: متوسط</text>
+    <text x="305" y="290" text-anchor="middle" fill="#4a6572">دما، نور، تاریخ</text>
+    <text x="305" y="315" text-anchor="middle" fill="#4a6572">گردش موجودی</text>
+  </g>
+  <g font-family="Vazirmatn, sans-serif" font-size="13">
+    <rect x="410" y="70" width="170" height="330" rx="12" fill="#fdf1e7" stroke="#e5c9ae"/>
+    <text x="495" y="100" text-anchor="middle" font-weight="800" font-size="15" fill="#203040">۳. ساخت</text>
+    <rect x="440" y="120" width="110" height="130" fill="#c98d4f" opacity="0.85" rx="8"/>
+    <text x="495" y="195" text-anchor="middle" fill="#fff" font-size="16">ریسک: زیاد</text>
+    <text x="495" y="290" text-anchor="middle" fill="#4a6572">دما، ترتیب، مخلوط</text>
+    <text x="495" y="315" text-anchor="middle" fill="#4a6572">ساعت‌های بحرانی</text>
+  </g>
+  <g font-family="Vazirmatn, sans-serif" font-size="13">
+    <rect x="600" y="70" width="170" height="330" rx="12" fill="#f4f8fb" stroke="#c8d6e0"/>
+    <text x="685" y="100" text-anchor="middle" font-weight="800" font-size="15" fill="#203040">۴. پایداری و مصرف</text>
+    <rect x="630" y="175" width="110" height="75" fill="#5b8fb0" opacity="0.85" rx="8"/>
+    <text x="685" y="220" text-anchor="middle" fill="#fff" font-size="16">ریسک: کمتر</text>
+    <text x="685" y="290" text-anchor="middle" fill="#4a6572">آزمون‌های دوره‌ای</text>
+    <text x="685" y="315" text-anchor="middle" fill="#4a6572">شکایات، بازخورد</text>
+  </g>
+  <g font-family="Vazirmatn, sans-serif" font-size="13">
+    <rect x="790" y="70" width="140" height="330" rx="12" fill="#f7f4ee" stroke="#ddd4c4"/>
+    <text x="860" y="100" text-anchor="middle" font-weight="800" font-size="15" fill="#203040">۵. بازخورد</text>
+    <rect x="815" y="205" width="90" height="45" fill="#b48f63" opacity="0.85" rx="8"/>
+    <text x="860" y="234" text-anchor="middle" fill="#fff" font-size="15">اصلاح</text>
+    <text x="860" y="290" text-anchor="middle" fill="#4a6572">داده → نسخهٔ بعد</text>
+  </g>
+  <text x="480" y="435" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="12" fill="#6b7c88">هرچه مرحله پایین‌تر باشد، کنترل‌پذیری کمتر و هزینهٔ خطا بیشتر است.</text>
+</svg>

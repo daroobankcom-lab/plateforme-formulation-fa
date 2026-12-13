@@ -1,46 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>پنج فرمول کارگاه شبانه در یک نگاه</title>
+  <title>هشت فرمول کارگاه شبانه در پنج گروه</title>
   <rect width="900" height="520" fill="#faf7f2"/>
-  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">پنج فرمول کارگاه شبانه در یک نگاه</text>
+  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">هشت فرمول کارگاه شبانه در پنج گروه</text>
   <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">پارامترهای کلیدی هر فرمول</text>
   <rect x="598.7" y="96" width="261.3" height="140" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="848.0" y="124" font-size="12.2" text-anchor="start" fill="#2f6b45">فرمول ۱ — سرامید</text>
+  <text direction="rtl" x="848.0" y="124" font-size="12.2" text-anchor="start" fill="#2f6b45">گروه ۱ — آبرسان و سبک (F1+F4)</text>
   <rect x="610.7" y="136.0" width="237.3" height="24.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="838.0" y="152.3" font-size="10.2" text-anchor="start" fill="#22302b">سرامید NP ۰٫۵٪ + کلسترول ۰٫۳٪</text>
+  <text direction="rtl" x="838.0" y="152.3" font-size="10.2" text-anchor="start" fill="#22302b">گلیسرین ۶٪ + هیالورونات ۰٫۱٪</text>
   <rect x="610.7" y="166.0" width="237.3" height="24.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="838.0" y="182.3" font-size="10.2" text-anchor="start" fill="#22302b">سکوالان ۴٪ + شیا ۲٪</text>
+  <text direction="rtl" x="838.0" y="182.3" font-size="10.2" text-anchor="start" fill="#22302b">بافت ژل‌کرم سبک، pH ۵٫۵ تا ۶٫۰</text>
   <rect x="610.7" y="196.0" width="237.3" height="24.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="838.0" y="212.3" font-size="10.2" text-anchor="start" fill="#22302b">pH هدف ۵٫۰ تا ۵٫۵</text>
+  <text direction="rtl" x="838.0" y="212.3" font-size="10.2" text-anchor="start" fill="#22302b">مناسب پوست نرمال تا چرب</text>
   <rect x="319.3" y="96" width="261.3" height="140" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
-  <text direction="rtl" x="568.7" y="124" font-size="12.2" text-anchor="start" fill="#8a6a2f">فرمول ۲ — رتینول</text>
+  <text direction="rtl" x="568.7" y="124" font-size="12.2" text-anchor="start" fill="#8a6a2f">گروه ۲ — سد‌ساز و غنی (F2+F3)</text>
   <rect x="331.3" y="136.0" width="237.3" height="24.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="558.7" y="152.3" font-size="10.2" text-anchor="start" fill="#22302b">رتینول ۰٫۰۵٪</text>
+  <text direction="rtl" x="558.7" y="152.3" font-size="10.2" text-anchor="start" fill="#22302b">سرامید ۰٫۳٪ + کلسترول ۰٫۲٪</text>
   <rect x="331.3" y="166.0" width="237.3" height="24.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="558.7" y="182.3" font-size="10.2" text-anchor="start" fill="#22302b">بستهٔ هوا‌بند و pH ۵٫۵ تا ۶٫۰</text>
+  <text direction="rtl" x="558.7" y="182.3" font-size="10.2" text-anchor="start" fill="#22302b">W/O غنی برای خشک شدید</text>
   <rect x="331.3" y="196.0" width="237.3" height="24.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="558.7" y="212.3" font-size="10.2" text-anchor="start" fill="#22302b">افزودن زیر ۴۰ درجه</text>
+  <text direction="rtl" x="558.7" y="212.3" font-size="10.2" text-anchor="start" fill="#22302b">pH ۵٫۰ تا ۵٫۵ و فیلم محافظ</text>
   <rect x="40.0" y="96" width="261.3" height="140" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
-  <text direction="rtl" x="289.3" y="124" font-size="12.2" text-anchor="start" fill="#3d5a7a">فرمول ۳ — پپتید و نیاسین‌آمید</text>
+  <text direction="rtl" x="289.3" y="124" font-size="12.2" text-anchor="start" fill="#3d5a7a">گروه ۳ — نیاسین‌آمید و پپتید (F5+F6)</text>
   <rect x="52.0" y="136.0" width="237.3" height="24.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="279.3" y="152.3" font-size="10.2" text-anchor="start" fill="#22302b">پپتید ۲٪ + نیاسین‌آمید ۴٪</text>
+  <text direction="rtl" x="279.3" y="152.3" font-size="10.2" text-anchor="start" fill="#22302b">نیاسین‌آمید ۴٪ + محلول پپتید ۴٪</text>
   <rect x="52.0" y="166.0" width="237.3" height="24.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="279.3" y="182.3" font-size="10.2" text-anchor="start" fill="#22302b">pH ۵٫۰ تا ۵٫۵</text>
+  <text direction="rtl" x="279.3" y="182.3" font-size="10.2" text-anchor="start" fill="#22302b">pH ۵٫۵ تا ۶٫۰</text>
   <rect x="52.0" y="196.0" width="237.3" height="24.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="279.3" y="212.3" font-size="10.2" text-anchor="start" fill="#22302b">بافت سرم‌کرم سبک</text>
+  <text direction="rtl" x="279.3" y="212.3" font-size="10.2" text-anchor="start" fill="#22302b">بافت سرم‌کرم؛ چرخش شبانه</text>
   <rect x="459.0" y="252" width="401.0" height="140" rx="14" fill="#f2eef6" stroke="#c3b0d6"/>
-  <text direction="rtl" x="848.0" y="280" font-size="12.2" text-anchor="start" fill="#6a4f8a">فرمول ۴ — اوره و گلیسرین</text>
+  <text direction="rtl" x="848.0" y="280" font-size="12.2" text-anchor="start" fill="#6a4f8a">گروه ۴ — رتینول (F7)</text>
   <rect x="471.0" y="292.0" width="377.0" height="25" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="838.0" y="309.0" font-size="10.2" text-anchor="start" fill="#22302b">اوره ۵٪ + گلیسرین ۸٪ + شیا ۴٪</text>
+  <text direction="rtl" x="838.0" y="309.0" font-size="10.2" text-anchor="start" fill="#22302b">رتینول ۰٫۰۵٪ معادل رتینول</text>
   <rect x="471.0" y="337.0" width="377.0" height="25" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="838.0" y="354.0" font-size="10.2" text-anchor="start" fill="#22302b">pH ۵٫۰ تا ۵٫۵ و پرهیز از اسید قوی</text>
+  <text direction="rtl" x="838.0" y="354.0" font-size="10.2" text-anchor="start" fill="#22302b">بستهٔ هوا‌بند؛ pH ۵٫۰ تا ۵٫۵ و فیلم محافظ</text>
   <rect x="40.0" y="252" width="401.0" height="140" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
-  <text direction="rtl" x="429.0" y="280" font-size="12.2" text-anchor="start" fill="#a1563f">فرمول ۵ — ژل‌کرم تسکین‌دهنده</text>
+  <text direction="rtl" x="429.0" y="280" font-size="12.2" text-anchor="start" fill="#a1563f">گروه ۵ — بالم بی‌آب (F8)</text>
   <rect x="52.0" y="292.0" width="377.0" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="419.0" y="309.0" font-size="10.2" text-anchor="start" fill="#22302b">پانتنول ۲٪ + بیسابولول ۰٫۳٪</text>
+  <text direction="rtl" x="419.0" y="309.0" font-size="10.2" text-anchor="start" fill="#22302b">پترولاتوم ۴۴٫۸٪؛ بدون نگهدارنده</text>
   <rect x="52.0" y="337.0" width="377.0" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="419.0" y="354.0" font-size="10.2" text-anchor="start" fill="#22302b">بدون عطر و pH ۵٫۰ تا ۵٫۵</text>
+  <text direction="rtl" x="419.0" y="354.0" font-size="10.2" text-anchor="start" fill="#22302b">ترمیم شبانهٔ پوست بسیار خشک</text>
   <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="436" font-size="12.4" text-anchor="start" fill="#22302b">هر پنج فرمول با پچ تست و یادآوری «سقف مقرراتی را از مرجع رسمی بازار خود بگیرید» همراه‌اند.</text>
+  <text direction="rtl" x="840" y="436" font-size="12.4" text-anchor="start" fill="#22302b">هر هشت فرمول با پچ تست و یادآوری «سقف مقرراتی را از مرجع رسمی بازار خود بگیرید» همراه‌اند.</text>
   <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#5b6b64">پایداری، pH و سازگاری بسته، پیش از هر ادعا در آزمون سنجیده می‌شود.</text>
   <text direction="rtl" x="840" y="432" font-size="11.5" text-anchor="start" fill="#b88d51">درصدها نمونهٔ آموزشی‌اند و جایگزین ارزیابی ایمنی و پروندهٔ فنی محصول نیستند.</text>
 </svg>
