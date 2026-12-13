@@ -6,9 +6,9 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن (۱۹ بخش)، ۱۶ شکل SVG، ۶ تصویر آموزشی و طرح جلد — ۸۴ صفحه (اندازه‌گیری‌شده)",
+  "statut": "نسخهٔ در حال تکمیل — متن (۲۲ بخش)، ۱۶ شکل SVG، ۶ تصویر آموزشی و طرح جلد — هشت فرمول کارگاهی",
   "cible": "فرمولاتورها، تولیدکنندگان محصولات آرایشی، مشاوران فروش، آرایشگران، دانشجویان علوم آرایشی و مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۰۰ تا ۱۵۰ صفحه (هدف برآوردی: ۱۳۰)",
+  "objectifPages": "۲۵۰ تا ۳۵۰ صفحه (هدف: ۳۰۰)",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -26,19 +26,21 @@
     "chapitres/09-post-khosh-charb-mokhtalat-baligh.md",
     "chapitres/10-post-hassas-aghek.md",
     "chapitres/11-mavad-rangi-imani-moghararat.md",
-    "chapitres/12-kargah-panj-formool-kerm-powder.md",
-    "chapitres/13-edaa-barchasb-moghararat.md",
-    "chapitres/14-natije-giri.md",
-    "chapitres/15-vazhenameh.md",
-    "chapitres/16-manabe.md",
-    "chapitres/17-pivashtha.md",
+    "chapitres/12-tolid-va-meghyas-afzayi.md",
+    "chapitres/13-paydari-basteh-hifazat.md",
+    "chapitres/14-kontrol-keyfi-azmoon.md",
+    "chapitres/15-kargah-hasht-formool.md",
+    "chapitres/16-edaa-barchasb-moghararat.md",
+    "chapitres/17-natije-giri.md",
+    "chapitres/18-vazhenameh.md",
+    "chapitres/19-manabe.md",
+    "chapitres/20-pivashtha.md",
     "chapitres/99-darbareh-nevisande.md"
   ],
   "avancement": {
     "redige": [
-      "طرح ساختار (00-plan.md)",
       "پیش‌گفتار",
-      "فصل ۱ تا ۱۴",
+      "فصل ۱ تا ۱۷",
       "واژه‌نامه",
       "منابع",
       "پیوست‌ها",
@@ -52,12 +54,17 @@
   },
   "notesImages": "۱۶ شکل SVG فارسی و بدون CDN؛ ۶ تصویر آموزشی (شبیه‌سازی‌شده، با ذکر در شرح)؛ جلد «کتاب بیست و نهم» با نگارهٔ شیشهٔ کرم پودر، کارت سواچ تُن، جار شیشه‌ای و سه پودر پیگمنت، بدون برچسب.",
   "couverture": "images/couverture/couverture-kerm-powder-pooshesh-fa.jpg",
+  "sourceFormules": "donnees/atelier.json",
   "stats": {
-    "mots": 21210,
-    "tableaux": 122,
+    "sections": 22,
+    "mots": 75154,
+    "tableaux": 168,
     "svg": 16,
     "photos": 6,
-    "pagesReelles": 84,
-    "pagesReellesPdf": 84
+    "formules": 8,
+    "references": 16,
+    "pagesReelles": 251,
+    "pagesReellesPdf": 251,
+    "pagesFinales": 251
   }
 }
