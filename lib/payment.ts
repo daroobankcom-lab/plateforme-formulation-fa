@@ -270,7 +270,7 @@ export async function verifierPaiement(
         order_id: order.ref,
       }, idpayHeaders());
       const status = Number(response?.status);
-      if (status !== 100 && status !== 101) {
+      if (status !== 100) {
         return { ok: false, error: "IDPay پرداخت این سفارش را تأیید نکرد." };
       }
       if (response?.order_id !== undefined && String(response.order_id) !== order.ref) {
