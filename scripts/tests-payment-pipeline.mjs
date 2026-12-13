@@ -159,7 +159,7 @@ try {
   globalThis.fetch = async (url, init) => {
     capturedUrl = String(url);
     capturedInit = init;
-    return fakeResponse({ status: 100, order_id: order.ref, amount: 1250000, track_id: 998877 });
+    return fakeResponse({ status: 100, id: "IDPAY-123", order_id: order.ref, amount: 1250000, track_id: 998877 });
   };
   const idpayVerified = await payment.verifierPaiement(idpayOrder, {
     ref: order.ref, id: "IDPAY-123", order_id: order.ref,
