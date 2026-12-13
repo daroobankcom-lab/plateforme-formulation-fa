@@ -104,8 +104,10 @@ try {
 
   // Wrong Authority must be rejected before making a verification request.
   let verifyCalls = 0;
-  globalThis.fetch = async () => {
+  globalThis.fetch = async (url, init) => {
     verifyCalls += 1;
+    capturedUrl = String(url);
+    capturedInit = init;
     return fakeResponse({ data: { code: 100, ref_id: 778899 } });
   };
   const zpOrder = { ...order, paymentProvider: "zarinpal", paymentRef: "AUTH-TEST-1" };
