@@ -101,6 +101,37 @@ export async function creerOrder(email: string, lines: CartLine[], total: number
   });
 }
 
+export async function marquerPaiementInitie(
+  ref: string,
+  provider: string,
+  paymentRef: string,
+): Promise<Order | null> {
+  return avecTransaction(async (client) => {
+    const r = await client.query("SELECT doc FROM commandes WHERE ref = $1 FOR UPDATE", [ref]);
+    if (!r.rows.length) return null;
+    const order = r.rows[0].doc as Order;
+    if (order.statut !== "en_attente" || !paymentRef) return null;
+    order.paymentProvider = provider;
+    order.paymentRef = paymentRef;
+    await client.query("UPDATE commandes SET doc = $2 WHERE ref = $1", [ref, order]);
+    return order;
+  });
+}
+
+export async function marquerEchoue(ref: string): Promise<Order | null> {
+  return avecTransaction(async (client) => {
+    const r = await client.query("SELECT doc FROM commandes WHERE ref = $1 FOR UPDATE", [ref]);
+    if (!r.rows.length) return null;
+    const order = r.rows[0].doc as Order;
+    // Keep an already-paid order immutable; only pending orders can fail.
+    if (order.statut === "paye") return order;
+    if (order.statut !== "en_attente") return order;
+    order.statut = "echoue";
+    await client.query("UPDATE commandes SET doc = $2 WHERE ref = $1", [ref, order]);
+    return order;
+  });
+}
+
 export async function marquerPaye(
   ref: string,
   provider?: string,
@@ -110,11 +141,16 @@ export async function marquerPaye(
     const r = await client.query("SELECT doc FROM commandes WHERE ref = $1 FOR UPDATE", [ref]);
     if (!r.rows.length) return null;
     const order = r.rows[0].doc as Order;
-    // Idempotent : rejouer un callback de passerelle ne duplique rien.
-    order.statut = "paye";
-    order.paidAt = order.paidAt || new Date().toISOString();
+    // Idempotent : un callback répété retourne le reçu déjà payé.
+    if (order.statut === "paye") return order;
+    // Refuser toute transition depuis « échoué » ou tout état inattendu.
+    if (order.statut !== "en_attente") return null;
     if (provider) order.paymentProvider = provider;
     if (paymentRef) order.paymentRef = paymentRef;
+    // Une commande réelle doit déjà porter la référence persistée du gateway.
+    if (!order.paymentProvider || !order.paymentRef) return null;
+    order.statut = "paye";
+    order.paidAt = new Date().toISOString();
     await client.query("UPDATE commandes SET doc = $2 WHERE ref = $1", [ref, order]);
     return order;
   });

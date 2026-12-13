@@ -95,6 +95,10 @@ export async function addToCart(
   if (type === "book") {
     const livre = lireLivre(slug);
     if (!livre || !livre.publie) return null;
+    // کتاب بدون قیمت معتبر (عدد صحیح و مثبت) قابل پرداخت نیست. افزودن به سبد
+    // را از همین ابتدا رد کن تا کاربر در checkout با «قیمت نامعتبر» گیر نیفتد
+    // و هیچ سفارشِ صفر-تومانی ساخته نشود.
+    if (!Number.isSafeInteger(livre.prix) || (livre.prix as number) <= 0) return null;
   } else if (type === "formation") {
     if (!trouverFormation(slug)) return null;
   } else {

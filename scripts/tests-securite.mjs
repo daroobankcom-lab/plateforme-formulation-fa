@@ -637,8 +637,8 @@ await test("JSON invalide refusé (400)", async () => {
 /* -------------------------------------------------------------------------- */
 console.log("\n[6] Intégrité des données");
 
-await test("8 achats simultanés = 1 seul enregistrement", async () => {
-  const c = await creerCompte("Concurrence");
+await test("L'ancienne API d'achat direct est désactivée sans créer de droits", async () => {
+  const c = await creerCompte("AchatDirectBloque");
   const reponses = await Promise.all(
     Array.from({ length: 8 }, () =>
       requete("/api/purchase", {
@@ -648,14 +648,14 @@ await test("8 achats simultanés = 1 seul enregistrement", async () => {
       }),
     ),
   );
-  const reussies = reponses.filter((r) => r.statut === 200);
-  const refs = new Set(reussies.map((r) => r.json()?.achat?.ref).filter(Boolean));
-  assert(reussies.length >= 1, "aucune requête n'a abouti");
-  assert(
-    refs.size === 1,
-    `${refs.size} achats DISTINCTS créés pour 8 requêtes simultanées (doublons !)`,
+  assert(reponses.every((r) => r.statut === 410), "l'ancienne API doit répondre 410 pour chaque requête");
+  const b = await bdd();
+  const compte = await b.query(
+    "SELECT COUNT(*)::int AS n FROM achats WHERE email = $1 AND type = 'book' AND slug = 'vitamine-c-fa' AND statut = 'paye'",
+    [c.email],
   );
-  return `${reussies.length}/8 requêtes OK, 1 seul achat (refs identiques)`;
+  assert(Number(compte.rows[0]?.n || 0) === 0, "une requête directe a quand même créé un achat payé");
+  return "8/8 requêtes refusées (410), aucun droit de téléchargement créé";
 });
 
 await test("Déconnexion : le jeton volé est révoqué côté serveur", async () => {
