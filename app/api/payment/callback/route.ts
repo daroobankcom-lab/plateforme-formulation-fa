@@ -51,8 +51,14 @@ export async function GET(req: NextRequest) {
     return echec(req, "این سفارش متعلق به حساب کاربری شما نیست.");
   }
 
-  // A repeated callback for an already-paid order is safe and idempotent.
+  // A repeated callback for an already-paid order repairs any interrupted
+  // post-payment write. enregistrerAchat() is idempotent by (email,type,slug).
   if (order.statut === "paye") {
+    for (const line of order.lines) {
+      await enregistrerAchat(order.email, line.type, line.slug);
+    }
+    const existingCartId = req.cookies.get("cart_id")?.value;
+    if (existingCartId) await clearCart(existingCartId);
     return NextResponse.redirect(new URL(`/checkout/success/${order.ref}`, req.url));
   }
   if (order.statut !== "en_attente") {
