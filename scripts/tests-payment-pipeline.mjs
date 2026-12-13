@@ -69,6 +69,24 @@ try {
   });
   check(payment.paiementDisponible().ok === false, "IDPay sandbox must be blocked in production");
 
+  // Development may use only sandbox gateways, never real merchant credentials.
+  env({
+    NODE_ENV: "development",
+    PAYMENT_MODE: "zarinpal",
+    NEXT_PUBLIC_SITE_URL: "https://zibology.ir",
+    ZARINPAL_MERCHANT_ID: "live-merchant",
+    ZARINPAL_SANDBOX: "false",
+  });
+  check(payment.paiementDisponible().ok === false, "live Zarinpal must be blocked outside production");
+  env({
+    NODE_ENV: "development",
+    PAYMENT_MODE: "idpay",
+    NEXT_PUBLIC_SITE_URL: "https://zibology.ir",
+    IDPAY_API_KEY: "live-key",
+    IDPAY_SANDBOX: "false",
+  });
+  check(payment.paiementDisponible().ok === false, "live IDPay must be blocked outside production");
+
   // HTTPS is required in production so callbacks cannot leak over plain HTTP.
   env({
     NODE_ENV: "production",
