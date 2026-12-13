@@ -1,0 +1,1770 @@
+{
+  "schema_version": 3,
+  "created_utc": "2026-12-12",
+  "base_commit": "d3fced2e8f6096f455af750de3ba1f65ee9b1a9e",
+  "branch": "arena/1a84076b-plateforme-formulation-fa",
+  "status": "pass",
+  "superseded_baseline": {
+    "schema_version": 1,
+    "purpose": "Historical branch-base record retained after deliberate promotion of the expanded edition.",
+    "base_commit": "d3fced2e8f6096f455af750de3ba1f65ee9b1a9e",
+    "root": "content/livres/piling-asidi-fa",
+    "unchanged": true,
+    "files": [
+      {
+        "path": "meta.json",
+        "sha256": "cb9ceb9cd706b97a02273370fc2fccccd6b170238fe7e134f5c62db74a1333e5",
+        "bytes": 2617
+      },
+      {
+        "path": "livre.html",
+        "sha256": "865f7d563190ea5f0df28126225d81685697994b41cbaf19aa6a64048f5b9957",
+        "bytes": 321464
+      },
+      {
+        "path": "piling-asidi-fa.pdf",
+        "sha256": "324b5fab75928059badf709393b3a0b356a6aaddd481408038d9e25abb1677bc",
+        "bytes": 3809993
+      },
+      {
+        "path": "chapitres/00-pishgoftar.md",
+        "sha256": "d53970df88299b84e003c7b01d2be59afbf9e58498e8942a05198230dbc5865a",
+        "bytes": 6283
+      },
+      {
+        "path": "chapitres/01-esid-dar-pust.md",
+        "sha256": "718b96672e1e0e83238e277171b5d876b4cc9c886ec2a7440ddef9ea1e66f63a",
+        "bytes": 20326
+      },
+      {
+        "path": "chapitres/02-khanvade-aha.md",
+        "sha256": "6a199f17c7885750ff4b0c9a23b584bd560c7cc4dfe43e7d2495095b6e7688f7",
+        "bytes": 18153
+      },
+      {
+        "path": "chapitres/03-bha-salicylic.md",
+        "sha256": "0938e3e25d8147a3c14fa7e69e81732c12376e966555abd54bf49ea0854cd9f7",
+        "bytes": 17067
+      },
+      {
+        "path": "chapitres/04-pha-azelaic.md",
+        "sha256": "40945aacb810a71bdce7a2d40c0fd1fe458de1eb48736d21bb8342feb483bcc5",
+        "bytes": 14468
+      },
+      {
+        "path": "chapitres/05-gholzat-ph-zaman.md",
+        "sha256": "05993f9b7e57e7c4a4651adffb76d9e2a8bb119c91cd197bc943f00d4259e24b",
+        "bytes": 18018
+      },
+      {
+        "path": "chapitres/06-formhaye-mahsol.md",
+        "sha256": "7bd7bc0815421e29f57a289b01380ee6bc0fc3f7f9efca92abd421129afe39b2",
+        "bytes": 16231
+      },
+      {
+        "path": "chapitres/07-sakht-tahamol.md",
+        "sha256": "59ba6662851f96b8cee73e67077a8910a250b0fac3c57671fe449079a39e63fc",
+        "bytes": 16269
+      },
+      {
+        "path": "chapitres/08-piling-gholim-garm.md",
+        "sha256": "a5ca6a1e0f1c2ed6a175a586199cc9b7c09727b9b1f1cb68b1aac23e4a89bd9c",
+        "bytes": 14165
+      },
+      {
+        "path": "chapitres/09-piling-akne-manafez.md",
+        "sha256": "2ec5dd0fb5fe865eae872f4c2727f3b3e5c9cfd40457f1d5f753604cdad55901",
+        "bytes": 14187
+      },
+      {
+        "path": "chapitres/10-piling-lak.md",
+        "sha256": "f5e3f9f0a991a60fc7a5bb5d434807f9e53ac317b7764ae2b78b51e4d7ad731b",
+        "bytes": 13991
+      },
+      {
+        "path": "chapitres/11-avariz-modiriyat.md",
+        "sha256": "eb4ad02adf561a93178859ecbf9bd02338129e0f618e253818f5a85e3123899c",
+        "bytes": 16687
+      },
+      {
+        "path": "chapitres/12-imani-mogharrarat.md",
+        "sha256": "a5b11c88f9e9e2be43650cae1372316b42f924f82b1082fb2b02d90ac9f10b89",
+        "bytes": 16128
+      },
+      {
+        "path": "chapitres/13-kargah-panj-formool.md",
+        "sha256": "c8c53dbd6f29e040fc262d52280c69d8b7b8e70f1a5232149fa7028927627abe",
+        "bytes": 22754
+      },
+      {
+        "path": "chapitres/14-natije-giri.md",
+        "sha256": "5ce2f651916f12b2447bf625440d946cea2bf9653adf9bd751da5141c09c9de6",
+        "bytes": 5833
+      },
+      {
+        "path": "chapitres/15-vazhenameh.md",
+        "sha256": "0352516591b064683108950a940c5b694e87ff7fffe1ce9367b200c571bebac1",
+        "bytes": 13567
+      },
+      {
+        "path": "chapitres/16-manabe.md",
+        "sha256": "8c8432700879de824908ab1f12718cb1a2509675dd37fc49299e8dcf8ac70b01",
+        "bytes": 11033
+      },
+      {
+        "path": "chapitres/17-pivashtha.md",
+        "sha256": "de5d9ad234a48d8e79b5a2b2aa8a8626b75c36182f6228777b86864ef1ee4365",
+        "bytes": 11160
+      },
+      {
+        "path": "chapitres/99-darbareh-nevisande.md",
+        "sha256": "9102a0c4a10fe5b02bf9d58b336e32d507251f661fa8cbf2794a6149cd8e2596",
+        "bytes": 3163
+      },
+      {
+        "path": "images/couverture/couverture.jpg",
+        "sha256": "0f7bab420bda7cc1d6a2448b3c86c48dec2437bf17012595bc960b539d48cf34",
+        "bytes": 241711
+      },
+      {
+        "path": "images/photos/01-poudre-glycolique.jpg",
+        "sha256": "c8ef4c3217703e5db3e6d66aee75f7703d54ee8fafe3fc420ca0bf53ebd91fdf",
+        "bytes": 100259
+      },
+      {
+        "path": "images/photos/02-phmetre-buffer.jpg",
+        "sha256": "982493c126b8eab4dea72dc325522d933f4ac3de2b79f2ce58d83327dc930306",
+        "bytes": 168420
+      },
+      {
+        "path": "images/photos/03-pads-acides.jpg",
+        "sha256": "3c7d5281d2d1f0809e45d08cd23050496eacf6d00a8e19e2763f5c99864bceef",
+        "bytes": 88421
+      },
+      {
+        "path": "images/photos/04-serum-ambree.jpg",
+        "sha256": "025cda60b8a7829d3759f7c66a1d720038efd7b099d347380e35501c0cf0a777",
+        "bytes": 96707
+      },
+      {
+        "path": "images/photos/05-lotion-reparation.jpg",
+        "sha256": "7e06ee89b5f90a0d30a6a216b0adac33e1fc697d4e576854936ffc01e618f554",
+        "bytes": 84562
+      },
+      {
+        "path": "images/photos/06-packaging-soleil.jpg",
+        "sha256": "89954487c3dc61ab35698f557fec21c98ee1e7703756fab02c08cba047e210d0",
+        "bytes": 169305
+      },
+      {
+        "path": "images/svg/azmoon-tahamol.svg",
+        "sha256": "570f9768f5b783f6c49308b4e0bb050f9ad53db1a0cdbd045a8170b389526a09",
+        "bytes": 5473
+      },
+      {
+        "path": "images/svg/barnameh-tadriji.svg",
+        "sha256": "e8a78512f888b2574873199c7da2547765e4158aae8cd4ea50466d0b9701c4bd",
+        "bytes": 5388
+      },
+      {
+        "path": "images/svg/bha-folicol.svg",
+        "sha256": "9448e2b03214a9f08a87a7832383a86bea9f25efcbc5e17a76e67c65225b523c",
+        "bytes": 5380
+      },
+      {
+        "path": "images/svg/chahar-ghanoon-piling.svg",
+        "sha256": "71655c5ad485f59b90be6e79628bab7cd427071149b98877048cc87f8946a6e1",
+        "bytes": 5453
+      },
+      {
+        "path": "images/svg/esid-azad-ph-pka.svg",
+        "sha256": "b0d37b2ec6ac1529463eedb6a3feb681c7d54bd0a19c3834b4d3f0451effbddf",
+        "bytes": 5269
+      },
+      {
+        "path": "images/svg/formol-piling.svg",
+        "sha256": "eab8722c3745f8ffb56b502985f7171d9fe70383e4a6d8f6610d57e0af7b76e3",
+        "bytes": 6262
+      },
+      {
+        "path": "images/svg/gilikolik-nofuz.svg",
+        "sha256": "1d62e1f84300680a34797f681b8502956c5f9f5a91864b833b8377f83bfa9664",
+        "bytes": 5420
+      },
+      {
+        "path": "images/svg/jadval-enteghab-piling.svg",
+        "sha256": "897636a13e6d2d4f6c07d5f42844710f8432705d690fccf4beb274aa94d21721",
+        "bytes": 5304
+      },
+      {
+        "path": "images/svg/kargah-panj-piling.svg",
+        "sha256": "1da7cf97526740f3bb6f166c4bed584aca023f92c0750d09f769b29abf319319",
+        "bytes": 6343
+      },
+      {
+        "path": "images/svg/khanvade-aha.svg",
+        "sha256": "dec0cf413e2105fc2b87682831f98aa08b0821c91420984c111bbb6f3dfb4e54",
+        "bytes": 5429
+      },
+      {
+        "path": "images/svg/laye-shakhi-piling.svg",
+        "sha256": "6684278be09b6617ba874fe4711a1128da779e60baff6fb750a2f075b8ee89a0",
+        "bytes": 5621
+      },
+      {
+        "path": "images/svg/masir-josh-manafez.svg",
+        "sha256": "12de11cfa98359ce98990d94ccb82e987558f0a9f30bdb68299a1cac35b3bdf8",
+        "bytes": 5445
+      },
+      {
+        "path": "images/svg/pha-azelaic.svg",
+        "sha256": "e28dc93aa8d3b507b5dd6d2438eb43028ad8231f14343172c2e5e8e418e093ef",
+        "bytes": 5498
+      },
+      {
+        "path": "images/svg/piling-gholim-garm.svg",
+        "sha256": "351aea1172afb4bc0d2f5e5bb6ec5fb0c96fe1f14ad1df0e7a7bb212ae6bd3fc",
+        "bytes": 5312
+      },
+      {
+        "path": "images/svg/rotin-piling.svg",
+        "sha256": "c17bbb5f0113fe3f1dc1ded5a1384fb904c6d85ffb089253a2746487227cb16a",
+        "bytes": 5442
+      },
+      {
+        "path": "images/svg/seganeh-ghodrat.svg",
+        "sha256": "d6b03edf090e63443e7e2dd11e2ff7a9066a742416290d6fffd2767c59a6369d",
+        "bytes": 5456
+      }
+    ],
+    "books_json_path": "data/books.json",
+    "books_json_sha256": "268bfa049bdd45802bc039d3bc123f1011b2187c8a24ea4a1f4fe8e0dd607a3e",
+    "catalog_record_untouched": true,
+    "catalog_record": {
+      "slug": "piling-asidi-fa",
+      "urlSlug": "aha-bha-acid-peels",
+      "titre": "پیلینگ‌های اسیدی: AHA و BHA",
+      "sousTitre": "از pH و اسید آزاد تا فرمول، تحمل پوست و کارگاه پنج فرمول",
+      "auteur": "دکتر آریا مرادخانی",
+      "resume": "pH، pKa و «اسید آزاد»؛ خانوادهٔ AHA، BHA و PHA، غلظت و زمان تماس، ساخت تحمل و فرمول پیلینگ.",
+      "description": "اثر یک پیلینگ اسیدی با درصد اسید تعیین نمی‌شود؛ با pH، pKa و نسبت اسید آزاد تعیین می‌شود. کتاب از همین سه مفهوم شروع می‌کند و بعد خانوادهٔ AHA (گلیکولیک، لاکتیک، ماندلیک)، BHA و نسل‌های بعدی مانند PHA و آزالئیک اسید را با کاربرد و محدودیت هر یک معرفی می‌کند.\n\nفصل‌های فرمولاسیون به فرم محصول (سرم، تونر، پد، ماسک شست‌وشو)، سه‌گانهٔ قدرت یعنی غلظت، pH و زمان تماس، و ساخت تحمل با برنامهٔ تدریجی می‌پردازند. پیلینگ در اقلیم آفتابی و گرم، برای آکنه و منافذ، و نقش کمکی آن در لک، بخش‌های کاربردی‌اند.\n\nعوارض، نشانه‌های هشدار، ایمنی و مرز ادعاها پیش از پنج فرمول کارگاهی می‌آید. کتاب برای فرمولاتوری است که می‌خواهد محصولی مؤثر بسازد که پوست را به واکنش وادار نکند.",
+      "sommaire": [
+        "پیش‌گفتار",
+        "۱. اسید در پوست: pH، pKa و معنای «اسید آزاد»",
+        "۲. خانوادهٔ AHA: گلیکولیک، لاکتیک، ماندلیک و دیگران",
+        "۳. BHA: سالیسیلیک اسید و کاربرد منافذی",
+        "۴. نسل‌های دیگر: PHA، آزلائیک و اسیدهای تخصصی",
+        "۵. غلظت، pH، زمان تماس: سه‌گانهٔ قدرت",
+        "۶. فرم‌های محصول: سرم، تونر، پد، ماسک شست‌وشو",
+        "۷. ساخت تحمل: برنامهٔ تدریجی و آستانهٔ فردی",
+        "۸. پیلینگ در اقلیم آفتابی و گرم",
+        "۹. پیلینگ برای آکنه، منافذ و بافت پوست",
+        "۱۰. پیلینگ و لک: نقش کمکی و مرزهای آن",
+        "۱۱. عوارض، نشانه‌های هشدار و مدیریت",
+        "۱۲. ایمنی، مقررات، ادعا و باورهای بازار",
+        "۱۳. کارگاه: پنج فرمول پیلینگ",
+        "نتیجه‌گیری",
+        "واژه‌نامه",
+        "منابع",
+        "پیوست‌ها",
+        "دربارهٔ نویسنده"
+      ],
+      "prix": 190000,
+      "pages": 116,
+      "format": "PDF",
+      "couleur": "laiton",
+      "fichier": "piling-asidi-fa.pdf",
+      "couverture": "/api/covers/piling-asidi-fa",
+      "publie": true,
+      "maj": "2026-12-08T16:57:37+00:00",
+      "categorie": "peau",
+      "niveau": "متوسط",
+      "objectif": "فرمولاسیون پیلینگ اسیدی با کنترل pH و اسید آزاد، و طراحی برنامهٔ تحمل متناسب با نوع پوست.",
+      "publicCible": "فرمولاتورهای محصولات لایه‌بردار، کارشناسان کلینیک پوست و برندهای فعال در حوزهٔ ضدلک و ضدآکنه.",
+      "competences": [
+        "محاسبهٔ نسبت اسید آزاد بر پایهٔ pH و pKa",
+        "انتخاب اسید و فرم محصول متناسب با هدف",
+        "طراحی برنامهٔ تحمل تدریجی",
+        "شناسایی نشانه‌های هشدار و مدیریت عوارض",
+        "تدوین ادعای مجاز برای محصول لایه‌بردار"
+      ],
+      "applications": [
+        "توسعهٔ سرم و تونر AHA/BHA",
+        "بازبینی pH محصولات موجود بازار",
+        "طراحی پروتکل مصرف برای اقلیم آفتابی"
+      ],
+      "coursAssocies": [
+        "hydroxy-acides-aha-bha-pha",
+        "peeling-chimique-exfoliation-regenerante"
+      ]
+    }
+  },
+  "publication": {
+    "root": "content/livres/piling-asidi-fa",
+    "canonical_pdf": "content/livres/piling-asidi-fa/piling-asidi-fa.pdf",
+    "public_alias": "aha-bha-acid-peels",
+    "catalog_record": {
+      "slug": "piling-asidi-fa",
+      "urlSlug": "aha-bha-acid-peels",
+      "titre": "پیلینگ‌های اسیدی: AHA و BHA",
+      "sousTitre": "از شیمی گونه‌های اسیدی و مواجههٔ پوستی تا ایمنی، کنترل کیفیت و کارگاه هشت فرمول",
+      "auteur": "دکتر آریا مرادخانی",
+      "resume": "راهنمای علمیِ ۳۰۲‌صفحه‌ایِ پیلینگ و فرمولاسیون اسیدی: از pH، pKa و گونهٔ HA تا مواجههٔ پوستی، IVRT/IVPT، GMP/QbD و کارگاه هشت فرمول آموزشیِ آزمایش‌نشده.",
+      "description": "این نسخهٔ توسعه‌یافته، پیلینگ اسیدی را از تعادل شیمیایی تا طراحی محصول دنبال می‌کند: pH و pKa، فعالیت و قدرت یونی، گونهٔ خنثی HA، ظرفیت بافری، حلالیت و هندسهٔ ذره، سپس خانواده‌های AHA، BHA، PHA، آزلائیک، پیروویک و TCA با شواهد و محدودیت هر یک.\n\nفصل‌های کاربردی به دوز سطحی و مواجههٔ تجمیعی، پایه و بسته‌بندی، IVRT/IVPT، تحمل تطبیقی، اقلیم گرم، آکنه و هایپرپیگمانتاسیون، مدیریت عارضه و نورمحافظت می‌پردازند. بخش کیفیت، مقرراتِ تفکیک‌شده بر اساس جایگاه سند، CPSR/مواجهه، GMP، QbD، FMEA، DoE، روش تحلیلی، پایداری و مقیاس‌پذیری را به دروازه‌های آزادسازی پیوند می‌دهد.\n\nکارگاه شامل هشت فرمول F1 تا F8 و زوج کنترل‌شدهٔ F2/F8 است. تمام فرمول‌ها پیشنهادی و آزمایش‌نشده‌اند و دستور ساخت خانگی، استفاده روی انسان یا فروش نیستند. ۱۴۸ منبع با شناسه و دامنهٔ استناد تا ۱۲ دسامبر ۲۰۲۶ تثبیت شده‌اند.",
+      "sommaire": [
+        "پیش‌گفتار و راهنمای استفاده از کتاب",
+        "فصل ۱ — اسید در پوست: از تعادل شیمیایی تا پاسخ زیستی",
+        "فصل ۲ — خانوادهٔ AHA: شباهت ساختاری، تفاوت فرمول و پاسخ",
+        "فصل ۳ — BHA: سالیسیلیک اسید، حلالیت و طراحی وابسته به منافذ",
+        "فصل ۴ — PHA، آزلائیک اسید و اسیدهای تخصصی: فراتر از نام «نسل جدید»",
+        "فصل ۵ — غلظت، pH و زمان تماس: از سه‌گانهٔ ساده به مدل مواجهه",
+        "فصل ۶ — فرم‌های محصول و بسته‌بندی: پایه به‌عنوان بخشی از دوز",
+        "فصل ۷ — ساخت تحمل: برنامهٔ تطبیقی به‌جای تقویم یکسان",
+        "فصل ۸ — پیلینگ در اقلیم آفتابی و گرم: تابش، گرما و رفتار واقعی",
+        "فصل ۹ — آکنه، منافذ و بافت: جای اسید در برنامهٔ مبتنی بر شواهد",
+        "فصل ۱۰ — پیلینگ و لک: شواهد، رنگ پوست و مرز میان کمک و آسیب",
+        "فصل ۱۱ — عوارض، نشانه‌های هشدار و مدیریت رویداد",
+        "فصل ۱۲ — ایمنی، مقررات، ادعا، GMP و کنترل کیفیت",
+        "فصل ۱۳ — کارگاه: هشت فرمول آموزشی پیشنهادی و آزمایش‌نشده",
+        "واژه‌نامهٔ تخصصی",
+        "پیوست‌ها — فرم‌ها، محاسبات و دروازه‌های کنترل",
+        "منابع و سندیت شواهد",
+        "دربارهٔ نویسنده"
+      ],
+      "prix": 190000,
+      "pages": 302,
+      "format": "PDF",
+      "couleur": "laiton",
+      "fichier": "piling-asidi-fa.pdf",
+      "couverture": "/api/covers/piling-asidi-fa",
+      "publie": true,
+      "maj": "2026-12-12T12:00:00+00:00",
+      "categorie": "peau",
+      "niveau": "متوسط",
+      "objectif": "تبدیل شیمی گونه‌های اسیدی و مواجههٔ پوستی به تصمیم‌های قابل‌دفاع فرمولاسیون، کنترل کیفیت، ایمنی و اثبات ادعا.",
+      "publicCible": "فرمولاتورها و تیم‌های R&D/QC/مقررات، داروسازان و مشاوران پوست و خوانندگان آگاهی که می‌خواهند عدد درصد را با شواهد و دوز واقعی بخوانند.",
+      "competences": [
+        "محاسبهٔ گونه‌های اسیدی، ظرفیت بافری، انحلال و مواجههٔ سطحی/سیستمیک",
+        "طراحی پایه، بسته‌بندی و برنامهٔ تحمل بر پایهٔ دوز و سد پوست",
+        "تفسیر حدود IVRT/IVPT، شواهد بالینی و ریسک PIH و عارضه",
+        "ساخت استراتژی کنترل با QbD، FMEA، DoE، QC و پایداری",
+        "ارزیابی بیلان ۱۰۰٪ و پروندهٔ آزمون فرمول‌های پیشنهادیِ آزمایش‌نشده"
+      ],
+      "applications": [
+        "توسعه و بازبینی سرم، تونر، لوسیون و ماسک AHA/BHA/PHA",
+        "طراحی پروتکل QC، پایداری، حفاظت میکروبی و سازگاری بسته",
+        "بازبینی ادعا، برچسب، ارزیابی مواجهه و اسناد فنی پیش از عرضه"
+      ],
+      "coursAssocies": [
+        "hydroxy-acides-aha-bha-pha",
+        "peeling-chimique-exfoliation-regenerante"
+      ],
+      "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶"
+    },
+    "books_json_sha256": "a57a10de584177f358b5a5066caa2d4ea56f7869d9428d0dc98c568b81c4e5ca",
+    "canonical_public_tree_sha256": "b866d6576dcc8d3c77e6e8b373c5c60929db6c82589b9d4bd8cea3cf415dd733",
+    "files": [
+      {
+        "path": "chapitres/00-pishgoftar.md",
+        "bytes": 9879,
+        "sha256": "d6614eb6cbb132ddc90fe05fad072dd50a3998f61e6bf95e51e0e53021a79483"
+      },
+      {
+        "path": "chapitres/01-esid-dar-pust.md",
+        "bytes": 57428,
+        "sha256": "f42a7152e753de4fc2864b8f88966936ac95cbbe5cebc1c3540eb9331cad237d"
+      },
+      {
+        "path": "chapitres/02-khanvade-aha.md",
+        "bytes": 52057,
+        "sha256": "a2e9c4d23099baa8b51157bf4087832bd6e5840ffc8782bf25b7cc5afa6ea31e"
+      },
+      {
+        "path": "chapitres/03-bha-salicylic.md",
+        "bytes": 44122,
+        "sha256": "e262a24bcf991dadebbc6bac5f5e5e1fa2b49693c0ed6ab9419c7096ab187569"
+      },
+      {
+        "path": "chapitres/04-pha-azelaic.md",
+        "bytes": 40386,
+        "sha256": "6871df5c3ff1faaac9de5c768664a10e3834fdbfb4764997d5c8041ecd700cee"
+      },
+      {
+        "path": "chapitres/05-gholzat-ph-zaman.md",
+        "bytes": 44823,
+        "sha256": "4811ebf43e5e8488fe77eff2e9a86b9eabea022630d862b4c4bbb84774eb7b3a"
+      },
+      {
+        "path": "chapitres/06-formhaye-mahsol.md",
+        "bytes": 58930,
+        "sha256": "12fba50660dcb0b81e858712ee7c497c5fb9e70d3f16fe60fd21ac119768f3a4"
+      },
+      {
+        "path": "chapitres/07-sakht-tahamol.md",
+        "bytes": 41487,
+        "sha256": "c45bb11c832e5aa1899e9672533fc2e94fc5e9421affcb6fb4c8a2c589b5d81f"
+      },
+      {
+        "path": "chapitres/08-piling-gholim-garm.md",
+        "bytes": 34761,
+        "sha256": "98f5316661cab3c6b8d28081e66ba5b93d5dd87ca19b5c974c2820bae00919cd"
+      },
+      {
+        "path": "chapitres/09-piling-akne-manafez.md",
+        "bytes": 39295,
+        "sha256": "7bfb8d9c0e7b574e5bb8f1ba7e5ee6c1e6bbcd7bbf7d59e5b342b4d1c84da6ce"
+      },
+      {
+        "path": "chapitres/10-piling-lak.md",
+        "bytes": 39533,
+        "sha256": "31ccf799a697c38572ab0ea652ab624f3b80b180fd9fe72ac135da3ee3a29a28"
+      },
+      {
+        "path": "chapitres/11-avariz-modiriyat.md",
+        "bytes": 42334,
+        "sha256": "07c237bab9381130699ca39ea385837031d2cbe467f16209a059a3450c02f020"
+      },
+      {
+        "path": "chapitres/12-imani-mogharrarat.md",
+        "bytes": 57752,
+        "sha256": "66a667f4a75f8abc177633d637bc1e89b71fb18238de9c1f9f586aa680d15a8b"
+      },
+      {
+        "path": "chapitres/13-kargah-hasht-formool.md",
+        "bytes": 113650,
+        "sha256": "c715e81363ffb0cc34c254bb20ba06041f26d0090b8d6791113301090bb83a50"
+      },
+      {
+        "path": "chapitres/14-vazhenameh-takhasosi.md",
+        "bytes": 43199,
+        "sha256": "0a08dba8e6882d8f233447d8fe2dbdd31a07a3f2ac109119efa17a642c0d8677"
+      },
+      {
+        "path": "chapitres/15-pivastha-abzar.md",
+        "bytes": 50310,
+        "sha256": "9bda19e6de7b778a4f21608de59a9a76bbba893d5716c040144aebad77fd57e7"
+      },
+      {
+        "path": "chapitres/16-manabe.md",
+        "bytes": 66507,
+        "sha256": "426310160e73bfd44f7cf132ce1afdd3dff3b92016a4785f1fa82c453b569afd"
+      },
+      {
+        "path": "chapitres/99-darbareh-nevisande.md",
+        "bytes": 3955,
+        "sha256": "47d0d9fb82bcc317257bb6537c733a1335ef59cea51025aff55da5a01fa02d6a"
+      },
+      {
+        "path": "images/auteur.jpg",
+        "bytes": 225325,
+        "sha256": "a9e00935befe218a0fe9e45364fac83781283429c45ac7c5b98b9a9d3014b14d"
+      },
+      {
+        "path": "images/couverture/couverture-mini.jpg",
+        "bytes": 56250,
+        "sha256": "8ab76f66b6c052b9ad48470a35b6f28fb8021cdb373a90766704b0e47c48cf8e"
+      },
+      {
+        "path": "images/couverture/couverture.jpg",
+        "bytes": 214743,
+        "sha256": "bafbaa3d4cec2f7d67dedc33513cc38c6074be9d700baaf942d1a6709831d55f"
+      },
+      {
+        "path": "images/figure-manifest.json",
+        "bytes": 8955,
+        "sha256": "f31ac2b2fa94d04abc0d6e5d912ee7d6a703204d1b2dad9f81950140379353da"
+      },
+      {
+        "path": "images/figures/01-species-curves.png",
+        "bytes": 161043,
+        "sha256": "4eb84291fbb888660171fb66cc52359fd44167792ec780a1f759f461c7849dfe"
+      },
+      {
+        "path": "images/figures/02-skin-delivery.png",
+        "bytes": 143475,
+        "sha256": "4086e8a71d501e92365d571554ca4e72458a15bac1c6507672b3d44df44f3abb"
+      },
+      {
+        "path": "images/figures/03-aha-structure.png",
+        "bytes": 150919,
+        "sha256": "ea369bd8b865cf6e223ef52796bf4cbc9134d7bc118263574b66c655e0f8104f"
+      },
+      {
+        "path": "images/figures/04-bha-follicle-solubility.png",
+        "bytes": 161145,
+        "sha256": "e4041a395ff5cd0043f277a678918274899ea3bcf310331f6fd76f8d2d772d0d"
+      },
+      {
+        "path": "images/figures/05-gdl-azelaic-models.png",
+        "bytes": 160323,
+        "sha256": "4edbc98d96934166751c9e674d1a52860ffa026483f648f5d21258ba3b76eeb1"
+      },
+      {
+        "path": "images/figures/06-design-space.png",
+        "bytes": 153064,
+        "sha256": "8fad114917340a4c86f3b85007dd366a9712fabcbfae45cf1b3387711de53aae"
+      },
+      {
+        "path": "images/figures/07-vehicle-map.png",
+        "bytes": 166232,
+        "sha256": "3427ee9fbee878f4a17c0092d50d7b2eaff93e70f7a4353e6eac5b9741f7d322"
+      },
+      {
+        "path": "images/figures/08-f2-f8-pair.png",
+        "bytes": 141745,
+        "sha256": "a8d5a565bc55f6713fbf25890f9364f08ae4d6f6633217a2bc1bcf945cc0f030"
+      },
+      {
+        "path": "images/figures/09-adaptive-tolerance.png",
+        "bytes": 158646,
+        "sha256": "bfabe0e0a1a11665808085eb2b414ed6f1b9566ba98078c5bccc5ca828d6a2d0"
+      },
+      {
+        "path": "images/figures/10-cumulative-exposure.png",
+        "bytes": 129498,
+        "sha256": "bee92e3e29d44fe087be9afd6641f67080adfa0327d78a418b28389d174aa807"
+      },
+      {
+        "path": "images/figures/11-acne-pathways.png",
+        "bytes": 185845,
+        "sha256": "7283b5d329f2c20e486e60eb53080d47243cbabca15c743e561f153dd7215a6d"
+      },
+      {
+        "path": "images/figures/12-pih-controls.png",
+        "bytes": 150574,
+        "sha256": "7c2a7315f2d0cd23b05f068cad9e78c3ee9a1d350c99a0422a46f0c03ae46b39"
+      },
+      {
+        "path": "images/figures/13-adverse-triage.png",
+        "bytes": 180196,
+        "sha256": "e168975e9aeaeabe2d8893e2aeb422c00e95a2dbadbc790dad5ed51825c9f915"
+      },
+      {
+        "path": "images/figures/14-release-gates.png",
+        "bytes": 164456,
+        "sha256": "3eaf3008a3bea82e3fc6e9cc6350461f4474d4d07c3017e305c7338848e9d55c"
+      },
+      {
+        "path": "images/figures/15-eight-formula-map.png",
+        "bytes": 158856,
+        "sha256": "c740b9f8de971eaa0133311edea3d52cf2e10233311e4f37e09c596ca5b822d8"
+      },
+      {
+        "path": "images/figures/16-evidence-ladder.png",
+        "bytes": 166280,
+        "sha256": "e2a4bd94fb61b50be7ced1bbf02b97d7d6d33ef8f8fe9df990ce6f9377f5803b"
+      },
+      {
+        "path": "images/figures/photo-01-weighing-audit.png",
+        "bytes": 692969,
+        "sha256": "ef81d20eb1dbc36bba91a9deeefcd21eefddd51205035adfe6fef5884089b738"
+      },
+      {
+        "path": "images/figures/photo-02-phmeter-audit.png",
+        "bytes": 969264,
+        "sha256": "8f7a261a9c1ceaa70c5334262fd31b16f94d5c1ffcd1bcdb337f96e856cd6e8d"
+      },
+      {
+        "path": "images/figures/photo-03-pads-audit.png",
+        "bytes": 609032,
+        "sha256": "8b67909a934ced8830cd90ddf921a3747da26660c258432eebaa5ba895d3d283"
+      },
+      {
+        "path": "images/figures/photo-04-dropper-hazard.png",
+        "bytes": 649049,
+        "sha256": "c5e48548434630b6feb99178b826532617309ae05d378f02784e8ac8bb63c7eb"
+      },
+      {
+        "path": "images/figures/photo-05-barrier-pack.png",
+        "bytes": 660255,
+        "sha256": "cba32f10031cfb42d8529e549e7a9938846dd50d32066c9c7ac51f5453f962ab"
+      },
+      {
+        "path": "images/figures/photo-06-sun-storage.png",
+        "bytes": 1003476,
+        "sha256": "d795e0f6b26cc3a703f754a170cabe4537ec2d49d542d412e56b2f3fae2e1da4"
+      },
+      {
+        "path": "images/svg/01-species-curves.svg",
+        "bytes": 21269,
+        "sha256": "ef4b81a5781402b37f1a8b220d884e288830d5417f3a03f2a0f8b184612bc7e1"
+      },
+      {
+        "path": "images/svg/02-skin-delivery.svg",
+        "bytes": 9140,
+        "sha256": "31288683b7b5a3351709169310a65d37d6aeaa1434ada70a915561905a8d7309"
+      },
+      {
+        "path": "images/svg/03-aha-structure.svg",
+        "bytes": 8443,
+        "sha256": "177cb349423bea0f3ae68f4d19a692ab37a4f2f9fc059720163b49a813ba1451"
+      },
+      {
+        "path": "images/svg/04-bha-follicle-solubility.svg",
+        "bytes": 8507,
+        "sha256": "6f69c563ad8c7f90dc7a693d480614820c7d4d5173aa2c300c04828e35486feb"
+      },
+      {
+        "path": "images/svg/05-gdl-azelaic-models.svg",
+        "bytes": 18085,
+        "sha256": "0cd253195f6ec4c7e86118717a1f40863d5bac4cebcd5cef3800a18c1472e8db"
+      },
+      {
+        "path": "images/svg/06-design-space.svg",
+        "bytes": 6659,
+        "sha256": "092b02a7a9ff2f0105a8982c88a7b8158c2021174f3f6589ee12bdb1a79d7536"
+      },
+      {
+        "path": "images/svg/07-vehicle-map.svg",
+        "bytes": 7657,
+        "sha256": "2c3daa43b5232ec0cb5441dc538ad855ca19590aa55b804b73c54f0b4873b1bf"
+      },
+      {
+        "path": "images/svg/08-f2-f8-pair.svg",
+        "bytes": 9088,
+        "sha256": "0102bfdaac7faa5bb2913874cdc6f10d30669cee41765f1ea7c6f21d83cf0f37"
+      },
+      {
+        "path": "images/svg/09-adaptive-tolerance.svg",
+        "bytes": 7502,
+        "sha256": "f27e2cb6f1b4cdb0a2730224369747cc0df57186d38ca5dd567303b05c5cd41d"
+      },
+      {
+        "path": "images/svg/10-cumulative-exposure.svg",
+        "bytes": 6782,
+        "sha256": "82813dc27122e3d3c01250dbfed7925a999dd037c3a575b04a75da520ecb6cd8"
+      },
+      {
+        "path": "images/svg/11-acne-pathways.svg",
+        "bytes": 9176,
+        "sha256": "c1d08badebf5b1a2284820245082ee9995b9d176c424ddbfa2e203a834996fd0"
+      },
+      {
+        "path": "images/svg/12-pih-controls.svg",
+        "bytes": 8243,
+        "sha256": "79148ceadcc0c0c03a2739061011296253d58ecde6e9abe8edb93e1866980451"
+      },
+      {
+        "path": "images/svg/13-adverse-triage.svg",
+        "bytes": 7268,
+        "sha256": "a1129be7e34f6c26b0b2563cc20c413e796bf87191ce29cf26d7cb01100242ab"
+      },
+      {
+        "path": "images/svg/14-release-gates.svg",
+        "bytes": 9807,
+        "sha256": "718f28fe2f360437aaced304091ba3c1251bb6e2d86631c5aef03b8c96548cef"
+      },
+      {
+        "path": "images/svg/15-eight-formula-map.svg",
+        "bytes": 10878,
+        "sha256": "6cbad99619c0322e898461af4054ae977f0e35cb2d42355ad27eaea72e77ebd1"
+      },
+      {
+        "path": "images/svg/16-evidence-ladder.svg",
+        "bytes": 7208,
+        "sha256": "f7af54c1857cb2a15fea338b7269d0bb96160e69923cba8c4fe12119b0bb3575"
+      },
+      {
+        "path": "images/svg/photo-01-weighing-audit.svg",
+        "bytes": 139555,
+        "sha256": "0f7669212b5651dedc0f7c7a1e66c471a62766ee91c265048f5eb77a6ae5c71b"
+      },
+      {
+        "path": "images/svg/photo-02-phmeter-audit.svg",
+        "bytes": 230239,
+        "sha256": "7b55bca26d96c67b1ace9592078ef1cf04c0a5bf51c5c0b420a800e366419771"
+      },
+      {
+        "path": "images/svg/photo-03-pads-audit.svg",
+        "bytes": 123730,
+        "sha256": "92a2e53c32e74df0276d42d87ef3dcfbdd3f261d2285794ee65b1f2ea921449d"
+      },
+      {
+        "path": "images/svg/photo-04-dropper-hazard.svg",
+        "bytes": 134601,
+        "sha256": "16124d7ec7d8b1ca1c633a9d14b083a2b997d70f9f64e00f4a019fb89becbd54"
+      },
+      {
+        "path": "images/svg/photo-05-barrier-pack.svg",
+        "bytes": 118842,
+        "sha256": "5f4197fd0708bc9691d0d345a7ea6c4dbdf07e1df0abe4f0f4cb8822e3512997"
+      },
+      {
+        "path": "images/svg/photo-06-sun-storage.svg",
+        "bytes": 231731,
+        "sha256": "c75e62666d17f680bcd7b8a849d2a055b69953af7335c255583d85eec28a902b"
+      },
+      {
+        "path": "livre.html",
+        "bytes": 11690123,
+        "sha256": "2b19cf0d666c4b9b65f61256095baca7d4f9e8a068b19edbaae6a102013fb71a"
+      },
+      {
+        "path": "piling-asidi-fa.pdf",
+        "bytes": 18310352,
+        "sha256": "7e95951cb21a40cccd2c078d5d6047fdb463a41b1267b6783657875e89d58818"
+      },
+      {
+        "path": "meta.json",
+        "bytes": 3926,
+        "sha256": "7e03c0d6786e60c3895dd9572782526eb3a70f4fa2f0338b89a9738bf0cf0118"
+      }
+    ],
+    "preserved_consolidation_archives": [
+      {
+        "path": "chapitres/variant-548fbad9/18-molculi-aha.md",
+        "bytes": 3574,
+        "sha256": "1bc03db7b359bb8d4a93a16b9435bde535e6ff86b274659f4a423013be04b789"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/19-bha-deep.md",
+        "bytes": 3628,
+        "sha256": "c43242ff7c000c7e8aea01025b6fa16a64f4d8ba431ecbecc51bdb5103efbb48"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/20-free-acid-math.md",
+        "bytes": 2980,
+        "sha256": "552ede76de0129fd4599a8c20c26af9dec4f3d38ba52ccb2bd3f3240ef6ba63d"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/21-europe-fda-aha.md",
+        "bytes": 3643,
+        "sha256": "5afd9029337c9651f6cc2e36cee0d8c52126f4608b99ca4d3d5943e3c3ae297e"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/22-hript-peeling.md",
+        "bytes": 3103,
+        "sha256": "a9ad3b744f2334e68447c50f561b8752e20d18ece8bf8226ed39d9fe0bf284f7"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/23-peeling-side-effects.md",
+        "bytes": 3436,
+        "sha256": "decd8e4404fb30745ab28631ce188f83627583eb1f10df97e06e1468ff46ac89"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/24-clinical-50.md",
+        "bytes": 10421,
+        "sha256": "2edfce230147f813b291846eba6156b225889edc5180029d27c5f6fdefd04874"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/25-glossary-peeling.md",
+        "bytes": 18994,
+        "sha256": "32a1e75c3303e558dc55d2ac7c1b6fd52bcaeda904b6af37e6d8e1c69803052e"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/26-twenty-formulas.md",
+        "bytes": 6674,
+        "sha256": "f287c42c3b4d24b1e8e5b4a0a3757335abb9d5a75dea6559bbb5e5a2570b2362"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/27-faq-peeling.md",
+        "bytes": 10295,
+        "sha256": "063f8b328ea65514ebda496b2af75fbacb34a62d60c465e1acbbe3f8b69213a0"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/28-iran-climates-peeling.md",
+        "bytes": 2646,
+        "sha256": "92a99319d6db21a5d14d518ec11d4f2d77dca6a04f85f7ba212ed5f4acfdab0c"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/29-incompatibilities.md",
+        "bytes": 5696,
+        "sha256": "d0303274d1af3137410bee85858ea6cf267b37562b87459e80c463d04a1c1db1"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/30-pms-case-studies.md",
+        "bytes": 3390,
+        "sha256": "b8860f48b2b72b1766b8aa46fc86e61f26c528a1fd0baa2dbfc9af79f32e0d0e"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/31-inci-100-peeling.md",
+        "bytes": 10604,
+        "sha256": "190383c6dcb16ecf45b19bff5ad99db94c0b2285a5bfe71cb2ef64af5d38749c"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/32-peeling-calendar-12.md",
+        "bytes": 4113,
+        "sha256": "210433ac6d9128c11fb40a394a05a87691a0c041cd38ed4f3881cf80d2fefc12"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/33-counseling-80.md",
+        "bytes": 9417,
+        "sha256": "e6f07896dd8074f0ba18ba69c43e60819f3bbb09a529391d3677dd9b25086b6f"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/34-claims-40.md",
+        "bytes": 4722,
+        "sha256": "a33b2317fd8a3ed105e38fd11a3bf706f5c352b89737bad73b7859b05c28d1af"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/35-clinical-protocol.md",
+        "bytes": 4154,
+        "sha256": "5b401fc6bfcce0f7df14fd68cb5dff564dcddeb733b040828b45b86c219b947d"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/36-cost-10-formulas.md",
+        "bytes": 3088,
+        "sha256": "e5450a8c16083f9f8d3df58dc40d959583b530cfca829482f1e50654f50bc847"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/37-sds-peeling.md",
+        "bytes": 2483,
+        "sha256": "e26419cea1b050db17aee455e2054edca5c522ec6f2c7f2281137627c91d7803"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/38-60-formulas-matrix.md",
+        "bytes": 7486,
+        "sha256": "3266b08eb183cc9a82523455e742b6c0c28281a18b6640e8205e99331bd255ab"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/39-scenario-matrix.md",
+        "bytes": 7024,
+        "sha256": "7a05878927772e9757517f248bfe3525eb7adee725dfbd80c261e23c31d6e326"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/40-map-90-days.md",
+        "bytes": 3344,
+        "sha256": "0dfa689b30dddba986b5e0de38d7dc045ff346ee0e266342d1f6e12d3b0a80b0"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/41-checklist-150.md",
+        "bytes": 13163,
+        "sha256": "3fe08faf8c358e287e613dddb87dd9da67884f755c915e39417afd072a04b56b"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/42-forms-templates.md",
+        "bytes": 3984,
+        "sha256": "754c11fc61bed20def3f13d0c7058bce93eade49eca37371dfe3f609850aaa14"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/43-glossary-200-en-fa.md",
+        "bytes": 22993,
+        "sha256": "6d0aaa22901e0f0d32d54e24dfc8e024d6a1fad317713d274fee0a523779567d"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/44-references-64.md",
+        "bytes": 7745,
+        "sha256": "d1f904774cc8a9bae78a835c93c27fb704fb8281fe24d505d1e8cd1171a0facf"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/45-stability-calendar.md",
+        "bytes": 3787,
+        "sha256": "da1fc5ce684a767f170b26052fe315d072cac138437986d0b1b61aa5cdb96e9e"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/46-special-populations.md",
+        "bytes": 4231,
+        "sha256": "acfaaa9394ec063e202f3176344f452fe1c6a9fb905ebb825c0aa05c256b219c"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/47-market-108.md",
+        "bytes": 9355,
+        "sha256": "a4aeebe28920d24db43917656d138157939d5a0508c1cfa75f357daaf0c35e8c"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/48-100-mistakes.md",
+        "bytes": 10917,
+        "sha256": "3aede0d4f10497fc6149c6aabf3f32a8466ccb50974fa894a53cb429125cb3f6"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/49-pharma-referral.md",
+        "bytes": 4766,
+        "sha256": "75c82cf6caaf3a0ecc29b2d61850a4fdbc71b9604d6d662ac3a754cde3fcc0e7"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/50-interview-120.md",
+        "bytes": 9705,
+        "sha256": "486eda160eb72773675446bfcc36399c1d29906ef25a7853a9b0a672efc3ecab"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/51-sds-65.md",
+        "bytes": 8250,
+        "sha256": "8f04e6ef400e142b7a58ac914ff0adcac08c81497125bb6f064bf78ae7d0893d"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/52-case-file-official.md",
+        "bytes": 3804,
+        "sha256": "c84055c698478c94a06ada1a62bd638040aa0d5ba320367d091ca57d1e09e626"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/53-success-patterns.md",
+        "bytes": 3749,
+        "sha256": "c0ec0c11e9afbce0639495eddd8fab2c29c0f10414d129fbf5ac7bb68c03cfe7"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/54-body-map.md",
+        "bytes": 7018,
+        "sha256": "d2747aa5dbd0dfbb90f33887e25890889675b250ed82ed5ad8d3a5085e9a2b9b"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/55-aza-coq.md",
+        "bytes": 4405,
+        "sha256": "bd5529c836c9f72990c6025f1234e2de07756b16f61414bbcac1f847d79887a4"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/56-future-trends.md",
+        "bytes": 2810,
+        "sha256": "d26f7d1ea8d476260024184b98f2bf5b43bcbfb0654f7cbea4239144afbe2beb"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/57-120-myths.md",
+        "bytes": 14129,
+        "sha256": "fe1e19ef6bc59a47cc8910d6a907bb509bff5fdff72593ad6754354fadcdc006"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/58-80-checklists.md",
+        "bytes": 9171,
+        "sha256": "3fbe92f3ffbebe861125b6270fd166df9a733b1eb115be632d8bd63c4d8a1d6a"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/59-decision-forks-60.md",
+        "bytes": 7311,
+        "sha256": "53dbb8c232a31f802bfcf8a944220d0cf0b0a2341370a48aa0811b7bc905160e"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/60-final-conclusion.md",
+        "bytes": 1865,
+        "sha256": "0851906e06a119ddb6f039b807b4a4619129f567e19891897f6b68d0d542dea3"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/61-125-audit-questions.md",
+        "bytes": 11607,
+        "sha256": "4c3e52e371df3d0d9e553c6fc55c3f8feb4fc4bc8e433eb2aa4d6075897ddea7"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/62-differential-60.md",
+        "bytes": 9164,
+        "sha256": "25921ce2d5822843d742f03807356dd66c343b6091c3c1b6e2a928cda3e8c605"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/63-24-week-followup.md",
+        "bytes": 5419,
+        "sha256": "7467209f422197375453f62209a1ee934a66ccbd73f6600731a8d5ec1ca1c5f9"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/64-80-steps-consumer-protocol.md",
+        "bytes": 6203,
+        "sha256": "f8b25c33090a2a0a4bcd99897c027db9ac953f45004526f64aa196706aff562d"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/65-100-raw-materials.md",
+        "bytes": 11883,
+        "sha256": "d811765461d5f7ccad57e369aa94b1c5f60cb3005f58341bbbc36d0601a16540"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/66-10-formulas-expansion.md",
+        "bytes": 4391,
+        "sha256": "be99ca371686ec10d7d1fc48cbe01efe420fa13952a7c8385ec8c4242620fe12"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/67-brand-audit-template.md",
+        "bytes": 3356,
+        "sha256": "e363231a60a3618257e6852ff788501f30c934218b440f31ed8380d34c28f216"
+      },
+      {
+        "path": "chapitres/variant-548fbad9/README.md",
+        "bytes": 707,
+        "sha256": "d161a4cee487826d74c46900daa884181bb9ec90f34ac55942bbb5ff88cba639"
+      }
+    ],
+    "platform_files": [
+      {
+        "path": "data/books.json",
+        "sha256": "a57a10de584177f358b5a5066caa2d4ea56f7869d9428d0dc98c568b81c4e5ca",
+        "bytes": 313373
+      },
+      {
+        "path": "lib/files.ts",
+        "sha256": "420439bf320ff084f3acbcf878b60e4c5134a0639768cced7f005f54b0a7953c",
+        "bytes": 4538
+      },
+      {
+        "path": "lib/purchase.ts",
+        "sha256": "45f4f20050f526024201f58979f1d957bcdd667ca560506c84093c8b5eab3cc5",
+        "bytes": 6039
+      },
+      {
+        "path": "app/api/books/download/[slug]/route.ts",
+        "sha256": "0efdd269ef871bfe81e2057d1e654e1d02bc92c0ecf1dca32ce0cf6005ece30d",
+        "bytes": 2075
+      },
+      {
+        "path": "app/api/covers/[slug]/route.ts",
+        "sha256": "c0213d130aba14fc9dae4de6abcacf1fe5126cfb8420031aa107b70c77c71b58",
+        "bytes": 3447
+      },
+      {
+        "path": "Dockerfile",
+        "sha256": "3bed9678554564c90a642ad5dbdd615a00d8d23bca4e022ea8d1fcbd2b7ce5f5",
+        "bytes": 3499
+      },
+      {
+        "path": "docker/entrypoint.sh",
+        "sha256": "1ea8313e99b32ec4b999a9fcf2e9d312743d34481c4ca1e8ae5424765ab72e54",
+        "bytes": 1204
+      },
+      {
+        "path": "scripts/synchroniser-piling-asidi-fa.mjs",
+        "sha256": "31f5be06a475eb7f17d5e7da433454f0d3770190363865b9a2160bc232cf4e3d",
+        "bytes": 2536
+      },
+      {
+        "path": "package.json",
+        "sha256": "9f502aa6d82bf402fb32fcc320ae0e0fdc04a81e0731b600fcabe17c45c5a231",
+        "bytes": 2202
+      },
+      {
+        "path": ".github/workflows/ci.yml",
+        "sha256": "63a1a4b7e87950a0434b1d32c99d003d79603d7e259fabf6538f7a55c194424a",
+        "bytes": 1614
+      }
+    ]
+  },
+  "candidate": {
+    "root": "content/livres/piling-asidi-fa/production",
+    "title": "پیلینگ‌های اسیدی: AHA و BHA",
+    "subtitle": "از شیمی گونه‌های اسیدی و مواجههٔ پوستی تا ایمنی، کنترل کیفیت و کارگاه هشت فرمول",
+    "author": "دکتر آریا مرادخانی",
+    "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶",
+    "edition_date": "2026-12-12",
+    "pages": 302,
+    "chapters": 18,
+    "main_chapters": 13,
+    "appendices": 12,
+    "formulas": 8,
+    "sources": 148,
+    "figures": 22,
+    "photo_cards": 6,
+    "deliverables": [
+      {
+        "path": "content/livres/piling-asidi-fa/production/piling-asidi-fa.pdf",
+        "sha256": "7e95951cb21a40cccd2c078d5d6047fdb463a41b1267b6783657875e89d58818",
+        "bytes": 18310352
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/piling-asidi-fa.html",
+        "sha256": "2b19cf0d666c4b9b65f61256095baca7d4f9e8a068b19edbaae6a102013fb71a",
+        "bytes": 11690123
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/formules.json",
+        "sha256": "25dea4a42c76a62f558328a603b45f15d52fc6cdb03dcd13fa3c563884d7ec0f",
+        "bytes": 43921
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/sources.json",
+        "sha256": "86577255b93c0fdfd7e4838f1808130673db23f36592de9624236a4efb70a42a",
+        "bytes": 75022
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/regulatory-snapshot.json",
+        "sha256": "48ace18920de8e5cb2d6081de0bef5f170f212cf9f65a9af89b625d4557ff97e",
+        "bytes": 3957
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/images/figure-manifest.json",
+        "sha256": "f31ac2b2fa94d04abc0d6e5d912ee7d6a703204d1b2dad9f81950140379353da",
+        "bytes": 8955
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/images/couverture/couverture.jpg",
+        "sha256": "bafbaa3d4cec2f7d67dedc33513cc38c6074be9d700baaf942d1a6709831d55f",
+        "bytes": 214743
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/images/couverture/couverture-mini.jpg",
+        "sha256": "8ab76f66b6c052b9ad48470a35b6f28fb8021cdb373a90766704b0e47c48cf8e",
+        "bytes": 56250
+      }
+    ],
+    "qa_evidence": [
+      {
+        "path": "content/livres/piling-asidi-fa/production/qa/content-audit.json",
+        "sha256": "8aa21cf2cadf88d8910b985fe973586bdc70b6dd0287f8d79346f0a58f5b8786",
+        "bytes": 7213
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/qa/doi-audit.json",
+        "sha256": "61e71c00906b8a97eede6e8063a0e0e711ef4ab7e4466ce08c360477a5fd4dd9",
+        "bytes": 556001
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/qa/html-build.json",
+        "sha256": "39e015b6b48118e226d4dd27e03e5d84027498a3687b44872dfdbc5623aa7ea0",
+        "bytes": 1037
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/qa/html-browser.json",
+        "sha256": "6e9a039bae9e398e44dd44f8af8a63ee8011a72dc92f323341b3795f25a28b1c",
+        "bytes": 19558
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/qa/pdf-build.json",
+        "sha256": "ba50c9fb036c1d80ee6bf600e8a138c84ce7f78cfcd1f41b29ecd192f82ad4c1",
+        "bytes": 17696
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/qa/pdf-document.json",
+        "sha256": "94cc9e9c9854e5430614bcebff826e9d4cc4bf2d48933946bfa23a69293745a5",
+        "bytes": 9360
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/qa/pdf-layout-blocks.json",
+        "sha256": "1e6ea666effc246e2027dbed6a87df246b8f3eaad3ec190d430554bfc750f3b0",
+        "bytes": 1900692
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/qa/pdf-layout-lines.json",
+        "sha256": "c9b4edc8e297467935f217932353bf6ad4a28eabef75dd4b2c87e8679a31dcaa",
+        "bytes": 2397015
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/qa/pdf-reproducibility.json",
+        "sha256": "cb0e8f5f5776f3dcec552d98c12794d0c00c5f5fe5850816018a4e8e37850e88",
+        "bytes": 1424
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/qa/legacy-baseline.json",
+        "sha256": "8337aceea31e87acdea346e9584f73e1f83d2085f9aa3b43117cc8d3c0230102",
+        "bytes": 12213
+      },
+      {
+        "path": "content/livres/piling-asidi-fa/production/qa/publication-integration.json",
+        "sha256": "df727675ed4cc37ace3eb810c7092744692dc28eb1ebac0aff0621d06ca31bf7",
+        "bytes": 27206
+      }
+    ],
+    "production_tree_sha256": "da487745ff589c79bd38c02bd75d2305acdf2f616777958401152c7dbafa7f87",
+    "excluded_self_referential_files": [
+      "source-audit.json",
+      "qa/release.json"
+    ],
+    "files": [
+      {
+        "path": "chapitres/00-pishgoftar.md",
+        "sha256": "d6614eb6cbb132ddc90fe05fad072dd50a3998f61e6bf95e51e0e53021a79483",
+        "bytes": 9879
+      },
+      {
+        "path": "chapitres/01-esid-dar-pust.md",
+        "sha256": "f42a7152e753de4fc2864b8f88966936ac95cbbe5cebc1c3540eb9331cad237d",
+        "bytes": 57428
+      },
+      {
+        "path": "chapitres/02-khanvade-aha.md",
+        "sha256": "a2e9c4d23099baa8b51157bf4087832bd6e5840ffc8782bf25b7cc5afa6ea31e",
+        "bytes": 52057
+      },
+      {
+        "path": "chapitres/03-bha-salicylic.md",
+        "sha256": "e262a24bcf991dadebbc6bac5f5e5e1fa2b49693c0ed6ab9419c7096ab187569",
+        "bytes": 44122
+      },
+      {
+        "path": "chapitres/04-pha-azelaic.md",
+        "sha256": "6871df5c3ff1faaac9de5c768664a10e3834fdbfb4764997d5c8041ecd700cee",
+        "bytes": 40386
+      },
+      {
+        "path": "chapitres/05-gholzat-ph-zaman.md",
+        "sha256": "4811ebf43e5e8488fe77eff2e9a86b9eabea022630d862b4c4bbb84774eb7b3a",
+        "bytes": 44823
+      },
+      {
+        "path": "chapitres/06-formhaye-mahsol.md",
+        "sha256": "12fba50660dcb0b81e858712ee7c497c5fb9e70d3f16fe60fd21ac119768f3a4",
+        "bytes": 58930
+      },
+      {
+        "path": "chapitres/07-sakht-tahamol.md",
+        "sha256": "c45bb11c832e5aa1899e9672533fc2e94fc5e9421affcb6fb4c8a2c589b5d81f",
+        "bytes": 41487
+      },
+      {
+        "path": "chapitres/08-piling-gholim-garm.md",
+        "sha256": "98f5316661cab3c6b8d28081e66ba5b93d5dd87ca19b5c974c2820bae00919cd",
+        "bytes": 34761
+      },
+      {
+        "path": "chapitres/09-piling-akne-manafez.md",
+        "sha256": "7bfb8d9c0e7b574e5bb8f1ba7e5ee6c1e6bbcd7bbf7d59e5b342b4d1c84da6ce",
+        "bytes": 39295
+      },
+      {
+        "path": "chapitres/10-piling-lak.md",
+        "sha256": "31ccf799a697c38572ab0ea652ab624f3b80b180fd9fe72ac135da3ee3a29a28",
+        "bytes": 39533
+      },
+      {
+        "path": "chapitres/11-avariz-modiriyat.md",
+        "sha256": "07c237bab9381130699ca39ea385837031d2cbe467f16209a059a3450c02f020",
+        "bytes": 42334
+      },
+      {
+        "path": "chapitres/12-imani-mogharrarat.md",
+        "sha256": "66a667f4a75f8abc177633d637bc1e89b71fb18238de9c1f9f586aa680d15a8b",
+        "bytes": 57752
+      },
+      {
+        "path": "chapitres/13-kargah-hasht-formool.md",
+        "sha256": "c715e81363ffb0cc34c254bb20ba06041f26d0090b8d6791113301090bb83a50",
+        "bytes": 113650
+      },
+      {
+        "path": "chapitres/14-vazhenameh-takhasosi.md",
+        "sha256": "0a08dba8e6882d8f233447d8fe2dbdd31a07a3f2ac109119efa17a642c0d8677",
+        "bytes": 43199
+      },
+      {
+        "path": "chapitres/15-pivastha-abzar.md",
+        "sha256": "9bda19e6de7b778a4f21608de59a9a76bbba893d5716c040144aebad77fd57e7",
+        "bytes": 50310
+      },
+      {
+        "path": "chapitres/16-manabe.md",
+        "sha256": "426310160e73bfd44f7cf132ce1afdd3dff3b92016a4785f1fa82c453b569afd",
+        "bytes": 66507
+      },
+      {
+        "path": "chapitres/99-darbareh-nevisande.md",
+        "sha256": "47d0d9fb82bcc317257bb6537c733a1335ef59cea51025aff55da5a01fa02d6a",
+        "bytes": 3955
+      },
+      {
+        "path": "fonts/AcidBookFA-Bold.ttf",
+        "sha256": "1be78eab38e248057d0df02a237e18a40dc54e3dc3d79f8f102b6c6a0f135f50",
+        "bytes": 414036
+      },
+      {
+        "path": "fonts/AcidBookFA-Regular.ttf",
+        "sha256": "b44505565e2a024f2c083f5dc6a41c4c78ade205c3693be9c5f753748fcf862a",
+        "bytes": 410668
+      },
+      {
+        "path": "fonts/DejaVu-LICENSE.txt",
+        "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+        "bytes": 3859
+      },
+      {
+        "path": "fonts/Vazirmatn-OFL.txt",
+        "sha256": "17e355067c8284f47743a1ee3b1ef7ff684ff0601eda357f9353b10b3016ab31",
+        "bytes": 4391
+      },
+      {
+        "path": "fonts/source/Vazirmatn-Bold.ttf",
+        "sha256": "f635fdbea28f265de395ba83b4b1570dcf2f58d13c65469e61903b1c2d2ae723",
+        "bytes": 123036
+      },
+      {
+        "path": "fonts/source/Vazirmatn-Regular.ttf",
+        "sha256": "b69fd4c680b8f3f225feabcc655a2c585d97627b8f5f5c0f9985e894069f3a56",
+        "bytes": 122752
+      },
+      {
+        "path": "formules.json",
+        "sha256": "25dea4a42c76a62f558328a603b45f15d52fc6cdb03dcd13fa3c563884d7ec0f",
+        "bytes": 43921
+      },
+      {
+        "path": "images/auteur.jpg",
+        "sha256": "a9e00935befe218a0fe9e45364fac83781283429c45ac7c5b98b9a9d3014b14d",
+        "bytes": 225325
+      },
+      {
+        "path": "images/couverture/couverture-mini.jpg",
+        "sha256": "8ab76f66b6c052b9ad48470a35b6f28fb8021cdb373a90766704b0e47c48cf8e",
+        "bytes": 56250
+      },
+      {
+        "path": "images/couverture/couverture.jpg",
+        "sha256": "bafbaa3d4cec2f7d67dedc33513cc38c6074be9d700baaf942d1a6709831d55f",
+        "bytes": 214743
+      },
+      {
+        "path": "images/figure-manifest.json",
+        "sha256": "f31ac2b2fa94d04abc0d6e5d912ee7d6a703204d1b2dad9f81950140379353da",
+        "bytes": 8955
+      },
+      {
+        "path": "images/figures/01-species-curves.png",
+        "sha256": "4eb84291fbb888660171fb66cc52359fd44167792ec780a1f759f461c7849dfe",
+        "bytes": 161043
+      },
+      {
+        "path": "images/figures/02-skin-delivery.png",
+        "sha256": "4086e8a71d501e92365d571554ca4e72458a15bac1c6507672b3d44df44f3abb",
+        "bytes": 143475
+      },
+      {
+        "path": "images/figures/03-aha-structure.png",
+        "sha256": "ea369bd8b865cf6e223ef52796bf4cbc9134d7bc118263574b66c655e0f8104f",
+        "bytes": 150919
+      },
+      {
+        "path": "images/figures/04-bha-follicle-solubility.png",
+        "sha256": "e4041a395ff5cd0043f277a678918274899ea3bcf310331f6fd76f8d2d772d0d",
+        "bytes": 161145
+      },
+      {
+        "path": "images/figures/05-gdl-azelaic-models.png",
+        "sha256": "4edbc98d96934166751c9e674d1a52860ffa026483f648f5d21258ba3b76eeb1",
+        "bytes": 160323
+      },
+      {
+        "path": "images/figures/06-design-space.png",
+        "sha256": "8fad114917340a4c86f3b85007dd366a9712fabcbfae45cf1b3387711de53aae",
+        "bytes": 153064
+      },
+      {
+        "path": "images/figures/07-vehicle-map.png",
+        "sha256": "3427ee9fbee878f4a17c0092d50d7b2eaff93e70f7a4353e6eac5b9741f7d322",
+        "bytes": 166232
+      },
+      {
+        "path": "images/figures/08-f2-f8-pair.png",
+        "sha256": "a8d5a565bc55f6713fbf25890f9364f08ae4d6f6633217a2bc1bcf945cc0f030",
+        "bytes": 141745
+      },
+      {
+        "path": "images/figures/09-adaptive-tolerance.png",
+        "sha256": "bfabe0e0a1a11665808085eb2b414ed6f1b9566ba98078c5bccc5ca828d6a2d0",
+        "bytes": 158646
+      },
+      {
+        "path": "images/figures/10-cumulative-exposure.png",
+        "sha256": "bee92e3e29d44fe087be9afd6641f67080adfa0327d78a418b28389d174aa807",
+        "bytes": 129498
+      },
+      {
+        "path": "images/figures/11-acne-pathways.png",
+        "sha256": "7283b5d329f2c20e486e60eb53080d47243cbabca15c743e561f153dd7215a6d",
+        "bytes": 185845
+      },
+      {
+        "path": "images/figures/12-pih-controls.png",
+        "sha256": "7c2a7315f2d0cd23b05f068cad9e78c3ee9a1d350c99a0422a46f0c03ae46b39",
+        "bytes": 150574
+      },
+      {
+        "path": "images/figures/13-adverse-triage.png",
+        "sha256": "e168975e9aeaeabe2d8893e2aeb422c00e95a2dbadbc790dad5ed51825c9f915",
+        "bytes": 180196
+      },
+      {
+        "path": "images/figures/14-release-gates.png",
+        "sha256": "3eaf3008a3bea82e3fc6e9cc6350461f4474d4d07c3017e305c7338848e9d55c",
+        "bytes": 164456
+      },
+      {
+        "path": "images/figures/15-eight-formula-map.png",
+        "sha256": "c740b9f8de971eaa0133311edea3d52cf2e10233311e4f37e09c596ca5b822d8",
+        "bytes": 158856
+      },
+      {
+        "path": "images/figures/16-evidence-ladder.png",
+        "sha256": "e2a4bd94fb61b50be7ced1bbf02b97d7d6d33ef8f8fe9df990ce6f9377f5803b",
+        "bytes": 166280
+      },
+      {
+        "path": "images/figures/photo-01-weighing-audit.png",
+        "sha256": "ef81d20eb1dbc36bba91a9deeefcd21eefddd51205035adfe6fef5884089b738",
+        "bytes": 692969
+      },
+      {
+        "path": "images/figures/photo-02-phmeter-audit.png",
+        "sha256": "8f7a261a9c1ceaa70c5334262fd31b16f94d5c1ffcd1bcdb337f96e856cd6e8d",
+        "bytes": 969264
+      },
+      {
+        "path": "images/figures/photo-03-pads-audit.png",
+        "sha256": "8b67909a934ced8830cd90ddf921a3747da26660c258432eebaa5ba895d3d283",
+        "bytes": 609032
+      },
+      {
+        "path": "images/figures/photo-04-dropper-hazard.png",
+        "sha256": "c5e48548434630b6feb99178b826532617309ae05d378f02784e8ac8bb63c7eb",
+        "bytes": 649049
+      },
+      {
+        "path": "images/figures/photo-05-barrier-pack.png",
+        "sha256": "cba32f10031cfb42d8529e549e7a9938846dd50d32066c9c7ac51f5453f962ab",
+        "bytes": 660255
+      },
+      {
+        "path": "images/figures/photo-06-sun-storage.png",
+        "sha256": "d795e0f6b26cc3a703f754a170cabe4537ec2d49d542d412e56b2f3fae2e1da4",
+        "bytes": 1003476
+      },
+      {
+        "path": "images/svg/01-species-curves.svg",
+        "sha256": "ef4b81a5781402b37f1a8b220d884e288830d5417f3a03f2a0f8b184612bc7e1",
+        "bytes": 21269
+      },
+      {
+        "path": "images/svg/02-skin-delivery.svg",
+        "sha256": "31288683b7b5a3351709169310a65d37d6aeaa1434ada70a915561905a8d7309",
+        "bytes": 9140
+      },
+      {
+        "path": "images/svg/03-aha-structure.svg",
+        "sha256": "177cb349423bea0f3ae68f4d19a692ab37a4f2f9fc059720163b49a813ba1451",
+        "bytes": 8443
+      },
+      {
+        "path": "images/svg/04-bha-follicle-solubility.svg",
+        "sha256": "6f69c563ad8c7f90dc7a693d480614820c7d4d5173aa2c300c04828e35486feb",
+        "bytes": 8507
+      },
+      {
+        "path": "images/svg/05-gdl-azelaic-models.svg",
+        "sha256": "0cd253195f6ec4c7e86118717a1f40863d5bac4cebcd5cef3800a18c1472e8db",
+        "bytes": 18085
+      },
+      {
+        "path": "images/svg/06-design-space.svg",
+        "sha256": "092b02a7a9ff2f0105a8982c88a7b8158c2021174f3f6589ee12bdb1a79d7536",
+        "bytes": 6659
+      },
+      {
+        "path": "images/svg/07-vehicle-map.svg",
+        "sha256": "2c3daa43b5232ec0cb5441dc538ad855ca19590aa55b804b73c54f0b4873b1bf",
+        "bytes": 7657
+      },
+      {
+        "path": "images/svg/08-f2-f8-pair.svg",
+        "sha256": "0102bfdaac7faa5bb2913874cdc6f10d30669cee41765f1ea7c6f21d83cf0f37",
+        "bytes": 9088
+      },
+      {
+        "path": "images/svg/09-adaptive-tolerance.svg",
+        "sha256": "f27e2cb6f1b4cdb0a2730224369747cc0df57186d38ca5dd567303b05c5cd41d",
+        "bytes": 7502
+      },
+      {
+        "path": "images/svg/10-cumulative-exposure.svg",
+        "sha256": "82813dc27122e3d3c01250dbfed7925a999dd037c3a575b04a75da520ecb6cd8",
+        "bytes": 6782
+      },
+      {
+        "path": "images/svg/11-acne-pathways.svg",
+        "sha256": "c1d08badebf5b1a2284820245082ee9995b9d176c424ddbfa2e203a834996fd0",
+        "bytes": 9176
+      },
+      {
+        "path": "images/svg/12-pih-controls.svg",
+        "sha256": "79148ceadcc0c0c03a2739061011296253d58ecde6e9abe8edb93e1866980451",
+        "bytes": 8243
+      },
+      {
+        "path": "images/svg/13-adverse-triage.svg",
+        "sha256": "a1129be7e34f6c26b0b2563cc20c413e796bf87191ce29cf26d7cb01100242ab",
+        "bytes": 7268
+      },
+      {
+        "path": "images/svg/14-release-gates.svg",
+        "sha256": "718f28fe2f360437aaced304091ba3c1251bb6e2d86631c5aef03b8c96548cef",
+        "bytes": 9807
+      },
+      {
+        "path": "images/svg/15-eight-formula-map.svg",
+        "sha256": "6cbad99619c0322e898461af4054ae977f0e35cb2d42355ad27eaea72e77ebd1",
+        "bytes": 10878
+      },
+      {
+        "path": "images/svg/16-evidence-ladder.svg",
+        "sha256": "f7af54c1857cb2a15fea338b7269d0bb96160e69923cba8c4fe12119b0bb3575",
+        "bytes": 7208
+      },
+      {
+        "path": "images/svg/photo-01-weighing-audit.svg",
+        "sha256": "0f7669212b5651dedc0f7c7a1e66c471a62766ee91c265048f5eb77a6ae5c71b",
+        "bytes": 139555
+      },
+      {
+        "path": "images/svg/photo-02-phmeter-audit.svg",
+        "sha256": "7b55bca26d96c67b1ace9592078ef1cf04c0a5bf51c5c0b420a800e366419771",
+        "bytes": 230239
+      },
+      {
+        "path": "images/svg/photo-03-pads-audit.svg",
+        "sha256": "92a2e53c32e74df0276d42d87ef3dcfbdd3f261d2285794ee65b1f2ea921449d",
+        "bytes": 123730
+      },
+      {
+        "path": "images/svg/photo-04-dropper-hazard.svg",
+        "sha256": "16124d7ec7d8b1ca1c633a9d14b083a2b997d70f9f64e00f4a019fb89becbd54",
+        "bytes": 134601
+      },
+      {
+        "path": "images/svg/photo-05-barrier-pack.svg",
+        "sha256": "5f4197fd0708bc9691d0d345a7ea6c4dbdf07e1df0abe4f0f4cb8822e3512997",
+        "bytes": 118842
+      },
+      {
+        "path": "images/svg/photo-06-sun-storage.svg",
+        "sha256": "c75e62666d17f680bcd7b8a849d2a055b69953af7335c255583d85eec28a902b",
+        "bytes": 231731
+      },
+      {
+        "path": "piling-asidi-fa.html",
+        "sha256": "2b19cf0d666c4b9b65f61256095baca7d4f9e8a068b19edbaae6a102013fb71a",
+        "bytes": 11690123
+      },
+      {
+        "path": "piling-asidi-fa.pdf",
+        "sha256": "7e95951cb21a40cccd2c078d5d6047fdb463a41b1267b6783657875e89d58818",
+        "bytes": 18310352
+      },
+      {
+        "path": "qa/content-audit.json",
+        "sha256": "8aa21cf2cadf88d8910b985fe973586bdc70b6dd0287f8d79346f0a58f5b8786",
+        "bytes": 7213
+      },
+      {
+        "path": "qa/doi-audit.json",
+        "sha256": "61e71c00906b8a97eede6e8063a0e0e711ef4ab7e4466ce08c360477a5fd4dd9",
+        "bytes": 556001
+      },
+      {
+        "path": "qa/html-browser.json",
+        "sha256": "6e9a039bae9e398e44dd44f8af8a63ee8011a72dc92f323341b3795f25a28b1c",
+        "bytes": 19558
+      },
+      {
+        "path": "qa/html-build.json",
+        "sha256": "39e015b6b48118e226d4dd27e03e5d84027498a3687b44872dfdbc5623aa7ea0",
+        "bytes": 1037
+      },
+      {
+        "path": "qa/legacy-baseline.json",
+        "sha256": "8337aceea31e87acdea346e9584f73e1f83d2085f9aa3b43117cc8d3c0230102",
+        "bytes": 12213
+      },
+      {
+        "path": "qa/pdf-build.json",
+        "sha256": "ba50c9fb036c1d80ee6bf600e8a138c84ce7f78cfcd1f41b29ecd192f82ad4c1",
+        "bytes": 17696
+      },
+      {
+        "path": "qa/pdf-document.json",
+        "sha256": "94cc9e9c9854e5430614bcebff826e9d4cc4bf2d48933946bfa23a69293745a5",
+        "bytes": 9360
+      },
+      {
+        "path": "qa/pdf-layout-blocks.json",
+        "sha256": "1e6ea666effc246e2027dbed6a87df246b8f3eaad3ec190d430554bfc750f3b0",
+        "bytes": 1900692
+      },
+      {
+        "path": "qa/pdf-layout-lines.json",
+        "sha256": "c9b4edc8e297467935f217932353bf6ad4a28eabef75dd4b2c87e8679a31dcaa",
+        "bytes": 2397015
+      },
+      {
+        "path": "qa/pdf-reproducibility.json",
+        "sha256": "cb0e8f5f5776f3dcec552d98c12794d0c00c5f5fe5850816018a4e8e37850e88",
+        "bytes": 1424
+      },
+      {
+        "path": "qa/publication-integration.json",
+        "sha256": "df727675ed4cc37ace3eb810c7092744692dc28eb1ebac0aff0621d06ca31bf7",
+        "bytes": 27206
+      },
+      {
+        "path": "regulatory-snapshot.json",
+        "sha256": "48ace18920de8e5cb2d6081de0bef5f170f212cf9f65a9af89b625d4557ff97e",
+        "bytes": 3957
+      },
+      {
+        "path": "sources.json",
+        "sha256": "86577255b93c0fdfd7e4838f1808130673db23f36592de9624236a4efb70a42a",
+        "bytes": 75022
+      }
+    ]
+  },
+  "pipeline": {
+    "root": "scripts/piling-asidi-fa",
+    "tree_sha256": "cf9a9ce08bba4bd90f93dfd062f0d41ea1dae83c705e2aa0cd1425bc45270588",
+    "reproducibility_environment": {
+      "python": "3.11.2",
+      "packages": {
+        "pillow": "13.0.0",
+        "reportlab": "5.1.3",
+        "uharfbuzz": "0.57.0",
+        "python-bidi": "0.6.12",
+        "fonttools": "4.69.1",
+        "pymupdf": "2.2"
+      }
+    },
+    "files": [
+      {
+        "path": "audit_sources.py",
+        "sha256": "a3cd962efab80417e0c11b0e522eb5b2d77e83847a8376a11ac6170861065141",
+        "bytes": 8627
+      },
+      {
+        "path": "book_config.py",
+        "sha256": "e5172dc9ba2416a0cdea55bca1b58fa85228852586c0ad49aba1bf4eb1ad01d5",
+        "bytes": 5951
+      },
+      {
+        "path": "book_markdown.py",
+        "sha256": "16ec91e4bfc54600e2b48e556e2e18bb493773ed4853b2b31bbbffef58a0c67d",
+        "bytes": 14758
+      },
+      {
+        "path": "build_chapter13.py",
+        "sha256": "b3069dfe6b95507cfc06bd04a71f6e40a593da440cba632502a4c85bee8eb17a",
+        "bytes": 87282
+      },
+      {
+        "path": "build_figures.py",
+        "sha256": "6f0e47f65875ec9b8e6b8b89787d20e1c3e693a1dc4bfe52ba154689e00cb0ed",
+        "bytes": 62975
+      },
+      {
+        "path": "build_formulas.py",
+        "sha256": "01e8a5769fb79f10036a551d64ae07586e65f32a47fc296ac149923a15491044",
+        "bytes": 23796
+      },
+      {
+        "path": "build_html.py",
+        "sha256": "dc4609095138a3cf9cf44b42f79afc8362b478c2fa7df2dd30ca1132982b98eb",
+        "bytes": 46152
+      },
+      {
+        "path": "build_pdf.py",
+        "sha256": "b24d92b562560f64dde0f36aa5c18d7fccf56fd4e447ce79f7200dd3b4ea443e",
+        "bytes": 50457
+      },
+      {
+        "path": "build_sources.py",
+        "sha256": "95567353c1ac84066604708bd799bd49eb6616ed4c9a9bdefaab09e1cfd91e55",
+        "bytes": 56539
+      },
+      {
+        "path": "chromium.cjs",
+        "sha256": "190f77973c37064baea0a3c00b17ee6a71f6c467dba775a3f12834f069c025fc",
+        "bytes": 1398
+      },
+      {
+        "path": "cover.py",
+        "sha256": "90122b3adc5743286e10a390727c54597ad2d1e347800545c733cb94a673be1c",
+        "bytes": 7754
+      },
+      {
+        "path": "font_pipeline.py",
+        "sha256": "55eaf5cd56c03cd2552de583bef0aa81825d0878292a688394ff252f93fde9eb",
+        "bytes": 5833
+      },
+      {
+        "path": "persian_text.py",
+        "sha256": "083464cd6afac1f37d53cd358587ec7bb8973421cc9fef6c5063cc58345d5f7e",
+        "bytes": 33886
+      },
+      {
+        "path": "qa_html.cjs",
+        "sha256": "c379d47cdd07fd86a0dfbe94b0744238dddda0214227fb73f9758aea830cb754",
+        "bytes": 24838
+      },
+      {
+        "path": "qa_pdf.py",
+        "sha256": "18e438cea3e4e4ab180458e3cd22c7cc51eadaab2dd75febbc4cc658d17b0cdf",
+        "bytes": 27374
+      },
+      {
+        "path": "release_audit.py",
+        "sha256": "8bc206cd2c9c875b9f11f817ef31d1b3a798a9f55f9611a0cfc41af9a191b7b3",
+        "bytes": 17250
+      },
+      {
+        "path": "render_figures.cjs",
+        "sha256": "96d44f72530dfe8484898af46a3702e69a9a27e7aba56b9b539fb8f7b08895cb",
+        "bytes": 3521
+      },
+      {
+        "path": "requirements.txt",
+        "sha256": "238fe96707d4236e286b88e6b2163475d0e7456b0fffe2c122c74811e79f9de6",
+        "bytes": 101
+      },
+      {
+        "path": "sync_public.py",
+        "sha256": "4dad5f6b5cde174d770eb20f447f3462608e9dbd5c1466d728e4eee574dc5e37",
+        "bytes": 15027
+      },
+      {
+        "path": "test_book.py",
+        "sha256": "a5cdeddd83bc10e3e9c4b9961a6f88c3d39fb9baad5036aa6805c6b1616883a5",
+        "bytes": 26091
+      },
+      {
+        "path": "verify_formulas.py",
+        "sha256": "53163cd4ee2e0908511dbfbc71cc295de6c756d0abc9492286db6c1f61a32892",
+        "bytes": 7210
+      },
+      {
+        "path": "verify_reproducibility.py",
+        "sha256": "7395264069da9eff85d684525f1cfb8a99c5c5539348a9d1aebd159c8cc04a76",
+        "bytes": 4821
+      }
+    ]
+  },
+  "release": {
+    "status": "pass",
+    "scope": "Editorial, scientific-computational and platform-integration QA; not laboratory or market release.",
+    "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶",
+    "edition_date": "2026-12-12",
+    "base_commit": "d3fced2e8f6096f455af750de3ba1f65ee9b1a9e",
+    "branch": "arena/1a84076b-plateforme-formulation-fa",
+    "deliverables": {
+      "piling-asidi-fa.pdf": "7e95951cb21a40cccd2c078d5d6047fdb463a41b1267b6783657875e89d58818",
+      "piling-asidi-fa.html": "2b19cf0d666c4b9b65f61256095baca7d4f9e8a068b19edbaae6a102013fb71a",
+      "formules.json": "25dea4a42c76a62f558328a603b45f15d52fc6cdb03dcd13fa3c563884d7ec0f"
+    },
+    "public_pdf_sha256": "7e95951cb21a40cccd2c078d5d6047fdb463a41b1267b6783657875e89d58818",
+    "metrics": {
+      "chapters": 18,
+      "blocks": 1943,
+      "corpus_whitespace_tokens": 87701,
+      "pdf_pages": 302,
+      "pdf_tables": 113,
+      "manuscript_tables": 111,
+      "figures": 22,
+      "formulas": 8,
+      "sources": 148,
+      "dois_resolved_and_concordant": 82,
+      "citation_tokens": 369,
+      "printed_citation_links": 614,
+      "pdf_citation_tokens_intact": 369,
+      "pdf_orphan_headings": 0,
+      "html_responsive_layout_checks": 25,
+      "canonical_public_files": 69
+    },
+    "gates": {
+      "historical_baseline_recorded": true,
+      "expanded_edition_promoted": true,
+      "public_tree_and_catalog_synchronized": "PASS: piling-asidi-fa public tree, 69 files, catalog and integration report current",
+      "canonical_download_and_alias_guards": true,
+      "persistent_docker_volume_sync": true,
+      "formula_verification": "PASS: 8 exact 100.00% formulas; assay, NaOH, water/reaction mass, coupled GDL, diprotic azelaic, pair F2/F8 and solubility screens",
+      "font_and_asset_check": "OK AcidBookFA-Regular.ttf: 5134 cmap entries",
+      "content_audit": "pass",
+      "source_registry_and_citation_audit": "pass",
+      "html_browser_offline": "pass",
+      "pdf_document_independent_qa": "pass",
+      "pdf_two_independent_builds_byte_identical": true
+    },
+    "laboratory_release": {
+      "tested": false,
+      "human_use_allowed": false,
+      "sale_allowed": false
+    },
+    "commercial_release_prerequisites": [
+      "Complete formula-specific stability, microbiological/challenge, packaging and safety validation.",
+      "Repeat live market-specific regulatory checks on the actual commercial release date.",
+      "The eight workshop formulas remain barred from human use, home-manufacture instruction and sale until every gate closes."
+    ],
+    "production_tree_sha256": "da487745ff589c79bd38c02bd75d2305acdf2f616777958401152c7dbafa7f87",
+    "pipeline_tree_sha256": "cf9a9ce08bba4bd90f93dfd062f0d41ea1dae83c705e2aa0cd1425bc45270588"
+  }
+}

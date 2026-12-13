@@ -51,6 +51,12 @@ jobs:
           python -m pip install -r scripts/requirements-retinol.txt
           npm run test:retinol
 
+      - name: Vérifier l'édition officielle piling-asidi-fa
+        run: |
+          python -m pip install -r scripts/piling-asidi-fa/requirements.txt
+          python scripts/piling-asidi-fa/test_book.py
+          npm run test:piling
+
       - name: Build de vérification
         run: npm run build
         env:

@@ -26,4 +26,6 @@ elif [ -d /app/content-seed/books ]; then
 fi
 # The Persian scientific edition is versioned; refresh only its record and content in persistent volumes.
 node /app/scripts/synchroniser-saboon-sard-sonati-fa.mjs
+# L'édition étendue des peelings remplace aussi les anciens fichiers persistants du titre.
+node /app/scripts/synchroniser-piling-asidi-fa.mjs
 exec node server.js

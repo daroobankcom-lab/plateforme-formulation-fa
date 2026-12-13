@@ -5,6 +5,7 @@ out/
 dist/
 # Candidats PDF et rapports locaux (le PDF officiel est suivi dans content/)
 build/retinol-fa/
+.arena/
 *.tsbuildinfo
 next-env.d.ts
 
