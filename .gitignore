@@ -3,6 +3,8 @@ node_modules/
 .next/
 out/
 dist/
+# Candidats PDF et rapports locaux (le PDF officiel est suivi dans content/)
+build/retinol-fa/
 *.tsbuildinfo
 next-env.d.ts
 

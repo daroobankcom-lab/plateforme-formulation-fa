@@ -6,9 +6,9 @@
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — ۱۳ فصل، نتیجه‌گیری، واژه‌نامهٔ ۷ بخش، ۸ بخش منابع، ۱۰ پیوست؛ PDF اندازه‌گیری‌شده: ۱۱۳ صفحه",
+  "statut": "نسخهٔ کامل — ۱۳ فصل، نتیجه‌گیری، واژه‌نامهٔ ۱۳ بخش، ۹ بخش منابع، ۱۷ پیوست؛ PDF اندازه‌گیری‌شده: ۳۰۶ صفحه",
   "cible": "فرمولاتورها، کارشناسان کنترل کیفیت، دانشجویان، کارشناسان فروش، مصرف‌کنندگان آگاه",
-  "objectifPages": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵)",
+  "objectifPages": "حداقل ۲۵۰ صفحه؛ هدف ۳۰۰ تا ۳۵۰ صفحه",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -39,30 +39,51 @@
       "پیش‌گفتار + راهنمای مسیر خواندن",
       "فصل ۱ تا ۱۳",
       "نتیجه‌گیری",
-      "واژه‌نامه (۷ بخش)",
-      "منابع (۸ بخش)",
-      "۱۰ پیوست",
+      "واژه‌نامه (۱۳ بخش)",
+      "منابع (۹ بخش)",
+      "۱۷ پیوست",
       "دربارهٔ نویسنده",
       "طرح جلد"
     ],
     "a_completer": [
-      "بازبینی نهایی متن فارسی",
-      "تکمیل و بازبینی DOI منابع",
-      "بازخوانی مستقل (ویراستار)"
+      "بازبینی مستقل ویراستاری در صورت انتشار نسخهٔ بعدی"
     ],
     "plan": "00-plan.md",
-    "cible": "۱۳۰ تا ۱۴۵ صفحه (هدف: ۱۳۵) — برآورد فعلی ۱۳۲ صفحه"
+    "cible": "حداقل ۲۵۰ صفحه؛ هدف ۳۰۰ تا ۳۵۰ صفحه"
   },
   "notesImages": "شکل‌های SVG با برچسب فارسی، بدون CDN؛ عکس‌های شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح.",
   "couverture": "images/couverture/couverture.jpg",
   "stats": {
-    "mots": 29344,
-    "tableaux": 115,
+    "mots": 81053,
+    "tableaux": 47,
     "svg": 18,
     "photos": 7,
-    "pagesReelles": 113,
-    "pagesReellesPdf": 113,
-    "sections": 194,
+    "pagesReelles": 306,
+    "pagesReellesPdf": 306,
+    "sections": 383,
     "chapitres": 13
+  },
+  "tocBeforeContent": true,
+  "chapterIdPrefix": "chapitre",
+  "tocPages": {
+    "chapitre-00": 4,
+    "chapitre-01": 7,
+    "chapitre-02": 28,
+    "chapitre-03": 47,
+    "chapitre-04": 69,
+    "chapitre-05": 88,
+    "chapitre-06": 107,
+    "chapitre-07": 128,
+    "chapitre-08": 146,
+    "chapitre-09": 166,
+    "chapitre-10": 184,
+    "chapitre-11": 201,
+    "chapitre-12": 218,
+    "chapitre-13": 237,
+    "chapitre-14": 258,
+    "chapitre-15": 264,
+    "chapitre-16": 277,
+    "chapitre-17": 295,
+    "chapitre-18": 306
   }
 }

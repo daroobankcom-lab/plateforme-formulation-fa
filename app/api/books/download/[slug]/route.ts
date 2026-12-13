@@ -19,7 +19,7 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ slug: strin
   const admin = verifierJetonAdmin(req.cookies.get("adm_session")?.value);
   // Scientific Persian titles accept a public URL alias, but purchases are
   // stored under the stable internal slug used by the catalogue and account.
-  const slugAchat = ["saboon-sard-sonati-fa", "grooming-mardane-fa"].includes(livre.slug)
+  const slugAchat = ["saboon-sard-sonati-fa", "grooming-mardane-fa", "retinol-fa"].includes(livre.slug)
     ? livre.slug
     : slug;
   const proprietaire = email ? await possede(email, "book", slugAchat) : false;

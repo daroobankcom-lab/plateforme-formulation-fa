@@ -27,6 +27,7 @@ function extAutorisee(nom: string): boolean {
 export function slugContenuLivre(slug: string): string {
   if (slug === "cold-process-and-traditional-soapmaking") return "saboon-sard-sonati-fa";
   if (slug === "mens-grooming-and-skincare") return "grooming-mardane-fa";
+  if (slug === "retinol-and-retinoids-safety-guide") return "retinol-fa";
   return slug;
 }
 
@@ -37,9 +38,9 @@ export function cheminFichier(slug: string, fichier: string | null): string | nu
 
   // This title has one canonical, versioned release. Never let an uploaded or
   // stale generated copy in content/books shadow the approved published PDF.
-  if (slug === "handmade-soap-making") {
-    if (fichier !== "handmade-soap-making.pdf") return null;
-    const officiel = path.join(/*turbopackIgnore: true*/ process.cwd(), "content", "livres", "handmade-soap-making", "handmade-soap-making.pdf");
+  if (slug === "handmade-soap-making" || slug === "retinol-fa") {
+    if (fichier !== `${slug}.pdf`) return null;
+    const officiel = path.join(/*turbopackIgnore: true*/ process.cwd(), "content", "livres", slug, `${slug}.pdf`);
     return fs.existsSync(officiel) ? officiel : null;
   }
 
