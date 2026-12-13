@@ -10,12 +10,17 @@ import { ipClient, tentative } from "@/lib/rate-limit";
 
 export const dynamic = "force-dynamic";
 
-/* GET /api/payment/callback — retour de la passerelle de paiement
- *
- * Sécurité (audit 2026-10) : cette route validait une commande SANS
- * authentification. N'importe qui pouvait énumérer les références
- * séquentielles (ORD-2026-00001…) et faire passer une commande en « payée ».
- * Désormais : il faut être connecté ET être le propriétaire de la commande.
+function echec(req: NextRequest, message: string) {
+  return NextResponse.redirect(
+    new URL("/checkout/failure?error=" + encodeURIComponent(message), req.url),
+  );
+}
+
+/**
+ * GET /api/payment/callback
+ * The browser return is not proof of payment. The order owner, saved gateway
+ * reference, order amount and server-to-server verification must all match
+ * before purchases are written or downloads become available.
  */
 export async function GET(req: NextRequest) {
   const refusGlobal = appliquerLimiteGlobale(req);
@@ -31,55 +36,51 @@ export async function GET(req: NextRequest) {
 
   const email = verifierJeton(req.cookies.get("auth_token")?.value);
   if (!email) {
-    // Sans session, on ne peut pas rattacher le paiement à un utilisateur :
-    // on renvoie vers la page d'échec au lieu d'agir à l'aveugle.
-    return NextResponse.redirect(
-      new URL("/checkout/failure?error=" + encodeURIComponent("نشست شما منقضی شده است؛ دوباره وارد شوید."), req.url),
-    );
+    return echec(req, "نشست شما منقضی شده است؛ ابتدا وارد حساب خود شوید و وضعیت سفارش را بررسی کنید.");
   }
 
   const query = Object.fromEntries(req.nextUrl.searchParams.entries());
-  const verification = verifierPaiement(query);
+  const orderRef = query.ref || query.order;
+  if (!orderRef) return echec(req, "شناسهٔ سفارش در بازگشت درگاه وجود ندارد.");
 
-  if (!verification.ok || !verification.orderRef) {
-    return NextResponse.redirect(
-      new URL("/checkout/failure?error=" + encodeURIComponent(verification.error || "Paiement échoué"), req.url),
-    );
-  }
+  const order = await lireOrder(orderRef);
+  if (!order) return echec(req, "سفارش موردنظر یافت نشد.");
 
-  const order = await lireOrder(verification.orderRef);
-  if (!order) {
-    return NextResponse.redirect(new URL("/checkout/failure?error=Commande+introuvable", req.url));
-  }
-
-  // Contrôle d'accès : la commande doit appartenir à l'utilisateur connecté.
+  // Callback for another account must never change this order.
   if (order.email !== email.trim().toLowerCase()) {
-    return NextResponse.redirect(
-      new URL("/checkout/failure?error=" + encodeURIComponent("این سفارش متعلق به شما نیست."), req.url),
-    );
+    return echec(req, "این سفارش متعلق به حساب کاربری شما نیست.");
   }
 
+  // A repeated callback for an already-paid order is safe and idempotent.
   if (order.statut === "paye") {
-    // Déjà payé, rediriger vers succès
     return NextResponse.redirect(new URL(`/checkout/success/${order.ref}`, req.url));
   }
-
-  // Marquer comme payé
-  await marquerPaye(order.ref, verification.paymentRef ? "gateway" : undefined, verification.paymentRef);
-
-  // Enregistrer les achats
-  for (const line of order.lines) {
-    await enregistrerAchat(order.email, line.type, line.slug);
+  if (order.statut !== "en_attente") {
+    return echec(req, "این سفارش در وضعیت قابل پرداخت نیست. سبد خرید خود را بررسی کنید.");
   }
 
-  // Vider le panier
+  const verification = await verifierPaiement(order, query);
+  if (!verification.ok || !verification.paymentRef) {
+    return echec(req, verification.error || "درگاه پرداخت، تراکنش را تأیید نکرد.");
+  }
+
+  // A single atomic state transition; no purchase row is written before it succeeds.
+  const paidOrder = await marquerPaye(
+    order.ref,
+    order.paymentProvider,
+    verification.paymentRef,
+  );
+  if (!paidOrder || paidOrder.statut !== "paye") {
+    return echec(req, "ثبت نهایی پرداخت انجام نشد؛ دسترسی کتاب فعال نشده است. با پشتیبانی تماس بگیرید.");
+  }
+
+  for (const line of paidOrder.lines) {
+    await enregistrerAchat(paidOrder.email, line.type, line.slug);
+  }
+
   const cartId = req.cookies.get("cart_id")?.value;
   if (cartId) await clearCart(cartId);
 
-  // اطلاع‌رسانی خرید (فاکتور مشتری / پیامک تأیید + گزارش مدیر) — هرگز
-  // خطا نمی‌دهد و شکستش جریان پرداخت را نمی‌شکند.
-  await notifierAchatReussi(order);
-
-  // Rediriger vers la page de succès
-  return NextResponse.redirect(new URL(`/checkout/success/${order.ref}`, req.url));
+  await notifierAchatReussi(paidOrder);
+  return NextResponse.redirect(new URL(`/checkout/success/${paidOrder.ref}`, req.url));
 }
