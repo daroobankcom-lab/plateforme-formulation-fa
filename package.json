@@ -20,7 +20,9 @@
     "test:otp-prod": "node scripts/tests-otp-production.mjs",
     "test:sms": "node scripts/test-sms.mjs",
     "test:visual": "node scripts/verification-visuelle.mjs",
-    "hash:admin": "node scripts/hasher-mot-de-passe-admin.mjs"
+    "hash:admin": "node scripts/hasher-mot-de-passe-admin.mjs",
+    "retinol:pdf": "python3 scripts/produire-retinol-fa.py",
+    "test:retinol": "python3 scripts/verifier-retinol-fa.py"
   },
   "dependencies": {
     "@fontsource/vazirmatn": "^5.3.0",
