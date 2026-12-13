@@ -361,7 +361,7 @@
       ],
       "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶"
     },
-    "books_json_sha256": "a7fa02cd45f83f05667de3b3eae2f5b99f8d385394a2d16b41572a9fbad0a6c2",
+    "books_json_sha256": "62e700c2cfe5588caeff50a9afae0e2a69414a28d9b8014adcb2382e6871392c",
     "canonical_public_tree_sha256": "b866d6576dcc8d3c77e6e8b373c5c60929db6c82589b9d4bd8cea3cf415dd733",
     "files": [
       {
@@ -970,8 +970,8 @@
     "platform_files": [
       {
         "path": "data/books.json",
-        "sha256": "8f7062fb6e9ff53607588f7b340e86d0d1d114e797c66e9cc6409fd4f39d02b8",
-        "bytes": 314914
+        "sha256": "62e700c2cfe5588caeff50a9afae0e2a69414a28d9b8014adcb2382e6871392c",
+        "bytes": 315337
       },
       {
         "path": "lib/files.ts",
@@ -1130,11 +1130,11 @@
       },
       {
         "path": "content/livres/piling-asidi-fa/production/qa/publication-integration.json",
-        "sha256": "f5061fd1c780ec1ca129aae644412380d91de91c995b45c2aeb7ad0c701355e3",
+        "sha256": "897e3a996784b44b95fe5d7b90bfe05966fc8815237a84aca59361a6a762bcb6",
         "bytes": 27206
       }
     ],
-    "production_tree_sha256": "74b408c79241c8a970e727017bfd285b03424516c64c6c5ab8e6615b6ba728d5",
+    "production_tree_sha256": "ba117e05a17ffa337d22c84d6b8d8efe17c4adfe453f6d437dd1895ba12a53d8",
     "excluded_self_referential_files": [
       "source-audit.json",
       "qa/release.json"
@@ -1567,7 +1567,7 @@
       },
       {
         "path": "qa/publication-integration.json",
-        "sha256": "f5061fd1c780ec1ca129aae644412380d91de91c995b45c2aeb7ad0c701355e3",
+        "sha256": "897e3a996784b44b95fe5d7b90bfe05966fc8815237a84aca59361a6a762bcb6",
         "bytes": 27206
       },
       {
@@ -1764,7 +1764,7 @@
       "Repeat live market-specific regulatory checks on the actual commercial release date.",
       "The eight workshop formulas remain barred from human use, home-manufacture instruction and sale until every gate closes."
     ],
-    "production_tree_sha256": "74b408c79241c8a970e727017bfd285b03424516c64c6c5ab8e6615b6ba728d5",
+    "production_tree_sha256": "ba117e05a17ffa337d22c84d6b8d8efe17c4adfe453f6d437dd1895ba12a53d8",
     "pipeline_tree_sha256": "9c53bccb26ff46e2c59d72ffb2175968d1962a5617a3356fdb726b9032570b4f"
   }
 }
