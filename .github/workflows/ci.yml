@@ -39,6 +39,13 @@ jobs:
       - name: Tests d'authentification (41 tests)
         run: npm run test:auth
 
+      - name: Tests du résolveur de fichiers officiels
+        run: npm run test:files
+
+      - name: Tests des intégrations de paiement (mocks)
+        run: npm run test:payment
+
+
       - name: Audit du schéma du catalogue
         run: npm run test:schema
 
