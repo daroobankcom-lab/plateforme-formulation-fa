@@ -147,7 +147,11 @@ export default async function AdminBooksPage({
               {enEdition?.fichier ? "(فعلی: " + enEdition.fichier + " — بارگذاری جدید جایگزین می‌کند)" : "(PDF، ePub یا zip)"}
             </span>
             <input type="file" name="fichier" accept=".pdf,.epub,.zip" />
-            <small>در content/books ذخیره می‌شود؛ هرگز در پوشه public قرار نمی‌گیرد.</small>
+            <small>
+              فایل خصوصی در content/books ذخیره می‌شود و هرگز در public قرار نمی‌گیرد.
+              برای کتاب‌هایی که نسخهٔ رسمی در content/livres دارند، دانلود مشتری فقط از PDF رسمی همان پوشه انجام می‌شود؛
+              برای انتشار و جایگزینی نسخهٔ مشتری، PDF رسمی را در مسیر انتشار کتاب به‌روزرسانی کنید.
+            </small>
           </label>
 
           <label style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 16, fontSize: "0.92rem" }}>
