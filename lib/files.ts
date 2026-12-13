@@ -64,6 +64,22 @@ export function cheminFichier(slug: string, fichier: string | null): string | nu
   return fs.existsSync(upload) && fs.statSync(upload).isFile() ? upload : null;
 }
 
+/**
+ * مسیر امنِ PDF صفحه‌های دانشنامه: content/encyclopedie/<type>/<slug>.pdf
+ *
+ * نوع و اسلاگ از URL می‌آیند، نه از دادهٔ اعتمادشده؛ هر دو باید سفت‌وسخت
+ * اعتبارسنجی شوند تا path.resolve هرگز اجازهٔ خروج از ریشهٔ دانشنامه را
+ * ندهد («..»، «/»، نام مطلق و نوع ناشناس).
+ */
+export function cheminPdfEncyclopedie(type: string, slug: string): string | null {
+  if (type !== "formulation" && type !== "ingredient") return null;
+  if (!/^[a-z0-9-]{1,80}$/.test(slug)) return null;
+  const racine = path.resolve(process.cwd(), "content", "encyclopedie");
+  const cible = path.resolve(racine, type, `${slug}.pdf`);
+  if (!cible.startsWith(racine + path.sep)) return null;
+  return cible;
+}
+
 export function typeMime(fichier: string): string {
   if (/\.pdf$/i.test(fichier)) return "application/pdf";
   if (/\.epub$/i.test(fichier)) return "application/epub+zip";

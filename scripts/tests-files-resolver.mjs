@@ -71,9 +71,27 @@ try {
   assert.equal(filesModule.cheminFichier("../admin-created", "admin-created.pdf"), null);
   assert.equal(filesModule.cheminFichier("admin-created", "missing.pdf"), null);
 
+  // Encyclopedie download paths: type and slug come from the URL, not from a
+  // trusted source. Both must be validated before building the file path.
+  const encyc = put("content/encyclopedie/formulation/creme.pdf", "ENCYC");
+  assert.equal(
+    filesModule.cheminPdfEncyclopedie("formulation", "creme"),
+    encyc,
+    "valid encyclopedie slug must resolve under content/encyclopedie",
+  );
+  assert.equal(
+    filesModule.cheminPdfEncyclopedie("ingredient", "acide"),
+    path.join(tempRoot, "content", "encyclopedie", "ingredient", "acide.pdf"),
+    "encyclopedie resolver must stay under content/encyclopedie even when the file is absent",
+  );
+  assert.equal(filesModule.cheminPdfEncyclopedie("formulation", "../../etc/passwd"), null, "traversal slug must be rejected");
+  assert.equal(filesModule.cheminPdfEncyclopedie("formulation", "a/b"), null, "separator slug must be rejected");
+  assert.equal(filesModule.cheminPdfEncyclopedie("hacker", "creme"), null, "unknown type must be rejected");
+  assert.equal(filesModule.cheminPdfEncyclopedie("ingredient", ".."), null, "dot-slug must be rejected");
+
   assert.equal(filesModule.typeMime("book.pdf"), "application/pdf");
   assert.equal(filesModule.typeMime("book.epub"), "application/epub+zip");
-  console.log("✔ tests-files-resolver: 11 assertions passed");
+  console.log("✔ tests-files-resolver: 17 assertions passed");
 } finally {
   process.chdir(originalCwd);
   fs.rmSync(tempRoot, { recursive: true, force: true });

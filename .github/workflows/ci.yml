@@ -45,6 +45,9 @@ jobs:
       - name: Tests des intégrations de paiement (mocks)
         run: npm run test:payment
 
+      - name: Garde-fous achat/téléchargement
+        run: npm run test:guards
+
 
       - name: Audit du schéma du catalogue
         run: npm run test:schema
