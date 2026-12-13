@@ -6,7 +6,7 @@
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)، دانشگاه تهران؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "ویراست توسعه‌یافته — ۲۱ فصل + ۴ پیوست — ۲۰۳ صفحه (اندازه‌گیری‌شده)",
+  "statut": "ویراست جدید — ۲۰ فصل + ۵ پیوست (الف تا هـ) — ۳۰۵ صفحهٔ واقعی A4 (اندازه‌گیری‌شده)",
   "cible": "مسئولان فنی، کارشناسان امور رگولاتوری و ثبت، ارزیابان ایمنی، تولیدکنندگان و صادرکنندگان آرایشی",
   "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
   "protection": {
@@ -20,26 +20,26 @@
     "chapitres/03-naghshha-masooliyatha.md",
     "chapitres/04-parvandeh-pif.md",
     "chapitres/05-formul-mavad-dar-parvandeh.md",
-    "chapitres/06-arzyabi-imeni-cpsr.md",
-    "chapitres/07-azmoonhaye-elzami.md",
-    "chapitres/08-gmp-dar-parvandeh.md",
-    "chapitres/09-barchasb-edaa-marja.md",
-    "chapitres/10-marahel-sabt-iran.md",
-    "chapitres/11-bazarhaye-saderati.md",
-    "chapitres/12-payesh-pas-az-arzeh.md",
-    "chapitres/13-kargah-panj-parvandeh.md",
-    "chapitres/14-dalayel-rad-checklist.md",
-    "chapitres/16-hoosh-mogharrarati.md",
-    "chapitres/17-bazrasi-momayzi.md",
-    "chapitres/18-gharardad-masooliyat.md",
-    "chapitres/19-mahramiat-malekiyat.md",
-    "chapitres/20-bazarhaye-mantaghe.md",
-    "chapitres/21-eftebakhsh-efade.md",
-    "chapitres/89-natijegiri.md",
+    "chapitres/06-mavad-mamnoo-mahsoudat.md",
+    "chapitres/07-arzyabi-imeni-cpsr.md",
+    "chapitres/08-azmoonhaye-elzami.md",
+    "chapitres/09-gmp-dar-parvandeh.md",
+    "chapitres/10-barchasb-va-eftebakhsh.md",
+    "chapitres/11-marahel-sabt-iran.md",
+    "chapitres/12-bazarhaye-saderati-va-mantaghe.md",
+    "chapitres/13-payesh-pas-az-arzeh.md",
+    "chapitres/14-kontrol-taghyirat-savabegh.md",
+    "chapitres/15-kargah-panj-parvandeh.md",
+    "chapitres/16-dalayel-rad-checklist.md",
+    "chapitres/17-hoosh-mogharrarati.md",
+    "chapitres/18-bazrasi-momayzi.md",
+    "chapitres/19-gharardad-va-mahramiat.md",
+    "chapitres/20-natijegiri.md",
     "chapitres/90-piyast-alef-ghalebha.md",
     "chapitres/91-piyast-be-rasti-azmayi.md",
     "chapitres/92-piyast-jim-vazhehnameh.md",
-    "chapitres/93-piyast-dal-manabe.md"
+    "chapitres/93-piyast-dal-manabe.md",
+    "chapitres/94-piyast-he-faram-ha.md"
   ],
   "avancement": {
     "redige": [
@@ -65,23 +65,21 @@
       "دور ۷ (کتاب ۷): پیوست ک واژه‌نامهٔ ۲۰۰ مدخل + فصل دورهٔ آموزش ۲۰ جلسه‌ای",
       "دور ۸ (کتاب ۷): ۳۰ مطالعهٔ رد/تأیید/recall + فصل اقتصاد پرونده (COGS، هزینهٔ ثبت، تصمیم سرمایه‌گذاری)"
     ],
-    "a_completer": [
-      "گسترش محتوای علمی در فاز بعدی تا بازهٔ هدف ۳۰۰–۴۰۰ صفحهٔ A4 (حجم فعلی اندازه‌گیری‌شده: 173 صفحهٔ واقعی A4، 49,476 کلمه)"
-    ],
+    "a_completer": [],
     "plan": null
   },
   "notesImages": "",
   "couverture": "images/couverture/couverture-sabt-mahsool-arayeshi-fa.jpg",
   "stats": {
-    "mots": 53400,
-    "tableaux": 123,
+    "mots": 81936,
+    "tableaux": 177,
     "svg": 16,
-    "photos": 6,
-    "chapitres": 21,
-    "annexes": 4,
-    "pagesReellesPdf": 203,
-    "sections": 307,
-    "pagesReelles": 203
+    "photos": 7,
+    "chapitres": 20,
+    "annexes": 5,
+    "pagesReellesPdf": 305,
+    "sections": 740,
+    "pagesReelles": 305
   },
   "fichierPdf": "sabt-mahsool-arayeshi-fa.pdf"
 }
