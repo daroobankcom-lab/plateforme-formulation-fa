@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Vazirmatn, Tahoma, sans-serif" direction="rtl">
+  <rect width="900" height="640" fill="#faf7f2"/>
+  <text x="450" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#12261f">جریان تصمیم ادعا: پیش از چاپ هر جمله</text>
+  <text x="450" y="62" text-anchor="middle" font-size="13" fill="#5a6b62">چهار ایستگاه، سه خروجی — فصل ۱۷</text>
+
+  <rect x="330" y="86" width="240" height="46" rx="8" fill="#e8f0fb" stroke="#2f5d9e" stroke-width="1.8"/>
+  <text x="450" y="114" text-anchor="middle" font-size="14" font-weight="bold" fill="#16345e">جملهٔ تبلیغ/برچسب پیشنهادی</text>
+
+  <line x1="450" y1="132" x2="450" y2="158" stroke="#3d6b52" stroke-width="1.8"/>
+
+  <rect x="300" y="158" width="300" height="54" rx="8" fill="#e3efe6" stroke="#3d6b52" stroke-width="1.6"/>
+  <text x="450" y="180" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#12261f">ایستگاه ۱: شاهد دارد؟</text>
+  <text x="450" y="200" text-anchor="middle" font-size="11.5" fill="#3f5348">به جدول شواهد فصل ۴ وصل می‌شود؟</text>
+
+  <line x1="450" y1="212" x2="450" y2="238" stroke="#3d6b52" stroke-width="1.8"/>
+  <text x="467" y="230" font-size="12" font-weight="bold" fill="#2f7a4f">بله</text>
+
+  <rect x="300" y="238" width="300" height="54" rx="8" fill="#e3efe6" stroke="#3d6b52" stroke-width="1.6"/>
+  <text x="450" y="260" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#12261f">ایستگاه ۲: در مرز آرایشی است؟</text>
+  <text x="450" y="280" text-anchor="middle" font-size="11.5" fill="#3f5348">فعل درمانی/پیشگیری ندارد؟</text>
+
+  <line x1="450" y1="292" x2="450" y2="318" stroke="#3d6b52" stroke-width="1.8"/>
+  <text x="467" y="310" font-size="12" font-weight="bold" fill="#2f7a4f">بله</text>
+
+  <rect x="300" y="318" width="300" height="54" rx="8" fill="#e3efe6" stroke="#3d6b52" stroke-width="1.6"/>
+  <text x="450" y="340" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#12261f">ایستگاه ۳: شرط‌ها در متن هست؟</text>
+  <text x="450" y="360" text-anchor="middle" font-size="11.5" fill="#3f5348">غلظت، افق زمانی، ضدآفتاب/نظم</text>
+
+  <line x1="450" y1="372" x2="450" y2="398" stroke="#3d6b52" stroke-width="1.8"/>
+  <text x="467" y="390" font-size="12" font-weight="bold" fill="#2f7a4f">بله</text>
+
+  <rect x="300" y="398" width="300" height="54" rx="8" fill="#e3efe6" stroke="#3d6b52" stroke-width="1.6"/>
+  <text x="450" y="420" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#12261f">ایستگاه ۴: پروندهٔ ادعا کامل است؟</text>
+  <text x="450" y="440" text-anchor="middle" font-size="11.5" fill="#3f5348">قالب ۱۷-۲۴ پر شده + تاریخ بازبینی</text>
+
+  <!-- OK box -->
+  <rect x="640" y="398" width="230" height="66" rx="10" fill="#e3efe6" stroke="#2f7a4f" stroke-width="2.4"/>
+  <text x="755" y="424" text-anchor="middle" font-size="15" font-weight="bold" fill="#1c5c39">تأیید: چاپ می‌شود</text>
+  <text x="755" y="448" text-anchor="middle" font-size="11.5" fill="#2f6b47">با بایگانی پرونده</text>
+  <line x1="600" y1="425" x2="640" y2="425" stroke="#2f7a4f" stroke-width="2"/>
+  <text x="620" y="416" text-anchor="middle" font-size="12" font-weight="bold" fill="#2f7a4f">بله</text>
+
+  <!-- revise box -->
+  <rect x="35" y="238" width="230" height="66" rx="10" fill="#fdf3dd" stroke="#a8760f" stroke-width="2"/>
+  <text x="150" y="264" text-anchor="middle" font-size="14" font-weight="bold" fill="#6b4a05">اصلاح جمله</text>
+  <text x="150" y="288" text-anchor="middle" font-size="11.5" fill="#6b4a05">افزودن شرط/کاهش بزرگی</text>
+
+  <!-- reject box -->
+  <rect x="35" y="398" width="230" height="66" rx="10" fill="#fdeaea" stroke="#a8443a" stroke-width="2.2"/>
+  <text x="150" y="424" text-anchor="middle" font-size="14" font-weight="bold" fill="#7a2b23">حذف / بازنویسی کامل</text>
+  <text x="150" y="448" text-anchor="middle" font-size="11.5" fill="#7a2b23">سبد قرمز فصل ۱۷</text>
+
+  <line x1="300" y1="265" x2="265" y2="265" stroke="#a8760f" stroke-width="1.8"/>
+  <text x="283" y="256" text-anchor="middle" font-size="12" font-weight="bold" fill="#a8760f">خیر</text>
+
+  <line x1="300" y1="431" x2="265" y2="431" stroke="#a8443a" stroke-width="1.8"/>
+  <text x="283" y="422" text-anchor="middle" font-size="12" font-weight="bold" fill="#a8443a">خیر</text>
+
+  <line x1="450" y1="265" x2="300" y2="265" stroke="#a8760f" stroke-width="0"/>
+
+  <!-- back arrows from revise to station 1 -->
+  <path d="M 150 238 C 150 180, 200 150, 330 130" fill="none" stroke="#a8760f" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <text x="175" y="196" font-size="11.5" fill="#a8760f">بازگشت به ایستگاه ۱</text>
+
+  <text x="450" y="510" text-anchor="middle" font-size="13" font-weight="bold" fill="#12261f">قاعدهٔ طلایی: جمله‌ای که از چهار ایستگاه نگذشته، چاپ نمی‌شود —</text>
+  <text x="450" y="536" text-anchor="middle" font-size="13" fill="#7a2b23">حتی اگر «واضح» و «بی‌خطر» به نظر برسد.</text>
+
+  <text x="450" y="580" text-anchor="middle" font-size="12" fill="#5a6b62">منابع تصمیم: فهرست شواهد فصل ۴ — واژگان سبز/زرد/قرمز فصل ۱۷-۲۳ — قالب پروندهٔ ادعا ۱۷-۲۴</text>
+  <text x="450" y="606" text-anchor="middle" font-size="12" fill="#5a6b62">هر «خیر»، یک ویرایش را الزامی می‌کند؛ هیچ «خیری» با پاورقی درمان نمی‌شود.</text>
+</svg>

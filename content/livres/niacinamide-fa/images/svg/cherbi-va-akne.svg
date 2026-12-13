@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>سبوم، منافذ و نقاط اثر نیاسین‌آمید</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">چربی پوست و ظاهر منافذ: نقشهٔ تصمیم</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">سه عامل ظاهر چربی/منافذ + جایگاه شواهد نیاسین‌آمید + مرز ادعا</text>
+
+  <!-- سه عامل -->
+  <g font-size="12.5">
+    <rect x="620" y="84" width="240" height="120" rx="10" fill="#e6f2ea" stroke="#7fae90"/>
+    <text direction="rtl" x="844" y="110" fill="#22302b" text-anchor="end">۱) تولید سبوم</text>
+    <text direction="rtl" x="844" y="134" fill="#2f6b45" text-anchor="end">غدد سباسه — هورمون، ژنتیک، رطوبت</text>
+    <text direction="rtl" x="844" y="156" fill="#2f6b45" text-anchor="end">شاخص: سکومتری (جذب نوار)</text>
+    <text direction="rtl" x="844" y="182" fill="#8f3f22" text-anchor="end">اثر نیاسین‌آمید ۲٪: کاهش معنادار (Draelos 2006)</text>
+
+    <rect x="330" y="84" width="240" height="120" rx="10" fill="#e6f2ea" stroke="#7fae90"/>
+    <text direction="rtl" x="554" y="110" fill="#22302b" text-anchor="end">۲) پرشدن منفذ</text>
+    <text direction="rtl" x="554" y="134" fill="#2f6b45" text-anchor="end">سبوم + سلول‌های مرده (کومدون)</text>
+    <text direction="rtl" x="554" y="156" fill="#2f6b45" text-anchor="end">بزرگ‌نمایی بصری منفذها</text>
+    <text direction="rtl" x="554" y="182" fill="#8f3f22" text-anchor="end">اهداف: شویندهٔ ملایم، BHA، نیاسین‌آمید</text>
+
+    <rect x="40" y="84" width="240" height="120" rx="10" fill="#e6f2ea" stroke="#7fae90"/>
+    <text direction="rtl" x="264" y="110" fill="#22302b" text-anchor="end">۳) الاستیسیتهٔ اطراف منفذ</text>
+    <text direction="rtl" x="264" y="134" fill="#2f6b45" text-anchor="end">کلاژن/الاستین — سن و UV</text>
+    <text direction="rtl" x="264" y="156" fill="#2f6b45" text-anchor="end">ریشهٔ «منافذ افتادگی» در پوست بالغ</text>
+    <text direction="rtl" x="264" y="182" fill="#8f3f22" text-anchor="end">هدف: ضدپیری (فصل ۷) + محافظت UV</text>
+  </g>
+
+  <!-- آکنه -->
+  <rect x="40" y="224" width="820" height="88" rx="10" fill="#fdeeee" stroke="#d9a09a"/>
+  <text direction="rtl" x="844" y="252" font-size="13" fill="#8c2f26" text-anchor="end">مسیر آکنه (زمینهٔ علمی — درمان، قلمرو دارویی است)</text>
+  <text direction="rtl" x="844" y="278" font-size="11.5" fill="#a04a40" text-anchor="end">کومدونوژنز ← تکثیر باکتری در محیط بی‌هوازی غنی از سبوم ← پاسخ التهابی | محرک‌ها: هورمون، استرس، رژیم، اصطکاک</text>
+  <text direction="rtl" x="844" y="300" font-size="11.5" fill="#a04a40" text-anchor="end">داروهای موضعی/خوراکی (رتینوئید، بنزوئیل پراکسید، آنتی‌بیوتیک، ایزوترتینوین) خارج از ادعای این کتاب‌اند</text>
+
+  <!-- شواهد -->
+  <rect x="40" y="330" width="500" height="150" rx="10" fill="#e8f1fb" stroke="#7fa8d4"/>
+  <text direction="rtl" x="524" y="356" font-size="13.5" fill="#1d4a7a" text-anchor="end">شواهد نیاسین‌آمید در این حوزه</text>
+  <text direction="rtl" x="524" y="382" font-size="11.5" fill="#2c4a63" text-anchor="end">• ۲٪: کاهش تولید سبوم صورت (Draelos 2006)</text>
+  <text direction="rtl" x="524" y="406" font-size="11.5" fill="#2c4a63" text-anchor="end">• ۴٪: بهبود آکنهٔ التهابی، قابل‌مقایسه با کلیندامایسین ۱٪</text>
+  <text direction="rtl" x="524" y="428" font-size="11.5" fill="#2c4a63" text-anchor="end">  در دو مطالعه (Shalita 1995؛ Khodaeiani 2013)</text>
+  <text direction="rtl" x="524" y="456" font-size="11.5" fill="#8f3f22" text-anchor="end">• مطالعات مقایسه با دارو ≠ مجوز ادعای درمانی برای محصول آرایشی</text>
+
+  <!-- مرز ادعا -->
+  <rect x="560" y="330" width="300" height="150" rx="10" fill="#fff8e6" stroke="#d9b478"/>
+  <text direction="rtl" x="844" y="356" font-size="13.5" fill="#7a4a12" text-anchor="end">مرز ادعا</text>
+  <text direction="rtl" x="844" y="384" font-size="11.5" fill="#2f6b45" text-anchor="end">✓ کمک به کاهش ظاهر چربی پوست</text>
+  <text direction="rtl" x="844" y="408" font-size="11.5" fill="#2f6b45" text-anchor="end">✓ بهبود ظاهر منافذ و درخشش ناخواسته</text>
+  <text direction="rtl" x="844" y="432" font-size="11.5" fill="#2f6b45" text-anchor="end">✓ مناسب پوست مستعد جوش (با احتیاط لحن)</text>
+  <text direction="rtl" x="844" y="456" font-size="11.5" fill="#8c2f26" text-anchor="end">✗ درمان آکنه / ضدجوش دارویی</text>
+</svg>
