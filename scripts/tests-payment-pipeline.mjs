@@ -80,7 +80,7 @@ try {
 
   // Zarinpal request: amount is converted Toman -> Rial and callback is order-bound.
   env({
-    NODE_ENV: "production",
+    NODE_ENV: "development",
     PAYMENT_MODE: "zarinpal",
     NEXT_PUBLIC_SITE_URL: "https://zibology.ir",
     ZARINPAL_MERCHANT_ID: "test-merchant",
@@ -132,7 +132,7 @@ try {
 
   // IDPay request uses the configured secret only in the server request headers.
   env({
-    NODE_ENV: "production",
+    NODE_ENV: "development",
     PAYMENT_MODE: "idpay",
     NEXT_PUBLIC_SITE_URL: "https://zibology.ir",
     IDPAY_API_KEY: "server-only-test-key",
