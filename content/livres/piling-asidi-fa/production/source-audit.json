@@ -361,7 +361,7 @@
       ],
       "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶"
     },
-    "books_json_sha256": "a57a10de584177f358b5a5066caa2d4ea56f7869d9428d0dc98c568b81c4e5ca",
+    "books_json_sha256": "3a4a9140f8ad41dfb6929a1d3cbfc54ca9a9b264ed245ee617b0b170b6cc5e61",
     "canonical_public_tree_sha256": "b866d6576dcc8d3c77e6e8b373c5c60929db6c82589b9d4bd8cea3cf415dd733",
     "files": [
       {
@@ -970,7 +970,7 @@
     "platform_files": [
       {
         "path": "data/books.json",
-        "sha256": "a57a10de584177f358b5a5066caa2d4ea56f7869d9428d0dc98c568b81c4e5ca",
+        "sha256": "3a4a9140f8ad41dfb6929a1d3cbfc54ca9a9b264ed245ee617b0b170b6cc5e61",
         "bytes": 313373
       },
       {
@@ -1130,11 +1130,11 @@
       },
       {
         "path": "content/livres/piling-asidi-fa/production/qa/publication-integration.json",
-        "sha256": "df727675ed4cc37ace3eb810c7092744692dc28eb1ebac0aff0621d06ca31bf7",
+        "sha256": "9d4e26c395647f639a91c92a5bd5533dfc25f53196b03232c427e6398cda359c",
         "bytes": 27206
       }
     ],
-    "production_tree_sha256": "da487745ff589c79bd38c02bd75d2305acdf2f616777958401152c7dbafa7f87",
+    "production_tree_sha256": "7b3e5b57fa23d03f22dd62e6b18e1b25443b5a49a85840c94c849222a39c1247",
     "excluded_self_referential_files": [
       "source-audit.json",
       "qa/release.json"
@@ -1567,7 +1567,7 @@
       },
       {
         "path": "qa/publication-integration.json",
-        "sha256": "df727675ed4cc37ace3eb810c7092744692dc28eb1ebac0aff0621d06ca31bf7",
+        "sha256": "9d4e26c395647f639a91c92a5bd5533dfc25f53196b03232c427e6398cda359c",
         "bytes": 27206
       },
       {
@@ -1764,7 +1764,7 @@
       "Repeat live market-specific regulatory checks on the actual commercial release date.",
       "The eight workshop formulas remain barred from human use, home-manufacture instruction and sale until every gate closes."
     ],
-    "production_tree_sha256": "da487745ff589c79bd38c02bd75d2305acdf2f616777958401152c7dbafa7f87",
+    "production_tree_sha256": "7b3e5b57fa23d03f22dd62e6b18e1b25443b5a49a85840c94c849222a39c1247",
     "pipeline_tree_sha256": "cf9a9ce08bba4bd90f93dfd062f0d41ea1dae83c705e2aa0cd1425bc45270588"
   }
 }
