@@ -975,8 +975,8 @@
       },
       {
         "path": "lib/files.ts",
-        "sha256": "215378a03c2956772f7c495d2606c148bebfa96eb3158ffb821d65739d325ff4",
-        "bytes": 3915
+        "sha256": "cf5219dc3aee140a976860c272bf2eca3128a61064fb48263a95e64ec861faa6",
+        "bytes": 4758
       },
       {
         "path": "lib/purchase.ts",
@@ -1010,13 +1010,13 @@
       },
       {
         "path": "package.json",
-        "sha256": "bf453fb31d429d9d1bf6920960de8188ff2835e91f8cd863e2857a82fb0a1f03",
-        "bytes": 2324
+        "sha256": "4f3cb8a3a1d0107bd33c23e64ec3d4ed26544ef625b8c04201f018d7d8c2d815",
+        "bytes": 2382
       },
       {
         "path": ".github/workflows/ci.yml",
-        "sha256": "63167ed94748060f9adbf6745494287e6945e484fe8be520cf6c8529e8b444cd",
-        "bytes": 1797
+        "sha256": "a52f318dd0b726fe6acdf2ce71e536a7922240e81af459dab4bfade200984a54",
+        "bytes": 1879
       }
     ]
   },
@@ -1120,7 +1120,7 @@
       },
       {
         "path": "content/livres/piling-asidi-fa/production/qa/pdf-reproducibility.json",
-        "sha256": "5a9679456675e925757843d3a967e28d5120ef87674c775e98e65e2a0f34141a",
+        "sha256": "03194d875ee70bc7a3f63167bcbbc387b544d9f68c6d6e6864f27ca6e0683409",
         "bytes": 1424
       },
       {
@@ -1134,7 +1134,7 @@
         "bytes": 27206
       }
     ],
-    "production_tree_sha256": "ba117e05a17ffa337d22c84d6b8d8efe17c4adfe453f6d437dd1895ba12a53d8",
+    "production_tree_sha256": "b43bd1705126c99d1c1b52e9234461b8cd12b08d579d02d48beed5029906a672",
     "excluded_self_referential_files": [
       "source-audit.json",
       "qa/release.json"
@@ -1562,7 +1562,7 @@
       },
       {
         "path": "qa/pdf-reproducibility.json",
-        "sha256": "5a9679456675e925757843d3a967e28d5120ef87674c775e98e65e2a0f34141a",
+        "sha256": "03194d875ee70bc7a3f63167bcbbc387b544d9f68c6d6e6864f27ca6e0683409",
         "bytes": 1424
       },
       {
@@ -1764,7 +1764,7 @@
       "Repeat live market-specific regulatory checks on the actual commercial release date.",
       "The eight workshop formulas remain barred from human use, home-manufacture instruction and sale until every gate closes."
     ],
-    "production_tree_sha256": "ba117e05a17ffa337d22c84d6b8d8efe17c4adfe453f6d437dd1895ba12a53d8",
+    "production_tree_sha256": "b43bd1705126c99d1c1b52e9234461b8cd12b08d579d02d48beed5029906a672",
     "pipeline_tree_sha256": "9c53bccb26ff46e2c59d72ffb2175968d1962a5617a3356fdb726b9032570b4f"
   }
 }
