@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+<title>سالیسیلیک اسید: فولیکول هدف است، اما حلالیت سقف طراحی را می‌سازد</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5B6B64"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A34838"/></marker></defs>
+<rect width="900" height="520" fill="#FAF7F2"/>
+<rect x="858" y="18" width="20" height="3" rx="1.5" fill="#B88D51"/>
+<text x="450.00" y="42.00" font-size="22" text-anchor="middle" fill="#22302B" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">سالیسیلیک اسید: فولیکول هدف است، اما حلالیت سقف طراحی را می‌سازد</text>
+<text x="450.00" y="66.00" font-size="12.5" text-anchor="middle" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">دو کنترل هم‌زمان: تقسیم به محیط لیپیدی و ماندنِ گونهٔ خنثی زیر مرز بلور</text>
+<rect x="532" y="90" width="330" height="342" rx="12" fill="#FFFFFF" stroke="#D8D0C3" stroke-width="1.2"/>
+<text x="842.00" y="118.00" font-size="16" text-anchor="start" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">واحد فولیکول–سباسه</text>
+<rect x="554" y="138" width="286" height="56" rx="8" fill="#E6C3A8" stroke="#C6967C" stroke-width="1.2"/>
+<path d="M 604.00 138.00 L 598.00 224.00 L 608.00 318.00" fill="none" stroke="#65493C" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 604.00 138.00 L 598.00 224.00 L 608.00 318.00" fill="none" stroke="#F5DECA" stroke-width="15" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="584" y="178" width="34" height="54" rx="14" fill="#725342" stroke="#4F382E" stroke-width="1.2"/>
+<text x="694.00" y="166.00" font-size="11.5" text-anchor="middle" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">کراتین + سبوم</text>
+<circle cx="644" cy="224" r="16" fill="#EBCB75" stroke="#B99A48" stroke-width="1.2"/>
+<circle cx="665" cy="238" r="16" fill="#EBCB75" stroke="#B99A48" stroke-width="1.2"/>
+<circle cx="644" cy="253" r="16" fill="#EBCB75" stroke="#B99A48" stroke-width="1.2"/>
+<circle cx="673" cy="216" r="16" fill="#EBCB75" stroke="#B99A48" stroke-width="1.2"/>
+<path d="M 626.00 238.00 L 613.00 222.00" fill="none" stroke="#A97D3F" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="840.00" y="229.00" font-size="12" text-anchor="start" fill="#22302B" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">غدد سباسه</text>
+<text x="840.00" y="251.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">مسیر احتمالی، نه تونل باز</text>
+<line x1="552" y1="326" x2="842" y2="326" stroke="#D8D0C3" stroke-width="1"/>
+<text x="840.00" y="350.00" font-size="11.5" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="550,334,294,88">• ⁦HA⁩ چربی‌دوست‌تر از سالیسیلات یونی است.</text>
+<text x="840.00" y="374.00" font-size="11.5" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="550,334,294,88">• اثر بر کمدون کمکی و وابسته به فرمول است.</text>
+<text x="840.00" y="398.00" font-size="11.5" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="550,334,294,88">• ادعای ضدآکنه به وضعیت قانونی بازار وابسته است.</text>
+<rect x="38" y="90" width="474" height="342" rx="12" fill="#FFFFFF" stroke="#D8D0C3" stroke-width="1.2"/>
+<text x="492.00" y="118.00" font-size="16" text-anchor="start" fill="#3D6382" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">پنجرهٔ انحلال در مدل آبی</text>
+<text x="275.00" y="147.00" font-size="15" text-anchor="middle" fill="#22302B" font-weight="400" direction="ltr" style="unicode-bidi:embed" opacity="1.0">S_app = S₀ × (1 + 10^(pH − pKa))</text>
+<text x="275.00" y="170.00" font-size="11.5" text-anchor="middle" fill="#3D6382" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">یونیزاسیون، حلالیت ظاهری را افزایش می‌دهد</text>
+<rect x="88" y="190" width="368" height="142" rx="4" fill="#FBF9F5" stroke="#D8D0C3" stroke-width="1.2"/>
+<path d="M 88.00 329.24 L 91.07 329.08 L 94.13 328.92 L 97.20 328.75 L 100.27 328.57 L 103.33 328.38 L 106.40 328.17 L 109.47 327.96 L 112.53 327.74 L 115.60 327.51 L 118.67 327.26 L 121.73 327.01 L 124.80 326.74 L 127.87 326.45 L 130.93 326.16 L 134.00 325.85 L 137.07 325.52 L 140.13 325.18 L 143.20 324.82 L 146.27 324.45 L 149.33 324.06 L 152.40 323.66 L 155.47 323.23 L 158.53 322.79 L 161.60 322.33 L 164.67 321.85 L 167.73 321.35 L 170.80 320.83 L 173.87 320.28 L 176.93 319.72 L 180.00 319.14 L 183.07 318.54 L 186.13 317.91 L 189.20 317.26 L 192.27 316.59 L 195.33 315.90 L 198.40 315.18 L 201.47 314.44 L 204.53 313.68 L 207.60 312.89 L 210.67 312.08 L 213.73 311.25 L 216.80 310.39 L 219.87 309.52 L 222.93 308.61 L 226.00 307.69 L 229.07 306.74 L 232.13 305.77 L 235.20 304.78 L 238.27 303.77 L 241.33 302.73 L 244.40 301.68 L 247.47 300.60 L 250.53 299.50 L 253.60 298.38 L 256.67 297.25 L 259.73 296.09 L 262.80 294.92 L 265.87 293.72 L 268.93 292.51 L 272.00 291.29 L 275.07 290.04 L 278.13 288.78 L 281.20 287.51 L 284.27 286.21 L 287.33 284.91 L 290.40 283.59 L 293.47 282.26 L 296.53 280.91 L 299.60 279.55 L 302.67 278.18 L 305.73 276.80 L 308.80 275.40 L 311.87 274.00 L 314.93 272.58 L 318.00 271.16 L 321.07 269.72 L 324.13 268.28 L 327.20 266.83 L 330.27 265.37 L 333.33 263.90 L 336.40 262.43 L 339.47 260.94 L 342.53 259.45 L 345.60 257.96 L 348.67 256.46 L 351.73 254.95 L 354.80 253.44 L 357.87 251.92 L 360.93 250.40 L 364.00 248.87 L 367.07 247.33 L 370.13 245.80 L 373.20 244.26 L 376.27 242.71 L 379.33 241.16 L 382.40 239.61 L 385.47 238.05 L 388.53 236.50 L 391.60 234.93 L 394.67 233.37 L 397.73 231.80 L 400.80 230.23 L 403.87 228.66 L 406.93 227.09 L 410.00 225.51 L 413.07 223.93 L 416.13 222.35 L 419.20 220.77 L 422.27 219.19 L 425.33 217.60 L 428.40 216.01 L 431.47 214.42 L 434.53 212.83 L 437.60 211.24 L 440.67 209.65 L 443.73 208.06 L 446.80 206.46 L 449.87 204.87 L 452.93 203.27 L 456.00 201.67" fill="none" stroke="#3D6382" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="272.00" y="354.00" font-size="11.5" text-anchor="middle" fill="#5B6B64" font-weight="400" direction="ltr" style="unicode-bidi:embed" opacity="1.0">pH 2  ←——————→  5</text>
+<text x="80.00" y="198.00" font-size="10.5" text-anchor="end" fill="#5B6B64" font-weight="400" direction="ltr" style="unicode-bidi:embed" opacity="1.0">log₁₀(S/S₀)</text>
+<rect x="66" y="368" width="416" height="48" rx="8" fill="#F8EAE5" stroke="#E4B9AE" stroke-width="1.2"/>
+<text x="468.00" y="387.00" font-size="11.3" text-anchor="start" fill="#A34838" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="76,374,396,36">اگر ⁦C_total &gt; S_app:⁩ اشباع، رسوب و تغییر دوز در نوک بسته. در آب–اتانول، ⁦S₀⁩</text>
+<text x="468.00" y="404.00" font-size="11.3" text-anchor="start" fill="#A34838" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="76,374,396,36">و ⁦pKa⁩ ظاهری تغییر می‌کنند.</text>
+<rect x="24" y="455" width="852" height="48" rx="10" fill="#FFFFFF" stroke="#D8D0C3" stroke-width="1.2"/>
+<text x="858.00" y="476.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="36,461,828,36">⁦pKa ≈ 2.985⁩ در ۲۵ °⁦C⁩ [۲۲]؛ منحنی نسبت بدون‌بعد ⁦S_app/S₀⁩ در مدل آب است و جای آزمون بلور در تونر هیدروالکلی ⁦F3⁩ را نمی‌گیرد.</text>
+</svg>

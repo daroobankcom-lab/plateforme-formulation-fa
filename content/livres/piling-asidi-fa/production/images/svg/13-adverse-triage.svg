@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+<title>تریاژ واکنش پس از اسید: اول حذف مواجهه، سپس تعیین مسیر</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5B6B64"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A34838"/></marker></defs>
+<rect width="900" height="520" fill="#FAF7F2"/>
+<rect x="858" y="18" width="20" height="3" rx="1.5" fill="#B88D51"/>
+<text x="450.00" y="42.00" font-size="22" text-anchor="middle" fill="#22302B" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">تریاژ واکنش پس از اسید: اول حذف مواجهه، سپس تعیین مسیر</text>
+<text x="450.00" y="66.00" font-size="12.5" text-anchor="middle" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">هیچ آستانهٔ جهانی مثل «سوزش تا ۳۰ ثانیه طبیعی است» وجود ندارد</text>
+<rect x="34" y="86" width="832" height="66" rx="12" fill="#A34838" stroke="#A34838" stroke-width="1.2"/>
+<text x="844.00" y="113.00" font-size="18" text-anchor="start" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">تماس با چشم = اورژانس</text>
+<text x="844.00" y="137.00" font-size="13" text-anchor="start" fill="#FFFFFF" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">شست‌وشوی فوری و فراوان با آب/سالین؛ ادامهٔ شست‌وشو و ارزیابی فوری اورژانس/چشم‌پزشکی — بدون خنثی‌سازی خانگی</text>
+<rect x="596" y="170" width="264" height="265" rx="12" fill="#E7F1EB" stroke="#245B47" stroke-width="1.2"/>
+<text x="840.00" y="200.00" font-size="14.5" text-anchor="start" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">سبز · پایش و ساده‌سازی</text>
+<text x="840.00" y="230.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• حس خفیف، کوتاه و فروکش‌کننده</text>
+<text x="840.00" y="256.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• بدون تاول، زخم، درد شدید یا گسترش</text>
+<text x="840.00" y="282.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• حذف محرک‌ها و مراقبت ساده از سد</text>
+<text x="840.00" y="308.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• پیگیری؛ تکرار فقط در صورت بهبود و</text>
+<text x="840.00" y="326.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">توجیه</text>
+<rect x="316" y="170" width="264" height="265" rx="12" fill="#F3EBDD" stroke="#A97D3F" stroke-width="1.2"/>
+<text x="560.00" y="200.00" font-size="14.5" text-anchor="start" fill="#A97D3F" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">کهربایی · توقف و ارزیابی</text>
+<text x="560.00" y="230.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• سوزش ماندگار یا هر بار شدیدتر</text>
+<text x="560.00" y="256.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• اریتم/گرمای پایدار، تورم یا خارش</text>
+<text x="560.00" y="274.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">اگزمایی</text>
+<text x="560.00" y="300.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• تیرگی تازه، ترک، خشکی پیشرونده</text>
+<text x="560.00" y="326.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• توقف؛ ارزیابی پزشکی در تداوم، شدت</text>
+<text x="560.00" y="344.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">یا تردید</text>
+<rect x="36" y="170" width="264" height="265" rx="12" fill="#F8EAE5" stroke="#A34838" stroke-width="1.2"/>
+<text x="280.00" y="200.00" font-size="14.5" text-anchor="start" fill="#A34838" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">قرمز · اقدام فوری</text>
+<text x="280.00" y="230.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• درد شدید، سفیدی/خاکستری پایدار،</text>
+<text x="280.00" y="248.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">بی‌حسی</text>
+<text x="280.00" y="274.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• تاول، زخم، وسعت زیاد یا علائم</text>
+<text x="280.00" y="292.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">عفونت/⁦HSV⁩</text>
+<text x="280.00" y="318.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• تورم لب/زبان، تنگی نفس، کهیر منتشر،</text>
+<text x="280.00" y="336.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">گیجی</text>
+<text x="280.00" y="362.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">• شست‌وشو/توقف و اورژانس یا مرکز</text>
+<text x="280.00" y="380.00" font-size="12.2" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">مسمومیت</text>
+<rect x="24" y="455" width="852" height="48" rx="10" fill="#F8EAE5" stroke="#E4B9AE" stroke-width="1.2"/>
+<text x="858.00" y="476.00" font-size="11.5" text-anchor="start" fill="#A34838" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="36,461,828,36">تشخیص از روی یک عکس کافی نیست؛ رویدادها برای ⁦cosmetovigilance⁩ ثبت شوند [۱۰۷ تا ۱۱۲]. علائم چشمی/عمومی منتظر پیگیری معمول نمی‌مانند.</text>
+</svg>

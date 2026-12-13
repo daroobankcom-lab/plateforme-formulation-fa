@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+<title>چهار دروازهٔ پیش از مصرف یا عرضه: شکست در هر دروازه یعنی قرنطینه</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5B6B64"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A34838"/></marker></defs>
+<rect width="900" height="520" fill="#FAF7F2"/>
+<rect x="858" y="18" width="20" height="3" rx="1.5" fill="#B88D51"/>
+<text x="450.00" y="42.00" font-size="22" text-anchor="middle" fill="#22302B" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">چهار دروازهٔ پیش از مصرف یا عرضه: شکست در هر دروازه یعنی قرنطینه</text>
+<text x="450.00" y="66.00" font-size="12.5" text-anchor="middle" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">عدد ۱۰۰٫۰۰٪ و ⁦pH⁩ هدف فقط بلیت ورود به کارگاه‌اند، نه مجوز عبور از انتهای زنجیره</text>
+<rect x="684" y="122" width="198" height="238" rx="14" fill="#E7F1EB" stroke="#245B47" stroke-width="1.2"/>
+<circle cx="783" cy="122" r="22" fill="#245B47" stroke="#FFFFFF" stroke-width="3"/>
+<text x="783.00" y="128.00" font-size="15" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">۱</text>
+<text x="864.00" y="165.00" font-size="14.2" text-anchor="start" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="698,148,166,25">طرح قابل حسابرسی</text>
+<rect x="702" y="190" width="162" height="32" rx="7" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="852.00" y="211.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✓ ترکیب و ⁦CoA⁩</text>
+<rect x="702" y="233" width="162" height="32" rx="7" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="852.00" y="254.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✓ تراز اسید–باز–آب</text>
+<rect x="702" y="276" width="162" height="32" rx="7" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="852.00" y="297.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✓ مرز حلالیت و مدل</text>
+<rect x="708" y="322" width="150" height="28" rx="14" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="783.00" y="341.00" font-size="11" text-anchor="middle" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="715,325,136,22">تأیید کتبی مسئول</text>
+<line x1="675" y1="240" x2="659" y2="240" stroke="#5B6B64" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="468" y="122" width="198" height="238" rx="14" fill="#E9F0F5" stroke="#3D6382" stroke-width="1.2"/>
+<circle cx="567" cy="122" r="22" fill="#3D6382" stroke="#FFFFFF" stroke-width="3"/>
+<text x="567.00" y="128.00" font-size="15" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">۲</text>
+<text x="648.00" y="165.00" font-size="14.2" text-anchor="start" fill="#3D6382" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="482,148,166,25">فرمول و ⁦QC⁩</text>
+<rect x="486" y="190" width="162" height="32" rx="7" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="636.00" y="211.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✓ سه بچ و مشخصات</text>
+<rect x="486" y="233" width="162" height="32" rx="7" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="636.00" y="254.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✓ پایداری و بسته</text>
+<rect x="486" y="276" width="162" height="32" rx="7" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="636.00" y="297.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✓ میکروب/چلنج و روش</text>
+<rect x="492" y="322" width="150" height="28" rx="14" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="567.00" y="341.00" font-size="11" text-anchor="middle" fill="#3D6382" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="499,325,136,22">تأیید کتبی مسئول</text>
+<line x1="459" y1="240" x2="443" y2="240" stroke="#5B6B64" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="252" y="122" width="198" height="238" rx="14" fill="#F3EBDD" stroke="#A97D3F" stroke-width="1.2"/>
+<circle cx="351" cy="122" r="22" fill="#A97D3F" stroke="#FFFFFF" stroke-width="3"/>
+<text x="351.00" y="128.00" font-size="15" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">۳</text>
+<text x="432.00" y="165.00" font-size="14.2" text-anchor="start" fill="#A97D3F" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="266,148,166,25">ایمنی و قانون</text>
+<rect x="270" y="190" width="162" height="32" rx="7" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="420.00" y="211.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✓ ⁦SED/MoS⁩ و ⁦CPSR⁩</text>
+<rect x="270" y="233" width="162" height="32" rx="7" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="420.00" y="254.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✓ وضعیت ⁦cosmetic/OTC⁩</text>
+<rect x="270" y="276" width="162" height="32" rx="7" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="420.00" y="297.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✓ برچسب، ⁦RP⁩/اعلان</text>
+<rect x="276" y="322" width="150" height="28" rx="14" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="351.00" y="341.00" font-size="11" text-anchor="middle" fill="#A97D3F" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="283,325,136,22">تأیید کتبی مسئول</text>
+<line x1="243" y1="240" x2="227" y2="240" stroke="#5B6B64" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="36" y="122" width="198" height="238" rx="14" fill="#F0EBF4" stroke="#725A86" stroke-width="1.2"/>
+<circle cx="135" cy="122" r="22" fill="#725A86" stroke="#FFFFFF" stroke-width="3"/>
+<text x="135.00" y="128.00" font-size="15" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">۴</text>
+<text x="216.00" y="165.00" font-size="14.2" text-anchor="start" fill="#725A86" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="50,148,166,25">ادعا و بازار</text>
+<rect x="54" y="190" width="162" height="32" rx="7" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="204.00" y="211.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✓ مطالعهٔ ادعا و تحمل</text>
+<rect x="54" y="233" width="162" height="32" rx="7" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="204.00" y="254.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✓ آموزش کانال فروش</text>
+<rect x="54" y="276" width="162" height="32" rx="7" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="204.00" y="297.00" font-size="12.3" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✓ شکایت/⁦CAPA⁩/فراخوان</text>
+<rect x="60" y="322" width="150" height="28" rx="14" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="135.00" y="341.00" font-size="11" text-anchor="middle" fill="#725A86" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="67,325,136,22">تأیید کتبی مسئول</text>
+<rect x="100" y="390" width="700" height="43" rx="10" fill="#F8EAE5" stroke="#E4B9AE" stroke-width="1.2"/>
+<text x="450.00" y="417.00" font-size="13.2" text-anchor="middle" fill="#A34838" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="116,400,668,25">⁦F1–F8⁩ در دروازهٔ نخست‌اند: پیشنهادی و آزمون‌نشده؛ مصرف انسانی و فروش ممنوع</text>
+<rect x="24" y="455" width="852" height="48" rx="10" fill="#FFFFFF" stroke="#D8D0C3" stroke-width="1.2"/>
+<text x="858.00" y="476.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="36,461,828,36">⁦GMP⁩، ارزیابی ایمنی و الزامات بازار جای یکدیگر را نمی‌گیرند. گواهی آزمایشگاه یا ادعای «طبیعی» نیز دروازهٔ قانونی/ایمنی را حذف نمی‌کند [۷۸ تا ۹۱].</text>
+</svg>
