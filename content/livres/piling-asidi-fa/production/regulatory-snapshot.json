@@ -1,0 +1,67 @@
+{
+  "checked_utc": "2026-12-12",
+  "purpose": "Release-gate regulatory record; not a substitute for market-specific legal review.",
+  "great_britain_salicylic_acid": {
+    "scope": "England, Scotland and Wales; Northern Ireland follows the applicable EU regime",
+    "base_law": "Retained Regulation (EC) No 1223/2009",
+    "revised_text_url": "https://www.legislation.gov.uk/eur/2009/1223/annex/III",
+    "annex_v_url": "https://www.legislation.gov.uk/eur/2009/1223/annex/V/division/2",
+    "legislation_gov_uk_reported_status": {
+      "changes_known_in_force_through": "2026-08-08",
+      "latest_annex_III_effect_date_shown": "2026-08-15",
+      "outstanding_known_effects_for_annex_III": "None shown on the revised page at check time"
+    },
+    "amending_instrument": {
+      "title": "The Cosmetic Products (Restriction of Chemical Substances) Regulations 2022",
+      "citation": "SI 2022/659",
+      "url": "https://www.legislation.gov.uk/uksi/2022/659/made",
+      "provisions": ["regulation 1(3)", "regulation 3(6)"],
+      "entry_98c_effective": "2022-12-15"
+    },
+    "annex_III_entry_98": {
+      "chemical_name": "Benzoic acid, 2-hydroxy-",
+      "common_ingredient_name": "Salicylic acid",
+      "CAS": "69-72-7",
+      "EC": "200-712-3",
+      "limits_ready_for_use": [
+        {"row": "98(a)", "category": "Rinse-off hair products", "maximum_percent": 3.0},
+        {"row": "98(b)", "category": "Other products except body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant", "maximum_percent": 2.0},
+        {"row": "98(c)", "category": "Body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant", "maximum_percent": 0.5, "effective": "2022-12-15"}
+      ],
+      "cross_cutting_conditions_to_read_verbatim_before_release": [
+        "No applications that may expose the end-user's lungs by inhalation",
+        "No oral products",
+        "Children-under-three restrictions and product-specific warnings",
+        "Purposes other than inhibiting the development of microorganisms; indicate this function when the ingredient is not used as a preservative"
+      ]
+    },
+    "annex_V_entry_3": {
+      "function": "Preservative",
+      "ingredient_scope": "Salicylic acid and its salts (as listed in the live row)",
+      "maximum_percent_as_acid": 0.5,
+      "interpretation": "Annex V preservative permission is distinct from Annex III non-preservative restrictions; total use and all applicable warnings must be reconciled, never added as independent allowances."
+    },
+    "post_2026_08_08_change_check": {
+      "searched": [
+        "site:legislation.gov.uk/uksi/2026 salicylic acid cosmetics",
+        "site:legislation.gov.uk salicylic acid 2026 Cosmetic Products"
+      ],
+      "result": "No post-August-2026 GB instrument changing salicylic-acid entry 98 or Annex V/3 was identified.",
+      "distinct_esters_not_to_be_conflated": [
+        {"instrument": "SI 2025/413", "substance": "Methyl salicylate"},
+        {"instrument": "SI 2026/109", "substance": "Hexyl salicylate", "effective": "2026-08-15"}
+      ],
+      "final_gate": "Repeat the live changes-to-legislation and new-SI check on the actual release date."
+    }
+  },
+  "scientific_opinions_not_law": {
+    "SAG_CS_Opinion_05": "https://assets.publishing.service.gov.uk/media/622f209bd3bf7f5a82e5e21d/sag-cs-opinion-05-salicylic-acid-in-cosmetics.pdf",
+    "SCCS_1646_22": "Final 6–7 June 2023; adult/general assessment within its stated scope",
+    "SCCS_1675_25": "Final 30 April 2025; children 3–10 aggregate exposure concerns and lower alternative concentrations; does not itself amend Annex III/V"
+  },
+  "iran": {
+    "official_numerical_AHA_BHA_limit_found_in_public_sources": false,
+    "portals_checked": ["https://irc.fda.gov.ir/", "IFDA public guidance/search"],
+    "release_requirement": "Obtain current SKU-specific Iranian regulatory confirmation; do not infer blanket adoption of EU, CIR or CosIng values."
+  }
+}

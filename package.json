@@ -20,7 +20,13 @@
     "test:otp-prod": "node scripts/tests-otp-production.mjs",
     "test:sms": "node scripts/test-sms.mjs",
     "test:visual": "node scripts/verification-visuelle.mjs",
-    "hash:admin": "node scripts/hasher-mot-de-passe-admin.mjs"
+    "hash:admin": "node scripts/hasher-mot-de-passe-admin.mjs",
+    "retinol:pdf": "python3 scripts/produire-retinol-fa.py",
+    "test:retinol": "python3 scripts/verifier-retinol-fa.py",
+    "piling:pdf": "python3 scripts/piling-asidi-fa/build_pdf.py",
+    "piling:html": "python3 scripts/piling-asidi-fa/build_html.py",
+    "test:piling": "python3 scripts/piling-asidi-fa/release_audit.py --check",
+    "test:piling:html": "node scripts/piling-asidi-fa/qa_html.cjs"
   },
   "dependencies": {
     "@fontsource/vazirmatn": "^5.3.0",

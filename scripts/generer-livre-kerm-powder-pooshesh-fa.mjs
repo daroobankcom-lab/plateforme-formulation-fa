@@ -45,26 +45,26 @@ blockquote{margin:20px 0;padding:14px 20px;border-right:5px solid var(--gold);ba
  html,body{background:#fff!important}body{font-size:10.5pt;line-height:1.85;color:#1f302b;-webkit-print-color-adjust:exact;print-color-adjust:exact}.screen-tools,.cover,.book-end{display:none!important}.paper{width:auto;max-width:none;margin:0;padding:0;background:#fff;box-shadow:none}.title-page{height:244mm;min-height:0;break-after:page;padding:12mm 3mm 8mm}.title-page h1{font-size:27pt;margin:12mm 0 6mm}.title-page .subtitle{font-size:13.5pt;line-height:1.9}.byline{font-size:15pt}.byline small{font-size:10pt}.safety-notice{font-size:10pt;margin-top:10mm;padding:5mm}.safety-notice strong{font-size:12pt}.edition-note{font-size:8.5pt}.toc{padding-top:0}.toc h1{font-size:22pt;margin-bottom:7mm}.toc a{font-size:9.7pt;padding:1.65mm 1px;line-height:1.55}.toc-note{font-size:8pt}.chapter{break-before:page;margin:0}.chapter>h1{font-size:20pt;margin:0 0 8mm;padding:4mm 5mm}.chapter h2{font-size:14.2pt;margin:7mm 0 3mm;break-after:avoid}.chapter h3{font-size:12pt;break-after:avoid}.chapter p{font-size:10.5pt;margin:0 0 3.2mm;orphans:3;widows:3}.chapter ul,.chapter ol{margin:2mm 0 4mm}.chapter li{orphans:2;widows:2}.table-wrap{overflow:visible;margin:4mm 0 5mm}table{font-size:8.25pt;line-height:1.55}th,td{padding:1.7mm 2mm}figure{margin:5mm 0 6mm;padding:2.5mm;break-inside:avoid}figcaption{font-size:8pt;line-height:1.7;margin-top:2mm}pre{font-size:8.5pt;line-height:1.7;padding:4mm;margin:4mm 0;break-inside:avoid}blockquote{break-inside:avoid}.pdf-marker{display:block;position:static;height:3px;break-after:avoid;direction:ltr;text-align:left;white-space:nowrap;font-size:3px;line-height:3px;color:#fff}a{color:inherit;text-decoration:none}.chapter a.citation{color:var(--teal)}
 }
 a,td,code,p,li{overflow-wrap:anywhere} .chapter a:not(.citation){unicode-bidi:isolate}.chapter code{font-family:Vazirmatn,sans-serif}.chapter table td:nth-child(2){text-align:start} .citation{direction:ltr;unicode-bidi:isolate}@media print{figure img.diagram{max-height:95mm;object-fit:contain}figure img.photo{max-height:85mm;object-fit:contain;aspect-ratio:auto}.title-page{border-color:#bd913a}.chapter>h1,th{color:#51452f}.chapter th{color:white;background:#714539}.chapter p{text-align:start;font-size:11.5pt}.chapter{font-size:11.5pt}.chapter a{overflow-wrap:anywhere}.chapter table{font-size:8.75pt}.chapter table th{min-width:7mm}.chapter table td,.chapter table th{overflow-wrap:anywhere}.chapter pre{font-family:Vazirmatn,sans-serif;white-space:pre-wrap}}
-@media print{.data-download{display:none}#chapitre-09,#chapitre-09 p,#chapitre-15,#chapitre-15 p{font-size:11pt;line-height:1.75} #chapitre-16 h2{break-after:avoid-page}}
+@media print{.data-download{display:none}#chapitre-09-post-khosh-charb-mokhtalat-baligh,#chapitre-09-post-khosh-charb-mokhtalat-baligh p,#chapitre-18-vazhenameh,#chapitre-18-vazhenameh p{font-size:11pt;line-height:1.75} #chapitre-19-manabe h2{break-after:avoid-page}}
 @media print{
- #chapitre-05 p,#chapitre-09 p,#chapitre-15 p{margin-bottom:2.3mm;line-height:1.7}
- #chapitre-05 h2,#chapitre-09 h2,#chapitre-15 h2{margin-top:4mm}
- #chapitre-12 h2.formula-start{break-before:page;margin-top:0}
- #chapitre-12 .table-wrap{break-inside:avoid-page}
- #chapitre-16 .source-entry{break-inside:avoid-page}
+ #chapitre-05-mekanizm-pooshesh p,#chapitre-09-post-khosh-charb-mokhtalat-baligh p,#chapitre-18-vazhenameh p{margin-bottom:2.3mm;line-height:1.7}
+ #chapitre-05-mekanizm-pooshesh h2,#chapitre-09-post-khosh-charb-mokhtalat-baligh h2,#chapitre-18-vazhenameh h2{margin-top:4mm}
+ #chapitre-15-kargah-hasht-formool h2.formula-start{break-before:page;margin-top:0}
+ #chapitre-15-kargah-hasht-formool .table-wrap{break-inside:avoid-page}
+ #chapitre-19-manabe .source-entry{break-inside:avoid-page}
 }
 @media print{
- :is(#chapitre-07,#chapitre-08,#chapitre-09,#chapitre-10,#chapitre-14) p{font-size:11pt;line-height:1.68;margin-bottom:2.2mm}
- :is(#chapitre-07,#chapitre-08,#chapitre-09,#chapitre-10,#chapitre-14) h2{margin-top:4mm;margin-bottom:2mm}
- #chapitre-08 figure,#chapitre-09 figure,#chapitre-14 figure{margin:3mm 0}
- #chapitre-09 table{font-size:8.4pt}
+ :is(#chapitre-07-mandegari-film-charbi,#chapitre-08-spf-kerm-powder,#chapitre-09-post-khosh-charb-mokhtalat-baligh,#chapitre-10-post-hassas-aghek,#chapitre-17-natije-giri) p{font-size:11pt;line-height:1.68;margin-bottom:2.2mm}
+ :is(#chapitre-07-mandegari-film-charbi,#chapitre-08-spf-kerm-powder,#chapitre-09-post-khosh-charb-mokhtalat-baligh,#chapitre-10-post-hassas-aghek,#chapitre-17-natije-giri) h2{margin-top:4mm;margin-bottom:2mm}
+ #chapitre-08-spf-kerm-powder figure,#chapitre-09-post-khosh-charb-mokhtalat-baligh figure,#chapitre-17-natije-giri figure{margin:3mm 0}
+ #chapitre-09-post-khosh-charb-mokhtalat-baligh table{font-size:8.4pt}
  .chapter h2,.chapter h3{break-after:avoid-page}
 }
 @media print{
- #chapitre-15 p{font-size:10.6pt;line-height:1.58;margin-bottom:1.8mm} #chapitre-15 h2{margin-top:3mm}
- #chapitre-12>figure:first-of-type{margin:2mm 0} #chapitre-12>figure:first-of-type img{max-height:48mm}
- #chapitre-12>p,#chapitre-12 li{font-size:10.8pt;line-height:1.68} #chapitre-12 h2:not(.formula-start){margin-top:4mm}
- #chapitre-12>figure:last-of-type img{max-height:58mm}
+ #chapitre-18-vazhenameh p{font-size:10.6pt;line-height:1.58;margin-bottom:1.8mm} #chapitre-18-vazhenameh h2{margin-top:3mm}
+ #chapitre-15-kargah-hasht-formool>figure:first-of-type{margin:2mm 0} #chapitre-15-kargah-hasht-formool>figure:first-of-type img{max-height:48mm}
+ #chapitre-15-kargah-hasht-formool>p,#chapitre-15-kargah-hasht-formool li{font-size:10.8pt;line-height:1.68} #chapitre-15-kargah-hasht-formool h2:not(.formula-start){margin-top:4mm}
+ #chapitre-15-kargah-hasht-formool>figure:last-of-type img{max-height:58mm}
 }
 `;
 
@@ -81,17 +81,17 @@ const chapterData = meta.chapitres.map((relative, index) => {
 
 function buildHtml(pageMap = {}) {
   const tocItems = chapterData.map((chapter) => {
-    const id = `chapitre-${String(chapter.index).padStart(2, '0')}`;
+    const id = `chapitre-${path.basename(chapter.relative, '.md')}`;
     const number = pageMap[String(chapter.index).padStart(2, '0')] || '···';
     return `<li><a href="#${id}"><span class="toc-title">${escapeHtml(chapter.title)}</span><span class="toc-page" data-page-for="${String(chapter.index).padStart(2, '0')}">${typeof number === 'number' ? persian(number) : number}</span></a></li>`;
   }).join('\n');
-  const chapters = chapterData.map((chapter) => `<section class="chapter" id="chapitre-${String(chapter.index).padStart(2, '0')}" data-source="${escapeHtml(chapter.relative)}"><div class="pdf-marker" dir="ltr" aria-hidden="true">SHADECHAPTER${String(chapter.index).padStart(2, '0')}</div>${chapter.html}</section>`).join('\n');
+  const chapters = chapterData.map((chapter) => `<section class="chapter" id="chapitre-${path.basename(chapter.relative, '.md')}" data-source="${escapeHtml(chapter.relative)}"><div class="pdf-marker" dir="ltr" aria-hidden="true">SHADECHAPTER${String(chapter.index).padStart(2, '0')}</div>${chapter.html}</section>`).join('\n');
   const source = `<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escapeHtml(meta.titre)}</title><meta name="author" content="${escapeHtml(meta.auteur)}"><meta name="description" content="ارزیابی شواهد محصولات پوششی؛ فرمول‌های آموزشی ساخته و آزمون نشده‌اند."><style>${css}</style></head><body>
 <div class="screen-tools"><a href="#sommaire">فهرست مطالب</a><span>نسخهٔ خودکفا · تصاویر و فونت داخلی</span><button type="button" onclick="window.print()">چاپ / PDF</button></div>
 <section class="cover" aria-label="جلد کتاب"><img src="data:image/jpeg;base64,${coverBase64}" alt="جلد کتاب کرم پودر و پوشش‌دهی"></section>
-<main class="paper"><section class="title-page" id="titre"><div class="eyebrow">مجموعهٔ فرمولاسیون و بهداشت · علم رنگ و آرایش · بازبینی علمی ۲۰۲۶</div><h1>${escapeHtml(meta.titre)}</h1><p class="subtitle">${escapeHtml(meta.sousTitre)}</p><div class="byline">${escapeHtml(meta.auteur)}<small>${escapeHtml(meta.auteurTitre)}</small></div><div class="safety-notice"><strong>مرز آموزشی و ایمنی</strong>پنج طرح فرمولاسیون صرفاً برای آموزش محاسبه و طراحی‌اند. هیچ‌یک ساخته یا آزموده نشده و مدرک ایمنی، پایداری یا مجوز مصرف و فروش ندارد.</div><div class="edition-note">۳ دسامبر ۲۰۲۶ · ۱۹ بخش · ۱۶ شکل · ۶ تصویر آموزشی<br>برای مصرف حرفه‌ای، متن جاری استاندارد و مقررات بازار هدف باید جداگانه بررسی شود.</div></section>
+<main class="paper"><section class="title-page" id="titre"><div class="eyebrow">مجموعهٔ فرمولاسیون و بهداشت · علم رنگ و آرایش · بازبینی علمی ۲۰۲۶</div><h1>${escapeHtml(meta.titre)}</h1><p class="subtitle">${escapeHtml(meta.sousTitre)}</p><div class="byline">${escapeHtml(meta.auteur)}<small>${escapeHtml(meta.auteurTitre)}</small></div><div class="safety-notice"><strong>مرز آموزشی و ایمنی</strong>هشت طرح فرمولاسیون صرفاً برای آموزش محاسبه و طراحی‌اند. هیچ‌یک ساخته یا آزموده نشده و مدرک ایمنی، پایداری یا مجوز مصرف و فروش ندارد.</div><div class="edition-note">۱۲ دسامبر ۲۰۲۶ · ۲۲ بخش · ۱۶ شکل · ۶ تصویر آموزشی<br>برای مصرف حرفه‌ای، متن جاری استاندارد و مقررات بازار هدف باید جداگانه بررسی شود.</div></section>
 <nav class="toc" id="sommaire" aria-label="فهرست مطالب"><h1>فهرست مطالب</h1><ol>${tocItems}</ol><p class="toc-note">شماره‌ها مطابق صفحات PDF نهایی‌اند. در نسخهٔ HTML روی عنوان هر بخش بزنید؛ شناسه‌های منابع نیز به فهرست منابع متصل‌اند.</p></nav>
-${chapters}<footer class="book-end">پایان نسخهٔ خودکفا · kerm-powder-pooshesh-fa · ۲۰۲۶-۱۲-۰۳</footer></main></body></html>`;
+${chapters}<footer class="book-end">پایان نسخهٔ خودکفا · kerm-powder-pooshesh-fa · ۲۰۲۶-۱۲-۱۲</footer></main></body></html>`;
   const dom = new JSDOM(source);
   const { document } = dom.window;
 
@@ -122,8 +122,8 @@ ${chapters}<footer class="book-end">پایان نسخهٔ خودکفا · kerm-p
   const dataset = fs.readFileSync(path.join(root, meta.sourceFormules)).toString('base64');
   const datasetLink = document.createElement('a');
   datasetLink.href = `data:application/json;base64,${dataset}`;
-  datasetLink.download = 'atelier.json'; datasetLink.textContent = 'دریافت دادهٔ محاسباتی پنج فرمول (JSON)';
-  datasetLink.className = 'data-download'; document.querySelector('#chapitre-12').append(datasetLink);
+  datasetLink.download = 'atelier.json'; datasetLink.textContent = 'دریافت دادهٔ محاسباتی هشت فرمول (JSON)';
+  datasetLink.className = 'data-download'; document.querySelector('#chapitre-15-kargah-hasht-formool').append(datasetLink);
   // Keep tables printable and give long tables repeatable headers.
   for (const table of [...document.querySelectorAll('.chapter table')]) {
     const wrapper = document.createElement('div');
@@ -133,13 +133,13 @@ ${chapters}<footer class="book-end">پایان نسخهٔ خودکفا · kerm-p
   }
 
   // One authoritative bibliography target per source ID.
-  for (const h of document.querySelectorAll("#chapitre-16 h3")) {
+  for (const h of document.querySelectorAll("#chapitre-19-manabe h3")) {
     const ref=h.textContent.match(/^R(\d{2}) /);
     if(ref){const id=`r${ref[1]}`; document.getElementById(id)?.remove(); h.id=id;}
   }
-  for (const el of document.querySelectorAll('#chapitre-16 p')) if (!el.textContent.trim()) el.remove();
-  for (const heading of document.querySelectorAll('#chapitre-12 h2')) if (/^F[1-5] /.test(heading.textContent)) heading.classList.add('formula-start');
-  for (const h of document.querySelectorAll('#chapitre-16 h3')) {
+  for (const el of document.querySelectorAll('#chapitre-19-manabe p')) if (!el.textContent.trim()) el.remove();
+  for (const heading of document.querySelectorAll('#chapitre-15-kargah-hasht-formool h2')) if (/^F[1-8] /.test(heading.textContent)) heading.classList.add('formula-start');
+  for (const h of document.querySelectorAll('#chapitre-19-manabe h3')) {
     const entry=document.createElement('div');entry.className='source-entry';h.before(entry);entry.append(h);
     while(entry.nextElementSibling?.matches('p')) entry.append(entry.nextElementSibling);
   }
@@ -243,7 +243,7 @@ try {
     tocPages: [...document.querySelectorAll('[data-page-for]')].map((el) => [el.dataset.pageFor, el.textContent])
   }));
   fs.writeFileSync(path.join(temp, 'browser-qa.json'), JSON.stringify(browserQa, null, 2));
-  if (browserQa.chapters !== 19 || browserQa.figures !== 22 || browserQa.brokenImages.length || browserQa.missingAnchors.length || browserQa.externalResources.length || !browserQa.font400 || !browserQa.font800) {
+  if (browserQa.chapters !== 22 || browserQa.figures !== 22 || browserQa.brokenImages.length || browserQa.missingAnchors.length || browserQa.externalResources.length || !browserQa.font400 || !browserQa.font800) {
     throw new Error(`Browser QA failed: ${JSON.stringify(browserQa)}`);
   }
   await page.close();

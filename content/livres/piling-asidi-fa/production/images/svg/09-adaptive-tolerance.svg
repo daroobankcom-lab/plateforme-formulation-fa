@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+<title>ساخت تحمل: تصمیم بر اساس پاسخ، نه تقویم ثابت هشت‌هفته‌ای</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5B6B64"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A34838"/></marker></defs>
+<rect width="900" height="520" fill="#FAF7F2"/>
+<rect x="858" y="18" width="20" height="3" rx="1.5" fill="#B88D51"/>
+<text x="450.00" y="42.00" font-size="22" text-anchor="middle" fill="#22302B" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">ساخت تحمل: تصمیم بر اساس پاسخ، نه تقویم ثابت هشت‌هفته‌ای</text>
+<text x="450.00" y="66.00" font-size="12.5" text-anchor="middle" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">فقط برای محصول نهاییِ اعتبارسنجی‌شده و در چارچوب برچسب/مشاوره — فرمول‌های کتاب فعلاً مجاز به آزمون انسانی نیستند</text>
+<rect x="230" y="88" width="440" height="55" rx="12" fill="#245B47" stroke="#245B47" stroke-width="1.2"/>
+<text x="450.00" y="111.00" font-size="15.5" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">شروع طبق برچسبِ محصول تأییدشده</text>
+<text x="450.00" y="131.00" font-size="12" text-anchor="middle" fill="#DFEEE6" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">ثبت دوز، ناحیه، فرکانس و محصولات همراه</text>
+<line x1="450" y1="143" x2="450" y2="165" stroke="#5B6B64" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="260" y="168" width="380" height="46" rx="10" fill="#FFFFFF" stroke="#245B47" stroke-width="1.2"/>
+<text x="450.00" y="197.00" font-size="14" text-anchor="middle" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">ارزیابی پاسخ پس از مواجهه و پیش از تکرار</text>
+<rect x="684" y="268" width="192" height="158" rx="12" fill="#E7F1EB" stroke="#245B47" stroke-width="1.2"/>
+<rect x="871" y="282" width="5" height="130" rx="2.5" fill="#245B47"/>
+<text x="858.00" y="297.00" font-size="14" text-anchor="start" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="696,277,165,27">پاسخ مطلوب</text>
+<text x="858.00" y="324.00" font-size="12" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="696,308,165,109">بدون علامت ماندگار</text>
+<text x="858.00" y="342.60" font-size="12" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="696,308,165,109">ادامهٔ همان سطح؛ افزایش</text>
+<text x="858.00" y="361.20" font-size="12" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="696,308,165,109">فقط با هدف و تحمل</text>
+<line x1="450" y1="214" x2="780.0" y2="262" stroke="#245B47" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="466" y="268" width="192" height="158" rx="12" fill="#F3EBDD" stroke="#A97D3F" stroke-width="1.2"/>
+<rect x="653" y="282" width="5" height="130" rx="2.5" fill="#A97D3F"/>
+<text x="640.00" y="297.00" font-size="14" text-anchor="start" fill="#A97D3F" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="478,277,165,27">خفیف و زودگذر</text>
+<text x="640.00" y="324.00" font-size="12" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="478,308,165,109">فاصلهٔ بیشتر یا دوز کمتر</text>
+<text x="640.00" y="342.60" font-size="12" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="478,308,165,109">ساده‌سازی روتین و</text>
+<text x="640.00" y="361.20" font-size="12" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="478,308,165,109">بازارزیابی</text>
+<line x1="450" y1="214" x2="562.0" y2="262" stroke="#A97D3F" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="248" y="268" width="204" height="158" rx="12" fill="#F8EAE5" stroke="#A34838" stroke-width="1.2"/>
+<rect x="447" y="282" width="5" height="130" rx="2.5" fill="#A34838"/>
+<text x="434.00" y="297.00" font-size="14" text-anchor="start" fill="#A34838" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="260,277,177,27">ماندگار / فزاینده</text>
+<text x="434.00" y="324.00" font-size="12" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="260,308,177,109">توقف اسید و محرک‌ها</text>
+<text x="434.00" y="342.60" font-size="12" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="260,308,177,109">بازگشت به سد؛ ارزیابی در</text>
+<text x="434.00" y="361.20" font-size="12" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="260,308,177,109">تداوم/شدت</text>
+<line x1="450" y1="214" x2="350.0" y2="262" stroke="#A34838" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="30" y="268" width="204" height="158" rx="12" fill="#F6DED7" stroke="#A34838" stroke-width="1.2"/>
+<rect x="229" y="282" width="5" height="130" rx="2.5" fill="#A34838"/>
+<text x="216.00" y="297.00" font-size="14" text-anchor="start" fill="#A34838" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="42,277,177,27">شدید / عمومی / چشم</text>
+<text x="216.00" y="324.00" font-size="12" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="42,308,177,109">توقف و شست‌وشوی فوری</text>
+<text x="216.00" y="342.60" font-size="12" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="42,308,177,109">مسیر اورژانس یا ارزیابی</text>
+<text x="216.00" y="361.20" font-size="12" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="42,308,177,109">پزشکی</text>
+<line x1="450" y1="214" x2="132.0" y2="262" stroke="#A34838" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="24" y="455" width="852" height="48" rx="10" fill="#F8EAE5" stroke="#E4B9AE" stroke-width="1.2"/>
+<text x="858.00" y="476.00" font-size="11.5" text-anchor="start" fill="#A34838" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="36,461,828,36">پچ‌تست خانگی با بانداچسبیدن اسید، آلرژی را رد نمی‌کند و می‌تواند سوختگی تحریکی بسازد [۷]. درد شدید از ثانیهٔ اول غیرعادی است.</text>
+</svg>

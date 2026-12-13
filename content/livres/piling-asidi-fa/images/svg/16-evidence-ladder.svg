@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+<title>نردبان شواهد: از مولکول تا ادعای روی بسته</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5B6B64"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A34838"/></marker></defs>
+<rect width="900" height="520" fill="#FAF7F2"/>
+<rect x="858" y="18" width="20" height="3" rx="1.5" fill="#B88D51"/>
+<text x="450.00" y="42.00" font-size="22" text-anchor="middle" fill="#22302B" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">نردبان شواهد: از مولکول تا ادعای روی بسته</text>
+<text x="450.00" y="66.00" font-size="12.5" text-anchor="middle" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">نتیجهٔ هر پله فقط برای همان مدل و شرایط معتبر است؛ پرش از شیمی به وعدهٔ بالینی مجاز نیست</text>
+<rect x="240" y="94" width="620" height="58" rx="10" fill="#FFFFFF" stroke="#245B47" stroke-width="1.2"/>
+<circle cx="832" cy="123" r="17" fill="#245B47" stroke="#245B47" stroke-width="1.2"/>
+<text x="832.00" y="129.00" font-size="15" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">۵</text>
+<text x="804.00" y="118.00" font-size="14" text-anchor="start" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">ادعای محصول نهایی</text>
+<text x="804.00" y="139.00" font-size="11.3" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">مطالعهٔ کنترل‌شده، نقطهٔ پایان ازپیش‌تعریف‌شده، جمعیت هدف، ایمنی و بازار</text>
+<rect x="314" y="162" width="546" height="58" rx="10" fill="#FFFFFF" stroke="#3D6382" stroke-width="1.2"/>
+<circle cx="832" cy="191" r="17" fill="#3D6382" stroke="#3D6382" stroke-width="1.2"/>
+<text x="832.00" y="197.00" font-size="15" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">۴</text>
+<text x="804.00" y="186.00" font-size="14" text-anchor="start" fill="#3D6382" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">تحمل و کارایی انسانی</text>
+<text x="804.00" y="207.00" font-size="11.3" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">پروتکل اخلاقی، محصول قفل‌شده، ثبت عارضه و پیگیری</text>
+<rect x="410" y="230" width="450" height="58" rx="10" fill="#FFFFFF" stroke="#A97D3F" stroke-width="1.2"/>
+<circle cx="832" cy="259" r="17" fill="#A97D3F" stroke="#A97D3F" stroke-width="1.2"/>
+<text x="832.00" y="265.00" font-size="15" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">۳</text>
+<text x="804.00" y="254.00" font-size="14" text-anchor="start" fill="#A97D3F" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">عملکرد و تحویل</text>
+<text x="804.00" y="275.00" font-size="11.3" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">⁦IVPT/IVRT⁩ در صورت نیاز، دوز سطحی، رئولوژی و جرم پمپ</text>
+<rect x="506" y="298" width="354" height="58" rx="10" fill="#FFFFFF" stroke="#725A86" stroke-width="1.2"/>
+<circle cx="832" cy="327" r="17" fill="#725A86" stroke="#725A86" stroke-width="1.2"/>
+<text x="832.00" y="333.00" font-size="15" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">۲</text>
+<text x="804.00" y="322.00" font-size="14" text-anchor="start" fill="#725A86" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">فرمول در بستهٔ نهایی</text>
+<text x="804.00" y="343.00" font-size="11.3" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">⁦assay⁩، ⁦pH⁩، ذره/قطره، پایداری، میکروب و سازگاری بسته</text>
+<rect x="602" y="366" width="258" height="58" rx="10" fill="#FFFFFF" stroke="#A34838" stroke-width="1.2"/>
+<circle cx="832" cy="395" r="17" fill="#A34838" stroke="#A34838" stroke-width="1.2"/>
+<text x="832.00" y="401.00" font-size="15" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">۱</text>
+<text x="804.00" y="390.00" font-size="14" text-anchor="start" fill="#A34838" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">شیمی و مادهٔ اولیه</text>
+<text x="804.00" y="411.00" font-size="11.3" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">ساختار، ⁦pKa⁩، ⁦CoA⁩، حلالیت و مدل گونه‌ها</text>
+<rect x="38" y="100" width="192" height="322" rx="12" fill="#F8EAE5" stroke="#DFA99D" stroke-width="1.2"/>
+<text x="210.00" y="130.00" font-size="14.5" text-anchor="start" fill="#A34838" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">میان‌برهای غیرمعتبر</text>
+<text x="210.00" y="162.00" font-size="12.5" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✕ ⁦pKa⁩ پایین‌تر = درمان قوی‌تر</text>
+<text x="210.00" y="210.00" font-size="12.5" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✕ ⁦HA⁩ بیشتر = دو برابر اثر</text>
+<text x="210.00" y="258.00" font-size="12.5" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✕ ⁦RhE⁩ پاس = تحمل مکرر</text>
+<text x="210.00" y="306.00" font-size="12.5" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✕ ⁦INCI⁩ مجاز = محصول ایمن</text>
+<text x="210.00" y="354.00" font-size="12.5" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">✕ طبیعی = بدون عارضه</text>
+<rect x="24" y="455" width="852" height="48" rx="10" fill="#FFFFFF" stroke="#D8D0C3" stroke-width="1.2"/>
+<text x="858.00" y="476.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="36,461,828,36">ادعا باید دقیقاً به ⁦SKU⁩، دوز، زمان، کنترل و جمعیتِ آزموده‌شده متصل باشد [۸۱، ۸۲، ۱۰۰، ۱۰۶، ۱۱۷ تا ۱۱۹]. واژهٔ «بالینی» بدون گزارش قابل بررسی کافی نیست.</text>
+</svg>

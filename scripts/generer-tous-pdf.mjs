@@ -232,6 +232,11 @@ async function main() {
     }
     const pdfPath = path.join(BOOKS_DIR, slug, `${slug}.pdf`);
 
+    if (slug === "retinol-fa") {
+      console.log(`  ↪ ${i + 1}/${slugs.length} ${slug} (dedicated pipeline: npm run retinol:pdf)`);
+      continue;
+    }
+
     if (!Force && fs.existsSync(pdfPath) && fs.statSync(pdfPath).size > 50000) {
       console.log(`  ✓ ${i + 1}/${slugs.length} ${slug} (PDF existant)`);
       generes++;

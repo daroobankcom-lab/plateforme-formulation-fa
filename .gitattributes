@@ -3,7 +3,5 @@
 Dockerfile text eol=lf
 # Les scripts PowerShell sont destinés à Windows : fins de ligne CRLF.
 *.ps1 text eol=crlf
-# Le PDF éditorial est un artefact binaire : ne pas examiner ses flux compressés comme du texte.
-content/livres/grooming-mardane-fa/grooming-mardane-fa.pdf binary
-content/livres/shampoo-zed-shure-fa/shampoo-zed-shure-fa.pdf binary
-content/livres/shampoo-zed-shure-fa/archive/edition-149/shampoo-zed-shure-fa-149.pdf binary
+# Les PDF éditoriaux sont des artefacts binaires : ne pas examiner leurs flux comme du texte.
+*.pdf binary
