@@ -361,7 +361,7 @@
       ],
       "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶"
     },
-    "books_json_sha256": "8f7062fb6e9ff53607588f7b340e86d0d1d114e797c66e9cc6409fd4f39d02b8",
+    "books_json_sha256": "a7fa02cd45f83f05667de3b3eae2f5b99f8d385394a2d16b41572a9fbad0a6c2",
     "canonical_public_tree_sha256": "b866d6576dcc8d3c77e6e8b373c5c60929db6c82589b9d4bd8cea3cf415dd733",
     "files": [
       {
@@ -1120,7 +1120,7 @@
       },
       {
         "path": "content/livres/piling-asidi-fa/production/qa/pdf-reproducibility.json",
-        "sha256": "d1664a94f52e3af808a238ce05ab5936cef89ca5244b0f67da8b50313271e1b7",
+        "sha256": "5a9679456675e925757843d3a967e28d5120ef87674c775e98e65e2a0f34141a",
         "bytes": 1424
       },
       {
@@ -1130,11 +1130,11 @@
       },
       {
         "path": "content/livres/piling-asidi-fa/production/qa/publication-integration.json",
-        "sha256": "6af955d3bdedd6e6fcdc082d6b38d0a133afd4dfb203e65611c631b411161ba1",
+        "sha256": "f5061fd1c780ec1ca129aae644412380d91de91c995b45c2aeb7ad0c701355e3",
         "bytes": 27206
       }
     ],
-    "production_tree_sha256": "7e24a6ce0f69893c6da0d95b561f98c9ab4ebc4aa1783ef5bd14e316c1fecf03",
+    "production_tree_sha256": "74b408c79241c8a970e727017bfd285b03424516c64c6c5ab8e6615b6ba728d5",
     "excluded_self_referential_files": [
       "source-audit.json",
       "qa/release.json"
@@ -1562,12 +1562,12 @@
       },
       {
         "path": "qa/pdf-reproducibility.json",
-        "sha256": "d1664a94f52e3af808a238ce05ab5936cef89ca5244b0f67da8b50313271e1b7",
+        "sha256": "5a9679456675e925757843d3a967e28d5120ef87674c775e98e65e2a0f34141a",
         "bytes": 1424
       },
       {
         "path": "qa/publication-integration.json",
-        "sha256": "6af955d3bdedd6e6fcdc082d6b38d0a133afd4dfb203e65611c631b411161ba1",
+        "sha256": "f5061fd1c780ec1ca129aae644412380d91de91c995b45c2aeb7ad0c701355e3",
         "bytes": 27206
       },
       {
@@ -1764,7 +1764,7 @@
       "Repeat live market-specific regulatory checks on the actual commercial release date.",
       "The eight workshop formulas remain barred from human use, home-manufacture instruction and sale until every gate closes."
     ],
-    "production_tree_sha256": "7e24a6ce0f69893c6da0d95b561f98c9ab4ebc4aa1783ef5bd14e316c1fecf03",
+    "production_tree_sha256": "74b408c79241c8a970e727017bfd285b03424516c64c6c5ab8e6615b6ba728d5",
     "pipeline_tree_sha256": "9c53bccb26ff46e2c59d72ffb2175968d1962a5617a3356fdb726b9032570b4f"
   }
 }
