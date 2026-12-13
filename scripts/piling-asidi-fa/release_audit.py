@@ -97,7 +97,11 @@ def check_platform_surface(catalog: dict, pages: int) -> None:
     package = load_json(ROOT / "package.json")
     workflow = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
     assert 'if (slug === "aha-bha-acid-peels") return "piling-asidi-fa";' in resolver
-    assert '|| slug === "piling-asidi-fa")' in resolver
+    # Generalized fail-closed resolver: every versioned editorial directory is
+    # authoritative, including piling-asidi-fa; stale persistent uploads cannot shadow it.
+    assert 'if (fs.existsSync(dossierEditorial) && fs.statSync(dossierEditorial).isDirectory())' in resolver
+    assert 'return fs.existsSync(officiel) && fs.statSync(officiel).isFile() ? officiel : null;' in resolver
+    assert resolver.index('if (fs.existsSync(dossierEditorial)') < resolver.index('const uploadsRoot = path.resolve(racineFichiers())')
     assert "const slugAchat = livre.slug;" in download
     assert re.search(r"if \(type === \"book\"\)[\s\S]{0,300}?slug = livre\.slug;", purchase)
     assert "slugContenuLivre(requestedSlug)" in covers
