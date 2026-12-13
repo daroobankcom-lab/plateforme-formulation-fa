@@ -109,6 +109,14 @@ async function postJson(
 }
 
 function providerAvailability(provider: string): { ok: boolean; provider: string; erreur?: string } {
+  // A production deployment must never collect test/sandbox payments.
+  if (production() && (
+    provider === "zarinpal" && zarinpalSandbox() ||
+    provider === "idpay" && idpaySandbox()
+  )) {
+    return { ok: false, provider, erreur: MESSAGE_INACTIF };
+  }
+
   if (provider === "zarinpal" && process.env.ZARINPAL_MERCHANT_ID?.trim()) {
     try {
       siteUrl();
@@ -270,13 +278,18 @@ export async function verifierPaiement(
         order_id: order.ref,
       }, idpayHeaders());
       const status = Number(response?.status);
-      if (status !== 100) {
+      if (status !== 100 && status !== 101) {
         return { ok: false, error: "IDPay پرداخت این سفارش را تأیید نکرد." };
       }
-      if (response?.order_id !== undefined && String(response.order_id) !== order.ref) {
+      // Require all identity and amount fields from the server-side verify response.
+      // Status 101 is accepted only as a repeat verification of this same payment.
+      if (String(response?.id ?? "") !== id) {
+        return { ok: false, error: "شناسهٔ تراکنش تأییدشده توسط IDPay مطابقت ندارد." };
+      }
+      if (String(response?.order_id ?? "") !== order.ref) {
         return { ok: false, error: "شمارهٔ سفارش تأییدشده توسط IDPay مطابقت ندارد." };
       }
-      if (response?.amount !== undefined && Number(response.amount) !== amountInRial(order)) {
+      if (!Number.isSafeInteger(Number(response?.amount)) || Number(response?.amount) !== amountInRial(order)) {
         return { ok: false, error: "مبلغ تأییدشده توسط IDPay با مبلغ سفارش مطابقت ندارد." };
       }
       const reference = response?.track_id ?? response?.payment_id ?? id;
