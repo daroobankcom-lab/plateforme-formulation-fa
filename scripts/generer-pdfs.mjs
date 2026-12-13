@@ -99,7 +99,7 @@ async function main() {
   let generes = 0;
   for (let i = 0; i < slugs.length; i++) {
     const slug = slugs[i];
-    if (slug === "saboon-sard-sonati-fa" || slug === "grooming-mardane-fa") {
+    if (slug === "saboon-sard-sonati-fa" || slug === "grooming-mardane-fa" || slug === "shampoo-zed-shure-fa") {
       const officiel = path.join(LIVRES_DIR, slug, `${slug}.pdf`);
       if (fs.existsSync(officiel)) {
         console.log(`  ✓ ${i + 1}/${slugs.length} ${slug} (édition officielle versionnée ; générateur dédié)`);

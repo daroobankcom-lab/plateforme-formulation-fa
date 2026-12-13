@@ -1,89 +1,118 @@
 {
   "slug": "shampoo-zed-shure-fa",
   "titre": "شامپوی ضدشوره با فرمولاسیون ایمن",
-  "sousTitre": "از شناخت شوره و درماتیت سبورئیک تا انتخاب مواد ضدشورهٔ مجاز، معماری شامپو، pH و ساخت پنج فرمول ایمن",
+  "sousTitre": "مرجع تخصصی زیست‌شناسی پوست سر، مواد فعال، طراحی سامانهٔ پاک‌کنندگی، کنترل کیفیت و انتقال به تولید",
   "auteur": "دکتر آریا مرادخانی",
-  "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
+  "auteurTitre": "داروساز، متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
-  "edition": "نسخه اول",
-  "statut": "نسخهٔ کامل — متن، ۱۶ شکل، ۶ عکس آموزشی و طرح جلد — ۱۴۹ صفحه (اندازه‌گیری‌شده)",
-  "cible": "فرمولاتورها، آرایشگران و سالن‌ها، دانشجویان، مشاوران فروش و مصرف‌کنندگان آگاه",
-  "objectifPages": "۳۰۰ تا ۴۰۰ صفحه (هدف: ۳۲۰)",
+  "edition": "نسخهٔ علمی رسمی — ۲۰۲۶-۱۲-۱۳",
+  "collection": "کتاب بیست‌ودوم · مجموعهٔ فرمولاسیون و بهداشت",
+  "annee": "۲۰۲۶",
+  "dateEdition": "2026-12-13",
+  "couverture": "images/couverture/couverture.jpg",
+  "photoAuteur": "",
+  "pageAuteurFichier": "chapitres/99-darbareh-nevisande.md",
+  "statut": "نسخهٔ علمی رسمی؛ ۲۰ فصل اصلی، واژه‌نامه، منابع و پیوست‌ها؛ هشت فرمول کارگاهی پیشنهادی و آزمون‌نشده",
+  "cible": "فرمولاتورها، مدیران تولید، مسئولان کنترل کیفیت، مسئولان امور مقررات و دانشجویان علوم آرایشی",
+  "objectifPages": "۳۰۰ تا ۳۵۰ صفحهٔ واقعی A4؛ حداقل قابل‌قبول ۲۵۰ صفحه",
   "protection": {
     "filigrane": false,
-    "accesProtege": false
+    "accesProtege": true
   },
+  "frontMatterFiles": [
+    "chapitres/99-darbareh-nevisande.md",
+    "chapitres/00-pishgoftar.md"
+  ],
+  "parts": [
+    {
+      "titre": "بخش یکم — بنیان زیستی و بالینی",
+      "sousTitre": "پوست سر، میکروبیوم، شوره و تشخیص افتراقی",
+      "ligne": "فصل‌های ۱ تا ۳",
+      "chapitres": [
+        "chapitres/01-zist-shenasi-pust-sar.md",
+        "chapitres/02-shure-va-tafkik.md",
+        "chapitres/03-malassezia-va-charkheh.md"
+      ]
+    },
+    {
+      "titre": "بخش دوم — مواد فعال، شواهد و مقررات",
+      "sousTitre": "از شیمی ضدقارچ‌ها تا مرز آرایشی و دارویی در هر بازار",
+      "ligne": "فصل‌های ۴ و ۵",
+      "chapitres": [
+        "chapitres/04-mavad-moaser-va-shavahed.md",
+        "chapitres/05-moghararat-bazarha.md"
+      ]
+    },
+    {
+      "titre": "بخش سوم — مهندسی فرمول",
+      "sousTitre": "سورفکتانت‌ها، معماری پایه، pH، سازگاری و طراحی بر پایهٔ فنوتیپ",
+      "ligne": "فصل‌های ۶ تا ۱۰",
+      "chapitres": [
+        "chapitres/06-surfactantha-va-melayemat.md",
+        "chapitres/07-memari-va-reology.md",
+        "chapitres/08-ph-ab-va-sakhti.md",
+        "chapitres/09-sazgari-mavad-moaser.md",
+        "chapitres/10-fenotip-va-goroohha.md"
+      ]
+    },
+    {
+      "titre": "بخش چهارم — کارگاه، تولید و کیفیت",
+      "sousTitre": "فرمول‌ها، فرایند، مقیاس‌پذیری، کیفیت، ادعا، بسته‌بندی، تحلیل، ایمنی و زنجیرهٔ تأمین",
+      "ligne": "فصل‌های ۱۱ تا ۲۰",
+      "chapitres": [
+        "chapitres/11-kargah-formoolha.md",
+        "chapitres/12-farayand-tolid.md",
+        "chapitres/13-scale-up.md",
+        "chapitres/14-kontrol-keyfiyat.md",
+        "chapitres/15-asanbakhshi-va-edaa.md",
+        "chapitres/16-bastebandi-va-eybyabi.md",
+        "chapitres/17-motalaat-va-natije.md",
+        "chapitres/18-rosh-haye-tahlili.md",
+        "chapitres/19-imeni-va-sam-shenasi.md",
+        "chapitres/20-paydari-va-tamin.md"
+      ]
+    }
+  ],
   "chapitres": [
-    "chapitres/00-pishgoftar.md",
-    "chapitres/01-shure-chist.md",
-    "chapitres/02-pust-sar-sebum-malassezia.md",
-    "chapitres/03-tafkik-vaziyatha.md",
-    "chapitres/04-shuyandeh-va-ph.md",
-    "chapitres/05-zpt-dars-mamnouiyat.md",
-    "chapitres/06-mavad-moaser-do.md",
-    "chapitres/07-darouha-va-novazhoor.md",
-    "chapitres/08-moghararat-bazar-be-bazar.md",
-    "chapitres/09-memari-shampoo.md",
-    "chapitres/10-melayemat-ph-sad.md",
-    "chapitres/11-negahdarande-va-azmoon.md",
-    "chapitres/12-edaa-va-barchasb.md",
-    "chapitres/13-barnameh-moraghebat.md",
-    "chapitres/14-kargah-panj-formool.md",
-    "chapitres/15-natije-giri.md",
-    "chapitres/16-ab-va-sakhti.md",
-    "chapitres/17-moghias-va-tolid.md",
-    "chapitres/18-bastebandi.md",
-    "chapitres/19-surfactant-cmc-hld.md",
-    "chapitres/20-shah-ed-e-va-motala.md",
-    "chapitres/21-ph-va-zarfiyat-bafari.md",
-    "chapitres/22-goroohaye-khas.md",
-    "chapitres/23-formhaye-jayegozin.md",
-    "chapitres/24-atar-va-alerzhen.md",
-    "chapitres/25-az-ide-ta-arze.md",
-    "chapitres/26-microbiome-va-edaa.md",
-    "chapitres/27-eghtesad-formool.md",
-    "chapitres/90-vazhenameh.md",
-    "chapitres/91-manabe.md",
-    "chapitres/92-pivashtha.md",
-    "chapitres/99-darbareh-nevisande.md"
+    "chapitres/21-vazhenameh.md",
+    "chapitres/22-manabe.md",
+    "chapitres/23-pivashtha.md"
   ],
   "avancement": {
     "redige": [
-      "فصل 1",
-      "فصل 2",
-      "فصل 3",
-      "فصل 4",
-      "فصل 5",
-      "فصل 6",
-      "فصل 7",
-      "فصل 8",
-      "فصل 9",
-      "فصل 10",
-      "فصل 11",
-      "فصل 12",
-      "فصل 13",
-      "فصل 14",
-      "فصل 15",
-      "فصل 16",
-      "فصل 17",
-      "فصل 18",
-      "واژه‌نامه",
-      "منابع",
-      "پیوست‌ها",
-      "دربارهٔ نویسنده"
+      "پیش‌گفتار و ۲۰ فصل اصلی ادغام‌شده",
+      "واژه‌نامه، کتاب‌نامهٔ ۷۰ مدخلی و پیوست‌های کارگاهی",
+      "هشت فرمول کامل با INCI، فاز، جمع ۱۰۰٫۰۰٪، روش ساخت، QC و پایداری",
+      "ارجاع‌گذاری درون‌متنی [R#] منطبق با فهرست منابع"
     ],
     "a_completer": [],
-    "plan": "content/livres/shampoo-zed-shure-fa/00-plan.md"
+    "plan": null
   },
-  "notesImages": "۱۶ شکل SVG بدون CDN؛ ۶ عکس شبیه‌سازی‌شدهٔ آموزشی با ذکر در شرح؛ جلد «کتاب بیست و دوم» با نگارهٔ بطری شامپو، قطره، برگ و سپر محافظ.",
-  "couverture": "images/couverture/couverture.jpg",
+  "notesImages": "۱۶ شکل SVG در متن به‌کار رفته است؛ ۴ فایل SVG و ۶ عکس آموزشی نسخهٔ پیشین در بایگانی نگهداری شده‌اند و در ویرایش علمی استفاده نشده‌اند. تصاویر، شبیه‌سازی‌شدهٔ آموزشی‌اند و نتیجهٔ آزمون محصول نیستند.",
   "stats": {
-    "mots": 33183,
-    "tableaux": 122,
+    "mots": 41352,
+    "tableaux": 76,
     "svg": 16,
-    "photos": 6,
-    "pagesReelles": 149,
-    "pagesReellesPdf": 149,
-    "chapitres": 19
+    "photos": 0,
+    "figures": 16,
+    "pagesReelles": 310,
+    "pagesReellesPdf": 310,
+    "chapitresPrincipaux": 20,
+    "annexes": 3,
+    "formules": 8,
+    "sources": 70
+  },
+  "published": {
+    "file": "shampoo-zed-shure-fa.pdf",
+    "html": "livre.html",
+    "pages": 310,
+    "sha256": "315c1746da21694b1fc399ad1434b3ec9cc4a137d2b4bba2b26b947674e5e605",
+    "htmlSha256": "0570a56262b36456f4bc62289b961d7ad9df1f6273d590afd21f623c33efa701",
+    "status": "نسخهٔ رسمی ۳۱۰ صفحه‌ای؛ ۲۰ فصل اصلی، ۸ فرمول آموزشی آزمون‌نشده و ۷۰ منبع",
+    "editionDate": "2026-12-13",
+    "mainChapters": 20,
+    "appendices": 3,
+    "formulaCount": 8,
+    "sourceCount": 70
   }
 }

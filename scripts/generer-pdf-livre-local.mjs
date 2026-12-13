@@ -35,8 +35,8 @@ if (!slug || slug.startsWith("--")) {
   console.error("استفاده: node scripts/generer-pdf-livre-local.mjs --slug <slug>");
   process.exit(1);
 }
-if (slug === "grooming-mardane-fa") {
-  console.error("این عنوان نسخهٔ رسمیِ کنترل‌شده دارد؛ برای جلوگیری از بازنویسی مستقیم، ابتدا با content/livres/grooming-mardane-fa/build.py نامزد بسازید و پس از QA به‌طور صریح منتشر کنید.");
+if (slug === "grooming-mardane-fa" || slug === "shampoo-zed-shure-fa") {
+  console.error("این عنوان نسخهٔ رسمیِ کنترل‌شده دارد؛ برای جلوگیری از بازنویسی مستقیم، ابتدا با content/livres/" + slug + "/build.py نامزد بسازید و پس از QA به‌طور صریح منتشر کنید.");
   process.exit(1);
 }
 
