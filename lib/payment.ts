@@ -109,6 +109,13 @@ async function postJson(
 }
 
 function providerAvailability(provider: string): { ok: boolean; provider: string; erreur?: string } {
+  // Live credentials are never used from development; only sandbox may run there.
+  if (!production() && (
+    provider === "zarinpal" && !zarinpalSandbox() ||
+    provider === "idpay" && !idpaySandbox()
+  )) {
+    return { ok: false, provider, erreur: MESSAGE_INACTIF };
+  }
   // A production deployment must never collect test/sandbox payments.
   if (production() && (
     provider === "zarinpal" && zarinpalSandbox() ||
