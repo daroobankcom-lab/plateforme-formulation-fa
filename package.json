@@ -26,7 +26,9 @@
     "piling:pdf": "python3 scripts/piling-asidi-fa/build_pdf.py",
     "piling:html": "python3 scripts/piling-asidi-fa/build_html.py",
     "test:piling": "python3 scripts/piling-asidi-fa/release_audit.py --check",
-    "test:piling:html": "node scripts/piling-asidi-fa/qa_html.cjs"
+    "test:piling:html": "node scripts/piling-asidi-fa/qa_html.cjs",
+    "test:files": "node scripts/tests-files-resolver.mjs",
+    "test:payment": "node scripts/tests-payment-pipeline.mjs"
   },
   "dependencies": {
     "@fontsource/vazirmatn": "^5.3.0",
