@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 381" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>یک واژهٔ نور و چند مقیاس زمانی</title>
+<defs><marker id="a-foto-piri" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="381" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">یک واژهٔ نور و چند مقیاس زمانی</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<rect x="643" y="91" width="239" height="58" rx="8" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="762.5" y="128" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">تغییر زاویه</text>
+<rect x="335" y="91" width="302" height="58" rx="8" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="486" y="128" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">جابجایی نیم‌سایه</text>
+<rect x="38" y="91" width="291" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="183.5" y="128" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">تفاوت در همان لحظه</text>
+<rect x="643" y="158" width="239" height="58" rx="8" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="762.5" y="195" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">تغییر بازتاب سطح</text>
+<rect x="335" y="158" width="302" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="486" y="195" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">فیلم یا پودر روی پوست</text>
+<rect x="38" y="158" width="291" height="58" rx="8" fill="#f9e6d7" stroke="none" stroke-width="1"/>
+<text x="183.5" y="195" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">تا تغییر یا حذف فیلم</text>
+<rect x="643" y="225" width="239" height="58" rx="8" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="762.5" y="262" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">مواجههٔ مکرر</text>
+<rect x="335" y="225" width="302" height="58" rx="8" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="486" y="262" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">مسیرهای پاسخ به فرابنفش</text>
+<rect x="38" y="225" width="291" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="183.5" y="262" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">تغییرات تدریجی بافت</text>
+<rect x="643" y="292" width="239" height="58" rx="8" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="762.5" y="329" text-anchor="middle" font-size="22" font-weight="800" fill="#ffffff" direction="rtl">محافظت</text>
+<rect x="335" y="292" width="302" height="58" rx="8" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<text x="486" y="329" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">کاهش مواجههٔ آینده</text>
+<rect x="38" y="292" width="291" height="58" rx="8" fill="#f9e6d7" stroke="none" stroke-width="1"/>
+<text x="183.5" y="329" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">نه اثبات حذف چین قبل</text>
+</svg>

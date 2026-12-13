@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 425" role="img" aria-label="الگوی اطراف مو در قیاس با تغییر سطح میان موها">
+<rect width="960" height="425" rx="16" fill="#f2f7f6"/>
+<rect x="36" y="58" width="417" height="264" rx="15" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M85 91Q246 39 359 175T65 252Z" fill="#dc8974" stroke="#dc8974" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="91" cy="103" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M91 103q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="192" cy="103" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="192" cy="103" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M192 103q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="293" cy="103" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="293" cy="103" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M293 103q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="394" cy="103" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M394 103q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="91" cy="188" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M91 188q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="192" cy="188" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="192" cy="188" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M192 188q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="293" cy="188" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="293" cy="188" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M293 188q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="394" cy="188" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M394 188q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="91" cy="273" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M91 273q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="192" cy="273" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="192" cy="273" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M192 273q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="293" cy="273" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="293" cy="273" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M293 273q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="394" cy="273" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M394 273q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="243" y="379" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">تغییر در سطح بین واحدها</text>
+<rect x="505" y="58" width="417" height="264" rx="15" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<circle cx="560" cy="103" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="560" cy="103" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M560 103q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="661" cy="103" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="661" cy="103" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M661 103q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="762" cy="103" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="762" cy="103" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M762 103q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="863" cy="103" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="863" cy="103" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M863 103q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="560" cy="188" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="560" cy="188" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M560 188q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="661" cy="188" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="661" cy="188" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M661 188q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="762" cy="188" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="762" cy="188" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M762 188q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="863" cy="188" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="863" cy="188" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M863 188q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="560" cy="273" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="560" cy="273" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M560 273q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="661" cy="273" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="661" cy="273" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M661 273q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="762" cy="273" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="762" cy="273" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M762 273q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="863" cy="273" r="30" fill="#e99272" stroke="none" stroke-width="2"/>
+<circle cx="863" cy="273" r="10" fill="#103e46" stroke="none" stroke-width="2"/>
+<path d="M863 273q-10 -26 12 -41" fill="none" stroke="#103e46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="712" y="379" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">تمرکز پیرامون واحدهای مو</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 482" role="img" aria-label="مقایسهٔ نوسان پنج خروجی با میانگین یکسان">
+<rect width="960" height="482" rx="16" fill="#f2f7f6"/>
+<rect x="25" y="25" width="438" height="386" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="241" y="69" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="28" font-weight="700" fill="#1a4e65">پمپ ب</text>
+<path d="M56 213L432 213" fill="none" stroke="#ad442a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 8"/>
+<circle cx="397" cy="315" r="9" fill="#05786f" stroke="#fff" stroke-width="2"/>
+<text x="397" y="372" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">۱</text>
+<path d="M397 315L319 111" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="319" cy="111" r="9" fill="#05786f" stroke="#fff" stroke-width="2"/>
+<text x="319" y="372" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">۲</text>
+<path d="M319 111L241 315" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="241" cy="315" r="9" fill="#05786f" stroke="#fff" stroke-width="2"/>
+<text x="241" y="372" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">۳</text>
+<path d="M241 315L163 111" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="163" cy="111" r="9" fill="#05786f" stroke="#fff" stroke-width="2"/>
+<text x="163" y="372" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">۴</text>
+<path d="M163 111L85 213" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="85" cy="213" r="9" fill="#05786f" stroke="#fff" stroke-width="2"/>
+<text x="85" y="372" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">۵</text>
+<rect x="495" y="25" width="438" height="386" rx="10" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="711" y="69" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="28" font-weight="700" fill="#1a4e65">پمپ الف</text>
+<path d="M526 213L902 213" fill="none" stroke="#ad442a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 8"/>
+<circle cx="867" cy="216" r="9" fill="#05786f" stroke="#fff" stroke-width="2"/>
+<text x="867" y="372" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">۱</text>
+<path d="M867 216L789 213" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="789" cy="213" r="9" fill="#05786f" stroke="#fff" stroke-width="2"/>
+<text x="789" y="372" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">۲</text>
+<path d="M789 213L711 210" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="711" cy="210" r="9" fill="#05786f" stroke="#fff" stroke-width="2"/>
+<text x="711" y="372" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">۳</text>
+<path d="M711 210L633 213" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="633" cy="213" r="9" fill="#05786f" stroke="#fff" stroke-width="2"/>
+<text x="633" y="372" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">۴</text>
+<path d="M633 213L555 213" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="555" cy="213" r="9" fill="#05786f" stroke="#fff" stroke-width="2"/>
+<text x="555" y="372" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#103e46">۵</text>
+<text x="478" y="454" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#103e46">شمارهٔ حرکت از راست به چپ</text>
+</svg>

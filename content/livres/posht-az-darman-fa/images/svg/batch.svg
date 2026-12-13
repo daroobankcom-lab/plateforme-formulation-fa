@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 402" role="img" aria-label="مثال وضعیت داده‌ها در دو شمارهٔ سری و دو نوع تماس">
+<rect width="960" height="402" rx="16" fill="#f2f7f6"/>
+<rect x="39" y="30" width="327" height="66" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="202" y="71" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">بدون انتقال به ظرف دیگر</text>
+<rect x="39" y="108" width="327" height="122" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="202" y="177" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">اطلاعاتی نداریم</text>
+<rect x="39" y="246" width="327" height="122" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="202" y="315" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#05786f">گزارش موجود</text>
+<path d="M114 343L296 343" fill="none" stroke="#05786f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="389" y="30" width="327" height="66" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="552" y="71" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">ظرف دوباره پرشده</text>
+<rect x="389" y="108" width="327" height="122" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="552" y="177" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#05786f">گزارش موجود</text>
+<path d="M464 205L646 205" fill="none" stroke="#05786f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="389" y="246" width="327" height="122" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="552" y="315" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">اطلاعاتی نداریم</text>
+<text x="846" y="180" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">سری الف</text>
+<text x="846" y="318" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">سری ب</text>
+</svg>

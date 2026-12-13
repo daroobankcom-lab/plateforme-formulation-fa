@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 501" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>وزن معیار و جابه‌جایی رتبهٔ دو نامزد</title>
+<defs><marker id="a-weights" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="501" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">وزن معیار و جابه‌جایی رتبهٔ دو نامزد</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<text x="61" y="348" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۴۰</text>
+<path d="M107 342L837 342" fill="none" stroke="#a3c8c1" stroke-width="1.4"/>
+<text x="61" y="298" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۵۰</text>
+<path d="M107 292L837 292" fill="none" stroke="#a3c8c1" stroke-width="1.4"/>
+<text x="61" y="248" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۶۰</text>
+<path d="M107 242L837 242" fill="none" stroke="#a3c8c1" stroke-width="1.4"/>
+<text x="61" y="198" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۷۰</text>
+<path d="M107 192L837 192" fill="none" stroke="#a3c8c1" stroke-width="1.4"/>
+<text x="61" y="148" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۸۰</text>
+<path d="M107 142L837 142" fill="none" stroke="#a3c8c1" stroke-width="1.4"/>
+<text x="61" y="98" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۹۰</text>
+<path d="M107 92L837 92" fill="none" stroke="#a3c8c1" stroke-width="1.4"/>
+<path d="M107 367L107 377" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="107" y="405" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۰</text>
+<path d="M289.5 367L289.5 377" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="289.5" y="405" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۲۵</text>
+<path d="M472 367L472 377" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="472" y="405" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۵۰</text>
+<path d="M654.5 367L654.5 377" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="654.5" y="405" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۷۵</text>
+<path d="M837 367L837 377" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="837" y="405" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">۱۰۰</text>
+<path d="M732.714 91L732.714 368" fill="none" stroke="#3b5264" stroke-width="2" stroke-dasharray="5 6"/>
+<path d="M107 367L837 367" fill="none" stroke="#073540" stroke-width="2"/>
+<text x="644" y="125" text-anchor="middle" font-size="20" font-weight="400" fill="#3b5264" direction="rtl">برابری</text>
+<path d="M682 121L724 121" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-weights)"/>
+<path d="M107 117L837 342" fill="none" stroke="#00756e" stroke-width="4"/>
+<circle cx="107" cy="117" r="7" fill="#00756e" stroke="none" stroke-width="2"/>
+<circle cx="837" cy="342" r="7" fill="#00756e" stroke="none" stroke-width="2"/>
+<text x="178" y="107" text-anchor="middle" font-size="24" font-weight="800" fill="#00756e" direction="rtl">نامزد ب</text>
+<path d="M107 267L837 317" fill="none" stroke="#a94624" stroke-width="4" stroke-dasharray="10 7"/>
+<circle cx="107" cy="267" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="837" cy="317" r="7" fill="#a94624" stroke="none" stroke-width="2"/>
+<text x="178" y="257" text-anchor="middle" font-size="24" font-weight="800" fill="#a94624" direction="rtl">نامزد پ</text>
+<text x="469" y="444" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">افقی: سهم درصدی جزئیات در امتیاز ترکیبی</text>
+<text x="469" y="480" text-anchor="middle" font-size="21" font-weight="400" fill="#3b5264" direction="rtl">عمودی: امتیاز قراردادی؛ محور از ۳۵ آغاز می‌شود.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" role="img" aria-label="اثر مجاورت با ناحیهٔ چسب و انتقال ناخواسته">
+<rect width="960" height="410" rx="16" fill="#f2f7f6"/>
+<rect x="55" y="244" width="857" height="130" rx="8" fill="#f9e4da" stroke="none" stroke-width="2"/>
+<rect x="55" y="244" width="857" height="60" rx="5" fill="#f4c4ad" stroke="none" stroke-width="2"/>
+<rect x="55.0" y="244.0" width="213.25" height="8.285714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="269.25" y="244.0" width="213.25" height="8.285714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="483.5" y="244.0" width="213.25" height="8.285714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="697.75" y="244.0" width="213.25" height="8.285714285714286" rx="4" fill="#c09142" stroke="none" stroke-width="2"/>
+<rect x="55.0" y="253.28571428571428" width="213.25" height="8.285714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="269.25" y="253.28571428571428" width="213.25" height="8.285714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="483.5" y="253.28571428571428" width="213.25" height="8.285714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<rect x="697.75" y="253.28571428571428" width="213.25" height="8.285714285714286" rx="4" fill="#f4ddb3" stroke="none" stroke-width="2"/>
+<path d="M55 303.8L912 303.8" fill="none" stroke="#ad442a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="72" y="154" width="430" height="86" rx="10" fill="#87b5c9" stroke="none" stroke-width="2"/>
+<rect x="65" y="136" width="552" height="39" rx="6" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<rect x="485" y="174" width="132" height="68" rx="10" fill="#bdd5de" stroke="none" stroke-width="2"/>
+<path d="M635 238q125 -68 234 -3Z" fill="#f4ddb3" stroke="#c09142" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M695 69q-44 46.2 -22 66a30.799999999999997 30.799999999999997 0 0 0 44 0q22 -19.8 -22 -66" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M845 147L653.8741304669627 186.77746523276411" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M663 192L648 188L660 178Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="265" y="94" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">محدودهٔ پوشش</text>
+<text x="553" y="95" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">لبهٔ چسب</text>
+<text x="803" y="86" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="26" font-weight="700" fill="#103e46">محصول</text>
+</svg>

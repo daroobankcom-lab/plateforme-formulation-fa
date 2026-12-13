@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 427" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>بار فرضی کافئین در سه حجم آب</title>
+<defs><marker id="a-kaf-hall" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="427" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">بار فرضی کافئین در سه حجم آب</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<rect x="93" y="128" width="550" height="36" rx="8" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="690" y="155" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="rtl">۵۰</text>
+<text x="803" y="155" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">۱۰۰ گرم آب</text>
+<rect x="93" y="208" width="137.5" height="36" rx="8" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="277.5" y="235" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="rtl">۱۲٫۵</text>
+<text x="803" y="235" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">۴۰۰ گرم آب</text>
+<rect x="93" y="288" width="68.75" height="36" rx="8" fill="#00756e" stroke="none" stroke-width="1"/>
+<text x="208.75" y="315" text-anchor="middle" font-size="21" font-weight="800" fill="#073540" direction="rtl">۶٫۲۵</text>
+<text x="803" y="315" text-anchor="middle" font-size="22" font-weight="800" fill="#073540" direction="rtl">۸۰۰ گرم آب</text>
+<path d="M332 114L332 332" fill="none" stroke="#073540" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="332" y="102" text-anchor="middle" font-size="20" font-weight="400" fill="#073540" direction="rtl">مرجع آب: ۲۱٫۷</text>
+<text x="460" y="388" text-anchor="middle" font-size="22" font-weight="400" fill="#3b5264" direction="rtl">میلی‌گرم کافئین در هر میلی‌لیتر آب، با فرض چگالی یک</text>
+</svg>

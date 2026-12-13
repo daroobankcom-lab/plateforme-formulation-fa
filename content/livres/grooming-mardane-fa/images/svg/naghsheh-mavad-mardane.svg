@@ -1,58 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
   <title>نقشهٔ پنج گروه مواد در محصولات مردانه</title>
   <rect width="900" height="520" fill="#faf7f2"/>
-  <text direction="rtl" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">نقشهٔ پنج گروه مواد در محصولات مردانه</text>
-  <text direction="rtl" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">آبرسان، کنترل چربی، پس از اصلاح، پوست سر، بو</text>
+  <text direction="ltr" x="450" y="36" font-size="22" text-anchor="middle" fill="#22302b">نقشهٔ پنج گروه مواد در محصولات مردانه</text>
+  <text direction="ltr" x="450" y="60" font-size="12.5" text-anchor="middle" fill="#5b6b64">آبرسان، کنترل چربی، پس از اصلاح، پوست سر، بو</text>
   <rect x="705.6" y="96" width="154.4" height="300" rx="14" fill="#eef1f5" stroke="#a9bcd0"/>
-  <text direction="rtl" x="848.0" y="124" font-size="11.4" text-anchor="start" fill="#3d5a7a">آبرسان و تسکین</text>
+  <text direction="ltr" x="848.0" y="124" font-size="11.4" text-anchor="end" fill="#3d5a7a">آبرسان و تسکین</text>
   <rect x="717.6" y="136.0" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="838.0" y="153.0" font-size="9.8" text-anchor="start" fill="#22302b">گلیسرین ۲ تا ۸٪</text>
+  <text direction="ltr" x="838.0" y="153.0" font-size="9.8" text-anchor="end" fill="#22302b">گلیسرین، جاذب رطوبت</text>
   <rect x="717.6" y="198.5" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="838.0" y="215.5" font-size="9.8" text-anchor="start" fill="#22302b">پانتنول ۱ تا ۵٪</text>
+  <text direction="ltr" x="838.0" y="215.5" font-size="9.8" text-anchor="end" fill="#22302b">پانتنول، حس و رطوبت</text>
   <rect x="717.6" y="261.0" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="838.0" y="278.0" font-size="9.8" text-anchor="start" fill="#22302b">آلانتوئین ۰٫۱ تا ۰٫۵٪</text>
+  <text direction="ltr" x="838.0" y="278.0" font-size="9.8" text-anchor="end" fill="#22302b">آلانتوئین، مادهٔ کمکی</text>
   <rect x="717.6" y="323.5" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="838.0" y="340.5" font-size="9.8" text-anchor="start" fill="#22302b">بیسابولول ۰٫۱ تا ۰٫۵٪</text>
+  <text direction="ltr" x="838.0" y="340.5" font-size="9.8" text-anchor="end" fill="#22302b">بیسابولول، مادهٔ حسی</text>
   <rect x="539.2" y="96" width="154.4" height="300" rx="14" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="681.6" y="124" font-size="11.4" text-anchor="start" fill="#2f6b45">کنترل چربی</text>
+  <text direction="ltr" x="681.6" y="124" font-size="11.4" text-anchor="end" fill="#2f6b45">کنترل چربی</text>
   <rect x="551.2" y="136.0" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="671.6" y="153.0" font-size="9.8" text-anchor="start" fill="#22302b">نیاسینامید ۲ تا ۵٪</text>
+  <text direction="ltr" x="671.6" y="153.0" font-size="9.8" text-anchor="end" fill="#22302b">نیاسینامید؛ محصول‌محور</text>
   <rect x="551.2" y="219.3" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="671.6" y="236.3" font-size="9.8" text-anchor="start" fill="#22302b">زینک PCA ۰٫۵ تا ۲٪</text>
+  <text direction="ltr" x="671.6" y="236.3" font-size="9.8" text-anchor="end" fill="#22302b">زینک PCA، گرید و بازار</text>
   <rect x="551.2" y="302.7" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="671.6" y="319.7" font-size="9.8" text-anchor="start" fill="#22302b">اسید سالسیلیک ۰٫۵–۲٪</text>
+  <text direction="ltr" x="671.6" y="319.7" font-size="9.8" text-anchor="end" fill="#22302b">سالیسیلیک، با بررسی بازار</text>
   <rect x="372.8" y="96" width="154.4" height="300" rx="14" fill="#f4f0e8" stroke="#d8c39a"/>
-  <text direction="rtl" x="515.2" y="124" font-size="11.4" text-anchor="start" fill="#8a6a2f">پس از اصلاح</text>
+  <text direction="ltr" x="515.2" y="124" font-size="11.4" text-anchor="end" fill="#8a6a2f">پس از اصلاح</text>
   <rect x="384.8" y="136.0" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="505.2" y="153.0" font-size="9.8" text-anchor="start" fill="#22302b">آلانتوئین</text>
+  <text direction="ltr" x="505.2" y="153.0" font-size="9.8" text-anchor="end" fill="#22302b">آلانتوئین</text>
   <rect x="384.8" y="198.5" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="505.2" y="215.5" font-size="9.8" text-anchor="start" fill="#22302b">پانتنول</text>
+  <text direction="ltr" x="505.2" y="215.5" font-size="9.8" text-anchor="end" fill="#22302b">پانتنول</text>
   <rect x="384.8" y="261.0" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="505.2" y="278.0" font-size="9.8" text-anchor="start" fill="#22302b">بیسابولول</text>
+  <text direction="ltr" x="505.2" y="278.0" font-size="9.8" text-anchor="end" fill="#22302b">بیسابولول</text>
   <rect x="384.8" y="323.5" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="505.2" y="340.5" font-size="9.8" text-anchor="start" fill="#22302b">سکوالان و دی‌متیکون</text>
+  <text direction="ltr" x="505.2" y="340.5" font-size="9.8" text-anchor="end" fill="#22302b">سکوالان و دی‌متیکون</text>
   <rect x="206.4" y="96" width="154.4" height="300" rx="14" fill="#f2eef6" stroke="#c3b0d6"/>
-  <text direction="rtl" x="348.8" y="124" font-size="11.4" text-anchor="start" fill="#6a4f8a">پوست سر</text>
+  <text direction="ltr" x="348.8" y="124" font-size="11.4" text-anchor="end" fill="#6a4f8a">پوست سر</text>
   <rect x="218.4" y="136.0" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="338.8" y="153.0" font-size="9.8" text-anchor="start" fill="#22302b">پیروکتون اولامین ۱٪</text>
+  <text direction="ltr" x="338.8" y="153.0" font-size="9.8" text-anchor="end" fill="#22302b">پیروکتون اولامین، بازار هدف</text>
   <rect x="218.4" y="198.5" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="338.8" y="215.5" font-size="9.8" text-anchor="start" fill="#22302b">زینک PCA</text>
+  <text direction="ltr" x="338.8" y="215.5" font-size="9.8" text-anchor="end" fill="#22302b">زینک PCA</text>
   <rect x="218.4" y="261.0" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="338.8" y="278.0" font-size="9.8" text-anchor="start" fill="#22302b">پانتنول</text>
+  <text direction="ltr" x="338.8" y="278.0" font-size="9.8" text-anchor="end" fill="#22302b">پانتنول</text>
   <rect x="218.4" y="323.5" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="338.8" y="340.5" font-size="9.4" text-anchor="start" fill="#22302b">کافئین موضعی، شواهد کم</text>
+  <text direction="ltr" x="338.8" y="340.5" font-size="9.4" text-anchor="end" fill="#22302b">کافئین موضعی، شواهد کم</text>
   <rect x="40.0" y="96" width="154.4" height="300" rx="14" fill="#f7efec" stroke="#dfbdb4"/>
-  <text direction="rtl" x="182.4" y="124" font-size="11.4" text-anchor="start" fill="#a1563f">کنترل بو</text>
+  <text direction="ltr" x="182.4" y="124" font-size="11.4" text-anchor="end" fill="#a1563f">کنترل بو</text>
   <rect x="52.0" y="136.0" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="172.4" y="153.0" font-size="9.8" text-anchor="start" fill="#22302b">زینک ریسینولئات ۱٪</text>
+  <text direction="ltr" x="172.4" y="153.0" font-size="9.8" text-anchor="end" fill="#22302b">زینک ریسینولئات، مدیریت بو</text>
   <rect x="52.0" y="198.5" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="172.4" y="215.5" font-size="9.8" text-anchor="start" fill="#22302b">تری‌اتیل سیترات ۱٪</text>
+  <text direction="ltr" x="172.4" y="215.5" font-size="9.8" text-anchor="end" fill="#22302b">تری‌اتیل سیترات، مدیریت بو</text>
   <rect x="52.0" y="261.0" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="172.4" y="278.0" font-size="9.8" text-anchor="start" fill="#22302b">نمک آلومینیوم ضدتعریق</text>
+  <text direction="ltr" x="172.4" y="278.0" font-size="9.8" text-anchor="end" fill="#22302b">نمک آلومینیوم ضدتعریق</text>
   <rect x="52.0" y="323.5" width="130.4" height="25" rx="6" fill="#ffffff" stroke="#dfbdb4"/>
-  <text direction="rtl" x="172.4" y="340.5" font-size="9.8" text-anchor="start" fill="#22302b">بدون الکل فراوان</text>
+  <text direction="ltr" x="172.4" y="340.5" font-size="9.8" text-anchor="end" fill="#22302b">الکل فقط با توجیه و آزمون</text>
   <rect x="40" y="410" width="820" height="90" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="840" y="440.0" font-size="12.4" text-anchor="start" fill="#22302b">درصدها، محدودهٔ رایج در متون‌اند؛ سقف مقرراتی بازار هدف، تعیین‌کنندهٔ نهایی است.</text>
-  <text direction="rtl" x="840" y="463.0" font-size="11.5" text-anchor="start" fill="#5b6b64">مواد ممنوع — از جمله Zinc Pyrithione — در فرمول‌های این کتاب به‌کار نمی‌روند.</text>
-  <text direction="rtl" x="840" y="486.0" font-size="11.5" text-anchor="start" fill="#b88d51">هر فرمول، پیش از عرضه، به آزمون پایداری، چالش میکروبی و پچ تست نیاز دارد.</text>
+  <text direction="ltr" x="840" y="440.0" font-size="12.4" text-anchor="end" fill="#22302b">درصد نهایی به فرمول، شواهد، ایمنی و مقررات بازار وابسته است؛ این نقشه نسخهٔ ساخت نیست.</text>
+  <text direction="ltr" x="840" y="463.0" font-size="11.5" text-anchor="end" fill="#5b6b64">مواد ممنوع — از جمله Zinc Pyrithione — در فرمول‌های این کتاب به‌کار نمی‌روند.</text>
+  <text direction="ltr" x="840" y="486.0" font-size="11.5" text-anchor="end" fill="#b88d51">پیش از عرضه، ارزیابی ایمنی و آزمون‌های متناسب با ریسک و مقررات لازم است.</text>
 </svg>

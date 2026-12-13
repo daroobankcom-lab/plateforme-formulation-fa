@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420">
+  <rect width="960" height="420" fill="#fffdf8"/>
+  <text x="480" y="36" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="21" font-weight="800" fill="#203040">سه تصمیم فرمولاتور: حذف · جایگزینی · افزودن</text>
+  <g font-family="Vazirmatn, sans-serif" font-size="13">
+    <rect x="40" y="80" width="270" height="300" rx="14" fill="#fdf1e7" stroke="#e5c9ae"/>
+    <text x="175" y="112" text-anchor="middle" font-weight="800" font-size="16" fill="#203040">حذف</text>
+    <text x="175" y="150" text-anchor="middle" fill="#4a6572">چه چیزی حذف شود؟</text>
+    <text x="175" y="185" text-anchor="middle" fill="#4a6572">· مواد بی‌ربط به مأموریت</text>
+    <text x="175" y="212" text-anchor="middle" fill="#4a6572">· محرک‌های غیرضروری</text>
+    <text x="175" y="239" text-anchor="middle" fill="#4a6572">· ادعاهای بی‌پشتوانه</text>
+    <text x="175" y="290" text-anchor="middle" fill="#c0392b" font-weight="800">معیار: ارزش/ریسک</text>
+  </g>
+  <g font-family="Vazirmatn, sans-serif" font-size="13">
+    <rect x="345" y="80" width="270" height="300" rx="14" fill="#f4f8fb" stroke="#c8d6e0"/>
+    <text x="480" y="112" text-anchor="middle" font-weight="800" font-size="16" fill="#203040">جایگزینی</text>
+    <text x="480" y="150" text-anchor="middle" fill="#4a6572">با چه چیزی؟</text>
+    <text x="480" y="185" text-anchor="middle" fill="#4a6572">· عملکرد هم‌ارز</text>
+    <text x="480" y="212" text-anchor="middle" fill="#4a6572">· سازگاری با فرمول</text>
+    <text x="480" y="239" text-anchor="middle" fill="#4a6572">· پایداری و مقررات</text>
+    <text x="480" y="290" text-anchor="middle" fill="#c0392b" font-weight="800">معیار: اثربخشی حفظ‌شده</text>
+  </g>
+  <g font-family="Vazirmatn, sans-serif" font-size="13">
+    <rect x="650" y="80" width="270" height="300" rx="14" fill="#eef6f1" stroke="#c6ddcc"/>
+    <text x="785" y="112" text-anchor="middle" font-weight="800" font-size="16" fill="#203040">افزودن</text>
+    <text x="785" y="150" text-anchor="middle" fill="#4a6572">چه چیزی کم است؟</text>
+    <text x="785" y="185" text-anchor="middle" fill="#4a6572">· شکاف در مأموریت</text>
+    <text x="785" y="212" text-anchor="middle" fill="#4a6572">· نیاز بازار هدف</text>
+    <text x="785" y="239" text-anchor="middle" fill="#4a6572">· پاسخ به بازخورد</text>
+    <text x="785" y="290" text-anchor="middle" fill="#c0392b" font-weight="800">معیار: مأموریت فرمول</text>
+  </g>
+  <text x="480" y="410" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="12" fill="#6b7c88">هر تصمیم، «چرا» و «تاریخ» می‌خواهد — بخش مستندسازی.</text>
+</svg>

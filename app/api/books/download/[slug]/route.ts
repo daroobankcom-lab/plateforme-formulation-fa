@@ -17,7 +17,12 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ slug: strin
 
   const email = verifierJeton(req.cookies.get("auth_token")?.value);
   const admin = verifierJetonAdmin(req.cookies.get("adm_session")?.value);
-  const proprietaire = email ? await possede(email, "book", slug) : false;
+  // Scientific Persian titles accept a public URL alias, but purchases are
+  // stored under the stable internal slug used by the catalogue and account.
+  const slugAchat = ["saboon-sard-sonati-fa", "grooming-mardane-fa", "retinol-fa"].includes(livre.slug)
+    ? livre.slug
+    : slug;
+  const proprietaire = email ? await possede(email, "book", slugAchat) : false;
   if (!proprietaire && !admin) {
     return NextResponse.json({ error: "این کتاب در کتابخانه شما نیست." }, { status: 403 });
   }

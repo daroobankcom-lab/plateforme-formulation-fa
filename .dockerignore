@@ -17,6 +17,17 @@ data/revoked.json
 data/otp*.json
 data/corrompus/
 data/*.tmp
+# Temporary QA output for the Persian soap edition (not part of the image).
+content/livres/saboon-sard-sonati-fa/qa/tmp/
+content/livres/saboon-sard-sonati-fa/qa/previews/
+content/livres/saboon-sard-sonati-fa/qa/work/
+content/livres/saboon-sard-sonati-fa/qa/__pycache__/
+# Candidate/editorial build intermediates for the grooming release; the official
+# PDF, HTML, metadata, chapters, source assets, and renderer remain included.
+content/livres/grooming-mardane-fa/build/
+content/livres/grooming-mardane-fa/qa-build/
+content/livres/grooming-mardane-fa/livre-candidate.html
+content/livres/grooming-mardane-fa/__pycache__/
 # Documents et déploiement : inutiles dans l'image (allègent le contexte).
 docs/
 deploy/

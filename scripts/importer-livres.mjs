@@ -155,7 +155,7 @@ function main() {
     // Vérifier si un PDF existe dans exports/
     const pdfPath = path.join(LIVRES_DIR, slug, "exports", `${slug}.pdf`);
     const pdfExiste = fs.existsSync(pdfPath);
-    if (pdfExiste) {
+    if (pdfExiste && slug !== "saboon-sard-sonati-fa") {
       // Copier le PDF vers content/books/[slug]/
       const destDir = path.join(CONTENT_BOOKS, slug);
       if (!fs.existsSync(destDir)) {

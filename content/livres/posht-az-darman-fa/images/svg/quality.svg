@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" role="img" aria-label="بررسی کارایی و کیفیت در کنار ایمنی">
+<rect width="960" height="410" rx="16" fill="#f2f7f6"/>
+<rect x="22" y="48" width="217" height="62" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="130" y="87" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">کاربرد</text>
+<rect x="22" y="126" width="217" height="80" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="130" y="173" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="21" font-weight="700" fill="#103e46">تحمل و عملکرد</text>
+<path d="M131 222L301.53780113522436 299.5171823341929" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M297 290L307 302L291 303Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="254" y="48" width="217" height="62" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="362" y="87" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">دوام</text>
+<rect x="254" y="126" width="217" height="80" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="362" y="173" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="21" font-weight="700" fill="#103e46">پایداری در بسته</text>
+<path d="M363 222L421.3245700073851 297.25750968694854" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M422 287L425 302L411 295Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="486" y="48" width="217" height="62" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="594" y="87" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">ایمنی</text>
+<rect x="486" y="126" width="217" height="80" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="594" y="173" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="21" font-weight="700" fill="#103e46">مواجهه و حفاظت</text>
+<path d="M595 222L546.2699301035725 296.9693383021962" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M556 294L543 302L545 286Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="718" y="48" width="217" height="62" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="826" y="87" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">تولید</text>
+<rect x="718" y="126" width="217" height="80" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="826" y="173" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="21" font-weight="700" fill="#103e46">تکرارپذیری و ردیابی</text>
+<path d="M827 222L666.4050669281755 299.3951484683492" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M677 302L661 302L671 290Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="139" y="314" width="682" height="65" rx="12" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="480" y="354" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">تصمیم مستند مسئول آزادسازی</text>
+</svg>

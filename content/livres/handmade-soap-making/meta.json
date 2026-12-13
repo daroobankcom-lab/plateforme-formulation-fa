@@ -1,17 +1,26 @@
 {
   "slug": "handmade-soap-making",
-  "titre": "صابون‌سازی دستی: از شیمی صابونی‌شدن تا کارگاه تولید",
-  "sousTitre": "محاسبهٔ دقیق قلیا، روش‌های سرد و گرم، هشت فرمول بازبینی‌شده، کنترل کیفیت، ایمنی و مقررات",
+  "titre": "صابون‌سازی دستی: از صفر تا عمل‌آوری",
+  "sousTitre": "محاسبهٔ دقیق قلیا، شیمی صابونی‌شدن، روش‌های سرد و گرم، یازده فرمول بازبینی‌شده، کنترل کیفیت، ایمنی قلیا و مقررات",
   "auteur": "دکتر آریا مرادخانی",
   "auteurTitre": "دکترای حرفه‌ای داروسازی (PharmD)؛ داروساز و متخصص فرمولاسیون محصولات آرایشی و بهداشتی",
   "langue": "fa",
   "edition": "نسخه اول",
-  "statut": "نسخهٔ مستقل — ۱۶ فصل + ۹ پیوست — ۱۰۳ صفحه (اندازه‌گیری‌شده)",
+  "statut": "نسخهٔ مستقل — ۱۶ فصل + ۹ پیوست — بازنویسی و گسترش‌یافته",
   "cible": "صابون‌سازان دستی، کارگاه‌های کوچک، مدرسان کارگاه و فرمولاتورهای تازه‌کار",
-  "objectifPages": "۱۵۰ تا ۳۰۰ صفحه (هدف توسعه‌ای)",
+  "objectifPages": "۲۵۰ تا ۴۰۰ صفحه؛ حداقل اجرایی ۲۵۰ صفحه",
   "protection": {
     "filigrane": false,
     "accesProtege": false
+  },
+  "pageAuteur": {
+    "photo": "public/images/auteur/dr-aria-moradkhani.jpg",
+    "collection": "مجموعهٔ فرمولاسیون و بهداشت",
+    "bio": [
+      "دکتر آریا مرادخانی، داروساز (PharmD) دانشگاه تهران، متخصص فرمولاسیون محصولات آرایشی و مراقبت شخصی است.",
+      "ایشان سال‌ها در حوزهٔ طراحی و ارزیابی فرمول‌های بهداشتی فعالیت داشته و این کتاب حاصلِ تلفیقِ اصول داروسازی با تجربهٔ عملی کارگاه صابون‌سازی است.",
+      "رویکرد او در این کتاب بر پایهٔ محاسبهٔ دقیق قلیا، کنترل کیفیت مستقل و رعایت ایمنی مواد خورنده بنا شده است تا صابون‌سازی دستی از یک دستورالعمل خانگی به یک مرجع فنی و ایمن ارتقا یابد."
+    ]
   },
   "chapitres": [
     "chapitres/00-pishgoftar.md",
@@ -45,26 +54,25 @@
     "redige": [
       "پیش‌گفتار",
       "۱۶ فصل",
-      "۸ پیوست",
-      "۸ فرمول محاسبه‌شده"
+      "۹ پیوست",
+      "۱۱ فرمول در فصل ۷"
     ],
-    "a_complet": [
-      "گسترش حجمی در فاز بعدی"
-    ],
+    "a_complet": [],
     "plan": null
   },
-  "notesImages": "بدون تصویر؛ نمودارها و جدول‌های متنی.",
-  "couverture": "",
+  "notesImages": "پوشش اختصاصی و عکس نویسنده؛ نمودارهای فنی در جدول‌های متنی.",
+  "couverture": "images/couverture/couverture-handmade-soap-making.jpg",
   "stats": {
-    "mots": 20590,
-    "tableaux": 192,
+    "mots": 71518,
+    "tableaux": 167,
     "svg": 0,
-    "photos": 0,
+    "photos": 1,
     "chapitres": 16,
     "annexes": 9,
-    "sections": 249,
-    "pagesReellesPdf": 103,
-    "pagesReelles": 103
+    "sections": 1058,
+    "pagesReellesPdf": 257,
+    "pagesReelles": 257
   },
-  "fichierPdf": "handmade-soap-making.pdf"
+  "fichierPdf": "handmade-soap-making.pdf",
+  "keywordsPdf": "handmade soap, saponification, NaOH, KOH, SAP, cosmetic safety, quality control"
 }

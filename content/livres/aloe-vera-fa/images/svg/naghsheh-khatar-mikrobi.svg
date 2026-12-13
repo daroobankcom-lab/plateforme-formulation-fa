@@ -46,6 +46,6 @@
   <rect x="72.0" y="302.0" width="156.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
   <text direction="rtl" x="177.7" y="322.4" font-size="10.0" text-anchor="middle" fill="#22302b">بستهٔ مناسب</text>
   <rect x="40.0" y="410.0" width="820.0" height="94.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="585.4" y="436.0" font-size="10.8" text-anchor="middle" fill="#22302b">مرزهای پذیرش: TAMC ≤ ۱۰² یا ۱۰³ و TYMC ≤ ۱۰¹ یا ۱۰² (بر پایهٔ ISO 17516).</text>
+  <text direction="rtl" x="450.0" y="436.0" font-size="10.8" text-anchor="middle" fill="#22302b">مرزهای پذیرش: TAMC حداکثر ۱۰۰ یا ۱٬۰۰۰ و TYMC حداکثر ۱۰ یا ۱۰۰ CFU/g (بر پایهٔ ISO 17516).</text>
   <text direction="rtl" x="564.1" y="490.0" font-size="10.0" text-anchor="middle" fill="#5b6b64">چهار پاتوژن ممنوع در ۱ گرم/۱ میلی‌لیتر: S. aureus، P. aeruginosa، E. coli، C. albicans.</text>
 </svg>

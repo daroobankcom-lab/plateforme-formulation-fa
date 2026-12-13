@@ -23,9 +23,51 @@ function extAutorisee(nom: string): boolean {
   return /\.(pdf|epub|zip)$/i.test(nom);
 }
 
+/** The Persian scientific edition has a public alias but only one file source. */
+export function slugContenuLivre(slug: string): string {
+  if (slug === "cold-process-and-traditional-soapmaking") return "saboon-sard-sonati-fa";
+  if (slug === "mens-grooming-and-skincare") return "grooming-mardane-fa";
+  if (slug === "retinol-and-retinoids-safety-guide") return "retinol-fa";
+  return slug;
+}
+
 /** مسیر مطلق فایل کتاب یا null */
 export function cheminFichier(slug: string, fichier: string | null): string | null {
+  slug = slugContenuLivre(slug);
   if (!fichier || !/^[a-z0-9-]+$/.test(slug) || !extAutorisee(fichier)) return null;
+
+  // This title has one canonical, versioned release. Never let an uploaded or
+  // stale generated copy in content/books shadow the approved published PDF.
+  if (slug === "handmade-soap-making" || slug === "retinol-fa") {
+    if (fichier !== `${slug}.pdf`) return null;
+    const officiel = path.join(/*turbopackIgnore: true*/ process.cwd(), "content", "livres", slug, `${slug}.pdf`);
+    return fs.existsSync(officiel) ? officiel : null;
+  }
+
+  // The grooming monograph is a versioned release. Never let an older PDF
+  // uploaded or generated under content/books shadow the approved edition.
+  if (slug === "grooming-mardane-fa") {
+    if (fichier !== "grooming-mardane-fa.pdf") return null;
+    const officiel = path.join(/*turbopackIgnore: true*/ process.cwd(), "content", "livres", "grooming-mardane-fa", "grooming-mardane-fa.pdf");
+    return fs.existsSync(officiel) ? officiel : null;
+  }
+
+  // The Persian scientific edition is versioned and never uses an upload/demo fallback.
+  if (slug === "saboon-sard-sonati-fa") {
+    if (fichier !== "saboon-sard-sonati-fa.pdf") return null;
+    const officiel = path.join(/*turbopackIgnore: true*/ process.cwd(), "content", "livres", "saboon-sard-sonati-fa", "saboon-sard-sonati-fa.pdf");
+    return fs.existsSync(officiel) ? officiel : null;
+  }
+
+  // The night-cream monograph is a versioned release (250-page edition, Dec
+  // 2026). Never let an uploaded or stale generated copy in content/books
+  // shadow the approved published PDF.
+  if (slug === "krem-shab-fa") {
+    if (fichier !== "krem-shab-fa.pdf") return null;
+    const officiel = path.join(/*turbopackIgnore: true*/ process.cwd(), "content", "livres", "krem-shab-fa", "krem-shab-fa.pdf");
+    return fs.existsSync(officiel) ? officiel : null;
+  }
+
   for (const racine of [racineFichiers(), racineFichiersPublies()]) {
     const base = path.join(racine, slug);
     const cible = path.join(base, fichier);

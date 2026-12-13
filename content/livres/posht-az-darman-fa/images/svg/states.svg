@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 404" role="img" aria-label="مسیر تماس بر اساس وضعیت اعلامی برای هر محدوده">
+<rect width="960" height="404" rx="16" fill="#f2f7f6"/>
+<rect x="27" y="130" width="285" height="70" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="169" y="173" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">سطح مجاز</text>
+<path d="M169 216L169.0 269.0" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M176 261L169 275L162 261Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="27" y="289" width="285" height="80" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="169" y="337" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">فقط تماس تأییدشده</text>
+<rect x="334" y="130" width="285" height="70" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="476" y="173" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">وضعیت نامعلوم</text>
+<path d="M476 216L476.0 269.0" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M483 261L476 275L469 261Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="334" y="289" width="285" height="80" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="476" y="337" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">رفع ابهام با تیم</text>
+<rect x="641" y="130" width="285" height="70" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="783" y="173" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="25" font-weight="700" fill="#103e46">مراقبت اختصاصی</text>
+<path d="M783 216L783.0 269.0" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M790 261L783 275L776 261Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="641" y="289" width="285" height="80" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="783" y="337" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">اجرای دستور محل</text>
+<rect x="114" y="29" width="732" height="70" rx="12" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="480" y="72" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">وضعیت تماس پس از رسیدگی به فوریت احتمالی</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 464" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>برش مفهومی از سطح پوستی تا سطح مخاطی</title>
+<defs><marker id="a-laayeh-pelk" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="464" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">برش مفهومی از سطح پوستی تا سطح مخاطی</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<rect x="245" y="131" width="44" height="255" rx="12" fill="#f9e6d7" stroke="none" stroke-width="1"/>
+<rect x="290" y="131" width="52" height="255" rx="12" fill="#df9751" stroke="none" stroke-width="1"/>
+<rect x="343" y="131" width="71" height="255" rx="12" fill="#e69d87" stroke="none" stroke-width="1"/>
+<rect x="415" y="131" width="71" height="255" rx="12" fill="#e4f3f0" stroke="none" stroke-width="1"/>
+<rect x="488" y="131" width="110" height="255" rx="12" fill="#a3c8c1" stroke="none" stroke-width="1"/>
+<rect x="600" y="131" width="24" height="255" rx="12" fill="#f9e6d7" stroke="none" stroke-width="1"/>
+<rect x="626" y="131" width="35" height="255" rx="12" fill="#aed3ea" stroke="none" stroke-width="1"/>
+<circle cx="371" cy="151" r="10" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="561" cy="151" r="12" fill="#ffffff" stroke="#00756e" stroke-width="2"/>
+<circle cx="384" cy="177" r="10" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="533" cy="177" r="12" fill="#ffffff" stroke="#00756e" stroke-width="2"/>
+<circle cx="371" cy="203" r="10" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="561" cy="203" r="12" fill="#ffffff" stroke="#00756e" stroke-width="2"/>
+<circle cx="384" cy="229" r="10" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="533" cy="229" r="12" fill="#ffffff" stroke="#00756e" stroke-width="2"/>
+<circle cx="371" cy="255" r="10" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="561" cy="255" r="12" fill="#ffffff" stroke="#00756e" stroke-width="2"/>
+<circle cx="384" cy="281" r="10" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="533" cy="281" r="12" fill="#ffffff" stroke="#00756e" stroke-width="2"/>
+<circle cx="371" cy="307" r="10" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="561" cy="307" r="12" fill="#ffffff" stroke="#00756e" stroke-width="2"/>
+<circle cx="384" cy="333" r="10" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="533" cy="333" r="12" fill="#ffffff" stroke="#00756e" stroke-width="2"/>
+<circle cx="371" cy="359" r="10" fill="#a94624" stroke="none" stroke-width="2"/>
+<circle cx="561" cy="359" r="12" fill="#ffffff" stroke="#00756e" stroke-width="2"/>
+<path d="M547 145L547 374" fill="none" stroke="#00756e" stroke-width="5"/>
+<circle cx="265" cy="184" r="6" fill="#a94624" stroke="none" stroke-width="2"/>
+<path d="M265 184L161 182" fill="none" stroke="#a94624" stroke-width="2"/>
+<text x="151" y="189" text-anchor="start" font-size="23" font-weight="800" fill="#073540" direction="rtl">پوست</text>
+<circle cx="374" cy="288" r="6" fill="#a94624" stroke="none" stroke-width="2"/>
+<path d="M374 288L204 329" fill="none" stroke="#a94624" stroke-width="2"/>
+<text x="194" y="336" text-anchor="start" font-size="23" font-weight="800" fill="#073540" direction="rtl">عضلهٔ حلقوی</text>
+<circle cx="534" cy="193" r="6" fill="#a94624" stroke="none" stroke-width="2"/>
+<path d="M534 193L698 143" fill="none" stroke="#a94624" stroke-width="2"/>
+<text x="708" y="150" text-anchor="end" font-size="23" font-weight="800" fill="#073540" direction="rtl">غدهٔ میبومین</text>
+<circle cx="581" cy="252" r="6" fill="#a94624" stroke="none" stroke-width="2"/>
+<path d="M581 252L712 239" fill="none" stroke="#a94624" stroke-width="2"/>
+<text x="722" y="246" text-anchor="end" font-size="23" font-weight="800" fill="#073540" direction="rtl">تارس</text>
+<circle cx="612" cy="303" r="6" fill="#a94624" stroke="none" stroke-width="2"/>
+<path d="M612 303L707 320" fill="none" stroke="#a94624" stroke-width="2"/>
+<text x="717" y="327" text-anchor="end" font-size="23" font-weight="800" fill="#073540" direction="rtl">ملتحمه</text>
+<circle cx="644" cy="364" r="6" fill="#a94624" stroke="none" stroke-width="2"/>
+<path d="M644 364L750 388" fill="none" stroke="#a94624" stroke-width="2"/>
+<text x="760" y="395" text-anchor="end" font-size="23" font-weight="800" fill="#073540" direction="rtl">اشک</text>
+<text x="450" y="437" text-anchor="middle" font-size="22" font-weight="800" fill="#00756e" direction="rtl">سمت راست طرح رو به کرهٔ چشم است.</text>
+</svg>

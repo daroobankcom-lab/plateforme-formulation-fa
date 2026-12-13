@@ -24,4 +24,6 @@ elif [ -d /app/content-seed/books ]; then
     done
   done
 fi
+# The Persian scientific edition is versioned; refresh only its record and content in persistent volumes.
+node /app/scripts/synchroniser-saboon-sard-sonati-fa.mjs
 exec node server.js

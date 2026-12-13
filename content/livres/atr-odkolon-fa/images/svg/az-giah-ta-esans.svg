@@ -1,43 +1,37 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
-  <title>az-giah-ta-esans.svg</title>
-  <rect x="0.0" y="0.0" width="900.0" height="520.0" rx="0" fill="#faf7f2"/>
-  <text direction="rtl" x="450.0" y="36.0" font-size="22.0" text-anchor="middle" fill="#22302b">از گیاه تا اسانس</text>
-  <text direction="rtl" x="450.0" y="60.0" font-size="12.5" text-anchor="middle" fill="#5b6b64">چهار مسیر استخراج و ویژگی هر یک</text>
-  <rect x="665.0" y="100.0" width="185.0" height="240.0" rx="12" fill="#eef4ef" stroke="#9dc4ab"/>
-  <text direction="rtl" x="772.8" y="128.0" font-size="11.4" text-anchor="middle" fill="#2f6b45">تقطیر با بخار آب</text>
-  <rect x="677.0" y="142.0" width="161.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="765.7" y="162.4" font-size="9.8" text-anchor="middle" fill="#22302b">اسانس (Essential oil)</text>
-  <rect x="677.0" y="204.0" width="161.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="781.2" y="224.4" font-size="9.8" text-anchor="middle" fill="#22302b">رایج‌ترین روش</text>
-  <rect x="677.0" y="266.0" width="161.0" height="30.0" rx="6" fill="#ffffff" stroke="#9dc4ab"/>
-  <text direction="rtl" x="782.1" y="286.4" font-size="9.8" text-anchor="middle" fill="#22302b">حساس به حرارت</text>
-  <rect x="460.0" y="100.0" width="185.0" height="240.0" rx="12" fill="#f4f0e8" stroke="#d8c39a"/>
-  <text direction="rtl" x="604.2" y="128.0" font-size="11.4" text-anchor="middle" fill="#8a6a2f">پرس سرد</text>
-  <rect x="472.0" y="142.0" width="161.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="556.0" y="162.4" font-size="9.8" text-anchor="middle" fill="#22302b">روغن پرس سرد مرکبات</text>
-  <rect x="472.0" y="204.0" width="161.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="587.2" y="224.4" font-size="9.8" text-anchor="middle" fill="#22302b">ترکیب کامل</text>
-  <rect x="472.0" y="266.0" width="161.0" height="30.0" rx="6" fill="#ffffff" stroke="#d8c39a"/>
-  <text direction="rtl" x="557.8" y="286.4" font-size="9.8" text-anchor="middle" fill="#22302b">ریسک فوتوتوکسیسیتی</text>
-  <rect x="255.0" y="100.0" width="185.0" height="240.0" rx="12" fill="#eef1f5" stroke="#a9bcd0"/>
-  <text direction="rtl" x="366.0" y="128.0" font-size="11.4" text-anchor="middle" fill="#3d5a7a">استخراج با حلال</text>
-  <rect x="267.0" y="142.0" width="161.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="361.1" y="162.4" font-size="9.8" text-anchor="middle" fill="#22302b">کانکریت و آبسولو</text>
-  <rect x="267.0" y="204.0" width="161.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="361.1" y="224.4" font-size="9.8" text-anchor="middle" fill="#22302b">غنای بویایی بالا</text>
-  <rect x="267.0" y="266.0" width="161.0" height="30.0" rx="6" fill="#ffffff" stroke="#a9bcd0"/>
-  <text direction="rtl" x="384.4" y="279.8" font-size="9.2" text-anchor="middle" fill="#22302b">کنترل حلال</text>
-  <text direction="rtl" x="386.9" y="290.6" font-size="9.2" text-anchor="middle" fill="#22302b">باقیمانده</text>
-  <rect x="50.0" y="100.0" width="185.0" height="240.0" rx="12" fill="#f2eef6" stroke="#c3b0d6"/>
-  <text direction="rtl" x="167.5" y="128.0" font-size="11.4" text-anchor="middle" fill="#6a4f8a">انفلوراژ و CO₂</text>
-  <rect x="62.0" y="142.0" width="161.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="154.2" y="162.4" font-size="9.8" text-anchor="middle" fill="#22302b">روش سنتی و روش نو</text>
-  <rect x="62.0" y="204.0" width="161.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="149.6" y="224.4" font-size="9.8" text-anchor="middle" fill="#22302b">نزدیک به گیاه تازه</text>
-  <rect x="62.0" y="266.0" width="161.0" height="30.0" rx="6" fill="#ffffff" stroke="#c3b0d6"/>
-  <text direction="rtl" x="166.2" y="286.4" font-size="9.8" text-anchor="middle" fill="#22302b">هزینهٔ متفاوت</text>
-  <rect x="40.0" y="372.0" width="820.0" height="96.0" rx="12" fill="#ffffff" stroke="#d9d2c6"/>
-  <text direction="rtl" x="463.8" y="398.0" font-size="11.0" text-anchor="middle" fill="#22302b">روش استخراج، تعیین‌کنندهٔ غنا، پایداری و ریسک ایمنی مادهٔ طبیعی است؛ اسانس و آبسولو رفتار یکسان</text>
-  <text direction="rtl" x="812.2" y="454.0" font-size="11.0" text-anchor="middle" fill="#22302b">ندارند.</text>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 720 274" font-family="Vazir,Latin, sans-serif">
+<title>چه چیزی همراه رایحه می‌آید؟</title>
+<rect width="720" height="274" fill="#f8fbfa"/>
+<text x="360" y="32" fill="#103d41" text-anchor="middle" font-size="19" direction="rtl">چه چیزی همراه رایحه می‌آید؟</text>
+<rect x="499" y="52" width="202" height="43" rx="4" fill="#0a7168" stroke="#0a7168"/>
+<text x="600" y="79" fill="white" text-anchor="middle" font-size="16" direction="rtl">گل و بخار</text>
+<path d="M492 74h-22l6 -5m-6 5l6 5" fill="none" stroke="#0a7168" stroke-width="2"/>
+<rect x="259" y="52" width="202" height="43" rx="4" fill="white" stroke="#0a7168"/>
+<text x="360" y="79" fill="#0a7168" text-anchor="middle" font-size="16" direction="rtl">میعان و جدایی فاز</text>
+<path d="M252 74h-22l6 -5m-6 5l6 5" fill="none" stroke="#0a7168" stroke-width="2"/>
+<rect x="19" y="52" width="202" height="43" rx="4" fill="white" stroke="#0a7168"/>
+<text x="120" y="79" fill="#0a7168" text-anchor="middle" font-size="16" direction="rtl">سهم محلول در آب</text>
+<rect x="499" y="106" width="202" height="43" rx="4" fill="#a95023" stroke="#a95023"/>
+<text x="600" y="133" fill="white" text-anchor="middle" font-size="16" direction="rtl">پوست و فشار</text>
+<path d="M492 128h-22l6 -5m-6 5l6 5" fill="none" stroke="#a95023" stroke-width="2"/>
+<rect x="259" y="106" width="202" height="43" rx="4" fill="white" stroke="#a95023"/>
+<text x="360" y="133" fill="#a95023" text-anchor="middle" font-size="16" direction="rtl">جداسازی مکانیکی</text>
+<path d="M252 128h-22l6 -5m-6 5l6 5" fill="none" stroke="#a95023" stroke-width="2"/>
+<rect x="19" y="106" width="202" height="43" rx="4" fill="white" stroke="#a95023"/>
+<text x="120" y="133" fill="#a95023" text-anchor="middle" font-size="16" direction="rtl">موم و جزء کم‌فرّار</text>
+<rect x="499" y="160" width="202" height="43" rx="4" fill="#435991" stroke="#435991"/>
+<text x="600" y="187" fill="white" text-anchor="middle" font-size="16" direction="rtl">گل و حلال</text>
+<path d="M492 182h-22l6 -5m-6 5l6 5" fill="none" stroke="#435991" stroke-width="2"/>
+<rect x="259" y="160" width="202" height="43" rx="4" fill="white" stroke="#435991"/>
+<text x="360" y="187" fill="#435991" text-anchor="middle" font-size="16" direction="rtl">کانکریت و ابسولوت</text>
+<path d="M252 182h-22l6 -5m-6 5l6 5" fill="none" stroke="#435991" stroke-width="2"/>
+<rect x="19" y="160" width="202" height="43" rx="4" fill="white" stroke="#435991"/>
+<text x="120" y="187" fill="#435991" text-anchor="middle" font-size="16" direction="rtl">حلال باقیمانده</text>
+<rect x="499" y="214" width="202" height="43" rx="4" fill="#855a82" stroke="#855a82"/>
+<text x="600" y="241" fill="white" text-anchor="middle" font-size="16" direction="rtl">ماده و سیال فشرده</text>
+<path d="M492 236h-22l6 -5m-6 5l6 5" fill="none" stroke="#855a82" stroke-width="2"/>
+<rect x="259" y="214" width="202" height="43" rx="4" fill="white" stroke="#855a82"/>
+<text x="360" y="241" fill="#855a82" text-anchor="middle" font-size="16" direction="rtl">تغییر توان حل‌کنندگی</text>
+<path d="M252 236h-22l6 -5m-6 5l6 5" fill="none" stroke="#855a82" stroke-width="2"/>
+<rect x="19" y="214" width="202" height="43" rx="4" fill="white" stroke="#855a82"/>
+<text x="120" y="241" fill="#855a82" text-anchor="middle" font-size="16" direction="rtl">گزینش برش‌ها</text>
 </svg>

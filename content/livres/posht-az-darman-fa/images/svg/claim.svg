@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 411" role="img" aria-label="گزارش هم‌راستا با شواهد در برابر جابه‌جایی ادعا">
+<rect width="960" height="411" rx="16" fill="#f2f7f6"/>
+<rect x="171" y="29" width="619" height="68" rx="12" fill="#1a4e65" stroke="none" stroke-width="2"/>
+<text x="480" y="71" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">مطالعهٔ حس کشیدگی در پوست سالم</text>
+<path d="M455 115L256.5480685908483 196.71550116847422" fill="none" stroke="#ad442a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M267 200L251 199L261 187Z" fill="#ad442a" stroke="#ad442a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="36" y="218" width="419" height="68" rx="12" fill="#ad442a" stroke="none" stroke-width="2"/>
+<text x="245" y="260" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">پرش غیرمجاز</text>
+<rect x="36" y="299" width="419" height="79" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="245" y="346" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">درمان آسیب لیزر</text>
+<path d="M505 115L703.4519314091517 196.71550116847422" fill="none" stroke="#05786f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M699 187L709 199L693 200Z" fill="#05786f" stroke="#05786f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="494" y="218" width="419" height="68" rx="12" fill="#05786f" stroke="none" stroke-width="2"/>
+<text x="703" y="260" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="700" fill="#fff">گزارش در محدوده</text>
+<rect x="494" y="299" width="419" height="79" rx="12" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="703" y="346" direction="rtl" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#103e46">تغییر حس در زمان معین</text>
+</svg>

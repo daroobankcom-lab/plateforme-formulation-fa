@@ -8,16 +8,20 @@ import json, re, sys, html, os, glob
 BOOK_DIR = sys.argv[1] if len(sys.argv) > 1 else 'content/livres/emulsionha-paedari-fa'
 STYLE_PATH = sys.argv[2] if len(sys.argv) > 2 else os.path.join(BOOK_DIR, 'livre-style.css')
 
+if os.path.basename(os.path.abspath(BOOK_DIR)) == 'grooming-mardane-fa':
+    raise SystemExit('این عنوان با build.py و خروجی نامزد کنترل‌شده ساخته می‌شود؛ از بازنویسی livre.html رسمی با سازندهٔ عمومی خودداری شد.')
+
 meta = json.load(open(os.path.join(BOOK_DIR, 'meta.json'), encoding='utf-8'))
 titre = meta['titre']; sous = meta.get('sousTitre', ''); auteur = meta.get('auteur', '')
 couverture = meta.get('couverture', '')
 
 def esc(s):
-    return html.escape(s, quote=False)
+    return html.escape(s, quote=True)
 
 def inline(s):
     s = esc(s)
     s = re.sub(r'`([^`]+)`', r'<code>\1</code>', s)
+    s = re.sub(r'\[([^]\n]+)\]\(([^\s)]+)\)', lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', s)
     s = re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', s)
     s = re.sub(r'(?<!\*)\*([^*\s][^*]*)\*(?!\*)', r'<em>\1</em>', s)
     return s
@@ -36,7 +40,8 @@ def img_html(alt, src):
 def table_html(rows):
     # rows: list of list of cell strings (row separator حذف شده)
     head = rows[0]; body = rows[1:]
-    out = ['<div class="table-scroll">', '<table>', '<thead><tr>']
+    formula = 'درصد وزنی' in head and any('جزء' in cell for cell in head)
+    out = ['<div class="table-scroll formula">' if formula else '<div class="table-scroll">', '<table>', '<thead><tr>']
     out += [f'<th>{inline(c)}</th>' for c in head]
     out.append('</tr></thead>')
     out.append('<tbody>')
@@ -62,7 +67,7 @@ def li_dir(text):
     return ' dir="ltr" class="li-ltr"' if latin > rtl else ''
 
 
-def md_to_html(md):
+def md_to_html(md, chapter_id=''):
     # Preserve bold spans that were wrapped across editorial source lines.
     md = re.sub(r'\*\*([^*]+?)\*\*',
                 lambda m: '**' + re.sub(r'\s*\n\s*', ' ', m.group(1)) + '**',
@@ -75,12 +80,30 @@ def md_to_html(md):
         line = lines[i]
         if not line.strip():
             i += 1; continue
+        if re.match(r'^<!--.*-->$', line.strip()):
+            i += 1; continue
         # heading
         m = re.match(r'^(#{1,4})\s+(.*)$', line)
         if m:
             lvl = len(m.group(1)); txt = m.group(2).strip()
-            out.append(f'<h{lvl}>{inline(txt)}</h{lvl}>')
+            ref = re.match(r'^(R[0-9]{2})\s*—', txt)
+            if ref:
+                hid = 'ref-' + ref.group(1)
+            elif chapter_id:
+                hid = chapter_id + '-s' + str(i + 1)
+            else:
+                hid = ''
+            attr = f' id="{hid}"' if hid else ''
+            out.append(f'<h{lvl}{attr}>{inline(txt)}</h{lvl}>')
             i += 1; continue
+        # blockquote (including multiline source)
+        if line.lstrip().startswith('>'):
+            quote = []
+            while i < n and lines[i].lstrip().startswith('>'):
+                quote.append(re.sub(r'^\s*>\s?', '', lines[i]))
+                i += 1
+            out.append(f'<blockquote><p>{inline(" ".join(quote))}</p></blockquote>')
+            continue
         # image (تنها در خط)
         m = re.match(r'^!\[([^\]]*)\]\(([^)]+)\)\s*$', line.strip())
         if m:
@@ -102,8 +125,10 @@ def md_to_html(md):
             out.append('<ul>')
             while i < n and re.match(r'^[-*]\s+', lines[i].strip()):
                 item = re.match(r'^[-*]\s+(.*)$', lines[i].strip()).group(1)
-                out.append(f'<li{li_dir(item)}>{inline(item)}</li>')
                 i += 1
+                while i < n and lines[i].strip() and lines[i].startswith(('  ', '\t')) and not re.match(r'^[-*]\s+', lines[i].strip()):
+                    item += ' ' + lines[i].strip(); i += 1
+                out.append(f'<li{li_dir(item)}>{inline(item)}</li>')
             out.append('</ul>')
             continue
         # ordered list (فارسی/لاتین)
@@ -111,8 +136,10 @@ def md_to_html(md):
             out.append('<ol>')
             while i < n and re.match(rf'^{NUM}\s+', lines[i].strip()):
                 item = re.match(rf'^{NUM}\s+(.*)$', lines[i].strip()).group(1)
-                out.append(f'<li{li_dir(item)}>{inline(item)}</li>')
                 i += 1
+                while i < n and lines[i].strip() and lines[i].startswith(('  ', '\t')) and not re.match(rf'^{NUM}\s+', lines[i].strip()):
+                    item += ' ' + lines[i].strip(); i += 1
+                out.append(f'<li{li_dir(item)}>{inline(item)}</li>')
             out.append('</ol>')
             continue
         # hr
@@ -121,7 +148,7 @@ def md_to_html(md):
         # paragraph (خطوط پیوسته)
         para = [line.strip()]
         i += 1
-        while i < n and lines[i].strip() and not re.match(r'^(#{1,4}\s|\||!\[|[-*]\s|' + NUM + r'\s)', lines[i].strip()):
+        while i < n and lines[i].strip() and not re.match(r'^(#{1,4}\s|>|\||!\[|[-*]\s|' + NUM + r'\s)', lines[i].strip()):
             # خط پیوسته: جملهٔ ادامه‌دار (شروع با «،» یا بدون نقطهٔ پایانی)
             para.append(lines[i].strip())
             i += 1
@@ -160,9 +187,9 @@ def render_chapter(rel, idx, destination):
     lines = md.splitlines()
     title = re.sub(r'^#\s+', '', lines[0]).strip()
     body_md = '\n'.join(lines[1:])
-    sid = slugify(title, idx)
+    sid = f'{meta["chapterIdPrefix"]}-{idx:02d}' if meta.get('chapterIdPrefix') else slugify(title, idx)
     toc_entries.append((sid, title))
-    destination.append(f'<section class="chapter" id="{sid}"><h1>{inline(title)}</h1>\n{md_to_html(body_md)}</section>')
+    destination.append(f'<section class="chapter" id="{sid}"><h1>{inline(title)}</h1>\n{md_to_html(body_md, sid)}</section>')
 
 # la page « à propos de l'auteur » est rendue depuis frontMatter.about :
 # on ne la compte pas deux fois dans les chapitres
@@ -246,7 +273,11 @@ if fm_dict:
 '''
 
 # ── فهرست
-toc_items = ''.join(f'<li><a href="#{sid}">{esc(title)}</a></li>\n' for sid, title in toc_entries)
+toc_pages = meta.get('tocPages') or {}
+def toc_page(sid, title):
+    value = str(toc_pages.get(sid, toc_pages.get(title, '')))
+    return value.translate(str.maketrans('0123456789', '۰۱۲۳۴۵۶۷۸۹')) if meta.get('langue') == 'fa' else value
+toc_items = ''.join(f'<li><a href="#{sid}"><span class="toc-t">{esc(title)}</span><span class="toc-p">{esc(toc_page(sid, title))}</span></a></li>\n' for sid, title in toc_entries)
 toc_section = f'''<section class="toc fm-toc">
   <h1>فهرست مطالب</h1>
   <ol>
@@ -296,7 +327,9 @@ if pa:
 
 # ترتیب: جلد ← صفحهٔ عنوان ← (حقوق ← نویسنده) ← متن پیشین ← پیش‌گفتار ← فهرست ← بقیه
 _head = ([pa_sections] if pa_sections else []) + ([fm_pages] if fm_pages else [])
-if front_html:
+if meta.get('tocBeforeContent'):
+    body_parts = _head + [toc_section] + (front_html if front_html else []) + chapter_html
+elif front_html:
     body_parts = _head + [chr(10).join(front_html), toc_section, chr(10).join(chapter_html)]
 else:
     body_parts = (_head + chapter_html[:1] + [toc_section] + chapter_html[1:]
@@ -308,7 +341,8 @@ n_fm = max(0, min(n_fm, len(chapter_html)))
 fm_html = chr(10).join(chapter_html[:n_fm])
 rest_html = chr(10).join(chapter_html[n_fm:])
 
-css = open(STYLE_PATH, encoding='utf-8').read()
+css = (open(STYLE_PATH, encoding='utf-8').read()
+       if os.path.exists(STYLE_PATH) else '')
 # فونت بدنه: وزیرمتن برای فارسی
 css = css.replace("body { font-family: Georgia, 'Times New Roman', serif;",
                   "body { font-family: Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', serif;")
@@ -317,6 +351,7 @@ html_doc = f'''<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>{esc(titre)}</title>
 <meta name="description" content="{esc((sous or titre)[:157])}" />
 <meta name="author" content="{esc(auteur)}" />

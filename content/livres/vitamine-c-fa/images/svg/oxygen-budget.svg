@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="495" viewBox="0 0 960 495" font-family="Vazirmatn, Tahoma, sans-serif">
+<rect x="110" y="85" width="800" height="310" rx="0" fill="#f6faf9"/>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 85L110 395"/>
+<text x="110" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">0</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M243.333 85L243.333 395"/>
+<text x="243.333" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">30</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M376.667 85L376.667 395"/>
+<text x="376.667" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">60</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M510 85L510 395"/>
+<text x="510" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">90</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M643.333 85L643.333 395"/>
+<text x="643.333" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">120</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M776.667 85L776.667 395"/>
+<text x="776.667" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">150</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M910 85L910 395"/>
+<text x="910" y="431" font-size="24" font-weight="400" text-anchor="middle" direction="ltr" fill="#486268">180</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 395L910 395"/>
+<text x="94" y="403" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">0</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 317.5L910 317.5"/>
+<text x="94" y="325.5" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">50</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 240L910 240"/>
+<text x="94" y="248" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">100</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 162.5L910 162.5"/>
+<text x="94" y="170.5" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">150</text>
+<path fill="none" stroke="#c1d7d5" stroke-width="1.4" stroke-dasharray="none" d="M110 85L910 85"/>
+<text x="94" y="93" font-size="24" font-weight="400" text-anchor="end" direction="ltr" fill="#486268">200</text>
+<path fill="none" stroke="#0a393f" stroke-width="2" stroke-dasharray="none" d="M110 395L910 395"/>
+<path fill="none" stroke="#0a393f" stroke-width="2" stroke-dasharray="none" d="M110 85L110 395"/>
+<text x="520" y="476" font-size="28" font-weight="400" text-anchor="middle" direction="rtl" fill="#0a393f">مدت نگهداری بر حسب روز</text>
+<text x="110" y="47" font-size="27" font-weight="800" text-anchor="start" direction="ltr" fill="#0a393f">O2 (µmol)</text>
+<polyline fill="none" stroke-width="5" points="110.0,344.7 116.4,344.6 122.8,344.5 129.2,344.4 135.6,344.3 142.0,344.2 148.4,344.1 154.8,344.0 161.2,343.9 167.6,343.8 174.0,343.7 180.4,343.6 186.8,343.5 193.2,343.4 199.6,343.3 206.0,343.2 212.4,343.1 218.8,343.0 225.2,342.9 231.6,342.8 238.0,342.7 244.4,342.6 250.8,342.5 257.2,342.4 263.6,342.3 270.0,342.2 276.4,342.1 282.8,342.0 289.2,341.9 295.6,341.8 302.0,341.7 308.4,341.6 314.8,341.5 321.2,341.4 327.6,341.3 334.0,341.2 340.4,341.1 346.8,341.0 353.2,340.9 359.6,340.8 366.0,340.7 372.4,340.6 378.8,340.5 385.2,340.4 391.6,340.3 398.0,340.2 404.4,340.1 410.8,340.0 417.2,339.9 423.6,339.8 430.0,339.7 436.4,339.6 442.8,339.5 449.2,339.4 455.6,339.3 462.0,339.2 468.4,339.1 474.8,339.0 481.2,338.9 487.6,338.8 494.0,338.7 500.4,338.6 506.8,338.5 513.2,338.4 519.6,338.3 526.0,338.2 532.4,338.1 538.8,338.0 545.2,337.9 551.6,337.8 558.0,337.7 564.4,337.6 570.8,337.5 577.2,337.4 583.6,337.3 590.0,337.2 596.4,337.1 602.8,337.1 609.2,337.0 615.6,336.9 622.0,336.8 628.4,336.7 634.8,336.6 641.2,336.5 647.6,336.4 654.0,336.3 660.4,336.2 666.8,336.1 673.2,336.0 679.6,335.9 686.0,335.8 692.4,335.7 698.8,335.6 705.2,335.5 711.6,335.4 718.0,335.3 724.4,335.2 730.8,335.1 737.2,335.0 743.6,334.9 750.0,334.8 756.4,334.7 762.8,334.6 769.2,334.5 775.6,334.4 782.0,334.3 788.4,334.2 794.8,334.1 801.2,334.0 807.6,333.9 814.0,333.8 820.4,333.7 826.8,333.6 833.2,333.5 839.6,333.4 846.0,333.3 852.4,333.2 858.8,333.1 865.2,333.0 871.6,332.9 878.0,332.8 884.4,332.7 890.8,332.6 897.2,332.5 903.6,332.4 910.0,332.3" stroke-linejoin="round" stroke-dasharray="none" stroke="#00776f"/>
+<text x="910" y="47" font-size="24" font-weight="800" text-anchor="end" direction="ltr" fill="#00776f">0.001 mL/d</text>
+<path fill="none" stroke="#00776f" stroke-width="5" stroke-dasharray="none" d="M707 39L755 39"/>
+<polyline fill="none" stroke-width="5" points="110.0,344.7 116.4,342.7 122.8,340.7 129.2,338.7 135.6,336.8 142.0,334.8 148.4,332.8 154.8,330.8 161.2,328.8 167.6,326.8 174.0,324.8 180.4,322.8 186.8,320.8 193.2,318.8 199.6,316.8 206.0,314.8 212.4,312.9 218.8,310.9 225.2,308.9 231.6,306.9 238.0,304.9 244.4,302.9 250.8,300.9 257.2,298.9 263.6,296.9 270.0,294.9 276.4,292.9 282.8,290.9 289.2,289.0 295.6,287.0 302.0,285.0 308.4,283.0 314.8,281.0 321.2,279.0 327.6,277.0 334.0,275.0 340.4,273.0 346.8,271.0 353.2,269.0 359.6,267.0 366.0,265.1 372.4,263.1 378.8,261.1 385.2,259.1 391.6,257.1 398.0,255.1 404.4,253.1 410.8,251.1 417.2,249.1 423.6,247.1 430.0,245.1 436.4,243.1 442.8,241.2 449.2,239.2 455.6,237.2 462.0,235.2 468.4,233.2 474.8,231.2 481.2,229.2 487.6,227.2 494.0,225.2 500.4,223.2 506.8,221.2 513.2,219.2 519.6,217.3 526.0,215.3 532.4,213.3 538.8,211.3 545.2,209.3 551.6,207.3 558.0,205.3 564.4,203.3 570.8,201.3 577.2,199.3 583.6,197.3 590.0,195.3 596.4,193.4 602.8,191.4 609.2,189.4 615.6,187.4 622.0,185.4 628.4,183.4 634.8,181.4 641.2,179.4 647.6,177.4 654.0,175.4 660.4,173.4 666.8,171.4 673.2,169.5 679.6,167.5 686.0,165.5 692.4,163.5 698.8,161.5 705.2,159.5 711.6,157.5 718.0,155.5 724.4,153.5 730.8,151.5 737.2,149.5 743.6,147.5 750.0,145.6 756.4,143.6 762.8,141.6 769.2,139.6 775.6,137.6 782.0,135.6 788.4,133.6 794.8,131.6 801.2,129.6 807.6,127.6 814.0,125.6 820.4,123.6 826.8,121.7 833.2,119.7 839.6,117.7 846.0,115.7 852.4,113.7 858.8,111.7 865.2,109.7 871.6,107.7 878.0,105.7 884.4,103.7 890.8,101.7 897.2,99.7 903.6,97.8 910.0,95.8" stroke-linejoin="round" stroke-dasharray="13 7" stroke="#b34d12"/>
+<text x="665" y="47" font-size="24" font-weight="800" text-anchor="end" direction="ltr" fill="#b34d12">0.020 mL/d</text>
+<path fill="none" stroke="#b34d12" stroke-width="5" stroke-dasharray="13 7" d="M462 39L510 39"/>
+</svg>

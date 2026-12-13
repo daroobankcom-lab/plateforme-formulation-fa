@@ -92,7 +92,7 @@ function buildHtml(pageMap = {}) {
   const source = `<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escapeHtml(meta.seo.title)}</title><meta name="author" content="${escapeHtml(meta.auteur)}"><meta name="description" content="${escapeHtml(meta.seo.description)}"><meta name="keywords" content="${escapeHtml(meta.seo.keywords.join('، '))}"><meta property="og:title" content="${escapeHtml(meta.seo.title)}"><script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Book",name:meta.titre,description:meta.seo.description,inLanguage:"fa",author:{"@type":"Person",name:meta.auteur},bookEdition:meta.edition,keywords:meta.seo.keywords})}</script><meta property="og:locale" content="fa_IR"><style>${css}</style></head><body>
 <div class="screen-tools"><a href="#sommaire">فهرست مطالب</a><span>نسخهٔ خودکفا · تصاویر و فونت داخلی</span><button type="button" onclick="window.print()">چاپ / PDF</button></div>
 <section class="cover" aria-label="جلد کتاب"><img src="data:image/jpeg;base64,${coverBase64}" alt="جلد کتاب کرم شب: ساختار و کاربرد"></section>
-<main class="paper"><section class="title-page" id="titre"><div class="eyebrow">مجموعهٔ فرمولاسیون و بهداشت · مراقبت شبانه از پوست · بازبینی علمی ۲۰۲۶</div><h1>${escapeHtml(meta.titre)}</h1><p class="subtitle">${escapeHtml(meta.sousTitre)}</p><div class="byline">${escapeHtml(meta.auteur)}<small>${escapeHtml(meta.auteurTitre)}</small></div><div class="safety-notice"><strong>مرز آموزشی و ایمنی</strong>پنج طرح فرمولاسیون صرفاً برای آموزش محاسبه و طراحی‌اند. هیچ‌یک ساخته یا آزموده نشده و مدرک ایمنی، پایداری یا مجوز مصرف و فروش ندارد.</div><div class="edition-note">۳ دسامبر ۲۰۲۶ · ${persian(meta.chapitres.length)} بخش · ${persian(meta.stats.svg)} نمودار · ${persian(meta.stats.photos)} تصویر آموزشی<br>برای مصرف حرفه‌ای، متن جاری استاندارد و مقررات بازار هدف باید جداگانه بررسی شود.</div></section>
+<main class="paper"><section class="title-page" id="titre"><div class="eyebrow">مجموعهٔ فرمولاسیون و بهداشت · مراقبت شبانه از پوست · بازبینی علمی ۲۰۲۶</div><h1>${escapeHtml(meta.titre)}</h1><p class="subtitle">${escapeHtml(meta.sousTitre)}</p><div class="byline">${escapeHtml(meta.auteur)}<small>${escapeHtml(meta.auteurTitre)}</small></div><div class="safety-notice"><strong>مرز آموزشی و ایمنی</strong>هشت فرمول کارگاه صرفاً برای آموزش محاسبه و طراحی‌اند. هیچ‌یک ساخته یا آزموده نشده و مدرک ایمنی، پایداری یا مجوز مصرف و فروش ندارد.</div><div class="edition-note">۱۲ دسامبر ۲۰۲۶ · ${persian(meta.chapitres.length)} بخش · ${persian(meta.stats.svg)} نمودار · ${persian(meta.stats.photos)} تصویر آموزشی<br>برای مصرف حرفه‌ای، متن جاری استاندارد و مقررات بازار هدف باید جداگانه بررسی شود.</div></section>
 <nav class="toc" id="sommaire" aria-label="فهرست مطالب"><h1>فهرست مطالب</h1><ol>${tocItems}</ol><p class="toc-note">شماره‌ها مطابق صفحات PDF نهایی‌اند. در نسخهٔ HTML روی عنوان هر بخش بزنید؛ شناسه‌های منابع نیز به فهرست منابع متصل‌اند.</p></nav>
 ${chapters}<footer class="book-end">پایان نسخهٔ خودکفا · krem-shab-fa · ۲۰۲۶-۱۲-۰۳</footer></main></body></html>`;
   const dom = new JSDOM(source);
@@ -126,7 +126,7 @@ ${chapters}<footer class="book-end">پایان نسخهٔ خودکفا · krem-s
   const dataset = fs.readFileSync(path.join(root, meta.sourceFormules)).toString('base64');
   const datasetLink = document.createElement('a');
   datasetLink.href = `data:application/json;base64,${dataset}`;
-  datasetLink.download = 'atelier.json'; datasetLink.textContent = 'دریافت دادهٔ محاسباتی پنج فرمول (JSON)';
+  datasetLink.download = 'atelier.json'; datasetLink.textContent = 'دریافت دادهٔ محاسباتی هشت فرمول کارگاه (JSON)';
   datasetLink.className = 'data-download'; document.querySelector('#chapitre-13-kargah-panj-formool').append(datasetLink);
   // Keep tables printable and give long tables repeatable headers.
   for (const table of [...document.querySelectorAll('.chapter table')]) {
@@ -142,7 +142,7 @@ ${chapters}<footer class="book-end">پایان نسخهٔ خودکفا · krem-s
     if(ref){const id=`r${ref[1]}`; document.getElementById(id)?.remove(); h.id=id;}
   }
   for (const el of document.querySelectorAll('#chapitre-16-manabe p')) if (!el.textContent.trim()) el.remove();
-  for (const heading of document.querySelectorAll('#chapitre-13-kargah-panj-formool h2')) if (/^F[1-5] /.test(heading.textContent)) heading.classList.add('formula-start');
+  for (const heading of document.querySelectorAll('#chapitre-13-kargah-panj-formool h2')) if (/^(F[1-8] |۱۴-\d+ فرمول [۱-۸] )/.test(heading.textContent)) heading.classList.add('formula-start');
   for (const h of document.querySelectorAll('#chapitre-16-manabe h3')) {
     const entry=document.createElement('div');entry.className='source-entry';h.before(entry);entry.append(h);
     while(entry.nextElementSibling?.matches('p')) entry.append(entry.nextElementSibling);
@@ -249,7 +249,7 @@ try {
   }
   await page.close();
 
-  const buildReport = path.join(repo, 'rapports/2026-12-03-build-krem-shab-fa.json');
+  const buildReport = path.join(repo, 'rapports/2026-12-12-build-krem-shab-fa.json');
   const finalizer = spawnSync('python', [path.join(repo, 'scripts/finaliser-pdf-krem-shab-fa.py'), '--cover', path.join(temp, 'cover.pdf'), '--body', bodyPath, '--output', outputPdf, '--book-root', root, '--font', path.join(repo, 'public/fonts/vazirmatn-400.ttf'), '--report', buildReport], { encoding: 'utf8', env: process.env });
   if (finalizer.status !== 0) throw new Error(`PDF finalizer failed: ${finalizer.stderr || finalizer.stdout}`);
   console.log(finalizer.stdout.trim());

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 520" width="940" height="520">
+<rect x="0" y="0" width="940" height="520" fill="#FAF7F2"/>
+<text x="470.0" y="34" font-size="21" text-anchor="middle" fill="#22302B">پنج عامل مؤثر بر باقی‌ماندن روغن پس از شست‌وشو</text>
+<text x="470.0" y="60" font-size="14.5" text-anchor="middle" fill="#5B6B64">فرمول و روش مصرف، دو اهرم مستقل‌اند</text>
+<line x1="40" y1="76" x2="900" y2="76" stroke="#A8761F" stroke-width="1.2"/>
+<rect x="70" y="104" width="800" height="62" rx="9" fill="#EEF4EF" stroke="#C9D6CD" stroke-width="1.1"/>
+<text x="260" y="130" font-size="12.5" text-anchor="middle" fill="#2F6B45" font-weight="700">نوع سورفکتانت</text>
+<text x="600" y="130" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">قدرت شویندگی بالا → حذف بیشتر</text>
+<text x="600" y="152" font-size="12.0" text-anchor="middle" fill="#5B6B64" font-weight="400"></text>
+<rect x="70" y="180" width="800" height="62" rx="9" fill="#FAF7F2" stroke="#C9D6CD" stroke-width="1.1"/>
+<text x="260" y="206" font-size="12.5" text-anchor="middle" fill="#2F6B45" font-weight="700">زمان تماس</text>
+<text x="600" y="206" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">ماندن طولانی‌تر → باقی‌ماندهٔ بیشتر</text>
+<text x="600" y="228" font-size="12.0" text-anchor="middle" fill="#5B6B64" font-weight="400"></text>
+<rect x="70" y="256" width="800" height="62" rx="9" fill="#EEF4EF" stroke="#C9D6CD" stroke-width="1.1"/>
+<text x="260" y="282" font-size="12.5" text-anchor="middle" fill="#2F6B45" font-weight="700">دمای آب</text>
+<text x="600" y="282" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">آب گرم‌تر → حذف بیشتر</text>
+<text x="600" y="304" font-size="12.0" text-anchor="middle" fill="#5B6B64" font-weight="400"></text>
+<rect x="70" y="332" width="800" height="62" rx="9" fill="#FAF7F2" stroke="#C9D6CD" stroke-width="1.1"/>
+<text x="260" y="358" font-size="12.5" text-anchor="middle" fill="#2F6B45" font-weight="700">تخلخل الیاف</text>
+<text x="600" y="358" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">موی آسیب‌دیده → جذب بیشتر</text>
+<text x="600" y="380" font-size="12.0" text-anchor="middle" fill="#5B6B64" font-weight="400"></text>
+<rect x="70" y="408" width="800" height="62" rx="9" fill="#EEF4EF" stroke="#C9D6CD" stroke-width="1.1"/>
+<text x="260" y="434" font-size="12.5" text-anchor="middle" fill="#2F6B45" font-weight="700">ویسکوزیتهٔ روغن</text>
+<text x="600" y="434" font-size="12" text-anchor="middle" fill="#5B6B64" font-weight="400">روغن غلیظ → آبکشی دشوارتر</text>
+<text x="600" y="456" font-size="12.0" text-anchor="middle" fill="#5B6B64" font-weight="400"></text>
+<line x1="40" y1="474" x2="900" y2="474" stroke="#D8D2C4" stroke-width="0.8"/>
+<text x="470.0" y="496" font-size="13.0" text-anchor="middle" fill="#5B6B64">جمع‌بندی کیفی از رفتار سامانه‌های شوینده و شواهد الیاف [R002]، [R026].</text>
+</svg>

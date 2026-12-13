@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 356" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>برآورد اختلاف بهبود با عدم قطعیت</title>
+<defs><marker id="a-forest" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="356" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">برآورد اختلاف بهبود با عدم قطعیت</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<path d="M87 236L836 236" fill="none" stroke="#3b5264" stroke-width="2"/>
+<path d="M335 106L335 242" fill="none" stroke="#a94624" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M231 166L770 166" fill="none" stroke="#00756e" stroke-width="5"/>
+<rect x="490" y="157" width="18" height="18" rx="2" fill="#073540" stroke="none" stroke-width="1"/>
+<path d="M231 151L231 181" fill="none" stroke="#00756e" stroke-width="4"/>
+<path d="M770 151L770 181" fill="none" stroke="#00756e" stroke-width="4"/>
+<text x="231" y="133" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">منفی ۰٫۴۲</text>
+<text x="499" y="133" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۰٫۶۷</text>
+<text x="770" y="133" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">۱٫۷۵</text>
+<text x="87" y="267" text-anchor="middle" font-size="21" font-weight="400" fill="#3b5264" direction="rtl">منفی ۱</text>
+<text x="335" y="267" text-anchor="middle" font-size="21" font-weight="400" fill="#3b5264" direction="rtl">۰</text>
+<text x="583" y="267" text-anchor="middle" font-size="21" font-weight="400" fill="#3b5264" direction="rtl">۱</text>
+<text x="831" y="267" text-anchor="middle" font-size="21" font-weight="400" fill="#3b5264" direction="rtl">۲</text>
+<text x="608" y="315" text-anchor="middle" font-size="22" font-weight="800" fill="#00756e" direction="rtl">به نفع محصول</text>
+<text x="196" y="315" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">به نفع شاهد</text>
+</svg>

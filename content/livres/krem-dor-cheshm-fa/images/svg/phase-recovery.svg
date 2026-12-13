@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 920 419" dir="ltr" font-family="Vazirmatn, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title>تراز بازیابی کافئین در مثال فرضی</title>
+<defs><marker id="a-phase-recovery" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#00756e"/></marker></defs>
+<rect x="0" y="0" width="920" height="419" rx="14" fill="#f5f9f8" stroke="none" stroke-width="1"/>
+<rect x="874" y="24" width="9" height="29" rx="3" fill="#a94624" stroke="none" stroke-width="1"/>
+<text x="854" y="47" text-anchor="start" font-size="27" font-weight="800" fill="#073540" direction="rtl">تراز بازیابی کافئین در مثال فرضی</text>
+<path d="M35 70L883 70" fill="none" stroke="#a3c8c1" stroke-width="1.5"/>
+<rect x="218" y="95" width="484" height="58" rx="8" fill="#073540" stroke="none" stroke-width="1"/>
+<text x="460" y="132" text-anchor="middle" font-size="26" font-weight="800" fill="#ffffff" direction="rtl">ورودی مدل: ۵۰۰ میلی‌گرم</text>
+<path d="M460 155L745 211" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-phase-recovery)"/>
+<rect x="618" y="219" width="254" height="121" rx="10" fill="#e4f3f0" stroke="#a3c8c1" stroke-width="1"/>
+<text x="745" y="254" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">بخش محلول</text>
+<text x="745" y="293" text-anchor="middle" font-size="24" font-weight="800" fill="#00756e" direction="rtl">۴۶۰ میلی‌گرم</text>
+<text x="745" y="324" text-anchor="middle" font-size="20" font-weight="400" fill="#3b5264" direction="rtl">۹۲ درصد ورودی</text>
+<path d="M460 155L460 211" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-phase-recovery)"/>
+<rect x="333" y="219" width="254" height="121" rx="10" fill="#ffffff" stroke="#a3c8c1" stroke-width="1"/>
+<text x="460" y="254" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">بخش ذره‌ای</text>
+<text x="460" y="293" text-anchor="middle" font-size="24" font-weight="800" fill="#00756e" direction="rtl">۳۰ میلی‌گرم</text>
+<text x="460" y="324" text-anchor="middle" font-size="20" font-weight="400" fill="#3b5264" direction="rtl">۶ درصد ورودی</text>
+<path d="M460 155L175 211" fill="none" stroke="#00756e" stroke-width="3" marker-end="url(#a-phase-recovery)"/>
+<rect x="48" y="219" width="254" height="121" rx="10" fill="#f9e6d7" stroke="#a3c8c1" stroke-width="1"/>
+<text x="175" y="254" text-anchor="middle" font-size="23" font-weight="800" fill="#073540" direction="rtl">کسر نامعلوم</text>
+<text x="175" y="293" text-anchor="middle" font-size="24" font-weight="800" fill="#00756e" direction="rtl">۱۰ میلی‌گرم</text>
+<text x="175" y="324" text-anchor="middle" font-size="20" font-weight="400" fill="#3b5264" direction="rtl">۲ درصد ورودی</text>
+<text x="460" y="385" text-anchor="middle" font-size="22" font-weight="800" fill="#a94624" direction="rtl">تقسیم بر ۴۹۰، سهم از مقدار بازیابی‌شده را می‌دهد.</text>
+</svg>
