@@ -118,6 +118,20 @@ export async function marquerPaiementInitie(
   });
 }
 
+export async function marquerEchoue(ref: string): Promise<Order | null> {
+  return avecTransaction(async (client) => {
+    const r = await client.query("SELECT doc FROM commandes WHERE ref = $1 FOR UPDATE", [ref]);
+    if (!r.rows.length) return null;
+    const order = r.rows[0].doc as Order;
+    // Keep an already-paid order immutable; only pending orders can fail.
+    if (order.statut === "paye") return order;
+    if (order.statut !== "en_attente") return order;
+    order.statut = "echoue";
+    await client.query("UPDATE commandes SET doc = $2 WHERE ref = $1", [ref, order]);
+    return order;
+  });
+}
+
 export async function marquerPaye(
   ref: string,
   provider?: string,
