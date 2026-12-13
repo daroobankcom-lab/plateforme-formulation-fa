@@ -3,6 +3,7 @@ import { readFile } from "fs/promises";
 import { existsSync } from "fs";
 import path from "path";
 import { appliquerLimiteGlobale } from "@/lib/http";
+import { slugContenuLivre } from "@/lib/files";
 
 export const dynamic = "force-dynamic";
 
@@ -30,11 +31,7 @@ export async function GET(
   if (refusGlobal) return refusGlobal;
 
   const { slug: requestedSlug } = await params;
-  const slug = requestedSlug === "cold-process-and-traditional-soapmaking"
-    ? "saboon-sard-sonati-fa"
-    : requestedSlug === "mens-grooming-and-skincare"
-      ? "grooming-mardane-fa"
-      : requestedSlug;
+  const slug = slugContenuLivre(requestedSlug);
 
   if (!SLUG_VALIDE.test(slug)) {
     return NextResponse.json({ error: "شناسه نامعتبر است." }, { status: 400 });

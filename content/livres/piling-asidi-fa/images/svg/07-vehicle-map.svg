@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+<title>نقشهٔ پایه‌ها: هر فرم، یک شکست غالب و یک کنترل طراحی</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5B6B64"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A34838"/></marker></defs>
+<rect width="900" height="520" fill="#FAF7F2"/>
+<rect x="858" y="18" width="20" height="3" rx="1.5" fill="#B88D51"/>
+<text x="450.00" y="42.00" font-size="22" text-anchor="middle" fill="#22302B" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">نقشهٔ پایه‌ها: هر فرم، یک شکست غالب و یک کنترل طراحی</text>
+<text x="450.00" y="66.00" font-size="12.5" text-anchor="middle" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">انتخاب ⁦vehicle⁩ از فیزیک ماده و الگوی مصرف شروع می‌شود؛ نام بازاریِ «سرم» مشخصات فنی نیست</text>
+<rect x="612" y="90" width="252" height="148" rx="12" fill="#E7F1EB" stroke="#245B47" stroke-width="1.2"/>
+<rect x="859" y="104" width="5" height="120" rx="2.5" fill="#245B47"/>
+<text x="846.00" y="119.00" font-size="15" text-anchor="start" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="624,99,225,27">ژل / سرم آبی</text>
+<text x="846.00" y="146.00" font-size="12.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="624,130,225,99">خطر: تیغ/حباب و تغییر ویسکوزیته</text>
+<text x="846.00" y="165.84" font-size="12.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="624,130,225,99">با نمک</text>
+<text x="846.00" y="185.68" font-size="12.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="624,130,225,99">کنترل: منحنی جریان + جرم پمپ</text>
+<rect x="336" y="90" width="252" height="148" rx="12" fill="#F8EAE5" stroke="#A34838" stroke-width="1.2"/>
+<rect x="583" y="104" width="5" height="120" rx="2.5" fill="#A34838"/>
+<text x="570.00" y="119.00" font-size="15" text-anchor="start" fill="#A34838" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="348,99,225,27">تونر هیدروالکلی</text>
+<text x="570.00" y="146.00" font-size="12.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="348,130,225,99">خطر: تبخیر، ⁦pH⁩ ظاهری و بلور در نوک</text>
+<text x="570.00" y="165.84" font-size="12.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="348,130,225,99">کنترل: ⁦assay⁩ الکل + چرخهٔ بسته</text>
+<rect x="60" y="90" width="252" height="148" rx="12" fill="#F3EBDD" stroke="#A97D3F" stroke-width="1.2"/>
+<rect x="307" y="104" width="5" height="120" rx="2.5" fill="#A97D3F"/>
+<text x="294.00" y="119.00" font-size="15" text-anchor="start" fill="#A97D3F" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="72,99,225,27">پد آغشته</text>
+<text x="294.00" y="146.00" font-size="12.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="72,130,225,99">خطر: خشکی پد بالا و آلودگی جار</text>
+<text x="294.00" y="165.84" font-size="12.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="72,130,225,99">کنترل: ⁦assay⁩ عمودی + ⁦PAO⁩</text>
+<rect x="612" y="260" width="252" height="148" rx="12" fill="#F0EBF4" stroke="#725A86" stroke-width="1.2"/>
+<rect x="859" y="274" width="5" height="120" rx="2.5" fill="#725A86"/>
+<text x="846.00" y="289.00" font-size="15" text-anchor="start" fill="#725A86" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="624,269,225,27">سوسپانسیون کرم</text>
+<text x="846.00" y="316.00" font-size="12.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="624,300,225,99">خطر: رشد بلور و کیک غیرقابل بازپخش</text>
+<text x="846.00" y="335.84" font-size="12.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="624,300,225,99">کنترل: ⁦D90 + assay⁩ چندسطحی</text>
+<rect x="336" y="260" width="252" height="148" rx="12" fill="#E9F0F5" stroke="#3D6382" stroke-width="1.2"/>
+<rect x="583" y="274" width="5" height="120" rx="2.5" fill="#3D6382"/>
+<text x="570.00" y="289.00" font-size="15" text-anchor="start" fill="#3D6382" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="348,269,225,27">امولسیون ⁦W/O⁩</text>
+<text x="570.00" y="316.00" font-size="12.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="348,300,225,99">خطر: جدایش و رنگدانه‌گذاری</text>
+<text x="570.00" y="335.84" font-size="12.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="348,300,225,99">نامتقارن</text>
+<text x="570.00" y="355.68" font-size="12.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="348,300,225,99">کنترل: قطره/رنگ + چرخهٔ دما</text>
+<rect x="60" y="260" width="252" height="148" rx="12" fill="#E7F1EB" stroke="#245B47" stroke-width="1.2"/>
+<rect x="307" y="274" width="5" height="120" rx="2.5" fill="#245B47"/>
+<text x="294.00" y="289.00" font-size="15" text-anchor="start" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="72,269,225,27">ماسک خاک‌رس شستنی</text>
+<text x="294.00" y="316.00" font-size="12.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="72,300,225,99">خطر: جذب نگهدارنده و زمان تماس غلط</text>
+<text x="294.00" y="335.84" font-size="12.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="72,300,225,99">کنترل: شست‌وشوی آزموده + بازیابی</text>
+<rect x="24" y="455" width="852" height="48" rx="10" fill="#FFFFFF" stroke="#D8D0C3" stroke-width="1.2"/>
+<text x="858.00" y="476.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="36,461,828,36">پایه باید دوز تکرارپذیر، پایداری شیمیایی/فیزیکی و حفاظت میکروبی را هم‌زمان تأمین کند. رقیق‌تر بودن یا «سرم» نامیدن، معیار نفوذ یا ایمنی</text>
+<text x="858.00" y="493.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="36,461,828,36">نیست.</text>
+</svg>

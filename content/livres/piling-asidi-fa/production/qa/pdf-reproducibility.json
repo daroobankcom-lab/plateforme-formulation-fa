@@ -25,13 +25,24 @@
     "pdf_layout_blocks": true,
     "pdf_layout_lines": true
   },
-  "pdf_sha256": "d801c94cf6d7253e5685b80039700f283ff9cd06d6ee72aa002a4ecb68c3f1be",
-  "pdf_bytes": 16284141,
+  "pdf_sha256": "7e95951cb21a40cccd2c078d5d6047fdb463a41b1267b6783657875e89d58818",
+  "pdf_bytes": 18310352,
   "compared_sha256": {
-    "pdf": "d801c94cf6d7253e5685b80039700f283ff9cd06d6ee72aa002a4ecb68c3f1be",
-    "pdf_build": "7c50daccf03b050e725e82bd95c6448420c059b7ca9f269e51175e6c016471c1",
-    "pdf_layout_blocks": "924f086d5d33871490c532bcf26628acd65898f2d3cbd7e47044366f0691cfb6",
-    "pdf_layout_lines": "f71a5da9b79dab9bdba7567f3616d20e0bc4767fd0c94f2d05b9bdb87f39c632"
+    "pdf": "7e95951cb21a40cccd2c078d5d6047fdb463a41b1267b6783657875e89d58818",
+    "pdf_build": "ba50c9fb036c1d80ee6bf600e8a138c84ce7f78cfcd1f41b29ecd192f82ad4c1",
+    "pdf_layout_blocks": "1e6ea666effc246e2027dbed6a87df246b8f3eaad3ec190d430554bfc750f3b0",
+    "pdf_layout_lines": "c9b4edc8e297467935f217932353bf6ad4a28eabef75dd4b2c87e8679a31dcaa"
   },
-  "pipeline_tree_sha256": "a3e26a7ead22f4d6923e0e776a0aa65529b04ce5909aaa64fee7ac64aee3a22f"
+  "pipeline_tree_sha256": "cf9a9ce08bba4bd90f93dfd062f0d41ea1dae83c705e2aa0cd1425bc45270588",
+  "environment": {
+    "python": "3.11.2",
+    "packages": {
+      "pillow": "13.0.0",
+      "reportlab": "5.1.3",
+      "uharfbuzz": "0.57.0",
+      "python-bidi": "0.6.12",
+      "fonttools": "4.69.1",
+      "pymupdf": "2.2"
+    }
+  }
 }

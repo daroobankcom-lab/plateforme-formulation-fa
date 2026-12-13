@@ -1,34 +1,44 @@
 {
   "status": "pass",
-  "scope": "Editorial and technical QA for candidate integration; not laboratory or market release.",
+  "scope": "Editorial, scientific-computational and platform-integration QA; not laboratory or market release.",
+  "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶",
   "edition_date": "2026-12-12",
   "base_commit": "d3fced2e8f6096f455af750de3ba1f65ee9b1a9e",
   "branch": "arena/1a84076b-plateforme-formulation-fa",
   "deliverables": {
-    "piling-asidi-fa.pdf": "d801c94cf6d7253e5685b80039700f283ff9cd06d6ee72aa002a4ecb68c3f1be",
-    "piling-asidi-fa.html": "29a31affe2c6cb6098c94572b431909afad6f71f68ba0d2b174bc5cc029f2254",
-    "formules.json": "eb0a8f14bf62e5b86175db80eae623ca831654711ea0c6874b1fc2590eac73bb"
+    "piling-asidi-fa.pdf": "7e95951cb21a40cccd2c078d5d6047fdb463a41b1267b6783657875e89d58818",
+    "piling-asidi-fa.html": "2b19cf0d666c4b9b65f61256095baca7d4f9e8a068b19edbaae6a102013fb71a",
+    "formules.json": "25dea4a42c76a62f558328a603b45f15d52fc6cdb03dcd13fa3c563884d7ec0f"
   },
+  "public_pdf_sha256": "7e95951cb21a40cccd2c078d5d6047fdb463a41b1267b6783657875e89d58818",
   "metrics": {
     "chapters": 18,
-    "blocks": 1378,
-    "pdf_pages": 223,
-    "pdf_tables": 87,
-    "manuscript_tables": 85,
+    "blocks": 1943,
+    "corpus_whitespace_tokens": 87701,
+    "pdf_pages": 302,
+    "pdf_tables": 113,
+    "manuscript_tables": 111,
     "figures": 22,
     "formulas": 8,
-    "sources": 123,
-    "citation_tokens": 240,
-    "printed_citation_links": 371,
-    "pdf_citation_tokens_intact": 240,
-    "html_responsive_layout_checks": 15
+    "sources": 148,
+    "dois_resolved_and_concordant": 82,
+    "citation_tokens": 369,
+    "printed_citation_links": 614,
+    "pdf_citation_tokens_intact": 369,
+    "pdf_orphan_headings": 0,
+    "html_responsive_layout_checks": 25,
+    "canonical_public_files": 69
   },
   "gates": {
-    "baseline_unchanged": true,
-    "catalog_untouched": true,
+    "historical_baseline_recorded": true,
+    "expanded_edition_promoted": true,
+    "public_tree_and_catalog_synchronized": "PASS: piling-asidi-fa public tree, 69 files, catalog and integration report current",
+    "canonical_download_and_alias_guards": true,
+    "persistent_docker_volume_sync": true,
     "formula_verification": "PASS: 8 exact 100.00% formulas; assay, NaOH, water/reaction mass, coupled GDL, diprotic azelaic, pair F2/F8 and solubility screens",
     "font_and_asset_check": "OK AcidBookFA-Regular.ttf: 5134 cmap entries",
     "content_audit": "pass",
+    "source_registry_and_citation_audit": "pass",
     "html_browser_offline": "pass",
     "pdf_document_independent_qa": "pass",
     "pdf_two_independent_builds_byte_identical": true
@@ -41,9 +51,9 @@
   "commercial_release_prerequisites": [
     "Complete formula-specific stability, microbiological/challenge, packaging and safety validation.",
     "Repeat live market-specific regulatory checks on the actual commercial release date.",
-    "Update the platform catalog deliberately if this candidate is later promoted to the public edition."
+    "The eight workshop formulas remain barred from human use, home-manufacture instruction and sale until every gate closes."
   ],
-  "production_tree_sha256": "bcbcef73c945223ad34efda66afa84ab864d421722c6f54bf15668f166ae2a16",
-  "pipeline_tree_sha256": "a3e26a7ead22f4d6923e0e776a0aa65529b04ce5909aaa64fee7ac64aee3a22f",
-  "source_audit_sha256": "45be8aa601656f96d5b25615e6bc2025b6739e9a2fd39a62da44b396460a65eb"
+  "production_tree_sha256": "da487745ff589c79bd38c02bd75d2305acdf2f616777958401152c7dbafa7f87",
+  "pipeline_tree_sha256": "cf9a9ce08bba4bd90f93dfd062f0d41ea1dae83c705e2aa0cd1425bc45270588",
+  "source_audit_sha256": "d59410fb4726bcf7d8394d119521095defa5e504c5615a0b0b0bd525bbd71b83"
 }

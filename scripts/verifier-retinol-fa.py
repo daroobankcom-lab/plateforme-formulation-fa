@@ -188,8 +188,8 @@ def main():
     route = (ROOT / "app/api/books/download/[slug]/route.ts").read_text(encoding="utf-8")
     purchase = (ROOT / "lib/purchase.ts").read_text(encoding="utf-8")
     check('slug === "retinol-fa"' in resolver and '"retinol-and-retinoids-safety-guide") return "retinol-fa"' in resolver, "Canonical download resolver or public alias missing retinol-fa")
-    check(re.search(r'const slugAchat = \[[^\]]*"retinol-fa"', route), "Purchase lookup must use the stable retinol slug for its public alias")
-    check('if (livre.slug === "retinol-fa") slug = livre.slug;' in purchase, "Public-alias purchases must be recorded under the stable retinol slug")
+    check("const slugAchat = livre.slug;" in route or re.search(r'const slugAchat = \[[^\]]*"retinol-fa"', route), "Purchase lookup must resolve every public alias to its stable catalog slug")
+    check(re.search(r'if \(type === "book"\)[\s\S]{0,300}?slug = livre\.slug;', purchase) or 'if (livre.slug === "retinol-fa") slug = livre.slug;' in purchase, "Public-alias purchases must be recorded under the stable catalog slug")
     print(json.dumps({"pages": len(doc), "formulas": len(formulas), "references": len(refs), "bookmarks": len(toc), "links": sum(len(page.get_links()) for page in doc), "sha256": sha256(pdf.read_bytes()).hexdigest()}, ensure_ascii=False))
 
 

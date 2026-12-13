@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+<title>مواجههٔ تجمعی در اقلیم گرم و آفتابی</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5B6B64"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A34838"/></marker></defs>
+<rect width="900" height="520" fill="#FAF7F2"/>
+<rect x="858" y="18" width="20" height="3" rx="1.5" fill="#B88D51"/>
+<text x="450.00" y="42.00" font-size="22" text-anchor="middle" fill="#22302B" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">مواجههٔ تجمعی در اقلیم گرم و آفتابی</text>
+<text x="450.00" y="66.00" font-size="12.5" text-anchor="middle" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">نورمحافظت بخشی از کنترل مواجهه است، نه مجوز پایین‌آوردن ⁦pH⁩ یا بالابردن فرکانس</text>
+<rect x="60" y="92" width="802" height="54" rx="10" fill="#E7F1EB" stroke="#245B47" stroke-width="1.2"/>
+<circle cx="832" cy="119" r="16" fill="#245B47" stroke="#245B47" stroke-width="1.2"/>
+<text x="832.00" y="125.00" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">۱</text>
+<text x="800.00" y="116.00" font-size="14" text-anchor="start" fill="#245B47" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">دوز هر بار</text>
+<text x="800.00" y="136.00" font-size="11.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">⁦mg product/cm²⁩ × کسر جرمی فعال</text>
+<text x="84.00" y="125.00" font-size="20" text-anchor="middle" fill="#245B47" font-weight="700" direction="ltr" style="unicode-bidi:embed" opacity="1.0">+</text>
+<rect x="60" y="156" width="802" height="54" rx="10" fill="#E9F0F5" stroke="#3D6382" stroke-width="1.2"/>
+<circle cx="832" cy="183" r="16" fill="#3D6382" stroke="#3D6382" stroke-width="1.2"/>
+<text x="832.00" y="189.00" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">۲</text>
+<text x="800.00" y="180.00" font-size="14" text-anchor="start" fill="#3D6382" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">وسعت و تکرار</text>
+<text x="800.00" y="200.00" font-size="11.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">سطح واقعی × دفعات در هفته</text>
+<text x="84.00" y="189.00" font-size="20" text-anchor="middle" fill="#3D6382" font-weight="700" direction="ltr" style="unicode-bidi:embed" opacity="1.0">+</text>
+<rect x="60" y="220" width="802" height="54" rx="10" fill="#F3EBDD" stroke="#A97D3F" stroke-width="1.2"/>
+<circle cx="832" cy="247" r="16" fill="#A97D3F" stroke="#A97D3F" stroke-width="1.2"/>
+<text x="832.00" y="253.00" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">۳</text>
+<text x="800.00" y="244.00" font-size="14" text-anchor="start" fill="#A97D3F" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">هم‌مواجهی</text>
+<text x="800.00" y="264.00" font-size="11.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">رتینوئید، بنزوئیل‌پراکسید، اسکراب، اپیلاسیون</text>
+<text x="84.00" y="253.00" font-size="20" text-anchor="middle" fill="#A97D3F" font-weight="700" direction="ltr" style="unicode-bidi:embed" opacity="1.0">+</text>
+<rect x="60" y="284" width="802" height="54" rx="10" fill="#F0EBF4" stroke="#725A86" stroke-width="1.2"/>
+<circle cx="832" cy="311" r="16" fill="#725A86" stroke="#725A86" stroke-width="1.2"/>
+<text x="832.00" y="317.00" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">۴</text>
+<text x="800.00" y="308.00" font-size="14" text-anchor="start" fill="#725A86" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">سد و ناحیه</text>
+<text x="800.00" y="328.00" font-size="11.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">پلک/گردن، رطوبت، عرق، ⁦occlusion⁩ و التهاب</text>
+<text x="84.00" y="317.00" font-size="20" text-anchor="middle" fill="#725A86" font-weight="700" direction="ltr" style="unicode-bidi:embed" opacity="1.0">+</text>
+<rect x="60" y="348" width="802" height="54" rx="10" fill="#F8EAE5" stroke="#A34838" stroke-width="1.2"/>
+<circle cx="832" cy="375" r="16" fill="#A34838" stroke="#A34838" stroke-width="1.2"/>
+<text x="832.00" y="381.00" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">۵</text>
+<text x="800.00" y="372.00" font-size="14" text-anchor="start" fill="#A34838" font-weight="700" direction="rtl" style="unicode-bidi:embed" opacity="1.0">تابش و رفتار</text>
+<text x="800.00" y="392.00" font-size="11.8" text-anchor="start" fill="#22302B" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">⁦UV⁩، زمان بیرون، سایه/پوشش و ضدآفتاب</text>
+<text x="84.00" y="381.00" font-size="20" text-anchor="middle" fill="#A34838" font-weight="700" direction="ltr" style="unicode-bidi:embed" opacity="1.0">+</text>
+<rect x="60" y="416" width="802" height="25" rx="8" fill="#FFFFFF" stroke="#D8D0C3" stroke-width="1.2"/>
+<text x="461.00" y="433.00" font-size="11.3" text-anchor="middle" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0">لایه‌ها هم‌وزن یا عددی نیستند؛ حذف یک لایه، باقی مواجهه‌ها را خودکار ایمن نمی‌کند.</text>
+<rect x="24" y="455" width="852" height="48" rx="10" fill="#FFFFFF" stroke="#D8D0C3" stroke-width="1.2"/>
+<text x="858.00" y="476.00" font-size="11.5" text-anchor="start" fill="#5B6B64" font-weight="400" direction="rtl" style="unicode-bidi:embed" opacity="1.0" data-fit="36,461,828,36">⁦AHA⁩ می‌تواند حساسیت به آسیب ⁦UV⁩ را موقتاً بیشتر کند؛ ضدآفتاب ⁦broad-spectrum⁩، سایه/پوشش و نگهداری بسته دور از گرما لازم است [۶۲، ۶۳، ۶۷].</text>
+</svg>
