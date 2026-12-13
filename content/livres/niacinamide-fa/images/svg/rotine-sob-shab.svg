@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Vazirmatn, Tahoma, sans-serif" direction="rtl">
+  <rect width="900" height="560" fill="#faf7f2"/>
+  <text x="450" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#12261f">روتین صبح و شب با هستهٔ نیاسین‌آمید</text>
+  <text x="450" y="62" text-anchor="middle" font-size="13" fill="#5a6b62">ترتیب ساده، پایبندی بلندمدت — فصل‌های ۷ و ۱۰</text>
+
+  <!-- SUN column (right, since RTL) -->
+  <circle cx="735" cy="110" r="26" fill="#f6c453" stroke="#c98a10" stroke-width="2"/>
+  <text x="735" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#5b3c04">صبح</text>
+
+  <rect x="605" y="150" width="260" height="58" rx="8" fill="#e3efe6" stroke="#3d6b52" stroke-width="1.5"/>
+  <text x="735" y="174" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#12261f">۱. شویندهٔ ملایم</text>
+  <text x="735" y="196" text-anchor="middle" font-size="11.5" fill="#3f5348">آب ولرم، بدون سایش</text>
+
+  <rect x="605" y="222" width="260" height="58" rx="8" fill="#e8f0fb" stroke="#2f5d9e" stroke-width="1.8"/>
+  <text x="735" y="246" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#16345e">۲. سرم نیاسین‌آمید ۴ تا ۵٪</text>
+  <text x="735" y="268" text-anchor="middle" font-size="11.5" fill="#28497a">مادهٔ فعال روزانه — جذب کامل</text>
+
+  <rect x="605" y="294" width="260" height="58" rx="8" fill="#e3efe6" stroke="#3d6b52" stroke-width="1.5"/>
+  <text x="735" y="318" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#12261f">۳. مرطوب‌کننده (در صورت نیاز)</text>
+  <text x="735" y="340" text-anchor="middle" font-size="11.5" fill="#3f5348">برای پوست خشک</text>
+
+  <rect x="605" y="366" width="260" height="58" rx="8" fill="#fdeaea" stroke="#a8443a" stroke-width="2"/>
+  <text x="735" y="390" text-anchor="middle" font-size="14" font-weight="bold" fill="#7a2b23">۴. ضدآفتاب SPF 30+</text>
+  <text x="735" y="412" text-anchor="middle" font-size="11.5" fill="#7a2b23">ستون اصلی — بدون آن، روتین ناقص است</text>
+
+  <!-- MOON column (left) -->
+  <path d="M 165 96 a 26 26 0 1 0 20 42 a 20 20 0 1 1 -20 -42 z" fill="#8aa6c8" stroke="#4a6fa5" stroke-width="2"/>
+  <text x="165" y="116" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#16345e">شب</text>
+
+  <rect x="35" y="150" width="260" height="58" rx="8" fill="#e3efe6" stroke="#3d6b52" stroke-width="1.5"/>
+  <text x="165" y="174" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#12261f">۱. پاک‌سازی کامل</text>
+  <text x="165" y="196" text-anchor="middle" font-size="11.5" fill="#3f5348">برداشتن ضدآفتاب و آلودگی</text>
+
+  <rect x="35" y="222" width="260" height="58" rx="8" fill="#fdf3dd" stroke="#a8760f" stroke-width="1.6"/>
+  <text x="165" y="246" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#6b4a05">۲. (در صورت تحمل) رتینوئید</text>
+  <text x="165" y="268" text-anchor="middle" font-size="11.5" fill="#6b4a05">شروع تدریجی، ۲ تا ۳ بار در هفته</text>
+
+  <rect x="35" y="294" width="260" height="58" rx="8" fill="#e8f0fb" stroke="#2f5d9e" stroke-width="1.8"/>
+  <text x="165" y="318" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#16345e">۳. نیاسین‌آمید (چند دقیقه بعد)</text>
+  <text x="165" y="340" text-anchor="middle" font-size="11.5" fill="#28497a">تفکیک زمانی = تحمل بیشتر</text>
+
+  <rect x="35" y="366" width="260" height="58" rx="8" fill="#e3efe6" stroke="#3d6b52" stroke-width="1.5"/>
+  <text x="165" y="390" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#12261f">۴. کرم شب غنی (در صورت نیاز)</text>
+  <text x="165" y="412" text-anchor="middle" font-size="11.5" fill="#3f5348">لیپید و سرامید برای پوست بالغ</text>
+
+  <!-- bottom rules -->
+  <line x1="60" y1="452" x2="840" y2="452" stroke="#c9d4cc" stroke-width="1.4"/>
+  <text x="450" y="482" text-anchor="middle" font-size="13" font-weight="bold" fill="#12261f">سه قاعدهٔ طلایی</text>
+  <text x="450" y="508" text-anchor="middle" font-size="12.5" fill="#3f5348">۱. AHAها را در شب‌های جداگانه نگه دارید   ۲. اگر سوزش دیدید، رتینوئید و نیاسین‌آمید را جدا کنید</text>
+  <text x="450" y="532" text-anchor="middle" font-size="12.5" fill="#3f5348">۳. نظم مصرف + ضدآفتاب، نصف نتیجه را می‌سازند — نه غلظت بالاتر</text>
+</svg>

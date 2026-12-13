@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Vazirmatn, Tahoma, 'Noto Naskh Arabic', 'DejaVu Sans', sans-serif">
+  <title>معماری سد دفاعی پوست: مدل آجر و ملات</title>
+  <rect width="900" height="500" fill="#faf7f2"/>
+  <text direction="rtl" x="450" y="34" font-size="22" text-anchor="middle" fill="#22302b">معماری سد دفاعی پوست: «آجر و ملات»</text>
+  <text direction="rtl" x="450" y="56" font-size="12.5" text-anchor="middle" fill="#5b6b64">سلول‌های شاخی (آجر) + ماتریس لیپیدی لایه‌ای (ملات) + عوامل مرطوب‌کنندهٔ طبیعی</text>
+
+  <!-- سطح پوست -->
+  <text direction="rtl" x="864" y="92" font-size="12" fill="#22302b" text-anchor="end">سطح پوست / محیط بیرون</text>
+  <line x1="40" y1="100" x2="860" y2="100" stroke="#b98a3a" stroke-width="2"/>
+
+  <!-- کورنئوسیت‌ها (آجر) -->
+  <g font-size="11.5" fill="#22302b">
+    <rect x="760" y="112" width="96" height="52" rx="6" fill="#e6f2ea" stroke="#7fae90"/>
+    <rect x="640" y="112" width="96" height="52" rx="6" fill="#e6f2ea" stroke="#7fae90"/>
+    <rect x="520" y="112" width="96" height="52" rx="6" fill="#e6f2ea" stroke="#7fae90"/>
+    <rect x="400" y="112" width="96" height="52" rx="6" fill="#e6f2ea" stroke="#7fae90"/>
+    <rect x="280" y="112" width="96" height="52" rx="6" fill="#e6f2ea" stroke="#7fae90"/>
+    <rect x="160" y="112" width="96" height="52" rx="6" fill="#e6f2ea" stroke="#7fae90"/>
+    <rect x="44"  y="112" width="96" height="52" rx="6" fill="#e6f2ea" stroke="#7fae90"/>
+    <text x="808" y="143" text-anchor="middle" font-size="11">کورنئوسیت</text>
+    <text x="688" y="143" text-anchor="middle" font-size="11">کورنئوسیت</text>
+    <text x="568" y="143" text-anchor="middle" font-size="11">کورنئوسیت</text>
+    <text x="448" y="143" text-anchor="middle" font-size="11">کورنئوسیت</text>
+    <text x="328" y="143" text-anchor="middle" font-size="11">کورنئوسیت</text>
+    <text x="208" y="143" text-anchor="middle" font-size="11">کورنئوسیت</text>
+    <text x="92"  y="143" text-anchor="middle" font-size="11">کورنئوسیت</text>
+  </g>
+
+  <!-- ماتریس لیپیدی -->
+  <rect x="40" y="170" width="820" height="64" fill="#fdf1dd" stroke="#d9b478"/>
+  <g font-size="11.5" fill="#7a4a12">
+    <text direction="rtl" x="850" y="194" text-anchor="end">ماتریس لیپیدی لایه‌ای: سرامیدها (~۵۰٪ مولی)</text>
+    <text direction="rtl" x="850" y="216" text-anchor="end">کلسترول (~۲۵٪) + اسیدهای چرب آزاد (~۱۵٪) — «ملات» سد</text>
+  </g>
+
+  <!-- لایه‌های زیرین -->
+  <rect x="40" y="244" width="820" height="56" fill="#eef3f7" stroke="#9db6c9"/>
+  <text direction="rtl" x="850" y="270" text-anchor="end" font-size="12" fill="#2c4a63">اپیدرم زیرین: سلول‌های غیرشاخی — سنتز لیپید و رشد سلولی</text>
+  <text direction="rtl" x="850" y="290" text-anchor="end" font-size="11" fill="#48657c">منبع سرامیدهای نو، کلسترول و اسیدهای چرب (زنجیرهٔ بلند)</text>
+
+  <rect x="40" y="310" width="820" height="52" fill="#f4eef7" stroke="#b9a3cc"/>
+  <text direction="rtl" x="850" y="334" text-anchor="end" font-size="12" fill="#4a3563">درم: کلاژن، الاستین، رگ‌ها — پایهٔ ساختاری و تغذیهٔ پوست</text>
+  <text direction="rtl" x="850" y="353" text-anchor="end" font-size="11" fill="#6a5483">خارج از محدودهٔ اثر مستقیم نیاسین‌آمید موضعی</text>
+
+  <!-- نفوذ آب -->
+  <g stroke="#2f6b45" stroke-width="2" fill="none">
+    <path d="M 450 76 L 450 108" marker-end="url(#arr)"/>
+    <path d="M 470 164 L 470 172"/>
+  </g>
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#2f6b45"/>
+    </marker>
+  </defs>
+  <text direction="rtl" x="430" y="88" font-size="11" fill="#2f6b45" text-anchor="end">از دست رفتن آب (TEWL) وقتی ملات ضعیف شود</text>
+
+  <!-- نقش نیاسین‌آمید -->
+  <rect x="40" y="384" width="820" height="92" rx="10" fill="#e8f1fb" stroke="#7fa8d4"/>
+  <text direction="rtl" x="850" y="410" text-anchor="end" font-size="13.5" fill="#1d4a7a">جایگاه نیاسین‌آمید در این معماری</text>
+  <text direction="rtl" x="850" y="434" text-anchor="end" font-size="11.5" fill="#2c4a63">۱) پیش‌ساز NAD⁺ در سلول‌های اپیدرم → پشتیبانی از سنتز لیپید (شواهد ex vivo: Tanno 2000)</text>
+  <text direction="rtl" x="850" y="454" text-anchor="end" font-size="11.5" fill="#2c4a63">۲) اثر بر ظاهر خشکی و زبری (شواهد بالینی، متوسط) — ۲ تا ۵٪ در فرمول‌های آبی و امولسیونی</text>
+  <text direction="rtl" x="850" y="474" text-anchor="end" font-size="11.5" fill="#8f3f22">۳) جایگزین سرامید نیست: هم‌افزایی با لیپیدها و مرطوب‌کننده‌ها، نه رقابت با آن‌ها</text>
+</svg>
