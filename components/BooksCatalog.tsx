@@ -506,6 +506,12 @@ export default function BooksCatalog({
           font-weight: 800;
           line-height: 1.7;
           color: var(--heading);
+          /* Les titres longs sont tronqués avec « … » (le titre complet reste
+             dans le DOM et sur la fiche du livre). */
+          display: -webkit-box;
+          -webkit-line-clamp: 2;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
         }
         .book-card__sous {
           font-size: 0.83rem;
