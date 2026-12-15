@@ -5,10 +5,10 @@
   "auteur": "دکتر آریا مرادخانی",
   "auteurTitre": "داروساز، متخصص لوازم آرایشی و بهداشتی",
   "langue": "fa",
-  "edition": "نسخه اول — بازنویسی Dermato Plus",
-  "statut": "نسخهٔ اول — بازنویسی Dermato Plus، ۱۷۸ صفحه (اندازه‌گیری‌شده)",
+  "edition": "پیش‌نویس بازبینی علمی و فنی — دسامبر ۲۰۲۶؛ برای انتشار تأیید نشده",
+  "statut": "پیش‌نویس بازبینی؛ فرمول‌ها و ارجاعات نیازمند تکمیل/تأیید مستقل‌اند؛ PDF دانلودی موجود نسخهٔ پیشین است و در این شاخه جایگزین نشده است",
   "cible": "فرمولاتور، مسئول فنی، بنیان‌گذار برند کودک، داروساز، ماما و پرستار کودک، پزشک، دانشجوی فرمولاسیون، والد با پیش‌زمینهٔ علمی",
-  "objectifPages": "۳۰۰ تا ۴۰۰ صفحهٔ واقعی A4",
+  "objectifPages": "۳۰۰ تا ۳۵۰ صفحهٔ واقعی A4؛ حداقل ۲۵۰ صفحه؛ پیش‌نویس حاضر این شرط را احراز نکرده است",
   "protection": {
     "filigrane": false,
     "accesProtege": false
@@ -36,17 +36,24 @@
     "chapitres/20-manabe.md",
     "chapitres/21-payvastha.md"
   ],
-  "avancement": "PDF اندازه‌گیری‌شده ساخته شد؛ گسترش فصل‌ها در جریان است",
+  "avancement": "پیش‌نویس بازبینی محتوایی؛ خروجی PDF نهایی جدید عمداً ساخته/منتشر نشده است تا محدودیت‌های فرمول، مقررات و ارجاعات بسته شوند",
   "notesImages": "۱۶ شکل SVG و ۷ تصویر آموزشی از نسخهٔ قبلی حفظ شده‌اند؛ تصویر نویسنده از public/images/auteur/dr-aria-moradkhani.jpg به images/photos/ منتقل شد. طرح جلد در مرحلهٔ بازبینی جلد بازتولید می‌شود.",
   "couverture": "images/couverture/couverture-imeni-mahsoolat-koodakan-fa.jpg",
   "stats": {
-    "chapitres": 15,
-    "mots": 49000,
-    "tableaux": 720,
-    "figures": "30+",
-    "pages_pdf_actuelles": 178,
-    "pages_cible": "300-400",
-    "pagesReelles": 178,
-    "pagesReellesPdf": 178
+    "chapitres_principaux": 15,
+    "mots_source_revision": 47364,
+    "figures_markdown": 22,
+    "lignes_tableaux_markdown": 806,
+    "pages_pdf_version_publiee_precedente": 178,
+    "pages_pdf_revision_candidate": 165,
+    "pages_cible": "۳۰۰–۳۵۰؛ حداقل تحریریه‌ای ۲۵۰؛ نسخهٔ فعلی به حداقل نرسیده است",
+    "references_bibliographie": 78,
+    "doi_fields_listed": 42,
+    "formulas_proposed_base": 5,
+    "formulas_variants": 2,
+    "pdf_candidate_A4_verified_pages": 165,
+    "pdf_candidate_technical_flags": [
+      "صفحهٔ جلد تصویری است و متن استخراج‌پذیر ندارد؛ این صفحه خالی نیست"
+    ]
   }
 }
