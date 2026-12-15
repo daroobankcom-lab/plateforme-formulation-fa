@@ -839,7 +839,17 @@ export default async function BookDetailPage({ params }: Props) {
           padding: 13px 14px 15px;
           align-content: start;
         }
-        .book-related__body strong { font-size: 0.88rem; line-height: 1.7; color: var(--heading); }
+        .book-related__body strong {
+          font-size: 0.88rem;
+          line-height: 1.7;
+          color: var(--heading);
+          /* Les titres longs sont tronqués avec « … » (le titre complet reste
+             dans le DOM et sur la fiche du livre). */
+          display: -webkit-box;
+          -webkit-line-clamp: 2;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+        }
         .book-related__body .meta { font-size: 0.72rem; }
         .book-related__body .price { font-size: 0.95rem; margin-block-start: 4px; }
 
