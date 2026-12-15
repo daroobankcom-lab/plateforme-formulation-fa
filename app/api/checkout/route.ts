@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { verifierJeton } from "@/lib/auth";
 import { getCart, computeCartLines, clearCart } from "@/lib/cart";
-import { creerOrder } from "@/lib/orders";
+import { creerOrder, marquerEchoue, marquerPaiementInitie, marquerPaye } from "@/lib/orders";
 import { initierPaiement, paiementDisponible } from "@/lib/payment";
 import { enregistrerAchat } from "@/lib/purchase";
 import { trouverCompte, profilComplet } from "@/lib/users";
@@ -11,7 +11,7 @@ import { ipClient, tentative } from "@/lib/rate-limit";
 
 export const dynamic = "force-dynamic";
 
-/* POST /api/checkout — créer une commande depuis le panier */
+/* POST /api/checkout — ثبت سفارش و هدایت به درگاه پرداخت معتبر */
 export async function POST(req: NextRequest) {
   const refusGlobal = appliquerLimiteGlobale(req);
   if (refusGlobal) return refusGlobal;
@@ -49,34 +49,25 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  // گارد قیمت : کتابی که فیلد قیمتش حذف شده (مثلاً «پوست حساس و قرمزی»)
-  // نباید با مبلغ صفر ثبت شود — سفارشِ صفر یعنی دسترسی رایگان، و این
-  // دقیقاً همان چیزی است که نباید رخ دهد. پیام روشن + سبد دست‌نخورده.
-  const sansPrix = lines.filter((l) => l.type === "book" && !(l.prix > 0));
+  // هیچ کتابی با قیمت صفر یا قیمت نامشخص قابل سفارش نیست.
+  const sansPrix = lines.filter((line) => !(Number.isSafeInteger(line.prix) && line.prix > 0));
   if (sansPrix.length > 0) {
     return NextResponse.json(
       {
-        error:
-          "قیمت این کتاب هنوز اعلام نشده است؛ سفارش با مبلغ صفر ثبت نمی‌شود. " +
-          "برای اطلاع از زمان عرضه با پشتیبانی تماس بگیرید. سبد خرید شما محفوظ است.",
-        sansPrix: sansPrix.map((l) => l.slug),
+        error: "قیمت یکی از محصولات هنوز معتبر و قابل پرداخت نیست. سفارش با مبلغ صفر ثبت نمی‌شود؛ سبد خرید شما محفوظ است.",
+        sansPrix: sansPrix.map((line) => line.slug),
       },
       { status: 409, headers: enTetesPrives() },
     );
   }
 
-  // گیتِ پروفایل (خواست مدیر ۲۰۲۶-۱۲) : پیش از ثبت سفارش، پروفایل باید
-  // کامل باشد — نام و نام خانوادگی (برای گواهینامه)، کد ملی و تأییدِ
-  // کانالِ مقابل (ایمیل برای حساب‌های پیامکی، موبایل برای حساب‌های ایمیلی).
-  // سبد خرید دست‌نخورده می‌ماند و کاربر به تکمیل پروفایل هدایت می‌شود.
+  // پروفایل قبل از ایجاد سفارش باید کامل باشد؛ سبد خرید دست‌نخورده می‌ماند.
   try {
     const compte = await trouverCompte(email);
-    // ادمین معاف است — گیت پروفایل مخصوص خریدِ دانشجوهاست.
     if (!compte || (compte.role !== "admin" && !profilComplet(compte))) {
       return NextResponse.json(
         {
-          error:
-            "برای تکمیل خرید، ابتدا پروفایل خود را کامل کنید: نام و نام خانوادگی، کد ملی و تأیید ایمیل/شمارهٔ تماس.",
+          error: "برای تکمیل خرید، ابتدا پروفایل خود را کامل کنید: نام و نام خانوادگی، کد ملی و تأیید ایمیل/شمارهٔ تماس.",
           redirection: "/account?next=/cart",
         },
         { status: 409, headers: enTetesPrives() },
@@ -90,77 +81,83 @@ export async function POST(req: NextRequest) {
     );
   }
 
+  // پیش از ساخت سفارش مطمئن شویم روش پرداخت پیکربندی شده است.
+  const availability = paiementDisponible();
+  if (!availability.ok) {
+    return NextResponse.json(
+      { error: availability.erreur || "درگاه پرداخت آنلاین برای این محیط پیکربندی نشده است؛ سبد خرید شما محفوظ است." },
+      { status: 503, headers: enTetesPrives() },
+    );
+  }
+
+  let orderRef: string | null = null;
   try {
-    // درگاه پرداخت فعال نیست؟ پیش از «ثبت سفارش» رد می‌شود : سفارشی ثبت
-    // نمی‌شود، سبد و حساب دست‌نخورده می‌مانند و کاربر با پیام روشن همان
-    // صفحهٔ سبد می‌ماند (نه صفحهٔ «خرید موفق»). تا اتصال درگاه واقعی —
-    // روی production حالت دمو مطلقاً غیرفعال است (lib/payment.ts).
-    const disponibilite = paiementDisponible();
-    if (!disponibilite.ok) {
-      return NextResponse.json(
-        { error: disponibilite.erreur || "پرداخت آنلاین فعلاً فعال نیست." },
-        { status: 503, headers: enTetesPrives() },
-      );
-    }
-
-    // Créer la commande
     const order = await creerOrder(email, lines, total);
+    orderRef = order.ref;
 
-    // Initier le paiement
-    const payment = initierPaiement(order);
-
+    // درخواست پرداخت یک فراخوانی شبکه‌ای است؛ نتیجه هرگز به‌تنهایی دسترسی ایجاد نمی‌کند.
+    const payment = await initierPaiement(order);
     if (!payment.ok) {
+      await marquerEchoue(order.ref);
       return NextResponse.json(
-        { error: payment.error || "خطا در پردازش پرداخت." },
-        { status: 500, headers: enTetesPrives() },
+        { error: payment.error || "ایجاد درخواست پرداخت ناموفق بود. سبد خرید شما محفوظ است." },
+        { status: 502, headers: enTetesPrives() },
       );
     }
 
-    // Mode démo (فقط محیط توسعه — روی production هرگز به اینجا نمی‌رسد) :
-    // marquer comme payé immédiatement et enregistrer les achats
+    // فقط محیط توسعه می‌تواند از پرداخت نمایشی استفاده کند.
     if (payment.provider === "demo") {
-      const { marquerPaye } = await import("@/lib/orders");
-      await marquerPaye(order.ref, payment.provider, payment.paymentRef);
+      const paidOrder = await marquerPaye(order.ref, payment.provider, payment.paymentRef);
+      if (!paidOrder) {
+        return NextResponse.json(
+          { error: "ثبت وضعیت پرداخت آزمایشی ناموفق بود؛ دسترسی فعال نشد." },
+          { status: 500, headers: enTetesPrives() },
+        );
+      }
 
-      // Enregistrer chaque article comme achat (pour compatibilité avec l'ancien système).
-      // Chaque achat est idempotent (index unique partiel) : en cas d'échec
-      // partiel, la commande reste payée et un nouvel essai ne duplique rien.
       for (const line of lines) {
         await enregistrerAchat(email, line.type, line.slug);
       }
-
-      // Vider le panier (cartId est vérifié non nul ci-dessus)
       if (cartId) await clearCart(cartId);
+      await notifierAchatReussi(paidOrder);
 
-      // اطلاع‌رسانی خرید (فاکتور/پیامک + گزارش مدیر) — هرگز خطا نمی‌دهد.
-      await notifierAchatReussi(order);
-
-      // Rediriger vers la page de succès
       return NextResponse.json(
         { ok: true, redirect: `/checkout/success/${order.ref}` },
         { headers: enTetesPrives() },
       );
     }
 
-    // Mode réel : rediriger vers la passerelle
-    if (payment.redirectUrl) {
-      return NextResponse.json({ ok: true, redirect: payment.redirectUrl }, { headers: enTetesPrives() });
+    // رفرنس درگاه باید پیش از تحویل لینک پرداخت به کاربر در PostgreSQL ذخیره شود.
+    if (!payment.redirectUrl || !payment.paymentRef) {
+      await marquerEchoue(order.ref);
+      return NextResponse.json(
+        { error: "پاسخ درگاه پرداخت ناقص بود؛ دسترسی فعال نشد." },
+        { status: 502, headers: enTetesPrives() },
+      );
+    }
+
+    const pending = await marquerPaiementInitie(order.ref, payment.provider, payment.paymentRef);
+    if (!pending) {
+      return NextResponse.json(
+        { error: "ذخیرهٔ شناسهٔ پرداخت انجام نشد؛ لینک پرداخت صادر نشد و دسترسی فعال نیست." },
+        { status: 500, headers: enTetesPrives() },
+      );
     }
 
     return NextResponse.json(
-      { error: "Configuration de paiement invalide." },
-      { status: 500, headers: enTetesPrives() },
+      { ok: true, redirect: payment.redirectUrl },
+      { headers: enTetesPrives() },
     );
   } catch (e) {
-    // Avant : une exception ici renvoyait la page d'erreur HTML par défaut de
-    // Next (format incohérent avec le reste de l'API, détails internes visibles).
-    // Désormais : JSON homogène + détail uniquement dans le log serveur.
+    if (orderRef) {
+      try { await marquerEchoue(orderRef); } catch { /* لاگ اصلی حفظ شود */ }
+    }
     console.error(
-      "[api/checkout] خطا در ثبت سفارش/خرید :",
+      "[api/checkout] خطا در ثبت سفارش/پرداخت :",
       e instanceof Error ? e.message : e,
     );
     return NextResponse.json(
-      { error: "خطا در پردازش پرداخت؛ سفارش شما ثبت نشد. دوباره تلاش کنید یا با پشتیبانی تماس بگیرید." },
+      { error: "خطا در پردازش پرداخت؛ هیچ دسترسی‌ای فعال نشد و سبد خرید شما محفوظ است. دوباره تلاش کنید یا با پشتیبانی تماس بگیرید." },
       { status: 500, headers: enTetesPrives() },
     );
   }

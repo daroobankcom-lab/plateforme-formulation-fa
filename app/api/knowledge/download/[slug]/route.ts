@@ -1,10 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
 import fs from "node:fs";
-import path from "node:path";
 import { verifierJetonTelechargement, NOM_COOKIE_TELECHARGEMENT } from "@/lib/otp";
 import { tentative } from "@/lib/rate-limit";
 import { enTetesPrives } from "@/lib/http";
 import { enregistrerTelechargementKgb, trouverIngredient, lireFormulations } from "@/lib/encyclopedie";
+import { cheminPdfEncyclopedie } from "@/lib/files";
 
 export const dynamic = "force-dynamic";
 
@@ -57,8 +57,10 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ slug: strin
     return NextResponse.json({ error: "این صفحه در دانشنامه یافت نشد." }, { status: 404, headers: enTetesPrives() });
   }
 
-  const chemin = path.join(process.cwd(), "content", "encyclopedie", type, `${slug}.pdf`);
-  if (!fs.existsSync(chemin)) {
+  // مسیر فقط از طریق رزولوکنندهٔ اعتبارسنجی‌شده ساخته می‌شود — هرگز از
+  // رشتهٔ خام URL. نوع و اسلاگ در همین لایه سفت‌وسخت بررسی می‌شوند.
+  const chemin = cheminPdfEncyclopedie(type, slug);
+  if (!chemin || !fs.existsSync(chemin)) {
     return NextResponse.json(
       { error: "نسخهٔ PDF این صفحه در حال آماده‌سازی است؛ به‌زودی در دسترس قرار می‌گیرد." },
       { status: 503, headers: enTetesPrives() },
