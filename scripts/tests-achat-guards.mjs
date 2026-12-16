@@ -93,4 +93,27 @@ check(
   "l'upload ne doit être utilisé qu'en l'absence de dossier éditorial",
 );
 
+/* 6) Les pages « échantillon » ne doivent jamais exposer le PDF complet. -- */
+const samples = src("app/api/books/samples/[slug]/[fichier]/route.ts");
+check(
+  samples.includes("FICHIER_VALIDE") && samples.includes("page-\\d{2}\\.jpg"),
+  "les échantillons n'acceptent que des images page-NN.jpg",
+);
+check(
+  samples.includes("SLUG_VALIDE") && samples.includes("[a-z0-9-]"),
+  "le slug d'échantillon est validé par liste blanche",
+);
+check(
+  samples.indexOf("startsWith(racine") >= 0,
+  "le chemin d'échantillon reste confiné sous content/livres",
+);
+check(
+  !/cheminFichier/.test(samples),
+  "les échantillons ne passent pas par le résolveur de fichiers d'achat",
+);
+check(
+  /Content-Type": "image\/jpeg"/.test(samples),
+  "les échantillons sont servis comme images (jamais comme PDF)",
+);
+
 console.log(`✔ tests-achat-guards: ${assertions} assertions passed`);
