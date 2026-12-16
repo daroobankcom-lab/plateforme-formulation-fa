@@ -1,0 +1,41 @@
+{
+  "slug": "practical-guide-to-laser-procedures",
+  "titre": "A Practical Guide to Laser Procedures",
+  "sousTitre": "لیزرهای پوستی و تجهیزات نوری: حذف مو، ضایعات پیگمنتی، ضایعات عروقی، حذف خالکوبی و بازسازی سطح پوست (nonablative و ablative)",
+  "auteur": "Rebecca Small و Dalano Hoang",
+  "auteurTitre": "Rebecca Small, MD, FAAFP و Dalano Hoang, DC",
+  "langue": "en",
+  "edition": "نسخهٔ اصلی انگلیسی — 2016",
+  "dateEdition": "2016",
+  "statut": "نسخهٔ کامل واردشده از PDF اصلی؛ ۶ صفحهٔ نمونهٔ واقعی با واترمارک؛ بدون بازتولید متن کامل",
+  "cible": "پزشکان متخصص پوست، جراحان زیبایی، پیش‌پزشکها و دستیاران پزشک در کلینیک‌های لیزر و زیبایی‌پزشکی.",
+  "objectifPages": "322 صفحهٔ واقعی (اندازه‌گیری‌شده از PDF)",
+  "protection": {
+    "filigrane": true,
+    "accesProtege": true
+  },
+  "chapitres": [
+    "chapitres/00-darbareh.md",
+    "chapitres/01-fehrest.md"
+  ],
+  "couverture": "images/couverture/couverture-practical-guide-to-laser-procedures.jpg",
+  "editeur": "Wolters Kluwer",
+  "isbn": "978-1-60913-150-0",
+  "annee": "2016",
+  "echantillons": [
+    "images/pages/page-01.jpg",
+    "images/pages/page-02.jpg",
+    "images/pages/page-03.jpg",
+    "images/pages/page-04.jpg",
+    "images/pages/page-05.jpg",
+    "images/pages/page-06.jpg"
+  ],
+  "droits": "حقوق تألیف متعلق به نویسنده/ناشر است؛ فروش نسخهٔ دیجیتال با مجوز مالک فروشگاه تأیید شده است.",
+  "stats": {
+    "mots": 89463,
+    "pagesReelles": 322,
+    "pagesReellesPdf": 322,
+    "echantillons": 6,
+    "langue": "en"
+  }
+}

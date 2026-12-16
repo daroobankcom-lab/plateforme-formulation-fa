@@ -1,0 +1,41 @@
+{
+  "slug": "chemical-peels-microdermabrasion-and-topical-products",
+  "titre": "A Practical Guide to Chemical Peels, Microdermabrasion & Topical Products",
+  "sousTitre": "آناتومی پوست، پیلینگ‌های شیمیایی (AHA، BHA، TCA، جسّر و رتینوئید)، میکرودرمابراشن و محصولات مراقبت موضترب — راهنمای عملی کلینیکی",
+  "auteur": "Rebecca Small",
+  "auteurTitre": "MD, FAAFP — Assistant Clinical Professor, University of California, San Francisco (Series Editor)",
+  "langue": "en",
+  "edition": "نسخهٔ اصلی انگلیسی — 2013",
+  "dateEdition": "2013",
+  "statut": "نسخهٔ کامل واردشده از PDF اصلی؛ ۶ صفحهٔ نمونهٔ واقعی با واترمارک؛ بدون بازتولید متن کامل",
+  "cible": "پزشکان و پیش‌پزشکها، پرستاران و پیش‌پزشکهای متخصص پوست، دستیاران پزشک و کارشناسان کلینیک‌های زیبایی‌پزشکی.",
+  "objectifPages": "217 صفحهٔ واقعی (اندازه‌گیری‌شده از PDF)",
+  "protection": {
+    "filigrane": true,
+    "accesProtege": true
+  },
+  "chapitres": [
+    "chapitres/00-darbareh.md",
+    "chapitres/01-fehrest.md"
+  ],
+  "couverture": "images/couverture/couverture-chemical-peels-microdermabrasion-and-topical-products.jpg",
+  "editeur": "Lippincott Williams & Wilkins (Wolters Kluwer)",
+  "isbn": "978-1-60913-151-7",
+  "annee": "2013",
+  "echantillons": [
+    "images/pages/page-01.jpg",
+    "images/pages/page-02.jpg",
+    "images/pages/page-03.jpg",
+    "images/pages/page-04.jpg",
+    "images/pages/page-05.jpg",
+    "images/pages/page-06.jpg"
+  ],
+  "droits": "حقوق تألیف متعلق به نویسنده/ناشر است؛ فروش نسخهٔ دیجیتال با مجوز مالک فروشگاه تأیید شده است.",
+  "stats": {
+    "mots": 61764,
+    "pagesReelles": 217,
+    "pagesReellesPdf": 217,
+    "echantillons": 6,
+    "langue": "en"
+  }
+}

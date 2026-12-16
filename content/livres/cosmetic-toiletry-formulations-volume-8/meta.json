@@ -1,0 +1,41 @@
+{
+  "slug": "cosmetic-toiletry-formulations-volume-8",
+  "titre": "Cosmetic and Toiletry Formulations, Second Edition, Volume 8",
+  "sousTitre": "۵۴۱ فرمول آرایشی و بهداشتی در ۱۲ بخش: ضدتعریق و دئودورانت، محصولات نوزاد، حمام و دوش، لوازم زیبایی، کرم‌ها، مراقبت مو، لوشن‌ها، شامپو، رژلب، صابون، ضدآفتاب و متفرقه",
+  "auteur": "Ernest W. Flick",
+  "auteurTitre": "Ernest W. Flick",
+  "langue": "en",
+  "edition": "نسخهٔ اصلی انگلیسی — 2001",
+  "dateEdition": "2001",
+  "statut": "نسخهٔ کامل واردشده از PDF اصلی؛ ۶ صفحهٔ نمونهٔ واقعی با واترمارک؛ بدون بازتولید متن کامل",
+  "cible": "فرمولاتورها، کارشناسان تحقیق و توسعه و تولید محصولات آرایشی و بهداشتی.",
+  "objectifPages": "401 صفحهٔ واقعی (اندازه‌گیری‌شده از PDF)",
+  "protection": {
+    "filigrane": true,
+    "accesProtege": true
+  },
+  "chapitres": [
+    "chapitres/00-darbareh.md",
+    "chapitres/01-fehrest.md"
+  ],
+  "couverture": "images/couverture/couverture-cosmetic-toiletry-formulations-volume-8.jpg",
+  "editeur": "Noyes Publications / William Andrew Publishing",
+  "isbn": "0-8155-1454-9",
+  "annee": "2001",
+  "echantillons": [
+    "images/pages/page-01.jpg",
+    "images/pages/page-02.jpg",
+    "images/pages/page-03.jpg",
+    "images/pages/page-04.jpg",
+    "images/pages/page-05.jpg",
+    "images/pages/page-06.jpg"
+  ],
+  "droits": "حقوق تألیف متعلق به نویسنده/ناشر است؛ فروش نسخهٔ دیجیتال با مجوز مالک فروشگاه تأیید شده است.",
+  "stats": {
+    "mots": 78762,
+    "pagesReelles": 401,
+    "pagesReellesPdf": 401,
+    "echantillons": 6,
+    "langue": "en"
+  }
+}

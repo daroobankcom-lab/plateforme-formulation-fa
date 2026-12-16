@@ -247,7 +247,7 @@ export default function BooksCatalog({
       ) : (
         <div className="books-empty">
           <strong>کتابی با این فیلترها پیدا نشد.</strong>
-          <p>عبارت جست‌وجو یا دسته را تغییر دهید؛ همهٔ ۵۵ عنوان از فهرست پایین صفحه در دسترس است.</p>
+          <p>عبارت جست‌وجو یا دسته را تغییر دهید؛ همهٔ {num(livres.length)} عنوان از فهرست پایین صفحه در دسترس است.</p>
           <button type="button" className="btn btn--primary btn--sm" onClick={reinitialiser}>
             نمایش همهٔ کتاب‌ها
           </button>

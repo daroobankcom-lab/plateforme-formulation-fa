@@ -22,7 +22,7 @@ import { toman, num } from "@/lib/store";
 import { verifierJeton } from "@/lib/auth";
 import { possede } from "@/lib/purchase";
 import JsonLd from "@/components/JsonLd";
-import { alternates, SITE_URL, titreSeoMarque, descriptionSeo, resumeComplet, offreCatalogue } from "@/lib/seo";
+import { alternates, SITE_URL, titreSeo, titreSeoMarque, descriptionSeo, resumeComplet, offreCatalogue } from "@/lib/seo";
 import fs from "fs";
 import path from "path";
 
@@ -55,8 +55,17 @@ export async function generateMetadata({ params }: Props) {
   const image = livre && ["saboon-sard-sonati-fa", "grooming-mardane-fa"].includes(livre.slug) && livre.couverture
     ? livre.couverture
     : "/images/hero-lab.jpg";
+  // Les fiches « دانلود و خرید کتاب … » portent le préfixe commercial dans le
+  // `<title>` comme dans le H1 ; les fiches historiques restent au titre nu.
+  const titreH1 = livre && livre.h1Achat
+    ? `دانلود و خرید کتاب ${titreAffichage(livre)}`
+    : null;
   return {
-    title: titreSeoMarque(livre ? titreAffichage(livre) : undefined, "زیبولوژی"),
+    title: livre
+      ? titreH1
+        ? titreSeo(titreH1)
+        : titreSeoMarque(titreAffichage(livre), "زیبولوژی")
+      : undefined,
     description,
     ...alternates(`/books/${livre ? urlSlugLivre(livre) : slug}`),
     openGraph: livre
@@ -113,6 +122,21 @@ function lireApercu(slug: string): string | null {
   }
 }
 
+/**
+ * صفحات نمونهٔ واقعی که از PDF همین عنوان استخراج و واترمارک شده‌اند.
+ * این‌ها همان تصاویر هستند که `/api/books/samples/[slug]/[fichier]` سرو می‌کند؛
+ * به PDF کامل هیچ URL عمومی ندارد.
+ */
+function lireEchantillons(slug: string): string[] {
+  const dossier = path.join(process.cwd(), "content", "livres", slug, "images", "pages");
+  if (!fs.existsSync(dossier)) return [];
+  return fs
+    .readdirSync(dossier)
+    .filter((f) => /^page-\d{2}\.jpg$/.test(f))
+    .sort()
+    .map((f) => `/api/books/samples/${slug}/${f}`);
+}
+
 export default async function BookDetailPage({ params }: Props) {
   const { slug } = await params;
   const livre = lireLivre(slug);
@@ -130,6 +154,9 @@ export default async function BookDetailPage({ params }: Props) {
   const coursLies = coursDuLivre(livre, lireCours());
 
   const apercu = lireApercu(livre.slug);
+  const echantillons = lireEchantillons(livre.slug);
+  // الگوی « دانلود و خرید کتاب … » فقط برای فهرست‌های دارای h1Achat؛ بقیه دست‌نخورده.
+  const titreH1 = livre.h1Achat ? `دانلود و خرید کتاب ${titreAffichage(livre)}` : titreAffichage(livre);
   const resume = resumeComplet(livre.resume, livre.description);
   const urlLivre = new URL(`/books/${slugPublic}`, SITE_URL).toString();
 
@@ -158,11 +185,20 @@ export default async function BookDetailPage({ params }: Props) {
           : undefined,
         author: {
           "@type": "Person",
-          name: "دکتر آریا مرادخانی",
-          jobTitle: "داروساز و متخصص فرمولاسیون آرایشی و بهداشتی",
-          alumniOf: { "@type": "CollegeOrUniversity", name: "دانشگاه تهران" },
+          name: livre.auteur,
+          ...(livre.auteur === "دکتر آریا مرادخانی"
+            ? {
+                jobTitle: "داروساز و متخصص فرمولاسیون آرایشی و بهداشتی",
+                alumniOf: { "@type": "CollegeOrUniversity", name: "دانشگاه تهران" },
+              }
+            : {}),
         },
-        publisher: { "@type": "Organization", name: "زیبولوژی", url: SITE_URL },
+        ...(livre.contributeur ? { contributor: livre.contributeur } : {}),
+        ...(livre.editeur
+          ? { publisher: { "@type": "Organization", name: livre.editeur, url: SITE_URL } }
+          : { publisher: { "@type": "Organization", name: "زیبولوژی", url: SITE_URL } }),
+        ...(livre.isbn ? { isbn: livre.isbn } : {}),
+        ...(typeof livre.annee === "number" ? { datePublished: String(livre.annee) } : {}),
         // Sans prix, on n'émet pas d'"Offer" : un prix à 0 serait une fausse
         // information commerciale (ni gratuit, ni offert).
         offers: typeof livre.prix === "number" ? offreCatalogue(livre.prix, urlLivre) : undefined,
@@ -211,13 +247,18 @@ export default async function BookDetailPage({ params }: Props) {
                 <span className="badge badge--line">{num(livre.pages)} صفحه</span>
               </div>
 
-              <h1 className="book-hero__titre">{titreAffichage(livre)}</h1>
+              <h1 className="book-hero__titre">{titreH1}</h1>
               <p className="book-hero__sous">{livre.sousTitre}</p>
 
               <p className="book-hero__auteur">
                 <Icon name="award" size={16} />
                 <span>
-                  نوشتهٔ <strong>دکتر آریا مرادخانی</strong> — داروساز و متخصص فرمولاسیون
+                  نوشتهٔ <strong>{livre.auteur}</strong>
+                  {livre.auteur === "دکتر آریا مرادخانی"
+                    ? " — داروساز و متخصص فرمولاسیون"
+                    : livre.contributeur
+                      ? ` — ${livre.contributeur}`
+                      : ""}
                 </span>
               </p>
 
@@ -404,6 +445,24 @@ export default async function BookDetailPage({ params }: Props) {
             </div>
           )}
 
+          {/* 5bis. صفحات نمونهٔ واقعی --------------------------------------- */}
+          {echantillons.length > 0 && (
+            <div className="book-block">
+              <div className="book-block__head">
+                <h2>صفحات نمونه</h2>
+                <span className="meta">{num(echantillons.length)} صفحهٔ واقعی از نسخهٔ PDF (واترمارک‌شده)</span>
+              </div>
+              <div className="book-samples">
+                {echantillons.map((src) => (
+                  <img key={src} src={src} alt="صفحهٔ نمونهٔ کتاب" loading="lazy" />
+                ))}
+              </div>
+              <p className="meta center" style={{ margin: "16px 0 0", fontSize: "0.84rem" }}>
+                این صفحات پیش‌نمایش هستند؛ نسخهٔ کامل PDF پس از خرید در «کتابخانهٔ من» قابل دانلود است.
+              </p>
+            </div>
+          )}
+
           {/* 6. Formations associées ------------------------------------------ */}
           <div className="book-block">
             <div className="book-block__head">
@@ -461,7 +520,53 @@ export default async function BookDetailPage({ params }: Props) {
 
           {/* 7. Auteur --------------------------------------------------------- */}
           <div className="book-block">
-            <AuthorCard />
+            {livre.auteur === "دکتر آریا مرادخانی" ? (
+              <AuthorCard />
+            ) : (
+              <div className="book-biblio">
+                <h2>دربارهٔ نویسنده و ناشر</h2>
+                <dl>
+                  <div>
+                    <dt>نویسنده</dt>
+                    <dd>{livre.auteur}</dd>
+                  </div>
+                  {livre.contributeur && (
+                    <div>
+                      <dt>دستیار ویراست / سری</dt>
+                      <dd>{livre.contributeur}</dd>
+                    </div>
+                  )}
+                  {livre.editeur && (
+                    <div>
+                      <dt>ناشر</dt>
+                      <dd>{livre.editeur}</dd>
+                    </div>
+                  )}
+                  {livre.isbn && (
+                    <div>
+                      <dt>شابک</dt>
+                      <dd dir="ltr">{livre.isbn}</dd>
+                    </div>
+                  )}
+                  {typeof livre.annee === "number" && (
+                    <div>
+                      <dt>سال انتشار</dt>
+                      <dd>{num(livre.annee)}</dd>
+                    </div>
+                  )}
+                  {livre.edition && (
+                    <div>
+                      <dt>نسخه</dt>
+                      <dd>{livre.edition}</dd>
+                    </div>
+                  )}
+                </dl>
+                <p className="meta center" style={{ marginTop: 14, fontSize: "0.84rem" }}>
+                  این عنوان یک اثر منتشرشدهٔ تخصصی است که طبق مجوزِ ارائه‌شده برای فروش در
+                  کتابخانهٔ زیبولوژی در دسترس است؛ محتوا و فهرست مطالب نسخهٔ اصلی تغییر نکرده است.
+                </p>
+              </div>
+            )}
           </div>
 
           {/* 8. Livres associés ------------------------------------------------ */}
@@ -742,6 +847,34 @@ export default async function BookDetailPage({ params }: Props) {
           border: 1px solid var(--border);
           border-radius: var(--radius-l);
           padding: clamp(22px, 3vw, 34px);
+        }
+
+        .book-biblio dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+        .book-biblio dl > div {
+          background: var(--surface-2);
+          border: 1px solid var(--border);
+          border-radius: var(--radius-s);
+          padding: 12px 14px;
+        }
+        .book-biblio dt { font-size: 0.8rem; color: var(--muted, #6b7280); margin: 0 0 4px; }
+        .book-biblio dd { margin: 0; font-weight: 600; }
+        @media (max-width: 760px) { .book-biblio dl { grid-template-columns: 1fr; } }
+
+        .book-samples {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 14px;
+        }
+        .book-samples img {
+          display: block;
+          width: 100%;
+          height: auto;
+          border: 1px solid var(--border);
+          border-radius: var(--radius-s);
+          background: var(--surface);
+        }
+        @media (max-width: 760px) {
+          .book-samples { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         }
 
         .book-courses {

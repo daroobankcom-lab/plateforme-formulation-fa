@@ -44,6 +44,17 @@ export type Livre = {
   titreAffichage?: string;
   sousTitre: string;
   auteur: string;
+  /**
+   * نقش دوم روی صفحهٔ عنوان (« Series editor »، « Edited by »، « ترجمهٔ »، …) —
+   * وقتی PDF خودش این نقش را می‌نویسد. خالی یعنی فقط `auteur`.
+   */
+  contributeur?: string;
+  /** نام ناشر/مؤسسهٔ منتشرکننده، در صورت ذکر در کتاب. */
+  editeur?: string;
+  /** شابک (ISBN-13 یا ISBN-10) در صورت ذکرشدن در کتاب. */
+  isbn?: string;
+  /** سال انتشار واقعی نسخه (فقط با شواهد داخل کتاب). */
+  annee?: number;
   resume: string;
   description: string;
   sommaire: string[];
@@ -71,6 +82,12 @@ export type Livre = {
   applications?: string[];
   /** Slugs de cours vidéo réellement présents dans courses.json. */
   coursAssocies?: string[];
+  /**
+   * Fiche au « دانلود و خرید کتاب … » : le préfixe commercial n'est ajouté qu'au
+   * H1 et au `<title>` de la page dédiée. `titre`/`titreAffichage` restent la
+   * source unique du panier, des commandes, des cartes et des métadonnées.
+   */
+  h1Achat?: boolean;
 };
 
 export type BlocArticle =
