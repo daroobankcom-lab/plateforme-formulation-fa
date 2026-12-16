@@ -2,7 +2,7 @@ import Link from "next/link";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
 import BooksCatalog from "@/components/BooksCatalog";
-import { carteLivre, categorieDeLivre, lireLivresPublies, urlSlugLivre } from "@/lib/catalog";
+import { carteLivre, categorieDeLivre, lireLivresPublies, titreAffichage, urlSlugLivre } from "@/lib/catalog";
 import type { CategorieLivreId } from "@/lib/catalog";
 import { toman, num } from "@/lib/store";
 import { alternates, SITE_URL, titreSeo, descriptionSeo, resumeComplet } from "@/lib/seo";
@@ -104,7 +104,7 @@ export default async function BooksPage({
             position: i + 1,
             item: {
               "@type": "Book",
-              name: l.titre,
+              name: titreAffichage(l),
               url: new URL(`/books/${urlSlugLivre(l)}`, SITE_URL).toString(),
               description: descriptionSeo(resumeComplet(l.resume, l.description)),
               inLanguage: "fa-IR",
@@ -302,7 +302,7 @@ export default async function BooksPage({
             <ul>
               {livres.map((l) => (
                 <li key={l.slug}>
-                  <Link href={`/books/${urlSlugLivre(l)}`}>{l.titre}</Link>
+                  <Link href={`/books/${urlSlugLivre(l)}`}>{titreAffichage(l)}</Link>
                   <span className="meta">{categorieDeLivre(l).titre}</span>
                 </li>
               ))}

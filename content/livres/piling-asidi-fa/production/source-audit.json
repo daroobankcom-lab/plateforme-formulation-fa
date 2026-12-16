@@ -359,9 +359,10 @@
         "hydroxy-acides-aha-bha-pha",
         "peeling-chimique-exfoliation-regenerante"
       ],
-      "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶"
+      "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶",
+      "titreAffichage": "پیلینگ شیمیایی پوست با اسیدهای AHA و BHA: pH، ایمنی و فرمولاسیون"
     },
-    "books_json_sha256": "28fcfbe6ab2c60af69e728d3d2e3d4d349d1a5e5208b1c77af2033ada8f01045",
+    "books_json_sha256": "ab037ffdb1bb17bedc248069d245ca51a311873da87d48c3d06fefa84f668cfe",
     "canonical_public_tree_sha256": "b866d6576dcc8d3c77e6e8b373c5c60929db6c82589b9d4bd8cea3cf415dd733",
     "files": [
       {
@@ -714,8 +715,8 @@
     "platform_files": [
       {
         "path": "data/books.json",
-        "sha256": "28fcfbe6ab2c60af69e728d3d2e3d4d349d1a5e5208b1c77af2033ada8f01045",
-        "bytes": 319679
+        "sha256": "ab037ffdb1bb17bedc248069d245ca51a311873da87d48c3d06fefa84f668cfe",
+        "bytes": 319813
       },
       {
         "path": "lib/files.ts",
@@ -874,11 +875,11 @@
       },
       {
         "path": "content/livres/piling-asidi-fa/production/qa/publication-integration.json",
-        "sha256": "866c8d561a1caa51a5bc5cee42650df230cc0fbac78f1eb9d85c115f76132a9c",
-        "bytes": 17889
+        "sha256": "50a589a75e24b8d4c26b608d0f47bf68168bcf05235621211e3e267ccbfa1909",
+        "bytes": 18023
       }
     ],
-    "production_tree_sha256": "fd7ee80c55932f7c90475b24e855f55fc5d23cd2c452bcc242e43289b6c2165e",
+    "production_tree_sha256": "9f8ce336380fce67ad12230f5e3fe31181b66eb0c6d6a7e9feef138b3beb4ed1",
     "excluded_self_referential_files": [
       "source-audit.json",
       "qa/release.json"
@@ -1311,8 +1312,8 @@
       },
       {
         "path": "qa/publication-integration.json",
-        "sha256": "866c8d561a1caa51a5bc5cee42650df230cc0fbac78f1eb9d85c115f76132a9c",
-        "bytes": 17889
+        "sha256": "50a589a75e24b8d4c26b608d0f47bf68168bcf05235621211e3e267ccbfa1909",
+        "bytes": 18023
       },
       {
         "path": "regulatory-snapshot.json",
@@ -1508,7 +1509,7 @@
       "Repeat live market-specific regulatory checks on the actual commercial release date.",
       "The eight workshop formulas remain barred from human use, home-manufacture instruction and sale until every gate closes."
     ],
-    "production_tree_sha256": "fd7ee80c55932f7c90475b24e855f55fc5d23cd2c452bcc242e43289b6c2165e",
+    "production_tree_sha256": "9f8ce336380fce67ad12230f5e3fe31181b66eb0c6d6a7e9feef138b3beb4ed1",
     "pipeline_tree_sha256": "9c53bccb26ff46e2c59d72ffb2175968d1962a5617a3356fdb726b9032570b4f"
   }
 }

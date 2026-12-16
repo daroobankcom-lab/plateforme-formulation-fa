@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { verifierJeton } from "@/lib/auth";
 import { sansSecret, trouverCompte, miseAJourProfilCompte, validerCodeMelli } from "@/lib/users";
 import { achatsDe } from "@/lib/purchase";
-import { lireCoursParSlug, lireLivre, urlSlugCours, urlSlugLivre } from "@/lib/catalog";
+import { lireCoursParSlug, lireLivre, titreAffichage, urlSlugCours, urlSlugLivre } from "@/lib/catalog";
 import { toman, dateFa } from "@/lib/store";
 import { trouverFormation } from "@/lib/formations-en-ligne";
 import { enTetesPrives, lireCorpsJson, appliquerLimiteGlobale } from "@/lib/http";
@@ -83,7 +83,7 @@ export async function GET(req: NextRequest) {
       books.push({
         ref: a.ref,
         date: dateFa(a.createdAt),
-        titre: livre.titre,
+        titre: titreAffichage(livre),
         sousTitre: livre.sousTitre,
         auteur: livre.auteur,
         slug: livre.slug,

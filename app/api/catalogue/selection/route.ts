@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { lireCours, lireLivresPublies } from "@/lib/catalog";
+import { lireCours, lireLivresPublies, titreAffichage } from "@/lib/catalog";
 import { FORMATIONS_EN_LIGNE } from "@/lib/formations-en-ligne";
 import { ATELIERS } from "@/lib/ateliers";
 import { appliquerLimiteGlobale, enTetesPrives } from "@/lib/http";
@@ -54,7 +54,7 @@ export async function GET(req: NextRequest) {
 
   const livres: ItemSelection[] = melanger(lireLivresPublies())
     .slice(0, 6)
-    .map((l) => ({ type: "book", slug: l.slug, titre: l.titre, sousTitre: l.sousTitre, prix: l.prix ?? 0 }));
+    .map((l) => ({ type: "book", slug: l.slug, titre: titreAffichage(l), sousTitre: l.sousTitre, prix: l.prix ?? 0 }));
 
   return NextResponse.json(
     { cours, formations, ateliers, livres },

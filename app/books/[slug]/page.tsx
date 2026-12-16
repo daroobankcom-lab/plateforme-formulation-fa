@@ -14,6 +14,7 @@ import {
   lireLivresPublies,
   livresAssocies,
   niveauDeLivre,
+  titreAffichage,
   urlSlugCours,
   urlSlugLivre,
 } from "@/lib/catalog";
@@ -55,7 +56,7 @@ export async function generateMetadata({ params }: Props) {
     ? livre.couverture
     : "/images/hero-lab.jpg";
   return {
-    title: titreSeoMarque(livre?.titre, "زیبولوژی"),
+    title: titreSeoMarque(livre ? titreAffichage(livre) : undefined, "زیبولوژی"),
     description,
     ...alternates(`/books/${livre ? urlSlugLivre(livre) : slug}`),
     openGraph: livre
@@ -64,20 +65,20 @@ export async function generateMetadata({ params }: Props) {
           locale: "fa_IR",
           url: `/books/${urlSlugLivre(livre)}`,
           siteName: "زیبولوژی",
-          title: `${livre.titre} | زیبولوژی`,
+          title: `${titreAffichage(livre)} | زیبولوژی`,
           description,
           images: [{
             url: image,
             width: livre.slug === "grooming-mardane-fa" ? 768 : livre.slug === "saboon-sard-sonati-fa" ? 1024 : 1200,
             height: livre.slug === "grooming-mardane-fa" ? 1376 : livre.slug === "saboon-sard-sonati-fa" ? 1024 : 630,
-            alt: livre.titre,
+            alt: titreAffichage(livre),
           }],
         }
       : undefined,
     twitter: livre
       ? {
           card: "summary_large_image",
-          title: `${livre.titre} | زیبولوژی`,
+          title: `${titreAffichage(livre)} | زیبولوژی`,
           description,
           images: [image],
         }
@@ -140,7 +141,7 @@ export default async function BookDetailPage({ params }: Props) {
     "@graph": [
       {
         "@type": "Book",
-        name: livre.titre,
+        name: titreAffichage(livre),
         description: resume,
         url: urlLivre,
         inLanguage: "fa-IR",
@@ -177,7 +178,7 @@ export default async function BookDetailPage({ params }: Props) {
             name: categorie.titre,
             item: new URL(`/books?cat=${categorie.id}`, SITE_URL).toString(),
           },
-          { "@type": "ListItem", position: 4, name: livre.titre, item: urlLivre },
+          { "@type": "ListItem", position: 4, name: titreAffichage(livre), item: urlLivre },
         ],
       },
     ],
@@ -210,7 +211,7 @@ export default async function BookDetailPage({ params }: Props) {
                 <span className="badge badge--line">{num(livre.pages)} صفحه</span>
               </div>
 
-              <h1 className="book-hero__titre">{livre.titre}</h1>
+              <h1 className="book-hero__titre">{titreAffichage(livre)}</h1>
               <p className="book-hero__sous">{livre.sousTitre}</p>
 
               <p className="book-hero__auteur">
@@ -241,7 +242,7 @@ export default async function BookDetailPage({ params }: Props) {
             <aside className="book-buy" aria-label="خرید کتاب">
               <div className="book-buy__cover">
                 <BookCover
-                  titre={livre.titre}
+                  titre={titreAffichage(livre)}
                   auteur={livre.auteur}
                   couleur={livre.couleur}
                   image={livre.couverture}
@@ -256,7 +257,7 @@ export default async function BookDetailPage({ params }: Props) {
                     ) : null}
                     <span className="meta">کتاب دیجیتال · دانلود فوری</span>
                   </div>
-                  <AjouterPanier type="book" slug={livre.slug} titre={livre.titre} />
+                  <AjouterPanier type="book" slug={livre.slug} titre={titreAffichage(livre)} />
                   <p className="book-buy__note">
                     پس از خرید، فایل PDF کامل به «کتابخانه من» اضافه می‌شود و برای همیشه قابل دانلود
                     است.
@@ -476,10 +477,10 @@ export default async function BookDetailPage({ params }: Props) {
                 {associes.map((l) => (
                   <Link key={l.slug} href={`/books/${urlSlugLivre(l)}`} className="book-related__item">
                     <span className="book-related__cover">
-                      <BookCover titre={l.titre} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
+                      <BookCover titre={titreAffichage(l)} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
                     </span>
                     <span className="book-related__body">
-                      <strong>{l.titre}</strong>
+                      <strong>{titreAffichage(l)}</strong>
                       <span className="meta">{categorieDeLivre(l).titre}</span>
                       {typeof l.prix === "number" ? (
                         <span className="price">{toman(l.prix)}</span>

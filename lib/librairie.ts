@@ -111,11 +111,29 @@ export function urlSlugLivre(livre: Pick<Livre, "slug" | "urlSlug">): string {
   return livre.urlSlug || livre.slug;
 }
 
+/**
+ * Titre à afficher pour un ouvrage.
+ *
+ * `titre` reste le titre de l'édition officielle (celui que le PDF et les
+ * manifestes d'intégrité verrouillent). `titreAffichage`, quand il est renseigné,
+ * est le titre de la page dédiée : c'est lui qui alimente H1, `<title>`, Open
+ * Graph, Twitter, JSON-LD et les cartes du catalogue.
+ */
+export function titreAffichage(livre: Pick<Livre, "titre" | "titreAffichage">): string {
+  return livre.titreAffichage?.trim() || livre.titre;
+}
+
 /* -------------------------------------------------------------------------- */
 /* Librairie : taxonomie, projections et recommandations                       */
 /* -------------------------------------------------------------------------- */
 
-/** Projection légère d'un livre pour le catalogue client (cart.es). */
+/**
+ * Projection légère d'un livre pour le catalogue client (cartes).
+ *
+ * `titre` y est le **titre affiché** (`titreAffichage` quand il existe) : le
+ * catalogue client n'a pas à connaître le titre officiel verrouillé de
+ * l'édition, et c'est ce titre qui est montré sur les cartes.
+ */
 export type LivreCarte = Pick<
   Livre,
   | "slug"
@@ -136,7 +154,7 @@ export function carteLivre(livre: Livre): LivreCarte {
   return {
     slug: livre.slug,
     urlSlug: livre.urlSlug,
-    titre: livre.titre,
+    titre: titreAffichage(livre),
     sousTitre: livre.sousTitre,
     resume: livre.resume,
     prix: livre.prix,
