@@ -362,7 +362,7 @@
       "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶",
       "titreAffichage": "پیلینگ شیمیایی پوست با اسیدهای AHA و BHA: pH، ایمنی و فرمولاسیون"
     },
-    "books_json_sha256": "ab037ffdb1bb17bedc248069d245ca51a311873da87d48c3d06fefa84f668cfe",
+    "books_json_sha256": "3ba361037bd541df74bf230948a8b34dc772091332f4baf5672fc789874aa941",
     "canonical_public_tree_sha256": "b866d6576dcc8d3c77e6e8b373c5c60929db6c82589b9d4bd8cea3cf415dd733",
     "files": [
       {
@@ -715,8 +715,8 @@
     "platform_files": [
       {
         "path": "data/books.json",
-        "sha256": "ab037ffdb1bb17bedc248069d245ca51a311873da87d48c3d06fefa84f668cfe",
-        "bytes": 319813
+        "sha256": "3ba361037bd541df74bf230948a8b34dc772091332f4baf5672fc789874aa941",
+        "bytes": 336389
       },
       {
         "path": "lib/files.ts",
@@ -875,11 +875,11 @@
       },
       {
         "path": "content/livres/piling-asidi-fa/production/qa/publication-integration.json",
-        "sha256": "50a589a75e24b8d4c26b608d0f47bf68168bcf05235621211e3e267ccbfa1909",
+        "sha256": "04265523c0bd400303e966bf3b49cbd65720079a1c0bdb97c0e16bf1a839f89e",
         "bytes": 18023
       }
     ],
-    "production_tree_sha256": "9f8ce336380fce67ad12230f5e3fe31181b66eb0c6d6a7e9feef138b3beb4ed1",
+    "production_tree_sha256": "3bc7e60273adc5c2673f6ec621120abb2a7beb050f0f22ae5d0be0b269221ed5",
     "excluded_self_referential_files": [
       "source-audit.json",
       "qa/release.json"
@@ -1312,7 +1312,7 @@
       },
       {
         "path": "qa/publication-integration.json",
-        "sha256": "50a589a75e24b8d4c26b608d0f47bf68168bcf05235621211e3e267ccbfa1909",
+        "sha256": "04265523c0bd400303e966bf3b49cbd65720079a1c0bdb97c0e16bf1a839f89e",
         "bytes": 18023
       },
       {
@@ -1509,7 +1509,7 @@
       "Repeat live market-specific regulatory checks on the actual commercial release date.",
       "The eight workshop formulas remain barred from human use, home-manufacture instruction and sale until every gate closes."
     ],
-    "production_tree_sha256": "9f8ce336380fce67ad12230f5e3fe31181b66eb0c6d6a7e9feef138b3beb4ed1",
+    "production_tree_sha256": "3bc7e60273adc5c2673f6ec621120abb2a7beb050f0f22ae5d0be0b269221ed5",
     "pipeline_tree_sha256": "9c53bccb26ff46e2c59d72ffb2175968d1962a5617a3356fdb726b9032570b4f"
   }
 }

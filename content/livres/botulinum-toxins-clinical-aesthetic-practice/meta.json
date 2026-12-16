@@ -1,0 +1,41 @@
+{
+  "slug": "botulinum-toxins-clinical-aesthetic-practice",
+  "titre": "Botulinum Toxins in Clinical Aesthetic Practice, Third Edition, Volume One: Clinical Adaptations",
+  "sousTitre": "جلد اول: فارماکولوژی و ایمونولوژی نوروتوکسین بوتولینوم، تزریقات صورت، هیپرهیدروزیس و کاربردهای نو پوستی",
+  "auteur": "Anthony V. Benedetto",
+  "auteurTitre": "DO, FACP — Clinical Professor of Dermatology, Perelman School of Medicine, University of Pennsylvania (ویراستار)",
+  "langue": "en",
+  "edition": "نسخهٔ اصلی انگلیسی — 2018",
+  "dateEdition": "2018",
+  "statut": "نسخهٔ کامل واردشده از PDF اصلی؛ ۶ صفحهٔ نمونهٔ واقعی با واترمارک؛ بدون بازتولید متن کامل",
+  "cible": "پزشکان متخصص پوست، جراحان پلاستیک و زیبایی، و پزشکان خانواده‌ای که تزریقات زیبایی انجام می‌دهند.",
+  "objectifPages": "121 صفحهٔ واقعی (اندازه‌گیری‌شده از PDF)",
+  "protection": {
+    "filigrane": true,
+    "accesProtege": true
+  },
+  "chapitres": [
+    "chapitres/00-darbareh.md",
+    "chapitres/01-fehrest.md"
+  ],
+  "couverture": "images/couverture/couverture-botulinum-toxins-clinical-aesthetic-practice.jpg",
+  "editeur": "CRC Press (Taylor & Francis Group)",
+  "isbn": "978-1-138-30184-9",
+  "annee": "2018",
+  "echantillons": [
+    "images/pages/page-01.jpg",
+    "images/pages/page-02.jpg",
+    "images/pages/page-03.jpg",
+    "images/pages/page-04.jpg",
+    "images/pages/page-05.jpg",
+    "images/pages/page-06.jpg"
+  ],
+  "droits": "حقوق تألیف متعلق به نویسنده/ناشر است؛ فروش نسخهٔ دیجیتال با مجوز مالک فروشگاه تأیید شده است.",
+  "stats": {
+    "mots": 88320,
+    "pagesReelles": 121,
+    "pagesReellesPdf": 121,
+    "echantillons": 6,
+    "langue": "en"
+  }
+}
