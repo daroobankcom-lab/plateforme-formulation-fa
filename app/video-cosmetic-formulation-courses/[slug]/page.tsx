@@ -6,6 +6,7 @@ import {
   lireCoursParSlug,
   lireLivresPublies,
   livresDuCours,
+  titreAffichage,
   urlSlugCours,
   urlSlugLivre,
 } from "@/lib/catalog";
@@ -395,11 +396,11 @@ export default async function VideoCourseDetailPage({ params }: Props) {
               {livresLies.map((l) => (
                 <Link key={l.slug} href={`/books/${urlSlugLivre(l)}`} className="vc2-livre">
                   <span className="vc2-livre__cover">
-                    <BookCover titre={l.titre} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
+                    <BookCover titre={titreAffichage(l)} auteur={l.auteur} couleur={l.couleur} image={l.couverture} ratio="bandeau" />
                   </span>
                   <span className="vc2-livre__corps">
                     <span className="meta">{categorieDeLivre(l).titre}</span>
-                    <strong>{l.titre}</strong>
+                    <strong>{titreAffichage(l)}</strong>
                     {typeof l.prix === "number" && l.prix > 0 ? (
                       <span className="price">{toman(l.prix)}</span>
                     ) : null}

@@ -35,6 +35,13 @@ export type Livre = {
   /** Public, English URL slug; keeping it separate preserves existing records. */
   urlSlug?: string;
   titre: string;
+  /**
+   * Titre rendu sur les pages de la plateforme (H1, `<title>`, OG, JSON-LD,
+   * cartes). Certains ouvrages verrouillent le titre de l'édition officielle
+   * (PDF et manifestes d'intégrité) : ce champ optionnel aligne l'affichage sans
+   * toucher au titre officiel ni aux tests qui le protègent.
+   */
+  titreAffichage?: string;
   sousTitre: string;
   auteur: string;
   resume: string;

@@ -8,7 +8,7 @@ import AjouterPanier from "@/components/AjouterPanier";
 import BoutonDossierPedagogique from "@/components/BoutonDossierPedagogique";
 import TrainerProfile from "@/components/TrainerProfile";
 import { alternates, descriptionSeo, SITE_URL, titreSeoMarque } from "@/lib/seo";
-import { lireArticles, lireLivresPublies, urlSlugLivre } from "@/lib/catalog";
+import { lireArticles, lireLivresPublies, titreAffichage, urlSlugLivre } from "@/lib/catalog";
 import { trouverRessource } from "@/lib/ressources-gratuites";
 import { dateFa, toman } from "@/lib/store";
 import {
@@ -479,7 +479,7 @@ export default async function FormationPage({ params }: { params: Promise<Params
                     <Link key={livre.slug} href={`/books/${urlSlugLivre(livre)}`} className="ol-book">
                       <div className="ol-book__cover">
                         <BookCover
-                          titre={livre.titre}
+                          titre={titreAffichage(livre)}
                           auteur={livre.auteur}
                           couleur={livre.couleur}
                           image={livre.couverture}
@@ -487,7 +487,7 @@ export default async function FormationPage({ params }: { params: Promise<Params
                         />
                       </div>
                       <div className="ol-book__body">
-                        <strong>{livre.titre}</strong>
+                        <strong>{titreAffichage(livre)}</strong>
                         <span className="ol-book__sous">{livre.sousTitre}</span>
                         <span className="ol-book__prix">{toman(Number(livre.prix) || 0)}</span>
                       </div>

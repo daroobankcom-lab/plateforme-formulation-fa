@@ -4,7 +4,7 @@ import { cookies } from "next/headers";
 import BookCover from "@/components/BookCover";
 import { verifierJeton } from "@/lib/auth";
 import { achatsDe } from "@/lib/purchase";
-import { lireLivre, urlSlugLivre } from "@/lib/catalog";
+import { lireLivre, titreAffichage, urlSlugLivre } from "@/lib/catalog";
 import { toman, num, dateFa } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
@@ -52,13 +52,13 @@ export default async function ConfirmationPage({ params }: Props) {
 
             <h1 style={{ fontSize: "1.8rem", marginBottom: 8 }}>از خرید شما سپاسگزاریم</h1>
             <p style={{ color: "var(--text-muted)", fontSize: "1.05rem", lineHeight: 2, margin: "0 0 26px" }}>
-              کتاب <strong>«{livre.titre}»</strong> به کتابخانه شما اضافه شد. همین حالا می‌توانید آن را
+              کتاب <strong>«{titreAffichage(livre)}»</strong> به کتابخانه شما اضافه شد. همین حالا می‌توانید آن را
               دانلود کنید و هر زمان از حساب کاربری‌تان دوباره دریافت نمایید.
             </p>
 
             <div className="conf-line">
               <div className="conf-line__media">
-                <BookCover titre={livre.titre} auteur={livre.auteur} couleur={livre.couleur} image={livre.couverture} ratio="bandeau" />
+                <BookCover titre={titreAffichage(livre)} auteur={livre.auteur} couleur={livre.couleur} image={livre.couverture} ratio="bandeau" />
               </div>
               <div className="prose" style={{ maxWidth: "none", fontSize: "0.95rem", lineHeight: 2 }}>
                 <div>

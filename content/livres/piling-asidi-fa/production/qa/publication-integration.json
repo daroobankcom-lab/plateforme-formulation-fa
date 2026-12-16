@@ -7,7 +7,7 @@
   "pages": 302,
   "formulas": 8,
   "sources": 148,
-  "books_json_sha256": "5b65f723ad4b3cd7cfb437e326a3cb3528dff21135645b5fec0534d96d54c5e7",
+  "books_json_sha256": "ab037ffdb1bb17bedc248069d245ca51a311873da87d48c3d06fefa84f668cfe",
   "catalog_record": {
     "slug": "piling-asidi-fa",
     "urlSlug": "aha-bha-acid-peels",
@@ -64,7 +64,8 @@
       "hydroxy-acides-aha-bha-pha",
       "peeling-chimique-exfoliation-regenerante"
     ],
-    "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶"
+    "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶",
+    "titreAffichage": "پیلینگ شیمیایی پوست با اسیدهای AHA و BHA: pH، ایمنی و فرمولاسیون"
   },
   "canonical_public_tree_sha256": "b866d6576dcc8d3c77e6e8b373c5c60929db6c82589b9d4bd8cea3cf415dd733",
   "files": [

@@ -48,6 +48,9 @@ jobs:
       - name: Garde-fous achat/téléchargement
         run: npm run test:guards
 
+      - name: Titres affichés sur le parcours d'achat
+        run: npm run test:titres-achat
+
 
       - name: Audit du schéma du catalogue
         run: npm run test:schema

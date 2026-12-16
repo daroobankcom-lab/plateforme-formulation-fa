@@ -7,7 +7,7 @@
 // قدیمی، ولی بین چند فرایند هم درست کار می‌کند.
 import crypto from "node:crypto";
 import { query, avecTransaction } from "./db";
-import { lireLivre, lireCoursParSlug, type Livre, type Cours } from "./catalog";
+import { lireLivre, lireCoursParSlug, titreAffichage, type Livre, type Cours } from "./catalog";
 import { trouverFormation } from "./formations-en-ligne";
 
 /**
@@ -156,6 +156,15 @@ export async function clearCart(cartId: string): Promise<Cart | null> {
   });
 }
 
+/**
+ * Lignes affichées au client (سبد خرید, checkout, récapitulatif, paiement).
+ *
+ * `titre` y est le **titre affiché** (`titreAffichage` quand il existe) : c'est
+ * le titre que le client voit sur la fiche, le panier, la commande, la page de
+ * succès, la facture et la description envoyée à la passerelle. Le titre
+ * officiel de l'édition reste porté par `livre.titre` et les manifestes
+ * d'intégrité.
+ */
 export type CartLine = {
   type: TypeProduit;
   slug: string;
@@ -177,7 +186,7 @@ export function computeCartLines(cart: Cart): { lines: CartLine[]; total: number
         type: "book",
         slug: item.slug,
         quantity: item.quantity,
-        titre: livre.titre,
+        titre: titreAffichage(livre),
         sousTitre: livre.sousTitre,
         prix: livre.prix ?? 0,
         couleur: livre.couleur,

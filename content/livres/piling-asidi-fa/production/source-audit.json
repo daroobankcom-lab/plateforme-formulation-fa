@@ -359,9 +359,10 @@
         "hydroxy-acides-aha-bha-pha",
         "peeling-chimique-exfoliation-regenerante"
       ],
-      "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶"
+      "edition": "بازنگری علمی و توسعه‌یافته — ۲۰۲۶",
+      "titreAffichage": "پیلینگ شیمیایی پوست با اسیدهای AHA و BHA: pH، ایمنی و فرمولاسیون"
     },
-    "books_json_sha256": "5b65f723ad4b3cd7cfb437e326a3cb3528dff21135645b5fec0534d96d54c5e7",
+    "books_json_sha256": "ab037ffdb1bb17bedc248069d245ca51a311873da87d48c3d06fefa84f668cfe",
     "canonical_public_tree_sha256": "b866d6576dcc8d3c77e6e8b373c5c60929db6c82589b9d4bd8cea3cf415dd733",
     "files": [
       {
@@ -714,8 +715,8 @@
     "platform_files": [
       {
         "path": "data/books.json",
-        "sha256": "5b65f723ad4b3cd7cfb437e326a3cb3528dff21135645b5fec0534d96d54c5e7",
-        "bytes": 315445
+        "sha256": "ab037ffdb1bb17bedc248069d245ca51a311873da87d48c3d06fefa84f668cfe",
+        "bytes": 319813
       },
       {
         "path": "lib/files.ts",
@@ -724,8 +725,8 @@
       },
       {
         "path": "lib/purchase.ts",
-        "sha256": "45f4f20050f526024201f58979f1d957bcdd667ca560506c84093c8b5eab3cc5",
-        "bytes": 6039
+        "sha256": "ee8f5e29b6a0b3840887f538bb5ec5c16f305331d0adeb520ad8d368d4504fdf",
+        "bytes": 6307
       },
       {
         "path": "app/api/books/download/[slug]/route.ts",
@@ -754,13 +755,13 @@
       },
       {
         "path": "package.json",
-        "sha256": "4f3cb8a3a1d0107bd33c23e64ec3d4ed26544ef625b8c04201f018d7d8c2d815",
-        "bytes": 2382
+        "sha256": "d088c0aa509541231f3d160d807cebdd005d9137f37a1694a33a0a8ceed026f8",
+        "bytes": 2606
       },
       {
         "path": ".github/workflows/ci.yml",
-        "sha256": "a52f318dd0b726fe6acdf2ce71e536a7922240e81af459dab4bfade200984a54",
-        "bytes": 1879
+        "sha256": "dd4315cc334c84084e104244cf373fd6b7b1cbe9f56bc6328d7cc6302312977f",
+        "bytes": 1974
       }
     ]
   },
@@ -874,11 +875,11 @@
       },
       {
         "path": "content/livres/piling-asidi-fa/production/qa/publication-integration.json",
-        "sha256": "e8a28791b53e7ac9a176cd309c8f760c98c0c374be21c2b10d6dc9cf81a090da",
-        "bytes": 17889
+        "sha256": "50a589a75e24b8d4c26b608d0f47bf68168bcf05235621211e3e267ccbfa1909",
+        "bytes": 18023
       }
     ],
-    "production_tree_sha256": "68942e0394e64e36f51f2815ec5dac1ace2b6ff4b45eb88c2911a092d1df51df",
+    "production_tree_sha256": "9f8ce336380fce67ad12230f5e3fe31181b66eb0c6d6a7e9feef138b3beb4ed1",
     "excluded_self_referential_files": [
       "source-audit.json",
       "qa/release.json"
@@ -1311,8 +1312,8 @@
       },
       {
         "path": "qa/publication-integration.json",
-        "sha256": "e8a28791b53e7ac9a176cd309c8f760c98c0c374be21c2b10d6dc9cf81a090da",
-        "bytes": 17889
+        "sha256": "50a589a75e24b8d4c26b608d0f47bf68168bcf05235621211e3e267ccbfa1909",
+        "bytes": 18023
       },
       {
         "path": "regulatory-snapshot.json",
@@ -1508,7 +1509,7 @@
       "Repeat live market-specific regulatory checks on the actual commercial release date.",
       "The eight workshop formulas remain barred from human use, home-manufacture instruction and sale until every gate closes."
     ],
-    "production_tree_sha256": "68942e0394e64e36f51f2815ec5dac1ace2b6ff4b45eb88c2911a092d1df51df",
+    "production_tree_sha256": "9f8ce336380fce67ad12230f5e3fe31181b66eb0c6d6a7e9feef138b3beb4ed1",
     "pipeline_tree_sha256": "9c53bccb26ff46e2c59d72ffb2175968d1962a5617a3356fdb726b9032570b4f"
   }
 }

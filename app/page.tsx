@@ -2,7 +2,7 @@ import Link from "next/link";
 import BookCover from "@/components/BookCover";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
-import { lireCours, lireLivresPublies, lireFaq, lireArticlesResumes, urlSlugCours, urlSlugLivre } from "@/lib/catalog";
+import { lireCours, lireLivresPublies, lireFaq, lireArticlesResumes, titreAffichage, urlSlugCours, urlSlugLivre } from "@/lib/catalog";
 import { categorieDeLivre } from "@/lib/librairie";
 import { ATELIERS } from "@/lib/ateliers";
 import { FORMATIONS_EN_LIGNE, cheminFormation } from "@/lib/formations-en-ligne";
@@ -488,7 +488,7 @@ export default function HomePage() {
                 <Link key={l.slug} href={`/books/${urlSlugLivre(l)}`} className="acc-carte acc-livre">
                   <div className="acc-livre__couverture">
                     <BookCover
-                      titre={l.titre}
+                      titre={titreAffichage(l)}
                       auteur={l.auteur}
                       couleur={l.couleur}
                       image={l.couverture}
@@ -500,7 +500,7 @@ export default function HomePage() {
                       <span className="badge">{categorie.titre}</span>
                       <span className="badge badge--line">{l.niveau ?? "همه سطوح"}</span>
                     </div>
-                    <h3 className="acc-livre__titre">{l.titre}</h3>
+                    <h3 className="acc-livre__titre">{titreAffichage(l)}</h3>
                     <p className="acc-livre__sous">{l.sousTitre}</p>
                     <div className="acc-livre__pied">
                       {typeof l.prix === "number" && l.prix > 0 ? (

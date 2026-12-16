@@ -29,7 +29,8 @@
     "test:piling:html": "node scripts/piling-asidi-fa/qa_html.cjs",
     "test:files": "node scripts/tests-files-resolver.mjs",
     "test:payment": "node scripts/tests-payment-pipeline.mjs",
-    "test:guards": "node scripts/tests-achat-guards.mjs"
+    "test:guards": "node scripts/tests-achat-guards.mjs",
+    "test:titres-achat": "node --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --experimental-loader ./scripts/ts-resolver.mjs scripts/tests-titres-achat.mjs"
   },
   "dependencies": {
     "@fontsource/vazirmatn": "^5.3.0",
