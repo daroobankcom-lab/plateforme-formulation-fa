@@ -725,8 +725,8 @@
       },
       {
         "path": "lib/purchase.ts",
-        "sha256": "45f4f20050f526024201f58979f1d957bcdd667ca560506c84093c8b5eab3cc5",
-        "bytes": 6039
+        "sha256": "ee8f5e29b6a0b3840887f538bb5ec5c16f305331d0adeb520ad8d368d4504fdf",
+        "bytes": 6307
       },
       {
         "path": "app/api/books/download/[slug]/route.ts",
@@ -755,13 +755,13 @@
       },
       {
         "path": "package.json",
-        "sha256": "4f3cb8a3a1d0107bd33c23e64ec3d4ed26544ef625b8c04201f018d7d8c2d815",
-        "bytes": 2382
+        "sha256": "d088c0aa509541231f3d160d807cebdd005d9137f37a1694a33a0a8ceed026f8",
+        "bytes": 2606
       },
       {
         "path": ".github/workflows/ci.yml",
-        "sha256": "a52f318dd0b726fe6acdf2ce71e536a7922240e81af459dab4bfade200984a54",
-        "bytes": 1879
+        "sha256": "dd4315cc334c84084e104244cf373fd6b7b1cbe9f56bc6328d7cc6302312977f",
+        "bytes": 1974
       }
     ]
   },

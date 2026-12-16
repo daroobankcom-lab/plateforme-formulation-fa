@@ -7,7 +7,7 @@
 // فقط یک ردیف می‌سازند.
 import crypto from "node:crypto";
 import { query, avecTransaction } from "./db";
-import { lireCoursParSlug, lireLivre, type Cours, type Livre } from "./catalog";
+import { lireCoursParSlug, lireLivre, titreAffichage, type Cours, type Livre } from "./catalog";
 import { trouverFormation } from "./formations-en-ligne";
 import type { TypeProduit } from "./cart";
 
@@ -67,7 +67,10 @@ export async function enregistrerAchat(
     const livre = lireLivre(slug);
     if (!livre || !livre.publie) return null;
     slug = livre.slug;
-    titre = livre.titre;
+    // Le titre enregistré est le titre affiché au client (titreAffichage) :
+    // c'est celui de la fiche, du panier et de la commande. Le titre officiel
+    // de l'édition reste porté par le catalogue et les manifestes d'intégrité.
+    titre = titreAffichage(livre);
     montant = livre.prix ?? 0;
   } else if (type === "formation") {
     const formation = trouverFormation(slug);

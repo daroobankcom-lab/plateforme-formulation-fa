@@ -31,7 +31,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { lireCours, lireLivresPublies, urlSlugCours } from "./catalog";
 import type { Cours, Livre } from "./catalog";
-import { urlSlugLivre } from "./librairie";
+import { titreAffichage, urlSlugLivre } from "./librairie";
 import { visuelCours } from "./cours-images";
 import { FORMATIONS_EN_LIGNE, type FormationEnLigne } from "./formations-en-ligne";
 import { ATELIERS, type Atelier } from "./ateliers";
@@ -151,15 +151,18 @@ function versPromoAtelier(a: Atelier, i: number): ProduitPromo {
 
 function versPromoLivre(l: Livre): ProduitPromo {
   const cover = slugCouverture(l);
+  // کارت تبلیغاتی هم عنوان نمایشی را نشان می‌دهد تا مشتری در همهٔ نقاط
+  // (فایل خرید، فاکتور، ایمیل) یک عنوان یکسان ببیند.
+  const titre = titreAffichage(l);
   return {
     type: "book",
     slug: l.slug,
-    titre: l.titre,
+    titre,
     sousTitre: l.sousTitre || "",
     prix: l.prix ?? 0,
     url: `${SITE}/books/${urlSlugLivre(l)}`,
     imageUrl: cover ? `${SITE}/api/covers/${cover}` : "",
-    alt: `جلد کتاب ${l.titre}`,
+    alt: `جلد کتاب ${titre}`,
   };
 }
 
